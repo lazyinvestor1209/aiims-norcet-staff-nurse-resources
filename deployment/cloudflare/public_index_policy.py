@@ -177,6 +177,7 @@ def validate_public_index_policy(site):
             entry=("mock-" if mains else "prelims-mock-")+str(row["number"]).zfill(3)+"/index.html"
             if entry in expected:raise ValueError("Duplicate NORCET launch identity")
             expected.add(entry)
+            expected.add(entry.removesuffix('index.html')+'result/index.html')
         actual={p.relative_to(mock_dir).as_posix() for p in mock_dir.rglob("*") if p.is_file()}
         if actual!=expected:raise ValueError("Packaged NORCET launch inventory differs from active mocks")
         for entry in sorted(expected-{"index.html"}):
@@ -185,6 +186,24 @@ def validate_public_index_policy(site):
             route="/norcet/mock-tests/"+entry.removesuffix("index.html")
             if head.canonicals!=[PRIMARY_ORIGIN+"/norcet/mock-tests/"] or "noindex" not in head.meta.get("robots","").lower() or any(public_rule(host+route) for host in PUBLIC_ORIGINS):
                 raise ValueError("NORCET launch alias must remain noindex: "+entry)
+    ssc_dir=site/"ssc"/"mock-tests"
+    if ssc_dir.exists():
+        catalog=json.loads((site/"ssc-catalog.json").read_text(encoding="utf-8"))
+        papers={};profiles=set()
+        for mock in catalog["mocks"]:
+            ident,profile=mock.get("id"),mock.get("profileId")
+            if not isinstance(profile,str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*",profile) or not isinstance(ident,str) or not re.fullmatch(re.escape(profile)+r"-mock-[0-9]{2,3}",ident) or mock.get("seriesId")!=profile or ident in papers:
+                raise ValueError("Invalid SSC private mock identity")
+            papers[ident]=profile;profiles.add(profile)
+        if set(papers)&profiles:raise ValueError("Duplicate SSC private identity")
+        expected={"index.html","saved/index.html",*(i+"/index.html" for i in set(papers)|profiles),*(i+"/result/index.html" for i in papers)}
+        actual={p.relative_to(ssc_dir).as_posix() for p in ssc_dir.rglob("*") if p.is_file()}
+        if actual!=expected:raise ValueError("Packaged SSC private mock routes differ from published inventory")
+        for entry in expected-{"index.html"}:
+            head=Head();head.feed((ssc_dir/entry).read_text(encoding="utf-8"))
+            route="/ssc/mock-tests/"+entry.removesuffix("index.html")
+            if head.canonicals!=[PRIMARY_ORIGIN+"/ssc/mock-tests/"] or "noindex" not in head.meta.get("robots","").lower() or any(public_rule(host+route) for host in PUBLIC_ORIGINS):
+                raise ValueError("SSC private mock route must remain noindex: "+entry)
     robots = (site / "robots.txt").read_text(encoding="utf-8")
     if [line.strip() for line in robots.splitlines() if line.lower().startswith("sitemap:")] != [
             "Sitemap: " + PRIMARY_ORIGIN + "/sitemap.xml"]:

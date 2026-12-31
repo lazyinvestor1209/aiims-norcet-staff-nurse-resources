@@ -42,7 +42,7 @@
    // Only an explicitly provided local relative path can open a published series.
    // Never accept external, protocol-relative, javascript: or traversal URLs.
    const href=test.seriesHref;
-   if(typeof href==='string'&&/^\.\/[a-z0-9][a-z0-9_./?=&%-]*$/i.test(href)&&!href.includes('..')&&!href.includes('%2e')&&!href.includes('%2E'))g.href=href;
+   if(typeof href==='string'&&/^\.\/[a-z0-9][a-z0-9_./?=&%-]*$/i.test(href)&&!href.includes('..')&&!href.includes('%2e')&&!href.includes('%2E'))g.href=row.f.id==='ssc'&&test.profileId===key&&root.SarkariPeExams?.sscMockHref?root.SarkariPeExams.sscMockHref(key)||href:href;
    for(const field of ['questions','minutes','correctMarks'])if(g[field]!==finite(test[field]))g[field]=null;
    if(g.penalty!==test.penalty)g.penalty=null;
    if(g.groupedMarking!==groupedMarking(test))g.groupedMarking=null;

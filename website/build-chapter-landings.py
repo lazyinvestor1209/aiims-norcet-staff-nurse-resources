@@ -297,10 +297,20 @@ def build(site):
             assert pp.headings==1 and pp.canonicals==[canonical] and pp.scripts==template.scripts
             target=stage/paper_id;target.mkdir()
             (target/"index.html").write_text(paper_page,encoding="utf-8")
+            result_route=paper_route+"result/"
+            result_page=replace_shell(paper_page,'<base href="../../../">','<base href="../../../../">')
+            result_page=replace_shell(result_page,'href="'+paper_route+'#main"','href="'+result_route+'#main"')
+            result_page=replace_shell(result_page,f'<title>{e(row["title"])} | JustMockAI</title>',f'<title>{e(row["title"])} result | JustMockAI</title>')
+            result_fallback='<p>Enable JavaScript to view an existing completed result saved on this device. No test starts on this page.</p><p><a href="./norcet/mock-tests/">Back to Mock Series</a></p>'
+            result_page=replace_shell(result_page,selected_fallback,result_fallback)
+            rp=OverviewParser();rp.feed(result_page)
+            assert rp.headings==1 and rp.canonicals==[canonical] and rp.scripts==template.scripts
+            (target/"result").mkdir()
+            (target/"result"/"index.html").write_text(result_page,encoding="utf-8")
         if native.exists():
             shutil.rmtree(native)
         stage.rename(native)
-    assert all((native/ident/"index.html").is_file() for ident in papers)
+    assert all((native/ident/"index.html").is_file() and (native/ident/"result"/"index.html").is_file() for ident in papers)
 
     canonical_seen = set()
     with tempfile.TemporaryDirectory(prefix="chapter-landings-", dir=site) as tmp:

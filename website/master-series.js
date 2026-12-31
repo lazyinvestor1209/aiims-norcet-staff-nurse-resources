@@ -2,7 +2,7 @@
 (()=>{
  const byId=id=>document.getElementById(id);
  const catalog=byId('catalog'),exam=byId('exam'),results=byId('results'),status=byId('status'),nativeGuide=byId('norcet-native-guide');
- const paperURL=new URL(location.href),paperParams=paperURL.searchParams,registryAPI=window.SarkariPeExams,nativePaperId=registryAPI?.resolve(paperURL,'nursing')?.native?.paperId||null;
+ const paperURL=new URL(location.href),paperParams=paperURL.searchParams,registryAPI=window.SarkariPeExams,nativeRoute=registryAPI?.resolve(paperURL,'nursing')?.native,nativePaperId=nativeRoute?.paperId||null,initialResult=nativeRoute?.result===true||paperParams.get('result')==='1';
  const prefix='nursing-master-series-v1:',labels='ABCD',calendar=window.SarkariPePracticeSchedule;
  const paperId=r=>registryAPI?.masterPublicId(r),slotFor=r=>calendar?.state(r.profile,paperId(r));
  let stopCalendar=null;
@@ -34,16 +34,28 @@
  // preview/paper one same-document history entry so browser Back returns to
  // the actual mock catalog instead of skipping it to the previous Home page.
  // The marker is navigation-only; it stores no question, answer or attempt ID.
- const mockNavKey='justmockMasterView',mockNavOwner=String(Date.now())+'-'+Math.random();
+ const mockNavKey='justmockMasterView',mockNavOwner=String(Date.now())+'-'+Math.random(),initialNavigation=history.state?.[mockNavKey];
  let mockNavReady=false,mockNavBackPending=false,mockNavCanonicalReturn=false,mockNavCallback=null,mockNavTimer=null,mockPreview=null,mockNavClosing=false,openEpoch=0,openCoverRelease=null;
  function mockNavState(){return history.state?.[mockNavKey]}
- function mockNavWrite(view,push=false){
-  try{const state=history.state&&typeof history.state==='object'?history.state:{};history[push?'pushState':'replaceState']({...state,[mockNavKey]:{owner:mockNavOwner,view}},'',location.href);return true}catch{return false}
+ function masterRoute(r,result=false){
+  if(paperId(r))return registryAPI.masterPublicHref(r,result);
+  const version=registryAPI?.masterPathAlias(r?.path);
+  return version?'./master-series.html?paper-id='+encodeURIComponent(version)+(result?'&result=1':''):'./norcet/mock-tests/';
  }
- function initMockNav(){if(!mockNavReady){mockNavReady=true;mockNavWrite('catalog')}}
- function reserveMockNav(){
+ function mockNavWrite(view,push=false,r=null,row=null,keepCurrent=false){
+  try{
+   const state=history.state&&typeof history.state==='object'?history.state:{},detail=view==='detail'&&r;
+   const marker={owner:mockNavOwner,view,...(detail?{paperId:paperId(r),version:registryAPI.masterPathAlias(r.path)}:{}),...(row?{result:true,attemptId:row.id,signature:row.signature,mode:modeOf(row)}:{})};
+   const target=keepCurrent?location.href:detail?masterRoute(r,Boolean(row)):'./norcet/mock-tests/';
+   return registryAPI.writeRoute(target,{...state,[mockNavKey]:marker},push);
+  }catch{return false}
+ }
+ function initMockNav(){if(!mockNavReady){mockNavReady=true;const matches=initialNavigation?.view==='detail'&&(nativePaperId&&initialNavigation.paperId===nativePaperId||alias&&initialNavigation.version===alias);if(matches){const state=history.state&&typeof history.state==='object'?history.state:{};registryAPI.writeRoute(location.href,{...state,[mockNavKey]:{...initialNavigation,owner:mockNavOwner}})}else mockNavWrite('catalog',false,null,null,true)}}
+ function reserveMockNav(r=record,row=null){
   initMockNav();if(mockNavBackPending)return false;
-  const state=mockNavState();if(state?.owner!==mockNavOwner||state.view!=='detail')mockNavWrite('detail',true);
+  const state=mockNavState(),same=state?.owner===mockNavOwner&&state.view==='detail';
+  if(r)mockNavWrite('detail',!same,r,row);
+  else if(!same)mockNavWrite('detail',true,null,null,true);
   return true;
  }
  function nativeCatalogReturn(){
@@ -101,15 +113,21 @@
  }
  addEventListener('popstate',event=>{
   const state=event.state?.[mockNavKey];
-  if(!mockNavReady||state?.owner!==mockNavOwner)return;
-  if(state.view==='catalog'){
+  if(!mockNavReady)return;
+  const entered=new URL(location.href),resolved=registryAPI?.resolve(entered,'nursing'),atCatalog=resolved?.native?.view==='mocks'&&!resolved.native.paperId;
+  if(state?.owner!==mockNavOwner&&!atCatalog)return;
+  if(atCatalog||state?.view==='catalog'){
    if(mockNavBackPending){settleMockNav();return}
    // Back during instructions/loading/result or a running/paused exam
    // is a catalog return, never a new attempt or implicit timer reset.
    returnToList({fromHistory:true,redraw:!exam.hidden||!results.hidden||opening||catalog.hidden});
   }else if(state.view==='detail'&&!catalog.hidden&&exam.hidden&&results.hidden&&!opening){
-   // Forward never restarts a test. Existing attempts remain on the list.
-   mockNavWrite('catalog');
+   // Forward can restore a view, never an attempt clock or a new test.
+   const r=series?.records?.find(x=>paperId(x)===state.paperId&&registryAPI.masterPathAlias(x.path)===state.version)
+      ||series?.archives?.find(x=>x.archived===true&&registryAPI.masterPathAlias(x.path)===state.version);
+   if(!r)return;
+   if(state.result){const row=localResult(r,state);if(row){open(r,'history',row,modeOf(row));return}resultUnavailable();return}
+   linkedPaper=r.path;drawCatalog();
   }
  });
  function setTheme(dark){document.documentElement.dataset.theme=dark?'dark':'light';const fallback=byId('theme');if(fallback)fallback.textContent=dark?'Light mode':'Dark mode'}
@@ -290,14 +308,14 @@
   };
   instructions.open(config);
   const dialog=document.querySelector('dialog.exam-instructions[open]');
-  if(dialog){mockPreview=dialog;reserveMockNav();dialog.addEventListener('close',()=>{if(mockPreview!==dialog)return;mockPreview=null;if(!started&&!mockNavClosing&&mockNavState()?.view==='detail')consumeMockNav()},{once:true})}
+  if(dialog){mockPreview=dialog;reserveMockNav(r);dialog.addEventListener('close',()=>{if(mockPreview!==dialog)return;mockPreview=null;if(!started&&!mockNavClosing&&mockNavState()?.view==='detail')consumeMockNav()},{once:true})}
  }
  async function open(r,mode,row,practiceMode='strict'){
   if(opening||mockNavBackPending)return;
   if(mode==='new'&&!allowNew(r))return;
   if(practiceMode==='flexible'&&!flexibleRecord(r)){say('Flexible practice is available for Mains papers only.',true);return}
   if(r.archived===true&&mode!=='resume'&&(mode!=='history'||!row||!archivedHistory(r,practiceMode).some(a=>a.id===row.id&&a.signature===r.signature))){say('This earlier paper is kept only for your saved results and existing attempts.',true);return}
-  if(!reserveMockNav())return;
+  if(!reserveMockNav(r,mode==='history'?row:null))return;
   const epoch=++openEpoch;opening=true;activeMode=practiceMode;say('Loading test…');
   // The instruction dialog has just closed. Acquire the existing centered
   // startup cover synchronously, before awaiting the approved paper or images.
@@ -480,7 +498,7 @@
  }
  function showSummary(row,old=false){
   completionPending=false;window.SarkariPeExamInstructions?.dismissAction?.(exam);
-  if(timer)clearInterval(timer);timer=null;visit=null;activeMode=modeOf(row);results.replaceChildren();results.classList.add('exam-result-surface');view(results);say('');
+  if(timer)clearInterval(timer);timer=null;visit=null;activeMode=modeOf(row);mockNavWrite('detail',false,record,row);results.replaceChildren();results.classList.add('exam-result-surface');view(results);say('');
   const score=row.outcome,attempted=score.correct+score.wrong,accuracy=attempted?Math.round(score.correct*100/attempted)+'%':'No answers';results.append(node('p','Test Completed','exam-result-kicker'),node('h2',record.title,'result-title'),node('p',new Date(row.finishedAt).toLocaleString(),'muted result-date'));
   const ratingUI=window.SarkariPeExamInstructions,difficultyBadge=ratingUI?.mockDifficultyBadge?.(ratingUI.mockDifficultyForMasterResult?.(record,row,old)??null);if(difficultyBadge)results.append(difficultyBadge);
   if(activeMode==='flexible')results.append(node('p','Flexible practice · same marking, free section navigation, not official simulation or weekly ranking.','muted flex-result-note'));
@@ -499,6 +517,23 @@
  addEventListener('storage',e=>{if(record&&e.key===liveKey(record,modeOf(attempt))&&!exam.hidden)tick()});
  document.addEventListener('visibilitychange',()=>{if(!attempt||attempt.finishedAt||exam.hidden)return;if(document.visibilityState==='hidden'){if(sync()){endVisit(elapsed(attempt),true);updateAttempt()}}else{tick();const s=sectionAt(attempt,profile);if(!exam.hidden&&!visit&&s)startVisit(s)}});
  addEventListener('pagehide',()=>{if(attempt&&!attempt.finishedAt&&!exam.hidden){const saved=get(liveKey(record,modeOf(attempt)),null);if(!saved||saved.id===attempt.id&&!saved.finishedAt&&clockRevision(saved)===clockRevision(attempt)&&saved.lastSeen<=attempt.lastSeen){endVisit(elapsed(attempt),true);updateAttempt()}}});
+ function localResult(r,selection=null){
+  const modes=['strict','flexible'].filter(mode=>mode==='strict'||flexibleRecord(r)),p=series.profiles[r.profile];
+  // A completed historical score is valid only under the exact original paper's
+  // existing history key and mode, with a preserved score and total. It remains score-only.
+  const saved=modes.flatMap(mode=>getHistory(r,mode).filter(row=>row&&typeof row.id==='string'&&typeof row.signature==='string'&&modeOf(row)===mode&&Number.isFinite(row.finishedAt)&&Number.isFinite(row.outcome?.score)&&row.outcome.total===p?.questions&&['correct','wrong','skipped'].every(k=>Number.isSafeInteger(row.outcome[k])&&row.outcome[k]>=0)&&row.outcome.correct+row.outcome.wrong+row.outcome.skipped===p.questions));
+  const rows=modes.flatMap(mode=>archivedHistory(r,mode));
+  for(const row of saved)if(!rows.some(x=>x.id===row.id&&x.signature===row.signature&&modeOf(x)===modeOf(row)))rows.push(row);
+  if(selection?.result){
+   if(selection.version!==registryAPI.masterPathAlias(r.path)||!modes.includes(selection.mode))return null;
+   return rows.find(row=>row.id===selection.attemptId&&modeOf(row)===selection.mode&&row.signature===selection.signature)||null;
+  }
+  return rows.sort((a,b)=>b.finishedAt-a.finishedAt||a.id.localeCompare(b.id)||modeOf(a).localeCompare(modeOf(b)))[0]||null;
+ }
+ function resultUnavailable(){
+  results.replaceChildren(node('h2','Saved result unavailable'),node('p','No matching completed result is saved on this device. Open your mock series to view saved attempts.'),btn('Back to Mock Series',()=>returnToList({save:false}),'primary exam-result-back'));
+  view(results);
+ }
  let masterNavigationReplacing=false;
  async function init(){
   try{
@@ -511,15 +546,17 @@
    }else if(alias){
     const active=series.records.filter(r=>r.path===linkedPaper&&safePath(r.path)),archives=(series.archives||[]).filter(r=>r.archived===true&&r.path===linkedPaper&&safePath(r.path));
     if(active.length===1&&!archives.length&&registryAPI?.masterPublicId(active[0])){
-     const target=new URL(registryAPI.masterPublicHref(active[0]),document.baseURI);
+     const target=new URL(registryAPI.masterPublicHref(active[0],initialResult),document.baseURI);
      const current=new URL(location.href);
-     for(const [key,value] of current.searchParams)if(key!=='paper'&&key!=='paper-id')target.searchParams.append(key,value);
+     for(const [key,value] of current.searchParams)if(key!=='paper'&&key!=='paper-id'&&key!=='result')target.searchParams.append(key,value);
      target.hash=current.hash;
      if(target.origin===current.origin&&target.href!==current.href){location.replace(target.href);masterNavigationReplacing=true;return}
     }
     if(active.length+archives.length!==1){linkedPaper=null;drawCatalog();say('This full mock version is not available. Browse the released papers below.',true);return}
    }
-   drawCatalog()
+   const selected=linkedPaper&&(series.records.find(r=>r.path===linkedPaper)||(series.archives||[]).find(r=>r.path===linkedPaper));
+   drawCatalog();
+   if(initialResult){const row=selected&&localResult(selected,initialNavigation?.result?initialNavigation:null);if(row)await open(selected,'history',row,modeOf(row));else resultUnavailable()}
   }catch(e){say(e.message,true)}
  }
  const releaseStartup=window.SarkariPeExams?.beginStartupWork?.();

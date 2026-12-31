@@ -31,17 +31,25 @@
   });
  }
  function mockRoute(row,params,storage){
-  if(!['series','mock','attempt'].some(k=>params.has(k)))return null;
-  if(['series','mock','attempt'].some(k=>params.getAll(k).length>1))return {invalid:true};
-  const series=params.get('series'),mockId=params.get('mock'),attemptId=params.get('attempt'),D=root.SarkariPeSSCData;
-  if(!D||!series||!D.profiles.some(p=>p.id===series)||params.has('mock')&&!mockId||params.has('attempt')&&!attemptId||attemptId&&!mockId)return {invalid:true};
+  if(!['series','mock','attempt','result'].some(k=>params.has(k)))return null;
+  if(['series','mock','attempt','result'].some(k=>params.getAll(k).length>1))return {invalid:true};
+  const series=params.get('series'),mockId=params.get('mock'),legacyAttempt=params.get('attempt'),result=params.get('result')==='1',savedOnly=params.get('saved-paper')==='1',D=root.SarkariPeSSCData,E=root.SarkariPeExams;
+  if(!D||!series||!D.profiles.some(p=>p.id===series)||params.has('mock')&&!mockId||params.has('attempt')&&!legacyAttempt||legacyAttempt&&!mockId||params.has('result')&&(!result||!mockId))return {invalid:true};
   const published=row?.loaded?(row.catalog?.mocks||[]):[],seriesMocks=published.filter(m=>m.seriesId===series&&m.profileId===series);
-  if(attemptId){
-   const attempt=D.load(storage).find(a=>a.id===attemptId&&a.mockId===mockId&&a.profileId===series);
-   return attempt?{series,mockId,attemptId,seriesMocks,attempt}:{invalid:true};
+  const state=mockId?E.sscAttemptSelection?.():null;
+  const stateMatches=state&&state.profileId===series&&state.mockId===mockId;
+  if(legacyAttempt||stateMatches||result||savedOnly){
+   const saved=D.load(storage).filter(a=>a.mockId===mockId&&a.profileId===series);
+   let attempt=null;
+   if(legacyAttempt)attempt=saved.find(a=>a.id===legacyAttempt&&(!result||a.completedAt!==null));
+   else if(stateMatches&&!state.unavailable)attempt=saved.find(a=>a.id===state.attemptId&&a.mockVersion===state.mockVersion&&(!result||a.completedAt!==null));
+   else if(!state&&(result||savedOnly))attempt=saved.filter(a=>result?a.completedAt!==null:a.completedAt===null).sort((a,b)=>(b.completedAt??b.lastSeen??b.startedAt??0)-(a.completedAt??a.lastSeen??a.startedAt??0)||a.id.localeCompare(b.id))[0];
+   if(attempt)return {series,mockId,attemptId:attempt.id,seriesMocks,attempt,result:attempt.completedAt!==null};
+   // A direct result without a saved local record is never a new attempt.
+   if(result||legacyAttempt||stateMatches||savedOnly)return {series,mockId,attemptId:null,seriesMocks,result:true,resultUnavailable:true,explicitUnavailable:Boolean(legacyAttempt||state)};
   }
   if(!seriesMocks.length||mockId&&!seriesMocks.some(m=>m.id===mockId))return {invalid:true};
-  return {series,mockId,attemptId:null,seriesMocks}
+  return {series,mockId,attemptId:null,seriesMocks,result:false}
  }
  function render(surface,row,view,api){
   if(!surface||row?.f?.id!=='ssc')return false;
@@ -147,7 +155,7 @@
    if(!dataAPI)return [];
    return dataAPI.load(storage).filter(a=>a&&typeof a.id==='string'&&typeof a.mockId==='string'&&dataAPI.profiles.some(p=>p.id===a.profileId)&&(!series||a.profileId===series)).sort((a,b)=>(b.completedAt||b.startedAt||0)-(a.completedAt||a.startedAt||0))
   }
-  function attemptHref(a){return E.href('ssc','mocks',{series:a.profileId,mock:a.mockId,attempt:a.id})}
+  function attemptHref(a){return E.sscAttemptHref(a,Boolean(row.catalog?.mocks?.some(m=>m.id===a.mockId&&m.profileId===a.profileId)))}
   function history(kind,{series=null,preview=false}={}){
    const host=n('div','','ssc-empty-history');
    if(kind==='saved'){host.append(empty('No SSC saved questions yet.'));if(preview)host.append(link('Open Saved questions →',href(kind),'panel-text-link personal-preview-link'));return host}
@@ -159,7 +167,7 @@
     const pages=Math.max(1,Math.ceil(rows.length/size));page=Math.max(0,Math.min(page,pages-1));grid.replaceChildren();
     for(const a of rows.slice(page*size,(page+1)*size)){const item=n('article','','ssc-mock-attempt-card'),copy=n('div'),complete=a.completedAt!==null,title=a.mockTitle||a.title||a.mockId;item.dataset.sscAttempt=a.id;
      const mode=root.SarkariPeSSCReader.modeName(a);copy.append(n('strong',title),n('small',mode+' · '+root.SarkariPeSSCReader.formatDate(a.completedAt||a.startedAt),'muted'),n('small',complete?(Number.isFinite(a.result?.score)?'Completed · Score '+a.result.score:'Completed · Result saved'):'Saved attempt · '+Object.keys(a.answers||{}).length+' answered','muted'));
-     item.append(copy,link(complete?'View result':'Resume saved test',attemptHref(a),'studio-action ssc-mock-entry-action'));grid.append(item)
+     item.append(copy,E.bindSSCAttemptLink(link(complete?'View result':'Resume saved test',attemptHref(a),'studio-action ssc-mock-entry-action'),a,Boolean(row.catalog?.mocks?.some(m=>m.id===a.mockId&&m.profileId===a.profileId))));grid.append(item)
     }
     prev.disabled=page===0;next.disabled=page>=pages-1;pageLabel.textContent='Page '+(page+1)+' of '+pages;pager.hidden=preview||pages<=1;
    }
@@ -328,8 +336,8 @@
     const deckHeading=n('div','','section-heading');deckHeading.append(n('h2','SSC chapter library','library-deck-title'));surface.append(head,overview,deckHeading,chapters);
    }else surface.append(head,overview,sectionPanel('SSC chapter library',catalog('chapters')));
   }else if(view==='mocks'&&route&&!route.invalid){
-   if(route.mockId){const reader=n('div');reader.id='ssc-mock-reader';surface.append(reader);const back=route.seriesMocks.length?E.href('ssc','mocks',{series:route.series}):href('mocks');const options={seriesId:route.series,seriesHref:back,attemptId:route.attemptId};if(route.attemptId)root.SarkariPeSSCReader.mountMock(reader,null,route.mockId,storage,options);else mountVerified(reader,()=>row.loader.mock(row.catalog,route.mockId),data=>root.SarkariPeSSCReader.mountMock(reader,data,route.mockId,storage,options))}
-   else surface.append(mockSeries());
+   if(route.mockId){const reader=n('div');reader.id='ssc-mock-reader';surface.append(reader);const native=E.resolve(new URL(root.location.href),'ssc').native;const known=Boolean(route.seriesMocks?.some(m=>m.id===route.mockId)||native?.paperId===route.mockId);const back=known?E.href('ssc','mocks',{series:route.series}):E.href('ssc','mocks');const options={seriesId:route.series,seriesHref:back,attemptId:route.attemptId,resultUnavailable:route.resultUnavailable,explicitUnavailable:route.explicitUnavailable,knownPaper:known};if(route.attemptId||route.resultUnavailable)root.SarkariPeSSCReader.mountMock(reader,null,route.mockId,storage,options);else mountVerified(reader,()=>row.loader.mock(row.catalog,route.mockId),data=>root.SarkariPeSSCReader.mountMock(reader,data,route.mockId,storage,options))}
+   else {const clean=E.sscMockHref(route.series);if(clean)E.writeRoute(clean,null);surface.append(mockSeries())}
   }else if(view==='mocks'){
    surface.append(heading('SSC full mock series','Practise complete SSC exams when the first tests become available.'));const rank=root.SarkariPeExamInstructions?.rankNotice?.();if(rank)surface.append(rank);surface.append(sectionPanel('Mock test history',history('resume')));
   }else if(view==='progress'){
