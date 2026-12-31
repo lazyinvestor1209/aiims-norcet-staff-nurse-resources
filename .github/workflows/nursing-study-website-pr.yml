@@ -34,6 +34,14 @@ jobs:
           node deployment/nursing/verify-reuse-source-history.test.cjs
           node deployment/nursing/verify-reuse-source-history.cjs
           node website/master-mocks.test.cjs
+      - name: Screen held original Nursing full-mock JSON candidate (draft changes only)
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git rev-parse --verify "$BASE_SHA^{commit}" >/dev/null
+          if ! git diff --quiet "$BASE_SHA" HEAD -- content/nursing/full-mocks/drafts/norcet-mains-014/ deployment/nursing/verify-new-full-mock-draft.cjs; then
+            node deployment/nursing/verify-new-full-mock-draft.cjs
+          fi
       - name: Generate and validate reviewed SSC catalog
         run: |
           node deployment/ssc/build-catalog.cjs

@@ -1,0 +1,385 @@
+{
+  "schema": 1,
+  "kind": "nursing-mock-candidate-evidence",
+  "paperId": "norcet-mains-014",
+  "section": 3,
+  "checked": "2026-12-31",
+  "sourceCommit": "688eb3ddc87d7d5a25d8575dcadf44812eb705ef",
+  "authorScreen": {
+    "fullMockFiles": 19,
+    "rootQuestionHeadings": 3040,
+    "targetedChapterFiles": 15,
+    "targetedChapterHeadings": 367,
+    "scope": "Author root-paper lexical/keyword screening and 15 relevant legacy chapter files; independent prior exact review identified objective repeats now replaced, further exact delta and full tracked-source review required. Further exact delta peer found remaining objective repeats; replaced before fresh independent review. Additional matched specialty source banks checked. Full prior checker on 2,480 tracked files/50,579 parsed items (ea93 base); 790 nearest hits across 429 source files reviewed, plus targeted sources. Candidate now changed, requires fresh full checker and clinical/source/semantic peer.",
+    "replacedCandidateIds": [
+      "norcet-mains-014-q086",
+      "norcet-mains-014-q092",
+      "norcet-mains-014-q095",
+      "norcet-mains-014-q114",
+      "norcet-mains-014-q115",
+      "norcet-mains-014-q117",
+      "norcet-mains-014-q089",
+      "norcet-mains-014-q102",
+      "norcet-mains-014-q110"
+    ],
+    "exactNormalizedStemCollisions": "Prior complete 160-item checker passed; revised exact checker pending.",
+    "algorithm": "Root heading and correct-option token ranking followed by manual objective inspection.",
+    "replacementObjectives": [
+      {
+        "id": "norcet-mains-014-q082",
+        "priorTopic": "RBSK specialist network and continuity",
+        "replacement": "Antipyretics for distress rather than temperature alone",
+        "reason": "full nearest-corpus or conservative question-objective screen"
+      },
+      {
+        "id": "norcet-mains-014-q085",
+        "priorTopic": "Biotin interference with thyroid assays",
+        "replacement": "Ongoing symptoms in treated primary hypothyroidism",
+        "reason": "full nearest-corpus or conservative question-objective screen"
+      },
+      {
+        "id": "norcet-mains-014-q091",
+        "priorTopic": "Head injury observation reset after deterioration",
+        "replacement": "Integrated multiple sclerosis diagnosis",
+        "reason": "full nearest-corpus or conservative question-objective screen"
+      },
+      {
+        "id": "norcet-mains-014-q092",
+        "priorTopic": "B12 initial test during pregnancy",
+        "replacement": "Avoid pethidine in painful sickle cell episode",
+        "reason": "full nearest-corpus or conservative question-objective screen"
+      },
+      {
+        "id": "norcet-mains-014-q097",
+        "priorTopic": "Counselling about local vaginal estrogen absorption",
+        "replacement": "Unregulated menopause preparations",
+        "reason": "full nearest-corpus or conservative question-objective screen"
+      },
+      {
+        "id": "norcet-mains-014-q104",
+        "priorTopic": "Normal saline lock-off versus heparinised flushing",
+        "replacement": "Methotrexate and trimethoprim-sulfamethoxazole",
+        "reason": "full nearest-corpus or conservative question-objective screen"
+      },
+      {
+        "id": "norcet-mains-014-q112",
+        "priorTopic": "B12 testing after nitrous oxide",
+        "replacement": "Follow-up during intramuscular B12 replacement",
+        "reason": "full nearest-corpus or conservative question-objective screen"
+      },
+      {
+        "id": "norcet-mains-014-q114",
+        "priorTopic": "SSBSK Shishu Shivir risk pathway",
+        "replacement": "Cooling correct vaccine diluent before use",
+        "reason": "full nearest-corpus or conservative question-objective screen"
+      },
+      {
+        "id": "norcet-mains-014-q117",
+        "priorTopic": "Left atrial appendage occlusion indication",
+        "replacement": "Air travel and current clinical condition in heart failure",
+        "reason": "full nearest-corpus or conservative question-objective screen"
+      },
+      {
+        "id": "norcet-mains-014-q120",
+        "priorTopic": "Surveillance of postoperative infection",
+        "replacement": "Clinical audit remeasurement",
+        "reason": "full nearest-corpus or conservative question-objective screen"
+      }
+    ]
+  },
+  "coaching": {
+    "scope": "Broad provider research inherited; no individual item or timestamp claims. Section 3 item-specific evidence pending.",
+    "queries": [
+      {
+        "provider": "Nursing Wallah by PW",
+        "query": "site:youtube.com/watch Nursing Wallah PW NORCET 11 mains paper analysis",
+        "result": "Broad recall analysis, not question-specific",
+        "url": "https://www.youtube.com/watch?v=Ie1vUVb_5w8",
+        "title": "NORCET 11 Mains Paper Analysis | Complete Questions & Solutions",
+        "date": "2026-09-30",
+        "evidence": "verified channel and description; playback not verified"
+      },
+      {
+        "provider": "NPrep Nursing Classes",
+        "query": "site:youtube.com NPrep Nursing Classes NORCET mains MSN OBG pediatrics community nursing MCQ",
+        "result": "General exam analysis outlines medical surgical, maternal/child, CHN and FON; no exact question inspection.",
+        "url": "https://www.youtube.com/watch?v=AQjYU4wWBEM",
+        "title": "NORCET 10 Mains Paper Analysis",
+        "date": "2026-05-01",
+        "evidence": "verified channel and description, chapter list; reported recall only"
+      },
+      {
+        "provider": "Utkarsh Nursing Classes",
+        "query": "\"Utkarsh Nursing Classes\" \"NORCET\" mains youtube",
+        "result": "Official channel lead and generic syllabus marathon; verified direct question-specific video unavailable",
+        "url": "https://www.youtube.com/channel/UCiKEBdOKmGyluNl0-w4PzYA",
+        "evidence": "public channel metadata; no verified individual video"
+      },
+      {
+        "provider": "Adda247 Nursing",
+        "query": "\"Adda247 Nursing\" \"NORCET\" mains youtube",
+        "result": "Broad previous-question discussion; not authenticated paper",
+        "url": "https://www.youtube.com/watch?v=X6PKXNl2kZc",
+        "title": "NORCET 11 Mains | Most Repeated Previous Year Questions | Nursing Exam 2026",
+        "evidence": "verified channel and description; no exact-question playback"
+      },
+      {
+        "provider": "Vijay Education",
+        "query": "site:youtube.com/watch Vijay Education nursing officer NORCET nursing fundamentals community health MCQ",
+        "result": "Recruitment MCQ session older, no current individual match",
+        "url": "https://www.youtube.com/watch?v=CvlMkbTYIXU",
+        "title": "MCQ SESSION 01 FOR NORCET | CHO | NURSING OFFICER | AIIMS | JIPMER | VIJAY SIR LIVE",
+        "date": "2022-12-07",
+        "evidence": "channel and description; no playback confirmation"
+      }
+    ],
+    "questionMapping": [
+      {
+        "id": "norcet-mains-014-q081",
+        "chapter": "Community-Health-Nursing",
+        "topic": "SSBSK Well Baby session complements scheduled contacts",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q082",
+        "chapter": "Child-Health-Nursing",
+        "topic": "Antipyretics for distress rather than temperature alone",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q083",
+        "chapter": "Perioperative-Nursing",
+        "topic": "Postoperative analgesic route proportional to patient ability",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q084",
+        "chapter": "Child-Health-Nursing",
+        "topic": "Intravenous glucose maximum volume for severe paediatric hypoglycaemia",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q085",
+        "chapter": "Endocrine-System",
+        "topic": "Ongoing symptoms in treated primary hypothyroidism",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q086",
+        "chapter": "Respiratory-System",
+        "topic": "Nebulizer reservoir water sterility",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q087",
+        "chapter": "Hepatobiliary-and-Pancreatic-System",
+        "topic": "Acute pancreatitis dietary restriction rationale",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q088",
+        "chapter": "Hematology-and-Blood-Disorders",
+        "topic": "Thrombophilia testing after transiently provoked clot",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q089",
+        "chapter": "Endocrine-System",
+        "topic": "Paediatric subclinical hyperthyroidism review",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q090",
+        "chapter": "Emergency-and-Critical-Care-Nursing",
+        "topic": "Head injury medication risk and late presentation",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q091",
+        "chapter": "Neurological-System",
+        "topic": "Integrated multiple sclerosis diagnosis",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q092",
+        "chapter": "Hematology-and-Blood-Disorders",
+        "topic": "Avoid pethidine in painful sickle cell episode",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q093",
+        "chapter": "Musculoskeletal-System",
+        "topic": "MRI after CT when spinal cord signs persist",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q094",
+        "chapter": "Gynecological-and-Reproductive-Nursing",
+        "topic": "Unscheduled bleeding after systemic HRT time windows",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q095",
+        "chapter": "Eye-and-ENT-Nursing",
+        "topic": "Glaucoma SLT initial pathway exception",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q096",
+        "chapter": "Gynecological-and-Reproductive-Nursing",
+        "topic": "Oxybutynin formulation risk in frail older women",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q097",
+        "chapter": "Gynecological-and-Reproductive-Nursing",
+        "topic": "Unregulated menopause preparations",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q098",
+        "chapter": "Perioperative-Nursing",
+        "topic": "Temperature monitoring after surgery by location",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q099",
+        "chapter": "Perioperative-Nursing",
+        "topic": "Wound irrigation not routine solely for SSI prevention",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q100",
+        "chapter": "Perioperative-Nursing",
+        "topic": "Skin closure option after caesarean birth",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q101",
+        "chapter": "Immunology-Allergy-and-Rheumatology",
+        "topic": "Observation after anaphylaxis and risk features",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q102",
+        "chapter": "Infection-Control-and-Microbiology",
+        "topic": "Antiseptic selection in neonatal vascular access",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q103",
+        "chapter": "Infection-Control-and-Microbiology",
+        "topic": "Visible site inspection independent of catheter dressing type",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q104",
+        "chapter": "Pharmacology",
+        "topic": "Methotrexate and trimethoprim-sulfamethoxazole",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q105",
+        "chapter": "Nursing-Foundations",
+        "topic": "Single-lumen PICC selection when adequate",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q106",
+        "chapter": "Pharmacology",
+        "topic": "Lithium interaction with self-selected NSAIDs",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q107",
+        "chapter": "Mental-Health-Nursing",
+        "topic": "Smaller absolute antidepressant reductions from previous dose",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q108",
+        "chapter": "Mental-Health-Nursing",
+        "topic": "Baseline ECG before antipsychotic in admitted patient",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q109",
+        "chapter": "Mental-Health-Nursing",
+        "topic": "Monitor withdrawal and depressive recurrence together",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q110",
+        "chapter": "Infection-Control-and-Microbiology",
+        "topic": "Separating medical cooling from consumption ice",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q111",
+        "chapter": "Gastrointestinal-System",
+        "topic": "Interpretation of coeliac serology",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q112",
+        "chapter": "Hematology-and-Blood-Disorders",
+        "topic": "Follow-up during intramuscular B12 replacement",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q113",
+        "chapter": "Child-Health-Nursing",
+        "topic": "Hypernatraemia during intravenous fluid therapy",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q114",
+        "chapter": "Community-Health-Nursing",
+        "topic": "Cooling correct vaccine diluent before use",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q115",
+        "chapter": "Renal-and-Urinary-System",
+        "topic": "Contrast imaging in CKD medication review",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q116",
+        "chapter": "Child-Health-Nursing",
+        "topic": "CGM backup education",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q117",
+        "chapter": "Cardiovascular-System",
+        "topic": "Air travel and current clinical condition in heart failure",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q118",
+        "chapter": "Perioperative-Nursing",
+        "topic": "Postoperative shower advice",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q119",
+        "chapter": "Child-Health-Nursing",
+        "topic": "CGM adherence support",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      },
+      {
+        "id": "norcet-mains-014-q120",
+        "chapter": "Nursing-Management-and-Education",
+        "topic": "Clinical audit remeasurement",
+        "providerStatus": "Broad search only; item-specific coverage remains pending across the five required providers."
+      }
+    ]
+  },
+  "limitations": [
+    "Primary guidance references require independent exact-link and clinical review.",
+    "Root-paper author screen only; targeted chapter semantic duplication review and full tracked-source check pending.",
+    "Difficulty labels provisional pending independent exam-relative review; no public release.",
+    "Full-corpus nearest review prompted further replacements. Fresh exact checker and independent clinical/source and difficulty review required; no live admission."
+  ]
+}

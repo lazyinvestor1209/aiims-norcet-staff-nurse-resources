@@ -1,0 +1,1292 @@
+{
+  "schema": 1,
+  "kind": "nursing-full-mock-section-candidate",
+  "paperId": "norcet-mains-014",
+  "section": 4,
+  "minutes": 45,
+  "declaredQuestions": 40,
+  "sourceBase": "688eb3ddc87d7d5a25d8575dcadf44812eb705ef",
+  "state": "draft-review-required",
+  "questions": [
+    {
+      "id": "norcet-mains-014-q121",
+      "chapter": "Infection-Control-and-Microbiology",
+      "topic": "Measles exposure monitoring calendar",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A nurse with documented presumptive measles immunity is exposed on day 0 and day 3 and remains asymptomatic. Occupational health applies CDC guidance. Which daily symptom-monitoring window is correct, numbering days from the first exposure?",
+      "options": {
+        "A": "Day 5 through day 24, without routine work exclusion while asymptomatic",
+        "B": "Day 5 through day 21 only, because the first exposure controls both dates",
+        "C": "Day 8 through day 24, because the last exposure controls both dates",
+        "D": "Day 0 through day 3 only, because immunity removes the later window"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Monitoring starts five days after the first exposure and continues 21 days after the last, which is day 24; routine restriction is not indicated for asymptomatic immune personnel.",
+        "B": "Ending at day 21 omits three days attributable to the second exposure.",
+        "C": "Starting at day 8 misses the window attributable to the first exposure.",
+        "D": "Immunity does not eliminate the recommendation for symptom monitoring."
+      },
+      "references": [
+        {
+          "sourceId": "s4-121",
+          "url": "https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/measles.html",
+          "title": "CDC Infection Control in Healthcare Personnel: Selected Infections",
+          "date": "2026",
+          "scope": "Measles recommendation 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q122",
+      "chapter": "Communicable-and-Tropical-Diseases",
+      "topic": "Individualised tuberculosis dose formulations",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient receiving fixed-dose combination tablets for drug-susceptible TB develops a condition requiring specialist adjustment of just one drug dose. What limitation of the combination formulation is relevant?",
+      "options": {
+        "A": "Increasing the number of combination tablets changes only the required ingredient",
+        "B": "Combination tablets prevent any drug-specific adverse effect",
+        "C": "Separate drug formulations may be necessary to individualise doses",
+        "D": "All drugs should be stopped permanently without specialist assessment"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Adding tablets also increases the other medicines in the combination.",
+        "B": "Combining drugs does not eliminate individual drug adverse effects.",
+        "C": "A fixed-dose tablet contains predetermined amounts of each medicine; separate formulations permit a change to one component when indicated.",
+        "D": "Treatment changes need clinical assessment and a safe replacement plan."
+      },
+      "references": [
+        {
+          "sourceId": "s4-122",
+          "url": "https://tbksp.who.int/en/node/3020",
+          "title": "WHO TB Knowledge Sharing: treatment of drug-susceptible TB using the 6-month regimen",
+          "date": "2025",
+          "scope": "Individual dose adjustment limitations of fixed-dose combinations",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q123",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "PPH tamponade facility readiness",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A district maternity service is considering introducing uterine balloon tamponade for postpartum haemorrhage not responding to first-line measures after vaginal birth. Which facility requirement should be confirmed under WHO guidance before this protocol is adopted?",
+      "options": {
+        "A": "Availability of the balloon alone even when surgery and blood are unavailable",
+        "B": "An agreement never to escalate after a balloon is inserted",
+        "C": "Immediate access to surgery and blood products, trained staff and adequate monitoring",
+        "D": "No need to assess other causes of bleeding if atony is suspected"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "The device alone is not enough; safe escalation and transfusion capability matter.",
+        "B": "Tamponade must not delay escalation if bleeding continues.",
+        "C": "WHO makes the recommendation conditional on essential backup care, trained personnel, timely monitoring and assessment of other possible causes.",
+        "D": "Retained tissue or trauma must be considered, not automatically dismissed."
+      },
+      "references": [
+        {
+          "sourceId": "s4-123",
+          "url": "https://iris.who.int/bitstream/handle/10665/340796/9789240013841-eng.pdf#page=21",
+          "title": "WHO recommendation on uterine balloon tamponade for treatment of postpartum haemorrhage",
+          "date": "2021",
+          "scope": "Conditions for use in refractory atonic PPH",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q124",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Warm wet perineal compress during birth",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During the second stage of a non-water vaginal birth the presenting part distends the perineum. The woman asks about reducing severe perineal trauma. Which option may the midwife offer under NICE NG235?",
+      "options": {
+        "A": "Routine episiotomy for all vaginal births",
+        "B": "A warm wet perineal compress at a comfortable temperature until birth",
+        "C": "A hot dry pack regardless of sensation",
+        "D": "Mandatory massage despite refusal"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Episiotomy is not routinely performed in every vaginal birth.",
+        "B": "The guideline supports offering this measure when the presenting part distends the perineum.",
+        "C": "Excessive heat can cause burns; use appropriate comfort and technique.",
+        "D": "The woman's preference and consent remain essential."
+      },
+      "references": [
+        {
+          "sourceId": "s4-124",
+          "url": "https://www.nice.org.uk/guidance/ng235/resources/intrapartum-care-pdf-%2066143897812933#page=62",
+          "title": "NICE NG235 Intrapartum care",
+          "date": "2023, updated 2025",
+          "scope": "1.9.13–1.9.16",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q125",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Calcium recommendation before conception",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A woman with a history of pre-eclampsia is planning another pregnancy. She asks whether WHO recommends starting extra calcium before conception specifically to prevent recurrence, outside a research programme. Which answer reflects the WHO recommendation?",
+      "options": {
+        "A": "A high calcium dose must be prescribed to every woman before conception",
+        "B": "All dietary calcium should be avoided before pregnancy",
+        "C": "Pre-pregnancy calcium supplementation for this preventive purpose is recommended only in rigorous research; individual nutrition needs still require care",
+        "D": "Pre-pregnancy calcium automatically replaces antenatal prevention strategies"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "There is no blanket preventive prescription for everyone before conception.",
+        "B": "Adequate dietary calcium remains important.",
+        "C": "WHO considers the evidence before conception insufficient for a general preventive recommendation and limits this specific intervention to rigorous research.",
+        "D": "Pre-conception supplementation does not replace pregnancy-specific assessment and prevention."
+      },
+      "references": [
+        {
+          "sourceId": "s4-125",
+          "url": "https://www.who.int/tools/elena/interventions/calcium-prepregnancy",
+          "title": "WHO Calcium supplementation before pregnancy for prevention of pre-eclampsia",
+          "date": "2023",
+          "scope": "Recommendation restricted to research",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q126",
+      "chapter": "Pharmacology",
+      "topic": "Absent TPMT activity before azathioprine",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult with Crohn disease is being considered for azathioprine. Pre-treatment testing shows absent thiopurine methyltransferase activity. Which action should the nurse support under NICE NG129?",
+      "options": {
+        "A": "Withhold initiation and request an alternative specialist plan",
+        "B": "Start the standard dose",
+        "C": "Double the usual dose",
+        "D": "Omit blood monitoring"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Deficient TPMT activity increases severe toxicity risk and the guideline advises against offering thiopurines when activity is absent.",
+        "B": "Absent activity creates a major toxicity concern.",
+        "C": "Higher doses would increase, not reduce, the risk.",
+        "D": "The result does not justify omitting safety review."
+      },
+      "references": [
+        {
+          "sourceId": "s4-126",
+          "url": "https://www.nice.org.uk/guidance/ng129/resources/crohns-disease-management-pdf-66141667282885#page=9",
+          "title": "NICE NG129 Crohn's disease management",
+          "date": "2019",
+          "scope": "1.2.8",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q127",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Outpatient labour induction safety plan",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A low-risk woman receiving mechanical outpatient labour induction has been assessed and is preparing to return home with an agreed review plan. Which new symptom should prompt her to contact the maternity service rather than wait for the scheduled review?",
+      "options": {
+        "A": "No contractions yet, before the agreed review time and no other concern",
+        "B": "An unchanged normal fetal movement pattern with no symptoms",
+        "C": "New vaginal bleeding",
+        "D": "Mild expected pelvic pressure already assessed and explained by the team"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Follow the individual review plan and contact the service if contractions do not occur in the agreed time or a concern develops.",
+        "B": "Normal unchanged movements alone are not the new warning symptom asked about.",
+        "C": "New bleeding during outpatient induction is a reason to contact maternity services promptly as part of the agreed safety plan.",
+        "D": "Previously assessed expected pressure alone is not the new warning symptom, but changing or concerning symptoms warrant contact."
+      },
+      "references": [
+        {
+          "sourceId": "s4-127",
+          "url": "https://www.nice.org.uk/guidance/ng207/resources/algorithm-for-inducing-labour-pdf-10884286189#page=1",
+          "title": "NICE NG207 Inducing labour",
+          "date": "2021",
+          "scope": "Outpatient induction safety return advice",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q128",
+      "chapter": "Mental-Health-Nursing",
+      "topic": "Preparing small antidepressant dose reductions",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult is following an agreed gradual antidepressant taper under prescriber supervision. Very small doses have been reached, and available tablets or capsules cannot achieve the next small reduction reliably. Under NICE NG222, what option should the nurse discuss with the prescribing team?",
+      "options": {
+        "A": "Consider a suitable liquid preparation if available",
+        "B": "Stop the medication abruptly regardless of symptoms",
+        "C": "Double the dose each time the person misses a reduction",
+        "D": "Continue reducing without considering withdrawal symptoms"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "A liquid formulation may allow smaller controlled dose reductions when solid preparations cannot.",
+        "B": "Sudden stopping may cause withdrawal symptoms.",
+        "C": "Unplanned dose changes are not advised.",
+        "D": "The agreed taper should respond to tolerability and clinical review."
+      },
+      "references": [
+        {
+          "sourceId": "s4-128",
+          "url": "https://www.nice.org.uk/guidance/ng222/resources/depression-in-adults-treatment-and-management-pdf-66143832307909#page=20",
+          "title": "NICE NG222 Depression in adults",
+          "date": "2022",
+          "scope": "1.4.16",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q129",
+      "chapter": "Mental-Health-Nursing",
+      "topic": "Self-harm risk formulation versus score",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient who has received treatment after self-harm is awaiting a psychosocial assessment. An automated tool assigns a 'low' risk score. What should the nurse explain during the discharge review?",
+      "options": {
+        "A": "A score alone must not decide discharge; assessment must address needs and safety",
+        "B": "A low numerical score establishes that discharge is safe",
+        "C": "A high score is necessary before offering psychosocial care",
+        "D": "A second scale with the same low result replaces the clinical assessment"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Risk scales and global labels should not determine treatment or discharge; an individual psychosocial assessment and safety formulation are needed.",
+        "B": "A numerical score cannot predict individual outcomes sufficiently for that decision.",
+        "C": "Psychosocial assessment should not depend on crossing a score threshold.",
+        "D": "Agreement between two scales does not replace assessment of the person's needs."
+      },
+      "references": [
+        {
+          "sourceId": "s4-129",
+          "url": "https://www.nice.org.uk/guidance/ng225/resources/selfharm-assessment-management-and-preventing-recurrence-pdf-66143837346757#page=16",
+          "title": "NICE NG225 Self-harm assessment and management",
+          "date": "2022",
+          "scope": "Recommendations 1.6.1–1.6.6",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q130",
+      "chapter": "Musculoskeletal-System",
+      "topic": "Analgesia for distal radius fracture reduction",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult with dorsally displaced distal radius fracture requires reduction in the emergency department. A trainee proposes using gas and air alone. Which principle follows NICE NG38?",
+      "options": {
+        "A": "Gas and air alone is sufficient for every reduction",
+        "B": "Consider intravenous regional anaesthesia performed by a trained clinician rather than gas and air alone",
+        "C": "Reduce the fracture without appropriate pain relief",
+        "D": "Delay analgesia until after reduction"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "The guideline advises against using it alone for this reduction.",
+        "B": "The recommended option requires appropriate expertise, assessment and monitoring.",
+        "C": "Pain management is essential to appropriate reduction.",
+        "D": "This does not address procedure-related pain."
+      },
+      "references": [
+        {
+          "sourceId": "s4-130",
+          "url": "https://www.nice.org.uk/guidance/ng38/resources/fractures-noncomplex-assessment-and-management-pdf-1837399081669#page=8",
+          "title": "NICE NG38 Fractures (non-complex)",
+          "date": "2016",
+          "scope": "1.3.1–1.3.2",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q131",
+      "chapter": "Neurological-System",
+      "topic": "Stroke upper-limb electrical stimulation response",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A rehabilitation specialist began a selective electrical stimulation trial for a patient after stroke who could contract the arm muscles but could not move against resistance. At reassessment, strength and grasp-release practice have improved. Which finding supports continuing the trial under NICE NG236?",
+      "options": {
+        "A": "Improvement in strength and ability to practise functional tasks",
+        "B": "The number of electrodes originally applied",
+        "C": "The fact that every stroke survivor must receive stimulation regardless of response",
+        "D": "The patient's inability to improve any functional task despite the trial"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Continuation is supported when strength and ability to participate in functional tasks improve, as in the stated case.",
+        "B": "Electrode count does not establish benefit.",
+        "C": "Electrical stimulation is not routinely offered to everyone after stroke.",
+        "D": "Absence of improvement warrants review rather than automatic continuation."
+      },
+      "references": [
+        {
+          "sourceId": "s4-131",
+          "url": "https://www.nice.org.uk/guidance/ng236/resources/stroke-rehabilitation-in-adults-pdf-66143899492549#page=29",
+          "title": "NICE NG236 Stroke rehabilitation in adults",
+          "date": "2023",
+          "scope": "Recommendations 1.13.15–1.13.17",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q132",
+      "chapter": "Nervous-System",
+      "topic": "Parkinson medication timing audit",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A ward audits four levodopa doses using NICE QS164's 30-minute window around individual prescribed times: 06:00 given 06:29; 10:00 given 09:29; 14:00 given 14:30; 18:00 given 18:33. What percentage met the timing standard?",
+      "options": {
+        "A": "25%",
+        "B": "75%",
+        "C": "100%",
+        "D": "50%"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "One qualifying dose would be 25%, but two qualify.",
+        "B": "Three doses would be 75%; the early dose and the last late dose both miss the window.",
+        "C": "Two doses fall outside the target, so not all four qualify.",
+        "D": "The first and third doses are 29 and 30 minutes from their prescribed times; the second is 31 minutes early and the fourth 33 minutes late. Two of four equals 50%."
+      },
+      "references": [
+        {
+          "sourceId": "s4-132",
+          "url": "https://www.nice.org.uk/guidance/qs164/resources/parkinsons-disease-pdf-75545600441029#page=16",
+          "title": "NICE QS164 Parkinson disease",
+          "date": "2018",
+          "scope": "Quality statement 4 and proportion of timely doses",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q133",
+      "chapter": "Mental-Health-Nursing",
+      "topic": "Laxative misuse and calorie absorption",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult with an eating disorder believes that laxatives prevent calorie absorption. What should the nurse explain nonjudgmentally?",
+      "options": {
+        "A": "They reliably prevent calorie absorption",
+        "B": "They do not reduce calorie absorption; offer team-supported gradual cessation and review",
+        "C": "Use extra laxatives to compensate for eating",
+        "D": "Laxative misuse has no physical consequences"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Laxative misuse does not reduce calorie absorption.",
+        "B": "Correct the misconception and support safe treatment with the clinical team.",
+        "C": "Increasing misuse can cause harm and is not a treatment.",
+        "D": "Misuse can cause dehydration and electrolyte disturbances."
+      },
+      "references": [
+        {
+          "sourceId": "s4-133",
+          "url": "https://www.nice.org.uk/guidance/ng69/resources/eating-disorders-recognition-and-treatment-pdf-1837582159813#page=31",
+          "title": "NICE NG69 Eating disorders",
+          "date": "2017, updated 2020",
+          "scope": "1.10.7",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q134",
+      "chapter": "Community-Health-Nursing",
+      "topic": "Weighted immunization dropout by district",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A district combines surveillance from two centres with comparable reporting periods and no migration or data discrepancies. Centre A reports 120 first pentavalent doses and 108 third doses; centre B reports 480 first doses and 384 third doses. What is the combined dropout percentage and why is averaging the two centre rates misleading?",
+      "options": {
+        "A": "15%; each centre must have equal weight",
+        "B": "22%; add the two percentages",
+        "C": "20%; use the larger centre only",
+        "D": "18%; the centres have unequal first-dose denominators"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "A simple average of 10% and 20% gives 15%, but does not represent the combined population.",
+        "B": "Adding percentages does not calculate the pooled denominator-based rate.",
+        "C": "20% is centre B's rate and omits centre A's children.",
+        "D": "The total first doses are 600 and third doses 492; 108/600 ×100 is 18%. The centres carry different denominators."
+      },
+      "references": [
+        {
+          "sourceId": "s4-134",
+          "url": "https://cdn.who.int/media/docs/default-source/searo/india/publications/immunization-handbook-199-210-part3.pdf#page=7",
+          "title": "Immunization handbook for Medical Officers, WHO India",
+          "date": "2017",
+          "scope": "Pentavalent 1–3 dropout indicator; original combined-denominator calculation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q135",
+      "chapter": "Community-Health-Nursing",
+      "topic": "Coverage versus planned-session completion",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A block planned 50 immunization sessions and held 45. In the same period 360 infants received a vaccine against an estimated target of 400. Which statement correctly distinguishes the two indicators?",
+      "options": {
+        "A": "Session completion is 90%, and vaccine coverage is 90%; the same value refers to different denominators",
+        "B": "Session completion is 90%, but vaccine coverage cannot be calculated",
+        "C": "Both percentages measure the number of doses wasted",
+        "D": "Coverage is 45/50 and session completion is 360/400"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Completed sessions divided by planned sessions is 45/50; vaccinated infants divided by the target population is 360/400. Both equal 90% but refer to different processes.",
+        "B": "The target population is given, so coverage can be calculated.",
+        "C": "Wastage requires dose-use or discard information, not these counts.",
+        "D": "The formulas have been assigned to the wrong indicators."
+      },
+      "references": [
+        {
+          "sourceId": "s4-135",
+          "url": "https://www.who.int/docs/default-source/documents/ddi/facilityanalysisguidance-indicators.pdf#page=23",
+          "title": "WHO Analysis and use of health facility data: indicators",
+          "date": "2019",
+          "scope": "Immunization coverage versus session completion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q136",
+      "chapter": "Infection-Control-and-Microbiology",
+      "topic": "Standardised infection and device-utilization ratios",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An infection-control audit reports six observed central-line bloodstream infections and three predicted infections. The same unit reports 800 observed central-line days and 1000 predicted device days. Using CDC NHSN definitions, which interpretation is correct?",
+      "options": {
+        "A": "SIR=0.5 and SUR=1.25; infections are below prediction and device use above",
+        "B": "SIR=2.0 and SUR=1.25; both indicators are above prediction",
+        "C": "SIR=0.8 and SUR=2.0; the two denominators represent the same event measure",
+        "D": "SIR=2.0 and SUR=0.8; observed infections are above prediction despite below-predicted device use"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Both ratios have been inverted.",
+        "B": "Device days were fewer than predicted, so SUR is below one.",
+        "C": "The two measurements have distinct numerators and denominators and cannot be exchanged.",
+        "D": "SIR=6/3=2 and SUR=800/1000=0.8. The measures describe different outcomes; the numerical differences alone do not establish statistical significance."
+      },
+      "references": [
+        {
+          "sourceId": "s4-136",
+          "url": "https://www.cdc.gov/nhsn/PDFs/pscManual/pscManual_current.pdf#page=64",
+          "title": "CDC NHSN Patient Safety Component Manual: bloodstream infections",
+          "date": "2026",
+          "scope": "Standardized infection and utilization ratios; original two-indicator interpretation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q137",
+      "chapter": "Cardiovascular-System",
+      "topic": "Local metabolic regulation of capillary perfusion",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a physiology demonstration, two skeletal muscle beds receive the same arterial pressure. Muscle X is active with lower local oxygen and more carbon dioxide and lactate; muscle Y is resting. Which local vascular response is expected in X?",
+      "options": {
+        "A": "Local precapillary sphincters relax in the active muscle, increasing capillary perfusion",
+        "B": "Local sphincters constrict to prevent oxygen reaching the active muscle",
+        "C": "The same number of capillaries must receive identical flow because arterial pressure is unchanged",
+        "D": "Local metabolism cannot influence blood flow without an endocrine signal"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Metabolic by-products, lower oxygen and increased local temperature favour sphincter opening, increasing local tissue perfusion.",
+        "B": "Constriction would reduce flow and does not match the local metabolic response in the scenario.",
+        "C": "Local resistance can change distribution even without a change in systemic arterial pressure.",
+        "D": "Local autoregulatory mechanisms do not require an endocrine signal."
+      },
+      "references": [
+        {
+          "sourceId": "s4-137",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-4-homeostatic-regulation-of-the-vascular-system",
+          "title": "OpenStax Anatomy and Physiology 2e: Homeostatic Regulation of the Vascular System",
+          "date": "2022",
+          "scope": "Local metabolic regulation and precapillary sphincters",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q138",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Biotin interference in paired thyroid immunoassays",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult taking high-dose biotin supplements has thyroid blood tests performed on two susceptible assays that use biotin–streptavidin binding: a sandwich assay for TSH and a competitive assay for free T4. Which pair of analytical errors can occur even if the actual hormone concentrations have not changed?",
+      "options": {
+        "A": "Falsely high TSH and falsely low free T4",
+        "B": "Both TSH and free T4 falsely high",
+        "C": "Falsely low TSH and falsely high free T4",
+        "D": "Both TSH and free T4 falsely low"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "These directions are reversed. Interference can reduce the measured TSH while raising the reported free T4.",
+        "B": "Loss of signal in the susceptible TSH sandwich assay is interpreted as less TSH, not more.",
+        "C": "Excess biotin competes for capture sites, reducing the signal. A weaker signal means less TSH in the sandwich assay but more free T4 in the competitive assay. The clinical team and laboratory should investigate discordant results rather than assume a new thyroid disorder.",
+        "D": "In the competitive assay, a weaker signal can be interpreted as more free T4, not less."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q139",
+      "chapter": "Anatomy-and-Physiology",
+      "topic": "Splenic pulp function distinction",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In a teaching slide of the spleen, region X contains blood-filled spaces and macrophages involved in removing aged red cells. Which region is X?",
+      "options": {
+        "A": "White pulp",
+        "B": "Red pulp",
+        "C": "Renal cortex",
+        "D": "Thymic medulla"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "White pulp mainly supports adaptive lymphocyte responses.",
+        "B": "Red pulp filters blood and clears damaged or ageing erythrocytes.",
+        "C": "The renal cortex belongs to the kidney.",
+        "D": "Thymic medulla belongs to the thymus."
+      },
+      "references": [
+        {
+          "sourceId": "s4-139",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+          "title": "OpenStax Anatomy and Physiology 2e: Lymphatic and Immune Systems",
+          "date": "2022",
+          "scope": "Spleen red pulp and white pulp",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q140",
+      "chapter": "Geriatric-Nursing",
+      "topic": "Home care missed visit contingency",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An older person living alone relies on an agreed home-care visit for assistance with essential daily activities. The assigned worker cannot attend. Their written plan identifies an authorised backup contact. What should the service do?",
+      "options": {
+        "A": "Record the missed visit but contact nobody",
+        "B": "Notify the person promptly and activate the agreed backup arrangements",
+        "C": "Wait until the next scheduled visit to check whether assistance was needed",
+        "D": "Assume the person can manage without help because a visit was planned"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Documentation alone does not replace necessary care.",
+        "B": "The contingency plan should be put into action and the person informed so their immediate safety needs can be addressed.",
+        "C": "Waiting may leave essential needs unmet.",
+        "D": "Availability of a scheduled visit does not mean the person can safely manage without it."
+      },
+      "references": [
+        {
+          "sourceId": "s4-140",
+          "url": "https://www.nice.org.uk/guidance/qs123/resources/home-care-for-older-people-pdf-75545356896709#page=11",
+          "title": "NICE QS123 Home care for older people",
+          "date": "2016",
+          "scope": "Missed/late visit backup plans",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q141",
+      "chapter": "Nursing-Management-and-Education",
+      "topic": "Named discharge coordinator",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult with social care needs is preparing to leave inpatient care. The family receives contradictory instructions from different teams and does not know whom to contact. Which model aligns with NICE NG27?",
+      "options": {
+        "A": "Uncoordinated contacts from different teams",
+        "B": "Ask the family to coordinate all services without support",
+        "C": "Identify a named discharge coordinator as a central contact, with cover during absence",
+        "D": "Delay communication until the patient has left"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Fragmentation can undermine continuity and clear discharge planning.",
+        "B": "Coordination is a professional responsibility, not solely a family task.",
+        "C": "A named person supports consistent communication and coordinated discharge.",
+        "D": "Planning and coordination should occur before discharge."
+      },
+      "references": [
+        {
+          "sourceId": "s4-141",
+          "url": "https://www.nice.org.uk/guidance/ng27/evidence/full-guideline-pdf-2185185565#page=18",
+          "title": "NICE NG27 Transition between inpatient hospital settings and community or care home settings",
+          "date": "2015",
+          "scope": "1.5.1–1.5.2",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q142",
+      "chapter": "Professional-Ethics-Law-and-Informatics",
+      "topic": "Telecare consent and patient control",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A home-care service proposes sensors to complement an older person's care package. The person is able to make decisions but wants to understand who receives the information before agreeing. Which response reflects NICE NG21?",
+      "options": {
+        "A": "Discuss benefits, privacy, choices and control before deciding with the person",
+        "B": "Install the sensors first and discuss privacy later",
+        "C": "Offer telecare only if the person relinquishes control over all data",
+        "D": "Assume agreement from family is sufficient despite the person's capacity"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Telecare discussions should balance possible reassurance with privacy and the person's right to choose and control use.",
+        "B": "Installing first prevents an informed decision.",
+        "C": "People should not be required to surrender all control to receive care.",
+        "D": "Family support cannot replace the capable person's own informed decision."
+      },
+      "references": [
+        {
+          "sourceId": "s4-142",
+          "url": "https://www.nice.org.uk/guidance/ng21/resources/home-care-delivering-personal-care-and-practical-support-to-older-people-living-in-their-own-homes-1837326858181#page=12",
+          "title": "NICE NG21 Home care",
+          "date": "2015",
+          "scope": "Recommendations 1.3.17–1.3.18",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q143",
+      "chapter": "Nursing-Management-and-Education",
+      "topic": "Medication-error root causes across domains",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A medication incident review finds that a high-alert medicine had a confusing label, the patient was unable to report previous therapy, and the ward was severely interrupted during preparation. Under WHO's high-risk medication framework, how should these findings be classified?",
+      "options": {
+        "A": "All are medication-name factors",
+        "B": "All are individual patient factors",
+        "C": "Medicine factor, patient factor and system/work environment factor respectively",
+        "D": "Only the ward interruptions are relevant; the other two are unrelated"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Only the label directly represents a medicine-related issue.",
+        "B": "Patient history limitations are patient-related, while labeling and interruptions arise elsewhere.",
+        "C": "WHO identifies medication, patient or provider, and system factors as interacting contributors to high-risk situations.",
+        "D": "All three categories can contribute to risk and deserve review."
+      },
+      "references": [
+        {
+          "sourceId": "s4-143",
+          "url": "https://www.who.int/publications/i/item/medication-safety-in-high-risk-situations",
+          "title": "WHO Medication safety in high-risk situations",
+          "date": "2019",
+          "scope": "Three interacting high-risk factors",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q144",
+      "chapter": "Eye-and-ENT-Nursing",
+      "topic": "Persistent unexplained hoarseness referral",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A 47-year-old develops persistent unexplained hoarseness without an identified benign cause. Which potential diagnosis must be considered in the NICE NG12 referral pathway?",
+      "options": {
+        "A": "Cancer of the prostate solely because of voice change",
+        "B": "Laryngeal cancer",
+        "C": "Colorectal cancer as the specific cause indicated by hoarseness",
+        "D": "Bone cancer as the specific cause indicated by hoarseness"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "The symptom does not specifically indicate a prostate pathway.",
+        "B": "Persistent unexplained hoarseness at age 45 or over merits consideration of a suspected laryngeal cancer pathway.",
+        "C": "The symptom in this context is not the colorectal referral criterion.",
+        "D": "It is not a specific bone cancer referral sign."
+      },
+      "references": [
+        {
+          "sourceId": "s4-144",
+          "url": "https://www.nice.org.uk/guidance/ng12/resources/suspected-cancer-recognition-andreferral-pdf-1837268071621#page=30",
+          "title": "NICE NG12 Suspected cancer recognition and referral",
+          "date": "2015, updated 2026",
+          "scope": "Hoarseness referral criterion 1.8.1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q145",
+      "chapter": "Oncology-and-Palliative-Care",
+      "topic": "Negative FIT does not override strong clinical concern",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient undergoing assessment for possible colorectal cancer has FIT below the referral cut-off but a persistent unexplained abdominal mass. Which follow-up principle is appropriate under NICE NG12?",
+      "options": {
+        "A": "Reject referral whenever FIT is below the cut-off",
+        "B": "Maintain safety netting and do not delay appropriate secondary-care referral if clinical concern is strong",
+        "C": "Repeat bowel screening at its ordinary interval and disregard the mass",
+        "D": "Give a reassurance letter without assessing persistent symptoms"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "The test is not an absolute rule-out threshold for symptomatic patients.",
+        "B": "A low FIT does not exclude cancer in a strongly concerning clinical picture; further referral may be needed promptly.",
+        "C": "The screening pathway does not substitute for investigation of a persistent mass.",
+        "D": "Reassurance without assessment or safety netting could delay diagnosis."
+      },
+      "references": [
+        {
+          "sourceId": "s4-145",
+          "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+          "title": "NICE NG12 Suspected cancer recognition and referral",
+          "date": "2015, updated 2026",
+          "scope": "Recommendation 1.3.3",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q146",
+      "chapter": "Respiratory-System",
+      "topic": "Long-term oxygen and isolated nocturnal hypoxaemia",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient with COPD has isolated nocturnal hypoxaemia and no other indication for long-term oxygen treatment after specialist assessment. Which NICE NG115 guidance is relevant?",
+      "options": {
+        "A": "Offer continuous long-term oxygen to every patient with an isolated overnight reading below normal",
+        "B": "Prescribe oxygen without considering cause or clinical assessment",
+        "C": "Use long-term oxygen as a substitute for reviewing other causes of sleep-related hypoxaemia",
+        "D": "Do not offer long-term oxygen therapy solely for isolated nocturnal hypoxaemia caused by COPD"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "The isolated finding is specifically not an indication for routine LTOT.",
+        "B": "Oxygen treatment should follow clinical assessment and the appropriate eligibility pathway.",
+        "C": "Other contributing conditions still warrant assessment.",
+        "D": "NICE does not recommend long-term oxygen therapy for this isolated COPD finding; the patient may still need appropriate investigation and care."
+      },
+      "references": [
+        {
+          "sourceId": "s4-146",
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=38",
+          "title": "NICE NG115 COPD",
+          "date": "2018, updated 2019",
+          "scope": "Recommendation 1.2.64",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q147",
+      "chapter": "Nursing-Research-and-Statistics",
+      "topic": "Person-time incidence rate ratio and pooled rate",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In an infection surveillance audit, group A has 4 first infections over 200 patient-days at risk, and group B has 6 over 600 patient-days at risk. Using these independent observation totals, what are the A-to-B incidence-rate ratio and combined incidence rate per 1,000 patient-days?",
+      "options": {
+        "A": "2.0 and 12.5 per 1,000 patient-days",
+        "B": "0.67 and 15 per 1,000 patient-days",
+        "C": "0.5 and 12.5 per 1,000 patient-days",
+        "D": "2.0 and 30 per 1,000 patient-days"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "A has 20/1000, B 10/1000; ratio 2. Combined rate is 10 infections over 800 patient-days, or 12.5/1000.",
+        "B": "0.67 is the crude count ratio; 15 is the unweighted mean of rates, inappropriate with differing observation times.",
+        "C": "The combined rate is correct but the ratio is reversed.",
+        "D": "Adding two rates with different denominators does not yield the pooled rate."
+      },
+      "references": [
+        {
+          "sourceId": "s4-147",
+          "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html",
+          "title": "CDC Principles of Epidemiology in Public Health Practice",
+          "date": "2012",
+          "scope": "Lesson 3, Section 2, incidence rate based on person-time",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q148",
+      "chapter": "Renal-and-Urinary-System",
+      "topic": "Paediatric stone recurrence potassium citrate criteria",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "Three patients have recurrent urinary stones. P, aged 12, has stones composed of 70% calcium oxalate and confirmed hypocitraturia. Q, aged 12, has 70% calcium oxalate but normal urinary calcium and citrate. R, aged 40, has recurrent stones with 70% calcium oxalate. Under NICE NG118, whose findings meet the stated criteria to consider preventive potassium citrate, assuming clinical safety is reviewed?",
+      "options": {
+        "A": "P and Q only",
+        "B": "Q and R only",
+        "C": "All three",
+        "D": "P and R only"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Q lacks the additional paediatric urinary finding.",
+        "B": "Q does not meet the paediatric condition, while P does.",
+        "C": "Not all predominantly calcium oxalate stones in children meet the additional urine-chemistry condition.",
+        "D": "For adults, recurrent stones predominantly calcium oxalate meet the stated criterion. Children also need hypercalciuria or hypocitraturia. P and R meet the respective criteria."
+      },
+      "references": [
+        {
+          "sourceId": "s4-148",
+          "url": "https://www.nice.org.uk/guidance/ng118/resources/renal-and-ureteric-stones-assessment-and-management-pdf-66141605137093#page=32",
+          "title": "NICE NG118 Renal and ureteric stones",
+          "date": "2019",
+          "scope": "Recommendations 1.8.3–1.8.4",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q149",
+      "chapter": "Nursing-Research-and-Statistics",
+      "topic": "Absolute increase in adverse outcomes over follow-up",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In a hypothetical two-centre trial with identical 12-month follow-up and equal treatment-group sizes overall, centre A recorded an adverse effect in 3 of 100 intervention patients and 1 of 100 controls; centre B recorded it in 15 of 200 intervention patients and 5 of 200 controls. Assuming the effect is causal and pooling is appropriate, what is the number needed to harm for one additional adverse effect?",
+      "options": {
+        "A": "4",
+        "B": "25",
+        "C": "12.5",
+        "D": "50"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Four percentage points is the excess risk, not the number needed to harm.",
+        "B": "Pool counts within treatment groups: intervention=3+15=18 of 300=6%; control=1+5=6 of 300=2%. Excess risk=4 percentage points; NNH=1/0.04=25 people.",
+        "C": "This uses an excess risk of 8 percentage points, which does not follow from the pooled counts.",
+        "D": "This uses the reciprocal of baseline control risk (2%), rather than the absolute risk increase."
+      },
+      "references": [
+        {
+          "sourceId": "s4-149",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK519365/",
+          "title": "AHRQ Methods Guide: Quantitative Synthesis—An Update",
+          "date": "2018",
+          "scope": "Number needed to harm from absolute risk increase; original example",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q150",
+      "chapter": "Musculoskeletal-System",
+      "topic": "Weight bearing after stable unimalleolar ankle fracture",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult with a stable unimalleolar ankle fracture is selected for non-surgical management, with no other clinical mobility restriction. What mobility advice matches NICE NG38?",
+      "options": {
+        "A": "Strict non-weight-bearing for every such patient",
+        "B": "Immediate unrestricted weight bearing as tolerated",
+        "C": "Force full weight bearing despite pain",
+        "D": "Avoid all movement until radiographs are normal"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "The guideline does not require blanket non-weight-bearing in this situation.",
+        "B": "A stable injury allows weight bearing within the person's tolerance under the care plan.",
+        "C": "The recommendation includes tolerance, not compulsory loading despite symptoms.",
+        "D": "Routine immobilization from all movement until radiographic healing is not the stated recommendation."
+      },
+      "references": [
+        {
+          "sourceId": "s4-150",
+          "url": "https://www.nice.org.uk/guidance/ng38/resources/fractures-noncomplex-assessment-and-management-pdf-1837399081669#page=8",
+          "title": "NICE NG38 Fractures (non-complex)",
+          "date": "2016",
+          "scope": "1.4.1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q151",
+      "chapter": "Musculoskeletal-System",
+      "topic": "Glucosamine use in osteoarthritis",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient with osteoarthritis asks whether glucosamine routinely should be offered as part of the NICE NG226 treatment pathway. Which point should be explained?",
+      "options": {
+        "A": "Glucosamine is mandatory before exercise can begin",
+        "B": "It should replace all individualized pain management",
+        "C": "Glucosamine is not recommended as a treatment offered for osteoarthritis in this pathway",
+        "D": "It is recommended solely because the person has an affected knee joint"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "No such prerequisite applies to therapeutic exercise.",
+        "B": "Osteoarthritis care remains individualized and core measures stay important.",
+        "C": "The guidance advises not offering glucosamine for management of osteoarthritis.",
+        "D": "The affected joint does not make glucosamine routinely indicated."
+      },
+      "references": [
+        {
+          "sourceId": "s4-151",
+          "url": "https://www.nice.org.uk/guidance/ng226/resources/osteoarthritis-in-over-16s-diagnosis-and-management-pdf-66143839026373#page=13",
+          "title": "NICE NG226 Osteoarthritis",
+          "date": "2022",
+          "scope": "Pharmacological options not recommended",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q152",
+      "chapter": "Integumentary-System-and-Burns",
+      "topic": "Residual skin changes after improving cellulitis",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult finishes prescribed antibiotics for cellulitis. Redness and pain are steadily improving, with no spreading redness, fever or other systemic signs, but the skin has not fully returned to normal. Which counselling aligns with NICE NG141?",
+      "options": {
+        "A": "Residual colour alone proves antimicrobial resistance",
+        "B": "Repeat the antibiotic automatically without assessment",
+        "C": "Ignore any later deterioration",
+        "D": "Skin may take time to return to normal; seek review if symptoms deteriorate or fail to improve"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Residual skin changes do not establish resistance.",
+        "B": "Any need for more treatment requires appropriate assessment.",
+        "C": "Worsening or failure to improve needs review.",
+        "D": "Resolution of visible changes can lag behind clinical improvement; safety-net advice remains important."
+      },
+      "references": [
+        {
+          "sourceId": "s4-152",
+          "url": "https://www.nice.org.uk/guidance/ng141/resources/cellulitis-and-erysipelas-antimicrobial-prescribingpdf-66141774778309#page=7",
+          "title": "NICE NG141 Cellulitis and erysipelas",
+          "date": "2019",
+          "scope": "1.1.8–1.1.9",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q153",
+      "chapter": "Perioperative-Nursing",
+      "topic": "Preoperative structured wound-care risk identification",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A surgical quality team wants to improve the care of patients likely to have difficulty with wound healing. Which step is included in NICE NG125's structured wound-care approach?",
+      "options": {
+        "A": "Wait until every patient develops a wound complication before assessing risk",
+        "B": "Keep wound-care education separate from patient and carer instruction",
+        "C": "Identify potential wound-healing problems during preoperative assessment",
+        "D": "Use the same dressing plan independently of wound status"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Early identification supports prevention rather than waiting for complications.",
+        "B": "Education of patients, carers and staff is part of improvement.",
+        "C": "A structured care approach includes preoperative assessment of healing risks together with education and shared expertise.",
+        "D": "Care planning should reflect the patient's assessment and wound needs."
+      },
+      "references": [
+        {
+          "sourceId": "s4-153",
+          "url": "https://www.nice.org.uk/guidance/ng125/resources/surgical-site-infections-prevention-and-treatment-pdf-66141660564421#page=15",
+          "title": "NICE NG125 Surgical site infections",
+          "date": "2019, updated 2020",
+          "scope": "Recommendation 1.4.11",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q154",
+      "chapter": "Geriatric-Nursing",
+      "topic": "Anticholinergic burden assessment tools",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "Two teams use different validated tools to assess anticholinergic medication burden during dementia reviews. A supervisor insists that one named tool is the only acceptable method under NICE NG97. Which response is correct?",
+      "options": {
+        "A": "Only one numerical scale is approved and medicine review is unnecessary",
+        "B": "Anticholinergic burden cannot be assessed with any structured tool",
+        "C": "Validated tools exist, but NICE finds insufficient evidence to prefer one over all others",
+        "D": "A score replaces clinical assessment and prescriber review"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "No exclusive scale is recommended, and medication review remains relevant.",
+        "B": "Validated tools do exist.",
+        "C": "The guidance acknowledges validated scales without recommending a single preferred tool; findings should inform appropriate clinical review.",
+        "D": "A scale is an aid and does not replace patient assessment."
+      },
+      "references": [
+        {
+          "sourceId": "s4-154",
+          "url": "https://www.nice.org.uk/guidance/ng97/evidence/full-guideline-pdf-4852695709#page=253",
+          "title": "NICE NG97 Dementia assessment and management",
+          "date": "2018",
+          "scope": "Anticholinergic burden assessment tools",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q155",
+      "chapter": "Community-Health-Nursing",
+      "topic": "Community maternal mortality ratio from component ratios",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In a hypothetical region 75% of live births occur in health institutions. The overall maternal mortality ratio is 180 per 100,000 live births and the institutional ratio is 120. Assuming the two categories cover all live births and complete reporting, with maternal deaths attributed to the corresponding birth category, what is the implied ratio among non-institutional births?",
+      "options": {
+        "A": "240 per 100,000 live births",
+        "B": "180 per 100,000 live births",
+        "C": "90 per 100,000 live births",
+        "D": "360 per 100,000 live births"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Subtracting an unweighted institutional rate does not solve the weighted equation.",
+        "B": "The overall ratio combines two populations with different rates.",
+        "C": "90 is the residual weighted contribution and must be divided by the 0.25 birth share.",
+        "D": "A weighted average gives 180=0.75×120+0.25×X. Therefore X=(180−90)/0.25=360 per 100,000."
+      },
+      "references": [
+        {
+          "sourceId": "s4-155",
+          "url": "https://cdn.who.int/media/docs/default-source/documents/ddi/facilityanalysisguidance-integratedhealthsservices.pdf#page=109",
+          "title": "WHO Analysis and use of health facility data",
+          "date": "2019",
+          "scope": "Estimating community maternal mortality ratio; original numerical example",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q156",
+      "chapter": "Nutrition-and-Dietetics",
+      "topic": "Assessment of mother-infant pair in malnutrition",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A five-month-old infant at risk of poor growth attends nutrition assessment. The caregiver reports difficulty feeding and poor access to support. Under WHO 2026 implementation guidance, which approach is especially emphasized?",
+      "options": {
+        "A": "Assess the infant's weight only and omit feeding circumstances",
+        "B": "Provide advice intended for older children without adapting to infancy",
+        "C": "Exclude the caregiver from the plan unless inpatient admission occurs",
+        "D": "Assess and support the mother or caregiver together with the infant as an interdependent pair"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Weight is important but alone cannot identify the broader feeding or support needs.",
+        "B": "Young infants need age-appropriate care.",
+        "C": "Caregiver support is important in outpatient and community settings too.",
+        "D": "For infants below six months at risk of poor growth, WHO emphasizes assessment and support of the caregiver-infant dyad, including feeding and psychosocial needs."
+      },
+      "references": [
+        {
+          "sourceId": "s4-156",
+          "url": "https://www.who.int/publications/i/item/9789240122840",
+          "title": "WHO implementation guidance on wasting and nutritional oedema",
+          "date": "2026",
+          "scope": "Assessment and support of caregiver-infant pair under six months",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q157",
+      "chapter": "Infection-Control-and-Microbiology",
+      "topic": "C difficile inability to take oral antibiotics",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient with confirmed C. difficile infection cannot take medicines by mouth following specialist assessment. Which approach to antibiotic delivery is recommended under NICE NG199?",
+      "options": {
+        "A": "Automatically substitute any intravenous antibiotic at the same dose without specialist review",
+        "B": "Seek gastroenterology or pharmacy advice on alternative enteral delivery routes",
+        "C": "Give an antimotility medicine instead of infection treatment",
+        "D": "Stop management because oral swallowing is not possible"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "The required route, medicine and dose cannot be assumed equivalent.",
+        "B": "Specialist advice may identify a suitable alternative enteral route, such as a tube, according to the patient's condition.",
+        "C": "Antimotility agents are not recommended as a substitute for treatment.",
+        "D": "Inability to swallow requires a modified plan, not abandonment of care."
+      },
+      "references": [
+        {
+          "sourceId": "s4-157",
+          "url": "https://www.nice.org.uk/guidance/ng199/chapter/recommendations",
+          "title": "NICE NG199 Clostridioides difficile infection antimicrobial prescribing",
+          "date": "2021",
+          "scope": "Recommendation 1.1.7",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q158",
+      "chapter": "Eye-and-ENT-Nursing",
+      "topic": "Future audiology access when device declined",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult with hearing loss has chosen not to have a hearing aid or another assistive device at present after a shared decision. Which discharge information should the audiology team provide under NICE NG98?",
+      "options": {
+        "A": "A statement that further audiology care is permanently closed",
+        "B": "Instructions to purchase a specific unrelated medical device",
+        "C": "Advice to return only if a family member first approves",
+        "D": "How to contact audiology services again if needs change"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Declining a device now does not mean losing future access.",
+        "B": "A purchase is not required to maintain a route back to care.",
+        "C": "The adult's own needs and preferences can guide return to services.",
+        "D": "The patient should know how to recontact audiology services in the future."
+      },
+      "references": [
+        {
+          "sourceId": "s4-158",
+          "url": "https://www.nice.org.uk/guidance/ng98/evidence/full-guideline-pdf-4852693117#page=232",
+          "title": "NICE NG98 Hearing loss in adults",
+          "date": "2018, updated 2023",
+          "scope": "Recommendation 32 in full guideline",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q159",
+      "chapter": "Eye-and-ENT-Nursing",
+      "topic": "Bilateral same-day cataract procedure refractive limitation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is considering bilateral simultaneous cataract surgery after suitability assessment by the eye team. Which refractive planning limitation should the nurse include when discussing this option, under NICE NG77?",
+      "options": {
+        "A": "The second-eye lens choice cannot be adjusted based on the measured refractive outcome after the first eye heals",
+        "B": "It is impossible to plan a different lens power for each eye before surgery",
+        "C": "Both eyes are guaranteed to achieve precisely the same postoperative refraction",
+        "D": "Using both eyes on one day removes the need for preoperative biometry"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "With simultaneous procedures, the later observed refractive outcome of the first eye cannot be used to refine the second-eye lens selection.",
+        "B": "The lens requirements of each eye can still be estimated separately in advance.",
+        "C": "Exact postoperative refraction cannot be guaranteed.",
+        "D": "Preoperative measurement and verification remain essential."
+      },
+      "references": [
+        {
+          "sourceId": "s4-159",
+          "url": "https://www.nice.org.uk/guidance/ng77/resources/cataracts-in-adults-management-large-print-version-pdf-4655996605#page=14",
+          "title": "NICE NG77 Cataracts in adults",
+          "date": "2017",
+          "scope": "Recommendation 1.6.4 bilateral simultaneous surgery counseling",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-014-q160",
+      "chapter": "Professional-Ethics-Law-and-Informatics",
+      "topic": "Documented infection during transfer",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient with a documented C. difficile infection is transferred from hospital to a community-care service. Which information should be included in the agreed clinical handover under NICE NG199?",
+      "options": {
+        "A": "Only the room number, omitting the infection diagnosis",
+        "B": "Only the patient's routine transport schedule",
+        "C": "Details of infection made publicly visible to unrelated people",
+        "D": "The C. difficile diagnosis and relevant clinical information, shared securely with the receiving care team"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Omitting the diagnosis can compromise continuity and infection control.",
+        "B": "Transport information alone cannot guide infection-related care.",
+        "C": "Clinical information should be shared with authorised care providers, not made public.",
+        "D": "Accurate infection documentation is especially important at care transitions for appropriate care and prevention measures."
+      },
+      "references": [
+        {
+          "sourceId": "s4-160",
+          "url": "https://www.nice.org.uk/guidance/ng199/resources/visual-summary-pdf-9194639149#page=1",
+          "title": "NICE NG199 Clostridioides difficile infection",
+          "date": "2021",
+          "scope": "Diagnosis documentation at care transfers",
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

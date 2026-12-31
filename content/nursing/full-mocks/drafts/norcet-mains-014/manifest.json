@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "kind": "nursing-original-full-mock-candidate",
+  "paperId": "norcet-mains-014",
+  "title": "NORCET Mains — Full Mock 014",
+  "state": "draft-review-required",
+  "examProfile": {
+    "id": "norcet-mains-practice",
+    "questions": 160,
+    "nursing": 160,
+    "general": 0,
+    "minutes": 180,
+    "sections": 4,
+    "sectionQuestions": 40,
+    "sectionMinutes": 45,
+    "marks": {
+      "correct": {
+        "numerator": 1,
+        "denominator": 1
+      },
+      "incorrect": {
+        "numerator": -1,
+        "denominator": 3
+      },
+      "unanswered": {
+        "numerator": 0,
+        "denominator": 1
+      }
+    },
+    "lockedSections": true,
+    "automaticSubmission": true,
+    "basis": {
+      "issuer": "AIIMS New Delhi",
+      "notice": "103/2026",
+      "date": "2026-07-24",
+      "pages": [
+        10,
+        11
+      ],
+      "url": "https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf#page=11",
+      "limitation": "Latest verified NORCET-11 Stage II pattern; not an official past paper or guaranteed NORCET-12 format."
+    }
+  },
+  "editorialDifficultyTarget": {
+    "Easy": 48,
+    "Medium": 80,
+    "Difficult": 32,
+    "section": {
+      "Easy": 12,
+      "Medium": 20,
+      "Difficult": 8
+    },
+    "status": "Provisional authoring target, not official AIIMS distribution. Old legacy release validator expects 40/40/20, parent-directed 30/50/20 for this new JSON paper; reconcile policy before native admission; content difficulty independently assessed, never relabel to meet quota."
+  },
+  "wholeMockDifficulty": {
+    "state": "pending",
+    "method": "weighted-five-factor-v1",
+    "reason": "Full 160-item paper and independent review required."
+  },
+  "sourceBase": "688eb3ddc87d7d5a25d8575dcadf44812eb705ef",
+  "provenance": "All items newly authored as candidate originals; no coaching question reproduction and no PYQ claim. Uniqueness not certified until full corpus and independent semantic review.",
+  "sections": [
+    {
+      "number": 1,
+      "file": "section-01.json",
+      "questions": 40,
+      "state": "awaiting independent review"
+    },
+    {
+      "number": 2,
+      "file": "section-02.json",
+      "questions": 40,
+      "state": "awaiting independent review"
+    },
+    {
+      "number": 3,
+      "file": "section-03.json",
+      "questions": 40,
+      "state": "awaiting independent review"
+    },
+    {
+      "number": 4,
+      "file": "section-04.json",
+      "questions": 40,
+      "state": "awaiting independent review"
+    }
+  ],
+  "gates": {
+    "allSectionsComplete": true,
+    "clinicalReview": false,
+    "semanticReview": false,
+    "coachingItemEvidence": false,
+    "jsonAdmission": false,
+    "exactCi": false,
+    "publicRelease": false
+  }
+}
