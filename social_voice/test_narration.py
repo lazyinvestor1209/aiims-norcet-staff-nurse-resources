@@ -112,6 +112,9 @@ class VoiceTests(unittest.TestCase):
         with self.assertRaisesRegex(voice.VoiceError, "TRANSCRIPT_INVALID"):
             client.generate_many((voice.SpeechPhase("Not supported by exam.", (), "jp"),))
         self.assertEqual(events, [])
+        with self.assertRaisesRegex(voice.VoiceError, "TRANSCRIPT_INVALID"):
+            client.generate_many((voice.SpeechPhase("Read aloud <long pause> hidden markup.", ()),))
+        self.assertEqual(events, [])
 
     def test_no_retry_or_raw_error_on_failure(self):
         error = urllib.error.HTTPError("https://example.test/token",
@@ -125,6 +128,10 @@ class VoiceTests(unittest.TestCase):
         self.assertEqual(client.attempted, 1)
         with self.assertRaisesRegex(voice.VoiceError, "BUDGET_LIMIT"):
             client.generate_many((p,))
+        other, _, trace = self.client([RuntimeError("private response body token")])
+        with self.assertRaisesRegex(voice.VoiceError, "^VOICE_CONNECTION_FAILED$"):
+            other.generate_many((p,))
+        self.assertEqual(trace, [("reserve", 1), "request"])
 
     def test_validate_provider_audio(self):
         for bad in (b"not JSON", response(b"not a wav"), response(make_wav(silent=True)),
