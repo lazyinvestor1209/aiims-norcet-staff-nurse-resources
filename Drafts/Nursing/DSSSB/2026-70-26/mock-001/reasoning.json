@@ -386,7 +386,7 @@
   {
     "id": "dsssb:70-26:m001:r09",
     "section": "reasoning",
-    "topic": "syllogism",
+    "topic": "coded-comparison",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -394,36 +394,36 @@
     "answer": 2,
     "locales": {
       "en": {
-        "text": "All insulated boxes are containers. No container is a liquid. Which conclusion must follow?",
+        "text": "In a code, X ★ Y means X≤Y, X ◆ Y means X>Y, and X ○ Y means X=Y. Given A ★ B, B ○ C and C ◆ D, which statement must be true?",
         "options": [
-          "Some insulated boxes are liquids.",
-          "All liquids are insulated boxes.",
-          "No insulated box is a liquid.",
-          "Every container is an insulated box."
+          "A>D",
+          "A=B",
+          "B>D",
+          "A<D"
         ],
         "optionRationales": [
-          "This contradicts the two premises.",
-          "The premises exclude overlap, not include all liquids.",
-          "Insulated boxes are inside the container class, which excludes all liquids.",
-          "The first premise does not imply its converse."
+          "A is at most B, but its relationship with D is not fixed; for example A may equal D.",
+          "A≤B allows equality or a smaller value, so A=B is not guaranteed.",
+          "B=C and C>D, so B>D necessarily.",
+          "A may be less than, equal to or greater than D within the stated conditions."
         ],
-        "rationale": "A. Incorrect: This contradicts the two premises.\n\nB. Incorrect: The premises exclude overlap, not include all liquids.\n\nC. Correct: Insulated boxes are inside the container class, which excludes all liquids.\n\nD. Incorrect: The first premise does not imply its converse."
+        "rationale": "A. Incorrect: A is at most B, but its relationship with D is not fixed; for example A may equal D.\n\nB. Incorrect: A≤B allows equality or a smaller value, so A=B is not guaranteed.\n\nC. Correct: B=C and C>D, so B>D necessarily.\n\nD. Incorrect: A may be less than, equal to or greater than D within the stated conditions."
       },
       "hi": {
-        "text": "सभी इंसुलेटेड डिब्बे पात्र हैं। कोई पात्र तरल नहीं है। कौन-सा निष्कर्ष निश्चित रूप से निकलेगा?",
+        "text": "एक कोड में X ★ Y का अर्थ X≤Y, X ◆ Y का अर्थ X>Y, और X ○ Y का अर्थ X=Y है। यदि A ★ B, B ○ C और C ◆ D हैं, तो कौन-सा कथन निश्चित रूप से सही है?",
         "options": [
-          "कुछ इंसुलेटेड डिब्बे तरल हैं।",
-          "सभी तरल इंसुलेटेड डिब्बे हैं।",
-          "कोई इंसुलेटेड डिब्बा तरल नहीं है।",
-          "हर पात्र इंसुलेटेड डिब्बा है।"
+          "A>D",
+          "A=B",
+          "B>D",
+          "A<D"
         ],
         "optionRationales": [
-          "यह दोनों कथनों के विपरीत है।",
-          "कथन दोनों वर्गों का मेल नहीं बताते, बल्कि उसे रोकते हैं।",
-          "इंसुलेटेड डिब्बे पात्रों के वर्ग में हैं, जिसमें कोई तरल नहीं है।",
-          "पहले कथन का उल्टा निश्चित नहीं है।"
+          "A अधिकतम B के बराबर है, लेकिन D से उसका संबंध तय नहीं; जैसे A=D हो सकता है।",
+          "A≤B में बराबर या छोटा दोनों संभव हैं, इसलिए A=B तय नहीं।",
+          "B=C और C>D हैं, इसलिए B>D निश्चित है।",
+          "दी गई शर्तों में A, D से छोटा, बराबर या बड़ा हो सकता है।"
         ],
-        "rationale": "A. गलत। यह दोनों कथनों के विपरीत है।\n\nB. गलत। कथन दोनों वर्गों का मेल नहीं बताते, बल्कि उसे रोकते हैं।\n\nC. सही। इंसुलेटेड डिब्बे पात्रों के वर्ग में हैं, जिसमें कोई तरल नहीं है।\n\nD. गलत। पहले कथन का उल्टा निश्चित नहीं है।"
+        "rationale": "A. गलत। A अधिकतम B के बराबर है, लेकिन D से उसका संबंध तय नहीं; जैसे A=D हो सकता है।\n\nB. गलत। A≤B में बराबर या छोटा दोनों संभव हैं, इसलिए A=B तय नहीं।\n\nC. सही। B=C और C>D हैं, इसलिए B>D निश्चित है।\n\nD. गलत। दी गई शर्तों में A, D से छोटा, बराबर या बड़ा हो सकता है।"
       }
     },
     "source": {
@@ -866,7 +866,7 @@
   {
     "id": "dsssb:70-26:m001:r19",
     "section": "reasoning",
-    "topic": "cube-counting",
+    "topic": "weighted-route-logic",
     "difficulty": "difficult",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -874,36 +874,36 @@
     "answer": 1,
     "locales": {
       "en": {
-        "text": "A 5×4×3 solid made of unit cubes is painted on all six outside faces and separated. How many unit cubes have exactly one painted face?",
+        "text": "A messenger must travel from A to E via C. Only these directed routes are available, with their travel times in minutes: A→B 2, A→C 5, B→C 2, B→D 4, C→D 1, D→E 3. What is the shortest total time for an allowed route that passes through C?",
         "options": [
-          "24",
-          "22",
-          "16",
-          "12"
+          "9 min",
+          "8 min",
+          "7 min",
+          "6 min"
         ],
         "optionRationales": [
-          "24 is the count on edges excluding corners, not exactly one painted face.",
-          "Face interiors total 2[(5−2)(4−2)+(5−2)(3−2)+(4−2)(3−2)]=2(6+3+2)=22.",
-          "16 omits some face-interior cubes.",
-          "12 is less than the total face-interior count."
+          "A→C→D→E takes 5+1+3=9 minutes, but there is a quicker route via B.",
+          "Reach C from A via B in 2+2=4 minutes, then use C→D→E for 1+3=4 minutes; total=8.",
+          "The fastest permitted path still needs 2+2+1+3=8 minutes; 7 is not achievable.",
+          "Six minutes overlooks at least one segment needed to reach E through C."
         ],
-        "rationale": "A. Incorrect: 24 is the count on edges excluding corners, not exactly one painted face.\n\nB. Correct: Face interiors total 2[(5−2)(4−2)+(5−2)(3−2)+(4−2)(3−2)]=2(6+3+2)=22.\n\nC. Incorrect: 16 omits some face-interior cubes.\n\nD. Incorrect: 12 is less than the total face-interior count."
+        "rationale": "A. Incorrect: A→C→D→E takes 5+1+3=9 minutes, but there is a quicker route via B.\n\nB. Correct: Reach C from A via B in 2+2=4 minutes, then use C→D→E for 1+3=4 minutes; total=8.\n\nC. Incorrect: The fastest permitted path still needs 2+2+1+3=8 minutes; 7 is not achievable.\n\nD. Incorrect: Six minutes overlooks at least one segment needed to reach E through C."
       },
       "hi": {
-        "text": "इकाई घनों से बने 5×4×3 ठोस की सभी छह बाहरी सतहों पर रंग लगाया जाता है और घन अलग किए जाते हैं। ठीक एक रंगी सतह वाले कितने इकाई घन हैं?",
+        "text": "एक संदेशवाहक को A से E तक C के रास्ते जाना है। केवल ये एकतरफा रास्ते उपलब्ध हैं और उनके समय मिनट में हैं: A→B 2, A→C 5, B→C 2, B→D 4, C→D 1, D→E 3। C से होकर जाने वाले मान्य रास्ते का न्यूनतम कुल समय कितना है?",
         "options": [
-          "24",
-          "22",
-          "16",
-          "12"
+          "9 मिनट",
+          "8 मिनट",
+          "7 मिनट",
+          "6 मिनट"
         ],
         "optionRationales": [
-          "24 कोने छोड़कर किनारों वाले घनों की गिनती है, एक रंगी सतह की नहीं।",
-          "सतहों के बीच के घन=2[(5−2)(4−2)+(5−2)(3−2)+(4−2)(3−2)]=2(6+3+2)=22।",
-          "16 में सतहों के बीच के कुछ घन छूट जाते हैं।",
-          "12 सतहों के बीच के सभी घनों से कम है।"
+          "A→C→D→E में 5+1+3=9 मिनट लगते हैं, लेकिन B से होकर छोटा रास्ता है।",
+          "A से B होकर C तक 2+2=4 मिनट, फिर C→D→E में 1+3=4 मिनट। कुल=8।",
+          "सबसे तेज़ मान्य रास्ते में भी 2+2+1+3=8 मिनट चाहिए; 7 संभव नहीं।",
+          "6 मिनट में C होकर E पहुँचने के लिए जरूरी कम से कम एक भाग छूट जाता है।"
         ],
-        "rationale": "A. गलत। 24 कोने छोड़कर किनारों वाले घनों की गिनती है, एक रंगी सतह की नहीं।\n\nB. सही। सतहों के बीच के घन=2[(5−2)(4−2)+(5−2)(3−2)+(4−2)(3−2)]=2(6+3+2)=22।\n\nC. गलत। 16 में सतहों के बीच के कुछ घन छूट जाते हैं।\n\nD. गलत। 12 सतहों के बीच के सभी घनों से कम है।"
+        "rationale": "A. गलत। A→C→D→E में 5+1+3=9 मिनट लगते हैं, लेकिन B से होकर छोटा रास्ता है।\n\nB. सही। A से B होकर C तक 2+2=4 मिनट, फिर C→D→E में 1+3=4 मिनट। कुल=8।\n\nC. गलत। सबसे तेज़ मान्य रास्ते में भी 2+2+1+3=8 मिनट चाहिए; 7 संभव नहीं।\n\nD. गलत। 6 मिनट में C होकर E पहुँचने के लिए जरूरी कम से कम एक भाग छूट जाता है।"
       }
     },
     "source": {

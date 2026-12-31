@@ -64,7 +64,7 @@
       "languagePolicy": "en_hi"
     }
   ],
-  "review": "Author checked all 100 items: 60 bilingual items plus 20 Hindi-only and 20 English-only language items; GA source evidence recorded individually. Independent reviewed count 0; known near-duplicate fixes in first 40 and full inventory dedup pending; no release or official previous-paper claim.",
+  "review": "Author checked all 100 items: 60 bilingual items plus 20 Hindi-only and 20 English-only language items; GA source evidence recorded individually. Independent reviewed count 0; eleven identified near-duplicate objectives replaced and full inventory re-review/dedup pending; no release or official previous-paper claim.",
   "difficulty": "100 authored items: 40 easy, 40 medium, 20 difficult; no paper-level L1–L6 rating until complete 200 items reviewed.",
   "questionIds": [
     "dsssb:70-26:m001:g01",
@@ -167,5 +167,6 @@
     "dsssb:70-26:m001:e18",
     "dsssb:70-26:m001:e19",
     "dsssb:70-26:m001:e20"
-  ]
+  ],
+  "qualifyingNote": "Official notice page 25 requires minimum qualifying criteria for domain Section B and cumulative Sections A+B; no standalone Section A cutoff. This independent mock does not certify official eligibility, rank, cutoff or normalization."
 }

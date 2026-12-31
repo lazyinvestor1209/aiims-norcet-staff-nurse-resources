@@ -2,7 +2,7 @@
   {
     "id": "dsssb:70-26:m001:q01",
     "section": "quant",
-    "topic": "percent",
+    "topic": "number-system-divisibility",
     "difficulty": "easy",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -10,36 +10,36 @@
     "answer": 2,
     "locales": {
       "en": {
-        "text": "A shop receives 240 replacement labels. Of them, 15% are blue. How many labels are blue?",
+        "text": "A four-digit code has the form 63x2, where x is a single digit. Which value of x makes this number divisible by 9?",
         "options": [
-          "24",
-          "40",
-          "36",
-          "48"
+          "6",
+          "5",
+          "7",
+          "8"
         ],
         "optionRationales": [
-          "24 is 10% of 240.",
-          "40 is one-sixth of 240, not 15%.",
-          "15% of 240=240×15/100=36.",
-          "48 is 20% of 240."
+          "The digit sum would be 6+3+6+2=17, not a multiple of 9.",
+          "The digit sum would be 16.",
+          "Divisibility by 9 requires a digit sum divisible by 9. The fixed sum is 11; 11+7=18.",
+          "The digit sum would be 19."
         ],
-        "rationale": "A. Incorrect: 24 is 10% of 240.\n\nB. Incorrect: 40 is one-sixth of 240, not 15%.\n\nC. Correct: 15% of 240=240×15/100=36.\n\nD. Incorrect: 48 is 20% of 240."
+        "rationale": "A. Incorrect: The digit sum would be 6+3+6+2=17, not a multiple of 9.\n\nB. Incorrect: The digit sum would be 16.\n\nC. Correct: Divisibility by 9 requires a digit sum divisible by 9. The fixed sum is 11; 11+7=18.\n\nD. Incorrect: The digit sum would be 19."
       },
       "hi": {
-        "text": "एक दुकान को 240 नए लेबल मिले। इनमें 15% नीले हैं। नीले लेबल कितने हैं?",
+        "text": "चार अंकों का कोड 63x2 के रूप में है, जहाँ x एक अंक है। x का कौन-सा मान इस संख्या को 9 से विभाज्य बनाता है?",
         "options": [
-          "24",
-          "40",
-          "36",
-          "48"
+          "6",
+          "5",
+          "7",
+          "8"
         ],
         "optionRationales": [
-          "24, 240 का 10% है।",
-          "40, 240 का छठा भाग है, 15% नहीं।",
-          "240 का 15%=240×15/100=36।",
-          "48, 240 का 20% है।"
+          "अंकों का योग 6+3+6+2=17 होगा, जो 9 का गुणज नहीं।",
+          "अंकों का योग 16 होगा।",
+          "9 से विभाज्यता के लिए अंकों का योग 9 का गुणज होना चाहिए। तय योग 11 है; 11+7=18।",
+          "अंकों का योग 19 होगा।"
         ],
-        "rationale": "A. गलत। 24, 240 का 10% है।\n\nB. गलत। 40, 240 का छठा भाग है, 15% नहीं।\n\nC. सही। 240 का 15%=240×15/100=36।\n\nD. गलत। 48, 240 का 20% है।"
+        "rationale": "A. गलत। अंकों का योग 6+3+6+2=17 होगा, जो 9 का गुणज नहीं।\n\nB. गलत। अंकों का योग 16 होगा।\n\nC. सही। 9 से विभाज्यता के लिए अंकों का योग 9 का गुणज होना चाहिए। तय योग 11 है; 11+7=18।\n\nD. गलत। अंकों का योग 19 होगा।"
       }
     },
     "source": {
@@ -194,7 +194,7 @@
   {
     "id": "dsssb:70-26:m001:q05",
     "section": "quant",
-    "topic": "unit-conversion",
+    "topic": "fraction-comparison",
     "difficulty": "easy",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -202,36 +202,36 @@
     "answer": 3,
     "locales": {
       "en": {
-        "text": "A 2.35-metre strip is measured in centimetres. What reading should be recorded?",
+        "text": "Which fraction is strictly between 2/5 and 1/2?",
         "options": [
-          "2,350 cm",
-          "0.0235 cm",
-          "23.5 cm",
-          "235 cm"
+          "3/10",
+          "5/9",
+          "1/2",
+          "11/25"
         ],
         "optionRationales": [
-          "This multiplies by 1,000, not 100.",
-          "This divides by 100 rather than multiplying.",
-          "This multiplies by 10 instead of 100.",
-          "1 m=100 cm; 2.35×100=235 cm."
+          "3/10=0.30 is below 0.40.",
+          "5/9≈0.556 is above 0.50.",
+          "1/2 equals the upper boundary, not strictly between.",
+          "11/25=0.44, which is greater than 0.40 and less than 0.50."
         ],
-        "rationale": "A. Incorrect: This multiplies by 1,000, not 100.\n\nB. Incorrect: This divides by 100 rather than multiplying.\n\nC. Incorrect: This multiplies by 10 instead of 100.\n\nD. Correct: 1 m=100 cm; 2.35×100=235 cm."
+        "rationale": "A. Incorrect: 3/10=0.30 is below 0.40.\n\nB. Incorrect: 5/9≈0.556 is above 0.50.\n\nC. Incorrect: 1/2 equals the upper boundary, not strictly between.\n\nD. Correct: 11/25=0.44, which is greater than 0.40 and less than 0.50."
       },
       "hi": {
-        "text": "2.35 मीटर लंबी पट्टी की लंबाई सेंटीमीटर में कितनी होगी?",
+        "text": "कौन-सा भिन्न 2/5 और 1/2 के ठीक बीच में है?",
         "options": [
-          "2,350 सेमी",
-          "0.0235 सेमी",
-          "23.5 सेमी",
-          "235 सेमी"
+          "3/10",
+          "5/9",
+          "1/2",
+          "11/25"
         ],
         "optionRationales": [
-          "इसमें 100 की जगह 1,000 से गुणा किया गया है।",
-          "इसमें गुणा करने की जगह 100 से भाग दिया गया है।",
-          "इसमें 100 की जगह 10 से गुणा किया गया है।",
-          "1 मीटर=100 सेमी; 2.35×100=235 सेमी।"
+          "3/10=0.30 है, जो 0.40 से कम है।",
+          "5/9≈0.556 है, जो 0.50 से अधिक है।",
+          "1/2 ऊपरी सीमा के बराबर है, ठीक बीच में नहीं।",
+          "11/25=0.44 है, जो 0.40 से अधिक और 0.50 से कम है।"
         ],
-        "rationale": "A. गलत। इसमें 100 की जगह 1,000 से गुणा किया गया है।\n\nB. गलत। इसमें गुणा करने की जगह 100 से भाग दिया गया है।\n\nC. गलत। इसमें 100 की जगह 10 से गुणा किया गया है।\n\nD. सही। 1 मीटर=100 सेमी; 2.35×100=235 सेमी।"
+        "rationale": "A. गलत। 3/10=0.30 है, जो 0.40 से कम है।\n\nB. गलत। 5/9≈0.556 है, जो 0.50 से अधिक है।\n\nC. गलत। 1/2 ऊपरी सीमा के बराबर है, ठीक बीच में नहीं।\n\nD. सही। 11/25=0.44 है, जो 0.40 से अधिक और 0.50 से कम है।"
       }
     },
     "source": {
@@ -290,7 +290,7 @@
   {
     "id": "dsssb:70-26:m001:q07",
     "section": "quant",
-    "topic": "geometry",
+    "topic": "order-of-operations",
     "difficulty": "easy",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -298,36 +298,36 @@
     "answer": 0,
     "locales": {
       "en": {
-        "text": "A rectangular room is 8 m long and 5 m wide. What is its floor area?",
+        "text": "Evaluate 18−3×(8−5)+12÷4.",
         "options": [
-          "40 m²",
-          "13 m²",
-          "26 m²",
-          "80 m²"
+          "12",
+          "48",
+          "30",
+          "6"
         ],
         "optionRationales": [
-          "Area=length×width=8×5=40 m².",
-          "13 is the sum of length and width.",
-          "26 is the perimeter's numerical value (in metres).",
-          "80 doubles the floor area."
+          "Brackets give 3, then 3×3=9 and 12÷4=3. The result is 18−9+3=12.",
+          "48 does not result from carrying out the brackets and multiplication before subtraction.",
+          "30 ignores the minus sign on the multiplication term.",
+          "6 would subtract both 9 and 3, although the final term is added."
         ],
-        "rationale": "A. Correct: Area=length×width=8×5=40 m².\n\nB. Incorrect: 13 is the sum of length and width.\n\nC. Incorrect: 26 is the perimeter's numerical value (in metres).\n\nD. Incorrect: 80 doubles the floor area."
+        "rationale": "A. Correct: Brackets give 3, then 3×3=9 and 12÷4=3. The result is 18−9+3=12.\n\nB. Incorrect: 48 does not result from carrying out the brackets and multiplication before subtraction.\n\nC. Incorrect: 30 ignores the minus sign on the multiplication term.\n\nD. Incorrect: 6 would subtract both 9 and 3, although the final term is added."
       },
       "hi": {
-        "text": "एक आयताकार कमरे की लंबाई 8 मीटर और चौड़ाई 5 मीटर है। फर्श का क्षेत्रफल कितना है?",
+        "text": "18−3×(8−5)+12÷4 का मान निकालिए।",
         "options": [
-          "40 मीटर²",
-          "13 मीटर²",
-          "26 मीटर²",
-          "80 मीटर²"
+          "12",
+          "48",
+          "30",
+          "6"
         ],
         "optionRationales": [
-          "क्षेत्रफल=लंबाई×चौड़ाई=8×5=40 मीटर²।",
-          "13 लंबाई और चौड़ाई का योग है।",
-          "26 परिमाप का संख्यात्मक मान है, मीटर में।",
-          "80 फर्श के क्षेत्रफल का दुगुना है।"
+          "कोष्ठक से 3, फिर 3×3=9 और 12÷4=3। परिणाम 18−9+3=12।",
+          "48 कोष्ठक और गुणा पहले करने पर नहीं आता।",
+          "30 में गुणा वाले पद के ऋण चिह्न को नहीं लिया गया।",
+          "6 में 9 और 3 दोनों घटाए गए हैं, जबकि अंतिम पद जोड़ना है।"
         ],
-        "rationale": "A. सही। क्षेत्रफल=लंबाई×चौड़ाई=8×5=40 मीटर²।\n\nB. गलत। 13 लंबाई और चौड़ाई का योग है।\n\nC. गलत। 26 परिमाप का संख्यात्मक मान है, मीटर में।\n\nD. गलत। 80 फर्श के क्षेत्रफल का दुगुना है।"
+        "rationale": "A. सही। कोष्ठक से 3, फिर 3×3=9 और 12÷4=3। परिणाम 18−9+3=12।\n\nB. गलत। 48 कोष्ठक और गुणा पहले करने पर नहीं आता।\n\nC. गलत। 30 में गुणा वाले पद के ऋण चिह्न को नहीं लिया गया।\n\nD. गलत। 6 में 9 और 3 दोनों घटाए गए हैं, जबकि अंतिम पद जोड़ना है।"
       }
     },
     "source": {
@@ -482,7 +482,7 @@
   {
     "id": "dsssb:70-26:m001:q11",
     "section": "quant",
-    "topic": "discount",
+    "topic": "recurring-decimal",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -490,36 +490,36 @@
     "answer": 2,
     "locales": {
       "en": {
-        "text": "A chair has a marked price of ₹1,250. A 16% discount is allowed. What is the selling price?",
+        "text": "Which exact fraction equals the recurring decimal 0.363636… (36 repeats forever)?",
         "options": [
-          "₹1,450",
-          "₹1,090",
-          "₹1,050",
-          "₹200"
+          "9/25",
+          "36/100",
+          "4/11",
+          "11/4"
         ],
         "optionRationales": [
-          "₹1,450 adds the discount instead of subtracting it.",
-          "₹1,090 wrongly subtracts ₹160 instead of 16% of ₹1,250.",
-          "Discount=1,250×0.16=200; selling price=1,250−200=₹1,050.",
-          "₹200 is only the discount."
+          "9/25 equals the terminating decimal 0.36.",
+          "36/100=0.36 does not include the infinite repeating part.",
+          "Let x=0.3636…; then 100x=36.3636… . Subtract x:99x=36, so x=36/99=4/11.",
+          "11/4=2.75, the reciprocal of the correct fraction."
         ],
-        "rationale": "A. Incorrect: ₹1,450 adds the discount instead of subtracting it.\n\nB. Incorrect: ₹1,090 wrongly subtracts ₹160 instead of 16% of ₹1,250.\n\nC. Correct: Discount=1,250×0.16=200; selling price=1,250−200=₹1,050.\n\nD. Incorrect: ₹200 is only the discount."
+        "rationale": "A. Incorrect: 9/25 equals the terminating decimal 0.36.\n\nB. Incorrect: 36/100=0.36 does not include the infinite repeating part.\n\nC. Correct: Let x=0.3636…; then 100x=36.3636… . Subtract x:99x=36, so x=36/99=4/11.\n\nD. Incorrect: 11/4=2.75, the reciprocal of the correct fraction."
       },
       "hi": {
-        "text": "एक कुर्सी का अंकित मूल्य ₹1,250 है। 16% छूट दी जाती है। बिक्री मूल्य कितना है?",
+        "text": "आवर्ती दशमलव 0.363636… (36 लगातार दोहराता है) किस ठीक भिन्न के बराबर है?",
         "options": [
-          "₹1,450",
-          "₹1,090",
-          "₹1,050",
-          "₹200"
+          "9/25",
+          "36/100",
+          "4/11",
+          "11/4"
         ],
         "optionRationales": [
-          "₹1,450 में छूट घटाने के बजाय जोड़ दी है।",
-          "₹1,090 में ₹160 घटाया है, ₹1,250 का 16% नहीं।",
-          "छूट=1,250×0.16=200; बिक्री मूल्य=1,250−200=₹1,050।",
-          "₹200 केवल छूट है।"
+          "9/25 सीमित दशमलव 0.36 है।",
+          "36/100=0.36 है, इसमें अनंत आवर्ती भाग नहीं है।",
+          "मानें x=0.3636…; तब 100x=36.3636…। x घटाएँ:99x=36, इसलिए x=36/99=4/11।",
+          "11/4=2.75 सही भिन्न का व्युत्क्रम है।"
         ],
-        "rationale": "A. गलत। ₹1,450 में छूट घटाने के बजाय जोड़ दी है।\n\nB. गलत। ₹1,090 में ₹160 घटाया है, ₹1,250 का 16% नहीं।\n\nC. सही। छूट=1,250×0.16=200; बिक्री मूल्य=1,250−200=₹1,050।\n\nD. गलत। ₹200 केवल छूट है।"
+        "rationale": "A. गलत। 9/25 सीमित दशमलव 0.36 है।\n\nB. गलत। 36/100=0.36 है, इसमें अनंत आवर्ती भाग नहीं है।\n\nC. सही। मानें x=0.3636…; तब 100x=36.3636…। x घटाएँ:99x=36, इसलिए x=36/99=4/11।\n\nD. गलत। 11/4=2.75 सही भिन्न का व्युत्क्रम है।"
       }
     },
     "source": {
@@ -530,7 +530,7 @@
   {
     "id": "dsssb:70-26:m001:q12",
     "section": "quant",
-    "topic": "speed-distance",
+    "topic": "weighted-mean",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -538,36 +538,36 @@
     "answer": 2,
     "locales": {
       "en": {
-        "text": "A courier travels 36 km at 24 km/h, stops for 15 minutes, and then travels 18 km at 36 km/h. What is the average speed for the total journey, including the stop?",
+        "text": "One team checked 18 forms at an average of 4 minutes per form. A second team checked 12 forms at an average of 7 minutes per form. What was the average checking time across all 30 forms?",
         "options": [
-          "18 km/h",
-          "27 km/h",
-          "24 km/h",
-          "30 km/h"
+          "5.5 min",
+          "6.1 min",
+          "5.2 min",
+          "4.8 min"
         ],
         "optionRationales": [
-          "18 km/h would imply 3 hours for 54 km, which is too long.",
-          "27 km/h excludes the stop: 54/2=27.",
-          "Total distance=54 km. Time=36/24+0.25+18/36=2.25 h. Average=54/2.25=24 km/h.",
-          "30 km/h is the arithmetic mean of the two speeds, not total-distance/total-time."
+          "5.5 is the unweighted average of 4 and 7; the two groups have different sizes.",
+          "6.1 gives too much weight to the smaller, slower group.",
+          "Total checking time=18×4+12×7=72+84=156 form-minutes. Mean=156/30=5.2 min.",
+          "4.8 underestimates the total sum of 156 form-minutes."
         ],
-        "rationale": "A. Incorrect: 18 km/h would imply 3 hours for 54 km, which is too long.\n\nB. Incorrect: 27 km/h excludes the stop: 54/2=27.\n\nC. Correct: Total distance=54 km. Time=36/24+0.25+18/36=2.25 h. Average=54/2.25=24 km/h.\n\nD. Incorrect: 30 km/h is the arithmetic mean of the two speeds, not total-distance/total-time."
+        "rationale": "A. Incorrect: 5.5 is the unweighted average of 4 and 7; the two groups have different sizes.\n\nB. Incorrect: 6.1 gives too much weight to the smaller, slower group.\n\nC. Correct: Total checking time=18×4+12×7=72+84=156 form-minutes. Mean=156/30=5.2 min.\n\nD. Incorrect: 4.8 underestimates the total sum of 156 form-minutes."
       },
       "hi": {
-        "text": "एक कुरियर 24 किमी/घंटा से 36 किमी जाता है, 15 मिनट रुकता है, फिर 36 किमी/घंटा से 18 किमी जाता है। रुकने का समय मिलाकर पूरी यात्रा की औसत चाल कितनी है?",
+        "text": "एक दल ने 18 फॉर्म प्रति फॉर्म औसतन 4 मिनट में जाँचे। दूसरे दल ने 12 फॉर्म प्रति फॉर्म औसतन 7 मिनट में जाँचे। सभी 30 फॉर्म जाँचने का औसत समय कितना था?",
         "options": [
-          "18 किमी/घंटा",
-          "27 किमी/घंटा",
-          "24 किमी/घंटा",
-          "30 किमी/घंटा"
+          "5.5 मिनट",
+          "6.1 मिनट",
+          "5.2 मिनट",
+          "4.8 मिनट"
         ],
         "optionRationales": [
-          "18 किमी/घंटा पर 54 किमी के लिए 3 घंटे होंगे, जो अधिक है।",
-          "27 किमी/घंटा में रुकने का समय नहीं लिया: 54/2=27।",
-          "कुल दूरी=54 किमी। समय=36/24+0.25+18/36=2.25 घंटे। औसत=54/2.25=24 किमी/घंटा।",
-          "30 दोनों चालों का साधारण औसत है, कुल दूरी/समय नहीं।"
+          "5.5, 4 और 7 का साधारण औसत है; दोनों दलों के फॉर्म की संख्या अलग है।",
+          "6.1 में छोटे और धीमे दल को ज्यादा महत्व मिला है।",
+          "कुल जाँच समय=18×4+12×7=72+84=156 फॉर्म-मिनट। औसत=156/30=5.2 मिनट।",
+          "4.8, कुल 156 फॉर्म-मिनट से मिलने वाले औसत से कम है।"
         ],
-        "rationale": "A. गलत। 18 किमी/घंटा पर 54 किमी के लिए 3 घंटे होंगे, जो अधिक है।\n\nB. गलत। 27 किमी/घंटा में रुकने का समय नहीं लिया: 54/2=27।\n\nC. सही। कुल दूरी=54 किमी। समय=36/24+0.25+18/36=2.25 घंटे। औसत=54/2.25=24 किमी/घंटा।\n\nD. गलत। 30 दोनों चालों का साधारण औसत है, कुल दूरी/समय नहीं।"
+        "rationale": "A. गलत। 5.5, 4 और 7 का साधारण औसत है; दोनों दलों के फॉर्म की संख्या अलग है।\n\nB. गलत। 6.1 में छोटे और धीमे दल को ज्यादा महत्व मिला है।\n\nC. सही। कुल जाँच समय=18×4+12×7=72+84=156 फॉर्म-मिनट। औसत=156/30=5.2 मिनट।\n\nD. गलत। 4.8, कुल 156 फॉर्म-मिनट से मिलने वाले औसत से कम है।"
       }
     },
     "source": {
@@ -722,7 +722,7 @@
   {
     "id": "dsssb:70-26:m001:q16",
     "section": "quant",
-    "topic": "mensuration",
+    "topic": "highest-common-factor",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -730,36 +730,36 @@
     "answer": 3,
     "locales": {
       "en": {
-        "text": "A cylindrical container has radius 3 cm and height 10 cm. Using π=22/7, which expression gives its volume?",
+        "text": "A storeroom has 84 blue folders and 126 white folders. It must make the greatest possible number of identical packs, using every folder, with the same positive number of each colour in every pack. How many packs can be made?",
         "options": [
-          "660/7 cm³",
-          "1,320/7 cm³",
-          "198/7 cm³",
-          "1,980/7 cm³"
+          "21",
+          "63",
+          "84",
+          "42"
         ],
         "optionRationales": [
-          "660/7 omits one radius factor.",
-          "1,320/7 is the numerical value of the curved surface area, not volume.",
-          "198/7 is the base area, without multiplying by height.",
-          "Volume=πr²h=(22/7)×9×10=1,980/7 cm³."
+          "21 divides both totals, but 42 also divides both and is larger.",
+          "63 does not divide 84 exactly.",
+          "84 does not divide 126 exactly.",
+          "The number of packs must divide 84 and 126. HCF(84,126)=42, giving 2 blue and 3 white per pack."
         ],
-        "rationale": "A. Incorrect: 660/7 omits one radius factor.\n\nB. Incorrect: 1,320/7 is the numerical value of the curved surface area, not volume.\n\nC. Incorrect: 198/7 is the base area, without multiplying by height.\n\nD. Correct: Volume=πr²h=(22/7)×9×10=1,980/7 cm³."
+        "rationale": "A. Incorrect: 21 divides both totals, but 42 also divides both and is larger.\n\nB. Incorrect: 63 does not divide 84 exactly.\n\nC. Incorrect: 84 does not divide 126 exactly.\n\nD. Correct: The number of packs must divide 84 and 126. HCF(84,126)=42, giving 2 blue and 3 white per pack."
       },
       "hi": {
-        "text": "एक बेलनाकार पात्र की त्रिज्या 3 सेमी और ऊँचाई 10 सेमी है। π=22/7 लेने पर कौन-सा व्यंजक उसका आयतन देगा?",
+        "text": "एक स्टोर में 84 नीले और 126 सफेद फोल्डर हैं। हर फोल्डर का उपयोग करके अधिकतम एक जैसे पैक बनाने हैं, जिनमें हर रंग के फोल्डर की समान धनात्मक संख्या हो। अधिकतम कितने पैक बनेंगे?",
         "options": [
-          "660/7 सेमी³",
-          "1,320/7 सेमी³",
-          "198/7 सेमी³",
-          "1,980/7 सेमी³"
+          "21",
+          "63",
+          "84",
+          "42"
         ],
         "optionRationales": [
-          "660/7 में त्रिज्या का एक गुणक छूट गया।",
-          "1,320/7 वक्र पृष्ठीय क्षेत्रफल का संख्यात्मक मान है, आयतन नहीं।",
-          "198/7 आधार का क्षेत्रफल है, ऊँचाई से गुणा नहीं किया।",
-          "आयतन=πr²h=(22/7)×9×10=1,980/7 सेमी³।"
+          "21 दोनों संख्याओं को पूरा भाग देता है, लेकिन 42 भी दोनों को पूरा भाग देता है और बड़ा है।",
+          "63, 84 को पूरा भाग नहीं देता।",
+          "84, 126 को पूरा भाग नहीं देता।",
+          "पैक की संख्या 84 और 126 दोनों को पूरा भाग देनी चाहिए। महत्तम समापवर्तक 42 है; हर पैक में 2 नीले और 3 सफेद होंगे।"
         ],
-        "rationale": "A. गलत। 660/7 में त्रिज्या का एक गुणक छूट गया।\n\nB. गलत। 1,320/7 वक्र पृष्ठीय क्षेत्रफल का संख्यात्मक मान है, आयतन नहीं।\n\nC. गलत। 198/7 आधार का क्षेत्रफल है, ऊँचाई से गुणा नहीं किया।\n\nD. सही। आयतन=πr²h=(22/7)×9×10=1,980/7 सेमी³।"
+        "rationale": "A. गलत। 21 दोनों संख्याओं को पूरा भाग देता है, लेकिन 42 भी दोनों को पूरा भाग देता है और बड़ा है।\n\nB. गलत। 63, 84 को पूरा भाग नहीं देता।\n\nC. गलत। 84, 126 को पूरा भाग नहीं देता।\n\nD. सही। पैक की संख्या 84 और 126 दोनों को पूरा भाग देनी चाहिए। महत्तम समापवर्तक 42 है; हर पैक में 2 नीले और 3 सफेद होंगे।"
       }
     },
     "source": {
@@ -794,7 +794,7 @@
         "rationale": "A. Correct: Initially 6 L juice. Removing 8 L removes 2 L juice; 4 L stays. Add 8 L pure juice: 12 L out of 24=50%.\n\nB. Incorrect: 33⅓% counts only the added 8 L and overlooks the juice remaining.\n\nC. Incorrect: 58⅓% adds 8 to 6 without subtracting the removed 2.\n\nD. Incorrect: The composition changes even though total volume stays constant."
       },
       "hi": {
-        "text": "एक पात्र में 24 लीटर मिश्रण है जिसमें 25% रस है। समान मिश्रण में से 8 लीटर निकालकर उसकी जगह 8 लीटर शुद्ध रस डालते हैं। मात्रा के आधार पर रस की नई सांद्रता कितनी है?",
+        "text": "एक पात्र में 24 लीटर मिश्रण है जिसमें 25% रस है। अच्छी तरह मिला हुआ मिश्रण में से 8 लीटर निकालकर उसकी जगह 8 लीटर शुद्ध रस डालते हैं। मात्रा के आधार पर रस की नई सांद्रता कितनी है?",
         "options": [
           "50%",
           "33⅓%",
@@ -818,7 +818,7 @@
   {
     "id": "dsssb:70-26:m001:q18",
     "section": "quant",
-    "topic": "time-and-work",
+    "topic": "cyclic-units-digit",
     "difficulty": "difficult",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -826,36 +826,36 @@
     "answer": 3,
     "locales": {
       "en": {
-        "text": "A can finish a task in 12 days and B in 18 days. They work together for 4 days, then A leaves. How many additional days does B need to finish the remaining work?",
+        "text": "What is the units digit of 7²³+3¹⁸?",
         "options": [
-          "6",
-          "10",
+          "0",
           "4",
-          "8"
+          "8",
+          "2"
         ],
         "optionRationales": [
-          "Six more days by B would complete only 1/3, below the remainder.",
-          "Ten more days by B would exceed the remaining work.",
-          "Four more days by B would complete only 4/18 of the total work.",
-          "Together rate=1/12+1/18=5/36 per day. Four days complete 20/36=5/9. Remaining=4/9. B needs (4/9)÷(1/18)=8 days."
+          "The two powers end in 3 and 9, so their sum ends in 2, not 0.",
+          "4 is not the units digit of 3+9.",
+          "8 is not the units digit of 3+9.",
+          "Powers of 7 have units digits 7,9,3,1 in a cycle of 4. Since 23 leaves remainder 3, 7²³ ends in 3. Powers of 3 cycle 3,9,7,1; 18 leaves remainder 2, so 3¹⁸ ends in 9. The sum ends in 3+9=12, whose units digit is 2."
         ],
-        "rationale": "A. Incorrect: Six more days by B would complete only 1/3, below the remainder.\n\nB. Incorrect: Ten more days by B would exceed the remaining work.\n\nC. Incorrect: Four more days by B would complete only 4/18 of the total work.\n\nD. Correct: Together rate=1/12+1/18=5/36 per day. Four days complete 20/36=5/9. Remaining=4/9. B needs (4/9)÷(1/18)=8 days."
+        "rationale": "A. Incorrect: The two powers end in 3 and 9, so their sum ends in 2, not 0.\n\nB. Incorrect: 4 is not the units digit of 3+9.\n\nC. Incorrect: 8 is not the units digit of 3+9.\n\nD. Correct: Powers of 7 have units digits 7,9,3,1 in a cycle of 4. Since 23 leaves remainder 3, 7²³ ends in 3. Powers of 3 cycle 3,9,7,1; 18 leaves remainder 2, so 3¹⁸ ends in 9. The sum ends in 3+9=12, whose units digit is 2."
       },
       "hi": {
-        "text": "A एक काम 12 दिन और B 18 दिन में पूरा कर सकता है। दोनों 4 दिन साथ काम करते हैं, फिर A चला जाता है। बाकी काम पूरा करने में B को और कितने दिन लगेंगे?",
+        "text": "7²³+3¹⁸ का इकाई अंक क्या है?",
         "options": [
-          "6",
-          "10",
+          "0",
           "4",
-          "8"
+          "8",
+          "2"
         ],
         "optionRationales": [
-          "B के छह और दिन में केवल 1/3 होगा, बाकी से कम।",
-          "B के दस और दिन में शेष काम से अधिक पूरा होगा।",
-          "B के चार और दिन में कुल काम का 4/18 ही होगा।",
-          "दोनों की दर=1/12+1/18=5/36 प्रतिदिन। चार दिन में 20/36=5/9। बाकी=4/9। B को (4/9)÷(1/18)=8 दिन लगेंगे।"
+          "दोनों घातों के इकाई अंक 3 और 9 हैं; योग का इकाई अंक 2 है, 0 नहीं।",
+          "4, 3+9 का इकाई अंक नहीं है।",
+          "8, 3+9 का इकाई अंक नहीं है।",
+          "7 की घातों के इकाई अंक 7,9,3,1 चार के चक्र में हैं। 23 का शेष 3 है, इसलिए 7²³ का इकाई अंक 3। 3 का चक्र 3,9,7,1 है; 18 का शेष 2, इसलिए 3¹⁸ का इकाई अंक 9। योग 3+9=12, इकाई अंक 2 है।"
         ],
-        "rationale": "A. गलत। B के छह और दिन में केवल 1/3 होगा, बाकी से कम।\n\nB. गलत। B के दस और दिन में शेष काम से अधिक पूरा होगा।\n\nC. गलत। B के चार और दिन में कुल काम का 4/18 ही होगा।\n\nD. सही। दोनों की दर=1/12+1/18=5/36 प्रतिदिन। चार दिन में 20/36=5/9। बाकी=4/9। B को (4/9)÷(1/18)=8 दिन लगेंगे।"
+        "rationale": "A. गलत। दोनों घातों के इकाई अंक 3 और 9 हैं; योग का इकाई अंक 2 है, 0 नहीं।\n\nB. गलत। 4, 3+9 का इकाई अंक नहीं है।\n\nC. गलत। 8, 3+9 का इकाई अंक नहीं है।\n\nD. सही। 7 की घातों के इकाई अंक 7,9,3,1 चार के चक्र में हैं। 23 का शेष 3 है, इसलिए 7²³ का इकाई अंक 3। 3 का चक्र 3,9,7,1 है; 18 का शेष 2, इसलिए 3¹⁸ का इकाई अंक 9। योग 3+9=12, इकाई अंक 2 है।"
       }
     },
     "source": {
@@ -866,7 +866,7 @@
   {
     "id": "dsssb:70-26:m001:q19",
     "section": "quant",
-    "topic": "profit-loss",
+    "topic": "simultaneous-equations",
     "difficulty": "difficult",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -874,36 +874,36 @@
     "answer": 0,
     "locales": {
       "en": {
-        "text": "A retailer buys goods for ₹2,400 and marks them 25% above cost. After giving a 12% discount on the marked price, what is the profit percentage on cost?",
+        "text": "At a stationery shop, 3 identical notebooks and 2 identical pens cost ₹112. Two of the same notebooks and 5 of the same pens cost ₹115. What is the price of one notebook and one pen together?",
         "options": [
-          "10%",
-          "13%",
-          "12%",
-          "25%"
+          "₹41",
+          "₹39",
+          "₹37",
+          "₹43"
         ],
         "optionRationales": [
-          "Marked=2,400×1.25=3,000. Selling=3,000×0.88=2,640. Profit=240; profit%=240/2,400×100=10%.",
-          "13% simply subtracts 12 from 25 although the percentages have different bases.",
-          "12% is the discount rate, not profit on cost.",
-          "25% ignores the discount."
+          "Let notebook=n and pen=p. 3n+2p=112 and 2n+5p=115. Multiply the first by 5 and the second by 2: 15n+10p=560, 4n+10p=230. Hence 11n=330, n=30; substitution gives p=11. Sum=₹41.",
+          "39 does not satisfy the combined prices; the exact total is 41.",
+          "37 underestimates the sum of the two individual prices obtained by solving both equations.",
+          "43 is higher than the exact total."
         ],
-        "rationale": "A. Correct: Marked=2,400×1.25=3,000. Selling=3,000×0.88=2,640. Profit=240; profit%=240/2,400×100=10%.\n\nB. Incorrect: 13% simply subtracts 12 from 25 although the percentages have different bases.\n\nC. Incorrect: 12% is the discount rate, not profit on cost.\n\nD. Incorrect: 25% ignores the discount."
+        "rationale": "A. Correct: Let notebook=n and pen=p. 3n+2p=112 and 2n+5p=115. Multiply the first by 5 and the second by 2: 15n+10p=560, 4n+10p=230. Hence 11n=330, n=30; substitution gives p=11. Sum=₹41.\n\nB. Incorrect: 39 does not satisfy the combined prices; the exact total is 41.\n\nC. Incorrect: 37 underestimates the sum of the two individual prices obtained by solving both equations.\n\nD. Incorrect: 43 is higher than the exact total."
       },
       "hi": {
-        "text": "एक दुकानदार ₹2,400 में सामान खरीदकर खरीद मूल्य से 25% अधिक अंकित मूल्य रखता है। अंकित मूल्य पर 12% छूट देने के बाद खरीद मूल्य पर लाभ प्रतिशत कितना है?",
+        "text": "एक दुकान में 3 एक जैसी कॉपियाँ और 2 एक जैसे पेन ₹112 के हैं। उन्हीं में से 2 कॉपियाँ और 5 पेन ₹115 के हैं। एक कॉपी और एक पेन का कुल मूल्य कितना है?",
         "options": [
-          "10%",
-          "13%",
-          "12%",
-          "25%"
+          "₹41",
+          "₹39",
+          "₹37",
+          "₹43"
         ],
         "optionRationales": [
-          "अंकित=2,400×1.25=3,000। बिक्री=3,000×0.88=2,640। लाभ=240; लाभ%=240/2,400×100=10%।",
-          "13% में 25 से 12 सीधे घटाया है, जबकि प्रतिशतों के आधार अलग हैं।",
-          "12% छूट की दर है, खरीद मूल्य पर लाभ नहीं।",
-          "25% में छूट नहीं ली गई।"
+          "कॉपी=n और पेन=p मानें। 3n+2p=112 और 2n+5p=115। पहले को 5 और दूसरे को 2 से गुणा करें: 15n+10p=560, 4n+10p=230। इसलिए 11n=330, n=30; रखने पर p=11। योग=₹41।",
+          "39 दोनों समूहों के मूल्य से नहीं मिलता; ठीक योग 41 है।",
+          "37 दोनों समीकरणों से निकली अलग-अलग कीमतों के योग से कम है।",
+          "43 ठीक योग से अधिक है।"
         ],
-        "rationale": "A. सही। अंकित=2,400×1.25=3,000। बिक्री=3,000×0.88=2,640। लाभ=240; लाभ%=240/2,400×100=10%।\n\nB. गलत। 13% में 25 से 12 सीधे घटाया है, जबकि प्रतिशतों के आधार अलग हैं।\n\nC. गलत। 12% छूट की दर है, खरीद मूल्य पर लाभ नहीं।\n\nD. गलत। 25% में छूट नहीं ली गई।"
+        "rationale": "A. सही। कॉपी=n और पेन=p मानें। 3n+2p=112 और 2n+5p=115। पहले को 5 और दूसरे को 2 से गुणा करें: 15n+10p=560, 4n+10p=230। इसलिए 11n=330, n=30; रखने पर p=11। योग=₹41।\n\nB. गलत। 39 दोनों समूहों के मूल्य से नहीं मिलता; ठीक योग 41 है।\n\nC. गलत। 37 दोनों समीकरणों से निकली अलग-अलग कीमतों के योग से कम है।\n\nD. गलत। 43 ठीक योग से अधिक है।"
       }
     },
     "source": {
@@ -914,7 +914,7 @@
   {
     "id": "dsssb:70-26:m001:q20",
     "section": "quant",
-    "topic": "geometry",
+    "topic": "rounding-bounds",
     "difficulty": "difficult",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -922,36 +922,36 @@
     "answer": 0,
     "locales": {
       "en": {
-        "text": "A rectangular garden is 24 m by 18 m. A path of uniform width 2 m is constructed along the inside edge, leaving a smaller rectangle of garden. What is the area of the path?",
+        "text": "Two positive integer counts are reported as 840 and 570 after rounding each to the nearest 10 (a number ending in 5 rounds up). What is the greatest possible difference between the actual counts?",
         "options": [
-          "152 m²",
-          "432 m²",
-          "168 m²",
-          "280 m²"
+          "279",
+          "270",
+          "280",
+          "261"
         ],
         "optionRationales": [
-          "Outer area=24×18=432. Inner dimensions=20×14, area=280. Path=432−280=152 m².",
-          "432 m² is the full outer area.",
-          "168 multiplies the outer perimeter by the width and double-counts corner squares.",
-          "280 m² is the inner garden area, not the path."
+          "A count rounding to 840 lies from 835 to 844; one rounding to 570 lies from 565 to 574. Maximum difference=844−565=279.",
+          "270 is the difference between the rounded values, not the largest possible actual difference.",
+          "280 would require 845 or 564, which round to 850 or 560, not the reported values.",
+          "261 is the minimum possible difference, 835−574."
         ],
-        "rationale": "A. Correct: Outer area=24×18=432. Inner dimensions=20×14, area=280. Path=432−280=152 m².\n\nB. Incorrect: 432 m² is the full outer area.\n\nC. Incorrect: 168 multiplies the outer perimeter by the width and double-counts corner squares.\n\nD. Incorrect: 280 m² is the inner garden area, not the path."
+        "rationale": "A. Correct: A count rounding to 840 lies from 835 to 844; one rounding to 570 lies from 565 to 574. Maximum difference=844−565=279.\n\nB. Incorrect: 270 is the difference between the rounded values, not the largest possible actual difference.\n\nC. Incorrect: 280 would require 845 or 564, which round to 850 or 560, not the reported values.\n\nD. Incorrect: 261 is the minimum possible difference, 835−574."
       },
       "hi": {
-        "text": "एक आयताकार बगीचा 24 मीटर × 18 मीटर है। अंदर के किनारों पर 2 मीटर समान चौड़ी पगडंडी बनाई जाती है, जिससे बीच में छोटा आयताकार बगीचा बचता है। पगडंडी का क्षेत्रफल कितना है?",
+        "text": "दो धनात्मक पूर्णांक संख्याओं को निकटतम 10 पर गोल करने के बाद 840 और 570 बताया गया है (5 पर समाप्त अंक ऊपर गोल होता है)। वास्तविक संख्याओं के बीच अधिकतम संभव अंतर कितना है?",
         "options": [
-          "152 मीटर²",
-          "432 मीटर²",
-          "168 मीटर²",
-          "280 मीटर²"
+          "279",
+          "270",
+          "280",
+          "261"
         ],
         "optionRationales": [
-          "बाहरी क्षेत्रफल=24×18=432। अंदर के माप=20×14, क्षेत्रफल=280। पगडंडी=432−280=152 मीटर²।",
-          "432 मीटर² पूरा बाहरी क्षेत्रफल है।",
-          "168 बाहरी परिमाप से चौड़ाई का गुणा है, जिसमें कोने दो बार गिने गए हैं।",
-          "280 मीटर² अंदर के बगीचे का क्षेत्रफल है, पगडंडी का नहीं।"
+          "840 पर गोल होने वाली संख्या 835 से 844 तक और 570 पर गोल होने वाली संख्या 565 से 574 तक है। अधिकतम अंतर=844−565=279।",
+          "270 गोल की गई संख्याओं का अंतर है, वास्तविक अधिकतम अंतर नहीं।",
+          "280 के लिए 845 या 564 चाहिए, जो 850 या 560 पर गोल होते हैं, बताई संख्याओं पर नहीं।",
+          "261 न्यूनतम संभव अंतर है, 835−574।"
         ],
-        "rationale": "A. सही। बाहरी क्षेत्रफल=24×18=432। अंदर के माप=20×14, क्षेत्रफल=280। पगडंडी=432−280=152 मीटर²।\n\nB. गलत। 432 मीटर² पूरा बाहरी क्षेत्रफल है।\n\nC. गलत। 168 बाहरी परिमाप से चौड़ाई का गुणा है, जिसमें कोने दो बार गिने गए हैं।\n\nD. गलत। 280 मीटर² अंदर के बगीचे का क्षेत्रफल है, पगडंडी का नहीं।"
+        "rationale": "A. सही। 840 पर गोल होने वाली संख्या 835 से 844 तक और 570 पर गोल होने वाली संख्या 565 से 574 तक है। अधिकतम अंतर=844−565=279।\n\nB. गलत। 270 गोल की गई संख्याओं का अंतर है, वास्तविक अधिकतम अंतर नहीं।\n\nC. गलत। 280 के लिए 845 या 564 चाहिए, जो 850 या 560 पर गोल होते हैं, बताई संख्याओं पर नहीं।\n\nD. गलत। 261 न्यूनतम संभव अंतर है, 835−574।"
       }
     },
     "source": {
