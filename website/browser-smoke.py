@@ -5054,6 +5054,23 @@ try:
             nav_page.get_by_role("button",name="Save and Leave",exact=True).click()
             expect(nav_card.get_by_role("button",name="Resume paused practice",exact=True)).to_be_visible()
             assert urlsplit(nav_page.url).path=="/norcet/mock-tests/"
+            # Direct legacy archive bookmark must return to the current native
+            # list without altering the exact old paper's saved result.
+            archive_rec=next(r for r in native_inventory["masterSeries"]["archives"] if r["archived"] and r["number"]==4)
+            archive_key="nursing-master-series-v1:history:"+archive_rec["path"]
+            nav_page.evaluate("""([k,r])=>{const now=Date.now();localStorage.setItem(k,JSON.stringify([{id:'synthetic-old-result',signature:r.signature,start:now-60000,lastSeen:now,finishedAt:now,answers:{},marked:{},outcome:{score:0,total:r.scoreable,correct:0,wrong:0,skipped:r.scoreable}}]))}""",[archive_key,archive_rec])
+            archived_bytes=nav_page.evaluate("k=>localStorage.getItem(k)",archive_key)
+            nav_page.goto(base+"master-series.html?"+urlencode({"paper":archive_rec["path"]}),wait_until="domcontentloaded")
+            old_card=nav_page.locator('#catalog [data-paper="'+archive_rec["path"]+'"][data-archived]')
+            expect(old_card).to_be_visible(timeout=30000)
+            assert ".md" not in nav_page.url and "paper-id=" in nav_page.url
+            old_card.locator(".history summary").click()
+            old_card.locator(".history button").first.click()
+            expect(nav_page.locator("#results")).to_contain_text("Score: 0.00 / 160",timeout=30000)
+            nav_page.get_by_role("button",name="Back to Mock Series").click()
+            nav_page.wait_for_url("**/norcet/mock-tests/")
+            expect(nav_card).to_be_visible(timeout=30000)
+            assert nav_page.evaluate("k=>localStorage.getItem(k)",archive_key)==archived_bytes
         finally:
             nav_ctx.close()
         print("Native NORCET mock list history, cancelled loading, saved attempt and result return verified.",flush=True)
