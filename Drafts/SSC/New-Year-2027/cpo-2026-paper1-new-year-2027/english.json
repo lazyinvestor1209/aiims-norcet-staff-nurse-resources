@@ -7,19 +7,19 @@
     "difficulty": "difficult",
     "text": "Choose the grammatically correct sentence, observing agreement with the nearer subject and with the main subject of the second clause.",
     "options": [
+      "Either the supervisor or the assistants are responsible, and the list of assigned duties are on the wall.",
       "Either the supervisor or the assistants are responsible, and the list of assigned duties is on the wall.",
       "Either the supervisor or the assistants is responsible, and the list of assigned duties is on the wall.",
-      "Either the supervisor or the assistants are responsible, and the list of assigned duties are on the wall.",
       "Either the supervisor or the assistants is responsible, and the list of assigned duties are on the wall."
     ],
-    "answer": 0,
+    "answer": 1,
     "optionRationales": [
+      "The second subject is singular list, not plural duties.",
       "The nearer plural assistants takes are; singular list takes is.",
       "The first verb must agree with nearer assistants, not singular supervisor.",
-      "The second subject is singular list, not plural duties.",
       "Neither verb agrees with its intended subject."
     ],
-    "rationale": "A. Correct. The nearer plural assistants takes are; singular list takes is.\n\nB. Incorrect. The first verb must agree with nearer assistants, not singular supervisor.\n\nC. Incorrect. The second subject is singular list, not plural duties.\n\nD. Incorrect. Neither verb agrees with its intended subject.",
+    "rationale": "A. Incorrect. The second subject is singular list, not plural duties.\n\nB. Correct. The nearer plural assistants takes are; singular list takes is.\n\nC. Incorrect. The first verb must agree with nearer assistants, not singular supervisor.\n\nD. Incorrect. Neither verb agrees with its intended subject.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -39,19 +39,19 @@
     "difficulty": "medium",
     "text": "If we had checked the map, we ___ the wrong turning.",
     "options": [
-      "will not take",
+      "had not taken",
       "would not have taken",
       "would not take",
-      "had not taken"
+      "will not take"
     ],
     "answer": 1,
     "optionRationales": [
-      "'will not take' does not satisfy the specific condition. Third conditional uses if + past perfect and would have + past participle for an unreal past result.",
+      "'had not taken' does not satisfy the specific condition. Third conditional uses if + past perfect and would have + past participle for an unreal past result.",
       "Third conditional uses if + past perfect and would have + past participle for an unreal past result.",
       "'would not take' does not satisfy the specific condition. Third conditional uses if + past perfect and would have + past participle for an unreal past result.",
-      "'had not taken' does not satisfy the specific condition. Third conditional uses if + past perfect and would have + past participle for an unreal past result."
+      "'will not take' does not satisfy the specific condition. Third conditional uses if + past perfect and would have + past participle for an unreal past result."
     ],
-    "rationale": "A. Incorrect. 'will not take' does not satisfy the specific condition. Third conditional uses if + past perfect and would have + past participle for an unreal past result.\n\nB. Correct. Third conditional uses if + past perfect and would have + past participle for an unreal past result.\n\nC. Incorrect. 'would not take' does not satisfy the specific condition. Third conditional uses if + past perfect and would have + past participle for an unreal past result.\n\nD. Incorrect. 'had not taken' does not satisfy the specific condition. Third conditional uses if + past perfect and would have + past participle for an unreal past result.",
+    "rationale": "A. Incorrect. 'had not taken' does not satisfy the specific condition. Third conditional uses if + past perfect and would have + past participle for an unreal past result.\n\nB. Correct. Third conditional uses if + past perfect and would have + past participle for an unreal past result.\n\nC. Incorrect. 'would not take' does not satisfy the specific condition. Third conditional uses if + past perfect and would have + past participle for an unreal past result.\n\nD. Incorrect. 'will not take' does not satisfy the specific condition. Third conditional uses if + past perfect and would have + past participle for an unreal past result.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -71,19 +71,19 @@
     "difficulty": "medium",
     "text": "Choose the formal construction expressing a requirement: The panel insisted that every form ___ signed before submission.",
     "options": [
-      "is",
       "was",
-      "be",
-      "being"
+      "being",
+      "is",
+      "be"
     ],
-    "answer": 2,
+    "answer": 3,
     "optionRationales": [
-      "'is' does not satisfy the specific condition. The formal mandative subjunctive uses the base form be after insisted that.",
       "'was' does not satisfy the specific condition. The formal mandative subjunctive uses the base form be after insisted that.",
-      "The formal mandative subjunctive uses the base form be after insisted that.",
-      "'being' does not satisfy the specific condition. The formal mandative subjunctive uses the base form be after insisted that."
+      "'being' does not satisfy the specific condition. The formal mandative subjunctive uses the base form be after insisted that.",
+      "'is' does not satisfy the specific condition. The formal mandative subjunctive uses the base form be after insisted that.",
+      "The formal mandative subjunctive uses the base form be after insisted that."
     ],
-    "rationale": "A. Incorrect. 'is' does not satisfy the specific condition. The formal mandative subjunctive uses the base form be after insisted that.\n\nB. Incorrect. 'was' does not satisfy the specific condition. The formal mandative subjunctive uses the base form be after insisted that.\n\nC. Correct. The formal mandative subjunctive uses the base form be after insisted that.\n\nD. Incorrect. 'being' does not satisfy the specific condition. The formal mandative subjunctive uses the base form be after insisted that.",
+    "rationale": "A. Incorrect. 'was' does not satisfy the specific condition. The formal mandative subjunctive uses the base form be after insisted that.\n\nB. Incorrect. 'being' does not satisfy the specific condition. The formal mandative subjunctive uses the base form be after insisted that.\n\nC. Incorrect. 'is' does not satisfy the specific condition. The formal mandative subjunctive uses the base form be after insisted that.\n\nD. Correct. The formal mandative subjunctive uses the base form be after insisted that.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -104,18 +104,18 @@
     "text": "Which sentence correctly punctuates the extra information about Rina?",
     "options": [
       "Rina who won the prize thanked, her coach.",
-      "Rina who, won the prize, thanked her coach.",
       "Rina, who won the prize thanked her coach.",
-      "Rina, who won the prize, thanked her coach."
+      "Rina, who won the prize, thanked her coach.",
+      "Rina who, won the prize, thanked her coach."
     ],
-    "answer": 3,
+    "answer": 2,
     "optionRationales": [
       "'Rina who won the prize thanked, her coach.' does not satisfy the specific condition. A nonrestrictive clause supplying extra information about Rina is set off by paired commas.",
-      "'Rina who, won the prize, thanked her coach.' does not satisfy the specific condition. A nonrestrictive clause supplying extra information about Rina is set off by paired commas.",
       "'Rina, who won the prize thanked her coach.' does not satisfy the specific condition. A nonrestrictive clause supplying extra information about Rina is set off by paired commas.",
-      "A nonrestrictive clause supplying extra information about Rina is set off by paired commas."
+      "A nonrestrictive clause supplying extra information about Rina is set off by paired commas.",
+      "'Rina who, won the prize, thanked her coach.' does not satisfy the specific condition. A nonrestrictive clause supplying extra information about Rina is set off by paired commas."
     ],
-    "rationale": "A. Incorrect. 'Rina who won the prize thanked, her coach.' does not satisfy the specific condition. A nonrestrictive clause supplying extra information about Rina is set off by paired commas.\n\nB. Incorrect. 'Rina who, won the prize, thanked her coach.' does not satisfy the specific condition. A nonrestrictive clause supplying extra information about Rina is set off by paired commas.\n\nC. Incorrect. 'Rina, who won the prize thanked her coach.' does not satisfy the specific condition. A nonrestrictive clause supplying extra information about Rina is set off by paired commas.\n\nD. Correct. A nonrestrictive clause supplying extra information about Rina is set off by paired commas.",
+    "rationale": "A. Incorrect. 'Rina who won the prize thanked, her coach.' does not satisfy the specific condition. A nonrestrictive clause supplying extra information about Rina is set off by paired commas.\n\nB. Incorrect. 'Rina, who won the prize thanked her coach.' does not satisfy the specific condition. A nonrestrictive clause supplying extra information about Rina is set off by paired commas.\n\nC. Correct. A nonrestrictive clause supplying extra information about Rina is set off by paired commas.\n\nD. Incorrect. 'Rina who, won the prize, thanked her coach.' does not satisfy the specific condition. A nonrestrictive clause supplying extra information about Rina is set off by paired commas.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -135,19 +135,19 @@
     "difficulty": "medium",
     "text": "The lights are off and his car is gone. He ___ left already.",
     "options": [
-      "must have",
-      "must to",
       "should has",
+      "must to",
+      "must have",
       "will having"
     ],
-    "answer": 0,
+    "answer": 2,
     "optionRationales": [
-      "Must have + past participle expresses a strong deduction about a completed past action.",
-      "'must to' does not satisfy the specific condition. Must have + past participle expresses a strong deduction about a completed past action.",
       "'should has' does not satisfy the specific condition. Must have + past participle expresses a strong deduction about a completed past action.",
+      "'must to' does not satisfy the specific condition. Must have + past participle expresses a strong deduction about a completed past action.",
+      "Must have + past participle expresses a strong deduction about a completed past action.",
       "'will having' does not satisfy the specific condition. Must have + past participle expresses a strong deduction about a completed past action."
     ],
-    "rationale": "A. Correct. Must have + past participle expresses a strong deduction about a completed past action.\n\nB. Incorrect. 'must to' does not satisfy the specific condition. Must have + past participle expresses a strong deduction about a completed past action.\n\nC. Incorrect. 'should has' does not satisfy the specific condition. Must have + past participle expresses a strong deduction about a completed past action.\n\nD. Incorrect. 'will having' does not satisfy the specific condition. Must have + past participle expresses a strong deduction about a completed past action.",
+    "rationale": "A. Incorrect. 'should has' does not satisfy the specific condition. Must have + past participle expresses a strong deduction about a completed past action.\n\nB. Incorrect. 'must to' does not satisfy the specific condition. Must have + past participle expresses a strong deduction about a completed past action.\n\nC. Correct. Must have + past participle expresses a strong deduction about a completed past action.\n\nD. Incorrect. 'will having' does not satisfy the specific condition. Must have + past participle expresses a strong deduction about a completed past action.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -199,19 +199,19 @@
     "difficulty": "difficult",
     "text": "Choose the revision that removes the dangling introductory participle while retaining the sequence of actions: 'Having checked the documents, the cabinet was locked by the clerk.'",
     "options": [
-      "Having checked the documents, the cabinet was then locked.",
-      "The cabinet, having checked the documents, was locked by the clerk.",
       "Having checked the documents, the clerk then locked the cabinet.",
+      "The cabinet, having checked the documents, was locked by the clerk.",
+      "Having checked the documents, the cabinet was then locked.",
       "The cabinet was locked, having been checked by the documents."
     ],
-    "answer": 2,
+    "answer": 0,
     "optionRationales": [
-      "The cabinet cannot perform the checking, so the modifier still dangles.",
-      "The cabinet is made the actor of checking; that is illogical.",
       "The clerk is explicitly the actor of both actions; the perfect participle places checking before locking.",
+      "The cabinet is made the actor of checking; that is illogical.",
+      "The cabinet cannot perform the checking, so the modifier still dangles.",
       "The documents did not check the cabinet; this alters the intended action."
     ],
-    "rationale": "A. Incorrect. The cabinet cannot perform the checking, so the modifier still dangles.\n\nB. Incorrect. The cabinet is made the actor of checking; that is illogical.\n\nC. Correct. The clerk is explicitly the actor of both actions; the perfect participle places checking before locking.\n\nD. Incorrect. The documents did not check the cabinet; this alters the intended action.",
+    "rationale": "A. Correct. The clerk is explicitly the actor of both actions; the perfect participle places checking before locking.\n\nB. Incorrect. The cabinet is made the actor of checking; that is illogical.\n\nC. Incorrect. The cabinet cannot perform the checking, so the modifier still dangles.\n\nD. Incorrect. The documents did not check the cabinet; this alters the intended action.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -232,18 +232,18 @@
     "text": "All contractors must comply ___ the safety rules.",
     "options": [
       "to",
-      "at",
       "for",
-      "with"
+      "with",
+      "at"
     ],
-    "answer": 3,
+    "answer": 2,
     "optionRationales": [
       "'to' does not satisfy the specific condition. The standard verb-preposition construction is comply with.",
-      "'at' does not satisfy the specific condition. The standard verb-preposition construction is comply with.",
       "'for' does not satisfy the specific condition. The standard verb-preposition construction is comply with.",
-      "The standard verb-preposition construction is comply with."
+      "The standard verb-preposition construction is comply with.",
+      "'at' does not satisfy the specific condition. The standard verb-preposition construction is comply with."
     ],
-    "rationale": "A. Incorrect. 'to' does not satisfy the specific condition. The standard verb-preposition construction is comply with.\n\nB. Incorrect. 'at' does not satisfy the specific condition. The standard verb-preposition construction is comply with.\n\nC. Incorrect. 'for' does not satisfy the specific condition. The standard verb-preposition construction is comply with.\n\nD. Correct. The standard verb-preposition construction is comply with.",
+    "rationale": "A. Incorrect. 'to' does not satisfy the specific condition. The standard verb-preposition construction is comply with.\n\nB. Incorrect. 'for' does not satisfy the specific condition. The standard verb-preposition construction is comply with.\n\nC. Correct. The standard verb-preposition construction is comply with.\n\nD. Incorrect. 'at' does not satisfy the specific condition. The standard verb-preposition construction is comply with.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -263,19 +263,19 @@
     "difficulty": "medium",
     "text": "She ___ for this examination since April and is still studying.",
     "options": [
-      "has been preparing",
       "prepared",
-      "will have prepared",
-      "had prepared"
+      "had prepared",
+      "has been preparing",
+      "will have prepared"
     ],
-    "answer": 0,
+    "answer": 2,
     "optionRationales": [
-      "Has been preparing describes an activity begun in the past and continuing now.",
       "'prepared' does not satisfy the specific condition. Has been preparing describes an activity begun in the past and continuing now.",
-      "'will have prepared' does not satisfy the specific condition. Has been preparing describes an activity begun in the past and continuing now.",
-      "'had prepared' does not satisfy the specific condition. Has been preparing describes an activity begun in the past and continuing now."
+      "'had prepared' does not satisfy the specific condition. Has been preparing describes an activity begun in the past and continuing now.",
+      "Has been preparing describes an activity begun in the past and continuing now.",
+      "'will have prepared' does not satisfy the specific condition. Has been preparing describes an activity begun in the past and continuing now."
     ],
-    "rationale": "A. Correct. Has been preparing describes an activity begun in the past and continuing now.\n\nB. Incorrect. 'prepared' does not satisfy the specific condition. Has been preparing describes an activity begun in the past and continuing now.\n\nC. Incorrect. 'will have prepared' does not satisfy the specific condition. Has been preparing describes an activity begun in the past and continuing now.\n\nD. Incorrect. 'had prepared' does not satisfy the specific condition. Has been preparing describes an activity begun in the past and continuing now.",
+    "rationale": "A. Incorrect. 'prepared' does not satisfy the specific condition. Has been preparing describes an activity begun in the past and continuing now.\n\nB. Incorrect. 'had prepared' does not satisfy the specific condition. Has been preparing describes an activity begun in the past and continuing now.\n\nC. Correct. Has been preparing describes an activity begun in the past and continuing now.\n\nD. Incorrect. 'will have prepared' does not satisfy the specific condition. Has been preparing describes an activity begun in the past and continuing now.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -295,19 +295,19 @@
     "difficulty": "medium",
     "text": "Someone has misplaced the keys. Choose the passive sentence.",
     "options": [
-      "The keys had been misplaced.",
-      "The keys have been misplaced.",
       "The keys are misplacing.",
-      "Someone is misplaced by the keys."
+      "Someone is misplaced by the keys.",
+      "The keys had been misplaced.",
+      "The keys have been misplaced."
     ],
-    "answer": 1,
+    "answer": 3,
     "optionRationales": [
-      "'The keys had been misplaced.' does not satisfy the specific condition. Present perfect passive uses have/has been + past participle; plural keys uses have.",
-      "Present perfect passive uses have/has been + past participle; plural keys uses have.",
       "'The keys are misplacing.' does not satisfy the specific condition. Present perfect passive uses have/has been + past participle; plural keys uses have.",
-      "'Someone is misplaced by the keys.' does not satisfy the specific condition. Present perfect passive uses have/has been + past participle; plural keys uses have."
+      "'Someone is misplaced by the keys.' does not satisfy the specific condition. Present perfect passive uses have/has been + past participle; plural keys uses have.",
+      "'The keys had been misplaced.' does not satisfy the specific condition. Present perfect passive uses have/has been + past participle; plural keys uses have.",
+      "Present perfect passive uses have/has been + past participle; plural keys uses have."
     ],
-    "rationale": "A. Incorrect. 'The keys had been misplaced.' does not satisfy the specific condition. Present perfect passive uses have/has been + past participle; plural keys uses have.\n\nB. Correct. Present perfect passive uses have/has been + past participle; plural keys uses have.\n\nC. Incorrect. 'The keys are misplacing.' does not satisfy the specific condition. Present perfect passive uses have/has been + past participle; plural keys uses have.\n\nD. Incorrect. 'Someone is misplaced by the keys.' does not satisfy the specific condition. Present perfect passive uses have/has been + past participle; plural keys uses have.",
+    "rationale": "A. Incorrect. 'The keys are misplacing.' does not satisfy the specific condition. Present perfect passive uses have/has been + past participle; plural keys uses have.\n\nB. Incorrect. 'Someone is misplaced by the keys.' does not satisfy the specific condition. Present perfect passive uses have/has been + past participle; plural keys uses have.\n\nC. Incorrect. 'The keys had been misplaced.' does not satisfy the specific condition. Present perfect passive uses have/has been + past participle; plural keys uses have.\n\nD. Correct. Present perfect passive uses have/has been + past participle; plural keys uses have.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -327,19 +327,19 @@
     "difficulty": "medium",
     "text": "The guard said to us, 'Do not enter the room.' Choose indirect speech.",
     "options": [
-      "The guard said us do not enter the room.",
-      "The guard told us to not entered the room.",
       "The guard told us not to enter the room.",
-      "The guard asked that we does not enter."
+      "The guard asked that we does not enter.",
+      "The guard said us do not enter the room.",
+      "The guard told us to not entered the room."
     ],
-    "answer": 2,
+    "answer": 0,
     "optionRationales": [
-      "'The guard said us do not enter the room.' does not satisfy the specific condition. A negative command is reported with told + object + not to + base verb.",
-      "'The guard told us to not entered the room.' does not satisfy the specific condition. A negative command is reported with told + object + not to + base verb.",
       "A negative command is reported with told + object + not to + base verb.",
-      "'The guard asked that we does not enter.' does not satisfy the specific condition. A negative command is reported with told + object + not to + base verb."
+      "'The guard asked that we does not enter.' does not satisfy the specific condition. A negative command is reported with told + object + not to + base verb.",
+      "'The guard said us do not enter the room.' does not satisfy the specific condition. A negative command is reported with told + object + not to + base verb.",
+      "'The guard told us to not entered the room.' does not satisfy the specific condition. A negative command is reported with told + object + not to + base verb."
     ],
-    "rationale": "A. Incorrect. 'The guard said us do not enter the room.' does not satisfy the specific condition. A negative command is reported with told + object + not to + base verb.\n\nB. Incorrect. 'The guard told us to not entered the room.' does not satisfy the specific condition. A negative command is reported with told + object + not to + base verb.\n\nC. Correct. A negative command is reported with told + object + not to + base verb.\n\nD. Incorrect. 'The guard asked that we does not enter.' does not satisfy the specific condition. A negative command is reported with told + object + not to + base verb.",
+    "rationale": "A. Correct. A negative command is reported with told + object + not to + base verb.\n\nB. Incorrect. 'The guard asked that we does not enter.' does not satisfy the specific condition. A negative command is reported with told + object + not to + base verb.\n\nC. Incorrect. 'The guard said us do not enter the room.' does not satisfy the specific condition. A negative command is reported with told + object + not to + base verb.\n\nD. Incorrect. 'The guard told us to not entered the room.' does not satisfy the specific condition. A negative command is reported with told + object + not to + base verb.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -359,19 +359,19 @@
     "difficulty": "medium",
     "text": "Choose the natural adjective order.",
     "options": [
-      "a wooden beautiful small box",
       "a small wooden beautiful box",
       "a wooden small beautiful box",
-      "a beautiful small wooden box"
+      "a beautiful small wooden box",
+      "a wooden beautiful small box"
     ],
-    "answer": 3,
+    "answer": 2,
     "optionRationales": [
-      "'a wooden beautiful small box' does not satisfy the specific condition. Conventional order is opinion, size, then material before the noun.",
       "'a small wooden beautiful box' does not satisfy the specific condition. Conventional order is opinion, size, then material before the noun.",
       "'a wooden small beautiful box' does not satisfy the specific condition. Conventional order is opinion, size, then material before the noun.",
-      "Conventional order is opinion, size, then material before the noun."
+      "Conventional order is opinion, size, then material before the noun.",
+      "'a wooden beautiful small box' does not satisfy the specific condition. Conventional order is opinion, size, then material before the noun."
     ],
-    "rationale": "A. Incorrect. 'a wooden beautiful small box' does not satisfy the specific condition. Conventional order is opinion, size, then material before the noun.\n\nB. Incorrect. 'a small wooden beautiful box' does not satisfy the specific condition. Conventional order is opinion, size, then material before the noun.\n\nC. Incorrect. 'a wooden small beautiful box' does not satisfy the specific condition. Conventional order is opinion, size, then material before the noun.\n\nD. Correct. Conventional order is opinion, size, then material before the noun.",
+    "rationale": "A. Incorrect. 'a small wooden beautiful box' does not satisfy the specific condition. Conventional order is opinion, size, then material before the noun.\n\nB. Incorrect. 'a wooden small beautiful box' does not satisfy the specific condition. Conventional order is opinion, size, then material before the noun.\n\nC. Correct. Conventional order is opinion, size, then material before the noun.\n\nD. Incorrect. 'a wooden beautiful small box' does not satisfy the specific condition. Conventional order is opinion, size, then material before the noun.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -423,19 +423,19 @@
     "difficulty": "medium",
     "text": "Choose the improved sentence: 'He likes reading, writing and to sketch.'",
     "options": [
-      "He likes to reading, writing and sketch.",
-      "He likes reading, writing and sketching.",
       "He likes reading, to write and sketching.",
-      "He likes read, writing and sketch."
+      "He likes reading, writing and sketching.",
+      "He likes read, writing and sketch.",
+      "He likes to reading, writing and sketch."
     ],
     "answer": 1,
     "optionRationales": [
-      "'He likes to reading, writing and sketch.' does not satisfy the specific condition. The list should use parallel gerunds: reading, writing, sketching.",
-      "The list should use parallel gerunds: reading, writing, sketching.",
       "'He likes reading, to write and sketching.' does not satisfy the specific condition. The list should use parallel gerunds: reading, writing, sketching.",
-      "'He likes read, writing and sketch.' does not satisfy the specific condition. The list should use parallel gerunds: reading, writing, sketching."
+      "The list should use parallel gerunds: reading, writing, sketching.",
+      "'He likes read, writing and sketch.' does not satisfy the specific condition. The list should use parallel gerunds: reading, writing, sketching.",
+      "'He likes to reading, writing and sketch.' does not satisfy the specific condition. The list should use parallel gerunds: reading, writing, sketching."
     ],
-    "rationale": "A. Incorrect. 'He likes to reading, writing and sketch.' does not satisfy the specific condition. The list should use parallel gerunds: reading, writing, sketching.\n\nB. Correct. The list should use parallel gerunds: reading, writing, sketching.\n\nC. Incorrect. 'He likes reading, to write and sketching.' does not satisfy the specific condition. The list should use parallel gerunds: reading, writing, sketching.\n\nD. Incorrect. 'He likes read, writing and sketch.' does not satisfy the specific condition. The list should use parallel gerunds: reading, writing, sketching.",
+    "rationale": "A. Incorrect. 'He likes reading, to write and sketching.' does not satisfy the specific condition. The list should use parallel gerunds: reading, writing, sketching.\n\nB. Correct. The list should use parallel gerunds: reading, writing, sketching.\n\nC. Incorrect. 'He likes read, writing and sketch.' does not satisfy the specific condition. The list should use parallel gerunds: reading, writing, sketching.\n\nD. Incorrect. 'He likes to reading, writing and sketch.' does not satisfy the specific condition. The list should use parallel gerunds: reading, writing, sketching.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -455,19 +455,19 @@
     "difficulty": "easy",
     "text": "Which sentence correctly expresses that almost no water remains?",
     "options": [
-      "There is hardly no water left.",
-      "There is hardly none water left.",
       "There is hardly any water left.",
-      "There hardly are any water left."
+      "There hardly are any water left.",
+      "There is hardly none water left.",
+      "There is hardly no water left."
     ],
-    "answer": 2,
+    "answer": 0,
     "optionRationales": [
-      "'There is hardly no water left.' does not satisfy the specific condition. Hardly already expresses a negative idea and takes any, not no; water is uncountable singular.",
-      "'There is hardly none water left.' does not satisfy the specific condition. Hardly already expresses a negative idea and takes any, not no; water is uncountable singular.",
       "Hardly already expresses a negative idea and takes any, not no; water is uncountable singular.",
-      "'There hardly are any water left.' does not satisfy the specific condition. Hardly already expresses a negative idea and takes any, not no; water is uncountable singular."
+      "'There hardly are any water left.' does not satisfy the specific condition. Hardly already expresses a negative idea and takes any, not no; water is uncountable singular.",
+      "'There is hardly none water left.' does not satisfy the specific condition. Hardly already expresses a negative idea and takes any, not no; water is uncountable singular.",
+      "'There is hardly no water left.' does not satisfy the specific condition. Hardly already expresses a negative idea and takes any, not no; water is uncountable singular."
     ],
-    "rationale": "A. Incorrect. 'There is hardly no water left.' does not satisfy the specific condition. Hardly already expresses a negative idea and takes any, not no; water is uncountable singular.\n\nB. Incorrect. 'There is hardly none water left.' does not satisfy the specific condition. Hardly already expresses a negative idea and takes any, not no; water is uncountable singular.\n\nC. Correct. Hardly already expresses a negative idea and takes any, not no; water is uncountable singular.\n\nD. Incorrect. 'There hardly are any water left.' does not satisfy the specific condition. Hardly already expresses a negative idea and takes any, not no; water is uncountable singular.",
+    "rationale": "A. Correct. Hardly already expresses a negative idea and takes any, not no; water is uncountable singular.\n\nB. Incorrect. 'There hardly are any water left.' does not satisfy the specific condition. Hardly already expresses a negative idea and takes any, not no; water is uncountable singular.\n\nC. Incorrect. 'There is hardly none water left.' does not satisfy the specific condition. Hardly already expresses a negative idea and takes any, not no; water is uncountable singular.\n\nD. Incorrect. 'There is hardly no water left.' does not satisfy the specific condition. Hardly already expresses a negative idea and takes any, not no; water is uncountable singular.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -488,18 +488,18 @@
     "text": "A meticulous inspection leaves little room for mistakes. 'Meticulous' means:",
     "options": [
       "hasty",
-      "careless",
       "temporary",
-      "very careful"
+      "very careful",
+      "careless"
     ],
-    "answer": 3,
+    "answer": 2,
     "optionRationales": [
       "'hasty' does not satisfy the specific condition. Meticulous means showing great attention to detail.",
-      "'careless' does not satisfy the specific condition. Meticulous means showing great attention to detail.",
       "'temporary' does not satisfy the specific condition. Meticulous means showing great attention to detail.",
-      "Meticulous means showing great attention to detail."
+      "Meticulous means showing great attention to detail.",
+      "'careless' does not satisfy the specific condition. Meticulous means showing great attention to detail."
     ],
-    "rationale": "A. Incorrect. 'hasty' does not satisfy the specific condition. Meticulous means showing great attention to detail.\n\nB. Incorrect. 'careless' does not satisfy the specific condition. Meticulous means showing great attention to detail.\n\nC. Incorrect. 'temporary' does not satisfy the specific condition. Meticulous means showing great attention to detail.\n\nD. Correct. Meticulous means showing great attention to detail.",
+    "rationale": "A. Incorrect. 'hasty' does not satisfy the specific condition. Meticulous means showing great attention to detail.\n\nB. Incorrect. 'temporary' does not satisfy the specific condition. Meticulous means showing great attention to detail.\n\nC. Correct. Meticulous means showing great attention to detail.\n\nD. Incorrect. 'careless' does not satisfy the specific condition. Meticulous means showing great attention to detail.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -519,19 +519,19 @@
     "difficulty": "easy",
     "text": "Choose the opposite of 'transient'.",
     "options": [
-      "lasting",
+      "brief",
       "fleeting",
       "temporary",
-      "brief"
+      "lasting"
     ],
-    "answer": 0,
+    "answer": 3,
     "optionRationales": [
-      "Transient means short-lived; lasting is the opposite.",
+      "'brief' does not satisfy the specific condition. Transient means short-lived; lasting is the opposite.",
       "'fleeting' does not satisfy the specific condition. Transient means short-lived; lasting is the opposite.",
       "'temporary' does not satisfy the specific condition. Transient means short-lived; lasting is the opposite.",
-      "'brief' does not satisfy the specific condition. Transient means short-lived; lasting is the opposite."
+      "Transient means short-lived; lasting is the opposite."
     ],
-    "rationale": "A. Correct. Transient means short-lived; lasting is the opposite.\n\nB. Incorrect. 'fleeting' does not satisfy the specific condition. Transient means short-lived; lasting is the opposite.\n\nC. Incorrect. 'temporary' does not satisfy the specific condition. Transient means short-lived; lasting is the opposite.\n\nD. Incorrect. 'brief' does not satisfy the specific condition. Transient means short-lived; lasting is the opposite.",
+    "rationale": "A. Incorrect. 'brief' does not satisfy the specific condition. Transient means short-lived; lasting is the opposite.\n\nB. Incorrect. 'fleeting' does not satisfy the specific condition. Transient means short-lived; lasting is the opposite.\n\nC. Incorrect. 'temporary' does not satisfy the specific condition. Transient means short-lived; lasting is the opposite.\n\nD. Correct. Transient means short-lived; lasting is the opposite.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -551,19 +551,19 @@
     "difficulty": "easy",
     "text": "'He avoided burning bridges when he resigned.' This means he avoided:",
     "options": [
-      "building new bridges",
-      "damaging future relationships",
+      "travelling abroad",
       "returning to work",
-      "travelling abroad"
+      "building new bridges",
+      "damaging future relationships"
     ],
-    "answer": 1,
+    "answer": 3,
     "optionRationales": [
-      "'building new bridges' does not satisfy the specific condition. Burning bridges means destroying relationships or opportunities for future cooperation.",
-      "Burning bridges means destroying relationships or opportunities for future cooperation.",
+      "'travelling abroad' does not satisfy the specific condition. Burning bridges means destroying relationships or opportunities for future cooperation.",
       "'returning to work' does not satisfy the specific condition. Burning bridges means destroying relationships or opportunities for future cooperation.",
-      "'travelling abroad' does not satisfy the specific condition. Burning bridges means destroying relationships or opportunities for future cooperation."
+      "'building new bridges' does not satisfy the specific condition. Burning bridges means destroying relationships or opportunities for future cooperation.",
+      "Burning bridges means destroying relationships or opportunities for future cooperation."
     ],
-    "rationale": "A. Incorrect. 'building new bridges' does not satisfy the specific condition. Burning bridges means destroying relationships or opportunities for future cooperation.\n\nB. Correct. Burning bridges means destroying relationships or opportunities for future cooperation.\n\nC. Incorrect. 'returning to work' does not satisfy the specific condition. Burning bridges means destroying relationships or opportunities for future cooperation.\n\nD. Incorrect. 'travelling abroad' does not satisfy the specific condition. Burning bridges means destroying relationships or opportunities for future cooperation.",
+    "rationale": "A. Incorrect. 'travelling abroad' does not satisfy the specific condition. Burning bridges means destroying relationships or opportunities for future cooperation.\n\nB. Incorrect. 'returning to work' does not satisfy the specific condition. Burning bridges means destroying relationships or opportunities for future cooperation.\n\nC. Incorrect. 'building new bridges' does not satisfy the specific condition. Burning bridges means destroying relationships or opportunities for future cooperation.\n\nD. Correct. Burning bridges means destroying relationships or opportunities for future cooperation.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -583,19 +583,19 @@
     "difficulty": "difficult",
     "text": "Read: 'The investigator ruled out a power failure after testing the supply. She did not rule out a faulty sensor, but ordered a second test before reporting.' Which statement accurately reflects the finding?",
     "options": [
+      "She excluded a power failure but had not yet excluded a sensor fault.",
       "She established that the sensor definitely caused the fault.",
       "She continued to investigate both the power supply and the sensor as equally possible causes.",
-      "She excluded a power failure but had not yet excluded a sensor fault.",
       "She decided not to test the sensor because it worked during the power failure."
     ],
-    "answer": 2,
+    "answer": 0,
     "optionRationales": [
+      "A tested power failure was excluded, but the sensor fault remained possible and required another test.",
       "The sensor remained a possibility; no conclusion was established.",
       "Power failure had already been excluded.",
-      "A tested power failure was excluded, but the sensor fault remained possible and required another test.",
       "A further sensor test was ordered, not abandoned."
     ],
-    "rationale": "A. Incorrect. The sensor remained a possibility; no conclusion was established.\n\nB. Incorrect. Power failure had already been excluded.\n\nC. Correct. A tested power failure was excluded, but the sensor fault remained possible and required another test.\n\nD. Incorrect. A further sensor test was ordered, not abandoned.",
+    "rationale": "A. Correct. A tested power failure was excluded, but the sensor fault remained possible and required another test.\n\nB. Incorrect. The sensor remained a possibility; no conclusion was established.\n\nC. Incorrect. Power failure had already been excluded.\n\nD. Incorrect. A further sensor test was ordered, not abandoned.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -615,19 +615,19 @@
     "difficulty": "easy",
     "text": "Complete with the correctly spelled adjective: 'A ___ worker checks the entries twice.'",
     "options": [
-      "consciencious",
-      "concientious",
+      "conscientious",
       "conscientous",
-      "conscientious"
+      "concientious",
+      "consciencious"
     ],
-    "answer": 3,
+    "answer": 0,
     "optionRationales": [
-      "'consciencious' does not satisfy the specific condition. Conscientious is spelled c-o-n-s-c-i-e-n-t-i-o-u-s.",
-      "'concientious' does not satisfy the specific condition. Conscientious is spelled c-o-n-s-c-i-e-n-t-i-o-u-s.",
+      "Conscientious is spelled c-o-n-s-c-i-e-n-t-i-o-u-s.",
       "'conscientous' does not satisfy the specific condition. Conscientious is spelled c-o-n-s-c-i-e-n-t-i-o-u-s.",
-      "Conscientious is spelled c-o-n-s-c-i-e-n-t-i-o-u-s."
+      "'concientious' does not satisfy the specific condition. Conscientious is spelled c-o-n-s-c-i-e-n-t-i-o-u-s.",
+      "'consciencious' does not satisfy the specific condition. Conscientious is spelled c-o-n-s-c-i-e-n-t-i-o-u-s."
     ],
-    "rationale": "A. Incorrect. 'consciencious' does not satisfy the specific condition. Conscientious is spelled c-o-n-s-c-i-e-n-t-i-o-u-s.\n\nB. Incorrect. 'concientious' does not satisfy the specific condition. Conscientious is spelled c-o-n-s-c-i-e-n-t-i-o-u-s.\n\nC. Incorrect. 'conscientous' does not satisfy the specific condition. Conscientious is spelled c-o-n-s-c-i-e-n-t-i-o-u-s.\n\nD. Correct. Conscientious is spelled c-o-n-s-c-i-e-n-t-i-o-u-s.",
+    "rationale": "A. Correct. Conscientious is spelled c-o-n-s-c-i-e-n-t-i-o-u-s.\n\nB. Incorrect. 'conscientous' does not satisfy the specific condition. Conscientious is spelled c-o-n-s-c-i-e-n-t-i-o-u-s.\n\nC. Incorrect. 'concientious' does not satisfy the specific condition. Conscientious is spelled c-o-n-s-c-i-e-n-t-i-o-u-s.\n\nD. Incorrect. 'consciencious' does not satisfy the specific condition. Conscientious is spelled c-o-n-s-c-i-e-n-t-i-o-u-s.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -647,19 +647,19 @@
     "difficulty": "easy",
     "text": "A decision agreed upon by every member is:",
     "options": [
-      "unanimous",
-      "anonymous",
       "ambiguous",
-      "autonomous"
+      "anonymous",
+      "autonomous",
+      "unanimous"
     ],
-    "answer": 0,
+    "answer": 3,
     "optionRationales": [
-      "Unanimous means all members agree; the alternatives mean unnamed, unclear, or self-governing.",
-      "'anonymous' does not satisfy the specific condition. Unanimous means all members agree; the alternatives mean unnamed, unclear, or self-governing.",
       "'ambiguous' does not satisfy the specific condition. Unanimous means all members agree; the alternatives mean unnamed, unclear, or self-governing.",
-      "'autonomous' does not satisfy the specific condition. Unanimous means all members agree; the alternatives mean unnamed, unclear, or self-governing."
+      "'anonymous' does not satisfy the specific condition. Unanimous means all members agree; the alternatives mean unnamed, unclear, or self-governing.",
+      "'autonomous' does not satisfy the specific condition. Unanimous means all members agree; the alternatives mean unnamed, unclear, or self-governing.",
+      "Unanimous means all members agree; the alternatives mean unnamed, unclear, or self-governing."
     ],
-    "rationale": "A. Correct. Unanimous means all members agree; the alternatives mean unnamed, unclear, or self-governing.\n\nB. Incorrect. 'anonymous' does not satisfy the specific condition. Unanimous means all members agree; the alternatives mean unnamed, unclear, or self-governing.\n\nC. Incorrect. 'ambiguous' does not satisfy the specific condition. Unanimous means all members agree; the alternatives mean unnamed, unclear, or self-governing.\n\nD. Incorrect. 'autonomous' does not satisfy the specific condition. Unanimous means all members agree; the alternatives mean unnamed, unclear, or self-governing.",
+    "rationale": "A. Incorrect. 'ambiguous' does not satisfy the specific condition. Unanimous means all members agree; the alternatives mean unnamed, unclear, or self-governing.\n\nB. Incorrect. 'anonymous' does not satisfy the specific condition. Unanimous means all members agree; the alternatives mean unnamed, unclear, or self-governing.\n\nC. Incorrect. 'autonomous' does not satisfy the specific condition. Unanimous means all members agree; the alternatives mean unnamed, unclear, or self-governing.\n\nD. Correct. Unanimous means all members agree; the alternatives mean unnamed, unclear, or self-governing.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -679,19 +679,19 @@
     "difficulty": "easy",
     "text": "The short diagrams ___ the written explanation.",
     "options": [
-      "compliment",
+      "complementary",
       "complement",
       "compliant",
-      "complementary"
+      "compliment"
     ],
     "answer": 1,
     "optionRationales": [
-      "'compliment' does not satisfy the specific condition. Complement as a verb means complete or enhance; compliment means praise.",
+      "'complementary' does not satisfy the specific condition. Complement as a verb means complete or enhance; compliment means praise.",
       "Complement as a verb means complete or enhance; compliment means praise.",
       "'compliant' does not satisfy the specific condition. Complement as a verb means complete or enhance; compliment means praise.",
-      "'complementary' does not satisfy the specific condition. Complement as a verb means complete or enhance; compliment means praise."
+      "'compliment' does not satisfy the specific condition. Complement as a verb means complete or enhance; compliment means praise."
     ],
-    "rationale": "A. Incorrect. 'compliment' does not satisfy the specific condition. Complement as a verb means complete or enhance; compliment means praise.\n\nB. Correct. Complement as a verb means complete or enhance; compliment means praise.\n\nC. Incorrect. 'compliant' does not satisfy the specific condition. Complement as a verb means complete or enhance; compliment means praise.\n\nD. Incorrect. 'complementary' does not satisfy the specific condition. Complement as a verb means complete or enhance; compliment means praise.",
+    "rationale": "A. Incorrect. 'complementary' does not satisfy the specific condition. Complement as a verb means complete or enhance; compliment means praise.\n\nB. Correct. Complement as a verb means complete or enhance; compliment means praise.\n\nC. Incorrect. 'compliant' does not satisfy the specific condition. Complement as a verb means complete or enhance; compliment means praise.\n\nD. Incorrect. 'compliment' does not satisfy the specific condition. Complement as a verb means complete or enhance; compliment means praise.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -711,19 +711,19 @@
     "difficulty": "medium",
     "text": "Arrange the sentences logically. P: She entered the data. Q: She noticed a missing record. R: She checked the original register. S: She corrected the entry.",
     "options": [
-      "QSPR",
       "RPSQ",
       "PQRS",
-      "SPQR"
+      "SPQR",
+      "QSPR"
     ],
-    "answer": 2,
+    "answer": 1,
     "optionRationales": [
-      "'QSPR' does not satisfy the specific condition. Data entry precedes discovery, checking the original register, then correction.",
       "'RPSQ' does not satisfy the specific condition. Data entry precedes discovery, checking the original register, then correction.",
       "Data entry precedes discovery, checking the original register, then correction.",
-      "'SPQR' does not satisfy the specific condition. Data entry precedes discovery, checking the original register, then correction."
+      "'SPQR' does not satisfy the specific condition. Data entry precedes discovery, checking the original register, then correction.",
+      "'QSPR' does not satisfy the specific condition. Data entry precedes discovery, checking the original register, then correction."
     ],
-    "rationale": "A. Incorrect. 'QSPR' does not satisfy the specific condition. Data entry precedes discovery, checking the original register, then correction.\n\nB. Incorrect. 'RPSQ' does not satisfy the specific condition. Data entry precedes discovery, checking the original register, then correction.\n\nC. Correct. Data entry precedes discovery, checking the original register, then correction.\n\nD. Incorrect. 'SPQR' does not satisfy the specific condition. Data entry precedes discovery, checking the original register, then correction.",
+    "rationale": "A. Incorrect. 'RPSQ' does not satisfy the specific condition. Data entry precedes discovery, checking the original register, then correction.\n\nB. Correct. Data entry precedes discovery, checking the original register, then correction.\n\nC. Incorrect. 'SPQR' does not satisfy the specific condition. Data entry precedes discovery, checking the original register, then correction.\n\nD. Incorrect. 'QSPR' does not satisfy the specific condition. Data entry precedes discovery, checking the original register, then correction.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -743,19 +743,19 @@
     "difficulty": "easy",
     "text": "'The team labelled each file before storing it. Later, staff found records faster without adding any shelves.' What explains the improvement?",
     "options": [
-      "Larger storage space",
+      "Better organisation",
       "Fewer records received",
-      "New shelves",
-      "Better organisation"
+      "Larger storage space",
+      "New shelves"
     ],
-    "answer": 3,
+    "answer": 0,
     "optionRationales": [
-      "'Larger storage space' does not satisfy the specific condition. The labels improve retrieval and the passage explicitly says no shelves were added.",
+      "The labels improve retrieval and the passage explicitly says no shelves were added.",
       "'Fewer records received' does not satisfy the specific condition. The labels improve retrieval and the passage explicitly says no shelves were added.",
-      "'New shelves' does not satisfy the specific condition. The labels improve retrieval and the passage explicitly says no shelves were added.",
-      "The labels improve retrieval and the passage explicitly says no shelves were added."
+      "'Larger storage space' does not satisfy the specific condition. The labels improve retrieval and the passage explicitly says no shelves were added.",
+      "'New shelves' does not satisfy the specific condition. The labels improve retrieval and the passage explicitly says no shelves were added."
     ],
-    "rationale": "A. Incorrect. 'Larger storage space' does not satisfy the specific condition. The labels improve retrieval and the passage explicitly says no shelves were added.\n\nB. Incorrect. 'Fewer records received' does not satisfy the specific condition. The labels improve retrieval and the passage explicitly says no shelves were added.\n\nC. Incorrect. 'New shelves' does not satisfy the specific condition. The labels improve retrieval and the passage explicitly says no shelves were added.\n\nD. Correct. The labels improve retrieval and the passage explicitly says no shelves were added.",
+    "rationale": "A. Correct. The labels improve retrieval and the passage explicitly says no shelves were added.\n\nB. Incorrect. 'Fewer records received' does not satisfy the specific condition. The labels improve retrieval and the passage explicitly says no shelves were added.\n\nC. Incorrect. 'Larger storage space' does not satisfy the specific condition. The labels improve retrieval and the passage explicitly says no shelves were added.\n\nD. Incorrect. 'New shelves' does not satisfy the specific condition. The labels improve retrieval and the passage explicitly says no shelves were added.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -775,19 +775,19 @@
     "difficulty": "difficult",
     "text": "Choose the sentence in which both relative clauses modify the intended nouns: the afternoon of the incident and the officer who responded.",
     "options": [
-      "I remember the afternoon when the alarm first sounded and the officer who responded.",
       "I remember the afternoon which the alarm first sounded and the officer where responded.",
+      "I remember the afternoon whom the alarm first sounded and the officer which responded.",
       "I remember the afternoon who the alarm first sounded and the officer when responded.",
-      "I remember the afternoon whom the alarm first sounded and the officer which responded."
+      "I remember the afternoon when the alarm first sounded and the officer who responded."
     ],
-    "answer": 0,
+    "answer": 3,
     "optionRationales": [
-      "When modifies the time noun afternoon; who refers to the person performing responded.",
       "Which alone does not introduce the intended adverbial time clause here, and where does not refer to the person.",
+      "Whom does not modify a time noun, and which is not the ordinary human-subject relative pronoun.",
       "Who does not refer to afternoon, and when does not serve as the subject of responded.",
-      "Whom does not modify a time noun, and which is not the ordinary human-subject relative pronoun."
+      "When modifies the time noun afternoon; who refers to the person performing responded."
     ],
-    "rationale": "A. Correct. When modifies the time noun afternoon; who refers to the person performing responded.\n\nB. Incorrect. Which alone does not introduce the intended adverbial time clause here, and where does not refer to the person.\n\nC. Incorrect. Who does not refer to afternoon, and when does not serve as the subject of responded.\n\nD. Incorrect. Whom does not modify a time noun, and which is not the ordinary human-subject relative pronoun.",
+    "rationale": "A. Incorrect. Which alone does not introduce the intended adverbial time clause here, and where does not refer to the person.\n\nB. Incorrect. Whom does not modify a time noun, and which is not the ordinary human-subject relative pronoun.\n\nC. Incorrect. Who does not refer to afternoon, and when does not serve as the subject of responded.\n\nD. Correct. When modifies the time noun afternoon; who refers to the person performing responded.",
     "reviewed": false,
     "source": {
       "kind": "original",
