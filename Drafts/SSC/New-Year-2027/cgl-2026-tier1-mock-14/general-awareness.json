@@ -55,7 +55,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30; fact evidence: https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=9"
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30; fact evidence: https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=8 ; continued p9"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -503,7 +503,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30; fact evidence: https://www.ncert.nic.in/textbook/pdf/jesc109.pdf#page=26"
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30; fact evidence: https://www.ncert.nic.in/textbook/pdf/jesc109.pdf#page=15 ; see also p16"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -517,7 +517,7 @@
     "topicId": "physics-optics",
     "objective": "Recognise the symbol for a spherical mirror's curvature radius in relation to focal length",
     "difficulty": "easy",
-    "text": "For a spherical mirror of focal length 15 cm, what is the magnitude of its radius of curvature?",
+    "text": "For a spherical mirror of small aperture, using the paraxial approximation (rays close to the principal axis), the magnitude of the focal length is 15 cm. What is the magnitude of its radius of curvature?",
     "options": [
       "45 cm",
       "7.5 cm",
@@ -525,17 +525,17 @@
       "30 cm"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. 45 cm is three times the focal length.\n\nB. Incorrect. 7.5 cm is half the focal length.\n\nC. Incorrect. 15 cm is the focal length itself.\n\nD. Correct. Radius of curvature equals twice the focal length, so its magnitude is 30 cm.",
+    "rationale": "A. Incorrect. 45 cm is three times the focal length.\n\nB. Incorrect. 7.5 cm is half the focal length.\n\nC. Incorrect. 15 cm is the focal length itself.\n\nD. Correct. For a small-aperture spherical mirror in the paraxial approximation, R = 2f in magnitude. Thus R = 2 × 15 = 30 cm.",
     "optionRationales": [
       "45 cm is three times the focal length.",
       "7.5 cm is half the focal length.",
       "15 cm is the focal length itself.",
-      "Radius of curvature equals twice the focal length, so its magnitude is 30 cm."
+      "For a small-aperture spherical mirror in the paraxial approximation, R = 2f in magnitude. Thus R = 2 × 15 = 30 cm."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30; fact evidence: https://www.ncert.nic.in/textbook/pdf/jesc109.pdf#page=26"
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30; fact evidence: https://www.ncert.nic.in/textbook/pdf/jesc109.pdf#page=4"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -567,7 +567,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30; fact evidence: https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=9"
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30; fact evidence: https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=8 ; continued p9"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -741,7 +741,7 @@
     "topicId": "balance-of-payments",
     "objective": "Distinguish net primary income from net secondary income using a transaction scenario",
     "difficulty": "difficult",
-    "text": "A resident of India receives dividends from shares held in a foreign company. Separately, an overseas relative sends a gift of money without receiving anything in return. How are the two receipts classified in the current account?",
+    "text": "A resident of India receives dividends from shares held in a foreign company. Separately, a relative who is a non-resident sends a routine personal cash gift for everyday household expenses, with nothing in return and no capital-purpose condition. How are the two receipts classified in the current account?",
     "options": [
       "Both primary income",
       "Secondary income and primary income, respectively",
@@ -749,17 +749,17 @@
       "Both goods exports"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. A gift without a counterpart is a transfer, not investment income.\n\nB. Incorrect. This reverses the two classifications.\n\nC. Correct. Investment dividends are primary income; an unrequited current personal transfer is secondary income.\n\nD. Incorrect. Neither is a sale of goods.",
+    "rationale": "A. Incorrect. The current gift is a personal transfer, not investment income.\n\nB. Incorrect. This reverses the two classifications.\n\nC. Correct. Investment dividends are primary income; a routine, unrequited current personal transfer for ordinary household expenses is secondary income.\n\nD. Incorrect. Neither is a sale of goods.",
     "optionRationales": [
-      "A gift without a counterpart is a transfer, not investment income.",
+      "The current gift is a personal transfer, not investment income.",
       "This reverses the two classifications.",
-      "Investment dividends are primary income; an unrequited current personal transfer is secondary income.",
+      "Investment dividends are primary income; a routine, unrequited current personal transfer for ordinary household expenses is secondary income.",
       "Neither is a sale of goods."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30; fact evidence: https://rbi.org.in/scripts/PublicationsView.aspx?id=13013 ; https://dbieold.rbi.org.in/DBIE/doc/Comprehensive%20Guide%20for%20Monthly%20Bulletin.pdf#page=73"
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30; fact evidence: https://rbi.org.in/scripts/PublicationsView.aspx?id=13013 (paras 3.1, 4.54–4.57, 4.61) ; https://dbieold.rbi.org.in/DBIE/doc/Comprehensive%20Guide%20for%20Monthly%20Bulletin.pdf#page=73"
     },
     "examProfiles": [
       "cgl-2026-tier1"

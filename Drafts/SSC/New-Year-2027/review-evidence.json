@@ -99,7 +99,23 @@
       "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf",
       "https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf"
     ],
-    "remaining": "Complete independent exact review of all source claims and rationales, final Hindi approval after corrections, and six-level difficulty review. This is not an approval to index."
+    "remaining": "Complete independent exact review of all source claims and rationales, final Hindi approval after corrections, and six-level difficulty review. This is not an approval to index.",
+    "peerCorrection": {
+      "baseHead": "1b867fdf8299149c607518b797cfe2dcaae5f818",
+      "ids": [
+        "ssc:cgl-t1-m14-g03",
+        "ssc:cgl-t1-m14-g14",
+        "ssc:cgl-t1-m14-g04",
+        "ssc:cgl-t1-m14-g23",
+        "ssc:cgl-t1-m14-g22"
+      ],
+      "changes": "Explicit paraxial mirror condition and routine non-resident current transfer in both EN/HI; corrected primary NCERT page anchors per independent reviewer; RBI current/capital transfer paragraphs independently rechecked. Original imported source blob pins above remain baseline; revised GA files pinned below.",
+      "sha256": {
+        "ga": "de8cc31e516fa6c299cd87485df6af35d113b5522ffcfea9a9b621abf65838d1",
+        "hi": "d5bed9f7fa63a3c7b6cdd1bf3dd4119b0957f9473695508064595973f2c3700b"
+      },
+      "reviewStatus": "awaiting independent delta recheck; no activation"
+    }
   },
   "uniqueness": {
     "liveRecords": 2510,
