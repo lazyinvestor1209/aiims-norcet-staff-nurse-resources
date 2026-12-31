@@ -341,6 +341,7 @@
       "verified_at": "2026-12-31T00:45:59.901177+00:00"
     },
     "2026-12-31-1000": {
+      "creation_id": "17891546046533697",
       "kind": "carousel",
       "media_commit": "bfc45ac27722a23c7bc82931d77d0426fbf63503",
       "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-31-1000",
@@ -349,7 +350,7 @@
         "en-oneword-1"
       ],
       "source": "gemini",
-      "status": "reserved",
+      "status": "publishing",
       "topic_evidence": {
         "One-word substitution": [
           "https://cdn.testbook.com/1771253443352-SSC%20CGL%202024%20Tier-I%20Official%20Paper%20%28Held%20On%2013%20Sept%202024%20Shift%202%29%20English.pdf/1771253445.pdf",
