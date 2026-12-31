@@ -174,7 +174,15 @@ def check_fresh_home_inventory(browser, base):
         page=context.new_page()
         page.goto(base+"/index.html?exam=nursing",wait_until="domcontentloaded")
         page.locator("#daily-study .daily-progress-label").wait_for(state="visible",timeout=30000)
+        # The Home shell can render its lightweight progress indicator before
+        # the fallback inventory completes; require the actual precise result
+        # within a bounded interval, rather than assuming same-task hydration.
+        page.wait_for_function("studyInventory?.homeSummary!==true && !!studyInventory?.chapters?.length",timeout=30000)
+        page.locator("#daily-study [data-action-kind=quick]").wait_for(state="visible",timeout=30000)
         assert page.evaluate("studyInventory?.homeSummary!==true && !!studyInventory?.chapters?.length")
+        expected=sum(full["totals"][k] for k in ("mcq","mock","pyq","imported","embedded"))
+        assert int(page.locator("#mcq-total").text_content().replace(",",""))==expected
+        assert not page.locator("#workspace-startup").count()
     # Real inventory keys must still drive returning learner revision.
     record=next(r for c in full["chapters"] for r in c["records"] if r["scoreable"]>5 and r["category"]=="mcq")
     saved={"goal":50,"days":{},"outcomes":{},"banks":{record["path"]:{"questions":{record["questionKeys"][0]:{"right":False,"due":"2020-01-01"}},"total":record["scoreable"],"last":"2020-01-01"}}}
