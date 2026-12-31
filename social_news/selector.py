@@ -8,15 +8,19 @@ from urllib.parse import urlsplit
 IST = timezone(timedelta(hours=5, minutes=30))
 SCOPES = {
     "nursing": frozenset({"norcet", "staff_nurse", "nursing_officer", "state_nursing"}),
-    "exams": frozenset({"ssc", "rrb", "banking"}),
+    "exams": frozenset({"ssc", "rrb", "banking", "upsc", "police", "state_exam", "other_govt_exam"}),
 }
-KINDS = {"recruitment", "result", "admit_card", "exam_date", "answer_key", "correction"}
+KINDS = {"recruitment", "application_window", "result", "admit_card", "exam_date",
+         "answer_key", "correction", "exam_postponement", "exam_delay", "exam_cancellation"}
+DISRUPTIONS = frozenset({"exam_postponement", "exam_delay", "exam_cancellation"})
 # Registry of candidate authorities, NOT a crawler allowlist. Access and reproduction
 # are separate permission gates. No live source is enrolled by this PR.
 SOURCES = {
     "aiims": ({"www.aiimsexams.ac.in", "aiimsexams.ac.in"}, {"norcet", "nursing_officer"}),
-    "dsssb": ({"dsssb.delhi.gov.in"}, {"nursing_officer", "staff_nurse", "state_nursing"}),
-    "hprca": ({"hprca.hp.gov.in"}, {"state_nursing", "staff_nurse"}),
+    "dsssb": ({"dsssb.delhi.gov.in"}, {"nursing_officer", "staff_nurse", "state_nursing", "state_exam"}),
+    "hprca": ({"hprca.hp.gov.in"}, {"state_nursing", "staff_nurse", "state_exam"}),
+    "hppsc": ({"hppsc.hp.gov.in", "www.hppsc.hp.gov.in"}, {"state_exam", "police", "state_nursing"}),
+    "upsc": ({"upsc.gov.in", "www.upsc.gov.in", "cms.upsc.gov.in"}, {"upsc", "police", "other_govt_exam"}),
     "ssc": ({"ssc.gov.in"}, {"ssc"}),
     "rrb": ({"rrb.indianrailways.gov.in"}, {"rrb"}),
     "ibps": ({"www.ibps.in", "ibps.in"}, {"banking"}),
@@ -27,16 +31,20 @@ HEX = re.compile(r"^[0-9a-f]{64}$")
 ID = re.compile(r"^[A-Za-z0-9][A-Za-z0-9 ._:/()-]{0,100}$")
 FACTS = {
     "vacancies", "application_start", "application_deadline", "exam_date",
-    "released_on", "objection_deadline", "corrected_notice_id"
+    "released_on", "objection_deadline", "corrected_notice_id", "affected_exam_date"
 }
 DATE_FIELDS = FACTS - {"vacancies", "corrected_notice_id"}
 REQUIRED = {
     "recruitment": {"vacancies", "application_start", "application_deadline"},
+    "application_window": {"application_start", "application_deadline"},
     "result": {"released_on"}, "admit_card": {"released_on"},
     "exam_date": {"exam_date"}, "answer_key": {"released_on"},
     "correction": {"corrected_notice_id"},
+    "exam_postponement": {"affected_exam_date"},
+    "exam_delay": {"affected_exam_date"},
+    "exam_cancellation": {"affected_exam_date"},
 }
-FIELDS = {"source", "notice_id", "exam", "subject", "kind", "issued_on",
+FIELDS = {"source", "notice_id", "exam", "subject", "kind", "issued_on", "issued_at",
           "verified_at", "official_url", "facts", "evidence", "review_receipt"}
 
 def _digest(obj):
@@ -84,8 +92,12 @@ def _validate(p, account, now, approved):
         raise ValueError("private candidate page")
     issued = _date(p["issued_on"])
     verified = _instant(p["verified_at"])
-    if (not 0 <= (now.date() - issued).days <= 2 or verified > now
-            or now - verified > timedelta(hours=12) or verified.astimezone(IST).date() < issued):
+    # Exact timestamp only if the issuer supplies it. For date-only notices,
+    # assume the earliest possible issue time to avoid replaying >48h backlog.
+    issue_time = (datetime.combine(issued, datetime.min.time(), IST)
+                  if p["issued_at"] is None else _instant(p["issued_at"]).astimezone(IST))
+    if (issue_time.date() != issued or not timedelta(0) <= now - issue_time <= timedelta(hours=48)
+            or verified > now or now - verified > timedelta(hours=12) or verified < issue_time):
         raise ValueError("stale/future notice or review")
     facts = p["facts"]
     if not isinstance(facts, dict) or not REQUIRED[p["kind"]].issubset(facts) or set(facts) - FACTS:
@@ -110,7 +122,10 @@ def _validate(p, account, now, approved):
     if p["kind"] == "correction" and set(facts) == {"corrected_notice_id"}:
         raise ValueError("no material correction")
     evidence = p["evidence"]
-    if not isinstance(evidence, dict) or set(evidence) != set(facts)|{"notice_id", "subject", "kind", "issued_on", "exam"}:
+    required_evidence = set(facts)|{"notice_id", "subject", "kind", "issued_on", "exam"}
+    if p["issued_at"] is not None:
+        required_evidence.add("issued_at")
+    if not isinstance(evidence, dict) or set(evidence) != required_evidence:
         raise ValueError("incomplete source evidence")
     for entry in evidence.values():
         if (not isinstance(entry, dict) or set(entry) != {"locator", "sha256"}
@@ -131,7 +146,7 @@ def _select(account, scheduled_at, now, packets, receipts, approved):
     slot = nominal_slot(account, scheduled_at)
     now = now.astimezone(IST)
     nominal = scheduled_at.astimezone(IST)
-    if nominal.hour not in (6, 16) or not nominal <= now <= nominal + timedelta(minutes=30):
+    if nominal.hour not in (6, 16, 20) or not nominal <= now <= nominal + timedelta(minutes=30):
         return None
     # All receipts, not merely current-day history, must include earlier/manual news.
     # An incomplete/malformed ledger is not a reason to bypass deduplication.
@@ -146,8 +161,8 @@ def _select(account, scheduled_at, now, packets, receipts, approved):
                     or not re.fullmatch(r"(nursing|exams):\d{4}-\d{2}-\d{2}:(06|16|10|20)", r["slot"])):
                 return None
             _date(r["slot"].split(":")[1])
-            if r["slot"].rsplit(":", 1)[0] == slot.rsplit(":", 1)[0]:
-                return None  # maximum one replacement per account/day
+            if r["slot"] == slot:
+                return None  # same slot may never be selected twice
             seen.add(r["identity"])
             seen_fp.add(r["fingerprint"])
         except (TypeError, KeyError, ValueError, AttributeError):
@@ -170,7 +185,10 @@ def _select(account, scheduled_at, now, packets, receipts, approved):
         deadlines = [_date(p["facts"][k]) for k in ("application_deadline", "objection_deadline", "exam_date")
                      if k in p["facts"]]
         urgent = any(now.date() <= d <= now.date() + timedelta(days=2) for d in deadlines)
-        return (not urgent, -_date(p["issued_on"]).toordinal(), identity(p))
+        # Exam disruption is inherently actionable; never fabricate urgency.
+        disrupts = p["kind"] in DISRUPTIONS
+        family = 0 if p["exam"] in {"ssc", "rrb", "norcet", "staff_nurse", "nursing_officer"} else 1
+        return (not disrupts, not urgent, family, -_date(p["issued_on"]).toordinal(), identity(p))
     candidates = [p for k, p in valid.items() if k not in conflicts]
     return min(candidates, key=rank) if candidates else None
 
