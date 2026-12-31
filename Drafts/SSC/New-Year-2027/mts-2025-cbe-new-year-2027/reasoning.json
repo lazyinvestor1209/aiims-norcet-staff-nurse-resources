@@ -163,23 +163,23 @@
     "id": "ssc:mts-2025-ny2027-r06",
     "chapterId": "reasoning-logical",
     "topicId": "arrangement",
-    "objective": "Infer final relative ordering after relocating two people",
-    "difficulty": "medium",
-    "text": "Four people A, B, C, D stand in that order left to right. B moves after D; C then moves before A. What is final order?",
+    "objective": "Solve six-person single-row placement with exclusion",
+    "difficulty": "difficult",
+    "text": "Six people A, B, C, D, E and F stand in a row facing north. A is second from left, F is immediately right of A, E is at the right end, B is immediately left of E, and C is not at the left end. Who is fourth from left?",
     "options": [
-      "A C D B",
-      "C B A D",
-      "C A D B",
-      "B A C D"
+      "A",
+      "F",
+      "C",
+      "D"
     ],
     "answer": 2,
     "optionRationales": [
-      "A C D B does not match the derived C A D B. First change gives A C D B; then C moves before A giving C A D B.",
-      "C B A D does not match the derived C A D B. First change gives A C D B; then C moves before A giving C A D B.",
-      "First change gives A C D B; then C moves before A giving C A D B.",
-      "B A C D does not match the derived C A D B. First change gives A C D B; then C moves before A giving C A D B."
+      "A is inconsistent with the calculation or rule: Positions 2=A, 3=F, 6=E and 5=B. C cannot be at position 1, so C=4 and D=1.",
+      "F is inconsistent with the calculation or rule: Positions 2=A, 3=F, 6=E and 5=B. C cannot be at position 1, so C=4 and D=1.",
+      "Positions 2=A, 3=F, 6=E and 5=B. C cannot be at position 1, so C=4 and D=1.",
+      "D is inconsistent with the calculation or rule: Positions 2=A, 3=F, 6=E and 5=B. C cannot be at position 1, so C=4 and D=1."
     ],
-    "rationale": "A. Incorrect. A C D B does not match the derived C A D B. First change gives A C D B; then C moves before A giving C A D B.\n\nB. Incorrect. C B A D does not match the derived C A D B. First change gives A C D B; then C moves before A giving C A D B.\n\nC. Correct. First change gives A C D B; then C moves before A giving C A D B.\n\nD. Incorrect. B A C D does not match the derived C A D B. First change gives A C D B; then C moves before A giving C A D B.",
+    "rationale": "A. Incorrect. A is inconsistent with the calculation or rule: Positions 2=A, 3=F, 6=E and 5=B. C cannot be at position 1, so C=4 and D=1.\n\nB. Incorrect. F is inconsistent with the calculation or rule: Positions 2=A, 3=F, 6=E and 5=B. C cannot be at position 1, so C=4 and D=1.\n\nC. Correct. Positions 2=A, 3=F, 6=E and 5=B. C cannot be at position 1, so C=4 and D=1.\n\nD. Incorrect. D is inconsistent with the calculation or rule: Positions 2=A, 3=F, 6=E and 5=B. C cannot be at position 1, so C=4 and D=1.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -419,23 +419,23 @@
     "id": "ssc:mts-2025-ny2027-r14",
     "chapterId": "reasoning-logical",
     "topicId": "venn",
-    "objective": "Compute number outside two overlapping categories",
-    "difficulty": "medium",
-    "text": "Of 42 participants, 23 play chess, 17 play carrom and 8 play both. How many play neither?",
+    "objective": "Solve three-set inclusion-exclusion with all-three overlap",
+    "difficulty": "difficult",
+    "text": "Of 50 candidates, 24 know Hindi, 22 know English and 17 know Punjabi. Exactly 10 know Hindi and English, 7 Hindi and Punjabi, 5 English and Punjabi; these pair counts include 3 who know all three. How many know none?",
     "options": [
-      "8",
-      "12",
-      "10",
-      "18"
+      "5",
+      "7",
+      "6",
+      "9"
     ],
     "answer": 2,
     "optionRationales": [
-      "8 does not match the derived 10. At least one=23+17−8=32; neither=42−32=10.",
-      "12 does not match the derived 10. At least one=23+17−8=32; neither=42−32=10.",
-      "At least one=23+17−8=32; neither=42−32=10.",
-      "18 does not match the derived 10. At least one=23+17−8=32; neither=42−32=10."
+      "5 is inconsistent with the calculation or rule: Use inclusion-exclusion: union =24+22+17−10−7−5+3=44. None =50−44=6.",
+      "7 is inconsistent with the calculation or rule: Use inclusion-exclusion: union =24+22+17−10−7−5+3=44. None =50−44=6.",
+      "Use inclusion-exclusion: union =24+22+17−10−7−5+3=44. None =50−44=6.",
+      "9 is inconsistent with the calculation or rule: Use inclusion-exclusion: union =24+22+17−10−7−5+3=44. None =50−44=6."
     ],
-    "rationale": "A. Incorrect. 8 does not match the derived 10. At least one=23+17−8=32; neither=42−32=10.\n\nB. Incorrect. 12 does not match the derived 10. At least one=23+17−8=32; neither=42−32=10.\n\nC. Correct. At least one=23+17−8=32; neither=42−32=10.\n\nD. Incorrect. 18 does not match the derived 10. At least one=23+17−8=32; neither=42−32=10.",
+    "rationale": "A. Incorrect. 5 is inconsistent with the calculation or rule: Use inclusion-exclusion: union =24+22+17−10−7−5+3=44. None =50−44=6.\n\nB. Incorrect. 7 is inconsistent with the calculation or rule: Use inclusion-exclusion: union =24+22+17−10−7−5+3=44. None =50−44=6.\n\nC. Correct. Use inclusion-exclusion: union =24+22+17−10−7−5+3=44. None =50−44=6.\n\nD. Incorrect. 9 is inconsistent with the calculation or rule: Use inclusion-exclusion: union =24+22+17−10−7−5+3=44. None =50−44=6.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -579,23 +579,23 @@
     "id": "ssc:mts-2025-ny2027-r19",
     "chapterId": "reasoning-logical",
     "topicId": "address-matching",
-    "objective": "Identify exact string with digit transposition distractors",
-    "difficulty": "easy",
-    "text": "Select the exact match: BL-5078-QP-31.",
+    "objective": "Reverse two-stage modulo digit cipher",
+    "difficulty": "difficult",
+    "text": "A machine encodes each digit by adding 3 modulo 10, then reverses the entire four-digit code. What input produced code 7042?",
     "options": [
-      "BL-5087-QP-31",
-      "BL-5078-PQ-31",
-      "BL-5078-QP-13",
-      "BL-5078-QP-31"
+      "1497",
+      "9147",
+      "9163",
+      "9174"
     ],
     "answer": 3,
     "optionRationales": [
-      "BL-5087-QP-31 does not match the derived BL-5078-QP-31. Only the exact sequence matches all letters and digits; alternatives transpose a pair.",
-      "BL-5078-PQ-31 does not match the derived BL-5078-QP-31. Only the exact sequence matches all letters and digits; alternatives transpose a pair.",
-      "BL-5078-QP-13 does not match the derived BL-5078-QP-31. Only the exact sequence matches all letters and digits; alternatives transpose a pair.",
-      "Only the exact sequence matches all letters and digits; alternatives transpose a pair."
+      "1497 is inconsistent with the calculation or rule: Reverse 7042 to get 2407, then subtract 3 modulo 10 digit by digit: 2→9, 4→1, 0→7, 7→4. Input 9174.",
+      "9147 is inconsistent with the calculation or rule: Reverse 7042 to get 2407, then subtract 3 modulo 10 digit by digit: 2→9, 4→1, 0→7, 7→4. Input 9174.",
+      "9163 is inconsistent with the calculation or rule: Reverse 7042 to get 2407, then subtract 3 modulo 10 digit by digit: 2→9, 4→1, 0→7, 7→4. Input 9174.",
+      "Reverse 7042 to get 2407, then subtract 3 modulo 10 digit by digit: 2→9, 4→1, 0→7, 7→4. Input 9174."
     ],
-    "rationale": "A. Incorrect. BL-5087-QP-31 does not match the derived BL-5078-QP-31. Only the exact sequence matches all letters and digits; alternatives transpose a pair.\n\nB. Incorrect. BL-5078-PQ-31 does not match the derived BL-5078-QP-31. Only the exact sequence matches all letters and digits; alternatives transpose a pair.\n\nC. Incorrect. BL-5078-QP-13 does not match the derived BL-5078-QP-31. Only the exact sequence matches all letters and digits; alternatives transpose a pair.\n\nD. Correct. Only the exact sequence matches all letters and digits; alternatives transpose a pair.",
+    "rationale": "A. Incorrect. 1497 is inconsistent with the calculation or rule: Reverse 7042 to get 2407, then subtract 3 modulo 10 digit by digit: 2→9, 4→1, 0→7, 7→4. Input 9174.\n\nB. Incorrect. 9147 is inconsistent with the calculation or rule: Reverse 7042 to get 2407, then subtract 3 modulo 10 digit by digit: 2→9, 4→1, 0→7, 7→4. Input 9174.\n\nC. Incorrect. 9163 is inconsistent with the calculation or rule: Reverse 7042 to get 2407, then subtract 3 modulo 10 digit by digit: 2→9, 4→1, 0→7, 7→4. Input 9174.\n\nD. Correct. Reverse 7042 to get 2407, then subtract 3 modulo 10 digit by digit: 2→9, 4→1, 0→7, 7→4. Input 9174.",
     "reviewed": false,
     "source": {
       "kind": "original",
