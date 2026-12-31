@@ -255,8 +255,12 @@ assert.equal(videoCreatorLabel({id:"hTBOsskvCSc"}),"Nursing Wallah");assert.equa
  answered=true;controls.search.value='Chapter 12';vm.runInContext('draw()',context);
  assert.equal(reads,2);assert.equal(completionReads,2);assert.equal(descendants(controls.chapters,'folder-progress-status')[0].textContent,'Completed · 100%');assert.equal(descendants(controls.chapters,'chapter-card-progress')[0].children[1].value,100);
  controls.search.value='no-match';vm.runInContext('draw()',context);assert.equal(reads,2);assert.equal(completionReads,2);
+ // A group filter is also a new synchronous draw; all matching cards reuse one snapshot.
+ controls.search.value='';controls['group-filter'].value='General';vm.runInContext('draw()',context);
+ assert.equal(reads,3);assert.equal(completionReads,3);
+ assert.equal(descendants(controls.chapters,'chapter-card-progress').length,36);
  // Existing standalone callers still perform a fresh initial snapshot when not passed one.
  vm.runInContext("chapterCardProgress('X0'); addInventoryCount(node('a'),'Chapters/X0/MCQs/',{compact:true})",context);
- assert.equal(reads,4);assert.equal(completionReads,4);
+ assert.equal(reads,5);assert.equal(completionReads,5);
  console.log('Library initial and filtered draws share one fresh progress read each; direct callers preserve default reads.');
 }
