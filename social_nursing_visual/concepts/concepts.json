@@ -1,0 +1,592 @@
+{
+  "status": "held-offline-theory-motion-pilot",
+  "version": 1,
+  "target_slot": "existing 20:00 IST concept Reel",
+  "speech": {
+    "model": "gemini-3.8-flash-lite-tts",
+    "voice": "Kore",
+    "language": "hi",
+    "calls": 1,
+    "tempo": 1,
+    "goal_seconds": [
+      50,
+      60
+    ],
+    "preview_seconds": 55,
+    "hold_seconds": 2
+  },
+  "notes": "Theory only. Hindi spoken with familiar English medical terms; the English labels and memory cue remain visible. Educational schematic animation, no clinical decision support. All timing is a silent demonstration estimate, not evidence of actual TTS speech duration.",
+  "records": [
+    {
+      "id": "nursing-motion-heart-conduction-v1",
+      "canonical_lesson_id": "reel-concept-heart-conduction-v1",
+      "title": "Electrical pathway of the heart",
+      "title_lines": [
+        "Heart conduction",
+        "Electrical pathway"
+      ],
+      "subject": "Cardiovascular System",
+      "difficulty": "Medium",
+      "sources": [
+        {
+          "url": "https://www.nhlbi.nih.gov/health/heart/heart-beats",
+          "locator": "Electrical activity",
+          "supports": "SA node in right atrium starts signals, atrial contraction, AV nodal delay allows ventricle filling, ventricular contraction and relaxation/restart."
+        },
+        {
+          "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/heart/physiology.html",
+          "locator": "Conduction system and Cardiac Cycle",
+          "supports": "SA pacemaker, AV node, AV bundle, bundle branches and conduction fibres; systole and diastole."
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK594493/",
+          "locator": "Nursing Advanced Skills, Chapter 7, Conduction System",
+          "supports": "His bundle in septum routes impulse to right and left branches and ventricular Purkinje fibres."
+        }
+      ],
+      "memory_cue": "SA → AV → His → branches → Purkinje",
+      "steps": [
+        {
+          "heading": "SA node starts the signal",
+          "caption": [
+            "The natural pacemaker sits in",
+            "the right atrium."
+          ],
+          "hi": "Right atrium में मौजूद SA node दिल की धड़कन का electrical signal शुरू करता है। इसे natural pacemaker कहते हैं।",
+          "scene": "heart",
+          "mode": "pulse",
+          "routes": [
+            [
+              [
+                253,
+                177
+              ]
+            ]
+          ]
+        },
+        {
+          "heading": "Signal spreads across atria",
+          "caption": [
+            "Atria contract and move blood",
+            "into the ventricles."
+          ],
+          "hi": "Signal दोनों atria में फैलता है। Atria सिकुड़कर blood को नीचे ventricles में भेजते हैं। Signal AV node तक पहुंचता है।",
+          "scene": "heart",
+          "mode": "flow",
+          "routes": [
+            [
+              [
+                253,
+                177
+              ],
+              [
+                285,
+                214
+              ],
+              [
+                365,
+                253
+              ],
+              [
+                399,
+                315
+              ]
+            ],
+            [
+              [
+                253,
+                177
+              ],
+              [
+                355,
+                184
+              ],
+              [
+                457,
+                211
+              ],
+              [
+                546,
+                235
+              ]
+            ]
+          ]
+        },
+        {
+          "heading": "AV node briefly delays signal",
+          "caption": [
+            "The delay allows ventricular filling",
+            "before ventricular contraction."
+          ],
+          "hi": "AV node signal को थोड़ी देर धीमा करता है। इससे ventricles को blood से भरने का समय मिलता है।",
+          "scene": "heart",
+          "mode": "pulse",
+          "routes": [
+            [
+              [
+                399,
+                315
+              ]
+            ]
+          ]
+        },
+        {
+          "heading": "His bundle and branches",
+          "caption": [
+            "His bundle divides into right/left",
+            "branches and Purkinje fibres."
+          ],
+          "hi": "Signal Bundle of His से right और left bundle branches में जाता है। Purkinje fibres इसे ventricles की muscles तक पहुंचाते हैं।",
+          "scene": "heart",
+          "mode": "flow",
+          "routes": [
+            [
+              [
+                399,
+                315
+              ],
+              [
+                399,
+                381
+              ],
+              [
+                399,
+                432
+              ],
+              [
+                345,
+                497
+              ],
+              [
+                275,
+                545
+              ],
+              [
+                230,
+                485
+              ]
+            ],
+            [
+              [
+                399,
+                315
+              ],
+              [
+                399,
+                381
+              ],
+              [
+                399,
+                432
+              ],
+              [
+                458,
+                497
+              ],
+              [
+                530,
+                545
+              ],
+              [
+                578,
+                485
+              ]
+            ]
+          ]
+        },
+        {
+          "heading": "Ventricles contract, then relax",
+          "caption": [
+            "Systole: contraction. Diastole: relaxation.",
+            "The sequence begins again."
+          ],
+          "hi": "Systole में ventricles सिकुड़कर blood बाहर भेजते हैं, Diastole में relax होते हैं। अगली धड़कन SA node से शुरू होती है। क्रम याद रखें, SA, AV, His, branches, Purkinje।",
+          "scene": "heart",
+          "mode": "pulse",
+          "routes": [
+            [
+              [
+                285,
+                470
+              ]
+            ],
+            [
+              [
+                516,
+                476
+              ]
+            ]
+          ]
+        }
+      ],
+      "scene_sha256": {
+        "heart": "fa890305250f2116d41e1083405d7c4d5ec4b7f1a52f72224125c0f594dd5fd0"
+      },
+      "record_sha256": "e322444df3ae5be35073b494bb73ee57784d30751264eed169d8e5d7a504b0d0"
+    },
+    {
+      "id": "nursing-motion-nephron-filtration-v1",
+      "canonical_lesson_id": "concept-nephron-v1",
+      "title": "Nephron: filtration and reabsorption",
+      "title_lines": [
+        "Nephron",
+        "How urine forms"
+      ],
+      "subject": "Renal System",
+      "difficulty": "Medium",
+      "sources": [
+        {
+          "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work",
+          "locator": "How do my kidneys work? The glomerulus filters your blood; The tubule returns needed substances",
+          "supports": "Glomerulus filters fluid, small molecules and waste; blood cells/larger proteins normally stay; tubule reabsorbs needed water/minerals/nutrients and helps remove excess acid; remaining fluid/waste becomes urine."
+        },
+        {
+          "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-tract-how-it-works",
+          "locator": "Urinary tract drainage",
+          "supports": "Urine moves through the ureters to the bladder."
+        }
+      ],
+      "memory_cue": "Glomerulus = filter • Tubule = return + remove",
+      "steps": [
+        {
+          "heading": "The nephron is the working unit",
+          "caption": [
+            "Each nephron contains a filter",
+            "and a long tubular passage."
+          ],
+          "hi": "Kidney की working unit Nephron है। इसमें Glomerulus नाम का filter और Tubule होती है। दोनों urine बनाने में मदद करते हैं।",
+          "scene": "nephron",
+          "mode": "flow",
+          "routes": [
+            [
+              [
+                52,
+                152
+              ],
+              [
+                111,
+                152
+              ],
+              [
+                145,
+                180
+              ],
+              [
+                177,
+                190
+              ]
+            ]
+          ]
+        },
+        {
+          "heading": "Filtration in the glomerulus",
+          "caption": [
+            "Small molecules enter the tubule;",
+            "blood cells and large proteins stay."
+          ],
+          "hi": "Glomerulus से पानी, छोटे पदार्थ और waste filter होकर tubule में जाते हैं। Blood cells और बड़े proteins आमतौर पर blood में रहते हैं।",
+          "scene": "nephron",
+          "mode": "flow",
+          "routes": [
+            [
+              [
+                190,
+                202
+              ],
+              [
+                245,
+                222
+              ],
+              [
+                297,
+                251
+              ],
+              [
+                350,
+                255
+              ]
+            ]
+          ]
+        },
+        {
+          "heading": "Reabsorption returns what is needed",
+          "caption": [
+            "Water, minerals and nutrients",
+            "move back towards blood."
+          ],
+          "hi": "Tubule के पास blood vessels शरीर को जरूरी पानी, minerals और nutrients वापस लेती हैं। इसे reabsorption कहते हैं।",
+          "scene": "nephron",
+          "mode": "flow",
+          "routes": [
+            [
+              [
+                424,
+                348
+              ],
+              [
+                474,
+                348
+              ],
+              [
+                508,
+                348
+              ]
+            ]
+          ]
+        },
+        {
+          "heading": "Additional waste is removed",
+          "caption": [
+            "Tubular processes also help",
+            "remove excess acid and waste."
+          ],
+          "hi": "Tubule blood से अतिरिक्त waste और acid हटाने में भी मदद करती है। इसलिए filtration अकेला पूरा काम नहीं है।",
+          "scene": "nephron",
+          "mode": "flow",
+          "routes": [
+            [
+              [
+                508,
+                406
+              ],
+              [
+                554,
+                406
+              ],
+              [
+                590,
+                406
+              ]
+            ]
+          ]
+        },
+        {
+          "heading": "The remaining fluid becomes urine",
+          "caption": [
+            "Remaining fluid and waste leave",
+            "the kidney as urine."
+          ],
+          "hi": "बचा पानी और waste urine बनते हैं। Urine, ureter से bladder तक जाता है। याद रखें, Glomerulus filter करता है, Tubule वापस लेने और waste हटाने में मदद करती है।",
+          "scene": "nephron",
+          "mode": "flow",
+          "routes": [
+            [
+              [
+                590,
+                406
+              ],
+              [
+                590,
+                285
+              ],
+              [
+                641,
+                265
+              ],
+              [
+                676,
+                265
+              ],
+              [
+                676,
+                390
+              ],
+              [
+                676,
+                535
+              ]
+            ]
+          ]
+        }
+      ],
+      "scene_sha256": {
+        "nephron": "a0adb7229ee64ec09d9b9daacc0865d7b59239c9b6eeca88496139a39aa42ca8"
+      },
+      "record_sha256": "a05560f700468d65a8eafefc86b871c18a7c53b1de62b9b3a7c5b066d2efe52e"
+    },
+    {
+      "id": "nursing-motion-pressure-prevention-v1",
+      "canonical_lesson_id": "concept-pressure-injury-prevention-plan-v1",
+      "title": "Pressure injury prevention",
+      "title_lines": [
+        "Pressure injury",
+        "Prevention principles"
+      ],
+      "subject": "Nursing Foundations",
+      "difficulty": "Medium",
+      "sources": [
+        {
+          "url": "https://medlineplus.gov/pressuresores.html",
+          "locator": "Pressure sores overview",
+          "supports": "Prolonged pressure damages skin over bony areas; limited mobility elevates risk; heels and hips are frequent pressure sites."
+        },
+        {
+          "url": "https://www.internationalguideline.com/repositioning",
+          "locator": "Good practice statements R1, R2, R4, R5, R6",
+          "supports": "Redistribute pressure and offload points; repositioning is individualized; support surfaces do not replace repositioning; monitor skin and revise plan."
+        },
+        {
+          "url": "https://www.internationalguideline.com/heels",
+          "locator": "H1 general consideration and implementation",
+          "supports": "Heels of at-risk individuals should be offloaded, using individualized assessment and appropriate support."
+        },
+        {
+          "url": "https://www.internationalguideline.com/assessment",
+          "locator": "Skin and Tissue Assessment",
+          "supports": "Clinical assessment, monitoring and escalation when findings are concerning."
+        }
+      ],
+      "memory_cue": "Check skin • Redistribute pressure • Reassess plan",
+      "steps": [
+        {
+          "heading": "Why pressure injuries happen",
+          "caption": [
+            "Prolonged pressure against tissue",
+            "over bone can cause damage."
+          ],
+          "hi": "लंबे समय तक bed या chair के दबाव से skin और अंदर के tissue को नुकसान हो सकता है।",
+          "scene": "pressure1",
+          "mode": "flow",
+          "routes": [
+            [
+              [
+                400,
+                80
+              ],
+              [
+                400,
+                160
+              ],
+              [
+                400,
+                230
+              ]
+            ]
+          ]
+        },
+        {
+          "heading": "Recognize higher-risk sites",
+          "caption": [
+            "Limited mobility raises risk.",
+            "Pay attention to sacrum and heels."
+          ],
+          "hi": "जो patient खुद position नहीं बदल पाता, उसका risk बढ़ता है। Sacrum और heels जैसी हड्डी के ऊपर वाली जगहों पर ध्यान दें।",
+          "scene": "pressure2",
+          "mode": "pulse",
+          "routes": [
+            [
+              [
+                400,
+                386
+              ]
+            ],
+            [
+              [
+                332,
+                565
+              ]
+            ],
+            [
+              [
+                472,
+                565
+              ]
+            ]
+          ]
+        },
+        {
+          "heading": "Redistribute pressure",
+          "caption": [
+            "Use an individualized care plan.",
+            "Support surfaces cannot replace repositioning."
+          ],
+          "hi": "Care team patient की हालत के अनुसार repositioning plan बनाती है। खास mattress मदद करता है, लेकिन position बदलने की जरूरत खत्म नहीं करता।",
+          "scene": "pressure3",
+          "mode": "pulse",
+          "routes": [
+            [
+              [
+                210,
+                352
+              ]
+            ],
+            [
+              [
+                540,
+                352
+              ]
+            ],
+            [
+              [
+                586,
+                352
+              ]
+            ],
+            [
+              [
+                632,
+                352
+              ]
+            ]
+          ]
+        },
+        {
+          "heading": "Offload vulnerable heels",
+          "caption": [
+            "Protect heels using assessed",
+            "support and clinical care plan."
+          ],
+          "hi": "Risk वाले patient में heels पर दबाव कम करना जरूरी है। Heel offloading के लिए सही support, assessment और care plan के अनुसार चुनें।",
+          "scene": "pressure4",
+          "mode": "pulse",
+          "routes": [
+            [
+              [
+                614,
+                351
+              ]
+            ]
+          ]
+        },
+        {
+          "heading": "Check skin and reassess",
+          "caption": [
+            "Monitor skin and report changes.",
+            "Adapt the prevention plan."
+          ],
+          "hi": "Skin में कोई नया बदलाव या चिंता हो तो care team को बताएं। याद रखें, skin check, pressure कम करना और जरूरत के अनुसार plan बदलना।",
+          "scene": "pressure5",
+          "mode": "flow",
+          "routes": [
+            [
+              [
+                225,
+                240
+              ],
+              [
+                275,
+                265
+              ],
+              [
+                325,
+                288
+              ],
+              [
+                375,
+                320
+              ]
+            ]
+          ]
+        }
+      ],
+      "scene_sha256": {
+        "pressure1": "e5bed47236ce5c2347c1998b1a46a6da04348bab40b65f66ee982f06de826d41",
+        "pressure2": "51203d87ac9293ca8dae822ab6fe9b1735034c179fc35736b0f708528203cfc3",
+        "pressure3": "e6ef17cc549f62906a4f67f071ec426bb6be21b90003b84a50ca0c6a8ee1a80d",
+        "pressure4": "eb338e8a61a39fc750af217fb11f63ae8447f61a8c230993e10b3c6ea263e3be",
+        "pressure5": "03c7d15da9ac69ac5c7a21df3d52b19e59c1c2e923d757768d0bb5bba3b0cfa8"
+      },
+      "record_sha256": "8372c6671d6635cf1a487b69abe3d21e2484a35f2222218f0be3dc9bf4e705ff"
+    }
+  ]
+}
