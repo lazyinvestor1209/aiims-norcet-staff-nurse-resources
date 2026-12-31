@@ -7,19 +7,19 @@
     "difficulty": "difficult",
     "text": "Choose the sentence with correct agreement in both clauses.",
     "options": [
+      "Neither of the two boxes contains the files, and the list is missing.",
       "Neither of the two boxes contain the files, and the list are missing.",
-      "Neither of the two boxes contains the files, and the list are missing.",
       "Neither of the two boxes contain the files, and the list is missing.",
-      "Neither of the two boxes contains the files, and the list is missing."
+      "Neither of the two boxes contains the files, and the list are missing."
     ],
-    "answer": 3,
+    "answer": 0,
     "optionRationales": [
+      "Both singular subjects take singular verbs: neither of the boxes contains, and the list is.",
       "Both verbs are wrong: formal neither needs contains, and singular list needs is.",
-      "Contains is right, but list must take is, not are.",
       "List is right, but formal neither must take contains.",
-      "Both singular subjects take singular verbs: neither of the boxes contains, and the list is."
+      "Contains is right, but list must take is, not are."
     ],
-    "rationale": "A. Incorrect. Both verbs are wrong: formal neither needs contains, and singular list needs is.\n\nB. Incorrect. Contains is right, but list must take is, not are.\n\nC. Incorrect. List is right, but formal neither must take contains.\n\nD. Correct. Both singular subjects take singular verbs: neither of the boxes contains, and the list is.",
+    "rationale": "A. Correct. Both singular subjects take singular verbs: neither of the boxes contains, and the list is.\n\nB. Incorrect. Both verbs are wrong: formal neither needs contains, and singular list needs is.\n\nC. Incorrect. List is right, but formal neither must take contains.\n\nD. Incorrect. Contains is right, but list must take is, not are.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -39,19 +39,19 @@
     "difficulty": "easy",
     "text": "Choose the correct indefinite article: She works at ___ university near the station.",
     "options": [
-      "a",
-      "an",
       "the one",
-      "no"
+      "an",
+      "no",
+      "a"
     ],
-    "answer": 0,
+    "answer": 3,
     "optionRationales": [
-      "In a first, nonspecific mention, 'a' precedes the consonant /y/ sound of university.",
-      "'an' does not satisfy the specific condition. In a first, nonspecific mention, 'a' precedes the consonant /y/ sound of university.",
       "'the one' does not satisfy the specific condition. In a first, nonspecific mention, 'a' precedes the consonant /y/ sound of university.",
-      "'no' does not satisfy the specific condition. In a first, nonspecific mention, 'a' precedes the consonant /y/ sound of university."
+      "'an' does not satisfy the specific condition. In a first, nonspecific mention, 'a' precedes the consonant /y/ sound of university.",
+      "'no' does not satisfy the specific condition. In a first, nonspecific mention, 'a' precedes the consonant /y/ sound of university.",
+      "In a first, nonspecific mention, 'a' precedes the consonant /y/ sound of university."
     ],
-    "rationale": "A. Correct. In a first, nonspecific mention, 'a' precedes the consonant /y/ sound of university.\n\nB. Incorrect. 'an' does not satisfy the specific condition. In a first, nonspecific mention, 'a' precedes the consonant /y/ sound of university.\n\nC. Incorrect. 'the one' does not satisfy the specific condition. In a first, nonspecific mention, 'a' precedes the consonant /y/ sound of university.\n\nD. Incorrect. 'no' does not satisfy the specific condition. In a first, nonspecific mention, 'a' precedes the consonant /y/ sound of university.",
+    "rationale": "A. Incorrect. 'the one' does not satisfy the specific condition. In a first, nonspecific mention, 'a' precedes the consonant /y/ sound of university.\n\nB. Incorrect. 'an' does not satisfy the specific condition. In a first, nonspecific mention, 'a' precedes the consonant /y/ sound of university.\n\nC. Incorrect. 'no' does not satisfy the specific condition. In a first, nonspecific mention, 'a' precedes the consonant /y/ sound of university.\n\nD. Correct. In a first, nonspecific mention, 'a' precedes the consonant /y/ sound of university.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -71,19 +71,19 @@
     "difficulty": "easy",
     "text": "He left the ladder leaning ___ the wall.",
     "options": [
+      "from",
       "across",
-      "against",
       "during",
-      "from"
+      "against"
     ],
-    "answer": 1,
+    "answer": 3,
     "optionRationales": [
+      "'from' does not satisfy the specific condition. 'Against' indicates contact and support by the wall.",
       "'across' does not satisfy the specific condition. 'Against' indicates contact and support by the wall.",
-      "'Against' indicates contact and support by the wall.",
       "'during' does not satisfy the specific condition. 'Against' indicates contact and support by the wall.",
-      "'from' does not satisfy the specific condition. 'Against' indicates contact and support by the wall."
+      "'Against' indicates contact and support by the wall."
     ],
-    "rationale": "A. Incorrect. 'across' does not satisfy the specific condition. 'Against' indicates contact and support by the wall.\n\nB. Correct. 'Against' indicates contact and support by the wall.\n\nC. Incorrect. 'during' does not satisfy the specific condition. 'Against' indicates contact and support by the wall.\n\nD. Incorrect. 'from' does not satisfy the specific condition. 'Against' indicates contact and support by the wall.",
+    "rationale": "A. Incorrect. 'from' does not satisfy the specific condition. 'Against' indicates contact and support by the wall.\n\nB. Incorrect. 'across' does not satisfy the specific condition. 'Against' indicates contact and support by the wall.\n\nC. Incorrect. 'during' does not satisfy the specific condition. 'Against' indicates contact and support by the wall.\n\nD. Correct. 'Against' indicates contact and support by the wall.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -103,19 +103,19 @@
     "difficulty": "medium",
     "text": "By the time the train arrived, the shop ___ already ___.",
     "options": [
-      "has; closed",
-      "was; close",
       "had; closed",
-      "will; close"
+      "has; closed",
+      "will; close",
+      "was; close"
     ],
-    "answer": 2,
+    "answer": 0,
     "optionRationales": [
-      "'has; closed' does not satisfy the specific condition. The closing preceded the arrival in the past; past perfect 'had closed' expresses that sequence.",
-      "'was; close' does not satisfy the specific condition. The closing preceded the arrival in the past; past perfect 'had closed' expresses that sequence.",
       "The closing preceded the arrival in the past; past perfect 'had closed' expresses that sequence.",
-      "'will; close' does not satisfy the specific condition. The closing preceded the arrival in the past; past perfect 'had closed' expresses that sequence."
+      "'has; closed' does not satisfy the specific condition. The closing preceded the arrival in the past; past perfect 'had closed' expresses that sequence.",
+      "'will; close' does not satisfy the specific condition. The closing preceded the arrival in the past; past perfect 'had closed' expresses that sequence.",
+      "'was; close' does not satisfy the specific condition. The closing preceded the arrival in the past; past perfect 'had closed' expresses that sequence."
     ],
-    "rationale": "A. Incorrect. 'has; closed' does not satisfy the specific condition. The closing preceded the arrival in the past; past perfect 'had closed' expresses that sequence.\n\nB. Incorrect. 'was; close' does not satisfy the specific condition. The closing preceded the arrival in the past; past perfect 'had closed' expresses that sequence.\n\nC. Correct. The closing preceded the arrival in the past; past perfect 'had closed' expresses that sequence.\n\nD. Incorrect. 'will; close' does not satisfy the specific condition. The closing preceded the arrival in the past; past perfect 'had closed' expresses that sequence.",
+    "rationale": "A. Correct. The closing preceded the arrival in the past; past perfect 'had closed' expresses that sequence.\n\nB. Incorrect. 'has; closed' does not satisfy the specific condition. The closing preceded the arrival in the past; past perfect 'had closed' expresses that sequence.\n\nC. Incorrect. 'will; close' does not satisfy the specific condition. The closing preceded the arrival in the past; past perfect 'had closed' expresses that sequence.\n\nD. Incorrect. 'was; close' does not satisfy the specific condition. The closing preceded the arrival in the past; past perfect 'had closed' expresses that sequence.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -135,19 +135,19 @@
     "difficulty": "easy",
     "text": "There are ___ clean cups for the guests; we need no more.",
     "options": [
-      "much",
       "a little",
+      "much",
       "less",
       "enough"
     ],
     "answer": 3,
     "optionRationales": [
-      "'much' does not satisfy the specific condition. 'Enough' fits countable plural cups and means adequate quantity.",
       "'a little' does not satisfy the specific condition. 'Enough' fits countable plural cups and means adequate quantity.",
+      "'much' does not satisfy the specific condition. 'Enough' fits countable plural cups and means adequate quantity.",
       "'less' does not satisfy the specific condition. 'Enough' fits countable plural cups and means adequate quantity.",
       "'Enough' fits countable plural cups and means adequate quantity."
     ],
-    "rationale": "A. Incorrect. 'much' does not satisfy the specific condition. 'Enough' fits countable plural cups and means adequate quantity.\n\nB. Incorrect. 'a little' does not satisfy the specific condition. 'Enough' fits countable plural cups and means adequate quantity.\n\nC. Incorrect. 'less' does not satisfy the specific condition. 'Enough' fits countable plural cups and means adequate quantity.\n\nD. Correct. 'Enough' fits countable plural cups and means adequate quantity.",
+    "rationale": "A. Incorrect. 'a little' does not satisfy the specific condition. 'Enough' fits countable plural cups and means adequate quantity.\n\nB. Incorrect. 'much' does not satisfy the specific condition. 'Enough' fits countable plural cups and means adequate quantity.\n\nC. Incorrect. 'less' does not satisfy the specific condition. 'Enough' fits countable plural cups and means adequate quantity.\n\nD. Correct. 'Enough' fits countable plural cups and means adequate quantity.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -167,19 +167,19 @@
     "difficulty": "difficult",
     "text": "Choose the most concise correction: 'The two cousins helped each other themselves so that both could finish their work.'",
     "options": [
-      "The two cousins helped each other so that both could finish their work.",
       "The two cousins helped themselves each other so both finish their work.",
+      "The two cousins helped each other so that both could finish their work.",
       "The two cousins helped each others so both could finish their work.",
       "The two cousins helped them each other so both could finish their work."
     ],
-    "answer": 0,
+    "answer": 1,
     "optionRationales": [
-      "Each other conveys mutual help without redundant themselves; all other tense and meaning remain.",
       "Themselves each other combines incompatible reflexive and reciprocal constructions.",
+      "Each other conveys mutual help without redundant themselves; all other tense and meaning remain.",
       "Each others is not the conventional reciprocal pronoun.",
       "Them and each other cannot both act as the same object here."
     ],
-    "rationale": "A. Correct. Each other conveys mutual help without redundant themselves; all other tense and meaning remain.\n\nB. Incorrect. Themselves each other combines incompatible reflexive and reciprocal constructions.\n\nC. Incorrect. Each others is not the conventional reciprocal pronoun.\n\nD. Incorrect. Them and each other cannot both act as the same object here.",
+    "rationale": "A. Incorrect. Themselves each other combines incompatible reflexive and reciprocal constructions.\n\nB. Correct. Each other conveys mutual help without redundant themselves; all other tense and meaning remain.\n\nC. Incorrect. Each others is not the conventional reciprocal pronoun.\n\nD. Incorrect. Them and each other cannot both act as the same object here.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -200,18 +200,18 @@
     "text": "Choose the sentence that keeps the contrast and uses parallel verb forms.",
     "options": [
       "Although the road was narrow, the driver slowed down and managed passing.",
-      "Although the road was narrow, the driver slowed down and managed to pass.",
       "Although the road was narrow, but the driver slowed down and managed to pass.",
-      "Despite the road was narrow, the driver slowed down and managed to pass."
+      "Despite the road was narrow, the driver slowed down and managed to pass.",
+      "Although the road was narrow, the driver slowed down and managed to pass."
     ],
-    "answer": 1,
+    "answer": 3,
     "optionRationales": [
       "Manage normally takes a to-infinitive, not passing in this intended meaning.",
-      "Although introduces a contrast; slowed and managed are parallel past verbs, and manage takes to pass.",
       "Although and but redundantly introduce the same clause contrast.",
-      "Despite takes a noun phrase or gerund, or despite the fact that, not a finite clause alone."
+      "Despite takes a noun phrase or gerund, or despite the fact that, not a finite clause alone.",
+      "Although introduces a contrast; slowed and managed are parallel past verbs, and manage takes to pass."
     ],
-    "rationale": "A. Incorrect. Manage normally takes a to-infinitive, not passing in this intended meaning.\n\nB. Correct. Although introduces a contrast; slowed and managed are parallel past verbs, and manage takes to pass.\n\nC. Incorrect. Although and but redundantly introduce the same clause contrast.\n\nD. Incorrect. Despite takes a noun phrase or gerund, or despite the fact that, not a finite clause alone.",
+    "rationale": "A. Incorrect. Manage normally takes a to-infinitive, not passing in this intended meaning.\n\nB. Incorrect. Although and but redundantly introduce the same clause contrast.\n\nC. Incorrect. Despite takes a noun phrase or gerund, or despite the fact that, not a finite clause alone.\n\nD. Correct. Although introduces a contrast; slowed and managed are parallel past verbs, and manage takes to pass.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -231,19 +231,19 @@
     "difficulty": "easy",
     "text": "This suitcase is ___ than the blue one.",
     "options": [
-      "more heavyer",
-      "heaviest",
       "heavier",
+      "heaviest",
+      "more heavyer",
       "heavy"
     ],
-    "answer": 2,
+    "answer": 0,
     "optionRationales": [
-      "'more heavyer' does not satisfy the specific condition. The adjective heavy forms the comparative heavier; than signals comparison between two.",
-      "'heaviest' does not satisfy the specific condition. The adjective heavy forms the comparative heavier; than signals comparison between two.",
       "The adjective heavy forms the comparative heavier; than signals comparison between two.",
+      "'heaviest' does not satisfy the specific condition. The adjective heavy forms the comparative heavier; than signals comparison between two.",
+      "'more heavyer' does not satisfy the specific condition. The adjective heavy forms the comparative heavier; than signals comparison between two.",
       "'heavy' does not satisfy the specific condition. The adjective heavy forms the comparative heavier; than signals comparison between two."
     ],
-    "rationale": "A. Incorrect. 'more heavyer' does not satisfy the specific condition. The adjective heavy forms the comparative heavier; than signals comparison between two.\n\nB. Incorrect. 'heaviest' does not satisfy the specific condition. The adjective heavy forms the comparative heavier; than signals comparison between two.\n\nC. Correct. The adjective heavy forms the comparative heavier; than signals comparison between two.\n\nD. Incorrect. 'heavy' does not satisfy the specific condition. The adjective heavy forms the comparative heavier; than signals comparison between two.",
+    "rationale": "A. Correct. The adjective heavy forms the comparative heavier; than signals comparison between two.\n\nB. Incorrect. 'heaviest' does not satisfy the specific condition. The adjective heavy forms the comparative heavier; than signals comparison between two.\n\nC. Incorrect. 'more heavyer' does not satisfy the specific condition. The adjective heavy forms the comparative heavier; than signals comparison between two.\n\nD. Incorrect. 'heavy' does not satisfy the specific condition. The adjective heavy forms the comparative heavier; than signals comparison between two.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -263,19 +263,19 @@
     "difficulty": "medium",
     "text": "Please avoid ___ the wet floor.",
     "options": [
+      "touching",
       "to touch",
-      "touch",
       "touched",
-      "touching"
+      "touch"
     ],
-    "answer": 3,
+    "answer": 0,
     "optionRationales": [
+      "Avoid takes the gerund (-ing), not a to-infinitive or bare infinitive.",
       "'to touch' does not satisfy the specific condition. Avoid takes the gerund (-ing), not a to-infinitive or bare infinitive.",
-      "'touch' does not satisfy the specific condition. Avoid takes the gerund (-ing), not a to-infinitive or bare infinitive.",
       "'touched' does not satisfy the specific condition. Avoid takes the gerund (-ing), not a to-infinitive or bare infinitive.",
-      "Avoid takes the gerund (-ing), not a to-infinitive or bare infinitive."
+      "'touch' does not satisfy the specific condition. Avoid takes the gerund (-ing), not a to-infinitive or bare infinitive."
     ],
-    "rationale": "A. Incorrect. 'to touch' does not satisfy the specific condition. Avoid takes the gerund (-ing), not a to-infinitive or bare infinitive.\n\nB. Incorrect. 'touch' does not satisfy the specific condition. Avoid takes the gerund (-ing), not a to-infinitive or bare infinitive.\n\nC. Incorrect. 'touched' does not satisfy the specific condition. Avoid takes the gerund (-ing), not a to-infinitive or bare infinitive.\n\nD. Correct. Avoid takes the gerund (-ing), not a to-infinitive or bare infinitive.",
+    "rationale": "A. Correct. Avoid takes the gerund (-ing), not a to-infinitive or bare infinitive.\n\nB. Incorrect. 'to touch' does not satisfy the specific condition. Avoid takes the gerund (-ing), not a to-infinitive or bare infinitive.\n\nC. Incorrect. 'touched' does not satisfy the specific condition. Avoid takes the gerund (-ing), not a to-infinitive or bare infinitive.\n\nD. Incorrect. 'touch' does not satisfy the specific condition. Avoid takes the gerund (-ing), not a to-infinitive or bare infinitive.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -295,19 +295,19 @@
     "difficulty": "easy",
     "text": "Visitors ___ show their passes; the rule is compulsory.",
     "options": [
-      "must",
-      "might",
       "could",
-      "may"
+      "might",
+      "may",
+      "must"
     ],
-    "answer": 0,
+    "answer": 3,
     "optionRationales": [
-      "Must expresses the obligation stated as compulsory.",
-      "'might' does not satisfy the specific condition. Must expresses the obligation stated as compulsory.",
       "'could' does not satisfy the specific condition. Must expresses the obligation stated as compulsory.",
-      "'may' does not satisfy the specific condition. Must expresses the obligation stated as compulsory."
+      "'might' does not satisfy the specific condition. Must expresses the obligation stated as compulsory.",
+      "'may' does not satisfy the specific condition. Must expresses the obligation stated as compulsory.",
+      "Must expresses the obligation stated as compulsory."
     ],
-    "rationale": "A. Correct. Must expresses the obligation stated as compulsory.\n\nB. Incorrect. 'might' does not satisfy the specific condition. Must expresses the obligation stated as compulsory.\n\nC. Incorrect. 'could' does not satisfy the specific condition. Must expresses the obligation stated as compulsory.\n\nD. Incorrect. 'may' does not satisfy the specific condition. Must expresses the obligation stated as compulsory.",
+    "rationale": "A. Incorrect. 'could' does not satisfy the specific condition. Must expresses the obligation stated as compulsory.\n\nB. Incorrect. 'might' does not satisfy the specific condition. Must expresses the obligation stated as compulsory.\n\nC. Incorrect. 'may' does not satisfy the specific condition. Must expresses the obligation stated as compulsory.\n\nD. Correct. Must expresses the obligation stated as compulsory.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -328,18 +328,18 @@
     "text": "The staff cleaned the hall. Choose the correct passive form.",
     "options": [
       "The hall is cleaned by the staff.",
-      "The hall was cleaned by the staff.",
       "The staff was cleaned by the hall.",
+      "The hall was cleaned by the staff.",
       "The hall had cleaning the staff."
     ],
-    "answer": 1,
+    "answer": 2,
     "optionRationales": [
       "'The hall is cleaned by the staff.' does not satisfy the specific condition. Object 'hall' becomes subject; past simple passive is was/were + past participle.",
-      "Object 'hall' becomes subject; past simple passive is was/were + past participle.",
       "'The staff was cleaned by the hall.' does not satisfy the specific condition. Object 'hall' becomes subject; past simple passive is was/were + past participle.",
+      "Object 'hall' becomes subject; past simple passive is was/were + past participle.",
       "'The hall had cleaning the staff.' does not satisfy the specific condition. Object 'hall' becomes subject; past simple passive is was/were + past participle."
     ],
-    "rationale": "A. Incorrect. 'The hall is cleaned by the staff.' does not satisfy the specific condition. Object 'hall' becomes subject; past simple passive is was/were + past participle.\n\nB. Correct. Object 'hall' becomes subject; past simple passive is was/were + past participle.\n\nC. Incorrect. 'The staff was cleaned by the hall.' does not satisfy the specific condition. Object 'hall' becomes subject; past simple passive is was/were + past participle.\n\nD. Incorrect. 'The hall had cleaning the staff.' does not satisfy the specific condition. Object 'hall' becomes subject; past simple passive is was/were + past participle.",
+    "rationale": "A. Incorrect. 'The hall is cleaned by the staff.' does not satisfy the specific condition. Object 'hall' becomes subject; past simple passive is was/were + past participle.\n\nB. Incorrect. 'The staff was cleaned by the hall.' does not satisfy the specific condition. Object 'hall' becomes subject; past simple passive is was/were + past participle.\n\nC. Correct. Object 'hall' becomes subject; past simple passive is was/were + past participle.\n\nD. Incorrect. 'The hall had cleaning the staff.' does not satisfy the specific condition. Object 'hall' becomes subject; past simple passive is was/were + past participle.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -360,18 +360,18 @@
     "text": "Ravi said, 'I am tired.' Choose the standard indirect form.",
     "options": [
       "Ravi said that I am tired.",
-      "Ravi said that he will tired.",
       "Ravi said that he was tired.",
+      "Ravi said that he will tired.",
       "Ravi said that he had tired."
     ],
-    "answer": 2,
+    "answer": 1,
     "optionRationales": [
       "'Ravi said that I am tired.' does not satisfy the specific condition. With past reporting verb 'said', standard backshift turns am→was and I refers to Ravi→he.",
-      "'Ravi said that he will tired.' does not satisfy the specific condition. With past reporting verb 'said', standard backshift turns am→was and I refers to Ravi→he.",
       "With past reporting verb 'said', standard backshift turns am→was and I refers to Ravi→he.",
+      "'Ravi said that he will tired.' does not satisfy the specific condition. With past reporting verb 'said', standard backshift turns am→was and I refers to Ravi→he.",
       "'Ravi said that he had tired.' does not satisfy the specific condition. With past reporting verb 'said', standard backshift turns am→was and I refers to Ravi→he."
     ],
-    "rationale": "A. Incorrect. 'Ravi said that I am tired.' does not satisfy the specific condition. With past reporting verb 'said', standard backshift turns am→was and I refers to Ravi→he.\n\nB. Incorrect. 'Ravi said that he will tired.' does not satisfy the specific condition. With past reporting verb 'said', standard backshift turns am→was and I refers to Ravi→he.\n\nC. Correct. With past reporting verb 'said', standard backshift turns am→was and I refers to Ravi→he.\n\nD. Incorrect. 'Ravi said that he had tired.' does not satisfy the specific condition. With past reporting verb 'said', standard backshift turns am→was and I refers to Ravi→he.",
+    "rationale": "A. Incorrect. 'Ravi said that I am tired.' does not satisfy the specific condition. With past reporting verb 'said', standard backshift turns am→was and I refers to Ravi→he.\n\nB. Correct. With past reporting verb 'said', standard backshift turns am→was and I refers to Ravi→he.\n\nC. Incorrect. 'Ravi said that he will tired.' does not satisfy the specific condition. With past reporting verb 'said', standard backshift turns am→was and I refers to Ravi→he.\n\nD. Incorrect. 'Ravi said that he had tired.' does not satisfy the specific condition. With past reporting verb 'said', standard backshift turns am→was and I refers to Ravi→he.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -391,19 +391,19 @@
     "difficulty": "medium",
     "text": "The woman ___ repairs our bicycles is very skilled.",
     "options": [
-      "where",
       "when",
       "what",
+      "where",
       "who"
     ],
     "answer": 3,
     "optionRationales": [
-      "'where' does not satisfy the specific condition. Who refers to a person and is the subject of repairs.",
       "'when' does not satisfy the specific condition. Who refers to a person and is the subject of repairs.",
       "'what' does not satisfy the specific condition. Who refers to a person and is the subject of repairs.",
+      "'where' does not satisfy the specific condition. Who refers to a person and is the subject of repairs.",
       "Who refers to a person and is the subject of repairs."
     ],
-    "rationale": "A. Incorrect. 'where' does not satisfy the specific condition. Who refers to a person and is the subject of repairs.\n\nB. Incorrect. 'when' does not satisfy the specific condition. Who refers to a person and is the subject of repairs.\n\nC. Incorrect. 'what' does not satisfy the specific condition. Who refers to a person and is the subject of repairs.\n\nD. Correct. Who refers to a person and is the subject of repairs.",
+    "rationale": "A. Incorrect. 'when' does not satisfy the specific condition. Who refers to a person and is the subject of repairs.\n\nB. Incorrect. 'what' does not satisfy the specific condition. Who refers to a person and is the subject of repairs.\n\nC. Incorrect. 'where' does not satisfy the specific condition. Who refers to a person and is the subject of repairs.\n\nD. Correct. Who refers to a person and is the subject of repairs.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -423,19 +423,19 @@
     "difficulty": "medium",
     "text": "Your sister lives nearby, ___?",
     "options": [
-      "doesn't she",
-      "does she",
+      "didn't she",
       "isn't she",
-      "didn't she"
+      "does she",
+      "doesn't she"
     ],
-    "answer": 0,
+    "answer": 3,
     "optionRationales": [
-      "Positive simple present lives requires negative tag with does and pronoun she.",
-      "'does she' does not satisfy the specific condition. Positive simple present lives requires negative tag with does and pronoun she.",
+      "'didn't she' does not satisfy the specific condition. Positive simple present lives requires negative tag with does and pronoun she.",
       "'isn't she' does not satisfy the specific condition. Positive simple present lives requires negative tag with does and pronoun she.",
-      "'didn't she' does not satisfy the specific condition. Positive simple present lives requires negative tag with does and pronoun she."
+      "'does she' does not satisfy the specific condition. Positive simple present lives requires negative tag with does and pronoun she.",
+      "Positive simple present lives requires negative tag with does and pronoun she."
     ],
-    "rationale": "A. Correct. Positive simple present lives requires negative tag with does and pronoun she.\n\nB. Incorrect. 'does she' does not satisfy the specific condition. Positive simple present lives requires negative tag with does and pronoun she.\n\nC. Incorrect. 'isn't she' does not satisfy the specific condition. Positive simple present lives requires negative tag with does and pronoun she.\n\nD. Incorrect. 'didn't she' does not satisfy the specific condition. Positive simple present lives requires negative tag with does and pronoun she.",
+    "rationale": "A. Incorrect. 'didn't she' does not satisfy the specific condition. Positive simple present lives requires negative tag with does and pronoun she.\n\nB. Incorrect. 'isn't she' does not satisfy the specific condition. Positive simple present lives requires negative tag with does and pronoun she.\n\nC. Incorrect. 'does she' does not satisfy the specific condition. Positive simple present lives requires negative tag with does and pronoun she.\n\nD. Correct. Positive simple present lives requires negative tag with does and pronoun she.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -456,18 +456,18 @@
     "text": "The cook sliced the vegetables ___.",
     "options": [
       "careful",
-      "carefully",
       "carefulness",
+      "carefully",
       "carelier"
     ],
-    "answer": 1,
+    "answer": 2,
     "optionRationales": [
       "'careful' does not satisfy the specific condition. The verb sliced requires the manner adverb carefully.",
-      "The verb sliced requires the manner adverb carefully.",
       "'carefulness' does not satisfy the specific condition. The verb sliced requires the manner adverb carefully.",
+      "The verb sliced requires the manner adverb carefully.",
       "'carelier' does not satisfy the specific condition. The verb sliced requires the manner adverb carefully."
     ],
-    "rationale": "A. Incorrect. 'careful' does not satisfy the specific condition. The verb sliced requires the manner adverb carefully.\n\nB. Correct. The verb sliced requires the manner adverb carefully.\n\nC. Incorrect. 'carefulness' does not satisfy the specific condition. The verb sliced requires the manner adverb carefully.\n\nD. Incorrect. 'carelier' does not satisfy the specific condition. The verb sliced requires the manner adverb carefully.",
+    "rationale": "A. Incorrect. 'careful' does not satisfy the specific condition. The verb sliced requires the manner adverb carefully.\n\nB. Incorrect. 'carefulness' does not satisfy the specific condition. The verb sliced requires the manner adverb carefully.\n\nC. Correct. The verb sliced requires the manner adverb carefully.\n\nD. Incorrect. 'carelier' does not satisfy the specific condition. The verb sliced requires the manner adverb carefully.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -487,19 +487,19 @@
     "difficulty": "medium",
     "text": "Choose the closest meaning of 'alleviate'.",
     "options": [
-      "increase",
       "ignore",
       "reduce",
-      "repeat"
+      "repeat",
+      "increase"
     ],
-    "answer": 2,
+    "answer": 1,
     "optionRationales": [
-      "'increase' does not satisfy the specific condition. Alleviate means make pain or a problem less severe.",
       "'ignore' does not satisfy the specific condition. Alleviate means make pain or a problem less severe.",
       "Alleviate means make pain or a problem less severe.",
-      "'repeat' does not satisfy the specific condition. Alleviate means make pain or a problem less severe."
+      "'repeat' does not satisfy the specific condition. Alleviate means make pain or a problem less severe.",
+      "'increase' does not satisfy the specific condition. Alleviate means make pain or a problem less severe."
     ],
-    "rationale": "A. Incorrect. 'increase' does not satisfy the specific condition. Alleviate means make pain or a problem less severe.\n\nB. Incorrect. 'ignore' does not satisfy the specific condition. Alleviate means make pain or a problem less severe.\n\nC. Correct. Alleviate means make pain or a problem less severe.\n\nD. Incorrect. 'repeat' does not satisfy the specific condition. Alleviate means make pain or a problem less severe.",
+    "rationale": "A. Incorrect. 'ignore' does not satisfy the specific condition. Alleviate means make pain or a problem less severe.\n\nB. Correct. Alleviate means make pain or a problem less severe.\n\nC. Incorrect. 'repeat' does not satisfy the specific condition. Alleviate means make pain or a problem less severe.\n\nD. Incorrect. 'increase' does not satisfy the specific condition. Alleviate means make pain or a problem less severe.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -519,19 +519,19 @@
     "difficulty": "easy",
     "text": "Choose the opposite of 'reluctant'.",
     "options": [
+      "willing",
       "hesitant",
       "anxious",
-      "unready",
-      "willing"
+      "unready"
     ],
-    "answer": 3,
+    "answer": 0,
     "optionRationales": [
+      "Reluctant means unwilling or hesitant, so willing is its opposite.",
       "'hesitant' does not satisfy the specific condition. Reluctant means unwilling or hesitant, so willing is its opposite.",
       "'anxious' does not satisfy the specific condition. Reluctant means unwilling or hesitant, so willing is its opposite.",
-      "'unready' does not satisfy the specific condition. Reluctant means unwilling or hesitant, so willing is its opposite.",
-      "Reluctant means unwilling or hesitant, so willing is its opposite."
+      "'unready' does not satisfy the specific condition. Reluctant means unwilling or hesitant, so willing is its opposite."
     ],
-    "rationale": "A. Incorrect. 'hesitant' does not satisfy the specific condition. Reluctant means unwilling or hesitant, so willing is its opposite.\n\nB. Incorrect. 'anxious' does not satisfy the specific condition. Reluctant means unwilling or hesitant, so willing is its opposite.\n\nC. Incorrect. 'unready' does not satisfy the specific condition. Reluctant means unwilling or hesitant, so willing is its opposite.\n\nD. Correct. Reluctant means unwilling or hesitant, so willing is its opposite.",
+    "rationale": "A. Correct. Reluctant means unwilling or hesitant, so willing is its opposite.\n\nB. Incorrect. 'hesitant' does not satisfy the specific condition. Reluctant means unwilling or hesitant, so willing is its opposite.\n\nC. Incorrect. 'anxious' does not satisfy the specific condition. Reluctant means unwilling or hesitant, so willing is its opposite.\n\nD. Incorrect. 'unready' does not satisfy the specific condition. Reluctant means unwilling or hesitant, so willing is its opposite.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -551,19 +551,19 @@
     "difficulty": "difficult",
     "text": "Which revision corrects both spelling and subject-verb agreement in 'Routine maintenence of these machines prevent breakdowns'?",
     "options": [
-      "Routine maintenance of these machines prevents breakdowns.",
       "Routine maintainance of these machines prevents breakdowns.",
-      "Routine maintenance of these machines prevent breakdowns.",
-      "Routine maintenence of these machines prevent breakdowns."
+      "Routine maintenance of these machines prevents breakdowns.",
+      "Routine maintenence of these machines prevent breakdowns.",
+      "Routine maintenance of these machines prevent breakdowns."
     ],
-    "answer": 0,
+    "answer": 1,
     "optionRationales": [
-      "Maintenance is spelled correctly, and singular maintenance takes prevents despite plural machines.",
       "Maintainance is a misspelling.",
-      "Spelling is corrected but the verb prevent disagrees with singular maintenance.",
-      "Neither the spelling nor the singular-subject verb agreement is corrected."
+      "Maintenance is spelled correctly, and singular maintenance takes prevents despite plural machines.",
+      "Neither the spelling nor the singular-subject verb agreement is corrected.",
+      "Spelling is corrected but the verb prevent disagrees with singular maintenance."
     ],
-    "rationale": "A. Correct. Maintenance is spelled correctly, and singular maintenance takes prevents despite plural machines.\n\nB. Incorrect. Maintainance is a misspelling.\n\nC. Incorrect. Spelling is corrected but the verb prevent disagrees with singular maintenance.\n\nD. Incorrect. Neither the spelling nor the singular-subject verb agreement is corrected.",
+    "rationale": "A. Incorrect. Maintainance is a misspelling.\n\nB. Correct. Maintenance is spelled correctly, and singular maintenance takes prevents despite plural machines.\n\nC. Incorrect. Neither the spelling nor the singular-subject verb agreement is corrected.\n\nD. Incorrect. Spelling is corrected but the verb prevent disagrees with singular maintenance.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -583,19 +583,19 @@
     "difficulty": "easy",
     "text": "The host told a light joke to break the ice at the meeting. What did the host intend?",
     "options": [
-      "End the meeting abruptly",
-      "Make people feel more comfortable",
+      "Stop anyone speaking",
       "Make the room colder",
-      "Stop anyone speaking"
+      "Make people feel more comfortable",
+      "End the meeting abruptly"
     ],
-    "answer": 1,
+    "answer": 2,
     "optionRationales": [
-      "Ending the meeting would not ease the start of conversation.",
-      "To break the ice means ease initial social tension and encourage friendly interaction.",
+      "It aims to encourage conversation, rather than prevent it.",
       "The expression is figurative, not literal cooling.",
-      "It aims to encourage conversation, rather than prevent it."
+      "To break the ice means ease initial social tension and encourage friendly interaction.",
+      "Ending the meeting would not ease the start of conversation."
     ],
-    "rationale": "A. Incorrect. Ending the meeting would not ease the start of conversation.\n\nB. Correct. To break the ice means ease initial social tension and encourage friendly interaction.\n\nC. Incorrect. The expression is figurative, not literal cooling.\n\nD. Incorrect. It aims to encourage conversation, rather than prevent it.",
+    "rationale": "A. Incorrect. It aims to encourage conversation, rather than prevent it.\n\nB. Incorrect. The expression is figurative, not literal cooling.\n\nC. Correct. To break the ice means ease initial social tension and encourage friendly interaction.\n\nD. Incorrect. Ending the meeting would not ease the start of conversation.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -615,19 +615,19 @@
     "difficulty": "easy",
     "text": "They put off the meeting until Friday. 'Put off' means:",
     "options": [
-      "started",
       "attended",
+      "started",
       "postponed",
       "forgot"
     ],
     "answer": 2,
     "optionRationales": [
-      "'started' does not satisfy the specific condition. In this context put off means postpone to a later time.",
       "'attended' does not satisfy the specific condition. In this context put off means postpone to a later time.",
+      "'started' does not satisfy the specific condition. In this context put off means postpone to a later time.",
       "In this context put off means postpone to a later time.",
       "'forgot' does not satisfy the specific condition. In this context put off means postpone to a later time."
     ],
-    "rationale": "A. Incorrect. 'started' does not satisfy the specific condition. In this context put off means postpone to a later time.\n\nB. Incorrect. 'attended' does not satisfy the specific condition. In this context put off means postpone to a later time.\n\nC. Correct. In this context put off means postpone to a later time.\n\nD. Incorrect. 'forgot' does not satisfy the specific condition. In this context put off means postpone to a later time.",
+    "rationale": "A. Incorrect. 'attended' does not satisfy the specific condition. In this context put off means postpone to a later time.\n\nB. Incorrect. 'started' does not satisfy the specific condition. In this context put off means postpone to a later time.\n\nC. Correct. In this context put off means postpone to a later time.\n\nD. Incorrect. 'forgot' does not satisfy the specific condition. In this context put off means postpone to a later time.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -647,19 +647,19 @@
     "difficulty": "easy",
     "text": "A person who gives money or help to a cause voluntarily is a:",
     "options": [
-      "debtor",
-      "tenant",
       "broker",
-      "donor"
+      "donor",
+      "tenant",
+      "debtor"
     ],
-    "answer": 3,
+    "answer": 1,
     "optionRationales": [
-      "'debtor' does not satisfy the specific condition. A donor voluntarily gives; a debtor owes, tenant rents, broker intermediates.",
-      "'tenant' does not satisfy the specific condition. A donor voluntarily gives; a debtor owes, tenant rents, broker intermediates.",
       "'broker' does not satisfy the specific condition. A donor voluntarily gives; a debtor owes, tenant rents, broker intermediates.",
-      "A donor voluntarily gives; a debtor owes, tenant rents, broker intermediates."
+      "A donor voluntarily gives; a debtor owes, tenant rents, broker intermediates.",
+      "'tenant' does not satisfy the specific condition. A donor voluntarily gives; a debtor owes, tenant rents, broker intermediates.",
+      "'debtor' does not satisfy the specific condition. A donor voluntarily gives; a debtor owes, tenant rents, broker intermediates."
     ],
-    "rationale": "A. Incorrect. 'debtor' does not satisfy the specific condition. A donor voluntarily gives; a debtor owes, tenant rents, broker intermediates.\n\nB. Incorrect. 'tenant' does not satisfy the specific condition. A donor voluntarily gives; a debtor owes, tenant rents, broker intermediates.\n\nC. Incorrect. 'broker' does not satisfy the specific condition. A donor voluntarily gives; a debtor owes, tenant rents, broker intermediates.\n\nD. Correct. A donor voluntarily gives; a debtor owes, tenant rents, broker intermediates.",
+    "rationale": "A. Incorrect. 'broker' does not satisfy the specific condition. A donor voluntarily gives; a debtor owes, tenant rents, broker intermediates.\n\nB. Correct. A donor voluntarily gives; a debtor owes, tenant rents, broker intermediates.\n\nC. Incorrect. 'tenant' does not satisfy the specific condition. A donor voluntarily gives; a debtor owes, tenant rents, broker intermediates.\n\nD. Incorrect. 'debtor' does not satisfy the specific condition. A donor voluntarily gives; a debtor owes, tenant rents, broker intermediates.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -680,18 +680,18 @@
     "text": "The ___ of the school addressed the students.",
     "options": [
       "principal",
-      "principle",
       "principally",
-      "principled"
+      "principled",
+      "principle"
     ],
     "answer": 0,
     "optionRationales": [
       "Principal means the head of a school; principle means a rule or belief.",
-      "'principle' does not satisfy the specific condition. Principal means the head of a school; principle means a rule or belief.",
       "'principally' does not satisfy the specific condition. Principal means the head of a school; principle means a rule or belief.",
-      "'principled' does not satisfy the specific condition. Principal means the head of a school; principle means a rule or belief."
+      "'principled' does not satisfy the specific condition. Principal means the head of a school; principle means a rule or belief.",
+      "'principle' does not satisfy the specific condition. Principal means the head of a school; principle means a rule or belief."
     ],
-    "rationale": "A. Correct. Principal means the head of a school; principle means a rule or belief.\n\nB. Incorrect. 'principle' does not satisfy the specific condition. Principal means the head of a school; principle means a rule or belief.\n\nC. Incorrect. 'principally' does not satisfy the specific condition. Principal means the head of a school; principle means a rule or belief.\n\nD. Incorrect. 'principled' does not satisfy the specific condition. Principal means the head of a school; principle means a rule or belief.",
+    "rationale": "A. Correct. Principal means the head of a school; principle means a rule or belief.\n\nB. Incorrect. 'principally' does not satisfy the specific condition. Principal means the head of a school; principle means a rule or belief.\n\nC. Incorrect. 'principled' does not satisfy the specific condition. Principal means the head of a school; principle means a rule or belief.\n\nD. Incorrect. 'principle' does not satisfy the specific condition. Principal means the head of a school; principle means a rule or belief.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -711,19 +711,19 @@
     "difficulty": "difficult",
     "text": "Read: 'Nina left a dry umbrella in the hallway. She returned to collect it after noticing dark clouds. By then, her brother had carried it outside.' Which conclusion is supported?",
     "options": [
-      "The umbrella was wet when Nina first left it.",
+      "Nina knew that her brother would collect the umbrella before leaving.",
       "Nina intended to take the umbrella, but it was no longer in the hallway when she returned.",
-      "Nina's brother left the umbrella in the hallway after returning.",
-      "Nina knew that her brother would collect the umbrella before leaving."
+      "The umbrella was wet when Nina first left it.",
+      "Nina's brother left the umbrella in the hallway after returning."
     ],
     "answer": 1,
     "optionRationales": [
-      "The passage says the umbrella was dry, not wet.",
+      "The passage says nothing about Nina knowing her brother's plan beforehand.",
       "Nina returned intending to collect the umbrella, but by that time her brother had already carried it outside.",
-      "The passage says the brother carried it outside, not that he brought it into the hallway.",
-      "The passage says nothing about Nina knowing her brother's plan beforehand."
+      "The passage says the umbrella was dry, not wet.",
+      "The passage says the brother carried it outside, not that he brought it into the hallway."
     ],
-    "rationale": "A. Incorrect. The passage says the umbrella was dry, not wet.\n\nB. Correct. Nina returned intending to collect the umbrella, but by that time her brother had already carried it outside.\n\nC. Incorrect. The passage says the brother carried it outside, not that he brought it into the hallway.\n\nD. Incorrect. The passage says nothing about Nina knowing her brother's plan beforehand.",
+    "rationale": "A. Incorrect. The passage says nothing about Nina knowing her brother's plan beforehand.\n\nB. Correct. Nina returned intending to collect the umbrella, but by that time her brother had already carried it outside.\n\nC. Incorrect. The passage says the umbrella was dry, not wet.\n\nD. Incorrect. The passage says the brother carried it outside, not that he brought it into the hallway.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -743,19 +743,19 @@
     "difficulty": "medium",
     "text": "'The library extended its hours during examinations because many students needed a quiet place to revise.' Why were the hours extended?",
     "options": [
-      "To reduce the number of students.",
+      "To sell books during exams.",
       "To close the reading room early.",
       "To give students more time to revise.",
-      "To sell books during exams."
+      "To reduce the number of students."
     ],
     "answer": 2,
     "optionRationales": [
-      "'To reduce the number of students.' does not satisfy the specific condition. The sentence expressly connects extended hours to students' need for a quiet revision place.",
+      "'To sell books during exams.' does not satisfy the specific condition. The sentence expressly connects extended hours to students' need for a quiet revision place.",
       "'To close the reading room early.' does not satisfy the specific condition. The sentence expressly connects extended hours to students' need for a quiet revision place.",
       "The sentence expressly connects extended hours to students' need for a quiet revision place.",
-      "'To sell books during exams.' does not satisfy the specific condition. The sentence expressly connects extended hours to students' need for a quiet revision place."
+      "'To reduce the number of students.' does not satisfy the specific condition. The sentence expressly connects extended hours to students' need for a quiet revision place."
     ],
-    "rationale": "A. Incorrect. 'To reduce the number of students.' does not satisfy the specific condition. The sentence expressly connects extended hours to students' need for a quiet revision place.\n\nB. Incorrect. 'To close the reading room early.' does not satisfy the specific condition. The sentence expressly connects extended hours to students' need for a quiet revision place.\n\nC. Correct. The sentence expressly connects extended hours to students' need for a quiet revision place.\n\nD. Incorrect. 'To sell books during exams.' does not satisfy the specific condition. The sentence expressly connects extended hours to students' need for a quiet revision place.",
+    "rationale": "A. Incorrect. 'To sell books during exams.' does not satisfy the specific condition. The sentence expressly connects extended hours to students' need for a quiet revision place.\n\nB. Incorrect. 'To close the reading room early.' does not satisfy the specific condition. The sentence expressly connects extended hours to students' need for a quiet revision place.\n\nC. Correct. The sentence expressly connects extended hours to students' need for a quiet revision place.\n\nD. Incorrect. 'To reduce the number of students.' does not satisfy the specific condition. The sentence expressly connects extended hours to students' need for a quiet revision place.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -775,19 +775,19 @@
     "difficulty": "medium",
     "text": "Choose the correct phrase for a pen belonging to one child.",
     "options": [
-      "the childs pen",
       "the childs' pen",
       "the child pen",
-      "the child's pen"
+      "the child's pen",
+      "the childs pen"
     ],
-    "answer": 3,
+    "answer": 2,
     "optionRationales": [
-      "'the childs pen' does not satisfy the specific condition. For a singular noun child, add apostrophe+s to mark possession.",
       "'the childs' pen' does not satisfy the specific condition. For a singular noun child, add apostrophe+s to mark possession.",
       "'the child pen' does not satisfy the specific condition. For a singular noun child, add apostrophe+s to mark possession.",
-      "For a singular noun child, add apostrophe+s to mark possession."
+      "For a singular noun child, add apostrophe+s to mark possession.",
+      "'the childs pen' does not satisfy the specific condition. For a singular noun child, add apostrophe+s to mark possession."
     ],
-    "rationale": "A. Incorrect. 'the childs pen' does not satisfy the specific condition. For a singular noun child, add apostrophe+s to mark possession.\n\nB. Incorrect. 'the childs' pen' does not satisfy the specific condition. For a singular noun child, add apostrophe+s to mark possession.\n\nC. Incorrect. 'the child pen' does not satisfy the specific condition. For a singular noun child, add apostrophe+s to mark possession.\n\nD. Correct. For a singular noun child, add apostrophe+s to mark possession.",
+    "rationale": "A. Incorrect. 'the childs' pen' does not satisfy the specific condition. For a singular noun child, add apostrophe+s to mark possession.\n\nB. Incorrect. 'the child pen' does not satisfy the specific condition. For a singular noun child, add apostrophe+s to mark possession.\n\nC. Correct. For a singular noun child, add apostrophe+s to mark possession.\n\nD. Incorrect. 'the childs pen' does not satisfy the specific condition. For a singular noun child, add apostrophe+s to mark possession.",
     "reviewed": false,
     "source": {
       "kind": "original",
