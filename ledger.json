@@ -629,6 +629,63 @@
       ],
       "trigger": "manual"
     },
+    "reel-2026-12-31-06": {
+      "asset_sha256": {
+        "cover.jpg": "72cbaf4bf2f4db71a4f74a741a265acf9983d041005b8718f707c00780443df6",
+        "reel.mp4": "48222a280d5066af767ca242c691c7b681b3f0615e767d4a5d8a796c72bd42f6"
+      },
+      "caption": "NORCET-style nursing MCQ \u2022 Easy | Reproductive System\n\nQuestion 1: Which female reproductive structure functions as the primary gonad?\n1. Correct answer: A. Ovary\n2. Why this is right: The ovary is correct because it is the primary female gonad responsible for producing egg cells and important reproductive hormones. The other structures listed play different roles in the reproductive tract but do not function as gonads.\n3. Remember: Ovary = female gonad.\nOther choices (B. Cervix; C. Vagina; D. Uterus) do not satisfy the specific clue in this question. Compare them with the reason above.\nReviewed source(s): https://training.seer.cancer.gov/anatomy/reproductive/review.html\n\nYour turn \u2014 comment A, B, C or D for question 2. No answer reveal for question 2.\nSave this for your next revision; follow for free daily nursing practice. Free nursing mock tests: https://www.justmockai.com/ (link in bio). Follow @justmockai.nursing for more.\nOriginal exam-pattern practice, not an official PYQ.\n#NORCET #StaffNurse #NursingOfficer #JustMockAINursing",
+      "clinical_scenario_selected": false,
+      "content_mode": "daily_reel",
+      "eligible_reel_candidates_remaining": 70,
+      "evidence": [
+        {
+          "answer_reveal_seconds": 15,
+          "difficulty": "Easy",
+          "duration_seconds": 53,
+          "links": [
+            "https://training.seer.cancer.gov/anatomy/reproductive/review.html"
+          ],
+          "path": "social_carousel/verified_facts.tsv",
+          "source_blob": "e259cb40fc4c861f5c5f959d4c9364d937446af5",
+          "source_locator": "fact:repro-ovary"
+        },
+        {
+          "answer_revealed": false,
+          "difficulty": "Easy",
+          "question_seconds": 15,
+          "question_start_seconds": 30,
+          "source_blob": "e259cb40fc4c861f5c5f959d4c9364d937446af5",
+          "source_locator": "fact:lymph-tonsils"
+        }
+      ],
+      "github_run_id": "52871766071",
+      "local_date": "2026-12-31",
+      "nominal_ist": "06:00",
+      "nominal_slot": false,
+      "owner_comment_id": 8239496415,
+      "permalink_verified": false,
+      "question_generation": {
+        "draft_model": "gemini-3.5-flash-lite",
+        "origin": "gemini-reviewed",
+        "review_model": "gemini-3.1-flash-lite",
+        "source_stem_hash": "76e7f49737c35f56a24803a0aa6a7ce0374a4e9f49a25a85b76baa291e30a817"
+      },
+      "questions": [
+        "fact:repro-ovary",
+        "fact:lymph-tonsils"
+      ],
+      "second_question_generation": {
+        "answer_revealed": false,
+        "origin": "verified-bank"
+      },
+      "status": "reserved",
+      "stems": [
+        "f5f06f534a0500c9916578d658bea37f8bd3a98c4a4820bcec21681a7dd4c1ef",
+        "7cf02251bc16918d89bf8bc230a7945d1f440d67b280f5de9759289fb7d06899"
+      ],
+      "trigger": "recover"
+    },
     "reel-test-2026-12-28": {
       "asset_sha256": {
         "cover.jpg": "599a31b53f4ef0fdfeeed8bb82cba058872d230a92fa108e65331ae7a940d5ba",
@@ -676,7 +733,9 @@
     "fact:neuro-cns",
     "fact:neuro-pia",
     "fact:neuro-axon",
-    "fact:skeletal-ossification"
+    "fact:skeletal-ossification",
+    "fact:repro-ovary",
+    "fact:lymph-tonsils"
   ],
   "used_stem_texts": [
     "a cerebrospinal fluid tube is designated for bacterial culture in suspected acute meningococcal meningitis a porter may be delayed which handling plan should the nurse question immediately",
@@ -688,10 +747,13 @@
     "the nurse notices that a patient s breastbone and adjacent chest wall curve inward creating a funnel like appearance which anatomical term describes this finding",
     "what is the name for the connected fluid filled spaces located inside the brain",
     "what type of ossification replaces a hyaline cartilage model with bone",
+    "which female reproductive structure functions as the primary gonad",
     "which is the innermost layer of the meninges that lies directly on the brain and spinal cord",
     "which meningeal layer is closely attached to the surface of the brain",
+    "which organ is the female gonad",
     "which pair makes up the central nervous system",
     "which recent medication exposure can make candidiasis more likely by disturbing the body s normal microbial balance",
+    "which structure forms clusters of lymphatic tissue near the throat openings",
     "which structure usually carries a nerve impulse away from its cell body",
     "which term describes the fluid filled interconnected cavities inside the brain",
     "which type of lung cell makes surfactant the substance that helps keep a newborn s air sacs open"
@@ -712,7 +774,10 @@
     "20e9174e3d1bde64572bec801d23c3f84365dea8eba14e3d9d48cdbe72277205",
     "4bcafd45bd75a473f4f4c9aa5fe51cba57ececbba7cee564074140b0311e4896",
     "e3e910ef2172ba54c4f3cea6f68c124ce152e662025376190e72034ea68804d1",
-    "7ae40dd3ae37bed79b2b97cf921d645604c79eb178d30472f900f0e350c614a9"
+    "7ae40dd3ae37bed79b2b97cf921d645604c79eb178d30472f900f0e350c614a9",
+    "f5f06f534a0500c9916578d658bea37f8bd3a98c4a4820bcec21681a7dd4c1ef",
+    "7cf02251bc16918d89bf8bc230a7945d1f440d67b280f5de9759289fb7d06899",
+    "76e7f49737c35f56a24803a0aa6a7ce0374a4e9f49a25a85b76baa291e30a817"
   ],
   "version": 1
 }
