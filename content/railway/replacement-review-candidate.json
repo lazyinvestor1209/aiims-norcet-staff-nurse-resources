@@ -1,0 +1,410 @@
+[
+  {
+    "id": "rrb:level1-cbt-m01-s08",
+    "chapterId": "ga-science",
+    "topicId": "electric-resistivity",
+    "objective": "Compare resistivities of different metal samples using their measured resistance, length and cross-sectional area",
+    "difficulty": "medium",
+    "text": "At the same temperature, metal wire X has length 2 m, cross-sectional area 1 mm² and resistance 4 Ω. Wire Y has length 3 m, area 2 mm² and resistance 4 Ω. What is the ratio of the resistivity of X to that of Y?",
+    "options": [
+      "1:1",
+      "4:3",
+      "3:4",
+      "2:3"
+    ],
+    "optionRationales": [
+      "Equal resistance alone does not mean equal resistivity because the dimensions differ.",
+      "4:3 is the reverse ratio, Y to X.",
+      "Using ρ=RA/L, X is proportional to 4×1/2=2 and Y to 4×2/3=8/3. Their ratio is 2:(8/3)=3:4; the common mm² conversion cancels.",
+      "2:3 compares the lengths alone and ignores the different areas."
+    ],
+    "rationale": "A. Incorrect. Equal resistance alone does not mean equal resistivity because the dimensions differ.\n\nB. Incorrect. 4:3 is the reverse ratio, Y to X.\n\nC. Correct. Using ρ=RA/L, X is proportional to 4×1/2=2 and Y to 4×2/3=8/3. Their ratio is 2:(8/3)=3:4; the common mm² conversion cancels.\n\nD. Incorrect. 2:3 compares the lengths alone and ignores the different areas.",
+    "answer": 2,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 practice, not PYQ; CEN 09/2025 §14.1 p28; NCERT Class X Science Chapter 11, Eq.11.10, p178 (PDF p8), https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=8. Independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक ही तापमान पर धातु के तार X की लंबाई 2 m, अनुप्रस्थ क्षेत्रफल 1 mm² और प्रतिरोध 4 Ω है। तार Y की लंबाई 3 m, क्षेत्रफल 2 mm² और प्रतिरोध 4 Ω है। X और Y की प्रतिरोधकता का अनुपात क्या है?",
+        "options": [
+          "1:1",
+          "4:3",
+          "3:4",
+          "2:3"
+        ],
+        "optionRationales": [
+          "केवल प्रतिरोध बराबर होने से प्रतिरोधकता बराबर नहीं होती, क्योंकि तारों के आकार अलग हैं।",
+          "4:3 उलटा अनुपात है, यानी Y और X का।",
+          "सूत्र ρ=RA/L से X का मान 4×1/2=2 और Y का 4×2/3=8/3 के अनुपात में है। इसलिए 2:(8/3)=3:4; mm² को बदलने वाला समान गुणक कट जाता है।",
+          "2:3 केवल लंबाइयों का अनुपात है; इसमें अलग क्षेत्रफल नहीं लिए गए हैं।"
+        ],
+        "rationale": "A. गलत. केवल प्रतिरोध बराबर होने से प्रतिरोधकता बराबर नहीं होती, क्योंकि तारों के आकार अलग हैं।\n\nB. गलत. 4:3 उलटा अनुपात है, यानी Y और X का।\n\nC. सही. सूत्र ρ=RA/L से X का मान 4×1/2=2 और Y का 4×2/3=8/3 के अनुपात में है। इसलिए 2:(8/3)=3:4; mm² को बदलने वाला समान गुणक कट जाता है।\n\nD. गलत. 2:3 केवल लंबाइयों का अनुपात है; इसमें अलग क्षेत्रफल नहीं लिए गए हैं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m01-s25",
+    "chapterId": "ga-science",
+    "topicId": "nephron-reabsorption",
+    "objective": "Infer the concentration change of a filtered dissolved substance after selective water and solute reabsorption in a simplified nephron model",
+    "difficulty": "difficult",
+    "text": "In a simplified classroom model of a nephron, 200 mL of initial filtrate contains 20 units of a dissolved marker. The tubule returns 180 mL of fluid and 12 marker units to the blood. Assume no secretion or other changes. How many times the initial marker concentration is its concentration in the remaining fluid?",
+    "options": [
+      "4 times",
+      "0.4 times",
+      "10 times",
+      "0.1 times"
+    ],
+    "optionRationales": [
+      "Initially 20/200=0.1 units/mL. Remaining fluid is 200−180=20 mL and marker is 20−12=8 units, so final concentration is 8/20=0.4 units/mL. Dividing 0.4 by 0.1 gives 4. These are model values, not actual kidney percentages.",
+      "0.4 is the final concentration in units/mL, not its ratio to the initial concentration.",
+      "10 is the volume reduction factor (200/20); it ignores the marker that was also returned to blood.",
+      "0.1 units/mL is the initial concentration, not the final-to-initial ratio."
+    ],
+    "rationale": "A. Correct. Initially 20/200=0.1 units/mL. Remaining fluid is 200−180=20 mL and marker is 20−12=8 units, so final concentration is 8/20=0.4 units/mL. Dividing 0.4 by 0.1 gives 4. These are model values, not actual kidney percentages.\n\nB. Incorrect. 0.4 is the final concentration in units/mL, not its ratio to the initial concentration.\n\nC. Incorrect. 10 is the volume reduction factor (200/20); it ignores the marker that was also returned to blood.\n\nD. Incorrect. 0.1 units/mL is the initial concentration, not the final-to-initial ratio.",
+    "answer": 0,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 practice, not PYQ; CEN 09/2025 §14.1 p28; NIOS secondary Science and Technology Ch22 p27 (filtration and reabsorption) https://digital.nios.ac.in/content/212en/Chapter-22.pdf#page=27; corroborated NIH NIDDK https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work. Numbers solely hypothetical. Independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "नेफ्रॉन के एक सरल कक्षा मॉडल में शुरुआती 200 mL निस्यंद (छने हुए द्रव) में घुले हुए एक संकेतक की 20 इकाइयाँ हैं। नलिका 180 mL द्रव और संकेतक की 12 इकाइयाँ रक्त में वापस भेज देती है। मान लें कि कोई पदार्थ अलग से नलिका में नहीं छोड़ा गया और कोई अन्य बदलाव नहीं हुआ। बचे हुए द्रव में संकेतक की सांद्रता शुरुआती सांद्रता की कितनी गुना है?",
+        "options": [
+          "4 गुना",
+          "0.4 गुना",
+          "10 गुना",
+          "0.1 गुना"
+        ],
+        "optionRationales": [
+          "शुरुआती सांद्रता 20/200=0.1 इकाई/mL है। बचा द्रव 200−180=20 mL और संकेतक 20−12=8 इकाई है। अंतिम सांद्रता 8/20=0.4 इकाई/mL है। 0.4÷0.1=4। ये केवल मॉडल के मान हैं, असली गुर्दे के प्रतिशत नहीं।",
+          "0.4 अंतिम सांद्रता (इकाई/mL) है, शुरुआती सांद्रता से उसका अनुपात नहीं।",
+          "10 द्रव की मात्रा घटने का अनुपात (200/20) है; इसमें रक्त में लौटे संकेतक को नहीं गिना गया।",
+          "0.1 इकाई/mL शुरुआती सांद्रता है, अंतिम और शुरुआती सांद्रता का अनुपात नहीं।"
+        ],
+        "rationale": "A. सही. शुरुआती सांद्रता 20/200=0.1 इकाई/mL है। बचा द्रव 200−180=20 mL और संकेतक 20−12=8 इकाई है। अंतिम सांद्रता 8/20=0.4 इकाई/mL है। 0.4÷0.1=4। ये केवल मॉडल के मान हैं, असली गुर्दे के प्रतिशत नहीं।\n\nB. गलत. 0.4 अंतिम सांद्रता (इकाई/mL) है, शुरुआती सांद्रता से उसका अनुपात नहीं।\n\nC. गलत. 10 द्रव की मात्रा घटने का अनुपात (200/20) है; इसमें रक्त में लौटे संकेतक को नहीं गिना गया।\n\nD. गलत. 0.1 इकाई/mL शुरुआती सांद्रता है, अंतिम और शुरुआती सांद्रता का अनुपात नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m01-g14",
+    "chapterId": "ga-neighbours",
+    "topicId": "land-boundary-agreement",
+    "section": "general-awareness",
+    "objective": "Identify the neighbouring country involved in the 2015 reciprocal transfer of territorial enclaves under a land-boundary agreement",
+    "difficulty": "easy",
+    "text": "Under a land-boundary agreement and its implementation arrangements, an exchange of territorial enclaves with India took effect at midnight on 31 July 2015. Which neighbouring country was the other party?",
+    "options": [
+      "Bangladesh",
+      "Nepal",
+      "Myanmar",
+      "Bhutan"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. India and Bangladesh agreed to transfer the enclaves to each other's territory at midnight on 31 July 2015 under the 1974 agreement and 2011 protocol.\n\nB. Incorrect. Nepal is an Indian land neighbour, but was not a party to this particular enclave exchange.\n\nC. Incorrect. Myanmar shares a land boundary with India, but the cited 2015 arrangements concern another neighbour.\n\nD. Incorrect. Bhutan shares a land boundary with India; it was not the other party to the cited arrangements.",
+    "optionRationales": [
+      "India and Bangladesh agreed to transfer the enclaves to each other's territory at midnight on 31 July 2015 under the 1974 agreement and 2011 protocol.",
+      "Nepal is an Indian land neighbour, but was not a party to this particular enclave exchange.",
+      "Myanmar shares a land boundary with India, but the cited 2015 arrangements concern another neighbour.",
+      "Bhutan shares a land boundary with India; it was not the other party to the cited arrangements."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक भूमि सीमा समझौते और उसे लागू करने की व्यवस्था के तहत, भारत और उसके एक पड़ोसी देश के बीच दूसरे देश की सीमा के अंदर स्थित छोटे भू-भागों (एन्क्लेव) का आदान-प्रदान 31 जुलाई 2015 की मध्यरात्रि से लागू हुआ। वह पड़ोसी देश कौन-सा था?",
+        "options": [
+          "बांग्लादेश",
+          "नेपाल",
+          "म्यांमार",
+          "भूटान"
+        ],
+        "optionRationales": [
+          "1974 के समझौते और 2011 के प्रोटोकॉल के तहत भारत और बांग्लादेश ने 31 जुलाई 2015 की मध्यरात्रि से एन्क्लेव एक-दूसरे के क्षेत्र में हस्तांतरित करने पर सहमति दी थी।",
+          "नेपाल भारत का पड़ोसी है, लेकिन इस विशेष भू-भागों के आदान-प्रदान में पक्ष नहीं था।",
+          "म्यांमार भारत के साथ भूमि सीमा साझा करता है, पर 2015 की बताई गई व्यवस्था किसी दूसरे पड़ोसी देश के साथ थी।",
+          "भूटान भारत के साथ भूमि सीमा साझा करता है, लेकिन इस व्यवस्था का दूसरा पक्ष नहीं था।"
+        ],
+        "rationale": "A. सही. 1974 के समझौते और 2011 के प्रोटोकॉल के तहत भारत और बांग्लादेश ने 31 जुलाई 2015 की मध्यरात्रि से एन्क्लेव एक-दूसरे के क्षेत्र में हस्तांतरित करने पर सहमति दी थी।\n\nB. गलत. नेपाल भारत का पड़ोसी है, लेकिन इस विशेष भू-भागों के आदान-प्रदान में पक्ष नहीं था।\n\nC. गलत. म्यांमार भारत के साथ भूमि सीमा साझा करता है, पर 2015 की बताई गई व्यवस्था किसी दूसरे पड़ोसी देश के साथ थी।\n\nD. गलत. भूटान भारत के साथ भूमि सीमा साझा करता है, लेकिन इस व्यवस्था का दूसरा पक्ष नहीं था।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 practice, not PYQ. CEN 09/2025 §14.1 p28; Ministry of External Affairs, 6 June 2015, Exchange of Letters on Implementation, I(i), official PDF p1 https://www.mea.gov.in/Uploads/PublicationDocs/25354_scan0006.pdf#page=1. Independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "purpose": "mock"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-g16",
+    "chapterId": "ga-culture",
+    "topicId": "tribal-art-festival-organiser-2026",
+    "section": "general-awareness",
+    "objective": "Identify the tribal development federation responsible for organising the December 2026 Bengaluru Tribes Art Fest with NGMA",
+    "difficulty": "easy",
+    "text": "The Tribes Art Fest inaugurated at the National Gallery of Modern Art (NGMA), Bengaluru, on 22 December 2026 was organised by a regional office under the Ministry of Tribal Affairs in collaboration with NGMA. Which organisation did that regional office belong to?",
+    "options": [
+      "Archaeological Survey of India (ASI)",
+      "Sangeet Natak Akademi",
+      "TRIFED",
+      "National School of Drama"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. ASI was not named as the organising regional office in the Ministry of Tribal Affairs announcement.\n\nB. Incorrect. Sangeet Natak Akademi was not named as the organising body for this event.\n\nC. Correct. The Ministry's 23 December release identifies the TRIFED Regional Office South as organiser, in collaboration with NGMA, Bengaluru. TRIFED supports tribal livelihoods and market access.\n\nD. Incorrect. National School of Drama was not the organising regional office named in the event announcement.",
+    "optionRationales": [
+      "ASI was not named as the organising regional office in the Ministry of Tribal Affairs announcement.",
+      "Sangeet Natak Akademi was not named as the organising body for this event.",
+      "The Ministry's 23 December release identifies the TRIFED Regional Office South as organiser, in collaboration with NGMA, Bengaluru. TRIFED supports tribal livelihoods and market access.",
+      "National School of Drama was not the organising regional office named in the event announcement."
+    ],
+    "translations": {
+      "hi": {
+        "text": "22 दिसंबर 2026 को बेंगलुरु की राष्ट्रीय आधुनिक कला दीर्घा (NGMA) में ट्राइब्स आर्ट फेस्ट का उद्घाटन हुआ। इसे जनजातीय कार्य मंत्रालय के अंतर्गत एक क्षेत्रीय कार्यालय ने NGMA के सहयोग से आयोजित किया। यह क्षेत्रीय कार्यालय किस संस्था का था?",
+        "options": [
+          "भारतीय पुरातत्व सर्वेक्षण (ASI)",
+          "संगीत नाटक अकादमी",
+          "ट्राइफेड (TRIFED)",
+          "राष्ट्रीय नाट्य विद्यालय"
+        ],
+        "optionRationales": [
+          "जनजातीय कार्य मंत्रालय की सूचना में ASI को आयोजक क्षेत्रीय कार्यालय नहीं बताया गया है।",
+          "इस आयोजन के लिए संगीत नाटक अकादमी का नाम आयोजक के रूप में नहीं दिया गया है।",
+          "मंत्रालय की 23 दिसंबर की सूचना में NGMA, बेंगलुरु के सहयोग से ट्राइफेड के दक्षिण क्षेत्रीय कार्यालय को आयोजक बताया गया है। ट्राइफेड जनजातीय समुदायों की आजीविका और बाजार तक पहुँच में मदद करता है।",
+          "आयोजन की सूचना में राष्ट्रीय नाट्य विद्यालय को आयोजक क्षेत्रीय कार्यालय नहीं बताया गया है।"
+        ],
+        "rationale": "A. गलत. जनजातीय कार्य मंत्रालय की सूचना में ASI को आयोजक क्षेत्रीय कार्यालय नहीं बताया गया है।\n\nB. गलत. इस आयोजन के लिए संगीत नाटक अकादमी का नाम आयोजक के रूप में नहीं दिया गया है।\n\nC. सही. मंत्रालय की 23 दिसंबर की सूचना में NGMA, बेंगलुरु के सहयोग से ट्राइफेड के दक्षिण क्षेत्रीय कार्यालय को आयोजक बताया गया है। ट्राइफेड जनजातीय समुदायों की आजीविका और बाजार तक पहुँच में मदद करता है।\n\nD. गलत. आयोजन की सूचना में राष्ट्रीय नाट्य विद्यालय को आयोजक क्षेत्रीय कार्यालय नहीं बताया गया है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 current affairs practice, not PYQ. CEN 09/2025 §14.1 p28; Ministry of Tribal Affairs PIB Bengaluru, 23 December 2026, release 2353761 https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353761&lang=2&reg=48 (actual inauguration 22 Dec, TRIFED Regional Office South with NGMA). Independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "purpose": "mock"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r22",
+    "chapterId": "reasoning-logical",
+    "topicId": "compatible-selection-rules",
+    "objective": "Identify a feasible set of selected tasks by jointly applying an inclusion implication, an incompatibility constraint and a minimum selection condition",
+    "difficulty": "medium",
+    "text": "A team may choose tasks X, Y and Z. If it chooses X, it must also choose Z. Tasks Y and Z cannot be chosen together. At least one of X and Y must be chosen. Which proposed selection follows all three rules?",
+    "options": [
+      "X and Z only",
+      "X and Y only",
+      "Y and Z only",
+      "Z only"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "X is chosen along with Z, Y is absent, and at least one of X and Y is present. All three conditions hold.",
+      "X is present but Z is absent; choosing Y does not satisfy the requirement to include Z when X is chosen.",
+      "Y and Z are both present, which is forbidden even though at least one of X and Y is chosen.",
+      "Z alone does not breach the first two conditions, but neither X nor Y is chosen, so the last condition fails."
+    ],
+    "rationale": "A. Correct. X is chosen along with Z, Y is absent, and at least one of X and Y is present. All three conditions hold.\n\nB. Incorrect. X is present but Z is absent; choosing Y does not satisfy the requirement to include Z when X is chosen.\n\nC. Incorrect. Y and Z are both present, which is forbidden even though at least one of X and Y is chosen.\n\nD. Incorrect. Z alone does not breach the first two conditions, but neither X nor Y is chosen, so the last condition fails.",
+    "translations": {
+      "hi": {
+        "text": "एक टीम काम X, Y और Z में से चुन सकती है। यदि वह X चुनती है, तो Z भी चुनना जरूरी है। Y और Z को एक साथ नहीं चुना जा सकता। X और Y में से कम-से-कम एक को चुनना जरूरी है। इनमें से कौन-सा चयन तीनों नियमों को पूरा करता है?",
+        "options": [
+          "केवल X और Z",
+          "केवल X और Y",
+          "केवल Y और Z",
+          "केवल Z"
+        ],
+        "optionRationales": [
+          "X के साथ Z चुना गया है, Y नहीं है और X तथा Y में से X मौजूद है। तीनों नियम पूरे हैं।",
+          "X चुना गया है लेकिन Z नहीं। Y चुनने से X के साथ Z चुनने वाला नियम पूरा नहीं होता।",
+          "Y और Z दोनों चुने गए हैं, जो मना है, भले ही X और Y में से एक चुना गया है।",
+          "केवल Z से पहले दो नियम नहीं टूटते, लेकिन X और Y में से कोई नहीं चुना गया, इसलिए अंतिम नियम पूरा नहीं है।"
+        ],
+        "rationale": "A. सही. X के साथ Z चुना गया है, Y नहीं है और X तथा Y में से X मौजूद है। तीनों नियम पूरे हैं।\n\nB. गलत. X चुना गया है लेकिन Z नहीं। Y चुनने से X के साथ Z चुनने वाला नियम पूरा नहीं होता।\n\nC. गलत. Y और Z दोनों चुने गए हैं, जो मना है, भले ही X और Y में से एक चुना गया है।\n\nD. गलत. केवल Z से पहले दो नियम नहीं टूटते, लेकिन X और Y में से कोई नहीं चुना गया, इसलिए अंतिम नियम पूरा नहीं है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 logical reasoning practice, not PYQ; CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. Independently solved from explicit rules; bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "reasoning"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-q15",
+    "section": "quant",
+    "chapterId": "quant-geometry",
+    "topicId": "rectangle-reflection-symmetry",
+    "objective": "Distinguish reflection axes of a non-square rectangle from its diagonals",
+    "difficulty": "easy",
+    "text": "A carpenter makes a flat rectangular nameplate 18 cm long and 10 cm wide. Ignoring its lettering, which pair of straight lines are both reflection symmetry axes of its outline?",
+    "options": [
+      "The lines joining the midpoints of opposite sides",
+      "The two diagonals",
+      "One diagonal and one line joining opposite-side midpoints",
+      "The two lines joining adjacent-side midpoints"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Each line through the centre and opposite-side midpoints divides the outline into matching reflected halves. The two such lines are its symmetry axes.\n\nB. Incorrect. The diagonal reflection does not reproduce a non-square rectangle because its length and width differ.\n\nC. Incorrect. The midpoint axis is a symmetry axis, but the diagonal is not; both lines must work.\n\nD. Incorrect. Lines joining adjacent-side midpoints do not pass through the centre and do not divide the whole rectangle into matching reflected halves.",
+    "optionRationales": [
+      "Each line through the centre and opposite-side midpoints divides the outline into matching reflected halves. The two such lines are its symmetry axes.",
+      "The diagonal reflection does not reproduce a non-square rectangle because its length and width differ.",
+      "The midpoint axis is a symmetry axis, but the diagonal is not; both lines must work.",
+      "Lines joining adjacent-side midpoints do not pass through the centre and do not divide the whole rectangle into matching reflected halves."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक बढ़ई 18 cm लंबी और 10 cm चौड़ी समतल आयताकार नामपट्टी बनाता है। उस पर लिखे अक्षरों को न गिनें। उसकी बाहरी आकृति के लिए कौन-सी दो सीधी रेखाएँ दोनों परावर्तन सममिति की अक्ष हैं?",
+        "options": [
+          "विपरीत भुजाओं के मध्य बिंदुओं को जोड़ने वाली रेखाएँ",
+          "दोनों विकर्ण",
+          "एक विकर्ण और विपरीत भुजाओं के मध्य बिंदुओं को जोड़ने वाली एक रेखा",
+          "पास-पास की भुजाओं के मध्य बिंदुओं को जोड़ने वाली दो रेखाएँ"
+        ],
+        "optionRationales": [
+          "केंद्र से होकर विपरीत भुजाओं के मध्य बिंदुओं को जोड़ने वाली हर रेखा आकृति को दो एक जैसे दर्पण प्रतिबिंब वाले हिस्सों में बाँटती है। यही उसकी दो सममिति अक्ष हैं।",
+          "लंबाई और चौड़ाई अलग होने के कारण विकर्ण के अनुसार परावर्तन से आयत की वही आकृति नहीं मिलती।",
+          "मध्य बिंदुओं वाली रेखा सममिति अक्ष है, लेकिन विकर्ण नहीं। दोनों रेखाओं का अक्ष होना जरूरी है।",
+          "पास-पास की भुजाओं के मध्य बिंदुओं को जोड़ने वाली रेखाएँ केंद्र से नहीं गुजरतीं और पूरे आयत को एक जैसे प्रतिबिंब वाले हिस्सों में नहीं बाँटतीं।"
+        ],
+        "rationale": "A. सही. केंद्र से होकर विपरीत भुजाओं के मध्य बिंदुओं को जोड़ने वाली हर रेखा आकृति को दो एक जैसे दर्पण प्रतिबिंब वाले हिस्सों में बाँटती है। यही उसकी दो सममिति अक्ष हैं।\n\nB. गलत. लंबाई और चौड़ाई अलग होने के कारण विकर्ण के अनुसार परावर्तन से आयत की वही आकृति नहीं मिलती।\n\nC. गलत. मध्य बिंदुओं वाली रेखा सममिति अक्ष है, लेकिन विकर्ण नहीं। दोनों रेखाओं का अक्ष होना जरूरी है।\n\nD. गलत. पास-पास की भुजाओं के मध्य बिंदुओं को जोड़ने वाली रेखाएँ केंद्र से नहीं गुजरतीं और पूरे आयत को एक जैसे प्रतिबिंब वाले हिस्सों में नहीं बाँटतीं।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 geometry practice, not PYQ; CEN 09/2025 §14.1 p28; NCERT Mathematics laboratory manual rectangle symmetry observation (PDF p63) https://www.ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classItoVIII/mathematics/ahelm103.pdf#page=63. Original scenario and options; bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-q21",
+    "section": "quant",
+    "chapterId": "quant-arithmetic",
+    "topicId": "two-category-receipts",
+    "objective": "Recover a category count from the total number of two differently priced tickets and their combined receipts",
+    "difficulty": "medium",
+    "text": "A small museum sold 36 tickets in one morning. Adult tickets cost ₹42 each and child tickets cost ₹27 each. Every ticket was sold at one of these two prices, and the total receipts were ₹1,257. How many child tickets were sold?",
+    "options": [
+      "15",
+      "19",
+      "17",
+      "21"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 15 child and 21 adult tickets would give 15×27+21×42=₹1,287, above the stated total.\n\nB. Incorrect. 19 child and 17 adult tickets would give 19×27+17×42=₹1,227, below the stated total.\n\nC. Correct. If all 36 were adult tickets, receipts would be 36×42=₹1,512. Actual receipts are lower by ₹255. Each child ticket reduces the total by ₹15, so 255/15=17 child tickets. Check: 17×27+19×42=₹1,257.\n\nD. Incorrect. 21 child and 15 adult tickets would give 21×27+15×42=₹1,197, below the stated total.",
+    "optionRationales": [
+      "15 child and 21 adult tickets would give 15×27+21×42=₹1,287, above the stated total.",
+      "19 child and 17 adult tickets would give 19×27+17×42=₹1,227, below the stated total.",
+      "If all 36 were adult tickets, receipts would be 36×42=₹1,512. Actual receipts are lower by ₹255. Each child ticket reduces the total by ₹15, so 255/15=17 child tickets. Check: 17×27+19×42=₹1,257.",
+      "21 child and 15 adult tickets would give 21×27+15×42=₹1,197, below the stated total."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक छोटे संग्रहालय में एक सुबह 36 टिकट बिके। वयस्क टिकट का मूल्य ₹42 और बच्चे के टिकट का मूल्य ₹27 था। सभी टिकट इन दो मूल्यों में से किसी एक पर बिके और कुल राशि ₹1,257 मिली। बच्चों के कितने टिकट बिके?",
+        "options": [
+          "15",
+          "19",
+          "17",
+          "21"
+        ],
+        "optionRationales": [
+          "बच्चों के 15 और वयस्कों के 21 टिकटों से 15×27+21×42=₹1,287 मिलेंगे, जो बताई गई राशि से ज्यादा है।",
+          "बच्चों के 19 और वयस्कों के 17 टिकटों से 19×27+17×42=₹1,227 मिलेंगे, जो बताई गई राशि से कम है।",
+          "यदि सभी 36 टिकट वयस्कों के होते तो 36×42=₹1,512 मिलते। वास्तविक राशि ₹255 कम है। हर बच्चे के टिकट से कुल राशि ₹15 कम होती है, इसलिए 255/15=17 टिकट। जाँच: 17×27+19×42=₹1,257।",
+          "बच्चों के 21 और वयस्कों के 15 टिकटों से 21×27+15×42=₹1,197 मिलेंगे, जो बताई गई राशि से कम है।"
+        ],
+        "rationale": "A. गलत. बच्चों के 15 और वयस्कों के 21 टिकटों से 15×27+21×42=₹1,287 मिलेंगे, जो बताई गई राशि से ज्यादा है।\n\nB. गलत. बच्चों के 19 और वयस्कों के 17 टिकटों से 19×27+17×42=₹1,227 मिलेंगे, जो बताई गई राशि से कम है।\n\nC. सही. यदि सभी 36 टिकट वयस्कों के होते तो 36×42=₹1,512 मिलते। वास्तविक राशि ₹255 कम है। हर बच्चे के टिकट से कुल राशि ₹15 कम होती है, इसलिए 255/15=17 टिकट। जाँच: 17×27+19×42=₹1,257।\n\nD. गलत. बच्चों के 21 और वयस्कों के 15 टिकटों से 21×27+15×42=₹1,197 मिलेंगे, जो बताई गई राशि से कम है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 arithmetic practice, not PYQ; CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. Independently solved and checked by substitution for every option; bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-s16",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-carbon",
+    "objective": "Explain how soap micelle orientation lifts greasy material into water",
+    "difficulty": "medium",
+    "text": "A schematic shows a grease droplet surrounded by many soap molecules in water. Which orientation helps the grease remain dispersed during washing?",
+    "options": [
+      "Water-attracting heads point into grease and tails face water.",
+      "Both ends repel grease.",
+      "Water-repelling tails point into the grease; water-attracting heads face outward into water.",
+      "Both ends are identical and have no preference."
+    ],
+    "optionRationales": [
+      "This reverses the favourable orientation of the two portions.",
+      "The hydrophobic tail readily associates with oily material; it does not repel it.",
+      "Hydrophobic tails associate with grease and hydrophilic heads interact with water, allowing the greasy droplet to be dispersed.",
+      "Soap has two parts with different affinities, which is why micelles can form."
+    ],
+    "rationale": "A. Incorrect. This reverses the favourable orientation of the two portions.\n\nB. Incorrect. The hydrophobic tail readily associates with oily material; it does not repel it.\n\nC. Correct. Hydrophobic tails associate with grease and hydrophilic heads interact with water, allowing the greasy droplet to be dispersed.\n\nD. Incorrect. Soap has two parts with different affinities, which is why micelles can form.",
+    "answer": 2,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, Class 10 Science. NCERT Science Class X, Chapter 4, Soaps and Detergents. Independently authored question/solution; independent Hindi wording re-review pending; publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक आरेख में जल में चिकनाई की एक बूँद अनेक साबुन अणुओं से घिरी है। धोते समय कौन-सी व्यवस्था चिकनाई को जल में बिखरा रखने में मदद करती है?",
+        "options": [
+          "जल-आकर्षी सिर चिकनाई के अंदर और पूँछें जल की ओर होती हैं।",
+          "दोनों सिरे चिकनाई को दूर करते हैं।",
+          "जल-विकर्षी पूँछें चिकनाई की ओर अंदर और जल-आकर्षी सिर बाहर जल की ओर होते हैं।",
+          "दोनों सिरे समान हैं और किसी की ओर आकर्षण नहीं रखते।"
+        ],
+        "optionRationales": [
+          "यह अणु के दोनों भागों की अनुकूल दिशा उलट देता है।",
+          "जल-विकर्षी पूँछ तैलीय पदार्थ से जुड़ती है, उसे दूर नहीं करती।",
+          "जल-विकर्षी पूँछें चिकनाई से जुड़ती हैं और जल-आकर्षी सिर जल से संपर्क करते हैं; इससे चिकनाई की बूँद बिखरी रहती है।",
+          "साबुन में अलग आकर्षण वाले दो भाग होते हैं, इसीलिए मिसेल बन सकते हैं।"
+        ],
+        "rationale": "A. गलत। यह अणु के दोनों भागों की अनुकूल दिशा उलट देता है।\n\nB. गलत। जल-विकर्षी पूँछ तैलीय पदार्थ से जुड़ती है, उसे दूर नहीं करती।\n\nC. सही। जल-विकर्षी पूँछें चिकनाई से जुड़ती हैं और जल-आकर्षी सिर जल से संपर्क करते हैं; इससे चिकनाई की बूँद बिखरी रहती है।\n\nD. गलत। साबुन में अलग आकर्षण वाले दो भाग होते हैं, इसीलिए मिसेल बन सकते हैं।"
+      }
+    }
+  }
+]
