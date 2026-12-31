@@ -12,7 +12,9 @@ TOPIC_KEYS={"Percentage":"percent","Averages":"average","Ratio and proportion":"
             "Profit and loss":"profit","Time and work":"work","Number series":"series",
             "Number analogy":"analogy","Coding and decoding":"code",
             "Grammar and error spotting":"grammar"}
+from quality import KEYS as QUALITY_KEYS
 KEY_TOPICS={v:k for k,v in TOPIC_KEYS.items()}
+KEY_TOPICS.update({v:k for k,v in QUALITY_KEYS.items()})
 MATH={"percent","average","ratio","profit","work"}
 REASON={"series","analogy","code"}
 WORDS=("CAT","DOG","HAT","PEN","SUN","MAP","KEY","BOX","CUP","FAN","BUS","JAR","BAG","INK","RAT",
