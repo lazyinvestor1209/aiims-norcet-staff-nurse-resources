@@ -276,3 +276,10 @@ html.studio-react :is(#catalog.mock-series-premium,#exam-main .mock-series-premi
 @media(max-width:340px){.mock-series-premium .ssc-mock-series-heading>.ssc-mock-back{font-size:12px;max-width:125px;white-space:normal;padding-inline:7px}.mock-series-premium .ssc-mock-series-heading h1{font-size:21px;line-height:1.2}}
 
 .mock-series-premium[hidden],.mock-series-premium .practice-schedule-section[hidden],.mock-series-premium .exam-series-card[hidden]{display:none!important}
+
+/* Shared heading gutters match the remaining SSC workspace; live card always precedes jump controls. */
+body:is(.master-series-page,.exam-workspace-page) :is(#catalog.mock-series-premium,.ssc-mock-series.mock-series-premium) .ssc-mock-series-heading.series-premium-hero{padding-inline:12px}
+.master-series-page #catalog.mock-series-premium .overview-heading .eyebrow{flex:0 0 auto;width:auto}
+.master-series-page #catalog.mock-series-premium .overview-heading h2{flex:1 0 100%;order:1}
+@media(max-width:700px){body:is(.master-series-page,.exam-workspace-page) :is(#catalog.mock-series-premium,.ssc-mock-series.mock-series-premium) .ssc-mock-series-heading.series-premium-hero{padding-inline:9px}}
+@media(max-width:340px){.master-series-page #catalog.mock-series-premium .overview-heading{gap:3px 6px}.master-series-page #catalog.mock-series-premium .overview-heading .eyebrow{letter-spacing:0}.master-series-page #catalog.mock-series-premium .overview-heading p{padding:2px 5px}.master-series-page #catalog.mock-series-premium .overview-metric{padding-block:5px}.mock-series-premium .series-premium-hero{gap:5px}.mock-series-premium{gap:8px!important}}

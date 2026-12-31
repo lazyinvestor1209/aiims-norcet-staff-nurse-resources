@@ -850,13 +850,9 @@ def verify_compact_mock_series(browser):
                 box=action.bounding_box()
                 visible_bottom=page.evaluate("""()=>{const nav=document.querySelector('.studio-nav');const r=nav?.getBoundingClientRect(),style=nav&&getComputedStyle(nav);return r&&style&&(style.position==='fixed'||style.position==='sticky')&&r.top>innerHeight/2?Math.min(innerHeight,r.top):innerHeight}""")
                 # Bottom navigation can be fixed even when the target itself is technically visible.
-                # Test the actual primary action AND hit-testing for typical widths, and the live title at320.
-                if width>=390:
-                    assert box and box["y"]>=0 and box["y"]+box["height"]<=visible_bottom+1, f"Live action obscured: {path}, width={width}, box={box}, bottom={visible_bottom}"
-                    assert action.evaluate("""e=>{const r=e.getBoundingClientRect(),top=document.elementFromPoint(r.x+r.width/2,r.y+r.height/2);return Boolean(top&&(top===e||e.contains(top)))}"""),f"Live action hit blocked: {path}, width={width}"
-                else:
-                    title_box=live.locator(".exam-series-card-title").bounding_box()
-                    assert title_box and title_box["y"]+title_box["height"]<visible_bottom, f"Live title must be visible before the bottom nav: {path}, {title_box}, {visible_bottom}"
+                # Primary action and hit testing are required at every viewport, including 320px.
+                assert box and box["y"]>=0 and box["y"]+box["height"]<=visible_bottom+1, f"Live action obscured: {path}, width={width}, box={box}, bottom={visible_bottom}"
+                assert action.evaluate("""e=>{const r=e.getBoundingClientRect(),top=document.elementFromPoint(r.x+r.width/2,r.y+r.height/2);return Boolean(top&&(top===e||e.contains(top)))}"""),f"Live action hit blocked: {path}, width={width}"
                 assert live.evaluate("""e=>Boolean(e.compareDocumentPosition(document.querySelector('nav.master-chapter-actions'))&Node.DOCUMENT_POSITION_FOLLOWING)"""),"Live card must precede secondary chapter actions"
                 expect(live.locator(".exam-series-card-title")).to_contain_text("2027")
                 before=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
@@ -5718,7 +5714,8 @@ try:
             assert native_page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
 
             expect(native_page.locator("#catalog .card[data-paper]:not([data-archived])")).to_have_count(native_inventory["masterSeries"]["banks"],timeout=30000)
-            expect(native_page.locator(".series-overview")).to_contain_text("NORCET 12 2027 preparation · Free mock tests")
+            expect(native_page.locator(".series-overview")).to_contain_text("2027 · Free mock tests")
+            expect(native_page.get_by_role("heading",name="Free NORCET 12 Mains Mock Tests",exact=True)).to_be_visible()
             expect(native_page.locator("#catalog .card[data-paper]:not([data-archived]) .card-meta").filter(has_text="NORCET 12 2027 preparation")).to_have_count(0)
             expect(native_page.locator('[data-upcoming-family="nursing"]')).to_contain_text("More NORCET Mains mock tests in preparation")
             assert native_page.evaluate("""()=>{const featured=document.querySelector(".weekly-feature"),upcoming=document.querySelector("[data-scheduled-upcoming]"),past=[...document.querySelectorAll(".catalog-heading")].find(e=>e.textContent.includes("Past mocks"));return Boolean(featured&&upcoming&&past&&(featured.compareDocumentPosition(upcoming)&Node.DOCUMENT_POSITION_FOLLOWING)&&(upcoming.compareDocumentPosition(past)&Node.DOCUMENT_POSITION_FOLLOWING))}"""),"Current mock, upcoming, then past mocks expected"
