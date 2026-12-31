@@ -195,27 +195,27 @@
     "id": "ssc:mts-2025-ny2027-g07",
     "chapterId": "ga-science",
     "topicId": "physics-measurement",
-    "objective": "Identify SI unit of amount of substance",
-    "difficulty": "easy",
-    "text": "Which SI base unit measures amount of substance?",
+    "objective": "Distinguish two SI base quantities from derived force and pressure units",
+    "difficulty": "difficult",
+    "text": "Classify these SI units: I. mole, II. newton, III. kelvin, IV. pascal. Which pair consists only of base units?",
     "options": [
-      "mole",
-      "kelvin",
-      "ampere",
-      "newton"
+      "I and III",
+      "I and II",
+      "II and IV",
+      "III and IV"
     ],
     "answer": 0,
     "optionRationales": [
-      "Mole measures amount of substance; kelvin temperature, ampere current and newton force.",
-      "'kelvin' does not satisfy the specific condition. Mole measures amount of substance; kelvin temperature, ampere current and newton force.",
-      "'ampere' does not satisfy the specific condition. Mole measures amount of substance; kelvin temperature, ampere current and newton force.",
-      "'newton' does not satisfy the specific condition. Mole measures amount of substance; kelvin temperature, ampere current and newton force."
+      "Mole measures amount of substance and kelvin thermodynamic temperature. Newton and pascal are derived SI units for force and pressure.",
+      "I and II is inconsistent with the calculation or rule: Mole measures amount of substance and kelvin thermodynamic temperature. Newton and pascal are derived SI units for force and pressure.",
+      "II and IV is inconsistent with the calculation or rule: Mole measures amount of substance and kelvin thermodynamic temperature. Newton and pascal are derived SI units for force and pressure.",
+      "III and IV is inconsistent with the calculation or rule: Mole measures amount of substance and kelvin thermodynamic temperature. Newton and pascal are derived SI units for force and pressure."
     ],
-    "rationale": "A. Correct. Mole measures amount of substance; kelvin temperature, ampere current and newton force.\n\nB. Incorrect. 'kelvin' does not satisfy the specific condition. Mole measures amount of substance; kelvin temperature, ampere current and newton force.\n\nC. Incorrect. 'ampere' does not satisfy the specific condition. Mole measures amount of substance; kelvin temperature, ampere current and newton force.\n\nD. Incorrect. 'newton' does not satisfy the specific condition. Mole measures amount of substance; kelvin temperature, ampere current and newton force.",
+    "rationale": "A. Correct. Mole measures amount of substance and kelvin thermodynamic temperature. Newton and pascal are derived SI units for force and pressure.\n\nB. Incorrect. I and II is inconsistent with the calculation or rule: Mole measures amount of substance and kelvin thermodynamic temperature. Newton and pascal are derived SI units for force and pressure.\n\nC. Incorrect. II and IV is inconsistent with the calculation or rule: Mole measures amount of substance and kelvin thermodynamic temperature. Newton and pascal are derived SI units for force and pressure.\n\nD. Incorrect. III and IV is inconsistent with the calculation or rule: Mole measures amount of substance and kelvin thermodynamic temperature. Newton and pascal are derived SI units for force and pressure.",
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. NIST SP330 SI Brochure, Table 2 base units: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf#page=22 Independent source, language and answer review REQUIRED before admission."
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. NIST SP330 SI Brochure, Table 2 base units: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf#page=22 Independent source, language and answer review REQUIRED before admission. Also Table 4, p31, for newton and pascal: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf#page=31."
     },
     "examProfiles": [
       "mts-2025-cbe"
@@ -227,23 +227,23 @@
     "id": "ssc:mts-2025-ny2027-g08",
     "chapterId": "ga-science",
     "topicId": "physics-sound",
-    "objective": "Infer change in pitch when oscillation frequency doubles",
-    "difficulty": "medium",
-    "text": "A tuning fork vibrates at twice the frequency of another. Which characteristic is higher?",
+    "objective": "Infer pitch and period jointly while separating amplitude and propagation speed",
+    "difficulty": "difficult",
+    "text": "Two tuning forks sound in the same room. Fork A has twice the frequency but smaller vibration amplitude than fork B. Which conclusion is supported?",
     "options": [
-      "Amplitude necessarily",
-      "Pitch",
-      "Speed in same air necessarily",
-      "Duration necessarily"
+      "A necessarily sounds louder and lower",
+      "A has higher pitch and smaller period",
+      "A's sound must travel twice as fast",
+      "A has lower pitch and longer period"
     ],
     "answer": 1,
     "optionRationales": [
-      "'Amplitude necessarily' does not satisfy the specific condition. Pitch is related to frequency; amplitude relates to loudness, and speed in the same medium is not determined by source frequency.",
-      "Pitch is related to frequency; amplitude relates to loudness, and speed in the same medium is not determined by source frequency.",
-      "'Speed in same air necessarily' does not satisfy the specific condition. Pitch is related to frequency; amplitude relates to loudness, and speed in the same medium is not determined by source frequency.",
-      "'Duration necessarily' does not satisfy the specific condition. Pitch is related to frequency; amplitude relates to loudness, and speed in the same medium is not determined by source frequency."
+      "A necessarily sounds louder and lower is inconsistent with the calculation or rule: Pitch rises with frequency, while period is the reciprocal of frequency. Smaller amplitude concerns loudness, not pitch. Speed in the same medium is not doubled by frequency.",
+      "Pitch rises with frequency, while period is the reciprocal of frequency. Smaller amplitude concerns loudness, not pitch. Speed in the same medium is not doubled by frequency.",
+      "A's sound must travel twice as fast is inconsistent with the calculation or rule: Pitch rises with frequency, while period is the reciprocal of frequency. Smaller amplitude concerns loudness, not pitch. Speed in the same medium is not doubled by frequency.",
+      "A has lower pitch and longer period is inconsistent with the calculation or rule: Pitch rises with frequency, while period is the reciprocal of frequency. Smaller amplitude concerns loudness, not pitch. Speed in the same medium is not doubled by frequency."
     ],
-    "rationale": "A. Incorrect. 'Amplitude necessarily' does not satisfy the specific condition. Pitch is related to frequency; amplitude relates to loudness, and speed in the same medium is not determined by source frequency.\n\nB. Correct. Pitch is related to frequency; amplitude relates to loudness, and speed in the same medium is not determined by source frequency.\n\nC. Incorrect. 'Speed in same air necessarily' does not satisfy the specific condition. Pitch is related to frequency; amplitude relates to loudness, and speed in the same medium is not determined by source frequency.\n\nD. Incorrect. 'Duration necessarily' does not satisfy the specific condition. Pitch is related to frequency; amplitude relates to loudness, and speed in the same medium is not determined by source frequency.",
+    "rationale": "A. Incorrect. A necessarily sounds louder and lower is inconsistent with the calculation or rule: Pitch rises with frequency, while period is the reciprocal of frequency. Smaller amplitude concerns loudness, not pitch. Speed in the same medium is not doubled by frequency.\n\nB. Correct. Pitch rises with frequency, while period is the reciprocal of frequency. Smaller amplitude concerns loudness, not pitch. Speed in the same medium is not doubled by frequency.\n\nC. Incorrect. A's sound must travel twice as fast is inconsistent with the calculation or rule: Pitch rises with frequency, while period is the reciprocal of frequency. Smaller amplitude concerns loudness, not pitch. Speed in the same medium is not doubled by frequency.\n\nD. Incorrect. A has lower pitch and longer period is inconsistent with the calculation or rule: Pitch rises with frequency, while period is the reciprocal of frequency. Smaller amplitude concerns loudness, not pitch. Speed in the same medium is not doubled by frequency.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -259,23 +259,23 @@
     "id": "ssc:mts-2025-ny2027-g09",
     "chapterId": "ga-science",
     "topicId": "physics-optics",
-    "objective": "Infer focal behavior of diverging lens from parallel rays",
-    "difficulty": "medium",
-    "text": "A thin concave lens receives rays parallel to its principal axis. After refraction, the rays appear to come from which point?",
+    "objective": "Apply concave lens image character across varying real-object distance",
+    "difficulty": "difficult",
+    "text": "A real object is placed in front of a thin concave lens and moved closer to it without crossing the lens. Which statement describes the image throughout?",
     "options": [
-      "A real focus beyond the lens",
-      "Its optical centre only",
-      "The virtual principal focus on incident side",
-      "A point at twice focal length beyond lens"
+      "Always real, inverted and enlarged",
+      "Always virtual and inverted",
+      "Virtual, upright and diminished",
+      "Real, upright and same size"
     ],
     "answer": 2,
     "optionRationales": [
-      "'A real focus beyond the lens' does not satisfy the specific condition. A concave lens diverges parallel rays, whose backward extensions meet at the virtual principal focus on the incident side.",
-      "'Its optical centre only' does not satisfy the specific condition. A concave lens diverges parallel rays, whose backward extensions meet at the virtual principal focus on the incident side.",
-      "A concave lens diverges parallel rays, whose backward extensions meet at the virtual principal focus on the incident side.",
-      "'A point at twice focal length beyond lens' does not satisfy the specific condition. A concave lens diverges parallel rays, whose backward extensions meet at the virtual principal focus on the incident side."
+      "Always real, inverted and enlarged is inconsistent with the calculation or rule: A diverging concave lens makes rays appear to originate on the object side. For a real object at any nonzero finite distance its virtual image is upright and smaller.",
+      "Always virtual and inverted is inconsistent with the calculation or rule: A diverging concave lens makes rays appear to originate on the object side. For a real object at any nonzero finite distance its virtual image is upright and smaller.",
+      "A diverging concave lens makes rays appear to originate on the object side. For a real object at any nonzero finite distance its virtual image is upright and smaller.",
+      "Real, upright and same size is inconsistent with the calculation or rule: A diverging concave lens makes rays appear to originate on the object side. For a real object at any nonzero finite distance its virtual image is upright and smaller."
     ],
-    "rationale": "A. Incorrect. 'A real focus beyond the lens' does not satisfy the specific condition. A concave lens diverges parallel rays, whose backward extensions meet at the virtual principal focus on the incident side.\n\nB. Incorrect. 'Its optical centre only' does not satisfy the specific condition. A concave lens diverges parallel rays, whose backward extensions meet at the virtual principal focus on the incident side.\n\nC. Correct. A concave lens diverges parallel rays, whose backward extensions meet at the virtual principal focus on the incident side.\n\nD. Incorrect. 'A point at twice focal length beyond lens' does not satisfy the specific condition. A concave lens diverges parallel rays, whose backward extensions meet at the virtual principal focus on the incident side.",
+    "rationale": "A. Incorrect. Always real, inverted and enlarged is inconsistent with the calculation or rule: A diverging concave lens makes rays appear to originate on the object side. For a real object at any nonzero finite distance its virtual image is upright and smaller.\n\nB. Incorrect. Always virtual and inverted is inconsistent with the calculation or rule: A diverging concave lens makes rays appear to originate on the object side. For a real object at any nonzero finite distance its virtual image is upright and smaller.\n\nC. Correct. A diverging concave lens makes rays appear to originate on the object side. For a real object at any nonzero finite distance its virtual image is upright and smaller.\n\nD. Incorrect. Real, upright and same size is inconsistent with the calculation or rule: A diverging concave lens makes rays appear to originate on the object side. For a real object at any nonzero finite distance its virtual image is upright and smaller.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -387,23 +387,23 @@
     "id": "ssc:mts-2025-ny2027-g13",
     "chapterId": "ga-science",
     "topicId": "physics-gravitation",
-    "objective": "Apply inverse square gravitation when separation tripled",
-    "difficulty": "medium",
-    "text": "Two masses attract with force F. Their separation is tripled, masses unchanged. New force?",
+    "objective": "Combine doubled mass and tripled distance in gravitational inverse-square law",
+    "difficulty": "difficult",
+    "text": "Two masses attract with force F. One mass doubles, the other remains unchanged, and their separation triples. What is the new force?",
     "options": [
-      "F/3",
-      "3F",
+      "2F/3",
       "F/9",
-      "9F"
+      "2F/9",
+      "9F/2"
     ],
     "answer": 2,
     "optionRationales": [
-      "'F/3' does not satisfy the specific condition. Newton's law gives force proportional to 1/r²; tripling r divides force by 9.",
-      "'3F' does not satisfy the specific condition. Newton's law gives force proportional to 1/r²; tripling r divides force by 9.",
-      "Newton's law gives force proportional to 1/r²; tripling r divides force by 9.",
-      "'9F' does not satisfy the specific condition. Newton's law gives force proportional to 1/r²; tripling r divides force by 9."
+      "2F/3 is inconsistent with the calculation or rule: Gravitational attraction is proportional to the product of masses and inversely proportional to distance squared, hence 2/(3²) of F.",
+      "F/9 is inconsistent with the calculation or rule: Gravitational attraction is proportional to the product of masses and inversely proportional to distance squared, hence 2/(3²) of F.",
+      "Gravitational attraction is proportional to the product of masses and inversely proportional to distance squared, hence 2/(3²) of F.",
+      "9F/2 is inconsistent with the calculation or rule: Gravitational attraction is proportional to the product of masses and inversely proportional to distance squared, hence 2/(3²) of F."
     ],
-    "rationale": "A. Incorrect. 'F/3' does not satisfy the specific condition. Newton's law gives force proportional to 1/r²; tripling r divides force by 9.\n\nB. Incorrect. '3F' does not satisfy the specific condition. Newton's law gives force proportional to 1/r²; tripling r divides force by 9.\n\nC. Correct. Newton's law gives force proportional to 1/r²; tripling r divides force by 9.\n\nD. Incorrect. '9F' does not satisfy the specific condition. Newton's law gives force proportional to 1/r²; tripling r divides force by 9.",
+    "rationale": "A. Incorrect. 2F/3 is inconsistent with the calculation or rule: Gravitational attraction is proportional to the product of masses and inversely proportional to distance squared, hence 2/(3²) of F.\n\nB. Incorrect. F/9 is inconsistent with the calculation or rule: Gravitational attraction is proportional to the product of masses and inversely proportional to distance squared, hence 2/(3²) of F.\n\nC. Correct. Gravitational attraction is proportional to the product of masses and inversely proportional to distance squared, hence 2/(3²) of F.\n\nD. Incorrect. 9F/2 is inconsistent with the calculation or rule: Gravitational attraction is proportional to the product of masses and inversely proportional to distance squared, hence 2/(3²) of F.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -611,23 +611,23 @@
     "id": "ssc:mts-2025-ny2027-g20",
     "chapterId": "ga-science",
     "topicId": "physics-measurement",
-    "objective": "Recognize SI derived unit of electrical conductance",
-    "difficulty": "easy",
-    "text": "Which SI derived unit measures electrical conductance, reciprocal of resistance?",
+    "objective": "Combine reciprocal conductance relation with the correct SI derived unit",
+    "difficulty": "difficult",
+    "text": "A conductor has resistance R and conductance G. Its resistance becomes twice as large. Which pair gives the new conductance and its SI unit?",
     "options": [
-      "ohm",
-      "siemens",
-      "watt",
-      "pascal"
+      "2G, ohm",
+      "G/2, siemens",
+      "G/2, ohm",
+      "2G, siemens"
     ],
     "answer": 1,
     "optionRationales": [
-      "'ohm' does not satisfy the specific condition. Conductance has unit siemens (S), reciprocal ohm; watt is power and pascal pressure.",
-      "Conductance has unit siemens (S), reciprocal ohm; watt is power and pascal pressure.",
-      "'watt' does not satisfy the specific condition. Conductance has unit siemens (S), reciprocal ohm; watt is power and pascal pressure.",
-      "'pascal' does not satisfy the specific condition. Conductance has unit siemens (S), reciprocal ohm; watt is power and pascal pressure."
+      "2G, ohm is inconsistent with the calculation or rule: Electrical conductance is reciprocal resistance, so doubling resistance halves conductance; its SI unit is siemens.",
+      "Electrical conductance is reciprocal resistance, so doubling resistance halves conductance; its SI unit is siemens.",
+      "G/2, ohm is inconsistent with the calculation or rule: Electrical conductance is reciprocal resistance, so doubling resistance halves conductance; its SI unit is siemens.",
+      "2G, siemens is inconsistent with the calculation or rule: Electrical conductance is reciprocal resistance, so doubling resistance halves conductance; its SI unit is siemens."
     ],
-    "rationale": "A. Incorrect. 'ohm' does not satisfy the specific condition. Conductance has unit siemens (S), reciprocal ohm; watt is power and pascal pressure.\n\nB. Correct. Conductance has unit siemens (S), reciprocal ohm; watt is power and pascal pressure.\n\nC. Incorrect. 'watt' does not satisfy the specific condition. Conductance has unit siemens (S), reciprocal ohm; watt is power and pascal pressure.\n\nD. Incorrect. 'pascal' does not satisfy the specific condition. Conductance has unit siemens (S), reciprocal ohm; watt is power and pascal pressure.",
+    "rationale": "A. Incorrect. 2G, ohm is inconsistent with the calculation or rule: Electrical conductance is reciprocal resistance, so doubling resistance halves conductance; its SI unit is siemens.\n\nB. Correct. Electrical conductance is reciprocal resistance, so doubling resistance halves conductance; its SI unit is siemens.\n\nC. Incorrect. G/2, ohm is inconsistent with the calculation or rule: Electrical conductance is reciprocal resistance, so doubling resistance halves conductance; its SI unit is siemens.\n\nD. Incorrect. 2G, siemens is inconsistent with the calculation or rule: Electrical conductance is reciprocal resistance, so doubling resistance halves conductance; its SI unit is siemens.",
     "reviewed": false,
     "source": {
       "kind": "original",
