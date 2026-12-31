@@ -115,6 +115,30 @@
         "hi": "d5bed9f7fa63a3c7b6cdd1bf3dd4119b0957f9473695508064595973f2c3700b"
       },
       "reviewStatus": "awaiting independent delta recheck; no activation"
+    },
+    "signedNumericAlignment": {
+      "runtimeGate": "556db4bd51daef327ca245bc9097219cbc282bcd",
+      "status": "Nine legitimate wording alignments recorded; independent exact delta review required before reviewed:true",
+      "cases": [
+        "ssc:cgl-t1-m14-r21",
+        "ssc:cgl-t1-m14-g06",
+        "ssc:cgl-t1-m14-q16",
+        "ssc:cgl-t1-m14-q11",
+        "ssc:cgl-t1-m14-q08",
+        "ssc:chsl-t1-m08-r17",
+        "ssc:chsl-t1-m08-g23",
+        "ssc:chsl-t1-m08-q03",
+        "ssc:chsl-t1-m08-q15"
+      ],
+      "allOptionNumericTokensMatch": true,
+      "sha256": {
+        "cgl-2026-tier1-mock-14/locales/hi/reasoning.json": "ed94653f9e8c2dc0975509719e9e435bb5506301221dd0dfa408bba521aefb6a",
+        "cgl-2026-tier1-mock-14/locales/hi/general-awareness.json": "3f58fd777e4194ab1d8746b40f4b84fd864ae6ee697db4115636ab60bdc36139",
+        "cgl-2026-tier1-mock-14/locales/hi/quant.json": "3fea88599facd84bd4ad620b26e2bf76c2b1cc74f244782c3126b593c076c0a0",
+        "chsl-2026-tier1-mock-08/locales/hi/reasoning.json": "95c0f63005dd7c55d5e5c4c1265d6206706b54705d6aca77e10d7b9868b43c64",
+        "chsl-2026-tier1-mock-08/locales/hi/general-awareness.json": "0b629bb4437aa8a0d74614d0d4b9657b0f62bf553043f7b99aba803b888119f0",
+        "chsl-2026-tier1-mock-08/locales/hi/quant.json": "016182a163620704f369e24df6e2ef078d3a07a184ebb98dc04adbb4e2016526"
+      }
     }
   },
   "uniqueness": {

@@ -37,7 +37,24 @@
       "18 लीटर लेने पर रंग 20% होगा।"
     ],
     "rationale": "A. गलत। दोनों घोल बराबर मात्रा में लेने पर 22.5% रंग होगा।\n\nB. सही। माना x लीटर चाहिए। 0.10x+0.35×12=0.25(x+12), जिससे x=8 लीटर मिलता है।\n\nC. गलत। 5 लीटर लेने पर रंग लगभग 27.65% होगा।\n\nD. गलत। 18 लीटर लेने पर रंग 20% होगा।",
-    "reviewed": false
+    "reviewed": false,
+    "numericAlignment": {
+      "sourceStem": [
+        "10",
+        "12",
+        "35",
+        "10",
+        "25"
+      ],
+      "translatedStem": [
+        "10",
+        "35",
+        "12",
+        "25",
+        "10"
+      ],
+      "reason": "Hindi places the 35% concentration before its 12 litre volume and the target 25% before the unknown 10% solution."
+    }
   },
   {
     "id": "ssc:cgl-t1-m14-q23",
@@ -77,7 +94,17 @@
       "2/3 तब होता, जब B ने पूरे वर्ष दोगुनी पूँजी लगाई होती।"
     ],
     "rationale": "A. सही। A के पूँजी-महीने 12000×12=144000 हैं। B के 12000×4+24000×8=240000 हैं। इसलिए B का भाग 240/(144+240)=5/8 है।\n\nB. गलत। 1/2 B की बढ़ी पूँजी को अनदेखा करता है।\n\nC. गलत। 3/5 दिए गए पूँजी-महीनों से नहीं मिलता।\n\nD. गलत। 2/3 तब होता, जब B ने पूरे वर्ष दोगुनी पूँजी लगाई होती।",
-    "reviewed": false
+    "reviewed": false,
+    "numericAlignment": {
+      "sourceStem": [
+        "12000"
+      ],
+      "translatedStem": [
+        "12000",
+        "12000"
+      ],
+      "reason": "English states ₹12,000 each; Hindi repeats ₹12,000 for both investments to express the same equal starting contribution."
+    }
   },
   {
     "id": "ssc:cgl-t1-m14-q20",
@@ -317,7 +344,22 @@
       "25, 11 से पूर्णतः विभाजित नहीं होता।"
     ],
     "rationale": "A. गलत। 6 केवल 17 को 11 से भाग देने पर शेष है।\n\nB. सही। 8+17=25; 25 को 11 से भाग देने पर शेष 3 है।\n\nC. गलत। 8 जोड़ने के प्रभाव को अनदेखा करता है।\n\nD. गलत। 25, 11 से पूर्णतः विभाजित नहीं होता।",
-    "reviewed": false
+    "reviewed": false,
+    "numericAlignment": {
+      "sourceStem": [
+        "8",
+        "11",
+        "17",
+        "11"
+      ],
+      "translatedStem": [
+        "11",
+        "8",
+        "17",
+        "11"
+      ],
+      "reason": "Hindi states division by 11 before saying remainder 8; the added 17 and subsequent divisor remain unchanged."
+    }
   },
   {
     "id": "ssc:cgl-t1-m14-q09",
