@@ -91,4 +91,14 @@ jobs:
       - name: Bounded Nursing JSON-first native and legacy reader parity
         run: python website/nursing-canonical-reader-smoke.py
       - name: Browser integration at desktop and mobile widths
+        env:
+          MOCK_SERIES_SCREENSHOTS: ${{ runner.temp }}/mock-series-preview
         run: python website/browser-smoke.py
+      - name: Retain isolated mock-series viewport screenshots
+        if: ${{ always() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: mock-series-viewport-previews
+          path: ${{ runner.temp }}/mock-series-preview/*.png
+          if-no-files-found: ignore
+          retention-days: 1
