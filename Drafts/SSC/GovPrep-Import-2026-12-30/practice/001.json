@@ -1,0 +1,1855 @@
+[
+  {
+    "question": {
+      "id": "Q01",
+      "subject": "Quantitative Aptitude",
+      "topic": "Percentages",
+      "text": "What is 15% of 240?",
+      "options": [
+        "24",
+        "30",
+        "36",
+        "48"
+      ],
+      "answer": 2,
+      "explanation": "240 × 15 ÷ 100 = 36.",
+      "difficulty": "foundation",
+      "chapter": "Arithmetic",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c87e6944",
+      "localization_status": "verified",
+      "text": "240 का 15% कितना है?",
+      "options": [
+        "24",
+        "30",
+        "36",
+        "48"
+      ],
+      "explanation": "240 × 15 ÷ 100 = 36।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q02",
+      "subject": "Quantitative Aptitude",
+      "topic": "Ratio",
+      "text": "Two numbers are in the ratio 3:5 and sum to 64. What is the smaller number?",
+      "options": [
+        "18",
+        "24",
+        "32",
+        "40"
+      ],
+      "answer": 1,
+      "explanation": "There are 8 equal parts. Each part is 8, so the smaller number is 3 × 8 = 24.",
+      "difficulty": "foundation",
+      "chapter": "Arithmetic",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "1f77b7ae",
+      "localization_status": "verified",
+      "text": "दो संख्याओं का अनुपात 3:5 है और उनका योग 64 है। छोटी संख्या क्या है?",
+      "options": [
+        "18",
+        "24",
+        "32",
+        "40"
+      ],
+      "explanation": "कुल 8 बराबर भाग हैं। प्रत्येक भाग 8 है, इसलिए छोटी संख्या 3 × 8 = 24 है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q03",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and work",
+      "text": "A worker completes a task in 12 days. What fraction is completed in 3 days at the same rate?",
+      "options": [
+        "1/2",
+        "1/3",
+        "1/4",
+        "1/6"
+      ],
+      "answer": 2,
+      "explanation": "The daily rate is 1/12. Three days complete 3/12 = 1/4.",
+      "difficulty": "foundation",
+      "chapter": "Arithmetic",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "5ac41fd3",
+      "localization_status": "verified",
+      "text": "एक कर्मचारी किसी कार्य को 12 दिनों में पूरा करता है। उसी दर से 3 दिनों में कार्य का कितना भाग पूरा होगा?",
+      "options": [
+        "1/2",
+        "1/3",
+        "1/4",
+        "1/6"
+      ],
+      "explanation": "प्रतिदिन कार्य का 1/12 भाग पूरा होता है। तीन दिनों में 3/12 = 1/4 भाग पूरा होगा।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q04",
+      "subject": "Quantitative Aptitude",
+      "topic": "Simple interest",
+      "text": "Find the simple interest on ₹2,000 at 5% per annum for 2 years.",
+      "options": [
+        "₹100",
+        "₹150",
+        "₹200",
+        "₹250"
+      ],
+      "answer": 2,
+      "explanation": "Simple interest = principal × rate × time / 100 = 200.",
+      "difficulty": "foundation",
+      "chapter": "Arithmetic",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "5f6f8fa",
+      "localization_status": "verified",
+      "text": "₹2,000 पर 5% वार्षिक दर से 2 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "options": [
+        "₹100",
+        "₹150",
+        "₹200",
+        "₹250"
+      ],
+      "explanation": "साधारण ब्याज = मूलधन × दर × समय / 100 = ₹200।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q05",
+      "subject": "Reasoning",
+      "topic": "Series",
+      "text": "Find the next number: 3, 6, 12, 24, __.",
+      "options": [
+        "30",
+        "36",
+        "42",
+        "48"
+      ],
+      "answer": 3,
+      "explanation": "Each term is twice the previous term.",
+      "difficulty": "foundation",
+      "chapter": "Verbal reasoning",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "3477ae87",
+      "localization_status": "verified",
+      "text": "अगली संख्या ज्ञात कीजिए: 3, 6, 12, 24, __।",
+      "options": [
+        "30",
+        "36",
+        "42",
+        "48"
+      ],
+      "explanation": "प्रत्येक पद पिछले पद का दोगुना है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q06",
+      "subject": "Reasoning",
+      "topic": "Analogy",
+      "text": "Book is to reading as fork is to:",
+      "options": [
+        "Writing",
+        "Eating",
+        "Drawing",
+        "Listening"
+      ],
+      "answer": 1,
+      "explanation": "The relationship is between an object and its usual use.",
+      "difficulty": "foundation",
+      "chapter": "Verbal reasoning",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "82a32212",
+      "localization_status": "verified",
+      "text": "पुस्तक का संबंध पढ़ने से है, तो फोर्क का संबंध किससे है?",
+      "options": [
+        "लिखना",
+        "खाना",
+        "चित्र बनाना",
+        "सुनना"
+      ],
+      "explanation": "संबंध वस्तु और उसके सामान्य उपयोग के बीच है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q07",
+      "subject": "Reasoning",
+      "topic": "Classification",
+      "text": "Which number is not a perfect square?",
+      "options": [
+        "16",
+        "25",
+        "36",
+        "45"
+      ],
+      "answer": 3,
+      "explanation": "16, 25 and 36 are squares of 4, 5 and 6 respectively.",
+      "difficulty": "foundation",
+      "chapter": "Verbal reasoning",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "3ca6a05",
+      "localization_status": "verified",
+      "text": "कौन-सी संख्या पूर्ण वर्ग नहीं है?",
+      "options": [
+        "16",
+        "25",
+        "36",
+        "45"
+      ],
+      "explanation": "16, 25 और 36 क्रमशः 4, 5 और 6 के वर्ग हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q08",
+      "subject": "Reasoning",
+      "topic": "Direction",
+      "text": "A person walks 5 km north and then 5 km east. In which direction is the person from the start?",
+      "options": [
+        "Northwest",
+        "Southeast",
+        "Northeast",
+        "Southwest"
+      ],
+      "answer": 2,
+      "explanation": "The displacement has both north and east components.",
+      "difficulty": "foundation",
+      "chapter": "Verbal reasoning",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "87586d5",
+      "localization_status": "verified",
+      "text": "एक व्यक्ति 5 km उत्तर और फिर 5 km पूर्व की ओर चलता है। आरंभिक स्थान से वह किस दिशा में है?",
+      "options": [
+        "उत्तर-पश्चिम",
+        "दक्षिण-पूर्व",
+        "उत्तर-पूर्व",
+        "दक्षिण-पश्चिम"
+      ],
+      "explanation": "विस्थापन में उत्तर और पूर्व दोनों घटक हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q09",
+      "subject": "English",
+      "topic": "Subject–verb agreement",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "She go to school.",
+        "She goes to school.",
+        "She going to school.",
+        "She gone to school."
+      ],
+      "answer": 1,
+      "explanation": "A third-person singular subject takes goes in the simple present.",
+      "difficulty": "foundation",
+      "chapter": "Grammar",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [
+      {
+        "id": "ssc:chsl-t1-m03-e13",
+        "pr": null
+      }
+    ],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q10",
+      "subject": "English",
+      "topic": "Vocabulary",
+      "text": "Choose the synonym of brief.",
+      "options": [
+        "Long",
+        "Concise",
+        "Vague",
+        "Heavy"
+      ],
+      "answer": 1,
+      "explanation": "Concise means expressing something in few words.",
+      "difficulty": "foundation",
+      "chapter": "Vocabulary",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q11",
+      "subject": "English",
+      "topic": "Prepositions",
+      "text": "Fill in the blank: He is interested ___ music.",
+      "options": [
+        "on",
+        "at",
+        "in",
+        "by"
+      ],
+      "answer": 2,
+      "explanation": "The standard expression is interested in.",
+      "difficulty": "foundation",
+      "chapter": "Grammar",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q12",
+      "subject": "English",
+      "topic": "Articles",
+      "text": "Choose the correct article: She is ___ honest person.",
+      "options": [
+        "a",
+        "an",
+        "the only",
+        "no article"
+      ],
+      "answer": 1,
+      "explanation": "Honest starts with a vowel sound because h is silent.",
+      "difficulty": "foundation",
+      "chapter": "Grammar",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q13",
+      "subject": "General Awareness",
+      "topic": "Science",
+      "text": "Which gas is released by plants during oxygenic photosynthesis?",
+      "options": [
+        "Nitrogen",
+        "Oxygen",
+        "Helium",
+        "Methane"
+      ],
+      "answer": 1,
+      "explanation": "Oxygen is produced during the light-dependent reactions.",
+      "difficulty": "foundation",
+      "chapter": "General science",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "6a010",
+      "localization_status": "verified",
+      "text": "ऑक्सीजन उत्पन्न करने वाले प्रकाश संश्लेषण के दौरान पौधे कौन-सी गैस छोड़ते हैं?",
+      "options": [
+        "नाइट्रोजन",
+        "ऑक्सीजन",
+        "हीलियम",
+        "मीथेन"
+      ],
+      "explanation": "प्रकाश पर निर्भर अभिक्रियाओं के दौरान ऑक्सीजन उत्पन्न होती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q14",
+      "subject": "General Awareness",
+      "topic": "Geography",
+      "text": "Which is the largest ocean by surface area?",
+      "options": [
+        "Atlantic",
+        "Indian",
+        "Arctic",
+        "Pacific"
+      ],
+      "answer": 3,
+      "explanation": "The Pacific Ocean has the largest surface area.",
+      "difficulty": "foundation",
+      "chapter": "Social studies",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "5c7024ac",
+      "localization_status": "verified",
+      "text": "क्षेत्रफल के आधार पर सबसे बड़ा महासागर कौन-सा है?",
+      "options": [
+        "अटलांटिक",
+        "हिंद",
+        "आर्कटिक",
+        "प्रशांत"
+      ],
+      "explanation": "प्रशांत महासागर का सतही क्षेत्रफल सबसे बड़ा है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q15",
+      "subject": "General Awareness",
+      "topic": "Polity",
+      "text": "Which part of the Constitution of India contains Fundamental Rights?",
+      "options": [
+        "Part I",
+        "Part II",
+        "Part III",
+        "Part IV"
+      ],
+      "answer": 2,
+      "explanation": "Fundamental Rights are contained in Part III.",
+      "difficulty": "foundation",
+      "chapter": "Social studies",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "d40f0bb3",
+      "localization_status": "verified",
+      "text": "भारत के संविधान के किस भाग में मौलिक अधिकार हैं?",
+      "options": [
+        "भाग I",
+        "भाग II",
+        "भाग III",
+        "भाग IV"
+      ],
+      "explanation": "मौलिक अधिकार संविधान के भाग III में हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q16",
+      "subject": "General Awareness",
+      "topic": "Science",
+      "text": "What is the SI unit of electric current?",
+      "options": [
+        "Volt",
+        "Watt",
+        "Ampere",
+        "Ohm"
+      ],
+      "answer": 2,
+      "explanation": "The ampere is the SI base unit of electric current.",
+      "difficulty": "foundation",
+      "chapter": "General science",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "23b74412",
+      "localization_status": "verified",
+      "text": "विद्युत धारा का SI मात्रक क्या है?",
+      "options": [
+        "वोल्ट",
+        "वाट",
+        "ऐम्पियर",
+        "ओम"
+      ],
+      "explanation": "ऐम्पियर विद्युत धारा का SI मूल मात्रक है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q17",
+      "subject": "Quantitative Aptitude",
+      "topic": "Profit and loss",
+      "text": "An item costing ₹800 sells for ₹920. Find the profit percentage.",
+      "options": [
+        "10%",
+        "12%",
+        "15%",
+        "20%"
+      ],
+      "answer": 2,
+      "explanation": "Profit = 120; 120/800 × 100 = 15%.",
+      "difficulty": "foundation",
+      "chapter": "Arithmetic",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "1ab3cbbe",
+      "localization_status": "verified",
+      "text": "₹800 की लागत वाली वस्तु ₹920 में बेची जाती है। लाभ प्रतिशत ज्ञात कीजिए।",
+      "options": [
+        "10%",
+        "12%",
+        "15%",
+        "20%"
+      ],
+      "explanation": "लाभ = ₹120; 120/800 × 100 = 15%।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q18",
+      "subject": "Quantitative Aptitude",
+      "topic": "Average",
+      "text": "The mean of 8, 12, 16 and 20 is:",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "answer": 1,
+      "explanation": "The sum is 56; divide by 4 to get 14.",
+      "difficulty": "foundation",
+      "chapter": "Arithmetic",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "dc0ceeb3",
+      "localization_status": "verified",
+      "text": "8, 12, 16 और 20 का माध्य कितना है?",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "explanation": "योग 56 है। इसे 4 से भाग देने पर 14 मिलता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q19",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and distance",
+      "text": "A train travels 150 km in 2.5 hours. Find its average speed.",
+      "options": [
+        "45 km/h",
+        "50 km/h",
+        "60 km/h",
+        "75 km/h"
+      ],
+      "answer": 2,
+      "explanation": "Speed = distance/time = 150/2.5 = 60 km/h.",
+      "difficulty": "foundation",
+      "chapter": "Arithmetic",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "1cfd2043",
+      "localization_status": "verified",
+      "text": "एक ट्रेन 2.5 घंटे में 150 km चलती है। उसकी औसत चाल ज्ञात कीजिए।",
+      "options": [
+        "45 km/h",
+        "50 km/h",
+        "60 km/h",
+        "75 km/h"
+      ],
+      "explanation": "चाल = दूरी/समय = 150/2.5 = 60 km/h।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q20",
+      "subject": "Quantitative Aptitude",
+      "topic": "Algebra",
+      "text": "If 3x + 7 = 22, what is x?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Subtract 7 to get 3x = 15; divide by 3.",
+      "difficulty": "foundation",
+      "chapter": "Advanced mathematics",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c392c3bb",
+      "localization_status": "verified",
+      "text": "यदि 3x + 7 = 22 है, तो x का मान क्या है?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "explanation": "7 घटाने पर 3x = 15 मिलता है। 3 से भाग देने पर x = 5।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q21",
+      "subject": "Reasoning",
+      "topic": "Coding-decoding",
+      "text": "If each letter is replaced by the next letter in the alphabet, how is CAT written?",
+      "options": [
+        "DBU",
+        "CBU",
+        "DCT",
+        "EBU"
+      ],
+      "answer": 0,
+      "explanation": "C becomes D, A becomes B and T becomes U.",
+      "difficulty": "foundation",
+      "chapter": "Verbal reasoning",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "2f2bce59",
+      "localization_status": "verified",
+      "text": "यदि प्रत्येक अक्षर को अंग्रेजी वर्णमाला के अगले अक्षर से बदल दिया जाए, तो CAT कैसे लिखा जाएगा?",
+      "options": [
+        "DBU",
+        "CBU",
+        "DCT",
+        "EBU"
+      ],
+      "explanation": "C का D, A का B और T का U हो जाता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q22",
+      "subject": "Reasoning",
+      "topic": "Blood relations",
+      "text": "A is the sister of B. B is the father of C. How is A related to C?",
+      "options": [
+        "Mother",
+        "Aunt",
+        "Sister",
+        "Grandmother"
+      ],
+      "answer": 1,
+      "explanation": "The sister of a parent is an aunt.",
+      "difficulty": "foundation",
+      "chapter": "Verbal reasoning",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ce76ebfa",
+      "localization_status": "verified",
+      "text": "A, B की बहन है। B, C का पिता है। A का C से क्या संबंध है?",
+      "options": [
+        "माँ",
+        "बुआ",
+        "बहन",
+        "दादी"
+      ],
+      "explanation": "पिता की बहन बुआ होती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q23",
+      "subject": "Reasoning",
+      "topic": "Syllogism",
+      "text": "All roses are flowers. All flowers are plants. Which conclusion follows?",
+      "options": [
+        "All plants are roses",
+        "All flowers are roses",
+        "All roses are plants",
+        "No roses are plants"
+      ],
+      "answer": 2,
+      "explanation": "The inclusion relationships imply roses are a subset of plants.",
+      "difficulty": "foundation",
+      "chapter": "Verbal reasoning",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ca5e57ab",
+      "localization_status": "verified",
+      "text": "सभी गुलाब फूल हैं। सभी फूल पौधे हैं। कौन-सा निष्कर्ष निकलता है?",
+      "options": [
+        "सभी पौधे गुलाब हैं",
+        "सभी फूल गुलाब हैं",
+        "सभी गुलाब पौधे हैं",
+        "कोई गुलाब पौधा नहीं है"
+      ],
+      "explanation": "गुलाबों का समुच्चय फूलों के समुच्चय में और फूलों का समुच्चय पौधों के समुच्चय में शामिल है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q24",
+      "subject": "English",
+      "topic": "Tenses",
+      "text": "Choose the correct form: Yesterday, I ___ the report.",
+      "options": [
+        "finish",
+        "finishes",
+        "finished",
+        "finishing"
+      ],
+      "answer": 2,
+      "explanation": "Yesterday indicates a completed past action, so use finished.",
+      "difficulty": "foundation",
+      "chapter": "Grammar",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q25",
+      "subject": "English",
+      "topic": "Idioms",
+      "text": "What does the idiom once in a blue moon mean?",
+      "options": [
+        "Very often",
+        "Very rarely",
+        "At midnight",
+        "Immediately"
+      ],
+      "answer": 1,
+      "explanation": "The idiom describes a very rare occurrence.",
+      "difficulty": "foundation",
+      "chapter": "Vocabulary",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q26",
+      "subject": "English",
+      "topic": "One-word substitution",
+      "text": "A person who writes dictionaries is called a:",
+      "options": [
+        "Biographer",
+        "Cartographer",
+        "Lexicographer",
+        "Calligrapher"
+      ],
+      "answer": 2,
+      "explanation": "A lexicographer compiles or edits dictionaries.",
+      "difficulty": "foundation",
+      "chapter": "Vocabulary",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q27",
+      "subject": "General Awareness",
+      "topic": "History",
+      "text": "In which year did the Quit India Movement begin?",
+      "options": [
+        "1919",
+        "1930",
+        "1942",
+        "1947"
+      ],
+      "answer": 2,
+      "explanation": "The Quit India Movement began in August 1942.",
+      "difficulty": "foundation",
+      "chapter": "Social studies",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "f49af70b",
+      "localization_status": "verified",
+      "text": "भारत छोड़ो आंदोलन किस वर्ष शुरू हुआ था?",
+      "options": [
+        "1919",
+        "1930",
+        "1942",
+        "1947"
+      ],
+      "explanation": "भारत छोड़ो आंदोलन अगस्त 1942 में शुरू हुआ था।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q28",
+      "subject": "General Awareness",
+      "topic": "Economics",
+      "text": "What is inflation in the usual macroeconomic sense?",
+      "options": [
+        "A sustained fall in general prices",
+        "A sustained rise in general prices",
+        "A fall in population",
+        "An increase in exports alone"
+      ],
+      "answer": 1,
+      "explanation": "Inflation is a sustained increase in the general price level.",
+      "difficulty": "foundation",
+      "chapter": "Social studies",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "543cb364",
+      "localization_status": "verified",
+      "text": "समष्टि अर्थशास्त्र में मुद्रास्फीति का सामान्य अर्थ क्या है?",
+      "options": [
+        "सामान्य कीमतों में लगातार गिरावट",
+        "सामान्य कीमतों में लगातार वृद्धि",
+        "जनसंख्या में कमी",
+        "केवल निर्यात में वृद्धि"
+      ],
+      "explanation": "मुद्रास्फीति सामान्य मूल्य स्तर में लगातार वृद्धि है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q29",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "text": "Which quantity is measured in newtons?",
+      "options": [
+        "Energy",
+        "Power",
+        "Force",
+        "Pressure"
+      ],
+      "answer": 2,
+      "explanation": "The newton is the SI derived unit of force.",
+      "difficulty": "foundation",
+      "chapter": "General science",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "afd7eb51",
+      "localization_status": "verified",
+      "text": "किस भौतिक राशि को न्यूटन में मापा जाता है?",
+      "options": [
+        "ऊर्जा",
+        "शक्ति",
+        "बल",
+        "दाब"
+      ],
+      "explanation": "न्यूटन बल का SI व्युत्पन्न मात्रक है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q30",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "text": "A neutral aqueous solution at 25°C has a pH of approximately:",
+      "options": [
+        "0",
+        "4",
+        "7",
+        "14"
+      ],
+      "answer": 2,
+      "explanation": "At 25°C neutral water has equal hydrogen and hydroxide ion concentrations and pH 7.",
+      "difficulty": "foundation",
+      "chapter": "General science",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ef3f60d2",
+      "localization_status": "verified",
+      "text": "25°C पर एक उदासीन जलीय विलयन का pH लगभग कितना होता है?",
+      "options": [
+        "0",
+        "4",
+        "7",
+        "14"
+      ],
+      "explanation": "25°C पर उदासीन जल में हाइड्रोजन और हाइड्रॉक्साइड आयनों की सांद्रता बराबर होती है तथा pH 7 होता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q31",
+      "subject": "Hindi",
+      "topic": "Vocabulary",
+      "text": "“जल” का समानार्थी शब्द कौन-सा है?",
+      "options": [
+        "अग्नि",
+        "नीर",
+        "वायु",
+        "धरा"
+      ],
+      "answer": 1,
+      "explanation": "नीर और जल दोनों का अर्थ पानी है।",
+      "difficulty": "foundation",
+      "chapter": "Hindi language",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "hindi_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "Q32",
+      "subject": "Hindi",
+      "topic": "Grammar",
+      "text": "“सुंदर फूल” में विशेषण कौन-सा है?",
+      "options": [
+        "सुंदर",
+        "फूल",
+        "दोनों",
+        "कोई नहीं"
+      ],
+      "answer": 0,
+      "explanation": "सुंदर शब्द फूल की विशेषता बताता है।",
+      "difficulty": "foundation",
+      "chapter": "Hindi language",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "hindi_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-p-quant-01",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Number system",
+      "difficulty": "medium",
+      "text": "What is the least positive integer that leaves remainder 2 when divided by 5 and remainder 4 when divided by 7?",
+      "options": [
+        "27",
+        "29",
+        "32",
+        "39"
+      ],
+      "answer": 2,
+      "explanation": "Candidates ending in 2 or 7 are 2, 7, 12, 17, 22, 27 and 32. Their remainders modulo 7 are 2, 0, 5, 3, 1, 6 and 4.",
+      "chapter": "Arithmetic",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-p-quant-02",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Number system",
+      "difficulty": "easy",
+      "text": "Which of these integers is divisible by 11?",
+      "options": [
+        "7315",
+        "7325",
+        "7324",
+        "7316"
+      ],
+      "answer": 0,
+      "explanation": "The alternating digit sum is 7 − 3 + 1 − 5 = 0. The other alternating sums are 1, 2 and −1.",
+      "chapter": "Arithmetic",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-p-quant-03",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Geometry",
+      "difficulty": "easy",
+      "text": "Two interior angles of a triangle are 46° and 71°. What is the exterior angle at the third vertex?",
+      "options": [
+        "63°",
+        "109°",
+        "117°",
+        "134°"
+      ],
+      "answer": 2,
+      "explanation": "An exterior angle equals the sum of the two remote interior angles, 46° + 71° = 117°.",
+      "chapter": "Advanced mathematics",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-p-quant-04",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Geometry",
+      "difficulty": "medium",
+      "text": "Triangles ABC and DEF are similar in that order. AB = 6, DE = 9 and EF = 15. What is BC?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "22.5"
+      ],
+      "answer": 1,
+      "explanation": "BC corresponds to EF. The scale from DEF to ABC is 6/9, giving BC = 15 × 2/3 = 10.",
+      "chapter": "Advanced mathematics",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-p-quant-05",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mensuration",
+      "difficulty": "medium",
+      "text": "A solid cuboid has dimensions 4 cm × 5 cm × 12 cm. What is its total surface area?",
+      "options": [
+        "128 cm²",
+        "236 cm²",
+        "256 cm²",
+        "296 cm²"
+      ],
+      "answer": 2,
+      "explanation": "Add the areas of one face of each size and double: 2 × (20 + 60 + 48) = 256 cm².",
+      "chapter": "Advanced mathematics",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "cfd8ace5",
+      "localization_status": "verified",
+      "text": "एक ठोस घनाभ के आयाम 4 cm × 5 cm × 12 cm हैं। उसका कुल पृष्ठीय क्षेत्रफल कितना है?",
+      "options": [
+        "128 cm²",
+        "236 cm²",
+        "256 cm²",
+        "296 cm²"
+      ],
+      "explanation": "प्रत्येक आकार के एक फलक का क्षेत्रफल जोड़ें और योग दोगुना करें: 2 × (20 + 60 + 48) = 256 cm²।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-p-quant-06",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mensuration",
+      "difficulty": "medium",
+      "text": "A cone has base radius 3 cm and perpendicular height 8 cm. What is its volume?",
+      "options": [
+        "24π cm³",
+        "36π cm³",
+        "72π cm³",
+        "96π cm³"
+      ],
+      "answer": 0,
+      "explanation": "The cone volume is one third of base area times height, π × 9 × 8 / 3 = 24π cm³.",
+      "chapter": "Advanced mathematics",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "64533c3",
+      "localization_status": "verified",
+      "text": "एक शंकु के आधार की त्रिज्या 3 cm और लंबवत ऊँचाई 8 cm है। उसका आयतन कितना है?",
+      "options": [
+        "24π cm³",
+        "36π cm³",
+        "72π cm³",
+        "96π cm³"
+      ],
+      "explanation": "शंकु का आयतन आधार के क्षेत्रफल और ऊँचाई के गुणनफल का एक-तिहाई है: π × 9 × 8 / 3 = 24π cm³।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-p-quant-07",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Trigonometry",
+      "difficulty": "medium",
+      "text": "For acute θ, cos θ = 5/13. Find tan θ.",
+      "options": [
+        "5/12",
+        "12/13",
+        "13/5",
+        "12/5"
+      ],
+      "answer": 3,
+      "explanation": "A right triangle has adjacent side 5 and hypotenuse 13. The opposite side is √(169 − 25) = 12, so tan θ = 12/5.",
+      "chapter": "Advanced mathematics",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "3319dd0e",
+      "localization_status": "verified",
+      "text": "न्यून कोण θ के लिए cos θ = 5/13 है। tan θ ज्ञात कीजिए।",
+      "options": [
+        "5/12",
+        "12/13",
+        "13/5",
+        "12/5"
+      ],
+      "explanation": "समकोण त्रिभुज में आसन्न भुजा 5 और कर्ण 13 है। सम्मुख भुजा √(169 − 25) = 12 है, इसलिए tan θ = 12/5।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-p-quant-08",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Trigonometry",
+      "difficulty": "easy",
+      "text": "What is sin² 38° + cos² 38°?",
+      "options": [
+        "0",
+        "1/2",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "The Pythagorean identity sin² θ + cos² θ = 1 holds for every θ.",
+      "chapter": "Advanced mathematics",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b88ffa9c",
+      "localization_status": "verified",
+      "text": "sin² 38° + cos² 38° का मान क्या है?",
+      "options": [
+        "0",
+        "1/2",
+        "1",
+        "2"
+      ],
+      "explanation": "त्रिकोणमितीय सर्वसमिका sin² θ + cos² θ = 1 प्रत्येक θ के लिए सत्य है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-p-quant-09",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Data interpretation",
+      "difficulty": "easy",
+      "text": "A pie chart shows that 72° represents books. If the full chart represents 450 purchases, how many were books?",
+      "options": [
+        "72",
+        "90",
+        "108",
+        "125"
+      ],
+      "answer": 1,
+      "explanation": "The sector is 72/360 = 1/5 of the total, and 450/5 = 90.",
+      "chapter": "Advanced mathematics",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-p-quant-10",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Data interpretation",
+      "difficulty": "medium",
+      "text": "A histogram has class widths 5, 10 and 15 units, with frequency densities 4, 3 and 2 respectively. What is the total frequency?",
+      "options": [
+        "60",
+        "75",
+        "80",
+        "90"
+      ],
+      "answer": 2,
+      "explanation": "Frequency equals class width times frequency density. The total is 20 + 30 + 30 = 80.",
+      "chapter": "Advanced mathematics",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-p-reason-01",
+      "examId": "cgl",
+      "subject": "Reasoning",
+      "topic": "Mirror images",
+      "difficulty": "easy",
+      "text": "The symbols 2, 7, 4 and 9 appear from left to right on a card. A vertical mirror is placed along its right edge. In what order do the reflected symbols appear from left to right?",
+      "options": [
+        "2, 7, 4, 9",
+        "7, 2, 9, 4",
+        "9, 4, 7, 2",
+        "4, 9, 2, 7"
+      ],
+      "answer": 2,
+      "explanation": "The rightmost symbol appears nearest the mirror and becomes leftmost in the reflected row. The question asks for positions, regardless of the reversed shapes.",
+      "chapter": "Non-verbal reasoning",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "e326189a",
+      "localization_status": "verified",
+      "text": "एक कार्ड पर बाएँ से दाएँ 2, 7, 4 और 9 प्रतीक लिखे हैं। दाएँ किनारे पर ऊर्ध्वाधर दर्पण है। प्रतिबिंब में बाएँ से दाएँ प्रतीकों का क्रम क्या होगा?",
+      "options": [
+        "2, 7, 4, 9",
+        "7, 2, 9, 4",
+        "9, 4, 7, 2",
+        "4, 9, 2, 7"
+      ],
+      "explanation": "सबसे दायाँ प्रतीक दर्पण के सबसे पास और प्रतिबिंबित पंक्ति में सबसे बाएँ होता है। प्रश्न केवल स्थानों के बारे में है, उलटे आकारों के बारे में नहीं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-p-reason-02",
+      "examId": "cgl",
+      "subject": "Reasoning",
+      "topic": "Paper folding",
+      "difficulty": "medium",
+      "text": "A sheet is folded along the vertical centre line, placing the left half over the right. A single hole is punched away from the crease in the folded sheet. Where are the holes after unfolding?",
+      "options": [
+        "Both in the right half",
+        "One in each half at equal distances from the crease",
+        "Both on the crease",
+        "One in each half at different heights"
+      ],
+      "answer": 1,
+      "explanation": "The crease is the reflection axis. The two holes have the same height and opposite horizontal offsets.",
+      "chapter": "Non-verbal reasoning",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-p-reason-03",
+      "examId": "cgl",
+      "subject": "Reasoning",
+      "topic": "Paper folding",
+      "difficulty": "medium",
+      "text": "A square sheet is folded along a vertical centre line and then along a horizontal centre line. One hole is punched through all layers at the folded corner formed by the intersection of the creases. How many distinct puncture locations are marked on the unfolded sheet, counting the centre as one?",
+      "options": [
+        "Four",
+        "Three",
+        "Two",
+        "One"
+      ],
+      "answer": 3,
+      "explanation": "The centre lies on both fold axes and is fixed by both reflections.",
+      "chapter": "Non-verbal reasoning",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-p-reason-04",
+      "examId": "cgl",
+      "subject": "Reasoning",
+      "topic": "Figure series",
+      "difficulty": "easy",
+      "text": "A dark dot moves around the corners of a square in this order: top left, top right, bottom right. It moves one corner clockwise each step. Where is it next?",
+      "options": [
+        "Bottom left",
+        "Top left",
+        "Top right",
+        "Centre"
+      ],
+      "answer": 0,
+      "explanation": "Clockwise movement from the bottom-right corner goes to the bottom-left corner.",
+      "chapter": "Non-verbal reasoning",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "94aedc4b",
+      "localization_status": "verified",
+      "text": "एक गहरा बिंदु वर्ग के कोनों पर इस क्रम में चलता है: ऊपर-बाएँ, ऊपर-दाएँ, नीचे-दाएँ। हर चरण में वह एक कोना दक्षिणावर्त चलता है। अगला स्थान क्या है?",
+      "options": [
+        "नीचे-बाएँ",
+        "ऊपर-बाएँ",
+        "ऊपर-दाएँ",
+        "केंद्र"
+      ],
+      "explanation": "नीचे-दाएँ कोने से दक्षिणावर्त गति नीचे-बाएँ कोने तक जाती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-p-reason-05",
+      "examId": "cgl",
+      "subject": "Reasoning",
+      "topic": "Figure series",
+      "difficulty": "medium",
+      "text": "In a repeating visual sequence, a circle gains one dot each frame until it has three. It then loses one dot per frame until it has one, then starts gaining again. The first frame has one dot. How many dots appear in frame 8?",
+      "options": [
+        "Zero",
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": 2,
+      "explanation": "The repeating block is 1, 2, 3, 2. Frame 8 is the fourth position of the second block.",
+      "chapter": "Non-verbal reasoning",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "679c4f69",
+      "localization_status": "verified",
+      "text": "दोहराते दृश्य क्रम में वृत्त में हर फ्रेम में एक बिंदु जुड़ता है, जब तक तीन न हों। फिर हर फ्रेम में एक घटता है, जब तक एक न रहे, फिर से बढ़ना शुरू होता है। पहले फ्रेम में एक बिंदु है। आठवें फ्रेम में कितने होंगे?",
+      "options": [
+        "शून्य",
+        "एक",
+        "दो",
+        "तीन"
+      ],
+      "explanation": "दोहराव 1, 2, 3, 2 है। फ्रेम 8 दूसरे दोहराव का चौथा स्थान है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-p-reason-06",
+      "examId": "cgl",
+      "subject": "Reasoning",
+      "topic": "Venn diagrams",
+      "difficulty": "medium",
+      "text": "Among 40 candidates, 22 selected Hindi, 17 selected English and 8 selected both. How many selected neither?",
+      "options": [
+        "1",
+        "8",
+        "9",
+        "11"
+      ],
+      "answer": 2,
+      "explanation": "The union contains 22 + 17 − 8 = 31 candidates. Subtract from 40 to get 9.",
+      "chapter": "Verbal reasoning",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-p-reason-07",
+      "examId": "cgl",
+      "subject": "Reasoning",
+      "topic": "Venn diagrams",
+      "difficulty": "medium",
+      "text": "Every sparrow is a bird and every bird is an animal. Some animals are reptiles, and no reptile is a bird. Which groups are necessarily disjoint?",
+      "options": [
+        "Animals and sparrows",
+        "Birds and animals",
+        "Reptiles and sparrows",
+        "Animals and reptiles"
+      ],
+      "answer": 2,
+      "explanation": "Sparrows lie inside birds, and reptiles are disjoint from the entire bird set.",
+      "chapter": "Verbal reasoning",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-p-reason-08",
+      "examId": "cgl",
+      "subject": "Reasoning",
+      "topic": "Order and ranking",
+      "difficulty": "medium",
+      "text": "In a queue of 28 people, Meera is ninth from the front. Dev stands five positions behind Meera. What is Dev’s position from the back?",
+      "options": [
+        "14th",
+        "15th",
+        "16th",
+        "19th"
+      ],
+      "answer": 1,
+      "explanation": "Dev is 14th from the front. The ranks from both ends sum to 29, giving 15th from the back.",
+      "chapter": "Verbal reasoning",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

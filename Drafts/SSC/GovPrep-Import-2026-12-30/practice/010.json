@@ -1,0 +1,1640 @@
+[
+  {
+    "question": {
+      "id": "CGL26-B11-P-003",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Ratio",
+      "difficulty": "medium",
+      "text": "Three positive numbers are in the ratio 3:4:8. Their largest exceeds their smallest by 55. What is the middle number?",
+      "options": [
+        "55",
+        "88",
+        "33",
+        "44"
+      ],
+      "answer": 3,
+      "explanation": "Five parts equal 55, so each part is 11; four parts equal 44.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "962986e4",
+      "localization_status": "verified",
+      "text": "तीन धनात्मक संख्याएँ 3:4:8 के अनुपात में हैं। सबसे बड़ी, सबसे छोटी से 55 अधिक है। बीच की संख्या क्या है?",
+      "options": [
+        "55",
+        "88",
+        "33",
+        "44"
+      ],
+      "explanation": "पाँच भाग 55 के बराबर हैं; हर भाग 11 है और चार भाग 44 हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-004",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Ratio",
+      "difficulty": "hard",
+      "text": "A warehouse assigns space to sections A, B and C. A:B = 4:7 and B:C = 14:9. If C occupies 135 square metres, how much space do all three occupy?",
+      "options": [
+        "345 square metres",
+        "465 square metres",
+        "405 square metres",
+        "525 square metres"
+      ],
+      "answer": 1,
+      "explanation": "Align B: A:B:C = 8:14:9. Nine units equal 135, so 31 units equal 465.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "1fdc5b28",
+      "localization_status": "verified",
+      "text": "एक गोदाम में A, B और C खंडों को स्थान दिया जाता है। A:B = 4:7 और B:C = 14:9 है। यदि C का क्षेत्रफल 135 वर्ग मीटर है, तो तीनों का कुल क्षेत्रफल कितना है?",
+      "options": [
+        "345 वर्ग मीटर",
+        "465 वर्ग मीटर",
+        "405 वर्ग मीटर",
+        "525 वर्ग मीटर"
+      ],
+      "explanation": "B को समान करें: A:B:C = 8:14:9। नौ भाग 135 हैं, इसलिए 31 भाग 465 हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-005",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Ratio",
+      "difficulty": "hard",
+      "text": "A club has junior and senior members in the ratio 5:3. After 12 juniors leave and 8 seniors join, the counts become equal. How many members were there initially?",
+      "options": [
+        "64",
+        "96",
+        "80",
+        "72"
+      ],
+      "answer": 2,
+      "explanation": "Let the original numbers be 5x and 3x. Then 5x−12 = 3x+8, giving x=10 and total 80.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c79a462c",
+      "localization_status": "verified",
+      "text": "एक क्लब में कनिष्ठ और वरिष्ठ सदस्यों का अनुपात 5:3 है। 12 कनिष्ठ चले जाते हैं और 8 वरिष्ठ जुड़ते हैं, तो संख्याएँ बराबर हो जाती हैं। शुरू में कितने सदस्य थे?",
+      "options": [
+        "64",
+        "96",
+        "80",
+        "72"
+      ],
+      "explanation": "मूल संख्या 5x और 3x मानें। 5x−12 = 3x+8 से x = 10 और कुल 80 मिलता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-006",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Profit and loss",
+      "difficulty": "easy",
+      "text": "A vendor buys a basket for ₹480 and sells it at a loss of ₹36. What is the loss percentage?",
+      "options": [
+        "8%",
+        "7.5%",
+        "6%",
+        "12.5%"
+      ],
+      "answer": 1,
+      "explanation": "Loss percentage is 36/480 × 100 = 7.5%.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-007",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Profit and loss",
+      "difficulty": "medium",
+      "text": "The cost of making a desk is ₹2,400, including materials and labour. The seller wants a 15% profit on cost. What selling price is needed?",
+      "options": [
+        "₹2,760",
+        "₹2,040",
+        "₹2,850",
+        "₹2,640"
+      ],
+      "answer": 0,
+      "explanation": "Profit is 0.15 × 2,400 = ₹360; add it to cost.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-008",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Profit and loss",
+      "difficulty": "medium",
+      "text": "A shopkeeper sells a damaged item for ₹828 at an 8% loss. What was its cost price?",
+      "options": [
+        "₹850",
+        "₹900",
+        "₹920",
+        "₹894.24"
+      ],
+      "answer": 1,
+      "explanation": "Selling price is 92% of cost; 828/0.92 = ₹900.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-009",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Profit and loss",
+      "difficulty": "hard",
+      "text": "A merchant's marked price is 30% above cost. What discount on the marked price gives a profit of exactly 4% on cost?",
+      "options": [
+        "20%",
+        "15%",
+        "26%",
+        "24%"
+      ],
+      "answer": 0,
+      "explanation": "For cost 100, the marked price is 130 and required selling price is 104. Discount=(130−104)/130×100=20%.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-010",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Profit and loss",
+      "difficulty": "hard",
+      "text": "A dealer purchases 18 identical mugs at ₹75 each. Three break and have no resale value. At what price must each of the remaining mugs be sold to make a 20% overall profit?",
+      "options": [
+        "₹120",
+        "₹90",
+        "₹100",
+        "₹108"
+      ],
+      "answer": 3,
+      "explanation": "Total cost is ₹1,350. Desired revenue is ₹1,620, collected from 15 mugs at ₹108 each.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-011",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Simple interest",
+      "difficulty": "easy",
+      "text": "How much simple interest accrues on ₹6,400 at 5% per annum for nine months?",
+      "options": [
+        "₹480",
+        "₹240",
+        "₹320",
+        "₹360"
+      ],
+      "answer": 1,
+      "explanation": "Nine months is 0.75 years; 6,400×0.05×0.75=₹240.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "26226eaa",
+      "localization_status": "verified",
+      "text": "₹6,400 पर 5% वार्षिक दर से नौ महीनों में कितना साधारण ब्याज मिलेगा?",
+      "options": [
+        "₹480",
+        "₹240",
+        "₹320",
+        "₹360"
+      ],
+      "explanation": "नौ महीने 0.75 वर्ष हैं; 6,400 × 0.05 × 0.75 = ₹240।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-012",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Simple interest",
+      "difficulty": "medium",
+      "text": "A savings account pays fixed simple interest of ₹45 every month on an unchanged deposit. If its stated annual simple rate is 6%, what is the deposit?",
+      "options": [
+        "₹9,000",
+        "₹7,500",
+        "₹5,400",
+        "₹10,800"
+      ],
+      "answer": 0,
+      "explanation": "Annual interest=45×12=₹540, which is 6% of ₹9,000.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "96ef0805",
+      "localization_status": "verified",
+      "text": "एक बचत खाते में अपरिवर्तित जमा राशि पर हर महीने ₹45 निश्चित साधारण ब्याज मिलता है। यदि बताई गई वार्षिक साधारण दर 6% है, तो जमा राशि कितनी है?",
+      "options": [
+        "₹9,000",
+        "₹7,500",
+        "₹5,400",
+        "₹10,800"
+      ],
+      "explanation": "वार्षिक ब्याज 45 × 12 = ₹540 है, जो ₹9,000 का 6% है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-013",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Simple interest",
+      "difficulty": "medium",
+      "text": "At what annual simple interest rate does ₹7,500 become ₹9,000 in four years?",
+      "options": [
+        "6%",
+        "5%",
+        "4%",
+        "8%"
+      ],
+      "answer": 1,
+      "explanation": "Interest is ₹1,500. Rate = 1,500/(7,500×4)×100 = 5%.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "2dcafb34",
+      "localization_status": "verified",
+      "text": "किस वार्षिक साधारण ब्याज दर पर ₹7,500 चार वर्षों में ₹9,000 हो जाएगा?",
+      "options": [
+        "6%",
+        "5%",
+        "4%",
+        "8%"
+      ],
+      "explanation": "ब्याज ₹1,500 है। दर = 1,500/(7,500 × 4) × 100 = 5%।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-014",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Simple interest",
+      "difficulty": "hard",
+      "text": "A lender charges 8% simple interest per annum for the first 18 months and 10% thereafter, all on the unchanged principal of ₹20,000. What is the total interest after three years?",
+      "options": [
+        "₹5,000",
+        "₹5,400",
+        "₹4,800",
+        "₹6,000"
+      ],
+      "answer": 1,
+      "explanation": "The first period earns ₹2,400, the second ₹3,000. Total ₹5,400.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "4a3839e2",
+      "localization_status": "verified",
+      "text": "एक ऋणदाता ₹20,000 के अपरिवर्तित मूलधन पर पहले 18 महीने 8% और उसके बाद 10% वार्षिक साधारण ब्याज लेता है। तीन वर्षों के बाद कुल ब्याज कितना है?",
+      "options": [
+        "₹5,000",
+        "₹5,400",
+        "₹4,800",
+        "₹6,000"
+      ],
+      "explanation": "पहली अवधि का ब्याज ₹2,400 और दूसरी अवधि का ₹3,000 है। कुल ₹5,400।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-015",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Simple interest",
+      "difficulty": "hard",
+      "text": "Two sums totalling ₹18,000 are lent for two years at 6% and 9% annual simple interest respectively. Total interest is ₹2,700. Find the sum lent at 9%.",
+      "options": [
+        "₹12,000",
+        "₹10,000",
+        "₹9,000",
+        "₹6,000"
+      ],
+      "answer": 2,
+      "explanation": "Let x be the higher-rate sum. 0.12(18000−x)+0.18x=2700; 0.06x=540, so x=9000.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "10159166",
+      "localization_status": "verified",
+      "text": "कुल ₹18,000 की दो राशियाँ दो वर्षों के लिए क्रमशः 6% और 9% वार्षिक साधारण ब्याज पर दी गईं। कुल ब्याज ₹2,700 है। 9% पर दी गई राशि ज्ञात कीजिए।",
+      "options": [
+        "₹12,000",
+        "₹10,000",
+        "₹9,000",
+        "₹6,000"
+      ],
+      "explanation": "अधिक दर वाली राशि x मानें। 0.12(18000 − x) + 0.18x = 2700; 0.06x = 540, इसलिए x = ₹9,000।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-016",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and distance",
+      "difficulty": "easy",
+      "text": "A van covers 54 km in 45 minutes at constant speed. Find its speed in kilometres per hour.",
+      "options": [
+        "81 km/h",
+        "72 km/h",
+        "60 km/h",
+        "40.5 km/h"
+      ],
+      "answer": 1,
+      "explanation": "45 minutes = 0.75 hours; 54/0.75=72.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-017",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and distance",
+      "difficulty": "medium",
+      "text": "A runner completes 600 metres in 2 minutes 30 seconds. What is the average speed in metres per second?",
+      "options": [
+        "3 m/s",
+        "4 m/s",
+        "4.8 m/s",
+        "5 m/s"
+      ],
+      "answer": 1,
+      "explanation": "The time is 150 seconds. 600/150=4.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-018",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and distance",
+      "difficulty": "medium",
+      "text": "A train travelling at 54 km/h passes a stationary signal post in 14 seconds. Find the length of the train.",
+      "options": [
+        "756 m",
+        "196 m",
+        "240 m",
+        "210 m"
+      ],
+      "answer": 3,
+      "explanation": "54 km/h = 15 m/s. Length equals 15×14=210 m.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-019",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and distance",
+      "difficulty": "hard",
+      "text": "A bus leaves a depot at 8 am moving at 45 km/h. A car leaves the same depot on the same road at 9 am at 75 km/h. When does the car catch the bus?",
+      "options": [
+        "9:36 am",
+        "11:00 am",
+        "10:00 am",
+        "10:30 am"
+      ],
+      "answer": 3,
+      "explanation": "The bus has a 45 km head start. Relative speed 30 km/h gives 1.5 hours after 9 am.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-020",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and distance",
+      "difficulty": "hard",
+      "text": "A vehicle travels 90 km at 60 km/h, stops for 30 minutes, then travels another 60 km at 40 km/h. What is its average speed for the entire journey including the stop?",
+      "options": [
+        "48 km/h",
+        "300/7 km/h",
+        "45 km/h",
+        "50 km/h"
+      ],
+      "answer": 1,
+      "explanation": "Total time is 1.5+0.5+1.5=3.5 hours. Average speed=150/3.5=300/7.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-021",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Drawing inferences",
+      "difficulty": "easy",
+      "text": "A sign says that all bicycles entering a compound must use the side gate. A cyclist enters the compound in accordance with the sign. Which statement follows?",
+      "options": [
+        "The side gate admits only bicycles.",
+        "The cyclist owns the compound.",
+        "Every entrant used the side gate.",
+        "The cyclist used the side gate."
+      ],
+      "answer": 3,
+      "explanation": "The sign specifies the required entrance for bicycles; it says nothing about other entrants or ownership.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-022",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Drawing inferences",
+      "difficulty": "medium",
+      "text": "A workshop permits employees to attend either the morning session or the afternoon session, or both. Hari attended the afternoon session. What follows?",
+      "options": [
+        "Hari definitely attended both sessions.",
+        "Hari did not attend the workshop.",
+        "Hari definitely attended only the afternoon session.",
+        "Hari may or may not have attended the morning session."
+      ],
+      "answer": 3,
+      "explanation": "The rule allows attendance in both sessions, so afternoon attendance alone does not establish morning attendance.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-023",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Drawing inferences",
+      "difficulty": "medium",
+      "text": "A school reports that 18 students entered a contest and 12 of those received certificates. No information is provided about awards to other students. Which claim is certain?",
+      "options": [
+        "Exactly 12 students in the entire school received certificates.",
+        "Six contest entrants did not receive certificates.",
+        "All certificate holders entered the contest.",
+        "Six students were absent."
+      ],
+      "answer": 1,
+      "explanation": "Of the 18 entrants, 18−12=6 did not receive certificates.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-024",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Drawing inferences",
+      "difficulty": "hard",
+      "text": "A factory tests every batch before dispatch. Batches that fail are reworked and tested again. Batch K was tested twice. What can be concluded solely from these rules?",
+      "options": [
+        "Batch K was dispatched without any test.",
+        "Every batch must be tested twice.",
+        "The first test may have failed, but failure is not guaranteed by the stated rules.",
+        "Batch K definitely failed its first test."
+      ],
+      "answer": 2,
+      "explanation": "The rule implies failure leads to retesting, not that every repeated test necessarily follows a failure.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-025",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Drawing inferences",
+      "difficulty": "hard",
+      "text": "A survey shows that more customers bought reusable bags after a shop introduced a discount. In the same month the shop also stopped offering free plastic bags. What conclusion is supported?",
+      "options": [
+        "Every customer bought a reusable bag.",
+        "Stopping free bags had no effect.",
+        "The discount alone caused the rise.",
+        "Purchases rose after both changes; the separate effect of the discount cannot be isolated."
+      ],
+      "answer": 3,
+      "explanation": "Two policies changed together; the observation cannot distinguish their individual effects.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-026",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Subject–verb agreement",
+      "difficulty": "easy",
+      "text": "Choose the verb: “The keys to the storeroom ___ missing.”",
+      "options": [
+        "is",
+        "was",
+        "are",
+        "has been"
+      ],
+      "answer": 2,
+      "explanation": "The head noun keys is plural, so use are.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-027",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Subject–verb agreement",
+      "difficulty": "medium",
+      "text": "Choose the verb: “More than one candidate ___ requested a copy of the notice.”",
+      "options": [
+        "has",
+        "have",
+        "were",
+        "are"
+      ],
+      "answer": 0,
+      "explanation": "In standard usage, more than one followed by a singular noun takes a singular verb.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-028",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Subject–verb agreement",
+      "difficulty": "medium",
+      "text": "Choose the verb: “The manager, together with two assistants, ___ attending the workshop today.”",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have"
+      ],
+      "answer": 0,
+      "explanation": "The subject is manager; the added together with phrase does not make it plural.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-029",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Subject–verb agreement",
+      "difficulty": "hard",
+      "text": "Choose the correct verb: “A number of applicants ___ already submitted their forms.”",
+      "options": [
+        "has",
+        "was",
+        "is",
+        "have"
+      ],
+      "answer": 3,
+      "explanation": "A number of means several and takes a plural verb; the number of takes singular agreement.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-030",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Subject–verb agreement",
+      "difficulty": "hard",
+      "text": "Choose the verb: “The proceeds from the charity sale ___ been deposited in the bank.”",
+      "options": [
+        "was",
+        "have",
+        "is",
+        "has"
+      ],
+      "answer": 1,
+      "explanation": "Proceeds is a plural noun meaning money received; it takes have.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-031",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Error detection",
+      "difficulty": "easy",
+      "text": "Identify the segment containing an error: “She / bought / an pair of shoes / yesterday.”",
+      "options": [
+        "an pair of shoes",
+        "She",
+        "bought",
+        "yesterday"
+      ],
+      "answer": 0,
+      "explanation": "Pair begins with a consonant sound, so a pair is correct.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-032",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Error detection",
+      "difficulty": "medium",
+      "text": "Identify the erroneous segment: “The volunteers / distributed / many informations / to the visitors.”",
+      "options": [
+        "to the visitors",
+        "The volunteers",
+        "distributed",
+        "many informations"
+      ],
+      "answer": 3,
+      "explanation": "Information is uncountable in standard English; use much information or many pieces of information.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-033",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Error detection",
+      "difficulty": "medium",
+      "text": "Identify the error: “The driver / did not / knew the route / to the station.”",
+      "options": [
+        "The driver",
+        "to the station",
+        "knew the route",
+        "did not"
+      ],
+      "answer": 2,
+      "explanation": "After did not, use the base verb know.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-034",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Error detection",
+      "difficulty": "hard",
+      "text": "Identify the erroneous segment: “Despite of / the heavy rain, / the players completed / the match.”",
+      "options": [
+        "the match",
+        "Despite of",
+        "the heavy rain",
+        "the players completed"
+      ],
+      "answer": 1,
+      "explanation": "Despite does not take of; in spite of does.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-035",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Error detection",
+      "difficulty": "hard",
+      "text": "Identify the error: “The librarian / asked whether / could I return / the book by Friday.”",
+      "options": [
+        "could I return",
+        "asked whether",
+        "the book by Friday",
+        "The librarian"
+      ],
+      "answer": 0,
+      "explanation": "Indirect questions use statement word order: whether I could return.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-036",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence improvement",
+      "difficulty": "easy",
+      "text": "Replace the bracketed phrase: “Please [return back] the borrowed pen before leaving.”",
+      "options": [
+        "back return",
+        "returned back",
+        "returning back",
+        "return"
+      ],
+      "answer": 3,
+      "explanation": "Return already means give or come back; the imperative uses the base verb.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-037",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence improvement",
+      "difficulty": "medium",
+      "text": "Replace the bracketed phrase: “The new storage cabinet is not [enough large] for these files.”",
+      "options": [
+        "too enough large",
+        "large enough",
+        "larger enough",
+        "enough largely"
+      ],
+      "answer": 1,
+      "explanation": "Enough follows an adjective in this construction.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-038",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence improvement",
+      "difficulty": "medium",
+      "text": "Replace the bracketed phrase: “The visitors were prevented [to enter] the restricted area.”",
+      "options": [
+        "for entering",
+        "to entering",
+        "of entering",
+        "from entering"
+      ],
+      "answer": 3,
+      "explanation": "Prevent someone from doing something is the standard construction.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-039",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence improvement",
+      "difficulty": "hard",
+      "text": "Replace the bracketed phrase: “She would rather [to stay] at home than travel in the rain.”",
+      "options": [
+        "staying",
+        "to staying",
+        "stayed",
+        "stay"
+      ],
+      "answer": 3,
+      "explanation": "Would rather followed by the same subject takes the bare infinitive.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-040",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence improvement",
+      "difficulty": "hard",
+      "text": "Choose the formal correction: “[Not until the report was released the public learned] about the change.”",
+      "options": [
+        "Not until the report released learned the public",
+        "Not until the report was released did the public learn",
+        "Not until the report did release the public learned",
+        "Not until the report was released the public did learned"
+      ],
+      "answer": 1,
+      "explanation": "A fronted restrictive phrase not until requires inversion in the main clause: did + subject + base verb.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-041",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Vocabulary",
+      "difficulty": "easy",
+      "text": "In “The trail was steep but manageable,” what does manageable mean?",
+      "options": [
+        "Impossible to locate",
+        "Able to be dealt with",
+        "Unusually dangerous",
+        "Completely inaccessible"
+      ],
+      "answer": 1,
+      "explanation": "Manageable means possible to handle or cope with.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-042",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Vocabulary",
+      "difficulty": "medium",
+      "text": "In “The manager was adamant that the rules be followed,” what does adamant mean?",
+      "options": [
+        "Firmly unwilling to change a position",
+        "Confused by instructions",
+        "Uninterested in outcomes",
+        "Eager to apologise"
+      ],
+      "answer": 0,
+      "explanation": "Adamant means resolute, refusing to be persuaded otherwise.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-043",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Vocabulary",
+      "difficulty": "medium",
+      "text": "In “The curator described the manuscript as authentic,” what does authentic mean?",
+      "options": [
+        "Genuine",
+        "Incomplete",
+        "Decorative",
+        "Unusually large"
+      ],
+      "answer": 0,
+      "explanation": "Authentic means genuine rather than fake or imitation.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-044",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Vocabulary",
+      "difficulty": "hard",
+      "text": "In “The committee offered a tacit endorsement by raising no objection,” what does tacit mean?",
+      "options": [
+        "Repeated several times",
+        "Published in full detail",
+        "Understood without being explicitly expressed",
+        "Legally prohibited"
+      ],
+      "answer": 2,
+      "explanation": "Tacit approval is implied through conduct rather than clearly stated.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-045",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Vocabulary",
+      "difficulty": "hard",
+      "text": "In “The witness gave an ostensibly innocent explanation,” what does ostensibly suggest?",
+      "options": [
+        "Undoubtedly and conclusively",
+        "Apparently so, though possibly not in reality",
+        "Deliberately in writing",
+        "Suddenly and unexpectedly"
+      ],
+      "answer": 1,
+      "explanation": "Ostensibly concerns appearance or stated purpose, which may differ from reality.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-046",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Idioms",
+      "difficulty": "easy",
+      "text": "In “The deadline is tomorrow, so we must get the ball rolling,” what does the idiom mean?",
+      "options": [
+        "Begin the activity",
+        "Hide the mistake",
+        "Assign the blame",
+        "Cancel the arrangement"
+      ],
+      "answer": 0,
+      "explanation": "To get the ball rolling is to start something.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-047",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Idioms",
+      "difficulty": "medium",
+      "text": "In “The new employee learned the ropes during her first week,” what did she do?",
+      "options": [
+        "Took over management",
+        "Learned how the work is done",
+        "Avoided her duties",
+        "Changed the company's rules"
+      ],
+      "answer": 1,
+      "explanation": "Learn the ropes means understand the procedures or skills needed for a job.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-048",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Idioms",
+      "difficulty": "medium",
+      "text": "What does “to turn a blind eye” mean in “The inspector turned a blind eye to repeated violations”?",
+      "options": [
+        "Deliberately ignore something",
+        "Become unable to see",
+        "Report immediately",
+        "Investigate carefully"
+      ],
+      "answer": 0,
+      "explanation": "The idiom denotes knowingly ignoring an undesirable fact or action.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-049",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Idioms",
+      "difficulty": "hard",
+      "text": "In “The negotiations reached an impasse, so the mediator tried to break the deadlock,” what did the mediator attempt?",
+      "options": [
+        "Enforce punishment",
+        "Resolve a stalemate",
+        "End all communication",
+        "Prolong the disagreement"
+      ],
+      "answer": 1,
+      "explanation": "A deadlock is a situation with no progress; breaking it allows progress again.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-050",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Idioms",
+      "difficulty": "hard",
+      "text": "When a manager says a proposal “leaves much to be desired,” what is meant?",
+      "options": [
+        "It has already been accepted.",
+        "It is too expensive to discuss.",
+        "It fulfils every requirement.",
+        "It is unsatisfactory in important respects."
+      ],
+      "answer": 3,
+      "explanation": "The expression means the proposal falls short of what is desirable.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-051",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "easy",
+      "text": "Read: “The village clinic opened a separate window for collecting prescriptions. Patients with appointments continued to use the front desk.” Which patients should use the new window?",
+      "options": [
+        "All patients with appointments",
+        "Only doctors",
+        "Those collecting prescriptions",
+        "Patients booking future appointments"
+      ],
+      "answer": 2,
+      "explanation": "The passage explicitly assigns prescription collection to the new window.",
+      "chapter": "Comprehension"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-052",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "medium",
+      "text": "Read: “The repair shop began listing estimated costs before work started. Customers could then approve or decline each repair. Some jobs took longer to approve, but complaints about unexpected bills declined.” What trade-off is described?",
+      "options": [
+        "Repair quality fell while costs doubled.",
+        "All repairs became faster.",
+        "Approval sometimes took longer, but billing complaints decreased.",
+        "Customers lost the right to decline repairs."
+      ],
+      "answer": 2,
+      "explanation": "The passage contrasts longer approvals with fewer unexpected-bill complaints.",
+      "chapter": "Comprehension"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]
