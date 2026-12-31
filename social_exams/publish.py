@@ -97,11 +97,21 @@ def verify_account(api,expected=None,expected_username=None):
     return user
 
 def slot_for(now,cron):
-    if cron not in CRONS: raise RuntimeError("Unknown Exams cron.")
+    if cron not in CRONS:
+        print("EXAMS_SCHEDULE_UNKNOWN_CRON: unrecognized native schedule; no publication.",flush=True)
+        raise RuntimeError("Unknown Exams cron.")
     hour=CRONS[cron]
     target=now.replace(hour=hour,minute=0,second=0,microsecond=0)
-    if hour not in slots_for(target.date()):raise RuntimeError("Exams slot not approved on this date.")
-    if not 0<=(now-target).total_seconds()<=90*60:
+    if hour not in slots_for(target.date()):
+        print(f"EXAMS_SCHEDULE_SLOT_NOT_APPROVED: nominal {hour:02d}:00 IST is not in this date's plan; no publication.",flush=True)
+        raise RuntimeError("Exams slot not approved on this date.")
+    elapsed=(now-target).total_seconds()
+    if not 0<=elapsed<=90*60:
+        # The cron expression, not the runner's wall-clock hour, identifies
+        # the nominal slot. GitHub can deliver a scheduled event hours late.
+        # Never remap the event to a newer slot or bypass the owner recovery gate.
+        reason="early" if elapsed<0 else "late"
+        print(f"EXAMS_SCHEDULE_WINDOW_MISSED: nominal {hour:02d}:00 IST event is {reason}; no scheduled publication.",flush=True)
         raise RuntimeError("Outside the scheduled delivery window.")
     return f"{target.date().isoformat()}-{hour:02d}00",hour
 
