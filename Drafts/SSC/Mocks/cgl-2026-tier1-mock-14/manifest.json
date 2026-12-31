@@ -260,7 +260,7 @@
   "sourceFiles": [
     {
       "path": "reasoning.json",
-      "sha256": "6f32a17b36ab0d28a91247faeabdd13945119871a49a0374b239975710f989ba"
+      "sha256": "651ee047488e783fe2ae71bc3ef35e73df97c66c8c918abc944f157d3c61ec07"
     },
     {
       "path": "general-awareness.json",
@@ -272,7 +272,7 @@
     },
     {
       "path": "english.json",
-      "sha256": "9b8b9e7f0671e496a91ca76998d7d722d93e1087a3f31d04d9c0a1c86468c6b0"
+      "sha256": "878e4af6deb812d64cdb4e6d7b1c977681a8f579dc4e9a6ce66e443b813f182f"
     }
   ],
   "reviewed": false,
@@ -294,7 +294,8 @@
       "The paper includes 40 easy, 40 medium and 20 difficult editorial item labels; not an official quota or proof of difficulty.",
       "The 36-second average per item creates time pressure, especially on q21-q25.",
       "Multi-step calculations q21–q25 and structured reasoning r19/r21/r22/r24 require more work than direct recognition. Some GA and English options are readily eliminated; moderate distractor complexity overall.",
-      "Independent item-level and six-level rubric validation, time calibration and Hindi review are pending."
+      "Independent item-level and six-level rubric validation, time calibration and Hindi review are pending.",
+      "Second-pass item-difficulty assessment corrected six labels based on actual reasoning: r19 harder than r23; e14/e17 harder than e21/e22. Distribution remains 40/40/20 through evidence-led swaps; human/independent expert validation still pending."
     ]
   },
   "publishGate": "Keep unpublished. Verify reviewed answer/distractor keys, fact sources, semantic uniqueness and Hindi translations; confirm six-level difficulty and exact-head CI before canonical source-index and release.",

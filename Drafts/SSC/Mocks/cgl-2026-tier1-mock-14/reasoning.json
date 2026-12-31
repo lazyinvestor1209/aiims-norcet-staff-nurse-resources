@@ -420,7 +420,7 @@
     "chapterId": "reasoning-logical",
     "topicId": "syllogism",
     "objective": "Derive the one necessary relationship from inclusion and exclusion with an existence premise",
-    "difficulty": "difficult",
+    "difficulty": "medium",
     "text": "Statements: All lanterns are lamps. No lamps are candles. Some lanterns are rechargeable. Which conclusion necessarily follows?",
     "options": [
       "Some candles are lanterns.",
@@ -452,7 +452,7 @@
     "chapterId": "reasoning-logical",
     "topicId": "space-visualization",
     "objective": "Determine opposing marked faces of a cube given three adjacent visible faces at each of two orientations",
-    "difficulty": "medium",
+    "difficulty": "difficult",
     "text": "A cube has faces labelled A, B, C, D, E and F. In one view, A is on top, B in front and C on the right. In a second view, A remains on top, D is in front and E on the right. All labels are different. Which face is opposite B?",
     "options": [
       "C",

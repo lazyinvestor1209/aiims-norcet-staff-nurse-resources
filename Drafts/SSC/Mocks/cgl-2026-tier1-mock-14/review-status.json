@@ -41,7 +41,6 @@
     "exactNormalizedStemOrObjectiveCollisions": 0,
     "method": "Fetched indexed 104 shards plus draft and staged import records. Normalized stems and objectives; char-ngram lexical similarity screening and author replacements of close matches. Not a semantic guarantee.",
     "freshActiveScan": {
-      "sourceIndexSHA256Blob": "45367ef50dd418dc585e816c4d634af2cbe5be08",
       "sourceFiles": 104,
       "sourceQuestionRecords": 2510,
       "lexicalTrigramThreshold": 0.83,
@@ -53,7 +52,30 @@
       ],
       "action": "q06 replaced in both languages with a triangular-area problem testing a distinct skill",
       "remainingPriorHighSimilarityCandidates": 0,
-      "methodLimit": "High-similarity lexical + objective screening, not complete conceptual/semantic proof. Scan pending concurrent PR material separately."
+      "methodLimit": "High-similarity lexical + objective screening, not complete conceptual/semantic proof. Scan pending concurrent PR material separately.",
+      "sourceIndexBlobSha": "45367ef50dd418dc585e816c4d634af2cbe5be08",
+      "activeSourceIndexQuestionCount": 2510
+    },
+    "pr969": {
+      "sourceRecords": 100,
+      "highSimilarityThreshold": 0.8,
+      "highSimilarityPairs": 0,
+      "headSha": "031f7059d73f3f39f5f2ab84c158ce1631221b6f"
+    },
+    "pr958": {
+      "heldImportRecords": 1809,
+      "sourceShards": 38,
+      "threshold": 0.74,
+      "lexicalFlags": 4,
+      "ids": [
+        "q18/CGL26-B4-M-04",
+        "q15/CGL26-B15-P-005",
+        "q18/CGL26-B15-P-002",
+        "e01/CGL26-B12-P-065"
+      ],
+      "manualClassification": "Different mathematical task or different vocabulary target; no substantiated duplicate in these four flags",
+      "headSha": "a363b7d80c53cd6dda2fb74a8cda475e55245e23",
+      "limit": "Heuristic overlap search cannot prove absence of all semantic duplicates"
     }
   },
   "remaining": [
@@ -104,7 +126,7 @@
       "difficult": 20
     },
     "structuralOrTranslationParityFailures": 0,
-    "sourceQuestionFileChanges": "six editorial objective descriptions corrected; all 100 question stems, answer keys, options and rationales unchanged; source sha256 digests recalculated",
+    "sourceQuestionFileChanges": "Seven GA references strengthened, q06 English/Hindi task replaced after active-corpus overlap, six evidence-based item-difficulty changes. Stable question IDs preserved. SHA-256 updated.",
     "githubActionsLatestPassingPriorToTranslation": "52886854380 at c95fcc49453516fa9442ee4f4f8ee00a11d8441a",
     "exactHeadCiAfterTranslations": "not yet confirmed",
     "confirmedPrimaryFactChecks": [
@@ -149,6 +171,50 @@
       "originalAnswerIndexPreserved": true,
       "hindiAnswerIndexPreserved": true,
       "sourceHash": "6c49c007ccc6b06c09b6582ffe3ce65e00cdaade43ffabceff100940d0cb7bb8"
+    },
+    "itemDifficultyCorrections": [
+      {
+        "id": "ssc:cgl-t1-m14-r23",
+        "from": "difficult",
+        "to": "medium",
+        "reason": "Direct but multi-premise syllogism; no visual or multi-stage enumeration."
+      },
+      {
+        "id": "ssc:cgl-t1-m14-r19",
+        "from": "medium",
+        "to": "difficult",
+        "reason": "Two distinct visible cube orientations with fixed upper face require non-trivial spatial rotation."
+      },
+      {
+        "id": "ssc:cgl-t1-m14-e21",
+        "from": "difficult",
+        "to": "medium",
+        "reason": "Antecedent positioning is a familiar clause correction with conspicuously implausible distractors."
+      },
+      {
+        "id": "ssc:cgl-t1-m14-e14",
+        "from": "medium",
+        "to": "difficult",
+        "reason": "Differentiating uncommon near-homophones apprise/appraise/appease requires precise advanced vocabulary."
+      },
+      {
+        "id": "ssc:cgl-t1-m14-e17",
+        "from": "medium",
+        "to": "difficult",
+        "reason": "Multiple adjective categories age/material/purpose must be ordered jointly, more demanding than single-error correction."
+      },
+      {
+        "id": "ssc:cgl-t1-m14-e22",
+        "from": "difficult",
+        "to": "medium",
+        "reason": "Simple comparison repair using that of is standard mid-level English error correction."
+      }
+    ],
+    "hindiParityAfterQ06": {
+      "items": 75,
+      "answerAndOptionCountErrors": 0,
+      "missingQuestionNumericLiterals": 0,
+      "independentLanguageReview": false
     }
   }
 }

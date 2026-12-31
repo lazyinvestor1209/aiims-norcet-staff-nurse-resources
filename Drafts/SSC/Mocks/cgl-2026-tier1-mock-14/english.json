@@ -4,7 +4,7 @@
     "chapterId": "english-grammar",
     "topicId": "relative-clauses",
     "objective": "Resolve relative-clause ambiguity by placing the clause next to its intended antecedent",
-    "difficulty": "difficult",
+    "difficulty": "medium",
     "text": "Choose the sentence that conveys the intended meaning clearly: a photographer, not a camera, won an award.",
     "options": [
       "The photographer bought a new camera who won the award.",
@@ -324,7 +324,7 @@
     "chapterId": "english-vocabulary",
     "topicId": "confusable-words",
     "objective": "Distinguish a verb meaning inform from similarly spelt words meaning assess or pacify",
-    "difficulty": "medium",
+    "difficulty": "difficult",
     "text": "Complete: \"The volunteers were asked to _____ visitors of the temporary route change before opening time.\"",
     "options": [
       "apprise",
@@ -612,7 +612,7 @@
     "chapterId": "english-grammar",
     "topicId": "adjective-order",
     "objective": "Order age, material and purpose modifiers before a noun",
-    "difficulty": "medium",
+    "difficulty": "difficult",
     "text": "Choose the most natural English noun phrase.",
     "options": [
       "a wooden sewing old box",
@@ -708,7 +708,7 @@
     "chapterId": "english-grammar",
     "topicId": "sentence-improvement",
     "objective": "Repair a faulty comparison by supplying a substitute for a repeated noun",
-    "difficulty": "difficult",
+    "difficulty": "medium",
     "text": "Choose the best improvement: \"The population of Shimla is smaller than Chandigarh.\"",
     "options": [
       "The population of Shimla is smaller than that of Chandigarh.",
