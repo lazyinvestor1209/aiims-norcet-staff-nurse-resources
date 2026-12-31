@@ -2,7 +2,7 @@
 (function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.JustMockNursingJsonMaster=api})(globalThis,function(){
 'use strict';
 const LABELS=['A','B','C','D'],SCOPES=35,PROFILE='norcet-mains-practice',DIFFICULTIES=['Easy','Medium','Difficult'];
-const SOURCE_HOSTS=new Set(['cdn.who.int','extranet.who.int','hlh.who.int','iris.who.int','nhm.gov.in','openstax.org','pmc.ncbi.nlm.nih.gov','stacks.cdc.gov','tbksp.who.int','www.cdc.gov','www.dailymed.nlm.nih.gov','www.england.nhs.uk','www.hsa.gov.sg','www.ncbi.nlm.nih.gov','www.nhm.gov.in','www.nice.org.uk','www.who.int']);
+const SOURCE_HOSTS=new Set(['archive.cdc.gov','cdc.gov','cdn.who.int','dailymed.nlm.nih.gov','doclibrary-rcht.cornwall.nhs.uk','extranet.who.int','hlh.who.int','iris.who.int','ncdc.mohfw.gov.in','nhm.gov.in','openstax.org','pmc.ncbi.nlm.nih.gov','stacks.cdc.gov','tbcindia.mohfw.gov.in','tbksp.who.int','trauma.reach.vic.gov.au','www.cdc.gov','www.dailymed.nlm.nih.gov','www.england.nhs.uk','www.fao.org','www.heart.org','www.hsa.gov.sg','www.icn.ch','www.ipc.gov.in','www.ncbi.nlm.nih.gov','www.nhm.gov.in','www.nice.org.uk','www.niddk.nih.gov','www.who.int','www2.cdc.gov']);
 function fail(msg){throw new Error('JSON master: '+msg)}
 function exact(obj,keys){return obj!==null&&typeof obj==='object'&&!Array.isArray(obj)&&Object.keys(obj).length===keys.length&&keys.every(k=>Object.hasOwn(obj,k))}
 function str(s,max){return typeof s==='string'&&s.length>0&&s.length<=max&&s===s.trim()&&!/[\u0000-\u001f\u007f]/.test(s)}
