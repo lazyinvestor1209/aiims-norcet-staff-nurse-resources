@@ -91,3 +91,12 @@ test('named special holds its exact nonnumeric identity and authentic section pr
  assert.throws(()=>require('./verify-json-master-reviews.cjs').buildReviewedJsonMasters('/synthetic',f.index,f.ctx),/intentionally held/);
  f.ctx.verifyReview=()=>false;assert.throws(()=>buildJsonMasterCatalog(f.index,f.ctx),/unreviewed/);
 });
+
+test('exact new authoritative reference hosts admit HTTPS only without wildcard, credentials or port',()=>{
+ const hosts=["archive.cdc.gov","cdc.gov","dailymed.nlm.nih.gov","doclibrary-rcht.cornwall.nhs.uk","ncdc.mohfw.gov.in","tbcindia.mohfw.gov.in","trauma.reach.vic.gov.au","www.fao.org","www.heart.org","www.icn.ch","www.ipc.gov.in","www.niddk.nih.gov","www2.cdc.gov"];
+ for(const host of hosts){
+  const url='https://'+host+'/source#page=9';
+  assert.equal(J.referenceURL(url),url);
+  for(const invalid of ['http://'+host+'/source','https://'+host+'.example.org/source','https://sub.'+host+'/source','https://user@'+host+'/source','https://'+host+':8443/source','https://'+host+':443/source'])assert.equal(J.referenceURL(invalid),null);
+ }
+});
