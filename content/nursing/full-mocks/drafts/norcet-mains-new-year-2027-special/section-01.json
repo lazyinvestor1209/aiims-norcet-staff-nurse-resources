@@ -17,17 +17,17 @@
       "origin": "original-practice",
       "stem": "Two wards report separate incidents involving the same newly purchased equipment. Why should the hospital safety committee review the reports together?",
       "options": {
-        "B": "To identify a recurring source of patient risk that individual reports may not reveal",
         "A": "To prove that one ward always provides poorer care",
-        "C": "To calculate the exact hospital incidence without knowing how many events were reported",
-        "D": "To replace clinical documentation in the patients' records"
+        "B": "To replace clinical documentation in the patients' records",
+        "C": "To identify a recurring source of patient risk that individual reports may not reveal",
+        "D": "To calculate the exact hospital incidence without knowing how many events were reported"
       },
-      "answer": "B",
+      "answer": "C",
       "rationales": {
-        "B": "Aggregated reviews can reveal repeated system hazards and support prevention.",
         "A": "Different reporting practices and patient populations preclude that conclusion.",
-        "C": "Incident-report counts alone are not a complete population denominator.",
-        "D": "The reporting system supports learning but does not replace clinical records."
+        "B": "The reporting system supports learning but does not replace clinical records.",
+        "C": "Aggregated reviews can reveal repeated system hazards and support prevention.",
+        "D": "Incident-report counts alone are not a complete population denominator."
       },
       "references": [
         {
@@ -49,17 +49,17 @@
       "origin": "original-practice",
       "stem": "An adult asks to read the letter sent between their outpatient clinician and primary care provider concerning their own care. Which response follows NICE CG138?",
       "options": {
-        "A": "Refuse because clinical letters can never be read by patients",
-        "B": "Provide a letter only if the patient is medically trained",
-        "C": "Share the letter publicly so relatives can find it",
-        "D": "Offer an accessible copy and help answer questions"
+        "A": "Offer an accessible copy and help answer questions",
+        "B": "Share the letter publicly so relatives can find it",
+        "C": "Provide a letter only if the patient is medically trained",
+        "D": "Refuse because clinical letters can never be read by patients"
       },
-      "answer": "D",
+      "answer": "A",
       "rationales": {
-        "A": "Clinical correspondence about a patient can be shared appropriately with them.",
-        "B": "Access does not depend on professional training.",
-        "C": "Sharing must respect the person's confidentiality.",
-        "D": "Accessible correspondence helps the patient understand and participate in care."
+        "A": "Accessible correspondence helps the patient understand and participate in care.",
+        "B": "Sharing must respect the person's confidentiality.",
+        "C": "Access does not depend on professional training.",
+        "D": "Clinical correspondence about a patient can be shared appropriately with them."
       },
       "references": [
         {
@@ -81,17 +81,17 @@
       "origin": "original-practice",
       "stem": "During a bed change, the drainage tubing separates from an indwelling catheter and the exposed ends touch the sheet. The catheter is still clinically required. Which plan is appropriate?",
       "options": {
-        "A": "Arrange aseptic replacement of the catheter and collection system by trained staff",
-        "B": "Wipe the exposed ends and reconnect the same system",
-        "C": "Replace the bag only after reconnecting the exposed catheter",
-        "D": "Keep the old system and give a preventive antibiotic"
+        "A": "Wipe the exposed ends and reconnect the same system",
+        "B": "Keep the old system and give a preventive antibiotic",
+        "C": "Arrange aseptic replacement of the catheter and collection system by trained staff",
+        "D": "Replace the bag only after reconnecting the exposed catheter"
       },
-      "answer": "A",
+      "answer": "C",
       "rationales": {
-        "A": "Once the closed system is contaminated, replacement of the catheter and drainage system with sterile equipment restores a safe closed circuit.",
-        "B": "Wiping exposed ends cannot reliably restore the sterile circuit.",
-        "C": "Replacing only the bag leaves the contaminated catheter connection in place.",
-        "D": "Routine antibiotics do not correct the contamination and add unnecessary exposure."
+        "A": "Wiping exposed ends cannot reliably restore the sterile circuit.",
+        "B": "Routine antibiotics do not correct the contamination and add unnecessary exposure.",
+        "C": "Once the closed system is contaminated, replacement of the catheter and drainage system with sterile equipment restores a safe closed circuit.",
+        "D": "Replacing only the bag leaves the contaminated catheter connection in place."
       },
       "references": [
         {
@@ -113,17 +113,17 @@
       "origin": "original-practice",
       "stem": "In an ICU acid-base teaching exercise, calculate apparent strong ion difference (SIDa) as the sum of measured strong cations minus chloride and lactate, and strong ion gap (SIG) = SIDa − effective SID (SIDe). All ionic charge concentrations are in mEq/L. Record X has cation sum 148, chloride 104, lactate 3 and SIDe 33; record Y has cation sum 148, chloride 112, lactate 3 and SIDe 33. Which result and interpretation follow from these data?",
       "options": {
-        "A": "X SIG 41; Y SIG 33; both values directly quantify lactate",
-        "B": "X SIG −8; Y SIG 0; X has a negative gap from excess chloride",
-        "C": "X SIG +8; Y SIG 0; X suggests additional unmeasured strong anions",
-        "D": "X SIG 44; Y SIG 36; lactate is excluded from the calculation"
+        "A": "X SIG −8; Y SIG 0; X has a negative gap from excess chloride",
+        "B": "X SIG 44; Y SIG 36; lactate is excluded from the calculation",
+        "C": "X SIG 41; Y SIG 33; both values directly quantify lactate",
+        "D": "X SIG +8; Y SIG 0; X suggests additional unmeasured strong anions"
       },
-      "answer": "C",
+      "answer": "D",
       "rationales": {
-        "A": "41 and 33 are the apparent SID values, not the gaps after subtracting SIDe. Lactate is already measured.",
-        "B": "The subtraction is reversed for X; a positive rather than negative gap is obtained from the supplied formula.",
-        "C": "X SIDa=148−104−3=41 and SIG=41−33=8. Y SIDa=148−112−3=33 and SIG=33−33=0. A positive SIG suggests net unmeasured strong anions in this model; it cannot identify their cause or alone determine treatment.",
-        "D": "The formula explicitly subtracts measured lactate, and subtracting SIDe is necessary to calculate SIG."
+        "A": "The subtraction is reversed for X; a positive rather than negative gap is obtained from the supplied formula.",
+        "B": "The formula explicitly subtracts measured lactate, and subtracting SIDe is necessary to calculate SIG.",
+        "C": "41 and 33 are the apparent SID values, not the gaps after subtracting SIDe. Lactate is already measured.",
+        "D": "X SIDa=148−104−3=41 and SIG=41−33=8. Y SIDa=148−112−3=33 and SIG=33−33=0. A positive SIG suggests net unmeasured strong anions in this model; it cannot identify their cause or alone determine treatment."
       },
       "references": [
         {
@@ -145,16 +145,16 @@
       "origin": "original-practice",
       "stem": "A woman has been admitted because birth before term is likely. She is stable, and the team has time to discuss neonatal care. Under NICE NG25, when should the nurse begin providing information and support?",
       "options": {
-        "C": "As early as possible, tailored to the likelihood of birth and labour status",
-        "A": "Only after the infant reaches the neonatal unit",
+        "A": "As early as possible, tailored to the likelihood of birth and labour status",
         "B": "Only once all treatment decisions have been completed",
+        "C": "Only after the infant reaches the neonatal unit",
         "D": "At the routine postnatal check"
       },
-      "answer": "C",
+      "answer": "A",
       "rationales": {
-        "C": "Early, appropriately paced information helps the woman prepare for possible preterm birth and participate in decisions.",
-        "A": "Waiting until birth loses a chance to prepare before admission to neonatal care.",
+        "A": "Early, appropriately paced information helps the woman prepare for possible preterm birth and participate in decisions.",
         "B": "Information is part of informed decision-making, not just a later explanation.",
+        "C": "Waiting until birth loses a chance to prepare before admission to neonatal care.",
         "D": "Postnatal counselling cannot replace timely discussion before an expected preterm birth."
       },
       "references": [
@@ -177,17 +177,17 @@
       "origin": "original-practice",
       "stem": "An older care-home resident has moderate to severe dementia and difficulty communicating. Which staff training approach is specifically suggested by NICE NG97 for people with these needs?",
       "options": {
-        "A": "Providing appropriate multisensory stimulation",
-        "B": "Testing memory repeatedly until every answer is correct",
-        "C": "Removing all sensory activities from routine care",
-        "D": "Using complex spoken instructions without adaptation"
+        "A": "Using complex spoken instructions without adaptation",
+        "B": "Removing all sensory activities from routine care",
+        "C": "Testing memory repeatedly until every answer is correct",
+        "D": "Providing appropriate multisensory stimulation"
       },
-      "answer": "A",
+      "answer": "D",
       "rationales": {
-        "A": "Training staff to provide suitable multisensory stimulation is a suggested approach for this group.",
-        "B": "Repeated testing alone does not provide the recommended supportive engagement.",
-        "C": "Removing enjoyable activities can reduce engagement and is not the suggested training intervention.",
-        "D": "Instructions should be adapted to communication needs rather than made more difficult."
+        "A": "Instructions should be adapted to communication needs rather than made more difficult.",
+        "B": "Removing enjoyable activities can reduce engagement and is not the suggested training intervention.",
+        "C": "Repeated testing alone does not provide the recommended supportive engagement.",
+        "D": "Training staff to provide suitable multisensory stimulation is a suggested approach for this group."
       },
       "references": [
         {
@@ -209,17 +209,17 @@
       "origin": "original-practice",
       "stem": "A patient who was treated for acute circulatory compromise initially becomes alert. Twenty minutes later the hands cool, the pulse quickens and responses slow again. What is the most appropriate nursing action?",
       "options": {
-        "A": "Record the earlier improvement as the final response",
+        "A": "Begin routine discharge teaching while the patient is awake",
         "B": "Wait for the next scheduled blood pressure chart if the patient can still speak",
-        "C": "Begin routine discharge teaching while the patient is awake",
-        "D": "Repeat the structured emergency assessment and escalate the new deterioration"
+        "C": "Repeat the structured emergency assessment and escalate the new deterioration",
+        "D": "Record the earlier improvement as the final response"
       },
-      "answer": "D",
+      "answer": "C",
       "rationales": {
-        "A": "Earlier improvement cannot establish current stability.",
+        "A": "Discharge education does not address renewed circulatory compromise.",
         "B": "Speaking does not exclude evolving shock, and delayed reassessment is unsafe.",
-        "C": "Discharge education does not address renewed circulatory compromise.",
-        "D": "New signs of poor perfusion after treatment require repeat assessment and rapid escalation because the underlying problem may persist or recur."
+        "C": "New signs of poor perfusion after treatment require repeat assessment and rapid escalation because the underlying problem may persist or recur.",
+        "D": "Earlier improvement cannot establish current stability."
       },
       "references": [
         {
@@ -241,17 +241,17 @@
       "origin": "original-practice",
       "stem": "During a dengue-risk investigation, an entomology team sends collected mosquito vectors for molecular testing to the NCDC Virus Antigen Detection Laboratory. Which pathogens are described as targets of that laboratory's mosquito-vector RT-PCR work?",
       "options": {
-        "A": "Only soil-transmitted intestinal worms",
+        "A": "Hepatitis B and C viruses exclusively",
         "B": "Dengue, chikungunya and Zika viruses",
         "C": "Only Mycobacterium tuberculosis",
-        "D": "Hepatitis B and C viruses exclusively"
+        "D": "Only soil-transmitted intestinal worms"
       },
       "answer": "B",
       "rationales": {
-        "A": "Soil-transmitted helminths are not the mosquito-virus detection targets described.",
+        "A": "The named vector surveillance system investigates the listed arboviruses rather than these bloodborne hepatitis viruses.",
         "B": "The NCDC centre describes molecular testing of mosquito vectors for dengue, chikungunya and Zika virus surveillance.",
         "C": "Tuberculosis is not among these mosquito-vector virus targets.",
-        "D": "The named vector surveillance system investigates the listed arboviruses rather than these bloodborne hepatitis viruses."
+        "D": "Soil-transmitted helminths are not the mosquito-virus detection targets described."
       },
       "references": [
         {
@@ -273,17 +273,17 @@
       "origin": "original-practice",
       "stem": "A nutrition survey later discovers that some dates of birth were recorded incorrectly. The children's sex, weight and appropriate length or height measurements are accurate. Which indicator is not directly altered simply by incorrect age data?",
       "options": {
-        "A": "Child's height relative to chronological age",
-        "B": "Child's weight relative to chronological age",
-        "C": "Child's BMI relative to chronological age",
-        "D": "Child's weight relative to length or height"
+        "A": "Child's weight relative to length or height",
+        "B": "Child's height relative to chronological age",
+        "C": "Child's weight relative to chronological age",
+        "D": "Child's BMI relative to chronological age"
       },
-      "answer": "D",
+      "answer": "A",
       "rationales": {
-        "A": "Height-for-age depends on comparing height with an age-specific reference.",
-        "B": "Weight-for-age also needs the correct age.",
-        "C": "BMI-for-age compares body mass index with an age-specific reference.",
-        "D": "Weight-for-length or weight-for-height relates actual weight to measured length or height. It does not directly require exact age when the measurements are appropriate."
+        "A": "Weight-for-length or weight-for-height relates actual weight to measured length or height. It does not directly require exact age when the measurements are appropriate.",
+        "B": "Height-for-age depends on comparing height with an age-specific reference.",
+        "C": "Weight-for-age also needs the correct age.",
+        "D": "BMI-for-age compares body mass index with an age-specific reference."
       },
       "references": [
         {
@@ -305,17 +305,17 @@
       "origin": "original-practice",
       "stem": "An Indian public facility is planning routine discharge for a 2.2 kg newborn with no signs of sickness. According to the 2025 FBNC operational guidelines, which inpatient arrangement should the nurse verify before discharge?",
       "options": {
-        "A": "Immediate separate admission to SNCU solely because birth weight is below 2.5 kg",
+        "A": "Keep the infant in a nursery away from the mother throughout the postnatal observation period",
         "B": "Mother and infant room together in the postnatal ward for at least 72 hours after birth, with breastfeeding support and KMC initiation",
         "C": "Discharge six hours after birth without a feeding assessment",
-        "D": "Keep the infant in a nursery away from the mother throughout the postnatal observation period"
+        "D": "Immediate separate admission to SNCU solely because birth weight is below 2.5 kg"
       },
       "answer": "B",
       "rationales": {
-        "A": "Weight 2.2 kg alone with no sickness does not require automatic SNCU separation under this specified pathway.",
+        "A": "Routine separation works against the prescribed rooming-in and breastfeeding support.",
         "B": "The guideline recommends keeping otherwise well newborns between 1800 and 2500 g with their mothers in the postnatal ward for at least 72 hours, supporting breastmilk feeding and beginning KMC.",
         "C": "Early discharge without feeding assessment would not meet this facility guidance.",
-        "D": "Routine separation works against the prescribed rooming-in and breastfeeding support."
+        "D": "Weight 2.2 kg alone with no sickness does not require automatic SNCU separation under this specified pathway."
       },
       "references": [
         {
@@ -337,17 +337,17 @@
       "origin": "original-practice",
       "stem": "An outbreak team compares illness among exposed and unexposed staff in two wards. Ward A: 20 of 40 exposed and 5 of 10 unexposed became ill. Ward B: 1 of 10 exposed and 8 of 80 unexposed became ill. Exposure is more common in the higher-risk ward. What interpretation fits these observations?",
       "options": {
-        "A": "The pooled risk appears higher in exposed staff, but risk is equal within each ward; ward-related confounding should be examined",
-        "B": "The exposure triples illness risk within both wards because the pooled risk ratio is about 2.9",
+        "A": "The exposure triples illness risk within both wards because the pooled risk ratio is about 2.9",
+        "B": "The pooled result proves the exposure causes illness regardless of ward",
         "C": "The data show exposure prevents illness in Ward B because fewer exposed people became ill",
-        "D": "The pooled result proves the exposure causes illness regardless of ward"
+        "D": "The pooled risk appears higher in exposed staff, but risk is equal within each ward; ward-related confounding should be examined"
       },
-      "answer": "A",
+      "answer": "D",
       "rationales": {
-        "A": "Within Ward A both risks are 50%, and within Ward B both are 10%. Pooling gives 21/50 versus 13/90, a ratio about 2.9. Unequal distribution of exposure across wards with different baseline risks can confound the pooled result.",
-        "B": "The within-ward ratios are both 1, not 2.9.",
+        "A": "The within-ward ratios are both 1, not 2.9.",
+        "B": "Association does not establish causation and the stratified results challenge that interpretation.",
         "C": "Ward B exposed group is smaller, but both groups have the same proportion ill.",
-        "D": "Association does not establish causation and the stratified results challenge that interpretation."
+        "D": "Within Ward A both risks are 50%, and within Ward B both are 10%. Pooling gives 21/50 versus 13/90, a ratio about 2.9. Unequal distribution of exposure across wards with different baseline risks can confound the pooled result."
       },
       "references": [
         {
@@ -369,16 +369,16 @@
       "origin": "original-practice",
       "stem": "At a child health visit, an undernourished four-year-old has severe rapidly worsening gum inflammation with tissue necrosis. Which potential condition should the nurse flag for prompt specialist assessment rather than treat as a routine delayed dental visit?",
       "options": {
-        "A": "Simple tooth eruption",
-        "B": "Uncomplicated dental fluorosis",
-        "C": "Noma",
+        "A": "Noma",
+        "B": "Simple tooth eruption",
+        "C": "Uncomplicated dental fluorosis",
         "D": "An isolated congenital cleft lip"
       },
-      "answer": "C",
+      "answer": "A",
       "rationales": {
-        "A": "Tooth eruption does not explain rapidly progressive gum tissue necrosis.",
-        "B": "Fluorosis affects developing dental enamel and does not cause this acute destructive course.",
-        "C": "Noma can start with severe necrotizing gingivitis in undernourished children and progress rapidly into destructive disease of the mouth and face. Early recognition and treatment are important.",
+        "A": "Noma can start with severe necrotizing gingivitis in undernourished children and progress rapidly into destructive disease of the mouth and face. Early recognition and treatment are important.",
+        "B": "Tooth eruption does not explain rapidly progressive gum tissue necrosis.",
+        "C": "Fluorosis affects developing dental enamel and does not cause this acute destructive course.",
         "D": "A congenital cleft is present from birth and does not explain new necrotizing gum changes."
       },
       "references": [
@@ -401,16 +401,16 @@
       "origin": "original-practice",
       "stem": "An immobile patient with dark skin reports discomfort over a heel. Along with colour, which local observation is useful when assessing early pressure damage?",
       "options": {
-        "A": "Change in warmth or firmness compared with nearby skin",
+        "A": "Length of the patient's toenails alone",
         "B": "Colour of the patient's bed linen",
-        "C": "Length of the patient's toenails alone",
+        "C": "Change in warmth or firmness compared with nearby skin",
         "D": "Room temperature alone"
       },
-      "answer": "A",
+      "answer": "C",
       "rationales": {
-        "A": "Pressure-related changes can be harder to detect by redness alone. Local differences in temperature and firmness help assess the affected skin.",
+        "A": "Toenail length alone does not identify pressure-related skin changes.",
         "B": "Linen colour does not assess tissue damage.",
-        "C": "Toenail length alone does not identify pressure-related skin changes.",
+        "C": "Pressure-related changes can be harder to detect by redness alone. Local differences in temperature and firmness help assess the affected skin.",
         "D": "Room temperature does not substitute for assessment of the heel."
       },
       "references": [
@@ -433,17 +433,17 @@
       "origin": "original-practice",
       "stem": "A district programme continues follow-up for post-kala-azar dermal leishmaniasis (PKDL) even after the incidence of visceral leishmaniasis falls. What public-health reason supports this?",
       "options": {
-        "B": "PKDL can maintain an infection reservoir for sandflies",
-        "A": "PKDL cases signal waterborne spread of the parasite",
-        "C": "PKDL is transmitted mainly by contaminated food",
-        "D": "PKDL always causes a new epidemic of visceral disease"
+        "A": "PKDL is transmitted mainly by contaminated food",
+        "B": "PKDL always causes a new epidemic of visceral disease",
+        "C": "PKDL cases signal waterborne spread of the parasite",
+        "D": "PKDL can maintain an infection reservoir for sandflies"
       },
-      "answer": "B",
+      "answer": "D",
       "rationales": {
-        "B": "PKDL may sustain parasite transmission when feeding sandflies acquire the infection; detection and follow-up matter between outbreaks.",
-        "A": "Water is not the transmission route for leishmaniasis.",
-        "C": "Food is not the main route; transmission depends on the sandfly vector.",
-        "D": "PKDL is a potential reservoir, not proof that an epidemic will occur."
+        "A": "Food is not the main route; transmission depends on the sandfly vector.",
+        "B": "PKDL is a potential reservoir, not proof that an epidemic will occur.",
+        "C": "Water is not the transmission route for leishmaniasis.",
+        "D": "PKDL may sustain parasite transmission when feeding sandflies acquire the infection; detection and follow-up matter between outbreaks."
       },
       "references": [
         {
@@ -465,17 +465,17 @@
       "origin": "original-practice",
       "stem": "A monitored adult with acute COPD exacerbation has hypercapnia and acidaemia. A nebulised bronchodilator and separate clinician-prescribed supplemental oxygen are required. Under the NICE NG115 guidance, which delivery plan should the nurse verify?",
       "options": {
-        "A": "Drive the nebuliser with oxygen at an unrestricted rate and remove separate oxygen monitoring",
-        "B": "Drive the nebuliser with compressed air but automatically suspend all prescribed supplemental oxygen",
-        "C": "Choose oxygen as the driving gas solely because the nebuliser is for a respiratory condition",
-        "D": "Drive the nebuliser with compressed air and deliver required supplemental oxygen separately by nasal cannulae"
+        "A": "Drive the nebuliser with compressed air and deliver required supplemental oxygen separately by nasal cannulae",
+        "B": "Choose oxygen as the driving gas solely because the nebuliser is for a respiratory condition",
+        "C": "Drive the nebuliser with compressed air but automatically suspend all prescribed supplemental oxygen",
+        "D": "Drive the nebuliser with oxygen at an unrestricted rate and remove separate oxygen monitoring"
       },
-      "answer": "D",
+      "answer": "A",
       "rationales": {
-        "A": "Unrestricted oxygen-driven nebulisation may worsen carbon dioxide retention, and monitoring remains important.",
-        "B": "Compressed air for the nebuliser does not mean required supplemental oxygen should be withheld.",
-        "C": "The driving gas is determined by the clinical state, not simply the diagnosis of a respiratory condition.",
-        "D": "NICE advises compressed-air-driven nebulisation in a hypercapnic or acidotic patient, with separate supplemental oxygen if needed. This avoids unnecessary oxygen loading while preserving appropriate oxygen therapy."
+        "A": "NICE advises compressed-air-driven nebulisation in a hypercapnic or acidotic patient, with separate supplemental oxygen if needed. This avoids unnecessary oxygen loading while preserving appropriate oxygen therapy.",
+        "B": "The driving gas is determined by the clinical state, not simply the diagnosis of a respiratory condition.",
+        "C": "Compressed air for the nebuliser does not mean required supplemental oxygen should be withheld.",
+        "D": "Unrestricted oxygen-driven nebulisation may worsen carbon dioxide retention, and monitoring remains important."
       },
       "references": [
         {
@@ -497,17 +497,17 @@
       "origin": "original-practice",
       "stem": "Two skeletally mature adults have low-energy displaced proximal humerus fractures. X has an uncomplicated closed fracture, intact skin and normal neurovascular status. Y has a threatened skin area tented by the fracture. Under NICE NG38, which distinction is relevant to the definitive treatment discussion?",
       "options": {
-        "A": "Offer surgery for both based on displacement alone",
-        "B": "Offer nonsurgical care for both despite skin tenting",
-        "C": "Offer nonsurgical care for X; consider surgery for Y",
-        "D": "Offer surgery for X; consider nonsurgical care for Y"
+        "A": "Offer nonsurgical care for both despite skin tenting",
+        "B": "Offer surgery for both based on displacement alone",
+        "C": "Offer surgery for X; consider nonsurgical care for Y",
+        "D": "Offer nonsurgical care for X; consider surgery for Y"
       },
-      "answer": "C",
+      "answer": "D",
       "rationales": {
-        "A": "Displacement by itself does not mean every low-energy proximal humerus fracture needs surgery.",
-        "B": "Skin complications can alter the planned management and require assessment.",
-        "C": "NICE differentiates uncomplicated injuries from injuries with complications such as skin tenting, open wounds or vascular injury. The orthopaedic team determines the actual treatment.",
-        "D": "This reverses the distinction: the uncomplicated fracture supports nonsurgical management, while tenting is a complication for which surgery may be considered."
+        "A": "Skin complications can alter the planned management and require assessment.",
+        "B": "Displacement by itself does not mean every low-energy proximal humerus fracture needs surgery.",
+        "C": "This reverses the distinction: the uncomplicated fracture supports nonsurgical management, while tenting is a complication for which surgery may be considered.",
+        "D": "NICE differentiates uncomplicated injuries from injuries with complications such as skin tenting, open wounds or vascular injury. The orthopaedic team determines the actual treatment."
       },
       "references": [
         {
@@ -529,16 +529,16 @@
       "origin": "original-practice",
       "stem": "A pregnant woman recently moved and contacts a community nurse before her first antenatal visit. She has no established local primary care provider and thinks antenatal care cannot start until one is assigned. Which advice aligns with NICE NG201?",
       "options": {
-        "A": "Wait until late pregnancy if she lacks a local primary care provider",
-        "B": "Start care only after an emergency hospital visit",
-        "C": "Attend only if symptoms develop",
+        "A": "Start care only after an emergency hospital visit",
+        "B": "Attend only if symptoms develop",
+        "C": "Wait until late pregnancy if she lacks a local primary care provider",
         "D": "Help her access antenatal care through an appropriate route, including self-referral where available"
       },
       "answer": "D",
       "rationales": {
-        "A": "Access should not be delayed for that reason.",
-        "B": "Routine antenatal care should be readily accessible.",
-        "C": "Antenatal care is important even without symptoms.",
+        "A": "Routine antenatal care should be readily accessible.",
+        "B": "Antenatal care is important even without symptoms.",
+        "C": "Access should not be delayed for that reason.",
         "D": "The guideline supports several straightforward ways to initiate antenatal care."
       },
       "references": [
@@ -561,17 +561,17 @@
       "origin": "original-practice",
       "stem": "Two adults have recently had percutaneous endoscopic gastrostomy tubes placed. At four hours, X has no apparent complication and the prescribed feeding plan is ready. Y has new severe abdominal pain and guarding. Under NICE CG32 and ordinary safety assessment, which response is appropriate?",
       "options": {
-        "A": "Defer both feeds for 48 hours regardless of assessment",
+        "A": "Start both feeds after four hours regardless of symptoms",
         "B": "Start X's prescribed feed after clearance; assess Y urgently first",
-        "C": "Start both feeds after four hours regardless of symptoms",
-        "D": "Replace both PEG tubes with nasogastric feeding tubes"
+        "C": "Replace both PEG tubes with nasogastric feeding tubes",
+        "D": "Defer both feeds for 48 hours regardless of assessment"
       },
       "answer": "B",
       "rationales": {
-        "A": "NICE allows feeding after four hours when PEG placement has been uncomplicated.",
+        "A": "Passing four hours does not exclude complications or justify feeding a symptomatic patient.",
         "B": "The named recommendation applies to uncomplicated placement. New severe abdominal pain or guarding changes the clinical situation and should be escalated.",
-        "C": "Passing four hours does not exclude complications or justify feeding a symptomatic patient.",
-        "D": "Changing both access devices is not indicated by the facts."
+        "C": "Changing both access devices is not indicated by the facts.",
+        "D": "NICE allows feeding after four hours when PEG placement has been uncomplicated."
       },
       "references": [
         {
@@ -593,17 +593,17 @@
       "origin": "original-practice",
       "stem": "A patient in an inpatient mental health unit becomes upset during a noisy group activity. The patient is pacing and raising their voice, but has not threatened anyone. Which initial environment change is preferable?",
       "options": {
-        "A": "Offer a quieter area with staff support, maintaining personal space and safe access to help",
+        "A": "Immediately lock the patient alone away from staff",
         "B": "Ask several staff to surround the patient closely",
         "C": "Insist on continuing the group activity until the patient responds calmly",
-        "D": "Immediately lock the patient alone away from staff"
+        "D": "Offer a quieter area with staff support, maintaining personal space and safe access to help"
       },
-      "answer": "A",
+      "answer": "D",
       "rationales": {
-        "A": "A calmer setting and respectful space reduce stimulation and allow conversation without isolating staff from support.",
+        "A": "Isolation and restrictive measures are not the default response to this situation.",
         "B": "Crowding may feel threatening and intensify distress.",
         "C": "Continuing the trigger can escalate agitation.",
-        "D": "Isolation and restrictive measures are not the default response to this situation."
+        "D": "A calmer setting and respectful space reduce stimulation and allow conversation without isolating staff from support."
       },
       "references": [
         {
@@ -626,16 +626,16 @@
       "stem": "A community nurse sees an adult with diabetes and a new foot ulcer. Redness is limited to the surrounding skin, but the foot is cold and pale and the distal pulse cannot be felt. Which referral plan matches the cited NICE pathway?",
       "options": {
         "A": "Arrange the ordinary active-foot-problem pathway within one working day because the redness is limited",
-        "B": "Wait for a positive culture before deciding how urgently to refer",
-        "C": "Arrange immediate acute-service assessment and inform the foot-care team because the ulcer has signs of limb ischaemia",
-        "D": "Treat as a superficial infection and assess circulation again after the next dressing change"
+        "B": "Arrange immediate acute-service assessment and inform the foot-care team because the ulcer has signs of limb ischaemia",
+        "C": "Treat as a superficial infection and assess circulation again after the next dressing change",
+        "D": "Wait for a positive culture before deciding how urgently to refer"
       },
-      "answer": "C",
+      "answer": "B",
       "rationales": {
         "A": "The ordinary active-foot pathway applies when limb- or life-threatening features are absent.",
-        "B": "Waiting for microbiology would delay assessment of possible ischaemia.",
-        "C": "An ulcer with signs of impaired arterial blood supply may threaten the limb regardless of the extent of surrounding redness. The guideline calls for immediate referral for such problems.",
-        "D": "A superficial appearance does not remove the urgent circulation concern."
+        "B": "An ulcer with signs of impaired arterial blood supply may threaten the limb regardless of the extent of surrounding redness. The guideline calls for immediate referral for such problems.",
+        "C": "A superficial appearance does not remove the urgent circulation concern.",
+        "D": "Waiting for microbiology would delay assessment of possible ischaemia."
       },
       "references": [
         {
@@ -657,16 +657,16 @@
       "origin": "original-practice",
       "stem": "A midwife hands over a woman after vaginal birth. Visual estimates from two staff differ markedly, and bleeding is continuing. Which approach provides better information for timely escalation?",
       "options": {
-        "A": "Use calibrated loss measurement and monitor vital signs",
+        "A": "Assess the mother's skin colour as the primary measure",
         "B": "Average the visual estimates and record that as final loss",
-        "C": "Assess the mother's skin colour as the primary measure",
+        "C": "Use calibrated loss measurement and monitor vital signs",
         "D": "Continue observing until visible floor spillage confirms loss"
       },
-      "answer": "A",
+      "answer": "C",
       "rationales": {
-        "A": "Objective measurement reduces the uncertainty of visual estimation. Trends and vital signs support prompt recognition and response.",
+        "A": "Appearance alone cannot accurately quantify the amount lost.",
         "B": "An average of inaccurate visual estimates can still underestimate blood loss.",
-        "C": "Appearance alone cannot accurately quantify the amount lost.",
+        "C": "Objective measurement reduces the uncertainty of visual estimation. Trends and vital signs support prompt recognition and response.",
         "D": "Waiting for visible pooling can delay treatment of significant bleeding."
       },
       "references": [
@@ -689,17 +689,17 @@
       "origin": "original-practice",
       "stem": "During a vaccine-store inspection the nurse finds that the refrigerator is plugged into a wall socket controlled by an ordinary light switch. What feature should be requested to reduce accidental loss of refrigeration?",
       "options": {
-        "B": "A protected dedicated power outlet that is not casually switched off",
-        "A": "An extension cord shared with several frequently used appliances",
+        "A": "A plug that staff disconnect whenever the room is cleaned",
+        "B": "An extension cord shared with several frequently used appliances",
         "C": "A timer that turns off refrigeration while the clinic is closed",
-        "D": "A plug that staff disconnect whenever the room is cleaned"
+        "D": "A protected dedicated power outlet that is not casually switched off"
       },
-      "answer": "B",
+      "answer": "D",
       "rationales": {
-        "B": "A protected outlet and clear warning reduce the risk of accidental interruptions, consistent with storage guidance.",
-        "A": "Shared extensions increase the opportunity for interruption and overload.",
+        "A": "Cleaning is not a reason to disconnect an operating storage unit.",
+        "B": "Shared extensions increase the opportunity for interruption and overload.",
         "C": "Vaccines require appropriate storage temperatures outside clinic hours as well.",
-        "D": "Cleaning is not a reason to disconnect an operating storage unit."
+        "D": "A protected outlet and clear warning reduce the risk of accidental interruptions, consistent with storage guidance."
       },
       "references": [
         {
@@ -721,17 +721,17 @@
       "origin": "original-practice",
       "stem": "A training cold-chain register contains three fictional vaccine lots, with withdrawal counts already recorded before 08:30 on 7 January. A: 8 vials minus 3, expiry 8 Jan 12:00, simulated beyond-use deadline 7 Jan 09:00. B: 7 minus 1, expiry 7 Jan 08:00, beyond-use deadline 7 Jan 14:00. C: 6 minus 2, expiry 8 Jan 08:00, beyond-use deadline 7 Jan 10:00. Two additional C vials are recorded as used between 08:30 and 09:30. Applying the earlier-deadline principle, how many eligible remaining vials are in the register at those two times?",
       "options": {
-        "A": "15 at 08:30; 13 at 09:30",
-        "B": "9 at 08:30; 4 at 09:30",
-        "C": "6 at 08:30; 2 at 09:30",
-        "D": "9 at 08:30; 2 at 09:30"
+        "A": "9 at 08:30; 4 at 09:30",
+        "B": "15 at 08:30; 13 at 09:30",
+        "C": "9 at 08:30; 2 at 09:30",
+        "D": "6 at 08:30; 2 at 09:30"
       },
-      "answer": "D",
+      "answer": "C",
       "rationales": {
-        "A": "This counts 6 expired B vials and later also retains expired A vials.",
-        "B": "Nine initially is correct, but two C vials have been withdrawn by 09:30.",
-        "C": "B is already expired at 08:30; the five eligible A and four eligible C vials total nine.",
-        "D": "At 08:30, A has 5 eligible vials and C has 4, while B is expired: 9. At 09:30 A has passed its earlier deadline and only 2 of C remain. These are fictional inventory times, not product-specific vaccine guidance."
+        "A": "Nine initially is correct, but two C vials have been withdrawn by 09:30.",
+        "B": "This counts 6 expired B vials and later also retains expired A vials.",
+        "C": "At 08:30, A has 5 eligible vials and C has 4, while B is expired: 9. At 09:30 A has passed its earlier deadline and only 2 of C remain. These are fictional inventory times, not product-specific vaccine guidance.",
+        "D": "B is already expired at 08:30; the five eligible A and four eligible C vials total nine."
       },
       "references": [
         {
@@ -785,17 +785,17 @@
       "origin": "original-practice",
       "stem": "A multi-dose medicine vial has been taken to a patient's bedside. An assistant proposes returning it to the shared preparation station for other patients. Which local safety approach is appropriate?",
       "options": {
-        "A": "Use it for other patients after wiping the outside of the vial",
-        "B": "Share it with other patients provided the same syringe is not used",
-        "C": "Share it after the patient's room has been cleaned",
-        "D": "Keep the bedside vial dedicated to that patient and follow the local handling policy"
+        "A": "Share it after the patient's room has been cleaned",
+        "B": "Keep the bedside vial dedicated to that patient and follow the local handling policy",
+        "C": "Share it with other patients provided the same syringe is not used",
+        "D": "Use it for other patients after wiping the outside of the vial"
       },
-      "answer": "D",
+      "answer": "B",
       "rationales": {
-        "A": "Cleaning the outer surface does not eliminate possible contamination from a patient care area.",
-        "B": "New syringes are required but do not remove the risks of a contaminated shared vial.",
-        "C": "Cleaning the room does not make the previously exposed vial appropriate for shared use.",
-        "D": "CDC advises keeping multidose vials shared across patients in a clean preparation area, away from immediate care areas. A vial taken to a patient area should be dedicated to that patient."
+        "A": "Cleaning the room does not make the previously exposed vial appropriate for shared use.",
+        "B": "CDC advises keeping multidose vials shared across patients in a clean preparation area, away from immediate care areas. A vial taken to a patient area should be dedicated to that patient.",
+        "C": "New syringes are required but do not remove the risks of a contaminated shared vial.",
+        "D": "Cleaning the outer surface does not eliminate possible contamination from a patient care area."
       },
       "references": [
         {
@@ -817,17 +817,17 @@
       "origin": "original-practice",
       "stem": "A patient being investigated for delayed gastric emptying is asked to eat a special test meal and then provide repeated samples of exhaled air over several hours. What is the purpose of this procedure?",
       "options": {
-        "B": "Estimate how quickly the meal leaves the stomach",
-        "A": "Measure oxygen saturation during exercise",
-        "C": "Determine the acidity of gastric juice directly",
-        "D": "Measure expiratory airflow obstruction"
+        "A": "Measure expiratory airflow obstruction",
+        "B": "Determine the acidity of gastric juice directly",
+        "C": "Measure oxygen saturation during exercise",
+        "D": "Estimate how quickly the meal leaves the stomach"
       },
-      "answer": "B",
+      "answer": "D",
       "rationales": {
-        "B": "A gastric-emptying breath test uses an absorbed meal component that later appears in breath; its measured pattern estimates stomach emptying.",
-        "A": "Oxygen saturation is assessed using a different method, such as pulse oximetry.",
-        "C": "Direct measurement of gastric pH uses another procedure.",
-        "D": "Spirometry assesses airflow rather than tracking a meal."
+        "A": "Spirometry assesses airflow rather than tracking a meal.",
+        "B": "Direct measurement of gastric pH uses another procedure.",
+        "C": "Oxygen saturation is assessed using a different method, such as pulse oximetry.",
+        "D": "A gastric-emptying breath test uses an absorbed meal component that later appears in breath; its measured pattern estimates stomach emptying."
       },
       "references": [
         {
@@ -849,17 +849,17 @@
       "origin": "original-practice",
       "stem": "The newborn discharge counselling checklist includes feeding, danger signs, follow-up and immunisation. A parent also says the family does not know where to obtain the child's birth registration. What is the appropriate nursing response?",
       "options": {
-        "A": "Explain how and where the family can complete birth registration according to local arrangements",
+        "A": "Advise that immunisation records automatically replace civil registration",
         "B": "Say that only the school can arrange birth registration",
-        "C": "Advise that immunisation records automatically replace civil registration",
-        "D": "Remove the question from counselling because registration occurs outside the ward"
+        "C": "Remove the question from counselling because registration occurs outside the ward",
+        "D": "Explain how and where the family can complete birth registration according to local arrangements"
       },
-      "answer": "A",
+      "answer": "D",
       "rationales": {
-        "A": "WHO's discharge and follow-up educational checklist includes helping families know how and where to register the birth.",
+        "A": "Health and civil-registration documents have different purposes.",
         "B": "Waiting for school is not the purpose of newborn discharge counselling.",
-        "C": "Health and civil-registration documents have different purposes.",
-        "D": "Discharge counselling covers practical access to services as well as clinical care."
+        "C": "Discharge counselling covers practical access to services as well as clinical care.",
+        "D": "WHO's discharge and follow-up educational checklist includes helping families know how and where to register the birth."
       },
       "references": [
         {
@@ -881,16 +881,16 @@
       "origin": "original-practice",
       "stem": "At the start of a month a residential facility has 240 residents, 30 of whom have a documented condition. During the month 21 initially unaffected residents develop the condition for the first time; by month end, 12 of the initial cases and 7 of the new cases have fully resolved. Nobody enters, leaves or has a recurrence. Which pair represents one-month incidence proportion and month-end point prevalence, respectively?",
       "options": {
-        "A": "8.75%; 13.3%",
-        "B": "10%; 21.25%",
-        "C": "10%; 13.3%",
+        "A": "10%; 13.3%",
+        "B": "8.75%; 13.3%",
+        "C": "10%; 21.25%",
         "D": "13.3%; 10%"
       },
-      "answer": "C",
+      "answer": "A",
       "rationales": {
-        "A": "The incidence denominator excludes the 30 initially affected residents.",
-        "B": "51/240 counts every person affected at any time, rather than those affected at month end.",
-        "C": "Incidence: 21/(240−30)=10%. Point prevalence: (30−12+21−7)/240=32/240≈13.3%. Cases resolving before month end remain incident cases if newly affected during the month.",
+        "A": "Incidence: 21/(240−30)=10%. Point prevalence: (30−12+21−7)/240=32/240≈13.3%. Cases resolving before month end remain incident cases if newly affected during the month.",
+        "B": "The incidence denominator excludes the 30 initially affected residents.",
+        "C": "51/240 counts every person affected at any time, rather than those affected at month end.",
         "D": "The two distinct measures are interchanged."
       },
       "references": [
@@ -913,16 +913,16 @@
       "origin": "original-practice",
       "stem": "During a skilled secondary neck survey after initial trauma stabilization, new painful swallowing is the only new neck symptom. There is no palpable neck crepitus, tracheal deviation or jugular venous distension. Which additional injury is specifically suggested by painful swallowing in the Victorian trauma secondary-survey guidance?",
       "options": {
-        "A": "Laryngeal injury suggested specifically by palpable crepitus",
-        "B": "Tension pneumothorax suggested specifically by tracheal deviation",
-        "C": "Possible oesophageal injury suggested by painful swallowing",
+        "A": "Tension pneumothorax suggested specifically by tracheal deviation",
+        "B": "Possible oesophageal injury suggested by painful swallowing",
+        "C": "Laryngeal injury suggested specifically by palpable crepitus",
         "D": "Cardiac tamponade suggested specifically by venous distension"
       },
-      "answer": "C",
+      "answer": "B",
       "rationales": {
-        "A": "Crepitus would prompt consideration of airway-related injury, but was absent; other injuries are not excluded.",
-        "B": "Tracheal deviation can suggest thoracic injury but was not the positive finding here.",
-        "C": "The neck survey identifies painful or difficult swallowing as a reason to suspect oesophageal injury; evaluation and trauma precautions must continue.",
+        "A": "Tracheal deviation can suggest thoracic injury but was not the positive finding here.",
+        "B": "The neck survey identifies painful or difficult swallowing as a reason to suspect oesophageal injury; evaluation and trauma precautions must continue.",
+        "C": "Crepitus would prompt consideration of airway-related injury, but was absent; other injuries are not excluded.",
         "D": "Venous distension can be an important trauma finding but was not reported and is not the specific cue asked about."
       },
       "references": [
@@ -946,15 +946,15 @@
       "stem": "A nurse educator finds that staff on the night shift rarely attend a planned refresher course. Which evaluation question focuses on the delivery of the course rather than what the learners acquired?",
       "options": {
         "A": "Did the course reach the intended staff group?",
-        "B": "Did nurses learn the target skill?",
-        "C": "Did staff apply the skill on their wards?",
+        "B": "Did staff apply the skill on their wards?",
+        "C": "Did nurses learn the target skill?",
         "D": "Did knowledge scores improve following the session?"
       },
       "answer": "A",
       "rationales": {
         "A": "Reaching the planned audience evaluates whether the training process worked as intended.",
-        "B": "Skill acquisition is a learning outcome.",
-        "C": "Application in the ward is a learning-transfer outcome.",
+        "B": "Application in the ward is a learning-transfer outcome.",
+        "C": "Skill acquisition is a learning outcome.",
         "D": "Improvement in knowledge is an outcome, not delivery."
       },
       "references": [
@@ -978,16 +978,16 @@
       "stem": "A parent reports that a nine-month-old with a mild illness is taking less solid food but is able to breastfeed and drink. Which general feeding advice is appropriate alongside the clinician's illness-specific care plan?",
       "options": {
         "A": "Stop breastfeeding until the child returns to normal appetite",
-        "B": "Restrict all fluids to prevent loose stools",
+        "B": "Offer breastfeeds more often and small amounts of suitable soft familiar food",
         "C": "Replace familiar foods with heavily sweetened beverages",
-        "D": "Offer breastfeeds more often and small amounts of suitable soft familiar food"
+        "D": "Restrict all fluids to prevent loose stools"
       },
-      "answer": "D",
+      "answer": "B",
       "rationales": {
         "A": "Breastfeeding provides nutrition and fluid and need not stop because of mild illness.",
-        "B": "Unnecessary fluid restriction can increase dehydration risk.",
+        "B": "During illness, frequent breastfeeds and acceptable soft foods help maintain fluid and nutrient intake. Clinical advice is needed if feeding or hydration worsens.",
         "C": "Sweetened drinks are not a suitable replacement for nutritious food and breastmilk.",
-        "D": "During illness, frequent breastfeeds and acceptable soft foods help maintain fluid and nutrient intake. Clinical advice is needed if feeding or hydration worsens."
+        "D": "Unnecessary fluid restriction can increase dehydration risk."
       },
       "references": [
         {
@@ -1009,17 +1009,17 @@
       "origin": "original-practice",
       "stem": "A district tuberculosis team wants to distinguish patients who have completed treatment from patients who have completed the later scheduled follow-up contacts. Which use of Ni-kshay described in the India TB Report 2023 best addresses this distinction?",
       "options": {
+        "A": "Count treatment completion itself as evidence that subsequent visits occurred",
         "B": "Use the post-treatment follow-up module to record individual follow-up contacts and review the resulting reports",
-        "A": "Enter everyone again as a new active TB case to track the appointments",
-        "C": "Use the donor-registration module as the clinical follow-up record",
-        "D": "Count treatment completion itself as evidence that subsequent visits occurred"
+        "C": "Enter everyone again as a new active TB case to track the appointments",
+        "D": "Use the donor-registration module as the clinical follow-up record"
       },
       "answer": "B",
       "rationales": {
+        "A": "The end of treatment and later follow-up are separate milestones.",
         "B": "The report describes a distinct post-treatment follow-up module for patient-level visit data and monitoring.",
-        "A": "Completing treatment does not justify falsely notifying a new active case.",
-        "C": "Donor linkage is a different system activity.",
-        "D": "The end of treatment and later follow-up are separate milestones."
+        "C": "Completing treatment does not justify falsely notifying a new active case.",
+        "D": "Donor linkage is a different system activity."
       },
       "references": [
         {
@@ -1081,17 +1081,17 @@
       "origin": "original-practice",
       "stem": "An adult admitted following self-harm has a low score on a locally used risk checklist. A team member suggests that the score alone is sufficient to decide that no assessment or support is needed. What is the appropriate response?",
       "options": {
-        "A": "Use the low checklist score to determine discharge readiness",
-        "B": "Assess individual needs and immediate and longer-term safety",
-        "C": "Repeat using different scales until a definite prediction appears",
-        "D": "Rely on the existing checklist instead of speaking to the person"
+        "A": "Rely on the existing checklist instead of speaking to the person",
+        "B": "Use the low checklist score to determine discharge readiness",
+        "C": "Assess individual needs and immediate and longer-term safety",
+        "D": "Repeat using different scales until a definite prediction appears"
       },
-      "answer": "B",
+      "answer": "C",
       "rationales": {
-        "A": "A low score cannot establish future safety.",
-        "B": "The cited guidance advises against using risk scales to predict future suicide or repetition. Assessment should address the person's needs and support safety.",
-        "C": "Switching scales does not make prediction certain.",
-        "D": "Therapeutic conversation and assessment are still important."
+        "A": "Therapeutic conversation and assessment are still important.",
+        "B": "A low score cannot establish future safety.",
+        "C": "The cited guidance advises against using risk scales to predict future suicide or repetition. Assessment should address the person's needs and support safety.",
+        "D": "Switching scales does not make prediction certain."
       },
       "references": [
         {
@@ -1113,17 +1113,17 @@
       "origin": "original-practice",
       "stem": "An adult completed clinician-directed treatment for falciparum malaria recently and now returns with fever. A CareStart Pf HRP2 antigen rapid test is positive. Which interpretation addresses this WHO-prequalified product's stated limitation?",
       "options": {
-        "A": "Antigen positivity quantifies viable parasites and confirms treatment failure",
+        "A": "Recent treatment excludes current malaria, so additional assessment is unnecessary",
         "B": "Antigen positivity distinguishes reinfection from recrudescence without further testing",
-        "C": "Recent treatment excludes current malaria, so additional assessment is unnecessary",
-        "D": "Antigen may persist after treatment; seek clinical and parasitological review"
+        "C": "Antigen may persist after treatment; seek clinical and parasitological review",
+        "D": "Antigen positivity quantifies viable parasites and confirms treatment failure"
       },
-      "answer": "D",
+      "answer": "C",
       "rationales": {
-        "A": "Antigen may persist after parasite clearance. A positive result alone cannot prove treatment failure.",
+        "A": "Recent treatment does not exclude recurrence or another serious cause of fever.",
         "B": "An antigen result cannot distinguish recurrent infection from a new one.",
-        "C": "Recent treatment does not exclude recurrence or another serious cause of fever.",
-        "D": "The product detects antigen, not a direct count of living parasites. It is not recommended as a treatment-response test. Renewed fever still needs urgent assessment and appropriate testing."
+        "C": "The product detects antigen, not a direct count of living parasites. It is not recommended as a treatment-response test. Renewed fever still needs urgent assessment and appropriate testing.",
+        "D": "Antigen may persist after parasite clearance. A positive result alone cannot prove treatment failure."
       },
       "references": [
         {
@@ -1145,17 +1145,17 @@
       "origin": "original-practice",
       "stem": "An adult has consented to optional genetic-data access for a nonclinical educational exercise through a secure institution process. Before access occurs, the adult withdraws that permission. There is no separate legal requirement for that educational access. According to the ICN Code, what should the nurse do?",
       "options": {
-        "A": "Continue access because the first consent cannot be withdrawn",
-        "B": "Email a copy to the teaching group before closing the request",
-        "C": "Respect the withdrawal and follow the institution's access-control process",
-        "D": "Delete all clinical records irrespective of retention duties"
+        "A": "Email a copy to the teaching group before closing the request",
+        "B": "Respect the withdrawal and follow the institution's access-control process",
+        "C": "Delete all clinical records irrespective of retention duties",
+        "D": "Continue access because the first consent cannot be withdrawn"
       },
-      "answer": "C",
+      "answer": "B",
       "rationales": {
-        "A": "Consent for this optional access is not irrevocable.",
-        "B": "Sharing the information would disregard the withdrawn permission and confidentiality.",
-        "C": "People have the right to give or withdraw consent for access to their health and genetic information.",
-        "D": "Withdrawal of optional educational access is not an automatic instruction to erase necessary clinical records."
+        "A": "Sharing the information would disregard the withdrawn permission and confidentiality.",
+        "B": "People have the right to give or withdraw consent for access to their health and genetic information.",
+        "C": "Withdrawal of optional educational access is not an automatic instruction to erase necessary clinical records.",
+        "D": "Consent for this optional access is not irrevocable."
       },
       "references": [
         {
@@ -1177,16 +1177,16 @@
       "origin": "original-practice",
       "stem": "A survey reports a disease prevalence ratio of exactly 1.0 for a defined exposed group compared with an unexposed group. How should the nurse interpret this figure?",
       "options": {
-        "A": "Every individual in both groups has the disease",
-        "B": "The exposure has been proved to prevent disease",
-        "C": "The observed prevalence is equal in the two groups",
+        "A": "The observed prevalence is equal in the two groups",
+        "B": "Every individual in both groups has the disease",
+        "C": "The exposure has been proved to prevent disease",
         "D": "The incidence rate is exactly one case per thousand person-years"
       },
-      "answer": "C",
+      "answer": "A",
       "rationales": {
-        "A": "Equal prevalence could occur at any proportion; it need not be 100%.",
-        "B": "A ratio of one does not prove a protective effect.",
-        "C": "A ratio of one means the measured prevalence is the same in the compared groups. It does not establish causation.",
+        "A": "A ratio of one means the measured prevalence is the same in the compared groups. It does not establish causation.",
+        "B": "Equal prevalence could occur at any proportion; it need not be 100%.",
+        "C": "A ratio of one does not prove a protective effect.",
         "D": "Prevalence is not a person-time incidence rate."
       },
       "references": [
@@ -1209,17 +1209,17 @@
       "origin": "original-practice",
       "stem": "Two adults are receiving specialist-directed platelet transfusions. Patient A has stable thrombocytopenia and no bleeding at a critical site. Patient B has severe thrombocytopenia with active intracranial bleeding. Which distinction about giving more than a single platelet dose in one transfusion should the nurse verify under NICE NG24?",
       "options": {
-        "A": "Single dose routinely; consider more for B after specialist assessment",
-        "B": "Multiple doses routinely for both regardless of assessment or bleeding",
-        "C": "Single dose only for both, even in severe critical-site bleeding",
-        "D": "Consider multiple doses only for A because the patient is stable"
+        "A": "Multiple doses routinely for both regardless of assessment or bleeding",
+        "B": "Consider multiple doses only for A because the patient is stable",
+        "C": "Single dose routinely; consider more for B after specialist assessment",
+        "D": "Single dose only for both, even in severe critical-site bleeding"
       },
-      "answer": "A",
+      "answer": "C",
       "rationales": {
-        "A": "NICE advises against routine multiple platelet doses. Severe thrombocytopenia with critical-site bleeding is a specified exception for consideration. The specialist decides and reassesses after transfusion.",
-        "B": "A universal multiple-dose rule ignores individual indication and monitoring.",
-        "C": "The guideline includes a critical-site bleeding exception.",
-        "D": "Stability alone does not establish the exception."
+        "A": "A universal multiple-dose rule ignores individual indication and monitoring.",
+        "B": "Stability alone does not establish the exception.",
+        "C": "NICE advises against routine multiple platelet doses. Severe thrombocytopenia with critical-site bleeding is a specified exception for consideration. The specialist decides and reassesses after transfusion.",
+        "D": "The guideline includes a critical-site bleeding exception."
       },
       "references": [
         {
@@ -1241,17 +1241,17 @@
       "origin": "original-practice",
       "stem": "A stroke survivor has an individual swallowing plan prepared by a trained clinician. A family member offers a large glass of thin liquid because the patient previously drank it without difficulty. Which guidance should the nurse reinforce?",
       "options": {
-        "A": "Use the prior diet as the main guide because preferences predict safety",
-        "B": "Use identical swallowing instructions for every stroke survivor",
+        "A": "Follow the current individually assessed position and fluid consistency recommendations",
+        "B": "Use the prior diet as the main guide because preferences predict safety",
         "C": "Treat coughing during meals as proof that swallowing is safe",
-        "D": "Follow the current individually assessed position and fluid consistency recommendations"
+        "D": "Use identical swallowing instructions for every stroke survivor"
       },
-      "answer": "D",
+      "answer": "A",
       "rationales": {
-        "A": "Past tolerance does not establish current swallowing safety.",
-        "B": "Stroke affects people differently; individual assessment guides the plan.",
+        "A": "Swallowing function may change after stroke, and individual position, consistency and feeding strategies should follow the assessed plan.",
+        "B": "Past tolerance does not establish current swallowing safety.",
         "C": "Coughing can indicate swallowing difficulty and needs appropriate response.",
-        "D": "Swallowing function may change after stroke, and individual position, consistency and feeding strategies should follow the assessed plan."
+        "D": "Stroke affects people differently; individual assessment guides the plan."
       },
       "references": [
         {
@@ -1273,16 +1273,16 @@
       "origin": "original-practice",
       "stem": "An adult who uses a wheelchair for much of the day is assessed as being at risk of a pressure ulcer. Which additional equipment option should the nurse consider as part of the individual prevention plan under NICE CG179?",
       "options": {
-        "A": "A hard wooden seat with no pressure redistribution",
+        "A": "A tight ring around the affected skin to increase local pressure",
         "B": "A suitable high-specification foam or equivalent pressure-redistributing cushion",
-        "C": "A tight ring around the affected skin to increase local pressure",
+        "C": "A hard wooden seat with no pressure redistribution",
         "D": "A thick towel instead of an assessment of seating needs"
       },
       "answer": "B",
       "rationales": {
-        "A": "A hard surface is not the named preventive equipment.",
+        "A": "Concentrating pressure at a narrow edge may harm tissue.",
         "B": "An appropriate pressure-redistributing cushion is suggested for adults using a wheelchair or sitting for long periods, alongside assessment and repositioning as needed.",
-        "C": "Concentrating pressure at a narrow edge may harm tissue.",
+        "C": "A hard surface is not the named preventive equipment.",
         "D": "A towel does not replace individual seating and pressure-risk evaluation."
       },
       "references": [

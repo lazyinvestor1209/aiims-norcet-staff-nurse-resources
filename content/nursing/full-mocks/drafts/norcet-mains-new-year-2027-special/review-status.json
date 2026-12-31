@@ -314,5 +314,470 @@
     "correctLongestIncludingTies": 100,
     "correctOverOneAndHalfEveryDistractor": 0,
     "limitations": "No statistical assurance of blind option plausibility; independent review still required."
+  },
+  "section1AnswerPositionRebalance": {
+    "previousHead": "64e35d6635edcd4e1dc90de4b5cd3b4999d93f34",
+    "method": "Fixed seed permutation with balanced counts, no run of three, at most two four-item all-distinct blocks, at least nine distinct four-item blocks; paired option/rationale permutation.",
+    "before": "BDACCADBDBACABDCDBACABDCDBACCADBABDCCADB",
+    "after": "CACDADCBABDACDADDBDBCDCCBDDABABBACCBACAB",
+    "positionCounts": {
+      "A": 10,
+      "B": 10,
+      "C": 10,
+      "D": 10
+    },
+    "rowsVerified": 40,
+    "unchangedFields": [
+      "id",
+      "chapter",
+      "topic",
+      "difficulty",
+      "scenario",
+      "origin",
+      "stem",
+      "references"
+    ],
+    "mapping": [
+      {
+        "id": "norcet-mains-new-year-2027-special-q001",
+        "oldAnswer": "B",
+        "newAnswer": "C",
+        "newToOld": {
+          "A": "A",
+          "B": "D",
+          "C": "B",
+          "D": "C"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q002",
+        "oldAnswer": "D",
+        "newAnswer": "A",
+        "newToOld": {
+          "A": "D",
+          "B": "C",
+          "C": "B",
+          "D": "A"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q003",
+        "oldAnswer": "A",
+        "newAnswer": "C",
+        "newToOld": {
+          "A": "B",
+          "B": "D",
+          "C": "A",
+          "D": "C"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q004",
+        "oldAnswer": "C",
+        "newAnswer": "D",
+        "newToOld": {
+          "A": "B",
+          "B": "D",
+          "C": "A",
+          "D": "C"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q005",
+        "oldAnswer": "C",
+        "newAnswer": "A",
+        "newToOld": {
+          "A": "C",
+          "B": "B",
+          "C": "A",
+          "D": "D"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q006",
+        "oldAnswer": "A",
+        "newAnswer": "D",
+        "newToOld": {
+          "A": "D",
+          "B": "C",
+          "C": "B",
+          "D": "A"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q007",
+        "oldAnswer": "D",
+        "newAnswer": "C",
+        "newToOld": {
+          "A": "C",
+          "B": "B",
+          "C": "D",
+          "D": "A"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q008",
+        "oldAnswer": "B",
+        "newAnswer": "B",
+        "newToOld": {
+          "A": "D",
+          "B": "B",
+          "C": "C",
+          "D": "A"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q009",
+        "oldAnswer": "D",
+        "newAnswer": "A",
+        "newToOld": {
+          "A": "D",
+          "B": "A",
+          "C": "B",
+          "D": "C"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q010",
+        "oldAnswer": "B",
+        "newAnswer": "B",
+        "newToOld": {
+          "A": "D",
+          "B": "B",
+          "C": "C",
+          "D": "A"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q011",
+        "oldAnswer": "A",
+        "newAnswer": "D",
+        "newToOld": {
+          "A": "B",
+          "B": "D",
+          "C": "C",
+          "D": "A"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q012",
+        "oldAnswer": "C",
+        "newAnswer": "A",
+        "newToOld": {
+          "A": "C",
+          "B": "A",
+          "C": "B",
+          "D": "D"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q013",
+        "oldAnswer": "A",
+        "newAnswer": "C",
+        "newToOld": {
+          "A": "C",
+          "B": "B",
+          "C": "A",
+          "D": "D"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q014",
+        "oldAnswer": "B",
+        "newAnswer": "D",
+        "newToOld": {
+          "A": "C",
+          "B": "D",
+          "C": "A",
+          "D": "B"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q015",
+        "oldAnswer": "D",
+        "newAnswer": "A",
+        "newToOld": {
+          "A": "D",
+          "B": "C",
+          "C": "B",
+          "D": "A"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q016",
+        "oldAnswer": "C",
+        "newAnswer": "D",
+        "newToOld": {
+          "A": "B",
+          "B": "A",
+          "C": "D",
+          "D": "C"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q017",
+        "oldAnswer": "D",
+        "newAnswer": "D",
+        "newToOld": {
+          "A": "B",
+          "B": "C",
+          "C": "A",
+          "D": "D"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q018",
+        "oldAnswer": "B",
+        "newAnswer": "B",
+        "newToOld": {
+          "A": "C",
+          "B": "B",
+          "C": "D",
+          "D": "A"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q019",
+        "oldAnswer": "A",
+        "newAnswer": "D",
+        "newToOld": {
+          "A": "D",
+          "B": "B",
+          "C": "C",
+          "D": "A"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q020",
+        "oldAnswer": "C",
+        "newAnswer": "B",
+        "newToOld": {
+          "A": "A",
+          "B": "C",
+          "C": "D",
+          "D": "B"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q021",
+        "oldAnswer": "A",
+        "newAnswer": "C",
+        "newToOld": {
+          "A": "C",
+          "B": "B",
+          "C": "A",
+          "D": "D"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q022",
+        "oldAnswer": "B",
+        "newAnswer": "D",
+        "newToOld": {
+          "A": "D",
+          "B": "A",
+          "C": "C",
+          "D": "B"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q023",
+        "oldAnswer": "D",
+        "newAnswer": "C",
+        "newToOld": {
+          "A": "B",
+          "B": "A",
+          "C": "D",
+          "D": "C"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q024",
+        "oldAnswer": "C",
+        "newAnswer": "C",
+        "newToOld": {
+          "A": "A",
+          "B": "B",
+          "C": "C",
+          "D": "D"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q025",
+        "oldAnswer": "D",
+        "newAnswer": "B",
+        "newToOld": {
+          "A": "C",
+          "B": "D",
+          "C": "B",
+          "D": "A"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q026",
+        "oldAnswer": "B",
+        "newAnswer": "D",
+        "newToOld": {
+          "A": "D",
+          "B": "C",
+          "C": "A",
+          "D": "B"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q027",
+        "oldAnswer": "A",
+        "newAnswer": "D",
+        "newToOld": {
+          "A": "C",
+          "B": "B",
+          "C": "D",
+          "D": "A"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q028",
+        "oldAnswer": "C",
+        "newAnswer": "A",
+        "newToOld": {
+          "A": "C",
+          "B": "A",
+          "C": "B",
+          "D": "D"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q029",
+        "oldAnswer": "C",
+        "newAnswer": "B",
+        "newToOld": {
+          "A": "B",
+          "B": "C",
+          "C": "A",
+          "D": "D"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q030",
+        "oldAnswer": "A",
+        "newAnswer": "A",
+        "newToOld": {
+          "A": "A",
+          "B": "C",
+          "C": "B",
+          "D": "D"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q031",
+        "oldAnswer": "D",
+        "newAnswer": "B",
+        "newToOld": {
+          "A": "A",
+          "B": "D",
+          "C": "C",
+          "D": "B"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q032",
+        "oldAnswer": "B",
+        "newAnswer": "B",
+        "newToOld": {
+          "A": "D",
+          "B": "B",
+          "C": "A",
+          "D": "C"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q033",
+        "oldAnswer": "A",
+        "newAnswer": "A",
+        "newToOld": {
+          "A": "A",
+          "B": "B",
+          "C": "C",
+          "D": "D"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q034",
+        "oldAnswer": "B",
+        "newAnswer": "C",
+        "newToOld": {
+          "A": "D",
+          "B": "A",
+          "C": "B",
+          "D": "C"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q035",
+        "oldAnswer": "D",
+        "newAnswer": "C",
+        "newToOld": {
+          "A": "C",
+          "B": "B",
+          "C": "D",
+          "D": "A"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q036",
+        "oldAnswer": "C",
+        "newAnswer": "B",
+        "newToOld": {
+          "A": "B",
+          "B": "C",
+          "C": "D",
+          "D": "A"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q037",
+        "oldAnswer": "C",
+        "newAnswer": "A",
+        "newToOld": {
+          "A": "C",
+          "B": "A",
+          "C": "B",
+          "D": "D"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q038",
+        "oldAnswer": "A",
+        "newAnswer": "C",
+        "newToOld": {
+          "A": "B",
+          "B": "D",
+          "C": "A",
+          "D": "C"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q039",
+        "oldAnswer": "D",
+        "newAnswer": "A",
+        "newToOld": {
+          "A": "D",
+          "B": "A",
+          "C": "C",
+          "D": "B"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q040",
+        "oldAnswer": "B",
+        "newAnswer": "B",
+        "newToOld": {
+          "A": "C",
+          "B": "B",
+          "C": "A",
+          "D": "D"
+        }
+      }
+    ]
   }
 }
