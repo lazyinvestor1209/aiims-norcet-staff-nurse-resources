@@ -385,8 +385,8 @@
   },
   {
     "id": "ssc:mts-2025-ny2027-q13",
-    "chapterId": "quant-mensuration",
-    "topicId": "cuboids",
+    "chapterId": "quant-number-system",
+    "topicId": "whole-number-computation",
     "objective": "Compute equal shelf row total",
     "difficulty": "easy",
     "text": "A shelf holds 7 identical boxes in each of 9 rows. How many boxes?",
@@ -449,8 +449,8 @@
   },
   {
     "id": "ssc:mts-2025-ny2027-q15",
-    "chapterId": "quant-arithmetic",
-    "topicId": "partnership",
+    "chapterId": "quant-number-system",
+    "topicId": "whole-number-computation",
     "objective": "Compute daily earnings from equal work days",
     "difficulty": "easy",
     "text": "A worker earns ₹2,160 for 6 equal working days. Daily earnings?",
