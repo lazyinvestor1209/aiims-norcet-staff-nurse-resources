@@ -2,7 +2,7 @@
 // GovPrep learner-state transfer. All access is explicit and browser-local; no network or auth/session data.
 const StudyBackup=(()=>{
  const SCHEMA='govprep-study-backup',VERSION=2,MAX_BYTES=20*1024*1024,MAX_ENTRIES=100000;
- const FIXED=new Set(['nursing-theme','sarkaripe-theme-preset-v1','sarkaripe-exam-v1','sarkaripe-exam:ssc:practice:v1','sarkaripe-exam:ssc:attempts:v1','nursing-reading-size','nursing-studio-rail','nursing-last','nursing-marks-v1','nursing-recent-v1','nursing-routine-v1','nursing-completion-v1','nursing-video-done-v1','nursing-video-recent-v1','nursing-daily-challenge-v1','nursing-local-weekly-mock-v1']);
+ const FIXED=new Set(['nursing-theme','sarkaripe-theme-preset-v1','sarkaripe-exam-v1','sarkaripe-exam:ssc:practice:v1','sarkaripe-exam:ssc:attempts:v1','sarkaripe-exam:ssc:preferred-language:v1','nursing-reading-size','nursing-studio-rail','nursing-last','nursing-marks-v1','nursing-recent-v1','nursing-routine-v1','nursing-completion-v1','nursing-video-done-v1','nursing-video-recent-v1','nursing-daily-challenge-v1','nursing-local-weekly-mock-v1']);
  const ATTEMPT='nursing-attempt-v1:',HISTORY='nursing-test-history-v1:',TIMING='nursing-question-timing-v1:',MASTER='nursing-master-series-v1:';
  const NDAY='nursing-study-streak-day-v1:',SDAY='sarkaripe-exam:ssc:study-day-v1:',ANSWER='nursing-study-answer-v1:',SPRACTICE='sarkaripe-exam:ssc:practice:v1',SATTEMPT='sarkaripe-exam:ssc:attempts:v1';
  const SSC=typeof module==='object'&&module.exports?require('./ssc-catalog.js'):globalThis.SarkariPeSSCData;
@@ -59,9 +59,9 @@ const StudyBackup=(()=>{
  const knownTheme=['system','sky','mint','sand','midnight','forest','ember'];
  const sscPracticeRow=r=>object(r)&&sscQuestionId(r.id)&&date(r.day)&&Number.isInteger(r.answer)&&r.answer>=0&&r.answer<4&&typeof r.correct==='boolean'&&(!own(r,'chapterId')||safeId(r.chapterId))&&(!own(r,'topicId')||safeId(r.topicId))&&Object.keys(r).every(k=>['id','day','answer','correct','chapterId','topicId'].includes(k));
  function sscAttemptRow(r){
-  if(!SSC||!object(r)||!Object.keys(r).every(k=>['schema','family','id','profileId','mockId','mockTitle','title','mockVersion','mode','profileSnapshot','startedAt','revision','updatedAt','elapsedMs','activeSince','activeBaseMs','pausedAt','lastIndex','questionOrder','answers','marked','answerDays','lastAnswerDay','completedAt','result'].includes(k)))return false;
+  if(!SSC||!object(r)||!Object.keys(r).every(k=>['schema','family','id','profileId','mockId','mockTitle','title','mockVersion','mode','displayLanguage','profileSnapshot','startedAt','revision','updatedAt','elapsedMs','activeSince','activeBaseMs','pausedAt','lastIndex','questionOrder','answers','marked','answerDays','lastAnswerDay','completedAt','result'].includes(k)))return false;
   if(!optional(r,'profileSnapshot',p=>p===null||fields(p,'id notice subjects counts mins mark penalty qualifying questions minutes subjectPenalties timedWindows')&&(!Object.hasOwn(p,'timedWindows')||Array.isArray(p.timedWindows)&&p.timedWindows.every(w=>fields(w,'id label subjects minutes')))))return false;
-  if(!records(r.questionOrder,q=>fields(q,'id text options answer rationale source chapterId topicId difficulty optionRationales')&&optional(q,'source',s=>fields(s,'kind reference'))&&optional(q,'difficulty',v=>['easy','medium','difficult'].includes(v))))return false;
+  if(!records(r.questionOrder,q=>fields(q,'id text options answer rationale source chapterId topicId difficulty optionRationales localization')&&optional(q,'localization',x=>fields(x,'hi')&&fields(x.hi,'reviewed sourceSignature text options answer optionRationales rationale'))&&optional(q,'source',s=>fields(s,'kind reference'))&&optional(q,'difficulty',v=>['easy','medium','difficult'].includes(v))))return false;
   if(!optional(r,'result',v=>v===null||fields(v,'score right wrong blank elapsedMs sections qualifying')&&['sections','qualifying'].every(k=>records(v[k],row=>fields(row,'subject qualifying right wrong blank score')))))return false;
   if(!['mockTitle','title'].every(k=>optional(r,k,v=>text(v,8192))))return false;
   const storage={getItem:key=>key===SATTEMPT?JSON.stringify([r]):null};
@@ -75,6 +75,7 @@ const StudyBackup=(()=>{
   if(kind==='day'){if(v!=='1')throw Error('Invalid study day.');return v}
   if(k==='sarkaripe-theme-preset-v1'){if(!knownTheme.includes(v))throw Error('Invalid theme preset.');return v}
   if(k==='sarkaripe-exam-v1'){if(!['all','nursing','ssc'].includes(v))throw Error('Invalid exam preference.');return v}
+  if(k==='sarkaripe-exam:ssc:preferred-language:v1'){if(!['en','hi','bilingual_en_hi'].includes(v))throw Error('Invalid SSC language preference.');return v}
   if(k==='nursing-theme'){if(!['light','dark'].includes(v))throw Error('Invalid theme.');return v}
   if(k==='nursing-reading-size'){if(!['normal','large','extra'].includes(v))throw Error('Invalid reading size.');return v}
   if(k==='nursing-studio-rail'){if(!['0','1'].includes(v))throw Error('Invalid navigation setting.');return v}

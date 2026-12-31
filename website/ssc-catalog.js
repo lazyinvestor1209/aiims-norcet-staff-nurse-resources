@@ -21,6 +21,32 @@ groupedProfile('mts-2025-cbe',MTS+'#page=19',['quant','reasoning','general-aware
 profile('cpo-2026-paper1','https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16',['reasoning','general-awareness','quant','english'],[25,25,25,25],[15,15,15,15],1,.25)
 ]);
 const byId=(items,id)=>items.find(x=>x.id===id);
+// Exact notice/profile permission; English Language remains English in every mode.
+const hindiProfiles=new Set(['cgl-2026-tier1','cgl-2026-tier2-paper1-session1','chsl-2026-tier1','chsl-2026-tier2-session1','mts-2025-cbe','cpo-2026-paper1']);
+const presentationLanguages=Object.freeze(['en','hi','bilingual_en_hi']);
+const hindiSubject=(profileId,subject)=>hindiProfiles.has(profileId)&&['reasoning','general-awareness','quant','computer'].includes(subject)&&byId(profiles,profileId)?.subjects.includes(subject);
+const languagePreferenceKey='sarkaripe-exam:ssc:preferred-language:v1';
+function preferredLanguage(storage){try{const v=storage.getItem(languagePreferenceKey);return presentationLanguages.includes(v)?v:''}catch{return ''}}
+function rememberLanguage(storage,language){need(presentationLanguages.includes(language),'Unsupported SSC language');try{storage.setItem(languagePreferenceKey,language)}catch{/* preference is optional; the attempt has its immutable own language */}}
+function localizationSignature(q){let h=2166136261;for(const ch of JSON.stringify([q.id,q.text,q.options,q.answer,q.rationale,q.optionRationales]))h=Math.imul(h^ch.charCodeAt(0),16777619);return (h>>>0).toString(16)}
+function reviewedHindi(q){
+ const h=q?.localization?.hi;
+ return Boolean(h&&Object.keys(q.localization).length===1&&Object.keys(h).sort().join('|')==='answer|optionRationales|options|rationale|reviewed|sourceSignature|text'&&h.reviewed===true&&h.sourceSignature===localizationSignature(q)&&h.answer===q.answer&&nonempty(h.text)&&Array.isArray(h.options)&&h.options.length===4&&h.options.every(nonempty)&&new Set(h.options.map(norm)).size===4&&Array.isArray(h.optionRationales)&&h.optionRationales.length===4&&h.optionRationales.every(nonempty)&&h.rationale===h.optionRationales.map((r,i)=>'ABCD'[i]+'. '+(i===q.answer?'सही।':'गलत।')+' '+r).join('\n\n'));
+}
+function mockLanguages(data,mockId){
+ const m=byId(data?.mocks||[],mockId),p=m&&byId(profiles,m.profileId);
+ if(!p||!hindiProfiles.has(p.id)||!Array.isArray(m.questionIds)||m.questionIds.length!==p.questions)return ['en'];
+ const rows=new Map((data.questions||[]).map(q=>[q.id,q]));let offset=0,eligible=0;
+ for(let i=0;i<p.subjects.length;i++){const subject=p.subjects[i];for(const id of m.questionIds.slice(offset,offset+p.counts[i])){const q=rows.get(id);if(!q||byId(data.chapters||[],q.chapterId)?.subject!==subject)return ['en'];if(hindiSubject(p.id,subject)){eligible++;if(!reviewedHindi(q))return ['en']}else if(subject!=='english'||q.localization!==undefined)return ['en']}offset+=p.counts[i]}
+ return eligible?[...presentationLanguages]:['en'];
+}
+function questionLocale(q,language='en'){
+ if(!reviewedHindi(q)||language==='en')return q;
+ const h=q.localization.hi;
+ if(language==='hi')return {...q,text:h.text,options:h.options,rationale:h.rationale,optionRationales:h.optionRationales};
+ if(language==='bilingual_en_hi'){const merge=(a,b)=>a===b?a:a+'\n'+b;return {...q,text:merge(q.text,h.text),options:q.options.map((v,i)=>merge(v,h.options[i])),rationale:q.rationale+'\n\n'+h.rationale,optionRationales:q.optionRationales.map((v,i)=>merge(v,h.optionRationales[i]))}}
+ return q;
+}
 const windows=p=>p.timedWindows||p.subjects.map((id,i)=>({id,label:id,subjects:[id],minutes:p.mins[i]}));
 const subjectPenalty=(p,i)=>p.subjectPenalties?p.subjectPenalties[i]:p.penalty;
 const windowCount=(p,w)=>w.subjects.reduce((n,id)=>n+p.counts[p.subjects.indexOf(id)],0);
@@ -54,6 +80,7 @@ function validate(data){
  need(q.reviewed===true&&q.source&&['original','official-reference','reported-adaptation'].includes(q.source.kind)&&nonempty(q.source.reference),'Unreviewed or missing provenance');
  need(Array.isArray(q.examProfiles)&&q.examProfiles.length>0&&q.examProfiles.every(x=>byId(profiles,x)?.subjects.includes(ch.subject)),'Invalid exam profile mapping');
  need(['practice','mock'].includes(purpose(q)),'Invalid question purpose');
+ if(q.localization!==undefined)need(purpose(q)==='mock'&&q.examProfiles.some(id=>hindiSubject(id,ch.subject))&&reviewedHindi(q),'Invalid, stale or forbidden Hindi localization');
  if(purpose(q)==='mock'){
   need(safeId(q.mockId)&&q.source.kind==='original'&&nonempty(q.objective),'Mock-exclusive original and objective required');
   need(Array.isArray(q.optionRationales)&&q.optionRationales.length===4&&q.optionRationales.every(nonempty),'Four mock option rationales required');
@@ -78,6 +105,10 @@ function validate(data){
  }
  const histogram={easy:0,medium:0,difficult:0};for(const id of m.questionIds)histogram[byId(questions,id).difficulty]++;
  need(histogram.easy===Math.round(p.questions*.4)&&histogram.medium===Math.round(p.questions*.4)&&histogram.difficult===p.questions-histogram.easy-histogram.medium,'Editorial difficulty mix must be 40/40/20');
+ const languages=mockLanguages(data,m.id),localized=m.questionIds.some(id=>byId(questions,id).localization!==undefined);
+ need(!localized||languages.length===3,'Incomplete SSC Hindi mock');
+ if(m.languages!==undefined)need(JSON.stringify(m.languages)===JSON.stringify(languages),'SSC manifest language mismatch');
+ if(localized)need(JSON.stringify(m.languages)===JSON.stringify(presentationLanguages),'Localized SSC mock must declare complete languages');
  mockIds.add(m.id)}
  for(const q of questions)if(purpose(q)==='mock')need(claimed.has(q.id)&&mockIds.has(q.mockId),'Orphan mock question');
  const counts=catalogCounts(data);need(data.questionCount===questions.length,'Question count does not match reviewed bank');
@@ -93,12 +124,14 @@ function attemptProfile(a){
  else need(p.counts.length===p.mins.length&&p.mins.every(x=>Number.isFinite(x)&&x>0)&&p.mins.reduce((n,x)=>n+x,0)===p.minutes&&Number.isFinite(p.penalty),'Invalid attempt profile snapshot');
  return p;
 }
-function makeAttempt(data,mockId,now=Date.now(),mode='strict'){validate(data);const m=byId(data.mocks,mockId);need(m,'Unknown mock');const p=byId(profiles,m.profileId);
+function makeAttempt(data,mockId,now=Date.now(),mode='strict',language){validate(data);const m=byId(data.mocks,mockId);need(m,'Unknown mock');const p=byId(profiles,m.profileId);
  need(Number.isFinite(now)&&['strict','flexible'].includes(mode),'Invalid attempt mode or time');
- const snapshot=m.questionIds.map(id=>{const q=byId(data.questions,id);return {id:q.id,text:q.text,options:[...q.options],answer:q.answer,rationale:q.rationale,source:copy(q.source),chapterId:q.chapterId,topicId:q.topicId,difficulty:q.difficulty}});
+ const languages=mockLanguages(data,mockId),localized=languages.length===3,selected=language===undefined&&!localized?'en':language;
+ need(languages.includes(selected),'Select an available test language before starting');
+ const snapshot=m.questionIds.map(id=>{const q=byId(data.questions,id);return {id:q.id,text:q.text,options:[...q.options],answer:q.answer,rationale:q.rationale,source:copy(q.source),chapterId:q.chapterId,topicId:q.topicId,difficulty:q.difficulty,...(localized&&q.localization?{optionRationales:copy(q.optionRationales),localization:copy(q.localization)}:{})}});
  // The timestamp is preserved for legacy recognition; a suffix prevents same-millisecond starts colliding.
  const suffix=typeof g.crypto?.randomUUID==='function'?g.crypto.randomUUID():Math.random().toString(36).slice(2);
- return {schema:1,family:'ssc',id:m.id+'-'+m.version+'-'+now+'-'+suffix,profileId:p.id,mockId:m.id,mockTitle:m.title,title:m.title,mockVersion:m.version,mode,profileSnapshot:copy(p),startedAt:now,revision:0,updatedAt:now,elapsedMs:0,activeSince:now,activeBaseMs:0,pausedAt:null,lastIndex:0,questionOrder:snapshot,answers:{},marked:[],answerDays:{},lastAnswerDay:{},completedAt:null,result:null};
+ return {schema:1,family:'ssc',id:m.id+'-'+m.version+'-'+now+'-'+suffix,profileId:p.id,mockId:m.id,mockTitle:m.title,title:m.title,mockVersion:m.version,mode,...(localized?{displayLanguage:selected}:{}),profileSnapshot:copy(p),startedAt:now,revision:0,updatedAt:now,elapsedMs:0,activeSince:now,activeBaseMs:0,pausedAt:null,lastIndex:0,questionOrder:snapshot,answers:{},marked:[],answerDays:{},lastAnswerDay:{},completedAt:null,result:null};
 }
 function attemptWindow(a,now=Date.now()){
  const p=attemptProfile(a);need(Number.isFinite(now),'Invalid time');const limit=p.minutes*60000,mode=a.mode||'strict',paused=mode==='flexible'&&a.pausedAt!=null;
@@ -151,11 +184,17 @@ function validAttempt(a){
   if(a.completedAt!==null&&(!Number.isFinite(a.completedAt)||a.completedAt<a.startedAt))return false;
   const p=attemptProfile(a),limit=p.minutes*60000,ids=new Set;
   if(!p.subjects.every(safeId)||new Set(p.subjects).size!==p.subjects.length||!p.qualifying.every(x=>p.subjects.includes(x))||p.mark<=0||(!p.timedWindows&&p.penalty<0)||typeof p.notice!=='string'||!/^https:\/\/(?:ssc\.gov\.in|sscmpr\.gov\.in)\//.test(p.notice))return false;
+  const localized=a.displayLanguage!==undefined;
+  if(localized&&(!presentationLanguages.includes(a.displayLanguage)||!hindiProfiles.has(a.profileId)||!exactObject(p,byId(profiles,a.profileId))))return false;
+  let index=0;
   for(const q of a.questionOrder){
    if(!q||!qid(q.id)||ids.has(q.id)||!nonempty(q.text)||!Array.isArray(q.options)||q.options.length!==4||!q.options.every(nonempty)||new Set(q.options.map(norm)).size!==4||!answerValue(q.answer)||!nonempty(q.rationale))return false;
    if(q.chapterId!==undefined&&!safeId(q.chapterId)||q.topicId!==undefined&&!safeId(q.topicId))return false;
    if(q.source!==undefined&&(!object(q.source)||!['original','official-reference','reported-adaptation'].includes(q.source.kind)||!nonempty(q.source.reference)))return false;
    if(q.optionRationales!==undefined&&(!Array.isArray(q.optionRationales)||q.optionRationales.length!==4||!q.optionRationales.every(nonempty)))return false;
+   const subject=p.subjects.find((_,i)=>index<p.counts.slice(0,i+1).reduce((x,y)=>x+y,0));index++;
+   if(localized&&hindiSubject(a.profileId,subject)){if(!Array.isArray(q.optionRationales)||!reviewedHindi(q))return false}
+   else if(q.localization!==undefined)return false;
    ids.add(q.id);
   }
   if(!Object.entries(a.answers).every(([id,answer])=>ids.has(id)&&answerValue(answer))||!a.marked.every(id=>ids.has(id))||new Set(a.marked).size!==a.marked.length)return false;
@@ -183,7 +222,7 @@ function save(storage,a){
  need(matches.length<=1&&(!prior||validAttempt(prior)),'This saved attempt is unavailable. Existing data was kept.');
  if(prior){
   need((prior.revision??0)===(a.revision??0)&&(!Number.isFinite(prior.updatedAt)||Number.isFinite(a.updatedAt)&&a.updatedAt>=prior.updatedAt)&&(!Number.isFinite(prior.elapsedMs)||Number.isFinite(a.elapsedMs)&&a.elapsedMs>=prior.elapsedMs),'This attempt has changed in another tab. Reopen it before continuing.');
-  const immutable=['profileId','mockId','mockVersion','startedAt','profileSnapshot','questionOrder'];
+  const immutable=['profileId','mockId','mockVersion','startedAt','profileSnapshot','questionOrder','displayLanguage'];
   need(immutable.every(k=>JSON.stringify(a[k])===JSON.stringify(prior[k]))&&(a.mode||'strict')===(prior.mode||'strict'),'Saved mock snapshot cannot be changed.');
   need(Object.entries(prior.answerDays||{}).every(([id,days])=>days.every(day=>a.answerDays?.[id]?.includes(day))),'Saved study-day history cannot be removed.');
   if(prior.completedAt!=null){
@@ -241,6 +280,6 @@ function activitySummary(storage,data,date=new Date()){
  }
  const rows=[...byDay.values()],days={};for(const r of rows)(days[r.day]??=[]).push(r.id);return {...summary(rows,date),days};
 }
-const api=Object.freeze({practiceKey,practiceRecords,recordPractice,practiceSummary,practiceQuestions,practiceIds,catalogCounts,activitySummary,recordMockActivity,profiles,validate,manifestPattern,windows,windowCount,subjectPenalty,windowPenalty,penaltySummary,sectionAt,makeAttempt,attemptWindow,canUse,choose,mark,pause,resume,finish,load,historyStatus,save,storageKey});
+const api=Object.freeze({practiceKey,practiceRecords,recordPractice,practiceSummary,practiceQuestions,practiceIds,catalogCounts,activitySummary,recordMockActivity,profiles,validate,localizationSignature,reviewedHindi,hindiSubject,mockLanguages,questionLocale,presentationLanguages,preferredLanguage,rememberLanguage,languagePreferenceKey,manifestPattern,windows,windowCount,subjectPenalty,windowPenalty,penaltySummary,sectionAt,makeAttempt,attemptWindow,canUse,choose,mark,pause,resume,finish,load,historyStatus,save,storageKey});
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else g.SarkariPeSSCData=api;
 })(typeof window==='undefined'?globalThis:window);
