@@ -143,6 +143,16 @@ for(const [hashed,source] of nativeSet){
   assert.equal(routes.publishedLegacyDestination(u,{schema:1,routes:{[hashed]:source}},u.origin+'/').href,u.origin+canonical+'?question=example#part');
 }
 assert.equal(overviewCount,36);
+const chapter='Nursing-Foundations',rootPath='Chapters/'+chapter,categoryCatalog={directories:{[rootPath+'/MCQs']:[],[rootPath+'/Mock-Tests']:[],[rootPath+'/Previous-Year-Questions']:[],[rootPath+'/Concepts']:[]}};
+for(const [kind,folder] of [['mcq','MCQs/'],['mock','Mock-Tests/'],['pyq','Previous-Year-Questions/'],['theory','Concepts/']]){
+ const source=rootPath+'/'+folder;assert.equal(routes.chapterCategorySource(chapter,kind,categoryCatalog),source);assert.equal(routes.chapterCategoryHref(chapter,kind,categoryCatalog),routes.nativeHref(source));
+}
+assert.equal(routes.chapterCategoryHref(chapter,'videos',null),'./nursing/nursing-foundations/#chapter-videos');
+assert.equal(routes.chapterCategoryHref(chapter,'videos',null,'?videoStatus=pending#chapter-videos'),'./nursing/nursing-foundations/?videoStatus=pending#chapter-videos');
+assert.equal(routes.chapterCategorySource(chapter,'external',categoryCatalog),null);
+assert.equal(routes.chapterCategorySource('unknown','mcq',categoryCatalog),null);
+assert.equal(routes.chapterCategorySource(chapter,'mcq',{directories:Object.create(categoryCatalog.directories)}),null);
+assert.equal(routes.chapterCategorySource(chapter,'__proto__',categoryCatalog),null);
 assert.equal(routes.overviewPath('Chapters/Unknown/README.md'),null);
 
 // Learner links must pass query tails into the adapter, never append an old
