@@ -1304,7 +1304,7 @@ with sync_playwright() as p:
         expect(page.locator("#question-breakdown")).to_be_visible()
         expect(page.locator("#question-breakdown")).not_to_contain_text("practice slots")
         assert page.locator(".stats").bounding_box()["height"]<=(255 if width<600 else 110)
-        expect(page.locator("#library .library-toolbar h1")).to_have_text("Chapters")
+        expect(page.locator("#library .library-toolbar h1")).to_have_text("Nursing chapter library")
         expect(page.locator("#chapters .chapter").first).to_be_visible(timeout=30000)
         assert page.locator("#chapters .chapter-card, #chapters .chapter-links a").evaluate_all("els=>els.length>0&&els.every(e=>parseFloat(getComputedStyle(e).borderTopWidth)<=1)")
         expect(page.locator("#home")).to_be_hidden()
@@ -1314,6 +1314,7 @@ with sync_playwright() as p:
         expect(page.locator("#chapters .chapter").first).to_be_visible(timeout=30000)
         expect(page.locator("#home")).to_be_hidden()
         assert "library=1" in page.url and not page.url.endswith("#library")
+        expect(page.locator("#library .library-toolbar h1")).to_have_text("Chapters")
         library_min=overview_filter_target(page)
         expect(page.locator("#library .library-toolbar :is(#library-search-toggle,#library-panel-toggle)")).to_have_count(2)
         assert page.locator("#library .library-toolbar .panel-icon").evaluate_all("""(els,min)=>els.every(e=>{const floor=['library-search-toggle','library-panel-toggle'].includes(e.id)?min:44,r=e.getBoundingClientRect();return r.width>=floor&&r.height>=floor})""",library_min), "Library toolbar targets must follow the exact pointer/viewport policy"
