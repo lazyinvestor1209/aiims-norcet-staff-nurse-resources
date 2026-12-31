@@ -35,3 +35,38 @@ test('all-five exact synthetic proof admits only scoped identities and reserves 
 test('tampered material, missing review and malformed count each fail closed',()=>{for(const mutate of [v=>v.release.admissions[1].paperSha256='f'.repeat(64),v=>v.reviewEvidence.records.pop(),v=>v.release.admissions.pop(),v=>v.release.admissions[0].releaseVerified=false,v=>v.isAncestor=()=>false,v=>v.exists=()=>true,v=>v.retired.sourcePins[0].sha256='f'.repeat(64),v=>v.files.set('content/ssc/'+v.sscIndex.localizationBatches[0].path,raw([{id:'bad'}]))]){const v=fixture();mutate(v);assert.throws(()=>p.verifyProof(v));}});
 test('only exact single literal calendar pointer accepted',()=>{assert.equal(p.releaseFromSource(Buffer.from(' const SPECIAL_RELEASE=null;\n')),null);for(const s of ['const SPECIAL_RELEASE=foo;','const SPECIAL_RELEASE=null;\nconst SPECIAL_RELEASE=null;'])assert.throws(()=>p.releaseFromSource(Buffer.from(s)));});
 
+
+// History hydration tests inject Git only; a real shallow provider-style clone
+// is also exercised separately against the exact public repository.
+test('full history and already sufficient shallow history never fetch',()=>{
+ for(const shallow of [false,true]){const calls=[];const git=(_,args)=>{calls.push(args);if(args[0]==='rev-parse')return shallow?'true\n':'false\n';if(args[0]==='merge-base')return '';throw Error('unexpected fetch')};
+ assert.equal(p.hydrateSourceHistory(__dirname,['a'.repeat(40)],{git}),false);assert.ok(!calls.some(x=>x.includes('fetch')));}
+});
+test('bounded history hydration uses only canonical public URL, actual HEAD and no inherited credentials',()=>{
+ const head='a'.repeat(40),tree='b'.repeat(40),source='c'.repeat(40),seen=[];let reachable=false;
+ const git=(_,args,options)=>{assert.equal(options.env.GIT_NO_REPLACE_OBJECTS,'1');assert.equal(options.env.GIT_NO_LAZY_FETCH,'1');seen.push(args);if(args[0]==='rev-parse')return args[1]==='--is-shallow-repository'?'true\n':args[1]==='HEAD'?head+'\n':args[1]==='HEAD^{tree}'?tree+'\n':__dirname+'\n';if(args[0]==='merge-base'){if(!reachable)throw Object.assign(Error('unreachable'),{status:1});return ''}if(args[0]==='config'){assert.ok(args.includes('--name-only'));throw Object.assign(Error('no unsafe settings'),{status:1})}if(args.includes('fetch')){assert.equal(args.at(-2),p.HISTORY_URL);assert.equal(args.at(-1),head);assert.ok(args.includes('--deepen='+p.HISTORY_DEPTH)&&args.includes('--no-write-fetch-head')&&args.includes('--no-tags'));assert.equal(options.timeout,p.HISTORY_TIMEOUT);assert.equal(options.env.GIT_TERMINAL_PROMPT,'0');assert.equal(options.env.GIT_CONFIG_NOSYSTEM,'1');assert.equal(options.env.GIT_ASKPASS,'/bin/false');assert.equal(options.env.GITHUB_TOKEN,undefined);assert.equal(options.env.GH_TOKEN,undefined);reachable=true;return ''}throw Error('unexpected '+args)};
+ assert.equal(p.hydrateSourceHistory(__dirname,[source],{git}),true);assert.equal(seen.filter(x=>x.includes('fetch')).length,1);
+});
+test('unsafe config, failed fetch, insufficient ancestry or changed checkout all fail closed',()=>{
+ for(const kind of ['rewrite','network','insufficient','changed']){
+  const head='a'.repeat(40),tree='b'.repeat(40);let fetched=false;
+  const git=(_,args)=>{if(args[0]==='rev-parse')return args[1]==='--is-shallow-repository'?'true\n':args[1]==='HEAD'?(fetched&&kind==='changed'?'d'.repeat(40):head)+'\n':args[1]==='HEAD^{tree}'?tree+'\n':__dirname+'\n';if(args[0]==='merge-base'){if(!fetched||kind==='insufficient')throw Object.assign(Error('unreachable'),{status:1});return ''}if(args[0]==='config'){if(kind==='rewrite')return 'url.https://example.invalid/.insteadof\n';throw Object.assign(Error('no unsafe settings'),{status:1})}if(args.includes('fetch')){assert.notEqual(kind,'rewrite','unsafe config must never fetch');fetched=true;if(kind==='network')throw Error('network failure');return ''}throw Error('unexpected')};
+  assert.throws(()=>p.hydrateSourceHistory(__dirname,['c'.repeat(40)],{git}));if(kind==='rewrite')assert.equal(fetched,false);
+ }
+});
+
+test('history network proxy carries only credential-free transport, never embedded credentials',()=>{
+ const prior={HTTPS_PROXY:process.env.HTTPS_PROXY,HTTP_PROXY:process.env.HTTP_PROXY},head='a'.repeat(40),tree='b'.repeat(40);let reached=false;
+ try{process.env.HTTPS_PROXY='http://synthetic-user:synthetic-password@example.invalid:3128';process.env.HTTP_PROXY='http://example.invalid:3128';
+  const git=(_,args,options)=>{if(args[0]==='rev-parse')return args[1]==='--is-shallow-repository'?'true\n':args[1]==='HEAD'?head+'\n':args[1]==='HEAD^{tree}'?tree+'\n':__dirname+'\n';if(args[0]==='merge-base'){if(!reached)throw Error('unreachable');return ''}if(args[0]==='config')throw Object.assign(Error('no unsafe settings'),{status:1});if(args.includes('fetch')){assert.equal(options.env.HTTPS_PROXY,undefined);assert.equal(options.env.HTTP_PROXY,'http://example.invalid:3128');assert.equal(args.at(-2),p.HISTORY_URL);reached=true;return ''}throw Error('unexpected')};
+  assert.equal(p.hydrateSourceHistory(__dirname,['c'.repeat(40)],{git}),true);
+ }finally{for(const [key,value] of Object.entries(prior)){if(value===undefined)delete process.env[key];else process.env[key]=value}}
+});
+
+test('all local HTTP config names including URL-specific redirect, custom CA and user-agent are denied without reading values',()=>{
+ const configNames=['http.https://github.com/.followredirects','http.https://github.com/.sslcapath','http.https://github.com/.useragent','http.https://github.com/.extraheader','credential.helper','url.https://example.invalid/.insteadof'];
+ for(const key of configNames){
+  const git=(_,args,options)=>{assert.equal(options.env.GIT_NO_REPLACE_OBJECTS,'1');if(args[0]==='rev-parse')return args[1]==='--is-shallow-repository'?'true\n':args[1]==='HEAD'?'a'.repeat(40)+'\n':args[1]==='HEAD^{tree}'?'b'.repeat(40)+'\n':__dirname+'\n';if(args[0]==='merge-base')throw Error('unreachable');if(args[0]==='config'){assert.ok(args.includes('--name-only'));assert.ok(new RegExp(args.at(-1)).test(key));return key+'\n'}assert.fail('Any unsafe config must stop before network');};
+  assert.throws(()=>p.hydrateSourceHistory(__dirname,['c'.repeat(40)],{git}),/history hydration failed/);
+ }
+});

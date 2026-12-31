@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "kind": "nursing-json-master-review",
+  "paperId": "norcet-mains-new-year-2027-special",
+  "version": 1,
+  "sourceCommit": "8df2c2c3327ef16ee9b3023283098e0ff9bd18cf",
+  "manifestSha256": "8755443d7ce41b7000ccb3584349084bc9012ed19062b4a0ef63403e0593c6f4",
+  "sectionSha256": [
+    "1c656589d8ff5db5e14a2fd0d055f7188bb140c35d64a0914f4f2771a4aba277",
+    "285d44132d095d3563a5b149ca1bfdcb2df4b2765b3031183d1de1183658083c",
+    "34fc2385fec7b32bcf2fe895bb6bec2020593532dc18110cdfd2369981e13755",
+    "ad9263ef3d9371a429a13cf09c1996eeaccf15829f1043c09b8ef2786a7a6643"
+  ],
+  "gate": "workflow",
+  "decision": "pass",
+  "reviewer": "Independent automated editorial/technical review",
+  "reference": "https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/pull/1066#pullrequestreview-6578573021",
+  "notes": "Typed v1 adapter exact roundtrip against 160 question rows, choices, keys, rationales, source refs and 35 sorted chapters. Payload 233869 bytes, SHA f660c4339c3e023a28935999e8f60931356b0acda33cdd1cf4634a99d96069cf. Local native verification and final integration are separate gates."
+}

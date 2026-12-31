@@ -88,6 +88,10 @@ def check_page(page, width, route, canonical):
         cards = main.locator(".public-study-card>a")
         assert cards.count() == len(active)
         def stable(r):
+            if r.get("paperId")=="norcet-mains-new-year-2027-special":
+                assert r["profile"]=="norcet-mains-practice" and r["format"]=="nursing-json-v1" and r["number"] is None and r["path"]=="Mock-Tests/norcet-mains-new-year-2027-special-v1.json"
+                return "./norcet/mock-tests/norcet-mains-new-year-2027-special/"
+            assert isinstance(r["number"],int)
             return "./norcet/mock-tests/" + ("mock-" if r["profile"]=="norcet-mains-practice" else "prelims-mock-") + f'{r["number"]:03d}/'
         paths = cards.evaluate_all("els=>els.map(e=>e.getAttribute('href'))")
         assert paths == [stable(r) for r in active]

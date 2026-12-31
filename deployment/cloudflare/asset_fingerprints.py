@@ -153,7 +153,7 @@ def native_ssc_entries(root):
     paper_ids=set();series_ids=set()
     for mock in mocks:
         ident,profile=mock.get("id"),mock.get("profileId")
-        if not isinstance(profile,str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*",profile) or not isinstance(ident,str) or not re.fullmatch(re.escape(profile)+r"-mock-[0-9]{2,3}",ident) or mock.get("seriesId")!=profile or ident in paper_ids:
+        if not isinstance(profile,str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*",profile) or not isinstance(ident,str) or not (re.fullmatch(re.escape(profile)+r"-mock-[0-9]{2,3}",ident) or {"mts-2025-cbe-new-year-2027":"mts-2025-cbe","cpo-2026-paper1-new-year-2027":"cpo-2026-paper1"}.get(ident)==profile) or mock.get("seriesId")!=profile or ident in paper_ids:
             raise ValueError("Invalid SSC private mock identity")
         paper_ids.add(ident);series_ids.add(profile)
     if paper_ids & series_ids:raise ValueError("Overlapping SSC private route identity")

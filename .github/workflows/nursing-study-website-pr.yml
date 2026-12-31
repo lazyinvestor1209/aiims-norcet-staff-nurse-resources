@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
-          fetch-depth: 0 # Required only in source-admission build, never a provider-side fetch.
+          fetch-depth: 0 # Exact reviewed-source ancestry; shallow public provider fallback remains separately fail-closed.
       - name: Check exact deployed Nursing homepage brand contract
         run: |
           bash deployment/verify-published-homepage.sh website/index.html
@@ -77,6 +77,8 @@ jobs:
         run: python website/ssc-language-browser-smoke.py
       - name: Verify held special calendar and routes in browser
         run: python website/new-year-special-browser-smoke.py
+      - name: Verify actual admitted five-paper native source and prior Railway
+        run: python deployment/holiday-special/active-native-smoke.py
       - name: Verify published mock practice schedule identities and 48-hour boundaries
         run: node website/practice-schedule.test.cjs
       - name: Verify structured Nursing bank pilot and private full shadow (pilot changes only)
