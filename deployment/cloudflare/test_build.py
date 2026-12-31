@@ -123,6 +123,47 @@ class PackagingTest(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, "Missing required"):
                 package(site, output, "candidate")
 
+    def test_typed_master_exact_packaging_and_noindex(self):
+        # Synthetic bytes only; actual clinical questions are never generated here.
+        with tempfile.TemporaryDirectory() as temp:
+            site=Path(temp)/"website"
+            for name in REQUIRED:
+                p=site/name
+                p.parent.mkdir(parents=True,exist_ok=True)
+                p.write_text(json.dumps({"sourceCommit":"fixture"}) if p.suffix==".json" else "fixture",encoding="utf-8")
+            (site/"study-home-metrics.json").write_text(json.dumps({"sourceCommit":"fixture","homeSummary":True}),encoding="utf-8")
+            data=b'{"synthetic":true}'
+            digest=hashlib.sha256(data).hexdigest()
+            directory=site/"master-json-data"
+            directory.mkdir()
+            target=directory/(digest+".json")
+            target.write_bytes(data)
+            record={"format":"nursing-json-v1","payloadDigest":digest,"payloadBytes":len(data)}
+            metrics=site/"study-metrics.json"
+            def write(rows):metrics.write_text(json.dumps({"sourceCommit":"fixture","masterSeries":{"records":rows}}),encoding="utf-8")
+            write([record])
+            out=Path(temp)/"out";out.mkdir()
+            package(site,out,"fixture")
+            self.assertEqual((out/"master-json-data"/target.name).read_bytes(),data)
+            headers=(out/"_headers").read_text(encoding="utf-8")
+            verify_header_config(headers)
+            for host in PUBLIC_ORIGINS:
+                self.assertIsNone(public_rule(host+"/master-json-data/"+target.name))
+                self.assertIn(host+"/master-json-data/*\n  X-Robots-Tag: noindex",headers)
+            write([record,record])
+            with self.assertRaisesRegex(RuntimeError,"Invalid typed master payload identity"):
+                package(site,Path(temp)/"duplicate","fixture")
+            write([{**record,"payloadBytes":2_000_001}])
+            with self.assertRaisesRegex(RuntimeError,"Invalid typed master payload identity"):
+                package(site,Path(temp)/"large","fixture")
+            write([record]);target.write_bytes(data+b"x")
+            with self.assertRaisesRegex(RuntimeError,"Typed master payload mismatch"):
+                package(site,Path(temp)/"tamper","fixture")
+            target.write_bytes(data);write([])
+            with self.assertRaisesRegex(RuntimeError,"Unexpected typed master payload inventory"):
+                package(site,Path(temp)/"orphan","fixture")
+
+
     def test_home_runtime_fallback_and_request_coalescing(self):
         source = Path(__file__).resolve().parents[2] / "website" / "home-metrics.test.cjs"
         subprocess.run(["node", str(source)], check=True)
@@ -278,7 +319,7 @@ class StartupPackagingTest(unittest.TestCase):
                 # script after the old navigation/main has already been parsed.
                 self.assertRegex(html, r'<body\b[^>]*>\s*<script>window\.SarkariPeExams\?\.mountStartup\(\)</script>')
                 self.assertEqual(html.count("mountStartup()"), 1, name)
-                for ref in ("exam-registry.js?v=10-native-railway",
+                for ref in ("exam-registry.js?v=11-special-native-json-master",
                             "studio.css?v=18.10-centered-ready-justmockai",
                             "brand.css?v=2-violet-justmockai", "favicon.svg?v=3-justmockai"):
                     self.assertIn(ref, html, name)

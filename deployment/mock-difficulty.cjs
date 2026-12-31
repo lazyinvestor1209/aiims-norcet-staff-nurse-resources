@@ -105,15 +105,30 @@ function sscReviewLevels(root,data,profiles){
   const mock=mocks.get(r.sourceId),profile=mock&&profiles.find(p=>p.id===mock.profileId);
   assert(mock&&profile&&/^[a-z0-9][a-z0-9-]{0,95}$/.test(r.sourceId),'Review does not bind an exact released SSC mock');
   assert.equal(digest(Buffer.from(JSON.stringify(profile),'utf8')),REVIEWED_SSC_PROFILES[mock.profileId],'Reviewed SSC timed profile changed or not yet pinned');
-  const prefix='content/ssc/mocks/'+r.sourceId+'/',expected=[prefix+'manifest.json',...profile.subjects.map(s=>prefix+s+'.json')];
-  assert.deepEqual(r.sourceFiles.map(f=>f.path),expected,'Reviewed SSC manifest/ordered section pins mismatch');
-  const rows=[],sectionMembership=[];
-  for(const [i,ref] of r.sourceFiles.entries()){
+  const S=require('../website/ssc-catalog.js'),prefix='content/ssc/mocks/'+r.sourceId+'/',localized=Object.hasOwn(mock,'languages');
+  if(localized)assert.deepEqual(mock.languages,S.presentationLanguages,'Invalid reviewed SSC language policy');
+  const eligible=localized?profile.subjects.filter(subject=>S.hindiSubject(profile.id,subject)):[];
+  const basePaths=[prefix+'manifest.json',...profile.subjects.map(s=>prefix+s+'.json')],expected=[...basePaths,...eligible.map(s=>prefix+'locales/hi/'+s+'.json')];
+  assert.deepEqual(r.sourceFiles.map(f=>f.path),expected,'Reviewed SSC manifest/ordered section/locale pins mismatch');
+  const rows=[],sectionMembership=[],sections=new Map();
+  for(const [i,ref] of r.sourceFiles.slice(0,basePaths.length).entries()){
    const rel=ref.path.slice('content/ssc/'.length),matches=(i===0?index.mockManifests:index.questionBatches).filter(x=>x.path===rel);
    assert.equal(matches.length,1);assert.equal(matches[0].sha256,ref.sha256,'SSC source index pin mismatch');
    const value=JSON.parse(verifiedSource(root,ref).toString('utf8'));
    if(i===0){assert.equal(matches[0].count,1);assert.deepEqual(value,mock,'Reviewed SSC manifest changed');}
-   else{assert(Array.isArray(value)&&value.length===profile.counts[i-1]&&matches[0].count===value.length,'Reviewed SSC section count mismatch');const ids=new Set(value.map(q=>q.id));assert.equal(ids.size,value.length,'Reviewed SSC duplicate section IDs');sectionMembership.push(ids);for(const q of value){assert(q.mockId===mock.id&&q.purpose==='mock');assert.deepEqual(q,questions.get(q.id),'Reviewed SSC question changed');rows.push(q)}}
+   else{assert(Array.isArray(value)&&value.length===profile.counts[i-1]&&matches[0].count===value.length,'Reviewed SSC section count mismatch');const ids=new Set(value.map(q=>q.id));assert.equal(ids.size,value.length,'Reviewed SSC duplicate section IDs');sectionMembership.push(ids);const subject=profile.subjects[i-1];sections.set(subject,{rows:value,ref:matches[0]});for(const q of value){assert(q.mockId===mock.id&&q.purpose==='mock'&&!Object.hasOwn(q,'localization'));const joined=questions.get(q.id);assert(joined,'Reviewed SSC question missing');if(eligible.includes(subject)){const {localization,...original}=joined;assert.deepEqual(q,original,'Reviewed SSC authored English question changed');assert(S.reviewedHindi(joined),'Reviewed SSC locale missing or changed')}else assert.deepEqual(q,joined,'Reviewed SSC question changed');rows.push(q)}}
+  }
+  for(const [i,subject] of eligible.entries()){
+   const pin=r.sourceFiles[basePaths.length+i],rel=pin.path.slice('content/ssc/'.length),refs=(index.localizationBatches??[]).filter(x=>x.path===rel),section=sections.get(subject);
+   assert.equal(refs.length,1,'Reviewed SSC locale reference missing or duplicate');const ref=refs[0];
+   assert.equal(ref.sha256,pin.sha256,'Reviewed SSC locale digest pin mismatch');
+   assert.equal(ref.sourcePath,section.ref.path,'Reviewed SSC locale source identity mismatch');assert.equal(ref.sourceSha256,section.ref.sha256,'Reviewed SSC locale source digest mismatch');
+   assert.equal(ref.count,section.rows.length,'Reviewed SSC locale count mismatch');
+   const translated=JSON.parse(verifiedSource(root,pin).toString('utf8'));assert(Array.isArray(translated)&&translated.length===section.rows.length,'Reviewed SSC locale inventory mismatch');
+   for(let j=0;j<translated.length;j++){const h=translated[j],q=section.rows[j],joined=questions.get(q.id);
+    assert(h.id===q.id&&h.language==='hi'&&h.reviewed===true&&h.answer===q.answer,'Reviewed SSC locale identity/review/answer mismatch');
+    assert.deepEqual(joined.localization,{hi:{reviewed:true,sourceSignature:S.localizationSignature(q),text:h.text,options:h.options,answer:h.answer,optionRationales:h.optionRationales,rationale:h.rationale}},'Reviewed SSC joined locale changed');
+   }
   }
   const byId=new Map(rows.map(q=>[q.id,q]));
   assert.equal(byId.size,rows.length,'Reviewed SSC duplicate source IDs');

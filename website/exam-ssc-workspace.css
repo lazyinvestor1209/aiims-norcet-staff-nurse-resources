@@ -171,3 +171,6 @@ html[data-exam=railway] .railway-mock-reader p.muted{margin:0;line-height:1.5}
 html[data-exam=railway] .railway-mock-reader label:has(>select[aria-label="Question language"]){display:flex;align-items:center;flex-wrap:wrap;gap:6px 8px;font-size:13px;font-weight:650;min-width:0}
 html[data-exam=railway] .railway-mock-reader select[aria-label="Question language"]{min-height:44px;max-width:100%;font-size:14px}
 html[data-exam=railway] .railway-mock-reader :is(.ssc-mock-stem,.ssc-option-text,.ssc-mock-review-card h4,.ssc-mock-review-options li){white-space:pre-line}
+
+/* Language display is independent of scoring and question navigation. */
+.ssc-language-copy{white-space:pre-line;overflow-wrap:anywhere}.ssc-question-language{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-block:6px;color:var(--ink);font:inherit}.ssc-question-language select{min-height:38px;max-width:100%;padding:6px 9px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font:inherit}.ssc-language-only{display:block;margin-block:6px}

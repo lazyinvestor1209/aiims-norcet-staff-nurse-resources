@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m14-q24",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Infer an original category share from two independent growth rates and a combined growth rate",
+    "difficulty": "difficult",
+    "text": "A firm's original workforce is divided into departments X and Y only. Over one year, X grows by 20% and Y falls by 10%; total headcount grows by 8%. What fraction of the original workforce belonged to X?",
+    "options": [
+      "1/2",
+      "3/5",
+      "4/5",
+      "2/5"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 1/2 yields 5% growth.\n\nB. Correct. Let X's initial share be x. Overall growth is 0.20x−0.10(1−x)=0.08. Solving 0.30x=0.18 gives x=0.6=3/5.\n\nC. Incorrect. 4/5 yields 14% overall growth.\n\nD. Incorrect. 2/5 is Y's original share.",
+    "optionRationales": [
+      "1/2 yields 5% growth.",
+      "Let X's initial share be x. Overall growth is 0.20x−0.10(1−x)=0.08. Solving 0.30x=0.18 gives x=0.6=3/5.",
+      "4/5 yields 14% overall growth.",
+      "2/5 is Y's original share."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-q16",
+    "chapterId": "quant-arithmetic",
+    "topicId": "mixture-alligation",
+    "objective": "Obtain a desired concentration from two pre-existing mixtures by solving a weighted-average equation",
+    "difficulty": "medium",
+    "text": "A solution containing 10% dye is mixed with 12 litres of a 35% dye solution. How many litres of the 10% solution are needed for the final concentration to be 25%?",
+    "options": [
+      "12 L",
+      "8 L",
+      "5 L",
+      "18 L"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Equal volumes would give 22.5%.\n\nB. Correct. Let x be the 10% solution. Then 0.10x+4.2=0.25(x+12), so 1.2=0.15x and x=8.\n\nC. Incorrect. 5 L gives approximately 27.65%.\n\nD. Incorrect. 18 L gives a lower percentage, 20%.",
+    "optionRationales": [
+      "Equal volumes would give 22.5%.",
+      "Let x be the 10% solution. Then 0.10x+4.2=0.25(x+12), so 1.2=0.15x and x=8.",
+      "5 L gives approximately 27.65%.",
+      "18 L gives a lower percentage, 20%."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-q23",
+    "chapterId": "quant-mensuration",
+    "topicId": "cones",
+    "objective": "Determine the maximum number of identical smaller cones obtainable from a melted frustum by volume",
+    "difficulty": "difficult",
+    "text": "A solid frustum has parallel circular radii 6 cm and 3 cm and height 14 cm. It is melted without loss into identical solid cones of radius 3 cm and height 7 cm. How many cones can be produced?",
+    "options": [
+      "14",
+      "18",
+      "12",
+      "9"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Frustum volume=πh(R²+Rr+r²)/3=14π(36+18+9)/3=294π. Each cone volume=π×9×7/3=21π, giving 14.\n\nB. Incorrect. 18 overestimates the available volume.\n\nC. Incorrect. 12 omits part of the frustum radius-product contribution.\n\nD. Incorrect. 9 is not the volume ratio of the frustum to one cone.",
+    "optionRationales": [
+      "Frustum volume=πh(R²+Rr+r²)/3=14π(36+18+9)/3=294π. Each cone volume=π×9×7/3=21π, giving 14.",
+      "18 overestimates the available volume.",
+      "12 omits part of the frustum radius-product contribution.",
+      "9 is not the volume ratio of the frustum to one cone."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "partnership",
+    "objective": "Determine the share of a partner with capital increasing midway through the year",
+    "difficulty": "medium",
+    "text": "A and B invest ₹12,000 each at the start of a year. After four months B doubles his investment, while A makes no change. What fraction of annual profit should B receive if it is divided in the ratio of capital-months?",
+    "options": [
+      "5/8",
+      "1/2",
+      "3/5",
+      "2/3"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. A has 144000 capital-months; B has 12000×4+24000×8=240000. Ratio B to total=240/384=5/8.\n\nB. Incorrect. 1/2 ignores B’s increased capital.\n\nC. Incorrect. 3/5 does not follow the capital-month totals.\n\nD. Incorrect. 2/3 assumes B invested twice A throughout the year.",
+    "optionRationales": [
+      "A has 144000 capital-months; B has 12000×4+24000×8=240000. Ratio B to total=240/384=5/8.",
+      "1/2 ignores B’s increased capital.",
+      "3/5 does not follow the capital-month totals.",
+      "2/3 assumes B invested twice A throughout the year."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-q20",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "pie-charts",
+    "objective": "Infer an unknown sector count from the angular difference and a total",
+    "difficulty": "medium",
+    "text": "A pie chart represents 720 households. Two sectors differ by 35°. The smaller sector represents 120 households. How many households are in the larger sector?",
+    "options": [
+      "175",
+      "190",
+      "240",
+      "155"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 175 adds only 55 households.\n\nB. Correct. Each degree represents 720/360=2 households. Difference=70, so the larger sector represents 190.\n\nC. Incorrect. 240 doubles the smaller count.\n\nD. Incorrect. 155 incorrectly treats 35° as 35 households.",
+    "optionRationales": [
+      "175 adds only 55 households.",
+      "Each degree represents 720/360=2 households. Difference=70, so the larger sector represents 190.",
+      "240 doubles the smaller count.",
+      "155 incorrectly treats 35° as 35 households."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-q14",
+    "chapterId": "quant-geometry",
+    "topicId": "parallelogram-angles",
+    "objective": "Determine the angle between bisectors of two consecutive parallelogram angles",
+    "difficulty": "medium",
+    "text": "In a parallelogram, the interior bisectors of two adjacent angles meet. What is the smaller angle between their supporting lines?",
+    "options": [
+      "120°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 120° cannot be the smaller angle between lines.\n\nB. Incorrect. 45° is half of the actual fixed angle.\n\nC. Incorrect. Adjacent halves do not have a fixed sum of 60°.\n\nD. Correct. Two adjacent angles of a parallelogram total 180°. Their halves sum to 90°, so the bisector lines are perpendicular.",
+    "optionRationales": [
+      "120° cannot be the smaller angle between lines.",
+      "45° is half of the actual fixed angle.",
+      "Adjacent halves do not have a fixed sum of 60°.",
+      "Two adjacent angles of a parallelogram total 180°. Their halves sum to 90°, so the bisector lines are perpendicular."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-q12",
+    "chapterId": "quant-geometry",
+    "topicId": "triangle-proportionality",
+    "objective": "Determine a side segment by comparing a triangle and a parallel cut",
+    "difficulty": "medium",
+    "text": "In triangle PQR, S lies on PQ and T on PR, with ST parallel to QR. PS:SQ=4:3 and TR=9 cm. What is PT?",
+    "options": [
+      "21 cm",
+      "12 cm",
+      "15 cm",
+      "6.75 cm"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 21 cm is the full PR.\n\nB. Correct. Parallelism gives PS/SQ=PT/TR. Hence PT=9×4/3=12 cm.\n\nC. Incorrect. 15 does not satisfy PT:TR=4:3.\n\nD. Incorrect. 6.75 reverses the ratio.",
+    "optionRationales": [
+      "21 cm is the full PR.",
+      "Parallelism gives PS/SQ=PT/TR. Hence PT=9×4/3=12 cm.",
+      "15 does not satisfy PT:TR=4:3.",
+      "6.75 reverses the ratio."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-q05",
+    "chapterId": "quant-mensuration",
+    "topicId": "rectangular-surfaces",
+    "objective": "Calculate material needed to cover a rectangular base with a uniform border excluded",
+    "difficulty": "easy",
+    "text": "A rectangular board is 48 cm long and 32 cm wide. A 2 cm-wide border on each of its four edges is left unpainted. What area is painted?",
+    "options": [
+      "1408 cm²",
+      "1380 cm²",
+      "1232 cm²",
+      "1536 cm²"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 1408 uses 44×32 and ignores horizontal borders.\n\nB. Incorrect. 1380 uses 46×30 and removes the border only once per dimension.\n\nC. Correct. Subtract 4 cm from each dimension: 44×28=1232 cm².\n\nD. Incorrect. 1536 is the full board area.",
+    "optionRationales": [
+      "1408 uses 44×32 and ignores horizontal borders.",
+      "1380 uses 46×30 and removes the border only once per dimension.",
+      "Subtract 4 cm from each dimension: 44×28=1232 cm².",
+      "1536 is the full board area."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-q06",
+    "chapterId": "quant-trigonometry",
+    "topicId": "trigonometric-expressions",
+    "objective": "Compute triangular area using the included angle between two specified sides and the sine-area formula",
+    "difficulty": "easy",
+    "text": "A triangular glass pane has two sides of lengths 8 cm and 6 cm enclosing an angle of 30°. What is its area?",
+    "options": [
+      "24 cm²",
+      "6 cm²",
+      "48 cm²",
+      "12 cm²"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 24 cm² is half the product of the sides, but the sine of their included angle has been omitted.\n\nB. Incorrect. 6 cm² results from multiplying by sin 30° twice rather than once.\n\nC. Incorrect. 48 cm² is simply 8×6, omitting the required factor 1/2 and the sine of the included angle.\n\nD. Correct. The area from two sides and their included angle is 1/2×8×6×sin 30°=24×1/2=12 cm².",
+    "optionRationales": [
+      "24 cm² is half the product of the sides, but the sine of their included angle has been omitted.",
+      "6 cm² results from multiplying by sin 30° twice rather than once.",
+      "48 cm² is simply 8×6, omitting the required factor 1/2 and the sine of the included angle.",
+      "The area from two sides and their included angle is 1/2×8×6×sin 30°=24×1/2=12 cm²."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-q07",
+    "chapterId": "quant-arithmetic",
+    "topicId": "averages",
+    "objective": "Compute a combined mean from one known group mean and one individual value",
+    "difficulty": "easy",
+    "text": "The mean of seven observations is 18. An eighth observation of 34 is included. What is the new mean?",
+    "options": [
+      "20",
+      "22",
+      "18",
+      "26"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The total of seven is 126. Adding 34 gives 160, and 160/8=20.\n\nB. Incorrect. 22 would require a total of 176.\n\nC. Incorrect. 18 ignores the additional observation.\n\nD. Incorrect. 26 averages the group mean and new observation with equal weights.",
+    "optionRationales": [
+      "The total of seven is 126. Adding 34 gives 160, and 160/8=20.",
+      "22 would require a total of 176.",
+      "18 ignores the additional observation.",
+      "26 averages the group mean and new observation with equal weights."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-q21",
+    "chapterId": "quant-arithmetic",
+    "topicId": "pipes-cisterns",
+    "objective": "Compute time to fill a partly filled tank when inflow and outflow alternate nonuniformly",
+    "difficulty": "difficult",
+    "text": "A tank is initially one-quarter full. A pipe can fill the empty tank in 12 hours and a drain can empty a full tank in 18 hours. The pipe alone runs for 3 hours. Then both operate together for 3 hours, and the drain is closed. How much additional time must the pipe run to fill the tank?",
+    "options": [
+      "4 hours",
+      "6 hours",
+      "5 hours",
+      "7 hours"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 4 hours would add only one-third of the tank.\n\nB. Incorrect. 6 hours would add one-half, more than needed.\n\nC. Correct. Initial 1/4 plus 3/12 fills half. Joint net rate=1/12−1/18=1/36. Three hours adds 1/12, leaving 5/12 of the tank empty. At 1/12 per hour this takes 5 hours.\n\nD. Incorrect. 7 hours would overfill the tank.",
+    "optionRationales": [
+      "4 hours would add only one-third of the tank.",
+      "6 hours would add one-half, more than needed.",
+      "Initial 1/4 plus 3/12 fills half. Joint net rate=1/12−1/18=1/36. Three hours adds 1/12, leaving 5/12 of the tank empty. At 1/12 per hour this takes 5 hours.",
+      "7 hours would overfill the tank."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-q19",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Recover an annual rate from compound interest for two successive years",
+    "difficulty": "medium",
+    "text": "Interest earned in the second year on an investment with annual compounding is ₹1,320, compared with ₹1,200 in the first year. What is the annual rate?",
+    "options": [
+      "10%",
+      "8%",
+      "20%",
+      "12%"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Second-year interest is first-year interest multiplied by 1+r. Thus 1320/1200=1.10, giving 10%.\n\nB. Incorrect. 8% would give ₹1,296.\n\nC. Incorrect. 20% would give ₹1,440.\n\nD. Incorrect. 12% would give ₹1,344.",
+    "optionRationales": [
+      "Second-year interest is first-year interest multiplied by 1+r. Thus 1320/1200=1.10, giving 10%.",
+      "8% would give ₹1,296.",
+      "20% would give ₹1,440.",
+      "12% would give ₹1,344."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-q25",
+    "chapterId": "quant-mensuration",
+    "topicId": "prisms",
+    "objective": "Find dimensions of a rectangular tank from volume conservation and a change in two base dimensions",
+    "difficulty": "difficult",
+    "text": "A rectangular tank has a length of 20 cm and breadth of 15 cm. Its length is reduced by 5 cm, its breadth increased by 3 cm and its height increased by 4 cm. If its volume remains unchanged, what was its original height?",
+    "options": [
+      "24 cm",
+      "40 cm",
+      "36 cm",
+      "12 cm"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 24 cm yields 7200 originally, but 7560 after the change.\n\nB. Incorrect. 40 cm is the modified height.\n\nC. Correct. Original volume=300h; new volume=15×18×(h+4)=270h+1080. Thus 30h=1080 and h=36.\n\nD. Incorrect. 12 cm would follow if the breadth were unchanged.",
+    "optionRationales": [
+      "24 cm yields 7200 originally, but 7560 after the change.",
+      "40 cm is the modified height.",
+      "Original volume=300h; new volume=15×18×(h+4)=270h+1080. Thus 30h=1080 and h=36.",
+      "12 cm would follow if the breadth were unchanged."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-q04",
+    "chapterId": "quant-geometry",
+    "topicId": "triangle-centres",
+    "objective": "Recover the entire median from a segment between centroid and midpoint",
+    "difficulty": "easy",
+    "text": "In triangle ABC, D is the midpoint of BC and G is the centroid. GD is 4.5 cm. Find AD.",
+    "options": [
+      "6.75 cm",
+      "13.5 cm",
+      "9 cm",
+      "4.5 cm"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 6.75 cm incorrectly treats GD as two thirds of AD.\n\nB. Correct. The centroid divides a median 2:1 from the vertex. GD is one third of AD, so AD=13.5 cm.\n\nC. Incorrect. 9 cm is twice GD, the length AG.\n\nD. Incorrect. 4.5 cm is only the centroid-to-midpoint segment.",
+    "optionRationales": [
+      "6.75 cm incorrectly treats GD as two thirds of AD.",
+      "The centroid divides a median 2:1 from the vertex. GD is one third of AD, so AD=13.5 cm.",
+      "9 cm is twice GD, the length AG.",
+      "4.5 cm is only the centroid-to-midpoint segment."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-q13",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Find return cycling speed from outward and return journey times",
+    "difficulty": "medium",
+    "text": "A person cycles 18 km outward at 12 km/h. Returning along the same route takes 45 minutes longer. Find the return speed.",
+    "options": [
+      "10 km/h",
+      "9 km/h",
+      "8 km/h",
+      "6 km/h"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 10 km/h gives 1.8 h.\n\nB. Incorrect. 9 km/h gives 2 h, only 30 minutes longer.\n\nC. Correct. Outward time is 1.5 h. Return time is 2.25 h, so speed=18/2.25=8 km/h.\n\nD. Incorrect. 6 km/h gives 3 h.",
+    "optionRationales": [
+      "10 km/h gives 1.8 h.",
+      "9 km/h gives 2 h, only 30 minutes longer.",
+      "Outward time is 1.5 h. Return time is 2.25 h, so speed=18/2.25=8 km/h.",
+      "6 km/h gives 3 h."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-q08",
+    "chapterId": "quant-number-system",
+    "topicId": "remainders",
+    "objective": "Use a known remainder to determine the remainder after adding a larger integer",
+    "difficulty": "easy",
+    "text": "An integer leaves remainder 8 when divided by 11. What remainder does the integer plus 17 leave when divided by 11?",
+    "options": [
+      "6",
+      "3",
+      "8",
+      "0"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 6 is the remainder of 17 alone.\n\nB. Correct. 8+17=25, which leaves remainder 3 after subtracting 22.\n\nC. Incorrect. 8 ignores the addition.\n\nD. Incorrect. 25 is not divisible by 11.",
+    "optionRationales": [
+      "6 is the remainder of 17 alone.",
+      "8+17=25, which leaves remainder 3 after subtracting 22.",
+      "8 ignores the addition.",
+      "25 is not divisible by 11."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-q09",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Find a selling price yielding a monetary loss equal to a fraction of cost",
+    "difficulty": "easy",
+    "text": "An instrument costs ₹760. It is sold at a loss equal to one-eighth of its cost. Find its selling price.",
+    "options": [
+      "₹672",
+      "₹855",
+      "₹665",
+      "₹95"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 672 is not seven-eighths of 760.\n\nB. Incorrect. 855 adds the loss to cost.\n\nC. Correct. Loss=760/8=95; selling price=760−95=665.\n\nD. Incorrect. 95 is the loss, not the selling price.",
+    "optionRationales": [
+      "672 is not seven-eighths of 760.",
+      "855 adds the loss to cost.",
+      "Loss=760/8=95; selling price=760−95=665.",
+      "95 is the loss, not the selling price."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-q10",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "bar-diagrams",
+    "objective": "Use a stated chart scale to obtain the difference between two values",
+    "difficulty": "easy",
+    "text": "In a bar chart, each centimetre represents 45 books. The bars for libraries A and B are 3.2 cm and 5.8 cm respectively. By how many books does B exceed A?",
+    "options": [
+      "90",
+      "261",
+      "144",
+      "117"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 90 uses a difference of only 2 cm.\n\nB. Incorrect. 261 is B's total.\n\nC. Incorrect. 144 is A's total.\n\nD. Correct. The difference in bar lengths is 2.6 cm. At 45 books per cm this is 117 books.",
+    "optionRationales": [
+      "90 uses a difference of only 2 cm.",
+      "261 is B's total.",
+      "144 is A's total.",
+      "The difference in bar lengths is 2.6 cm. At 45 books per cm this is 117 books."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-q17",
+    "chapterId": "quant-number-system",
+    "topicId": "fractions",
+    "objective": "Recover a missing fraction from a reciprocal equation involving a subtraction",
+    "difficulty": "medium",
+    "text": "For a positive fraction x, 1/x−2=3/5. Find x.",
+    "options": [
+      "13/5",
+      "5/3",
+      "5/13",
+      "3/13"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 13/5 is the reciprocal of x.\n\nB. Incorrect. 5/3 inverts only the fractional term.\n\nC. Correct. 1/x=2+3/5=13/5, so x=5/13.\n\nD. Incorrect. 3/13 does not satisfy the equation.",
+    "optionRationales": [
+      "13/5 is the reciprocal of x.",
+      "5/3 inverts only the fractional term.",
+      "1/x=2+3/5=13/5, so x=5/13.",
+      "3/13 does not satisfy the equation."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-q03",
+    "chapterId": "quant-algebra",
+    "topicId": "monomials",
+    "objective": "Recover a coefficient by division of monomials",
+    "difficulty": "easy",
+    "text": "If 15x⁴y² divided by kx²y equals 5x²y for nonzero x and y, find k.",
+    "options": [
+      "3",
+      "75",
+      "10",
+      "5"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The coefficient is 15/k=5, hence k=3. The exponent subtraction also agrees.\n\nB. Incorrect. 75 multiplies the coefficients.\n\nC. Incorrect. 10 subtracts coefficients rather than dividing.\n\nD. Incorrect. 5 is the quotient coefficient.",
+    "optionRationales": [
+      "The coefficient is 15/k=5, hence k=3. The exponent subtraction also agrees.",
+      "75 multiplies the coefficients.",
+      "10 subtracts coefficients rather than dividing.",
+      "5 is the quotient coefficient."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-q15",
+    "chapterId": "quant-algebra",
+    "topicId": "algebraic-identities",
+    "objective": "Use a difference of cubes identity to compute a symmetric expression",
+    "difficulty": "medium",
+    "text": "If a−b=4 and ab=15, find a³−b³.",
+    "options": [
+      "244",
+      "64",
+      "184",
+      "124"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. a³−b³=(a−b)((a−b)²+3ab)=4(16+45)=244.\n\nB. Incorrect. 64 is only (a−b)³.\n\nC. Incorrect. 184 is obtained if part of the cross term is omitted.\n\nD. Incorrect. 124 uses a coefficient of one rather than three for ab.",
+    "optionRationales": [
+      "a³−b³=(a−b)((a−b)²+3ab)=4(16+45)=244.",
+      "64 is only (a−b)³.",
+      "184 is obtained if part of the cross term is omitted.",
+      "124 uses a coefficient of one rather than three for ab."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-q18",
+    "chapterId": "quant-trigonometry",
+    "topicId": "trigonometric-expressions",
+    "objective": "Recover a sine-cosine product from a squared difference",
+    "difficulty": "medium",
+    "text": "For an acute angle θ, (sin θ−cos θ)²=1/4. What is the value of sin θ cos θ?",
+    "options": [
+      "3/4",
+      "1/8",
+      "1/4",
+      "3/8"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 3/4 equals twice the required product.\n\nB. Incorrect. 1/8 wrongly assumes the squared difference is twice the product.\n\nC. Incorrect. 1/4 simply copies the stated value.\n\nD. Correct. Expand: sin²θ+cos²θ−2sinθcosθ=1/4. Since the squared terms total 1, 2sinθcosθ=3/4, giving 3/8.",
+    "optionRationales": [
+      "3/4 equals twice the required product.",
+      "1/8 wrongly assumes the squared difference is twice the product.",
+      "1/4 simply copies the stated value.",
+      "Expand: sin²θ+cos²θ−2sinθcosθ=1/4. Since the squared terms total 1, 2sinθcosθ=3/4, giving 3/8."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-q22",
+    "chapterId": "quant-geometry",
+    "topicId": "circle-chords",
+    "objective": "Combine intersecting-chords theorem with perpendicular distance of a chord from the centre",
+    "difficulty": "difficult",
+    "text": "Two chords of a circle intersect at P. One chord is a diameter with PA=3 cm and PB=12 cm. On the other chord, P is 4 cm from one endpoint. How far is the centre from the second chord?",
+    "options": [
+      "7.5 cm",
+      "√39 cm",
+      "6.5 cm",
+      "√14 cm"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 7.5 cm is the radius.\n\nB. Incorrect. √39 uses an incorrect half-chord length or radius.\n\nC. Incorrect. 6.5 cm is the half-chord length, not the perpendicular distance.\n\nD. Correct. Intersecting chords give 3×12=4×PD, so PD=9 and the chord is 13 cm. Its half-length is 6.5 and radius is 7.5. The perpendicular distance is √(7.5²−6.5²)=√14.",
+    "optionRationales": [
+      "7.5 cm is the radius.",
+      "√39 uses an incorrect half-chord length or radius.",
+      "6.5 cm is the half-chord length, not the perpendicular distance.",
+      "Intersecting chords give 3×12=4×PD, so PD=9 and the chord is 13 cm. Its half-length is 6.5 and radius is 7.5. The perpendicular distance is √(7.5²−6.5²)=√14."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-q01",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Reconstruct a ratio after equal additions to two quantities",
+    "difficulty": "easy",
+    "text": "Two trays originally contain sweets in the ratio 2:3. After 8 sweets are placed on each tray, the counts are in the ratio 3:4. How many sweets were originally on the larger tray?",
+    "options": [
+      "40",
+      "16",
+      "24",
+      "32"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 40 is the original total.\n\nB. Incorrect. 16 is the original smaller count.\n\nC. Correct. Let the original counts be 2x and 3x. Then 4(2x+8)=3(3x+8), so x=8 and 3x=24.\n\nD. Incorrect. 32 is the larger count after 8 are added.",
+    "optionRationales": [
+      "40 is the original total.",
+      "16 is the original smaller count.",
+      "Let the original counts be 2x and 3x. Then 4(2x+8)=3(3x+8), so x=8 and 3x=24.",
+      "32 is the larger count after 8 are added."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-q02",
+    "chapterId": "quant-number-system",
+    "topicId": "whole-number-computation",
+    "objective": "Evaluate an operation with a negative intermediate bracket",
+    "difficulty": "easy",
+    "text": "Evaluate 18 − [7 − (4 − 9)].",
+    "options": [
+      "16",
+      "14",
+      "−6",
+      "6"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 16 results from treating 4−9 as +5.\n\nB. Incorrect. 14 incorrectly treats the bracket as 4.\n\nC. Incorrect. −6 reverses the final subtraction.\n\nD. Correct. 4−9=−5, so the bracket is 7−(−5)=12. Then 18−12=6.",
+    "optionRationales": [
+      "16 results from treating 4−9 as +5.",
+      "14 incorrectly treats the bracket as 4.",
+      "−6 reverses the final subtraction.",
+      "4−9=−5, so the bracket is 7−(−5)=12. Then 18−12=6."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  }
+]
