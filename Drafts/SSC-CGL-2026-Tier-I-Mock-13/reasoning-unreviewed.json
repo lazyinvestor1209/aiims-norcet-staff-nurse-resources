@@ -136,23 +136,23 @@
       "id": "ssc:cgl-t1-m13-r05",
       "chapterId": "reasoning-logical",
       "topicId": "spatial-orientation",
-      "objective": "Infer compass bearing after a 135-degree counterclockwise turn from east",
-      "difficulty": "easy",
-      "text": "An arrow points east. It is rotated 135° anticlockwise. Which compass direction does it point now?",
+      "objective": "Resolve a two-step compass heading transformation from an intercardinal starting bearing",
+      "difficulty": "medium",
+      "text": "A vehicle initially faces north-east. It turns 90° clockwise and then 45° anticlockwise. Which direction does it face?",
       "options": [
+        "South",
+        "East",
         "North",
-        "Southwest",
-        "Southeast",
-        "Northwest"
+        "South-east"
       ],
-      "answer": 3,
+      "answer": 1,
       "optionRationales": [
-        "Incorrect: north is only 90° anticlockwise from east.",
-        "Incorrect: southwest is 225° anticlockwise from east.",
-        "Incorrect: southeast is 45° clockwise from east.",
-        "Correct: east rotated 90° anticlockwise points north; another 45° points northwest."
+        "Incorrect: Due south is 180°, not the final 90°.",
+        "Correct: North-east is 45° clockwise from north. Adding 90° gives 135° (south-east); subtracting 45° leaves 90°, due east.",
+        "Incorrect: Due north is 0°, not the final 90°.",
+        "Incorrect: South-east is the intermediate direction after the first rotation only."
       ],
-      "rationale": "A. Incorrect: north is only 90° anticlockwise from east.\n\nB. Incorrect: southwest is 225° anticlockwise from east.\n\nC. Incorrect: southeast is 45° clockwise from east.\n\nD. Correct: east rotated 90° anticlockwise points north; another 45° points northwest.",
+      "rationale": "North-east is 45° clockwise from north. Adding 90° gives 135° (south-east); subtracting 45° leaves 90°, due east.\n\nA. Incorrect: Due south is 180°, not the final 90°.\n\nB. Correct: North-east is 45° clockwise from north. Adding 90° gives 135° (south-east); subtracting 45° leaves 90°, due east.\n\nC. Incorrect: Due north is 0°, not the final 90°.\n\nD. Incorrect: South-east is the intermediate direction after the first rotation only.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -200,23 +200,23 @@
       "id": "ssc:cgl-t1-m13-r07",
       "chapterId": "reasoning-logical",
       "topicId": "number-classification",
-      "objective": "identify odd one from mathematical property in an original CGL 2026 mock-13 reasoning problem",
-      "difficulty": "medium",
-      "text": "Which number does not belong with the others: 121, 169, 196, 225?",
+      "objective": "Classify four natural numbers using perfect-cube representation rather than primality",
+      "difficulty": "easy",
+      "text": "Which number differs from the other three because it is not a perfect cube? 8, 27, 64, 81.",
       "options": [
-        "121",
-        "196",
-        "169",
-        "225"
+        "8",
+        "27",
+        "81",
+        "64"
       ],
-      "answer": 1,
+      "answer": 2,
       "optionRationales": [
-        "121 is an odd integer's square.",
-        "Correct: 196 is the only even integer's square.",
-        "169 is an odd integer's square.",
-        "225 is 15², an odd integer's square."
+        "Incorrect: 8 is the cube of 2.",
+        "Incorrect: 27 is the cube of 3.",
+        "Correct: 8=2³, 27=3³ and 64=4³ are perfect cubes, while 81=9² and is not a perfect cube.",
+        "Incorrect: 64 is the cube of 4."
       ],
-      "rationale": "Rule: 121=11²,169=13²,225=15² are squares of odd integers, while 196=14².\n\nA. 121 is an odd integer's square.\n\nB. Correct: 196 is the only even integer's square.\n\nC. 169 is an odd integer's square.\n\nD. 225 is 15², an odd integer's square.",
+      "rationale": "8=2³, 27=3³ and 64=4³ are perfect cubes, while 81=9² and is not a perfect cube.\n\nA. Incorrect: 8 is the cube of 2.\n\nB. Incorrect: 27 is the cube of 3.\n\nC. Correct: 8=2³, 27=3³ and 64=4³ are perfect cubes, while 81=9² and is not a perfect cube.\n\nD. Incorrect: 64 is the cube of 4.",
       "reviewed": false,
       "source": {
         "kind": "original",

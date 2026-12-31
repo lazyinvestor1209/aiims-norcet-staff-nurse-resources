@@ -230,24 +230,24 @@
     {
       "id": "ssc:cgl-t1-m13-g08",
       "chapterId": "ga-history",
-      "topicId": "modern-india",
-      "objective": "Apply history-social-reform in original CGL 2026 General Awareness mock 13 question 8",
+      "topicId": "harappan-civilisation",
+      "objective": "Identify the Indus Valley archaeological site associated with the Great Bath",
       "difficulty": "easy",
-      "text": "Who founded the Brahmo Sabha in 1828, later associated with the Brahmo Samaj?",
+      "text": "The Great Bath, a remarkable water structure of the Indus Valley Civilization, was discovered at which archaeological site?",
       "options": [
-        "Ishwar Chandra Vidyasagar",
-        "Swami Vivekananda",
-        "Raja Rammohan Roy",
-        "Dayananda Saraswati"
+        "Harappa",
+        "Mohenjo-daro",
+        "Lothal",
+        "Dholavira"
       ],
-      "answer": 2,
+      "answer": 1,
       "optionRationales": [
-        "Incorrect: Vidyasagar is especially associated with advocacy for Hindu widow remarriage, not founding Brahmo Sabha.",
-        "Incorrect: Vivekananda founded the Ramakrishna Mission in 1897.",
-        "Correct: Raja Rammohan Roy established the Brahmo Sabha in Calcutta in 1828.",
-        "Incorrect: Dayananda Saraswati founded the Arya Samaj in 1875."
+        "Incorrect: Harappa is a major Indus site but is not the Great Bath location.",
+        "Correct: The Great Bath is a famous archaeological structure at Mohenjo-daro in present-day Pakistan.",
+        "Incorrect: Lothal is famous for its dockyard-like structure and trade connections.",
+        "Incorrect: Dholavira is noted for sophisticated reservoirs and water management, not the Great Bath."
       ],
-      "rationale": "Raja Rammohan Roy established the Brahmo Sabha in Calcutta in 1828.\n\nA. Incorrect: Vidyasagar is especially associated with advocacy for Hindu widow remarriage, not founding Brahmo Sabha.\n\nB. Incorrect: Vivekananda founded the Ramakrishna Mission in 1897.\n\nC. Correct: Raja Rammohan Roy established the Brahmo Sabha in Calcutta in 1828.\n\nD. Incorrect: Dayananda Saraswati founded the Arya Samaj in 1875.",
+      "rationale": "The Great Bath is a famous archaeological structure at Mohenjo-daro in present-day Pakistan.\n\nA. Incorrect: Harappa is a major Indus site but is not the Great Bath location.\n\nB. Correct: The Great Bath is a famous archaeological structure at Mohenjo-daro in present-day Pakistan.\n\nC. Incorrect: Lothal is famous for its dockyard-like structure and trade connections.\n\nD. Incorrect: Dholavira is noted for sophisticated reservoirs and water management, not the Great Bath.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -359,23 +359,23 @@
       "id": "ssc:cgl-t1-m13-g12",
       "chapterId": "ga-science",
       "topicId": "chemistry-ph",
-      "objective": "Apply science-chemistry in original CGL 2026 General Awareness mock 13 question 12",
+      "objective": "Apply acidic-solution litmus indicator response to dilute hydrochloric acid",
       "difficulty": "easy",
-      "text": "A neutral aqueous solution at 25°C has a pH closest to which value?",
+      "text": "A strip of blue litmus paper is placed in dilute hydrochloric acid. What colour does it become?",
       "options": [
-        "2",
-        "10",
-        "7",
-        "14"
+        "It remains blue",
+        "It turns red",
+        "It turns green",
+        "It turns yellow"
       ],
-      "answer": 2,
+      "answer": 1,
       "optionRationales": [
-        "Incorrect: pH 2 indicates an acidic aqueous solution at 25°C.",
-        "Incorrect: pH 10 is basic, not neutral, at 25°C.",
-        "Correct: At 25°C pure water has equal hydrogen and hydroxide ion concentrations, giving neutral pH 7.",
-        "Incorrect: pH 14 is strongly basic under ordinary introductory conditions."
+        "Incorrect: Blue litmus remains blue in neutral or basic conditions, not dilute HCl.",
+        "Correct: Acids such as dilute HCl turn blue litmus red; red litmus remains red.",
+        "Incorrect: Standard litmus is not a green-colour endpoint for acid.",
+        "Incorrect: Yellow is not the standard litmus acid response."
       ],
-      "rationale": "At 25°C pure water has equal hydrogen and hydroxide ion concentrations, giving neutral pH 7.\n\nA. Incorrect: pH 2 indicates an acidic aqueous solution at 25°C.\n\nB. Incorrect: pH 10 is basic, not neutral, at 25°C.\n\nC. Correct: At 25°C pure water has equal hydrogen and hydroxide ion concentrations, giving neutral pH 7.\n\nD. Incorrect: pH 14 is strongly basic under ordinary introductory conditions.",
+      "rationale": "Acids such as dilute HCl turn blue litmus red; red litmus remains red.\n\nA. Incorrect: Blue litmus remains blue in neutral or basic conditions, not dilute HCl.\n\nB. Correct: Acids such as dilute HCl turn blue litmus red; red litmus remains red.\n\nC. Incorrect: Standard litmus is not a green-colour endpoint for acid.\n\nD. Incorrect: Yellow is not the standard litmus acid response.",
       "reviewed": false,
       "source": {
         "kind": "original",

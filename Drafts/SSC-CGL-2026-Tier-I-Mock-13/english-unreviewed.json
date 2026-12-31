@@ -103,23 +103,23 @@
       "id": "ssc:cgl-t1-m13-e04",
       "chapterId": "english-vocabulary",
       "topicId": "antonyms",
-      "objective": "Apply antonym to original SSC mock 13 English item 4",
+      "objective": "Select the opposite of transient in an original disruption context",
       "difficulty": "easy",
-      "text": "Choose the antonym of scarce.",
+      "text": "Choose the antonym of 'transient' as used in 'transient disruption'.",
       "options": [
-        "Rare",
-        "Limited",
-        "Abundant",
-        "Insufficient"
+        "Permanent",
+        "Brief",
+        "Fleeting",
+        "Temporary"
       ],
-      "answer": 2,
+      "answer": 0,
       "optionRationales": [
-        "Incorrect: Rare means uncommon, which is close to scarce.",
-        "Incorrect: Limited means restricted in amount, not plentiful.",
-        "Correct: Scarce means in short supply; abundant means plentiful.",
-        "Incorrect: Insufficient means not enough, not the opposite of scarce."
+        "Correct: Transient describes something short-lived; permanent means lasting or enduring.",
+        "Incorrect: Brief is close in meaning to transient.",
+        "Incorrect: Fleeting also means short-lived.",
+        "Incorrect: Temporary is a synonym rather than an antonym."
       ],
-      "rationale": "Scarce means in short supply; abundant means plentiful.\n\nA. Incorrect: Rare means uncommon, which is close to scarce.\n\nB. Incorrect: Limited means restricted in amount, not plentiful.\n\nC. Correct: Scarce means in short supply; abundant means plentiful.\n\nD. Incorrect: Insufficient means not enough, not the opposite of scarce.",
+      "rationale": "Transient describes something short-lived; permanent means lasting or enduring.\n\nA. Correct: Transient describes something short-lived; permanent means lasting or enduring.\n\nB. Incorrect: Brief is close in meaning to transient.\n\nC. Incorrect: Fleeting also means short-lived.\n\nD. Incorrect: Temporary is a synonym rather than an antonym.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -135,23 +135,23 @@
       "id": "ssc:cgl-t1-m13-e05",
       "chapterId": "english-vocabulary",
       "topicId": "spelling",
-      "objective": "Apply spelling to original SSC mock 13 English item 5",
+      "objective": "Recognise the spelling of entrepreneur from a contextual definition",
       "difficulty": "easy",
-      "text": "Select the correctly spelled word.",
+      "text": "Which option correctly spells the word meaning a person who starts and runs a business, taking financial risk?",
       "options": [
-        "Accomodation",
-        "Acommodation",
-        "Accommadation",
-        "Accommodation"
+        "Entreprenuer",
+        "Entrepreneur",
+        "Entreprenur",
+        "Entreprenueur"
       ],
-      "answer": 3,
+      "answer": 1,
       "optionRationales": [
-        "Incorrect: Accomodation omits one m.",
-        "Incorrect: Acommodation omits one c.",
-        "Incorrect: Accommadation uses 'a' where the correctly spelled word has 'o'.",
-        "Correct: Accommodation has double c and double m."
+        "Incorrect: The 'e' and 'u' in the final portion are wrongly ordered.",
+        "Correct: The correct English spelling is entrepreneur (e-n-t-r-e-p-r-e-n-e-u-r).",
+        "Incorrect: An 'e' is missing from the final '-neur' portion.",
+        "Incorrect: Adds an extra 'u' before the last syllable."
       ],
-      "rationale": "Accommodation has double c and double m.\n\nA. Incorrect: Accomodation omits one m.\n\nB. Incorrect: Acommodation omits one c.\n\nC. Incorrect: Accommadation uses 'a' where the correctly spelled word has 'o'.\n\nD. Correct: Accommodation has double c and double m.",
+      "rationale": "The correct English spelling is entrepreneur (e-n-t-r-e-p-r-e-n-e-u-r).\n\nA. Incorrect: The 'e' and 'u' in the final portion are wrongly ordered.\n\nB. Correct: The correct English spelling is entrepreneur (e-n-t-r-e-p-r-e-n-e-u-r).\n\nC. Incorrect: An 'e' is missing from the final '-neur' portion.\n\nD. Incorrect: Adds an extra 'u' before the last syllable.",
       "reviewed": false,
       "source": {
         "kind": "original",
