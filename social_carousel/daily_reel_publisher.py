@@ -441,7 +441,11 @@ def publish_daily(root):
             from nursing_voice import voice_required,narration_client
             narrated=voice_required()
             if narrated:
-                voice_client=narration_client(meta,state,trigger)
+                def authorize_voice():
+                    if require_trigger(initial=False)!=trigger or paused():
+                        raise RuntimeError("Daily Reel authorization changed before voice reservation.")
+                    check_checkout(root)
+                voice_client=narration_client(meta,state,trigger,authorize=authorize_voice)
                 questions,caption,hashes,metadata=prepare_reel(root,folder,state.data,bank,trigger.day,trigger.hour,voice_client=voice_client)
                 if not metadata.get("narration",{}).get("meta_ai_generated"):
                     raise RuntimeError("Required narrated Reel evidence missing; no publication.")
