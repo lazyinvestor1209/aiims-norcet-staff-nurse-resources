@@ -809,7 +809,8 @@
       "nominal_ist": "18:00",
       "nominal_slot": false,
       "owner_comment_id": 8257749370,
-      "permalink_verified": false,
+      "permalink": "https://www.instagram.com/reel/DhnhqNQBsQB/",
+      "permalink_verified": true,
       "question_generation": {
         "origin": "verified-bank",
         "reason": "Gemini HTTP 503"
