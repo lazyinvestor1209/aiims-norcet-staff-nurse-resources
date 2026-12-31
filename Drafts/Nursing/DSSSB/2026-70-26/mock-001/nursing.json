@@ -1010,10 +1010,10 @@
         "optionRationales": [
           "Raw report counts must account for the number of components issued.",
           "12÷3000×1000=4, and 15÷5000×1000=3.",
-          "Reporting count alone is not a direct measure of underlying safety.",
+          "A submitted fewer raw reports but has a higher standardized report rate; neither establishes the true level of safety.",
           "Report rates can reflect recognition and reporting practices as well as underlying events; further investigation is needed."
         ],
-        "rationale": "A. Incorrect: Raw report counts must account for the number of components issued.\n\nB. Incorrect: 12÷3000×1000=4, and 15÷5000×1000=3.\n\nC. Incorrect: Reporting count alone is not a direct measure of underlying safety.\n\nD. Correct: Report rates can reflect recognition and reporting practices as well as underlying events; further investigation is needed."
+        "rationale": "A. Incorrect: Raw report counts must account for the number of components issued.\n\nB. Incorrect: 12÷3000×1000=4, and 15÷5000×1000=3.\n\nC. Incorrect: A submitted fewer raw reports but has a higher standardized report rate; neither establishes the true level of safety.\n\nD. Correct: Report rates can reflect recognition and reporting practices as well as underlying events; further investigation is needed."
       },
       "hi": {
         "text": "दो अस्पतालों की खून चढ़ाने वाली सेवाओं ने सुरक्षा घटनाओं की रिपोर्ट भेजी। A ने जारी 3,000 ब्लड कंपोनेंट पर 12 रिपोर्ट और B ने 5,000 पर 15 भेजीं। सुरक्षा जाँच में सही समझ क्या है?",
@@ -1026,10 +1026,10 @@
         "optionRationales": [
           "कुल रिपोर्ट की तुलना में जारी कंपोनेंट की संख्या जरूरी है।",
           "12÷3000×1000=4 और 15÷5000×1000=3।",
-          "केवल रिपोर्ट संख्या असली सुरक्षा का सीधा माप नहीं है।",
+          "A की कुल रिपोर्ट कम हैं लेकिन निर्धारित प्रति 1,000 दर ज्यादा है; दोनों से असली सुरक्षा का स्तर साबित नहीं होता।",
           "रिपोर्ट दर घटनाओं के साथ पहचानने और रिपोर्ट करने के तरीके भी बता सकती है; आगे जाँच जरूरी है।"
         ],
-        "rationale": "A. गलत। कुल रिपोर्ट की तुलना में जारी कंपोनेंट की संख्या जरूरी है।\n\nB. गलत। 12÷3000×1000=4 और 15÷5000×1000=3।\n\nC. गलत। केवल रिपोर्ट संख्या असली सुरक्षा का सीधा माप नहीं है।\n\nD. सही। रिपोर्ट दर घटनाओं के साथ पहचानने और रिपोर्ट करने के तरीके भी बता सकती है; आगे जाँच जरूरी है।"
+        "rationale": "A. गलत। कुल रिपोर्ट की तुलना में जारी कंपोनेंट की संख्या जरूरी है।\n\nB. गलत। 12÷3000×1000=4 और 15÷5000×1000=3।\n\nC. गलत। A की कुल रिपोर्ट कम हैं लेकिन निर्धारित प्रति 1,000 दर ज्यादा है; दोनों से असली सुरक्षा का स्तर साबित नहीं होता।\n\nD. सही। रिपोर्ट दर घटनाओं के साथ पहचानने और रिपोर्ट करने के तरीके भी बता सकती है; आगे जाँच जरूरी है।"
       }
     },
     "source": {
@@ -1096,7 +1096,7 @@
   {
     "id": "dsssb:70-26:m001:n022",
     "section": "nursing",
-    "topic": "pneumonia-selective-follow-up-imaging",
+    "topic": "pneumonia-recovery-fatigue-counselling",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -1104,42 +1104,42 @@
     "answer": 2,
     "locales": {
       "en": {
-        "text": "Two adults are preparing for discharge after inpatient pneumonia. Both are clinically stable: one is 26, has never smoked and recovered fully; the other is 64, smokes and has unexplained weight loss. Under NICE NG250, which discharge planning distinction is appropriate?",
+        "text": "A patient recovering from community-acquired pneumonia reports that the fever and cough have steadily settled. At an otherwise reassuring three-month review, they still feel tired and ask whether fatigue alone proves the infection has returned. What should the nurse explain?",
         "options": [
-          "Arrange identical routine chest X-rays for everyone",
-          "No follow-up imaging should ever be considered after pneumonia",
-          "Discuss follow-up chest radiography around six weeks for the higher-risk second patient; routine imaging is not advised for every recovered patient",
-          "Wait six weeks before reporting any new severe symptoms"
+          "All symptoms should resolve immediately when antibiotics finish",
+          "Fatigue at three months proves antibiotic resistance",
+          "Fatigue can persist after other symptoms settle; assess its trend and any new symptoms rather than assuming relapse",
+          "Every patient will follow exactly the same recovery timeline"
         ],
         "optionRationales": [
-          "The recommendation does not support a universal routine imaging rule.",
-          "Risk factors or persistent symptoms can justify considering follow-up imaging.",
-          "The older smoker with unexplained weight loss has risk factors warranting shared clinical consideration; the fully recovered low-risk adult does not automatically need a routine film.",
-          "Acute deterioration requires prompt review; planned follow-up does not replace acute care."
+          "Different symptoms improve at different rates.",
+          "Fatigue alone does not establish relapse or resistance.",
+          "NICE recognizes residual fatigue in some adults at around three months; review persistent or worsening symptoms in their clinical context.",
+          "Recovery time varies with severity and individual circumstances."
         ],
-        "rationale": "A. Incorrect: The recommendation does not support a universal routine imaging rule.\n\nB. Incorrect: Risk factors or persistent symptoms can justify considering follow-up imaging.\n\nC. Correct: The older smoker with unexplained weight loss has risk factors warranting shared clinical consideration; the fully recovered low-risk adult does not automatically need a routine film.\n\nD. Incorrect: Acute deterioration requires prompt review; planned follow-up does not replace acute care."
+        "rationale": "A. Incorrect: Different symptoms improve at different rates.\n\nB. Incorrect: Fatigue alone does not establish relapse or resistance.\n\nC. Correct: NICE recognizes residual fatigue in some adults at around three months; review persistent or worsening symptoms in their clinical context.\n\nD. Incorrect: Recovery time varies with severity and individual circumstances."
       },
       "hi": {
-        "text": "भर्ती में निमोनिया का इलाज होने के बाद दो वयस्क छुट्टी की तैयारी में हैं। दोनों अभी स्थिर हैं: एक 26 साल का है, कभी धूम्रपान नहीं किया और पूरी तरह ठीक है; दूसरा 64 साल का है, धूम्रपान करता है और बिना वजह वजन घटा है। NICE NG250 के अनुसार छुट्टी की योजना में सही फर्क क्या है?",
+        "text": "समुदाय में हुए निमोनिया से उबर रहे मरीज का बुखार और खाँसी धीरे-धीरे ठीक हो गए। तीन महीने की बाकी जाँच ठीक है लेकिन थकान है। मरीज पूछता है क्या सिर्फ थकान से संक्रमण वापस आना साबित है। नर्स क्या बताए?",
         "options": [
-          "हर मरीज का एक जैसा नियमित छाती का एक्स-रे तय करें",
-          "निमोनिया के बाद कभी भी फिर एक्स-रे न सोचें",
-          "ज्यादा खतरे वाले दूसरे मरीज के लिए करीब छह हफ्ते पर फिर छाती के एक्स-रे की बात करें; हर ठीक मरीज में नियमित एक्स-रे की सलाह नहीं",
-          "नए गंभीर लक्षण छह हफ्ते तक न बताएँ"
+          "एंटीबायोटिक खत्म होते ही सभी लक्षण मिट जाते हैं",
+          "तीन महीने की थकान दवा का असर न होने का सबूत है",
+          "दूसरे लक्षण ठीक होने के बाद थकान रह सकती है; संक्रमण वापस मानने की जगह बदलाव और नए लक्षण जाँचें",
+          "हर मरीज के ठीक होने का समय बिल्कुल एक जैसा होगा"
         ],
         "optionRationales": [
-          "निर्देश हर मरीज में नियमित एक्स-रे का नियम नहीं देते।",
-          "खतरे की वजह या जारी लक्षण होने पर फिर एक्स-रे पर विचार हो सकता है।",
-          "बुजुर्ग धूम्रपान करने वाले का बिना वजह वजन घटा है, इसलिए साझा क्लिनिकल फैसला उचित है; पूरी तरह ठीक कम खतरे वाले को अपने आप नियमित फिल्म जरूरी नहीं।",
-          "अचानक हालत बिगड़े तो तुरंत जाँच जरूरी है; तय फॉलो-अप आपात देखभाल का विकल्प नहीं है।"
+          "अलग-अलग लक्षण अलग समय पर ठीक होते हैं।",
+          "सिर्फ थकान संक्रमण वापस आने या दवा का असर न होने को साबित नहीं करती।",
+          "NICE के अनुसार कुछ वयस्कों में करीब तीन महीने तक थकान रह सकती है; जारी या बढ़ते लक्षण मरीज की स्थिति से जोड़कर जाँचें।",
+          "ठीक होने का समय बीमारी की गंभीरता और मरीज की स्थिति पर निर्भर है।"
         ],
-        "rationale": "A. गलत। निर्देश हर मरीज में नियमित एक्स-रे का नियम नहीं देते।\n\nB. गलत। खतरे की वजह या जारी लक्षण होने पर फिर एक्स-रे पर विचार हो सकता है।\n\nC. सही। बुजुर्ग धूम्रपान करने वाले का बिना वजह वजन घटा है, इसलिए साझा क्लिनिकल फैसला उचित है; पूरी तरह ठीक कम खतरे वाले को अपने आप नियमित फिल्म जरूरी नहीं।\n\nD. गलत। अचानक हालत बिगड़े तो तुरंत जाँच जरूरी है; तय फॉलो-अप आपात देखभाल का विकल्प नहीं है।"
+        "rationale": "A. गलत। अलग-अलग लक्षण अलग समय पर ठीक होते हैं।\n\nB. गलत। सिर्फ थकान संक्रमण वापस आने या दवा का असर न होने को साबित नहीं करती।\n\nC. सही। NICE के अनुसार कुछ वयस्कों में करीब तीन महीने तक थकान रह सकती है; जारी या बढ़ते लक्षण मरीज की स्थिति से जोड़कर जाँचें।\n\nD. गलत। ठीक होने का समय बीमारी की गंभीरता और मरीज की स्थिति पर निर्भर है।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.nice.org.uk/guidance/ng250/resources/pneumonia-diagnosis-and-management-pdf-66144010347205#page=39",
-      "locator": "NG250 1.12.1–1.12.3 selective follow-up chest radiography",
+      "url": "https://www.nice.org.uk/guidance/ng250/resources/pneumonia-diagnosis-and-management-pdf-66144010347205#page=36",
+      "locator": "NG250 1.10.1 expected adult pneumonia recovery",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -1252,7 +1252,7 @@
   {
     "id": "dsssb:70-26:m001:n025",
     "section": "nursing",
-    "topic": "rheumatoid-arthritis-remission-review",
+    "topic": "osteoarthritis-nonsurgical-imaging-followup",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -1260,42 +1260,42 @@
     "answer": 1,
     "locales": {
       "en": {
-        "text": "A patient with rheumatoid arthritis has maintained the agreed treatment target and has no current swollen joints. They ask whether the annual comprehensive review is now unnecessary. Which nursing explanation is appropriate?",
+        "text": "An adult with established knee osteoarthritis is making good progress in a nonsurgical exercise programme. There are no new atypical symptoms. The patient asks for a routine radiograph after each month of exercise to see whether it is working. What is the appropriate explanation under NICE guidance?",
         "options": [
-          "Review is unnecessary unless joint swelling returns",
-          "The review remains useful for function, treatment monitoring, comorbidities and complications even when disease activity is controlled",
-          "Only a pain score is needed once a year",
-          "Normal joints establish that osteoporosis and cardiovascular disease cannot occur"
+          "Monthly radiographs are required to judge every exercise programme",
+          "Routine imaging is not needed to guide nonsurgical follow-up; monitor symptoms and function and investigate if clinically indicated",
+          "Improving function is irrelevant unless an X-ray improves",
+          "Stop exercising until a new X-ray is obtained"
         ],
         "optionRationales": [
-          "Clinical control does not remove the need to review wider aspects of health.",
-          "Annual review addresses functional ability, disease status, other conditions and complications; ongoing medicine monitoring remains separate.",
-          "Pain alone misses several important review domains.",
-          "Absence of joint swelling does not exclude these comorbidities."
+          "The recommendation does not support routine imaging to follow nonsurgical care.",
+          "Symptoms and functional progress guide management; imaging can be considered for specific indications rather than scheduled automatically.",
+          "A functional outcome is meaningful even without a new film.",
+          "No automatic radiograph is required before continuing the evaluated programme."
         ],
-        "rationale": "A. Incorrect: Clinical control does not remove the need to review wider aspects of health.\n\nB. Correct: Annual review addresses functional ability, disease status, other conditions and complications; ongoing medicine monitoring remains separate.\n\nC. Incorrect: Pain alone misses several important review domains.\n\nD. Incorrect: Absence of joint swelling does not exclude these comorbidities."
+        "rationale": "A. Incorrect: The recommendation does not support routine imaging to follow nonsurgical care.\n\nB. Correct: Symptoms and functional progress guide management; imaging can be considered for specific indications rather than scheduled automatically.\n\nC. Incorrect: A functional outcome is meaningful even without a new film.\n\nD. Incorrect: No automatic radiograph is required before continuing the evaluated programme."
       },
       "hi": {
-        "text": "रूमेटॉइड आर्थराइटिस वाले मरीज का तय इलाज लक्ष्य बना हुआ है और अभी जोड़ों में सूजन नहीं है। मरीज पूछता है अब साल की पूरी जाँच जरूरी नहीं है क्या? नर्स क्या समझाए?",
+        "text": "घुटने के पुराने ऑस्टियोआर्थराइटिस वाला वयस्क बिना ऑपरेशन वाली एक्सरसाइज योजना में अच्छा सुधर रहा है। कोई नया असामान्य लक्षण नहीं है। मरीज हर महीने एक्सरसाइज का असर जानने को नियमित एक्स-रे माँगता है। NICE के अनुसार क्या समझाएँ?",
         "options": [
-          "जोड़ फिर सूजें तभी जाँच जरूरी है",
-          "बीमारी नियंत्रण में होने पर भी काम करने की क्षमता, इलाज की निगरानी, साथ की बीमारियों और समस्याओं की जाँच उपयोगी है",
-          "साल में सिर्फ दर्द का स्कोर चाहिए",
-          "जोड़ ठीक होने से हड्डियाँ कमजोर और दिल की बीमारी नहीं हो सकती"
+          "हर एक्सरसाइज योजना की जाँच के लिए मासिक एक्स-रे जरूरी है",
+          "बिना ऑपरेशन वाले फॉलो-अप में नियमित एक्स-रे जरूरी नहीं; लक्षण और काम की क्षमता देखें, इलाज की जरूरत पर जाँच करें",
+          "एक्स-रे अच्छा न हो तो काम की क्षमता में सुधार का मतलब नहीं",
+          "नया एक्स-रे होने तक एक्सरसाइज रोकें"
         ],
         "optionRationales": [
-          "बीमारी नियंत्रण में होने से बाकी स्वास्थ्य की जाँच की जरूरत नहीं हटती।",
-          "सालाना जाँच में काम की क्षमता, बीमारी की स्थिति, साथ की बीमारियाँ और समस्याएँ देखी जाती हैं; दवा की नियमित निगरानी अलग चलती है।",
-          "सिर्फ दर्द से कई जरूरी पहलू छूट जाते हैं।",
-          "सूजन न होने से साथ की बीमारियाँ खारिज नहीं होतीं।"
+          "निर्देश बिना ऑपरेशन वाली देखभाल में हर बार इमेजिंग नहीं बताते।",
+          "लक्षण और काम में सुधार इलाज का रास्ता बताते हैं; जरूरत पड़ने पर खास जाँच पर विचार करें, अपने आप तय नहीं।",
+          "बिना नई फिल्म के भी काम की क्षमता का सुधार महत्वपूर्ण है।",
+          "जाँची हुई योजना जारी रखने से पहले हर बार एक्स-रे जरूरी नहीं है।"
         ],
-        "rationale": "A. गलत। बीमारी नियंत्रण में होने से बाकी स्वास्थ्य की जाँच की जरूरत नहीं हटती।\n\nB. सही। सालाना जाँच में काम की क्षमता, बीमारी की स्थिति, साथ की बीमारियाँ और समस्याएँ देखी जाती हैं; दवा की नियमित निगरानी अलग चलती है।\n\nC. गलत। सिर्फ दर्द से कई जरूरी पहलू छूट जाते हैं।\n\nD. गलत। सूजन न होने से साथ की बीमारियाँ खारिज नहीं होतीं।"
+        "rationale": "A. गलत। निर्देश बिना ऑपरेशन वाली देखभाल में हर बार इमेजिंग नहीं बताते।\n\nB. सही। लक्षण और काम में सुधार इलाज का रास्ता बताते हैं; जरूरत पड़ने पर खास जाँच पर विचार करें, अपने आप तय नहीं।\n\nC. गलत। बिना नई फिल्म के भी काम की क्षमता का सुधार महत्वपूर्ण है।\n\nD. गलत। जाँची हुई योजना जारी रखने से पहले हर बार एक्स-रे जरूरी नहीं है।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.nice.org.uk/guidance/qs33/resources/rheumatoid-arthritis-in-over-16s-pdf-2098604563909#page=19",
-      "locator": "QS33 annual comprehensive review; NG100 1.9.3",
+      "url": "https://www.nice.org.uk/guidance/ng226/resources/osteoarthritis-in-over-16s-diagnosis-and-management-pdf-66143839026373#page=15",
+      "locator": "NG226 1.5.4 routine imaging during nonsurgical follow-up",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -1328,20 +1328,20 @@
         "rationale": "A. Incorrect: Age can affect the interpretation, but testing may still help when appropriately selected.\n\nB. Incorrect: Raised D-dimer is nonspecific and does not establish a diagnosis by itself.\n\nC. Correct: NICE advises consideration of age-adjusted thresholds in people over 50; use the validated assay and diagnostic pathway rather than an isolated rule.\n\nD. Incorrect: Interpretation depends on probability and the diagnostic pathway."
       },
       "hi": {
-        "text": "72 साल के वयस्क में नस में थक्के की जाँच चल रही है। सेवा मान्य उम्र के अनुसार बदलने वाली D-dimer जाँच का तरीका इस्तेमाल करती है। छात्र कहता है लैब या तरीका देखे बिना रटी हुई पक्की सीमा से नतीजा समझेंगे। नर्स क्या समझाए?",
+        "text": "72 साल के वयस्क में नस में थक्के की जाँच चल रही है। अस्पताल उम्र के हिसाब से तय D-dimer की मान्य सीमा का इस्तेमाल करता है। छात्र कहता है लैब या तय प्रक्रिया देखे बिना रटी हुई पक्की सीमा से नतीजा समझेंगे। नर्स क्या समझाए?",
         "options": [
           "उम्र की वजह से D-dimer के सभी नतीजे बेकार हैं",
           "कोई भी पॉजिटिव D-dimer थक्का पक्का साबित करता है",
-          "मान्य स्थानीय उम्र के अनुसार सीमा और क्लिनिकल संभावना के रास्ते का पालन करें; बिना पुष्टि की सीमा न लें",
+          "मान्य स्थानीय उम्र के अनुसार सीमा और क्लिनिकल संभावना के आधार पर तय प्रक्रिया का पालन करें; बिना पुष्टि की सीमा न लें",
           "नेगेटिव नतीजा हर मरीज में थक्का खारिज करता है, संभावना कुछ भी हो"
         ],
         "optionRationales": [
           "उम्र नतीजे पर असर कर सकती है, लेकिन सही तरीके से चुनी जाँच मददगार हो सकती है।",
           "बढ़ा D-dimer कई वजहों से हो सकता है, अकेले निदान नहीं साबित करता।",
-          "NICE 50 से ज्यादा उम्र में उम्र के अनुसार सीमा पर विचार कहता है; मान्य लैब जाँच और निदान के रास्ते का इस्तेमाल करें।",
-          "नतीजा क्लिनिकल संभावना और निदान के रास्ते पर निर्भर है।"
+          "NICE 50 से ज्यादा उम्र में उम्र के अनुसार सीमा पर विचार कहता है; मान्य लैब जाँच और निदान की तय प्रक्रिया का इस्तेमाल करें।",
+          "नतीजा क्लिनिकल संभावना और निदान की तय प्रक्रिया पर निर्भर है।"
         ],
-        "rationale": "A. गलत। उम्र नतीजे पर असर कर सकती है, लेकिन सही तरीके से चुनी जाँच मददगार हो सकती है।\n\nB. गलत। बढ़ा D-dimer कई वजहों से हो सकता है, अकेले निदान नहीं साबित करता।\n\nC. सही। NICE 50 से ज्यादा उम्र में उम्र के अनुसार सीमा पर विचार कहता है; मान्य लैब जाँच और निदान के रास्ते का इस्तेमाल करें।\n\nD. गलत। नतीजा क्लिनिकल संभावना और निदान के रास्ते पर निर्भर है।"
+        "rationale": "A. गलत। उम्र नतीजे पर असर कर सकती है, लेकिन सही तरीके से चुनी जाँच मददगार हो सकती है।\n\nB. गलत। बढ़ा D-dimer कई वजहों से हो सकता है, अकेले निदान नहीं साबित करता।\n\nC. सही। NICE 50 से ज्यादा उम्र में उम्र के अनुसार सीमा पर विचार कहता है; मान्य लैब जाँच और निदान की तय प्रक्रिया का इस्तेमाल करें।\n\nD. गलत। नतीजा क्लिनिकल संभावना और निदान की तय प्रक्रिया पर निर्भर है।"
       }
     },
     "source": {
@@ -1356,7 +1356,7 @@
   {
     "id": "dsssb:70-26:m001:n027",
     "section": "nursing",
-    "topic": "diabetes-hba1c-invalid-monitoring-alternatives",
+    "topic": "cgm-glucose-variability-same-mean",
     "difficulty": "difficult",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -1364,42 +1364,250 @@
     "answer": 3,
     "locales": {
       "en": {
-        "text": "A person with type 2 diabetes has a condition that markedly alters red-cell turnover. The specialist confirms HbA1c is invalid for glucose monitoring in this individual. What should the nurse anticipate when discussing long-term glucose monitoring?",
+        "text": "Two valid continuous glucose monitoring reports show the same mean glucose of 145 mg/dL. Report A has a coefficient of variation (CV) of 28%, and B has 42%. Under the ADA 2027 table that gives a CV goal of 36% or below for most adults, which interpretation is accurate?",
         "options": [
-          "Continue relying exclusively on HbA1c",
-          "Use a random urine dipstick as the sole estimate of glucose control",
-          "Conclude that long-term monitoring cannot be performed",
-          "Work with the team to use a validated alternative such as quality-controlled plasma glucose profiles or fructosamine when appropriate"
+          "Equal mean glucose establishes identical day-to-day stability",
+          "A has higher relative variability than B",
+          "Both reports necessarily meet the usual CV goal",
+          "B shows greater relative variability and exceeds the stated goal despite the same mean"
         ],
         "optionRationales": [
-          "An invalid marker should not be the sole basis for monitoring.",
-          "A single urine test cannot provide a reliable trend in this setting.",
-          "Other validated approaches are available.",
-          "NICE lists alternatives for invalid HbA1c; the clinical team should select a suitable method according to the underlying condition."
+          "A mean can be identical while the distribution of glucose readings differs.",
+          "28% is lower, not higher, than 42%.",
+          "B's 42% exceeds the stated 36% goal.",
+          "CV reflects spread relative to the mean. B has greater variability; review the actual high and low patterns and individualized goals."
         ],
-        "rationale": "A. Incorrect: An invalid marker should not be the sole basis for monitoring.\n\nB. Incorrect: A single urine test cannot provide a reliable trend in this setting.\n\nC. Incorrect: Other validated approaches are available.\n\nD. Correct: NICE lists alternatives for invalid HbA1c; the clinical team should select a suitable method according to the underlying condition."
+        "rationale": "A. Incorrect: A mean can be identical while the distribution of glucose readings differs.\n\nB. Incorrect: 28% is lower, not higher, than 42%.\n\nC. Incorrect: B's 42% exceeds the stated 36% goal.\n\nD. Correct: CV reflects spread relative to the mean. B has greater variability; review the actual high and low patterns and individualized goals."
       },
       "hi": {
-        "text": "टाइप 2 मधुमेह वाले मरीज की बीमारी से लाल रक्त कोशिकाओं का बदलने का समय काफी बदल गया है। विशेषज्ञ पुष्टि करता है कि इस मरीज में शुगर की निगरानी के लिए HbA1c सही नहीं है। लंबे समय की शुगर निगरानी के बारे में नर्स क्या उम्मीद करे?",
+        "text": "दो सही लगातार शुगर मॉनिटरिंग रिपोर्ट में औसत ग्लूकोज 145 mg/dL है। रिपोर्ट A का coefficient of variation (CV) 28% और B का 42% है। ADA 2027 में ज्यादातर वयस्कों के लिए CV लक्ष्य 36% या कम है। सही समझ क्या है?",
         "options": [
-          "सिर्फ HbA1c पर भरोसा जारी रखें",
-          "सिर्फ किसी भी समय पेशाब की डिपस्टिक से शुगर का पूरा अनुमान लें",
-          "मान लें लंबे समय की निगरानी संभव नहीं है",
-          "टीम से सही विकल्प चुनें जैसे गुणवत्ता जाँचे गए प्लाज्मा ग्लूकोज प्रोफाइल या जरूरत के अनुसार फ्रक्टोसामीन"
+          "बराबर औसत से रोज की स्थिरता बिल्कुल बराबर साबित है",
+          "A में B से ज्यादा बदलाव है",
+          "दोनों रिपोर्ट सामान्य CV लक्ष्य पक्का पूरा करती हैं",
+          "बराबर औसत के बावजूद B में ज्यादा बदलाव है और बताई सीमा से ऊपर है"
         ],
         "optionRationales": [
-          "गलत माप को अकेला निगरानी का आधार नहीं बनाना चाहिए।",
-          "एक पेशाब जाँच से यहाँ शुगर का भरोसेमंद रुझान नहीं मिलता।",
-          "दूसरे मान्य तरीके मौजूद हैं।",
-          "NICE गलत HbA1c होने पर विकल्प देता है; मरीज की असली स्थिति के अनुसार टीम सही तरीका चुने।"
+          "औसत बराबर हो सकता है लेकिन शुगर की रीडिंग का फैलाव अलग हो सकता है।",
+          "28%, 42% से कम है, ज्यादा नहीं।",
+          "B का 42% बताए 36% लक्ष्य से ऊपर है।",
+          "CV औसत के मुकाबले रीडिंग का फैलाव बताता है। B में ज्यादा बदलाव है; ऊँचे-नीचे पैटर्न और मरीज का लक्ष्य जाँचें।"
         ],
-        "rationale": "A. गलत। गलत माप को अकेला निगरानी का आधार नहीं बनाना चाहिए।\n\nB. गलत। एक पेशाब जाँच से यहाँ शुगर का भरोसेमंद रुझान नहीं मिलता।\n\nC. गलत। दूसरे मान्य तरीके मौजूद हैं।\n\nD. सही। NICE गलत HbA1c होने पर विकल्प देता है; मरीज की असली स्थिति के अनुसार टीम सही तरीका चुने।"
+        "rationale": "A. गलत। औसत बराबर हो सकता है लेकिन शुगर की रीडिंग का फैलाव अलग हो सकता है।\n\nB. गलत। 28%, 42% से कम है, ज्यादा नहीं।\n\nC. गलत। B का 42% बताए 36% लक्ष्य से ऊपर है।\n\nD. सही। CV औसत के मुकाबले रीडिंग का फैलाव बताता है। B में ज्यादा बदलाव है; ऊँचे-नीचे पैटर्न और मरीज का लक्ष्य जाँचें।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.nice.org.uk/guidance/ng28/resources/type-2-diabetes-inadults-management-1837338615493#page=12",
-      "locator": "NG28 1.5.3–1.5.4 abnormal erythrocyte turnover and alternative monitoring",
+      "url": "https://diabetesjournals.org/care/article-pdf/50/Supplement_1/S144/903302/dc27s006.pdf#page=6",
+      "locator": "ADA Standards 2027 Table 6.2 CGM coefficient of variation",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n028",
+    "section": "nursing",
+    "topic": "leg-ulcer-colonization-without-infection",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "A previously obtained swab from a stable chronic leg ulcer reports bacterial growth. The wound team finds no spreading redness, warmth, increased pain or systemic infection signs. What should the nurse explain when a patient asks for antibiotic treatment simply to make the ulcer heal?",
+        "options": [
+          "Any bacterial growth proves invasive infection",
+          "Most leg ulcers may be colonized; without clinical infection antibiotics do not promote healing, and management should address wound and underlying factors",
+          "A positive swab means compression and other indicated care must stop permanently",
+          "The swab proves the ulcer has already healed"
+        ],
+        "optionRationales": [
+          "Surface bacterial growth alone does not establish clinical infection.",
+          "Colonization can occur without infection, and antibiotics are not an ulcer-healing treatment absent clinical infection; follow the clinical plan and reassess new signs.",
+          "A swab result alone does not determine every other aspect of wound care.",
+          "Growth does not establish healing."
+        ],
+        "rationale": "A. Incorrect: Surface bacterial growth alone does not establish clinical infection.\n\nB. Correct: Colonization can occur without infection, and antibiotics are not an ulcer-healing treatment absent clinical infection; follow the clinical plan and reassess new signs.\n\nC. Incorrect: A swab result alone does not determine every other aspect of wound care.\n\nD. Incorrect: Growth does not establish healing."
+      },
+      "hi": {
+        "text": "पुराने स्थिर पैर के घाव से पहले लिया सैंपल बैक्टीरिया दिखाता है। घाव की टीम को फैलती लालिमा, गर्माहट, बढ़ा दर्द या शरीर में संक्रमण के लक्षण नहीं मिले। मरीज सिर्फ घाव भरने के लिए एंटीबायोटिक माँगता है। नर्स क्या समझाए?",
+        "options": [
+          "कोई भी बैक्टीरिया मिलना पक्का अंदरूनी संक्रमण है",
+          "ज्यादातर पैर के घाव पर बैक्टीरिया रह सकते हैं; क्लिनिकल संक्रमण बिना एंटीबायोटिक घाव भरने में मदद नहीं करता, घाव और उसकी असली वजह का इलाज करें",
+          "पॉजिटिव सैंपल से दबाव वाली पट्टी और बाकी जरूरी देखभाल हमेशा रोकनी चाहिए",
+          "सैंपल से घाव पहले ही भरना साबित है"
+        ],
+        "optionRationales": [
+          "सतह पर बैक्टीरिया मिलने से इलाज की जरूरत वाला संक्रमण अकेले साबित नहीं होता।",
+          "बैक्टीरिया संक्रमण बिना भी रह सकते हैं; क्लिनिकल संक्रमण नहीं होने पर एंटीबायोटिक घाव भरने की दवा नहीं है। इलाज योजना और नए लक्षण की जाँच जरूरी है।",
+          "एक सैंपल से घाव की बाकी देखभाल का हर फैसला नहीं होता।",
+          "बैक्टीरिया से घाव भरना साबित नहीं होता."
+        ],
+        "rationale": "A. गलत। सतह पर बैक्टीरिया मिलने से इलाज की जरूरत वाला संक्रमण अकेले साबित नहीं होता।\n\nB. सही। बैक्टीरिया संक्रमण बिना भी रह सकते हैं; क्लिनिकल संक्रमण नहीं होने पर एंटीबायोटिक घाव भरने की दवा नहीं है। इलाज योजना और नए लक्षण की जाँच जरूरी है।\n\nC. गलत। एक सैंपल से घाव की बाकी देखभाल का हर फैसला नहीं होता।\n\nD. गलत। बैक्टीरिया से घाव भरना साबित नहीं होता."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng152/resources/visual-summary-pdf-7079583997#page=1",
+      "locator": "NG152 colonization versus clinical infection",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n029",
+    "section": "nursing",
+    "topic": "heart-failure-review-temporary-fluid-restriction",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "A patient with heart failure had a temporary fluid restriction during an admission for dilutional hyponatremia. Months later the condition is stable and the patient continues the old limit without a documented review. What is appropriate nursing follow-up?",
+        "options": [
+          "Tell the patient all fluid restrictions are lifelong",
+          "Tell the patient to immediately stop following all fluid advice",
+          "Set a much stricter limit independently",
+          "Ask the clinical team to review current need and clarify individualized fluid guidance"
+        ],
+        "optionRationales": [
+          "Fluid restrictions depend on clinical circumstances; not everyone requires an indefinite limit.",
+          "Changing an existing prescribed restriction without review can be unsafe.",
+          "Independent arbitrary restriction is inappropriate.",
+          "NICE says to review the need for salt or fluid restriction; current individualized advice should be clarified."
+        ],
+        "rationale": "A. Incorrect: Fluid restrictions depend on clinical circumstances; not everyone requires an indefinite limit.\n\nB. Incorrect: Changing an existing prescribed restriction without review can be unsafe.\n\nC. Incorrect: Independent arbitrary restriction is inappropriate.\n\nD. Correct: NICE says to review the need for salt or fluid restriction; current individualized advice should be clarified."
+      },
+      "hi": {
+        "text": "हार्ट फेलियर वाले मरीज का खून पतला होने से सोडियम कम होने पर भर्ती में कुछ समय तरल सीमित किया गया था। महीनों बाद स्थिति स्थिर है और बिना दर्ज नई जाँच के मरीज पुरानी सीमा मान रहा है। नर्स की आगे की सही कार्रवाई क्या है?",
+        "options": [
+          "कहें हर तरल सीमा जीवनभर के लिए है",
+          "कहें तुरंत तरल की सारी सलाह छोड़ दें",
+          "अपने आप ज्यादा सख्त सीमा तय करें",
+          "क्लिनिकल टीम से वर्तमान जरूरत की फिर जाँच और मरीज के हिसाब से साफ निर्देश करवाएँ"
+        ],
+        "optionRationales": [
+          "तरल सीमा इलाज की स्थिति पर निर्भर है; सबके लिए हमेशा जरूरी नहीं।",
+          "नई जाँच बिना पुरानी तय सीमा बदलना असुरक्षित हो सकता है।",
+          "अपने आप मनमानी सीमा रखना ठीक नहीं है।",
+          "NICE नमक या तरल की सीमा की जरूरत फिर जाँचने को कहता है; वर्तमान व्यक्तिगत सलाह स्पष्ट करें।"
+        ],
+        "rationale": "A. गलत। तरल सीमा इलाज की स्थिति पर निर्भर है; सबके लिए हमेशा जरूरी नहीं।\n\nB. गलत। नई जाँच बिना पुरानी तय सीमा बदलना असुरक्षित हो सकता है।\n\nC. गलत। अपने आप मनमानी सीमा रखना ठीक नहीं है।\n\nD. सही। NICE नमक या तरल की सीमा की जरूरत फिर जाँचने को कहता है; वर्तमान व्यक्तिगत सलाह स्पष्ट करें।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng106/resources/chronic-heart-failure-in-adults-diagnosis-and-management-pdf-66141541311685#page=30",
+      "locator": "NG106 1.9.10 individualized salt/fluid advice",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n030",
+    "section": "nursing",
+    "topic": "pressure-ulcer-nutrition-adequacy",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "A dietitian assesses an adult with an established pressure ulcer and confirms that nutritional intake is adequate, with no deficiency. Which recommendation fits NICE guidance?",
+        "options": [
+          "Maintain an adequate balanced diet; do not automatically add nutritional supplements solely to treat the ulcer",
+          "Every pressure ulcer requires high-dose nutrient supplements regardless of assessment",
+          "Stop normal meals until the ulcer heals",
+          "Use supplements in place of pressure redistribution"
+        ],
+        "optionRationales": [
+          "NICE recommends nutritional assessment and supplements for deficiency, not routine supplementation to treat a pressure ulcer when intake is adequate.",
+          "Supplementation is not universally indicated.",
+          "Adequate nutrition supports healing and should not be stopped.",
+          "Nutrition does not replace appropriate pressure redistribution and wound care."
+        ],
+        "rationale": "A. Correct: NICE recommends nutritional assessment and supplements for deficiency, not routine supplementation to treat a pressure ulcer when intake is adequate.\n\nB. Incorrect: Supplementation is not universally indicated.\n\nC. Incorrect: Adequate nutrition supports healing and should not be stopped.\n\nD. Incorrect: Nutrition does not replace appropriate pressure redistribution and wound care."
+      },
+      "hi": {
+        "text": "डाइटिशियन दबाव के घाव वाले वयस्क की जाँच में पाता है कि पोषण पर्याप्त है और कोई कमी नहीं। NICE के अनुसार कौन-सी सलाह सही है?",
+        "options": [
+          "पर्याप्त संतुलित खाना बनाए रखें; सिर्फ घाव के इलाज के लिए अपने आप पोषण सप्लीमेंट न जोड़ें",
+          "हर दबाव के घाव में जाँच की परवाह बिना ज्यादा मात्रा के सप्लीमेंट चाहिए",
+          "घाव ठीक होने तक सामान्य खाना बंद करें",
+          "दबाव घटाने के उपाय की जगह सप्लीमेंट दें"
+        ],
+        "optionRationales": [
+          "NICE पोषण जाँच और कमी होने पर सप्लीमेंट की सलाह देता है, पर्याप्त पोषण में घाव के इलाज के लिए हर बार नहीं।",
+          "सप्लीमेंट हर मरीज में जरूरी नहीं है।",
+          "पर्याप्त पोषण से घाव भरने में मदद मिलती है; खाना बंद नहीं करना चाहिए।",
+          "पोषण सही दबाव घटाने और घाव की देखभाल का विकल्प नहीं है।"
+        ],
+        "rationale": "A. सही। NICE पोषण जाँच और कमी होने पर सप्लीमेंट की सलाह देता है, पर्याप्त पोषण में घाव के इलाज के लिए हर बार नहीं।\n\nB. गलत। सप्लीमेंट हर मरीज में जरूरी नहीं है।\n\nC. गलत। पर्याप्त पोषण से घाव भरने में मदद मिलती है; खाना बंद नहीं करना चाहिए।\n\nD. गलत। पोषण सही दबाव घटाने और घाव की देखभाल का विकल्प नहीं है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/cg179/evidence/full-guideline-management-pdf-547610510#page=128",
+      "locator": "CG179 management adult nutritional assessment and supplementation",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n031",
+    "section": "nursing",
+    "topic": "cellulitis-marking-limitations",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "A patient receiving treatment for leg cellulitis has chronic lymphoedema. The affected area is poorly defined, so a clear skin boundary cannot be marked reliably. How should nurses monitor progression?",
+        "options": [
+          "Draw an invented precise line regardless of skin findings",
+          "Use the lack of a marked line to conclude there is no infection",
+          "Document the limitation and use serial clinical findings and systemic symptoms with the clinical team's review plan",
+          "Wait for a clearly red line before reporting new deterioration"
+        ],
+        "optionRationales": [
+          "An invented boundary is misleading and cannot measure progression accurately.",
+          "A poorly visible border does not rule out infection.",
+          "NICE recognizes ill-defined areas may make marking difficult; use actual clinical findings and prompt review for deterioration.",
+          "Worsening general condition must be reported even without a visible boundary."
+        ],
+        "rationale": "A. Incorrect: An invented boundary is misleading and cannot measure progression accurately.\n\nB. Incorrect: A poorly visible border does not rule out infection.\n\nC. Correct: NICE recognizes ill-defined areas may make marking difficult; use actual clinical findings and prompt review for deterioration.\n\nD. Incorrect: Worsening general condition must be reported even without a visible boundary."
+      },
+      "hi": {
+        "text": "पैर के सेल्युलाइटिस का इलाज चल रहे मरीज को पुराना लिम्फोएडेमा है। प्रभावित जगह की सीमा साफ नहीं दिखती इसलिए त्वचा पर सही लाइन नहीं बनाई जा सकती। नर्सें स्थिति का बदलाव कैसे देखें?",
+        "options": [
+          "त्वचा की असली स्थिति की परवाह बिना अंदाज की पक्की लाइन बनाएँ",
+          "लाइन न होने से संक्रमण नहीं है मानें",
+          "सीमा साफ न होने की बात दर्ज करें और बार-बार असली क्लिनिकल संकेत व पूरे शरीर के लक्षण टीम की जाँच योजना के साथ देखें",
+          "नई हालत बिगड़ने की सूचना साफ लाल लाइन दिखने तक रोकें"
+        ],
+        "optionRationales": [
+          "अंदाज की बनाई लाइन गलत तुलना दे सकती है।",
+          "सीमा साफ न दिखने से संक्रमण खारिज नहीं होता।",
+          "NICE मानता है कि अस्पष्ट जगह की लाइन बनाना कठिन हो सकता है; असली क्लिनिकल संकेत और बिगड़ने पर जल्दी जाँच जरूरी है।",
+          "सामान्य स्थिति बिगड़े तो सीमा न दिखने पर भी सूचना दें।"
+        ],
+        "rationale": "A. गलत। अंदाज की बनाई लाइन गलत तुलना दे सकती है।\n\nB. गलत। सीमा साफ न दिखने से संक्रमण खारिज नहीं होता।\n\nC. सही। NICE मानता है कि अस्पष्ट जगह की लाइन बनाना कठिन हो सकता है; असली क्लिनिकल संकेत और बिगड़ने पर जल्दी जाँच जरूरी है।\n\nD. गलत। सामान्य स्थिति बिगड़े तो सीमा न दिखने पर भी सूचना दें।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng141/resources/cellulitis-and-erysipelas-antimicrobial-prescribingpdf-66141774778309#page=23",
+      "locator": "NG141 rationale: marking extent may be difficult; assess response and safety net",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
