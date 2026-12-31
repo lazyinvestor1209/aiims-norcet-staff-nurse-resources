@@ -861,7 +861,7 @@ def verify_master_series(page, inventory):
         theme_picker.click()
         theme_menu.locator('[data-theme-option="sky"]').click()
         if len(records)<100:
-            expect(exam.locator(".series-upcoming")).to_contain_text("More Mains mocks in preparation")
+            expect(exam.locator(".series-upcoming")).to_contain_text("More NORCET Mains mock tests in preparation")
             expect(exam.locator(".series-upcoming a,.series-upcoming button")).to_have_count(0)
         assert exam.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
         expect(card).to_have_class(re.compile("exam-series-card"))
