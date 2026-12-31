@@ -4946,7 +4946,7 @@
   {
     "id": "dsssb:70-26:m001:n096",
     "section": "nursing",
-    "topic": "gram-negative-lps-outer-membrane",
+    "topic": "Microbiology — antimicrobial efflux",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -4954,42 +4954,42 @@
     "answer": 3,
     "locales": {
       "en": {
-        "text": "A microbiology diagram shows a thin peptidoglycan layer surrounded by an outer membrane containing lipopolysaccharide (LPS). Which bacterial envelope is being illustrated?",
+        "text": "A bacterium has an increased number of membrane transport proteins that actively export a particular antibiotic. How can this contribute to antibiotic resistance?",
         "options": [
-          "A typical Gram-positive bacterial wall lacking an outer membrane",
-          "A human erythrocyte membrane",
-          "A fungal chitin wall",
-          "A typical Gram-negative bacterial envelope"
+          "The antibiotic becomes more concentrated inside the cell",
+          "The antibiotic is converted into a bacterial nutrient",
+          "The bacterial chromosome stops replicating permanently",
+          "The antibiotic concentration inside the bacterium is reduced"
         ],
         "optionRationales": [
-          "Typical Gram-positive bacteria have thick peptidoglycan and lack this outer membrane.",
-          "Human erythrocytes have no peptidoglycan or bacterial LPS envelope.",
-          "Fungal cell walls differ chemically from bacterial peptidoglycan envelopes.",
-          "The outer LPS-containing membrane and thin peptidoglycan are typical Gram-negative features."
+          "Exporting the medicine reduces rather than raises its intracellular concentration.",
+          "Efflux pumps transport drugs; they do not turn them into nutrients.",
+          "Resistance does not depend on permanently stopping bacterial DNA replication.",
+          "Active export can keep the drug concentration inside the cell too low to act effectively."
         ],
-        "rationale": "A. Incorrect: Typical Gram-positive bacteria have thick peptidoglycan and lack this outer membrane.\n\nB. Incorrect: Human erythrocytes have no peptidoglycan or bacterial LPS envelope.\n\nC. Incorrect: Fungal cell walls differ chemically from bacterial peptidoglycan envelopes.\n\nD. Correct: The outer LPS-containing membrane and thin peptidoglycan are typical Gram-negative features."
+        "rationale": "A. Incorrect: Exporting the medicine reduces rather than raises its intracellular concentration.\n\nB. Incorrect: Efflux pumps transport drugs; they do not turn them into nutrients.\n\nC. Incorrect: Resistance does not depend on permanently stopping bacterial DNA replication.\n\nD. Correct: Active export can keep the drug concentration inside the cell too low to act effectively."
       },
       "hi": {
-        "text": "सूक्ष्मजीव रचना के चित्र में पतली पेप्टिडोग्लाइकैन परत के बाहर लिपोपॉलीसैकराइड (LPS) वाली झिल्ली दिख रही है। किस बैक्टीरिया का आवरण दिखाया है?",
+        "text": "एक बैक्टीरिया में झिल्ली के ऐसे परिवहन प्रोटीन बढ़ गए हैं जो किसी एंटीबायोटिक को कोशिका से बाहर निकालते हैं। यह एंटीबायोटिक प्रतिरोध में कैसे योगदान दे सकता है?",
         "options": [
-          "बाहरी झिल्ली रहित सामान्य ग्राम-पॉजिटिव बैक्टीरिया",
-          "मानव लाल रक्त कोशिका की झिल्ली",
-          "फफूँद की काइटिन दीवार",
-          "सामान्य ग्राम-नेगेटिव बैक्टीरिया का आवरण"
+          "कोशिका के भीतर एंटीबायोटिक की मात्रा बढ़ जाती है",
+          "एंटीबायोटिक बैक्टीरिया के पोषक पदार्थ में बदल जाती है",
+          "बैक्टीरिया के गुणसूत्र का दोहराव हमेशा के लिए रुक जाता है",
+          "बैक्टीरिया के भीतर एंटीबायोटिक की सांद्रता कम हो जाती है"
         ],
         "optionRationales": [
-          "सामान्य ग्राम-पॉजिटिव में मोटी पेप्टिडोग्लाइकैन होती है और यह बाहरी झिल्ली नहीं होती।",
-          "मानव लाल रक्त कोशिकाओं में पेप्टिडोग्लाइकैन या बैक्टीरिया का LPS आवरण नहीं होता।",
-          "फफूँद की दीवार की रासायनिक रचना बैक्टीरिया के पेप्टिडोग्लाइकैन आवरण से अलग है।",
-          "बाहर LPS वाली झिल्ली और पतली पेप्टिडोग्लाइकैन ग्राम-नेगेटिव की सामान्य खासियत हैं।"
+          "दवा को बाहर निकालने से भीतर उसकी सांद्रता कम होती है, बढ़ती नहीं।",
+          "एफ्लक्स पंप दवा का परिवहन करते हैं, उसे पोषक पदार्थ नहीं बनाते।",
+          "प्रतिरोध के लिए DNA का दोहराव हमेशा के लिए रोकना जरूरी नहीं।",
+          "दवा को सक्रिय रूप से बाहर निकालने से कोशिका के भीतर इतनी कम दवा बच सकती है कि उसका असर पर्याप्त न हो।"
         ],
-        "rationale": "A. गलत। सामान्य ग्राम-पॉजिटिव में मोटी पेप्टिडोग्लाइकैन होती है और यह बाहरी झिल्ली नहीं होती।\n\nB. गलत। मानव लाल रक्त कोशिकाओं में पेप्टिडोग्लाइकैन या बैक्टीरिया का LPS आवरण नहीं होता।\n\nC. गलत। फफूँद की दीवार की रासायनिक रचना बैक्टीरिया के पेप्टिडोग्लाइकैन आवरण से अलग है।\n\nD. सही। बाहर LPS वाली झिल्ली और पतली पेप्टिडोग्लाइकैन ग्राम-नेगेटिव की सामान्य खासियत हैं।"
+        "rationale": "A. गलत। दवा को बाहर निकालने से भीतर उसकी सांद्रता कम होती है, बढ़ती नहीं।\n\nB. गलत। एफ्लक्स पंप दवा का परिवहन करते हैं, उसे पोषक पदार्थ नहीं बनाते।\n\nC. गलत। प्रतिरोध के लिए DNA का दोहराव हमेशा के लिए रोकना जरूरी नहीं।\n\nD. सही। दवा को सक्रिय रूप से बाहर निकालने से कोशिका के भीतर इतनी कम दवा बच सकती है कि उसका असर पर्याप्त न हो।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://openstax.org/books/biology-2e/pages/22-2-structure-of-prokaryotes-bacteria-and-archaea",
-      "locator": "OpenStax Biology 2e 22.2 Gram-negative cell envelope",
+      "url": "https://openstax.org/books/microbiology/pages/14-5-drug-resistance",
+      "locator": "Prevention of Cellular Uptake or Efflux",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
