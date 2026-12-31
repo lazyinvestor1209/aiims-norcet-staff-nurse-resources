@@ -177,7 +177,8 @@
   }
   function mockSeries(){
    const host=n('section','','ssc-mock-series');host.dataset.sscSeries=route.series;
-   const tests=route.seriesMocks||[],first=tests[0],p=dataAPI.profiles.find(x=>x.id===route.series);
+   const calendar=root.SarkariPePracticeSchedule;
+   const tests=(route.seriesMocks||[]).filter(m=>calendar?calendar.state(route.series,m.id).phase!=='held':!E.isReservedSpecialMock?.(m.id)),first=tests[0],p=dataAPI.profiles.find(x=>x.id===route.series);
    const title=first?.seriesTitle||'SSC mock series';
    const top=sharedHeading(title,p.questions+' questions · '+p.minutes+' min · +'+p.mark+' correct'+(p.timedWindows?' · Session I: no penalty / Session II: −1 wrong':' / −'+p.penalty+' incorrect'),{kicker:(root.SarkariPeExams?.preparationLabel?.('ssc',route.series)||'SSC preparation')+' · Free mock tests',action:link('← All SSC test series',href('mocks'),'panel-text-link ssc-mock-back')});
    top.classList.add('exam-page-heading','ssc-mock-series-heading');
@@ -188,7 +189,7 @@
    if(rank){rank.querySelector('.exam-rank-copy')?.remove();context.append(rank)}
    const rules=n('details','','series-rules compact-series-rules');rules.append(n('summary','Exam rules & your progress'),n('p','Independent practice based on the cited exam pattern. Check the latest official SSC notice and tentative calendar. 48-hour windows; past mocks stay open.','muted'),personal);
    host.append(top,context);
-   const shared=root.SarkariPeExamInstructions,calendar=root.SarkariPePracticeSchedule;
+   const shared=root.SarkariPeExamInstructions;
    const partition=calendar?calendar.partition(tests,m=>[route.series,m.id]):{live:[],upcoming:[],past:tests.map(record=>({record}))};
    const buckets={};
    if(!calendar)host.append(n('p','Practice calendar unavailable. Refresh before starting a new test.','muted'));
@@ -319,8 +320,9 @@
    if(!ready)return host;
    const status=historyState(),done=publishedCompletedMocks(),grid=n('div','','progress-focus-chapters'),completed=new Set(attempts().filter(a=>a.completedAt!==null).map(a=>a.profileId+'|'+a.mockId));
    const calendar=root.SarkariPePracticeSchedule,cards=[];
-   function refreshCard({m,cta,lock}){const upcoming=!calendar||calendar.state(m.profileId,m.id).phase==='upcoming';cta.textContent=upcoming?'View release status →':'Open mock →';lock.hidden=Boolean(calendar);lock.textContent=calendar?'':'Release status unavailable';}
+   function refreshCard({m,cta,lock}){const upcoming=!calendar||!calendar.canStart(m.profileId,m.id);cta.textContent=upcoming?'View release status →':'Open mock →';lock.hidden=Boolean(calendar);lock.textContent=calendar?'':'Release status unavailable';}
    for(const m of row.catalog?.mocks||[]){
+    if(calendar?calendar.state(m.profileId,m.id).phase==='held':E.isReservedSpecialMock?.(m.id))continue;
     const a=link('',E.href('ssc','mocks',{series:m.profileId,mock:m.id}),'progress-chapter-card'),cta=n('span','','progress-focus-cta'),lock=n('small','','practice-window-lock');
     a.dataset.progressMock=m.id;
     a.append(n('strong',displayMockTitle(m.profileId,m.id)),n('small',done===null?'Completion unavailable':completed.has(m.profileId+'|'+m.id)?'Completed':'Not completed'));
