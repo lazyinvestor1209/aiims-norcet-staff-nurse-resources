@@ -46,16 +46,16 @@
         "in",
         "on",
         "for",
-        "at"
+        "beside"
       ],
       "answer": 0,
       "optionRationales": [
         "Correct: The standard collocation for a field of competence is 'proficient in'.",
         "Incorrect: 'On auditing' does not form the standard proficiency collocation used here.",
         "Incorrect: 'For auditing' expresses purpose rather than expertise in a subject.",
-        "Incorrect: 'Proficient at' is less idiomatic for the discipline than 'proficient in'."
+        "Incorrect: 'proficient beside auditing' does not express competence in the activity; 'beside' indicates spatial proximity."
       ],
-      "rationale": "The standard collocation for a field of competence is 'proficient in'.\n\nA. Correct: The standard collocation for a field of competence is 'proficient in'.\n\nB. Incorrect: 'On auditing' does not form the standard proficiency collocation used here.\n\nC. Incorrect: 'For auditing' expresses purpose rather than expertise in a subject.\n\nD. Incorrect: 'Proficient at' is less idiomatic for the discipline than 'proficient in'.",
+      "rationale": "The standard collocation for a field of competence is 'proficient in'.\n\nA. Correct: The standard collocation for a field of competence is 'proficient in'.\n\nB. Incorrect: 'On auditing' does not form the standard proficiency collocation used here.\n\nC. Incorrect: 'For auditing' expresses purpose rather than expertise in a subject.\n\nD. Incorrect: 'proficient beside auditing' does not express competence in the activity; 'beside' indicates spatial proximity.",
       "reviewed": false,
       "source": {
         "kind": "original",
