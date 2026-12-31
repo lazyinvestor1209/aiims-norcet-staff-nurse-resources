@@ -17,10 +17,10 @@
       "origin": "original-practice",
       "stem": "A patient has impacted earwax and describes an old discharge from an eardrum perforation. The tympanic membrane cannot be seen. Which plan should the nurse question?",
       "options": {
-        "A": "Ask about prior ear surgery",
-        "B": "Arrange routine electronic ear irrigation without further assessment",
-        "C": "Refer for trained ear-care assessment",
-        "D": "Document the previous perforation"
+        "A": "Ask specifically about previous tympanic membrane surgery",
+        "B": "Arrange routine ear irrigation without assessing the history",
+        "C": "Arrange assessment by a clinician trained in ear care",
+        "D": "Document the previous perforation in the clinical record"
       },
       "answer": "B",
       "rationales": {
@@ -81,10 +81,10 @@
       "origin": "original-practice",
       "stem": "An adult with a contaminated wound asks whether an antibiotic ointment alone will prevent tetanus. Which response is appropriate under CDC wound-management guidance?",
       "options": {
-        "A": "Antibiotic ointment replaces tetanus vaccination",
-        "B": "Antibiotics are not used specifically to prevent tetanus; assess the wound and immunization history for indicated prophylaxis",
-        "C": "Antibiotics guarantee that tetanus cannot develop after a wound",
-        "D": "Tetanus risk is relevant only when a wound becomes visibly infected"
+        "A": "Use topical antibiotics instead of assessing immunization history",
+        "B": "Assess wound and vaccination history; antibiotics do not prevent tetanus",
+        "C": "Use antibiotic prophylaxis as adequate protection against tetanus",
+        "D": "Assess tetanus risk only once visible wound infection develops"
       },
       "answer": "B",
       "rationales": {
@@ -273,10 +273,10 @@
       "origin": "original-practice",
       "stem": "An adult with a previously assessed migraine has no new warning signs. A trainee proposes using an opioid as the routine substitute whenever the patient's prescribed acute migraine medicine does not work. Which response accords with NICE CG150?",
       "options": {
-        "A": "Do not routinely offer opioids or ergots for acute migraine; ask the clinician to review appropriate migraine-specific treatment options",
-        "B": "Use an opioid for every migraine attack to prevent recurrence",
-        "C": "Choose the opioid before checking existing medicines and previous response",
-        "D": "Offer ergots as the automatic next treatment regardless of contraindications"
+        "A": "Do not offer opioids or ergots; review migraine-specific therapy",
+        "B": "Prescribe an opioid for each attack to prevent migraine recurrence",
+        "C": "Select an opioid before reviewing previous therapy and current medicines",
+        "D": "Select an ergot as the next treatment without checking contraindications"
       },
       "answer": "A",
       "rationales": {
@@ -561,10 +561,10 @@
       "origin": "original-practice",
       "stem": "Under NICE NG158, a non-pregnant adult has a DVT Wells score of 3. Ultrasound results cannot be available within four hours; no contraindication to anticoagulation has been identified. Which plan should the nurse anticipate?",
       "options": {
-        "A": "Use D-dimer alone as proof of DVT even if the ultrasound is not done",
-        "B": "D-dimer testing followed by routine scan in six weeks without interim review",
-        "C": "Wait for a positive scan before contacting the prescribing clinician",
-        "D": "D-dimer testing followed by interim therapeutic anticoagulation as prescribed and proximal leg-vein ultrasound result within 24 hours"
+        "A": "Treat the D-dimer result as definitive proof without imaging",
+        "B": "D-dimer test followed by routine imaging after six weeks",
+        "C": "Defer prescriber contact until a positive ultrasound result",
+        "D": "D-dimer, prescribed interim therapeutic anticoagulation, ultrasound result within 24 hours"
       },
       "answer": "D",
       "rationales": {
@@ -951,17 +951,17 @@
       "difficulty": "Difficult",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "Two adults are assessed for refeeding risk under NICE CG32. X: height 1.70 m, weight 51 kg, usual weight 58 kg three months ago, negligible intake for seven days. Y: height 1.70 m, weight 61 kg, usual weight 63 kg three months ago, little intake for four days. Both have normal electrolytes and no other risk criteria. Which interpretation follows the listed risk criteria?",
+      "stem": "Two adults are assessed for refeeding risk under NICE CG32. X: height 1.70 m, weight 51 kg, usual weight 58 kg three months ago, negligible intake for seven days. Y: height 1.70 m, weight 61 kg, usual weight 63 kg three months ago, little intake for four days. Both weight losses were unintentional. Both have normal electrolytes and no other risk criteria. Which interpretation follows the listed risk criteria?",
       "options": {
-        "A": "Only X meets high-risk criteria because BMI is below 18.5 and weight loss exceeds 10%, with intake also poor for over five days",
-        "B": "Both meet high-risk criteria because any decrease in weight is sufficient",
-        "C": "Neither meets criteria because both have BMI above 16 and normal baseline electrolytes",
-        "D": "Only Y meets criteria because higher current weight raises refeeding risk"
+        "A": "X only: two or more moderate-risk criteria are present",
+        "B": "Both: any unintentional reduction in weight satisfies the criteria",
+        "C": "Neither: both have BMI over 16 and normal baseline electrolytes",
+        "D": "Y only: greater present weight implies greater refeeding risk"
       },
       "answer": "A",
       "rationales": {
-        "A": "X: BMI 51/2.89≈17.6; weight loss 7/58≈12.1%; intake seven days. At least two moderate criteria qualify. Y has BMI≈21.1, weight loss≈3.2%, and four days poor intake, with no other criterion.",
-        "B": "A small change in weight by itself is not enough under the specified criteria.",
+        "A": "X: BMI 51/2.89≈17.6; unintentional weight loss 7/58≈12.1%; intake seven days. At least two moderate criteria qualify. Y has BMI≈21.1, unintentional weight loss≈3.2%, and four days poor intake, with no other criterion.",
+        "B": "A small unintentional weight loss alone is insufficient under the listed criteria.",
         "C": "There is an alternative route using two moderate criteria even when severe single criteria and electrolyte abnormalities are absent.",
         "D": "The stated measurements and durations do not support that conclusion."
       },
@@ -1017,10 +1017,10 @@
       "origin": "original-practice",
       "stem": "A patient with dementia started an antipsychotic for severe distress. Six weeks later the nurse documents no clear ongoing benefit and continuing drowsiness. Which plan is most appropriate?",
       "options": {
-        "A": "Continue unchanged for at least one year",
-        "B": "Request prescriber review to plan stopping the ineffective antipsychotic after discussion with the patient and carers as appropriate",
-        "C": "Increase dose automatically before reviewing benefit",
-        "D": "Stop non-drug comfort measures because medicine has been started"
+        "A": "Continue the medicine unchanged for a year before reassessment",
+        "B": "Discuss with patient/carers and request prescriber review to stop",
+        "C": "Increase the dose before formally reviewing ongoing benefit",
+        "D": "Stop non-drug comfort interventions because medicine has started"
       },
       "answer": "B",
       "rationales": {
@@ -1145,10 +1145,10 @@
       "origin": "original-practice",
       "stem": "During a community nutrition session, a participant worries that reducing table salt will necessarily cause iodine deficiency. Which explanation reflects WHO public-health nutrition guidance?",
       "options": {
-        "A": "Eat extra salt solely to increase iodine intake",
-        "B": "Replace iodized salt with more noniodized salt",
-        "C": "Salt reduction and iodine fortification are mutually exclusive programmes",
-        "D": "Use appropriately iodized salt while reducing overall salt intake; public-health programmes can adjust iodine fortification and monitor iodine status"
+        "A": "Increase daily salt intake specifically to maintain iodine nutrition",
+        "B": "Replace iodized salt with a greater quantity of noniodized salt",
+        "C": "Keep salt reduction and iodine fortification programmes separate",
+        "D": "Reduce salt intake while using iodized salt; monitor iodine status"
       },
       "answer": "D",
       "rationales": {
@@ -1273,10 +1273,10 @@
       "origin": "original-practice",
       "stem": "During admission for an elective caesarean, a woman says she wants information about postpartum contraception but has not selected a method. What is an appropriate nursing approach consistent with India's CEmONC curriculum?",
       "options": {
-        "A": "Wait until after anaesthesia regardless of her request",
-        "B": "Require a method selection before providing maternity care",
-        "C": "Offer counselling before surgery when she is comfortable, and support a voluntary informed decision",
-        "D": "Choose a method without asking about her preferences"
+        "A": "Wait until after anaesthesia before discussing contraceptive options",
+        "B": "Require a method choice before providing further maternity care",
+        "C": "Offer preoperative counselling and support voluntary informed choice",
+        "D": "Select the method on her behalf without asking her preferences"
       },
       "answer": "C",
       "rationales": {

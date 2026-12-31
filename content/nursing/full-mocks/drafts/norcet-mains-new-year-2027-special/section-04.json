@@ -17,10 +17,10 @@
       "origin": "original-practice",
       "stem": "A hospital laundry audit uses the CDC environmental infection-control recommendations. The recorded hot-water cycle A reaches 71°C with detergent for 25 minutes. Hot-water cycle B reaches 74°C with detergent but holds this temperature for only 19 minutes. Cycle C is a low-temperature process for compatible fabrics, with the appropriate laundry chemicals used and monitored at the specified concentration. Which audit conclusion is correct?",
       "options": {
-        "A": "Cycle A matches the stated hot-water criteria; B does not meet the stated hot-water time criterion; C may use a validated low-temperature process with suitable chemicals at correct concentrations",
-        "B": "A and B both meet the stated hot-water criteria because they exceed the temperature minimum; C can never be acceptable",
-        "C": "Only B meets the hot-water criteria because its temperature is higher than A",
-        "D": "All cycles should be accepted without checking detergent or chemical concentration"
+        "A": "A meets hot-water criteria; B misses duration; C may qualify with validated chemicals",
+        "B": "A and B meet hot-water criteria from temperature alone; C cannot qualify",
+        "C": "A fails hot-water criteria; B qualifies from its higher temperature; C fails",
+        "D": "A, B and C qualify without assessing detergent or chemical concentrations"
       },
       "answer": "A",
       "rationales": {
@@ -305,10 +305,10 @@
       "origin": "original-practice",
       "stem": "An adult with dorsally displaced distal radius fracture requires reduction in the emergency department. A trainee proposes using gas and air alone. Which principle follows NICE NG38?",
       "options": {
-        "A": "Gas and air alone is sufficient for every reduction",
-        "B": "Consider intravenous regional anaesthesia performed by a trained clinician rather than gas and air alone",
-        "C": "Reduce the fracture without appropriate pain relief",
-        "D": "Delay analgesia until after reduction"
+        "A": "Use gas and air alone as the standard reduction analgesia",
+        "B": "Consider IV regional anaesthesia by a trained clinician",
+        "C": "Perform reduction without assessing need for pain relief",
+        "D": "Defer assessment of analgesia until reduction is completed"
       },
       "answer": "B",
       "rationales": {
@@ -367,27 +367,27 @@
       "difficulty": "Difficult",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "A ward audits four levodopa doses using NICE QS164's 30-minute window around individual prescribed times: 06:00 given 06:29; 10:00 given 09:29; 14:00 given 14:30; 18:00 given 18:33. What percentage met the timing standard?",
+      "stem": "A medication timing audit uses the NICE QS164 levodopa window of ±30 minutes. Patient P: prescribed 23:50, given next day 00:19; prescribed 04:00, given 03:29; prescribed 08:00, given 08:30. Patient Q: prescribed 22:20, given 21:51; prescribed 02:00, given 02:31; prescribed 06:00, missed. For this training audit, count all six prescribed doses, including the missed dose, in the denominator. Which patient-level and pooled on-time proportions are correct?",
       "options": {
-        "A": "25%",
-        "B": "75%",
-        "C": "100%",
-        "D": "50%"
+        "A": "P 1/3; Q 1/3; pooled 33.3%",
+        "B": "P 2/3; Q 1/2; pooled 60%",
+        "C": "P 3/3; Q 2/3; pooled 83.3%",
+        "D": "P 2/3; Q 1/3; pooled 50%"
       },
       "answer": "D",
       "rationales": {
-        "A": "One qualifying dose would be 25%, but two qualify.",
-        "B": "Three doses would be 75%; the early dose and the last late dose both miss the window.",
-        "C": "Two doses fall outside the target, so not all four qualify.",
-        "D": "The first and third doses are 29 and 30 minutes from their prescribed times; the second is 31 minutes early and the fourth 33 minutes late. Two of four equals 50%."
+        "A": "P's 29-minute and 30-minute late doses both meet the time window.",
+        "B": "The missed dose must remain in the stated training denominator.",
+        "C": "A 31-minute deviation exceeds the allowed timing window; the missed dose cannot qualify.",
+        "D": "P: +29, −31, +30 minutes gives 2/3. Q: −29, +31, missed gives 1/3. Together 3/6=50%; this is a synthetic audit combining the time and missed-dose indicators, not a medication administration instruction."
       },
       "references": [
         {
-          "sourceId": "s4-132",
-          "url": "https://www.nice.org.uk/guidance/qs164/resources/parkinsons-disease-pdf-75545600441029#page=16",
-          "title": "NICE QS164 Parkinson disease",
-          "date": "2018",
-          "scope": "Quality statement 4 and proportion of timely doses",
+          "sourceId": "qs164-levodopa-audit",
+          "url": "https://www.nice.org.uk/guidance/qs164/resources/parkinsons-disease-pdf-75545600441029#page=17",
+          "title": "NICE QS164 Parkinson's disease",
+          "date": "2018, updated 2025",
+          "scope": "Quality statement 4 measures of missed and early/late doses; combined training denominator explicitly supplied",
           "checked": "2026-12-31"
         }
       ]
@@ -401,10 +401,10 @@
       "origin": "original-practice",
       "stem": "An adult with an eating disorder believes that laxatives prevent calorie absorption. What should the nurse explain nonjudgmentally?",
       "options": {
-        "A": "They reliably prevent calorie absorption",
-        "B": "They do not reduce calorie absorption; offer team-supported gradual cessation and review",
-        "C": "Use extra laxatives to compensate for eating",
-        "D": "Laxative misuse has no physical consequences"
+        "A": "Laxatives reliably prevent calorie absorption after a meal",
+        "B": "They do not reduce calorie absorption; offer supported gradual cessation",
+        "C": "Laxatives should be increased to compensate for additional food",
+        "D": "Laxative misuse does not have relevant physical consequences"
       },
       "answer": "B",
       "rationales": {
@@ -465,10 +465,10 @@
       "origin": "original-practice",
       "stem": "A block planned 50 immunization sessions and held 45. In the same period 360 infants received a vaccine against an estimated target of 400. Which statement correctly distinguishes the two indicators?",
       "options": {
-        "A": "Session completion is 90%, and vaccine coverage is 90%; the same value refers to different denominators",
-        "B": "Session completion is 90%, but vaccine coverage cannot be calculated",
-        "C": "Both percentages measure the number of doses wasted",
-        "D": "Coverage is 45/50 and session completion is 360/400"
+        "A": "Both 90%; denominators measure different service indicators",
+        "B": "Session completion 90%; vaccine coverage cannot be estimated",
+        "C": "Both 90%; these percentages measure wasted vaccine doses",
+        "D": "Coverage is 45/50; session completion is 360/400"
       },
       "answer": "A",
       "rationales": {
@@ -495,27 +495,27 @@
       "difficulty": "Difficult",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "An infection-control audit reports six observed central-line bloodstream infections and three predicted infections. The same unit reports 800 observed central-line days and 1000 predicted device days. Using CDC NHSN definitions, which interpretation is correct?",
+      "stem": "Two units in a hypothetical compatible NHSN reporting population have different predicted counts. A reports 6 observed / 3 predicted central-line bloodstream infections and 800 observed / 1000 predicted device days. B reports 4 / 8 infections and 1500 / 1000 device days. Which pooled standardized infection ratio (SIR) and standardized utilization ratio (SUR) are correct to two decimal places?",
       "options": {
-        "A": "SIR=0.5 and SUR=1.25; infections are below prediction and device use above",
-        "B": "SIR=2.0 and SUR=1.25; both indicators are above prediction",
-        "C": "SIR=0.8 and SUR=2.0; the two denominators represent the same event measure",
-        "D": "SIR=2.0 and SUR=0.8; observed infections are above prediction despite below-predicted device use"
+        "A": "SIR 1.25; SUR 1.15",
+        "B": "SIR 1.10; SUR 0.87",
+        "C": "SIR 1.15; SUR 0.91",
+        "D": "SIR 0.91; SUR 1.15"
       },
       "answer": "D",
       "rationales": {
-        "A": "Both ratios have been inverted.",
-        "B": "Device days were fewer than predicted, so SUR is below one.",
-        "C": "The two measurements have distinct numerators and denominators and cannot be exchanged.",
-        "D": "SIR=6/3=2 and SUR=800/1000=0.8. The measures describe different outcomes; the numerical differences alone do not establish statistical significance."
+        "A": "1.25 is the unweighted mean of unit SIRs, not the ratio using summed counts.",
+        "B": "Both ratios are inverted.",
+        "C": "The two ratios have been exchanged.",
+        "D": "SIR=(6+4)/(3+8)=10/11≈0.91. SUR=(800+1500)/(1000+1000)=1.15. Infections are numerically below and device use above prediction; these ratios alone do not establish statistical significance or causality."
       },
       "references": [
         {
-          "sourceId": "s4-136",
-          "url": "https://www.cdc.gov/nhsn/PDFs/pscManual/pscManual_current.pdf#page=64",
-          "title": "CDC NHSN Patient Safety Component Manual: bloodstream infections",
-          "date": "2026",
-          "scope": "Standardized infection and utilization ratios; original two-indicator interpretation",
+          "sourceId": "cdc-pooled-ratios",
+          "url": "https://www.cdc.gov/healthcare-associated-infections/php/data/progress-report-faqs.html",
+          "title": "CDC FAQs about HAI Progress Report",
+          "date": "2024 web edition",
+          "scope": "Definitions and aggregate sums of observed and predicted infection/device-day counts; original synthetic arithmetic",
           "checked": "2026-12-31"
         }
       ]
@@ -657,10 +657,10 @@
       "origin": "original-practice",
       "stem": "An adult with social care needs is preparing to leave inpatient care. The family receives contradictory instructions from different teams and does not know whom to contact. Which model aligns with NICE NG27?",
       "options": {
-        "A": "Uncoordinated contacts from different teams",
-        "B": "Ask the family to coordinate all services without support",
-        "C": "Identify a named discharge coordinator as a central contact, with cover during absence",
-        "D": "Delay communication until the patient has left"
+        "A": "Use separate contacts from each team without coordination",
+        "B": "Ask relatives to coordinate the services independently",
+        "C": "Name a discharge coordinator and arrange cover during absence",
+        "D": "Defer communication until after discharge is completed"
       },
       "answer": "C",
       "rationales": {
@@ -785,10 +785,10 @@
       "origin": "original-practice",
       "stem": "A patient undergoing assessment for possible colorectal cancer has FIT below the referral cut-off but a persistent unexplained abdominal mass. Which follow-up principle is appropriate under NICE NG12?",
       "options": {
-        "A": "Reject referral whenever FIT is below the cut-off",
-        "B": "Maintain safety netting and do not delay appropriate secondary-care referral if clinical concern is strong",
-        "C": "Repeat bowel screening at its ordinary interval and disregard the mass",
-        "D": "Give a reassurance letter without assessing persistent symptoms"
+        "A": "Decline referral solely because the FIT result is below the cut-off",
+        "B": "Safety-net; do not delay referral when clinical concern is strong",
+        "C": "Repeat ordinary screening later without considering the unexplained mass",
+        "D": "Provide reassurance without assessing the persistent abdominal finding"
       },
       "answer": "B",
       "rationales": {
@@ -1009,10 +1009,10 @@
       "origin": "original-practice",
       "stem": "An adult finishes prescribed antibiotics for cellulitis. Redness and pain are steadily improving, with no spreading redness, fever or other systemic signs, but the skin has not fully returned to normal. Which counselling aligns with NICE NG141?",
       "options": {
-        "A": "Residual colour alone proves antimicrobial resistance",
-        "B": "Repeat the antibiotic automatically without assessment",
-        "C": "Ignore any later deterioration",
-        "D": "Skin may take time to return to normal; seek review if symptoms deteriorate or fail to improve"
+        "A": "Residual colour proves antimicrobial resistance despite improving symptoms",
+        "B": "Arrange a further antibiotic course automatically without reassessment",
+        "C": "Expect improvement eventually and disregard any later deterioration",
+        "D": "Skin recovery takes time; seek review for deterioration or failure to improve"
       },
       "answer": "D",
       "rationales": {
@@ -1099,11 +1099,11 @@
     {
       "id": "norcet-mains-new-year-2027-special-q155",
       "chapter": "Community-Health-Nursing",
-      "topic": "Community maternal mortality ratio from component ratios",
+      "topic": "Hypothetical pooled maternal mortality ratio",
       "difficulty": "Difficult",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "In a hypothetical region 75% of live births occur in health institutions. The overall maternal mortality ratio is 180 per 100,000 live births and the institutional ratio is 120. Assuming the two categories cover all live births and complete reporting, with maternal deaths attributed to the corresponding birth category, what is the implied ratio among non-institutional births?",
+      "stem": "In a hypothetical region, group X accounts for 75% of all live births and group Y accounts for the rest. All maternal deaths and live births in the same reporting period have been completely recorded and assigned consistently to one of these mutually exclusive groups. The overall maternal mortality ratio is 180 per 100,000 live births and the group X ratio is 120 per 100,000 live births. What is the group Y ratio?",
       "options": {
         "A": "240 per 100,000 live births",
         "B": "180 per 100,000 live births",
@@ -1112,18 +1112,18 @@
       },
       "answer": "D",
       "rationales": {
-        "A": "Subtracting an unweighted institutional rate does not solve the weighted equation.",
+        "A": "Subtracting the group X ratio without weighting by the live-birth share does not solve the equation.",
         "B": "The overall ratio combines two populations with different rates.",
         "C": "90 is the residual weighted contribution and must be divided by the 0.25 birth share.",
-        "D": "A weighted average gives 180=0.75×120+0.25×X. Therefore X=(180−90)/0.25=360 per 100,000."
+        "D": "The denominator is live births in each group, and each maternal death belongs to exactly one group. Thus 180=0.75×120+0.25×Y and Y=(180−90)/0.25=360 per 100,000. This is a synthetic matched-group exercise, not a WHO facility-specific indicator."
       },
       "references": [
         {
-          "sourceId": "s4-155",
-          "url": "https://cdn.who.int/media/docs/default-source/documents/ddi/facilityanalysisguidance-integratedhealthsservices.pdf#page=109",
-          "title": "WHO Analysis and use of health facility data",
-          "date": "2019",
-          "scope": "Estimating community maternal mortality ratio; original numerical example",
+          "sourceId": "who-mmr-definition",
+          "url": "https://www.who.int/data/gho/indicator-metadata-registry/imr-details/26",
+          "title": "WHO Global Health Observatory: Maternal mortality ratio per 100,000 live births",
+          "date": "undated",
+          "scope": "Maternal mortality ratio definition for same-period deaths and live births; original synthetic weighted arithmetic",
           "checked": "2026-12-31"
         }
       ]
@@ -1265,10 +1265,10 @@
       "origin": "original-practice",
       "stem": "A patient with a documented C. difficile infection is transferred from hospital to a community-care service. Which information should be included in the agreed clinical handover under NICE NG199?",
       "options": {
-        "A": "Only the room number, omitting the infection diagnosis",
-        "B": "Only the patient's routine transport schedule",
-        "C": "Details of infection made publicly visible to unrelated people",
-        "D": "The C. difficile diagnosis and relevant clinical information, shared securely with the receiving care team"
+        "A": "Share the room number and transport details, omitting the diagnosis",
+        "B": "Share only logistical information with the receiving care service",
+        "C": "Display infection details publicly for staff outside the care team",
+        "D": "Share diagnosis and relevant clinical information securely with receiving team"
       },
       "answer": "D",
       "rationales": {

@@ -21,6 +21,7 @@
   "screenedOriginal": 160,
   "replacementPassPreliminary": [
     1,
+    4,
     5,
     8,
     14,
@@ -37,6 +38,7 @@
     62,
     75,
     82,
+    90,
     98,
     101,
     104,
@@ -81,7 +83,7 @@
       "Medium": 16,
       "Difficult": 8
     },
-    "status": "Actual questions must meet 40/40/20 standard; several genuine replacement questions pending."
+    "status": "Five retained items were made genuinely multi-step; full independent difficulty calibration pending. Counts only are not proof of quality."
   },
   "reviewRequirements": [
     "Recheck current main and all other relevant exact held content before admission; exclude old #1036 only after its exclusive nonrelease decision.",
@@ -122,16 +124,19 @@
   "heldNearestPairsScoreAtLeast020": 0,
   "withinPaperPairsScoreAtLeast025": [
     {
-      "a": "norcet-mains-014-q064",
-      "b": "norcet-mains-014-q079",
+      "a": "norcet-mains-new-year-2027-special-q064",
+      "b": "norcet-mains-new-year-2027-special-q079",
       "score": 0.25,
-      "decision": "Distinct mathematics: prevalence effect on PPV versus independent serial test accuracy; independent semantic review required"
+      "decision": "Distinct mathematics: prevalence impact vs serial-test combination; independent semantic review pending."
     }
   ],
   "reviewerAttention": [
     4,
     15,
     21,
+    23,
+    28,
+    29,
     34,
     48,
     52,
@@ -145,8 +150,11 @@
     83,
     90,
     99,
+    113,
     115,
     127,
+    132,
+    136,
     145,
     147,
     149,
@@ -196,14 +204,115 @@
     }
   ],
   "authorArithmeticRechecks": {
-    "4": "750mL ×154 mmol/L +250mL ×98 mmol/L =140 mmol",
+    "4": "X SIDa 148−104−3=41, SIG 8, Y SIDa 148−112−3=33, SIG 0",
+    "23": "5+4 eligible at 08:30; 2 at 09:30",
+    "28": "21/(240−30)=10%; (30−12+21−7)/240=13.3%",
     "64": "80/170=47.06%; 400/450=88.89%; sensitivity and specificity unchanged",
     "65": "DE=1+(20-1)*0.05=1.95, ceil(195/20)=10 clinics",
     "66": "SV 70/80 mL, both 5.6 L/min, EF 50%/66.67%",
     "70": "BMI 51/1.7²=17.65; weight loss 7/58=12.07%; Y BMI 21.11 and loss 2/63=3.17%",
     "79": "Series sensitivity 0.9*0.8=.72; specificity 1-(.1*.2)=.98",
+    "90": "(15×5+10×7)×2=290 L; 340−290=50 L",
+    "113": "166−154=12;165−152=13",
+    "132": "P +29,−31,+30 = 2/3; Q −29,+31,missed =1/3;3/6=50%",
+    "136": "(6+4)/(3+8)=.91;(800+1500)/(1000+1000)=1.15",
     "147": "A 20 and B 10 per1,000; IRR2; pooled10/800=12.5 per1,000",
     "149": "Pooled 18/300 vs 6/300; ARI .04; NNH25",
     "155": "(180-.75*120)/.25=360 per100,000"
+  },
+  "independentReviewCorrections": [
+    {
+      "number": 4,
+      "reviewedHead": "91fa449c169fa4d8e2ba1329f20ebe7a10a946ba",
+      "change": "Superseded by full q004 replacement due to canonical semantic overlap. Rejected EFWC alternative due to existing FEA-M01-024; accepted candidate distinct strong-ion-gap objective."
+    },
+    {
+      "number": 70,
+      "reviewedHead": "91fa449c169fa4d8e2ba1329f20ebe7a10a946ba",
+      "change": "Explicit unintentional weight losses in stem, correct option and rationale per NICE CG32."
+    },
+    {
+      "number": 155,
+      "reviewedHead": "91fa449c169fa4d8e2ba1329f20ebe7a10a946ba",
+      "change": "Replaced incorrect/ambiguous facility-specific citation and group labels with direct WHO standard MMR definition and explicit mutually exclusive, same-period synthetic matched groups. Key/math unchanged; no claim of official institutional statistic."
+    },
+    {
+      "number": 90,
+      "reviewedHead": "91fa449c169fa4d8e2ba1329f20ebe7a10a946ba",
+      "change": "Replaced apixaban late-imaging repeat; rejected second neck vessel angiography alternative because NEURO-M06-20261228-105 repeats that objective; final two-phase oxygen transfer gas planning with mechanical drive and doubled supply policy. Existing simple contingency/time reserve exercise identified and consciously distinguished; independent peer judgment required."
+    },
+    {
+      "number": 29,
+      "change": "Replaced nonclinical distractors with alternative trauma findings absent in stem; correct oesophageal-suspicion cue retained."
+    }
+  ],
+  "corpusCurrentBase": "cc30e846a5b4dd5e50cc63979ec44800b060c327",
+  "currentBaseDelta": {
+    "change": "Only Railway Mock 01 content added; no nursing source changed",
+    "railwayQuestions": 100,
+    "heldQuestions": 425,
+    "exact": 0,
+    "nearestAtLeast020": 0
+  },
+  "difficultyEnhancements": [
+    {
+      "number": 23,
+      "change": "Three competing deadlines and inventory withdrawals across two observation times"
+    },
+    {
+      "number": 28,
+      "change": "Different incidence/prevalence denominators; resolution of old/new cases"
+    },
+    {
+      "number": 113,
+      "change": "Paired children and full-day trend versus subinterval fall"
+    },
+    {
+      "number": 132,
+      "change": "Six prescribed doses, midnight rollover, exact window boundaries and missed-dose denominator"
+    },
+    {
+      "number": 136,
+      "change": "Compute both pooled ratios with different predicted denominators, not an unweighted mean"
+    }
+  ],
+  "optionParallelization": {
+    "reviewedNumbers": [
+      9,
+      16,
+      18,
+      21,
+      24,
+      34,
+      35,
+      38,
+      41,
+      43,
+      49,
+      58,
+      70,
+      72,
+      76,
+      80,
+      83,
+      91,
+      95,
+      97,
+      101,
+      110,
+      111,
+      121,
+      130,
+      133,
+      135,
+      141,
+      145,
+      152,
+      160
+    ],
+    "previousCorrectLongest": 113,
+    "correctLongestIncludingTies": 100,
+    "correctOverOneAndHalfEveryDistractor": 0,
+    "limitations": "No statistical assurance of blind option plausibility; independent review still required."
   }
 }

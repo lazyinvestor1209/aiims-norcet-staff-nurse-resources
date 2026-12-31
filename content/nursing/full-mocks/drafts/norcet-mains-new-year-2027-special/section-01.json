@@ -107,31 +107,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q004",
       "chapter": "Fluids-Electrolytes-and-Acid-Base",
-      "topic": "Chloride exposure and monitoring during intravenous treatment",
+      "topic": "Strong ion gap and unmeasured ions in an acid-base teaching case",
       "difficulty": "Difficult",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "An adult receiving continued IV therapy has two prescribed fluids over 24 hours: 750 mL containing 154 mmol/L chloride and 250 mL containing 98 mmol/L chloride. Under NICE CG174, what total chloride exposure and monitoring interpretation are correct for these fluids alone?",
+      "stem": "In an ICU acid-base teaching exercise, calculate apparent strong ion difference (SIDa) as the sum of measured strong cations minus chloride and lactate, and strong ion gap (SIG) = SIDa − effective SID (SIDe). All ionic charge concentrations are in mEq/L. Record X has cation sum 148, chloride 104, lactate 3 and SIDe 33; record Y has cation sum 148, chloride 112, lactate 3 and SIDe 33. Which result and interpretation follow from these data?",
       "options": {
-        "A": "140 mmol; routine chloride monitoring can be omitted because average concentration is below the threshold",
-        "B": "252 mmol; monitor chloride only if sodium is high",
-        "C": "140 mmol; monitor serum chloride daily because one administered fluid exceeds 120 mmol/L",
-        "D": "115.5 mmol; ignore the chloride in the second fluid"
+        "A": "X SIG 41; Y SIG 33; both values directly quantify lactate",
+        "B": "X SIG −8; Y SIG 0; X has a negative gap from excess chloride",
+        "C": "X SIG +8; Y SIG 0; X suggests additional unmeasured strong anions",
+        "D": "X SIG 44; Y SIG 36; lactate is excluded from the calculation"
       },
       "answer": "C",
       "rationales": {
-        "A": "The calculation gives 140 mmol, but a concentration above 120 mmol/L in an administered fluid triggers daily serum chloride monitoring.",
-        "B": "Adding concentrations without accounting for volume does not calculate the amount received; high serum sodium is not the stated trigger.",
-        "C": "0.75×154 + 0.25×98 = 140 mmol. The 154 mmol/L fluid meets the guideline concentration threshold for daily serum chloride review.",
-        "D": "This counts only 750 mL of the first solution; the second also contributes 24.5 mmol."
+        "A": "41 and 33 are the apparent SID values, not the gaps after subtracting SIDe. Lactate is already measured.",
+        "B": "The subtraction is reversed for X; a positive rather than negative gap is obtained from the supplied formula.",
+        "C": "X SIDa=148−104−3=41 and SIG=41−33=8. Y SIDa=148−112−3=33 and SIG=33−33=0. A positive SIG suggests net unmeasured strong anions in this model; it cannot identify their cause or alone determine treatment.",
+        "D": "The formula explicitly subtracts measured lactate, and subtracting SIDe is necessary to calculate SIG."
       },
       "references": [
         {
-          "sourceId": "s1-4",
-          "url": "https://www.nice.org.uk/guidance/cg174/resources/intravenous-fluid-therapy-in-adults-in-hospital-pdf-35109752233669#page=17",
-          "title": "NICE CG174 Intravenous fluid therapy in adults in hospital",
-          "date": "2013, updated 2017",
-          "scope": "Recommendation 1.2.5; synthetic arithmetic",
+          "sourceId": "icu-physicochemical-sig-study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC270679/",
+          "title": "Conventional or physicochemical approach in intensive care unit patients with metabolic acidosis",
+          "date": "2003",
+          "scope": "Methods: measured apparent strong ion difference, effective strong ion difference and positive strong ion gap; original synthetic two-record calculations",
           "checked": "2026-12-31"
         }
       ]
@@ -273,10 +273,10 @@
       "origin": "original-practice",
       "stem": "A nutrition survey later discovers that some dates of birth were recorded incorrectly. The children's sex, weight and appropriate length or height measurements are accurate. Which indicator is not directly altered simply by incorrect age data?",
       "options": {
-        "A": "Height-for-age",
-        "B": "Weight-for-age",
-        "C": "BMI-for-age",
-        "D": "Weight-for-length or weight-for-height"
+        "A": "Child's height relative to chronological age",
+        "B": "Child's weight relative to chronological age",
+        "C": "Child's BMI relative to chronological age",
+        "D": "Child's weight relative to length or height"
       },
       "answer": "D",
       "rationales": {
@@ -497,17 +497,17 @@
       "origin": "original-practice",
       "stem": "Two skeletally mature adults have low-energy displaced proximal humerus fractures. X has an uncomplicated closed fracture, intact skin and normal neurovascular status. Y has a threatened skin area tented by the fracture. Under NICE NG38, which distinction is relevant to the definitive treatment discussion?",
       "options": {
-        "A": "Both fractures automatically require surgery because both are displaced",
-        "B": "Both should be treated nonsurgically without assessing the skin",
-        "C": "Nonsurgical management is offered for X; surgery may be considered for Y because skin tenting is a complication",
-        "D": "Skin tenting has no relevance to the orthopaedic treatment plan"
+        "A": "Offer surgery for both based on displacement alone",
+        "B": "Offer nonsurgical care for both despite skin tenting",
+        "C": "Offer nonsurgical care for X; consider surgery for Y",
+        "D": "Offer surgery for X; consider nonsurgical care for Y"
       },
       "answer": "C",
       "rationales": {
         "A": "Displacement by itself does not mean every low-energy proximal humerus fracture needs surgery.",
         "B": "Skin complications can alter the planned management and require assessment.",
         "C": "NICE differentiates uncomplicated injuries from injuries with complications such as skin tenting, open wounds or vascular injury. The orthopaedic team determines the actual treatment.",
-        "D": "Tenting may threaten tissue viability and is specifically listed among complications affecting the surgical decision."
+        "D": "This reverses the distinction: the uncomplicated fracture supports nonsurgical management, while tenting is a complication for which surgery may be considered."
       },
       "references": [
         {
@@ -561,10 +561,10 @@
       "origin": "original-practice",
       "stem": "Two adults have recently had percutaneous endoscopic gastrostomy tubes placed. At four hours, X has no apparent complication and the prescribed feeding plan is ready. Y has new severe abdominal pain and guarding. Under NICE CG32 and ordinary safety assessment, which response is appropriate?",
       "options": {
-        "A": "Wait at least 48 hours for both even if there is no clinical reason",
-        "B": "X may begin the prescribed feed after clinical clearance; Y needs prompt assessment for a possible complication before feeding",
-        "C": "Start both feeds because four hours have passed regardless of symptoms",
-        "D": "Replace both PEG tubes with nasogastric tubes"
+        "A": "Defer both feeds for 48 hours regardless of assessment",
+        "B": "Start X's prescribed feed after clearance; assess Y urgently first",
+        "C": "Start both feeds after four hours regardless of symptoms",
+        "D": "Replace both PEG tubes with nasogastric feeding tubes"
       },
       "answer": "B",
       "rationales": {
@@ -657,10 +657,10 @@
       "origin": "original-practice",
       "stem": "A midwife hands over a woman after vaginal birth. Visual estimates from two staff differ markedly, and bleeding is continuing. Which approach provides better information for timely escalation?",
       "options": {
-        "A": "Measure ongoing blood loss objectively with an appropriate calibrated collection method and monitor vital signs",
-        "B": "Average the two visual estimates and stop measuring",
-        "C": "Estimate all loss from the colour of the mother's skin",
-        "D": "Wait until blood loss can be seen on the floor before assessing"
+        "A": "Use calibrated loss measurement and monitor vital signs",
+        "B": "Average the visual estimates and record that as final loss",
+        "C": "Assess the mother's skin colour as the primary measure",
+        "D": "Continue observing until visible floor spillage confirms loss"
       },
       "answer": "A",
       "rationales": {
@@ -719,19 +719,19 @@
       "difficulty": "Difficult",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "In a cold-chain training exercise, mock vial A expires at 12:00 on 8 January and its simulated beyond-use deadline is 09:00 on 7 January. Mock vial B expires at 08:00 on 7 January and its simulated beyond-use deadline is 14:00 on 7 January. All other conditions are satisfactory. At 08:30 on 7 January, and again at 09:30, which inventory classification correctly applies the earlier-deadline principle?",
+      "stem": "A training cold-chain register contains three fictional vaccine lots, with withdrawal counts already recorded before 08:30 on 7 January. A: 8 vials minus 3, expiry 8 Jan 12:00, simulated beyond-use deadline 7 Jan 09:00. B: 7 minus 1, expiry 7 Jan 08:00, beyond-use deadline 7 Jan 14:00. C: 6 minus 2, expiry 8 Jan 08:00, beyond-use deadline 7 Jan 10:00. Two additional C vials are recorded as used between 08:30 and 09:30. Applying the earlier-deadline principle, how many eligible remaining vials are in the register at those two times?",
       "options": {
-        "D": "At 08:30 A remains in-date and B is expired; at 09:30 neither remains in-date",
-        "A": "At both times both remain in-date because one of each vial's deadlines is still in the future",
-        "B": "At 08:30 B remains in-date and A is expired; at 09:30 only B remains in-date",
-        "C": "At 08:30 neither remains in-date; at 09:30 A becomes in-date again"
+        "A": "15 at 08:30; 13 at 09:30",
+        "B": "9 at 08:30; 4 at 09:30",
+        "C": "6 at 08:30; 2 at 09:30",
+        "D": "9 at 08:30; 2 at 09:30"
       },
       "answer": "D",
       "rationales": {
-        "D": "For A, the earlier deadline is 09:00 on 7 January; for B, 08:00 on the same day. Compare each independently with both observation times. These are fictional staff-training times, not real vaccine specifications.",
-        "A": "A later deadline cannot extend an earlier applicable one.",
-        "B": "The earlier deadline belongs to B, not A.",
-        "C": "Passing time cannot restore an expired mock vial."
+        "A": "This counts 6 expired B vials and later also retains expired A vials.",
+        "B": "Nine initially is correct, but two C vials have been withdrawn by 09:30.",
+        "C": "B is already expired at 08:30; the five eligible A and four eligible C vials total nine.",
+        "D": "At 08:30, A has 5 eligible vials and C has 4, while B is expired: 9. At 09:30 A has passed its earlier deadline and only 2 of C remain. These are fictional inventory times, not product-specific vaccine guidance."
       },
       "references": [
         {
@@ -754,9 +754,9 @@
       "stem": "A ward cleaning team proposes replacing routine surface cleaning with regular spraying of a chemical disinfectant as a room fog. Which response accords with CDC environmental infection-control guidance?",
       "options": {
         "A": "Replace physical cleaning with routine chemical fogging",
-        "B": "Use fogging instead of hand hygiene",
-        "C": "Do not use routine chemical disinfectant fogging as a substitute for approved cleaning and disinfection",
-        "D": "Fog occupied patient rooms every hour regardless of exposure risks"
+        "B": "Use chemical fogging as a substitute for hand hygiene",
+        "C": "Continue approved cleaning; avoid routine chemical fogging",
+        "D": "Apply routine hourly chemical fogging in occupied rooms"
       },
       "answer": "C",
       "rationales": {
@@ -879,27 +879,27 @@
       "difficulty": "Difficult",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "At the start of a month a residential facility has 200 residents, including 20 with a documented condition. During the month 18 of the initially unaffected residents develop the condition. Assuming no residents enter or leave, what is the one-month incidence proportion among those initially at risk?",
+      "stem": "At the start of a month a residential facility has 240 residents, 30 of whom have a documented condition. During the month 21 initially unaffected residents develop the condition for the first time; by month end, 12 of the initial cases and 7 of the new cases have fully resolved. Nobody enters, leaves or has a recurrence. Which pair represents one-month incidence proportion and month-end point prevalence, respectively?",
       "options": {
-        "A": "9%",
-        "B": "19%",
-        "C": "10%",
-        "D": "21.1%"
+        "A": "8.75%; 13.3%",
+        "B": "10%; 21.25%",
+        "C": "10%; 13.3%",
+        "D": "13.3%; 10%"
       },
       "answer": "C",
       "rationales": {
-        "A": "9% divides 18 by all 200 residents, including those already affected.",
-        "B": "19% divides the total 38 affected individuals by 200, giving a different measure.",
-        "C": "The population initially at risk is 200 - 20 = 180. The 18 newly affected residents divided by 180 gives 0.10 or 10%.",
-        "D": "21.1% divides all 38 affected individuals by 180, mixing existing cases with the population initially at risk."
+        "A": "The incidence denominator excludes the 30 initially affected residents.",
+        "B": "51/240 counts every person affected at any time, rather than those affected at month end.",
+        "C": "Incidence: 21/(240−30)=10%. Point prevalence: (30−12+21−7)/240=32/240≈13.3%. Cases resolving before month end remain incident cases if newly affected during the month.",
+        "D": "The two distinct measures are interchanged."
       },
       "references": [
         {
-          "sourceId": "incidence",
-          "url": "https://www.cdc.gov/field-epi-manual/php/chapters/describing-epi-data.html",
-          "title": "CDC Field Epidemiology Manual: Describing epidemiologic data",
-          "date": "2024 web edition",
-          "scope": "Counts, rates and appropriate denominators",
+          "sourceId": "cdc-epi-definitions",
+          "url": "https://stacks.cdc.gov/view/cdc/6914/cdc_6914_DS1.pdf#page=190",
+          "title": "CDC Principles of Epidemiology in Public Health Practice, third edition",
+          "date": "2012",
+          "scope": "Lesson 3, incidence proportion and point prevalence definitions; original synthetic calculations",
           "checked": "2026-12-31"
         }
       ]
@@ -911,19 +911,19 @@
       "difficulty": "Medium",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "A stable trauma patient has completed initial airway and circulation assessment. During the skilled secondary neck examination, the patient reports new pain and difficulty swallowing. Which additional injury should this finding raise concern for?",
+      "stem": "During a skilled secondary neck survey after initial trauma stabilization, new painful swallowing is the only new neck symptom. There is no palpable neck crepitus, tracheal deviation or jugular venous distension. Which additional injury is specifically suggested by painful swallowing in the Victorian trauma secondary-survey guidance?",
       "options": {
-        "C": "Possible oesophageal injury needs assessment",
-        "A": "This proves that the cervical spine is free from injury",
-        "B": "This is diagnostic of a pelvic fracture",
-        "D": "This finding rules out an internal injury"
+        "A": "Laryngeal injury suggested specifically by palpable crepitus",
+        "B": "Tension pneumothorax suggested specifically by tracheal deviation",
+        "C": "Possible oesophageal injury suggested by painful swallowing",
+        "D": "Cardiac tamponade suggested specifically by venous distension"
       },
       "answer": "C",
       "rationales": {
-        "C": "The Victorian trauma secondary survey identifies pain or difficulty swallowing as a finding that raises suspicion for oesophageal injury. It warrants clinical assessment while maintaining trauma precautions.",
-        "A": "Swallowing symptoms cannot clear the cervical spine.",
-        "B": "Swallowing difficulty does not identify a pelvic fracture.",
-        "D": "A new swallowing symptom may be a sign of an internal injury rather than excluding it."
+        "A": "Crepitus would prompt consideration of airway-related injury, but was absent; other injuries are not excluded.",
+        "B": "Tracheal deviation can suggest thoracic injury but was not the positive finding here.",
+        "C": "The neck survey identifies painful or difficult swallowing as a reason to suspect oesophageal injury; evaluation and trauma precautions must continue.",
+        "D": "Venous distension can be an important trauma finding but was not reported and is not the specific cue asked about."
       },
       "references": [
         {
@@ -1081,10 +1081,10 @@
       "origin": "original-practice",
       "stem": "An adult admitted following self-harm has a low score on a locally used risk checklist. A team member suggests that the score alone is sufficient to decide that no assessment or support is needed. What is the appropriate response?",
       "options": {
-        "A": "Accept the score as proof that recurrence cannot happen",
-        "B": "Ensure an individual assessment of current needs and immediate and longer-term safety rather than rely on the score alone",
-        "C": "Use a different scale until the result gives a definite prediction",
-        "D": "Avoid speaking with the person because the checklist already covers the need"
+        "A": "Use the low checklist score to determine discharge readiness",
+        "B": "Assess individual needs and immediate and longer-term safety",
+        "C": "Repeat using different scales until a definite prediction appears",
+        "D": "Rely on the existing checklist instead of speaking to the person"
       },
       "answer": "B",
       "rationales": {
@@ -1113,10 +1113,10 @@
       "origin": "original-practice",
       "stem": "An adult completed clinician-directed treatment for falciparum malaria recently and now returns with fever. A CareStart Pf HRP2 antigen rapid test is positive. Which interpretation addresses this WHO-prequalified product's stated limitation?",
       "options": {
-        "A": "The positive antigen test directly counts viable parasites and therefore proves treatment failure",
-        "B": "A positive result immediately distinguishes recrudescence from a new malaria infection",
-        "C": "The recent treatment means there cannot be current malaria, so no assessment is necessary",
-        "D": "A positive antigen test may persist after effective treatment; arrange prompt clinical review and appropriate additional parasitological assessment rather than infer failure from this result alone"
+        "A": "Antigen positivity quantifies viable parasites and confirms treatment failure",
+        "B": "Antigen positivity distinguishes reinfection from recrudescence without further testing",
+        "C": "Recent treatment excludes current malaria, so additional assessment is unnecessary",
+        "D": "Antigen may persist after treatment; seek clinical and parasitological review"
       },
       "answer": "D",
       "rationales": {
@@ -1209,10 +1209,10 @@
       "origin": "original-practice",
       "stem": "Two adults are receiving specialist-directed platelet transfusions. Patient A has stable thrombocytopenia and no bleeding at a critical site. Patient B has severe thrombocytopenia with active intracranial bleeding. Which distinction about giving more than a single platelet dose in one transfusion should the nurse verify under NICE NG24?",
       "options": {
-        "A": "Do not routinely give more than one dose; a specialist may consider more than one dose for B because of severe thrombocytopenia with critical-site bleeding",
-        "B": "More than one dose should always be given to both patients regardless of bleeding or reassessment",
-        "C": "More than one dose is never considered even during critical-site bleeding",
-        "D": "The additional-dose exception applies to A solely because A is stable"
+        "A": "Single dose routinely; consider more for B after specialist assessment",
+        "B": "Multiple doses routinely for both regardless of assessment or bleeding",
+        "C": "Single dose only for both, even in severe critical-site bleeding",
+        "D": "Consider multiple doses only for A because the patient is stable"
       },
       "answer": "A",
       "rationales": {

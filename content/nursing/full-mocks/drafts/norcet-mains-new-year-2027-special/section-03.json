@@ -81,10 +81,10 @@
       "origin": "original-practice",
       "stem": "Two adults have identical moderate-to-severe immediate postoperative pain. One is tolerating oral medicines and drinks; the other cannot take anything orally. Their care teams follow NICE NG180 and no drug-specific contraindication is known. Which plan aligns with that approach?",
       "options": {
-        "A": "Prefer long-acting oral opioid for both regardless of intake",
-        "B": "Give intravenous analgesia to both solely because they are postoperative",
-        "C": "Delay pain treatment for the second until oral intake returns",
-        "D": "Consider oral immediate-release opioid for the first; consider PCA or continuous epidural for the second if clinically appropriate"
+        "A": "Consider a long-acting oral opioid for both regardless of oral intake",
+        "B": "Use intravenous analgesia for both solely because they are postoperative",
+        "C": "Treat the first immediately but defer analgesia for the second",
+        "D": "Oral immediate-release opioid for first; PCA or continuous epidural for second if appropriate"
       },
       "answer": "D",
       "rationales": {
@@ -299,31 +299,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q090",
       "chapter": "Emergency-and-Critical-Care-Nursing",
-      "topic": "Head injury medication risk and late presentation",
+      "topic": "Reserve oxygen planning for mechanically ventilated transfer",
       "difficulty": "Difficult",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "Two stable adults present 10 hours after minor head injuries. Their GCS is 15, there was no loss of consciousness or amnesia, and no other clinical indicator for CT is identified. X takes apixaban; Y takes aspirin alone. What does the medication-specific branch of NICE NG232 advise?",
+      "stem": "A simulated adult critical-care transfer lasts 25 minutes between care areas: for 15 minutes the prescribed system consumes 4 L/min for ventilation, and for 10 minutes it consumes 6 L/min. The training ventilator itself uses 1 L/min throughout. A cylinder contains 340 L usable oxygen. The Royal Cornwall transfer-policy exercise sets the total supply target at twice the predicted journey demand. Which assessment is correct for these fictional values?",
       "options": {
-        "A": "Consider head CT for X within one hour of presentation; aspirin alone does not trigger that branch for Y",
-        "B": "Consider CT for both within eight more hours because both take antithrombotic medicines",
-        "C": "No CT consideration for either because there was no amnesia",
-        "D": "CT is mandatory for Y alone because aspirin is an antiplatelet"
+        "A": "290 L target; 50 L above target",
+        "B": "240 L target; 100 L above target",
+        "C": "145 L target; 195 L above target",
+        "D": "350 L target; 10 L below target"
       },
       "answer": "A",
       "rationales": {
-        "A": "Apixaban is an anticoagulant and presentation after eight hours invokes the one-hour consideration. Aspirin monotherapy is excluded from this specific branch.",
-        "B": "The medication branch excludes aspirin alone and the late presentation shortens X's consideration interval.",
-        "C": "Anticoagulation is a separate reason to consider scanning even without other indications.",
-        "D": "Aspirin alone is not included in this medication-specific pathway."
+        "A": "Demand is 15×(4+1)+10×(6+1)=145 L. The total target is 290 L; the available cylinder contains 50 L more. Actual transfers require the clinical team to validate oxygen equipment, projected consumption, delays, reserve and the complete transfer plan; arithmetic alone is not transfer clearance.",
+        "B": "This omits the extra 1 L/min for ventilator operation.",
+        "C": "This is estimated journey demand, not the specified twice-demand total target.",
+        "D": "This applies the higher flow to the entire journey instead of using both specified interval demands."
       },
       "references": [
         {
-          "sourceId": "s3-90",
-          "url": "https://www.nice.org.uk/guidance/ng232/resources/imaging-algorithm-pdf-13061125549#page=1",
-          "title": "NICE NG232 Head injury imaging algorithm",
-          "date": "2023",
-          "scope": "Adult medication branch with late presentation",
+          "sourceId": "rcht-transfer-oxygen",
+          "url": "https://doclibrary-rcht.cornwall.nhs.uk/DocumentsLibrary/RoyalCornwallHospitalsTrust/Clinical/CorporateClinical/SafeTransferOfPatientsBetweenCareAreasOrHospitalsPolicy.pdf#page=34",
+          "title": "Royal Cornwall Hospitals NHS Trust Safe Transfer of Patients Between Care Areas or Hospitals Policy V5.1",
+          "date": "2025",
+          "scope": "Appendix 6: cylinder contents / flow; reserve of twice predicted journey requirement and additional ventilator gas use; scenario values synthetic",
           "checked": "2026-12-31"
         }
       ]
@@ -337,10 +337,10 @@
       "origin": "original-practice",
       "stem": "An adult with a focal neurological episode has MRI changes suggestive of multiple sclerosis, but clinical and laboratory information is incomplete. Under NICE NG220, what diagnostic approach is appropriate?",
       "options": {
-        "A": "Diagnose multiple sclerosis from MRI alone",
-        "B": "Diagnose multiple sclerosis from fatigue alone",
-        "C": "Exclude multiple sclerosis because some tests remain pending",
-        "D": "Integrate history, examination, MRI and laboratory findings using current McDonald criteria under specialist supervision"
+        "A": "Use MRI findings alone without further specialist assessment",
+        "B": "Use fatigue alone without completing neurological assessment",
+        "C": "Exclude the diagnosis solely because some results are pending",
+        "D": "Integrate clinical, MRI and lab findings using current McDonald criteria"
       },
       "answer": "D",
       "rationales": {
@@ -465,10 +465,10 @@
       "origin": "original-practice",
       "stem": "An adult has newly diagnosed nonadvanced chronic open-angle glaucoma associated with pigment dispersion syndrome. The ophthalmology team follows NICE NG81. Which point is relevant when reviewing a proposed automatic initial 360-degree selective laser trabeculoplasty (SLT) offer?",
       "options": {
-        "A": "The syndrome makes SLT obligatory without specialist discussion",
-        "B": "The initial SLT offer recommendation specifically excludes cases associated with pigment dispersion syndrome",
-        "C": "The syndrome eliminates any need for intraocular-pressure monitoring",
-        "D": "The presence of pigment makes all topical treatment impossible"
+        "A": "Make the initial SLT offer mandatory despite pigment dispersion",
+        "B": "The recommended initial SLT offer excludes pigment dispersion cases",
+        "C": "Dispense with intraocular pressure follow-up in pigment dispersion",
+        "D": "Exclude topical therapy in all patients with pigment dispersion"
       },
       "answer": "B",
       "rationales": {
@@ -529,10 +529,10 @@
       "origin": "original-practice",
       "stem": "A woman considering an unregulated plant preparation for menopause-associated symptoms believes all natural products have identical purity and safety. Which counselling is appropriate under NICE NG23?",
       "options": {
-        "A": "Quality and safety may vary, interactions are possible, and the product should be discussed with the team",
-        "B": "Natural products are automatically safe",
-        "C": "There is no need to report supplements to the clinician",
-        "D": "All preparations of the same herb are identical"
+        "A": "Quality and safety vary; discuss potential interactions with the team",
+        "B": "Assume natural products are safe without checking constituent ingredients",
+        "C": "Omit herbal supplements when reporting medicines to the clinician",
+        "D": "Assume all preparations of a given herb have equivalent purity"
       },
       "answer": "A",
       "rationales": {
@@ -657,17 +657,17 @@
       "origin": "original-practice",
       "stem": "A clinic uses CDC general vaccine best practices. Patient P reports a dermatologist-confirmed delayed contact reaction to neomycin, never anaphylaxis. Patient Q reports anaphylaxis after gelatin ingestion, and the planned vaccine contains gelatin. Patient R reports prior severe latex anaphylaxis and the available syringe packaging contains natural rubber latex. Which triage plan correctly distinguishes all three?",
       "options": {
-        "B": "P's delayed reaction alone is not a contraindication; seek allergist evaluation for Q; avoid the latex-containing package for R if possible and have clinical staff assess alternatives",
-        "A": "Decline vaccination for P due to any neomycin reaction, but proceed routinely with Q and R",
-        "C": "Treat every reported reaction as a minor local response and vaccinate all three without review",
-        "D": "Give a gelatin-containing vaccine to Q first to determine whether the reported allergy is genuine"
+        "A": "P: contraindicated; Q: routine vaccination; R: routine latex-containing package",
+        "B": "P: not contraindicated solely by contact reaction; Q: allergist review; R: avoid latex if possible and assess alternatives",
+        "C": "P: routine vaccination; Q and R: proceed without allergy assessment",
+        "D": "P: precaution for contact reaction; Q: challenge with gelatin vaccine; R: routine package"
       },
       "answer": "B",
       "rationales": {
         "B": "The CDC distinguishes delayed neomycin dermatitis from immediate severe allergy; previous gelatin anaphylaxis warrants allergy evaluation, and severe latex anaphylaxis requires avoiding natural-rubber packaging when feasible. Follow product-specific and local clinical guidance.",
         "A": "This reverses which histories require clinical precautions.",
         "C": "Immediate severe allergy is not equivalent to delayed local contact dermatitis.",
-        "D": "A suspected serious allergy must not be tested through routine unsupervised vaccination."
+        "D": "This proposes challenging a documented gelatin anaphylaxis and ignores severe latex anaphylaxis; both require appropriate expert clinical precautions, not routine testing by vaccination."
       },
       "references": [
         {
@@ -945,10 +945,10 @@
       "origin": "original-practice",
       "stem": "A ward needs to keep a sealed medical solution cold according to its storage instructions. Staff suggest using ice from the open ice bin reserved for patient drinks. What does CDC environmental infection-control guidance advise?",
       "options": {
-        "A": "Place medical solutions in the same open bin used for patients' drinking ice",
-        "B": "Use drinking ice directly even if the container is contaminated",
-        "C": "Use suitable designated medical cooling equipment or sterile ice if specifically appropriate; keep consumption ice separate",
-        "D": "Store all medicines frozen regardless of manufacturer requirements"
+        "A": "Store medical solutions in the open bin reserved for drinking ice",
+        "B": "Use drinking ice directly even when container contamination is suspected",
+        "C": "Use designated medical cooling equipment; keep consumption ice separate",
+        "D": "Apply frozen storage to all medical solutions regardless of instructions"
       },
       "answer": "C",
       "rationales": {
@@ -977,17 +977,17 @@
       "origin": "original-practice",
       "stem": "Three adult diagnostic records are reviewed after standardized lactose breath testing. Patient P has rising breath hydrogen and worsening abdominal symptoms. Patient Q has rising breath hydrogen without symptoms. Patient R reports discomfort but has no rise in measured hydrogen. Which interpretation best distinguishes the records using the NIDDK explanation of the test?",
       "options": {
-        "B": "P has findings supporting lactose intolerance; Q has evidence of malabsorption without symptom confirmation; R's symptoms alone do not establish this test-based diagnosis and need clinical review",
-        "A": "P and Q both have proven symptomatic lactose intolerance irrespective of their symptoms; R necessarily has a milk allergy",
-        "C": "Q alone has a confirmed intolerance because asymptomatic findings are the diagnostic requirement",
-        "D": "All three have identical test results because each drank the challenge liquid"
+        "A": "P and Q: confirmed symptomatic intolerance; R: confirmed milk allergy",
+        "B": "P: intolerance supported; Q: malabsorption without symptoms; R: symptoms alone inconclusive",
+        "C": "P: symptoms exclude the diagnosis; Q: intolerance confirmed; R: normal despite symptoms",
+        "D": "P, Q and R: equivalent diagnostic findings because each drank lactose"
       },
       "answer": "B",
       "rationales": {
         "B": "The test evaluates lactose digestion using breath hydrogen and simultaneously assesses symptoms; a rise together with worsening symptoms supports a clinical diagnosis. Discordant results require interpretation by the clinician.",
         "A": "A hydrogen rise without symptoms does not prove symptomatic intolerance, and R's discomfort does not prove allergy.",
-        "C": "A lack of symptoms does not make Q the only confirmed case.",
-        "D": "The challenge is common but the measured gas and symptoms differ."
+        "C": "Symptoms do not exclude P's diagnosis; Q's asymptomatic gas rise does not prove intolerance and R's symptom-only result requires clinical interpretation.",
+        "D": "The option treats all results as equivalent despite different observed breath hydrogen and symptom patterns."
       },
       "references": [
         {
@@ -1039,27 +1039,27 @@
       "difficulty": "Difficult",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "A child develops hypernatraemia while receiving IV fluids. Sodium falls from 167 to 161 mmol/L over the first 8 hours, then to 152 at 24 hours. Under NICE NG29, how should the nurse interpret the first day's fall?",
+      "stem": "Two children develop hypernatraemia during IV fluid therapy. Reviewing serial sodium values (mmol/L) at 0, 8 and 24 hours: X = 166, 159, 154; Y = 165, 159, 152. Under NICE NG29, which interpretation of the full first-day trend and next nursing response is appropriate?",
       "options": {
-        "A": "It is acceptable because neither measured interval exceeds 12 mmol/L",
-        "B": "It exceeds the recommended 24-hour fall limit; promptly escalate for review",
-        "C": "It is acceptable because sodium remains above 145 mmol/L",
-        "D": "It is too slow because sodium must normalize within one day"
+        "A": "Both exceed the daily limit; escalate both solely on this calculation",
+        "B": "Y exceeds the limit and requires prompt review; X meets the stated daily limit but still needs monitoring",
+        "C": "Neither exceeds the limit because all individual measured intervals are below it",
+        "D": "Only X exceeds the limit because its initial fall in eight hours is greater"
       },
       "answer": "B",
       "rationales": {
-        "A": "The limit applies to the full 24-hour period, not each measured interval.",
-        "B": "The total fall is 15 mmol/L in 24 hours, above the recommended maximum of 12; escalation is needed to review safe correction.",
-        "C": "Remaining hypernatraemic does not permit faster-than-recommended correction.",
-        "D": "Rapid normalization is not the aim; controlled correction reduces risk."
+        "A": "X falls by exactly 12 mmol/L in 24 hours, which does not exceed the stated limit.",
+        "B": "X falls by 12 and Y by 13 mmol/L over 24 hours. Y exceeds the recommended maximum; promptly escalate for clinical review. X's daily total alone does not establish safe correction; clinical and electrolyte monitoring continue.",
+        "C": "A 24-hour cumulative change must also be evaluated, not just isolated interval changes.",
+        "D": "The first eight-hour change does not determine the full 24-hour comparison."
       },
       "references": [
         {
-          "sourceId": "s3-113",
-          "url": "https://www.nice.org.uk/guidance/ng29/evidence/full-guideline-pdf-2188636813#page=38",
-          "title": "NICE NG29 IV fluid therapy in children",
-          "date": "2015",
-          "scope": "Algorithm 5 maximum sodium fall within 24 hours",
+          "sourceId": "ng29-sodium-limit",
+          "url": "https://www.nice.org.uk/guidance/ng29/resources/intravenous-fluid-therapy-in-children-and-young-people-in-hospital-pdf-1837340295109#page=18",
+          "title": "NICE NG29 Intravenous fluid therapy in children and young people in hospital",
+          "date": "2015, updated 2020",
+          "scope": "Recommendations 1.6.2–1.6.3; original synthetic serial trend",
           "checked": "2026-12-31"
         }
       ]
