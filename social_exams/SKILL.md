@@ -3,7 +3,11 @@
 Target the existing immutable Exams Instagram account only. Its legacy profile is **@sarkaripe.exams**, and the approved rename is **@justmockai.exams**; the new username is accepted only for the same pinned numeric Graph ID. Offline previews intentionally retain the old handle; live posts use the exact username verified by Meta before rendering, and recheck it before reserve and intent. Do not modify Nursing automation, templates, credentials,
 state or website. Preserve source IDs and existing confirmed ledger entries.
 
-## Owner-approved daily schedule (IST)
+## Owner-approved five-Reel profile (candidate, not activated)
+
+From the reviewed 2027-01-01 nominal IST cutover (move forward as one full day if integration gates are not ready), Exams has one 10:00 concept/formula carousel and five Reels: 06:00, 14:00, 18:00 and 20:00 reviewed MCQ Reels; 22:00 reviewed concept Reel. Six posts only, original hours unchanged. Historical 2026-12-31 retains 14:00 MCQ carousel; old dates retain their original formats/keys. Every new-profile Reel must use the same stock Gemini Flash-Lite TTS `Kore` Indian female voice, detailed reviewed narration, Hindi only eligible subjects and English otherwise, audible countdown ticks only while timing a question, 15-second solving windows, and never reveal the second challenge answer. No merge/activation before the separate narration integration, exact preview and CI gates, updated recovery proofs, free-tier limits and coordinated owner fallback readiness. No payment or account access.
+
+## Historical 31-Dec schedule (IST)
 The date-bound six-slot plan is effective **31 December 2026 IST or later, only after
 coordinated verified release**. If the release misses this cutover, revise the
 effective date in the schedule, event gates and all fallback registries together

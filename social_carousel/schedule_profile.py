@@ -5,15 +5,21 @@ import re
 # Owner-approved next daily profile; deploy before the first nominal slot.
 # A later release must move this date through a reviewed migration.
 SCHEDULE_CUTOVER=dt.date(2026,12,31)
+# Third profile: one concept carousel, five Reels. Keep Dec31 intact.
+FIVE_REELS_CUTOVER=dt.date(2027,1,1)
 LEGACY_CAROUSEL_HOURS=(6,13,18)
 CAROUSEL_HOURS=(7,13)
 LEGACY_REEL_HOURS=(7,20,22)
 REEL_HOURS=(6,18,20,22)
+FIVE_REEL_CAROUSEL_HOURS=(7,)
+FIVE_REEL_HOURS=(6,13,18,20,22)
 
 def carousel_hours(day):
+    if day>=FIVE_REELS_CUTOVER: return FIVE_REEL_CAROUSEL_HOURS
     return LEGACY_CAROUSEL_HOURS if day<SCHEDULE_CUTOVER else CAROUSEL_HOURS
 
 def reel_hours(day):
+    if day>=FIVE_REELS_CUTOVER: return FIVE_REEL_HOURS
     return LEGACY_REEL_HOURS if day<SCHEDULE_CUTOVER else REEL_HOURS
 
 def requires_pair(day,hour):

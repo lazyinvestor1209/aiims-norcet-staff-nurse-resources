@@ -89,6 +89,14 @@ class TestPublisher(unittest.TestCase):
         with self.assertRaises(ValueError): slot_for(dt.datetime(2026,12,30,7,5,tzinfo=TZ),"30 1 * * *")
         with self.assertRaises(ValueError): slot_for(dt.datetime(2026,12,28,8,0,tzinfo=TZ),"30 0 * * *")
         with self.assertRaises(ValueError): slot_for(dt.datetime(2026,12,28,6,0,tzinfo=TZ),"unknown")
+    def test_five_reel_epoch_carousel_cron_removed_but_aliases_retained(self):
+        day=dt.date(2027,1,1)
+        self.assertEqual(slot_for(dt.datetime.combine(day,dt.time(7,5),tzinfo=TZ),"30 1 * * *"),("2027-01-01-07",7))
+        with self.assertRaises(ValueError):slot_for(dt.datetime.combine(day,dt.time(13,5),tzinfo=TZ),"30 7 * * *")
+        data=fresh_state()
+        data["slots"]["2027-01-01-13"]={"status":"published"}
+        self.assertEqual(existing_slot(data,"reel-2027-01-01-13"),"2027-01-01-13")
+        self.assertIsNone(existing_slot(data,"reel-2027-01-02-13"))
     def test_only_regular_crons(self):
         self.assertEqual(SLOTS,[7,13])
         for old in ('30 5 * * *','30 8 * * *','30 16 * * *'):

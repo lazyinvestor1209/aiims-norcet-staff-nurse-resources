@@ -10,6 +10,12 @@ Meta's official Instagram API are required.
 
 ## Schedule
 
+## Owner-approved five-Reel profile (candidate, not activated)
+
+From the reviewed 2027-01-01 nominal IST cutover (move forward as a whole day if integration gates are not ready), Nursing has one 07:00 concept carousel and five Reels: 06:00, 13:00, 18:00 and 20:00 reviewed MCQ Reels; 22:00 reviewed concept Reel. Six posts only, original hours unchanged. Historical 2026-12-31 retains 13:00 MCQ carousel; through 2026-12-30 the original schedule remains valid. Recovery for past dates routes to the original locked issue and key, not the newest format. Every new-profile Reel must use the same Gemini Flash-Lite TTS `Kore` Indian female voice, detailed plain-English reviewed narration, audible countdown ticks only while timing a question, 15-second solving windows, and never reveal the second challenge answer. No merge/activation before the separate narration integration, exact preview and CI gates, updated recovery proofs, free-tier limits, and coordinated owner fallback readiness. No new payment or account access.
+
+## Historical pre-31-Dec schedule (retained)
+
 | IST | Format | UTC |
 | --- | --- | --- |
 | 06:00 | Five concept teaching cards + promo; reserve distinct 07 quiz | 00:30 |

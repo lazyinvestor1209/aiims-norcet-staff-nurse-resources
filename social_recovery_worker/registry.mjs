@@ -10,6 +10,7 @@ export const CUTOVER_DAY = "2026-12-30";
 export const CUTOVER = Date.parse(CUTOVER_DAY+"T00:00:00+05:30");
 // The old nominal schedule stays authoritative through 30 December, including catch-up.
 export const SCHEDULE_CUTOVER_DAY = "2026-12-31";
+export const FIVE_REELS_CUTOVER_DAY = "2027-01-01";
 // Explicit owner request at 13:09 IST on this single cutover day, not an
 // expiry, recurring exception, publication claim, or mutable scheduler input.
 export const OWNER_WAIVERS=Object.freeze({
@@ -19,23 +20,23 @@ export const OWNER_WAIVERS=Object.freeze({
 export function ownerWaiver(slot){const exact=slotFromKey(slot?.recoveryKey);return exact&&exact.nominal===slot.nominal&&Object.hasOwn(OWNER_WAIVERS,exact.recoveryKey)?OWNER_WAIVERS[exact.recoveryKey]:null}
 export const HELPER_SHA = "3bca4a1c5655bd4aa0e86257f4f7789ac46c34f6";
 export const ASSET_IDS = Object.freeze({nursing:"17841425951616122",exams:"17841476010893269"});
-const make = (id, account, issue, prefix, branch, kind, legacyHours, hours, workflow, workflowSha, gate, gateSha) =>
-  Object.freeze({id, account, issue, prefix, branch, kind, legacyHours:Object.freeze(legacyHours), hours:Object.freeze(hours), workflow, workflowSha, gate, gateSha});
+const make = (id, account, issue, prefix, branch, kind, legacyHours, middleHours, hours, workflow, workflowSha, gate, gateSha) =>
+  Object.freeze({id, account, issue, prefix, branch, kind, legacyHours:Object.freeze(legacyHours), middleHours:Object.freeze(middleHours), hours:Object.freeze(hours), workflow, workflowSha, gate, gateSha});
 export const ROUTES = Object.freeze([
   make("nursing-carousel", "nursing", 800, "recover", "sarkaripe-social-publisher-state",
-    "carousel", [6,13,18], [7,13], "sarkaripe-instagram-carousels.yml", "74f3025c10dacf935589a43503cf27a19e883d66",
+    "carousel", [6,13,18], [7,13], [7], "sarkaripe-instagram-carousels.yml", "52087c249d040f02b10a8f208561fda06a2b6f17",
     "social_carousel/recovery_event.py", "3e415faf11ccae08b7d3657daee27b94c18a8c0f"),
   make("nursing-reel", "nursing", 820, "reel-recover", "sarkaripe-social-publisher-state",
-    "reel", [7,20,22], [6,18,20,22], "sarkaripe-instagram-daily-reels.yml", "de1f7830106627ce8f5cb7f921e1c014e8276135",
-    "social_carousel/daily_reel_event.py", "1a13969334a91fea244fc00c2fab752be9a99bd2"),
+    "reel", [7,20,22], [6,18,20,22], [6,13,18,20,22], "sarkaripe-instagram-daily-reels.yml", "6fc725ee28c54bfd8ff6a86936c91e18048122e2",
+    "social_carousel/daily_reel_event.py", "0ef7652436d3832ecf9254ec5e004edc7d96bb7d"),
   make("exams", "exams", 886, "exams-recover", "sarkaripe-exams-publisher-state",
-    "mixed", [6,10,14,18], [6,10,14,18,20,22], "sarkaripe-exams-instagram.yml", "c83032cce6dbd596cd8cccccd806328dde752e8e",
+    "mixed", [6,10,14,18], [6,10,14,18,20,22], [6,10,14,18,20,22], "sarkaripe-exams-instagram.yml", "1a42e3caab776f6c719bcfa7f465ee4ce20d0dd0",
     "social_exams/exams_recovery_event.py", "85be67c571df685707fb515f91c7b6384d32272f"),
 ]);
 const SHA = /^[a-f0-9]{40}$/;
 const OFFSET=330*60_000,DAY_MS=86_400_000;
 export const ACCOUNTS=Object.freeze(["nursing","exams"]);
-export const routeHours=(route,day)=>day<SCHEDULE_CUTOVER_DAY?route.legacyHours:route.hours;
+export const routeHours=(route,day)=>day<SCHEDULE_CUTOVER_DAY?route.legacyHours:day<FIVE_REELS_CUTOVER_DAY?route.middleHours:route.hours;
 export const requiresPairedParent=(day,hour)=>day<SCHEDULE_CUTOVER_DAY&&hour===7;
 function slotFor(route,day,hour){
   const hh=String(hour).padStart(2,"0");

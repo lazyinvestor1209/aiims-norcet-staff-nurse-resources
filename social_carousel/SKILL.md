@@ -2,6 +2,12 @@
 
 Project-local guide. Read [PUBLISHER_RULES.md](PUBLISHER_RULES.md) and [README.md](README.md), not a system-installed skill.
 
+## Owner-approved five-Reel profile (candidate, not activated)
+
+From the reviewed 2027-01-01 nominal IST cutover (move forward as a whole day if integration gates are not ready), Nursing has one 07:00 concept carousel and five Reels: 06:00, 13:00, 18:00 and 20:00 reviewed MCQ Reels; 22:00 reviewed concept Reel. Six posts only, original hours unchanged. Historical 2026-12-31 retains 13:00 MCQ carousel; through 2026-12-30 the original schedule remains valid. Recovery for past dates routes to the original locked issue and key, not the newest format. Every new-profile Reel must use the same Gemini Flash-Lite TTS `Kore` Indian female voice, detailed plain-English reviewed narration, audible countdown ticks only while timing a question, 15-second solving windows, and never reveal the second challenge answer. No merge/activation before the separate narration integration, exact preview and CI gates, updated recovery proofs, free-tier limits, and coordinated owner fallback readiness. No new payment or account access.
+
+## Historical 31-Dec profile (retained for delayed recovery)
+
 | IST | Format | UTC |
 | --- | --- | --- |
 | 06:00 | Original independent MCQ Reel | 00:30 |
@@ -77,7 +83,7 @@ Keep all existing sky-blue layouts, typography, timing, promotional cards, offic
 The final MCQ Reel promotion is eight seconds and uses the approved full platform card: JustMockAI open-book wordmark, current confirmed handle and website, source-verified unique question and full/chapter mock counts (omit stale stats), free practice, daily streaks, accuracy/performance, daily/weekly history and warm save/follow CTA. The first answer presents correct answer, source-bound why and memory cue in three readable blocks. Captions preserve complete reviewed rationales, relevant alternative choices and source references within Instagram limits; teaching captions include all five reviewed explanations and memory cues where they fit. No generated new clinical claims, no answer to the final challenge, and no change to carousel/concept schedule or concept Reel duration.
 
 
-## Owner-approved date-effective schedule profile
+## Historical 31-Dec date-effective schedule profile
 
 The owner requested exactly four Reels and two carousels daily: 06:00 original MCQ Reel, 07:00 concept carousel, 13:00 original clinical MCQ carousel (image identification on one of every three nominal dates where reviewed unused artwork is available), 18:00 clinical case MCQ Reel, 20:00 two-question MCQ Reel, 22:00 animated concept Reel. All times IST. This code profile takes effect for nominal dates from 2026-12-31 only after the coordinated reviewed release, including the independent watchdog and fallback update. Historical schedules and ledger records remain valid; do not replay occupied slots or backfill a previously published post in a different format. No date override or live test.
 

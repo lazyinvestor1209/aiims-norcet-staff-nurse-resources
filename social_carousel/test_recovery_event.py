@@ -38,7 +38,10 @@ class TestRecoveryEvent(unittest.TestCase):
                 candidate["comment"]["body"]=f"recover 2027-01-01 {hour:02d}"
                 stamp=(now-dt.timedelta(minutes=1)).astimezone(dt.timezone.utc).isoformat()
                 candidate["comment"]["created_at"]=candidate["comment"]["updated_at"]=stamp
-                self.assertEqual(validate(candidate,now,self.env),("recover","2027-01-01",hour))
+                if hour==7:
+                    self.assertEqual(validate(candidate,now,self.env),("recover","2027-01-01",hour))
+                else:
+                    with self.assertRaises(ValueError):validate(candidate,now,self.env)
     def test_morning_recovery_never_expires_and_retains_nominal_day(self):
         now=dt.datetime(2026,12,29,6,46,tzinfo=TZ)
         data=copy.deepcopy(self.payload);data["comment"]["body"]="recover 2026-12-29 06"

@@ -207,11 +207,14 @@ def bank():
 SUBJECTS=("Quantitative aptitude","Reasoning","English","General awareness")
 # Preserve every nominal slot and format before the coordinated owner cutover.
 SCHEDULE_CUTOVER=Date(2026,12,31)
+FIVE_REELS_CUTOVER=Date(2027,1,1)
 SLOTS={6:"carousel",10:"concept_reel",14:"carousel",18:"mcq_reel"}
 NEW_SLOTS={6:"mcq_reel",10:"carousel",14:"carousel",18:"mcq_reel",20:"mcq_reel",22:"concept_reel"}
+FIVE_REEL_SLOTS={**NEW_SLOTS,14:"mcq_reel"}
 CRONS={"30 0 * * *":6,"30 4 * * *":10,"30 8 * * *":14,"30 12 * * *":18,"30 14 * * *":20,"30 16 * * *":22}
 
 def slots_for(day):
+    if day>=FIVE_REELS_CUTOVER:return FIVE_REEL_SLOTS
     return NEW_SLOTS if day>=SCHEDULE_CUTOVER else SLOTS
 
 def subject_for(hour,day):

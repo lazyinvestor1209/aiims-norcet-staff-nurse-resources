@@ -13,7 +13,8 @@ on:
       - 'social_carousel/manual_publish_event.py'
       - '.github/workflows/sarkaripe-exams-instagram.yml'
   schedule:
-    # From 2026-12-31 IST: 06/18/20 MCQ Reels, 22 concept Reel, 10 concept/formula carousel and 14 MCQ carousel.
+    # From 2027-01-01 IST: 06/14/18/20 MCQ Reels, 22 concept Reel, 10 concept/formula carousel.
+    # December 31 retains the former 14:00 MCQ carousel for delayed recovery.
     # Python nominal-date gate preserves the old schedule before cutover.
     - cron: '30 0 * * *'
     - cron: '30 4 * * *'
