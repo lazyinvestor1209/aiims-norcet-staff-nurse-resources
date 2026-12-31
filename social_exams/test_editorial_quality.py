@@ -21,33 +21,46 @@ class EditorialQualityTests(unittest.TestCase):
             self.assertNotIn(qid,quality_bank())
     def test_all_new_variants_are_applied_and_bilingual_where_appropriate(self):
         for topic in KEYS:
+            patterns=set()
             for i in range(100):
                 q=variant(topic,random.Random(i))
                 self.assertTrue(accepted(q))
                 self.assertEqual(4,len(set(q.options)))
                 self.assertTrue(q.evidence)
+                patterns.add(q.quality_pattern)
                 self.assertGreaterEqual(len(q.explanation),95)
                 self.assertEqual(bool(translated_question(q)),q.subject!="English")
                 if q.calculation:
                     self.assertEqual(4,len(q.calculation))
                     nums=list(map(int,re.findall(r"\d+",q.stem)))
-                    if topic=="Percentage":
-                        if q.stem.startswith("After a discount"):
-                            rate,price=nums
-                            expected=Fraction(price*100,100-rate)
-                        else:
-                            price,rate,drop=nums
-                            expected=Fraction(price*(100+rate)*(100-drop),10000)
-                    elif topic=="Averages":
+                    if q.quality_pattern=="percent-change":
+                        before,after=nums;expected=Fraction((after-before)*100,before)
+                    elif q.quality_pattern=="reverse-discount":
+                        rate,price=nums;expected=Fraction(price*100,100-rate)
+                    elif q.quality_pattern=="successive-percent":
+                        price,rate,drop=nums;expected=Fraction(price*(100+rate)*(100-drop),10000)
+                    elif q.quality_pattern=="added-score":
                         n,avg,after=nums;expected=(n+1)*after-n*avg
-                    elif topic=="Ratio and proportion":
+                    elif q.quality_pattern=="average-correction":
+                        n,avg,wrong,right=nums;expected=avg+Fraction(right-wrong,n)
+                    elif q.quality_pattern=="weighted-average":
+                        a,first,b,second=nums;expected=Fraction(a*first+b*second,a+b)
+                    elif q.quality_pattern=="ratio-difference":
                         a,b,diff=nums;expected=Fraction(diff*(a+b),b-a)
-                    elif topic=="Profit and loss":
+                    elif q.quality_pattern=="known-ratio-share":
+                        a,b,first=nums;expected=Fraction(first*b,a)
+                    elif q.quality_pattern=="reverse-profit":
                         sale,rate=nums;expected=Fraction(sale*100,100+rate)
-                    else:
+                    elif q.quality_pattern=="markup-discount":
+                        cost,markup,discount=nums;expected=Fraction((100+markup)*(100-discount),100)-100
+                    elif q.quality_pattern=="remaining-worker":
+                        both,a=nums;expected=1/(Fraction(1,both)-Fraction(1,a))
+                    elif q.quality_pattern=="unequal-rates":
                         a,b=nums;expected=Fraction(a*b,a+b)
-                    self.assertEqual(Fraction(q.correct),Fraction(expected),q.stem)
+                    else:self.fail("Unknown reviewed calculation pattern "+q.quality_pattern)
+                    self.assertEqual(Fraction(q.correct.rstrip("%")),Fraction(expected),q.stem)
                 self.assertFalse(q.stem.startswith(("What is the average of ","What is 20% of ")))
+            self.assertGreaterEqual(len(patterns),2,topic)
     def test_quality_gate_fallback_and_no_provider_weakening(self):
         day=QUALITY_CUTOVER
         for hour in slots_for(day):

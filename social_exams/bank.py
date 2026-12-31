@@ -24,6 +24,7 @@ class Question:
     hindi_explanation: str = ""
     hindi_options: tuple = ()
     evidence: str = ""
+    quality_pattern: str = ""
 
     @property
     def correct(self):
@@ -409,6 +410,14 @@ def choose(hour,day,used,prior_stems=(),history=None):
     # Only ordinary MCQ carousel examples need an unrevealed third answer.
     def group(pool):
         if len(pool)<count:return None
+        if upgraded:
+            # Prefer distinct assessed rules, not only different numeric values.
+            first=[];later=[];patterns=set()
+            for q in pool:
+                pattern=q.quality_pattern or q.id
+                (later if pattern in patterns else first).append(q)
+                patterns.add(pattern)
+            pool=first+later
         if fmt not in ('carousel','mcq_carousel'):return pool[:count]
         historical_formula=lambda q: bool(q.calculation and int(sha256(q.id.encode()).hexdigest()[:8],16)%3==0)
         if fmt=='carousel' and historical_formula(pool[0]):return pool[:count]

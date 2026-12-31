@@ -450,7 +450,8 @@ def main():
                 if "[exams-gemini-check]" not in payload.get("head_commit",{}).get("message",""):
                     raise RuntimeError("Gemini verification push marker missing.")
                 current_main(ROOT)
-        preview_day=max(dt.datetime.now(TZ).date(),SCHEDULE_CUTOVER)
+        from quality import QUALITY_CUTOVER
+        preview_day=max(dt.datetime.now(TZ).date(),SCHEDULE_CUTOVER,QUALITY_CUTOVER)
         q,images,cap,mode=build(args.slot,preview_day,[],require=require,preview=not require)
         if slots_for(preview_day)[args.slot]=="carousel":write_media(images,args.output)
         else:encode(images,args.output)
