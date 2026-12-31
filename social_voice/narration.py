@@ -133,6 +133,7 @@ def _validate_transcript(text, language):
         or not text.strip()
         or text != text.strip()
         or len(text) > MAX_TRANSCRIPT_CHARS
+        or "<" in text or ">" in text  # deliberate speech markup is not a reviewed transcript
         or len(text.split()) < 4
         or len(text.split()) > 300
         or any(ord(c) < 32 and c not in ("\n", "\t") for c in text)
@@ -280,7 +281,8 @@ class VoiceClient:
             if exc.code == 429:
                 raise VoiceError("VOICE_QUOTA_EXHAUSTED") from None
             raise VoiceError("VOICE_HTTP_" + str(exc.code)) from None
-        except (OSError, TimeoutError, urllib.error.URLError, ValueError):
+        except Exception:
+            # HTTP client exceptions can embed raw body fragments; never log them.
             raise VoiceError("VOICE_CONNECTION_FAILED") from None
         return _wav_from_response(raw, phase.transcript)
 
