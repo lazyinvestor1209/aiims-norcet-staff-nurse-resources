@@ -145,6 +145,23 @@ try:
                 compact_stats(series.locator(".exam-overview-stats"),width,{"Published full mocks":str(len(mocks)),"Tests attempted":"2","Strict best score":"-1.5","Flexible best score":"—"})
                 expect(series).to_contain_text("100 questions · 60 min · +2 correct / −0.5 incorrect")
                 rank_notice(page)
+                # Whole-mock labels are distinct from question difficulty.
+                cards=page.locator(".ssc-mock-series-card")
+                reviewed=page.locator(".ssc-mock-series-card[data-ssc-mock='cgl-2026-tier1-mock-01'] .mock-difficulty-badge")
+                expect(reviewed).to_have_text("L3 Moderate")
+                expect(reviewed.locator("rect")).to_have_count(6)
+                expect(reviewed.locator("rect.mock-difficulty-filled")).to_have_count(3)
+                expect(reviewed.locator("svg")).to_have_attribute("aria-hidden","true")
+                difficulty_filter=page.get_by_label("Mock difficulty",exact=True)
+                expect(page.get_by_role("combobox",name="Mock difficulty",exact=True)).to_have_count(1)
+                difficulty_filter.select_option("L3")
+                assert page.locator(".ssc-mock-series-card:visible").count()>=1
+                assert page.locator(".ssc-mock-series-card:visible:not([data-mock-difficulty=L3])").count()==0
+                difficulty_filter.select_option("pending")
+                assert page.locator(".ssc-mock-series-card:visible:not([data-mock-difficulty=pending])").count()==0
+                difficulty_filter.select_option("all")
+                expect(cards.locator(".mock-difficulty-badge")).to_have_count(len(mocks))
+                assert state_snapshot(page)==snapshot
                 actions=page.locator(".exam-series-grid .exam-series-card-actions").get_by_role("link",name="Open Mock Test",exact=True)
                 expect(actions).to_have_count(len(mocks))
                 for action in actions.all():
@@ -168,6 +185,13 @@ try:
                 page.keyboard.press("Enter")
                 expect(page.locator("#ssc-mock-reader")).to_be_visible(timeout=30000)
                 expect(page.locator(".ssc-mock-landing-heading")).to_be_visible(timeout=30000)
+                expect(page.locator(".ssc-mock-landing-heading .mock-difficulty-badge")).to_have_text("L3 Moderate")
+                page.get_by_role("button",name="Open Mock Test",exact=True).click()
+                dialog=page.locator("dialog.exam-instructions[open]")
+                expect(dialog.locator(".mock-difficulty-badge")).to_have_text("L3 Moderate")
+                dialog.get_by_role("button",name="Next",exact=True).click()
+                expect(dialog.locator(".mock-difficulty-badge")).to_have_text("L3 Moderate")
+                dialog.get_by_role("button",name="Cancel",exact=True).click()
                 assert state_snapshot(page)==snapshot
                 visit(page,route(mocks=1,series=series_id),mocks[0]["seriesTitle"])
                 card=page.locator(".ssc-mock-series-card").first
@@ -219,6 +243,17 @@ try:
                 for url in (route(mocks=1),origin+'/exams.html?exam=all&mocks=1',origin+'/master-series.html'):
                     page.goto(url,wait_until='domcontentloaded')
                     rank_notice(page)
+                    if url.endswith('/master-series.html'):
+                        nursing_badge=page.locator("#catalog .card[data-paper='Mock-Tests/NORCET-Mains-Test-Series-001-160-v2.md'] .mock-difficulty-badge")
+                        expect(nursing_badge).to_have_text("L3 Moderate",timeout=30000)
+                        expect(nursing_badge.locator("rect")).to_have_count(6)
+                        expect(nursing_badge.locator("rect.mock-difficulty-filled")).to_have_count(3)
+                        master_filter=page.get_by_label("Mock difficulty",exact=True)
+                        expect(page.get_by_role("combobox",name="Mock difficulty",exact=True)).to_have_count(1)
+                        master_filter.select_option("L3")
+                        assert page.locator("#catalog .card[data-paper]:visible:not([data-archived]):not([data-mock-difficulty=L3])").count()==0
+                        master_filter.select_option("all")
+                        no_overflow(page)
                     for preset in ('system','sky','mint','sand','midnight','forest'):
                         page.evaluate('p=>SarkariPeThemes.set(p)',preset)
                         rank_notice(page)

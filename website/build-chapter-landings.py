@@ -108,6 +108,10 @@ def build(site):
     ids = [c["id"] for c in chapters]
     if len(ids) != len(set(ids)) or set(ids) != set(GUIDES):
         raise ValueError("Review the editorial chapter guides before publishing a changed chapter list")
+    route_source=(site/"study-routes.js").read_text(encoding="utf-8")
+    overview_ids=re.search(r'const OVERVIEW_IDS=Object.freeze\((\[[^\n]+\])\);',route_source)
+    if not overview_ids or json.loads(overview_ids.group(1))!=sorted(json.loads(overview_ids.group(1))) or set(json.loads(overview_ids.group(1)))!=set(ids) or len(json.loads(overview_ids.group(1)))!=len(ids):
+        raise ValueError("Canonical overview binding list must exactly match published chapter inventory")
     if len({slug(c) for c in ids}) != len(ids):
         raise ValueError("Duplicate public chapter URL")
     directory = (site / "study-directory.html").read_text(encoding="utf-8")
@@ -223,8 +227,8 @@ def build(site):
     # The canonical landing is the real master-series shell, not a parallel UI.
     # A relative base preserves the GitHub Pages project-prefix deployment too.
     shell=(site/"master-series.html").read_text(encoding="utf-8")
-    title="Free NORCET Full Mock Tests | JustMockAI"
-    description="Prepare for NORCET Mains with free full mock tests, 160 questions in 180 minutes, locked sections, answer explanations and saved results. No sign-up."
+    title="Free NORCET Mock Tests for 2027 Preparation | JustMockAI"
+    description="Free full mock tests for 2027 NORCET Mains preparation using the published practice profile: 160 questions in 180 minutes, answer explanations and saved results. No sign-up."
     fallback=(f'<p>{e(mains_summary)}</p><p><a class="policy-navlink" href="{e(first_mains_href)}">Open Full Mock Test</a></p>'
               '<noscript><p>Enable JavaScript to use the timed mock workspace. The reviewed papers and exam-pattern guide are listed below.</p></noscript>'
               f'<h2>Available full tests</h2><ul class="public-study-grid">{"".join(records)}</ul>')
@@ -372,6 +376,44 @@ def build(site):
                         target = (target / "index.html").resolve()
                     if not target.is_relative_to(site.resolve()) or not target.is_file():
                         raise ValueError("Invalid static link: " + href)
+            # Every canonical chapter uses the same reviewed shared shell. Keep source identity and
+            # every existing alias exactly as before. Static guide is a visible
+            # optional resource panel in the very same reader, not another UI.
+            shell = (site/"index.html").read_text(encoding="utf-8")
+            template = OverviewParser()
+            template.feed(shell)
+            if shell.count('<section id="reader" hidden>') != 1 or shell.count('<article id="content" class="study-ui"></article>') != 1:
+                raise ValueError("Changed shared chapter reader shell")
+            binding = ('<head><base href="../../"><meta name="nursing-native-source" content="'+e(overview)+'">'
+                       '<link rel="canonical" href="'+e(canonical)+'">')
+            shell = shell.replace("<head>", binding, 1)
+            shell = re.sub(r"<title>[^<]*</title>", lambda _: "<title>"+e(name)+" | Nursing MCQs &amp; Revision | JustMockAI</title>", shell, count=1)
+            shell = re.sub(r'<meta name="description" content="[^"]*">', lambda _: '<meta name="description" content="'+e(description)+'">', shell, count=1)
+            shell = shell.replace('href="#main"', 'href="./nursing/'+slug(ident)+'/#main"', 1)
+            shell = shell.replace('<section id="home">','<section id="home" hidden>',1)
+            shell = shell.replace('<section id="reader" hidden>','<section id="reader">',1)
+            # One real chapter heading in initial HTML; other surfaces stay
+            # hidden, intact and never render on the bound reader route.
+            shell = re.sub(r'<h1(?! id="reader-title")(.*?)>(.*?)</h1>', r'<h2\1>\2</h2>', shell, flags=re.S)
+            shell = shell.replace('<h1 id="reader-title">Chapter resources</h1>', '<h1 id="reader-title">'+e(name)+'</h1>', 1)
+            item = examples.get(ident)
+            reference = ""
+            if item:
+                reference = '<p>Reviewed example source: <a href="'+e(item["url"])+'">'+e(item["source"])+'</a> · '+doc_link(item["path"], "Practise the original question bank")+'.</p><small>Source checked '+e(example_catalog["sourceChecked"])+'; not a clinician certification.</small>'
+            guide = ('<p id="chapter-guide-intro">'+e(intro)+'</p><details id="chapter-source-guide" class="study-panel"><summary>Chapter guide and reference links</summary><div class="study-panel-body">'
+                     +theory+study+mocks+pyq+'<h2>How to revise this chapter</h2><p>'+e(revision)+'</p>'
+                     '<p>Review the explanation after each answer, revisit mistakes and use timed practice.</p>'+reference+
+                     '<p>Independent educational study resource, not an official examination or clinical care service.</p></div></details>'
+                     '<p><a href="../../norcet/mock-tests/">Free NORCET full mock tests</a></p>')
+            # The old guide used depth-relative links. The shared shell has
+            # a root-relative base, so convert only the validated guide links.
+            guide = guide.replace('href="../../','href="./')
+            shell = shell.replace('<article id="content" class="study-ui"></article>', '<article id="content" class="study-ui"></article>'+guide,1)
+            shell = shell.replace('Loading study material…', 'Study material loads here. Enable JavaScript to use interactive practice.',1)
+            proof = OverviewParser(); proof.feed(shell)
+            if proof.headings != 1 or proof.scripts != template.scripts or proof.canonicals != [canonical] or proof.description != [description]:
+                raise ValueError("Canonical overview shared-shell metadata mismatch")
+            html = shell
             out = stage / slug(ident)
             out.mkdir()
             (out/"index.html").write_text(html, encoding="utf-8")

@@ -202,9 +202,33 @@ def native_nursing_reader_entries(root):
     return tuple(entries)
 
 
+def native_nursing_chapter_entries(root):
+    if not (root/"nursing").exists():
+        return ()
+    metrics=root/"study-metrics.json"
+    if not metrics.is_file():
+        return ()  # Non-production isolated asset fixtures.
+    chapters=json.loads(metrics.read_text(encoding="utf-8")).get("chapters")
+    if not chapters:
+        return ()
+    ids=[chapter["id"] for chapter in chapters]
+    if len(ids)!=36 or len(set(ids))!=len(ids) or not all(re.fullmatch(r"[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*",ident) for ident in ids):
+        raise ValueError("Invalid canonical Nursing chapter inventory")
+    entries=[]
+    for ident in ids:
+        entry="nursing/"+ident.lower()+"/index.html"; path=root/entry
+        if not path.is_file() or path.is_symlink() or any(p.is_symlink() for p in path.parents if p != root.parent):
+            raise ValueError("Unsafe or missing canonical Nursing shell")
+        text=path.read_text(encoding="utf-8")
+        if AssetTags(text).bases!=["../../"] or '<meta name="nursing-native-source" content="Chapters/'+ident+'/README.md">' not in text:
+            raise ValueError("Invalid canonical Nursing overview binding")
+        entries.append(entry)
+    return tuple(entries)
+
+
 def fingerprint_assets(root, allowed=ALLOWED):
     root = Path(root)
-    native = native_ssc_entries(root) + native_norcet_entries(root) + native_nursing_reader_entries(root)
+    native = native_ssc_entries(root) + native_norcet_entries(root) + native_nursing_reader_entries(root) + native_nursing_chapter_entries(root)
     if native:
         allowed = allowed | {"public-study.css"}
     planned = {}
