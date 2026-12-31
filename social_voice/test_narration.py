@@ -185,6 +185,9 @@ class VoiceTests(unittest.TestCase):
             s = voice.SpeechPhase("Here are the four options.", (Image.new("RGB",(20,20)),))
             with self.assertRaisesRegex(voice.VoiceError, "FRAME_INVALID"):
                 voice.assemble_reel((s,), p, client, resolution=(180,320))
+            s = voice.SpeechPhase("Here are the four options.", (Image.new("RGB",(180,320)),),visual_cues=("tick",))
+            with self.assertRaisesRegex(voice.VoiceError, "VISUAL_CUES_INVALID"):
+                voice.assemble_reel((s,), p, client, resolution=(180,320))
             self.assertFalse(p.exists())
             self.assertEqual(events, [])
 
@@ -239,6 +242,31 @@ class VoiceTests(unittest.TestCase):
             self.assertLess(rms(second_start+.2,second_start+.45),25)
             self.assertTrue(p.is_file())
             self.assertTrue(cover.is_file())
+
+    @unittest.skipUnless(shutil.which("ffmpeg") and shutil.which("ffprobe"), "ffmpeg and ffprobe required")
+    def test_sound_events_use_actual_frame_and_pcm_not_speech_weights(self):
+        res=(180,320)
+        frame=Image.new("RGB",res)
+        phase=voice.SpeechPhase("Here are the four options.", (frame,frame), speed=1,
+                                visual_cues=("pop","impact"))
+        hold=voice.HoldPhase((frame,),seconds=2,visual_cue="whoosh")
+        with tempfile.TemporaryDirectory() as td:
+            out=Path(td)/"reel.mp4"
+            client,_,events=self.client([response(make_wav(1.2))])
+            result=voice.assemble_reel((phase,hold),out,client,resolution=res)
+            self.assertEqual(result.phase_seconds,(4,2))
+            self.assertEqual(result.speech_requests,1)
+            self.assertEqual(events,[("reserve",1),"request"])
+            self.assertEqual([(r.kind,r.sample,r.status) for r in result.sound_events],[
+                ("pop",0,"speech-or-noise"),("impact",2*voice.RATE,"mixed"),
+                ("whoosh",4*voice.RATE,"mixed")])
+            decoded=array.array("h")
+            decoded.frombytes(subprocess.check_output(["ffmpeg","-v","error","-i",str(out),"-f","s16le",
+                "-ac","1","-ar",str(voice.RATE),"-"],timeout=30))
+            self.assertLess(max(map(abs,decoded)),32000)
+            for start in (2,4):
+                self.assertGreater(max(map(abs,decoded[round((start+.015)*voice.RATE):round((start+.15)*voice.RATE)])),100)
+                self.assertLess(max(map(abs,decoded[round((start+.5)*voice.RATE):round((start+.9)*voice.RATE)])),25)
 
     def test_partial_provider_output_never_creates_reel(self):
         res=(180,320)

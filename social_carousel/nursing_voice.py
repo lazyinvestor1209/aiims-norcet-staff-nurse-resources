@@ -141,12 +141,12 @@ def quiz_plan(q,second,day):
         raise VoiceError("NURSING_VOICE_SECOND_QUESTION_NOT_DISTINCT")
     base=design.background()
     return (
-        SpeechPhase(spoken_question(q),(listening_frame(base,q),),language="en",min_seconds=4),
+        SpeechPhase(spoken_question(q),(listening_frame(base,q),),language="en",min_seconds=4,visual_cues=("pop",)),
         CountdownPhase(tuple(disclose(question_frame(base,q,n)) for n in range(15,0,-1))),
-        SpeechPhase(spoken_answer(q),(disclose(answer_frame(base,q)),),language="hi",min_seconds=6),
-        SpeechPhase(spoken_question(second),(listening_frame(base,second,True),),language="en",min_seconds=4),
+        SpeechPhase(spoken_answer(q),(disclose(answer_frame(base,q)),),language="hi",min_seconds=6,visual_cues=("impact",)),
+        SpeechPhase(spoken_question(second),(listening_frame(base,second,True),),language="en",min_seconds=4,visual_cues=("whoosh",)),
         CountdownPhase(tuple(disclose(question_frame(base,second,n,second=True)) for n in range(15,0,-1))),
-        HoldPhase((disclose(daily_promo(base,day)),),seconds=3),
+        HoldPhase((disclose(daily_promo(base,day)),),seconds=3,visual_cue="whoosh"),
     )
 
 def concept_plan(lesson,day):
@@ -166,7 +166,7 @@ def concept_plan(lesson,day):
     spoken=[lesson["topic"].rstrip(".")+". "+sections[0],*sections[1:]]
     return (
         SpeechPhase(" ".join(spoken),tuple(disclose(teaching_frame(base,lesson,i,0.0)) for i in range(5)),
-                    language="hi",min_seconds=30,weights=tuple(len(s.split()) for s in spoken)),
+                    language="hi",min_seconds=30,weights=tuple(len(s.split()) for s in spoken),visual_cues=("pop","tap","tap","emphasis","impact")),
         HoldPhase((disclose(daily_promo(base,day)),),seconds=3),
     )
 

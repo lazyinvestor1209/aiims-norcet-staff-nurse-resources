@@ -130,12 +130,12 @@ def voice_plan(kind,questions):
         a,b=questions
         qa,la=question_script(a);ans,lb=answer_script(a);qb,lc=question_script(b,True)
         if not does_not_disclose(qa,b) or not does_not_disclose(ans,b) or not challenge_safe(ans,b):raise RuntimeError("Challenge answer disclosed.")
-        return (SpeechPhase(qa,(listening(a),),language=la),
+        return (SpeechPhase(qa,(listening(a),),language=la,visual_cues=("pop",)),
                 CountdownPhase(tuple(labeled(question_frame(a,n)) for n in range(15,0,-1))),
-                SpeechPhase(ans,(labeled(answer_frame(a,b)),),language=lb),
-                SpeechPhase(qb,(listening(b,True),),language=lc),
+                SpeechPhase(ans,(labeled(answer_frame(a,b)),),language=lb,visual_cues=("impact",)),
+                SpeechPhase(qb,(listening(b,True),),language=lc,visual_cues=("whoosh",)),
                 CountdownPhase(tuple(labeled(question_frame(b,n,True)) for n in range(15,0,-1))),
-                HoldPhase((labeled(promo_frame(save_tip=True)),),seconds=2))
+                HoldPhase((labeled(promo_frame(save_tip=True)),),seconds=2,visual_cue="whoosh"))
     if kind!="concept_reel" or len(questions)!=1:raise RuntimeError("Invalid voice concept.")
     q=questions[0]
     english,_=question_script(q,concept=True)
@@ -143,8 +143,8 @@ def voice_plan(kind,questions):
     # One mixed-language request: English question/options, then Hindi teaching.
     # Its visual cues follow that order; a concept does not have a quiz countdown.
     return (SpeechPhase(english+" "+hindi,(listening(q,concept=True),labeled(answer_frame(q))),
-                        language="en_hi",weights=(max(1,len(english.split())),max(1,len(hindi.split())))),
-            HoldPhase((labeled(promo_frame("Save this concept for revision.")),),seconds=2))
+                        language="en_hi",weights=(max(1,len(english.split())),max(1,len(hindi.split()))),visual_cues=("pop","impact")),
+            HoldPhase((labeled(promo_frame("Save this concept for revision.")),),seconds=2,visual_cue="whoosh"))
 
 def render_voice(phases,folder,reserve_calls,key):
     client=VoiceClient(key,free_tier_confirmed=True,reserve_calls=reserve_calls,call_limit=3)

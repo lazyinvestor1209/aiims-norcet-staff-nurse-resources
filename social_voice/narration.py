@@ -26,6 +26,7 @@ import urllib.request
 import wave
 
 from PIL import Image
+from social_motion.sync import DURATIONS, VisualEvent, EventReceipt, mix_visual_events, thinking_pcm
 
 MODEL = "gemini-3.8-flash-lite-tts"
 VOICE = "Kore"
@@ -33,19 +34,19 @@ ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/interactions"
 STYLES = {
     "en": (
         "Natural Indian female teacher, warm, confident and clear, everyday Indian "
-        "English, steady medium pace, pronounce all numbers and technical terms "
+        "English, steady medium pace with lively teacher emphasis and natural brief pauses, pronounce all numbers and technical terms "
         "distinctly; read only the supplied transcript, not these instructions."
     ),
     "hi": (
         "Natural Indian female teacher, upbeat but clear, conversational everyday "
-        "Hindi, steady medium pace, pronounce all numbers distinctly; read only "
+        "Hindi, steady medium pace with lively teacher emphasis and natural brief pauses, pronounce all numbers distinctly; read only "
         "the supplied transcript, not these instructions."
     ),
     "en_hi": (
         "The same warm, clear Indian female teacher. Read the question and all "
         "options in natural Indian English, then the supplied everyday Hindi "
         "explanation with English technical words as written. Switch language "
-        "only as shown in the transcript; do not translate, paraphrase, add "
+        "only as shown in the transcript; use lively teacher emphasis and brief natural pauses; do not translate, paraphrase, add "
         "answers or omit any words. Pronounce numbers and terms clearly. Read "
         "only the supplied transcript, not these instructions."
     ),
@@ -87,6 +88,7 @@ class SpeechPhase:
     min_seconds: float = 0
     weights: tuple[float, ...] = ()
     speed: float = 1.12
+    visual_cues: tuple[str, ...] = ()  # one label per actual rendered card, or empty
 
 
 @dataclass(frozen=True)
@@ -100,6 +102,7 @@ class HoldPhase:
     """Optional final reviewed card(s) shown silently after the last spoken phase."""
     visual_frames: tuple
     seconds: float = 2
+    visual_cue: str = ""
 
 
 @dataclass(frozen=True)
@@ -121,6 +124,7 @@ class AssemblyResult:
     speech_receipts: tuple[SpeechReceipt, ...]
     video_sha256: str
     cover_sha256: str | None
+    sound_events: tuple[EventReceipt, ...] = ()
 
 
 def _sha(data: bytes) -> str:
@@ -330,10 +334,12 @@ def _validate_plan(phases, resolution, allow_single_question_preview=False):
                 or any(not _finite(w, 0.0001, 100_000) for w in phase.weights)
             ):
                 raise VoiceError("VOICE_CUE_WEIGHTS_INVALID")
+            if not isinstance(phase.visual_cues,tuple) or (phase.visual_cues and (len(phase.visual_cues)!=len(frames) or any(not isinstance(c,str) or (c not in DURATIONS and c!="") for c in phase.visual_cues))):
+                raise VoiceError("VOICE_VISUAL_CUES_INVALID")
         elif isinstance(phase, CountdownPhase):
             if len(frames) != COUNTDOWN_SECONDS:
                 raise VoiceError("VOICE_COUNTDOWN_INVALID")
-        elif len(frames) != 1 or not _finite(phase.seconds, 1, 10):
+        elif len(frames) != 1 or not _finite(phase.seconds, 1, 10) or (not isinstance(phase.visual_cue,str) or (phase.visual_cue not in DURATIONS and phase.visual_cue!="")):
             raise VoiceError("VOICE_HOLD_INVALID")
     if sum(len(phase.visual_frames) for phase in phases) > 64:
         raise VoiceError("VOICE_FRAME_COUNT_INVALID")
@@ -397,26 +403,8 @@ def _speech_frame_counts(phase: SpeechPhase, samples: int):
 
 
 def _countdown_pcm() -> bytes:
-    """Original repository's dry procedural tick, with no chord/music/reveal.
-
-    The 1120Hz transient and last-3-second extra tick derive from the existing
-    Exams synth_audio countdown only. Speech/answer phases never call this.
-    """
-    samples = array.array("f", [0.0]) * (COUNTDOWN_SECONDS * RATE)
-    def add(at, duration, volume, decay, harmonic):
-        start = round(at * RATE)
-        for j in range(min(round(duration * RATE), len(samples)-start)):
-            z = j / RATE
-            env = min(1, z/.009) * min(1, (duration-z)/.02) * math.exp(-z*decay)
-            samples[start+j] += volume*env*(math.sin(2*math.pi*1120*z)+harmonic*math.sin(4*math.pi*1120*z))
-    for second in range(COUNTDOWN_SECONDS):
-        add(second+.03,.075,.17,48,.15)
-    for second in range(COUNTDOWN_SECONDS-3, COUNTDOWN_SECONDS):
-        add(second+.53,.07,.13,52,.12)
-    pcm = array.array("h", (round(s*32767) for s in samples))
-    if sys.byteorder != "little":
-        pcm.byteswap()
-    return pcm.tobytes()
+    """Soft original non-musical ticks only during the exact 15s countdown."""
+    return thinking_pcm(COUNTDOWN_SECONDS)
 
 
 def _mp4_boxes(reader, start, end):
@@ -522,6 +510,8 @@ def assemble_reel(phases, output_path, client: VoiceClient, *,
         phase_seconds = []
         elapsed_frames = 0
         speech_index = 0
+        events = []
+        countdown_ranges = []
         with wave.open(str(pcm_path), "wb") as w:
             w.setnchannels(1)
             w.setsampwidth(2)
@@ -546,6 +536,15 @@ def assemble_reel(phases, output_path, client: VoiceClient, *,
                 else:
                     counts = (math.ceil(phase.seconds*FPS),)
                     wav_data = b"\0\0" * (counts[0]*SAMPLES_PER_FRAME)
+                if isinstance(phase, CountdownPhase):
+                    countdown_ranges.append((elapsed_frames*SAMPLES_PER_FRAME, (elapsed_frames+sum(counts))*SAMPLES_PER_FRAME))
+                else:
+                    cues = phase.visual_cues if isinstance(phase, SpeechPhase) else (phase.visual_cue,)
+                    offset = elapsed_frames
+                    for label,count in zip(cues,counts):
+                        if label:
+                            events.append(VisualEvent(label,offset*SAMPLES_PER_FRAME))
+                        offset += count
                 elapsed_frames += sum(counts)
                 if elapsed_frames > MAX_REEL_SECONDS*FPS:
                     raise VoiceError("VOICE_REEL_TOO_LONG")
@@ -556,6 +555,18 @@ def assemble_reel(phases, output_path, client: VoiceClient, *,
                 for name, count in zip(names, counts):
                     # filenames are generated locally, no user/remote paths.
                     lines += [f"file '{name}'", "option framerate 30", f"duration {count/FPS:.9f}"]
+        # Match exact frame starts against measured original PCM; never infer word timing.
+        with wave.open(str(pcm_path),"rb") as w:
+            pcm = w.readframes(w.getnframes())
+        try:
+            mixed, sound_events = mix_visual_events(pcm, events, countdown_ranges)
+        except ValueError:
+            raise VoiceError("VOICE_SOUND_PLAN_INVALID") from None
+        with wave.open(str(pcm_path),"wb") as w:
+            w.setnchannels(1)
+            w.setsampwidth(2)
+            w.setframerate(RATE)
+            w.writeframes(mixed)
         # The last duplicate + tpad guarantees final still covers padded audio.
         lines += [f"file '{name}'", "option framerate 30"]
         manifest = tmp/"timeline.ffconcat"
@@ -582,4 +593,4 @@ def assemble_reel(phases, output_path, client: VoiceClient, *,
         video_digest = _sha(candidate.read_bytes())
         os.replace(candidate, output)
     return AssemblyResult(output, seconds, MODEL, VOICE, client.attempted,
-                          tuple(phase_seconds), tuple(receipts), video_digest, cover_digest)
+                          tuple(phase_seconds), tuple(receipts), video_digest, cover_digest, sound_events)
