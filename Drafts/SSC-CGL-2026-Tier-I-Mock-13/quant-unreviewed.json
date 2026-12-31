@@ -7,7 +7,7 @@
     {
       "id": "ssc:cgl-t1-m13-q01",
       "chapterId": "quant-arithmetic",
-      "topicId": "percentage",
+      "topicId": "percentages",
       "objective": "successive discounts in an original SSC CGL Tier-I scenario",
       "difficulty": "easy",
       "text": "A coat marked at ₹2,400 is sold after consecutive discounts of 15% and 10%. Find the payable amount.",
@@ -39,7 +39,7 @@
     {
       "id": "ssc:cgl-t1-m13-q02",
       "chapterId": "quant-arithmetic",
-      "topicId": "ratio",
+      "topicId": "ratio-proportion",
       "objective": "recover total from ratio difference in an original SSC CGL Tier-I scenario",
       "difficulty": "easy",
       "text": "The ratio of red to blue balls is 7:5. There are 18 more red than blue balls. Find the total number.",
@@ -103,7 +103,7 @@
     {
       "id": "ssc:cgl-t1-m13-q04",
       "chapterId": "quant-arithmetic",
-      "topicId": "average",
+      "topicId": "averages",
       "objective": "recover missing value from mean in an original SSC CGL Tier-I scenario",
       "difficulty": "easy",
       "text": "Six integers have mean 18. Five have sum 83. Find the sixth integer.",
@@ -135,7 +135,7 @@
     {
       "id": "ssc:cgl-t1-m13-q05",
       "chapterId": "quant-arithmetic",
-      "topicId": "speed-distance",
+      "topicId": "time-distance",
       "objective": "convert metres per second to kilometres per hour in an original SSC CGL Tier-I scenario",
       "difficulty": "easy",
       "text": "A cyclist covers 240 m in 20 seconds at uniform speed. What is the speed in km/h?",
@@ -166,8 +166,8 @@
     },
     {
       "id": "ssc:cgl-t1-m13-q06",
-      "chapterId": "quant-arithmetic",
-      "topicId": "number-system",
+      "chapterId": "quant-number-system",
+      "topicId": "remainders",
       "objective": "compute remainder of expression in an original SSC CGL Tier-I scenario",
       "difficulty": "easy",
       "text": "What is the remainder when 7³ + 5² is divided by 6?",
@@ -198,8 +198,8 @@
     },
     {
       "id": "ssc:cgl-t1-m13-q07",
-      "chapterId": "quant-arithmetic",
-      "topicId": "algebra",
+      "chapterId": "quant-algebra",
+      "topicId": "linear-equations",
       "objective": "solve linear equation with grouping in an original SSC CGL Tier-I scenario",
       "difficulty": "easy",
       "text": "If 3(2x−5)=27, find x.",
@@ -230,8 +230,8 @@
     },
     {
       "id": "ssc:cgl-t1-m13-q08",
-      "chapterId": "quant-arithmetic",
-      "topicId": "mensuration",
+      "chapterId": "quant-mensuration",
+      "topicId": "circle-areas",
       "objective": "find area of an annulus in an original SSC CGL Tier-I scenario",
       "difficulty": "easy",
       "text": "A circular garden has radius 7 m, and its concentric pond has radius 3 m. Find the area of land between them.",
@@ -294,8 +294,8 @@
     },
     {
       "id": "ssc:cgl-t1-m13-q10",
-      "chapterId": "quant-arithmetic",
-      "topicId": "geometry",
+      "chapterId": "quant-geometry",
+      "topicId": "triangle-properties",
       "objective": "apply triangle angle sum in an original SSC CGL Tier-I scenario",
       "difficulty": "easy",
       "text": "Two angles of a triangle measure 46° and 71°. What is its third angle?",
@@ -327,7 +327,7 @@
     {
       "id": "ssc:cgl-t1-m13-q11",
       "chapterId": "quant-arithmetic",
-      "topicId": "work-time",
+      "topicId": "time-work",
       "objective": "combine two constant work rates in an original SSC CGL Tier-I scenario",
       "difficulty": "medium",
       "text": "A completes a task in 12 days and B in 18 days. Working together at constant rates, how many days are required?",
@@ -359,7 +359,7 @@
     {
       "id": "ssc:cgl-t1-m13-q12",
       "chapterId": "quant-arithmetic",
-      "topicId": "mixture",
+      "topicId": "mixture-alligation",
       "objective": "dilute fixed salt volume in an original SSC CGL Tier-I scenario",
       "difficulty": "medium",
       "text": "A 30 L solution contains 40% salt. How many litres of water must be added to reduce the concentration to 25%?",
@@ -422,8 +422,8 @@
     },
     {
       "id": "ssc:cgl-t1-m13-q14",
-      "chapterId": "quant-arithmetic",
-      "topicId": "algebra",
+      "chapterId": "quant-algebra",
+      "topicId": "algebraic-identities",
       "objective": "calculate sum of squares from sum and product in an original SSC CGL Tier-I scenario",
       "difficulty": "medium",
       "text": "If a+b=11 and ab=24, calculate a²+b².",
@@ -455,7 +455,7 @@
     {
       "id": "ssc:cgl-t1-m13-q15",
       "chapterId": "quant-arithmetic",
-      "topicId": "train",
+      "topicId": "time-distance",
       "objective": "find time to pass entire platform in an original SSC CGL Tier-I scenario",
       "difficulty": "medium",
       "text": "A 180 m train moving at 54 km/h passes a stationary 120 m platform. Find the time to clear it completely.",
@@ -519,7 +519,7 @@
     {
       "id": "ssc:cgl-t1-m13-q17",
       "chapterId": "quant-arithmetic",
-      "topicId": "percentage",
+      "topicId": "percentages",
       "objective": "invert sequential population changes in an original SSC CGL Tier-I scenario",
       "difficulty": "medium",
       "text": "A town grows by 20% and then shrinks by 10%. Its final population is 10,800. Find its initial population.",
@@ -550,8 +550,8 @@
     },
     {
       "id": "ssc:cgl-t1-m13-q18",
-      "chapterId": "quant-arithmetic",
-      "topicId": "trigonometry",
+      "chapterId": "quant-trigonometry",
+      "topicId": "right-triangle-ratios",
       "objective": "derive tangent from sine of acute angle in an original SSC CGL Tier-I scenario",
       "difficulty": "medium",
       "text": "For an acute angle θ, sinθ=3/5. Find tanθ.",
@@ -582,8 +582,8 @@
     },
     {
       "id": "ssc:cgl-t1-m13-q19",
-      "chapterId": "quant-arithmetic",
-      "topicId": "data-interpretation",
+      "chapterId": "quant-data-interpretation",
+      "topicId": "bar-diagrams",
       "objective": "compute quarterly percentage share in an original SSC CGL Tier-I scenario",
       "difficulty": "medium",
       "text": "Quarterly sales are 80, 120, 150 and 50 units. What percentage of annual sales falls in the third quarter?",
@@ -614,8 +614,8 @@
     },
     {
       "id": "ssc:cgl-t1-m13-q20",
-      "chapterId": "quant-arithmetic",
-      "topicId": "geometry",
+      "chapterId": "quant-mensuration",
+      "topicId": "quadrilaterals",
       "objective": "use Pythagoras to find rectangle perimeter in an original SSC CGL Tier-I scenario",
       "difficulty": "medium",
       "text": "A rectangle has diagonal 13 cm and one side 5 cm. Find its perimeter.",
@@ -647,7 +647,7 @@
     {
       "id": "ssc:cgl-t1-m13-q21",
       "chapterId": "quant-arithmetic",
-      "topicId": "work-time",
+      "topicId": "pipes-cisterns",
       "objective": "combine filling pipes and drain in an original SSC CGL Tier-I scenario",
       "difficulty": "difficult",
       "text": "Pipe A fills a tank in 8 h, B in 12 h, and a drain empties it in 24 h. With all open, how long to fill an empty tank?",
@@ -679,7 +679,7 @@
     {
       "id": "ssc:cgl-t1-m13-q22",
       "chapterId": "quant-arithmetic",
-      "topicId": "mixture",
+      "topicId": "mixture-alligation",
       "objective": "compute milk replacement to target fraction in an original SSC CGL Tier-I scenario",
       "difficulty": "difficult",
       "text": "A vessel holds 40 L pure milk. How many litres should be replaced with water to leave 70% milk by volume?",
@@ -710,8 +710,8 @@
     },
     {
       "id": "ssc:cgl-t1-m13-q23",
-      "chapterId": "quant-arithmetic",
-      "topicId": "number-system",
+      "chapterId": "quant-number-system",
+      "topicId": "divisibility",
       "objective": "exclude common multiples under a bound in an original SSC CGL Tier-I scenario",
       "difficulty": "difficult",
       "text": "How many positive integers less than 500 are divisible by both 12 and 18 but not by 72?",
@@ -742,8 +742,8 @@
     },
     {
       "id": "ssc:cgl-t1-m13-q24",
-      "chapterId": "quant-arithmetic",
-      "topicId": "coordinate-geometry",
+      "chapterId": "quant-algebra",
+      "topicId": "coordinates",
       "objective": "apply Cartesian distance formula in an original SSC CGL Tier-I scenario",
       "difficulty": "difficult",
       "text": "Calculate the distance between (−3,4) and (5,−2).",
@@ -774,8 +774,8 @@
     },
     {
       "id": "ssc:cgl-t1-m13-q25",
-      "chapterId": "quant-arithmetic",
-      "topicId": "probability",
+      "chapterId": "quant-number-system",
+      "topicId": "whole-number-computation",
       "objective": "count exactly two red in a sample without replacement in an original SSC CGL Tier-I scenario",
       "difficulty": "difficult",
       "text": "A bag has 5 red balls and 4 blue balls. Three balls are drawn simultaneously. What is the probability exactly two are red?",

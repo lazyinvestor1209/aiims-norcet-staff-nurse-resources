@@ -7,7 +7,7 @@
     {
       "id": "ssc:cgl-t1-m13-r01",
       "chapterId": "reasoning-logical",
-      "topicId": "analogy",
+      "topicId": "semantic-analogy",
       "objective": "match instrument to measured physical quantity in an original CGL 2026 mock-13 reasoning problem",
       "difficulty": "easy",
       "text": "Barometer : Atmospheric pressure :: Hygrometer : ?",
@@ -103,7 +103,7 @@
     {
       "id": "ssc:cgl-t1-m13-r04",
       "chapterId": "reasoning-logical",
-      "topicId": "coding-decoding",
+      "topicId": "coding",
       "objective": "apply a consistent letter shift in an original CGL 2026 mock-13 reasoning problem",
       "difficulty": "easy",
       "text": "If GLASS is encoded as HMBTT by shifting every letter forward one place, what is coded form of BRICK?",
@@ -135,7 +135,7 @@
     {
       "id": "ssc:cgl-t1-m13-r05",
       "chapterId": "reasoning-logical",
-      "topicId": "direction-sense",
+      "topicId": "spatial-orientation",
       "objective": "calculate final displacement after perpendicular moves in an original CGL 2026 mock-13 reasoning problem",
       "difficulty": "easy",
       "text": "A person walks 9 m north, 12 m east, then 9 m south. How far and in which direction are they from the starting point?",
@@ -167,7 +167,7 @@
     {
       "id": "ssc:cgl-t1-m13-r06",
       "chapterId": "reasoning-logical",
-      "topicId": "blood-relation",
+      "topicId": "blood-relations",
       "objective": "infer family relationship without ambiguity in an original CGL 2026 mock-13 reasoning problem",
       "difficulty": "easy",
       "text": "Neha is the daughter of Arun. Arun is the son of Meera. How is Meera related to Neha?",
@@ -199,7 +199,7 @@
     {
       "id": "ssc:cgl-t1-m13-r07",
       "chapterId": "reasoning-logical",
-      "topicId": "classification",
+      "topicId": "number-classification",
       "objective": "identify odd one from mathematical property in an original CGL 2026 mock-13 reasoning problem",
       "difficulty": "easy",
       "text": "Which number does not belong with the others: 121, 169, 196, 225?",
@@ -263,7 +263,7 @@
     {
       "id": "ssc:cgl-t1-m13-r09",
       "chapterId": "reasoning-logical",
-      "topicId": "ranking",
+      "topicId": "arithmetical-reasoning",
       "objective": "recover class size from two ranks in an original CGL 2026 mock-13 reasoning problem",
       "difficulty": "easy",
       "text": "A student is 13th from the top and 19th from the bottom. How many students are in the class?",
@@ -295,7 +295,7 @@
     {
       "id": "ssc:cgl-t1-m13-r10",
       "chapterId": "reasoning-logical",
-      "topicId": "clock-angle",
+      "topicId": "clock-reasoning",
       "objective": "find angle between clock hands at half hour in an original CGL 2026 mock-13 reasoning problem",
       "difficulty": "easy",
       "text": "What is the smaller angle between the hands of a clock at 3:30?",
@@ -327,7 +327,7 @@
     {
       "id": "ssc:cgl-t1-m13-r11",
       "chapterId": "reasoning-logical",
-      "topicId": "seating-arrangement",
+      "topicId": "arrangement",
       "objective": "infer central seat from ordered positions in an original CGL 2026 mock-13 reasoning problem",
       "difficulty": "medium",
       "text": "Four people L, M, N and P sit in a row facing north. M is immediately right of L; N is immediately right of M; P is immediately left of L. Who sits second from the left?",
@@ -391,7 +391,7 @@
     {
       "id": "ssc:cgl-t1-m13-r13",
       "chapterId": "reasoning-logical",
-      "topicId": "alphabet-position",
+      "topicId": "coding",
       "objective": "convert positions with reverse alphabet in an original CGL 2026 mock-13 reasoning problem",
       "difficulty": "medium",
       "text": "In a reversed English alphabet (Z=1, Y=2, ..., A=26), what number represents F?",
@@ -455,7 +455,7 @@
     {
       "id": "ssc:cgl-t1-m13-r15",
       "chapterId": "reasoning-logical",
-      "topicId": "matrix-reasoning",
+      "topicId": "arithmetical-reasoning",
       "objective": "complete a number matrix using row arithmetic in an original CGL 2026 mock-13 reasoning problem",
       "difficulty": "medium",
       "text": "In each row the third value equals first×second minus 2. Complete: (3,5,13), (4,6,22), (5,7,?).",
@@ -487,7 +487,7 @@
     {
       "id": "ssc:cgl-t1-m13-r16",
       "chapterId": "reasoning-logical",
-      "topicId": "statement-conclusion",
+      "topicId": "statement-inference",
       "objective": "differentiate possibility and necessity in an original CGL 2026 mock-13 reasoning problem",
       "difficulty": "medium",
       "text": "Statement: Every registered candidate submitted an ID proof. Riya submitted an ID proof. What can certainly be concluded?",
@@ -519,7 +519,7 @@
     {
       "id": "ssc:cgl-t1-m13-r17",
       "chapterId": "reasoning-logical",
-      "topicId": "coding-decoding",
+      "topicId": "coding",
       "objective": "decode word by letter reversal in an original CGL 2026 mock-13 reasoning problem",
       "difficulty": "medium",
       "text": "Under a code that reverses the order of letters, how is PLANET written?",
@@ -551,7 +551,7 @@
     {
       "id": "ssc:cgl-t1-m13-r18",
       "chapterId": "reasoning-logical",
-      "topicId": "distance",
+      "topicId": "spatial-orientation",
       "objective": "calculate straight-line displacement using Pythagoras in an original CGL 2026 mock-13 reasoning problem",
       "difficulty": "medium",
       "text": "A walker goes 6 km west and then 8 km north. What is the shortest distance from the starting point?",
@@ -615,7 +615,7 @@
     {
       "id": "ssc:cgl-t1-m13-r20",
       "chapterId": "reasoning-logical",
-      "topicId": "analogy",
+      "topicId": "semantic-analogy",
       "objective": "connect author to created written work in an original CGL 2026 mock-13 reasoning problem",
       "difficulty": "medium",
       "text": "Poet : Poem :: Composer : ?",
@@ -647,7 +647,7 @@
     {
       "id": "ssc:cgl-t1-m13-r21",
       "chapterId": "reasoning-logical",
-      "topicId": "seating-arrangement",
+      "topicId": "arrangement",
       "objective": "solve circular arrangement with constrained adjacency in an original CGL 2026 mock-13 reasoning problem",
       "difficulty": "difficult",
       "text": "Five friends A, B, C, D and E sit around a circular table facing its centre. In clockwise order from A are B, C, D, E. Who sits immediately anticlockwise of A?",
@@ -711,19 +711,19 @@
     {
       "id": "ssc:cgl-t1-m13-r23",
       "chapterId": "reasoning-logical",
-      "topicId": "inequality",
+      "topicId": "symbolic-operations",
       "objective": "infer strict relation through mixed comparison in an original CGL 2026 mock-13 reasoning problem",
       "difficulty": "difficult",
       "text": "Given P > Q, Q = R and R ≥ S, what must be true?",
       "options": [
-        "P = S",
+        "P and S are equal",
         "P > S",
         "S > P",
         "P < R"
       ],
       "answer": 1,
       "optionRationales": [
-        "Equality is impossible because P is strictly greater than R.",
+        "This cannot hold because P is strictly greater than R, which is at least S.",
         "Correct: P>S follows from P>R and R≥S.",
         "S>P contradicts the inequalities.",
         "P<R contradicts P>Q=R."
@@ -775,7 +775,7 @@
     {
       "id": "ssc:cgl-t1-m13-r25",
       "chapterId": "reasoning-logical",
-      "topicId": "logic-puzzle",
+      "topicId": "inference",
       "objective": "deduce truth from conditional and negation in an original CGL 2026 mock-13 reasoning problem",
       "difficulty": "difficult",
       "text": "Rule: If the device is charging, its indicator is lit. The indicator is not lit. What follows, assuming the rule always holds?",
