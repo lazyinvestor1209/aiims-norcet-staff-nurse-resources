@@ -4108,5 +4108,317 @@
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
     }
+  },
+  {
+    "id": "dsssb:70-26:m001:n080",
+    "section": "nursing",
+    "topic": "metronidazole-alcohol-postcourse",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "An adult finishing a prescribed oral metronidazole course asks when the alcohol restriction ends. According to the cited US tablet label, what advice should the nurse give?",
+        "options": [
+          "Alcohol is fine immediately after the last tablet",
+          "Avoid alcohol only on the first day of therapy",
+          "Take alcohol with the final dose to improve absorption",
+          "Avoid alcohol and products containing propylene glycol during therapy and for at least three days afterward"
+        ],
+        "optionRationales": [
+          "The label specifies a period after treatment ends.",
+          "The restriction extends throughout the course and after it.",
+          "Alcohol does not improve the intended treatment and can cause adverse symptoms.",
+          "The product information specifies at least three days after therapy for this precaution."
+        ],
+        "rationale": "A. Incorrect: The label specifies a period after treatment ends.\n\nB. Incorrect: The restriction extends throughout the course and after it.\n\nC. Incorrect: Alcohol does not improve the intended treatment and can cause adverse symptoms.\n\nD. Correct: The product information specifies at least three days after therapy for this precaution."
+      },
+      "hi": {
+        "text": "तय मेट्रोनिडाजोल गोली का कोर्स पूरा कर रहा वयस्क पूछता है कि शराब से परहेज कब खत्म होगा। बताए गए अमेरिकी गोली लेबल के अनुसार नर्स क्या सलाह दे?",
+        "options": [
+          "अंतिम गोली के तुरंत बाद शराब ठीक है",
+          "सिर्फ इलाज के पहले दिन शराब न लें",
+          "अंतिम खुराक के साथ शराब लें जिससे दवा बेहतर सोखे",
+          "इलाज के दौरान और उसके कम से कम तीन दिन बाद तक शराब और प्रोपिलीन ग्लाइकोल वाले उत्पादों से बचें"
+        ],
+        "optionRationales": [
+          "लेबल इलाज खत्म होने के बाद का समय भी बताता है।",
+          "परहेज पूरे कोर्स और उसके बाद भी रहता है।",
+          "शराब इलाज बेहतर नहीं करती और बुरे लक्षण दे सकती है।",
+          "उत्पाद की जानकारी इस सावधानी को इलाज के कम से कम तीन दिन बाद तक बताती है।"
+        ],
+        "rationale": "A. गलत। लेबल इलाज खत्म होने के बाद का समय भी बताता है।\n\nB. गलत। परहेज पूरे कोर्स और उसके बाद भी रहता है।\n\nC. गलत। शराब इलाज बेहतर नहीं करती और बुरे लक्षण दे सकती है।\n\nD. सही। उत्पाद की जानकारी इस सावधानी को इलाज के कम से कम तीन दिन बाद तक बताती है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c239f6e3-6fde-47a9-801e-9d5be2b83de3",
+      "locator": "Metronidazole tablets DailyMed patient counselling",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n081",
+    "section": "nursing",
+    "topic": "alendronate-missed-weekly-dose",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "A patient takes prescribed alendronate once weekly on Mondays and remembers on Wednesday evening that this week's dose was missed. Under the cited tablet medication guide, assuming no other contraindication, what instruction is appropriate?",
+        "options": [
+          "Take one dose on Thursday morning, then return to the normal Monday schedule; never take two on the same day",
+          "Take the missed dose on Wednesday evening just before lying down",
+          "Take two tablets on Thursday morning to make up the missed dose",
+          "Change permanently to taking a tablet every day"
+        ],
+        "optionRationales": [
+          "The guide directs a single missed weekly dose the next morning after remembering and return to the original weekly day.",
+          "Taking it just before lying down does not follow safe administration instructions.",
+          "A double dose on one day is specifically discouraged.",
+          "Changing frequency without prescribing review risks inappropriate dosing."
+        ],
+        "rationale": "A. Correct: The guide directs a single missed weekly dose the next morning after remembering and return to the original weekly day.\n\nB. Incorrect: Taking it just before lying down does not follow safe administration instructions.\n\nC. Incorrect: A double dose on one day is specifically discouraged.\n\nD. Incorrect: Changing frequency without prescribing review risks inappropriate dosing."
+      },
+      "hi": {
+        "text": "मरीज तय एलेंड्रोनेट हफ्ते में एक बार सोमवार को लेता है। बुधवार शाम याद आता है कि इस हफ्ते की खुराक छूट गई। बताए गए गोली के मेडिकेशन गाइड के अनुसार दूसरी मनाही न होने पर सही सलाह क्या है?",
+        "options": [
+          "गुरुवार सुबह एक खुराक लें, फिर सामान्य सोमवार के क्रम पर लौटें; एक दिन में दो खुराक कभी न लें",
+          "बुधवार शाम सोने से ठीक पहले छूटी खुराक लें",
+          "छूटी खुराक पूरी करने के लिए गुरुवार सुबह दो गोलियाँ लें",
+          "हमेशा के लिए दवा रोज लेना शुरू कर दें"
+        ],
+        "optionRationales": [
+          "गाइड में याद आने के अगले दिन सुबह एक छूटी साप्ताहिक खुराक लेना और पुराने साप्ताहिक दिन लौटना बताया है।",
+          "लेटने से ठीक पहले लेना सुरक्षित दवा देने के तरीके से मेल नहीं खाता।",
+          "एक दिन में दो खुराक विशेष रूप से मना हैं।",
+          "डॉक्टर की जाँच बिना बारंबारता बदलने से गलत खुराक हो सकती है।"
+        ],
+        "rationale": "A. सही। गाइड में याद आने के अगले दिन सुबह एक छूटी साप्ताहिक खुराक लेना और पुराने साप्ताहिक दिन लौटना बताया है।\n\nB. गलत। लेटने से ठीक पहले लेना सुरक्षित दवा देने के तरीके से मेल नहीं खाता।\n\nC. गलत। एक दिन में दो खुराक विशेष रूप से मना हैं।\n\nD. गलत। डॉक्टर की जाँच बिना बारंबारता बदलने से गलत खुराक हो सकती है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a24fd39c-34a7-4de2-9439-781e612189ca",
+      "locator": "Alendronate sodium weekly regimen label medication guide missed dose",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n082",
+    "section": "nursing",
+    "topic": "nitroglycerin-transdermal-nitrate-free-tolerance",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "An adult prescribed a daily nitroglycerin patch for angina prevention asks why the prescribed schedule includes hours when no patch is worn. What explanation matches the cited transdermal product label?",
+        "options": [
+          "The patch-free interval has no pharmacological purpose",
+          "An intermittent schedule with about 10–12 hours off reduces the development of nitrate tolerance",
+          "Wearing two patches continuously always prevents tolerance",
+          "The patch is intended to replace urgent assessment of new chest pain"
+        ],
+        "optionRationales": [
+          "Continuous nitrate exposure commonly reduces effectiveness over time.",
+          "A daily nitrate-free interval is used to limit tolerance; follow the prescribed schedule.",
+          "Increasing continuous exposure does not reliably restore or preserve efficacy.",
+          "A preventive patch is not a substitute for assessment or acute chest-pain management."
+        ],
+        "rationale": "A. Incorrect: Continuous nitrate exposure commonly reduces effectiveness over time.\n\nB. Correct: A daily nitrate-free interval is used to limit tolerance; follow the prescribed schedule.\n\nC. Incorrect: Increasing continuous exposure does not reliably restore or preserve efficacy.\n\nD. Incorrect: A preventive patch is not a substitute for assessment or acute chest-pain management."
+      },
+      "hi": {
+        "text": "एंजाइना से बचाव के लिए रोज तय नाइट्रोग्लिसरीन पैच लेने वाला वयस्क पूछता है कि उसके तय समय में कुछ घंटे पैच क्यों नहीं लगाना है। बताए गए पैच लेबल के अनुसार सही समझ क्या है?",
+        "options": [
+          "पैच न लगाने के समय का दवा से कोई संबंध नहीं",
+          "लगभग 10–12 घंटे पैच हटाकर रखने के समय से नाइट्रेट का असर कम होते जाने (टॉलरेंस) का खतरा घटता है",
+          "लगातार दो पैच पहनने से हमेशा टॉलरेंस नहीं होता",
+          "नए छाती दर्द की आपात जाँच की जगह पैच है"
+        ],
+        "optionRationales": [
+          "लगातार नाइट्रेट मिलने से समय के साथ असर कम हो सकता है।",
+          "रोज कुछ समय नाइट्रेट बिना रखा जाता है ताकि असर कम न हो; डॉक्टर के तय समय का पालन करें।",
+          "लगातार ज्यादा दवा से असर वापस आना या बना रहना जरूरी नहीं।",
+          "बचाव का पैच नई छाती दर्द की जाँच या आपात इलाज की जगह नहीं है।"
+        ],
+        "rationale": "A. गलत। लगातार नाइट्रेट मिलने से समय के साथ असर कम हो सकता है।\n\nB. सही। रोज कुछ समय नाइट्रेट बिना रखा जाता है ताकि असर कम न हो; डॉक्टर के तय समय का पालन करें।\n\nC. गलत। लगातार ज्यादा दवा से असर वापस आना या बना रहना जरूरी नहीं।\n\nD. गलत। बचाव का पैच नई छाती दर्द की जाँच या आपात इलाज की जगह नहीं है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fcd4cf8a-e3e6-7da9-6355-c60b7400291a",
+      "locator": "Nitroglycerin transdermal delivery system dosage administration",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n083",
+    "section": "nursing",
+    "topic": "gabapentin-aluminium-magnesium-antacid-spacing",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "A patient takes prescribed oral gabapentin tablets and uses the magnesium/aluminium antacid Maalox. Under the cited gabapentin label, what scheduling point should the nurse review?",
+        "options": [
+          "Take both at exactly the same time to improve gabapentin absorption",
+          "Take gabapentin within five minutes after the antacid",
+          "Take gabapentin at least two hours after Maalox, as directed",
+          "Double gabapentin when taking the antacid"
+        ],
+        "optionRationales": [
+          "The antacid can reduce gabapentin bioavailability.",
+          "A few minutes do not meet the stated separation interval.",
+          "The label recommends at least two hours after this antacid to reduce its effect on absorption.",
+          "Changing the gabapentin dose without prescribing review is unsafe."
+        ],
+        "rationale": "A. Incorrect: The antacid can reduce gabapentin bioavailability.\n\nB. Incorrect: A few minutes do not meet the stated separation interval.\n\nC. Correct: The label recommends at least two hours after this antacid to reduce its effect on absorption.\n\nD. Incorrect: Changing the gabapentin dose without prescribing review is unsafe."
+      },
+      "hi": {
+        "text": "मरीज तय गैबापेंटिन की गोली और मैग्नीशियम/एल्युमिनियम वाली एंटासिड Maalox लेता है। बताए गए गैबापेंटिन लेबल के अनुसार नर्स किस समय संबंधी बात की जाँच करे?",
+        "options": [
+          "गैबापेंटिन बेहतर सोखने के लिए दोनों ठीक एक समय लें",
+          "एंटासिड के पाँच मिनट के भीतर गैबापेंटिन लें",
+          "निर्देश के अनुसार Maalox के कम से कम दो घंटे बाद गैबापेंटिन लें",
+          "एंटासिड लेने पर गैबापेंटिन दुगुनी लें"
+        ],
+        "optionRationales": [
+          "एंटासिड गैबापेंटिन के शरीर में पहुँचने की मात्रा घटा सकती है।",
+          "कुछ मिनट बताई गई दूरी के लिए काफी नहीं हैं।",
+          "इस एंटासिड का सोखने पर असर घटाने के लिए लेबल दो घंटे या ज्यादा का अंतर बताता है।",
+          "डॉक्टर की जाँच बिना गैबापेंटिन की खुराक बदलना असुरक्षित है।"
+        ],
+        "rationale": "A. गलत। एंटासिड गैबापेंटिन के शरीर में पहुँचने की मात्रा घटा सकती है।\n\nB. गलत। कुछ मिनट बताई गई दूरी के लिए काफी नहीं हैं।\n\nC. सही। इस एंटासिड का सोखने पर असर घटाने के लिए लेबल दो घंटे या ज्यादा का अंतर बताता है।\n\nD. गलत। डॉक्टर की जाँच बिना गैबापेंटिन की खुराक बदलना असुरक्षित है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=df9c7c84-a8d9-4da8-babe-c55c9420d4e6",
+      "locator": "Gabapentin tablets Drug Interactions 7.3 antacid Maalox",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n084",
+    "section": "nursing",
+    "topic": "omeprazole-delayed-release-pellets-intact",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "An adult with difficulty swallowing capsules can safely swallow soft food and water. The exact prescribed omeprazole delayed-release capsule label allows opening it. Which nurse instruction preserves the intended release characteristics?",
+        "options": [
+          "Crush all pellets into powder and store in hot tea",
+          "Chew the pellets thoroughly before swallowing",
+          "Mix the contents into boiling water and save for tomorrow",
+          "Place intact pellets in a tablespoon of non-hot applesauce and swallow immediately without chewing, then drink cool water"
+        ],
+        "optionRationales": [
+          "Crushing damages the protected pellet formulation.",
+          "Chewing pellets can alter their intended release.",
+          "The label specifies non-hot soft applesauce and immediate administration, not later storage.",
+          "The approved method avoids chewing or crushing the coated pellets."
+        ],
+        "rationale": "A. Incorrect: Crushing damages the protected pellet formulation.\n\nB. Incorrect: Chewing pellets can alter their intended release.\n\nC. Incorrect: The label specifies non-hot soft applesauce and immediate administration, not later storage.\n\nD. Correct: The approved method avoids chewing or crushing the coated pellets."
+      },
+      "hi": {
+        "text": "कैप्सूल निगलने में कठिनाई वाला वयस्क मुलायम भोजन और पानी सुरक्षित निगल सकता है। उसे दी गई ओमेप्राजोल डिलेड-रिलीज कैप्सूल का लेबल खोलने की अनुमति देता है। दवा के तय तरीके से निकलने को सुरक्षित रखने के लिए नर्स क्या बताए?",
+        "options": [
+          "सभी छोटे दाने पीसकर पाउडर बनाएं और गर्म चाय में रखें",
+          "दाने अच्छी तरह चबाकर निगलें",
+          "दाने उबलते पानी में मिलाकर कल के लिए रखें",
+          "बिना पीसे पूरे दाने एक बड़े चम्मच बिना गर्म किए सेब की प्यूरी में डालें, बिना चबाए तुरंत निगलें और फिर ठंडा पानी पिएँ"
+        ],
+        "optionRationales": [
+          "पीसने से दानों की सुरक्षा वाली परत टूटती है।",
+          "चबाने से दवा के तय तरीके से निकलने में बदलाव हो सकता है।",
+          "लेबल बिना गर्म किए मुलायम सेब की प्यूरी में तुरंत लेने को कहता है, बाद के लिए रखना नहीं।",
+          "मंजूर तरीका परत वाले दानों को चबाने या पीसने से बचाता है।"
+        ],
+        "rationale": "A. गलत। पीसने से दानों की सुरक्षा वाली परत टूटती है।\n\nB. गलत। चबाने से दवा के तय तरीके से निकलने में बदलाव हो सकता है।\n\nC. गलत। लेबल बिना गर्म किए मुलायम सेब की प्यूरी में तुरंत लेने को कहता है, बाद के लिए रखना नहीं।\n\nD. सही। मंजूर तरीका परत वाले दानों को चबाने या पीसने से बचाता है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fa0395a7-4353-4d64-9de8-d15857a7031c",
+      "locator": "Omeprazole delayed-release capsules §2.3 administration instructions",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n085",
+    "section": "nursing",
+    "topic": "potassium-chloride-oral-concentrate-dilution",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "A stable adult has a verified prescription for the cited concentrated potassium chloride oral solution. The patient says the measured liquid will be easier to swallow undiluted. Which administration instruction is appropriate according to this label?",
+        "options": [
+          "Dilute the measured dose with at least four fluid ounces of cold water as directed",
+          "Drink the concentrated solution straight from the measuring cup",
+          "Use the oral solution as an intravenous injection instead",
+          "Add extra concentrated medicine until the water tastes salty"
+        ],
+        "optionRationales": [
+          "Dilution reduces local gastrointestinal irritation and follows this product's directions.",
+          "Undiluted concentrated potassium solution may cause irritation.",
+          "This product is for oral use, not intravenous administration.",
+          "The prescribed dose must be measured; taste cannot determine a safe dose."
+        ],
+        "rationale": "A. Correct: Dilution reduces local gastrointestinal irritation and follows this product's directions.\n\nB. Incorrect: Undiluted concentrated potassium solution may cause irritation.\n\nC. Incorrect: This product is for oral use, not intravenous administration.\n\nD. Incorrect: The prescribed dose must be measured; taste cannot determine a safe dose."
+      },
+      "hi": {
+        "text": "एक स्थिर वयस्क के लिए बताए गए गाढ़े पोटैशियम क्लोराइड पीने वाले घोल की जाँची हुई पर्ची है। मरीज कहता है मापी हुई दवा बिना मिलाए पीना आसान रहेगा। इस लेबल के अनुसार सही तरीका क्या है?",
+        "options": [
+          "मापी हुई दवा में निर्देश के अनुसार कम से कम चार फ्लूइड आउंस (लगभग 120 mL) ठंडा पानी मिलाएँ",
+          "मापने वाले कप से गाढ़ा घोल सीधे पी लें",
+          "पीने वाले घोल को नस में इंजेक्शन की तरह दें",
+          "पानी नमकीन लगने तक और गाढ़ी दवा डालें"
+        ],
+        "optionRationales": [
+          "पानी मिलाने से पेट और आँत में जलन का खतरा घटता है और उत्पाद का निर्देश पूरा होता है।",
+          "बिना पानी मिलाए गाढ़ा पोटैशियम घोल जलन कर सकता है।",
+          "यह उत्पाद पीने के लिए है, नस में देने के लिए नहीं।",
+          "तय खुराक मापनी चाहिए; स्वाद से सुरक्षित खुराक तय नहीं होती।"
+        ],
+        "rationale": "A. सही। पानी मिलाने से पेट और आँत में जलन का खतरा घटता है और उत्पाद का निर्देश पूरा होता है।\n\nB. गलत। बिना पानी मिलाए गाढ़ा पोटैशियम घोल जलन कर सकता है।\n\nC. गलत। यह उत्पाद पीने के लिए है, नस में देने के लिए नहीं।\n\nD. गलत। तय खुराक मापनी चाहिए; स्वाद से सुरक्षित खुराक तय नहीं होती।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fea3ae21-3395-437e-b773-b180e1c98801",
+      "locator": "Potassium chloride oral solution instructions dilute with at least 4 oz cold water",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
   }
 ]
