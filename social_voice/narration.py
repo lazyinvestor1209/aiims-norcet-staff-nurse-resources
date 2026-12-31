@@ -285,7 +285,7 @@ class VoiceClient:
         return _wav_from_response(raw, phase.transcript)
 
 
-def _validate_plan(phases, resolution):
+def _validate_plan(phases, resolution, allow_single_question_preview=False):
     if not isinstance(phases, (tuple, list)) or len(phases) < 1 or len(phases) > 6:
         raise VoiceError("VOICE_PLAN_INVALID")
     if (
@@ -301,7 +301,10 @@ def _validate_plan(phases, resolution):
     quiz = (SpeechPhase, CountdownPhase, SpeechPhase, SpeechPhase, CountdownPhase)
     # One question + explanation is admitted only as a preview caller shape.
     preview = (SpeechPhase, CountdownPhase, SpeechPhase)
-    if shape not in (concept, quiz, preview, concept+(HoldPhase,), quiz+(HoldPhase,), preview+(HoldPhase,)):
+    allowed = (concept, quiz, concept+(HoldPhase,), quiz+(HoldPhase,))
+    if allow_single_question_preview is True:
+        allowed += (preview, preview+(HoldPhase,))
+    if shape not in allowed:
         raise VoiceError("VOICE_PLAN_ORDER_INVALID")
     for phase in phases:
         frames = phase.visual_frames
@@ -430,14 +433,15 @@ def _verify_video(path: Path, resolution, seconds):
 
 
 def assemble_reel(phases, output_path, client: VoiceClient, *,
-                  cover_path=None, resolution=DEFAULT_RESOLUTION) -> AssemblyResult:
+                  cover_path=None, resolution=DEFAULT_RESOLUTION,
+                  allow_single_question_preview=False) -> AssemblyResult:
     """Assemble a checked concept or quiz with exactly 15s post-narration countdowns.
 
     All visual files are checked before any call. A speech error aborts the
     entire candidate; no output/cover is supplied and the caller must not publish
     a silent/legacy fallback. Output filenames must not exist in advance.
     """
-    _validate_plan(phases, resolution)
+    _validate_plan(phases, resolution, allow_single_question_preview)
     output = Path(output_path)
     cover = None if cover_path is None else Path(cover_path)
     if output.exists() or (cover is not None and (cover == output or cover.exists())):
