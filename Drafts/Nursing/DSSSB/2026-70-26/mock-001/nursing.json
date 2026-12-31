@@ -982,7 +982,7 @@
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.0-15Nov2026_Reduced_WMV.pdf#page=85",
+      "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=85",
       "locator": "GOLD 2027 inhaled drug technique and smart inhaler sensor capabilities",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
@@ -992,7 +992,7 @@
   {
     "id": "dsssb:70-26:m001:n020",
     "section": "nursing",
-    "topic": "red-cell-single-unit-reassessment",
+    "topic": "haemovigilance-reporting-rate-interpretation",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -1000,42 +1000,42 @@
     "answer": 3,
     "locales": {
       "en": {
-        "text": "A stable adult without active bleeding has completed a prescribed single-unit red-cell transfusion. A second unit is available but not yet authorized for administration. Under the NICE single-unit approach, what information should guide whether an additional unit is needed?",
+        "text": "Two hospital transfusion services submit safety reports. A submits 12 reports for 3,000 blood components issued; B submits 15 for 5,000. Which interpretation is appropriate for their safety review?",
         "options": [
-          "Availability of the second unit alone",
-          "An automatic rule that all adults require two units",
-          "Only the time elapsed since unit delivery",
-          "Clinical reassessment and a hemoglobin check to guide the authorized decision"
+          "B has the higher report rate because it submitted more reports",
+          "Both have identical report rates",
+          "A is definitely less safe because it has fewer reports",
+          "A's reported rate is 4 per 1,000 versus B's 3; the difference does not establish which hospital is actually safer"
         ],
         "optionRationales": [
-          "Availability is not a clinical indication.",
-          "The non-bleeding adult approach considers one unit and reassessment, rather than a fixed two-unit rule.",
-          "Time alone cannot show whether further red cells are needed.",
-          "Reassess the patient's condition and hemoglobin after the unit; further transfusion depends on the clinical decision and order."
+          "Raw report counts must account for the number of components issued.",
+          "12÷3000×1000=4, and 15÷5000×1000=3.",
+          "Reporting count alone is not a direct measure of underlying safety.",
+          "Report rates can reflect recognition and reporting practices as well as underlying events; further investigation is needed."
         ],
-        "rationale": "A. Incorrect: Availability is not a clinical indication.\n\nB. Incorrect: The non-bleeding adult approach considers one unit and reassessment, rather than a fixed two-unit rule.\n\nC. Incorrect: Time alone cannot show whether further red cells are needed.\n\nD. Correct: Reassess the patient's condition and hemoglobin after the unit; further transfusion depends on the clinical decision and order."
+        "rationale": "A. Incorrect: Raw report counts must account for the number of components issued.\n\nB. Incorrect: 12÷3000×1000=4, and 15÷5000×1000=3.\n\nC. Incorrect: Reporting count alone is not a direct measure of underlying safety.\n\nD. Correct: Report rates can reflect recognition and reporting practices as well as underlying events; further investigation is needed."
       },
       "hi": {
-        "text": "बिना सक्रिय खून बहने वाला स्थिर वयस्क निर्धारित एक यूनिट लाल रक्त कोशिकाएँ चढ़वा चुका है। दूसरी यूनिट मौजूद है लेकिन चढ़ाने का नया आदेश नहीं है। NICE के एक-यूनिट तरीके में आगे यूनिट की जरूरत किससे तय हो?",
+        "text": "दो अस्पतालों की खून चढ़ाने वाली सेवाओं ने सुरक्षा घटनाओं की रिपोर्ट भेजी। A ने जारी 3,000 ब्लड कंपोनेंट पर 12 रिपोर्ट और B ने 5,000 पर 15 भेजीं। सुरक्षा जाँच में सही समझ क्या है?",
         "options": [
-          "सिर्फ दूसरी यूनिट उपलब्ध होना",
-          "हर वयस्क को हमेशा दो यूनिट देने का नियम",
-          "सिर्फ यूनिट आने के बाद बीता समय",
-          "मरीज की फिर क्लिनिकल जाँच और हीमोग्लोबिन की जाँच, जिससे मान्य इलाज का फैसला हो"
+          "B की रिपोर्ट दर ज्यादा है क्योंकि उसकी कुल रिपोर्ट ज्यादा हैं",
+          "दोनों की रिपोर्ट दर बिल्कुल बराबर है",
+          "कम रिपोर्ट की वजह से A पक्के तौर पर कम सुरक्षित है",
+          "A की दर्ज दर प्रति 1,000 पर 4 और B की 3 है; इससे पक्का नहीं होता कौन वास्तव में ज्यादा सुरक्षित है"
         ],
         "optionRationales": [
-          "उपलब्ध होना इलाज की जरूरत नहीं बताता।",
-          "बिना सक्रिय खून बहने वाले वयस्क में एक यूनिट के बाद जाँच का तरीका है, हर बार दो का नियम नहीं।",
-          "सिर्फ समय से आगे खून की जरूरत पता नहीं चलती।",
-          "यूनिट के बाद मरीज की स्थिति और हीमोग्लोबिन की जाँच करें; आगे देना क्लिनिकल फैसले और आदेश पर निर्भर है।"
+          "कुल रिपोर्ट की तुलना में जारी कंपोनेंट की संख्या जरूरी है।",
+          "12÷3000×1000=4 और 15÷5000×1000=3।",
+          "केवल रिपोर्ट संख्या असली सुरक्षा का सीधा माप नहीं है।",
+          "रिपोर्ट दर घटनाओं के साथ पहचानने और रिपोर्ट करने के तरीके भी बता सकती है; आगे जाँच जरूरी है।"
         ],
-        "rationale": "A. गलत। उपलब्ध होना इलाज की जरूरत नहीं बताता।\n\nB. गलत। बिना सक्रिय खून बहने वाले वयस्क में एक यूनिट के बाद जाँच का तरीका है, हर बार दो का नियम नहीं।\n\nC. गलत। सिर्फ समय से आगे खून की जरूरत पता नहीं चलती।\n\nD. सही। यूनिट के बाद मरीज की स्थिति और हीमोग्लोबिन की जाँच करें; आगे देना क्लिनिकल फैसले और आदेश पर निर्भर है।"
+        "rationale": "A. गलत। कुल रिपोर्ट की तुलना में जारी कंपोनेंट की संख्या जरूरी है।\n\nB. गलत। 12÷3000×1000=4 और 15÷5000×1000=3।\n\nC. गलत। केवल रिपोर्ट संख्या असली सुरक्षा का सीधा माप नहीं है।\n\nD. सही। रिपोर्ट दर घटनाओं के साथ पहचानने और रिपोर्ट करने के तरीके भी बता सकती है; आगे जाँच जरूरी है।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.nice.org.uk/guidance/ng24/evidence/full-guideline-pdf-2177160733#page=20",
-      "locator": "NG24 red-cell transfusion doses in non-bleeding adults",
+      "url": "https://www.shotuk.org/reporting/participation-benchmarking/",
+      "locator": "Reports per 1,000 components issued and reporting participation differences",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -1096,7 +1096,7 @@
   {
     "id": "dsssb:70-26:m001:n022",
     "section": "nursing",
-    "topic": "stroke-dysphagia-mouth-care",
+    "topic": "pneumonia-selective-follow-up-imaging",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -1104,42 +1104,42 @@
     "answer": 2,
     "locales": {
       "en": {
-        "text": "A stroke survivor with dysphagia receives prescribed tube nutrition. Oral feeding is not currently safe. A trainee suggests stopping mouth care because no food is being eaten. Which explanation is appropriate?",
+        "text": "Two adults are preparing for discharge after inpatient pneumonia. Both are clinically stable: one is 26, has never smoked and recovered fully; the other is 64, smokes and has unexplained weight loss. Under NICE NG250, which discharge planning distinction is appropriate?",
         "options": [
-          "Mouth care is only needed after chewing food",
-          "Tube nutrition sterilizes the mouth",
-          "Continue an effective, individualized mouth-care regimen with trained support because it reduces aspiration pneumonia risk",
-          "Give unrestricted oral water for mouth care regardless of swallowing assessment"
+          "Arrange identical routine chest X-rays for everyone",
+          "No follow-up imaging should ever be considered after pneumonia",
+          "Discuss follow-up chest radiography around six weeks for the higher-risk second patient; routine imaging is not advised for every recovered patient",
+          "Wait six weeks before reporting any new severe symptoms"
         ],
         "optionRationales": [
-          "Oral hygiene remains important even when nutrition is delivered by tube.",
-          "Tube nutrition does not sterilize the oral cavity.",
-          "Stroke dysphagia guidance recommends effective mouth care; it reduces aspiration pneumonia risk and should be done safely according to the care plan.",
-          "Unsafe swallowing requires safe care methods, not unrestricted oral fluid."
+          "The recommendation does not support a universal routine imaging rule.",
+          "Risk factors or persistent symptoms can justify considering follow-up imaging.",
+          "The older smoker with unexplained weight loss has risk factors warranting shared clinical consideration; the fully recovered low-risk adult does not automatically need a routine film.",
+          "Acute deterioration requires prompt review; planned follow-up does not replace acute care."
         ],
-        "rationale": "A. Incorrect: Oral hygiene remains important even when nutrition is delivered by tube.\n\nB. Incorrect: Tube nutrition does not sterilize the oral cavity.\n\nC. Correct: Stroke dysphagia guidance recommends effective mouth care; it reduces aspiration pneumonia risk and should be done safely according to the care plan.\n\nD. Incorrect: Unsafe swallowing requires safe care methods, not unrestricted oral fluid."
+        "rationale": "A. Incorrect: The recommendation does not support a universal routine imaging rule.\n\nB. Incorrect: Risk factors or persistent symptoms can justify considering follow-up imaging.\n\nC. Correct: The older smoker with unexplained weight loss has risk factors warranting shared clinical consideration; the fully recovered low-risk adult does not automatically need a routine film.\n\nD. Incorrect: Acute deterioration requires prompt review; planned follow-up does not replace acute care."
       },
       "hi": {
-        "text": "स्ट्रोक के बाद निगलने में कठिनाई वाला मरीज तय ट्यूब से पोषण लेता है। अभी मुँह से खाना सुरक्षित नहीं है। प्रशिक्षु कहता है खाना नहीं खा रहा इसलिए मुँह की सफाई रोक दें। सही समझ क्या है?",
+        "text": "भर्ती में निमोनिया का इलाज होने के बाद दो वयस्क छुट्टी की तैयारी में हैं। दोनों अभी स्थिर हैं: एक 26 साल का है, कभी धूम्रपान नहीं किया और पूरी तरह ठीक है; दूसरा 64 साल का है, धूम्रपान करता है और बिना वजह वजन घटा है। NICE NG250 के अनुसार छुट्टी की योजना में सही फर्क क्या है?",
         "options": [
-          "मुँह की सफाई सिर्फ खाना चबाने पर चाहिए",
-          "ट्यूब से पोषण मिलने पर मुँह कीटाणुरहित हो जाता है",
-          "प्रशिक्षित मदद से मरीज के हिसाब से मुँह की प्रभावी सफाई जारी रखें, इससे खाना या तरल साँस में जाने से जुड़े निमोनिया का खतरा घटता है",
-          "निगलने की जाँच की परवाह बिना मुँह की सफाई के लिए खुलकर पानी दें"
+          "हर मरीज का एक जैसा नियमित छाती का एक्स-रे तय करें",
+          "निमोनिया के बाद कभी भी फिर एक्स-रे न सोचें",
+          "ज्यादा खतरे वाले दूसरे मरीज के लिए करीब छह हफ्ते पर फिर छाती के एक्स-रे की बात करें; हर ठीक मरीज में नियमित एक्स-रे की सलाह नहीं",
+          "नए गंभीर लक्षण छह हफ्ते तक न बताएँ"
         ],
         "optionRationales": [
-          "ट्यूब से पोषण मिलने पर भी मुँह की सफाई जरूरी है।",
-          "ट्यूब से पोषण मिलने से मुँह कीटाणुरहित नहीं होता।",
-          "स्ट्रोक में निगलने की समस्या के निर्देश मुँह की प्रभावी सफाई बताते हैं; यह एस्पिरेशन निमोनिया का खतरा घटाता है और देखभाल योजना से सुरक्षित करें।",
-          "सुरक्षित निगल न सकने पर सुरक्षित सफाई का तरीका चाहिए, खुलकर पानी नहीं।"
+          "निर्देश हर मरीज में नियमित एक्स-रे का नियम नहीं देते।",
+          "खतरे की वजह या जारी लक्षण होने पर फिर एक्स-रे पर विचार हो सकता है।",
+          "बुजुर्ग धूम्रपान करने वाले का बिना वजह वजन घटा है, इसलिए साझा क्लिनिकल फैसला उचित है; पूरी तरह ठीक कम खतरे वाले को अपने आप नियमित फिल्म जरूरी नहीं।",
+          "अचानक हालत बिगड़े तो तुरंत जाँच जरूरी है; तय फॉलो-अप आपात देखभाल का विकल्प नहीं है।"
         ],
-        "rationale": "A. गलत। ट्यूब से पोषण मिलने पर भी मुँह की सफाई जरूरी है।\n\nB. गलत। ट्यूब से पोषण मिलने से मुँह कीटाणुरहित नहीं होता।\n\nC. सही। स्ट्रोक में निगलने की समस्या के निर्देश मुँह की प्रभावी सफाई बताते हैं; यह एस्पिरेशन निमोनिया का खतरा घटाता है और देखभाल योजना से सुरक्षित करें।\n\nD. गलत। सुरक्षित निगल न सकने पर सुरक्षित सफाई का तरीका चाहिए, खुलकर पानी नहीं।"
+        "rationale": "A. गलत। निर्देश हर मरीज में नियमित एक्स-रे का नियम नहीं देते।\n\nB. गलत। खतरे की वजह या जारी लक्षण होने पर फिर एक्स-रे पर विचार हो सकता है।\n\nC. सही। बुजुर्ग धूम्रपान करने वाले का बिना वजह वजन घटा है, इसलिए साझा क्लिनिकल फैसला उचित है; पूरी तरह ठीक कम खतरे वाले को अपने आप नियमित फिल्म जरूरी नहीं।\n\nD. गलत। अचानक हालत बिगड़े तो तुरंत जाँच जरूरी है; तय फॉलो-अप आपात देखभाल का विकल्प नहीं है।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.nice.org.uk/guidance/ng236/chapter/Recommendations",
-      "locator": "NG236 1.10.1–3 and 1.11.8 mouth care and aspiration pneumonia",
+      "url": "https://www.nice.org.uk/guidance/ng250/resources/pneumonia-diagnosis-and-management-pdf-66144010347205#page=39",
+      "locator": "NG250 1.12.1–1.12.3 selective follow-up chest radiography",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -1192,6 +1192,214 @@
       "kind": "independently-authored-source-based",
       "url": "https://www.nice.org.uk/guidance/cg103/resources/delirium-prevention-diagnosis-and-management-35109327290821#page=12",
       "locator": "CG103 1.7.5 persistent delirium",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n024",
+    "section": "nursing",
+    "topic": "cardiac-rehabilitation-partial-participation",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "A patient recovering from MI accepts education and stress-management sessions but currently declines the group exercise component. Under NICE, what should the cardiac rehabilitation nurse do?",
+        "options": [
+          "Continue access to the accepted components, explore concerns and discuss suitable exercise options",
+          "Exclude the patient from the entire rehabilitation programme",
+          "Mark the patient nonadherent without discussing barriers",
+          "Offer exercise only and remove educational support"
+        ],
+        "optionRationales": [
+          "Rehabilitation is comprehensive and should remain accessible even if a specific component is declined; explore preferences and barriers.",
+          "Declining one component is not grounds for exclusion.",
+          "Understanding why participation is difficult supports informed choice.",
+          "Removing accepted components unnecessarily reduces available support."
+        ],
+        "rationale": "A. Correct: Rehabilitation is comprehensive and should remain accessible even if a specific component is declined; explore preferences and barriers.\n\nB. Incorrect: Declining one component is not grounds for exclusion.\n\nC. Incorrect: Understanding why participation is difficult supports informed choice.\n\nD. Incorrect: Removing accepted components unnecessarily reduces available support."
+      },
+      "hi": {
+        "text": "हार्ट अटैक से उबर रहा मरीज शिक्षा और तनाव संभालने के सेशन चाहता है लेकिन अभी समूह में एक्सरसाइज नहीं करना चाहता। NICE के अनुसार कार्डियक पुनर्वास नर्स क्या करे?",
+        "options": [
+          "स्वीकार किए हिस्से जारी रखें, चिंता समझें और सही एक्सरसाइज के विकल्प बताएँ",
+          "पूरे पुनर्वास से मरीज को बाहर करें",
+          "दिक्कत पूछे बिना मरीज को नियम न मानने वाला लिखें",
+          "सिर्फ एक्सरसाइज दें और शिक्षा बंद करें"
+        ],
+        "optionRationales": [
+          "पुनर्वास पूरा कार्यक्रम है; एक हिस्सा न लेने पर भी बाकी उपलब्ध रखें और पसंद व दिक्कत समझें।",
+          "एक हिस्सा छोड़ना पूरे कार्यक्रम से हटाने की वजह नहीं है।",
+          "भाग लेने की दिक्कत समझने से सही फैसला लेने में मदद होती है।",
+          "स्वीकार किए हिस्से हटाने से जरूरी मदद बिना वजह घटती है।"
+        ],
+        "rationale": "A. सही। पुनर्वास पूरा कार्यक्रम है; एक हिस्सा न लेने पर भी बाकी उपलब्ध रखें और पसंद व दिक्कत समझें।\n\nB. गलत। एक हिस्सा छोड़ना पूरे कार्यक्रम से हटाने की वजह नहीं है।\n\nC. गलत। भाग लेने की दिक्कत समझने से सही फैसला लेने में मदद होती है।\n\nD. गलत। स्वीकार किए हिस्से हटाने से जरूरी मदद बिना वजह घटती है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng185/resources/acute-coronary-syndromes-pdf-66142023361477#page=32",
+      "locator": "NG185 1.8.8–1.8.10 access and components",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n025",
+    "section": "nursing",
+    "topic": "rheumatoid-arthritis-remission-review",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "A patient with rheumatoid arthritis has maintained the agreed treatment target and has no current swollen joints. They ask whether the annual comprehensive review is now unnecessary. Which nursing explanation is appropriate?",
+        "options": [
+          "Review is unnecessary unless joint swelling returns",
+          "The review remains useful for function, treatment monitoring, comorbidities and complications even when disease activity is controlled",
+          "Only a pain score is needed once a year",
+          "Normal joints establish that osteoporosis and cardiovascular disease cannot occur"
+        ],
+        "optionRationales": [
+          "Clinical control does not remove the need to review wider aspects of health.",
+          "Annual review addresses functional ability, disease status, other conditions and complications; ongoing medicine monitoring remains separate.",
+          "Pain alone misses several important review domains.",
+          "Absence of joint swelling does not exclude these comorbidities."
+        ],
+        "rationale": "A. Incorrect: Clinical control does not remove the need to review wider aspects of health.\n\nB. Correct: Annual review addresses functional ability, disease status, other conditions and complications; ongoing medicine monitoring remains separate.\n\nC. Incorrect: Pain alone misses several important review domains.\n\nD. Incorrect: Absence of joint swelling does not exclude these comorbidities."
+      },
+      "hi": {
+        "text": "रूमेटॉइड आर्थराइटिस वाले मरीज का तय इलाज लक्ष्य बना हुआ है और अभी जोड़ों में सूजन नहीं है। मरीज पूछता है अब साल की पूरी जाँच जरूरी नहीं है क्या? नर्स क्या समझाए?",
+        "options": [
+          "जोड़ फिर सूजें तभी जाँच जरूरी है",
+          "बीमारी नियंत्रण में होने पर भी काम करने की क्षमता, इलाज की निगरानी, साथ की बीमारियों और समस्याओं की जाँच उपयोगी है",
+          "साल में सिर्फ दर्द का स्कोर चाहिए",
+          "जोड़ ठीक होने से हड्डियाँ कमजोर और दिल की बीमारी नहीं हो सकती"
+        ],
+        "optionRationales": [
+          "बीमारी नियंत्रण में होने से बाकी स्वास्थ्य की जाँच की जरूरत नहीं हटती।",
+          "सालाना जाँच में काम की क्षमता, बीमारी की स्थिति, साथ की बीमारियाँ और समस्याएँ देखी जाती हैं; दवा की नियमित निगरानी अलग चलती है।",
+          "सिर्फ दर्द से कई जरूरी पहलू छूट जाते हैं।",
+          "सूजन न होने से साथ की बीमारियाँ खारिज नहीं होतीं।"
+        ],
+        "rationale": "A. गलत। बीमारी नियंत्रण में होने से बाकी स्वास्थ्य की जाँच की जरूरत नहीं हटती।\n\nB. सही। सालाना जाँच में काम की क्षमता, बीमारी की स्थिति, साथ की बीमारियाँ और समस्याएँ देखी जाती हैं; दवा की नियमित निगरानी अलग चलती है।\n\nC. गलत। सिर्फ दर्द से कई जरूरी पहलू छूट जाते हैं।\n\nD. गलत। सूजन न होने से साथ की बीमारियाँ खारिज नहीं होतीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/qs33/resources/rheumatoid-arthritis-in-over-16s-pdf-2098604563909#page=19",
+      "locator": "QS33 annual comprehensive review; NG100 1.9.3",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n026",
+    "section": "nursing",
+    "topic": "vte-d-dimer-age-adjusted-context",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "An adult aged 72 is being evaluated for suspected venous thrombosis. The service uses an approved age-adjusted quantitative D-dimer pathway. A student proposes interpreting the result using their memorized fixed threshold without checking the assay or pathway. What should the nurse explain?",
+        "options": [
+          "Age makes all D-dimer results meaningless",
+          "Any positive D-dimer conclusively proves thrombosis",
+          "Use the validated local age-adjusted pathway and clinical probability; do not substitute an unverified threshold",
+          "A negative result rules out thrombosis in every patient irrespective of clinical probability"
+        ],
+        "optionRationales": [
+          "Age can affect the interpretation, but testing may still help when appropriately selected.",
+          "Raised D-dimer is nonspecific and does not establish a diagnosis by itself.",
+          "NICE advises consideration of age-adjusted thresholds in people over 50; use the validated assay and diagnostic pathway rather than an isolated rule.",
+          "Interpretation depends on probability and the diagnostic pathway."
+        ],
+        "rationale": "A. Incorrect: Age can affect the interpretation, but testing may still help when appropriately selected.\n\nB. Incorrect: Raised D-dimer is nonspecific and does not establish a diagnosis by itself.\n\nC. Correct: NICE advises consideration of age-adjusted thresholds in people over 50; use the validated assay and diagnostic pathway rather than an isolated rule.\n\nD. Incorrect: Interpretation depends on probability and the diagnostic pathway."
+      },
+      "hi": {
+        "text": "72 साल के वयस्क में नस में थक्के की जाँच चल रही है। सेवा मान्य उम्र के अनुसार बदलने वाली D-dimer जाँच का तरीका इस्तेमाल करती है। छात्र कहता है लैब या तरीका देखे बिना रटी हुई पक्की सीमा से नतीजा समझेंगे। नर्स क्या समझाए?",
+        "options": [
+          "उम्र की वजह से D-dimer के सभी नतीजे बेकार हैं",
+          "कोई भी पॉजिटिव D-dimer थक्का पक्का साबित करता है",
+          "मान्य स्थानीय उम्र के अनुसार सीमा और क्लिनिकल संभावना के रास्ते का पालन करें; बिना पुष्टि की सीमा न लें",
+          "नेगेटिव नतीजा हर मरीज में थक्का खारिज करता है, संभावना कुछ भी हो"
+        ],
+        "optionRationales": [
+          "उम्र नतीजे पर असर कर सकती है, लेकिन सही तरीके से चुनी जाँच मददगार हो सकती है।",
+          "बढ़ा D-dimer कई वजहों से हो सकता है, अकेले निदान नहीं साबित करता।",
+          "NICE 50 से ज्यादा उम्र में उम्र के अनुसार सीमा पर विचार कहता है; मान्य लैब जाँच और निदान के रास्ते का इस्तेमाल करें।",
+          "नतीजा क्लिनिकल संभावना और निदान के रास्ते पर निर्भर है।"
+        ],
+        "rationale": "A. गलत। उम्र नतीजे पर असर कर सकती है, लेकिन सही तरीके से चुनी जाँच मददगार हो सकती है।\n\nB. गलत। बढ़ा D-dimer कई वजहों से हो सकता है, अकेले निदान नहीं साबित करता।\n\nC. सही। NICE 50 से ज्यादा उम्र में उम्र के अनुसार सीमा पर विचार कहता है; मान्य लैब जाँच और निदान के रास्ते का इस्तेमाल करें।\n\nD. गलत। नतीजा क्लिनिकल संभावना और निदान के रास्ते पर निर्भर है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng158/chapter/Recommendations",
+      "locator": "NG158 1.1.14 age-adjusted D-dimer threshold for over 50",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n027",
+    "section": "nursing",
+    "topic": "diabetes-hba1c-invalid-monitoring-alternatives",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "A person with type 2 diabetes has a condition that markedly alters red-cell turnover. The specialist confirms HbA1c is invalid for glucose monitoring in this individual. What should the nurse anticipate when discussing long-term glucose monitoring?",
+        "options": [
+          "Continue relying exclusively on HbA1c",
+          "Use a random urine dipstick as the sole estimate of glucose control",
+          "Conclude that long-term monitoring cannot be performed",
+          "Work with the team to use a validated alternative such as quality-controlled plasma glucose profiles or fructosamine when appropriate"
+        ],
+        "optionRationales": [
+          "An invalid marker should not be the sole basis for monitoring.",
+          "A single urine test cannot provide a reliable trend in this setting.",
+          "Other validated approaches are available.",
+          "NICE lists alternatives for invalid HbA1c; the clinical team should select a suitable method according to the underlying condition."
+        ],
+        "rationale": "A. Incorrect: An invalid marker should not be the sole basis for monitoring.\n\nB. Incorrect: A single urine test cannot provide a reliable trend in this setting.\n\nC. Incorrect: Other validated approaches are available.\n\nD. Correct: NICE lists alternatives for invalid HbA1c; the clinical team should select a suitable method according to the underlying condition."
+      },
+      "hi": {
+        "text": "टाइप 2 मधुमेह वाले मरीज की बीमारी से लाल रक्त कोशिकाओं का बदलने का समय काफी बदल गया है। विशेषज्ञ पुष्टि करता है कि इस मरीज में शुगर की निगरानी के लिए HbA1c सही नहीं है। लंबे समय की शुगर निगरानी के बारे में नर्स क्या उम्मीद करे?",
+        "options": [
+          "सिर्फ HbA1c पर भरोसा जारी रखें",
+          "सिर्फ किसी भी समय पेशाब की डिपस्टिक से शुगर का पूरा अनुमान लें",
+          "मान लें लंबे समय की निगरानी संभव नहीं है",
+          "टीम से सही विकल्प चुनें जैसे गुणवत्ता जाँचे गए प्लाज्मा ग्लूकोज प्रोफाइल या जरूरत के अनुसार फ्रक्टोसामीन"
+        ],
+        "optionRationales": [
+          "गलत माप को अकेला निगरानी का आधार नहीं बनाना चाहिए।",
+          "एक पेशाब जाँच से यहाँ शुगर का भरोसेमंद रुझान नहीं मिलता।",
+          "दूसरे मान्य तरीके मौजूद हैं।",
+          "NICE गलत HbA1c होने पर विकल्प देता है; मरीज की असली स्थिति के अनुसार टीम सही तरीका चुने।"
+        ],
+        "rationale": "A. गलत। गलत माप को अकेला निगरानी का आधार नहीं बनाना चाहिए।\n\nB. गलत। एक पेशाब जाँच से यहाँ शुगर का भरोसेमंद रुझान नहीं मिलता।\n\nC. गलत। दूसरे मान्य तरीके मौजूद हैं।\n\nD. सही। NICE गलत HbA1c होने पर विकल्प देता है; मरीज की असली स्थिति के अनुसार टीम सही तरीका चुने।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng28/resources/type-2-diabetes-inadults-management-1837338615493#page=12",
+      "locator": "NG28 1.5.3–1.5.4 abnormal erythrocyte turnover and alternative monitoring",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
