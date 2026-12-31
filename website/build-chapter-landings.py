@@ -326,14 +326,14 @@ def build(site):
 <title>{e(name)} | Nursing MCQs &amp; Revision | JustMockAI</title>
 <meta name="description" content="{e(description)}"><link rel="canonical" href="{e(canonical)}">
 <link rel="icon" href="../../favicon.svg?v=3-justmockai"><link rel="stylesheet" href="../../studio.css?v=3-studio-compact-justmockai"><link rel="stylesheet" href="../../community-footer.css?v=1-justmockai"><link rel="stylesheet" href="../../public-study.css?v=1">
-<link rel="stylesheet" href="../../brand.css?v=2-violet-justmockai"></head><body class="policy-page public-study-page"><header class="policy-header"><div><a class="policy-brand" href="../../?exam=nursing"><img src="../../favicon.svg?v=3-justmockai" width="32" height="32" alt=""><span>JustMock<span class="brand-accent">AI</span></span><span class="policy-brand-context">Nursing</span></a><a class="policy-navlink" href="../../study-directory.html">Chapter directory</a></div></header>
+<link rel="stylesheet" href="../../brand.css?v=2-violet-justmockai"></head><body class="policy-page public-study-page"><header class="policy-header"><div><a class="policy-brand" href="../../?exam=nursing"><img src="../../favicon.svg?v=3-justmockai" width="32" height="32" alt=""><span>JustMock<span class="brand-accent">AI</span></span><span class="policy-brand-context">Nursing</span></a><a class="policy-navlink" href="../../?exam=nursing&amp;library=1">Study library</a></div></header>
 <main class="policy-main"><article class="policy-article">
-<nav aria-label="Breadcrumb"><a href="../../?exam=nursing">Nursing</a> / <a href="../../study-directory.html">Chapter directory</a> / {e(name)}</nav>
+<nav aria-label="Breadcrumb"><a href="../../?exam=nursing">Nursing</a> / <a href="../../?exam=nursing&amp;library=1">Study library</a> / {e(name)}</nav>
 <h1>{e(name)}</h1><p>{e(intro)}</p>
 <p>{doc_link(overview, "Open interactive chapter")}</p>
 {editorial_example(chapter)}{theory}{study}{mocks}{pyq}
 <h2>How to revise this chapter</h2><p>{e(revision)}</p><p>Review the explanation after each answer. Revisit mistakes before moving on to timed practice. The interactive study workspace retains your existing study progress on this browser.</p>
-<p><a href="../../norcet/mock-tests/">Free NORCET full mock tests</a> · <a href="../../study-directory.html">All chapters</a></p>
+<p><a href="../../norcet/mock-tests/">Free NORCET full mock tests</a> · <a href="../../?exam=nursing&amp;library=1">All chapters</a></p>
 <p>Independent educational study resource, not an official examination or clinical care service. <a href="../../editorial.html">Editorial policy</a> · <a href="../../contact.html">Report a question or source concern</a>.</p>
 </article></main>{footer}</body></html>
 """
