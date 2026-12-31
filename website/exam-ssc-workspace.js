@@ -55,6 +55,7 @@
   if(!surface||row?.f?.id!=='ssc')return false;
   const {E,n,link,card,heading:sharedHeading,panel,studyArea,stats,empty,manifestList,number,labels,resultPeriods,mockRoute:route}=api;
   const href=kind=>E.href('ssc',kind);
+  const displayMockTitle=(profile,id)=>root.SarkariPeExamInstructions?.sscMockTitle?.(profile,id)||'SSC saved full mock';
   const amount=x=>Number.isSafeInteger(x)&&x>=0?number(x):'Unavailable';
   const sourceEmpty=row.upcoming===true,ready=row.loaded===true;
   const zero={solved:0,correct:0,incorrect:0,graded:0,accuracy:null,unanswered:0,unknown:0};
@@ -165,7 +166,7 @@
    const prev=n('button','Previous history page','quiet-action'),next=n('button','Next history page','quiet-action'),pageLabel=n('span','','muted');for(const b of [prev,next])b.type='button';pageLabel.setAttribute('aria-live','polite');pager.append(prev,pageLabel,next);
    function draw(){
     const pages=Math.max(1,Math.ceil(rows.length/size));page=Math.max(0,Math.min(page,pages-1));grid.replaceChildren();
-    for(const a of rows.slice(page*size,(page+1)*size)){const item=n('article','','ssc-mock-attempt-card'),copy=n('div'),complete=a.completedAt!==null,title=a.mockTitle||a.title||a.mockId;item.dataset.sscAttempt=a.id;
+    for(const a of rows.slice(page*size,(page+1)*size)){const item=n('article','','ssc-mock-attempt-card'),copy=n('div'),complete=a.completedAt!==null,title=displayMockTitle(a.profileId,a.mockId);item.dataset.sscAttempt=a.id;
      const mode=root.SarkariPeSSCReader.modeName(a);copy.append(n('strong',title),n('small',mode+' · '+root.SarkariPeSSCReader.formatDate(a.completedAt||a.startedAt),'muted'),n('small',complete?(Number.isFinite(a.result?.score)?'Completed · Score '+a.result.score:'Completed · Result saved'):'Saved attempt · '+Object.keys(a.answers||{}).length+' answered','muted'));
      item.append(copy,E.bindSSCAttemptLink(link(complete?'View result':'Resume saved test',attemptHref(a),'studio-action ssc-mock-entry-action'),a,Boolean(row.catalog?.mocks?.some(m=>m.id===a.mockId&&m.profileId===a.profileId))));grid.append(item)
     }
@@ -181,8 +182,12 @@
    const top=sharedHeading(title,p.questions+' questions · '+p.minutes+' min · +'+p.mark+' correct'+(p.timedWindows?' · Session I: no penalty / Session II: −1 wrong':' / −'+p.penalty+' incorrect'),{kicker:(root.SarkariPeExams?.preparationLabel?.('ssc',route.series)||'SSC preparation')+' · Free mock tests',action:link('← All SSC test series',href('mocks'),'panel-text-link ssc-mock-back')});
    top.classList.add('exam-page-heading','ssc-mock-series-heading');
    const saved=attempts(route.series),historyStatus=savedHistoryStatus(),best=mode=>{const scores=saved.filter(a=>a.completedAt!==null&&(a.mode||'strict')===mode&&Number.isFinite(a.result?.score)).map(a=>a.result.score);return scores.length?String(Math.max(...scores)):'—'};
-   top.append(stats([['Published full mocks',number(tests.length)],[historyStatus.unreadable>0?'Readable attempts':'Tests attempted',historyStatus.parseError?'Unavailable':number(saved.length)],['Strict best score',historyStatus.parseError?'Unavailable':best('strict')],['Flexible best score',historyStatus.parseError?'Unavailable':best('flexible')]]));
-   host.append(top);const context=n('div','','practice-series-context'),rank=root.SarkariPeExamInstructions?.rankNotice?.();context.append(n('p','Independent practice based on the cited exam pattern. Check the latest official SSC notice. 48-hour windows; past mocks stay open.','muted'));if(rank){rank.querySelector('.exam-rank-copy')?.remove();context.append(rank)}host.append(context,chapterStudyActions());
+   const personal=stats([['Published full mocks',number(tests.length)],[historyStatus.unreadable>0?'Readable attempts':'Tests attempted',historyStatus.parseError?'Unavailable':number(saved.length)],['Strict best score',historyStatus.parseError?'Unavailable':best('strict')],['Flexible best score',historyStatus.parseError?'Unavailable':best('flexible')]]);
+   const context=n('div','','practice-series-context compact-series-context'),rank=root.SarkariPeExamInstructions?.rankNotice?.();
+   const calendarLink=link('Official calendar ↗',E.cycleConfig.ssc.calendar,'series-calendar-link');calendarLink.target='_blank';calendarLink.rel='noopener noreferrer';context.append(calendarLink);
+   if(rank){rank.querySelector('.exam-rank-copy')?.remove();context.append(rank)}
+   const rules=n('details','','series-rules compact-series-rules');rules.append(n('summary','Exam rules & your progress'),n('p','Independent practice based on the cited exam pattern. Check the latest official SSC notice and tentative calendar. 48-hour windows; past mocks stay open.','muted'),personal);
+   host.append(top,context,rules,chapterStudyActions());
    const shared=root.SarkariPeExamInstructions,calendar=root.SarkariPePracticeSchedule;
    const partition=calendar?calendar.partition(tests,m=>[route.series,m.id]):{live:[],upcoming:[],past:tests.map(record=>({record}))};
    const buckets={};
@@ -197,10 +202,10 @@
    for(const phase of ['live','upcoming','past'])for(const {record:m} of partition[phase]){
     const grid=buckets[phase].grid,locked=!calendar||phase==='upcoming';
     const meta=m.questions+' questions · '+m.minutes+' min · '+(m.questions*m.correctMarks)+' marks';
-    const frame=shared?.seriesCard?.({title:m.title,meta,headingTag:'h2',className:'ssc-mock-series-card',actionsClass:'ssc-mock-series-card-actions',mockDifficulty:m.mockDifficulty??null});
+    const frame=shared?.seriesCard?.({title:displayMockTitle(m.profileId,m.id),meta,headingTag:'h2',className:'ssc-mock-series-card',actionsClass:'ssc-mock-series-card-actions',mockDifficulty:m.mockDifficulty??null});
     const item=frame?.card||n('article','','ssc-mock-series-card');item.dataset.sscMock=m.id;
     const open=link('Open Mock Test',E.href('ssc','mocks',{series:route.series,mock:m.id}),'studio-action ssc-mock-entry-action');
-    if(frame){if(!locked)frame.actions.append(open)}else{const copy=n('div');copy.append(n('h2',m.title),n('p',meta,'muted'));item.append(copy)}
+    if(frame){if(!locked)frame.actions.append(open)}else{const copy=n('div');copy.append(n('h2',displayMockTitle(m.profileId,m.id)),n('p',meta,'muted'));item.append(copy)}
     if(calendar)item.append(calendar.badge(surface.ownerDocument,route.series,m.id));if(!locked)item.append(frame?.actions||open);
     const title=item.querySelector('h2');if(title){title.id='ssc-mock-card-title-'+m.id;open.setAttribute('aria-describedby',title.id)}
     if(!locked)shared?.linkCard?.(item,open);grid.append(item);mockCards.push({record:m,card:item,phase})
@@ -315,7 +320,7 @@
    for(const m of row.catalog?.mocks||[]){
     const a=link('',E.href('ssc','mocks',{series:m.profileId,mock:m.id}),'progress-chapter-card'),cta=n('span','','progress-focus-cta'),lock=n('small','','practice-window-lock');
     a.dataset.progressMock=m.id;
-    a.append(n('strong',m.title),n('small',done===null?'Completion unavailable':completed.has(m.profileId+'|'+m.id)?'Completed':'Not completed'));
+    a.append(n('strong',displayMockTitle(m.profileId,m.id)),n('small',done===null?'Completion unavailable':completed.has(m.profileId+'|'+m.id)?'Completed':'Not completed'));
     if(calendar)a.append(calendar.badge(surface.ownerDocument,m.profileId,m.id));a.append(lock,cta);const card={m,cta,lock};cards.push(card);refreshCard(card);grid.append(a)
    }
    if(grid.children.length)host.append(grid);if(status.parseError||status.unreadable)host.append(historyNotice(status));host.append(sectionPanel('Saved mock attempts',history('resume'),{open:false}));calendar?.watch(host,()=>cards.forEach(refreshCard));return host

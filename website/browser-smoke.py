@@ -779,6 +779,49 @@ def verify_result_share_fixture(browser):
         page.evaluate("""()=>{const host=document.getElementById('result-share-synthetic');host.replaceChildren();JustMockAIResultShare.mount(host,{completed:true,title:'SSC MTS practice mock',mode:'strict',score:-1,maximum:150,expectedQuestions:90,correct:0,wrong:1,unanswered:89,scoreLabel:'Session II merit practice score'})}""")
         verify_result_share(page,"Session II merit practice score: -1 / 150","Strict simulation",native=True)
 
+def expected_ssc_mock_title(mock):
+    profile, family, year, stage, num = re.fullmatch(r"((cgl|chsl|mts|cpo)-(\d{4})-(tier1|cbe|paper1))-mock-(\d{2,3})", mock["id"]).groups()
+    assert profile == mock["profileId"]
+    label = {"tier1":"Tier I","cbe":"CBE","paper1":"Paper I"}[stage]
+    return f"SSC {family.upper()} · 2027 {label} Mock {int(num):02d}"
+
+
+def verify_compact_mock_series(browser):
+    from datetime import datetime, timezone
+    for width,height in ((320,740),(390,844),(430,932),(1440,900)):
+        with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce",service_workers="block") as context:
+            page=context.new_page()
+            page.clock.set_fixed_time(datetime(2026,12,31,5,30,tzinfo=timezone.utc))
+            for path,selector,live_selector,calendar_url in (
+                ("norcet/mock-tests/","#catalog",".weekly-card-grid [data-paper]","https://www.aiimsexams.ac.in/landingpage/key-dates"),
+                ("ssc/mock-tests/cgl-2026-tier1/",".ssc-mock-series","[data-schedule-section=live] [data-ssc-mock]","https://ssc.gov.in/for-candidates/examination-calendar"),
+            ):
+                page.goto(base+path,wait_until="domcontentloaded")
+                root=page.locator(selector)
+                live=root.locator(live_selector)
+                expect(live).to_have_count(1,timeout=30000)
+                expect(live).to_be_visible()
+                expect(root.locator(".series-calendar-link")).to_have_attribute("href",calendar_url)
+                expect(root.locator(".series-calendar-link")).to_have_attribute("target","_blank")
+                expect(root.locator(".exam-rank-label")).to_have_text("All India Rank · Coming soon")
+                rules=root.locator(".series-rules")
+                expect(rules).not_to_have_attribute("open","")
+                chapter=root.locator(".master-chapter-action")
+                expect(chapter).to_have_count(2)
+                assert abs(chapter.nth(0).bounding_box()["height"]-chapter.nth(1).bounding_box()["height"])<=2
+                assert root.locator(".series-calendar-link").bounding_box()["height"]>=44
+                assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
+                if width>=390:
+                    assert live.bounding_box()["y"]<height-44, f"Live card should start inside viewport: {path}, width={width}, box={live.bounding_box()}"
+                expect(live.locator(".exam-series-card-title")).to_contain_text("2027")
+                before=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
+                rules.locator(":scope > summary").click()
+                expect(rules).to_have_attribute("open","")
+                rules.locator(":scope > summary").click()
+                expect(rules).not_to_have_attribute("open","")
+                assert page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")==before
+
+
 def verify_master_series(page, inventory):
     masters=inventory.get("masterSeries", {})
     records=[r for r in masters.get("records", []) if r["profile"]=="norcet-mains-practice"]
@@ -881,7 +924,8 @@ def verify_master_series(page, inventory):
                 assert json.loads(finished)[0]['id']==saved['id']
                 week_page.clock.set_fixed_time(datetime(2027,1,4,5,30,tzinfo=timezone.utc))
                 week_page.goto(base+"norcet/mock-tests/mock-011/")
-                past=week_page.locator('#catalog [data-paper]').filter(has_text=next(r['title'] for r in records if r['number']==11))
+                past=week_page.locator(f'#catalog [data-paper="{expected[11]}"]')
+                expect(past.locator(".exam-series-card-title")).to_have_text("NORCET 12 · 2027 Mains Full Mock 11")
                 expect(past.locator(".practice-window")).to_have_attribute("data-practice-phase","past")
                 past.get_by_role("button",name="Start Strict Simulation").click()
                 acknowledge_exam_instructions(week_page,expected_mode="Strict exam simulation")
@@ -891,7 +935,8 @@ def verify_master_series(page, inventory):
                 # A requeued paper retains real local history/resume even while new starts are locked.
                 week_page.clock.set_fixed_time(datetime(2027,1,8,5,30,tzinfo=timezone.utc))
                 week_page.goto(base+"norcet/mock-tests/mock-005/")
-                requeued=week_page.locator('[data-paper]').filter(has_text=next(r['title'] for r in records if r['number']==5))
+                requeued=week_page.locator(f'[data-paper="{expected[5]}"]')
+                expect(requeued.locator(".exam-series-card-title")).to_have_text("NORCET 12 · 2027 Mains Full Mock 05")
                 expect(requeued.locator(".practice-window")).to_have_attribute("data-practice-phase","live")
                 requeued.get_by_role("button",name="Start Strict Simulation").click()
                 acknowledge_exam_instructions(week_page,expected_mode="Strict exam simulation")
@@ -931,7 +976,8 @@ def verify_master_series(page, inventory):
         entry=exam.locator("#master-series-entry")
         expect(entry).to_be_visible(timeout=30000)
         entry.click()
-        card=exam.locator("[data-paper]").filter(has_text=rec["title"])
+        card=exam.locator(f'[data-paper="{rec["path"]}"]')
+        expect(card.locator(".exam-series-card-title")).to_have_text(f"NORCET 12 · 2027 Mains Full Mock {rec['number']:02d}")
         expect(card).to_be_visible(timeout=30000)
         expect(exam.locator(".master-topbar .brand img")).to_be_visible()
         expect(exam.locator(".master-topbar .brand img")).to_have_attribute("src","./favicon.svg?v=3-justmockai")
@@ -1319,7 +1365,9 @@ def verify_master_series(page, inventory):
                 archived_page.add_init_script("""(() => {const s="""+__import__("json").dumps(seed)+""";if(localStorage.getItem("master-archive-fixture"))return;localStorage.setItem("master-archive-fixture","1");const now=Date.now(),start=now-45*60000-1000;localStorage.setItem(s.key,JSON.stringify({id:'fixture-original-active',signature:s.signature,start,lastSeen:now,answers:{[s.firstId]:s.firstKey},marked:{},current:0}));localStorage.setItem(s.history,JSON.stringify([s.result]));})()""")
                 archived_page.goto(base+"master-series.html",wait_until="domcontentloaded")
                 original=archived_page.locator("#catalog [data-archived=true]")
-                replacement=archived_page.locator("#catalog .card[data-paper]").filter(has=archived_page.get_by_role("button",name="Open Mock Test")).filter(has_text=v2["title"])
+                replacement=archived_page.locator(f'#catalog .card[data-paper="{v2["path"]}"]').filter(has=archived_page.get_by_role("button",name="Open Mock Test"))
+                expect(original.locator(".exam-series-card-title")).to_have_text(f"NORCET 12 · 2027 Mains Full Mock {rec['number']:02d} · Earlier version")
+                expect(replacement.locator(".exam-series-card-title")).to_have_text(f"NORCET 12 · 2027 Mains Full Mock {rec['number']:02d}")
                 expect(original).to_have_count(1)
                 expect(original).to_have_attribute("data-paper",rec["path"])
                 expect(original.get_by_role("button",name="Open Mock Test")).to_have_count(0)
@@ -2533,12 +2581,12 @@ def verify_ssc_published_mock(browser):
             expect(page.locator("[data-ssc-mock] .exam-series-card-meta").filter(has_text="SSC CGL 2027 preparation")).to_have_count(0)
             expect(page.locator('[data-upcoming-family="ssc"]')).to_contain_text("More SSC mock tests are in preparation.")
             for published in cgl_mocks:
-                expect(page.locator(f'[data-ssc-mock="{published["id"]}"]')).to_contain_text(published["title"])
-            expect(page.locator('[data-ssc-mock="cgl-2026-tier1-mock-04"]')).to_contain_text(mock04["title"])
-            expect(page.locator('[data-ssc-mock="cgl-2026-tier1-mock-03"]')).to_contain_text(mock03["title"])
-            expect(page.locator('[data-ssc-mock="cgl-2026-tier1-mock-02"]')).to_contain_text(mock02["title"])
+                expect(page.locator(f'[data-ssc-mock="{published["id"]}"]')).to_contain_text(expected_ssc_mock_title(published))
+            expect(page.locator('[data-ssc-mock="cgl-2026-tier1-mock-04"]')).to_contain_text(expected_ssc_mock_title(mock04))
+            expect(page.locator('[data-ssc-mock="cgl-2026-tier1-mock-03"]')).to_contain_text(expected_ssc_mock_title(mock03))
+            expect(page.locator('[data-ssc-mock="cgl-2026-tier1-mock-02"]')).to_contain_text(expected_ssc_mock_title(mock02))
             test=page.locator('[data-ssc-mock="cgl-2026-tier1-mock-01"]')
-            expect(test).to_contain_text(mock["title"])
+            expect(test).to_contain_text(expected_ssc_mock_title(mock))
             test.get_by_text("Open Mock Test",exact=True).click()
             expect(page.locator("#ssc-mock-reader")).to_be_visible(timeout=30000)
             page.get_by_role("button",name="Open Mock Test",exact=True).click()
@@ -2577,7 +2625,7 @@ def verify_ssc_published_mock(browser):
             # Start the second actual mock in the same isolated context; preserve first completed history.
             page.goto(base+"exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1",wait_until="domcontentloaded")
             test=page.locator('[data-ssc-mock="cgl-2026-tier1-mock-02"]')
-            expect(test).to_contain_text(mock02["title"])
+            expect(test).to_contain_text(expected_ssc_mock_title(mock02))
             test.get_by_text("Open Mock Test",exact=True).click()
             expect(page.locator("#ssc-mock-reader")).to_be_visible(timeout=30000)
             page.get_by_role("button",name="Open Mock Test",exact=True).click()
@@ -2619,7 +2667,7 @@ def verify_ssc_published_mock(browser):
                 prior=page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)
                 page.goto(base+"exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1",wait_until="domcontentloaded")
                 test=page.locator('[data-ssc-mock="cgl-2026-tier1-mock-03"]')
-                expect(test).to_contain_text(mock03["title"])
+                expect(test).to_contain_text(expected_ssc_mock_title(mock03))
                 test.get_by_text("Open Mock Test",exact=True).click()
                 expect(page.locator("#ssc-mock-reader")).to_be_visible(timeout=30000)
                 page.get_by_role("button",name="Open Mock Test",exact=True).click()
@@ -2664,7 +2712,7 @@ def verify_ssc_published_mock(browser):
                 prior=page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)
                 page.goto(base+"exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1",wait_until="domcontentloaded")
                 test=page.locator('[data-ssc-mock="cgl-2026-tier1-mock-04"]')
-                expect(test).to_contain_text(mock04["title"])
+                expect(test).to_contain_text(expected_ssc_mock_title(mock04))
                 test.get_by_text("Open Mock Test",exact=True).click()
                 expect(page.locator("#ssc-mock-reader")).to_be_visible(timeout=30000)
                 page.get_by_role("button",name="Open Mock Test",exact=True).click()
@@ -2780,7 +2828,7 @@ def verify_ssc_published_mock(browser):
                 expect(page.locator("[data-ssc-mock]")).to_have_count(len(chsl_mocks))
                 expect(page.locator('[data-ssc-mock="cgl-2026-tier1-mock-01"]')).to_have_count(0)
                 card=page.locator(f'[data-ssc-mock="{chsl["id"]}"]')
-                expect(card).to_contain_text(chsl["title"])
+                expect(card).to_contain_text(expected_ssc_mock_title(chsl))
                 card.get_by_text("Open Mock Test",exact=True).click()
                 expect(page.locator("#ssc-mock-reader")).to_be_visible(timeout=30000)
                 page.get_by_role("button",name="Open Mock Test",exact=True).click()
@@ -3053,7 +3101,7 @@ def verify_cgl_m08_mock(browser):
             page.goto(base+'exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1',wait_until='domcontentloaded')
             card=page.locator('[data-ssc-mock="cgl-2026-tier1-mock-08"]')
             expect(card).to_be_visible(timeout=30000)
-            expect(card).to_contain_text(mock['title'])
+            expect(card).to_contain_text(expected_ssc_mock_title(mock))
             expect(page.locator('.exam-rank-notice')).to_be_visible()
             page.evaluate("""()=>localStorage.setItem('nursing-marks-v1','[]')""")
             nursing=page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).sort().map(k=>[k,localStorage.getItem(k)]))""")
@@ -3292,7 +3340,7 @@ def verify_chsl_m04_mock(browser):
             page.goto(base+'exams.html?exam=ssc&mocks=1&series=chsl-2026-tier1',wait_until='domcontentloaded')
             card=page.locator('[data-ssc-mock="chsl-2026-tier1-mock-04"]')
             expect(card).to_be_visible(timeout=30000)
-            expect(card).to_contain_text(mock['title'])
+            expect(card).to_contain_text(expected_ssc_mock_title(mock))
             expect(page.locator('.exam-rank-notice')).to_be_visible()
             page.evaluate("""()=>localStorage.setItem('nursing-marks-v1','[]')""")
             nursing=page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).sort().map(k=>[k,localStorage.getItem(k)]))""")
@@ -3458,7 +3506,7 @@ def verify_held_ssc_mocks(browser):
                 page.goto(base+'exams.html?exam=ssc&mocks=1&series='+mock['seriesId'],wait_until='domcontentloaded')
                 card=page.locator('[data-ssc-mock="'+mock_id+'"]')
                 expect(card).to_be_visible(timeout=30000)
-                expect(card).to_contain_text(mock['title'])
+                expect(card).to_contain_text(expected_ssc_mock_title(mock))
                 expect(page.locator('.exam-rank-notice')).to_be_visible()
                 page.evaluate("""()=>localStorage.setItem('nursing-marks-v1','[]')""")
                 nursing=page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).sort().map(k=>[k,localStorage.getItem(k)]))""")
@@ -4114,6 +4162,7 @@ try:
         expect(page.locator("#metrics-totals .metric-tile")).to_have_count(5,timeout=30000)
         verify_ambient_cards(page,"#metrics-totals .metric-tile",5)
         verify_mission_goal(page,inventory_at_start)
+        verify_compact_mock_series(browser)
         verify_master_series(page,inventory_at_start)
         expect(page.locator(".mock-draft-total")).to_have_count(0)
         expect(page.locator("#metrics-method")).to_have_count(0)
