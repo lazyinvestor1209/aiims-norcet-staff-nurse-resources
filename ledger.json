@@ -402,6 +402,8 @@
         "reel.mp4": "07879a3fc4a1189e604256dd136ab1dc970413c9f58635d48c1b9a25a707b4fe"
       },
       "kind": "mcq_reel",
+      "media_commit": "c055a29958486abe51e47cb45647d7383b722dbe",
+      "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-31-1800",
       "questions": [
         "math-average-30",
         "math-percent-51"
