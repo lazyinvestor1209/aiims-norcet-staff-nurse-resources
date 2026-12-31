@@ -24,6 +24,15 @@ def route(**params):
 def no_overflow(page):
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"), page.url
 
+def chapter_cta_geometry(page):
+    nav=page.locator('nav.master-chapter-actions:visible')
+    expect(nav).to_have_count(1)
+    cards=nav.locator(':scope > .master-chapter-action')
+    expect(cards).to_have_count(2)
+    geometry=nav.evaluate("""e=>{const cards=[...e.querySelectorAll(':scope > .master-chapter-action')],r=cards.map(x=>x.getBoundingClientRect()),titles=cards.map(x=>x.querySelector('strong').getBoundingClientRect()),counts=cards.map(x=>x.querySelector('small').getBoundingClientRect());return {aligned:Math.abs(r[0].top-r[1].top)<=1&&Math.abs(r[0].height-r[1].height)<=1&&Math.abs(r[0].width-r[1].width)<=1&&Math.abs(titles[0].top-titles[1].top)<=1&&Math.abs(counts[0].bottom-counts[1].bottom)<=1,fit:r.every(x=>x.height>=44&&x.left>=-1&&x.right<=innerWidth+1),sideBySide:r[0].right<=r[1].left+1}}""")
+    assert geometry["aligned"] and geometry["fit"] and geometry["sideBySide"],(page.url,geometry)
+    no_overflow(page)
+
 def rank_notice(page):
     notice=page.locator(".exam-rank-notice")
     expect(notice).to_have_count(1,timeout=30000)
@@ -172,7 +181,8 @@ try:
                 scheduled=page.evaluate("ids=>Object.fromEntries(ids.map(id=>[id,SarkariPePracticeSchedule.state('cgl-2026-tier1',id).phase]))",[m["id"] for m in mocks])
                 assert set(scheduled)=={m["id"] for m in mocks}
                 assert {i for i,v in scheduled.items() if v=="live"}=={"cgl-2026-tier1-mock-09"}
-                assert {i for i,v in scheduled.items() if v=="upcoming"}=={"cgl-2026-tier1-mock-10","cgl-2026-tier1-mock-11","cgl-2026-tier1-mock-12"}
+                assert {i for i,v in scheduled.items() if v=="upcoming"}=={'cgl-2026-tier1-mock-%02d'%n for n in (10,11,12,5,6,7,8)}
+                assert {i for i,v in scheduled.items() if v=="past"}=={'cgl-2026-tier1-mock-%02d'%n for n in (1,2,3,4)}
                 expect(cards).to_have_count(len(mocks))
                 for m in mocks:
                     exact=page.locator('[data-ssc-mock="'+m["id"]+'"]')
@@ -195,6 +205,7 @@ try:
                     shared_action(primary)
                     shared_action(series.get_by_role("link",name="← All SSC test series",exact=True))
                     rank_notice(page)
+                    chapter_cta_geometry(page)
                     no_overflow(page)
                 # Keyboard focus and the actual Open Mock Test route. Do not start a test.
                 primary.focus()
@@ -280,6 +291,7 @@ try:
                     for preset in ('system','sky','mint','sand','midnight','forest'):
                         page.evaluate('p=>SarkariPeThemes.set(p)',preset)
                         rank_notice(page)
+                        if url.endswith('/master-series.html') or url==route(mocks=1): chapter_cta_geometry(page)
                 assert state_snapshot(page)==snapshot,'Catalog-only rank notice changed learner history'
                 print(f"SSC progress/header/series shared controls: {width}px, inventory and synthetic study/score/attempt state preserved",flush=True)
         browser.close()
