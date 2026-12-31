@@ -309,6 +309,7 @@
         "cover.jpg": "3ea3369203f6c849dcd0ea85e99482729b10cef24f79ce29d68f2aab08f8e2e0",
         "reel.mp4": "749373c5fea4583342540365fdf17e7f6007a4a5df064a4f15cf6e419c26a5da"
       },
+      "creation_id": "17891511744533697",
       "kind": "mcq_reel",
       "media_commit": "31c45972faf1e6b8347ecf2cd1d837380d3c1260",
       "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-31-0600",
@@ -317,7 +318,7 @@
         "gk-030"
       ],
       "source": "gemini",
-      "status": "reserved",
+      "status": "publishing",
       "topic_evidence": {
         "General science": [
           "https://www.careerpower.in/blog/ssc-cgl-exam-analysis-9th-september-2024-shift-1",
