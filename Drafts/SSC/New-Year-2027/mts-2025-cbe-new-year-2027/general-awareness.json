@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "ssc:mts-2025-ny2027-g01",
+    "chapterId": "ga-polity",
+    "topicId": "constitutional-offices",
+    "objective": "Recognize constitutional oath recipient for President",
+    "difficulty": "easy",
+    "text": "Who normally administers the oath of office to the President of India?",
+    "options": [
+      "Prime Minister",
+      "Lok Sabha Speaker",
+      "Chief Justice of India",
+      "Vice-President"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "'Prime Minister' does not satisfy the specific condition. Article 60 provides for the oath before the Chief Justice of India, or the senior-most available Supreme Court judge in absence.",
+      "'Lok Sabha Speaker' does not satisfy the specific condition. Article 60 provides for the oath before the Chief Justice of India, or the senior-most available Supreme Court judge in absence.",
+      "Article 60 provides for the oath before the Chief Justice of India, or the senior-most available Supreme Court judge in absence.",
+      "'Vice-President' does not satisfy the specific condition. Article 60 provides for the oath before the Chief Justice of India, or the senior-most available Supreme Court judge in absence."
+    ],
+    "rationale": "A. Incorrect. 'Prime Minister' does not satisfy the specific condition. Article 60 provides for the oath before the Chief Justice of India, or the senior-most available Supreme Court judge in absence.\n\nB. Incorrect. 'Lok Sabha Speaker' does not satisfy the specific condition. Article 60 provides for the oath before the Chief Justice of India, or the senior-most available Supreme Court judge in absence.\n\nC. Correct. Article 60 provides for the oath before the Chief Justice of India, or the senior-most available Supreme Court judge in absence.\n\nD. Incorrect. 'Vice-President' does not satisfy the specific condition. Article 60 provides for the oath before the Chief Justice of India, or the senior-most available Supreme Court judge in absence.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Legislative Department, Constitution Article 60: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "भारत के राष्ट्रपति को पद की शपथ सामान्यतः कौन दिलाता है?",
+        "options": [
+          "प्रधानमंत्री",
+          "लोकसभा अध्यक्ष",
+          "भारत के मुख्य न्यायाधीश",
+          "उपराष्ट्रपति"
+        ],
+        "optionRationales": [
+          "'प्रधानमंत्री' दी गई शर्त पूरी नहीं करता। अनुच्छेद 60 के अनुसार शपथ भारत के मुख्य न्यायाधीश या उनकी अनुपस्थिति में उपलब्ध वरिष्ठतम सर्वोच्च न्यायालय न्यायाधीश के सामने होती है।",
+          "'लोकसभा अध्यक्ष' दी गई शर्त पूरी नहीं करता। अनुच्छेद 60 के अनुसार शपथ भारत के मुख्य न्यायाधीश या उनकी अनुपस्थिति में उपलब्ध वरिष्ठतम सर्वोच्च न्यायालय न्यायाधीश के सामने होती है।",
+          "अनुच्छेद 60 के अनुसार शपथ भारत के मुख्य न्यायाधीश या उनकी अनुपस्थिति में उपलब्ध वरिष्ठतम सर्वोच्च न्यायालय न्यायाधीश के सामने होती है।",
+          "'उपराष्ट्रपति' दी गई शर्त पूरी नहीं करता। अनुच्छेद 60 के अनुसार शपथ भारत के मुख्य न्यायाधीश या उनकी अनुपस्थिति में उपलब्ध वरिष्ठतम सर्वोच्च न्यायालय न्यायाधीश के सामने होती है।"
+        ],
+        "rationale": "A. गलत। 'प्रधानमंत्री' दी गई शर्त पूरी नहीं करता। अनुच्छेद 60 के अनुसार शपथ भारत के मुख्य न्यायाधीश या उनकी अनुपस्थिति में उपलब्ध वरिष्ठतम सर्वोच्च न्यायालय न्यायाधीश के सामने होती है।\n\nB. गलत। 'लोकसभा अध्यक्ष' दी गई शर्त पूरी नहीं करता। अनुच्छेद 60 के अनुसार शपथ भारत के मुख्य न्यायाधीश या उनकी अनुपस्थिति में उपलब्ध वरिष्ठतम सर्वोच्च न्यायालय न्यायाधीश के सामने होती है।\n\nC. सही। अनुच्छेद 60 के अनुसार शपथ भारत के मुख्य न्यायाधीश या उनकी अनुपस्थिति में उपलब्ध वरिष्ठतम सर्वोच्च न्यायालय न्यायाधीश के सामने होती है।\n\nD. गलत। 'उपराष्ट्रपति' दी गई शर्त पूरी नहीं करता। अनुच्छेद 60 के अनुसार शपथ भारत के मुख्य न्यायाधीश या उनकी अनुपस्थिति में उपलब्ध वरिष्ठतम सर्वोच्च न्यायालय न्यायाधीश के सामने होती है।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-g02",
+    "chapterId": "ga-polity",
+    "topicId": "constitutional-offices",
+    "objective": "Determine Vice President oath administrator under Article69",
+    "difficulty": "easy",
+    "text": "The Vice-President's oath is taken before whom, normally?",
+    "options": [
+      "Chief Election Commissioner",
+      "Lok Sabha Speaker",
+      "Chief Justice of India",
+      "President"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "'Chief Election Commissioner' does not satisfy the specific condition. Under Article 69, oath is before the President or a person the President appoints for this purpose.",
+      "'Lok Sabha Speaker' does not satisfy the specific condition. Under Article 69, oath is before the President or a person the President appoints for this purpose.",
+      "'Chief Justice of India' does not satisfy the specific condition. Under Article 69, oath is before the President or a person the President appoints for this purpose.",
+      "Under Article 69, oath is before the President or a person the President appoints for this purpose."
+    ],
+    "rationale": "A. Incorrect. 'Chief Election Commissioner' does not satisfy the specific condition. Under Article 69, oath is before the President or a person the President appoints for this purpose.\n\nB. Incorrect. 'Lok Sabha Speaker' does not satisfy the specific condition. Under Article 69, oath is before the President or a person the President appoints for this purpose.\n\nC. Incorrect. 'Chief Justice of India' does not satisfy the specific condition. Under Article 69, oath is before the President or a person the President appoints for this purpose.\n\nD. Correct. Under Article 69, oath is before the President or a person the President appoints for this purpose.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Constitution Article 69: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "उपराष्ट्रपति सामान्यतः किसके सामने शपथ लेते हैं?",
+        "options": [
+          "मुख्य चुनाव आयुक्त",
+          "लोकसभा अध्यक्ष",
+          "भारत के मुख्य न्यायाधीश",
+          "राष्ट्रपति"
+        ],
+        "optionRationales": [
+          "'मुख्य चुनाव आयुक्त' दी गई शर्त पूरी नहीं करता। अनुच्छेद 69: शपथ राष्ट्रपति या उनके नियुक्त व्यक्ति के सामने।",
+          "'लोकसभा अध्यक्ष' दी गई शर्त पूरी नहीं करता। अनुच्छेद 69: शपथ राष्ट्रपति या उनके नियुक्त व्यक्ति के सामने।",
+          "'भारत के मुख्य न्यायाधीश' दी गई शर्त पूरी नहीं करता। अनुच्छेद 69: शपथ राष्ट्रपति या उनके नियुक्त व्यक्ति के सामने।",
+          "अनुच्छेद 69: शपथ राष्ट्रपति या उनके नियुक्त व्यक्ति के सामने।"
+        ],
+        "rationale": "A. गलत। 'मुख्य चुनाव आयुक्त' दी गई शर्त पूरी नहीं करता। अनुच्छेद 69: शपथ राष्ट्रपति या उनके नियुक्त व्यक्ति के सामने।\n\nB. गलत। 'लोकसभा अध्यक्ष' दी गई शर्त पूरी नहीं करता। अनुच्छेद 69: शपथ राष्ट्रपति या उनके नियुक्त व्यक्ति के सामने।\n\nC. गलत। 'भारत के मुख्य न्यायाधीश' दी गई शर्त पूरी नहीं करता। अनुच्छेद 69: शपथ राष्ट्रपति या उनके नियुक्त व्यक्ति के सामने।\n\nD. सही। अनुच्छेद 69: शपथ राष्ट्रपति या उनके नियुक्त व्यक्ति के सामने।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-g03",
+    "chapterId": "ga-polity",
+    "topicId": "state-legislatures",
+    "objective": "Identify State Assembly Speaker selection provision",
+    "difficulty": "easy",
+    "text": "Who elects the Speaker of a State Legislative Assembly?",
+    "options": [
+      "Members of that Assembly",
+      "Governor alone",
+      "President alone",
+      "Members of Parliament"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Article 178 requires the Assembly to choose two of its members as Speaker and Deputy Speaker.",
+      "'Governor alone' does not satisfy the specific condition. Article 178 requires the Assembly to choose two of its members as Speaker and Deputy Speaker.",
+      "'President alone' does not satisfy the specific condition. Article 178 requires the Assembly to choose two of its members as Speaker and Deputy Speaker.",
+      "'Members of Parliament' does not satisfy the specific condition. Article 178 requires the Assembly to choose two of its members as Speaker and Deputy Speaker."
+    ],
+    "rationale": "A. Correct. Article 178 requires the Assembly to choose two of its members as Speaker and Deputy Speaker.\n\nB. Incorrect. 'Governor alone' does not satisfy the specific condition. Article 178 requires the Assembly to choose two of its members as Speaker and Deputy Speaker.\n\nC. Incorrect. 'President alone' does not satisfy the specific condition. Article 178 requires the Assembly to choose two of its members as Speaker and Deputy Speaker.\n\nD. Incorrect. 'Members of Parliament' does not satisfy the specific condition. Article 178 requires the Assembly to choose two of its members as Speaker and Deputy Speaker.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Constitution Article 178: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "राज्य विधानसभा के अध्यक्ष को कौन चुनता है?",
+        "options": [
+          "उसी विधानसभा के सदस्य",
+          "केवल राज्यपाल",
+          "केवल राष्ट्रपति",
+          "संसद सदस्य"
+        ],
+        "optionRationales": [
+          "अनुच्छेद 178 के अनुसार विधानसभा अपने सदस्यों में से अध्यक्ष और उपाध्यक्ष चुनती है।",
+          "'केवल राज्यपाल' दी गई शर्त पूरी नहीं करता। अनुच्छेद 178 के अनुसार विधानसभा अपने सदस्यों में से अध्यक्ष और उपाध्यक्ष चुनती है।",
+          "'केवल राष्ट्रपति' दी गई शर्त पूरी नहीं करता। अनुच्छेद 178 के अनुसार विधानसभा अपने सदस्यों में से अध्यक्ष और उपाध्यक्ष चुनती है।",
+          "'संसद सदस्य' दी गई शर्त पूरी नहीं करता। अनुच्छेद 178 के अनुसार विधानसभा अपने सदस्यों में से अध्यक्ष और उपाध्यक्ष चुनती है।"
+        ],
+        "rationale": "A. सही। अनुच्छेद 178 के अनुसार विधानसभा अपने सदस्यों में से अध्यक्ष और उपाध्यक्ष चुनती है।\n\nB. गलत। 'केवल राज्यपाल' दी गई शर्त पूरी नहीं करता। अनुच्छेद 178 के अनुसार विधानसभा अपने सदस्यों में से अध्यक्ष और उपाध्यक्ष चुनती है।\n\nC. गलत। 'केवल राष्ट्रपति' दी गई शर्त पूरी नहीं करता। अनुच्छेद 178 के अनुसार विधानसभा अपने सदस्यों में से अध्यक्ष और उपाध्यक्ष चुनती है।\n\nD. गलत। 'संसद सदस्य' दी गई शर्त पूरी नहीं करता। अनुच्छेद 178 के अनुसार विधानसभा अपने सदस्यों में से अध्यक्ष और उपाध्यक्ष चुनती है।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-g04",
+    "chapterId": "ga-polity",
+    "topicId": "constitutional-offices",
+    "objective": "Identify Supreme Court status as court of record",
+    "difficulty": "easy",
+    "text": "Which constitutional provision declares the Supreme Court a court of record?",
+    "options": [
+      "Article 110",
+      "Article 129",
+      "Article 153",
+      "Article 280"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "'Article 110' does not satisfy the specific condition. Article 129 makes the Supreme Court a court of record with contempt power; 110 concerns Money Bills, 153 Governors, 280 Finance Commission.",
+      "Article 129 makes the Supreme Court a court of record with contempt power; 110 concerns Money Bills, 153 Governors, 280 Finance Commission.",
+      "'Article 153' does not satisfy the specific condition. Article 129 makes the Supreme Court a court of record with contempt power; 110 concerns Money Bills, 153 Governors, 280 Finance Commission.",
+      "'Article 280' does not satisfy the specific condition. Article 129 makes the Supreme Court a court of record with contempt power; 110 concerns Money Bills, 153 Governors, 280 Finance Commission."
+    ],
+    "rationale": "A. Incorrect. 'Article 110' does not satisfy the specific condition. Article 129 makes the Supreme Court a court of record with contempt power; 110 concerns Money Bills, 153 Governors, 280 Finance Commission.\n\nB. Correct. Article 129 makes the Supreme Court a court of record with contempt power; 110 concerns Money Bills, 153 Governors, 280 Finance Commission.\n\nC. Incorrect. 'Article 153' does not satisfy the specific condition. Article 129 makes the Supreme Court a court of record with contempt power; 110 concerns Money Bills, 153 Governors, 280 Finance Commission.\n\nD. Incorrect. 'Article 280' does not satisfy the specific condition. Article 129 makes the Supreme Court a court of record with contempt power; 110 concerns Money Bills, 153 Governors, 280 Finance Commission.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Constitution Article 129: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "कौन सा संवैधानिक अनुच्छेद सर्वोच्च न्यायालय को अभिलेख न्यायालय घोषित करता है?",
+        "options": [
+          "अनुच्छेद 110",
+          "अनुच्छेद 129",
+          "अनुच्छेद 153",
+          "अनुच्छेद 280"
+        ],
+        "optionRationales": [
+          "'अनुच्छेद 110' दी गई शर्त पूरी नहीं करता। अनुच्छेद 129 सर्वोच्च न्यायालय को अभिलेख न्यायालय बनाता है; 110 धन विधेयक, 153 राज्यपाल, 280 वित्त आयोग से जुड़ा है।",
+          "अनुच्छेद 129 सर्वोच्च न्यायालय को अभिलेख न्यायालय बनाता है; 110 धन विधेयक, 153 राज्यपाल, 280 वित्त आयोग से जुड़ा है।",
+          "'अनुच्छेद 153' दी गई शर्त पूरी नहीं करता। अनुच्छेद 129 सर्वोच्च न्यायालय को अभिलेख न्यायालय बनाता है; 110 धन विधेयक, 153 राज्यपाल, 280 वित्त आयोग से जुड़ा है।",
+          "'अनुच्छेद 280' दी गई शर्त पूरी नहीं करता। अनुच्छेद 129 सर्वोच्च न्यायालय को अभिलेख न्यायालय बनाता है; 110 धन विधेयक, 153 राज्यपाल, 280 वित्त आयोग से जुड़ा है।"
+        ],
+        "rationale": "A. गलत। 'अनुच्छेद 110' दी गई शर्त पूरी नहीं करता। अनुच्छेद 129 सर्वोच्च न्यायालय को अभिलेख न्यायालय बनाता है; 110 धन विधेयक, 153 राज्यपाल, 280 वित्त आयोग से जुड़ा है।\n\nB. सही। अनुच्छेद 129 सर्वोच्च न्यायालय को अभिलेख न्यायालय बनाता है; 110 धन विधेयक, 153 राज्यपाल, 280 वित्त आयोग से जुड़ा है।\n\nC. गलत। 'अनुच्छेद 153' दी गई शर्त पूरी नहीं करता। अनुच्छेद 129 सर्वोच्च न्यायालय को अभिलेख न्यायालय बनाता है; 110 धन विधेयक, 153 राज्यपाल, 280 वित्त आयोग से जुड़ा है।\n\nD. गलत। 'अनुच्छेद 280' दी गई शर्त पूरी नहीं करता। अनुच्छेद 129 सर्वोच्च न्यायालय को अभिलेख न्यायालय बनाता है; 110 धन विधेयक, 153 राज्यपाल, 280 वित्त आयोग से जुड़ा है।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-g05",
+    "chapterId": "ga-polity",
+    "topicId": "directive-principles",
+    "objective": "Identify Article43 cottage industry policy",
+    "difficulty": "easy",
+    "text": "Which Directive Principle specifically asks the State to promote cottage industries on an individual or cooperative basis in rural areas?",
+    "options": [
+      "Article 51A",
+      "Article 110",
+      "Article 43",
+      "Article 123"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "'Article 51A' does not satisfy the specific condition. Article 43 contains this rural cottage-industry directive; 51A duties, 110 Money Bills and 123 ordinances are different.",
+      "'Article 110' does not satisfy the specific condition. Article 43 contains this rural cottage-industry directive; 51A duties, 110 Money Bills and 123 ordinances are different.",
+      "Article 43 contains this rural cottage-industry directive; 51A duties, 110 Money Bills and 123 ordinances are different.",
+      "'Article 123' does not satisfy the specific condition. Article 43 contains this rural cottage-industry directive; 51A duties, 110 Money Bills and 123 ordinances are different."
+    ],
+    "rationale": "A. Incorrect. 'Article 51A' does not satisfy the specific condition. Article 43 contains this rural cottage-industry directive; 51A duties, 110 Money Bills and 123 ordinances are different.\n\nB. Incorrect. 'Article 110' does not satisfy the specific condition. Article 43 contains this rural cottage-industry directive; 51A duties, 110 Money Bills and 123 ordinances are different.\n\nC. Correct. Article 43 contains this rural cottage-industry directive; 51A duties, 110 Money Bills and 123 ordinances are different.\n\nD. Incorrect. 'Article 123' does not satisfy the specific condition. Article 43 contains this rural cottage-industry directive; 51A duties, 110 Money Bills and 123 ordinances are different.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Constitution Article 43: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "कौन सा नीति निर्देशक तत्व ग्रामीण क्षेत्रों में व्यक्तिगत या सहकारी आधार पर कुटीर उद्योग बढ़ाने को कहता है?",
+        "options": [
+          "अनुच्छेद 51A",
+          "अनुच्छेद 110",
+          "अनुच्छेद 43",
+          "अनुच्छेद 123"
+        ],
+        "optionRationales": [
+          "'अनुच्छेद 51A' दी गई शर्त पूरी नहीं करता। अनुच्छेद 43 में ग्रामीण कुटीर उद्योग का निर्देश है; 51A कर्तव्य, 110 धन विधेयक, 123 अध्यादेश हैं।",
+          "'अनुच्छेद 110' दी गई शर्त पूरी नहीं करता। अनुच्छेद 43 में ग्रामीण कुटीर उद्योग का निर्देश है; 51A कर्तव्य, 110 धन विधेयक, 123 अध्यादेश हैं।",
+          "अनुच्छेद 43 में ग्रामीण कुटीर उद्योग का निर्देश है; 51A कर्तव्य, 110 धन विधेयक, 123 अध्यादेश हैं।",
+          "'अनुच्छेद 123' दी गई शर्त पूरी नहीं करता। अनुच्छेद 43 में ग्रामीण कुटीर उद्योग का निर्देश है; 51A कर्तव्य, 110 धन विधेयक, 123 अध्यादेश हैं।"
+        ],
+        "rationale": "A. गलत। 'अनुच्छेद 51A' दी गई शर्त पूरी नहीं करता। अनुच्छेद 43 में ग्रामीण कुटीर उद्योग का निर्देश है; 51A कर्तव्य, 110 धन विधेयक, 123 अध्यादेश हैं।\n\nB. गलत। 'अनुच्छेद 110' दी गई शर्त पूरी नहीं करता। अनुच्छेद 43 में ग्रामीण कुटीर उद्योग का निर्देश है; 51A कर्तव्य, 110 धन विधेयक, 123 अध्यादेश हैं।\n\nC. सही। अनुच्छेद 43 में ग्रामीण कुटीर उद्योग का निर्देश है; 51A कर्तव्य, 110 धन विधेयक, 123 अध्यादेश हैं।\n\nD. गलत। 'अनुच्छेद 123' दी गई शर्त पूरी नहीं करता। अनुच्छेद 43 में ग्रामीण कुटीर उद्योग का निर्देश है; 51A कर्तव्य, 110 धन विधेयक, 123 अध्यादेश हैं।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-g06",
+    "chapterId": "ga-polity",
+    "topicId": "legislature",
+    "objective": "Recognize separate rules of procedure for each Parliament House",
+    "difficulty": "medium",
+    "text": "Who may make rules for regulating procedure and conduct of business of a House of Parliament, subject to the Constitution?",
+    "options": [
+      "Finance Commission",
+      "Supreme Court",
+      "Election Commission",
+      "That House itself"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "'Finance Commission' does not satisfy the specific condition. Article 118(1) allows each House to make its own procedural rules subject to constitutional provisions.",
+      "'Supreme Court' does not satisfy the specific condition. Article 118(1) allows each House to make its own procedural rules subject to constitutional provisions.",
+      "'Election Commission' does not satisfy the specific condition. Article 118(1) allows each House to make its own procedural rules subject to constitutional provisions.",
+      "Article 118(1) allows each House to make its own procedural rules subject to constitutional provisions."
+    ],
+    "rationale": "A. Incorrect. 'Finance Commission' does not satisfy the specific condition. Article 118(1) allows each House to make its own procedural rules subject to constitutional provisions.\n\nB. Incorrect. 'Supreme Court' does not satisfy the specific condition. Article 118(1) allows each House to make its own procedural rules subject to constitutional provisions.\n\nC. Incorrect. 'Election Commission' does not satisfy the specific condition. Article 118(1) allows each House to make its own procedural rules subject to constitutional provisions.\n\nD. Correct. Article 118(1) allows each House to make its own procedural rules subject to constitutional provisions.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Constitution Article 118: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "संविधान के अधीन संसद के किसी सदन की प्रक्रिया के नियम कौन बना सकता है?",
+        "options": [
+          "वित्त आयोग",
+          "सर्वोच्च न्यायालय",
+          "निर्वाचन आयोग",
+          "वही सदन"
+        ],
+        "optionRationales": [
+          "'वित्त आयोग' दी गई शर्त पूरी नहीं करता। अनुच्छेद 118(1) प्रत्येक सदन को संविधान के अधीन अपनी प्रक्रिया के नियम बनाने देता है।",
+          "'सर्वोच्च न्यायालय' दी गई शर्त पूरी नहीं करता। अनुच्छेद 118(1) प्रत्येक सदन को संविधान के अधीन अपनी प्रक्रिया के नियम बनाने देता है।",
+          "'निर्वाचन आयोग' दी गई शर्त पूरी नहीं करता। अनुच्छेद 118(1) प्रत्येक सदन को संविधान के अधीन अपनी प्रक्रिया के नियम बनाने देता है।",
+          "अनुच्छेद 118(1) प्रत्येक सदन को संविधान के अधीन अपनी प्रक्रिया के नियम बनाने देता है।"
+        ],
+        "rationale": "A. गलत। 'वित्त आयोग' दी गई शर्त पूरी नहीं करता। अनुच्छेद 118(1) प्रत्येक सदन को संविधान के अधीन अपनी प्रक्रिया के नियम बनाने देता है।\n\nB. गलत। 'सर्वोच्च न्यायालय' दी गई शर्त पूरी नहीं करता। अनुच्छेद 118(1) प्रत्येक सदन को संविधान के अधीन अपनी प्रक्रिया के नियम बनाने देता है।\n\nC. गलत। 'निर्वाचन आयोग' दी गई शर्त पूरी नहीं करता। अनुच्छेद 118(1) प्रत्येक सदन को संविधान के अधीन अपनी प्रक्रिया के नियम बनाने देता है।\n\nD. सही। अनुच्छेद 118(1) प्रत्येक सदन को संविधान के अधीन अपनी प्रक्रिया के नियम बनाने देता है।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-g07",
+    "chapterId": "ga-science",
+    "topicId": "physics-measurement",
+    "objective": "Identify SI unit of amount of substance",
+    "difficulty": "easy",
+    "text": "Which SI base unit measures amount of substance?",
+    "options": [
+      "mole",
+      "kelvin",
+      "ampere",
+      "newton"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Mole measures amount of substance; kelvin temperature, ampere current and newton force.",
+      "'kelvin' does not satisfy the specific condition. Mole measures amount of substance; kelvin temperature, ampere current and newton force.",
+      "'ampere' does not satisfy the specific condition. Mole measures amount of substance; kelvin temperature, ampere current and newton force.",
+      "'newton' does not satisfy the specific condition. Mole measures amount of substance; kelvin temperature, ampere current and newton force."
+    ],
+    "rationale": "A. Correct. Mole measures amount of substance; kelvin temperature, ampere current and newton force.\n\nB. Incorrect. 'kelvin' does not satisfy the specific condition. Mole measures amount of substance; kelvin temperature, ampere current and newton force.\n\nC. Incorrect. 'ampere' does not satisfy the specific condition. Mole measures amount of substance; kelvin temperature, ampere current and newton force.\n\nD. Incorrect. 'newton' does not satisfy the specific condition. Mole measures amount of substance; kelvin temperature, ampere current and newton force.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. NIST SP330 SI Brochure, Table 2 base units: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "पदार्थ की मात्रा की SI मूल इकाई कौन सी है?",
+        "options": [
+          "मोल",
+          "केल्विन",
+          "एम्पियर",
+          "न्यूटन"
+        ],
+        "optionRationales": [
+          "मोल पदार्थ की मात्रा; केल्विन तापमान, एम्पियर धारा और न्यूटन बल।",
+          "'केल्विन' दी गई शर्त पूरी नहीं करता। मोल पदार्थ की मात्रा; केल्विन तापमान, एम्पियर धारा और न्यूटन बल।",
+          "'एम्पियर' दी गई शर्त पूरी नहीं करता। मोल पदार्थ की मात्रा; केल्विन तापमान, एम्पियर धारा और न्यूटन बल।",
+          "'न्यूटन' दी गई शर्त पूरी नहीं करता। मोल पदार्थ की मात्रा; केल्विन तापमान, एम्पियर धारा और न्यूटन बल।"
+        ],
+        "rationale": "A. सही। मोल पदार्थ की मात्रा; केल्विन तापमान, एम्पियर धारा और न्यूटन बल।\n\nB. गलत। 'केल्विन' दी गई शर्त पूरी नहीं करता। मोल पदार्थ की मात्रा; केल्विन तापमान, एम्पियर धारा और न्यूटन बल।\n\nC. गलत। 'एम्पियर' दी गई शर्त पूरी नहीं करता। मोल पदार्थ की मात्रा; केल्विन तापमान, एम्पियर धारा और न्यूटन बल।\n\nD. गलत। 'न्यूटन' दी गई शर्त पूरी नहीं करता। मोल पदार्थ की मात्रा; केल्विन तापमान, एम्पियर धारा और न्यूटन बल।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-g08",
+    "chapterId": "ga-science",
+    "topicId": "physics-sound",
+    "objective": "Infer change in pitch when oscillation frequency doubles",
+    "difficulty": "medium",
+    "text": "A tuning fork vibrates at twice the frequency of another. Which characteristic is higher?",
+    "options": [
+      "Amplitude necessarily",
+      "Pitch",
+      "Speed in same air necessarily",
+      "Duration necessarily"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "'Amplitude necessarily' does not satisfy the specific condition. Pitch is related to frequency; amplitude relates to loudness, and speed in the same medium is not determined by source frequency.",
+      "Pitch is related to frequency; amplitude relates to loudness, and speed in the same medium is not determined by source frequency.",
+      "'Speed in same air necessarily' does not satisfy the specific condition. Pitch is related to frequency; amplitude relates to loudness, and speed in the same medium is not determined by source frequency.",
+      "'Duration necessarily' does not satisfy the specific condition. Pitch is related to frequency; amplitude relates to loudness, and speed in the same medium is not determined by source frequency."
+    ],
+    "rationale": "A. Incorrect. 'Amplitude necessarily' does not satisfy the specific condition. Pitch is related to frequency; amplitude relates to loudness, and speed in the same medium is not determined by source frequency.\n\nB. Correct. Pitch is related to frequency; amplitude relates to loudness, and speed in the same medium is not determined by source frequency.\n\nC. Incorrect. 'Speed in same air necessarily' does not satisfy the specific condition. Pitch is related to frequency; amplitude relates to loudness, and speed in the same medium is not determined by source frequency.\n\nD. Incorrect. 'Duration necessarily' does not satisfy the specific condition. Pitch is related to frequency; amplitude relates to loudness, and speed in the same medium is not determined by source frequency.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. NCERT Exploration Grade 9 Sound chapter, frequency and pitch: https://www.ncert.nic.in/textbook/pdf/iesc110.pdf Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "एक स्वरित्र द्विशाखी दूसरे से दुगुनी आवृत्ति पर कंपन करती है। कौन सा गुण अधिक है?",
+        "options": [
+          "आयाम अनिवार्य रूप से",
+          "तारत्व",
+          "समान वायु में चाल अनिवार्य रूप से",
+          "अवधि अनिवार्य रूप से"
+        ],
+        "optionRationales": [
+          "'आयाम अनिवार्य रूप से' दी गई शर्त पूरी नहीं करता। तारत्व आवृत्ति से जुड़ा है; आयाम प्रबलता से, समान माध्यम में चाल स्रोत आवृत्ति से तय नहीं।",
+          "तारत्व आवृत्ति से जुड़ा है; आयाम प्रबलता से, समान माध्यम में चाल स्रोत आवृत्ति से तय नहीं।",
+          "'समान वायु में चाल अनिवार्य रूप से' दी गई शर्त पूरी नहीं करता। तारत्व आवृत्ति से जुड़ा है; आयाम प्रबलता से, समान माध्यम में चाल स्रोत आवृत्ति से तय नहीं।",
+          "'अवधि अनिवार्य रूप से' दी गई शर्त पूरी नहीं करता। तारत्व आवृत्ति से जुड़ा है; आयाम प्रबलता से, समान माध्यम में चाल स्रोत आवृत्ति से तय नहीं।"
+        ],
+        "rationale": "A. गलत। 'आयाम अनिवार्य रूप से' दी गई शर्त पूरी नहीं करता। तारत्व आवृत्ति से जुड़ा है; आयाम प्रबलता से, समान माध्यम में चाल स्रोत आवृत्ति से तय नहीं।\n\nB. सही। तारत्व आवृत्ति से जुड़ा है; आयाम प्रबलता से, समान माध्यम में चाल स्रोत आवृत्ति से तय नहीं।\n\nC. गलत। 'समान वायु में चाल अनिवार्य रूप से' दी गई शर्त पूरी नहीं करता। तारत्व आवृत्ति से जुड़ा है; आयाम प्रबलता से, समान माध्यम में चाल स्रोत आवृत्ति से तय नहीं।\n\nD. गलत। 'अवधि अनिवार्य रूप से' दी गई शर्त पूरी नहीं करता। तारत्व आवृत्ति से जुड़ा है; आयाम प्रबलता से, समान माध्यम में चाल स्रोत आवृत्ति से तय नहीं।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-g09",
+    "chapterId": "ga-science",
+    "topicId": "physics-optics",
+    "objective": "Infer focal behavior of diverging lens from parallel rays",
+    "difficulty": "medium",
+    "text": "A thin concave lens receives rays parallel to its principal axis. After refraction, the rays appear to come from which point?",
+    "options": [
+      "A real focus beyond the lens",
+      "Its optical centre only",
+      "The virtual principal focus on incident side",
+      "A point at twice focal length beyond lens"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "'A real focus beyond the lens' does not satisfy the specific condition. A concave lens diverges parallel rays, whose backward extensions meet at the virtual principal focus on the incident side.",
+      "'Its optical centre only' does not satisfy the specific condition. A concave lens diverges parallel rays, whose backward extensions meet at the virtual principal focus on the incident side.",
+      "A concave lens diverges parallel rays, whose backward extensions meet at the virtual principal focus on the incident side.",
+      "'A point at twice focal length beyond lens' does not satisfy the specific condition. A concave lens diverges parallel rays, whose backward extensions meet at the virtual principal focus on the incident side."
+    ],
+    "rationale": "A. Incorrect. 'A real focus beyond the lens' does not satisfy the specific condition. A concave lens diverges parallel rays, whose backward extensions meet at the virtual principal focus on the incident side.\n\nB. Incorrect. 'Its optical centre only' does not satisfy the specific condition. A concave lens diverges parallel rays, whose backward extensions meet at the virtual principal focus on the incident side.\n\nC. Correct. A concave lens diverges parallel rays, whose backward extensions meet at the virtual principal focus on the incident side.\n\nD. Incorrect. 'A point at twice focal length beyond lens' does not satisfy the specific condition. A concave lens diverges parallel rays, whose backward extensions meet at the virtual principal focus on the incident side.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. NCERT Class X Light—Reflection and Refraction, lenses: https://www.ncert.nic.in/textbook/pdf/jesc109.pdf Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "पतले अवतल लेंस पर प्रधान अक्ष के समांतर किरणें पड़ती हैं। अपवर्तन के बाद किरणें कहाँ से आती प्रतीत होती हैं?",
+        "options": [
+          "लेंस के आगे वास्तविक फोकस",
+          "केवल प्रकाशिक केंद्र",
+          "आपतन ओर आभासी प्रधान फोकस",
+          "लेंस के आगे दुगुनी फोकस दूरी"
+        ],
+        "optionRationales": [
+          "'लेंस के आगे वास्तविक फोकस' दी गई शर्त पूरी नहीं करता। अवतल लेंस किरणें फैलाता है, पीछे बढ़ाने पर आपतन ओर के आभासी फोकस पर मिलती हैं।",
+          "'केवल प्रकाशिक केंद्र' दी गई शर्त पूरी नहीं करता। अवतल लेंस किरणें फैलाता है, पीछे बढ़ाने पर आपतन ओर के आभासी फोकस पर मिलती हैं।",
+          "अवतल लेंस किरणें फैलाता है, पीछे बढ़ाने पर आपतन ओर के आभासी फोकस पर मिलती हैं।",
+          "'लेंस के आगे दुगुनी फोकस दूरी' दी गई शर्त पूरी नहीं करता। अवतल लेंस किरणें फैलाता है, पीछे बढ़ाने पर आपतन ओर के आभासी फोकस पर मिलती हैं।"
+        ],
+        "rationale": "A. गलत। 'लेंस के आगे वास्तविक फोकस' दी गई शर्त पूरी नहीं करता। अवतल लेंस किरणें फैलाता है, पीछे बढ़ाने पर आपतन ओर के आभासी फोकस पर मिलती हैं।\n\nB. गलत। 'केवल प्रकाशिक केंद्र' दी गई शर्त पूरी नहीं करता। अवतल लेंस किरणें फैलाता है, पीछे बढ़ाने पर आपतन ओर के आभासी फोकस पर मिलती हैं।\n\nC. सही। अवतल लेंस किरणें फैलाता है, पीछे बढ़ाने पर आपतन ओर के आभासी फोकस पर मिलती हैं।\n\nD. गलत। 'लेंस के आगे दुगुनी फोकस दूरी' दी गई शर्त पूरी नहीं करता। अवतल लेंस किरणें फैलाता है, पीछे बढ़ाने पर आपतन ओर के आभासी फोकस पर मिलती हैं।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-g10",
+    "chapterId": "ga-science",
+    "topicId": "astronomy",
+    "objective": "Identify literature-inspired satellite names of Uranus",
+    "difficulty": "easy",
+    "text": "Which planet's moons are unusually named after characters from Shakespeare and Alexander Pope?",
+    "options": [
+      "Mercury",
+      "Venus",
+      "Earth",
+      "Uranus"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "'Mercury' does not satisfy the specific condition. NASA notes Uranian satellite names draw from those literary authors; Mercury and Venus have no natural satellites.",
+      "'Venus' does not satisfy the specific condition. NASA notes Uranian satellite names draw from those literary authors; Mercury and Venus have no natural satellites.",
+      "'Earth' does not satisfy the specific condition. NASA notes Uranian satellite names draw from those literary authors; Mercury and Venus have no natural satellites.",
+      "NASA notes Uranian satellite names draw from those literary authors; Mercury and Venus have no natural satellites."
+    ],
+    "rationale": "A. Incorrect. 'Mercury' does not satisfy the specific condition. NASA notes Uranian satellite names draw from those literary authors; Mercury and Venus have no natural satellites.\n\nB. Incorrect. 'Venus' does not satisfy the specific condition. NASA notes Uranian satellite names draw from those literary authors; Mercury and Venus have no natural satellites.\n\nC. Incorrect. 'Earth' does not satisfy the specific condition. NASA notes Uranian satellite names draw from those literary authors; Mercury and Venus have no natural satellites.\n\nD. Correct. NASA notes Uranian satellite names draw from those literary authors; Mercury and Venus have no natural satellites.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. NASA Uranus Facts, moons: https://science.nasa.gov/uranus/facts/ Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "किस ग्रह के चंद्रमाओं के नाम शेक्सपीयर और अलेक्जेंडर पोप के पात्रों पर रखे गए हैं?",
+        "options": [
+          "बुध",
+          "शुक्र",
+          "पृथ्वी",
+          "अरुण"
+        ],
+        "optionRationales": [
+          "'बुध' दी गई शर्त पूरी नहीं करता। NASA के अनुसार अरुण के चंद्रमा इन साहित्यिक पात्रों पर आधारित हैं; बुध व शुक्र के प्राकृतिक चंद्रमा नहीं।",
+          "'शुक्र' दी गई शर्त पूरी नहीं करता। NASA के अनुसार अरुण के चंद्रमा इन साहित्यिक पात्रों पर आधारित हैं; बुध व शुक्र के प्राकृतिक चंद्रमा नहीं।",
+          "'पृथ्वी' दी गई शर्त पूरी नहीं करता। NASA के अनुसार अरुण के चंद्रमा इन साहित्यिक पात्रों पर आधारित हैं; बुध व शुक्र के प्राकृतिक चंद्रमा नहीं।",
+          "NASA के अनुसार अरुण के चंद्रमा इन साहित्यिक पात्रों पर आधारित हैं; बुध व शुक्र के प्राकृतिक चंद्रमा नहीं।"
+        ],
+        "rationale": "A. गलत। 'बुध' दी गई शर्त पूरी नहीं करता। NASA के अनुसार अरुण के चंद्रमा इन साहित्यिक पात्रों पर आधारित हैं; बुध व शुक्र के प्राकृतिक चंद्रमा नहीं।\n\nB. गलत। 'शुक्र' दी गई शर्त पूरी नहीं करता। NASA के अनुसार अरुण के चंद्रमा इन साहित्यिक पात्रों पर आधारित हैं; बुध व शुक्र के प्राकृतिक चंद्रमा नहीं।\n\nC. गलत। 'पृथ्वी' दी गई शर्त पूरी नहीं करता। NASA के अनुसार अरुण के चंद्रमा इन साहित्यिक पात्रों पर आधारित हैं; बुध व शुक्र के प्राकृतिक चंद्रमा नहीं।\n\nD. सही। NASA के अनुसार अरुण के चंद्रमा इन साहित्यिक पात्रों पर आधारित हैं; बुध व शुक्र के प्राकृतिक चंद्रमा नहीं।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-g11",
+    "chapterId": "ga-science",
+    "topicId": "physics-electricity",
+    "objective": "Determine current from charge passing in given seconds",
+    "difficulty": "medium",
+    "text": "If 18 coulombs pass through a wire in 6 seconds, what is average electric current?",
+    "options": [
+      "3 A",
+      "6 A",
+      "12 A",
+      "108 A"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Current=charge/time=18/6=3 A.",
+      "'6 A' does not satisfy the specific condition. Current=charge/time=18/6=3 A.",
+      "'12 A' does not satisfy the specific condition. Current=charge/time=18/6=3 A.",
+      "'108 A' does not satisfy the specific condition. Current=charge/time=18/6=3 A."
+    ],
+    "rationale": "A. Correct. Current=charge/time=18/6=3 A.\n\nB. Incorrect. '6 A' does not satisfy the specific condition. Current=charge/time=18/6=3 A.\n\nC. Incorrect. '12 A' does not satisfy the specific condition. Current=charge/time=18/6=3 A.\n\nD. Incorrect. '108 A' does not satisfy the specific condition. Current=charge/time=18/6=3 A.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. NCERT Current Electricity, definition of current: https://www.ncert.nic.in/textbook/pdf/leph103.pdf Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "यदि 6 सेकंड में तार से 18 कूलॉम आवेश गुजरता है, तो औसत धारा कितनी होगी?",
+        "options": [
+          "3 A",
+          "6 A",
+          "12 A",
+          "108 A"
+        ],
+        "optionRationales": [
+          "धारा=आवेश/समय=18/6=3 A।",
+          "'6 A' दी गई शर्त पूरी नहीं करता। धारा=आवेश/समय=18/6=3 A।",
+          "'12 A' दी गई शर्त पूरी नहीं करता। धारा=आवेश/समय=18/6=3 A।",
+          "'108 A' दी गई शर्त पूरी नहीं करता। धारा=आवेश/समय=18/6=3 A।"
+        ],
+        "rationale": "A. सही। धारा=आवेश/समय=18/6=3 A।\n\nB. गलत। '6 A' दी गई शर्त पूरी नहीं करता। धारा=आवेश/समय=18/6=3 A।\n\nC. गलत। '12 A' दी गई शर्त पूरी नहीं करता। धारा=आवेश/समय=18/6=3 A।\n\nD. गलत। '108 A' दी गई शर्त पूरी नहीं करता। धारा=आवेश/समय=18/6=3 A।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-g12",
+    "chapterId": "ga-science",
+    "topicId": "cell-biology",
+    "objective": "Recognize plant chloroplast as organelle containing pigment versus whole organism",
+    "difficulty": "medium",
+    "text": "Which organelle of a typical green leaf cell houses chlorophyll used in photosynthesis?",
+    "options": [
+      "Ribosome",
+      "Chloroplast",
+      "Golgi apparatus",
+      "Nucleolus"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "'Ribosome' does not satisfy the specific condition. Chloroplasts house chlorophyll used to capture light; ribosomes make protein and Golgi processes products.",
+      "Chloroplasts house chlorophyll used to capture light; ribosomes make protein and Golgi processes products.",
+      "'Golgi apparatus' does not satisfy the specific condition. Chloroplasts house chlorophyll used to capture light; ribosomes make protein and Golgi processes products.",
+      "'Nucleolus' does not satisfy the specific condition. Chloroplasts house chlorophyll used to capture light; ribosomes make protein and Golgi processes products."
+    ],
+    "rationale": "A. Incorrect. 'Ribosome' does not satisfy the specific condition. Chloroplasts house chlorophyll used to capture light; ribosomes make protein and Golgi processes products.\n\nB. Correct. Chloroplasts house chlorophyll used to capture light; ribosomes make protein and Golgi processes products.\n\nC. Incorrect. 'Golgi apparatus' does not satisfy the specific condition. Chloroplasts house chlorophyll used to capture light; ribosomes make protein and Golgi processes products.\n\nD. Incorrect. 'Nucleolus' does not satisfy the specific condition. Chloroplasts house chlorophyll used to capture light; ribosomes make protein and Golgi processes products.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. NCERT Exploration Grade 9, Cell: Building Block of Life: https://www.ncert.nic.in/textbook/pdf/iesc102.pdf Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "सामान्य हरी पत्ती की कोशिका में प्रकाश संश्लेषण का क्लोरोफिल किस अंगक में रहता है?",
+        "options": [
+          "राइबोसोम",
+          "हरितलवक",
+          "गॉल्जी तंत्र",
+          "केंद्रिका"
+        ],
+        "optionRationales": [
+          "'राइबोसोम' दी गई शर्त पूरी नहीं करता। हरितलवक क्लोरोफिल रखते हैं; राइबोसोम प्रोटीन बनाते हैं और गॉल्जी उत्पादों को संसाधित करता है।",
+          "हरितलवक क्लोरोफिल रखते हैं; राइबोसोम प्रोटीन बनाते हैं और गॉल्जी उत्पादों को संसाधित करता है।",
+          "'गॉल्जी तंत्र' दी गई शर्त पूरी नहीं करता। हरितलवक क्लोरोफिल रखते हैं; राइबोसोम प्रोटीन बनाते हैं और गॉल्जी उत्पादों को संसाधित करता है।",
+          "'केंद्रिका' दी गई शर्त पूरी नहीं करता। हरितलवक क्लोरोफिल रखते हैं; राइबोसोम प्रोटीन बनाते हैं और गॉल्जी उत्पादों को संसाधित करता है।"
+        ],
+        "rationale": "A. गलत। 'राइबोसोम' दी गई शर्त पूरी नहीं करता। हरितलवक क्लोरोफिल रखते हैं; राइबोसोम प्रोटीन बनाते हैं और गॉल्जी उत्पादों को संसाधित करता है।\n\nB. सही। हरितलवक क्लोरोफिल रखते हैं; राइबोसोम प्रोटीन बनाते हैं और गॉल्जी उत्पादों को संसाधित करता है।\n\nC. गलत। 'गॉल्जी तंत्र' दी गई शर्त पूरी नहीं करता। हरितलवक क्लोरोफिल रखते हैं; राइबोसोम प्रोटीन बनाते हैं और गॉल्जी उत्पादों को संसाधित करता है।\n\nD. गलत। 'केंद्रिका' दी गई शर्त पूरी नहीं करता। हरितलवक क्लोरोफिल रखते हैं; राइबोसोम प्रोटीन बनाते हैं और गॉल्जी उत्पादों को संसाधित करता है।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-g13",
+    "chapterId": "ga-science",
+    "topicId": "physics-gravitation",
+    "objective": "Apply inverse square gravitation when separation tripled",
+    "difficulty": "medium",
+    "text": "Two masses attract with force F. Their separation is tripled, masses unchanged. New force?",
+    "options": [
+      "F/3",
+      "3F",
+      "F/9",
+      "9F"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "'F/3' does not satisfy the specific condition. Newton's law gives force proportional to 1/r²; tripling r divides force by 9.",
+      "'3F' does not satisfy the specific condition. Newton's law gives force proportional to 1/r²; tripling r divides force by 9.",
+      "Newton's law gives force proportional to 1/r²; tripling r divides force by 9.",
+      "'9F' does not satisfy the specific condition. Newton's law gives force proportional to 1/r²; tripling r divides force by 9."
+    ],
+    "rationale": "A. Incorrect. 'F/3' does not satisfy the specific condition. Newton's law gives force proportional to 1/r²; tripling r divides force by 9.\n\nB. Incorrect. '3F' does not satisfy the specific condition. Newton's law gives force proportional to 1/r²; tripling r divides force by 9.\n\nC. Correct. Newton's law gives force proportional to 1/r²; tripling r divides force by 9.\n\nD. Incorrect. '9F' does not satisfy the specific condition. Newton's law gives force proportional to 1/r²; tripling r divides force by 9.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. NCERT Gravitation chapter, universal law: https://www.ncert.nic.in/textbook/pdf/iesc109.pdf Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "दो द्रव्यमानों के बीच आकर्षण बल F है। दूरी तीन गुना करने पर नया बल?",
+        "options": [
+          "F/3",
+          "3F",
+          "F/9",
+          "9F"
+        ],
+        "optionRationales": [
+          "'F/3' दी गई शर्त पूरी नहीं करता। न्यूटन नियम में बल 1/r² के समानुपाती है; दूरी तीन गुना पर बल नौवाँ।",
+          "'3F' दी गई शर्त पूरी नहीं करता। न्यूटन नियम में बल 1/r² के समानुपाती है; दूरी तीन गुना पर बल नौवाँ।",
+          "न्यूटन नियम में बल 1/r² के समानुपाती है; दूरी तीन गुना पर बल नौवाँ।",
+          "'9F' दी गई शर्त पूरी नहीं करता। न्यूटन नियम में बल 1/r² के समानुपाती है; दूरी तीन गुना पर बल नौवाँ।"
+        ],
+        "rationale": "A. गलत। 'F/3' दी गई शर्त पूरी नहीं करता। न्यूटन नियम में बल 1/r² के समानुपाती है; दूरी तीन गुना पर बल नौवाँ।\n\nB. गलत। '3F' दी गई शर्त पूरी नहीं करता। न्यूटन नियम में बल 1/r² के समानुपाती है; दूरी तीन गुना पर बल नौवाँ।\n\nC. सही। न्यूटन नियम में बल 1/r² के समानुपाती है; दूरी तीन गुना पर बल नौवाँ।\n\nD. गलत। '9F' दी गई शर्त पूरी नहीं करता। न्यूटन नियम में बल 1/r² के समानुपाती है; दूरी तीन गुना पर बल नौवाँ।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-g14",
+    "chapterId": "ga-culture",
+    "topicId": "architecture",
+    "objective": "Identify Jantar Mantar astronomical purpose rather than royal palace",
+    "difficulty": "easy",
+    "text": "Jaipur's Jantar Mantar was built mainly for what purpose?",
+    "options": [
+      "Storing grain",
+      "Military barracks",
+      "Ocean navigation port",
+      "Astronomical observations"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "'Storing grain' does not satisfy the specific condition. UNESCO describes monumental astronomical instruments used for observations; other options are unrelated functions.",
+      "'Military barracks' does not satisfy the specific condition. UNESCO describes monumental astronomical instruments used for observations; other options are unrelated functions.",
+      "'Ocean navigation port' does not satisfy the specific condition. UNESCO describes monumental astronomical instruments used for observations; other options are unrelated functions.",
+      "UNESCO describes monumental astronomical instruments used for observations; other options are unrelated functions."
+    ],
+    "rationale": "A. Incorrect. 'Storing grain' does not satisfy the specific condition. UNESCO describes monumental astronomical instruments used for observations; other options are unrelated functions.\n\nB. Incorrect. 'Military barracks' does not satisfy the specific condition. UNESCO describes monumental astronomical instruments used for observations; other options are unrelated functions.\n\nC. Incorrect. 'Ocean navigation port' does not satisfy the specific condition. UNESCO describes monumental astronomical instruments used for observations; other options are unrelated functions.\n\nD. Correct. UNESCO describes monumental astronomical instruments used for observations; other options are unrelated functions.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. UNESCO World Heritage site Jantar Mantar, Jaipur: https://whc.unesco.org/en/list/1338 Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "जयपुर के जंतर मंतर का मुख्य उद्देश्य क्या था?",
+        "options": [
+          "अनाज भंडारण",
+          "सैनिक बैरक",
+          "समुद्री बंदरगाह",
+          "खगोलीय प्रेक्षण"
+        ],
+        "optionRationales": [
+          "'अनाज भंडारण' दी गई शर्त पूरी नहीं करता। यह विशाल खगोलीय उपकरणों और प्रेक्षण का स्थल है; अन्य उद्देश्य अलग हैं।",
+          "'सैनिक बैरक' दी गई शर्त पूरी नहीं करता। यह विशाल खगोलीय उपकरणों और प्रेक्षण का स्थल है; अन्य उद्देश्य अलग हैं।",
+          "'समुद्री बंदरगाह' दी गई शर्त पूरी नहीं करता। यह विशाल खगोलीय उपकरणों और प्रेक्षण का स्थल है; अन्य उद्देश्य अलग हैं।",
+          "यह विशाल खगोलीय उपकरणों और प्रेक्षण का स्थल है; अन्य उद्देश्य अलग हैं।"
+        ],
+        "rationale": "A. गलत। 'अनाज भंडारण' दी गई शर्त पूरी नहीं करता। यह विशाल खगोलीय उपकरणों और प्रेक्षण का स्थल है; अन्य उद्देश्य अलग हैं।\n\nB. गलत। 'सैनिक बैरक' दी गई शर्त पूरी नहीं करता। यह विशाल खगोलीय उपकरणों और प्रेक्षण का स्थल है; अन्य उद्देश्य अलग हैं।\n\nC. गलत। 'समुद्री बंदरगाह' दी गई शर्त पूरी नहीं करता। यह विशाल खगोलीय उपकरणों और प्रेक्षण का स्थल है; अन्य उद्देश्य अलग हैं।\n\nD. सही। यह विशाल खगोलीय उपकरणों और प्रेक्षण का स्थल है; अन्य उद्देश्य अलग हैं।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-g15",
+    "chapterId": "ga-culture",
+    "topicId": "temple-architecture",
+    "objective": "Associate Airavatesvara temple at Darasuram with Chola patronage",
+    "difficulty": "easy",
+    "text": "Airavatesvara temple at Darasuram is part of which UNESCO heritage group?",
+    "options": [
+      "Great Living Chola Temples",
+      "Khajuraho Group",
+      "Ellora Caves",
+      "Pattadakal Group"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The Great Living Chola Temples include Darasuram's temple, associated with Rajaraja II.",
+      "'Khajuraho Group' does not satisfy the specific condition. The Great Living Chola Temples include Darasuram's temple, associated with Rajaraja II.",
+      "'Ellora Caves' does not satisfy the specific condition. The Great Living Chola Temples include Darasuram's temple, associated with Rajaraja II.",
+      "'Pattadakal Group' does not satisfy the specific condition. The Great Living Chola Temples include Darasuram's temple, associated with Rajaraja II."
+    ],
+    "rationale": "A. Correct. The Great Living Chola Temples include Darasuram's temple, associated with Rajaraja II.\n\nB. Incorrect. 'Khajuraho Group' does not satisfy the specific condition. The Great Living Chola Temples include Darasuram's temple, associated with Rajaraja II.\n\nC. Incorrect. 'Ellora Caves' does not satisfy the specific condition. The Great Living Chola Temples include Darasuram's temple, associated with Rajaraja II.\n\nD. Incorrect. 'Pattadakal Group' does not satisfy the specific condition. The Great Living Chola Temples include Darasuram's temple, associated with Rajaraja II.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. UNESCO Great Living Chola Temples: https://whc.unesco.org/en/list/250/ Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "दारासुरम का ऐरावतेश्वर मंदिर किस UNESCO विरासत समूह का भाग है?",
+        "options": [
+          "महान जीवंत चोल मंदिर",
+          "खजुराहो समूह",
+          "एलोरा गुफाएँ",
+          "पट्टडकल समूह"
+        ],
+        "optionRationales": [
+          "महान जीवंत चोल मंदिर समूह में राजराज द्वितीय से जुड़ा दारासुरम मंदिर है।",
+          "'खजुराहो समूह' दी गई शर्त पूरी नहीं करता। महान जीवंत चोल मंदिर समूह में राजराज द्वितीय से जुड़ा दारासुरम मंदिर है।",
+          "'एलोरा गुफाएँ' दी गई शर्त पूरी नहीं करता। महान जीवंत चोल मंदिर समूह में राजराज द्वितीय से जुड़ा दारासुरम मंदिर है।",
+          "'पट्टडकल समूह' दी गई शर्त पूरी नहीं करता। महान जीवंत चोल मंदिर समूह में राजराज द्वितीय से जुड़ा दारासुरम मंदिर है।"
+        ],
+        "rationale": "A. सही। महान जीवंत चोल मंदिर समूह में राजराज द्वितीय से जुड़ा दारासुरम मंदिर है।\n\nB. गलत। 'खजुराहो समूह' दी गई शर्त पूरी नहीं करता। महान जीवंत चोल मंदिर समूह में राजराज द्वितीय से जुड़ा दारासुरम मंदिर है।\n\nC. गलत। 'एलोरा गुफाएँ' दी गई शर्त पूरी नहीं करता। महान जीवंत चोल मंदिर समूह में राजराज द्वितीय से जुड़ा दारासुरम मंदिर है।\n\nD. गलत। 'पट्टडकल समूह' दी गई शर्त पूरी नहीं करता। महान जीवंत चोल मंदिर समूह में राजराज द्वितीय से जुड़ा दारासुरम मंदिर है।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-g16",
+    "chapterId": "ga-history",
+    "topicId": "medieval-india",
+    "objective": "Locate Champaner Pavagadh historical regional capital in Gujarat",
+    "difficulty": "easy",
+    "text": "Champaner-Pavagadh Archaeological Park preserves remains of a historical capital in which present-day state?",
+    "options": [
+      "Madhya Pradesh",
+      "Gujarat",
+      "Bihar",
+      "Odisha"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "'Madhya Pradesh' does not satisfy the specific condition. UNESCO identifies it as the former regional capital in Gujarat associated with Mehmud Begda.",
+      "UNESCO identifies it as the former regional capital in Gujarat associated with Mehmud Begda.",
+      "'Bihar' does not satisfy the specific condition. UNESCO identifies it as the former regional capital in Gujarat associated with Mehmud Begda.",
+      "'Odisha' does not satisfy the specific condition. UNESCO identifies it as the former regional capital in Gujarat associated with Mehmud Begda."
+    ],
+    "rationale": "A. Incorrect. 'Madhya Pradesh' does not satisfy the specific condition. UNESCO identifies it as the former regional capital in Gujarat associated with Mehmud Begda.\n\nB. Correct. UNESCO identifies it as the former regional capital in Gujarat associated with Mehmud Begda.\n\nC. Incorrect. 'Bihar' does not satisfy the specific condition. UNESCO identifies it as the former regional capital in Gujarat associated with Mehmud Begda.\n\nD. Incorrect. 'Odisha' does not satisfy the specific condition. UNESCO identifies it as the former regional capital in Gujarat associated with Mehmud Begda.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. UNESCO Champaner-Pavagadh: https://whc.unesco.org/en/list/1101 Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "चंपानेर-पावागढ़ पुरातात्विक उद्यान किस आधुनिक राज्य की ऐतिहासिक राजधानी के अवशेषों को संरक्षित करता है?",
+        "options": [
+          "मध्य प्रदेश",
+          "गुजरात",
+          "बिहार",
+          "ओडिशा"
+        ],
+        "optionRationales": [
+          "'मध्य प्रदेश' दी गई शर्त पूरी नहीं करता। यूनेस्को के अनुसार यह गुजरात में महमूद बेगड़ा से जुड़ी क्षेत्रीय राजधानी थी।",
+          "यूनेस्को के अनुसार यह गुजरात में महमूद बेगड़ा से जुड़ी क्षेत्रीय राजधानी थी।",
+          "'बिहार' दी गई शर्त पूरी नहीं करता। यूनेस्को के अनुसार यह गुजरात में महमूद बेगड़ा से जुड़ी क्षेत्रीय राजधानी थी।",
+          "'ओडिशा' दी गई शर्त पूरी नहीं करता। यूनेस्को के अनुसार यह गुजरात में महमूद बेगड़ा से जुड़ी क्षेत्रीय राजधानी थी।"
+        ],
+        "rationale": "A. गलत। 'मध्य प्रदेश' दी गई शर्त पूरी नहीं करता। यूनेस्को के अनुसार यह गुजरात में महमूद बेगड़ा से जुड़ी क्षेत्रीय राजधानी थी।\n\nB. सही। यूनेस्को के अनुसार यह गुजरात में महमूद बेगड़ा से जुड़ी क्षेत्रीय राजधानी थी।\n\nC. गलत। 'बिहार' दी गई शर्त पूरी नहीं करता। यूनेस्को के अनुसार यह गुजरात में महमूद बेगड़ा से जुड़ी क्षेत्रीय राजधानी थी।\n\nD. गलत। 'ओडिशा' दी गई शर्त पूरी नहीं करता। यूनेस्को के अनुसार यह गुजरात में महमूद बेगड़ा से जुड़ी क्षेत्रीय राजधानी थी।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-g17",
+    "chapterId": "ga-static",
+    "topicId": "international-observances",
+    "objective": "Identify annual date of International Day of Peace",
+    "difficulty": "easy",
+    "text": "Which date is observed by the United Nations as International Day of Peace?",
+    "options": [
+      "5 June",
+      "24 October",
+      "21 September",
+      "10 December"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "'5 June' does not satisfy the specific condition. International Day of Peace falls on 21 September; other dates relate to other observances.",
+      "'24 October' does not satisfy the specific condition. International Day of Peace falls on 21 September; other dates relate to other observances.",
+      "International Day of Peace falls on 21 September; other dates relate to other observances.",
+      "'10 December' does not satisfy the specific condition. International Day of Peace falls on 21 September; other dates relate to other observances."
+    ],
+    "rationale": "A. Incorrect. '5 June' does not satisfy the specific condition. International Day of Peace falls on 21 September; other dates relate to other observances.\n\nB. Incorrect. '24 October' does not satisfy the specific condition. International Day of Peace falls on 21 September; other dates relate to other observances.\n\nC. Correct. International Day of Peace falls on 21 September; other dates relate to other observances.\n\nD. Incorrect. '10 December' does not satisfy the specific condition. International Day of Peace falls on 21 September; other dates relate to other observances.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. UN International Day of Peace: https://www.un.org/en/observances/international-day-peace Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "संयुक्त राष्ट्र अंतरराष्ट्रीय शांति दिवस किस तारीख को मनाता है?",
+        "options": [
+          "5 जून",
+          "24 अक्टूबर",
+          "21 सितंबर",
+          "10 दिसंबर"
+        ],
+        "optionRationales": [
+          "'5 जून' दी गई शर्त पूरी नहीं करता। अंतरराष्ट्रीय शांति दिवस 21 सितंबर है; अन्य तारीख अलग दिवस हैं।",
+          "'24 अक्टूबर' दी गई शर्त पूरी नहीं करता। अंतरराष्ट्रीय शांति दिवस 21 सितंबर है; अन्य तारीख अलग दिवस हैं।",
+          "अंतरराष्ट्रीय शांति दिवस 21 सितंबर है; अन्य तारीख अलग दिवस हैं।",
+          "'10 दिसंबर' दी गई शर्त पूरी नहीं करता। अंतरराष्ट्रीय शांति दिवस 21 सितंबर है; अन्य तारीख अलग दिवस हैं।"
+        ],
+        "rationale": "A. गलत। '5 जून' दी गई शर्त पूरी नहीं करता। अंतरराष्ट्रीय शांति दिवस 21 सितंबर है; अन्य तारीख अलग दिवस हैं।\n\nB. गलत। '24 अक्टूबर' दी गई शर्त पूरी नहीं करता। अंतरराष्ट्रीय शांति दिवस 21 सितंबर है; अन्य तारीख अलग दिवस हैं।\n\nC. सही। अंतरराष्ट्रीय शांति दिवस 21 सितंबर है; अन्य तारीख अलग दिवस हैं।\n\nD. गलत। '10 दिसंबर' दी गई शर्त पूरी नहीं करता। अंतरराष्ट्रीय शांति दिवस 21 सितंबर है; अन्य तारीख अलग दिवस हैं।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-g18",
+    "chapterId": "ga-static",
+    "topicId": "international-organisations",
+    "objective": "Identify UN agency leading environment day",
+    "difficulty": "easy",
+    "text": "Which UN programme leads World Environment Day?",
+    "options": [
+      "UNICEF",
+      "UNDP",
+      "WFP",
+      "UNEP"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "'UNICEF' does not satisfy the specific condition. UNEP is the UN Environment Programme; the other programmes address children, development and food respectively.",
+      "'UNDP' does not satisfy the specific condition. UNEP is the UN Environment Programme; the other programmes address children, development and food respectively.",
+      "'WFP' does not satisfy the specific condition. UNEP is the UN Environment Programme; the other programmes address children, development and food respectively.",
+      "UNEP is the UN Environment Programme; the other programmes address children, development and food respectively."
+    ],
+    "rationale": "A. Incorrect. 'UNICEF' does not satisfy the specific condition. UNEP is the UN Environment Programme; the other programmes address children, development and food respectively.\n\nB. Incorrect. 'UNDP' does not satisfy the specific condition. UNEP is the UN Environment Programme; the other programmes address children, development and food respectively.\n\nC. Incorrect. 'WFP' does not satisfy the specific condition. UNEP is the UN Environment Programme; the other programmes address children, development and food respectively.\n\nD. Correct. UNEP is the UN Environment Programme; the other programmes address children, development and food respectively.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. UN World Environment Day: https://www.un.org/en/observances/environment-day/ Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "विश्व पर्यावरण दिवस का नेतृत्व संयुक्त राष्ट्र का कौन सा कार्यक्रम करता है?",
+        "options": [
+          "UNICEF",
+          "UNDP",
+          "WFP",
+          "UNEP"
+        ],
+        "optionRationales": [
+          "'UNICEF' दी गई शर्त पूरी नहीं करता। UNEP संयुक्त राष्ट्र पर्यावरण कार्यक्रम है; अन्य बाल, विकास और खाद्य विषयों से जुड़े हैं।",
+          "'UNDP' दी गई शर्त पूरी नहीं करता। UNEP संयुक्त राष्ट्र पर्यावरण कार्यक्रम है; अन्य बाल, विकास और खाद्य विषयों से जुड़े हैं।",
+          "'WFP' दी गई शर्त पूरी नहीं करता। UNEP संयुक्त राष्ट्र पर्यावरण कार्यक्रम है; अन्य बाल, विकास और खाद्य विषयों से जुड़े हैं।",
+          "UNEP संयुक्त राष्ट्र पर्यावरण कार्यक्रम है; अन्य बाल, विकास और खाद्य विषयों से जुड़े हैं।"
+        ],
+        "rationale": "A. गलत। 'UNICEF' दी गई शर्त पूरी नहीं करता। UNEP संयुक्त राष्ट्र पर्यावरण कार्यक्रम है; अन्य बाल, विकास और खाद्य विषयों से जुड़े हैं।\n\nB. गलत। 'UNDP' दी गई शर्त पूरी नहीं करता। UNEP संयुक्त राष्ट्र पर्यावरण कार्यक्रम है; अन्य बाल, विकास और खाद्य विषयों से जुड़े हैं।\n\nC. गलत। 'WFP' दी गई शर्त पूरी नहीं करता। UNEP संयुक्त राष्ट्र पर्यावरण कार्यक्रम है; अन्य बाल, विकास और खाद्य विषयों से जुड़े हैं।\n\nD. सही। UNEP संयुक्त राष्ट्र पर्यावरण कार्यक्रम है; अन्य बाल, विकास और खाद्य विषयों से जुड़े हैं।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-g19",
+    "chapterId": "ga-economy",
+    "topicId": "economic-sectors",
+    "objective": "Classify a dairy farmer selling raw milk as economic activity",
+    "difficulty": "easy",
+    "text": "A farmer raises cattle and sells raw milk. What sector primarily describes this production?",
+    "options": [
+      "Primary",
+      "Secondary",
+      "Tertiary",
+      "Only public sector"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Primary activities directly use natural resources including livestock; manufacturing is secondary, services tertiary.",
+      "'Secondary' does not satisfy the specific condition. Primary activities directly use natural resources including livestock; manufacturing is secondary, services tertiary.",
+      "'Tertiary' does not satisfy the specific condition. Primary activities directly use natural resources including livestock; manufacturing is secondary, services tertiary.",
+      "'Only public sector' does not satisfy the specific condition. Primary activities directly use natural resources including livestock; manufacturing is secondary, services tertiary."
+    ],
+    "rationale": "A. Correct. Primary activities directly use natural resources including livestock; manufacturing is secondary, services tertiary.\n\nB. Incorrect. 'Secondary' does not satisfy the specific condition. Primary activities directly use natural resources including livestock; manufacturing is secondary, services tertiary.\n\nC. Incorrect. 'Tertiary' does not satisfy the specific condition. Primary activities directly use natural resources including livestock; manufacturing is secondary, services tertiary.\n\nD. Incorrect. 'Only public sector' does not satisfy the specific condition. Primary activities directly use natural resources including livestock; manufacturing is secondary, services tertiary.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. NCERT Class X Economics, Sectors of Indian Economy: https://www.ncert.nic.in/textbook/pdf/jess202.pdf Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "किसान पशुपालन करता है और कच्चा दूध बेचता है। यह उत्पादन मुख्यतः किस क्षेत्र का है?",
+        "options": [
+          "प्राथमिक",
+          "द्वितीयक",
+          "तृतीयक",
+          "केवल सार्वजनिक"
+        ],
+        "optionRationales": [
+          "प्राथमिक क्षेत्र प्रकृति व पशुपालन का प्रत्यक्ष उपयोग; निर्माण द्वितीयक, सेवाएँ तृतीयक।",
+          "'द्वितीयक' दी गई शर्त पूरी नहीं करता। प्राथमिक क्षेत्र प्रकृति व पशुपालन का प्रत्यक्ष उपयोग; निर्माण द्वितीयक, सेवाएँ तृतीयक।",
+          "'तृतीयक' दी गई शर्त पूरी नहीं करता। प्राथमिक क्षेत्र प्रकृति व पशुपालन का प्रत्यक्ष उपयोग; निर्माण द्वितीयक, सेवाएँ तृतीयक।",
+          "'केवल सार्वजनिक' दी गई शर्त पूरी नहीं करता। प्राथमिक क्षेत्र प्रकृति व पशुपालन का प्रत्यक्ष उपयोग; निर्माण द्वितीयक, सेवाएँ तृतीयक।"
+        ],
+        "rationale": "A. सही। प्राथमिक क्षेत्र प्रकृति व पशुपालन का प्रत्यक्ष उपयोग; निर्माण द्वितीयक, सेवाएँ तृतीयक।\n\nB. गलत। 'द्वितीयक' दी गई शर्त पूरी नहीं करता। प्राथमिक क्षेत्र प्रकृति व पशुपालन का प्रत्यक्ष उपयोग; निर्माण द्वितीयक, सेवाएँ तृतीयक।\n\nC. गलत। 'तृतीयक' दी गई शर्त पूरी नहीं करता। प्राथमिक क्षेत्र प्रकृति व पशुपालन का प्रत्यक्ष उपयोग; निर्माण द्वितीयक, सेवाएँ तृतीयक।\n\nD. गलत। 'केवल सार्वजनिक' दी गई शर्त पूरी नहीं करता। प्राथमिक क्षेत्र प्रकृति व पशुपालन का प्रत्यक्ष उपयोग; निर्माण द्वितीयक, सेवाएँ तृतीयक।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-g20",
+    "chapterId": "ga-science",
+    "topicId": "physics-measurement",
+    "objective": "Recognize SI derived unit of electrical conductance",
+    "difficulty": "easy",
+    "text": "Which SI derived unit measures electrical conductance, reciprocal of resistance?",
+    "options": [
+      "ohm",
+      "siemens",
+      "watt",
+      "pascal"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "'ohm' does not satisfy the specific condition. Conductance has unit siemens (S), reciprocal ohm; watt is power and pascal pressure.",
+      "Conductance has unit siemens (S), reciprocal ohm; watt is power and pascal pressure.",
+      "'watt' does not satisfy the specific condition. Conductance has unit siemens (S), reciprocal ohm; watt is power and pascal pressure.",
+      "'pascal' does not satisfy the specific condition. Conductance has unit siemens (S), reciprocal ohm; watt is power and pascal pressure."
+    ],
+    "rationale": "A. Incorrect. 'ohm' does not satisfy the specific condition. Conductance has unit siemens (S), reciprocal ohm; watt is power and pascal pressure.\n\nB. Correct. Conductance has unit siemens (S), reciprocal ohm; watt is power and pascal pressure.\n\nC. Incorrect. 'watt' does not satisfy the specific condition. Conductance has unit siemens (S), reciprocal ohm; watt is power and pascal pressure.\n\nD. Incorrect. 'pascal' does not satisfy the specific condition. Conductance has unit siemens (S), reciprocal ohm; watt is power and pascal pressure.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. NIST SI derived units table: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "प्रतिरोध के व्युत्क्रम विद्युत चालकत्व की SI व्युत्पन्न इकाई क्या है?",
+        "options": [
+          "ओम",
+          "सीमेंस",
+          "वाट",
+          "पास्कल"
+        ],
+        "optionRationales": [
+          "'ओम' दी गई शर्त पूरी नहीं करता। चालकत्व की इकाई सीमेंस (S), ओम का व्युत्क्रम; वाट शक्ति, पास्कल दाब।",
+          "चालकत्व की इकाई सीमेंस (S), ओम का व्युत्क्रम; वाट शक्ति, पास्कल दाब।",
+          "'वाट' दी गई शर्त पूरी नहीं करता। चालकत्व की इकाई सीमेंस (S), ओम का व्युत्क्रम; वाट शक्ति, पास्कल दाब।",
+          "'पास्कल' दी गई शर्त पूरी नहीं करता। चालकत्व की इकाई सीमेंस (S), ओम का व्युत्क्रम; वाट शक्ति, पास्कल दाब।"
+        ],
+        "rationale": "A. गलत। 'ओम' दी गई शर्त पूरी नहीं करता। चालकत्व की इकाई सीमेंस (S), ओम का व्युत्क्रम; वाट शक्ति, पास्कल दाब।\n\nB. सही। चालकत्व की इकाई सीमेंस (S), ओम का व्युत्क्रम; वाट शक्ति, पास्कल दाब।\n\nC. गलत। 'वाट' दी गई शर्त पूरी नहीं करता। चालकत्व की इकाई सीमेंस (S), ओम का व्युत्क्रम; वाट शक्ति, पास्कल दाब।\n\nD. गलत। 'पास्कल' दी गई शर्त पूरी नहीं करता। चालकत्व की इकाई सीमेंस (S), ओम का व्युत्क्रम; वाट शक्ति, पास्कल दाब।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-g21",
+    "chapterId": "ga-polity",
+    "topicId": "rights",
+    "objective": "Recognize enforceability distinction of directive principles in Article37",
+    "difficulty": "medium",
+    "text": "Which statement correctly describes Directive Principles of State Policy?",
+    "options": [
+      "All enforceable exactly as Fundamental Rights",
+      "Only recommendations of Parliament rules",
+      "Not enforceable in court but fundamental in governance",
+      "Automatically override every Fundamental Right"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "'All enforceable exactly as Fundamental Rights' does not satisfy the specific condition. Article 37 says courts do not enforce the provisions, yet they are fundamental to governance and State should apply them.",
+      "'Only recommendations of Parliament rules' does not satisfy the specific condition. Article 37 says courts do not enforce the provisions, yet they are fundamental to governance and State should apply them.",
+      "Article 37 says courts do not enforce the provisions, yet they are fundamental to governance and State should apply them.",
+      "'Automatically override every Fundamental Right' does not satisfy the specific condition. Article 37 says courts do not enforce the provisions, yet they are fundamental to governance and State should apply them."
+    ],
+    "rationale": "A. Incorrect. 'All enforceable exactly as Fundamental Rights' does not satisfy the specific condition. Article 37 says courts do not enforce the provisions, yet they are fundamental to governance and State should apply them.\n\nB. Incorrect. 'Only recommendations of Parliament rules' does not satisfy the specific condition. Article 37 says courts do not enforce the provisions, yet they are fundamental to governance and State should apply them.\n\nC. Correct. Article 37 says courts do not enforce the provisions, yet they are fundamental to governance and State should apply them.\n\nD. Incorrect. 'Automatically override every Fundamental Right' does not satisfy the specific condition. Article 37 says courts do not enforce the provisions, yet they are fundamental to governance and State should apply them.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Constitution Article 37: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "राज्य के नीति निर्देशक तत्वों का कौन सा कथन सही है?",
+        "options": [
+          "सभी मौलिक अधिकार की तरह प्रवर्तनीय",
+          "केवल संसद के नियम",
+          "न्यायालय में प्रवर्तनीय नहीं पर शासन में मूलभूत",
+          "हर मौलिक अधिकार स्वतः रद्द"
+        ],
+        "optionRationales": [
+          "'सभी मौलिक अधिकार की तरह प्रवर्तनीय' दी गई शर्त पूरी नहीं करता। अनुच्छेद 37: न्यायालय में प्रवर्तनीय नहीं, फिर भी शासन में मूलभूत।",
+          "'केवल संसद के नियम' दी गई शर्त पूरी नहीं करता। अनुच्छेद 37: न्यायालय में प्रवर्तनीय नहीं, फिर भी शासन में मूलभूत।",
+          "अनुच्छेद 37: न्यायालय में प्रवर्तनीय नहीं, फिर भी शासन में मूलभूत।",
+          "'हर मौलिक अधिकार स्वतः रद्द' दी गई शर्त पूरी नहीं करता। अनुच्छेद 37: न्यायालय में प्रवर्तनीय नहीं, फिर भी शासन में मूलभूत।"
+        ],
+        "rationale": "A. गलत। 'सभी मौलिक अधिकार की तरह प्रवर्तनीय' दी गई शर्त पूरी नहीं करता। अनुच्छेद 37: न्यायालय में प्रवर्तनीय नहीं, फिर भी शासन में मूलभूत।\n\nB. गलत। 'केवल संसद के नियम' दी गई शर्त पूरी नहीं करता। अनुच्छेद 37: न्यायालय में प्रवर्तनीय नहीं, फिर भी शासन में मूलभूत।\n\nC. सही। अनुच्छेद 37: न्यायालय में प्रवर्तनीय नहीं, फिर भी शासन में मूलभूत।\n\nD. गलत। 'हर मौलिक अधिकार स्वतः रद्द' दी गई शर्त पूरी नहीं करता। अनुच्छेद 37: न्यायालय में प्रवर्तनीय नहीं, फिर भी शासन में मूलभूत।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-g22",
+    "chapterId": "ga-polity",
+    "topicId": "fundamental-duties",
+    "objective": "Identify educational duty of parent of six to fourteen year child",
+    "difficulty": "medium",
+    "text": "Which duty concerns a parent or guardian providing educational opportunity to a child aged six to fourteen?",
+    "options": [
+      "Article 17",
+      "Article 25",
+      "Article 280",
+      "Article 51A(k)"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "'Article 17' does not satisfy the specific condition. Article 51A(k) assigns this parent/guardian duty, complementing the right to education.",
+      "'Article 25' does not satisfy the specific condition. Article 51A(k) assigns this parent/guardian duty, complementing the right to education.",
+      "'Article 280' does not satisfy the specific condition. Article 51A(k) assigns this parent/guardian duty, complementing the right to education.",
+      "Article 51A(k) assigns this parent/guardian duty, complementing the right to education."
+    ],
+    "rationale": "A. Incorrect. 'Article 17' does not satisfy the specific condition. Article 51A(k) assigns this parent/guardian duty, complementing the right to education.\n\nB. Incorrect. 'Article 25' does not satisfy the specific condition. Article 51A(k) assigns this parent/guardian duty, complementing the right to education.\n\nC. Incorrect. 'Article 280' does not satisfy the specific condition. Article 51A(k) assigns this parent/guardian duty, complementing the right to education.\n\nD. Correct. Article 51A(k) assigns this parent/guardian duty, complementing the right to education.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Constitution Article 51A(k): https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "छह से चौदह वर्ष के बच्चे को शिक्षा का अवसर देने वाला अभिभावक कर्तव्य कहाँ है?",
+        "options": [
+          "अनुच्छेद 17",
+          "अनुच्छेद 25",
+          "अनुच्छेद 280",
+          "अनुच्छेद 51A(k)"
+        ],
+        "optionRationales": [
+          "'अनुच्छेद 17' दी गई शर्त पूरी नहीं करता। अनुच्छेद 51A(k) माता-पिता/अभिभावक का यह कर्तव्य है।",
+          "'अनुच्छेद 25' दी गई शर्त पूरी नहीं करता। अनुच्छेद 51A(k) माता-पिता/अभिभावक का यह कर्तव्य है।",
+          "'अनुच्छेद 280' दी गई शर्त पूरी नहीं करता। अनुच्छेद 51A(k) माता-पिता/अभिभावक का यह कर्तव्य है।",
+          "अनुच्छेद 51A(k) माता-पिता/अभिभावक का यह कर्तव्य है।"
+        ],
+        "rationale": "A. गलत। 'अनुच्छेद 17' दी गई शर्त पूरी नहीं करता। अनुच्छेद 51A(k) माता-पिता/अभिभावक का यह कर्तव्य है।\n\nB. गलत। 'अनुच्छेद 25' दी गई शर्त पूरी नहीं करता। अनुच्छेद 51A(k) माता-पिता/अभिभावक का यह कर्तव्य है।\n\nC. गलत। 'अनुच्छेद 280' दी गई शर्त पूरी नहीं करता। अनुच्छेद 51A(k) माता-पिता/अभिभावक का यह कर्तव्य है।\n\nD. सही। अनुच्छेद 51A(k) माता-पिता/अभिभावक का यह कर्तव्य है।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-g23",
+    "chapterId": "ga-geography",
+    "topicId": "map-scale",
+    "objective": "Determine ground distance from linear map scale given convert units",
+    "difficulty": "medium",
+    "text": "A map scale is 1:100,000. A road measures 3.6 cm on the map. Ground distance?",
+    "options": [
+      "3.6 km",
+      "0.36 km",
+      "36 km",
+      "360 km"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "1 cm represents 100,000 cm=1 km; 3.6 cm=3.6 km.",
+      "'0.36 km' does not satisfy the specific condition. 1 cm represents 100,000 cm=1 km; 3.6 cm=3.6 km.",
+      "'36 km' does not satisfy the specific condition. 1 cm represents 100,000 cm=1 km; 3.6 cm=3.6 km.",
+      "'360 km' does not satisfy the specific condition. 1 cm represents 100,000 cm=1 km; 3.6 cm=3.6 km."
+    ],
+    "rationale": "A. Correct. 1 cm represents 100,000 cm=1 km; 3.6 cm=3.6 km.\n\nB. Incorrect. '0.36 km' does not satisfy the specific condition. 1 cm represents 100,000 cm=1 km; 3.6 cm=3.6 km.\n\nC. Incorrect. '36 km' does not satisfy the specific condition. 1 cm represents 100,000 cm=1 km; 3.6 cm=3.6 km.\n\nD. Incorrect. '360 km' does not satisfy the specific condition. 1 cm represents 100,000 cm=1 km; 3.6 cm=3.6 km.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. NCERT Practical Work in Geography, map scale reference: https://www.ncert.nic.in/textbook.php Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "मानचित्र मापनी 1:100,000 है। सड़क का माप 3.6 सेमी है। वास्तविक दूरी?",
+        "options": [
+          "3.6 किमी",
+          "0.36 किमी",
+          "36 किमी",
+          "360 किमी"
+        ],
+        "optionRationales": [
+          "1 सेमी=100,000 सेमी=1 किमी; 3.6 सेमी=3.6 किमी।",
+          "'0.36 किमी' दी गई शर्त पूरी नहीं करता। 1 सेमी=100,000 सेमी=1 किमी; 3.6 सेमी=3.6 किमी।",
+          "'36 किमी' दी गई शर्त पूरी नहीं करता। 1 सेमी=100,000 सेमी=1 किमी; 3.6 सेमी=3.6 किमी।",
+          "'360 किमी' दी गई शर्त पूरी नहीं करता। 1 सेमी=100,000 सेमी=1 किमी; 3.6 सेमी=3.6 किमी।"
+        ],
+        "rationale": "A. सही। 1 सेमी=100,000 सेमी=1 किमी; 3.6 सेमी=3.6 किमी।\n\nB. गलत। '0.36 किमी' दी गई शर्त पूरी नहीं करता। 1 सेमी=100,000 सेमी=1 किमी; 3.6 सेमी=3.6 किमी।\n\nC. गलत। '36 किमी' दी गई शर्त पूरी नहीं करता। 1 सेमी=100,000 सेमी=1 किमी; 3.6 सेमी=3.6 किमी।\n\nD. गलत। '360 किमी' दी गई शर्त पूरी नहीं करता। 1 सेमी=100,000 सेमी=1 किमी; 3.6 सेमी=3.6 किमी।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-g24",
+    "chapterId": "ga-economy",
+    "topicId": "consumer-budget",
+    "objective": "Infer affordable bundle from fixed price and spending limit",
+    "difficulty": "medium",
+    "text": "A buyer has ₹360 and buys two items at ₹95 each. What is maximum number of ₹40 items affordable from remaining money?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "'3' does not satisfy the specific condition. Remaining 360−190=170; four items cost 160, five cost 200 beyond budget.",
+      "Remaining 360−190=170; four items cost 160, five cost 200 beyond budget.",
+      "'5' does not satisfy the specific condition. Remaining 360−190=170; four items cost 160, five cost 200 beyond budget.",
+      "'6' does not satisfy the specific condition. Remaining 360−190=170; four items cost 160, five cost 200 beyond budget."
+    ],
+    "rationale": "A. Incorrect. '3' does not satisfy the specific condition. Remaining 360−190=170; four items cost 160, five cost 200 beyond budget.\n\nB. Correct. Remaining 360−190=170; four items cost 160, five cost 200 beyond budget.\n\nC. Incorrect. '5' does not satisfy the specific condition. Remaining 360−190=170; four items cost 160, five cost 200 beyond budget.\n\nD. Incorrect. '6' does not satisfy the specific condition. Remaining 360−190=170; four items cost 160, five cost 200 beyond budget.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. NCERT Introductory Microeconomics, budget set p9: https://www.ncert.nic.in/textbook/pdf/leec202.pdf#page=9 Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "खरीदार के पास ₹360 हैं, ₹95 की दो वस्तुएँ खरीदता है। शेष में ₹40 की अधिकतम कितनी वस्तुएँ?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "optionRationales": [
+          "'3' दी गई शर्त पूरी नहीं करता। शेष=170; चार की कीमत 160, पाँच की 200 जो अधिक है।",
+          "शेष=170; चार की कीमत 160, पाँच की 200 जो अधिक है।",
+          "'5' दी गई शर्त पूरी नहीं करता। शेष=170; चार की कीमत 160, पाँच की 200 जो अधिक है।",
+          "'6' दी गई शर्त पूरी नहीं करता। शेष=170; चार की कीमत 160, पाँच की 200 जो अधिक है।"
+        ],
+        "rationale": "A. गलत। '3' दी गई शर्त पूरी नहीं करता। शेष=170; चार की कीमत 160, पाँच की 200 जो अधिक है।\n\nB. सही। शेष=170; चार की कीमत 160, पाँच की 200 जो अधिक है।\n\nC. गलत। '5' दी गई शर्त पूरी नहीं करता। शेष=170; चार की कीमत 160, पाँच की 200 जो अधिक है।\n\nD. गलत। '6' दी गई शर्त पूरी नहीं करता। शेष=170; चार की कीमत 160, पाँच की 200 जो अधिक है।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-g25",
+    "chapterId": "ga-polity",
+    "topicId": "parliamentary-procedure",
+    "objective": "Recognize detailed rule governing decision on disqualification of MP under Article103",
+    "difficulty": "medium",
+    "text": "If a question arises whether an MP is disqualified under Article 102(1), who decides after obtaining the Election Commission's opinion?",
+    "options": [
+      "Speaker alone",
+      "Attorney General",
+      "President",
+      "Finance Minister"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "'Speaker alone' does not satisfy the specific condition. Article 103 makes the President the deciding authority and requires the Election Commission's opinion.",
+      "'Attorney General' does not satisfy the specific condition. Article 103 makes the President the deciding authority and requires the Election Commission's opinion.",
+      "Article 103 makes the President the deciding authority and requires the Election Commission's opinion.",
+      "'Finance Minister' does not satisfy the specific condition. Article 103 makes the President the deciding authority and requires the Election Commission's opinion."
+    ],
+    "rationale": "A. Incorrect. 'Speaker alone' does not satisfy the specific condition. Article 103 makes the President the deciding authority and requires the Election Commission's opinion.\n\nB. Incorrect. 'Attorney General' does not satisfy the specific condition. Article 103 makes the President the deciding authority and requires the Election Commission's opinion.\n\nC. Correct. Article 103 makes the President the deciding authority and requires the Election Commission's opinion.\n\nD. Incorrect. 'Finance Minister' does not satisfy the specific condition. Article 103 makes the President the deciding authority and requires the Election Commission's opinion.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Constitution Article 103: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "यदि अनुच्छेद 102(1) के अंतर्गत किसी सांसद की अयोग्यता पर प्रश्न हो, तो निर्वाचन आयोग की राय लेकर निर्णय कौन करता है?",
+        "options": [
+          "केवल अध्यक्ष",
+          "महान्यायवादी",
+          "राष्ट्रपति",
+          "वित्त मंत्री"
+        ],
+        "optionRationales": [
+          "'केवल अध्यक्ष' दी गई शर्त पूरी नहीं करता। अनुच्छेद 103 राष्ट्रपति को निर्णय का अधिकार देता है और निर्वाचन आयोग की राय आवश्यक है।",
+          "'महान्यायवादी' दी गई शर्त पूरी नहीं करता। अनुच्छेद 103 राष्ट्रपति को निर्णय का अधिकार देता है और निर्वाचन आयोग की राय आवश्यक है।",
+          "अनुच्छेद 103 राष्ट्रपति को निर्णय का अधिकार देता है और निर्वाचन आयोग की राय आवश्यक है।",
+          "'वित्त मंत्री' दी गई शर्त पूरी नहीं करता। अनुच्छेद 103 राष्ट्रपति को निर्णय का अधिकार देता है और निर्वाचन आयोग की राय आवश्यक है।"
+        ],
+        "rationale": "A. गलत। 'केवल अध्यक्ष' दी गई शर्त पूरी नहीं करता। अनुच्छेद 103 राष्ट्रपति को निर्णय का अधिकार देता है और निर्वाचन आयोग की राय आवश्यक है।\n\nB. गलत। 'महान्यायवादी' दी गई शर्त पूरी नहीं करता। अनुच्छेद 103 राष्ट्रपति को निर्णय का अधिकार देता है और निर्वाचन आयोग की राय आवश्यक है।\n\nC. सही। अनुच्छेद 103 राष्ट्रपति को निर्णय का अधिकार देता है और निर्वाचन आयोग की राय आवश्यक है।\n\nD. गलत। 'वित्त मंत्री' दी गई शर्त पूरी नहीं करता। अनुच्छेद 103 राष्ट्रपति को निर्णय का अधिकार देता है और निर्वाचन आयोग की राय आवश्यक है।"
+      }
+    }
+  }
+]
