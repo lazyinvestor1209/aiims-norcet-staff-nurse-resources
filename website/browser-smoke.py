@@ -5454,7 +5454,8 @@ try:
             no_overflow(native_page)
             native_page.goto(base+"norcet/mock-tests/",wait_until="domcontentloaded")
             expect(native_page.locator("main h1")).to_have_text("Free NORCET 12 Mains Mock Tests")
-            expect(native_page.locator(".series-overview")).to_contain_text("Tentative AIIMS calendar")
+            expect(native_page.locator(".series-overview")).to_contain_text("Tentative AIIMS dates")
+            expect(native_page.locator(".series-overview").get_by_role("link",name="Official calendar",exact=False)).to_have_attribute("href","https://www.aiimsexams.ac.in/landingpage/key-dates")
             expect(native_page.locator(".series-overview")).to_contain_text("10 Apr 2027")
             expect(native_page.locator(".series-overview")).to_contain_text("30 Apr 2027")
             published_chapter_mocks={r["path"] for c in native_inventory["chapters"] for r in c["records"] if r["category"]=="mock" and r["path"].startswith("Chapters/") and "/Mock-Tests/" in r["path"] and r["slots"]>0 and (m:=native_inventory["resources"].get(r["path"],{})).get("type")=="Mock test" and not m.get("draft") and not m.get("historical")}
