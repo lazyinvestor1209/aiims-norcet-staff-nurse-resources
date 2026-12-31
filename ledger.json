@@ -277,6 +277,29 @@
       "stems": [],
       "topic": "Preventing patient falls"
     },
+    "2026-12-31-07": {
+      "caption": "\ud83e\ude7a Nursing concept revision | Gas exchange in the lungs\n\nFive simple visual steps to understand this topic. No quiz today in this lesson. Comment one key point about Gas exchange in the lungs you learned.\n\n1. Air reaches tiny air sacs: Inhaled air travels through the branching airways to tiny sacs called alveoli. Remember: Alveoli are the gas-exchange surface.\n2. Oxygen enters the blood: Oxygen moves from the air in the alveoli into the nearby blood. Red blood cells carry it onward. Remember: Oxygen moves from air to blood.\n3. Carbon dioxide leaves the blood: Carbon dioxide is a waste gas made by cells. It moves from blood into the alveoli and leaves the body when breathing out. Remember: Carbon dioxide moves from blood to air.\n4. Blood returns to the heart: Blood that has picked up oxygen returns through the pulmonary veins to the left side of the heart. Remember: Lung blood returns to the left heart.\n5. Ventilation and exchange: Ventilation is moving air in and out. Gas exchange is the movement of gases between alveoli and blood. Remember: Breathing and exchange work together.\n\nEducational source: NIH NHLBI\nhttps://www.nhlbi.nih.gov/health/lungs/breathing-benefits\n\nSave this for your next revision; follow @justmockai.nursing for free daily nursing practice.\nFree practice and mock tests: https://www.justmockai.com/ (link in bio).\nTelegram: https://t.me/sarkaripenursing\n\n#NORCET #StaffNurse #NursingConcepts #JustMockAINursing",
+      "concept_id": "concept-gas-exchange-v1",
+      "content_generation": {
+        "draft_model": "gemini-3.5-flash-lite",
+        "origin": "gemini-reviewed",
+        "review_model": "gemini-3.1-flash-lite"
+      },
+      "content_mode": "concept",
+      "evidence": [
+        {
+          "links": [
+            "https://www.nhlbi.nih.gov/health/lungs/breathing-benefits"
+          ],
+          "source": "NIH NHLBI"
+        }
+      ],
+      "permalink_verified": false,
+      "questions": [],
+      "status": "reserved",
+      "stems": [],
+      "topic": "Gas exchange in the lungs"
+    },
     "manual-carousel-2026-12-29": {
       "caption": "\ud83e\ude7a Nursing visual concept | Layers of the skin\n\nFive illustrated teaching cards with simple labels and memory cues. Original educational schematics, not exam images or diagnostic illustrations.\n\nEducational source: NIH NCI SEER\nhttps://training.seer.cancer.gov/melanoma/anatomy/layers.html\n\nFree nursing practice: https://sarkaripe.pages.dev/ (link in bio)\nTelegram: https://t.me/sarkaripenursing\n#NORCET #StaffNurse #NursingConcepts #SarkariPeNursing",
       "concept_id": "visual-skin-layers-v1",
