@@ -371,14 +371,16 @@
       "creation_id": "17891584776533697",
       "kind": "carousel",
       "media_commit": "f1a746c0bae29cd9655cfe0602c88f3fff9c09e5",
+      "media_id": "18093151943289480",
       "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-31-1400",
+      "permalink_verified": false,
       "questions": [
         "reason-series-40",
         "reason-series-42",
         "reason-series-104"
       ],
       "source": "gemini",
-      "status": "publishing",
+      "status": "published",
       "topic_evidence": {
         "Number series": [
           "https://www.practicemock.com/pricing/marketing/files/pdf/ssc-cgl-pyq-2024-tier---1-%2813-09-2024%29-shift-1.pdf",
