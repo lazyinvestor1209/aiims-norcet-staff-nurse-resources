@@ -3,7 +3,7 @@ No real admissions, data writes, active attempt simulation, or website deploymen
 Full native exam reader/resume/score checks require the real reviewed papers and
 Nursing JSON / SSC bilingual adapters, and remain a mandatory release gate.
 """
-import json, os
+import json, os, re
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 ROOT=Path(__file__).resolve().parent
@@ -20,8 +20,9 @@ for group,id,family,questions,minutes,marks in ROWS:
  route=f"/{'norcet' if family=='nursing' else 'ssc'}/mock-tests/{id}/"
  release["admissions"].append(dict(group=group,id=id,route=route,resultRoute=route+"result/",questions=questions,minutes=minutes,marks=marks,
  manifestSha256="b"*64,paperSha256="c"*64,reviewCommit="d"*40,reviewed=True,nativeVerified=True,languageVerified=True,scoringVerified=True,releaseVerified=True))
-source=(ROOT/"practice-schedule.js").read_text()
-assert source.count("const SPECIAL_RELEASE=null;")==1,"Real release not held; fixture must never overwrite it silently"
+runtime=(ROOT/"practice-schedule.js").read_text()
+source,count=re.subn(r"(?m)^\s*const SPECIAL_RELEASE=(?:null|\{[^\n]*\});\s*$"," const SPECIAL_RELEASE=null;\n",runtime)
+assert count==1,"Exact single schedule literal required; browser fixture remains in-memory only"
 active=source.replace("const SPECIAL_RELEASE=null;","const SPECIAL_RELEASE="+json.dumps(release,separators=(",",":"))+";")
 css=(ROOT/"practice-schedule.css").read_text()
 harness="""([group,special,start])=>{

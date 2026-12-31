@@ -898,7 +898,7 @@ def verify_compact_mock_series(browser):
 
 def verify_master_series(page, inventory):
     masters=inventory.get("masterSeries", {})
-    records=[r for r in masters.get("records", []) if r["profile"]=="norcet-mains-practice"]
+    records=[r for r in masters.get("records", []) if r["profile"]=="norcet-mains-practice" and r.get("paperId")!="norcet-mains-new-year-2027-special"]
     if not records:
         return
     rec=records[0]
@@ -906,6 +906,9 @@ def verify_master_series(page, inventory):
     assert profile["questions"]==160 and profile["minutes"]==180 and profile["sections"]==4
     assert profile["sectionQuestions"]==40 and profile["sectionMinutes"]==45 and abs(profile["penalty"]-1/3)<1e-9
     ctx=page.context.browser.new_context(viewport=page.viewport_size, is_mobile=page.viewport_size["width"]<600, has_touch=page.viewport_size["width"]<600)
+    held_calendar,count=re.subn(r"(?m)^\s*const SPECIAL_RELEASE=(?:null|\{[^\n]*\});\s*$"," const SPECIAL_RELEASE=null;\n",(site/"practice-schedule.js").read_text())
+    assert count==1
+    ctx.route(re.compile(r".*/practice-schedule\.js(?:\?.*)?$"),lambda route:route.fulfill(content_type="application/javascript",body=held_calendar))
     try:
         if all(any(r['number']==n for r in records) for n in range(5,14)):
             from datetime import datetime, timezone
@@ -913,6 +916,9 @@ def verify_master_series(page, inventory):
             week_ctx=page.context.browser.new_context(viewport=page.viewport_size)
             week_page=week_ctx.new_page()
             try:
+                held_calendar,count=re.subn(r"(?m)^\s*const SPECIAL_RELEASE=(?:null|\{[^\n]*\});\s*$"," const SPECIAL_RELEASE=null;\n",(site/"practice-schedule.js").read_text())
+                assert count==1
+                week_ctx.route(re.compile(r".*/practice-schedule\.js(?:\?.*)?$"),lambda route:route.fulfill(content_type="application/javascript",body=held_calendar))
                 expected={r['number']:r['path'] for r in records}
                 week_page.clock.set_fixed_time(datetime(2026,12,31,5,30,tzinfo=timezone.utc))
                 week_page.goto(base+"norcet/mock-tests/")
@@ -3736,6 +3742,11 @@ def verify_held_ssc_mocks(browser):
     with browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block') as context:
         page=context.new_page()
         page.clock.set_fixed_time(datetime(2026,12,31,5,30,tzinfo=timezone.utc))
+        # This is an ordinary-calendar regression; the real special is tested separately.
+        held_calendar,count=re.subn(r"(?m)^\s*const SPECIAL_RELEASE=(?:null|\{[^\n]*\});\s*$"," const SPECIAL_RELEASE=null;\n",(site/"practice-schedule.js").read_text())
+        assert count==1
+        context.route(re.compile(r".*/practice-schedule\.js(?:\?.*)?$"),lambda route:route.fulfill(content_type="application/javascript",body=held_calendar))
+        special_ids={"cgl-2026-tier1-mock-14","chsl-2026-tier1-mock-08","mts-2025-cbe-new-year-2027","cpo-2026-paper1-new-year-2027"}
         # Other published series keep their existing dates and exact past/open inventory.
         for family,live_numbers,upcoming_numbers,past_numbers in (
             ('chsl-2026-tier1',(5,),(6,7),(1,2,3,4)),
@@ -3752,7 +3763,7 @@ def verify_held_ssc_mocks(browser):
                 expect(cards).to_have_count(len(ids))
                 assert set(cards.evaluate_all('els=>els.map(e=>e.dataset.sscMock)'))==ids
                 expect(cards.get_by_role('link',name='Open Mock Test')).to_have_count(0 if phase=='upcoming' else len(ids))
-            assert expected_ids=={m['id'] for m in data['mocks'] if m['profileId']==family}
+            assert expected_ids=={m['id'] for m in data['mocks'] if m['profileId']==family and m['id'] not in special_ids}
             assert page.evaluate('k=>localStorage.getItem(k)',attempt_key) is None
         route=base+'exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1'
         page.goto(route,wait_until='domcontentloaded')
@@ -3764,7 +3775,7 @@ def verify_held_ssc_mocks(browser):
         past=page.locator('[data-schedule-section=past] [data-ssc-mock]')
         expect(past).to_have_count(4)
         assert set(past.evaluate_all('els=>els.map(e=>e.dataset.sscMock)'))=={'cgl-2026-tier1-mock-%02d'%n for n in (1,2,3,4)}
-        assert set(page.locator('[data-ssc-mock]').evaluate_all('els=>els.map(e=>e.dataset.sscMock)'))=={m['id'] for m in data['mocks'] if m['profileId']=='cgl-2026-tier1'}
+        assert set(page.locator('[data-ssc-mock]').evaluate_all('els=>els.map(e=>e.dataset.sscMock)'))=={m['id'] for m in data['mocks'] if m['profileId']=='cgl-2026-tier1' and m['id'] not in special_ids}
         expect(future.get_by_role('link',name='Open Mock Test')).to_have_count(0)
         expect(live.locator('.practice-window-status')).to_have_text('LIVE')
         expect(live.locator('[data-practice-countdown]')).to_have_text('Ends in 2d 00h 00m 00s')

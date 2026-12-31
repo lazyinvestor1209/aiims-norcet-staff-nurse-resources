@@ -11,9 +11,22 @@ from playwright.sync_api import sync_playwright, expect
 
 site=Path(__file__).resolve().parents[2]/"website"
 raw=json.loads((site/"study-metrics.json").read_text(encoding="utf-8"))
-released=raw["masterSeries"]["records"]
-assert all(r.get("format")!="nursing-json-v1" for r in released), "Held fixture assumes empty production JSON index"
-assert not (site/"master-json-data").exists(), "Empty index must produce no payload assets"
+actual=raw["masterSeries"]["records"]
+special_id="norcet-mains-new-year-2027-special"
+# Synthetic numeric adapter fixtures use an isolated ordinary inventory. The real
+# named special is checked by the separate actual-source browser test.
+released=[r for r in actual if r.get("paperId")!=special_id]
+assert all(r.get("format")!="nursing-json-v1" for r in released), "Unexpected typed inventory outside this exact named special"
+named=[r for r in actual if r.get("paperId")==special_id]
+if named:
+    assert len(named)==1 and named[0].get("format")=="nursing-json-v1"
+    real=(site/"master-json-data"/(named[0]["payloadDigest"]+".json")).read_bytes()
+    assert hashlib.sha256(real).hexdigest()==named[0]["payloadDigest"]
+else:
+    assert not (site/"master-json-data").exists(), "Empty index must produce no payload assets"
+raw={**raw,"masterSeries":{**raw["masterSeries"],"records":released}}
+held_calendar,count=re.subn(r"(?m)^\s*const SPECIAL_RELEASE=(?:null|\{[^\n]*\});\s*$"," const SPECIAL_RELEASE=null;\n",(site/"practice-schedule.js").read_text())
+assert count==1
 ident="norcet-mains-100"
 path="Mock-Tests/"+ident+"-v1.json"
 assert not any(r["number"]==100 and r["profile"]=="norcet-mains-practice" for r in released)
@@ -154,6 +167,7 @@ try:
             page.on("request",lambda request:requests.append(request.url))
             ctx.route(base+"norcet/mock-tests/"+special+"/",lambda route:route.fulfill(content_type="text/html",body=shell("").replace("mock-100",special)))
             ctx.route("**/study-metrics.json",lambda route:route.fulfill(json=held_metrics))
+            ctx.route(re.compile(r".*/practice-schedule\.js(?:\?.*)?$"),lambda route:route.fulfill(content_type="application/javascript",body=held_calendar))
             page.goto(base+"norcet/mock-tests/",wait_until="domcontentloaded")
             expect(page.locator("#catalog")).to_be_visible(timeout=30000)
             expect(page.locator('[data-paper="'+special_path+'"]')).to_have_count(0)

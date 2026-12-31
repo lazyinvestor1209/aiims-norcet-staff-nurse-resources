@@ -77,6 +77,8 @@ jobs:
         run: python website/ssc-language-browser-smoke.py
       - name: Verify held special calendar and routes in browser
         run: python website/new-year-special-browser-smoke.py
+      - name: Verify actual admitted five-paper native source and prior Railway
+        run: python deployment/holiday-special/active-native-smoke.py
       - name: Verify published mock practice schedule identities and 48-hour boundaries
         run: node website/practice-schedule.test.cjs
       - name: Verify structured Nursing bank pilot and private full shadow (pilot changes only)

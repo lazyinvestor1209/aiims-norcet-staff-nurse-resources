@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m14-e21",
+    "chapterId": "english-grammar",
+    "topicId": "relative-clauses",
+    "objective": "Resolve relative-clause ambiguity by placing the clause next to its intended antecedent",
+    "difficulty": "medium",
+    "text": "Choose the sentence that conveys the intended meaning clearly: a photographer, not a camera, won an award.",
+    "options": [
+      "The photographer bought a new camera who won the award.",
+      "The photographer bought a camera that won the award.",
+      "The camera bought a new photographer who won the award.",
+      "The photographer who won the award bought a new camera."
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Who follows camera, an inanimate noun, and obscures the intended antecedent.\n\nB. Incorrect. That won the award modifies camera rather than photographer.\n\nC. Incorrect. This absurdly makes the camera perform the purchase.\n\nD. Correct. Who won the award immediately follows photographer, so the intended person is the antecedent.",
+    "optionRationales": [
+      "Who follows camera, an inanimate noun, and obscures the intended antecedent.",
+      "That won the award modifies camera rather than photographer.",
+      "This absurdly makes the camera perform the purchase.",
+      "Who won the award immediately follows photographer, so the intended person is the antecedent."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-e18",
+    "chapterId": "english-comprehension",
+    "topicId": "sentence-order",
+    "objective": "Order stages in a short narrative using named objects and causal continuity",
+    "difficulty": "medium",
+    "text": "Arrange the fragments to form a coherent paragraph. P: The labels had faded in the rain. Q: After the storm, Leela examined the seedlings. R: She therefore consulted her planting chart. S: The chart helped her identify each variety.",
+    "options": [
+      "QPRS",
+      "QSRP",
+      "RQPS",
+      "PQSR"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Q introduces the examination, P explains the problem, R responds to it, and S supplies the result.\n\nB. Incorrect. QSRP reports the result before the problem and action.\n\nC. Incorrect. RQPS begins with a response before its cause.\n\nD. Incorrect. PQSR opens with unexplained labels and uses the chart before consulting it.",
+    "optionRationales": [
+      "Q introduces the examination, P explains the problem, R responds to it, and S supplies the result.",
+      "QSRP reports the result before the problem and action.",
+      "RQPS begins with a response before its cause.",
+      "PQSR opens with unexplained labels and uses the chart before consulting it."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-e25",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Choose a contextually precise word indicating an implicit but not stated suggestion",
+    "difficulty": "difficult",
+    "text": "Fill the blank: \"The manager did not forbid overtime outright, but her repeated emphasis on working within scheduled hours amounted to a _____ discouragement of it.\"",
+    "options": [
+      "gratuitous",
+      "sporadic",
+      "blatant",
+      "tacit"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Gratuitous means uncalled-for or unjustified, not implicit.\n\nB. Incorrect. Sporadic means occasional; the emphasis was repeated.\n\nC. Incorrect. Blatant means obvious and explicit, contrary to the first clause.\n\nD. Correct. Tacit means understood without being openly expressed, which fits an indirect discouragement.",
+    "optionRationales": [
+      "Gratuitous means uncalled-for or unjustified, not implicit.",
+      "Sporadic means occasional; the emphasis was repeated.",
+      "Blatant means obvious and explicit, contrary to the first clause.",
+      "Tacit means understood without being openly expressed, which fits an indirect discouragement."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-e09",
+    "chapterId": "english-grammar",
+    "topicId": "possessives-and-contractions",
+    "objective": "Distinguish a plural possessive from a contraction in a labelled object",
+    "difficulty": "easy",
+    "text": "Which phrase correctly refers to a lounge used by several pilots?",
+    "options": [
+      "the pilot's' lounge",
+      "the pilots lounge",
+      "the pilot's lounge",
+      "the pilots' lounge"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Two apostrophes are not a valid possessive.\n\nB. Incorrect. Pilots lounge lacks a possessive apostrophe.\n\nC. Incorrect. Pilot's refers to one pilot.\n\nD. Correct. Pilots is plural; placing the apostrophe after s marks plural possession.",
+    "optionRationales": [
+      "Two apostrophes are not a valid possessive.",
+      "Pilots lounge lacks a possessive apostrophe.",
+      "Pilot's refers to one pilot.",
+      "Pilots is plural; placing the apostrophe after s marks plural possession."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-e12",
+    "chapterId": "english-grammar",
+    "topicId": "reported-speech",
+    "objective": "Report an exclamation with a reporting verb conveying joy",
+    "difficulty": "medium",
+    "text": "Select the closest indirect report: Kabir shouted, \"What a wonderful result!\"",
+    "options": [
+      "Kabir shouted that what a wonderful result.",
+      "Kabir exclaimed that was a wonderful result what.",
+      "Kabir exclaimed with joy that it was a wonderful result.",
+      "Kabir asked whether it was a wonderful result."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The clause incorrectly retains exclamatory wording after that.\n\nB. Incorrect. The final word order is ungrammatical.\n\nC. Correct. Exclaimed with joy conveys the exclamation naturally; the content becomes a declarative that-clause.\n\nD. Incorrect. This changes the exclamation into a question.",
+    "optionRationales": [
+      "The clause incorrectly retains exclamatory wording after that.",
+      "The final word order is ungrammatical.",
+      "Exclaimed with joy conveys the exclamation naturally; the content becomes a declarative that-clause.",
+      "This changes the exclamation into a question."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-e02",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Identify an antonym of an adjective meaning not easily managed",
+    "difficulty": "easy",
+    "text": "Choose the opposite of \"unwieldy\".",
+    "options": [
+      "Manageable",
+      "Cumbersome",
+      "Bulky",
+      "Awkward"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Manageable describes something that can be handled easily, the opposite of unwieldy.\n\nB. Incorrect. Cumbersome is another near synonym.\n\nC. Incorrect. Bulky describes something large and difficult to handle.\n\nD. Incorrect. Awkward is similar to unwieldy.",
+    "optionRationales": [
+      "Manageable describes something that can be handled easily, the opposite of unwieldy.",
+      "Cumbersome is another near synonym.",
+      "Bulky describes something large and difficult to handle.",
+      "Awkward is similar to unwieldy."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-e07",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Interpret an idiom referring to evading a direct discussion",
+    "difficulty": "easy",
+    "text": "What does \"beat about the bush\" mean?",
+    "options": [
+      "Destroy unnecessary plants",
+      "Avoid speaking directly about the main issue",
+      "Reveal a secret quickly",
+      "Speak confidently in public"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This is a literal but not idiomatic reading.\n\nB. Correct. The idiom means to avoid approaching the main point directly.\n\nC. Incorrect. Revealing a secret quickly is not avoiding the point.\n\nD. Incorrect. Public speaking confidence is unrelated.",
+    "optionRationales": [
+      "This is a literal but not idiomatic reading.",
+      "The idiom means to avoid approaching the main point directly.",
+      "Revealing a secret quickly is not avoiding the point.",
+      "Public speaking confidence is unrelated."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-e16",
+    "chapterId": "english-grammar",
+    "topicId": "conditionals",
+    "objective": "Select an appropriate result of a real future condition using unless",
+    "difficulty": "medium",
+    "text": "Complete: \"Unless the verification report arrives by Friday, the shipment _____ until Monday.\"",
+    "options": [
+      "had been held",
+      "would have been held",
+      "will be held",
+      "will have hold"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Had been held is past perfect rather than a future result.\n\nB. Incorrect. Would have been held describes an unreal past outcome.\n\nC. Correct. Unless means if not. The real future consequence uses will be + past participle in the passive.\n\nD. Incorrect. After will have, hold would need the past participle held, and the passive form is missing.",
+    "optionRationales": [
+      "Had been held is past perfect rather than a future result.",
+      "Would have been held describes an unreal past outcome.",
+      "Unless means if not. The real future consequence uses will be + past participle in the passive.",
+      "After will have, hold would need the past participle held, and the passive form is missing."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-e11",
+    "chapterId": "english-grammar",
+    "topicId": "voice",
+    "objective": "Change a present perfect passive statement into active voice with an explicit agent",
+    "difficulty": "medium",
+    "text": "Select the active equivalent of \"The samples have been labelled by the technician.\"",
+    "options": [
+      "The samples have labelled the technician.",
+      "The technician has labelled the samples.",
+      "The technician labelled the samples.",
+      "The technician is labelling the samples."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This reverses the agent and object.\n\nB. Correct. Present perfect passive becomes present perfect active with technician as subject and samples as object.\n\nC. Incorrect. Labelled alone is simple past rather than present perfect.\n\nD. Incorrect. Is labelling describes ongoing action.",
+    "optionRationales": [
+      "This reverses the agent and object.",
+      "Present perfect passive becomes present perfect active with technician as subject and samples as object.",
+      "Labelled alone is simple past rather than present perfect.",
+      "Is labelling describes ongoing action."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-e05",
+    "chapterId": "english-grammar",
+    "topicId": "prepositions",
+    "objective": "Select the proper preposition after a verb meaning comply with rules",
+    "difficulty": "easy",
+    "text": "Complete: \"All contractors must adhere _____ the revised safety protocol.\"",
+    "options": [
+      "for",
+      "with",
+      "on",
+      "to"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. For indicates purpose rather than the rule followed.\n\nB. Incorrect. Adhere with is not the conventional construction.\n\nC. Incorrect. On is not the standard preposition after adhere.\n\nD. Correct. Adhere to means follow or comply with a rule.",
+    "optionRationales": [
+      "For indicates purpose rather than the rule followed.",
+      "Adhere with is not the conventional construction.",
+      "On is not the standard preposition after adhere.",
+      "Adhere to means follow or comply with a rule."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-e14",
+    "chapterId": "english-vocabulary",
+    "topicId": "confusable-words",
+    "objective": "Distinguish a verb meaning inform from similarly spelt words meaning assess or pacify",
+    "difficulty": "difficult",
+    "text": "Complete: \"The volunteers were asked to _____ visitors of the temporary route change before opening time.\"",
+    "options": [
+      "apprise",
+      "appease",
+      "appraise",
+      "reprimand"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Apprise someone of something means inform them about it.\n\nB. Incorrect. Appease means pacify.\n\nC. Incorrect. Appraise means assess the value or quality of something.\n\nD. Incorrect. Reprimand means formally scold, not inform someone of a change.",
+    "optionRationales": [
+      "Apprise someone of something means inform them about it.",
+      "Appease means pacify.",
+      "Appraise means assess the value or quality of something.",
+      "Reprimand means formally scold, not inform someone of a change."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-e10",
+    "chapterId": "english-grammar",
+    "topicId": "verb-patterns",
+    "objective": "Choose the infinitive after a verb expressing a decision not to act",
+    "difficulty": "easy",
+    "text": "Complete: \"The editor declined _____ the anonymous letter.\"",
+    "options": [
+      "to publish",
+      "published",
+      "publishing",
+      "publish"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Decline takes a to-infinitive when it means refuse an action.\n\nB. Incorrect. Published is not the required infinitive.\n\nC. Incorrect. Declined publishing is not the usual pattern for refusing this action.\n\nD. Incorrect. Publish cannot stand alone after declined here.",
+    "optionRationales": [
+      "Decline takes a to-infinitive when it means refuse an action.",
+      "Published is not the required infinitive.",
+      "Declined publishing is not the usual pattern for refusing this action.",
+      "Publish cannot stand alone after declined here."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-e20",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Infer the purpose of an explicitly time-limited collection scheme",
+    "difficulty": "medium",
+    "text": "Read: \"The library set aside a shelf for books residents no longer needed. Each visitor could take one book without registering, but the shelf was cleared at the end of every month to prevent unusable books from accumulating.\" Why was the shelf cleared monthly?",
+    "options": [
+      "To charge for each book taken",
+      "To stop residents from donating books",
+      "To prevent a build-up of unusable donations",
+      "To require every visitor to register"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The passage says books can be taken without registering, not that they cost money.\n\nB. Incorrect. The shelf exists for donations; clearing it does not prohibit them.\n\nC. Correct. The final clause explicitly gives the reason: preventing accumulation of unusable books.\n\nD. Incorrect. The passage explicitly says registration is unnecessary.",
+    "optionRationales": [
+      "The passage says books can be taken without registering, not that they cost money.",
+      "The shelf exists for donations; clearing it does not prohibit them.",
+      "The final clause explicitly gives the reason: preventing accumulation of unusable books.",
+      "The passage explicitly says registration is unnecessary."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-e06",
+    "chapterId": "english-grammar",
+    "topicId": "comparatives",
+    "objective": "Choose the standard comparative with an explicit comparison target",
+    "difficulty": "easy",
+    "text": "Which sentence correctly compares congestion on two routes?",
+    "options": [
+      "This route is less congested than the old one.",
+      "This route is lesser congested than the old one.",
+      "This route is less congested from the old one.",
+      "This route is least congested than the old one."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Less + adjective + than correctly compares two routes.\n\nB. Incorrect. Lesser is not the ordinary modifier of congested.\n\nC. Incorrect. Than, not from, introduces the comparison.\n\nD. Incorrect. Least is superlative and does not pair with than here.",
+    "optionRationales": [
+      "Less + adjective + than correctly compares two routes.",
+      "Lesser is not the ordinary modifier of congested.",
+      "Than, not from, introduces the comparison.",
+      "Least is superlative and does not pair with than here."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-e24",
+    "chapterId": "english-grammar",
+    "topicId": "conjunctions",
+    "objective": "Recognise an inversion after a correlative construction at sentence beginning",
+    "difficulty": "difficult",
+    "text": "Which option uses the correct inversion after fronted \"not only\"?",
+    "options": [
+      "Not only did the team met the deadline, but it also reduced costs.",
+      "Not only the team did meet the deadline, but it also reduced costs.",
+      "Not only did the team meet the deadline, but it also reduced costs.",
+      "Not only had the team meet the deadline, but it also reduced costs."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. After did the main verb must be meet, not met.\n\nB. Incorrect. Inversion is missing after fronted not only.\n\nC. Correct. Fronted not only triggers inversion: did + subject + base verb meet. The second clause is parallel.\n\nD. Incorrect. After had the past participle would be met, not meet.",
+    "optionRationales": [
+      "After did the main verb must be meet, not met.",
+      "Inversion is missing after fronted not only.",
+      "Fronted not only triggers inversion: did + subject + base verb meet. The second clause is parallel.",
+      "After had the past participle would be met, not meet."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-e13",
+    "chapterId": "english-grammar",
+    "topicId": "subject-verb-agreement",
+    "objective": "Apply singular agreement where a gerund phrase is the subject",
+    "difficulty": "medium",
+    "text": "Identify the part containing an error: \"Checking the figures twice / before submitting the report / are a useful precaution / for every analyst.\"",
+    "options": [
+      "before submitting the report",
+      "Checking the figures twice",
+      "for every analyst",
+      "are a useful precaution"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Submitting correctly follows before.\n\nB. Incorrect. This gerund phrase is correctly formed.\n\nC. Incorrect. This prepositional phrase is grammatical.\n\nD. Correct. The subject is the gerund phrase Checking the figures twice, which is singular and requires is.",
+    "optionRationales": [
+      "Submitting correctly follows before.",
+      "This gerund phrase is correctly formed.",
+      "This prepositional phrase is grammatical.",
+      "The subject is the gerund phrase Checking the figures twice, which is singular and requires is."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-e03",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Recognise the standard spelling of a word with a silent letter",
+    "difficulty": "easy",
+    "text": "Which spelling correctly names the inner sense of right and wrong?",
+    "options": [
+      "Concience",
+      "Conscience",
+      "Consience",
+      "Consciense"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Concience omits the s.\n\nB. Correct. Conscience is spelt c-o-n-s-c-i-e-n-c-e.\n\nC. Incorrect. Consience omits the c after s.\n\nD. Incorrect. Consciense replaces the final c with s.",
+    "optionRationales": [
+      "Concience omits the s.",
+      "Conscience is spelt c-o-n-s-c-i-e-n-c-e.",
+      "Consience omits the c after s.",
+      "Consciense replaces the final c with s."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-e08",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Choose a noun for a person who has recently joined a profession",
+    "difficulty": "easy",
+    "text": "A person newly admitted to a profession or activity is a _____.",
+    "options": [
+      "Patron",
+      "Veteran",
+      "Novice",
+      "Mediator"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. A patron supports an activity or person.\n\nB. Incorrect. A veteran has long experience.\n\nC. Correct. A novice is a newcomer with little experience.\n\nD. Incorrect. A mediator helps settle disputes.",
+    "optionRationales": [
+      "A patron supports an activity or person.",
+      "A veteran has long experience.",
+      "A novice is a newcomer with little experience.",
+      "A mediator helps settle disputes."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-e23",
+    "chapterId": "english-comprehension",
+    "topicId": "interpretation",
+    "objective": "Infer an author's qualified stance from contrast and limitation",
+    "difficulty": "difficult",
+    "text": "Read: \"Replacing printed schedules with a mobile application saved paper and reduced errors. Yet a transport service is public only if people without smartphones can use it too. The old ticket office should therefore remain available alongside the application.\" Which statement best reflects the writer's view?",
+    "options": [
+      "Ticket offices should close as soon as an application is launched.",
+      "Digital improvements are valuable if non-digital access remains available.",
+      "Technology should be rejected because it always increases errors.",
+      "Printed schedules alone are the only reliable system."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The conclusion explicitly says the ticket office should remain.\n\nB. Correct. The writer welcomes the efficiency gains but insists on preserving access for people without smartphones.\n\nC. Incorrect. The first sentence praises the application's benefits.\n\nD. Incorrect. Nothing in the passage argues for printed schedules as the sole reliable option.",
+    "optionRationales": [
+      "The conclusion explicitly says the ticket office should remain.",
+      "The writer welcomes the efficiency gains but insists on preserving access for people without smartphones.",
+      "The first sentence praises the application's benefits.",
+      "Nothing in the passage argues for printed schedules as the sole reliable option."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-e17",
+    "chapterId": "english-grammar",
+    "topicId": "adjective-order",
+    "objective": "Order age, material and purpose modifiers before a noun",
+    "difficulty": "difficult",
+    "text": "Choose the most natural English noun phrase.",
+    "options": [
+      "a wooden sewing old box",
+      "a sewing old wooden box",
+      "an old sewing wooden box",
+      "an old wooden sewing box"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Old cannot naturally follow the purpose modifier here.\n\nB. Incorrect. Purpose generally comes closest to the noun after material.\n\nC. Incorrect. The material wooden normally precedes purpose sewing.\n\nD. Correct. The usual sequence is age, material, then purpose: old wooden sewing box.",
+    "optionRationales": [
+      "Old cannot naturally follow the purpose modifier here.",
+      "Purpose generally comes closest to the noun after material.",
+      "The material wooden normally precedes purpose sewing.",
+      "The usual sequence is age, material, then purpose: old wooden sewing box."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-e04",
+    "chapterId": "english-grammar",
+    "topicId": "noun-plurals",
+    "objective": "Recognise the plural of a compound noun with a head noun before a prepositional phrase",
+    "difficulty": "easy",
+    "text": "Choose the correct plural: \"The two _____ signed the attendance sheet.\"",
+    "options": [
+      "editor-in-chiefs",
+      "editor-in-chief",
+      "editors-in-chief",
+      "editors-in-chiefs"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Editor-in-chiefs incorrectly pluralises chief.\n\nB. Incorrect. Editor-in-chief is singular.\n\nC. Correct. The primary noun editor takes the plural; in-chief remains unchanged.\n\nD. Incorrect. Editors-in-chiefs pluralises both elements incorrectly.",
+    "optionRationales": [
+      "Editor-in-chiefs incorrectly pluralises chief.",
+      "Editor-in-chief is singular.",
+      "The primary noun editor takes the plural; in-chief remains unchanged.",
+      "Editors-in-chiefs pluralises both elements incorrectly."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-e01",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify the closest synonym of a verb describing gradual disappearance",
+    "difficulty": "easy",
+    "text": "Choose the word closest in meaning to \"wane\".",
+    "options": [
+      "Persist",
+      "Accumulate",
+      "Ignite",
+      "Diminish"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Persist means continue to exist.\n\nB. Incorrect. Accumulate means gather or increase.\n\nC. Incorrect. Ignite means catch fire or start.\n\nD. Correct. To wane is to become gradually weaker or smaller.",
+    "optionRationales": [
+      "Persist means continue to exist.",
+      "Accumulate means gather or increase.",
+      "Ignite means catch fire or start.",
+      "To wane is to become gradually weaker or smaller."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-e22",
+    "chapterId": "english-grammar",
+    "topicId": "sentence-improvement",
+    "objective": "Repair a faulty comparison by supplying a substitute for a repeated noun",
+    "difficulty": "medium",
+    "text": "Choose the best improvement: \"The population of Shimla is smaller than Chandigarh.\"",
+    "options": [
+      "The population of Shimla is smaller than that of Chandigarh.",
+      "The population of Shimla is smaller than that Chandigarh.",
+      "The population of Shimla is smaller from the population of Chandigarh.",
+      "The population of Shimla is smaller than those of Chandigarh."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. That of substitutes for the singular noun population, so two populations are compared.\n\nB. Incorrect. That Chandigarh lacks the required of.\n\nC. Incorrect. Smaller takes than in this comparison.\n\nD. Incorrect. Those refers to a plural antecedent, but population is singular.",
+    "optionRationales": [
+      "That of substitutes for the singular noun population, so two populations are compared.",
+      "That Chandigarh lacks the required of.",
+      "Smaller takes than in this comparison.",
+      "Those refers to a plural antecedent, but population is singular."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-e19",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Choose a verb consistent with evidence supporting a cautious conclusion",
+    "difficulty": "medium",
+    "text": "Fill the blank: \"The survey was small, so the findings are not conclusive. Nevertheless, they _____ the need for further investigation.\"",
+    "options": [
+      "conceal",
+      "underscore",
+      "abolish",
+      "contradict"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Conceal means hide, unlike the intended emphasis.\n\nB. Correct. Underscore means emphasise; tentative findings can still highlight a need for investigation.\n\nC. Incorrect. Abolish means officially end something and does not fit.\n\nD. Incorrect. Contradict would oppose the idea rather than support further investigation.",
+    "optionRationales": [
+      "Conceal means hide, unlike the intended emphasis.",
+      "Underscore means emphasise; tentative findings can still highlight a need for investigation.",
+      "Abolish means officially end something and does not fit.",
+      "Contradict would oppose the idea rather than support further investigation."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-e15",
+    "chapterId": "english-vocabulary",
+    "topicId": "phrasal-verbs",
+    "objective": "Interpret a phrasal verb describing gradual disappearance of sensation",
+    "difficulty": "medium",
+    "text": "Choose the most suitable completion: \"The effect of the local anaesthetic began to _____ before noon.\"",
+    "options": [
+      "wear down",
+      "wear off",
+      "wear in",
+      "wear out"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Wear down means erode or exhaust gradually.\n\nB. Correct. Wear off describes an effect gradually disappearing.\n\nC. Incorrect. Wear in means make comfortable through initial use.\n\nD. Incorrect. Wear out means exhaust or make unusable through use.",
+    "optionRationales": [
+      "Wear down means erode or exhaust gradually.",
+      "Wear off describes an effect gradually disappearing.",
+      "Wear in means make comfortable through initial use.",
+      "Wear out means exhaust or make unusable through use."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  }
+]

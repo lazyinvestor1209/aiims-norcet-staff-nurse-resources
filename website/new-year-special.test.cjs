@@ -1,6 +1,6 @@
 'use strict';
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
-const C=require('./practice-schedule.js');
+const C=require('./practice-schedule.js'),H=C.makeTestCalendar(null);
 const start=Date.parse('2027-01-01T11:00:00+05:30'),end=start+5*86400000;
 const fixture=()=>({eventId:'new-year-special-2027',start:'2027-01-01T11:00:00+05:30',end:'2027-01-06T11:00:00+05:30',
  approvedAt:'2027-01-01T03:00:00Z',verifiedAt:'2027-01-01T04:00:00Z',integrationCommit:'a'.repeat(40),
@@ -9,10 +9,10 @@ const records=r=>[...(C.groups[r.group]||[]).map(id=>({id,group:r.group})),{...r
 const identify=r=>[r.group,r.id];
 test('held configuration excludes every reserved special and does not mint a timer or fake card',()=>{
  for(const r of C.specialCandidates){
-  assert.equal(C.state(r.group,r.id,start).phase,'held');
-  assert.equal(C.canStart(r.group,r.id,start),false);
-  assert.equal(C.canStart('wrong',r.id,start),false);
-  const p=C.partition(records(r),identify,start);
+  assert.equal(H.state(r.group,r.id,start).phase,'held');
+  assert.equal(H.canStart(r.group,r.id,start),false);
+  assert.equal(H.canStart('wrong',r.id,start),false);
+  const p=H.partition(records(r),identify,start);
   assert.ok([...p.live,...p.upcoming,...p.past].every(x=>x.id!==r.id));
  }
 });
@@ -29,10 +29,10 @@ test('all five exact admitted fixtures have five-day IST boundaries and normal r
   assert.equal(active.canStart(r.group,r.id,NaN),false);
   // Existing current paper remains current; CPO does not invent a scheduled regular paper.
   const activeLive=active.partition(records(r),identify,start).live.map(x=>x.id);
-  const regularLive=C.partition(records(r),identify,start).live.map(x=>x.id);
+  const regularLive=H.partition(records(r),identify,start).live.map(x=>x.id);
   assert.deepEqual(activeLive,[...regularLive,r.id]);
   for(const id of C.groups[r.group]||[])for(const now of [start-1,start,end-1,end]){
-   assert.deepEqual(active.state(r.group,id,now),C.state(r.group,id,now));
+   assert.deepEqual(active.state(r.group,id,now),H.state(r.group,id,now));
   }
   assert.equal(active.partition(records(r),identify,end).past.filter(x=>x.id===r.id).length,1);
  }
@@ -92,11 +92,26 @@ test('real badge renderer transitions special label and lock/event date without 
  const doc={createElement:tag=>new El(doc,tag),createElementNS:(_,tag)=>new El(doc,tag)};
  function flatten(e){return typeof e==='string'?e:e.textContent+e.children.map(flatten).join('')}
  const r=C.specialCandidates[0],active=C.makeTestCalendar(fixture());
- const held=C.badge(doc,r.group,r.id);assert.equal(held.hidden,true);assert.equal(flatten(held),'');
+ const held=H.badge(doc,r.group,r.id);assert.equal(held.hidden,true);assert.equal(flatten(held),'');
  const b=active.badge(doc,r.group,r.id);
  active.refreshBadge(b,start-1);assert.match(flatten(b),/New Year Special 2027.*Locked.*Starts in.*1 Jan 2027.*IST/);
  active.refreshBadge(b,start);assert.match(flatten(b),/New Year Special 2027.*LIVE.*Ends in 5d.*6 Jan 2027.*IST/);
  active.refreshBadge(b,start+1000);assert.match(flatten(b),/Ends in 4d 23h 59m 59s/);
  active.refreshBadge(b,end);assert.match(flatten(b),/New Year Special 2027.*Ended.*6 Jan 2027.*IST/);
  assert.equal(b.querySelector('[data-practice-countdown]'),null);
+});
+
+test('real configured admission remains exact, or is a truly held null pointer',()=>{
+ const proof=require('../deployment/holiday-special/release-proof.cjs'),release=proof.releaseFromSource(fs.readFileSync(require.resolve('./practice-schedule.js')));
+ if(release===null){for(const r of C.specialCandidates)assert.equal(C.state(r.group,r.id,start).phase,'held');return}
+ const verified=C.validateSpecialRelease(release);assert.ok(verified);assert.equal(verified.end-verified.start,5*86400000);
+ const plan=require('../deployment/holiday-special/admission-plan.json');
+ assert.equal(release.admissions.length,5);
+ for(const r of C.specialCandidates){const item=release.admissions.find(x=>x.id===r.id),pin=plan.papers.find(x=>x.id===r.id);
+  for(const k of ['id','group','route','resultRoute','questions','minutes','marks','manifestSha256','paperSha256','reviewCommit'])assert.deepEqual(item[k],pin[k]);
+  assert.equal(C.state(r.group,r.id,verified.start-1).phase,'upcoming');assert.equal(C.canStart(r.group,r.id,verified.start-1),false);
+  assert.equal(C.state(r.group,r.id,verified.start).phase,'live');assert.equal(C.state(r.group,r.id,verified.end).phase,'past');
+  assert.equal(C.canStart(r.group,r.id,verified.end),true);
+  for(const id of C.groups[r.group]||[])for(const now of [verified.start-1,verified.start,verified.end])assert.deepEqual(C.state(r.group,id,now),H.state(r.group,id,now));
+ }
 });
