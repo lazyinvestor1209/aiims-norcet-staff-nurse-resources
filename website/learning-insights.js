@@ -100,7 +100,7 @@ function mountLearningInsights(){
  panel.append(node('summary','Chapter insights & daily challenge'),body);historyPanel.append(node('summary','Full-syllabus mock history'),historyBody);source.after(panel,historyPanel);
  let metrics=null,refreshPending=false;
  const label=p=>typeof knownTitle==='function'?knownTitle(p):p.split('/').at(-1).replace(/\.md$/i,'').replace(/-/g,' ');
- const link=(p,text,mode='')=>{const a=node('a',text,'panel-text-link');a.href='?doc='+encodeURIComponent(p)+mode;return a};
+ const link=(p,text,mode='')=>{const a=node('a',text,'panel-text-link');a.href=route(p,mode);return a};
  const pill=(text)=>node('span',text,'insight-metric');
  const card=(kind,title)=>{const item=node('article',undefined,'learning-card');if(kind)item.append(node('span',kind,'learning-label'));if(title)item.append(node('h3',title));return item};
  function render(){

@@ -13,11 +13,14 @@ on:
       - 'social_carousel/manual_publish_event.py'
       - '.github/workflows/sarkaripe-exams-instagram.yml'
   schedule:
-    # IST 06:00 and 14:00 carousels, 10:00 concept Reel, 18:00 timed MCQ Reel.
+    # From 2026-12-31 IST: 06/18/20 MCQ Reels, 22 concept Reel, 10 concept/formula carousel and 14 MCQ carousel.
+    # Python nominal-date gate preserves the old schedule before cutover.
     - cron: '30 0 * * *'
     - cron: '30 4 * * *'
     - cron: '30 8 * * *'
     - cron: '30 12 * * *'
+    - cron: '30 14 * * *'
+    - cron: '30 16 * * *'
   issue_comment:
     types: [created]
   workflow_dispatch:
@@ -31,7 +34,7 @@ on:
         description: 'Preview format slot (IST hour)'
         type: choice
         default: '6'
-        options: ['6', '10', '14', '18']
+        options: ['6', '10', '14', '18', '20', '22']
 
 permissions:
   contents: read
@@ -40,7 +43,7 @@ jobs:
   preview-and-test:
     if: github.event_name == 'pull_request' || github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'preview')
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
@@ -56,7 +59,7 @@ jobs:
           if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
             /usr/bin/python3 social_exams/publish.py preview --slot "$EXAMS_PREVIEW_SLOT" --output "exams-preview/$EXAMS_PREVIEW_SLOT"
           else
-            for slot in 6 10 14 18; do
+            for slot in 6 10 14 18 20 22; do
               /usr/bin/python3 social_exams/publish.py preview --slot "$slot" --output "exams-preview/$slot"
             done
           fi

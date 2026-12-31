@@ -112,3 +112,18 @@ require('./master-mocks.test.cjs');
  assert.equal(compiled.cacheFingerprint,sourceFingerprint(JSON.stringify(compiled.bank)));
  console.log('Structured cache preserves full parser output and rejects stale or altered payloads.');
 }
+
+ 
+// Local export accepts only complete, internally consistent aggregate results.
+{
+ const share=require('./result-share.js'),base={completed:true,title:'NORCET Mains — Full Mock 001',mode:'strict',score:0,maximum:160,expectedQuestions:160,correct:0,wrong:0,unanswered:160,durationMs:0,attemptId:'private-id',name:'private-name',answers:{q:'A'}};
+ const zero=share.normalize(base);assert.ok(zero);assert.equal(zero.accuracy,null);assert.equal(zero.duration,0);
+ assert.match(share.summary(zero),/Score: 0 \/ 160/);assert.match(share.summary(zero),/no answers/);assert.doesNotMatch(JSON.stringify(zero),/private|answers|attemptId/);
+ const minus=share.normalize({...base,mode:'flexible',score:-1/3,wrong:1,unanswered:159,durationMs:undefined});assert.equal(minus.accuracy,0);assert.equal(minus.duration,null);assert.match(share.summary(minus),/Score: -0.33 \/ 160/);
+ const grouped=share.normalize({...base,title:'SSC MTS full mock',mode:'strict',score:54,maximum:150,expectedQuestions:90,correct:20,wrong:6,unanswered:64,scoreLabel:'Session II merit practice score'});assert.equal(grouped.accuracy,77);assert.match(share.summary(grouped),/Session II merit practice score: 54 \/ 150/);
+ assert.equal(share.normalize({...base,completed:false}),null);assert.equal(share.normalize({...base,correct:-1}),null);assert.equal(share.normalize({...base,score:Infinity}),null);assert.equal(share.normalize({...base,mode:'unknown'}),null);assert.equal(share.normalize({...base,title:'https://example.invalid/private'}),null);
+ assert.equal(share.normalize({...base,durationMs:NaN}).duration,null);
+ assert.equal(share.normalize({...base,wrong:1}),null);assert.equal(share.normalize({...base,expectedQuestions:159}),null);assert.equal(share.normalize({...base,expectedQuestions:undefined}),null);
+ const timed=share.normalize({...base,mode:'timed',score:1,correct:2,wrong:1,unanswered:157});assert.equal(timed.accuracy,66.7);assert.match(share.summary(timed),/Accuracy 66.7%/);
+ console.log('Result export aggregate validation, complete-only gating, zero/negative scores, no-answer accuracy and privacy passed.');
+}

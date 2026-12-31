@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "rubric": "weighted-five-factor-v1",
+  "sourceCommit": "7fdc93f6d7e8fee7726ee8cd9234d97ade7ff9ba",
+  "reviews": [
+    {
+      "family": "nursing",
+      "sourceId": "Mock-Tests/NORCET-Mains-Test-Series-010-160.md",
+      "sourcePath": "Mock-Tests/NORCET-Mains-Test-Series-010-160.md",
+      "sourceDigest": "5c02a88fc28acae850823a91d10ba49a5235494025f6d6251503bf784b8c1c32",
+      "sourceFiles": [
+        {
+          "path": "Mock-Tests/NORCET-Mains-Test-Series-010-160.md",
+          "sha256": "5c02a88fc28acae850823a91d10ba49a5235494025f6d6251503bf784b8c1c32"
+        }
+      ],
+      "level": "L4",
+      "confidence": "medium",
+      "dimensions": {
+        "conceptualComplexity": 4,
+        "itemDifficulty": 4,
+        "timeDemand": 3,
+        "multiStepReasoning": 3,
+        "distractorComplexity": 3
+      },
+      "weightedScore": 3.55,
+      "evidence": {
+        "items": 160,
+        "itemMix": {
+          "easy": 48,
+          "medium": 80,
+          "difficult": 32
+        },
+        "pattern": "NORCET Mains: 160 nursing items, 180 minutes, four locked 40-question/45-minute sections; +1/-1/3/0.",
+        "reviewNotes": [
+          "Reviewed all 160 stems and four choices. Profile verified in exact source website/master-mocks.cjs SHA256 fe2ecbb131d37c0a3eee392cc501e29c9fc1f99d097b32a5f71c34967d7920a3 (norcet-mains-practice, 160 nursing/0 general; 180 minutes, 4x40/45, penalty 1/3) and raw header; 12/20/8 per section.",
+          "Concept demand across endocrine/renal Q15/Q17, ethics and research Q24/Q25/Q51/Q68/Q70, specialty clinical Q94/Q96/Q105/Q127.",
+          "Difficult conditional safety and interpretation Q38/Q58/Q85/Q108/Q115/Q129/Q134/Q159 offset by basic direct care and anatomy Q8/Q47/Q101/Q151-Q153.",
+          "Locked 67.5 seconds per item, with longer cases and calculations Q43/Q45/Q141, but direct recognition common.",
+          "Multistep/contextual judgment Q15 Q17 Q43 Q85 Q105 Q127 combines conditions and interpretation; time and numerator/denominator arithmetic Q45 Q141.",
+          "Plausible alternative timings/drug routes and partial decisions Q1/Q7/Q15/Q43/Q45/Q85/Q96/Q127/Q140, mixed with obvious distractors.",
+          "Hard near boundary, medium confidence; exam-relative judgment, no empirical timing or independent clinical/key revalidation."
+        ]
+      }
+    },
+    {
+      "family": "nursing",
+      "sourceId": "Mock-Tests/NORCET-Mains-Test-Series-011-160.md",
+      "sourcePath": "Mock-Tests/NORCET-Mains-Test-Series-011-160.md",
+      "sourceDigest": "1106dc4700d8fc66b256e496fa22bc382474364893d5dd71793b1bfe4d04eb2c",
+      "sourceFiles": [
+        {
+          "path": "Mock-Tests/NORCET-Mains-Test-Series-011-160.md",
+          "sha256": "1106dc4700d8fc66b256e496fa22bc382474364893d5dd71793b1bfe4d04eb2c"
+        }
+      ],
+      "level": "L4",
+      "confidence": "medium",
+      "dimensions": {
+        "conceptualComplexity": 4,
+        "itemDifficulty": 4,
+        "timeDemand": 4,
+        "multiStepReasoning": 3,
+        "distractorComplexity": 3
+      },
+      "weightedScore": 3.75,
+      "evidence": {
+        "items": 160,
+        "itemMix": {
+          "easy": 48,
+          "medium": 80,
+          "difficult": 32
+        },
+        "pattern": "NORCET Mains: 160 nursing items, 180 minutes, four locked 40-question/45-minute sections; +1/-1/3/0.",
+        "reviewNotes": [
+          "Reviewed all 160 stems and four choices. Profile verified in exact source website/master-mocks.cjs SHA256 fe2ecbb131d37c0a3eee392cc501e29c9fc1f99d097b32a5f71c34967d7920a3 (norcet-mains-practice, 160 nursing/0 general; 180 minutes, 4x40/45, penalty 1/3) and raw header; 12/20/8 per section.",
+          "Concept breadth includes biochemical mechanisms Q4/Q128, diagnostic ECG Q25, portal pressure Q81, assay bias Q112 and clinical escalation Q150.",
+          "Sustained conditional decisions Q9/Q10/Q18/Q38/Q45/Q80/Q94/Q101/Q118/Q129/Q131/Q137/Q151; balanced by accessible safety and anatomy.",
+          "Longer contextual scenarios and repeated calculations Q5/Q8/Q15/Q31/Q46/Q57/Q63/Q81/Q87/Q110/Q112/Q126/Q145 strain locked 45-minute sections.",
+          "Evidence and quantitative interpretation often requires more than recall Q31/Q63/Q81/Q87/Q110/Q112/Q126 plus paired-case and multiple selection criteria Q80/Q94/Q129/Q131/Q137/Q150.",
+          "Many close threshold, timing and denominator alternatives Q5/Q15/Q18/Q42/Q57/Q63/Q94/Q101/Q110/Q112/Q131/Q145/Q151; some obvious alternatives still reduce overall complexity.",
+          "Hard relative to Mains, medium confidence; judgment not measured learner outcomes or a new clinical/key audit."
+        ]
+      }
+    },
+    {
+      "family": "ssc",
+      "sourceId": "cgl-2026-tier1-mock-05",
+      "sourcePath": "content/ssc/mocks/cgl-2026-tier1-mock-05/manifest.json",
+      "sourceDigest": "4da4768b703416b9065229b855b90aa94ba1b4c826a469056924922df0272095",
+      "sourceFiles": [
+        {
+          "path": "content/ssc/mocks/cgl-2026-tier1-mock-05/manifest.json",
+          "sha256": "4da4768b703416b9065229b855b90aa94ba1b4c826a469056924922df0272095"
+        },
+        {
+          "path": "content/ssc/mocks/cgl-2026-tier1-mock-05/reasoning.json",
+          "sha256": "4920539f247b3a9e6220eb2ca49339393473bf6350fba678b3c543cb9d8027fb"
+        },
+        {
+          "path": "content/ssc/mocks/cgl-2026-tier1-mock-05/general-awareness.json",
+          "sha256": "25f2b4a3ff400b783bcd17212376906956c891de4d8af53e92bea7c8458e29cf"
+        },
+        {
+          "path": "content/ssc/mocks/cgl-2026-tier1-mock-05/quant.json",
+          "sha256": "525c3390c21e5d7ec8c59965e9c1a725d07b351329979be8fbd2121abbb72ab0"
+        },
+        {
+          "path": "content/ssc/mocks/cgl-2026-tier1-mock-05/english.json",
+          "sha256": "2c761743738aaf32fb9c0e53d06ff560db7731acb5e043015276eda02d753f3b"
+        }
+      ],
+      "level": "L4",
+      "confidence": "medium",
+      "dimensions": {
+        "conceptualComplexity": 3,
+        "itemDifficulty": 4,
+        "timeDemand": 4,
+        "multiStepReasoning": 4,
+        "distractorComplexity": 3
+      },
+      "weightedScore": 3.6,
+      "evidence": {
+        "items": 100,
+        "itemMix": {
+          "easy": 40,
+          "medium": 40,
+          "difficult": 20
+        },
+        "pattern": "SSC 2026 Tier I: 100 items, four 25-question/15-minute sections; +2/-0.5/0.",
+        "reviewNotes": [
+          "Reviewed all 100 stems and choices in exact manifest order. Manifest profile cgl-2026-tier1: 100/60/+2/−0.5; mix supporting only.",
+          "Standard CGL domain breadth with number theory, geometry, graph reasoning, constitutional/polity and physical science; advanced applications Q21-Q25/G21-G25.",
+          "Difficult reasoning tail includes derangements R22, alphametic R23, domino tilings R24 and shortest round trip R25; later math uses divisor restrictions, radicals, layered geometry and weighted rates.",
+          "36 seconds per item in locked sections, with R21-R25, Q21-Q25 and GA calculations competing for time; accessible early blocks and standard English ease overall load.",
+          "Multi-step reasoning across R11/R17/R21-R25, Q11/Q12/Q18/Q20-Q25 and G22-G25; choices often require evaluating constraints.",
+          "Near miss values and rules in R21-R25/Q13/Q20-Q25/G21-G25, plus precise language distinctions E21/E22/E25. Obvious alternatives elsewhere keep distractor score at 3.",
+          "Hard near boundary relative to CGL Tier I, medium confidence; no performance or new answer-key audit."
+        ]
+      }
+    },
+    {
+      "family": "ssc",
+      "sourceId": "chsl-2026-tier1-mock-04",
+      "sourcePath": "content/ssc/mocks/chsl-2026-tier1-mock-04/manifest.json",
+      "sourceDigest": "dd8a61b26d109fc22e7bec3feda96f19a2b60cf7c4a1eb1359284b06f7723a63",
+      "sourceFiles": [
+        {
+          "path": "content/ssc/mocks/chsl-2026-tier1-mock-04/manifest.json",
+          "sha256": "dd8a61b26d109fc22e7bec3feda96f19a2b60cf7c4a1eb1359284b06f7723a63"
+        },
+        {
+          "path": "content/ssc/mocks/chsl-2026-tier1-mock-04/english.json",
+          "sha256": "3e7f750b90ca5379d86c39ddfe66aa9add56b9f0dfe1dd7d83baca34bca7d29c"
+        },
+        {
+          "path": "content/ssc/mocks/chsl-2026-tier1-mock-04/reasoning.json",
+          "sha256": "4da606ccfad7da78fece53294031cef36d11d1556e447a7dd54d45dde8ca1020"
+        },
+        {
+          "path": "content/ssc/mocks/chsl-2026-tier1-mock-04/quant.json",
+          "sha256": "4b69b1bbc07899ceefb41f7ca582b1c8c7506ad88c232d605195372dbb95233c"
+        },
+        {
+          "path": "content/ssc/mocks/chsl-2026-tier1-mock-04/general-awareness.json",
+          "sha256": "6e7f27be1c68124d23bb870c750c310359f401fd155c8407bde39feeb56c6824"
+        }
+      ],
+      "level": "L4",
+      "confidence": "medium",
+      "dimensions": {
+        "conceptualComplexity": 3,
+        "itemDifficulty": 4,
+        "timeDemand": 4,
+        "multiStepReasoning": 4,
+        "distractorComplexity": 3
+      },
+      "weightedScore": 3.6,
+      "evidence": {
+        "items": 100,
+        "itemMix": {
+          "easy": 40,
+          "medium": 40,
+          "difficult": 20
+        },
+        "pattern": "SSC 2026 Tier I: 100 items, four 25-question/15-minute sections; +2/-0.5/0.",
+        "reviewNotes": [
+          "Reviewed all 100 stems and choices in exact manifest order. Manifest profile chsl-2026-tier1: 100/60/+2/−0.5; mix supporting only.",
+          "Breadth across letter/code rules, algebra, mensuration, economic and physical-science applications, constitutional local-government terms and English.",
+          "Reasoning constraints R21-R25 (equalization, placement with restrictions, 3D adjacency, interval overlap and switch conditions); quantitative tail Q21-Q25 and GA G21-G25 demand application beyond basic recall.",
+          "Locked 36 seconds per question; R22/R25, Q21/Q23/Q24/Q25 and G22-G25 can exceed target; early direct questions and accessible English offset.",
+          "Several multiple-step computations Q19/Q20/Q21/Q23/Q24/Q25, G22/G23/G24/G25 and combinatorial reasoning R21-R25.",
+          "Competing counts/conditions R22/R24/R25 and Q21/Q24/Q25, G21/G22/G25, English E13/E21/E25; obvious alternatives elsewhere prevent stronger distractor score.",
+          "Hard near boundary relative to CHSL Tier I, medium confidence; no empirical cohort or separate answer-key revalidation."
+        ]
+      }
+    }
+  ]
+}

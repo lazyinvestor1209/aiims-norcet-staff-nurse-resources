@@ -1,6 +1,6 @@
 # NORCET Mains full-syllabus series
 
-**Status:** Twelve 160-question Mains papers (001–012) are pinned for active release after this candidate is merged and production verified. Paper 012 is the first transparent composite: 128 existing reviewed original practice questions and 32 independently reviewed new original questions. It adds 160 mock slots but only 32 new unique questions. All 001–011 source bytes and five archived attempt versions remain unchanged. Paper 011 adds 160 independently reviewed original nursing questions; production verification is pending. In this correction, papers 004, 006, 007 and 008 receive versioned replacements for five confirmed repeated objectives; 635 other questions are unchanged. Paper 009 v2 had already replaced 15 repeated objectives and preserved 145 questions. All five earlier versions retain their exact source paths and signatures for genuine existing attempts and saved results only. Paper 010 retains its independently reviewed exact digest. The earlier versioned corrections changed no active slot count. Further papers remain planned.
+**Status:** Thirteen 160-question Mains papers (001–013) are pinned for active release; paper 013 is pending merge and production verification. Papers 012 and 013 are transparent reviewed composites, each 128 existing reviewed original practice questions and 32 independently reviewed new original questions. Paper 013 adds 160 scored mock slots but only 32 new unique questions; the 13 complete forms provide 2,080 scored slots, not 2,080 newly authored items. Existing source bytes, prior release digests, five archived attempt versions and progress identities remain unchanged. The versioned replacements in earlier papers retain their own original release and archive evidence. Further papers remain planned.
 
 ## Current exam pattern
 
@@ -36,5 +36,6 @@ Only independently authored, clinically sourced, fully reviewed and duplicate-sc
 | [NORCET-Mains-Test-Series-010-160.md](NORCET-Mains-Test-Series-010-160.md) | 160 | Complete independently reviewed source; exact active digest retained |
 | [NORCET-Mains-Test-Series-011-160.md](NORCET-Mains-Test-Series-011-160.md) | 160 | Complete independently reviewed original source; exact active digest pinned, production verification pending. |
 | [NORCET-Mains-Test-Series-012-160.md](NORCET-Mains-Test-Series-012-160.md) | 160 | Reviewed composite 128 reuse / 32 fresh; exact evidence commit b7a5e256944b438c59d1ad2a6de29c5fbeee0315, paper digest 67a55a29c757837fc934cc5f8531d979de97e36dad4a9bbd9df636bf5130919e, production verification pending. |
-| NORCET-Mains-Test-Series-013–050 | 160 each | Planned |
+| [NORCET-Mains-Test-Series-013-160.md](NORCET-Mains-Test-Series-013-160.md) | 160 | Reviewed composite 128 reuse / 32 fresh; exact evidence commit 318cb836fb9606da3f69c4f981808c01ac6b9e3e, paper digest f54731a334d7ba82808fc58eed78b1216d5d8a0ac32c79b223408126965ccc1e, candidate pending merge and production verification. |
+| NORCET-Mains-Test-Series-014–050 | 160 each | Planned |
 | NORCET-Mains-Test-Series-051–100 | 160 each | Stretch goal, unassigned |

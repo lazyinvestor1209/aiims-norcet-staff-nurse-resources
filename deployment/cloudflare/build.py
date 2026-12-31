@@ -8,6 +8,7 @@ from pathlib import Path
 from seo import add_seo_metadata
 from public_index_policy import validate_public_index_policy
 from trust import apply_trust_footers
+from library_alias import apply_library_alias
 
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
@@ -102,6 +103,7 @@ def main():
         stage = Path(temp) / "public"
         stage.mkdir()
         count, size = package(SITE, stage, commit)
+        apply_library_alias(stage)
         apply_trust_footers(stage)
         add_seo_metadata(stage)
         validate_public_index_policy(stage)

@@ -5,6 +5,25 @@
  if(id==='nursing')return;
  const list=id==='all'?E.families:[selected];
  const main=document.getElementById('exam-main'),nav=document.getElementById('exam-navigation'),routeTitle=document.getElementById('exam-route-title');
+ const nativeGuide=selection.native?document.getElementById('ssc-native-guide'):null;
+ const nativeGuideTitle=nativeGuide?.querySelector('h1')?.textContent||'';
+ function attachNativeGuide(surface){
+  if(!nativeGuide){main.replaceChildren(surface);return;}
+  const old=nativeGuide.querySelector('h1,.ssc-native-guide-title');if(old)old.remove();
+  nativeGuide.prepend(n('h2',nativeGuideTitle,'ssc-native-guide-title'));
+  nativeGuide.querySelectorAll('[data-ssc-fallback]').forEach(node=>node.hidden=false);
+  main.replaceChildren(surface,nativeGuide);
+ }
+ function compactNativeGuide(surface){
+  if(id!=='ssc'||!nativeGuide||!surface.isConnected||nativeGuide.parentElement!==main)return;
+  nativeGuide.querySelector('.ssc-native-guide-title')?.remove();
+  // Equivalent topic/mock navigation has now mounted. Leave the same useful
+  // editorial text and official links available, without a second visible page.
+  nativeGuide.querySelectorAll('[data-ssc-fallback]').forEach(node=>node.hidden=true);
+  const details=n('details','','ssc-native-guide-disclosure');
+  details.append(n('summary',selection.native?.chapter?'Revision guide and official references':'Study guide and official references'),nativeGuide);
+  surface.append(details);
+ }
  const labels={home:'Home',library:'Library',mocks:id==='all'?'Test series':'Mock series',progress:'My Progress',metrics:'Metrics',saved:'Saved',resume:'Resume'};
  const checks=['m3 17 2 2 4-4','m3 7 2 2 4-4','M13 6h8','M13 12h8','M13 18h8'];
  const glyphs={home:['M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8','M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z'],library:['M12 7v14','M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z'],mocks:['M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2','M9 2h6a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1z','M9 12h6','M9 16h6'],progress:checks,metrics:['M12 16v5','M16 14v7','M20 10v11','m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15','M4 18v3','M8 14v7'],saved:['m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z'],resume:['M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8','M3 3v5h5','M12 7v5l4 2']};
@@ -32,7 +51,7 @@
  function frame(){
   document.getElementById('exam-brand-context').textContent=selected?selected.name.toUpperCase():'EXAMS';
   document.getElementById('exam-brand-home').href=E.href(id);
-  document.title=id==='all'&&view==='home'?'JustMockAI Exams | Free Government Exam Practice':(view==='home'?(selected?selected.name+' preparation':'JustMockAI Exams'):labels[view]+' · '+(selected?selected.name:'All exams'))+' | JustMockAI';
+  if(!selection.native)document.title=id==='all'&&view==='home'?'JustMockAI Exams | Free Government Exam Practice':(view==='home'?(selected?selected.name+' preparation':'JustMockAI Exams'):labels[view]+' · '+(selected?selected.name:'All exams'))+' | JustMockAI';
   routeTitle.textContent=labels[view]||'Home';
   const wide=matchMedia('(min-width:701px)'),navLink=key=>{const a=link('',E.href(id,key));a.title=labels[key];if(view===key)a.setAttribute('aria-current','page');a.append(icon(key),n('span',labels[key]));return a};
   const drawNav=()=>{
@@ -50,10 +69,23 @@
   let collapsed=false;try{collapsed=localStorage.getItem('nursing-studio-rail')==='1'}catch{}update(collapsed);
   rail.onclick=()=>{collapsed=!collapsed;update(collapsed);try{localStorage.setItem('nursing-studio-rail',collapsed?'1':'0')}catch{}};
  }
+ // Cross-family history consumes exact browser records, not current question
+ // bodies, progress totals or SSC catalog inventory. Only Nursing Resume needs
+ // public resource metadata for the existing editorial-hide/title rules.
+ async function historyInventory(f){
+  if(f.adapter!=='legacy-nursing'||view==='saved')return {f};
+  const recent=read('nursing-recent-v1',[]);
+  let last=null;try{last=localStorage.getItem('nursing-last')}catch{}
+  if(!(Array.isArray(recent)&&recent.some(entry=>nursingPath(entry?.path)))&&!nursingPath(last))return {f};
+  // If the small projection is unavailable, preserve the previous exact
+  // metadata request as a recovery path. Never synthesize an inventory.
+  const data=await getHomeDisplayMetrics()||await getMetrics();
+  return {f,historyDetailsUnavailable:!data};
+ }
  async function inventory(f){
   if(f.adapter==='legacy-nursing'){
-   const data=await(id==='all'&&view==='home'?getHomeMetrics():getMetrics());if(!data)return {f,loaded:false,questions:null,chapters:null,mocks:null};
-   const records=completionRecords(data),routine=loadRoutine(),completion=completionSummary(records,loadCompletion(),routine),performance=performanceStudyStats(routine);
+   const homeOnly=id==='all'&&view==='home',data=await(homeOnly?getHomeDisplayMetrics():getMetrics());if(!data)return {f,loaded:false,questions:null,chapters:null,mocks:null};
+   const records=homeOnly?[]:completionRecords(data),routine=loadRoutine(),completion=homeOnly?null:completionSummary(records,loadCompletion(),routine),performance=performanceStudyStats(routine);
    return {f,loaded:true,data,records,completion,performance,routine,questions:count(data.missionGoal?.distinctParserKeys),chapters:count(data.chapters?.length),mocks:count((data.masterSeries?.records||[]).filter(r=>r.profile==='norcet-mains-practice'&&r.scoreable===160).length)};
   }
   // An absent manifest is deliberate. Never substitute another family's inventory.
@@ -77,24 +109,25 @@
    else facts.append(n('span','Resource totals are temporarily unavailable.','muted exam-family-detail'));
    const action=link(row.upcoming?'View exam workspace':'Open '+f.name,E.href(f.id),'panel-text-link personal-preview-link exam-family-action');action.append(n('span',' ›','exam-action-arrow'));
    body.append(facts,action);article.append(body);
-   if(id==='all'&&view==='home'&&f.id==='ssc'){
-    const guides=n('nav','','chapter-links');guides.setAttribute('aria-label','SSC public study resources');guides.append(link('SSC study guides','./ssc/','panel-text-link'),link('SSC mock test directory','./ssc/mock-tests/','panel-text-link'));article.append(guides);
-   }
    grid.append(article);
   }return grid
  }
  function nursingHistory(kind,row){
-  const out=[],raw=read(kind==='saved'?'nursing-marks-v1':'nursing-recent-v1',[]);
+  const out=[],raw=read(kind==='saved'?'nursing-marks-v1':'nursing-recent-v1',[]),routes=window.SarkariPeStudyRoutes;
+  if(!routes)return out;
   if(!Array.isArray(raw))return out;
   const seen=new Set();
   for(const entry of (kind==='saved'?[...raw].reverse():raw)){if(!entry||!nursingPath(entry.path)||kind==='saved'&&typeof entry.stem!=='string')continue;
    if(kind==='resume'&&isLearnerHiddenDoc(entry.path))continue;
    const key=kind==='saved'?entry.path+'\n'+entry.stem:entry.path;if(seen.has(key))continue;seen.add(key);
-   const q={doc:entry.path};if(kind==='saved')q.question=entry.stem;
+   // Use an exact reversible study alias. The reader resolves the native
+   // route only from the published manifest; local history remains unchanged.
+   const alias=routes.aliasFor(entry.path);if(alias===null)continue;
+   const q={study:alias};if(kind==='saved')q.question=entry.stem;
    const practice=kind==='saved'?E.href('nursing','home',{...q,session:'saved',...(typeof entry.questionKey==='string'?{questionKey:entry.questionKey}:{})}):null;
    out.push({family:row.f.name,title:kind==='saved'?entry.stem:knownTitle(entry.path),detail:entry.path.split('/')[1].replace(/-/g,' '),href:E.href('nursing','home',q),practice});
   }
-  if(kind==='resume'){try{const p=localStorage.getItem('nursing-last');if(nursingPath(p)&&!seen.has(p)&&!isLearnerHiddenDoc(p))out.unshift({family:row.f.name,title:knownTitle(p),detail:p.split('/')[1].replace(/-/g,' '),href:E.href('nursing','home',{doc:p})})}catch{}}
+  if(kind==='resume'){try{const p=localStorage.getItem('nursing-last');const alias=routes.aliasFor(p);if(alias!==null&&nursingPath(p)&&!seen.has(p)&&!isLearnerHiddenDoc(p))out.unshift({family:row.f.name,title:knownTitle(p),detail:p.split('/')[1].replace(/-/g,' '),href:E.href('nursing','home',{study:alias})})}catch{}}
   return out
  }
  function historyEntries(rows,kind){
@@ -102,7 +135,7 @@
    if(row.f.adapter==='legacy-nursing')entries.push(...nursingHistory(kind,row));
    else if(row.f.id==='ssc'&&kind==='resume'&&window.SarkariPeSSCData)try{
     const attempts=window.SarkariPeSSCData.load(localStorage).filter(a=>a&&typeof a.id==='string'&&typeof a.mockId==='string'&&window.SarkariPeSSCData.profiles.some(p=>p.id===a.profileId)).sort((a,b)=>(b.completedAt||b.startedAt||0)-(a.completedAt||a.startedAt||0));
-    for(const a of attempts)entries.push({family:'SSC',title:a.mockTitle||a.title||a.mockId,detail:a.completedAt===null?'Saved mock attempt':'Completed mock result',href:E.href('ssc','mocks',{series:a.profileId,mock:a.mockId,attempt:a.id})})
+    for(const a of attempts)entries.push({family:'SSC',title:a.mockTitle||a.title||a.mockId,detail:a.completedAt===null?'Saved mock attempt':'Completed mock result',href:E.sscAttemptHref(a),sscAttempt:a})
    }catch{}
   }
   return entries
@@ -116,6 +149,7 @@
    row.append(copy);return row
   }
   const wrapper=n('article','','recent-entry'),a=link('',item.href,'recent-card');
+  if(item.sscAttempt)E.bindSSCAttemptLink(a,item.sscAttempt);
   a.append(n('small',item.family+' · '+item.detail,'recent-chapter'),n('strong',item.title,'recent-title'),n('span','Resume study →','recent-continue'));wrapper.append(a);return wrapper
  }
  function historyList(rows,kind,limit=3){
@@ -143,6 +177,7 @@
   }
   search.oninput=()=>{page=0;draw()};prev.onclick=()=>{page--;draw();if(prev.disabled)next.focus()};next.onclick=()=>{page++;draw();if(next.disabled)prev.focus()};
   const nursing=rows.find(row=>row.f.adapter==='legacy-nursing');
+  if(nursing?.historyDetailsUnavailable){const notice=n('p','Study resource details could not be checked. Your saved history is unchanged.','muted');notice.setAttribute('role','status');host.append(notice)}
   if(nursing)host.append(link(kind==='saved'?'Manage Nursing saved questions ›':'Open Nursing resume study ›',E.href(nursing.f.id,kind),'panel-text-link'));
   draw();return host
  }
@@ -276,26 +311,28 @@
   const home=view==='home',surface=n('section');
   surface.id=home?'home':view==='progress'?'progress-page':view==='metrics'?'metrics':view==='saved'?'saved-page':view==='resume'?'resume-page':'';
   if(view==='saved'||view==='resume')surface.classList.add('personal-page');
-  main.replaceChildren(surface);surface.append(home?homeHeading():heading(labels[view],'Your '+(selected?selected.name:'cross-exam')+' study activity.'));
+  attachNativeGuide(surface);surface.append(home?homeHeading():heading(labels[view],'Your '+(selected?selected.name:'cross-exam')+' study activity.'));
   // An exact saved SSC attempt is opened from its existing local snapshot. No catalog fetch can block resume.
-  if(view==='mocks'&&id==='ssc'&&window.SarkariPeSSC){const params=new URLSearchParams(location.search);if(params.has('attempt')){let backing=null;try{backing=window.localStorage}catch{}const row={f:selected,loaded:false,questions:null,chapters:null,mocks:null},route=window.SarkariPeSSC.mockRoute?.(row,params,backing);if(route&&!route.invalid&&route.attemptId&&window.SarkariPeSSC.render(surface,row,view,{E,n,link,card,heading,panel,studyArea,stats,empty,manifestList,number,labels,resultPeriods,mockRoute:route}))return;}}
+  if(view==='mocks'&&id==='ssc'&&window.SarkariPeSSC){const params=E.routeParams(new URL(location.href));if(params.has('attempt')||params.has('result')||params.has('saved-paper')||E.sscAttemptSelection?.()){let backing=null;try{backing=window.localStorage}catch{}const row={f:selected,loaded:false,questions:null,chapters:null,mocks:null},route=window.SarkariPeSSC.mockRoute?.(row,params,backing);if(route&&!route.invalid&&(route.attemptId||route.resultUnavailable)&&window.SarkariPeSSC.render(surface,row,view,{E,n,link,card,heading,panel,studyArea,stats,empty,manifestList,number,labels,resultPeriods,mockRoute:route}))return;}}
   const loading=n('p','Loading study resources…','muted');loading.setAttribute('role','status');surface.append(loading);
-  const rows=await Promise.all(list.map(inventory));if(!surface.isConnected)return;loading.remove();
+  const crossHistory=id==='all'&&(view==='saved'||view==='resume');
+  const rows=await Promise.all(list.map(crossHistory?historyInventory:inventory));if(!surface.isConnected)return;loading.remove();
   if(view==='mocks'&&id==='ssc'&&window.SarkariPeSSC){
    let backing=null;try{backing=window.localStorage}catch{}
-   const route=window.SarkariPeSSC.mockRoute?.(rows[0],new URLSearchParams(location.search),backing);
-   if(route&&!route.invalid&&window.SarkariPeSSC.render(surface,rows[0],view,{E,n,link,card,heading,panel,studyArea,stats,empty,manifestList,number,labels,resultPeriods,mockRoute:route}))return;
+   const route=window.SarkariPeSSC.mockRoute?.(rows[0],E.routeParams(new URL(location.href)),backing);
+   if(route&&!route.invalid&&window.SarkariPeSSC.render(surface,rows[0],view,{E,n,link,card,heading,panel,studyArea,stats,empty,manifestList,number,labels,resultPeriods,mockRoute:route})){if(rows[0]?.loaded&&!route.mockId)compactNativeGuide(surface);return;}
    if(window.SarkariPeTestCatalog?.render(surface,rows)){
     if(route?.invalid){const message=empty('This test or saved attempt is unavailable. Choose an available series or open Resume study.');message.setAttribute('role','status');surface.prepend(message,link('Resume study',E.href('ssc','resume'),'panel-text-link'))}
+    else if(rows[0]?.loaded)compactNativeGuide(surface);
     return;
    }
   }
   if(view==='mocks'&&window.SarkariPeTestCatalog?.render(surface,rows))return;
-  if(id==='ssc'&&window.SarkariPeSSC?.render(surface,rows[0],view,{E,n,link,card,heading,panel,studyArea,stats,empty,manifestList,number,labels,resultPeriods}))return;
+  if(id==='ssc'&&window.SarkariPeSSC?.render(surface,rows[0],view,{E,n,link,card,heading,panel,studyArea,stats,empty,manifestList,number,labels,resultPeriods,onPracticeReady:()=>compactNativeGuide(surface)})){if(rows[0]?.loaded&&!selection.native?.chapter)compactNativeGuide(surface);return;}
   if(home){
    if(id==='all'){
     surface.append(familyCards(rows));
-    const catalogEntry=n('div','','ts-home-entry');catalogEntry.append(link('Browse test series ›',E.href('all','mocks'),'studio-action personal-preview-link'));surface.append(catalogEntry);
+    const catalogEntry=n('div','','ts-home-entry');catalogEntry.append(link('Browse test series ›',E.href('all','mocks'),'studio-action personal-preview-link'));if(!rows.some(row=>row.f.id==='railway'))catalogEntry.append(link('Railway · Group D coming soon ›',E.href('all','mocks')+'#railway','panel-text-link ts-railway-teaser'));surface.append(catalogEntry);
    }
    else{const grid=n('div','','chapter-grid exam-family-grid');for(const key of ['library','mocks','progress','metrics'])grid.append(card(labels[key],rows[0].upcoming?'Coming soon':'Study workspace',E.href(id,key),key));surface.append(panel('Your workspace',grid))}
    surface.append(panel('Daily study',studyActivity(rows)),panel('My performance',studyPerformance(rows)),panel('Recent study',historyList(rows,'resume',3)),panel('Saved questions',historyList(rows,'saved',3)));

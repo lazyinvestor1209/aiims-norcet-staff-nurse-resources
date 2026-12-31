@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m12-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "semantic-analogy",
+    "objective": "Match a young-to-mature plant stage with an equivalent developmental sequence",
+    "difficulty": "easy",
+    "text": "Seedling : Mature plant :: Tadpole : ?",
+    "options": [
+      "Fish egg",
+      "Adult frog",
+      "Butterfly",
+      "Adult duck"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. A fish egg belongs to another life cycle.\n\nB. Correct. A seedling can develop into a mature plant; a tadpole develops into an adult frog. Both pairs describe a young stage and its mature form.\n\nC. Incorrect. A butterfly develops from a caterpillar, not a tadpole.\n\nD. Incorrect. A tadpole develops into a frog, not a duck.",
+    "optionRationales": [
+      "A fish egg belongs to another life cycle.",
+      "A seedling can develop into a mature plant; a tadpole develops into an adult frog. Both pairs describe a young stage and its mature form.",
+      "A butterfly develops from a caterpillar, not a tadpole.",
+      "A tadpole develops into a frog, not a duck."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-classification",
+    "objective": "Identify a two-digit integer that is not divisible by the sum of its digits",
+    "difficulty": "easy",
+    "text": "Three of these integers are divisible by the sum of their decimal digits. Which one is not?",
+    "options": [
+      "23",
+      "21",
+      "36",
+      "42"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 23 has digit sum2+3=5. Since 23 is not a multiple of 5, it is the odd one out.\n\nB. Incorrect. 21 has digit sum2+1=3, and 21÷3=7.\n\nC. Incorrect. 36 has digit sum3+6=9, and 36÷9=4.\n\nD. Incorrect. 42 has digit sum4+2=6, and 42÷6=7.",
+    "optionRationales": [
+      "23 has digit sum2+3=5. Since 23 is not a multiple of 5, it is the odd one out.",
+      "21 has digit sum2+1=3, and 21÷3=7.",
+      "36 has digit sum3+6=9, and 36÷9=4.",
+      "42 has digit sum4+2=6, and 42÷6=7."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "letter-series",
+    "objective": "Continue a short letter series with alternating forward jump and backward jump of unequal size",
+    "difficulty": "easy",
+    "text": "Complete the series C, F, E, H, G, J, ___. The same two alphabet moves alternate.",
+    "options": [
+      "K",
+      "H",
+      "I",
+      "M"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. K is one forward, not one backwards.\n\nB. Incorrect. H is two steps behind J rather than one.\n\nC. Correct. C→F=+3, F→E=−1, E→H=+3, H→G=−1, G→J=+3. Next J−1=I.\n\nD. Incorrect. M would be three places after J, but the required next step is backwards.",
+    "optionRationales": [
+      "K is one forward, not one backwards.",
+      "H is two steps behind J rather than one.",
+      "C→F=+3, F→E=−1, E→H=+3, H→G=−1, G→J=+3. Next J−1=I.",
+      "M would be three places after J, but the required next step is backwards."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Encode each letter by membership in the first or second half of the alphabet",
+    "difficulty": "easy",
+    "text": "In a code, letters A through M are replaced by L and letters N through Z by R. How is MANGO encoded?",
+    "options": [
+      "LRRLR",
+      "LLRRL",
+      "RLRLR",
+      "LLRLR"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The second character represents A and must be L, not R as shown.\n\nB. Incorrect. G lies in A–M and O lies in N–Z, so positions4 and5 must be L,R, not R,L.\n\nC. Incorrect. M belongs to A–M and must begin with L.\n\nD. Correct. M→L, A→L, N→R, G→L, O→R. Keeping the original order gives LLRLR.",
+    "optionRationales": [
+      "The second character represents A and must be L, not R as shown.",
+      "G lies in A–M and O lies in N–Z, so positions4 and5 must be L,R, not R,L.",
+      "M belongs to A–M and must begin with L.",
+      "M→L, A→L, N→R, G→L, O→R. Keeping the original order gives LLRLR."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "blood-relations",
+    "objective": "Identify a grandniece through a child of a person's niece",
+    "difficulty": "easy",
+    "text": "Sita's biological sister has a daughter called Tara. Tara has a daughter called Neha. How is Neha related to Sita?",
+    "options": [
+      "Grandniece",
+      "First cousin",
+      "Granddaughter",
+      "Mother-in-law"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Tara is Sita's niece because Tara is the child of Sita's sister. Neha is the child of Sita's niece, making Neha her grandniece.\n\nB. Incorrect. First cousins are children of siblings; Neha is one further generation below Sita's niece.\n\nC. Incorrect. Neha would be Sita's granddaughter only if Neha were the child of Sita's own child.\n\nD. Incorrect. No marriage relationship is involved.",
+    "optionRationales": [
+      "Tara is Sita's niece because Tara is the child of Sita's sister. Neha is the child of Sita's niece, making Neha her grandniece.",
+      "First cousins are children of siblings; Neha is one further generation below Sita's niece.",
+      "Neha would be Sita's granddaughter only if Neha were the child of Sita's own child.",
+      "No marriage relationship is involved."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "spatial-orientation",
+    "objective": "Determine final compass heading after a clockwise rotation through three eighth-turns",
+    "difficulty": "easy",
+    "text": "A person faces north and turns clockwise through 135°. Which direction does the person now face?",
+    "options": [
+      "South-west",
+      "North-west",
+      "East",
+      "South-east"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. South-west is 225° clockwise from north.\n\nB. Incorrect. North-west is 315° clockwise from north or45° anticlockwise.\n\nC. Incorrect. East is only 90° clockwise from north.\n\nD. Correct. Each 45° clockwise step moves N→NE→E→SE. Three steps (135°) give south-east.",
+    "optionRationales": [
+      "South-west is 225° clockwise from north.",
+      "North-west is 315° clockwise from north or45° anticlockwise.",
+      "East is only 90° clockwise from north.",
+      "Each 45° clockwise step moves N→NE→E→SE. Three steps (135°) give south-east."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-classification",
+    "objective": "Identify a stated non-equilateral isosceles triangle as having exactly one reflection axis",
+    "difficulty": "easy",
+    "text": "Which figure has exactly one line of reflection symmetry?",
+    "options": [
+      "An isosceles triangle that is not equilateral",
+      "A square",
+      "A circle",
+      "A non-square rectangle"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. A non-equilateral isosceles triangle has one axis running from the vertex between equal sides to the midpoint of its base.\n\nB. Incorrect. A square has four reflection axes.\n\nC. Incorrect. A circle has infinitely many reflection axes through its centre.\n\nD. Incorrect. A non-square rectangle has two reflection axes.",
+    "optionRationales": [
+      "A non-equilateral isosceles triangle has one axis running from the vertex between equal sides to the midpoint of its base.",
+      "A square has four reflection axes.",
+      "A circle has infinitely many reflection axes through its centre.",
+      "A non-square rectangle has two reflection axes."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Continue a sequence formed by multiplying alternating terms by a fixed factor and adding a fixed amount",
+    "difficulty": "easy",
+    "text": "What comes next in the series 2, 6, 10, 30, 34, 102, ___? Two operations alternate.",
+    "options": [
+      "306",
+      "98",
+      "106",
+      "110"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 306 uses multiplication by3 again, rather than the next addition.\n\nB. Incorrect. The addition must be positive4, not a reduction of4.\n\nC. Correct. 2×3=6;6+4=10;10×3=30;30+4=34;34×3=102. Next addition gives102+4=106.\n\nD. Incorrect. 110 adds8 instead of4.",
+    "optionRationales": [
+      "306 uses multiplication by3 again, rather than the next addition.",
+      "The addition must be positive4, not a reduction of4.",
+      "2×3=6;6+4=10;10×3=30;30+4=34;34×3=102. Next addition gives102+4=106.",
+      "110 adds8 instead of4."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "objective": "Identify the word containing exactly two vowels separated by exactly one consonant",
+    "difficulty": "easy",
+    "text": "Which word contains exactly two vowels (A,E,I,O,U) with exactly one consonant between them?",
+    "options": [
+      "MUSIC",
+      "TRAIN",
+      "PLANT",
+      "BREAD"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. MUSIC contains U and I only, with the single consonant S between them.\n\nB. Incorrect. TRAIN contains A and I next to each other.\n\nC. Incorrect. PLANT contains only one vowel, A.\n\nD. Incorrect. BREAD contains E and A next to each other, with no intervening consonant.",
+    "optionRationales": [
+      "MUSIC contains U and I only, with the single consonant S between them.",
+      "TRAIN contains A and I next to each other.",
+      "PLANT contains only one vowel, A.",
+      "BREAD contains E and A next to each other, with no intervening consonant."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "statement-inference",
+    "objective": "Interpret the natural-language quantifier some but not all to guarantee a nonmember",
+    "difficulty": "easy",
+    "text": "A notice states: 'Some, but not all, of the six rooms are reserved.' Which statement is certain?",
+    "options": [
+      "Exactly three rooms are reserved.",
+      "At least one room is not reserved.",
+      "All six rooms are reserved.",
+      "No room is reserved."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Some but not all does not fix the number reserved at three.\n\nB. Correct. Not all means at least one of the six rooms is not reserved. Some means at least one is reserved.\n\nC. Incorrect. This contradicts the words not all.\n\nD. Incorrect. This contradicts the word some.",
+    "optionRationales": [
+      "Some but not all does not fix the number reserved at three.",
+      "Not all means at least one of the six rooms is not reserved. Some means at least one is reserved.",
+      "This contradicts the words not all.",
+      "This contradicts the word some."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-analogy",
+    "objective": "Apply difference of cubes of two inputs rather than cube of their difference",
+    "difficulty": "medium",
+    "text": "In a number code, (4,2) maps to 56 and (5,3) maps to 98. Under the same rule, what does (6,4) map to?",
+    "options": [
+      "152",
+      "20",
+      "8",
+      "208"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The rule is cube of first minus cube of second:4³−2³=64−8=56;5³−3³=125−27=98. Thus6³−4³=216−64=152.\n\nB. Incorrect. 20 is 6²−4², a square-difference rule inconsistent with the examples.\n\nC. Incorrect. 8 is (6−4)³, which does not fit the examples.\n\nD. Incorrect. 208 subtracts 2³, not 4³, from 6³.",
+    "optionRationales": [
+      "The rule is cube of first minus cube of second:4³−2³=64−8=56;5³−3³=125−27=98. Thus6³−4³=216−64=152.",
+      "20 is 6²−4², a square-difference rule inconsistent with the examples.",
+      "8 is (6−4)³, which does not fit the examples.",
+      "208 subtracts 2³, not 4³, from 6³."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Decode a three-part number label by reversing each field and then reversing field order",
+    "difficulty": "medium",
+    "text": "An encoder reverses the digits inside each group and then reverses the order of the three groups. For example, 12-34-56 becomes 65-43-21. What is the original label if the encoded form is 82-91-73?",
+    "options": [
+      "28-19-37",
+      "82-91-73",
+      "73-91-82",
+      "37-19-28"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This reverses the digits within groups but leaves the encoded group order unchanged.\n\nB. Incorrect. This retains the encoded label without undoing either operation.\n\nC. Incorrect. This reverses group order but does not reverse the digits within each group.\n\nD. Correct. Undo group reversal:73-91-82. Then reverse digits within each group:37-19-28. Applying the encoder recovers82-91-73.",
+    "optionRationales": [
+      "This reverses the digits within groups but leaves the encoded group order unchanged.",
+      "This retains the encoded label without undoing either operation.",
+      "This reverses group order but does not reverse the digits within each group.",
+      "Undo group reversal:73-91-82. Then reverse digits within each group:37-19-28. Applying the encoder recovers82-91-73."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "statement-inference",
+    "objective": "Infer the third statement is false when the first two statements are exact negations and exactly one of all three is true",
+    "difficulty": "medium",
+    "text": "A box has exactly one paint colour. Exactly one of the following three statements is true: I. The box is red. II. The box is not red. III. The box is blue. What is necessarily true?",
+    "options": [
+      "The box is red.",
+      "The box is not blue.",
+      "The box is blue.",
+      "All statements are false."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Statements I and II are exact opposites, so either one may be the true statement; red is not forced.\n\nB. Correct. Exactly one of I and II must be true because they are logical opposites. Since only one of all three statements is allowed to be true, III must be false. Thus the box is not blue.\n\nC. Incorrect. If III were true, II would also be true, violating the exactly-one condition.\n\nD. Incorrect. At least one of I and II is necessarily true, so all three cannot be false.",
+    "optionRationales": [
+      "Statements I and II are exact opposites, so either one may be the true statement; red is not forced.",
+      "Exactly one of I and II must be true because they are logical opposites. Since only one of all three statements is allowed to be true, III must be false. Thus the box is not blue.",
+      "If III were true, II would also be true, violating the exactly-one condition.",
+      "At least one of I and II is necessarily true, so all three cannot be false."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Recover middle position in a five-item row from a before-count versus after-count constraint and separate order clues",
+    "difficulty": "medium",
+    "text": "Five people P,Q,R,S,T occupy one row. Exactly two people are to the left of S. P is immediately to the left of R. T is to the right of S, and Q is to the right of T. Who occupies position 2?",
+    "options": [
+      "P",
+      "R",
+      "T",
+      "Q"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. S is in position3; T and Q occupy4 and5. P is immediately left of R, so P is position1.\n\nB. Correct. S occupies3 because two people are to its left. T and Q must be4 and5 in that order. The only remaining positions1 and2 are P then R. Hence R occupies2.\n\nC. Incorrect. T must be to the right of S.\n\nD. Incorrect. Q must be to the right of T, so Q is position5.",
+    "optionRationales": [
+      "S is in position3; T and Q occupy4 and5. P is immediately left of R, so P is position1.",
+      "S occupies3 because two people are to its left. T and Q must be4 and5 in that order. The only remaining positions1 and2 are P then R. Hence R occupies2.",
+      "T must be to the right of S.",
+      "Q must be to the right of T, so Q is position5."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "paper-folding",
+    "objective": "Locate mirrored hole in a one-fold rectangular strip where fold line is not the midpoint",
+    "difficulty": "medium",
+    "text": "A strip has positions numbered 1 to 9. Fold along the line through position 4 so positions on the left move to their mirror locations on the right (position 3 meets 5). A hole is punched at position 6 through both layers. Which two original positions have holes after unfolding?",
+    "options": [
+      "3 and 6",
+      "5 and 6",
+      "4 and 6",
+      "2 and 6"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Position3 reflects to5, not6.\n\nB. Incorrect. Position5 reflects to3, not6.\n\nC. Incorrect. Position4 lies on the crease and is not the reflected partner of6.\n\nD. Correct. Position6 is two slots to the right of the crease at4. Its reflected partner is two slots to the left, at2. The two holes are at2 and6.",
+    "optionRationales": [
+      "Position3 reflects to5, not6.",
+      "Position5 reflects to3, not6.",
+      "Position4 lies on the crease and is not the reflected partner of6.",
+      "Position6 is two slots to the right of the crease at4. Its reflected partner is two slots to the left, at2. The two holes are at2 and6."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-completion",
+    "objective": "Find common marked cells across three binary templates placed in exact registration",
+    "difficulty": "medium",
+    "text": "Three transparent rectangular templates each have a row of five cells. Template A is marked at 1,2,4; B at 2,3,4; C at 1,4,5. When they are placed exactly over one another, which cells are marked on all three layers?",
+    "options": [
+      "1 and4",
+      "2 and4",
+      "2",
+      "4"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Cell1 is missing a mark in B; only4 occurs in all three.\n\nB. Incorrect. Cell2 is missing in C.\n\nC. Incorrect. Cell2 appears in A and B but not C.\n\nD. Correct. Cell4 is listed in A, B and C. Every other position is absent from at least one template.",
+    "optionRationales": [
+      "Cell1 is missing a mark in B; only4 occurs in all three.",
+      "Cell2 is missing in C.",
+      "Cell2 appears in A and B but not C.",
+      "Cell4 is listed in A, B and C. Every other position is absent from at least one template."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "decision-making",
+    "objective": "Recognise when an explicit approval rule produces no decision without additional verification",
+    "difficulty": "medium",
+    "text": "A grant rule says select the unique applicant meeting both requirements: a signed form and verified residence. P has a signed form but residence was not yet checked. Q has verified residence but an unsigned form. R does not meet either requirement. What should be done?",
+    "options": [
+      "Select R because neither condition has been checked.",
+      "Select Q because residence is verified.",
+      "Verify P's residence before making the decision.",
+      "Select P immediately because a signature is enough."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. R does not fulfil either requirement.\n\nB. Incorrect. Q lacks the required signature, so it cannot be approved under the rule.\n\nC. Correct. Only P might meet both requirements. Residence must be verified first; the rule does not authorize selection until both are met.\n\nD. Incorrect. P's signed form alone is insufficient.",
+    "optionRationales": [
+      "R does not fulfil either requirement.",
+      "Q lacks the required signature, so it cannot be approved under the rule.",
+      "Only P might meet both requirements. Residence must be verified first; the rule does not authorize selection until both are met.",
+      "P's signed form alone is insufficient."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "critical-thinking",
+    "objective": "Recognise a common cause that can explain a measured association between two outcomes",
+    "difficulty": "medium",
+    "text": "A town observes that ice cream sales and the number of swimmers at the public pool rise together. Someone claims that buying ice cream causes people to swim. Which alternative explanation is most reasonable?",
+    "options": [
+      "Ice cream is always sold in cups.",
+      "Every swimmer must buy an ice cream.",
+      "Hot weather can increase both ice cream purchases and visits to the pool.",
+      "A pool visit proves the swimmer never eats ice cream."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Packaging does not explain why both measured activities increased at the same time.\n\nB. Incorrect. The observation does not establish this universal requirement.\n\nC. Correct. Hot weather is a common cause: it can encourage cold refreshments and swimming independently. The association alone does not establish that one activity causes the other.\n\nD. Incorrect. This assertion is unrelated to the causal relationship and contradicts no stated evidence.",
+    "optionRationales": [
+      "Packaging does not explain why both measured activities increased at the same time.",
+      "The observation does not establish this universal requirement.",
+      "Hot weather is a common cause: it can encourage cold refreshments and swimming independently. The association alone does not establish that one activity causes the other.",
+      "This assertion is unrelated to the causal relationship and contradicts no stated evidence."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "arithmetical-reasoning",
+    "objective": "Compare quantities received after a two-stage exchange with different rates and distinguish unused initial tokens",
+    "difficulty": "medium",
+    "text": "A game desk trades 4 red tokens for 3 blue tokens, and 3 blue tokens for 2 green tokens. A player starts with 19 red tokens, makes every possible first exchange, then every possible second exchange. How many green tokens and unused red tokens remain?",
+    "options": [
+      "10 green,0 red",
+      "12 green,3 red",
+      "8 green,0 red",
+      "8 green,3 red"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Nineteen red tokens permit only four complete first exchanges, not five, and three red remain.\n\nB. Incorrect. Four first exchanges give12 blue, then four second exchanges give8 green, not12.\n\nC. Incorrect. Three red remain because19 is not divisible by4.\n\nD. Correct. 19÷4=4 complete exchanges with remainder3 red. Blue tokens=4×3=12. These allow12÷3=4 complete second exchanges, giving4×2=8 green and no blue. Three red remain.",
+    "optionRationales": [
+      "Nineteen red tokens permit only four complete first exchanges, not five, and three red remain.",
+      "Four first exchanges give12 blue, then four second exchanges give8 green, not12.",
+      "Three red remain because19 is not divisible by4.",
+      "19÷4=4 complete exchanges with remainder3 red. Blue tokens=4×3=12. These allow12÷3=4 complete second exchanges, giving4×2=8 green and no blue. Three red remain."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "data-sufficiency",
+    "objective": "Determine whether the middle of three unknown consecutive integers is known from their extremal sum versus their constant gap",
+    "difficulty": "medium",
+    "text": "Three consecutive integers are arranged from smallest to greatest. What is the middle integer? I: the sum of the smallest and greatest is 34. II: the difference between the greatest and smallest is 2. Which statement is sufficient?",
+    "options": [
+      "II alone",
+      "I alone",
+      "Both I and II are needed",
+      "Neither alone nor together"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. II is true for every three consecutive integers and gives no particular value.\n\nB. Correct. Let the integers be m−1,m,m+1. Their extreme sum=2m. I gives2m=34, hence m=17. II holds for all such triples and cannot determine m.\n\nC. Incorrect. I alone determines the middle, so II is unnecessary.\n\nD. Incorrect. I alone suffices, so the combined information also suffices.",
+    "optionRationales": [
+      "II is true for every three consecutive integers and gives no particular value.",
+      "Let the integers be m−1,m,m+1. Their extreme sum=2m. I gives2m=34, hence m=17. II holds for all such triples and cannot determine m.",
+      "I alone determines the middle, so II is unnecessary.",
+      "I alone suffices, so the combined information also suffices."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-r21",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Count complete line arrangements with three marked people appearing in specified relative order and two others unrestricted",
+    "difficulty": "difficult",
+    "text": "Five distinct people A,B,C,D,E stand in a line. A must be before B and B before C, but D and E can occupy any positions. How many different line arrangements satisfy these rules?",
+    "options": [
+      "60",
+      "120",
+      "20",
+      "10"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 60 divides the120 unrestricted permutations by2, but A,B,C have6 possible relative orders and only one is allowed.\n\nB. Incorrect. 120 is the number of unrestricted permutations of five people, not those satisfying A<B<C.\n\nC. Correct. Choose3 of5 positions for A,B,C:5×4×3/(3×2×1)=10. Their order is forced A,B,C. D and E can occupy the other two positions in2 ways. Total10×2=20.\n\nD. Incorrect. 10 counts the choices of positions but forgets the two possible orders of D and E.",
+    "optionRationales": [
+      "60 divides the120 unrestricted permutations by2, but A,B,C have6 possible relative orders and only one is allowed.",
+      "120 is the number of unrestricted permutations of five people, not those satisfying A<B<C.",
+      "Choose3 of5 positions for A,B,C:5×4×3/(3×2×1)=10. Their order is forced A,B,C. D and E can occupy the other two positions in2 ways. Total10×2=20.",
+      "10 counts the choices of positions but forgets the two possible orders of D and E."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-r22",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Count exposed unit faces after removing two face-sharing interior side cubes from a solid block",
+    "difficulty": "difficult",
+    "text": "A solid 3×3×3 cube is painted on all outside faces. Two adjacent small cubes are removed: the middle cube of one vertical side face and the small cube directly behind it at the centre of the solid. How many unit faces now form the exposed surface, including the new hollow opening?",
+    "options": [
+      "54",
+      "60",
+      "62",
+      "58"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 54 is the original surface area, 6×3², without the effect of removing the cubes.\n\nB. Incorrect. 60 undercounts the nine newly exposed neighboring faces.\n\nC. Correct. Removing the pair eliminates the one outer face on the first cube. The removed pair has ten outer faces of its own (12−2 shared). Of these, one was exposed originally and nine touched remaining cubes. New total=54−1+9=62.\n\nD. Incorrect. 58 would be the result after removing only the face-center cube:54−1+5=58. Removing the connected centre cube exposes additional surfaces.",
+    "optionRationales": [
+      "54 is the original surface area, 6×3², without the effect of removing the cubes.",
+      "60 undercounts the nine newly exposed neighboring faces.",
+      "Removing the pair eliminates the one outer face on the first cube. The removed pair has ten outer faces of its own (12−2 shared). Of these, one was exposed originally and nine touched remaining cubes. New total=54−1+9=62.",
+      "58 would be the result after removing only the face-center cube:54−1+5=58. Removing the connected centre cube exposes additional surfaces."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-r23",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Find a minimum number of adjacent-unit transfers to equalize four piles using boundary deficits",
+    "difficulty": "difficult",
+    "text": "Four piles from left to right contain 2,6,17,7 counters. In one move, transfer one counter across a single boundary between neighboring piles. What is the minimum number of moves to make all piles equal?",
+    "options": [
+      "16",
+      "15",
+      "9",
+      "14"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Sixteen is unnecessary because the constructive 15-move plan achieves equality.\n\nB. Correct. Total=32; target=8 in each pile. Six counters must cross boundary1 leftward to fill pile1. The first two piles together lack8, so eight must cross boundary2 leftward. The last pile lacks1, so one must cross boundary3 rightward. Each move crosses one boundary, so at least6+8+1=15. Achieve it by sending8 from pile3 to pile2,6 from pile2 to pile1, and1 from pile3 to pile4.\n\nC. Incorrect. Nine counts only the total number of counters missing from the three deficient piles, ignoring some transfers across more than one boundary.\n\nD. Incorrect. The first boundary needs6 moves, second8, third1. Their sum is15, not14.",
+    "optionRationales": [
+      "Sixteen is unnecessary because the constructive 15-move plan achieves equality.",
+      "Total=32; target=8 in each pile. Six counters must cross boundary1 leftward to fill pile1. The first two piles together lack8, so eight must cross boundary2 leftward. The last pile lacks1, so one must cross boundary3 rightward. Each move crosses one boundary, so at least6+8+1=15. Achieve it by sending8 from pile3 to pile2,6 from pile2 to pile1, and1 from pile3 to pile4.",
+      "Nine counts only the total number of counters missing from the three deficient piles, ignoring some transfers across more than one boundary.",
+      "The first boundary needs6 moves, second8, third1. Their sum is15, not14."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-r24",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Count one-to-one work assignments with three separate forbidden individual pairings through inclusion and exclusion",
+    "difficulty": "difficult",
+    "text": "Four volunteers A,B,C,D are assigned one each to four stations W,X,Y,Z. A cannot take W, B cannot take X, and C cannot take Y. How many complete assignments are possible?",
+    "options": [
+      "11",
+      "6",
+      "9",
+      "12"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. There are4!=24 unrestricted assignments. Each of three forbidden pairs occurs in3!=6 assignments, subtract18. Each of three pairwise intersections occurs in2!=2 assignments, add6. All three occur together in1 assignment, subtract1. Valid=24−18+6−1=11.\n\nB. Incorrect. Subtracting all18 forbidden counts from24 leaves6, but it over-subtracts assignments meeting two or three forbidden conditions; add the pairwise intersections and subtract the triple intersection.\n\nC. Incorrect. 9 is not the inclusion-exclusion result. The double intersections contribute6 and the triple intersection removes1 after the initial subtraction.\n\nD. Incorrect. 12 is one too many: the arrangement A→W,B→X,C→Y,D→Z is counted in every intersection and must be removed at the final inclusion-exclusion step.",
+    "optionRationales": [
+      "There are4!=24 unrestricted assignments. Each of three forbidden pairs occurs in3!=6 assignments, subtract18. Each of three pairwise intersections occurs in2!=2 assignments, add6. All three occur together in1 assignment, subtract1. Valid=24−18+6−1=11.",
+      "Subtracting all18 forbidden counts from24 leaves6, but it over-subtracts assignments meeting two or three forbidden conditions; add the pairwise intersections and subtract the triple intersection.",
+      "9 is not the inclusion-exclusion result. The double intersections contribute6 and the triple intersection removes1 after the initial subtraction.",
+      "12 is one too many: the arrangement A→W,B→X,C→Y,D→Z is counted in every intersection and must be removed at the final inclusion-exclusion step."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-r25",
+    "chapterId": "reasoning-logical",
+    "topicId": "decision-making",
+    "objective": "Minimise total cost in a one-to-one three-task assignment when two workers share their cheapest task",
+    "difficulty": "difficult",
+    "text": "Three workers A,B,C must each perform one of three tasks X,Y,Z, with each task given to only one worker. Costs (X,Y,Z) are A=(4,7,8), B=(5,9,3), C=(4,6,10). What is the minimum total cost?",
+    "options": [
+      "13",
+      "11",
+      "14",
+      "19"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. List all assignments in order of A,B,C: X,Y,Z=4+9+10=23; X,Z,Y=4+3+6=13; Y,X,Z=7+5+10=22; Y,Z,X=7+3+4=14; Z,X,Y=8+5+6=19; Z,Y,X=8+9+4=21. Minimum13, assigning A→X,B→Z,C→Y.\n\nB. Incorrect. 11 sums each person's cheapest cost (4+3+4) but assigns X to both A and C, which is forbidden.\n\nC. Incorrect. 14 is obtained by A→Y,B→Z,C→X, but the valid assignment costing13 is cheaper.\n\nD. Incorrect. 19 is obtained by A→Z,B→X,C→Y, which is more expensive than13.",
+    "optionRationales": [
+      "List all assignments in order of A,B,C: X,Y,Z=4+9+10=23; X,Z,Y=4+3+6=13; Y,X,Z=7+5+10=22; Y,Z,X=7+3+4=14; Z,X,Y=8+5+6=19; Z,Y,X=8+9+4=21. Minimum13, assigning A→X,B→Z,C→Y.",
+      "11 sums each person's cheapest cost (4+3+4) but assigns X to both A and C, which is forbidden.",
+      "14 is obtained by A→Y,B→Z,C→X, but the valid assignment costing13 is cheaper.",
+      "19 is obtained by A→Z,B→X,C→Y, which is more expensive than13."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  }
+]

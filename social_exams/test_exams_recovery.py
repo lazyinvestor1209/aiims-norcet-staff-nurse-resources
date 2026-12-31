@@ -24,6 +24,19 @@ class ExamsRecoveryTests(unittest.TestCase):
             cron=next(k for k,v in p.CRONS.items() if v==hour)
             self.assertEqual((mode,slot,h),("recover",*p.slot_for(now,cron)))
 
+    def test_cutover_recovery_rejects_unapproved_historical_evening_slots(self):
+        for hour in (20,22):
+            old=at(hour,10)+dt.timedelta(days=1)
+            payload,env=fixture(f"exams-recover 2026-12-30 {hour:02d}",old)
+            with self.assertRaises(ValueError):r.validate(payload,old,env)
+            new=old+dt.timedelta(days=1)
+            payload,env=fixture(f"exams-recover 2026-12-31 {hour:02d}",new)
+            cron=next(k for k,v in p.CRONS.items() if v==hour)
+            self.assertEqual(r.validate(payload,new,env),("recover",*p.slot_for(new,cron)))
+        old=at(10,10)
+        payload,env=fixture("exams-recover 2026-12-29 10",old)
+        self.assertEqual(r.validate(payload,old+dt.timedelta(days=4),env),("recover","2026-12-29-1000",10))
+
     def test_owner_only_new_locked_issue_context(self):
         payload,env=fixture("exams-recover 2026-12-29 10",at(10,5))
         for path,value in [(("issue","number"),800),(("issue","locked"),False),(("issue","state"),"closed"),(("issue","pull_request"),{}),(("sender","id"),123),(("sender","login"),"other"),(("comment","user","id"),123),(("comment","author_association"),"MEMBER"),(("comment","updated_at"),"2026-12-29T00:00:00Z"),(("repository","id"),123),(("repository","default_branch"),"dev"),(("action",),"edited")]:

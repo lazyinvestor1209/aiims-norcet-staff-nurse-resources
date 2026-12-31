@@ -31,7 +31,12 @@ class ManualExamsTests(unittest.TestCase):
                         self.assertTrue(all(im.size==(1080,1350) for im in media))
                     else:
                         self.assertEqual(media.kind,m.KINDS[command])
-                        self.assertIn(media.seconds,(56,51))
+                        self.assertIn(media.seconds,(56,53))
+                        if command=="quiz":
+                            self.assertEqual(media.durations,[1]*15+[15]+[1]*15+[8])
+                            self.assertNotEqual(questions[0].topic,questions[1].topic)
+                            self.assertNotIn(questions[1].explanation,caption)
+                            self.assertIn("Save this for your next revision",caption)
                         self.assertTrue(all(im.size==(1080,1920) for im in media.frames))
                     self.assertIn("@sarkaripe.exams",caption)
                     self.assertIn("www.justmockai.com",caption)

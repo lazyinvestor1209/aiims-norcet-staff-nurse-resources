@@ -22,3 +22,19 @@
   .public-study-page .public-study-card { transition:none; }
   .public-study-page .public-study-card:hover,.public-study-page .public-study-card:active { transform:none; }
 }
+
+/* Native SSC uses the shared actual workspace; the visible source guide is
+   supplemental, not a separate header, directory or crawler-only document. */
+.ssc-native-page #exam-main .ssc-native-guide{width:100%;max-width:none;margin:12px 0 0;padding:clamp(14px,2vw,24px);border:1px solid var(--line);border-radius:12px;background:var(--paper);box-shadow:0 2px 6px rgba(25,46,69,.045);color:var(--ink);overflow-wrap:anywhere}
+.ssc-native-page #exam-main .ssc-native-guide h1,.ssc-native-page #exam-main .ssc-native-guide-title{font-size:clamp(21px,2.8vw,28px);line-height:1.2;margin:0 0 10px}
+.ssc-native-page #exam-main .ssc-native-guide h2{font-size:20px;line-height:1.3;margin-block:18px 8px}
+.ssc-native-page #exam-main .ssc-native-guide p,.ssc-native-page #exam-main .ssc-native-guide li{line-height:1.55;font-size:14px}
+.ssc-native-page #exam-main .ssc-native-guide a{color:var(--link);overflow-wrap:anywhere}
+.ssc-native-page #exam-main .study-example{padding:14px;margin-block:10px}
+
+/* Native SSC pages keep one interactive workspace; the same useful revision text
+   remains available on demand after the exact reader or catalogue has loaded. */
+.ssc-native-page #exam-main .ssc-native-guide-disclosure{margin:12px 0 0;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);overflow-wrap:anywhere}
+.ssc-native-page #exam-main .ssc-native-guide-disclosure>summary{min-height:44px;cursor:pointer;font-weight:650;padding:12px 14px;color:var(--link);box-sizing:border-box}
+.ssc-native-page #exam-main .ssc-native-guide-disclosure>summary:focus-visible{outline:2px solid var(--link);outline-offset:2px;border-radius:10px}
+.ssc-native-page #exam-main .ssc-native-guide-disclosure .ssc-native-guide{margin:0;border:0;box-shadow:none;background:transparent;padding:0 14px 14px}

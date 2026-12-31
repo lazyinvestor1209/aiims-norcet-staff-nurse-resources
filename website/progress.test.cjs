@@ -161,8 +161,8 @@ const {noteVideoId,noteVideoTarget}=require('./progress.js');
 assert.equal(noteVideoId('https://youtu.be/kSAEfbEuA_8?t=23'),'kSAEfbEuA_8');
 assert.equal(noteVideoId('https://www.youtube.com/shorts/kSAEfbEuA_8'),'kSAEfbEuA_8');
 assert.equal(noteVideoId('https://youtube.com.evil.example/watch?v=kSAEfbEuA_8'),null);
-assert.equal(noteVideoTarget(shortRecall,'Nursing-Foundations'),'./?doc=Chapters%2FNursing-Foundations%2FPrevious-Year-Questions%2F#reader-video-kSAEfbEuA_8');
-assert.equal(noteVideoTarget({...shortRecall,kind:'mcq'},'Nursing-Foundations'),'./?doc=Chapters%2FNursing-Foundations%2FMCQs%2F#reader-video-kSAEfbEuA_8');
+assert.equal(noteVideoTarget(shortRecall,'Nursing-Foundations'),require('./study-routes.js').nativeHref('Chapters/Nursing-Foundations/Previous-Year-Questions/','#reader-video-kSAEfbEuA_8'));
+assert.equal(noteVideoTarget({...shortRecall,kind:'mcq'},'Nursing-Foundations'),require('./study-routes.js').nativeHref('Chapters/Nursing-Foundations/MCQs/','#reader-video-kSAEfbEuA_8'));
 assert.equal(noteVideoTarget({...shortRecall,kind:'theory'},'Nursing-Foundations'),'#reader-video-kSAEfbEuA_8');
 assert.equal(noteVideoTarget({id:'invalid',kind:'mcq'},'Nursing-Foundations'),null);
 
@@ -193,3 +193,41 @@ assert.equal(videoCreatorLabel({id:"U83QqnRFuq8"}),"Adda247 Nursing");assert.equ
 assert.equal(videoCreatorLabel({id:"9u34GUxB5cc"}),"Adda247 Nursing");assert.equal(videoProviderBadge({id:"9u34GUxB5cc"}),"Adda247 Nursing");
 assert.equal(videoCreatorLabel({id:"4ngvErUP9a0"}),"Iram fatima");assert.equal(videoProviderBadge({id:"4ngvErUP9a0"}),"");
 assert.equal(videoCreatorLabel({id:"hTBOsskvCSc"}),"Nursing Wallah");assert.equal(videoProviderBadge({id:"hTBOsskvCSc"}),"Nursing Wallah");
+
+// Returning-user refreshes share exactly one synchronous snapshot; detached and ordinary callbacks do not read it.
+{
+ const {refreshProgressEntries}=require('./progress.js');
+ const entries=new Map();let reads=0,ordinary=0,source={marks:{},routine:{banks:{[p]:{questions:{a:{}}}}}},seen=[];
+ const read=()=>{reads++;return JSON.parse(JSON.stringify(source))};
+ for(let i=0;i<240;i++)entries.set({isConnected:true},{usesSnapshot:true,fn:snap=>seen.push([snap,completionState({path:p,slots:2,scoreable:2,questionKeys:['a','b']},snap.marks,snap.routine).checked])});
+ entries.set({isConnected:true},{usesSnapshot:false,fn:(...args)=>{assert.equal(args.length,0);ordinary++}});
+ const removed={isConnected:false};entries.set(removed,{usesSnapshot:true,fn:()=>assert.fail('Detached callback invoked')});
+ refreshProgressEntries(entries,read);assert.equal(reads,1);assert.equal(ordinary,1);assert.equal(entries.has(removed),false);assert.equal(seen.length,240);assert(seen.every(([snap,checked])=>snap===seen[0][0]&&checked===1));
+ const first=seen[0][0];source.routine.banks[p].questions.b={};source.marks[p]={slots:2};seen=[];refreshProgressEntries(entries,read);
+ assert.equal(reads,2);assert.equal(ordinary,2);assert(seen.every(([snap,checked])=>snap!==first&&snap===seen[0][0]&&checked===2));assert.equal(Object.keys(first.routine.banks[p].questions).length,1);
+ refreshProgressEntries(new Map([[{isConnected:true},{usesSnapshot:false,fn:()=>{}}]]),read);assert.equal(reads,2);
+}
+
+// Enumerate the public resource index once, retaining exact chapter-prefix and ordering semantics.
+{
+ let enumerations=0;const extra='Chapters/XY/Concepts/Other.md',nested='Chapters/X/Nested/Concepts/Deep.md';
+ const indexed=new Proxy({...data.resources,[extra]:{type:'Theory',title:'Other'},[nested]:{type:'Theory',title:'Deep'},'Other/X/Concepts/Ignore.md':{type:'Theory',title:'Ignore'}},{ownKeys(target){enumerations++;return Reflect.ownKeys(target)}});
+ const input={chapters:[...data.chapters,{id:'XY',records:[]},{id:'X/Nested',records:[]}],resources:indexed};
+ const result=completionRecords(input);assert.equal(enumerations,1);
+ assert.deepEqual(result.filter(r=>r.chapter==='X').map(r=>r.path),[t,nested,p,m]);
+ assert.deepEqual(result.filter(r=>r.chapter==='XY').map(r=>r.path),[extra]);
+ assert.deepEqual(result.filter(r=>r.chapter==='X/Nested').map(r=>r.path),[nested]);
+ assert.equal(result.some(r=>r.path===draft||r.path.startsWith('Other/')),false);
+}
+
+{
+ const {progressCategoryScope}=require('./progress.js');
+ const records=[{path:'A-mock',chapter:'A',kind:'mock'},{path:'A-mcq',chapter:'A',kind:'mcq'},{path:'A-import',chapter:'A',kind:'imported'},{path:'A-embedded',chapter:'A',kind:'embedded'},{path:'B-mock',chapter:'B',kind:'mock'},{path:'A-pyq',chapter:'A',kind:'pyq'},{path:'A-revision',chapter:'A',kind:'revision'}];
+ const assert=require('node:assert/strict');
+ assert.deepEqual(progressCategoryScope(records,'mock','A').map(r=>r.path),['A-mock']);
+ assert.deepEqual(progressCategoryScope(records,'mcq','A').map(r=>r.path),['A-mcq','A-import','A-embedded']);
+ assert.deepEqual(progressCategoryScope(records,'pyq','A').map(r=>r.path),['A-pyq']);
+ assert.deepEqual(progressCategoryScope(records,'other','A').map(r=>r.path),['A-revision']);
+ assert.deepEqual(progressCategoryScope(records,'videos','A'),[]);
+ assert.equal(progressCategoryScope(records,'all','A').length,6);
+}

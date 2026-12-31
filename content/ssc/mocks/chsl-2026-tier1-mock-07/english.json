@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m07-e01",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Interpret learn by heart as memorise exactly",
+    "difficulty": "easy",
+    "text": "Ria learnt the poem by heart before the recital. What does by heart mean?",
+    "options": [
+      "Without permission",
+      "From memory",
+      "In a hurry",
+      "With a diagram"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "No permission issue is mentioned.",
+      "Learning by heart means memorising material so it can be recalled without reading it.",
+      "By heart describes memory, not speed.",
+      "A diagram is a visual aid, which is not the meaning of the idiom."
+    ],
+    "rationale": "A. Incorrect. No permission issue is mentioned.\n\nB. Correct. Learning by heart means memorising material so it can be recalled without reading it.\n\nC. Incorrect. By heart describes memory, not speed.\n\nD. Incorrect. A diagram is a visual aid, which is not the meaning of the idiom.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-e02",
+    "chapterId": "english-grammar",
+    "topicId": "reported-speech",
+    "objective": "Report direct congratulations using congratulated person on gerund",
+    "difficulty": "medium",
+    "text": "Neha said to Salim, 'Congratulations on completing the course!' Report using congratulated.",
+    "options": [
+      "Neha congratulated on Salim to complete the course.",
+      "Salim congratulated Neha for completing his course.",
+      "Neha congratulated Salim to complete the course.",
+      "Neha congratulated Salim on completing the course."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The order and infinitive are wrong; Salim should be the direct object.",
+      "It reverses the speaker and recipient.",
+      "To complete expresses an intended action; the correct construction refers to an achievement already completed.",
+      "Congratulate takes the recipient and on plus a noun or gerund naming the achievement."
+    ],
+    "rationale": "A. Incorrect. The order and infinitive are wrong; Salim should be the direct object.\n\nB. Incorrect. It reverses the speaker and recipient.\n\nC. Incorrect. To complete expresses an intended action; the correct construction refers to an achievement already completed.\n\nD. Correct. Congratulate takes the recipient and on plus a noun or gerund naming the achievement.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-e03",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Recognise genuine as the opposite of counterfeit for a product",
+    "difficulty": "easy",
+    "text": "Choose the antonym of counterfeit in 'a counterfeit banknote'.",
+    "options": [
+      "Forged",
+      "Imitation",
+      "Fake",
+      "Genuine"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Forged describes something dishonestly made to appear authentic.",
+      "Imitation describes a copy, not a genuine item.",
+      "Fake is another word for not genuine.",
+      "Genuine means authentic rather than illegally copied, the opposite of counterfeit."
+    ],
+    "rationale": "A. Incorrect. Forged describes something dishonestly made to appear authentic.\n\nB. Incorrect. Imitation describes a copy, not a genuine item.\n\nC. Incorrect. Fake is another word for not genuine.\n\nD. Correct. Genuine means authentic rather than illegally copied, the opposite of counterfeit.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-e04",
+    "chapterId": "english-grammar",
+    "topicId": "reported-speech",
+    "objective": "Report an instruction reminding someone about a previously known duty with reminded plus infinitive",
+    "difficulty": "medium",
+    "text": "The librarian said to Tara, 'Remember to renew your library card.' Choose the report using reminded.",
+    "options": [
+      "The librarian reminded to Tara renew her library card.",
+      "Tara reminded the librarian to renew her library card.",
+      "The librarian reminded Tara to renew her library card.",
+      "The librarian reminded Tara that she had renewed her card."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "To before Tara and the unmarked renew do not form the correct construction.",
+      "This reverses who gave and who received the reminder.",
+      "Reminded plus person plus to-infinitive reports the reminder, retaining Tara as the person with the duty.",
+      "This changes the instruction into a claim that renewal was already completed."
+    ],
+    "rationale": "A. Incorrect. To before Tara and the unmarked renew do not form the correct construction.\n\nB. Incorrect. This reverses who gave and who received the reminder.\n\nC. Correct. Reminded plus person plus to-infinitive reports the reminder, retaining Tara as the person with the duty.\n\nD. Incorrect. This changes the instruction into a claim that renewal was already completed.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-e05",
+    "chapterId": "english-grammar",
+    "topicId": "prepositions",
+    "objective": "Use over to express position directly higher than an object without contact",
+    "difficulty": "easy",
+    "text": "A lamp hangs directly ___ the table, without touching it.",
+    "options": [
+      "under",
+      "into",
+      "among",
+      "over"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Under would place the lamp below the table.",
+      "Into expresses movement to the interior of something.",
+      "Among places an object within a group of things, not directly higher than a single table.",
+      "Over expresses a position higher than the table, consistent with a hanging lamp above it."
+    ],
+    "rationale": "A. Incorrect. Under would place the lamp below the table.\n\nB. Incorrect. Into expresses movement to the interior of something.\n\nC. Incorrect. Among places an object within a group of things, not directly higher than a single table.\n\nD. Correct. Over expresses a position higher than the table, consistent with a hanging lamp above it.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-e06",
+    "chapterId": "english-grammar",
+    "topicId": "voice",
+    "objective": "Preserve absence of necessity when converting negative modal active to passive",
+    "difficulty": "difficult",
+    "text": "Which passive sentence preserves the meaning of 'The supervisor need not sign the duplicate copy'?",
+    "options": [
+      "The duplicate copy need not be signed by the supervisor.",
+      "The duplicate copy must not be signed by the supervisor.",
+      "The duplicate copy need not sign the supervisor.",
+      "The duplicate copy needed to be signed by the supervisor."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Need not be signed retains the original absence of obligation and makes the duplicate copy the passive subject.",
+      "Must not expresses prohibition, not a lack of obligation to sign.",
+      "The duplicate copy receives the action, not performs it.",
+      "Needed to be signed implies a past obligation, reversing the intended meaning."
+    ],
+    "rationale": "A. Correct. Need not be signed retains the original absence of obligation and makes the duplicate copy the passive subject.\n\nB. Incorrect. Must not expresses prohibition, not a lack of obligation to sign.\n\nC. Incorrect. The duplicate copy receives the action, not performs it.\n\nD. Incorrect. Needed to be signed implies a past obligation, reversing the intended meaning.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-e07",
+    "chapterId": "english-grammar",
+    "topicId": "voice",
+    "objective": "Retain an object complement denoting a position after conversion from active to passive",
+    "difficulty": "medium",
+    "text": "The committee elected Arun secretary. Choose the passive sentence that preserves his elected position.",
+    "options": [
+      "The secretary was elected Arun by the committee.",
+      "Arun elected the committee secretary.",
+      "Arun was elected secretary by the committee.",
+      "The committee was elected secretary by Arun."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This wrongly makes secretary the object turned into subject rather than the person elected.",
+      "This remains active and reverses the roles.",
+      "Arun becomes passive subject, was elected preserves past tense, and secretary remains the complement naming the resulting position.",
+      "This makes the committee the elected party and Arun the agent, reversing the meaning."
+    ],
+    "rationale": "A. Incorrect. This wrongly makes secretary the object turned into subject rather than the person elected.\n\nB. Incorrect. This remains active and reverses the roles.\n\nC. Correct. Arun becomes passive subject, was elected preserves past tense, and secretary remains the complement naming the resulting position.\n\nD. Incorrect. This makes the committee the elected party and Arun the agent, reversing the meaning.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-e08",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Identify a musician leading an orchestra as a conductor",
+    "difficulty": "easy",
+    "text": "Who directs the performance of an orchestra?",
+    "options": [
+      "Composer",
+      "Conductor",
+      "Publisher",
+      "Narrator"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "A composer creates music but does not necessarily direct its performance.",
+      "A conductor directs the performing musicians and coordinates tempo and entries.",
+      "A publisher prepares material for publication.",
+      "A narrator tells a story or presents spoken information."
+    ],
+    "rationale": "A. Incorrect. A composer creates music but does not necessarily direct its performance.\n\nB. Correct. A conductor directs the performing musicians and coordinates tempo and entries.\n\nC. Incorrect. A publisher prepares material for publication.\n\nD. Incorrect. A narrator tells a story or presents spoken information.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-e09",
+    "chapterId": "english-vocabulary",
+    "topicId": "phrasal-verbs",
+    "objective": "Interpret cut down on as reduce consumption of something",
+    "difficulty": "medium",
+    "text": "The doctor advised Ravi to cut down on sugary drinks. What does cut down on mean?",
+    "options": [
+      "Buy in greater quantities",
+      "Dispose of all containers",
+      "Reduce consumption of",
+      "Change the label of"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Buying more is opposite to reducing consumption.",
+      "Disposing of containers is a different action from reducing quantity consumed.",
+      "Cut down on means reduce the amount of something used or consumed; Ravi should drink fewer sugary drinks.",
+      "Changing labels is not the intended health advice."
+    ],
+    "rationale": "A. Incorrect. Buying more is opposite to reducing consumption.\n\nB. Incorrect. Disposing of containers is a different action from reducing quantity consumed.\n\nC. Correct. Cut down on means reduce the amount of something used or consumed; Ravi should drink fewer sugary drinks.\n\nD. Incorrect. Changing labels is not the intended health advice.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-e10",
+    "chapterId": "english-grammar",
+    "topicId": "question-tags",
+    "objective": "Use shall we after an affirmative suggestion beginning with let's",
+    "difficulty": "easy",
+    "text": "Complete the standard question tag: Let's tidy the classroom, ___?",
+    "options": [
+      "will I",
+      "shall we",
+      "do we",
+      "are they"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Will I changes the subject to I and is not the conventional tag.",
+      "Let's introduces a suggestion involving us, conventionally followed by shall we.",
+      "Do we does not match the fixed tag for let's.",
+      "Are they introduces a third-person subject unrelated to the suggestion."
+    ],
+    "rationale": "A. Incorrect. Will I changes the subject to I and is not the conventional tag.\n\nB. Correct. Let's introduces a suggestion involving us, conventionally followed by shall we.\n\nC. Incorrect. Do we does not match the fixed tag for let's.\n\nD. Incorrect. Are they introduces a third-person subject unrelated to the suggestion.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-e11",
+    "chapterId": "english-grammar",
+    "topicId": "sentence-improvement",
+    "objective": "Remove redundant conjunction yet after a complete although subordinate clause",
+    "difficulty": "medium",
+    "text": "Choose the correctly revised sentence: 'Although the road was wet, yet the driver continued slowly.'",
+    "options": [
+      "Although the road was wet, but the driver continued slowly.",
+      "Because the road was wet, yet the driver continued slowly.",
+      "Although the road was wet, the driver continued slowly.",
+      "Although the road was wet, however the driver continued slowly."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "But duplicates the subordinating contrast marker in this construction.",
+      "Because introduces a reason rather than the intended concession, and yet is not appropriate here.",
+      "Although already marks the contrast; the main clause can follow directly after the comma.",
+      "However adds unnecessary contrast and is not correctly punctuated as a separate conjunctive adverb."
+    ],
+    "rationale": "A. Incorrect. But duplicates the subordinating contrast marker in this construction.\n\nB. Incorrect. Because introduces a reason rather than the intended concession, and yet is not appropriate here.\n\nC. Correct. Although already marks the contrast; the main clause can follow directly after the comma.\n\nD. Incorrect. However adds unnecessary contrast and is not correctly punctuated as a separate conjunctive adverb.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-e12",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify jubilant as extremely happy after a success",
+    "difficulty": "easy",
+    "text": "The players were jubilant when they won the final match. Choose the closest meaning.",
+    "options": [
+      "Overjoyed",
+      "Exhausted",
+      "Jealous",
+      "Indifferent"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Jubilant means extremely happy, especially because of a success.",
+      "Exhausted means very tired, which the sentence does not state.",
+      "Jealous describes resentment or envy.",
+      "Indifferent means unconcerned; the players were celebrating instead."
+    ],
+    "rationale": "A. Correct. Jubilant means extremely happy, especially because of a success.\n\nB. Incorrect. Exhausted means very tired, which the sentence does not state.\n\nC. Incorrect. Jealous describes resentment or envy.\n\nD. Incorrect. Indifferent means unconcerned; the players were celebrating instead.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-e13",
+    "chapterId": "english-grammar",
+    "topicId": "relative-pronouns",
+    "objective": "Recognise an extracted formal object relative pronoun whose grammatical role is within a nested clause",
+    "difficulty": "difficult",
+    "text": "Choose the relative pronoun explicitly marking the object in formal English: The officer ___ we believed the panel had selected will take charge tomorrow.",
+    "options": [
+      "whose",
+      "where",
+      "what",
+      "whom"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Whose signals possession and needs an appropriate following noun phrase.",
+      "Where refers to a place, not the person selected.",
+      "What normally forms a fused relative without an expressed antecedent and cannot refer back to the officer here.",
+      "Whom refers to the officer and is the object of selected in the embedded clause the panel had selected ___."
+    ],
+    "rationale": "A. Incorrect. Whose signals possession and needs an appropriate following noun phrase.\n\nB. Incorrect. Where refers to a place, not the person selected.\n\nC. Incorrect. What normally forms a fused relative without an expressed antecedent and cannot refer back to the officer here.\n\nD. Correct. Whom refers to the officer and is the object of selected in the embedded clause the panel had selected ___.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-e14",
+    "chapterId": "english-grammar",
+    "topicId": "voice",
+    "objective": "Convert active reporting verb with object clause to impersonal passive it is stated that construction",
+    "difficulty": "medium",
+    "text": "Select the impersonal passive form of 'The officials state that the hall has two exits.'",
+    "options": [
+      "It was stated by the officials that the hall has two exits.",
+      "It is stated by the officials that the hall has two exits.",
+      "The officials are stated that the hall has two exits.",
+      "The hall states that the officials have two exits."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Was stated changes the reporting verb to the past.",
+      "It is stated retains the present tense and introduces the original that-clause with an impersonal subject.",
+      "The officials are the reporters, not the person or thing being stated; this structure is ungrammatical.",
+      "The hall is not the reporting agent and the roles are changed."
+    ],
+    "rationale": "A. Incorrect. Was stated changes the reporting verb to the past.\n\nB. Correct. It is stated retains the present tense and introduces the original that-clause with an impersonal subject.\n\nC. Incorrect. The officials are the reporters, not the person or thing being stated; this structure is ungrammatical.\n\nD. Incorrect. The hall is not the reporting agent and the roles are changed.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-e15",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Recognise standard spelling of perseverance",
+    "difficulty": "easy",
+    "text": "Select the correctly spelled word meaning continued effort despite difficulty.",
+    "options": [
+      "perserverance",
+      "perseverence",
+      "perseverance",
+      "persevarance"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Perserverance inserts an extra r after perse.",
+      "Perseverence incorrectly uses the ending -ence.",
+      "Perseverance is the standard spelling, with persevere-related stem and the ending -ance.",
+      "Persevarance replaces the e after v with a."
+    ],
+    "rationale": "A. Incorrect. Perserverance inserts an extra r after perse.\n\nB. Incorrect. Perseverence incorrectly uses the ending -ence.\n\nC. Correct. Perseverance is the standard spelling, with persevere-related stem and the ending -ance.\n\nD. Incorrect. Persevarance replaces the e after v with a.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-e16",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Interpret face the music as accept unpleasant consequences of one's actions",
+    "difficulty": "medium",
+    "text": "After breaking the club's equipment, the member knew he had to face the music. What does this expression mean?",
+    "options": [
+      "Accept the unpleasant consequences",
+      "Attend a musical performance",
+      "Avoid all responsibility",
+      "Repair a musical instrument"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Face the music means confront the consequences of one's actions, including criticism or penalty.",
+      "This is a literal interpretation unrelated to the mistake.",
+      "Avoiding responsibility is the opposite of facing the consequences.",
+      "No musical instrument is mentioned; the expression is figurative."
+    ],
+    "rationale": "A. Correct. Face the music means confront the consequences of one's actions, including criticism or penalty.\n\nB. Incorrect. This is a literal interpretation unrelated to the mistake.\n\nC. Incorrect. Avoiding responsibility is the opposite of facing the consequences.\n\nD. Incorrect. No musical instrument is mentioned; the expression is figurative.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-e17",
+    "chapterId": "english-grammar",
+    "topicId": "quantifiers",
+    "objective": "Interpret few if any as allowing absence as well as a very small number without overstating certainty",
+    "difficulty": "difficult",
+    "text": "Choose the sentence that preserves the precise meaning of 'Few, if any, errors remained after the final check.'",
+    "options": [
+      "At least a few errors certainly remained.",
+      "Not a single error remained, without exception.",
+      "Several errors definitely remained after the check.",
+      "Very few errors remained, and there may have been none."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Few, if any allows the possibility of none, so the sentence does not guarantee at least some.",
+      "The original does not assert absolute absence; a very small number is possible.",
+      "Several definitely remaining overstates both the number and the certainty.",
+      "Few means a very small number, while if any leaves open the possibility that no errors remained."
+    ],
+    "rationale": "A. Incorrect. Few, if any allows the possibility of none, so the sentence does not guarantee at least some.\n\nB. Incorrect. The original does not assert absolute absence; a very small number is possible.\n\nC. Incorrect. Several definitely remaining overstates both the number and the certainty.\n\nD. Correct. Few means a very small number, while if any leaves open the possibility that no errors remained.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-e18",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Identify a philanthropist as someone who helps others through voluntary generosity",
+    "difficulty": "easy",
+    "text": "Choose the noun for a person who regularly donates money to improve the welfare of other people.",
+    "options": [
+      "Philanthropist",
+      "Librarian",
+      "Technician",
+      "Accountant"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A philanthropist contributes money or other resources to promote human welfare.",
+      "A librarian manages library services and collections.",
+      "A technician performs specialised technical work.",
+      "An accountant prepares or examines financial records; donating is not the definition."
+    ],
+    "rationale": "A. Correct. A philanthropist contributes money or other resources to promote human welfare.\n\nB. Incorrect. A librarian manages library services and collections.\n\nC. Incorrect. A technician performs specialised technical work.\n\nD. Incorrect. An accountant prepares or examines financial records; donating is not the definition.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-e19",
+    "chapterId": "english-comprehension",
+    "topicId": "interpretation",
+    "objective": "Distinguish registration eligibility from automatic allocation in a notice with an explicit priority rule",
+    "difficulty": "difficult",
+    "text": "Read: 'Any resident aged 18 or over may register for the workshop. If the number of eligible applicants exceeds the 30 seats, the organisers will use a lottery. Registering early does not give priority.' Which conclusion is justified?",
+    "options": [
+      "Every eligible resident will receive a seat.",
+      "An eligible resident may register, but timely registration does not guarantee a seat.",
+      "Applicants younger than 18 receive priority.",
+      "Only the first 30 applicants qualify."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The lottery is needed precisely because not all eligible applicants can necessarily receive seats.",
+      "Eligibility allows registration; if demand exceeds capacity, allocation is by lottery and not guaranteed.",
+      "Residents below 18 are outside the stated eligibility rule.",
+      "No first-come rule is stated; early registration explicitly gives no priority."
+    ],
+    "rationale": "A. Incorrect. The lottery is needed precisely because not all eligible applicants can necessarily receive seats.\n\nB. Correct. Eligibility allows registration; if demand exceeds capacity, allocation is by lottery and not guaranteed.\n\nC. Incorrect. Residents below 18 are outside the stated eligibility rule.\n\nD. Incorrect. No first-come rule is stated; early registration explicitly gives no priority.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-e20",
+    "chapterId": "english-comprehension",
+    "topicId": "sentence-order",
+    "objective": "Arrange a coherent paragraph from discovery of demand through design response and observed result",
+    "difficulty": "medium",
+    "text": "Arrange the sentences. P: The town library discovered that students needed charging points for laptops. Q: It therefore installed sockets at shared study desks. R: The new sockets allowed several students to charge devices while reading. S: The library then began monitoring whether more desks would need sockets.",
+    "options": [
+      "QSPR",
+      "RPQS",
+      "PQRS",
+      "PSRQ"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Q's therefore requires the reason introduced by P, and S assumes sockets already exist.",
+      "R describes the sockets before their installation in Q.",
+      "P introduces the need, Q responds to it, R describes the new sockets' result, and S gives the next monitoring action.",
+      "S describes monitoring after installation, so it cannot immediately follow discovery and precede Q."
+    ],
+    "rationale": "A. Incorrect. Q's therefore requires the reason introduced by P, and S assumes sockets already exist.\n\nB. Incorrect. R describes the sockets before their installation in Q.\n\nC. Correct. P introduces the need, Q responds to it, R describes the new sockets' result, and S gives the next monitoring action.\n\nD. Incorrect. S describes monitoring after installation, so it cannot immediately follow discovery and precede Q.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-e21",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Choose title as identifying information recorded for an individual book in an original cloze",
+    "difficulty": "easy",
+    "text": "Cloze passage: A village reading room had no catalogue for its donated books. Volunteers first sorted the books by subject and made a list of each (1) ___. They then printed a label for every shelf to help readers find books (2) ___. The organisers invited children and adults to suggest new titles, (3) ___ everyone in shaping the collection. To keep the shelves useful, the volunteers checked damaged books (4) ___. The project succeeded because the volunteers’ separate tasks formed a (5) ___ effort rather than a set of unrelated contributions. Select the word for blank (1).",
+    "options": [
+      "title",
+      "weather",
+      "window",
+      "meal"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A title identifies a book and is useful when making a catalogue.",
+      "Weather describes atmospheric conditions, not book identification.",
+      "A window is a building feature, not identifying information for a book.",
+      "A meal is food eaten at a time of day."
+    ],
+    "rationale": "A. Correct. A title identifies a book and is useful when making a catalogue.\n\nB. Incorrect. Weather describes atmospheric conditions, not book identification.\n\nC. Incorrect. A window is a building feature, not identifying information for a book.\n\nD. Incorrect. A meal is food eaten at a time of day.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-e22",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Choose easily as an adverb of manner expressing reduced effort in finding books",
+    "difficulty": "easy",
+    "text": "Cloze passage: A village reading room had no catalogue for its donated books. Volunteers first sorted the books by subject and made a list of each (1) ___. They then printed a label for every shelf to help readers find books (2) ___. The organisers invited children and adults to suggest new titles, (3) ___ everyone in shaping the collection. To keep the shelves useful, the volunteers checked damaged books (4) ___. The project succeeded because the volunteers’ separate tasks formed a (5) ___ effort rather than a set of unrelated contributions. Select the word for blank (2).",
+    "options": [
+      "easily",
+      "easy",
+      "easiness",
+      "easier than"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Easily is an adverb modifying find, showing that labels reduce the effort required.",
+      "Easy is an adjective and does not correctly modify find here.",
+      "Easiness is a noun, not an adverb describing how readers find books.",
+      "Easier than introduces an incomplete comparison and is not an appropriate manner adverb in this sentence."
+    ],
+    "rationale": "A. Correct. Easily is an adverb modifying find, showing that labels reduce the effort required.\n\nB. Incorrect. Easy is an adjective and does not correctly modify find here.\n\nC. Incorrect. Easiness is a noun, not an adverb describing how readers find books.\n\nD. Incorrect. Easier than introduces an incomplete comparison and is not an appropriate manner adverb in this sentence.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-e23",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Choose involving as an active present-participle result clause describing participation caused by invitation",
+    "difficulty": "medium",
+    "text": "Cloze passage: A village reading room had no catalogue for its donated books. Volunteers first sorted the books by subject and made a list of each (1) ___. They then printed a label for every shelf to help readers find books (2) ___. The organisers invited children and adults to suggest new titles, (3) ___ everyone in shaping the collection. To keep the shelves useful, the volunteers checked damaged books (4) ___. The project succeeded because the volunteers’ separate tasks formed a (5) ___ effort rather than a set of unrelated contributions. Select the word for blank (3).",
+    "options": [
+      "involved by",
+      "involving",
+      "involve",
+      "to involved"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Involved by is a passive construction and leaves everyone in the wrong grammatical role.",
+      "Involving is an active present participle explaining the result of inviting community suggestions.",
+      "Involve is a bare verb without a subject or coordinating conjunction after the comma.",
+      "To involved is ungrammatical; an infinitive requires the base form involve."
+    ],
+    "rationale": "A. Incorrect. Involved by is a passive construction and leaves everyone in the wrong grammatical role.\n\nB. Correct. Involving is an active present participle explaining the result of inviting community suggestions.\n\nC. Incorrect. Involve is a bare verb without a subject or coordinating conjunction after the comma.\n\nD. Incorrect. To involved is ungrammatical; an infinitive requires the base form involve.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-e24",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Choose regularly for repeated inspection intended to maintain the collection",
+    "difficulty": "medium",
+    "text": "Cloze passage: A village reading room had no catalogue for its donated books. Volunteers first sorted the books by subject and made a list of each (1) ___. They then printed a label for every shelf to help readers find books (2) ___. The organisers invited children and adults to suggest new titles, (3) ___ everyone in shaping the collection. To keep the shelves useful, the volunteers checked damaged books (4) ___. The project succeeded because the volunteers’ separate tasks formed a (5) ___ effort rather than a set of unrelated contributions. Select the word for blank (4).",
+    "options": [
+      "never",
+      "accidentally",
+      "reluctant",
+      "regularly"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Never means the volunteers did not check the books, contrary to the action described.",
+      "Accidentally means unintentionally, whereas the stated purpose is deliberate.",
+      "Reluctant is an adjective and does not properly modify checked.",
+      "Regularly means at repeated intervals, fitting the stated maintenance purpose."
+    ],
+    "rationale": "A. Incorrect. Never means the volunteers did not check the books, contrary to the action described.\n\nB. Incorrect. Accidentally means unintentionally, whereas the stated purpose is deliberate.\n\nC. Incorrect. Reluctant is an adjective and does not properly modify checked.\n\nD. Correct. Regularly means at repeated intervals, fitting the stated maintenance purpose.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-e25",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Use concerted to identify coordinated collective effort from an original multi-blank passage about organised volunteers",
+    "difficulty": "difficult",
+    "text": "Cloze passage: A village reading room had no catalogue for its donated books. Volunteers first sorted the books by subject and made a list of each (1) ___. They then printed a label for every shelf to help readers find books (2) ___. The organisers invited children and adults to suggest new titles, (3) ___ everyone in shaping the collection. To keep the shelves useful, the volunteers checked damaged books (4) ___. The project succeeded because the volunteers’ separate tasks formed a (5) ___ effort rather than a set of unrelated contributions. Select the word for blank (5).",
+    "options": [
+      "Consequential",
+      "Concluding",
+      "Consecutive",
+      "Concerted"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Consequential means significant in its consequences; it does not show that separate contributions were coordinated.",
+      "Concluding means bringing something to an end; it does not describe coordinated contributions.",
+      "Consecutive means following one after another; successive actions are not necessarily coordinated.",
+      "Concerted means planned or carried out jointly; the combined tasks and the contrast with unrelated contributions establish this meaning."
+    ],
+    "rationale": "A. Incorrect. Consequential means significant in its consequences; it does not show that separate contributions were coordinated.\n\nB. Incorrect. Concluding means bringing something to an end; it does not describe coordinated contributions.\n\nC. Incorrect. Consecutive means following one after another; successive actions are not necessarily coordinated.\n\nD. Correct. Concerted means planned or carried out jointly; the combined tasks and the contrast with unrelated contributions establish this meaning.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  }
+]

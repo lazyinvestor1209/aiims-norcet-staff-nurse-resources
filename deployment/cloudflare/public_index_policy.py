@@ -7,16 +7,18 @@ inventory is checked below. A missing chapter returns the noindex 404 page.
 https://developers.cloudflare.com/pages/configuration/headers/#match-a-path
 """
 from pathlib import Path
+import json
 import re
 from urllib.parse import urlsplit
 from xml.etree import ElementTree as ET
 from seo import Head
+from library_alias import SCRIPT as LIBRARY_ALIAS_SCRIPT
 
 PRIMARY_ORIGIN = "https://www.justmockai.com"
 PUBLIC_ORIGINS = (PRIMARY_ORIGIN, "https://justmockai.com", "https://sarkaripe.pages.dev")
 TOP_LEVEL = (
     "/", "/exams", "/about", "/editorial", "/privacy", "/terms", "/contact",
-    "/disclaimer", "/study-directory", "/norcet/mock-tests/", "/robots.txt",
+    "/disclaimer", "/nursing/", "/norcet/mock-tests/", "/robots.txt",
     "/sitemap.xml", "/ssc/", "/ssc/mock-tests/",
 )
 CHAPTER_PATTERNS = ("/nursing/:chapter/", "/ssc/chapters/:chapter/")
@@ -76,14 +78,14 @@ def verify_header_config(headers):
         raise ValueError("Default noindex/security boundary is missing or changed")
     # Retain existing cache revalidation and noindex rules, no broad exceptions.
     private = {
-        "/*", "/source-cache/*", "/study-metrics.json", "/study-home-metrics.json", "/site-catalog.json",
+        "/*", "/source-cache/*", "/nursing-canonical-cache/*", "/study-metrics.json", "/study-home-metrics.json", "/site-catalog.json",
         *(host + "/source-cache/*" for host in PUBLIC_ORIGINS),
     }
     if set(blocks) != expected | private | {"/_static/*"}:
         raise ValueError("Unexpected header rule outside the reviewed public inventory")
     if blocks["/_static/*"] != ["Cache-Control: public, max-age=31536000, immutable"]:
         raise ValueError("Fingerprint cache rule must only set immutable caching")
-    for rule in ("/source-cache/*", "/study-metrics.json", "/study-home-metrics.json", "/site-catalog.json"):
+    for rule in ("/source-cache/*", "/nursing-canonical-cache/*", "/study-metrics.json", "/study-home-metrics.json", "/site-catalog.json"):
         if blocks[rule] != ["Cache-Control: no-cache"]:
             raise ValueError("Missing existing cache revalidation rule")
     for host in PUBLIC_ORIGINS:
@@ -125,6 +127,35 @@ def validate_public_index_policy(site):
             raise ValueError("Missing generated chapter namespace: " + prefix)
         actual_chapters.update(p.relative_to(site).as_posix()
                                for p in path.rglob("*") if p.is_file())
+    # Library is a separate exact public top-level route, not a chapter.
+    library_path="nursing/index.html"
+    if library_path not in actual_chapters:
+        raise ValueError("Native Nursing library missing")
+    library_head=Head();library_head.feed((site/library_path).read_text(encoding="utf-8"))
+    if library_head.canonicals != [PRIMARY_ORIGIN+"/nursing/"] or "noindex" in library_head.meta.get("robots","").lower():
+        raise ValueError("Native Nursing library must be clearly canonical and indexable")
+    actual_chapters.remove(library_path)
+    alias=site/"study-directory.html"
+    alias_html=alias.read_text(encoding="utf-8")
+    alias_head=Head();alias_head.feed(alias_html)
+    if alias_head.canonicals != [PRIMARY_ORIGIN+"/nursing/"] or "noindex" not in alias_head.meta.get("robots","").lower() or alias_html.count(LIBRARY_ALIAS_SCRIPT)!=1 or any(public_rule(host+path) for host in PUBLIC_ORIGINS for path in ("/study-directory","/study-directory.html")):
+        raise ValueError("Legacy directory must remain a noindex native library alias")
+    native_manifest=site/'native-nursing-study-routes.json'
+    if native_manifest.exists():
+        manifest=json.loads(native_manifest.read_text(encoding='utf-8'))
+        if manifest.get('schema')!=1 or not isinstance(manifest.get('routes'),dict):
+            raise ValueError('Invalid native reader inventory')
+        for route,source in manifest['routes'].items():
+            if not re.fullmatch(r'/nursing/[a-z0-9-]+/study/[a-z0-9-]+/[a-z0-9-]+-[0-9a-f]{16}/',route) or not isinstance(source,str) or not source.startswith('Chapters/'):
+                raise ValueError('Invalid native reader identity')
+            path=site/(route.lstrip('/')+'index.html'); head=Head();head.feed(path.read_text(encoding='utf-8'))
+            chapter=route.split('/')[2]; guide='/nursing/'+chapter+'/'
+            canonical=PRIMARY_ORIGIN+(guide if guide.lstrip('/')+'index.html' in expected_chapters else '/nursing/')
+            if head.canonicals!=[canonical] or 'noindex' not in head.meta.get('robots','').lower() or head.meta.get('nursing-native-source')!=source or any(public_rule(host+route) for host in PUBLIC_ORIGINS):
+                raise ValueError('Native reader must remain bound and noindex: '+route)
+            packaged=path.relative_to(site).as_posix()
+            if packaged not in actual_chapters: raise ValueError('Native reader missing from package inventory')
+            actual_chapters.remove(packaged)
     if actual_chapters != expected_chapters:
         raise ValueError("Packaged chapter inventory differs from public sitemap")
     for p in expected_chapters:
@@ -133,6 +164,46 @@ def validate_public_index_policy(site):
         if head.canonicals != [PRIMARY_ORIGIN + "/" + p.removesuffix("index.html")] or (
                 "noindex" in head.meta.get("robots", "").lower()):
             raise ValueError("Unexpected generated chapter canonical: " + p)
+    # Stable paper launches are intentionally private-to-indexing aliases.
+    # Only the genuine shared catalog is a public canonical page.
+    mock_dir=site/"norcet"/"mock-tests"
+    if mock_dir.exists():
+        series=json.loads((site/"study-metrics.json").read_text(encoding="utf-8"))["masterSeries"]
+        expected={"index.html"}
+        for row in series["records"]:
+            mains=row["profile"]=="norcet-mains-practice"
+            if not (mains or row["profile"]=="norcet-prelims-practice") or type(row["number"]) is not int or not 1<=row["number"]<=100:
+                raise ValueError("Invalid NORCET launch identity")
+            entry=("mock-" if mains else "prelims-mock-")+str(row["number"]).zfill(3)+"/index.html"
+            if entry in expected:raise ValueError("Duplicate NORCET launch identity")
+            expected.add(entry)
+            expected.add(entry.removesuffix('index.html')+'result/index.html')
+        actual={p.relative_to(mock_dir).as_posix() for p in mock_dir.rglob("*") if p.is_file()}
+        if actual!=expected:raise ValueError("Packaged NORCET launch inventory differs from active mocks")
+        for entry in sorted(expected-{"index.html"}):
+            path=mock_dir/entry
+            head=Head();head.feed(path.read_text(encoding="utf-8"))
+            route="/norcet/mock-tests/"+entry.removesuffix("index.html")
+            if head.canonicals!=[PRIMARY_ORIGIN+"/norcet/mock-tests/"] or "noindex" not in head.meta.get("robots","").lower() or any(public_rule(host+route) for host in PUBLIC_ORIGINS):
+                raise ValueError("NORCET launch alias must remain noindex: "+entry)
+    ssc_dir=site/"ssc"/"mock-tests"
+    if ssc_dir.exists():
+        catalog=json.loads((site/"ssc-catalog.json").read_text(encoding="utf-8"))
+        papers={};profiles=set()
+        for mock in catalog["mocks"]:
+            ident,profile=mock.get("id"),mock.get("profileId")
+            if not isinstance(profile,str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*",profile) or not isinstance(ident,str) or not re.fullmatch(re.escape(profile)+r"-mock-[0-9]{2,3}",ident) or mock.get("seriesId")!=profile or ident in papers:
+                raise ValueError("Invalid SSC private mock identity")
+            papers[ident]=profile;profiles.add(profile)
+        if set(papers)&profiles:raise ValueError("Duplicate SSC private identity")
+        expected={"index.html","saved/index.html",*(i+"/index.html" for i in set(papers)|profiles),*(i+"/result/index.html" for i in papers)}
+        actual={p.relative_to(ssc_dir).as_posix() for p in ssc_dir.rglob("*") if p.is_file()}
+        if actual!=expected:raise ValueError("Packaged SSC private mock routes differ from published inventory")
+        for entry in expected-{"index.html"}:
+            head=Head();head.feed((ssc_dir/entry).read_text(encoding="utf-8"))
+            route="/ssc/mock-tests/"+entry.removesuffix("index.html")
+            if head.canonicals!=[PRIMARY_ORIGIN+"/ssc/mock-tests/"] or "noindex" not in head.meta.get("robots","").lower() or any(public_rule(host+route) for host in PUBLIC_ORIGINS):
+                raise ValueError("SSC private mock route must remain noindex: "+entry)
     robots = (site / "robots.txt").read_text(encoding="utf-8")
     if [line.strip() for line in robots.splitlines() if line.lower().startswith("sitemap:")] != [
             "Sitemap: " + PRIMARY_ORIGIN + "/sitemap.xml"]:

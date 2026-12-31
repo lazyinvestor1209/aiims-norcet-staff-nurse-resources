@@ -135,11 +135,13 @@ class ManualNursing(unittest.TestCase):
             self.assertEqual("publishing",state.data["slots"][manual.key]["status"])
             meta.return_value.publish.assert_not_called()
 
-    def test_bootstrap_and_schedule_are_untouched(self):
-        from publisher import CRONS
-        from daily_reel_event import CRONS as REELS
-        self.assertEqual({"30 0 * * *":6,"30 7 * * *":13,"30 12 * * *":18},CRONS)
-        self.assertEqual({"30 1 * * *":7,"30 14 * * *":20,"30 16 * * *":22},REELS)
+    def test_manual_bootstrap_and_date_effective_schedule(self):
+        from publisher import CRONS,LEGACY_CRONS
+        from daily_reel_event import CRONS as REELS,LEGACY_CRONS as OLD_REELS
+        self.assertEqual({"30 0 * * *":6,"30 7 * * *":13,"30 12 * * *":18},LEGACY_CRONS)
+        self.assertEqual({"30 1 * * *":7,"30 14 * * *":20,"30 16 * * *":22},OLD_REELS)
+        self.assertEqual({"30 1 * * *":7,"30 7 * * *":13},CRONS)
+        self.assertEqual({"30 0 * * *":6,"30 12 * * *":18,"30 14 * * *":20,"30 16 * * *":22},REELS)
         for name in ("sarkaripe-instagram-carousels.yml","sarkaripe-instagram-daily-reels.yml"):
             workflow=(ROOT/".github/workflows"/name).read_text()
             self.assertIn("group: sarkaripe-instagram-publisher",workflow)

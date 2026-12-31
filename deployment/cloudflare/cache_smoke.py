@@ -6,6 +6,7 @@ from pathlib import Path
 from threading import Lock, Thread
 from urllib.parse import urlsplit
 import re
+import json
 import time
 from playwright.sync_api import sync_playwright, expect
 
@@ -27,8 +28,12 @@ class Handler(SimpleHTTPRequestHandler):
             time.sleep(RTT)
         # Baseline serves exactly the candidate HTML except replacing hashes
         # with original, revalidating aliases of the exact same bytes.
-        if self.server.baseline and path in ("/","/index.html","/exams.html","/master-series.html"):
-            file = ROOT / ("index.html" if path == "/" else path[1:])
+        entries={"/":"index.html","/index.html":"index.html","/exams.html":"exams.html",
+                 "/master-series.html":"master-series.html","/ssc/":"ssc/index.html","/nursing/":"nursing/index.html",
+                 "/norcet/mock-tests/":"norcet/mock-tests/index.html",
+                 "/nursing-progress/":"nursing-progress/index.html","/ssc-progress/":"ssc-progress/index.html"}
+        if self.server.baseline and path in entries:
+            file = ROOT / entries[path]
             data = FP.sub(lambda m:"./"+m[2]+"?v=baseline-"+m[1],file.read_text(encoding="utf-8")).encode()
             self.send_response(200)
             self.send_header("Content-Type","text/html; charset=utf-8")
@@ -56,7 +61,13 @@ def ready(page, selector):
     if selector=="#progress-filter-toggle":
         expect(page.locator("#progress-filter")).to_be_enabled(timeout=30000)
         expect(page.locator("#progress-list")).to_have_attribute("aria-busy","false")
-        expect(page.locator(".completion-chapter").first).to_be_visible()
+        expected=len(json.loads((ROOT/"study-metrics.json").read_text())["chapters"])
+        expect(page.locator(".progress-chapter-entry")).to_have_count(expected)
+        expect(page.locator(".progress-chapter-entry").first).to_be_visible()
+    if selector=="#progress-page.ssc-workspace .ssc-progress-overview":
+        expected=sum(bool(c.get("practiceIds")) for c in json.loads((ROOT/"ssc-data/v2/manifest.json").read_text())["chapters"])
+        expect(page.locator(".progress-chapter-entry")).to_have_count(expected)
+        expect(page.locator(".progress-chapter-entry").first).to_be_visible()
     page.evaluate("()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))")
 
 def traffic(page, server, step_name, click, selector):
@@ -99,10 +110,15 @@ def check(browser,width,baseline):
             return lambda:page.locator(f'.studio-nav a[title="{title}"]').click()
         for title,selector,query in [("My Progress","#progress-filter-toggle","progress=1"),("Metrics","#metrics-totals","metrics=1"),("Library","#chapters .chapter","library=1")]:
             hit,timing,ms=traffic(page,server,label+" Nursing "+title,nav(title),selector)
-            assert query in page.url and "exam=ssc" not in page.url
+            if title in ("Library","My Progress"):
+                destination=urlsplit(page.url)
+                assert destination.path==("/nursing/" if title=="Library" else "/nursing-progress/") and not destination.query and not destination.fragment, page.url
+            else:
+                assert query in page.url and "exam=ssc" not in page.url
             if baseline:
                 # Unfingerprinted root scripts/styles must actually revalidate.
                 assert "/studio.js" in hit and "/styles.css" in hit,hit
+                assert not any(k.startswith("/_static/") for k in hit) and not timing["hashed"],timing
             else:
                 assert not any(k.startswith("/_static/") for k in hit),hit
                 assert timing["hashed"] and all(r["size"]==0 for r in timing["hashed"]),timing
@@ -114,21 +130,28 @@ def check(browser,width,baseline):
             assert any(r["path"].endswith("/studio.css") and r["size"]==0 for r in timing["hashed"]),timing
             assert not any(k.endswith("/studio.css") for k in hit),hit
         hit,timing,ms=traffic(page,server,label+" Nursing Library return",nav("Library"),"#chapters .chapter")
+        destination=urlsplit(page.url)
+        assert destination.path=="/nursing/" and not destination.query and not destination.fragment, page.url
         if not baseline:
             assert not any(k.startswith("/_static/") for k in hit),hit
         # Same origin, genuinely changed family: only never-before-loaded hashed
         # assets can go to network. Shared CSS/registry/theme must reuse cache.
         hit,timing,ms=traffic(page,server,label+" SSC Home",
                               lambda:page.get_by_role("combobox",name="Switch exam").select_option("ssc"),"#home.ssc-workspace")
-        assert "exam=ssc" in page.url
+        assert urlsplit(page.url).path == "/ssc/" and not urlsplit(page.url).query
         if not baseline:
             assert any(r["path"].endswith("/studio.css") and r["size"]==0 for r in timing["hashed"]),timing
             assert not any(k.endswith("/studio.css") for k in hit),hit
         for title,selector,query in [("Library","#library.ssc-workspace .chapter","library=1"),("My Progress","#progress-page.ssc-workspace .ssc-progress-overview","progress=1")]:
             hit,timing,ms=traffic(page,server,label+" SSC "+title,nav(title),selector)
-            assert query in page.url and "exam=ssc" in page.url
+            if title=="My Progress":
+                destination=urlsplit(page.url)
+                assert destination.path=="/ssc-progress/" and not destination.query and not destination.fragment, page.url
+            else:
+                assert query in page.url and "exam=ssc" in page.url
             if baseline:
                 assert "/exam-workspace.js" in hit and "/styles.css" in hit,hit
+                assert not any(k.startswith("/_static/") for k in hit) and not timing["hashed"],timing
             else:
                 assert not any(k.startswith("/_static/") for k in hit),hit
                 assert timing["hashed"] and all(r["size"]==0 for r in timing["hashed"]),timing
@@ -138,7 +161,7 @@ def check(browser,width,baseline):
         assert "exam=ssc" in page.url and "library=1" in page.url
         page.go_forward(wait_until="domcontentloaded")
         ready(page,"#progress-page.ssc-workspace .ssc-progress-overview")
-        assert "exam=ssc" in page.url and "progress=1" in page.url
+        assert urlsplit(page.url).path=="/ssc-progress/" and not urlsplit(page.url).query and not urlsplit(page.url).fragment
         assert page.evaluate("keys=>Object.fromEntries(keys.map(k=>[k,localStorage.getItem(k)]))",list(state))==state
         return results
     finally:
