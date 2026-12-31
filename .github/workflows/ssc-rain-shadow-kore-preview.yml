@@ -1,0 +1,55 @@
+name: One-off SSC rain-shadow Kore preview (one request)
+on:
+  push:
+    branches: [preview/ssc-rain-shadow-kore-20270101]
+    paths: [.github/workflows/ssc-rain-shadow-kore-preview.yml]
+permissions:
+  contents: read
+jobs:
+  preview:
+    if: github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && github.ref == 'refs/heads/preview/ssc-rain-shadow-kore-20270101' && github.actor == 'lazyinvestor1209' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: One bounded Kore theory narration request; no publishing
+        env:
+          PREVIEW_GEMINI_KEY: ${{ secrets.EXAMS_GEMINI_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, urllib.request, urllib.error, pathlib, wave, io
+          key=os.environ.get("PREVIEW_GEMINI_KEY")
+          if not key:
+              raise SystemExit("Existing Exams Gemini key unavailable")
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs): return None
+          opener=urllib.request.build_opener(NoRedirect())
+          out=pathlib.Path("rain-shadow-voice")
+          out.mkdir()
+          script="पश्चिमी घाट के एक तरफ ज्यादा बारिश और दूसरी तरफ कम क्यों होती है? अरब सागर से आने वाली हवा नमी लेकर पहाड़ की पश्चिमी ढलान तक पहुंचती है। पहाड़ की वजह से हवा ऊपर उठती है। ऊपर जाकर हवा ठंडी होती है और पानी की भाप छोटी बूंदों में बदलती है। इसलिए पश्चिमी ढलान पर ज्यादा बारिश होती है। इसे विंडवर्ड साइड कहते हैं। पहाड़ के दूसरी तरफ हवा नीचे उतरती है और गर्म होती है। इसलिए पूर्वी ढलान पर कम बारिश होती है। इसे लीवर्ड साइड कहते हैं। इस कम बारिश वाले इलाके को रेन शैडो कहते हैं। याद रखिए, ऊपर उठती हवा ठंडी होती है, नीचे उतरती हवा गर्म होती है।"
+          model="gemini-3.8-flash-lite-tts"
+          payload={"model":model,"input":[{"type":"user_input","content":[{"type":"text","text":script,"annotations":[{"type":"speech_metadata","style":"Natural Indian female teacher, upbeat but clear, conversational everyday Hindi, steady medium pace, pronounce the English geography terms distinctly; read only the transcript."}]}]}],"response_format":{"type":"audio"},"generation_config":{"speech_config":[{"voice":"Kore"}]}}
+          req=urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/interactions",data=json.dumps(payload).encode(),headers={"Content-Type":"application/json","x-goog-api-key":key},method="POST")
+          try:
+              with opener.open(req,timeout=100) as resp:
+                  raw=resp.read(16_000_001)
+              if len(raw)>16_000_000: raise ValueError("oversize")
+              result=json.loads(raw)
+              blocks=[c for s in result.get("steps",[]) if s.get("type")=="model_output" for c in s.get("content",[]) if c.get("type")=="audio"]
+              data=base64.b64decode(blocks[-1]["data"],validate=True)
+              with wave.open(io.BytesIO(data),"rb") as wav:
+                  duration=wav.getnframes()/wav.getframerate()
+                  if not 20<duration<70 or wav.getnchannels() not in (1,2): raise ValueError("invalid output")
+              (out/"narration.wav").write_bytes(data)
+              (out/"receipt.json").write_text(json.dumps({"model":model,"voice":"Kore","seconds":round(duration,2),"bytes":len(data),"transcript":script,"requests":1},ensure_ascii=False))
+              print("Narration generated",round(duration,2),"seconds")
+          except urllib.error.HTTPError as e:
+              raise SystemExit("Gemini TTS HTTP "+str(e.code)) from None
+          except (ValueError,KeyError,IndexError,wave.Error,TimeoutError,OSError):
+              raise SystemExit("Gemini TTS output or connection failed safely") from None
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ssc-rain-shadow-kore
+          path: rain-shadow-voice/
+          retention-days: 1
+          if-no-files-found: error
