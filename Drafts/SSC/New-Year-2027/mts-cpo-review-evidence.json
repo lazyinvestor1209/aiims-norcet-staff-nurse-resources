@@ -177,7 +177,7 @@
       },
       {
         "path": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/locales/hi/reasoning.json",
-        "sha256": "2262647df0b7fcd91c57313aba34070fcfb372072dc3150fd644de895a06b09b",
+        "sha256": "e04d5912e4342019a5ce94513416ca510223da937b3060d5206c743d881f0d9d",
         "sourcePath": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/reasoning.json",
         "sourceSha256": "b883ce570e5d49856edc8e918069fd854625d93b1a3a3b8094744954d3915e4c",
         "count": 25
@@ -207,9 +207,9 @@
     "Recheck concurrent content and latest main, complete source-index pins, load bilingual sidecars, test strict/flexible native mock flow, exact timing/scoring and accessibility."
   ],
   "publication": "No dates, no mock source-index changes, no production deployment.",
-  "reviewedQuestionContentHead": "868aff77c74de2b966f9f54874637dcfe4980515",
+  "reviewedQuestionContentHead": "a9b5d6420bca6f59468bfd0c221261085ba9126e",
   "independentReview": {
-    "parentPeer": "Parent independently reviewed prior non-GA content and corrections. Rebalanced new/revised item delta and actual paper-level difficulty must be independently accepted before admission.",
+    "parentPeer": "Parent independently approved all final EN items and non-GA delta. CPO r07 Hindi option C exact explanatory wording clarified to 'इसलिए कोई तैराक साइकिल चालक नहीं हो सकता।' Final independent Hindi delta check and native admission pending.",
     "gaPeer": "Final independent GA PASS exact 868aff77c74de2b966f9f54874637dcfe4980515 for all 50 factual answers, source links, Hindi parity and applied revision difficulty. Final MTS g07 force along displacement/pressure×volume derived-unit comparison, g09 three lens statements, CPO g12 mass/radius scaling and force ratio, g21 demand shift new equilibrium. Earlier exact source fact checks remain applicable to unchanged 40 GA items.",
     "globalFlags": "All source and translation rows remain reviewed:false until authorized exact independent review and native admission."
   },
