@@ -193,10 +193,17 @@ def verify_public_media(urls,hashes,folder):
                 time.sleep(5)
         else: raise RuntimeError("Public Reel asset unavailable.")
 
-def build_reel(meta,user,urls,caption):
-    # Official IG User Media: standard upload via public MP4 URL and JPEG cover.
-    result=meta.call(user+"/media",{"media_type":"REELS","video_url":urls["reel.mp4"],
-                     "cover_url":urls["cover.jpg"],"caption":caption,"share_to_feed":"true"},True)
+def build_reel(meta,user,urls,caption,*,ai_generated=False):
+    # Official IG User Media v27 documents is_ai_generated for synthetic audio.
+    # Preserve the historical request bytes for non-narrated callers.
+    fields={"media_type":"REELS","video_url":urls["reel.mp4"],
+            "cover_url":urls["cover.jpg"],"caption":caption,"share_to_feed":"true"}
+    if ai_generated:
+        from nursing_voice import META_AI_BASE,DISCLOSURE
+        if getattr(meta,"base",None)!=META_AI_BASE or DISCLOSURE not in caption:
+            raise RuntimeError("Narrated Reel requires reviewed v27 AI disclosure and clear caption.")
+        fields["is_ai_generated"]="true"
+    result=meta.call(user+"/media",fields,True)
     container=str(result.get("id",""))
     if not container.isdigit(): raise RuntimeError("Invalid Reel container ID.")
     for _ in range(60):
@@ -238,6 +245,9 @@ def check_checkout(root):
         raise RuntimeError("Reel event did not check out the exact current main commit.")
 
 def publish_once(root):
+    from nursing_voice import voice_required
+    if voice_required():
+        raise RuntimeError("Legacy Reel bootstrap not allowed after same-voice cutover.")
     comment_id=require_event()
     if os.environ.get("IG_PUBLISH_ENABLED","") not in ("","true"):
         print("Publishing paused; Reel test made no changes."); return
