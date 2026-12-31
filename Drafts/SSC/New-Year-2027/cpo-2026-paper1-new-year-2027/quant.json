@@ -5,7 +5,7 @@
     "topicId": "ratio-proportion",
     "objective": "Infer changed ratio after reciprocal transfers from two quantities",
     "difficulty": "medium",
-    "text": "Two cases contain coins in ratio 9:7; together they contain 128. Move 12 coins from larger to smaller case. New ratio?",
+    "text": "Two cases contain coins in ratio 9:7; together they contain 128. Move 12 coins from the originally larger to the originally smaller case. Find the new ratio of holdings in the originally larger case to the originally smaller case.",
     "options": [
       "17:15",
       "15:17",
@@ -14,12 +14,12 @@
     ],
     "answer": 1,
     "optionRationales": [
-      "This gives 17:15, not the value or relation established by the data. 72 and 56 become 60 and 68; 60:68=15:17.",
+      "This is the reverse ratio (68:60); question requests originally larger case first.",
       "72 and 56 become 60 and 68; 60:68=15:17.",
-      "This gives 7:9, not the value or relation established by the data. 72 and 56 become 60 and 68; 60:68=15:17.",
-      "This gives 8:9, not the value or relation established by the data. 72 and 56 become 60 and 68; 60:68=15:17."
+      "Reverses the original quantities before calculating the transfer.",
+      "Not the reduced ratio of 60:68, which reduces by 4."
     ],
-    "rationale": "A. Incorrect. This gives 17:15, not the value or relation established by the data. 72 and 56 become 60 and 68; 60:68=15:17.\n\nB. Correct. 72 and 56 become 60 and 68; 60:68=15:17.\n\nC. Incorrect. This gives 7:9, not the value or relation established by the data. 72 and 56 become 60 and 68; 60:68=15:17.\n\nD. Incorrect. This gives 8:9, not the value or relation established by the data. 72 and 56 become 60 and 68; 60:68=15:17.",
+    "rationale": "A. Incorrect. This is the reverse ratio (68:60); question requests originally larger case first.\n\nB. Correct. 72 and 56 become 60 and 68; 60:68=15:17.\n\nC. Incorrect. Reverses the original quantities before calculating the transfer.\n\nD. Incorrect. Not the reduced ratio of 60:68, which reduces by 4.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -29,25 +29,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "दो पेटियों में सिक्कों का अनुपात 9:7 है और कुल 128 हैं। बड़ी पेटी से 12 सिक्के छोटी में डालें। नया अनुपात?",
-        "options": [
-          "17:15",
-          "15:17",
-          "7:9",
-          "8:9"
-        ],
-        "optionRationales": [
-          "'17:15' दी गई शर्त पूरी नहीं करता। 72 और 56 से 60 और 68; अनुपात 15:17।",
-          "72 और 56 से 60 और 68; अनुपात 15:17।",
-          "'7:9' दी गई शर्त पूरी नहीं करता। 72 और 56 से 60 और 68; अनुपात 15:17।",
-          "'8:9' दी गई शर्त पूरी नहीं करता। 72 और 56 से 60 और 68; अनुपात 15:17।"
-        ],
-        "rationale": "A. गलत। '17:15' दी गई शर्त पूरी नहीं करता। 72 और 56 से 60 और 68; अनुपात 15:17।\n\nB. सही। 72 और 56 से 60 और 68; अनुपात 15:17।\n\nC. गलत। '7:9' दी गई शर्त पूरी नहीं करता। 72 और 56 से 60 और 68; अनुपात 15:17।\n\nD. गलत। '8:9' दी गई शर्त पूरी नहीं करता। 72 और 56 से 60 और 68; अनुपात 15:17।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-q02",
@@ -64,12 +46,12 @@
     ],
     "answer": 2,
     "optionRationales": [
-      "This gives 5, not the value or relation established by the data. Area factor=1.15×.8=.92; decrease=8%.",
-      "This gives 10, not the value or relation established by the data. Area factor=1.15×.8=.92; decrease=8%.",
+      "5 does not match the derived 8. Area factor=1.15×.8=.92; decrease=8%.",
+      "10 does not match the derived 8. Area factor=1.15×.8=.92; decrease=8%.",
       "Area factor=1.15×.8=.92; decrease=8%.",
-      "This gives 12, not the value or relation established by the data. Area factor=1.15×.8=.92; decrease=8%."
+      "12 does not match the derived 8. Area factor=1.15×.8=.92; decrease=8%."
     ],
-    "rationale": "A. Incorrect. This gives 5, not the value or relation established by the data. Area factor=1.15×.8=.92; decrease=8%.\n\nB. Incorrect. This gives 10, not the value or relation established by the data. Area factor=1.15×.8=.92; decrease=8%.\n\nC. Correct. Area factor=1.15×.8=.92; decrease=8%.\n\nD. Incorrect. This gives 12, not the value or relation established by the data. Area factor=1.15×.8=.92; decrease=8%.",
+    "rationale": "A. Incorrect. 5 does not match the derived 8. Area factor=1.15×.8=.92; decrease=8%.\n\nB. Incorrect. 10 does not match the derived 8. Area factor=1.15×.8=.92; decrease=8%.\n\nC. Correct. Area factor=1.15×.8=.92; decrease=8%.\n\nD. Incorrect. 12 does not match the derived 8. Area factor=1.15×.8=.92; decrease=8%.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -79,25 +61,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "भूखंड की लंबाई 15% बढ़ती है और चौड़ाई 20% घटती है। क्षेत्रफल कितने प्रतिशत घटता है?",
-        "options": [
-          "5",
-          "10",
-          "8",
-          "12"
-        ],
-        "optionRationales": [
-          "'5' दी गई शर्त पूरी नहीं करता। क्षेत्रफल गुणक=1.15×.8=.92; कमी=8%।",
-          "'10' दी गई शर्त पूरी नहीं करता। क्षेत्रफल गुणक=1.15×.8=.92; कमी=8%।",
-          "क्षेत्रफल गुणक=1.15×.8=.92; कमी=8%।",
-          "'12' दी गई शर्त पूरी नहीं करता। क्षेत्रफल गुणक=1.15×.8=.92; कमी=8%।"
-        ],
-        "rationale": "A. गलत। '5' दी गई शर्त पूरी नहीं करता। क्षेत्रफल गुणक=1.15×.8=.92; कमी=8%।\n\nB. गलत। '10' दी गई शर्त पूरी नहीं करता। क्षेत्रफल गुणक=1.15×.8=.92; कमी=8%।\n\nC. सही। क्षेत्रफल गुणक=1.15×.8=.92; कमी=8%।\n\nD. गलत। '12' दी गई शर्त पूरी नहीं करता। क्षेत्रफल गुणक=1.15×.8=.92; कमी=8%।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-q03",
@@ -114,12 +78,12 @@
     ],
     "answer": 3,
     "optionRationales": [
-      "This gives 528, not the value or relation established by the data. Required sale=440×1.2=528; marked=528/.88=600.",
-      "This gives 560, not the value or relation established by the data. Required sale=440×1.2=528; marked=528/.88=600.",
-      "This gives 625, not the value or relation established by the data. Required sale=440×1.2=528; marked=528/.88=600.",
+      "528 does not match the derived 600. Required sale=440×1.2=528; marked=528/.88=600.",
+      "560 does not match the derived 600. Required sale=440×1.2=528; marked=528/.88=600.",
+      "625 does not match the derived 600. Required sale=440×1.2=528; marked=528/.88=600.",
       "Required sale=440×1.2=528; marked=528/.88=600."
     ],
-    "rationale": "A. Incorrect. This gives 528, not the value or relation established by the data. Required sale=440×1.2=528; marked=528/.88=600.\n\nB. Incorrect. This gives 560, not the value or relation established by the data. Required sale=440×1.2=528; marked=528/.88=600.\n\nC. Incorrect. This gives 625, not the value or relation established by the data. Required sale=440×1.2=528; marked=528/.88=600.\n\nD. Correct. Required sale=440×1.2=528; marked=528/.88=600.",
+    "rationale": "A. Incorrect. 528 does not match the derived 600. Required sale=440×1.2=528; marked=528/.88=600.\n\nB. Incorrect. 560 does not match the derived 600. Required sale=440×1.2=528; marked=528/.88=600.\n\nC. Incorrect. 625 does not match the derived 600. Required sale=440×1.2=528; marked=528/.88=600.\n\nD. Correct. Required sale=440×1.2=528; marked=528/.88=600.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -129,25 +93,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "व्यापारी थर्मामीटर ₹440 में खरीदता है और 12% छूट देने पर 20% लाभ चाहता है। अंकित मूल्य?",
-        "options": [
-          "528",
-          "560",
-          "625",
-          "600"
-        ],
-        "optionRationales": [
-          "'528' दी गई शर्त पूरी नहीं करता। विक्रय मूल्य=440×1.2=528; अंकित=528/.88=600।",
-          "'560' दी गई शर्त पूरी नहीं करता। विक्रय मूल्य=440×1.2=528; अंकित=528/.88=600।",
-          "'625' दी गई शर्त पूरी नहीं करता। विक्रय मूल्य=440×1.2=528; अंकित=528/.88=600।",
-          "विक्रय मूल्य=440×1.2=528; अंकित=528/.88=600।"
-        ],
-        "rationale": "A. गलत। '528' दी गई शर्त पूरी नहीं करता। विक्रय मूल्य=440×1.2=528; अंकित=528/.88=600।\n\nB. गलत। '560' दी गई शर्त पूरी नहीं करता। विक्रय मूल्य=440×1.2=528; अंकित=528/.88=600।\n\nC. गलत। '625' दी गई शर्त पूरी नहीं करता। विक्रय मूल्य=440×1.2=528; अंकित=528/.88=600।\n\nD. सही। विक्रय मूल्य=440×1.2=528; अंकित=528/.88=600।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-q04",
@@ -165,11 +111,11 @@
     "answer": 0,
     "optionRationales": [
       "A rate=1/16; B=1/24; together=5/48. (3/8)/(5/48)=18/5=3.6 days.",
-      "This gives 3, not the value or relation established by the data. A rate=1/16; B=1/24; together=5/48. (3/8)/(5/48)=18/5=3.6 days.",
-      "This gives 4.5, not the value or relation established by the data. A rate=1/16; B=1/24; together=5/48. (3/8)/(5/48)=18/5=3.6 days.",
-      "This gives 6, not the value or relation established by the data. A rate=1/16; B=1/24; together=5/48. (3/8)/(5/48)=18/5=3.6 days."
+      "3 does not match the derived 3.6. A rate=1/16; B=1/24; together=5/48. (3/8)/(5/48)=18/5=3.6 days.",
+      "4.5 does not match the derived 3.6. A rate=1/16; B=1/24; together=5/48. (3/8)/(5/48)=18/5=3.6 days.",
+      "6 does not match the derived 3.6. A rate=1/16; B=1/24; together=5/48. (3/8)/(5/48)=18/5=3.6 days."
     ],
-    "rationale": "A. Correct. A rate=1/16; B=1/24; together=5/48. (3/8)/(5/48)=18/5=3.6 days.\n\nB. Incorrect. This gives 3, not the value or relation established by the data. A rate=1/16; B=1/24; together=5/48. (3/8)/(5/48)=18/5=3.6 days.\n\nC. Incorrect. This gives 4.5, not the value or relation established by the data. A rate=1/16; B=1/24; together=5/48. (3/8)/(5/48)=18/5=3.6 days.\n\nD. Incorrect. This gives 6, not the value or relation established by the data. A rate=1/16; B=1/24; together=5/48. (3/8)/(5/48)=18/5=3.6 days.",
+    "rationale": "A. Correct. A rate=1/16; B=1/24; together=5/48. (3/8)/(5/48)=18/5=3.6 days.\n\nB. Incorrect. 3 does not match the derived 3.6. A rate=1/16; B=1/24; together=5/48. (3/8)/(5/48)=18/5=3.6 days.\n\nC. Incorrect. 4.5 does not match the derived 3.6. A rate=1/16; B=1/24; together=5/48. (3/8)/(5/48)=18/5=3.6 days.\n\nD. Incorrect. 6 does not match the derived 3.6. A rate=1/16; B=1/24; together=5/48. (3/8)/(5/48)=18/5=3.6 days.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -179,25 +125,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "A 10 दिन में कार्य का 5/8 करता है। B पूरा कार्य 24 दिन में करता है। दोनों मिलकर बचा 3/8 कितने दिन में करेंगे?",
-        "options": [
-          "3.6",
-          "3",
-          "4.5",
-          "6"
-        ],
-        "optionRationales": [
-          "A की दर=1/16; B=1/24; कुल=5/48। (3/8)/(5/48)=3.6 दिन।",
-          "'3' दी गई शर्त पूरी नहीं करता। A की दर=1/16; B=1/24; कुल=5/48। (3/8)/(5/48)=3.6 दिन।",
-          "'4.5' दी गई शर्त पूरी नहीं करता। A की दर=1/16; B=1/24; कुल=5/48। (3/8)/(5/48)=3.6 दिन।",
-          "'6' दी गई शर्त पूरी नहीं करता। A की दर=1/16; B=1/24; कुल=5/48। (3/8)/(5/48)=3.6 दिन।"
-        ],
-        "rationale": "A. सही। A की दर=1/16; B=1/24; कुल=5/48। (3/8)/(5/48)=3.6 दिन।\n\nB. गलत। '3' दी गई शर्त पूरी नहीं करता। A की दर=1/16; B=1/24; कुल=5/48। (3/8)/(5/48)=3.6 दिन।\n\nC. गलत। '4.5' दी गई शर्त पूरी नहीं करता। A की दर=1/16; B=1/24; कुल=5/48। (3/8)/(5/48)=3.6 दिन।\n\nD. गलत। '6' दी गई शर्त पूरी नहीं करता। A की दर=1/16; B=1/24; कुल=5/48। (3/8)/(5/48)=3.6 दिन।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-q05",
@@ -214,12 +142,12 @@
     ],
     "answer": 1,
     "optionRationales": [
-      "This gives 26, not the value or relation established by the data. Each leg takes 1.5 h; total distance 84 km over 3 h=28.",
+      "26 does not match the derived 28. Each leg takes 1.5 h; total distance 84 km over 3 h=28.",
       "Each leg takes 1.5 h; total distance 84 km over 3 h=28.",
-      "This gives 30, not the value or relation established by the data. Each leg takes 1.5 h; total distance 84 km over 3 h=28.",
-      "This gives 32, not the value or relation established by the data. Each leg takes 1.5 h; total distance 84 km over 3 h=28."
+      "30 does not match the derived 28. Each leg takes 1.5 h; total distance 84 km over 3 h=28.",
+      "32 does not match the derived 28. Each leg takes 1.5 h; total distance 84 km over 3 h=28."
     ],
-    "rationale": "A. Incorrect. This gives 26, not the value or relation established by the data. Each leg takes 1.5 h; total distance 84 km over 3 h=28.\n\nB. Correct. Each leg takes 1.5 h; total distance 84 km over 3 h=28.\n\nC. Incorrect. This gives 30, not the value or relation established by the data. Each leg takes 1.5 h; total distance 84 km over 3 h=28.\n\nD. Incorrect. This gives 32, not the value or relation established by the data. Each leg takes 1.5 h; total distance 84 km over 3 h=28.",
+    "rationale": "A. Incorrect. 26 does not match the derived 28. Each leg takes 1.5 h; total distance 84 km over 3 h=28.\n\nB. Correct. Each leg takes 1.5 h; total distance 84 km over 3 h=28.\n\nC. Incorrect. 30 does not match the derived 28. Each leg takes 1.5 h; total distance 84 km over 3 h=28.\n\nD. Incorrect. 32 does not match the derived 28. Each leg takes 1.5 h; total distance 84 km over 3 h=28.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -229,25 +157,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "एक सवार 54 किमी 36 किमी/घंटा से, फिर 30 किमी 20 किमी/घंटा से जाता है। औसत गति?",
-        "options": [
-          "26",
-          "28",
-          "30",
-          "32"
-        ],
-        "optionRationales": [
-          "'26' दी गई शर्त पूरी नहीं करता। प्रत्येक भाग 1.5 घंटे; 84 किमी/3 घंटे=28।",
-          "प्रत्येक भाग 1.5 घंटे; 84 किमी/3 घंटे=28।",
-          "'30' दी गई शर्त पूरी नहीं करता। प्रत्येक भाग 1.5 घंटे; 84 किमी/3 घंटे=28।",
-          "'32' दी गई शर्त पूरी नहीं करता। प्रत्येक भाग 1.5 घंटे; 84 किमी/3 घंटे=28।"
-        ],
-        "rationale": "A. गलत। '26' दी गई शर्त पूरी नहीं करता। प्रत्येक भाग 1.5 घंटे; 84 किमी/3 घंटे=28।\n\nB. सही। प्रत्येक भाग 1.5 घंटे; 84 किमी/3 घंटे=28।\n\nC. गलत। '30' दी गई शर्त पूरी नहीं करता। प्रत्येक भाग 1.5 घंटे; 84 किमी/3 घंटे=28।\n\nD. गलत। '32' दी गई शर्त पूरी नहीं करता। प्रत्येक भाग 1.5 घंटे; 84 किमी/3 घंटे=28।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-q06",
@@ -264,12 +174,12 @@
     ],
     "answer": 2,
     "optionRationales": [
-      "This gives 300, not the value or relation established by the data. Difference=7500×.024×2.5=450.",
-      "This gives 360, not the value or relation established by the data. Difference=7500×.024×2.5=450.",
+      "300 does not match the derived 450. Difference=7500×.024×2.5=450.",
+      "360 does not match the derived 450. Difference=7500×.024×2.5=450.",
       "Difference=7500×.024×2.5=450.",
-      "This gives 540, not the value or relation established by the data. Difference=7500×.024×2.5=450."
+      "540 does not match the derived 450. Difference=7500×.024×2.5=450."
     ],
-    "rationale": "A. Incorrect. This gives 300, not the value or relation established by the data. Difference=7500×.024×2.5=450.\n\nB. Incorrect. This gives 360, not the value or relation established by the data. Difference=7500×.024×2.5=450.\n\nC. Correct. Difference=7500×.024×2.5=450.\n\nD. Incorrect. This gives 540, not the value or relation established by the data. Difference=7500×.024×2.5=450.",
+    "rationale": "A. Incorrect. 300 does not match the derived 450. Difference=7500×.024×2.5=450.\n\nB. Incorrect. 360 does not match the derived 450. Difference=7500×.024×2.5=450.\n\nC. Correct. Difference=7500×.024×2.5=450.\n\nD. Incorrect. 540 does not match the derived 450. Difference=7500×.024×2.5=450.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -279,33 +189,15 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "₹7,500 की दो समान जमा राशियों की साधारण वार्षिक ब्याज दरों का अंतर 2.4 प्रतिशत अंक है। 30 महीने में ब्याज का अंतर?",
-        "options": [
-          "300",
-          "360",
-          "450",
-          "540"
-        ],
-        "optionRationales": [
-          "'300' दी गई शर्त पूरी नहीं करता। अंतर=7500×.024×2.5=450।",
-          "'360' दी गई शर्त पूरी नहीं करता। अंतर=7500×.024×2.5=450।",
-          "अंतर=7500×.024×2.5=450।",
-          "'540' दी गई शर्त पूरी नहीं करता। अंतर=7500×.024×2.5=450।"
-        ],
-        "rationale": "A. गलत। '300' दी गई शर्त पूरी नहीं करता। अंतर=7500×.024×2.5=450।\n\nB. गलत। '360' दी गई शर्त पूरी नहीं करता। अंतर=7500×.024×2.5=450।\n\nC. सही। अंतर=7500×.024×2.5=450।\n\nD. गलत। '540' दी गई शर्त पूरी नहीं करता। अंतर=7500×.024×2.5=450।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-q07",
     "chapterId": "quant-arithmetic",
     "topicId": "mixture-alligation",
-    "objective": "Compute removal and replacement of portion of dilute solution",
+    "objective": "Find dye-by-volume fraction after uniform removal and replacement of a homogeneous mixture",
     "difficulty": "difficult",
-    "text": "A 40 L solution is 30% salt by volume. Ten litres are removed and replaced by water. New salt percentage?",
+    "text": "A homogeneous 40 L liquid mixture is 30% dye by volume. Ten litres of the well-mixed liquid are removed and replaced by water, assuming volumes add. New dye percentage by volume?",
     "options": [
       "20",
       "25",
@@ -314,12 +206,12 @@
     ],
     "answer": 3,
     "optionRationales": [
-      "This gives 20, not the value or relation established by the data. Salt remaining=30 L×.3=9 L; new total 40 L gives 22.5%.",
-      "This gives 25, not the value or relation established by the data. Salt remaining=30 L×.3=9 L; new total 40 L gives 22.5%.",
-      "This gives 27.5, not the value or relation established by the data. Salt remaining=30 L×.3=9 L; new total 40 L gives 22.5%.",
-      "Salt remaining=30 L×.3=9 L; new total 40 L gives 22.5%."
+      "20 does not match the derived 22.5. Dye remaining=30 L×.3=9 L; new total 40 L gives 22.5%.",
+      "25 does not match the derived 22.5. Dye remaining=30 L×.3=9 L; new total 40 L gives 22.5%.",
+      "27.5 does not match the derived 22.5. Dye remaining=30 L×.3=9 L; new total 40 L gives 22.5%.",
+      "Dye remaining=30 L×.3=9 L; new total 40 L gives 22.5%."
     ],
-    "rationale": "A. Incorrect. This gives 20, not the value or relation established by the data. Salt remaining=30 L×.3=9 L; new total 40 L gives 22.5%.\n\nB. Incorrect. This gives 25, not the value or relation established by the data. Salt remaining=30 L×.3=9 L; new total 40 L gives 22.5%.\n\nC. Incorrect. This gives 27.5, not the value or relation established by the data. Salt remaining=30 L×.3=9 L; new total 40 L gives 22.5%.\n\nD. Correct. Salt remaining=30 L×.3=9 L; new total 40 L gives 22.5%.",
+    "rationale": "A. Incorrect. 20 does not match the derived 22.5. Dye remaining=30 L×.3=9 L; new total 40 L gives 22.5%.\n\nB. Incorrect. 25 does not match the derived 22.5. Dye remaining=30 L×.3=9 L; new total 40 L gives 22.5%.\n\nC. Incorrect. 27.5 does not match the derived 22.5. Dye remaining=30 L×.3=9 L; new total 40 L gives 22.5%.\n\nD. Correct. Dye remaining=30 L×.3=9 L; new total 40 L gives 22.5%.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -329,25 +221,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "40 लीटर घोल में 30% नमक है। 10 लीटर निकालकर उतना पानी मिलाते हैं। नया नमक प्रतिशत?",
-        "options": [
-          "20",
-          "25",
-          "27.5",
-          "22.5"
-        ],
-        "optionRationales": [
-          "'20' दी गई शर्त पूरी नहीं करता। शेष नमक=30×.3=9 लीटर; कुल 40 पर 22.5%।",
-          "'25' दी गई शर्त पूरी नहीं करता। शेष नमक=30×.3=9 लीटर; कुल 40 पर 22.5%।",
-          "'27.5' दी गई शर्त पूरी नहीं करता। शेष नमक=30×.3=9 लीटर; कुल 40 पर 22.5%।",
-          "शेष नमक=30×.3=9 लीटर; कुल 40 पर 22.5%।"
-        ],
-        "rationale": "A. गलत। '20' दी गई शर्त पूरी नहीं करता। शेष नमक=30×.3=9 लीटर; कुल 40 पर 22.5%।\n\nB. गलत। '25' दी गई शर्त पूरी नहीं करता। शेष नमक=30×.3=9 लीटर; कुल 40 पर 22.5%।\n\nC. गलत। '27.5' दी गई शर्त पूरी नहीं करता। शेष नमक=30×.3=9 लीटर; कुल 40 पर 22.5%।\n\nD. सही। शेष नमक=30×.3=9 लीटर; कुल 40 पर 22.5%।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-q08",
@@ -365,11 +239,11 @@
     "answer": 0,
     "optionRationales": [
       "Total=16×52−30−46+64=820; 15 remain; 820/15=54⅔.",
-      "This gives 52, not the value or relation established by the data. Total=16×52−30−46+64=820; 15 remain; 820/15=54⅔.",
-      "This gives 53.333…, not the value or relation established by the data. Total=16×52−30−46+64=820; 15 remain; 820/15=54⅔.",
-      "This gives 56, not the value or relation established by the data. Total=16×52−30−46+64=820; 15 remain; 820/15=54⅔."
+      "52 does not match the derived 54.666…. Total=16×52−30−46+64=820; 15 remain; 820/15=54⅔.",
+      "53.333… does not match the derived 54.666…. Total=16×52−30−46+64=820; 15 remain; 820/15=54⅔.",
+      "56 does not match the derived 54.666…. Total=16×52−30−46+64=820; 15 remain; 820/15=54⅔."
     ],
-    "rationale": "A. Correct. Total=16×52−30−46+64=820; 15 remain; 820/15=54⅔.\n\nB. Incorrect. This gives 52, not the value or relation established by the data. Total=16×52−30−46+64=820; 15 remain; 820/15=54⅔.\n\nC. Incorrect. This gives 53.333…, not the value or relation established by the data. Total=16×52−30−46+64=820; 15 remain; 820/15=54⅔.\n\nD. Incorrect. This gives 56, not the value or relation established by the data. Total=16×52−30−46+64=820; 15 remain; 820/15=54⅔.",
+    "rationale": "A. Correct. Total=16×52−30−46+64=820; 15 remain; 820/15=54⅔.\n\nB. Incorrect. 52 does not match the derived 54.666…. Total=16×52−30−46+64=820; 15 remain; 820/15=54⅔.\n\nC. Incorrect. 53.333… does not match the derived 54.666…. Total=16×52−30−46+64=820; 15 remain; 820/15=54⅔.\n\nD. Incorrect. 56 does not match the derived 54.666…. Total=16×52−30−46+64=820; 15 remain; 820/15=54⅔.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -379,25 +253,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "16 प्रत्याशियों का औसत 52 है। 30 और 46 अंक वाले हटते हैं और 64 अंक वाला जुड़ता है। नया औसत?",
-        "options": [
-          "54.666…",
-          "52",
-          "53.333…",
-          "56"
-        ],
-        "optionRationales": [
-          "कुल=16×52−30−46+64=820; 15 शेष; 820/15=54⅔।",
-          "'52' दी गई शर्त पूरी नहीं करता। कुल=16×52−30−46+64=820; 15 शेष; 820/15=54⅔।",
-          "'53.333…' दी गई शर्त पूरी नहीं करता। कुल=16×52−30−46+64=820; 15 शेष; 820/15=54⅔।",
-          "'56' दी गई शर्त पूरी नहीं करता। कुल=16×52−30−46+64=820; 15 शेष; 820/15=54⅔।"
-        ],
-        "rationale": "A. सही। कुल=16×52−30−46+64=820; 15 शेष; 820/15=54⅔।\n\nB. गलत। '52' दी गई शर्त पूरी नहीं करता। कुल=16×52−30−46+64=820; 15 शेष; 820/15=54⅔।\n\nC. गलत। '53.333…' दी गई शर्त पूरी नहीं करता। कुल=16×52−30−46+64=820; 15 शेष; 820/15=54⅔।\n\nD. गलत। '56' दी गई शर्त पूरी नहीं करता। कुल=16×52−30−46+64=820; 15 शेष; 820/15=54⅔।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-q09",
@@ -414,12 +270,12 @@
     ],
     "answer": 1,
     "optionRationales": [
-      "This gives 9200, not the value or relation established by the data. 8000×1.05×1.10=9240.",
+      "9200 does not match the derived 9240. 8000×1.05×1.10=9240.",
       "8000×1.05×1.10=9240.",
-      "This gives 9280, not the value or relation established by the data. 8000×1.05×1.10=9240.",
-      "This gives 9600, not the value or relation established by the data. 8000×1.05×1.10=9240."
+      "9280 does not match the derived 9240. 8000×1.05×1.10=9240.",
+      "9600 does not match the derived 9240. 8000×1.05×1.10=9240."
     ],
-    "rationale": "A. Incorrect. This gives 9200, not the value or relation established by the data. 8000×1.05×1.10=9240.\n\nB. Correct. 8000×1.05×1.10=9240.\n\nC. Incorrect. This gives 9280, not the value or relation established by the data. 8000×1.05×1.10=9240.\n\nD. Incorrect. This gives 9600, not the value or relation established by the data. 8000×1.05×1.10=9240.",
+    "rationale": "A. Incorrect. 9200 does not match the derived 9240. 8000×1.05×1.10=9240.\n\nB. Correct. 8000×1.05×1.10=9240.\n\nC. Incorrect. 9280 does not match the derived 9240. 8000×1.05×1.10=9240.\n\nD. Incorrect. 9600 does not match the derived 9240. 8000×1.05×1.10=9240.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -429,25 +285,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "₹8,000 पर पहले वर्ष 5% और दूसरे वर्ष 10% वार्षिक चक्रवृद्धि ब्याज मिलता है। अंतिम राशि?",
-        "options": [
-          "9200",
-          "9240",
-          "9280",
-          "9600"
-        ],
-        "optionRationales": [
-          "'9200' दी गई शर्त पूरी नहीं करता। 8000×1.05×1.10=9240।",
-          "8000×1.05×1.10=9240।",
-          "'9280' दी गई शर्त पूरी नहीं करता। 8000×1.05×1.10=9240।",
-          "'9600' दी गई शर्त पूरी नहीं करता। 8000×1.05×1.10=9240।"
-        ],
-        "rationale": "A. गलत। '9200' दी गई शर्त पूरी नहीं करता। 8000×1.05×1.10=9240।\n\nB. सही। 8000×1.05×1.10=9240।\n\nC. गलत। '9280' दी गई शर्त पूरी नहीं करता। 8000×1.05×1.10=9240।\n\nD. गलत। '9600' दी गई शर्त पूरी नहीं करता। 8000×1.05×1.10=9240।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-q10",
@@ -464,12 +302,12 @@
     ],
     "answer": 2,
     "optionRationales": [
-      "This gives 22, not the value or relation established by the data. 2p+3n=136; 2(p+2n)=158; subtract n=22. p=79−44=35.",
-      "This gives 28, not the value or relation established by the data. 2p+3n=136; 2(p+2n)=158; subtract n=22. p=79−44=35.",
+      "22 does not match the derived 35. 2p+3n=136; 2(p+2n)=158; subtract n=22. p=79−44=35.",
+      "28 does not match the derived 35. 2p+3n=136; 2(p+2n)=158; subtract n=22. p=79−44=35.",
       "2p+3n=136; 2(p+2n)=158; subtract n=22. p=79−44=35.",
-      "This gives 44, not the value or relation established by the data. 2p+3n=136; 2(p+2n)=158; subtract n=22. p=79−44=35."
+      "44 does not match the derived 35. 2p+3n=136; 2(p+2n)=158; subtract n=22. p=79−44=35."
     ],
-    "rationale": "A. Incorrect. This gives 22, not the value or relation established by the data. 2p+3n=136; 2(p+2n)=158; subtract n=22. p=79−44=35.\n\nB. Incorrect. This gives 28, not the value or relation established by the data. 2p+3n=136; 2(p+2n)=158; subtract n=22. p=79−44=35.\n\nC. Correct. 2p+3n=136; 2(p+2n)=158; subtract n=22. p=79−44=35.\n\nD. Incorrect. This gives 44, not the value or relation established by the data. 2p+3n=136; 2(p+2n)=158; subtract n=22. p=79−44=35.",
+    "rationale": "A. Incorrect. 22 does not match the derived 35. 2p+3n=136; 2(p+2n)=158; subtract n=22. p=79−44=35.\n\nB. Incorrect. 28 does not match the derived 35. 2p+3n=136; 2(p+2n)=158; subtract n=22. p=79−44=35.\n\nC. Correct. 2p+3n=136; 2(p+2n)=158; subtract n=22. p=79−44=35.\n\nD. Incorrect. 44 does not match the derived 35. 2p+3n=136; 2(p+2n)=158; subtract n=22. p=79−44=35.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -479,25 +317,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "दो पेन सेट और तीन कॉपियाँ ₹136 की; एक पेन सेट और दो कॉपियाँ ₹79 की। एक पेन सेट का मूल्य?",
-        "options": [
-          "22",
-          "28",
-          "35",
-          "44"
-        ],
-        "optionRationales": [
-          "'22' दी गई शर्त पूरी नहीं करता। 2p+3n=136; 2(p+2n)=158; घटाने पर n=22। p=79−44=35।",
-          "'28' दी गई शर्त पूरी नहीं करता। 2p+3n=136; 2(p+2n)=158; घटाने पर n=22। p=79−44=35।",
-          "2p+3n=136; 2(p+2n)=158; घटाने पर n=22। p=79−44=35।",
-          "'44' दी गई शर्त पूरी नहीं करता। 2p+3n=136; 2(p+2n)=158; घटाने पर n=22। p=79−44=35।"
-        ],
-        "rationale": "A. गलत। '22' दी गई शर्त पूरी नहीं करता। 2p+3n=136; 2(p+2n)=158; घटाने पर n=22। p=79−44=35।\n\nB. गलत। '28' दी गई शर्त पूरी नहीं करता। 2p+3n=136; 2(p+2n)=158; घटाने पर n=22। p=79−44=35।\n\nC. सही। 2p+3n=136; 2(p+2n)=158; घटाने पर n=22। p=79−44=35।\n\nD. गलत। '44' दी गई शर्त पूरी नहीं करता। 2p+3n=136; 2(p+2n)=158; घटाने पर n=22। p=79−44=35।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-q11",
@@ -514,12 +334,12 @@
     ],
     "answer": 3,
     "optionRationales": [
-      "This gives 64, not the value or relation established by the data. (p+q)²=p²+q²+2pq; 289=145+2pq; pq=72.",
-      "This gives 81, not the value or relation established by the data. (p+q)²=p²+q²+2pq; 289=145+2pq; pq=72.",
-      "This gives 144, not the value or relation established by the data. (p+q)²=p²+q²+2pq; 289=145+2pq; pq=72.",
+      "64 does not match the derived 72. (p+q)²=p²+q²+2pq; 289=145+2pq; pq=72.",
+      "81 does not match the derived 72. (p+q)²=p²+q²+2pq; 289=145+2pq; pq=72.",
+      "144 does not match the derived 72. (p+q)²=p²+q²+2pq; 289=145+2pq; pq=72.",
       "(p+q)²=p²+q²+2pq; 289=145+2pq; pq=72."
     ],
-    "rationale": "A. Incorrect. This gives 64, not the value or relation established by the data. (p+q)²=p²+q²+2pq; 289=145+2pq; pq=72.\n\nB. Incorrect. This gives 81, not the value or relation established by the data. (p+q)²=p²+q²+2pq; 289=145+2pq; pq=72.\n\nC. Incorrect. This gives 144, not the value or relation established by the data. (p+q)²=p²+q²+2pq; 289=145+2pq; pq=72.\n\nD. Correct. (p+q)²=p²+q²+2pq; 289=145+2pq; pq=72.",
+    "rationale": "A. Incorrect. 64 does not match the derived 72. (p+q)²=p²+q²+2pq; 289=145+2pq; pq=72.\n\nB. Incorrect. 81 does not match the derived 72. (p+q)²=p²+q²+2pq; 289=145+2pq; pq=72.\n\nC. Incorrect. 144 does not match the derived 72. (p+q)²=p²+q²+2pq; 289=145+2pq; pq=72.\n\nD. Correct. (p+q)²=p²+q²+2pq; 289=145+2pq; pq=72.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -529,25 +349,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "यदि p+q=17 और p²+q²=145, तो pq?",
-        "options": [
-          "64",
-          "81",
-          "144",
-          "72"
-        ],
-        "optionRationales": [
-          "'64' दी गई शर्त पूरी नहीं करता। (p+q)²=p²+q²+2pq; 289=145+2pq; pq=72।",
-          "'81' दी गई शर्त पूरी नहीं करता। (p+q)²=p²+q²+2pq; 289=145+2pq; pq=72।",
-          "'144' दी गई शर्त पूरी नहीं करता। (p+q)²=p²+q²+2pq; 289=145+2pq; pq=72।",
-          "(p+q)²=p²+q²+2pq; 289=145+2pq; pq=72।"
-        ],
-        "rationale": "A. गलत। '64' दी गई शर्त पूरी नहीं करता। (p+q)²=p²+q²+2pq; 289=145+2pq; pq=72।\n\nB. गलत। '81' दी गई शर्त पूरी नहीं करता। (p+q)²=p²+q²+2pq; 289=145+2pq; pq=72।\n\nC. गलत। '144' दी गई शर्त पूरी नहीं करता। (p+q)²=p²+q²+2pq; 289=145+2pq; pq=72।\n\nD. सही। (p+q)²=p²+q²+2pq; 289=145+2pq; pq=72।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-q12",
@@ -565,11 +367,11 @@
     "answer": 0,
     "optionRationales": [
       "27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27.",
-      "This gives 9, not the value or relation established by the data. 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27.",
-      "This gives 81, not the value or relation established by the data. 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27.",
-      "This gives 243, not the value or relation established by the data. 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27."
+      "9 does not match the derived 27. 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27.",
+      "81 does not match the derived 27. 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27.",
+      "243 does not match the derived 27. 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27."
     ],
-    "rationale": "A. Correct. 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27.\n\nB. Incorrect. This gives 9, not the value or relation established by the data. 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27.\n\nC. Incorrect. This gives 81, not the value or relation established by the data. 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27.\n\nD. Incorrect. This gives 243, not the value or relation established by the data. 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27.",
+    "rationale": "A. Correct. 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27.\n\nB. Incorrect. 9 does not match the derived 27. 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27.\n\nC. Incorrect. 81 does not match the derived 27. 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27.\n\nD. Incorrect. 243 does not match the derived 27. 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -579,25 +381,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "(27²×9³)/(3⁹) का मान क्या है?",
-        "options": [
-          "27",
-          "9",
-          "81",
-          "243"
-        ],
-        "optionRationales": [
-          "27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27।",
-          "'9' दी गई शर्त पूरी नहीं करता। 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27।",
-          "'81' दी गई शर्त पूरी नहीं करता। 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27।",
-          "'243' दी गई शर्त पूरी नहीं करता। 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27।"
-        ],
-        "rationale": "A. सही। 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27।\n\nB. गलत। '9' दी गई शर्त पूरी नहीं करता। 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27।\n\nC. गलत। '81' दी गई शर्त पूरी नहीं करता। 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27।\n\nD. गलत। '243' दी गई शर्त पूरी नहीं करता। 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-q13",
@@ -614,12 +398,12 @@
     ],
     "answer": 1,
     "optionRationales": [
-      "This gives 9, not the value or relation established by the data. Difference of dividends=2d=34; d=17 (remainder 9<17).",
+      "9 does not match the derived 17. Difference of dividends=2d=34; d=17 (remainder 9<17).",
       "Difference of dividends=2d=34; d=17 (remainder 9<17).",
-      "This gives 19, not the value or relation established by the data. Difference of dividends=2d=34; d=17 (remainder 9<17).",
-      "This gives 34, not the value or relation established by the data. Difference of dividends=2d=34; d=17 (remainder 9<17)."
+      "19 does not match the derived 17. Difference of dividends=2d=34; d=17 (remainder 9<17).",
+      "34 does not match the derived 17. Difference of dividends=2d=34; d=17 (remainder 9<17)."
     ],
-    "rationale": "A. Incorrect. This gives 9, not the value or relation established by the data. Difference of dividends=2d=34; d=17 (remainder 9<17).\n\nB. Correct. Difference of dividends=2d=34; d=17 (remainder 9<17).\n\nC. Incorrect. This gives 19, not the value or relation established by the data. Difference of dividends=2d=34; d=17 (remainder 9<17).\n\nD. Incorrect. This gives 34, not the value or relation established by the data. Difference of dividends=2d=34; d=17 (remainder 9<17).",
+    "rationale": "A. Incorrect. 9 does not match the derived 17. Difference of dividends=2d=34; d=17 (remainder 9<17).\n\nB. Correct. Difference of dividends=2d=34; d=17 (remainder 9<17).\n\nC. Incorrect. 19 does not match the derived 17. Difference of dividends=2d=34; d=17 (remainder 9<17).\n\nD. Incorrect. 34 does not match the derived 17. Difference of dividends=2d=34; d=17 (remainder 9<17).",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -629,25 +413,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "एक संख्या को d से भाग देने पर भागफल 17 और शेष 9 है। 34 जोड़ने पर भागफल 19 और वही शेष मिलता है। d?",
-        "options": [
-          "9",
-          "17",
-          "19",
-          "34"
-        ],
-        "optionRationales": [
-          "'9' दी गई शर्त पूरी नहीं करता। भाज्यों का अंतर=2d=34; d=17 (शेष 9<17)।",
-          "भाज्यों का अंतर=2d=34; d=17 (शेष 9<17)।",
-          "'19' दी गई शर्त पूरी नहीं करता। भाज्यों का अंतर=2d=34; d=17 (शेष 9<17)।",
-          "'34' दी गई शर्त पूरी नहीं करता। भाज्यों का अंतर=2d=34; d=17 (शेष 9<17)।"
-        ],
-        "rationale": "A. गलत। '9' दी गई शर्त पूरी नहीं करता। भाज्यों का अंतर=2d=34; d=17 (शेष 9<17)।\n\nB. सही। भाज्यों का अंतर=2d=34; d=17 (शेष 9<17)।\n\nC. गलत। '19' दी गई शर्त पूरी नहीं करता। भाज्यों का अंतर=2d=34; d=17 (शेष 9<17)।\n\nD. गलत। '34' दी गई शर्त पूरी नहीं करता। भाज्यों का अंतर=2d=34; d=17 (शेष 9<17)।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-q14",
@@ -664,12 +430,12 @@
     ],
     "answer": 2,
     "optionRationales": [
-      "This gives 39, not the value or relation established by the data. Let tens a, units b. a+b=12 and 9(b−a)=18; b−a=2 → a=5,b=7.",
-      "This gives 66, not the value or relation established by the data. Let tens a, units b. a+b=12 and 9(b−a)=18; b−a=2 → a=5,b=7.",
+      "39 does not match the derived 57. Let tens a, units b. a+b=12 and 9(b−a)=18; b−a=2 → a=5,b=7.",
+      "66 does not match the derived 57. Let tens a, units b. a+b=12 and 9(b−a)=18; b−a=2 → a=5,b=7.",
       "Let tens a, units b. a+b=12 and 9(b−a)=18; b−a=2 → a=5,b=7.",
-      "This gives 75, not the value or relation established by the data. Let tens a, units b. a+b=12 and 9(b−a)=18; b−a=2 → a=5,b=7."
+      "75 does not match the derived 57. Let tens a, units b. a+b=12 and 9(b−a)=18; b−a=2 → a=5,b=7."
     ],
-    "rationale": "A. Incorrect. This gives 39, not the value or relation established by the data. Let tens a, units b. a+b=12 and 9(b−a)=18; b−a=2 → a=5,b=7.\n\nB. Incorrect. This gives 66, not the value or relation established by the data. Let tens a, units b. a+b=12 and 9(b−a)=18; b−a=2 → a=5,b=7.\n\nC. Correct. Let tens a, units b. a+b=12 and 9(b−a)=18; b−a=2 → a=5,b=7.\n\nD. Incorrect. This gives 75, not the value or relation established by the data. Let tens a, units b. a+b=12 and 9(b−a)=18; b−a=2 → a=5,b=7.",
+    "rationale": "A. Incorrect. 39 does not match the derived 57. Let tens a, units b. a+b=12 and 9(b−a)=18; b−a=2 → a=5,b=7.\n\nB. Incorrect. 66 does not match the derived 57. Let tens a, units b. a+b=12 and 9(b−a)=18; b−a=2 → a=5,b=7.\n\nC. Correct. Let tens a, units b. a+b=12 and 9(b−a)=18; b−a=2 → a=5,b=7.\n\nD. Incorrect. 75 does not match the derived 57. Let tens a, units b. a+b=12 and 9(b−a)=18; b−a=2 → a=5,b=7.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -679,25 +445,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "दो अंकों की संख्या के अंकों का योग 12 है। अंक उलटने पर 18 बढ़ती है। मूल संख्या?",
-        "options": [
-          "39",
-          "66",
-          "57",
-          "75"
-        ],
-        "optionRationales": [
-          "'39' दी गई शर्त पूरी नहीं करता। दहाई a, इकाई b। a+b=12, 9(b−a)=18; b−a=2 → a=5,b=7।",
-          "'66' दी गई शर्त पूरी नहीं करता। दहाई a, इकाई b। a+b=12, 9(b−a)=18; b−a=2 → a=5,b=7।",
-          "दहाई a, इकाई b। a+b=12, 9(b−a)=18; b−a=2 → a=5,b=7।",
-          "'75' दी गई शर्त पूरी नहीं करता। दहाई a, इकाई b। a+b=12, 9(b−a)=18; b−a=2 → a=5,b=7।"
-        ],
-        "rationale": "A. गलत। '39' दी गई शर्त पूरी नहीं करता। दहाई a, इकाई b। a+b=12, 9(b−a)=18; b−a=2 → a=5,b=7।\n\nB. गलत। '66' दी गई शर्त पूरी नहीं करता। दहाई a, इकाई b। a+b=12, 9(b−a)=18; b−a=2 → a=5,b=7।\n\nC. सही। दहाई a, इकाई b। a+b=12, 9(b−a)=18; b−a=2 → a=5,b=7।\n\nD. गलत। '75' दी गई शर्त पूरी नहीं करता। दहाई a, इकाई b। a+b=12, 9(b−a)=18; b−a=2 → a=5,b=7।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-q15",
@@ -714,12 +462,12 @@
     ],
     "answer": 3,
     "optionRationales": [
-      "This gives 12, not the value or relation established by the data. Similar triangles give height/shadow=2.4/1.6=1.5. Tower=18×1.5=27 m.",
-      "This gives 24, not the value or relation established by the data. Similar triangles give height/shadow=2.4/1.6=1.5. Tower=18×1.5=27 m.",
-      "This gives 30, not the value or relation established by the data. Similar triangles give height/shadow=2.4/1.6=1.5. Tower=18×1.5=27 m.",
+      "12 does not match the derived 27. Similar triangles give height/shadow=2.4/1.6=1.5. Tower=18×1.5=27 m.",
+      "24 does not match the derived 27. Similar triangles give height/shadow=2.4/1.6=1.5. Tower=18×1.5=27 m.",
+      "30 does not match the derived 27. Similar triangles give height/shadow=2.4/1.6=1.5. Tower=18×1.5=27 m.",
       "Similar triangles give height/shadow=2.4/1.6=1.5. Tower=18×1.5=27 m."
     ],
-    "rationale": "A. Incorrect. This gives 12, not the value or relation established by the data. Similar triangles give height/shadow=2.4/1.6=1.5. Tower=18×1.5=27 m.\n\nB. Incorrect. This gives 24, not the value or relation established by the data. Similar triangles give height/shadow=2.4/1.6=1.5. Tower=18×1.5=27 m.\n\nC. Incorrect. This gives 30, not the value or relation established by the data. Similar triangles give height/shadow=2.4/1.6=1.5. Tower=18×1.5=27 m.\n\nD. Correct. Similar triangles give height/shadow=2.4/1.6=1.5. Tower=18×1.5=27 m.",
+    "rationale": "A. Incorrect. 12 does not match the derived 27. Similar triangles give height/shadow=2.4/1.6=1.5. Tower=18×1.5=27 m.\n\nB. Incorrect. 24 does not match the derived 27. Similar triangles give height/shadow=2.4/1.6=1.5. Tower=18×1.5=27 m.\n\nC. Incorrect. 30 does not match the derived 27. Similar triangles give height/shadow=2.4/1.6=1.5. Tower=18×1.5=27 m.\n\nD. Correct. Similar triangles give height/shadow=2.4/1.6=1.5. Tower=18×1.5=27 m.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -729,25 +477,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "एक समय पर 2.4 मी खंभे की छाया 1.6 मी और टावर की 18 मी है। टावर की ऊँचाई?",
-        "options": [
-          "12",
-          "24",
-          "30",
-          "27"
-        ],
-        "optionRationales": [
-          "'12' दी गई शर्त पूरी नहीं करता। समरूप त्रिभुज: ऊँचाई/छाया=2.4/1.6=1.5। टावर=18×1.5=27 मी।",
-          "'24' दी गई शर्त पूरी नहीं करता। समरूप त्रिभुज: ऊँचाई/छाया=2.4/1.6=1.5। टावर=18×1.5=27 मी।",
-          "'30' दी गई शर्त पूरी नहीं करता। समरूप त्रिभुज: ऊँचाई/छाया=2.4/1.6=1.5। टावर=18×1.5=27 मी।",
-          "समरूप त्रिभुज: ऊँचाई/छाया=2.4/1.6=1.5। टावर=18×1.5=27 मी।"
-        ],
-        "rationale": "A. गलत। '12' दी गई शर्त पूरी नहीं करता। समरूप त्रिभुज: ऊँचाई/छाया=2.4/1.6=1.5। टावर=18×1.5=27 मी।\n\nB. गलत। '24' दी गई शर्त पूरी नहीं करता। समरूप त्रिभुज: ऊँचाई/छाया=2.4/1.6=1.5। टावर=18×1.5=27 मी।\n\nC. गलत। '30' दी गई शर्त पूरी नहीं करता। समरूप त्रिभुज: ऊँचाई/छाया=2.4/1.6=1.5। टावर=18×1.5=27 मी।\n\nD. सही। समरूप त्रिभुज: ऊँचाई/छाया=2.4/1.6=1.5। टावर=18×1.5=27 मी।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-q16",
@@ -765,11 +495,11 @@
     "answer": 0,
     "optionRationales": [
       "Perpendicular bisects chord; half=√(169−25)=12, full=24.",
-      "This gives 10, not the value or relation established by the data. Perpendicular bisects chord; half=√(169−25)=12, full=24.",
-      "This gives 12, not the value or relation established by the data. Perpendicular bisects chord; half=√(169−25)=12, full=24.",
-      "This gives 26, not the value or relation established by the data. Perpendicular bisects chord; half=√(169−25)=12, full=24."
+      "10 does not match the derived 24. Perpendicular bisects chord; half=√(169−25)=12, full=24.",
+      "12 does not match the derived 24. Perpendicular bisects chord; half=√(169−25)=12, full=24.",
+      "26 does not match the derived 24. Perpendicular bisects chord; half=√(169−25)=12, full=24."
     ],
-    "rationale": "A. Correct. Perpendicular bisects chord; half=√(169−25)=12, full=24.\n\nB. Incorrect. This gives 10, not the value or relation established by the data. Perpendicular bisects chord; half=√(169−25)=12, full=24.\n\nC. Incorrect. This gives 12, not the value or relation established by the data. Perpendicular bisects chord; half=√(169−25)=12, full=24.\n\nD. Incorrect. This gives 26, not the value or relation established by the data. Perpendicular bisects chord; half=√(169−25)=12, full=24.",
+    "rationale": "A. Correct. Perpendicular bisects chord; half=√(169−25)=12, full=24.\n\nB. Incorrect. 10 does not match the derived 24. Perpendicular bisects chord; half=√(169−25)=12, full=24.\n\nC. Incorrect. 12 does not match the derived 24. Perpendicular bisects chord; half=√(169−25)=12, full=24.\n\nD. Incorrect. 26 does not match the derived 24. Perpendicular bisects chord; half=√(169−25)=12, full=24.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -779,25 +509,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "13 सेमी त्रिज्या वाले वृत्त में जीवा केंद्र से 5 सेमी दूर है। जीवा की लंबाई?",
-        "options": [
-          "24",
-          "10",
-          "12",
-          "26"
-        ],
-        "optionRationales": [
-          "लंब जीवा को आधा करता है; आधी=√(169−25)=12, पूरी=24।",
-          "'10' दी गई शर्त पूरी नहीं करता। लंब जीवा को आधा करता है; आधी=√(169−25)=12, पूरी=24।",
-          "'12' दी गई शर्त पूरी नहीं करता। लंब जीवा को आधा करता है; आधी=√(169−25)=12, पूरी=24।",
-          "'26' दी गई शर्त पूरी नहीं करता। लंब जीवा को आधा करता है; आधी=√(169−25)=12, पूरी=24।"
-        ],
-        "rationale": "A. सही। लंब जीवा को आधा करता है; आधी=√(169−25)=12, पूरी=24।\n\nB. गलत। '10' दी गई शर्त पूरी नहीं करता। लंब जीवा को आधा करता है; आधी=√(169−25)=12, पूरी=24।\n\nC. गलत। '12' दी गई शर्त पूरी नहीं करता। लंब जीवा को आधा करता है; आधी=√(169−25)=12, पूरी=24।\n\nD. गलत। '26' दी गई शर्त पूरी नहीं करता। लंब जीवा को आधा करता है; आधी=√(169−25)=12, पूरी=24।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-q17",
@@ -814,12 +526,12 @@
     ],
     "answer": 1,
     "optionRationales": [
-      "This gives 54, not the value or relation established by the data. Remote angles sum=126; smaller=4×126/9=56°.",
+      "54 does not match the derived 56. Remote angles sum=126; smaller=4×126/9=56°.",
       "Remote angles sum=126; smaller=4×126/9=56°.",
-      "This gives 63, not the value or relation established by the data. Remote angles sum=126; smaller=4×126/9=56°.",
-      "This gives 70, not the value or relation established by the data. Remote angles sum=126; smaller=4×126/9=56°."
+      "63 does not match the derived 56. Remote angles sum=126; smaller=4×126/9=56°.",
+      "70 does not match the derived 56. Remote angles sum=126; smaller=4×126/9=56°."
     ],
-    "rationale": "A. Incorrect. This gives 54, not the value or relation established by the data. Remote angles sum=126; smaller=4×126/9=56°.\n\nB. Correct. Remote angles sum=126; smaller=4×126/9=56°.\n\nC. Incorrect. This gives 63, not the value or relation established by the data. Remote angles sum=126; smaller=4×126/9=56°.\n\nD. Incorrect. This gives 70, not the value or relation established by the data. Remote angles sum=126; smaller=4×126/9=56°.",
+    "rationale": "A. Incorrect. 54 does not match the derived 56. Remote angles sum=126; smaller=4×126/9=56°.\n\nB. Correct. Remote angles sum=126; smaller=4×126/9=56°.\n\nC. Incorrect. 63 does not match the derived 56. Remote angles sum=126; smaller=4×126/9=56°.\n\nD. Incorrect. 70 does not match the derived 56. Remote angles sum=126; smaller=4×126/9=56°.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -829,25 +541,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "त्रिभुज का बाह्य कोण 126° है; दो विपरीत आंतरिक कोण 4:5 के अनुपात में हैं। छोटा विपरीत कोण?",
-        "options": [
-          "54",
-          "56",
-          "63",
-          "70"
-        ],
-        "optionRationales": [
-          "'54' दी गई शर्त पूरी नहीं करता। विपरीत कोणों का योग=126; छोटा=4×126/9=56°।",
-          "विपरीत कोणों का योग=126; छोटा=4×126/9=56°।",
-          "'63' दी गई शर्त पूरी नहीं करता। विपरीत कोणों का योग=126; छोटा=4×126/9=56°।",
-          "'70' दी गई शर्त पूरी नहीं करता। विपरीत कोणों का योग=126; छोटा=4×126/9=56°।"
-        ],
-        "rationale": "A. गलत। '54' दी गई शर्त पूरी नहीं करता। विपरीत कोणों का योग=126; छोटा=4×126/9=56°।\n\nB. सही। विपरीत कोणों का योग=126; छोटा=4×126/9=56°।\n\nC. गलत। '63' दी गई शर्त पूरी नहीं करता। विपरीत कोणों का योग=126; छोटा=4×126/9=56°।\n\nD. गलत। '70' दी गई शर्त पूरी नहीं करता। विपरीत कोणों का योग=126; छोटा=4×126/9=56°।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-q18",
@@ -864,12 +558,12 @@
     ],
     "answer": 2,
     "optionRationales": [
-      "This gives 36π, not the value or relation established by the data. Area=π(11²−7²)=π(121−49)=72π.",
-      "This gives 49π, not the value or relation established by the data. Area=π(11²−7²)=π(121−49)=72π.",
+      "36π does not match the derived 72π. Area=π(11²−7²)=π(121−49)=72π.",
+      "49π does not match the derived 72π. Area=π(11²−7²)=π(121−49)=72π.",
       "Area=π(11²−7²)=π(121−49)=72π.",
-      "This gives 121π, not the value or relation established by the data. Area=π(11²−7²)=π(121−49)=72π."
+      "121π does not match the derived 72π. Area=π(11²−7²)=π(121−49)=72π."
     ],
-    "rationale": "A. Incorrect. This gives 36π, not the value or relation established by the data. Area=π(11²−7²)=π(121−49)=72π.\n\nB. Incorrect. This gives 49π, not the value or relation established by the data. Area=π(11²−7²)=π(121−49)=72π.\n\nC. Correct. Area=π(11²−7²)=π(121−49)=72π.\n\nD. Incorrect. This gives 121π, not the value or relation established by the data. Area=π(11²−7²)=π(121−49)=72π.",
+    "rationale": "A. Incorrect. 36π does not match the derived 72π. Area=π(11²−7²)=π(121−49)=72π.\n\nB. Incorrect. 49π does not match the derived 72π. Area=π(11²−7²)=π(121−49)=72π.\n\nC. Correct. Area=π(11²−7²)=π(121−49)=72π.\n\nD. Incorrect. 121π does not match the derived 72π. Area=π(11²−7²)=π(121−49)=72π.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -879,25 +573,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "गोलाकार पथ की बाहरी त्रिज्या 11 मी और अंदरूनी 7 मी है। π के गुणक में क्षेत्रफल?",
-        "options": [
-          "36π",
-          "49π",
-          "72π",
-          "121π"
-        ],
-        "optionRationales": [
-          "'36π' दी गई शर्त पूरी नहीं करता। क्षेत्रफल=π(11²−7²)=π(121−49)=72π।",
-          "'49π' दी गई शर्त पूरी नहीं करता। क्षेत्रफल=π(11²−7²)=π(121−49)=72π।",
-          "क्षेत्रफल=π(11²−7²)=π(121−49)=72π।",
-          "'121π' दी गई शर्त पूरी नहीं करता। क्षेत्रफल=π(11²−7²)=π(121−49)=72π।"
-        ],
-        "rationale": "A. गलत। '36π' दी गई शर्त पूरी नहीं करता। क्षेत्रफल=π(11²−7²)=π(121−49)=72π।\n\nB. गलत। '49π' दी गई शर्त पूरी नहीं करता। क्षेत्रफल=π(11²−7²)=π(121−49)=72π।\n\nC. सही। क्षेत्रफल=π(11²−7²)=π(121−49)=72π।\n\nD. गलत। '121π' दी गई शर्त पूरी नहीं करता। क्षेत्रफल=π(11²−7²)=π(121−49)=72π।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-q19",
@@ -914,12 +590,12 @@
     ],
     "answer": 3,
     "optionRationales": [
-      "This gives 5, not the value or relation established by the data. Surface=96+2h(12+8)=336; h=240/40=6.",
-      "This gives 7, not the value or relation established by the data. Surface=96+2h(12+8)=336; h=240/40=6.",
-      "This gives 10, not the value or relation established by the data. Surface=96+2h(12+8)=336; h=240/40=6.",
+      "5 does not match the derived 6. Surface=96+2h(12+8)=336; h=240/40=6.",
+      "7 does not match the derived 6. Surface=96+2h(12+8)=336; h=240/40=6.",
+      "10 does not match the derived 6. Surface=96+2h(12+8)=336; h=240/40=6.",
       "Surface=96+2h(12+8)=336; h=240/40=6."
     ],
-    "rationale": "A. Incorrect. This gives 5, not the value or relation established by the data. Surface=96+2h(12+8)=336; h=240/40=6.\n\nB. Incorrect. This gives 7, not the value or relation established by the data. Surface=96+2h(12+8)=336; h=240/40=6.\n\nC. Incorrect. This gives 10, not the value or relation established by the data. Surface=96+2h(12+8)=336; h=240/40=6.\n\nD. Correct. Surface=96+2h(12+8)=336; h=240/40=6.",
+    "rationale": "A. Incorrect. 5 does not match the derived 6. Surface=96+2h(12+8)=336; h=240/40=6.\n\nB. Incorrect. 7 does not match the derived 6. Surface=96+2h(12+8)=336; h=240/40=6.\n\nC. Incorrect. 10 does not match the derived 6. Surface=96+2h(12+8)=336; h=240/40=6.\n\nD. Correct. Surface=96+2h(12+8)=336; h=240/40=6.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -929,25 +605,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "खुले ऊपर वाले आयताकार डिब्बे का आधार 12 सेमी × 8 सेमी है, कुल सतही क्षेत्रफल 336 सेमी² है। ऊँचाई?",
-        "options": [
-          "5",
-          "7",
-          "10",
-          "6"
-        ],
-        "optionRationales": [
-          "'5' दी गई शर्त पूरी नहीं करता। सतह=96+2h(12+8)=336; h=240/40=6।",
-          "'7' दी गई शर्त पूरी नहीं करता। सतह=96+2h(12+8)=336; h=240/40=6।",
-          "'10' दी गई शर्त पूरी नहीं करता। सतह=96+2h(12+8)=336; h=240/40=6।",
-          "सतह=96+2h(12+8)=336; h=240/40=6।"
-        ],
-        "rationale": "A. गलत। '5' दी गई शर्त पूरी नहीं करता। सतह=96+2h(12+8)=336; h=240/40=6।\n\nB. गलत। '7' दी गई शर्त पूरी नहीं करता। सतह=96+2h(12+8)=336; h=240/40=6।\n\nC. गलत। '10' दी गई शर्त पूरी नहीं करता। सतह=96+2h(12+8)=336; h=240/40=6।\n\nD. सही। सतह=96+2h(12+8)=336; h=240/40=6।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-q20",
@@ -965,11 +623,11 @@
     "answer": 0,
     "optionRationales": [
       "Slant=√(8²+15²)=√289=17.",
-      "This gives 14, not the value or relation established by the data. Slant=√(8²+15²)=√289=17.",
-      "This gives 19, not the value or relation established by the data. Slant=√(8²+15²)=√289=17.",
-      "This gives 23, not the value or relation established by the data. Slant=√(8²+15²)=√289=17."
+      "14 does not match the derived 17. Slant=√(8²+15²)=√289=17.",
+      "19 does not match the derived 17. Slant=√(8²+15²)=√289=17.",
+      "23 does not match the derived 17. Slant=√(8²+15²)=√289=17."
     ],
-    "rationale": "A. Correct. Slant=√(8²+15²)=√289=17.\n\nB. Incorrect. This gives 14, not the value or relation established by the data. Slant=√(8²+15²)=√289=17.\n\nC. Incorrect. This gives 19, not the value or relation established by the data. Slant=√(8²+15²)=√289=17.\n\nD. Incorrect. This gives 23, not the value or relation established by the data. Slant=√(8²+15²)=√289=17.",
+    "rationale": "A. Correct. Slant=√(8²+15²)=√289=17.\n\nB. Incorrect. 14 does not match the derived 17. Slant=√(8²+15²)=√289=17.\n\nC. Incorrect. 19 does not match the derived 17. Slant=√(8²+15²)=√289=17.\n\nD. Incorrect. 23 does not match the derived 17. Slant=√(8²+15²)=√289=17.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -979,25 +637,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "लंब वृत्तीय शंकु की त्रिज्या 8 सेमी और ऊँचाई 15 सेमी है। तिर्यक ऊँचाई?",
-        "options": [
-          "17",
-          "14",
-          "19",
-          "23"
-        ],
-        "optionRationales": [
-          "तिर्यक=√(8²+15²)=√289=17।",
-          "'14' दी गई शर्त पूरी नहीं करता। तिर्यक=√(8²+15²)=√289=17।",
-          "'19' दी गई शर्त पूरी नहीं करता। तिर्यक=√(8²+15²)=√289=17।",
-          "'23' दी गई शर्त पूरी नहीं करता। तिर्यक=√(8²+15²)=√289=17।"
-        ],
-        "rationale": "A. सही। तिर्यक=√(8²+15²)=√289=17।\n\nB. गलत। '14' दी गई शर्त पूरी नहीं करता। तिर्यक=√(8²+15²)=√289=17।\n\nC. गलत। '19' दी गई शर्त पूरी नहीं करता। तिर्यक=√(8²+15²)=√289=17।\n\nD. गलत। '23' दी गई शर्त पूरी नहीं करता। तिर्यक=√(8²+15²)=√289=17।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-q21",
@@ -1014,12 +654,12 @@
     ],
     "answer": 1,
     "optionRationales": [
-      "This gives 5/13, not the value or relation established by the data. 1−sin²θ=cos²θ; quotient=cos θ=12/13.",
+      "5/13 does not match the derived 12/13. 1−sin²θ=cos²θ; quotient=cos θ=12/13.",
       "1−sin²θ=cos²θ; quotient=cos θ=12/13.",
-      "This gives 13/12, not the value or relation established by the data. 1−sin²θ=cos²θ; quotient=cos θ=12/13.",
-      "This gives 144/169, not the value or relation established by the data. 1−sin²θ=cos²θ; quotient=cos θ=12/13."
+      "13/12 does not match the derived 12/13. 1−sin²θ=cos²θ; quotient=cos θ=12/13.",
+      "144/169 does not match the derived 12/13. 1−sin²θ=cos²θ; quotient=cos θ=12/13."
     ],
-    "rationale": "A. Incorrect. This gives 5/13, not the value or relation established by the data. 1−sin²θ=cos²θ; quotient=cos θ=12/13.\n\nB. Correct. 1−sin²θ=cos²θ; quotient=cos θ=12/13.\n\nC. Incorrect. This gives 13/12, not the value or relation established by the data. 1−sin²θ=cos²θ; quotient=cos θ=12/13.\n\nD. Incorrect. This gives 144/169, not the value or relation established by the data. 1−sin²θ=cos²θ; quotient=cos θ=12/13.",
+    "rationale": "A. Incorrect. 5/13 does not match the derived 12/13. 1−sin²θ=cos²θ; quotient=cos θ=12/13.\n\nB. Correct. 1−sin²θ=cos²θ; quotient=cos θ=12/13.\n\nC. Incorrect. 13/12 does not match the derived 12/13. 1−sin²θ=cos²θ; quotient=cos θ=12/13.\n\nD. Incorrect. 144/169 does not match the derived 12/13. 1−sin²θ=cos²θ; quotient=cos θ=12/13.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -1029,25 +669,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "यदि cos θ=12/13 और θ न्यून कोण है, तो (1−sin²θ)/cos θ ज्ञात करें।",
-        "options": [
-          "5/13",
-          "12/13",
-          "13/12",
-          "144/169"
-        ],
-        "optionRationales": [
-          "'5/13' दी गई शर्त पूरी नहीं करता। 1−sin²θ=cos²θ; भागफल=cos θ=12/13।",
-          "1−sin²θ=cos²θ; भागफल=cos θ=12/13।",
-          "'13/12' दी गई शर्त पूरी नहीं करता। 1−sin²θ=cos²θ; भागफल=cos θ=12/13।",
-          "'144/169' दी गई शर्त पूरी नहीं करता। 1−sin²θ=cos²θ; भागफल=cos θ=12/13।"
-        ],
-        "rationale": "A. गलत। '5/13' दी गई शर्त पूरी नहीं करता। 1−sin²θ=cos²θ; भागफल=cos θ=12/13।\n\nB. सही। 1−sin²θ=cos²θ; भागफल=cos θ=12/13।\n\nC. गलत। '13/12' दी गई शर्त पूरी नहीं करता। 1−sin²θ=cos²θ; भागफल=cos θ=12/13।\n\nD. गलत। '144/169' दी गई शर्त पूरी नहीं करता। 1−sin²θ=cos²θ; भागफल=cos θ=12/13।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-q22",
@@ -1064,12 +686,12 @@
     ],
     "answer": 2,
     "optionRationales": [
-      "This gives 17, not the value or relation established by the data. tan45°=1; rise above platform=20, total 23.",
-      "This gives 20, not the value or relation established by the data. tan45°=1; rise above platform=20, total 23.",
+      "17 does not match the derived 23. tan45°=1; rise above platform=20, total 23.",
+      "20 does not match the derived 23. tan45°=1; rise above platform=20, total 23.",
       "tan45°=1; rise above platform=20, total 23.",
-      "This gives 26, not the value or relation established by the data. tan45°=1; rise above platform=20, total 23."
+      "26 does not match the derived 23. tan45°=1; rise above platform=20, total 23."
     ],
-    "rationale": "A. Incorrect. This gives 17, not the value or relation established by the data. tan45°=1; rise above platform=20, total 23.\n\nB. Incorrect. This gives 20, not the value or relation established by the data. tan45°=1; rise above platform=20, total 23.\n\nC. Correct. tan45°=1; rise above platform=20, total 23.\n\nD. Incorrect. This gives 26, not the value or relation established by the data. tan45°=1; rise above platform=20, total 23.",
+    "rationale": "A. Incorrect. 17 does not match the derived 23. tan45°=1; rise above platform=20, total 23.\n\nB. Incorrect. 20 does not match the derived 23. tan45°=1; rise above platform=20, total 23.\n\nC. Correct. tan45°=1; rise above platform=20, total 23.\n\nD. Incorrect. 26 does not match the derived 23. tan45°=1; rise above platform=20, total 23.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -1079,25 +701,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "3 मी ऊँचे मंच से 20 मी क्षैतिज दूरी की इमारत के शीर्ष का उन्नयन कोण 45° है। इमारत की ऊँचाई?",
-        "options": [
-          "17",
-          "20",
-          "23",
-          "26"
-        ],
-        "optionRationales": [
-          "'17' दी गई शर्त पूरी नहीं करता। tan45°=1; मंच से ऊपर 20 मी, कुल 23।",
-          "'20' दी गई शर्त पूरी नहीं करता। tan45°=1; मंच से ऊपर 20 मी, कुल 23।",
-          "tan45°=1; मंच से ऊपर 20 मी, कुल 23।",
-          "'26' दी गई शर्त पूरी नहीं करता। tan45°=1; मंच से ऊपर 20 मी, कुल 23।"
-        ],
-        "rationale": "A. गलत। '17' दी गई शर्त पूरी नहीं करता। tan45°=1; मंच से ऊपर 20 मी, कुल 23।\n\nB. गलत। '20' दी गई शर्त पूरी नहीं करता। tan45°=1; मंच से ऊपर 20 मी, कुल 23।\n\nC. सही। tan45°=1; मंच से ऊपर 20 मी, कुल 23।\n\nD. गलत। '26' दी गई शर्त पूरी नहीं करता। tan45°=1; मंच से ऊपर 20 मी, कुल 23।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-q23",
@@ -1114,12 +718,12 @@
     ],
     "answer": 3,
     "optionRationales": [
-      "This gives 48, not the value or relation established by the data. Total=200; Tue+Thu=104; 104/200×100=52%.",
-      "This gives 50, not the value or relation established by the data. Total=200; Tue+Thu=104; 104/200×100=52%.",
-      "This gives 54, not the value or relation established by the data. Total=200; Tue+Thu=104; 104/200×100=52%.",
+      "48 does not match the derived 52. Total=200; Tue+Thu=104; 104/200×100=52%.",
+      "50 does not match the derived 52. Total=200; Tue+Thu=104; 104/200×100=52%.",
+      "54 does not match the derived 52. Total=200; Tue+Thu=104; 104/200×100=52%.",
       "Total=200; Tue+Thu=104; 104/200×100=52%."
     ],
-    "rationale": "A. Incorrect. This gives 48, not the value or relation established by the data. Total=200; Tue+Thu=104; 104/200×100=52%.\n\nB. Incorrect. This gives 50, not the value or relation established by the data. Total=200; Tue+Thu=104; 104/200×100=52%.\n\nC. Incorrect. This gives 54, not the value or relation established by the data. Total=200; Tue+Thu=104; 104/200×100=52%.\n\nD. Correct. Total=200; Tue+Thu=104; 104/200×100=52%.",
+    "rationale": "A. Incorrect. 48 does not match the derived 52. Total=200; Tue+Thu=104; 104/200×100=52%.\n\nB. Incorrect. 50 does not match the derived 52. Total=200; Tue+Thu=104; 104/200×100=52%.\n\nC. Incorrect. 54 does not match the derived 52. Total=200; Tue+Thu=104; 104/200×100=52%.\n\nD. Correct. Total=200; Tue+Thu=104; 104/200×100=52%.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -1129,25 +733,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "सोम/मंगल/बुध/गुरु/शुक्र की बिक्री 32,48,40,56,24 इकाई है। मंगल और गुरु की संयुक्त बिक्री प्रतिशत?",
-        "options": [
-          "48",
-          "50",
-          "54",
-          "52"
-        ],
-        "optionRationales": [
-          "'48' दी गई शर्त पूरी नहीं करता। कुल=200; मंगल+गुरु=104; 104/200×100=52%।",
-          "'50' दी गई शर्त पूरी नहीं करता। कुल=200; मंगल+गुरु=104; 104/200×100=52%।",
-          "'54' दी गई शर्त पूरी नहीं करता। कुल=200; मंगल+गुरु=104; 104/200×100=52%।",
-          "कुल=200; मंगल+गुरु=104; 104/200×100=52%।"
-        ],
-        "rationale": "A. गलत। '48' दी गई शर्त पूरी नहीं करता। कुल=200; मंगल+गुरु=104; 104/200×100=52%।\n\nB. गलत। '50' दी गई शर्त पूरी नहीं करता। कुल=200; मंगल+गुरु=104; 104/200×100=52%।\n\nC. गलत। '54' दी गई शर्त पूरी नहीं करता। कुल=200; मंगल+गुरु=104; 104/200×100=52%।\n\nD. सही। कुल=200; मंगल+गुरु=104; 104/200×100=52%।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-q24",
@@ -1165,11 +751,11 @@
     "answer": 0,
     "optionRationales": [
       "Combined fill 2(1/6+1/12)=1/2. A fills remaining half in 3 h.",
-      "This gives 2, not the value or relation established by the data. Combined fill 2(1/6+1/12)=1/2. A fills remaining half in 3 h.",
-      "This gives 4, not the value or relation established by the data. Combined fill 2(1/6+1/12)=1/2. A fills remaining half in 3 h.",
-      "This gives 6, not the value or relation established by the data. Combined fill 2(1/6+1/12)=1/2. A fills remaining half in 3 h."
+      "2 does not match the derived 3. Combined fill 2(1/6+1/12)=1/2. A fills remaining half in 3 h.",
+      "4 does not match the derived 3. Combined fill 2(1/6+1/12)=1/2. A fills remaining half in 3 h.",
+      "6 does not match the derived 3. Combined fill 2(1/6+1/12)=1/2. A fills remaining half in 3 h."
     ],
-    "rationale": "A. Correct. Combined fill 2(1/6+1/12)=1/2. A fills remaining half in 3 h.\n\nB. Incorrect. This gives 2, not the value or relation established by the data. Combined fill 2(1/6+1/12)=1/2. A fills remaining half in 3 h.\n\nC. Incorrect. This gives 4, not the value or relation established by the data. Combined fill 2(1/6+1/12)=1/2. A fills remaining half in 3 h.\n\nD. Incorrect. This gives 6, not the value or relation established by the data. Combined fill 2(1/6+1/12)=1/2. A fills remaining half in 3 h.",
+    "rationale": "A. Correct. Combined fill 2(1/6+1/12)=1/2. A fills remaining half in 3 h.\n\nB. Incorrect. 2 does not match the derived 3. Combined fill 2(1/6+1/12)=1/2. A fills remaining half in 3 h.\n\nC. Incorrect. 4 does not match the derived 3. Combined fill 2(1/6+1/12)=1/2. A fills remaining half in 3 h.\n\nD. Incorrect. 6 does not match the derived 3. Combined fill 2(1/6+1/12)=1/2. A fills remaining half in 3 h.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -1179,25 +765,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "A नल 6 घंटे और B 12 घंटे में टंकी भरते हैं। दोनों 2 घंटे चलते हैं, फिर B बंद। A को और कितना समय चाहिए?",
-        "options": [
-          "3",
-          "2",
-          "4",
-          "6"
-        ],
-        "optionRationales": [
-          "दोनों 2(1/6+1/12)=1/2 भरते हैं। A आधी टंकी 3 घंटे में भरेगा।",
-          "'2' दी गई शर्त पूरी नहीं करता। दोनों 2(1/6+1/12)=1/2 भरते हैं। A आधी टंकी 3 घंटे में भरेगा।",
-          "'4' दी गई शर्त पूरी नहीं करता। दोनों 2(1/6+1/12)=1/2 भरते हैं। A आधी टंकी 3 घंटे में भरेगा।",
-          "'6' दी गई शर्त पूरी नहीं करता। दोनों 2(1/6+1/12)=1/2 भरते हैं। A आधी टंकी 3 घंटे में भरेगा।"
-        ],
-        "rationale": "A. सही। दोनों 2(1/6+1/12)=1/2 भरते हैं। A आधी टंकी 3 घंटे में भरेगा।\n\nB. गलत। '2' दी गई शर्त पूरी नहीं करता। दोनों 2(1/6+1/12)=1/2 भरते हैं। A आधी टंकी 3 घंटे में भरेगा।\n\nC. गलत। '4' दी गई शर्त पूरी नहीं करता। दोनों 2(1/6+1/12)=1/2 भरते हैं। A आधी टंकी 3 घंटे में भरेगा।\n\nD. गलत। '6' दी गई शर्त पूरी नहीं करता। दोनों 2(1/6+1/12)=1/2 भरते हैं। A आधी टंकी 3 घंटे में भरेगा।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-q25",
@@ -1214,12 +782,12 @@
     ],
     "answer": 1,
     "optionRationales": [
-      "This gives 9, not the value or relation established by the data. 180=2²×3²×5. Even divisors choose exponent of 2 as 1 or 2, exponent of 3 as 0,1,2, exponent of 5 as 0 or 1: 2×3×2=12.",
+      "9 does not match the derived 12. 180=2²×3²×5. Even divisors choose exponent of 2 as 1 or 2, exponent of 3 as 0,1,2, exponent of 5 as 0 or 1: 2×3×2=12.",
       "180=2²×3²×5. Even divisors choose exponent of 2 as 1 or 2, exponent of 3 as 0,1,2, exponent of 5 as 0 or 1: 2×3×2=12.",
-      "This gives 15, not the value or relation established by the data. 180=2²×3²×5. Even divisors choose exponent of 2 as 1 or 2, exponent of 3 as 0,1,2, exponent of 5 as 0 or 1: 2×3×2=12.",
-      "This gives 18, not the value or relation established by the data. 180=2²×3²×5. Even divisors choose exponent of 2 as 1 or 2, exponent of 3 as 0,1,2, exponent of 5 as 0 or 1: 2×3×2=12."
+      "15 does not match the derived 12. 180=2²×3²×5. Even divisors choose exponent of 2 as 1 or 2, exponent of 3 as 0,1,2, exponent of 5 as 0 or 1: 2×3×2=12.",
+      "18 does not match the derived 12. 180=2²×3²×5. Even divisors choose exponent of 2 as 1 or 2, exponent of 3 as 0,1,2, exponent of 5 as 0 or 1: 2×3×2=12."
     ],
-    "rationale": "A. Incorrect. This gives 9, not the value or relation established by the data. 180=2²×3²×5. Even divisors choose exponent of 2 as 1 or 2, exponent of 3 as 0,1,2, exponent of 5 as 0 or 1: 2×3×2=12.\n\nB. Correct. 180=2²×3²×5. Even divisors choose exponent of 2 as 1 or 2, exponent of 3 as 0,1,2, exponent of 5 as 0 or 1: 2×3×2=12.\n\nC. Incorrect. This gives 15, not the value or relation established by the data. 180=2²×3²×5. Even divisors choose exponent of 2 as 1 or 2, exponent of 3 as 0,1,2, exponent of 5 as 0 or 1: 2×3×2=12.\n\nD. Incorrect. This gives 18, not the value or relation established by the data. 180=2²×3²×5. Even divisors choose exponent of 2 as 1 or 2, exponent of 3 as 0,1,2, exponent of 5 as 0 or 1: 2×3×2=12.",
+    "rationale": "A. Incorrect. 9 does not match the derived 12. 180=2²×3²×5. Even divisors choose exponent of 2 as 1 or 2, exponent of 3 as 0,1,2, exponent of 5 as 0 or 1: 2×3×2=12.\n\nB. Correct. 180=2²×3²×5. Even divisors choose exponent of 2 as 1 or 2, exponent of 3 as 0,1,2, exponent of 5 as 0 or 1: 2×3×2=12.\n\nC. Incorrect. 15 does not match the derived 12. 180=2²×3²×5. Even divisors choose exponent of 2 as 1 or 2, exponent of 3 as 0,1,2, exponent of 5 as 0 or 1: 2×3×2=12.\n\nD. Incorrect. 18 does not match the derived 12. 180=2²×3²×5. Even divisors choose exponent of 2 as 1 or 2, exponent of 3 as 0,1,2, exponent of 5 as 0 or 1: 2×3×2=12.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -1229,24 +797,6 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "180 के कितने धनात्मक सम भाजक हैं?",
-        "options": [
-          "9",
-          "12",
-          "15",
-          "18"
-        ],
-        "optionRationales": [
-          "'9' दी गई शर्त पूरी नहीं करता। 180=2²×3²×5। सम भाजक में 2 की घात 1 या 2, 3 की 0,1,2, 5 की 0 या 1: 2×3×2=12।",
-          "180=2²×3²×5। सम भाजक में 2 की घात 1 या 2, 3 की 0,1,2, 5 की 0 या 1: 2×3×2=12।",
-          "'15' दी गई शर्त पूरी नहीं करता। 180=2²×3²×5। सम भाजक में 2 की घात 1 या 2, 3 की 0,1,2, 5 की 0 या 1: 2×3×2=12।",
-          "'18' दी गई शर्त पूरी नहीं करता। 180=2²×3²×5। सम भाजक में 2 की घात 1 या 2, 3 की 0,1,2, 5 की 0 या 1: 2×3×2=12।"
-        ],
-        "rationale": "A. गलत। '9' दी गई शर्त पूरी नहीं करता। 180=2²×3²×5। सम भाजक में 2 की घात 1 या 2, 3 की 0,1,2, 5 की 0 या 1: 2×3×2=12।\n\nB. सही। 180=2²×3²×5। सम भाजक में 2 की घात 1 या 2, 3 की 0,1,2, 5 की 0 या 1: 2×3×2=12।\n\nC. गलत। '15' दी गई शर्त पूरी नहीं करता। 180=2²×3²×5। सम भाजक में 2 की घात 1 या 2, 3 की 0,1,2, 5 की 0 या 1: 2×3×2=12।\n\nD. गलत। '18' दी गई शर्त पूरी नहीं करता। 180=2²×3²×5। सम भाजक में 2 की घात 1 या 2, 3 की 0,1,2, 5 की 0 या 1: 2×3×2=12।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   }
 ]
