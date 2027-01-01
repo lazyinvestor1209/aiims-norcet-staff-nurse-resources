@@ -37,8 +37,10 @@ assert.match(C.description(C.state('norcet-mains-practice','mock-006',a+1000),a+
 assert.match(C.description(C.state('norcet-mains-practice','mock-005',a+w-1),a+w-1),/Ends in 0m 01s/);
 const root=__dirname,metrics=JSON.parse(fs.readFileSync(path.join(root,'study-metrics.json'))),ssc=JSON.parse(fs.readFileSync(path.join(root,'ssc-catalog.json')));
 const groups=new Map();
-for(const r of metrics.masterSeries.records){const id=r.profile==='norcet-mains-practice'?'mock-'+String(r.number).padStart(3,'0'):'prelims-mock-'+String(r.number).padStart(3,'0');if(!groups.has(r.profile))groups.set(r.profile,[]);groups.get(r.profile).push({id,group:r.profile});}
-for(const r of ssc.mocks){if(!groups.has(r.profileId))groups.set(r.profileId,[]);groups.get(r.profileId).push({id:r.id,group:r.profileId});}
+const specialIds=new Set(C.specialCandidates.map(r=>r.id));
+const specialRecords=[];
+for(const r of metrics.masterSeries.records){if(specialIds.has(r.paperId)){specialRecords.push({id:r.paperId,group:r.profile});continue;}const id=r.profile==='norcet-mains-practice'?'mock-'+String(r.number).padStart(3,'0'):'prelims-mock-'+String(r.number).padStart(3,'0');if(!groups.has(r.profile))groups.set(r.profile,[]);groups.get(r.profile).push({id,group:r.profile});}
+for(const r of ssc.mocks){if(specialIds.has(r.id)){specialRecords.push({id:r.id,group:r.profileId});continue;}if(!groups.has(r.profileId))groups.set(r.profileId,[]);groups.get(r.profileId).push({id:r.id,group:r.profileId});}
 for(const [group,ids] of Object.entries(C.groups)){
  const records=groups.get(group);assert.ok(records,'Unknown release group: '+group);
  for(const id of ids)assert.equal(records.filter(r=>r.id===id).length,1,'Scheduled record must be published exactly once: '+id);
@@ -54,3 +56,17 @@ for(const [group,ids] of Object.entries(C.groups)){
 }
 const cpo=[...groups.entries()].find(([id])=>id.startsWith('cpo-'));assert.ok(cpo,'Existing CPO remains published');assert.equal(cpo[1].length,1);assert.equal(C.partition(cpo[1],r=>[r.group,r.id],a).past.length,1);
 console.log('Fixed IST release windows, exact published identities, chronological correction, all boundaries and permanent past inventory verified.');
+
+const literal=require('../deployment/holiday-special/release-proof.cjs').releaseFromSource(fs.readFileSync(path.join(root,'practice-schedule.js')));
+if(literal===null)assert.equal(specialRecords.length,0);
+else {
+ const span=C.validateSpecialRelease(literal);assert.ok(span);assert.equal(specialRecords.length,5);
+ for(const r of C.specialCandidates){
+  assert.equal(specialRecords.filter(x=>x.id===r.id&&x.group===r.group).length,1);
+  const regular=groups.get(r.group)||[];
+  const all=[...regular,{id:r.id,group:r.group}];
+  const current=C.partition(all,x=>[x.group,x.id],span.start).live.map(x=>x.id);
+  const base=C.partition(regular,x=>[x.group,x.id],span.start).live.map(x=>x.id);
+  assert.deepEqual(current,[...base,r.id]);
+ }
+}

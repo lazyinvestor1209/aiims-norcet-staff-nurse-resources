@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m17-q01",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+    "difficulty": "easy",
+    "text": "A small trader pays a fixed daily stall rent of ₹540 and buys each notebook for ₹32. If each notebook sells for ₹42, how many notebooks must be sold to exactly break even?",
+    "options": [
+      "54",
+      "44",
+      "10",
+      "64"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Each notebook contributes 42 - 32 = ₹10 toward the fixed rent. Dividing 540 by 10 gives 54 notebooks to break even.\n\nB. Incorrect. Selling that many notebooks yields a contribution of ₹440, which does not equal the ₹540 fixed rent.\n\nC. Incorrect. 10 is the profit contribution per notebook, not the break-even quantity.\n\nD. Incorrect. Selling 64 notebooks yields ₹640, which exceeds the fixed rent by ₹100.",
+    "optionRationales": [
+      "Each notebook contributes 42 - 32 = ₹10 toward the fixed rent. Dividing 540 by 10 gives 54 notebooks to break even.",
+      "Selling that many notebooks yields a contribution of ₹440, which does not equal the ₹540 fixed rent.",
+      "10 is the profit contribution per notebook, not the break-even quantity.",
+      "Selling 64 notebooks yields ₹640, which exceeds the fixed rent by ₹100."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-q02",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+    "difficulty": "easy",
+    "text": "A small trader pays a fixed daily stall rent of ₹900 and buys each notebook for ₹32. If each notebook sells for ₹38, how many notebooks must be sold to exactly break even?",
+    "options": [
+      "140",
+      "6",
+      "150",
+      "160"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Selling that many notebooks yields a contribution of ₹840, which does not equal the ₹900 fixed rent.\n\nB. Incorrect. 6 is the profit contribution per notebook, not the break-even quantity.\n\nC. Correct. Each notebook contributes 38 - 32 = ₹6 toward the fixed rent. Dividing 900 by 6 gives 150 notebooks to break even.\n\nD. Incorrect. Selling 160 notebooks yields ₹960, which exceeds the fixed rent by ₹60.",
+    "optionRationales": [
+      "Selling that many notebooks yields a contribution of ₹840, which does not equal the ₹900 fixed rent.",
+      "6 is the profit contribution per notebook, not the break-even quantity.",
+      "Each notebook contributes 38 - 32 = ₹6 toward the fixed rent. Dividing 900 by 6 gives 150 notebooks to break even.",
+      "Selling 160 notebooks yields ₹960, which exceeds the fixed rent by ₹60."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-q03",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+    "difficulty": "easy",
+    "text": "A small trader pays a fixed daily stall rent of ₹360 and buys each notebook for ₹18. If each notebook sells for ₹48, how many notebooks must be sold to exactly break even?",
+    "options": [
+      "12",
+      "22",
+      "27",
+      "30"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Each notebook contributes 48 - 18 = ₹30 toward the fixed rent. Dividing 360 by 30 gives 12 notebooks to break even.\n\nB. Incorrect. Selling 22 notebooks yields ₹660, which exceeds the fixed rent by ₹300.\n\nC. Incorrect. Selling that many notebooks yields a contribution of ₹810, which does not equal the ₹360 fixed rent.\n\nD. Incorrect. 30 is the profit contribution per notebook, not the break-even quantity.",
+    "optionRationales": [
+      "Each notebook contributes 48 - 18 = ₹30 toward the fixed rent. Dividing 360 by 30 gives 12 notebooks to break even.",
+      "Selling 22 notebooks yields ₹660, which exceeds the fixed rent by ₹300.",
+      "Selling that many notebooks yields a contribution of ₹810, which does not equal the ₹360 fixed rent.",
+      "30 is the profit contribution per notebook, not the break-even quantity."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-q04",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+    "difficulty": "easy",
+    "text": "A small trader pays a fixed daily stall rent of ₹900 and buys each notebook for ₹42. If each notebook sells for ₹57, how many notebooks must be sold to exactly break even?",
+    "options": [
+      "50",
+      "15",
+      "70",
+      "60"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Selling that many notebooks yields a contribution of ₹750, which does not equal the ₹900 fixed rent.\n\nB. Incorrect. 15 is the profit contribution per notebook, not the break-even quantity.\n\nC. Incorrect. Selling 70 notebooks yields ₹1,050, which exceeds the fixed rent by ₹150.\n\nD. Correct. Each notebook contributes 57 - 42 = ₹15 toward the fixed rent. Dividing 900 by 15 gives 60 notebooks to break even.",
+    "optionRationales": [
+      "Selling that many notebooks yields a contribution of ₹750, which does not equal the ₹900 fixed rent.",
+      "15 is the profit contribution per notebook, not the break-even quantity.",
+      "Selling 70 notebooks yields ₹1,050, which exceeds the fixed rent by ₹150.",
+      "Each notebook contributes 57 - 42 = ₹15 toward the fixed rent. Dividing 900 by 15 gives 60 notebooks to break even."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-q05",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+    "difficulty": "easy",
+    "text": "A small trader pays a fixed daily stall rent of ₹1,080 and buys each notebook for ₹28. If each notebook sells for ₹38, how many notebooks must be sold to exactly break even?",
+    "options": [
+      "10",
+      "98",
+      "108",
+      "118"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 10 is the profit contribution per notebook, not the break-even quantity.\n\nB. Incorrect. Selling that many notebooks yields a contribution of ₹980, which does not equal the ₹1,080 fixed rent.\n\nC. Correct. Each notebook contributes 38 - 28 = ₹10 toward the fixed rent. Dividing 1080 by 10 gives 108 notebooks to break even.\n\nD. Incorrect. Selling 118 notebooks yields ₹1,180, which exceeds the fixed rent by ₹100.",
+    "optionRationales": [
+      "10 is the profit contribution per notebook, not the break-even quantity.",
+      "Selling that many notebooks yields a contribution of ₹980, which does not equal the ₹1,080 fixed rent.",
+      "Each notebook contributes 38 - 28 = ₹10 toward the fixed rent. Dividing 1080 by 10 gives 108 notebooks to break even.",
+      "Selling 118 notebooks yields ₹1,180, which exceeds the fixed rent by ₹100."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-q06",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+    "difficulty": "easy",
+    "text": "A small trader pays a fixed daily stall rent of ₹600 and buys each notebook for ₹18. If each notebook sells for ₹30, how many notebooks must be sold to exactly break even?",
+    "options": [
+      "60",
+      "50",
+      "12",
+      "40"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Selling 60 notebooks yields ₹720, which exceeds the fixed rent by ₹120.\n\nB. Correct. Each notebook contributes 30 - 18 = ₹12 toward the fixed rent. Dividing 600 by 12 gives 50 notebooks to break even.\n\nC. Incorrect. 12 is the profit contribution per notebook, not the break-even quantity.\n\nD. Incorrect. Selling that many notebooks yields a contribution of ₹480, which does not equal the ₹600 fixed rent.",
+    "optionRationales": [
+      "Selling 60 notebooks yields ₹720, which exceeds the fixed rent by ₹120.",
+      "Each notebook contributes 30 - 18 = ₹12 toward the fixed rent. Dividing 600 by 12 gives 50 notebooks to break even.",
+      "12 is the profit contribution per notebook, not the break-even quantity.",
+      "Selling that many notebooks yields a contribution of ₹480, which does not equal the ₹600 fixed rent."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-q07",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+    "difficulty": "easy",
+    "text": "A small trader pays a fixed daily stall rent of ₹360 and buys each notebook for ₹35. If each notebook sells for ₹59, how many notebooks must be sold to exactly break even?",
+    "options": [
+      "30",
+      "24",
+      "15",
+      "25"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Selling that many notebooks yields a contribution of ₹720, which does not equal the ₹360 fixed rent.\n\nB. Incorrect. 24 is the profit contribution per notebook, not the break-even quantity.\n\nC. Correct. Each notebook contributes 59 - 35 = ₹24 toward the fixed rent. Dividing 360 by 24 gives 15 notebooks to break even.\n\nD. Incorrect. Selling 25 notebooks yields ₹600, which exceeds the fixed rent by ₹240.",
+    "optionRationales": [
+      "Selling that many notebooks yields a contribution of ₹720, which does not equal the ₹360 fixed rent.",
+      "24 is the profit contribution per notebook, not the break-even quantity.",
+      "Each notebook contributes 59 - 35 = ₹24 toward the fixed rent. Dividing 360 by 24 gives 15 notebooks to break even.",
+      "Selling 25 notebooks yields ₹600, which exceeds the fixed rent by ₹240."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-q08",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+    "difficulty": "easy",
+    "text": "A small trader pays a fixed daily stall rent of ₹540 and buys each notebook for ₹35. If each notebook sells for ₹47, how many notebooks must be sold to exactly break even?",
+    "options": [
+      "35",
+      "45",
+      "55",
+      "12"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Selling that many notebooks yields a contribution of ₹420, which does not equal the ₹540 fixed rent.\n\nB. Correct. Each notebook contributes 47 - 35 = ₹12 toward the fixed rent. Dividing 540 by 12 gives 45 notebooks to break even.\n\nC. Incorrect. Selling 55 notebooks yields ₹660, which exceeds the fixed rent by ₹120.\n\nD. Incorrect. 12 is the profit contribution per notebook, not the break-even quantity.",
+    "optionRationales": [
+      "Selling that many notebooks yields a contribution of ₹420, which does not equal the ₹540 fixed rent.",
+      "Each notebook contributes 47 - 35 = ₹12 toward the fixed rent. Dividing 540 by 12 gives 45 notebooks to break even.",
+      "Selling 55 notebooks yields ₹660, which exceeds the fixed rent by ₹120.",
+      "12 is the profit contribution per notebook, not the break-even quantity."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-q09",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+    "difficulty": "easy",
+    "text": "A small trader pays a fixed daily stall rent of ₹540 and buys each notebook for ₹45. If each notebook sells for ₹51, how many notebooks must be sold to exactly break even?",
+    "options": [
+      "90",
+      "80",
+      "6",
+      "100"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Each notebook contributes 51 - 45 = ₹6 toward the fixed rent. Dividing 540 by 6 gives 90 notebooks to break even.\n\nB. Incorrect. Selling that many notebooks yields a contribution of ₹480, which does not equal the ₹540 fixed rent.\n\nC. Incorrect. 6 is the profit contribution per notebook, not the break-even quantity.\n\nD. Incorrect. Selling 100 notebooks yields ₹600, which exceeds the fixed rent by ₹60.",
+    "optionRationales": [
+      "Each notebook contributes 51 - 45 = ₹6 toward the fixed rent. Dividing 540 by 6 gives 90 notebooks to break even.",
+      "Selling that many notebooks yields a contribution of ₹480, which does not equal the ₹540 fixed rent.",
+      "6 is the profit contribution per notebook, not the break-even quantity.",
+      "Selling 100 notebooks yields ₹600, which exceeds the fixed rent by ₹60."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-q10",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+    "difficulty": "easy",
+    "text": "A small trader pays a fixed daily stall rent of ₹1,080 and buys each notebook for ₹42. If each notebook sells for ₹66, how many notebooks must be sold to exactly break even?",
+    "options": [
+      "45",
+      "55",
+      "35",
+      "24"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Each notebook contributes 66 - 42 = ₹24 toward the fixed rent. Dividing 1080 by 24 gives 45 notebooks to break even.\n\nB. Incorrect. Selling 55 notebooks yields ₹1,320, which exceeds the fixed rent by ₹240.\n\nC. Incorrect. Selling that many notebooks yields a contribution of ₹840, which does not equal the ₹1,080 fixed rent.\n\nD. Incorrect. 24 is the profit contribution per notebook, not the break-even quantity.",
+    "optionRationales": [
+      "Each notebook contributes 66 - 42 = ₹24 toward the fixed rent. Dividing 1080 by 24 gives 45 notebooks to break even.",
+      "Selling 55 notebooks yields ₹1,320, which exceeds the fixed rent by ₹240.",
+      "Selling that many notebooks yields a contribution of ₹840, which does not equal the ₹1,080 fixed rent.",
+      "24 is the profit contribution per notebook, not the break-even quantity."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute net selling price after two successive percentage discounts",
+    "difficulty": "medium",
+    "text": "An article marked at ₹1,600 is sold after two successive discounts of 30% and 15%. What is the selling price?",
+    "options": [
+      "₹952",
+      "₹880",
+      "₹1,120",
+      "₹972"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. After 30% off, price = 1600 × 70/100 = ₹1,120. After 15% off that, selling price = ₹952.\n\nB. Incorrect. This wrongly adds the two discounts directly (45%) instead of applying 15% on the reduced price.\n\nC. Incorrect. This applies only the first discount of 30% and ignores the second discount of 15%.\n\nD. Incorrect. This exceeds the net price obtained after applying both successive discounts.",
+    "optionRationales": [
+      "After 30% off, price = 1600 × 70/100 = ₹1,120. After 15% off that, selling price = ₹952.",
+      "This wrongly adds the two discounts directly (45%) instead of applying 15% on the reduced price.",
+      "This applies only the first discount of 30% and ignores the second discount of 15%.",
+      "This exceeds the net price obtained after applying both successive discounts."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-q12",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute net selling price after two successive percentage discounts",
+    "difficulty": "medium",
+    "text": "An article marked at ₹2,400 is sold after two successive discounts of 20% and 10%. What is the selling price?",
+    "options": [
+      "₹1,920",
+      "₹1,728",
+      "₹1,748",
+      "₹1,680"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This applies only the first discount of 20% and ignores the second discount of 10%.\n\nB. Correct. After 20% off, price = 2400 × 80/100 = ₹1,920. After 10% off that, selling price = ₹1,728.\n\nC. Incorrect. This exceeds the net price obtained after applying both successive discounts.\n\nD. Incorrect. This wrongly adds the two discounts directly (30%) instead of applying 10% on the reduced price.",
+    "optionRationales": [
+      "This applies only the first discount of 20% and ignores the second discount of 10%.",
+      "After 20% off, price = 2400 × 80/100 = ₹1,920. After 10% off that, selling price = ₹1,728.",
+      "This exceeds the net price obtained after applying both successive discounts.",
+      "This wrongly adds the two discounts directly (30%) instead of applying 10% on the reduced price."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-q13",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute net selling price after two successive percentage discounts",
+    "difficulty": "medium",
+    "text": "An article marked at ₹1,500 is sold after two successive discounts of 30% and 20%. What is the selling price?",
+    "options": [
+      "₹840",
+      "₹750",
+      "₹1,050",
+      "₹860"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. After 30% off, price = 1500 × 70/100 = ₹1,050. After 20% off that, selling price = ₹840.\n\nB. Incorrect. This wrongly adds the two discounts directly (50%) instead of applying 20% on the reduced price.\n\nC. Incorrect. This applies only the first discount of 30% and ignores the second discount of 20%.\n\nD. Incorrect. This exceeds the net price obtained after applying both successive discounts.",
+    "optionRationales": [
+      "After 30% off, price = 1500 × 70/100 = ₹1,050. After 20% off that, selling price = ₹840.",
+      "This wrongly adds the two discounts directly (50%) instead of applying 20% on the reduced price.",
+      "This applies only the first discount of 30% and ignores the second discount of 20%.",
+      "This exceeds the net price obtained after applying both successive discounts."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-q14",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute net selling price after two successive percentage discounts",
+    "difficulty": "medium",
+    "text": "An article marked at ₹800 is sold after two successive discounts of 15% and 15%. What is the selling price?",
+    "options": [
+      "₹560",
+      "₹578",
+      "₹680",
+      "₹598"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This wrongly adds the two discounts directly (30%) instead of applying 15% on the reduced price.\n\nB. Correct. After 15% off, price = 800 × 85/100 = ₹680. After 15% off that, selling price = ₹578.\n\nC. Incorrect. This applies only the first discount of 15% and ignores the second discount of 15%.\n\nD. Incorrect. This exceeds the net price obtained after applying both successive discounts.",
+    "optionRationales": [
+      "This wrongly adds the two discounts directly (30%) instead of applying 15% on the reduced price.",
+      "After 15% off, price = 800 × 85/100 = ₹680. After 15% off that, selling price = ₹578.",
+      "This applies only the first discount of 15% and ignores the second discount of 15%.",
+      "This exceeds the net price obtained after applying both successive discounts."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-q15",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute net selling price after two successive percentage discounts",
+    "difficulty": "medium",
+    "text": "An article marked at ₹1,000 is sold after two successive discounts of 10% and 15%. What is the selling price?",
+    "options": [
+      "₹765",
+      "₹900",
+      "₹785",
+      "₹750"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. After 10% off, price = 1000 × 90/100 = ₹900. After 15% off that, selling price = ₹765.\n\nB. Incorrect. This applies only the first discount of 10% and ignores the second discount of 15%.\n\nC. Incorrect. This exceeds the net price obtained after applying both successive discounts.\n\nD. Incorrect. This wrongly adds the two discounts directly (25%) instead of applying 15% on the reduced price.",
+    "optionRationales": [
+      "After 10% off, price = 1000 × 90/100 = ₹900. After 15% off that, selling price = ₹765.",
+      "This applies only the first discount of 10% and ignores the second discount of 15%.",
+      "This exceeds the net price obtained after applying both successive discounts.",
+      "This wrongly adds the two discounts directly (25%) instead of applying 15% on the reduced price."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-q16",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute net selling price after two successive percentage discounts",
+    "difficulty": "medium",
+    "text": "An article marked at ₹800 is sold after two successive discounts of 12% and 25%. What is the selling price?",
+    "options": [
+      "₹548",
+      "₹704",
+      "₹528",
+      "₹504"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This exceeds the net price obtained after applying both successive discounts.\n\nB. Incorrect. This applies only the first discount of 12% and ignores the second discount of 25%.\n\nC. Correct. After 12% off, price = 800 × 88/100 = ₹704. After 25% off that, selling price = ₹528.\n\nD. Incorrect. This wrongly adds the two discounts directly (37%) instead of applying 25% on the reduced price.",
+    "optionRationales": [
+      "This exceeds the net price obtained after applying both successive discounts.",
+      "This applies only the first discount of 12% and ignores the second discount of 25%.",
+      "After 12% off, price = 800 × 88/100 = ₹704. After 25% off that, selling price = ₹528.",
+      "This wrongly adds the two discounts directly (37%) instead of applying 25% on the reduced price."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-q17",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute net selling price after two successive percentage discounts",
+    "difficulty": "medium",
+    "text": "An article marked at ₹2,500 is sold after two successive discounts of 30% and 20%. What is the selling price?",
+    "options": [
+      "₹1,250",
+      "₹1,400",
+      "₹1,420",
+      "₹1,750"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This wrongly adds the two discounts directly (50%) instead of applying 20% on the reduced price.\n\nB. Correct. After 30% off, price = 2500 × 70/100 = ₹1,750. After 20% off that, selling price = ₹1,400.\n\nC. Incorrect. This exceeds the net price obtained after applying both successive discounts.\n\nD. Incorrect. This applies only the first discount of 30% and ignores the second discount of 20%.",
+    "optionRationales": [
+      "This wrongly adds the two discounts directly (50%) instead of applying 20% on the reduced price.",
+      "After 30% off, price = 2500 × 70/100 = ₹1,750. After 20% off that, selling price = ₹1,400.",
+      "This exceeds the net price obtained after applying both successive discounts.",
+      "This applies only the first discount of 30% and ignores the second discount of 20%."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-q18",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute net selling price after two successive percentage discounts",
+    "difficulty": "medium",
+    "text": "An article marked at ₹2,000 is sold after two successive discounts of 10% and 25%. What is the selling price?",
+    "options": [
+      "₹1,350",
+      "₹1,370",
+      "₹1,300",
+      "₹1,800"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. After 10% off, price = 2000 × 90/100 = ₹1,800. After 25% off that, selling price = ₹1,350.\n\nB. Incorrect. This exceeds the net price obtained after applying both successive discounts.\n\nC. Incorrect. This wrongly adds the two discounts directly (35%) instead of applying 25% on the reduced price.\n\nD. Incorrect. This applies only the first discount of 10% and ignores the second discount of 25%.",
+    "optionRationales": [
+      "After 10% off, price = 2000 × 90/100 = ₹1,800. After 25% off that, selling price = ₹1,350.",
+      "This exceeds the net price obtained after applying both successive discounts.",
+      "This wrongly adds the two discounts directly (35%) instead of applying 25% on the reduced price.",
+      "This applies only the first discount of 10% and ignores the second discount of 25%."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-q19",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute net selling price after two successive percentage discounts",
+    "difficulty": "medium",
+    "text": "An article marked at ₹1,600 is sold after two successive discounts of 25% and 10%. What is the selling price?",
+    "options": [
+      "₹1,200",
+      "₹1,040",
+      "₹1,100",
+      "₹1,080"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This applies only the first discount of 25% and ignores the second discount of 10%.\n\nB. Incorrect. This wrongly adds the two discounts directly (35%) instead of applying 10% on the reduced price.\n\nC. Incorrect. This exceeds the net price obtained after applying both successive discounts.\n\nD. Correct. After 25% off, price = 1600 × 75/100 = ₹1,200. After 10% off that, selling price = ₹1,080.",
+    "optionRationales": [
+      "This applies only the first discount of 25% and ignores the second discount of 10%.",
+      "This wrongly adds the two discounts directly (35%) instead of applying 10% on the reduced price.",
+      "This exceeds the net price obtained after applying both successive discounts.",
+      "After 25% off, price = 1600 × 75/100 = ₹1,200. After 10% off that, selling price = ₹1,080."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-q20",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Find the 2-year difference between annual compound interest and simple interest",
+    "difficulty": "medium",
+    "text": "What is the difference between compound interest (compounded annually) and simple interest on ₹20,000 at 4% per annum for 2 years?",
+    "options": [
+      "₹47",
+      "₹32",
+      "₹64",
+      "₹800"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This does not match the interest-on-interest earned during the second year.\n\nB. Correct. For 2 years at annual compounding, CI - SI = P × (R/100)² = 20000 × (4/100)² = ₹32.\n\nC. Incorrect. This doubles the required difference; for 2 years, CI - SI = P(R/100)², not 2P(R/100)².\n\nD. Incorrect. ₹800 is one year of simple interest, not the CI-SI difference.",
+    "optionRationales": [
+      "This does not match the interest-on-interest earned during the second year.",
+      "For 2 years at annual compounding, CI - SI = P × (R/100)² = 20000 × (4/100)² = ₹32.",
+      "This doubles the required difference; for 2 years, CI - SI = P(R/100)², not 2P(R/100)².",
+      "₹800 is one year of simple interest, not the CI-SI difference."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-q21",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Determine still-water boat speed from round-trip time and stream speed",
+    "difficulty": "difficult",
+    "text": "A boat travels 119 km downstream and returns the same 119 km upstream in a total of 24 hours. If the speed of the stream is 5 km/h, what is the boat's speed in still water?",
+    "options": [
+      "12 km/h",
+      "14 km/h",
+      "10 km/h",
+      "17 km/h"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Checking still-water speed v = 12 km/h: downstream speed = 17 km/h (time 7 h), upstream speed = 7 km/h (time 17 h), total = 24 hours.\n\nB. Incorrect. At 14 km/h in still water, the round trip would take less than 24 hours.\n\nC. Incorrect. At 10 km/h in still water, the round trip would take longer than 24 hours.\n\nD. Incorrect. 17 km/h is the downstream speed, not the speed in still water.",
+    "optionRationales": [
+      "Checking still-water speed v = 12 km/h: downstream speed = 17 km/h (time 7 h), upstream speed = 7 km/h (time 17 h), total = 24 hours.",
+      "At 14 km/h in still water, the round trip would take less than 24 hours.",
+      "At 10 km/h in still water, the round trip would take longer than 24 hours.",
+      "17 km/h is the downstream speed, not the speed in still water."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-q22",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Determine still-water boat speed from round-trip time and stream speed",
+    "difficulty": "difficult",
+    "text": "A boat travels 171 km downstream and returns the same 171 km upstream in a total of 28 hours. If the speed of the stream is 5 km/h, what is the boat's speed in still water?",
+    "options": [
+      "16 km/h",
+      "14 km/h",
+      "12 km/h",
+      "19 km/h"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. At 16 km/h in still water, the round trip would take less than 28 hours.\n\nB. Correct. Checking still-water speed v = 14 km/h: downstream speed = 19 km/h (time 9 h), upstream speed = 9 km/h (time 19 h), total = 28 hours.\n\nC. Incorrect. At 12 km/h in still water, the round trip would take longer than 28 hours.\n\nD. Incorrect. 19 km/h is the downstream speed, not the speed in still water.",
+    "optionRationales": [
+      "At 16 km/h in still water, the round trip would take less than 28 hours.",
+      "Checking still-water speed v = 14 km/h: downstream speed = 19 km/h (time 9 h), upstream speed = 9 km/h (time 19 h), total = 28 hours.",
+      "At 12 km/h in still water, the round trip would take longer than 28 hours.",
+      "19 km/h is the downstream speed, not the speed in still water."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-q23",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Determine still-water boat speed from round-trip time and stream speed",
+    "difficulty": "difficult",
+    "text": "A boat travels 60 km downstream and returns the same 60 km upstream in a total of 8 hours. If the speed of the stream is 4 km/h, what is the boat's speed in still water?",
+    "options": [
+      "18 km/h",
+      "20 km/h",
+      "14 km/h",
+      "16 km/h"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. At 18 km/h in still water, the round trip would take less than 8 hours.\n\nB. Incorrect. 20 km/h is the downstream speed, not the speed in still water.\n\nC. Incorrect. At 14 km/h in still water, the round trip would take longer than 8 hours.\n\nD. Correct. Checking still-water speed v = 16 km/h: downstream speed = 20 km/h (time 3 h), upstream speed = 12 km/h (time 5 h), total = 8 hours.",
+    "optionRationales": [
+      "At 18 km/h in still water, the round trip would take less than 8 hours.",
+      "20 km/h is the downstream speed, not the speed in still water.",
+      "At 14 km/h in still water, the round trip would take longer than 8 hours.",
+      "Checking still-water speed v = 16 km/h: downstream speed = 20 km/h (time 3 h), upstream speed = 12 km/h (time 5 h), total = 8 hours."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-q24",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Determine still-water boat speed from round-trip time and stream speed",
+    "difficulty": "difficult",
+    "text": "A boat travels 75 km downstream and returns the same 75 km upstream in a total of 8 hours. If the speed of the stream is 5 km/h, what is the boat's speed in still water?",
+    "options": [
+      "20 km/h",
+      "18 km/h",
+      "22 km/h",
+      "25 km/h"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Checking still-water speed v = 20 km/h: downstream speed = 25 km/h (time 3 h), upstream speed = 15 km/h (time 5 h), total = 8 hours.\n\nB. Incorrect. At 18 km/h in still water, the round trip would take longer than 8 hours.\n\nC. Incorrect. At 22 km/h in still water, the round trip would take less than 8 hours.\n\nD. Incorrect. 25 km/h is the downstream speed, not the speed in still water.",
+    "optionRationales": [
+      "Checking still-water speed v = 20 km/h: downstream speed = 25 km/h (time 3 h), upstream speed = 15 km/h (time 5 h), total = 8 hours.",
+      "At 18 km/h in still water, the round trip would take longer than 8 hours.",
+      "At 22 km/h in still water, the round trip would take less than 8 hours.",
+      "25 km/h is the downstream speed, not the speed in still water."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-q25",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Determine still-water boat speed from round-trip time and stream speed",
+    "difficulty": "difficult",
+    "text": "A boat travels 154 km downstream and returns the same 154 km upstream in a total of 18 hours. If the speed of the stream is 4 km/h, what is the boat's speed in still water?",
+    "options": [
+      "20 km/h",
+      "18 km/h",
+      "16 km/h",
+      "22 km/h"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. At 20 km/h in still water, the round trip would take less than 18 hours.\n\nB. Correct. Checking still-water speed v = 18 km/h: downstream speed = 22 km/h (time 7 h), upstream speed = 14 km/h (time 11 h), total = 18 hours.\n\nC. Incorrect. At 16 km/h in still water, the round trip would take longer than 18 hours.\n\nD. Incorrect. 22 km/h is the downstream speed, not the speed in still water.",
+    "optionRationales": [
+      "At 20 km/h in still water, the round trip would take less than 18 hours.",
+      "Checking still-water speed v = 18 km/h: downstream speed = 22 km/h (time 7 h), upstream speed = 14 km/h (time 11 h), total = 18 hours.",
+      "At 16 km/h in still water, the round trip would take longer than 18 hours.",
+      "22 km/h is the downstream speed, not the speed in still water."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  }
+]

@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cpo-2026-p1-m03-g01",
+    "chapterId": "ga-culture",
+    "topicId": "traditional-dance",
+    "objective": "Match classical dance Kuchipudi to its state",
+    "difficulty": "easy",
+    "text": "The classical dance form Kuchipudi originated in which state or region of India?",
+    "options": [
+      "Tamil Nadu",
+      "Kerala",
+      "Manipur",
+      "Andhra Pradesh"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Tamil Nadu is not the origin state of Kuchipudi.\n\nB. Incorrect. Kerala is known for a different classical dance form.\n\nC. Incorrect. Manipur does not correspond to Kuchipudi.\n\nD. Correct. Kuchipudi is the classical dance tradition of Andhra Pradesh.",
+    "optionRationales": [
+      "Tamil Nadu is not the origin state of Kuchipudi.",
+      "Kerala is known for a different classical dance form.",
+      "Manipur does not correspond to Kuchipudi.",
+      "Kuchipudi is the classical dance tradition of Andhra Pradesh."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.2, p18: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-g02",
+    "chapterId": "ga-culture",
+    "topicId": "traditional-dance",
+    "objective": "Match classical dance Odissi to its state",
+    "difficulty": "easy",
+    "text": "The classical dance form Odissi originated in which state or region of India?",
+    "options": [
+      "Odisha",
+      "Bihar",
+      "West Bengal",
+      "Assam"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Odissi is the classical dance tradition of Odisha.\n\nB. Incorrect. Bihar does not correspond to Odissi.\n\nC. Incorrect. West Bengal is known for a different classical dance form.\n\nD. Incorrect. Assam is not the origin state of Odissi.",
+    "optionRationales": [
+      "Odissi is the classical dance tradition of Odisha.",
+      "Bihar does not correspond to Odissi.",
+      "West Bengal is known for a different classical dance form.",
+      "Assam is not the origin state of Odissi."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.2, p18: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-g03",
+    "chapterId": "ga-culture",
+    "topicId": "traditional-dance",
+    "objective": "Match classical dance Manipuri to its state",
+    "difficulty": "easy",
+    "text": "The classical dance form Manipuri originated in which state or region of India?",
+    "options": [
+      "Mizoram",
+      "Assam",
+      "Nagaland",
+      "Manipur"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Mizoram is not the origin state of Manipuri.\n\nB. Incorrect. Assam is known for a different classical dance form.\n\nC. Incorrect. Nagaland does not correspond to Manipuri.\n\nD. Correct. Manipuri is the classical dance tradition of Manipur.",
+    "optionRationales": [
+      "Mizoram is not the origin state of Manipuri.",
+      "Assam is known for a different classical dance form.",
+      "Nagaland does not correspond to Manipuri.",
+      "Manipuri is the classical dance tradition of Manipur."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.2, p18: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-g04",
+    "chapterId": "ga-culture",
+    "topicId": "traditional-dance",
+    "objective": "Match classical dance Sattriya to its state",
+    "difficulty": "easy",
+    "text": "The classical dance form Sattriya originated in which state or region of India?",
+    "options": [
+      "Assam",
+      "Odisha",
+      "Manipur",
+      "Tripura"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Sattriya is the classical dance tradition of Assam.\n\nB. Incorrect. Odisha is not the origin state of Sattriya.\n\nC. Incorrect. Manipur is known for a different classical dance form.\n\nD. Incorrect. Tripura does not correspond to Sattriya.",
+    "optionRationales": [
+      "Sattriya is the classical dance tradition of Assam.",
+      "Odisha is not the origin state of Sattriya.",
+      "Manipur is known for a different classical dance form.",
+      "Tripura does not correspond to Sattriya."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.2, p18: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-g05",
+    "chapterId": "ga-culture",
+    "topicId": "traditional-dance",
+    "objective": "Match classical dance Mohiniyattam to its state",
+    "difficulty": "easy",
+    "text": "The classical dance form Mohiniyattam originated in which state or region of India?",
+    "options": [
+      "Goa",
+      "Tamil Nadu",
+      "Karnataka",
+      "Kerala"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Goa is not the origin state of Mohiniyattam.\n\nB. Incorrect. Tamil Nadu is known for a different classical dance form.\n\nC. Incorrect. Karnataka does not correspond to Mohiniyattam.\n\nD. Correct. Mohiniyattam is the classical dance tradition of Kerala.",
+    "optionRationales": [
+      "Goa is not the origin state of Mohiniyattam.",
+      "Tamil Nadu is known for a different classical dance form.",
+      "Karnataka does not correspond to Mohiniyattam.",
+      "Mohiniyattam is the classical dance tradition of Kerala."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.2, p18: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-g06",
+    "chapterId": "ga-culture",
+    "topicId": "traditional-dance",
+    "objective": "Match classical dance Kathak to its state",
+    "difficulty": "easy",
+    "text": "The classical dance form Kathak originated in which state or region of India?",
+    "options": [
+      "Assam",
+      "Tamil Nadu",
+      "North India (Uttar Pradesh)",
+      "Kerala"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Assam is not the origin state of Kathak.\n\nB. Incorrect. Tamil Nadu does not correspond to Kathak.\n\nC. Correct. Kathak is the classical dance tradition of North India (Uttar Pradesh).\n\nD. Incorrect. Kerala is known for a different classical dance form.",
+    "optionRationales": [
+      "Assam is not the origin state of Kathak.",
+      "Tamil Nadu does not correspond to Kathak.",
+      "Kathak is the classical dance tradition of North India (Uttar Pradesh).",
+      "Kerala is known for a different classical dance form."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.2, p18: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-g07",
+    "chapterId": "ga-geography",
+    "topicId": "drainage-basins",
+    "objective": "Identify the origin of the Narmada river",
+    "difficulty": "easy",
+    "text": "The Narmada river originates from which of the following locations?",
+    "options": [
+      "Mahabaleshwar",
+      "Nashik",
+      "Gangotri glacier",
+      "Amarkantak plateau"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Mahabaleshwar is not where the Narmada originates.\n\nB. Incorrect. Nashik belongs to another drainage basin.\n\nC. Incorrect. Gangotri glacier is the source of a different river system.\n\nD. Correct. The Narmada river rises near Amarkantak plateau.",
+    "optionRationales": [
+      "Mahabaleshwar is not where the Narmada originates.",
+      "Nashik belongs to another drainage basin.",
+      "Gangotri glacier is the source of a different river system.",
+      "The Narmada river rises near Amarkantak plateau."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.2, p18: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-g08",
+    "chapterId": "ga-geography",
+    "topicId": "drainage-basins",
+    "objective": "Identify the origin of the Godavari river",
+    "difficulty": "easy",
+    "text": "The Godavari river originates from which of the following locations?",
+    "options": [
+      "Yamunotri",
+      "Amarkantak",
+      "Rohtang Pass",
+      "Trimbakeshwar near Nashik"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Yamunotri is not where the Godavari originates.\n\nB. Incorrect. Amarkantak is the source of a different river system.\n\nC. Incorrect. Rohtang Pass belongs to another drainage basin.\n\nD. Correct. The Godavari river rises near Trimbakeshwar near Nashik.",
+    "optionRationales": [
+      "Yamunotri is not where the Godavari originates.",
+      "Amarkantak is the source of a different river system.",
+      "Rohtang Pass belongs to another drainage basin.",
+      "The Godavari river rises near Trimbakeshwar near Nashik."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.2, p18: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-g09",
+    "chapterId": "ga-geography",
+    "topicId": "drainage-basins",
+    "objective": "Identify the origin of the Krishna river",
+    "difficulty": "easy",
+    "text": "The Krishna river originates from which of the following locations?",
+    "options": [
+      "Amarkantak",
+      "Mahabaleshwar",
+      "Mansarovar",
+      "Gangotri"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Amarkantak is the source of a different river system.\n\nB. Correct. The Krishna river rises near Mahabaleshwar.\n\nC. Incorrect. Mansarovar belongs to another drainage basin.\n\nD. Incorrect. Gangotri is not where the Krishna originates.",
+    "optionRationales": [
+      "Amarkantak is the source of a different river system.",
+      "The Krishna river rises near Mahabaleshwar.",
+      "Mansarovar belongs to another drainage basin.",
+      "Gangotri is not where the Krishna originates."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.2, p18: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-g10",
+    "chapterId": "ga-geography",
+    "topicId": "drainage-basins",
+    "objective": "Identify the origin of the Kaveri river",
+    "difficulty": "easy",
+    "text": "The Kaveri river originates from which of the following locations?",
+    "options": [
+      "Nashik",
+      "Sikkim",
+      "Mahabaleshwar",
+      "Talakaveri in Brahmagiri hills"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Nashik is not where the Kaveri originates.\n\nB. Incorrect. Sikkim belongs to another drainage basin.\n\nC. Incorrect. Mahabaleshwar is the source of a different river system.\n\nD. Correct. The Kaveri river rises near Talakaveri in Brahmagiri hills.",
+    "optionRationales": [
+      "Nashik is not where the Kaveri originates.",
+      "Sikkim belongs to another drainage basin.",
+      "Mahabaleshwar is the source of a different river system.",
+      "The Kaveri river rises near Talakaveri in Brahmagiri hills."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.2, p18: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-g11",
+    "chapterId": "ga-economy",
+    "topicId": "agriculture",
+    "objective": "Verify key SSC General Awareness fact in agriculture",
+    "difficulty": "medium",
+    "text": "Which apex development bank focuses on agriculture and rural credit in India?",
+    "options": [
+      "NABARD",
+      "EXIM Bank",
+      "NHB",
+      "SEBI"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. NABARD is the verified correct answer.\n\nB. Incorrect. EXIM Bank does not match this factual criterion.\n\nC. Incorrect. NHB is incorrect for this question.\n\nD. Incorrect. SEBI is not the correct answer.",
+    "optionRationales": [
+      "NABARD is the verified correct answer.",
+      "EXIM Bank does not match this factual criterion.",
+      "NHB is incorrect for this question.",
+      "SEBI is not the correct answer."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.2, p18: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-g12",
+    "chapterId": "ga-economy",
+    "topicId": "money-banking",
+    "objective": "Verify key SSC General Awareness fact in money-banking",
+    "difficulty": "medium",
+    "text": "What does 'CRR' stand for in Indian banking?",
+    "options": [
+      "Credit Risk Rating",
+      "Cash Reserve Ratio",
+      "Capital Return Ratio",
+      "Current Revenue Rate"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Credit Risk Rating does not match this factual criterion.\n\nB. Correct. Cash Reserve Ratio is the verified correct answer.\n\nC. Incorrect. Capital Return Ratio is incorrect for this question.\n\nD. Incorrect. Current Revenue Rate is not the correct answer.",
+    "optionRationales": [
+      "Credit Risk Rating does not match this factual criterion.",
+      "Cash Reserve Ratio is the verified correct answer.",
+      "Capital Return Ratio is incorrect for this question.",
+      "Current Revenue Rate is not the correct answer."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.2, p18: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-g13",
+    "chapterId": "ga-economy",
+    "topicId": "money-banking",
+    "objective": "Verify key SSC General Awareness fact in money-banking",
+    "difficulty": "medium",
+    "text": "What does 'SLR' stand for in RBI monetary policy?",
+    "options": [
+      "Statutory Liquidity Ratio",
+      "Secondary Loan Reserve",
+      "Savings Liquidity Rate",
+      "Standard Lending Rate"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Statutory Liquidity Ratio is the verified correct answer.\n\nB. Incorrect. Secondary Loan Reserve is incorrect for this question.\n\nC. Incorrect. Savings Liquidity Rate is not the correct answer.\n\nD. Incorrect. Standard Lending Rate does not match this factual criterion.",
+    "optionRationales": [
+      "Statutory Liquidity Ratio is the verified correct answer.",
+      "Secondary Loan Reserve is incorrect for this question.",
+      "Savings Liquidity Rate is not the correct answer.",
+      "Standard Lending Rate does not match this factual criterion."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.2, p18: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-g14",
+    "chapterId": "ga-economy",
+    "topicId": "national-income",
+    "objective": "Verify key SSC General Awareness fact in national-income",
+    "difficulty": "medium",
+    "text": "Which organisation publishes India's official GDP estimates?",
+    "options": [
+      "National Statistical Office (NSO)",
+      "Election Commission",
+      "SEBI",
+      "Finance Commission"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. National Statistical Office (NSO) is the verified correct answer.\n\nB. Incorrect. Election Commission is not the correct answer.\n\nC. Incorrect. SEBI does not match this factual criterion.\n\nD. Incorrect. Finance Commission is incorrect for this question.",
+    "optionRationales": [
+      "National Statistical Office (NSO) is the verified correct answer.",
+      "Election Commission is not the correct answer.",
+      "SEBI does not match this factual criterion.",
+      "Finance Commission is incorrect for this question."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.2, p18: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-g15",
+    "chapterId": "ga-geography",
+    "topicId": "straits",
+    "objective": "Verify key SSC General Awareness fact in straits",
+    "difficulty": "medium",
+    "text": "Which water body separates India and Sri Lanka?",
+    "options": [
+      "Bering Strait",
+      "Malacca Strait",
+      "Palk Strait",
+      "Hormuz Strait"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Bering Strait does not match this factual criterion.\n\nB. Incorrect. Malacca Strait is incorrect for this question.\n\nC. Correct. Palk Strait is the verified correct answer.\n\nD. Incorrect. Hormuz Strait is not the correct answer.",
+    "optionRationales": [
+      "Bering Strait does not match this factual criterion.",
+      "Malacca Strait is incorrect for this question.",
+      "Palk Strait is the verified correct answer.",
+      "Hormuz Strait is not the correct answer."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.2, p18: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-g16",
+    "chapterId": "ga-geography",
+    "topicId": "mountain-passes",
+    "objective": "Verify key SSC General Awareness fact in mountain-passes",
+    "difficulty": "medium",
+    "text": "Zoji La pass connects Srinagar with which region?",
+    "options": [
+      "Gangtok",
+      "Munnar",
+      "Tawang",
+      "Leh (Ladakh)"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Gangtok does not match this factual criterion.\n\nB. Incorrect. Munnar is not the correct answer.\n\nC. Incorrect. Tawang is incorrect for this question.\n\nD. Correct. Leh (Ladakh) is the verified correct answer.",
+    "optionRationales": [
+      "Gangtok does not match this factual criterion.",
+      "Munnar is not the correct answer.",
+      "Tawang is incorrect for this question.",
+      "Leh (Ladakh) is the verified correct answer."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.2, p18: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-g17",
+    "chapterId": "ga-geography",
+    "topicId": "mountain-passes",
+    "objective": "Verify key SSC General Awareness fact in mountain-passes",
+    "difficulty": "medium",
+    "text": "Nathu La pass is located in which Indian state?",
+    "options": [
+      "Sikkim",
+      "Himachal Pradesh",
+      "Arunachal Pradesh",
+      "Uttarakhand"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Sikkim is the verified correct answer.\n\nB. Incorrect. Himachal Pradesh does not match this factual criterion.\n\nC. Incorrect. Arunachal Pradesh is not the correct answer.\n\nD. Incorrect. Uttarakhand is incorrect for this question.",
+    "optionRationales": [
+      "Sikkim is the verified correct answer.",
+      "Himachal Pradesh does not match this factual criterion.",
+      "Arunachal Pradesh is not the correct answer.",
+      "Uttarakhand is incorrect for this question."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.2, p18: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-g18",
+    "chapterId": "ga-geography",
+    "topicId": "soils",
+    "objective": "Verify key SSC General Awareness fact in soils",
+    "difficulty": "medium",
+    "text": "Which soil type in India is best known for cotton cultivation (Regur soil)?",
+    "options": [
+      "Laterite soil",
+      "Arid soil",
+      "Black soil",
+      "Alluvial soil"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Laterite soil is incorrect for this question.\n\nB. Incorrect. Arid soil is not the correct answer.\n\nC. Correct. Black soil is the verified correct answer.\n\nD. Incorrect. Alluvial soil does not match this factual criterion.",
+    "optionRationales": [
+      "Laterite soil is incorrect for this question.",
+      "Arid soil is not the correct answer.",
+      "Black soil is the verified correct answer.",
+      "Alluvial soil does not match this factual criterion."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.2, p18: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-g19",
+    "chapterId": "ga-geography",
+    "topicId": "soils",
+    "objective": "Verify key SSC General Awareness fact in soils",
+    "difficulty": "medium",
+    "text": "Which soil covers the largest area in the northern plains of India?",
+    "options": [
+      "Peaty soil",
+      "Alluvial soil",
+      "Black soil",
+      "Red soil"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Peaty soil is not the correct answer.\n\nB. Correct. Alluvial soil is the verified correct answer.\n\nC. Incorrect. Black soil does not match this factual criterion.\n\nD. Incorrect. Red soil is incorrect for this question.",
+    "optionRationales": [
+      "Peaty soil is not the correct answer.",
+      "Alluvial soil is the verified correct answer.",
+      "Black soil does not match this factual criterion.",
+      "Red soil is incorrect for this question."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.2, p18: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-g20",
+    "chapterId": "ga-geography",
+    "topicId": "Biosphere",
+    "objective": "Verify key SSC General Awareness fact in Biosphere",
+    "difficulty": "medium",
+    "text": "Where is the Sundarbans Biosphere Reserve located?",
+    "options": [
+      "Gujarat",
+      "Odisha",
+      "West Bengal",
+      "Kerala"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Gujarat is incorrect for this question.\n\nB. Incorrect. Odisha does not match this factual criterion.\n\nC. Correct. West Bengal is the verified correct answer.\n\nD. Incorrect. Kerala is not the correct answer.",
+    "optionRationales": [
+      "Gujarat is incorrect for this question.",
+      "Odisha does not match this factual criterion.",
+      "West Bengal is the verified correct answer.",
+      "Kerala is not the correct answer."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.2, p18: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-g21",
+    "chapterId": "ga-science",
+    "topicId": "human-biology",
+    "objective": "Analyse advanced SSC General Awareness concept in human-biology",
+    "difficulty": "difficult",
+    "text": "In which part of the human kidney does ultrafiltration primarily take place?",
+    "options": [
+      "Collecting duct",
+      "Loop of Henle ascending limb",
+      "Ureter",
+      "Glomerulus (Bowman's capsule)"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Collecting duct does not satisfy the stated constitutional, historical, or scientific criterion.\n\nB. Incorrect. Loop of Henle ascending limb is incorrect for this question.\n\nC. Incorrect. Ureter belongs to a different context.\n\nD. Correct. Glomerulus (Bowman's capsule) is the accurate, standard-reference answer.",
+    "optionRationales": [
+      "Collecting duct does not satisfy the stated constitutional, historical, or scientific criterion.",
+      "Loop of Henle ascending limb is incorrect for this question.",
+      "Ureter belongs to a different context.",
+      "Glomerulus (Bowman's capsule) is the accurate, standard-reference answer."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.2, p18: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-g22",
+    "chapterId": "ga-science",
+    "topicId": "human-biology",
+    "objective": "Analyse advanced SSC General Awareness concept in human-biology",
+    "difficulty": "difficult",
+    "text": "Which blood vessels carry oxygenated blood from the lungs to the left atrium?",
+    "options": [
+      "Pulmonary arteries",
+      "Hepatic veins",
+      "Pulmonary veins",
+      "Superior vena cava"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Pulmonary arteries does not satisfy the stated constitutional, historical, or scientific criterion.\n\nB. Incorrect. Hepatic veins belongs to a different context.\n\nC. Correct. Pulmonary veins is the accurate, standard-reference answer.\n\nD. Incorrect. Superior vena cava is incorrect for this question.",
+    "optionRationales": [
+      "Pulmonary arteries does not satisfy the stated constitutional, historical, or scientific criterion.",
+      "Hepatic veins belongs to a different context.",
+      "Pulmonary veins is the accurate, standard-reference answer.",
+      "Superior vena cava is incorrect for this question."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.2, p18: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-g23",
+    "chapterId": "ga-science",
+    "topicId": "human-biology",
+    "objective": "Analyse advanced SSC General Awareness concept in human-biology",
+    "difficulty": "difficult",
+    "text": "Which cranial nerve is responsible for the sense of smell?",
+    "options": [
+      "Facial nerve (CN VII)",
+      "Optic nerve (CN II)",
+      "Olfactory nerve (CN I)",
+      "Vagus nerve (CN X)"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Facial nerve (CN VII) belongs to a different context.\n\nB. Incorrect. Optic nerve (CN II) does not satisfy the stated constitutional, historical, or scientific criterion.\n\nC. Correct. Olfactory nerve (CN I) is the accurate, standard-reference answer.\n\nD. Incorrect. Vagus nerve (CN X) is incorrect for this question.",
+    "optionRationales": [
+      "Facial nerve (CN VII) belongs to a different context.",
+      "Optic nerve (CN II) does not satisfy the stated constitutional, historical, or scientific criterion.",
+      "Olfactory nerve (CN I) is the accurate, standard-reference answer.",
+      "Vagus nerve (CN X) is incorrect for this question."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.2, p18: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-g24",
+    "chapterId": "ga-geography",
+    "topicId": "ocean-currents",
+    "objective": "Analyse advanced SSC General Awareness concept in ocean-currents",
+    "difficulty": "difficult",
+    "text": "Which warm ocean current moderates the climate of Western Europe?",
+    "options": [
+      "Gulf Stream / North Atlantic Drift",
+      "Humboldt Current",
+      "Labrador Current",
+      "Benguela Current"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Gulf Stream / North Atlantic Drift is the accurate, standard-reference answer.\n\nB. Incorrect. Humboldt Current is incorrect for this question.\n\nC. Incorrect. Labrador Current does not satisfy the stated constitutional, historical, or scientific criterion.\n\nD. Incorrect. Benguela Current belongs to a different context.",
+    "optionRationales": [
+      "Gulf Stream / North Atlantic Drift is the accurate, standard-reference answer.",
+      "Humboldt Current is incorrect for this question.",
+      "Labrador Current does not satisfy the stated constitutional, historical, or scientific criterion.",
+      "Benguela Current belongs to a different context."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.2, p18: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-g25",
+    "chapterId": "ga-geography",
+    "topicId": "drainage-basins",
+    "objective": "Analyse advanced SSC General Awareness concept in drainage-basins",
+    "difficulty": "difficult",
+    "text": "Which Indian river creates a rift valley flowing westward between the Vindhya and Satpura ranges?",
+    "options": [
+      "Godavari",
+      "Narmada",
+      "Krishna",
+      "Mahanadi"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Godavari does not satisfy the stated constitutional, historical, or scientific criterion.\n\nB. Correct. Narmada is the accurate, standard-reference answer.\n\nC. Incorrect. Krishna is incorrect for this question.\n\nD. Incorrect. Mahanadi belongs to a different context.",
+    "optionRationales": [
+      "Godavari does not satisfy the stated constitutional, historical, or scientific criterion.",
+      "Narmada is the accurate, standard-reference answer.",
+      "Krishna is incorrect for this question.",
+      "Mahanadi belongs to a different context."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.2, p18: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  }
+]

@@ -21,6 +21,7 @@ TOP_LEVEL = (
     "/disclaimer", "/nursing/", "/norcet/mock-tests/", "/robots.txt",
     "/sitemap.xml", "/ssc/", "/ssc/mock-tests/",
 )
+RAILWAY_PUBLIC_ROUTES = ("/railway/", "/railway/mock-tests/")
 CHAPTER_PATTERNS = ("/nursing/:chapter/", "/ssc/chapters/:chapter/")
 PUBLIC_PATTERNS = TOP_LEVEL + CHAPTER_PATTERNS
 CHAPTER_ROUTE = re.compile(r"/(?:nursing|ssc/chapters)/[a-z0-9]+(?:-[a-z0-9]+)*/")
@@ -30,7 +31,10 @@ SITEMAP_NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 def public_rule(url):
     """Offline representation of the exact-host header detach rules."""
     u = urlsplit(url)
-    if f"{u.scheme}://{u.netloc}" not in PUBLIC_ORIGINS:
+    origin = f"{u.scheme}://{u.netloc}"
+    if u.path in RAILWAY_PUBLIC_ROUTES:
+        return PRIMARY_ORIGIN + u.path if origin == PRIMARY_ORIGIN else None
+    if origin not in PUBLIC_ORIGINS:
         return None
     for path in PUBLIC_PATTERNS:
         if ":chapter" in path:
@@ -62,7 +66,7 @@ def verify_header_config(headers):
             raise ValueError("Cloudflare header line exceeds limit")
     if len(blocks) > 100:
         raise ValueError("Cloudflare Pages supports at most 100 header rules")
-    expected = {host + path for host in PUBLIC_ORIGINS for path in PUBLIC_PATTERNS}
+    expected = {host + path for host in PUBLIC_ORIGINS for path in PUBLIC_PATTERNS} | {PRIMARY_ORIGIN + path for path in RAILWAY_PUBLIC_ROUTES}
     detached = {rule for rule, directives in blocks.items()
                 if "! X-Robots-Tag" in directives}
     if detached != expected or any(blocks[rule] != ["! X-Robots-Tag"] for rule in expected):
@@ -78,18 +82,19 @@ def verify_header_config(headers):
         raise ValueError("Default noindex/security boundary is missing or changed")
     # Retain existing cache revalidation and noindex rules, no broad exceptions.
     private = {
-        "/*", "/source-cache/*", "/nursing-canonical-cache/*", "/study-metrics.json", "/study-home-metrics.json", "/site-catalog.json",
+        "/*", "/source-cache/*", "/nursing-canonical-cache/*", "/master-json-data/*", "/study-metrics.json", "/study-home-metrics.json", "/site-catalog.json", "/railway-manifest.json", "/railway-catalog.json",
         *(host + "/source-cache/*" for host in PUBLIC_ORIGINS),
+        *(host + "/master-json-data/*" for host in PUBLIC_ORIGINS),
     }
     if set(blocks) != expected | private | {"/_static/*"}:
         raise ValueError("Unexpected header rule outside the reviewed public inventory")
     if blocks["/_static/*"] != ["Cache-Control: public, max-age=31536000, immutable"]:
         raise ValueError("Fingerprint cache rule must only set immutable caching")
-    for rule in ("/source-cache/*", "/nursing-canonical-cache/*", "/study-metrics.json", "/study-home-metrics.json", "/site-catalog.json"):
+    for rule in ("/source-cache/*", "/nursing-canonical-cache/*", "/master-json-data/*", "/study-metrics.json", "/study-home-metrics.json", "/site-catalog.json", "/railway-manifest.json", "/railway-catalog.json"):
         if blocks[rule] != ["Cache-Control: no-cache"]:
             raise ValueError("Missing existing cache revalidation rule")
     for host in PUBLIC_ORIGINS:
-        if blocks[host + "/source-cache/*"] != ["X-Robots-Tag: noindex"]:
+        if any(blocks[host + route] != ["X-Robots-Tag: noindex"] for route in ("/source-cache/*","/master-json-data/*")):
             raise ValueError("Missing explicit raw-source noindex rule")
 
 
@@ -114,10 +119,10 @@ def validate_public_index_policy(site):
             raise ValueError("Sitemap cannot list itself or robots.txt as study pages")
         if CHAPTER_ROUTE.fullmatch(u.path):
             expected_chapters.add(u.path.lstrip("/") + "index.html")
-        elif u.path not in TOP_LEVEL:
+        elif u.path not in TOP_LEVEL + RAILWAY_PUBLIC_ROUTES:
             raise ValueError("Invalid native public chapter slug: " + u.path)
         routes.add(u.path)
-    if set(TOP_LEVEL) - {"/robots.txt", "/sitemap.xml"} != routes - {
+    if set(TOP_LEVEL + RAILWAY_PUBLIC_ROUTES) - {"/robots.txt", "/sitemap.xml"} != routes - {
             "/" + p.removesuffix("index.html") for p in expected_chapters}:
         raise ValueError("Missing exact native/top-level public sitemap routes")
     actual_chapters = set()
@@ -146,7 +151,9 @@ def validate_public_index_policy(site):
         if manifest.get('schema')!=1 or not isinstance(manifest.get('routes'),dict):
             raise ValueError('Invalid native reader inventory')
         for route,source in manifest['routes'].items():
-            if not re.fullmatch(r'/nursing/[a-z0-9-]+/study/[a-z0-9-]+/[a-z0-9-]+-[0-9a-f]{16}/',route) or not isinstance(source,str) or not source.startswith('Chapters/'):
+            short = re.fullmatch(r'/nursing/anatomy-and-physiology/mock-tests/mock-(0[1-5])/', route)
+            short_binding = bool(short and source == f"Chapters/Anatomy-and-Physiology/Mock-Tests/Anatomy-and-Physiology-Mock-{short.group(1)}-120-v2.md")
+            if not isinstance(source,str) or not source.startswith('Chapters/') or not (re.fullmatch(r'/nursing/[a-z0-9-]+/study/[a-z0-9-]+/[a-z0-9-]+-[0-9a-f]{16}/',route) or short_binding):
                 raise ValueError('Invalid native reader identity')
             path=site/(route.lstrip('/')+'index.html'); head=Head();head.feed(path.read_text(encoding='utf-8'))
             chapter=route.split('/')[2]; guide='/nursing/'+chapter+'/'
@@ -172,9 +179,12 @@ def validate_public_index_policy(site):
         expected={"index.html"}
         for row in series["records"]:
             mains=row["profile"]=="norcet-mains-practice"
-            if not (mains or row["profile"]=="norcet-prelims-practice") or type(row["number"]) is not int or not 1<=row["number"]<=100:
-                raise ValueError("Invalid NORCET launch identity")
-            entry=("mock-" if mains else "prelims-mock-")+str(row["number"]).zfill(3)+"/index.html"
+            if (mains and row.get("format")=="nursing-json-v1" and row.get("number") is None and row.get("paperId")=="norcet-mains-new-year-2027-special" and row.get("path")=="Mock-Tests/norcet-mains-new-year-2027-special-v1.json"):
+                entry=row["paperId"]+"/index.html"
+            else:
+                if not (mains or row["profile"]=="norcet-prelims-practice") or type(row["number"]) is not int or not 1<=row["number"]<=100:
+                    raise ValueError("Invalid NORCET launch identity")
+                entry=("mock-" if mains else "prelims-mock-")+str(row["number"]).zfill(3)+"/index.html"
             if entry in expected:raise ValueError("Duplicate NORCET launch identity")
             expected.add(entry)
             expected.add(entry.removesuffix('index.html')+'result/index.html')
@@ -192,7 +202,7 @@ def validate_public_index_policy(site):
         papers={};profiles=set()
         for mock in catalog["mocks"]:
             ident,profile=mock.get("id"),mock.get("profileId")
-            if not isinstance(profile,str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*",profile) or not isinstance(ident,str) or not re.fullmatch(re.escape(profile)+r"-mock-[0-9]{2,3}",ident) or mock.get("seriesId")!=profile or ident in papers:
+            if not isinstance(profile,str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*",profile) or not isinstance(ident,str) or not (re.fullmatch(re.escape(profile)+r"-mock-[0-9]{2,3}",ident) or {"mts-2025-cbe-new-year-2027":"mts-2025-cbe","cpo-2026-paper1-new-year-2027":"cpo-2026-paper1"}.get(ident)==profile) or mock.get("seriesId")!=profile or ident in papers:
                 raise ValueError("Invalid SSC private mock identity")
             papers[ident]=profile;profiles.add(profile)
         if set(papers)&profiles:raise ValueError("Duplicate SSC private identity")
@@ -204,6 +214,33 @@ def validate_public_index_policy(site):
             route="/ssc/mock-tests/"+entry.removesuffix("index.html")
             if head.canonicals!=[PRIMARY_ORIGIN+"/ssc/mock-tests/"] or "noindex" not in head.meta.get("robots","").lower() or any(public_rule(host+route) for host in PUBLIC_ORIGINS):
                 raise ValueError("SSC private mock route must remain noindex: "+entry)
+    railway_dir=site/"railway"
+    if not railway_dir.is_dir():
+        raise ValueError("Missing public Railway guides")
+    if railway_dir.exists():
+        manifest=json.loads((site/"railway-manifest.json").read_text(encoding="utf-8"))
+        ids=[m.get("id") for m in manifest["mocks"]]
+        if manifest.get("exam")!="railway" or not ids or len(set(ids))!=len(ids) or not all(isinstance(i,str) and re.fullmatch(r"rrb-level1-cen09-2025-cbt-mock-(0[1-9]|[1-9][0-9])",i) for i in ids):
+            raise ValueError("Invalid Railway private identity")
+        expected={"index.html","mock-tests/index.html","mock-tests/saved/index.html",*(f"mock-tests/{i}/index.html" for i in ids),*(f"mock-tests/{i}/result/index.html" for i in ids)}
+        actual={x.relative_to(railway_dir).as_posix() for x in railway_dir.rglob("*") if x.is_file()}
+        if actual!=expected:raise ValueError("Railway private route inventory mismatch")
+        for entry in expected:
+            html=(railway_dir/entry).read_text(encoding="utf-8")
+            head=Head();head.feed(html)
+            route="/railway/"+entry.removesuffix("index.html")
+            canonical=PRIMARY_ORIGIN+("/railway/" if entry=="index.html" else "/railway/mock-tests/")
+            noindex = "noindex" in head.meta.get("robots","").lower()
+            if route in RAILWAY_PUBLIC_ROUTES:
+                if (head.canonicals != [PRIMARY_ORIGIN + route] or noindex
+                        or public_rule(PRIMARY_ORIGIN + route) != PRIMARY_ORIGIN + route
+                        or any(public_rule(host + route) for host in PUBLIC_ORIGINS if host != PRIMARY_ORIGIN)
+                        or html.count('id="railway-native-guide"') != 1 or not head.h1):
+                    raise ValueError("Railway public guide is not canonical/indexable: "+entry)
+            elif head.canonicals!=[canonical] or not noindex or any(public_rule(host+route) for host in PUBLIC_ORIGINS):
+                raise ValueError("Railway route must remain private to indexing: "+entry)
+            match=re.fullmatch(r"mock-tests/(rrb-level1-cen09-2025-cbt-mock-[0-9]{2})/(?:result/)?index.html",entry)
+            if match and head.meta.get("railway-native-paper")!=match[1]:raise ValueError("Railway paper identity mismatch")
     robots = (site / "robots.txt").read_text(encoding="utf-8")
     if [line.strip() for line in robots.splitlines() if line.lower().startswith("sitemap:")] != [
             "Sitemap: " + PRIMARY_ORIGIN + "/sitemap.xml"]:

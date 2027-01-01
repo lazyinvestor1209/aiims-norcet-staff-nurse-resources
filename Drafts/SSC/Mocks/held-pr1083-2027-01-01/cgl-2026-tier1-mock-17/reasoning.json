@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m17-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Complete a number series with linearly increasing differences",
+    "difficulty": "easy",
+    "text": "Select the number that completes the series: 19, 26, 36, 49, 65, ?",
+    "options": [
+      "87",
+      "85",
+      "81",
+      "84"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This increases the difference by 6 instead of the pattern's +3.\n\nB. Incorrect. This off-by-one value breaks the arithmetic progression of differences.\n\nC. Incorrect. This repeats the previous difference (16) instead of increasing it by 3.\n\nD. Correct. Consecutive differences increase by 3 each time (ending with +19). Adding 19 to 65 gives 84.",
+    "optionRationales": [
+      "This increases the difference by 6 instead of the pattern's +3.",
+      "This off-by-one value breaks the arithmetic progression of differences.",
+      "This repeats the previous difference (16) instead of increasing it by 3.",
+      "Consecutive differences increase by 3 each time (ending with +19). Adding 19 to 65 gives 84."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author-verified scenario and solution; automated answer and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Complete a number series with linearly increasing differences",
+    "difficulty": "easy",
+    "text": "Select the number that completes the series: 5, 10, 18, 29, 43, ?",
+    "options": [
+      "61",
+      "63",
+      "57",
+      "60"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This off-by-one value breaks the arithmetic progression of differences.\n\nB. Incorrect. This increases the difference by 6 instead of the pattern's +3.\n\nC. Incorrect. This repeats the previous difference (14) instead of increasing it by 3.\n\nD. Correct. Consecutive differences increase by 3 each time (ending with +17). Adding 17 to 43 gives 60.",
+    "optionRationales": [
+      "This off-by-one value breaks the arithmetic progression of differences.",
+      "This increases the difference by 6 instead of the pattern's +3.",
+      "This repeats the previous difference (14) instead of increasing it by 3.",
+      "Consecutive differences increase by 3 each time (ending with +17). Adding 17 to 43 gives 60."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author-verified scenario and solution; automated answer and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Complete a number series with linearly increasing differences",
+    "difficulty": "easy",
+    "text": "Select the number that completes the series: 25, 28, 33, 40, 49, ?",
+    "options": [
+      "58",
+      "61",
+      "60",
+      "62"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This repeats the previous difference (9) instead of increasing it by 2.\n\nB. Incorrect. This off-by-one value breaks the arithmetic progression of differences.\n\nC. Correct. Consecutive differences increase by 2 each time (ending with +11). Adding 11 to 49 gives 60.\n\nD. Incorrect. This increases the difference by 4 instead of the pattern's +2.",
+    "optionRationales": [
+      "This repeats the previous difference (9) instead of increasing it by 2.",
+      "This off-by-one value breaks the arithmetic progression of differences.",
+      "Consecutive differences increase by 2 each time (ending with +11). Adding 11 to 49 gives 60.",
+      "This increases the difference by 4 instead of the pattern's +2."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author-verified scenario and solution; automated answer and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Complete a number series with linearly increasing differences",
+    "difficulty": "easy",
+    "text": "Select the number that completes the series: 18, 20, 25, 33, 44, ?",
+    "options": [
+      "55",
+      "59",
+      "61",
+      "58"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This repeats the previous difference (11) instead of increasing it by 3.\n\nB. Incorrect. This off-by-one value breaks the arithmetic progression of differences.\n\nC. Incorrect. This increases the difference by 6 instead of the pattern's +3.\n\nD. Correct. Consecutive differences increase by 3 each time (ending with +14). Adding 14 to 44 gives 58.",
+    "optionRationales": [
+      "This repeats the previous difference (11) instead of increasing it by 3.",
+      "This off-by-one value breaks the arithmetic progression of differences.",
+      "This increases the difference by 6 instead of the pattern's +3.",
+      "Consecutive differences increase by 3 each time (ending with +14). Adding 14 to 44 gives 58."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author-verified scenario and solution; automated answer and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Complete a number series with linearly increasing differences",
+    "difficulty": "easy",
+    "text": "Select the number that completes the series: 21, 23, 27, 33, 41, ?",
+    "options": [
+      "51",
+      "49",
+      "53",
+      "52"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Consecutive differences increase by 2 each time (ending with +10). Adding 10 to 41 gives 51.\n\nB. Incorrect. This repeats the previous difference (8) instead of increasing it by 2.\n\nC. Incorrect. This increases the difference by 4 instead of the pattern's +2.\n\nD. Incorrect. This off-by-one value breaks the arithmetic progression of differences.",
+    "optionRationales": [
+      "Consecutive differences increase by 2 each time (ending with +10). Adding 10 to 41 gives 51.",
+      "This repeats the previous difference (8) instead of increasing it by 2.",
+      "This increases the difference by 4 instead of the pattern's +2.",
+      "This off-by-one value breaks the arithmetic progression of differences."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author-verified scenario and solution; automated answer and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Complete a number series with linearly increasing differences",
+    "difficulty": "easy",
+    "text": "Select the number that completes the series: 18, 23, 30, 39, 50, ?",
+    "options": [
+      "64",
+      "65",
+      "61",
+      "63"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This off-by-one value breaks the arithmetic progression of differences.\n\nB. Incorrect. This increases the difference by 4 instead of the pattern's +2.\n\nC. Incorrect. This repeats the previous difference (11) instead of increasing it by 2.\n\nD. Correct. Consecutive differences increase by 2 each time (ending with +13). Adding 13 to 50 gives 63.",
+    "optionRationales": [
+      "This off-by-one value breaks the arithmetic progression of differences.",
+      "This increases the difference by 4 instead of the pattern's +2.",
+      "This repeats the previous difference (11) instead of increasing it by 2.",
+      "Consecutive differences increase by 2 each time (ending with +13). Adding 13 to 50 gives 63."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author-verified scenario and solution; automated answer and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Complete a number series with linearly increasing differences",
+    "difficulty": "easy",
+    "text": "Select the number that completes the series: 22, 25, 31, 40, 52, ?",
+    "options": [
+      "68",
+      "64",
+      "70",
+      "67"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This off-by-one value breaks the arithmetic progression of differences.\n\nB. Incorrect. This repeats the previous difference (12) instead of increasing it by 3.\n\nC. Incorrect. This increases the difference by 6 instead of the pattern's +3.\n\nD. Correct. Consecutive differences increase by 3 each time (ending with +15). Adding 15 to 52 gives 67.",
+    "optionRationales": [
+      "This off-by-one value breaks the arithmetic progression of differences.",
+      "This repeats the previous difference (12) instead of increasing it by 3.",
+      "This increases the difference by 6 instead of the pattern's +3.",
+      "Consecutive differences increase by 3 each time (ending with +15). Adding 15 to 52 gives 67."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author-verified scenario and solution; automated answer and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Complete a number series with linearly increasing differences",
+    "difficulty": "easy",
+    "text": "Select the number that completes the series: 25, 29, 35, 43, 53, ?",
+    "options": [
+      "63",
+      "66",
+      "65",
+      "67"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This repeats the previous difference (10) instead of increasing it by 2.\n\nB. Incorrect. This off-by-one value breaks the arithmetic progression of differences.\n\nC. Correct. Consecutive differences increase by 2 each time (ending with +12). Adding 12 to 53 gives 65.\n\nD. Incorrect. This increases the difference by 4 instead of the pattern's +2.",
+    "optionRationales": [
+      "This repeats the previous difference (10) instead of increasing it by 2.",
+      "This off-by-one value breaks the arithmetic progression of differences.",
+      "Consecutive differences increase by 2 each time (ending with +12). Adding 12 to 53 gives 65.",
+      "This increases the difference by 4 instead of the pattern's +2."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author-verified scenario and solution; automated answer and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Complete a number series with linearly increasing differences",
+    "difficulty": "easy",
+    "text": "Select the number that completes the series: 3, 8, 15, 24, 35, ?",
+    "options": [
+      "48",
+      "46",
+      "49",
+      "50"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Consecutive differences increase by 2 each time (ending with +13). Adding 13 to 35 gives 48.\n\nB. Incorrect. This repeats the previous difference (11) instead of increasing it by 2.\n\nC. Incorrect. This off-by-one value breaks the arithmetic progression of differences.\n\nD. Incorrect. This increases the difference by 4 instead of the pattern's +2.",
+    "optionRationales": [
+      "Consecutive differences increase by 2 each time (ending with +13). Adding 13 to 35 gives 48.",
+      "This repeats the previous difference (11) instead of increasing it by 2.",
+      "This off-by-one value breaks the arithmetic progression of differences.",
+      "This increases the difference by 4 instead of the pattern's +2."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author-verified scenario and solution; automated answer and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Complete a number series with linearly increasing differences",
+    "difficulty": "easy",
+    "text": "Select the number that completes the series: 8, 10, 15, 23, 34, ?",
+    "options": [
+      "45",
+      "48",
+      "51",
+      "49"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This repeats the previous difference (11) instead of increasing it by 3.\n\nB. Correct. Consecutive differences increase by 3 each time (ending with +14). Adding 14 to 34 gives 48.\n\nC. Incorrect. This increases the difference by 6 instead of the pattern's +3.\n\nD. Incorrect. This off-by-one value breaks the arithmetic progression of differences.",
+    "optionRationales": [
+      "This repeats the previous difference (11) instead of increasing it by 3.",
+      "Consecutive differences increase by 3 each time (ending with +14). Adding 14 to 34 gives 48.",
+      "This increases the difference by 6 instead of the pattern's +3.",
+      "This off-by-one value breaks the arithmetic progression of differences."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author-verified scenario and solution; automated answer and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "direction-sense",
+    "objective": "Calculate straight-line displacement after two perpendicular moves",
+    "difficulty": "medium",
+    "text": "Priya walks 7 km north, then turns and walks 24 km west. What is the shortest straight-line distance from Priya's starting point?",
+    "options": [
+      "31 km",
+      "26 km",
+      "25 km",
+      "17 km"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 31 km is the total distance walked along the path, not the shortest straight-line displacement.\n\nB. Incorrect. By the Pythagorean theorem, √(7² + 24²) = 25 km, not 26 km.\n\nC. Correct. Since north and west are perpendicular, shortest distance = √(7² + 24²) = √(625) = 25 km.\n\nD. Incorrect. This applies only if the two walks were in opposite directions, not perpendicular.",
+    "optionRationales": [
+      "31 km is the total distance walked along the path, not the shortest straight-line displacement.",
+      "By the Pythagorean theorem, √(7² + 24²) = 25 km, not 26 km.",
+      "Since north and west are perpendicular, shortest distance = √(7² + 24²) = √(625) = 25 km.",
+      "This applies only if the two walks were in opposite directions, not perpendicular."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author-verified scenario and solution; automated answer and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "direction-sense",
+    "objective": "Calculate straight-line displacement after two perpendicular moves",
+    "difficulty": "medium",
+    "text": "Priya walks 8 km north, then turns and walks 15 km west. What is the shortest straight-line distance from Priya's starting point?",
+    "options": [
+      "18 km",
+      "23 km",
+      "17 km",
+      "7 km"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. By the Pythagorean theorem, √(8² + 15²) = 17 km, not 18 km.\n\nB. Incorrect. 23 km is the total distance walked along the path, not the shortest straight-line displacement.\n\nC. Correct. Since north and west are perpendicular, shortest distance = √(8² + 15²) = √(289) = 17 km.\n\nD. Incorrect. This applies only if the two walks were in opposite directions, not perpendicular.",
+    "optionRationales": [
+      "By the Pythagorean theorem, √(8² + 15²) = 17 km, not 18 km.",
+      "23 km is the total distance walked along the path, not the shortest straight-line displacement.",
+      "Since north and west are perpendicular, shortest distance = √(8² + 15²) = √(289) = 17 km.",
+      "This applies only if the two walks were in opposite directions, not perpendicular."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author-verified scenario and solution; automated answer and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "direction-sense",
+    "objective": "Calculate straight-line displacement after two perpendicular moves",
+    "difficulty": "medium",
+    "text": "Vikram walks 9 km north, then turns and walks 40 km east. What is the shortest straight-line distance from Vikram's starting point?",
+    "options": [
+      "42 km",
+      "31 km",
+      "41 km",
+      "49 km"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. By the Pythagorean theorem, √(9² + 40²) = 41 km, not 42 km.\n\nB. Incorrect. This applies only if the two walks were in opposite directions, not perpendicular.\n\nC. Correct. Since north and east are perpendicular, shortest distance = √(9² + 40²) = √(1681) = 41 km.\n\nD. Incorrect. 49 km is the total distance walked along the path, not the shortest straight-line displacement.",
+    "optionRationales": [
+      "By the Pythagorean theorem, √(9² + 40²) = 41 km, not 42 km.",
+      "This applies only if the two walks were in opposite directions, not perpendicular.",
+      "Since north and east are perpendicular, shortest distance = √(9² + 40²) = √(1681) = 41 km.",
+      "49 km is the total distance walked along the path, not the shortest straight-line displacement."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author-verified scenario and solution; automated answer and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "direction-sense",
+    "objective": "Calculate straight-line displacement after two perpendicular moves",
+    "difficulty": "medium",
+    "text": "Vikram walks 12 km north, then turns and walks 16 km east. What is the shortest straight-line distance from Vikram's starting point?",
+    "options": [
+      "21 km",
+      "28 km",
+      "20 km",
+      "4 km"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. By the Pythagorean theorem, √(12² + 16²) = 20 km, not 21 km.\n\nB. Incorrect. 28 km is the total distance walked along the path, not the shortest straight-line displacement.\n\nC. Correct. Since north and east are perpendicular, shortest distance = √(12² + 16²) = √(400) = 20 km.\n\nD. Incorrect. This applies only if the two walks were in opposite directions, not perpendicular.",
+    "optionRationales": [
+      "By the Pythagorean theorem, √(12² + 16²) = 20 km, not 21 km.",
+      "28 km is the total distance walked along the path, not the shortest straight-line displacement.",
+      "Since north and east are perpendicular, shortest distance = √(12² + 16²) = √(400) = 20 km.",
+      "This applies only if the two walks were in opposite directions, not perpendicular."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author-verified scenario and solution; automated answer and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "direction-sense",
+    "objective": "Calculate straight-line displacement after two perpendicular moves",
+    "difficulty": "medium",
+    "text": "Vikram walks 9 km south, then turns and walks 40 km east. What is the shortest straight-line distance from Vikram's starting point?",
+    "options": [
+      "49 km",
+      "41 km",
+      "31 km",
+      "42 km"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 49 km is the total distance walked along the path, not the shortest straight-line displacement.\n\nB. Correct. Since south and east are perpendicular, shortest distance = √(9² + 40²) = √(1681) = 41 km.\n\nC. Incorrect. This applies only if the two walks were in opposite directions, not perpendicular.\n\nD. Incorrect. By the Pythagorean theorem, √(9² + 40²) = 41 km, not 42 km.",
+    "optionRationales": [
+      "49 km is the total distance walked along the path, not the shortest straight-line displacement.",
+      "Since south and east are perpendicular, shortest distance = √(9² + 40²) = √(1681) = 41 km.",
+      "This applies only if the two walks were in opposite directions, not perpendicular.",
+      "By the Pythagorean theorem, √(9² + 40²) = 41 km, not 42 km."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author-verified scenario and solution; automated answer and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "direction-sense",
+    "objective": "Calculate straight-line displacement after two perpendicular moves",
+    "difficulty": "medium",
+    "text": "Vikram walks 3 km north, then turns and walks 4 km east. What is the shortest straight-line distance from Vikram's starting point?",
+    "options": [
+      "5 km",
+      "7 km",
+      "1 km",
+      "6 km"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Since north and east are perpendicular, shortest distance = √(3² + 4²) = √(25) = 5 km.\n\nB. Incorrect. 7 km is the total distance walked along the path, not the shortest straight-line displacement.\n\nC. Incorrect. This applies only if the two walks were in opposite directions, not perpendicular.\n\nD. Incorrect. By the Pythagorean theorem, √(3² + 4²) = 5 km, not 6 km.",
+    "optionRationales": [
+      "Since north and east are perpendicular, shortest distance = √(3² + 4²) = √(25) = 5 km.",
+      "7 km is the total distance walked along the path, not the shortest straight-line displacement.",
+      "This applies only if the two walks were in opposite directions, not perpendicular.",
+      "By the Pythagorean theorem, √(3² + 4²) = 5 km, not 6 km."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author-verified scenario and solution; automated answer and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "direction-sense",
+    "objective": "Calculate straight-line displacement after two perpendicular moves",
+    "difficulty": "medium",
+    "text": "Vikram walks 8 km south, then turns and walks 15 km east. What is the shortest straight-line distance from Vikram's starting point?",
+    "options": [
+      "17 km",
+      "18 km",
+      "23 km",
+      "7 km"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Since south and east are perpendicular, shortest distance = √(8² + 15²) = √(289) = 17 km.\n\nB. Incorrect. By the Pythagorean theorem, √(8² + 15²) = 17 km, not 18 km.\n\nC. Incorrect. 23 km is the total distance walked along the path, not the shortest straight-line displacement.\n\nD. Incorrect. This applies only if the two walks were in opposite directions, not perpendicular.",
+    "optionRationales": [
+      "Since south and east are perpendicular, shortest distance = √(8² + 15²) = √(289) = 17 km.",
+      "By the Pythagorean theorem, √(8² + 15²) = 17 km, not 18 km.",
+      "23 km is the total distance walked along the path, not the shortest straight-line displacement.",
+      "This applies only if the two walks were in opposite directions, not perpendicular."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author-verified scenario and solution; automated answer and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "direction-sense",
+    "objective": "Calculate straight-line displacement after two perpendicular moves",
+    "difficulty": "medium",
+    "text": "Vikram walks 3 km south, then turns and walks 4 km west. What is the shortest straight-line distance from Vikram's starting point?",
+    "options": [
+      "1 km",
+      "7 km",
+      "6 km",
+      "5 km"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This applies only if the two walks were in opposite directions, not perpendicular.\n\nB. Incorrect. 7 km is the total distance walked along the path, not the shortest straight-line displacement.\n\nC. Incorrect. By the Pythagorean theorem, √(3² + 4²) = 5 km, not 6 km.\n\nD. Correct. Since south and west are perpendicular, shortest distance = √(3² + 4²) = √(25) = 5 km.",
+    "optionRationales": [
+      "This applies only if the two walks were in opposite directions, not perpendicular.",
+      "7 km is the total distance walked along the path, not the shortest straight-line displacement.",
+      "By the Pythagorean theorem, √(3² + 4²) = 5 km, not 6 km.",
+      "Since south and west are perpendicular, shortest distance = √(3² + 4²) = √(25) = 5 km."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author-verified scenario and solution; automated answer and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "direction-sense",
+    "objective": "Calculate straight-line displacement after two perpendicular moves",
+    "difficulty": "medium",
+    "text": "Neha walks 6 km south, then turns and walks 8 km west. What is the shortest straight-line distance from Neha's starting point?",
+    "options": [
+      "10 km",
+      "14 km",
+      "11 km",
+      "2 km"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Since south and west are perpendicular, shortest distance = √(6² + 8²) = √(100) = 10 km.\n\nB. Incorrect. 14 km is the total distance walked along the path, not the shortest straight-line displacement.\n\nC. Incorrect. By the Pythagorean theorem, √(6² + 8²) = 10 km, not 11 km.\n\nD. Incorrect. This applies only if the two walks were in opposite directions, not perpendicular.",
+    "optionRationales": [
+      "Since south and west are perpendicular, shortest distance = √(6² + 8²) = √(100) = 10 km.",
+      "14 km is the total distance walked along the path, not the shortest straight-line displacement.",
+      "By the Pythagorean theorem, √(6² + 8²) = 10 km, not 11 km.",
+      "This applies only if the two walks were in opposite directions, not perpendicular."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author-verified scenario and solution; automated answer and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "direction-sense",
+    "objective": "Calculate straight-line displacement after two perpendicular moves",
+    "difficulty": "medium",
+    "text": "Neha walks 9 km south, then turns and walks 12 km west. What is the shortest straight-line distance from Neha's starting point?",
+    "options": [
+      "3 km",
+      "21 km",
+      "15 km",
+      "16 km"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This applies only if the two walks were in opposite directions, not perpendicular.\n\nB. Incorrect. 21 km is the total distance walked along the path, not the shortest straight-line displacement.\n\nC. Correct. Since south and west are perpendicular, shortest distance = √(9² + 12²) = √(225) = 15 km.\n\nD. Incorrect. By the Pythagorean theorem, √(9² + 12²) = 15 km, not 16 km.",
+    "optionRationales": [
+      "This applies only if the two walks were in opposite directions, not perpendicular.",
+      "21 km is the total distance walked along the path, not the shortest straight-line displacement.",
+      "Since south and west are perpendicular, shortest distance = √(9² + 12²) = √(225) = 15 km.",
+      "By the Pythagorean theorem, √(9² + 12²) = 15 km, not 16 km."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author-verified scenario and solution; automated answer and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-r21",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Identify a quadratic or cubic pattern to predict the next term",
+    "difficulty": "difficult",
+    "text": "Find the next number in the following series: 6, 12, 20, 30, 42, ?",
+    "options": [
+      "60",
+      "52",
+      "54",
+      "56"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This overshoots the term generated by n² + n + 0.\n\nB. Incorrect. This falls short of the term generated by n² + n + 0.\n\nC. Incorrect. This reuses the earlier gap instead of continuing the higher-order pattern (n² + n + 0).\n\nD. Correct. The terms follow the pattern n² + n + 0. Continuing to the next integer gives 56.",
+    "optionRationales": [
+      "This overshoots the term generated by n² + n + 0.",
+      "This falls short of the term generated by n² + n + 0.",
+      "This reuses the earlier gap instead of continuing the higher-order pattern (n² + n + 0).",
+      "The terms follow the pattern n² + n + 0. Continuing to the next integer gives 56."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author-verified scenario and solution; automated answer and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-r22",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Identify a quadratic or cubic pattern to predict the next term",
+    "difficulty": "difficult",
+    "text": "Find the next number in the following series: 214, 340, 508, 724, 994, ?",
+    "options": [
+      "1328",
+      "1320",
+      "1264",
+      "1324"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This overshoots the term generated by n³ - n + 4.\n\nB. Incorrect. This falls short of the term generated by n³ - n + 4.\n\nC. Incorrect. This reuses the earlier gap instead of continuing the higher-order pattern (n³ - n + 4).\n\nD. Correct. The terms follow the pattern n³ - n + 4. Continuing to the next integer gives 1324.",
+    "optionRationales": [
+      "This overshoots the term generated by n³ - n + 4.",
+      "This falls short of the term generated by n³ - n + 4.",
+      "This reuses the earlier gap instead of continuing the higher-order pattern (n³ - n + 4).",
+      "The terms follow the pattern n³ - n + 4. Continuing to the next integer gives 1324."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author-verified scenario and solution; automated answer and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-r23",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Identify a quadratic or cubic pattern to predict the next term",
+    "difficulty": "difficult",
+    "text": "Find the next number in the following series: 30, 42, 56, 72, 90, ?",
+    "options": [
+      "106",
+      "114",
+      "108",
+      "110"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This falls short of the term generated by n² + n + 0.\n\nB. Incorrect. This overshoots the term generated by n² + n + 0.\n\nC. Incorrect. This reuses the earlier gap instead of continuing the higher-order pattern (n² + n + 0).\n\nD. Correct. The terms follow the pattern n² + n + 0. Continuing to the next integer gives 110.",
+    "optionRationales": [
+      "This falls short of the term generated by n² + n + 0.",
+      "This overshoots the term generated by n² + n + 0.",
+      "This reuses the earlier gap instead of continuing the higher-order pattern (n² + n + 0).",
+      "The terms follow the pattern n² + n + 0. Continuing to the next integer gives 110."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author-verified scenario and solution; automated answer and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-r24",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Identify a quadratic or cubic pattern to predict the next term",
+    "difficulty": "difficult",
+    "text": "Find the next number in the following series: 26, 62, 122, 212, 338, ?",
+    "options": [
+      "464",
+      "502",
+      "510",
+      "506"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This reuses the earlier gap instead of continuing the higher-order pattern (n³ - n + 2).\n\nB. Incorrect. This falls short of the term generated by n³ - n + 2.\n\nC. Incorrect. This overshoots the term generated by n³ - n + 2.\n\nD. Correct. The terms follow the pattern n³ - n + 2. Continuing to the next integer gives 506.",
+    "optionRationales": [
+      "This reuses the earlier gap instead of continuing the higher-order pattern (n³ - n + 2).",
+      "This falls short of the term generated by n³ - n + 2.",
+      "This overshoots the term generated by n³ - n + 2.",
+      "The terms follow the pattern n³ - n + 2. Continuing to the next integer gives 506."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author-verified scenario and solution; automated answer and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  },
+  {
+    "id": "ssc:cgl-t1-m17-r25",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Identify a quadratic or cubic pattern to predict the next term",
+    "difficulty": "difficult",
+    "text": "Find the next number in the following series: 67, 83, 101, 121, 143, ?",
+    "options": [
+      "165",
+      "163",
+      "171",
+      "167"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This reuses the earlier gap instead of continuing the higher-order pattern (n² + n + 11).\n\nB. Incorrect. This falls short of the term generated by n² + n + 11.\n\nC. Incorrect. This overshoots the term generated by n² + n + 11.\n\nD. Correct. The terms follow the pattern n² + n + 11. Continuing to the next integer gives 167.",
+    "optionRationales": [
+      "This reuses the earlier gap instead of continuing the higher-order pattern (n² + n + 11).",
+      "This falls short of the term generated by n² + n + 11.",
+      "This overshoots the term generated by n² + n + 11.",
+      "The terms follow the pattern n² + n + 11. Continuing to the next integer gives 167."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author-verified scenario and solution; automated answer and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-17"
+  }
+]

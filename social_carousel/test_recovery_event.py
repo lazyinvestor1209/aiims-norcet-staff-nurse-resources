@@ -31,14 +31,27 @@ class TestRecoveryEvent(unittest.TestCase):
         self.payload["comment"]["body"]="recover 2026-12-28 13"
         self.assertEqual(validate(self.payload,self.now,self.env),("recover","2026-12-28",13))
     def test_all_slots_on_future_calendar_date(self):
-        for hour in (7,13):
+        for hour in (7,10,13):
             with self.subTest(hour=hour):
                 now=dt.datetime(2027,1,1,hour,10,tzinfo=TZ)
                 candidate=copy.deepcopy(self.payload)
                 candidate["comment"]["body"]=f"recover 2027-01-01 {hour:02d}"
                 stamp=(now-dt.timedelta(minutes=1)).astimezone(dt.timezone.utc).isoformat()
                 candidate["comment"]["created_at"]=candidate["comment"]["updated_at"]=stamp
-                self.assertEqual(validate(candidate,now,self.env),("recover","2027-01-01",hour))
+                if hour==10:
+                    self.assertEqual(validate(candidate,now,self.env),("recover","2027-01-01",hour))
+                else:
+                    with self.assertRaises(ValueError):validate(candidate,now,self.env)
+    def test_latest_concept_recovery_uses_original_key_and_old_slots_stay_valid(self):
+        after=dt.datetime(2027,1,2,12,0,tzinfo=TZ)
+        for day,hour,valid in ((dt.date(2026,12,31),7,True),(dt.date(2026,12,31),13,True),(dt.date(2026,12,31),10,False),
+                              (dt.date(2027,1,1),7,False),(dt.date(2027,1,1),13,False),(dt.date(2027,1,1),10,True)):
+            stamp=dt.datetime.combine(day,dt.time(hour,5),tzinfo=TZ).isoformat()
+            data=copy.deepcopy(self.payload);data["comment"].update(body=f"recover {day.isoformat()} {hour:02d}",created_at=stamp,updated_at=stamp)
+            if valid:
+                self.assertEqual(validate(data,after,self.env),("recover",day.isoformat(),hour))
+            else:
+                with self.assertRaises(ValueError):validate(data,after,self.env)
     def test_morning_recovery_never_expires_and_retains_nominal_day(self):
         now=dt.datetime(2026,12,29,6,46,tzinfo=TZ)
         data=copy.deepcopy(self.payload);data["comment"]["body"]="recover 2026-12-29 06"

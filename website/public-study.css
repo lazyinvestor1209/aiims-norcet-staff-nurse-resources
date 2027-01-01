@@ -38,3 +38,15 @@
 .ssc-native-page #exam-main .ssc-native-guide-disclosure>summary{min-height:44px;cursor:pointer;font-weight:650;padding:12px 14px;color:var(--link);box-sizing:border-box}
 .ssc-native-page #exam-main .ssc-native-guide-disclosure>summary:focus-visible{outline:2px solid var(--link);outline-offset:2px;border-radius:10px}
 .ssc-native-page #exam-main .ssc-native-guide-disclosure .ssc-native-guide{margin:0;border:0;box-shadow:none;background:transparent;padding:0 14px 14px}
+
+/* One concise, source-linked comparison within the existing SSC guide. */
+.ssc-native-page #exam-main .ssc-series-comparison{min-width:0;margin-block:12px 18px}
+.ssc-native-page #exam-main .ssc-comparison-list{list-style:none;margin:6px 0 0;padding:0}
+.ssc-native-page #exam-main .ssc-comparison-row{min-width:0;padding:8px 0;border-top:1px solid var(--line);margin:0}
+.ssc-native-page #exam-main .ssc-comparison-row h3{display:flex;flex-wrap:wrap;align-items:center;gap:4px 9px;margin:0;font-size:16px;line-height:1.3}
+.ssc-native-page #exam-main .ssc-comparison-row h3 a{min-height:44px;display:inline-flex;align-items:center;min-width:0;max-width:100%;overflow-wrap:anywhere}
+.ssc-native-page #exam-main .ssc-comparison-count{font-size:14px;font-weight:650;color:var(--muted)}
+.ssc-native-page #exam-main .ssc-comparison-row p{font-size:14px;line-height:1.4;margin:4px 0}
+.ssc-native-page #exam-main .ssc-comparison-format{font-weight:650;color:var(--ink)}
+.ssc-native-page #exam-main .ssc-comparison-sections,.ssc-native-page #exam-main .ssc-comparison-source{color:var(--muted)}
+@media(max-width:420px){.ssc-native-page #exam-main .ssc-comparison-row h3{font-size:15px;gap:2px 6px}.ssc-native-page #exam-main .ssc-comparison-row p{font-size:14px;line-height:1.45}}

@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m09-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Complete a number series with linearly increasing differences",
+    "difficulty": "easy",
+    "text": "Select the number that completes the series: 13, 15, 19, 25, 33, ?",
+    "options": [
+      "43",
+      "41",
+      "45",
+      "44"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Consecutive differences increase by 2 each time (ending with +10). Adding 10 to 33 gives 43.\n\nB. Incorrect. This repeats the previous difference (8) instead of increasing it by 2.\n\nC. Incorrect. This increases the difference by 4 instead of the pattern's +2.\n\nD. Incorrect. This off-by-one value breaks the arithmetic progression of differences.",
+    "optionRationales": [
+      "Consecutive differences increase by 2 each time (ending with +10). Adding 10 to 33 gives 43.",
+      "This repeats the previous difference (8) instead of increasing it by 2.",
+      "This increases the difference by 4 instead of the pattern's +2.",
+      "This off-by-one value breaks the arithmetic progression of differences."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.1, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Complete a number series with linearly increasing differences",
+    "difficulty": "easy",
+    "text": "Select the number that completes the series: 11, 18, 27, 38, 51, ?",
+    "options": [
+      "66",
+      "67",
+      "68",
+      "64"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Consecutive differences increase by 2 each time (ending with +15). Adding 15 to 51 gives 66.\n\nB. Incorrect. This off-by-one value breaks the arithmetic progression of differences.\n\nC. Incorrect. This increases the difference by 4 instead of the pattern's +2.\n\nD. Incorrect. This repeats the previous difference (13) instead of increasing it by 2.",
+    "optionRationales": [
+      "Consecutive differences increase by 2 each time (ending with +15). Adding 15 to 51 gives 66.",
+      "This off-by-one value breaks the arithmetic progression of differences.",
+      "This increases the difference by 4 instead of the pattern's +2.",
+      "This repeats the previous difference (13) instead of increasing it by 2."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.1, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding-decoding",
+    "objective": "Apply a constant alphabetical shift cipher to decode a word",
+    "difficulty": "easy",
+    "text": "In a certain code language, 'TRAIN' is written as 'XVEMR'. How will 'FLAME' be written in the same code?",
+    "options": [
+      "JPEQI",
+      "BHWIA",
+      "IODPH",
+      "KQFRJ"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Each letter in 'TRAIN' is shifted forward by 4 in the alphabet to get 'XVEMR'. Applying the same shift to 'FLAME' gives 'JPEQI'.\n\nB. Incorrect. This applies the shift in the opposite direction (-4 instead of 4).\n\nC. Incorrect. This shifts letters by 3 instead of 4.\n\nD. Incorrect. This shifts letters by 5 instead of 4.",
+    "optionRationales": [
+      "Each letter in 'TRAIN' is shifted forward by 4 in the alphabet to get 'XVEMR'. Applying the same shift to 'FLAME' gives 'JPEQI'.",
+      "This applies the shift in the opposite direction (-4 instead of 4).",
+      "This shifts letters by 3 instead of 4.",
+      "This shifts letters by 5 instead of 4."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.1, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding-decoding",
+    "objective": "Apply a constant alphabetical shift cipher to decode a word",
+    "difficulty": "easy",
+    "text": "In a certain code language, 'PLANT' is written as 'RNCPV'. How will 'GRADE' be written in the same code?",
+    "options": [
+      "ITCFG",
+      "EPYBC",
+      "JUDGH",
+      "HSBEF"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Each letter in 'PLANT' is shifted forward by 2 in the alphabet to get 'RNCPV'. Applying the same shift to 'GRADE' gives 'ITCFG'.\n\nB. Incorrect. This applies the shift in the opposite direction (-2 instead of 2).\n\nC. Incorrect. This shifts letters by 3 instead of 2.\n\nD. Incorrect. This shifts letters by 1 instead of 2.",
+    "optionRationales": [
+      "Each letter in 'PLANT' is shifted forward by 2 in the alphabet to get 'RNCPV'. Applying the same shift to 'GRADE' gives 'ITCFG'.",
+      "This applies the shift in the opposite direction (-2 instead of 2).",
+      "This shifts letters by 3 instead of 2.",
+      "This shifts letters by 1 instead of 2."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.1, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding-decoding",
+    "objective": "Apply a constant alphabetical shift cipher to decode a word",
+    "difficulty": "easy",
+    "text": "In a certain code language, 'CLOUD' is written as 'GPSYH'. How will 'HEART' be written in the same code?",
+    "options": [
+      "LIEVX",
+      "MJFWY",
+      "KHDUW",
+      "DAWNP"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Each letter in 'CLOUD' is shifted forward by 4 in the alphabet to get 'GPSYH'. Applying the same shift to 'HEART' gives 'LIEVX'.\n\nB. Incorrect. This shifts letters by 5 instead of 4.\n\nC. Incorrect. This shifts letters by 3 instead of 4.\n\nD. Incorrect. This applies the shift in the opposite direction (-4 instead of 4).",
+    "optionRationales": [
+      "Each letter in 'CLOUD' is shifted forward by 4 in the alphabet to get 'GPSYH'. Applying the same shift to 'HEART' gives 'LIEVX'.",
+      "This shifts letters by 5 instead of 4.",
+      "This shifts letters by 3 instead of 4.",
+      "This applies the shift in the opposite direction (-4 instead of 4)."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.1, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding-decoding",
+    "objective": "Apply a constant alphabetical shift cipher to decode a word",
+    "difficulty": "easy",
+    "text": "In a certain code language, 'STONE' is written as 'PQLKB'. How will 'LIGHT' be written in the same code?",
+    "options": [
+      "JGEFR",
+      "IFDEQ",
+      "OLJKW",
+      "HECDP"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This shifts letters by -2 instead of -3.\n\nB. Correct. Each letter in 'STONE' is shifted backward by 3 in the alphabet to get 'PQLKB'. Applying the same shift to 'LIGHT' gives 'IFDEQ'.\n\nC. Incorrect. This applies the shift in the opposite direction (3 instead of -3).\n\nD. Incorrect. This shifts letters by -4 instead of -3.",
+    "optionRationales": [
+      "This shifts letters by -2 instead of -3.",
+      "Each letter in 'STONE' is shifted backward by 3 in the alphabet to get 'PQLKB'. Applying the same shift to 'LIGHT' gives 'IFDEQ'.",
+      "This applies the shift in the opposite direction (3 instead of -3).",
+      "This shifts letters by -4 instead of -3."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.1, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding-decoding",
+    "objective": "Apply a constant alphabetical shift cipher to decode a word",
+    "difficulty": "easy",
+    "text": "In a certain code language, 'BRAIN' is written as 'EUDLQ'. How will 'MARCH' be written in the same code?",
+    "options": [
+      "QEVGL",
+      "OCTEJ",
+      "PDUFK",
+      "JXOZE"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This shifts letters by 4 instead of 3.\n\nB. Incorrect. This shifts letters by 2 instead of 3.\n\nC. Correct. Each letter in 'BRAIN' is shifted forward by 3 in the alphabet to get 'EUDLQ'. Applying the same shift to 'MARCH' gives 'PDUFK'.\n\nD. Incorrect. This applies the shift in the opposite direction (-3 instead of 3).",
+    "optionRationales": [
+      "This shifts letters by 4 instead of 3.",
+      "This shifts letters by 2 instead of 3.",
+      "Each letter in 'BRAIN' is shifted forward by 3 in the alphabet to get 'EUDLQ'. Applying the same shift to 'MARCH' gives 'PDUFK'.",
+      "This applies the shift in the opposite direction (-3 instead of 3)."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.1, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding-decoding",
+    "objective": "Apply a constant alphabetical shift cipher to decode a word",
+    "difficulty": "easy",
+    "text": "In a certain code language, 'SMILE' is written as 'VPLOH'. How will 'NURSE' be written in the same code?",
+    "options": [
+      "PWTUG",
+      "KROPB",
+      "QXUVH",
+      "RYVWI"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This shifts letters by 2 instead of 3.\n\nB. Incorrect. This applies the shift in the opposite direction (-3 instead of 3).\n\nC. Correct. Each letter in 'SMILE' is shifted forward by 3 in the alphabet to get 'VPLOH'. Applying the same shift to 'NURSE' gives 'QXUVH'.\n\nD. Incorrect. This shifts letters by 4 instead of 3.",
+    "optionRationales": [
+      "This shifts letters by 2 instead of 3.",
+      "This applies the shift in the opposite direction (-3 instead of 3).",
+      "Each letter in 'SMILE' is shifted forward by 3 in the alphabet to get 'VPLOH'. Applying the same shift to 'NURSE' gives 'QXUVH'.",
+      "This shifts letters by 4 instead of 3."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.1, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding-decoding",
+    "objective": "Apply a constant alphabetical shift cipher to decode a word",
+    "difficulty": "easy",
+    "text": "In a certain code language, 'CHART' is written as 'GLEVX'. How will 'OCEAN' be written in the same code?",
+    "options": [
+      "KYAWJ",
+      "THJFS",
+      "RFHDQ",
+      "SGIER"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This applies the shift in the opposite direction (-4 instead of 4).\n\nB. Incorrect. This shifts letters by 5 instead of 4.\n\nC. Incorrect. This shifts letters by 3 instead of 4.\n\nD. Correct. Each letter in 'CHART' is shifted forward by 4 in the alphabet to get 'GLEVX'. Applying the same shift to 'OCEAN' gives 'SGIER'.",
+    "optionRationales": [
+      "This applies the shift in the opposite direction (-4 instead of 4).",
+      "This shifts letters by 5 instead of 4.",
+      "This shifts letters by 3 instead of 4.",
+      "Each letter in 'CHART' is shifted forward by 4 in the alphabet to get 'GLEVX'. Applying the same shift to 'OCEAN' gives 'SGIER'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.1, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding-decoding",
+    "objective": "Apply a constant alphabetical shift cipher to decode a word",
+    "difficulty": "easy",
+    "text": "In a certain code language, 'FLAME' is written as 'DJYKC'. How will 'POWER' be written in the same code?",
+    "options": [
+      "NMUCP",
+      "ONVDQ",
+      "RQYGT",
+      "MLTBO"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Each letter in 'FLAME' is shifted backward by 2 in the alphabet to get 'DJYKC'. Applying the same shift to 'POWER' gives 'NMUCP'.\n\nB. Incorrect. This shifts letters by -1 instead of -2.\n\nC. Incorrect. This applies the shift in the opposite direction (2 instead of -2).\n\nD. Incorrect. This shifts letters by -3 instead of -2.",
+    "optionRationales": [
+      "Each letter in 'FLAME' is shifted backward by 2 in the alphabet to get 'DJYKC'. Applying the same shift to 'POWER' gives 'NMUCP'.",
+      "This shifts letters by -1 instead of -2.",
+      "This applies the shift in the opposite direction (2 instead of -2).",
+      "This shifts letters by -3 instead of -2."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.1, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "direction-sense",
+    "objective": "Calculate straight-line displacement after two perpendicular moves",
+    "difficulty": "medium",
+    "text": "Neha walks 8 km north, then turns and walks 15 km west. What is the shortest straight-line distance from Neha's starting point?",
+    "options": [
+      "7 km",
+      "23 km",
+      "18 km",
+      "17 km"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This applies only if the two walks were in opposite directions, not perpendicular.\n\nB. Incorrect. 23 km is the total distance walked along the path, not the shortest straight-line displacement.\n\nC. Incorrect. By the Pythagorean theorem, √(8² + 15²) = 17 km, not 18 km.\n\nD. Correct. Since north and west are perpendicular, shortest distance = √(8² + 15²) = √(289) = 17 km.",
+    "optionRationales": [
+      "This applies only if the two walks were in opposite directions, not perpendicular.",
+      "23 km is the total distance walked along the path, not the shortest straight-line displacement.",
+      "By the Pythagorean theorem, √(8² + 15²) = 17 km, not 18 km.",
+      "Since north and west are perpendicular, shortest distance = √(8² + 15²) = √(289) = 17 km."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.1, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "direction-sense",
+    "objective": "Calculate straight-line displacement after two perpendicular moves",
+    "difficulty": "medium",
+    "text": "Neha walks 12 km north, then turns and walks 16 km east. What is the shortest straight-line distance from Neha's starting point?",
+    "options": [
+      "20 km",
+      "4 km",
+      "21 km",
+      "28 km"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Since north and east are perpendicular, shortest distance = √(12² + 16²) = √(400) = 20 km.\n\nB. Incorrect. This applies only if the two walks were in opposite directions, not perpendicular.\n\nC. Incorrect. By the Pythagorean theorem, √(12² + 16²) = 20 km, not 21 km.\n\nD. Incorrect. 28 km is the total distance walked along the path, not the shortest straight-line displacement.",
+    "optionRationales": [
+      "Since north and east are perpendicular, shortest distance = √(12² + 16²) = √(400) = 20 km.",
+      "This applies only if the two walks were in opposite directions, not perpendicular.",
+      "By the Pythagorean theorem, √(12² + 16²) = 20 km, not 21 km.",
+      "28 km is the total distance walked along the path, not the shortest straight-line displacement."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.1, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "direction-sense",
+    "objective": "Calculate straight-line displacement after two perpendicular moves",
+    "difficulty": "medium",
+    "text": "Neha walks 3 km south, then turns and walks 4 km east. What is the shortest straight-line distance from Neha's starting point?",
+    "options": [
+      "1 km",
+      "6 km",
+      "5 km",
+      "7 km"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This applies only if the two walks were in opposite directions, not perpendicular.\n\nB. Incorrect. By the Pythagorean theorem, √(3² + 4²) = 5 km, not 6 km.\n\nC. Correct. Since south and east are perpendicular, shortest distance = √(3² + 4²) = √(25) = 5 km.\n\nD. Incorrect. 7 km is the total distance walked along the path, not the shortest straight-line displacement.",
+    "optionRationales": [
+      "This applies only if the two walks were in opposite directions, not perpendicular.",
+      "By the Pythagorean theorem, √(3² + 4²) = 5 km, not 6 km.",
+      "Since south and east are perpendicular, shortest distance = √(3² + 4²) = √(25) = 5 km.",
+      "7 km is the total distance walked along the path, not the shortest straight-line displacement."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.1, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "direction-sense",
+    "objective": "Calculate straight-line displacement after two perpendicular moves",
+    "difficulty": "medium",
+    "text": "Neha walks 6 km south, then turns and walks 8 km east. What is the shortest straight-line distance from Neha's starting point?",
+    "options": [
+      "2 km",
+      "11 km",
+      "14 km",
+      "10 km"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This applies only if the two walks were in opposite directions, not perpendicular.\n\nB. Incorrect. By the Pythagorean theorem, √(6² + 8²) = 10 km, not 11 km.\n\nC. Incorrect. 14 km is the total distance walked along the path, not the shortest straight-line displacement.\n\nD. Correct. Since south and east are perpendicular, shortest distance = √(6² + 8²) = √(100) = 10 km.",
+    "optionRationales": [
+      "This applies only if the two walks were in opposite directions, not perpendicular.",
+      "By the Pythagorean theorem, √(6² + 8²) = 10 km, not 11 km.",
+      "14 km is the total distance walked along the path, not the shortest straight-line displacement.",
+      "Since south and east are perpendicular, shortest distance = √(6² + 8²) = √(100) = 10 km."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.1, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "direction-sense",
+    "objective": "Calculate straight-line displacement after two perpendicular moves",
+    "difficulty": "medium",
+    "text": "Suresh walks 12 km north, then turns and walks 16 km west. What is the shortest straight-line distance from Suresh's starting point?",
+    "options": [
+      "20 km",
+      "21 km",
+      "28 km",
+      "4 km"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Since north and west are perpendicular, shortest distance = √(12² + 16²) = √(400) = 20 km.\n\nB. Incorrect. By the Pythagorean theorem, √(12² + 16²) = 20 km, not 21 km.\n\nC. Incorrect. 28 km is the total distance walked along the path, not the shortest straight-line displacement.\n\nD. Incorrect. This applies only if the two walks were in opposite directions, not perpendicular.",
+    "optionRationales": [
+      "Since north and west are perpendicular, shortest distance = √(12² + 16²) = √(400) = 20 km.",
+      "By the Pythagorean theorem, √(12² + 16²) = 20 km, not 21 km.",
+      "28 km is the total distance walked along the path, not the shortest straight-line displacement.",
+      "This applies only if the two walks were in opposite directions, not perpendicular."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.1, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "direction-sense",
+    "objective": "Calculate straight-line displacement after two perpendicular moves",
+    "difficulty": "medium",
+    "text": "Suresh walks 8 km south, then turns and walks 15 km west. What is the shortest straight-line distance from Suresh's starting point?",
+    "options": [
+      "17 km",
+      "18 km",
+      "23 km",
+      "7 km"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Since south and west are perpendicular, shortest distance = √(8² + 15²) = √(289) = 17 km.\n\nB. Incorrect. By the Pythagorean theorem, √(8² + 15²) = 17 km, not 18 km.\n\nC. Incorrect. 23 km is the total distance walked along the path, not the shortest straight-line displacement.\n\nD. Incorrect. This applies only if the two walks were in opposite directions, not perpendicular.",
+    "optionRationales": [
+      "Since south and west are perpendicular, shortest distance = √(8² + 15²) = √(289) = 17 km.",
+      "By the Pythagorean theorem, √(8² + 15²) = 17 km, not 18 km.",
+      "23 km is the total distance walked along the path, not the shortest straight-line displacement.",
+      "This applies only if the two walks were in opposite directions, not perpendicular."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.1, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "direction-sense",
+    "objective": "Calculate straight-line displacement after two perpendicular moves",
+    "difficulty": "medium",
+    "text": "Suresh walks 6 km north, then turns and walks 8 km west. What is the shortest straight-line distance from Suresh's starting point?",
+    "options": [
+      "10 km",
+      "14 km",
+      "2 km",
+      "11 km"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Since north and west are perpendicular, shortest distance = √(6² + 8²) = √(100) = 10 km.\n\nB. Incorrect. 14 km is the total distance walked along the path, not the shortest straight-line displacement.\n\nC. Incorrect. This applies only if the two walks were in opposite directions, not perpendicular.\n\nD. Incorrect. By the Pythagorean theorem, √(6² + 8²) = 10 km, not 11 km.",
+    "optionRationales": [
+      "Since north and west are perpendicular, shortest distance = √(6² + 8²) = √(100) = 10 km.",
+      "14 km is the total distance walked along the path, not the shortest straight-line displacement.",
+      "This applies only if the two walks were in opposite directions, not perpendicular.",
+      "By the Pythagorean theorem, √(6² + 8²) = 10 km, not 11 km."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.1, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "direction-sense",
+    "objective": "Calculate straight-line displacement after two perpendicular moves",
+    "difficulty": "medium",
+    "text": "Suresh walks 7 km north, then turns and walks 24 km west. What is the shortest straight-line distance from Suresh's starting point?",
+    "options": [
+      "25 km",
+      "31 km",
+      "26 km",
+      "17 km"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Since north and west are perpendicular, shortest distance = √(7² + 24²) = √(625) = 25 km.\n\nB. Incorrect. 31 km is the total distance walked along the path, not the shortest straight-line displacement.\n\nC. Incorrect. By the Pythagorean theorem, √(7² + 24²) = 25 km, not 26 km.\n\nD. Incorrect. This applies only if the two walks were in opposite directions, not perpendicular.",
+    "optionRationales": [
+      "Since north and west are perpendicular, shortest distance = √(7² + 24²) = √(625) = 25 km.",
+      "31 km is the total distance walked along the path, not the shortest straight-line displacement.",
+      "By the Pythagorean theorem, √(7² + 24²) = 25 km, not 26 km.",
+      "This applies only if the two walks were in opposite directions, not perpendicular."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.1, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "direction-sense",
+    "objective": "Calculate straight-line displacement after two perpendicular moves",
+    "difficulty": "medium",
+    "text": "Suresh walks 9 km south, then turns and walks 12 km east. What is the shortest straight-line distance from Suresh's starting point?",
+    "options": [
+      "16 km",
+      "3 km",
+      "21 km",
+      "15 km"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. By the Pythagorean theorem, √(9² + 12²) = 15 km, not 16 km.\n\nB. Incorrect. This applies only if the two walks were in opposite directions, not perpendicular.\n\nC. Incorrect. 21 km is the total distance walked along the path, not the shortest straight-line displacement.\n\nD. Correct. Since south and east are perpendicular, shortest distance = √(9² + 12²) = √(225) = 15 km.",
+    "optionRationales": [
+      "By the Pythagorean theorem, √(9² + 12²) = 15 km, not 16 km.",
+      "This applies only if the two walks were in opposite directions, not perpendicular.",
+      "21 km is the total distance walked along the path, not the shortest straight-line displacement.",
+      "Since south and east are perpendicular, shortest distance = √(9² + 12²) = √(225) = 15 km."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.1, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "direction-sense",
+    "objective": "Calculate straight-line displacement after two perpendicular moves",
+    "difficulty": "medium",
+    "text": "Suresh walks 3 km north, then turns and walks 4 km west. What is the shortest straight-line distance from Suresh's starting point?",
+    "options": [
+      "5 km",
+      "6 km",
+      "7 km",
+      "1 km"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Since north and west are perpendicular, shortest distance = √(3² + 4²) = √(25) = 5 km.\n\nB. Incorrect. By the Pythagorean theorem, √(3² + 4²) = 5 km, not 6 km.\n\nC. Incorrect. 7 km is the total distance walked along the path, not the shortest straight-line displacement.\n\nD. Incorrect. This applies only if the two walks were in opposite directions, not perpendicular.",
+    "optionRationales": [
+      "Since north and west are perpendicular, shortest distance = √(3² + 4²) = √(25) = 5 km.",
+      "By the Pythagorean theorem, √(3² + 4²) = 5 km, not 6 km.",
+      "7 km is the total distance walked along the path, not the shortest straight-line displacement.",
+      "This applies only if the two walks were in opposite directions, not perpendicular."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.1, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-r21",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Identify a quadratic or cubic pattern to predict the next term",
+    "difficulty": "difficult",
+    "text": "Find the next number in the following series: 125, 215, 341, 509, 725, ?",
+    "options": [
+      "991",
+      "941",
+      "995",
+      "999"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This falls short of the term generated by n³ - n + 5.\n\nB. Incorrect. This reuses the earlier gap instead of continuing the higher-order pattern (n³ - n + 5).\n\nC. Correct. The terms follow the pattern n³ - n + 5. Continuing to the next integer gives 995.\n\nD. Incorrect. This overshoots the term generated by n³ - n + 5.",
+    "optionRationales": [
+      "This falls short of the term generated by n³ - n + 5.",
+      "This reuses the earlier gap instead of continuing the higher-order pattern (n³ - n + 5).",
+      "The terms follow the pattern n³ - n + 5. Continuing to the next integer gives 995.",
+      "This overshoots the term generated by n³ - n + 5."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.1, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-r22",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Identify a quadratic or cubic pattern to predict the next term",
+    "difficulty": "difficult",
+    "text": "Find the next number in the following series: 33, 45, 59, 75, 93, ?",
+    "options": [
+      "109",
+      "113",
+      "117",
+      "111"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This falls short of the term generated by n² + n + 3.\n\nB. Correct. The terms follow the pattern n² + n + 3. Continuing to the next integer gives 113.\n\nC. Incorrect. This overshoots the term generated by n² + n + 3.\n\nD. Incorrect. This reuses the earlier gap instead of continuing the higher-order pattern (n² + n + 3).",
+    "optionRationales": [
+      "This falls short of the term generated by n² + n + 3.",
+      "The terms follow the pattern n² + n + 3. Continuing to the next integer gives 113.",
+      "This overshoots the term generated by n² + n + 3.",
+      "This reuses the earlier gap instead of continuing the higher-order pattern (n² + n + 3)."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.1, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-r23",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Identify a quadratic or cubic pattern to predict the next term",
+    "difficulty": "difficult",
+    "text": "Find the next number in the following series: 10, 28, 64, 124, 214, ?",
+    "options": [
+      "344",
+      "336",
+      "304",
+      "340"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This overshoots the term generated by n³ - n + 4.\n\nB. Incorrect. This falls short of the term generated by n³ - n + 4.\n\nC. Incorrect. This reuses the earlier gap instead of continuing the higher-order pattern (n³ - n + 4).\n\nD. Correct. The terms follow the pattern n³ - n + 4. Continuing to the next integer gives 340.",
+    "optionRationales": [
+      "This overshoots the term generated by n³ - n + 4.",
+      "This falls short of the term generated by n³ - n + 4.",
+      "This reuses the earlier gap instead of continuing the higher-order pattern (n³ - n + 4).",
+      "The terms follow the pattern n³ - n + 4. Continuing to the next integer gives 340."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.1, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-r24",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Identify a quadratic or cubic pattern to predict the next term",
+    "difficulty": "difficult",
+    "text": "Find the next number in the following series: 62, 122, 212, 338, 506, ?",
+    "options": [
+      "674",
+      "726",
+      "722",
+      "718"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This reuses the earlier gap instead of continuing the higher-order pattern (n³ - n + 2).\n\nB. Incorrect. This overshoots the term generated by n³ - n + 2.\n\nC. Correct. The terms follow the pattern n³ - n + 2. Continuing to the next integer gives 722.\n\nD. Incorrect. This falls short of the term generated by n³ - n + 2.",
+    "optionRationales": [
+      "This reuses the earlier gap instead of continuing the higher-order pattern (n³ - n + 2).",
+      "This overshoots the term generated by n³ - n + 2.",
+      "The terms follow the pattern n³ - n + 2. Continuing to the next integer gives 722.",
+      "This falls short of the term generated by n³ - n + 2."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.1, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-r25",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Identify a quadratic or cubic pattern to predict the next term",
+    "difficulty": "difficult",
+    "text": "Find the next number in the following series: 72, 90, 110, 132, 156, ?",
+    "options": [
+      "180",
+      "186",
+      "178",
+      "182"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This reuses the earlier gap instead of continuing the higher-order pattern (n² + n + 0).\n\nB. Incorrect. This overshoots the term generated by n² + n + 0.\n\nC. Incorrect. This falls short of the term generated by n² + n + 0.\n\nD. Correct. The terms follow the pattern n² + n + 0. Continuing to the next integer gives 182.",
+    "optionRationales": [
+      "This reuses the earlier gap instead of continuing the higher-order pattern (n² + n + 0).",
+      "This overshoots the term generated by n² + n + 0.",
+      "This falls short of the term generated by n² + n + 0.",
+      "The terms follow the pattern n² + n + 0. Continuing to the next integer gives 182."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.1, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  }
+]

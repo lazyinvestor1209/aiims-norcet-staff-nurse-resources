@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "exam": "railway",
+  "profilePath": "profile.json",
+  "profileSha256": "04c699c08ca0d29895a0d1caaf861b20bc0723753221f7af7ecddbb1bde4db41",
+  "questionBatches": [
+    {
+      "path": "mocks/rrb-level1-cen09-2025-cbt-mock-01/science.json",
+      "count": 25,
+      "sha256": "9127f321c56d1c9e3d2e14fc66cd007d30aff779fce01bcd73f1209bbccaca77"
+    },
+    {
+      "path": "mocks/rrb-level1-cen09-2025-cbt-mock-01/quant.json",
+      "count": 25,
+      "sha256": "39ed03d95ca8d07b9b04ebd19ec80347f67a93bb00bdebef5d8a6f671c357496"
+    },
+    {
+      "path": "mocks/rrb-level1-cen09-2025-cbt-mock-01/reasoning.json",
+      "count": 30,
+      "sha256": "7fd10dd40fe68110980845d79da9f29b3d173819328aa6613858d3ce10a97ef9"
+    },
+    {
+      "path": "mocks/rrb-level1-cen09-2025-cbt-mock-01/general-awareness.json",
+      "count": 20,
+      "sha256": "a11c910c3f0f2937ad4086b70446962ae33da45527646812e320f53396baf6c7"
+    }
+  ],
+  "mockManifests": [
+    {
+      "path": "mocks/rrb-level1-cen09-2025-cbt-mock-01/manifest.json",
+      "sha256": "b9f7689c09bdefe91c97d0bffefbae0e52d46efd42cd3f806c7ebf046b3b592f"
+    }
+  ],
+  "expectedCounts": {
+    "questions": 100,
+    "mocks": 1
+  }
+}

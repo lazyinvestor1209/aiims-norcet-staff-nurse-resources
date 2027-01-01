@@ -14,6 +14,17 @@ manifest = json.loads((site / "ssc-data/v2/manifest.json").read_bytes())
 series_id = "cgl-2026-tier1"
 mocks = [m for m in manifest["mocks"] if m["seriesId"] == series_id]
 assert mocks, "A reviewed CGL series is required"
+# Exact admitted special is not an ordinary serial slot. Keep the reviewed
+# regular schedule unchanged; only a genuine active pointer can add CGL14.
+special_id="cgl-2026-tier1-mock-14"
+literals=re.findall(r"(?m)^\s*const SPECIAL_RELEASE=(null|\{[^\n]*\});\s*$",(site/"practice-schedule.js").read_text())
+assert len(literals)==1
+release=json.loads(literals[0])
+special_admitted=release is not None
+if special_admitted:
+    exact=[r for r in release["admissions"] if r["id"]==special_id and r["group"]==series_id]
+    assert len(exact)==1 and all(exact[0][k] is True for k in ("reviewed","nativeVerified","languageVerified","scoringVerified","releaseVerified"))
+assert sum(m["id"]==special_id for m in mocks)==int(special_admitted)
 server = ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, directory=str(site)))
 Thread(target=server.serve_forever, daemon=True).start()
 base = f"http://127.0.0.1:{server.server_port}/exams.html?"
@@ -157,7 +168,12 @@ try:
                 visit(page,route(mocks=1,series=series_id),mocks[0]["seriesTitle"])
                 series,geometry=header(page,mocks[0]["seriesTitle"],kicker_visible)
                 assert abs(geometry["left"]-gutter)<=2,(width,gutter,geometry)
-                compact_stats(series.locator(".exam-overview-stats"),width,{"Published full mocks":str(len(mocks)),"Tests attempted":"2","Strict best score":"-1.5","Flexible best score":"—"})
+                rules=page.locator(".ssc-mock-series .compact-series-rules")
+                expect(rules).not_to_have_attribute("open","")
+                rules.locator(":scope > summary").click()
+                compact_stats(rules.locator(".exam-overview-stats"),width,{"Published full mocks":str(len(mocks)),"Tests attempted":"2","Strict best score":"-1.5","Flexible best score":"—"})
+                rules.locator(":scope > summary").click()
+                expect(rules).not_to_have_attribute("open","")
                 expect(series).to_contain_text("100 questions · 60 min · +2 correct / −0.5 incorrect")
                 rank_notice(page)
                 # Whole-mock labels are distinct from question difficulty.
@@ -169,7 +185,8 @@ try:
                 expect(reviewed.locator("svg")).to_have_attribute("aria-hidden","true")
                 difficulty_filter=page.get_by_label("Mock difficulty",exact=True)
                 expect(page.get_by_role("combobox",name="Mock difficulty",exact=True)).to_have_count(1)
-                assert page.locator(".ssc-mock-series>.mock-difficulty-controls").evaluate("e=>{const c=e.querySelector('.mock-difficulty-count').getBoundingClientRect(),s=e.querySelector('select').getBoundingClientRect();return c.right<=s.left+1&&s.width<e.clientWidth&&s.height>=44}")
+                filter_geometry=page.locator(".ssc-mock-series .series-filter-toolbar>.mock-difficulty-controls").evaluate("e=>{const c=e.querySelector('.mock-difficulty-count').getBoundingClientRect(),s=e.querySelector('select').getBoundingClientRect();return {aligned:c.right<=s.left+1,compact:s.width<e.clientWidth,touchTarget:s.height>=44,countRight:c.right,selectLeft:s.left,selectWidth:s.width,selectHeight:s.height,controlsWidth:e.clientWidth}}")
+                assert filter_geometry["aligned"] and filter_geometry["compact"] and filter_geometry["touchTarget"],(width,filter_geometry)
                 difficulty_filter.select_option("L3")
                 assert page.locator(".ssc-mock-series-card:visible").count()>=1
                 assert page.locator(".ssc-mock-series-card:visible:not([data-mock-difficulty=L3])").count()==0
@@ -182,7 +199,13 @@ try:
                 scheduled=page.evaluate("ids=>Object.fromEntries(ids.map(id=>[id,SarkariPePracticeSchedule.state('cgl-2026-tier1',id).phase]))",[m["id"] for m in mocks])
                 assert set(scheduled)=={m["id"] for m in mocks}
                 assert {i for i,v in scheduled.items() if v=="live"}=={"cgl-2026-tier1-mock-05"}
-                assert {i for i,v in scheduled.items() if v=="upcoming"}=={'cgl-2026-tier1-mock-%02d'%n for n in (6,7,8,9,10,11,12)}
+                regular_upcoming={'cgl-2026-tier1-mock-%02d'%n for n in (6,7,8,9,10,11,12)}
+                expected_upcoming=regular_upcoming|({special_id} if special_admitted else set())
+                assert {i for i,v in scheduled.items() if v=="upcoming"}==expected_upcoming
+                if special_admitted:
+                    special_card=page.locator('[data-ssc-mock="'+special_id+'"]')
+                    expect(special_card).to_contain_text('SSC CGL Tier I · New Year 2027 Special Mock')
+                    expect(special_card.locator('.practice-window-status')).to_have_text('Locked')
                 assert {i for i,v in scheduled.items() if v=="past"}=={'cgl-2026-tier1-mock-%02d'%n for n in (1,2,3,4)}
                 expect(cards).to_have_count(len(mocks))
                 for m in mocks:
