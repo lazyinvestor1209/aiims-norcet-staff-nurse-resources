@@ -10,7 +10,7 @@ const {parseBank,questionDifficulty}=require('../../website/quiz.js');
 const {practiceKey}=require('../../website/routine.js');
 const digest=raw=>createHash('sha256').update(raw).digest('hex');
 const isSha=s=>typeof s==='string'&&/^[a-f0-9]{40}$/.test(s);
-function verifyHistory(manifest,cwd,git=(...args)=>execFileSync('git',args,{cwd,stdio:['ignore','pipe','pipe'],maxBuffer:8*1024*1024})){
+function verifyHistory(manifest,cwd,git=(...args)=>execFileSync('git',args,{cwd,stdio:['ignore','pipe','pipe'],maxBuffer:8*1024*1024,env:{...process.env,GIT_NO_LAZY_FETCH:'1',GIT_NO_REPLACE_OBJECTS:'1'}})){
  assert(manifest?.schema===1&&manifest.papers&&typeof manifest.papers==='object'&&!Array.isArray(manifest.papers),'Invalid composite manifest');
  const papers=Object.entries(manifest.papers);
  if(!papers.length)return {papers:0,reused:0};

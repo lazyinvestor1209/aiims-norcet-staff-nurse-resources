@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Extend alternating operations with incrementing addend",
+    "difficulty": "medium",
+    "text": "Find the next term: 4, 12, 17, 51, 57, 171, ?",
+    "options": [
+      "513",
+      "178",
+      "177",
+      "176"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "513 does not match the derived 178. Multiply by 3, add 5, multiply by 3, add 6, multiply by 3, add 7. 171+7=178.",
+      "Multiply by 3, add 5, multiply by 3, add 6, multiply by 3, add 7. 171+7=178.",
+      "177 does not match the derived 178. Multiply by 3, add 5, multiply by 3, add 6, multiply by 3, add 7. 171+7=178.",
+      "176 does not match the derived 178. Multiply by 3, add 5, multiply by 3, add 6, multiply by 3, add 7. 171+7=178."
+    ],
+    "rationale": "A. Incorrect. 513 does not match the derived 178. Multiply by 3, add 5, multiply by 3, add 6, multiply by 3, add 7. 171+7=178.\n\nB. Correct. Multiply by 3, add 5, multiply by 3, add 6, multiply by 3, add 7. 171+7=178.\n\nC. Incorrect. 177 does not match the derived 178. Multiply by 3, add 5, multiply by 3, add 6, multiply by 3, add 7. 171+7=178.\n\nD. Incorrect. 176 does not match the derived 178. Multiply by 3, add 5, multiply by 3, add 6, multiply by 3, add 7. 171+7=178.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "letter-series",
+    "objective": "Infer paired letters with opposing alphabet movement",
+    "difficulty": "medium",
+    "text": "Find next pair: CX, EV, GT, IR, ?",
+    "options": [
+      "KQ",
+      "JN",
+      "KP",
+      "LP"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "KQ does not match the derived KP. First letters +2, second letters −2; I+2=K, R−2=P.",
+      "JN does not match the derived KP. First letters +2, second letters −2; I+2=K, R−2=P.",
+      "First letters +2, second letters −2; I+2=K, R−2=P.",
+      "LP does not match the derived KP. First letters +2, second letters −2; I+2=K, R−2=P."
+    ],
+    "rationale": "A. Incorrect. KQ does not match the derived KP. First letters +2, second letters −2; I+2=K, R−2=P.\n\nB. Incorrect. JN does not match the derived KP. First letters +2, second letters −2; I+2=K, R−2=P.\n\nC. Correct. First letters +2, second letters −2; I+2=K, R−2=P.\n\nD. Incorrect. LP does not match the derived KP. First letters +2, second letters −2; I+2=K, R−2=P.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Encode each letter by alphabet complement then reverse word",
+    "difficulty": "difficult",
+    "text": "In a code, first replace each letter with its opposite (A↔Z, B↔Y), then reverse the word. Encode FISH.",
+    "options": [
+      "RHUS",
+      "SHRU",
+      "URHS",
+      "SHIU"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "RHUS does not match the derived SHRU. F→U, I→R, S→H, H→S gives URHS; reverse SHRU.",
+      "F→U, I→R, S→H, H→S gives URHS; reverse SHRU.",
+      "URHS does not match the derived SHRU. F→U, I→R, S→H, H→S gives URHS; reverse SHRU.",
+      "SHIU does not match the derived SHRU. F→U, I→R, S→H, H→S gives URHS; reverse SHRU."
+    ],
+    "rationale": "A. Incorrect. RHUS does not match the derived SHRU. F→U, I→R, S→H, H→S gives URHS; reverse SHRU.\n\nB. Correct. F→U, I→R, S→H, H→S gives URHS; reverse SHRU.\n\nC. Incorrect. URHS does not match the derived SHRU. F→U, I→R, S→H, H→S gives URHS; reverse SHRU.\n\nD. Incorrect. SHIU does not match the derived SHRU. F→U, I→R, S→H, H→S gives URHS; reverse SHRU.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Calculate minimum row length given rank from sides and gap",
+    "difficulty": "medium",
+    "text": "A ranks 9th from the left. B ranks 14th from the right and is 5 places to the right of A. Total people?",
+    "options": [
+      "27",
+      "29",
+      "28",
+      "26"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "B is 14th from left and 14th from right; total=14+14−1=27.",
+      "29 does not match the derived 27. B is 14th from left and 14th from right; total=14+14−1=27.",
+      "28 does not match the derived 27. B is 14th from left and 14th from right; total=14+14−1=27.",
+      "26 does not match the derived 27. B is 14th from left and 14th from right; total=14+14−1=27."
+    ],
+    "rationale": "A. Correct. B is 14th from left and 14th from right; total=14+14−1=27.\n\nB. Incorrect. 29 does not match the derived 27. B is 14th from left and 14th from right; total=14+14−1=27.\n\nC. Incorrect. 28 does not match the derived 27. B is 14th from left and 14th from right; total=14+14−1=27.\n\nD. Incorrect. 26 does not match the derived 27. B is 14th from left and 14th from right; total=14+14−1=27.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "spatial-orientation",
+    "objective": "Calculate shortest displacement using rectangular coordinates",
+    "difficulty": "medium",
+    "text": "An officer walks 12 m south, 9 m west, then 4 m north. Shortest displacement from start in metres?",
+    "options": [
+      "25",
+      "17",
+      "√65",
+      "√145"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "25 does not match the derived √145. Net 8 south,9 west; √(8²+9²)=√145.",
+      "17 does not match the derived √145. Net 8 south,9 west; √(8²+9²)=√145.",
+      "√65 does not match the derived √145. Net 8 south,9 west; √(8²+9²)=√145.",
+      "Net 8 south,9 west; √(8²+9²)=√145."
+    ],
+    "rationale": "A. Incorrect. 25 does not match the derived √145. Net 8 south,9 west; √(8²+9²)=√145.\n\nB. Incorrect. 17 does not match the derived √145. Net 8 south,9 west; √(8²+9²)=√145.\n\nC. Incorrect. √65 does not match the derived √145. Net 8 south,9 west; √(8²+9²)=√145.\n\nD. Correct. Net 8 south,9 west; √(8²+9²)=√145.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "symbolic-operations",
+    "objective": "Substitute swapped division and addition while preserving precedence",
+    "difficulty": "medium",
+    "text": "If + means ÷, ÷ means +, × means − and − means ×, evaluate 24 + 6 ÷ 5 − 2.",
+    "options": [
+      "14",
+      "28",
+      "18",
+      "8"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Becomes 24÷6+5×2=4+10=14.",
+      "28 does not match the derived 14. Becomes 24÷6+5×2=4+10=14.",
+      "18 does not match the derived 14. Becomes 24÷6+5×2=4+10=14.",
+      "8 does not match the derived 14. Becomes 24÷6+5×2=4+10=14."
+    ],
+    "rationale": "A. Correct. Becomes 24÷6+5×2=4+10=14.\n\nB. Incorrect. 28 does not match the derived 14. Becomes 24÷6+5×2=4+10=14.\n\nC. Incorrect. 18 does not match the derived 14. Becomes 24÷6+5×2=4+10=14.\n\nD. Incorrect. 8 does not match the derived 14. Becomes 24÷6+5×2=4+10=14.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "syllogism",
+    "objective": "Infer partial overlap when all one group belongs to disjoint second",
+    "difficulty": "difficult",
+    "text": "Some painters are cyclists. All cyclists are athletes. No athlete is a swimmer. Which must follow?",
+    "options": [
+      "All painters are athletes",
+      "No painter is a swimmer",
+      "Some painters are not swimmers",
+      "Some swimmers are cyclists"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "All painters are athletes does not match the derived Some painters are not swimmers. The painters who are cyclists are athletes and therefore not swimmers; others unknown.",
+      "No painter is a swimmer does not match the derived Some painters are not swimmers. The painters who are cyclists are athletes and therefore not swimmers; others unknown.",
+      "The painters who are cyclists are athletes and therefore not swimmers; others unknown.",
+      "Some swimmers are cyclists does not match the derived Some painters are not swimmers. The painters who are cyclists are athletes and therefore not swimmers; others unknown."
+    ],
+    "rationale": "A. Incorrect. All painters are athletes does not match the derived Some painters are not swimmers. The painters who are cyclists are athletes and therefore not swimmers; others unknown.\n\nB. Incorrect. No painter is a swimmer does not match the derived Some painters are not swimmers. The painters who are cyclists are athletes and therefore not swimmers; others unknown.\n\nC. Correct. The painters who are cyclists are athletes and therefore not swimmers; others unknown.\n\nD. Incorrect. Some swimmers are cyclists does not match the derived Some painters are not swimmers. The painters who are cyclists are athletes and therefore not swimmers; others unknown.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "venn",
+    "objective": "Use set overlap and complement to infer missing intersection",
+    "difficulty": "difficult",
+    "text": "A survey of 80 people: 47 own a bicycle and 35 own a scooter, while 8 own neither. How many own both?",
+    "options": [
+      "10",
+      "18",
+      "8",
+      "12"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Union=80−8=72; intersection=47+35−72=10.",
+      "18 does not match the derived 10. Union=80−8=72; intersection=47+35−72=10.",
+      "8 does not match the derived 10. Union=80−8=72; intersection=47+35−72=10.",
+      "12 does not match the derived 10. Union=80−8=72; intersection=47+35−72=10."
+    ],
+    "rationale": "A. Correct. Union=80−8=72; intersection=47+35−72=10.\n\nB. Incorrect. 18 does not match the derived 10. Union=80−8=72; intersection=47+35−72=10.\n\nC. Incorrect. 8 does not match the derived 10. Union=80−8=72; intersection=47+35−72=10.\n\nD. Incorrect. 12 does not match the derived 10. Union=80−8=72; intersection=47+35−72=10.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "blood-relations",
+    "objective": "Determine relationship from paternal aunt's son",
+    "difficulty": "easy",
+    "text": "Mohan is the son of the only sister of Anu's father. Mohan is Anu's what?",
+    "options": [
+      "Brother",
+      "Cousin",
+      "Nephew",
+      "Uncle"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Brother does not match the derived Cousin. Father's sister is paternal aunt; her son is Anu's cousin.",
+      "Father's sister is paternal aunt; her son is Anu's cousin.",
+      "Nephew does not match the derived Cousin. Father's sister is paternal aunt; her son is Anu's cousin.",
+      "Uncle does not match the derived Cousin. Father's sister is paternal aunt; her son is Anu's cousin."
+    ],
+    "rationale": "A. Incorrect. Brother does not match the derived Cousin. Father's sister is paternal aunt; her son is Anu's cousin.\n\nB. Correct. Father's sister is paternal aunt; her son is Anu's cousin.\n\nC. Incorrect. Nephew does not match the derived Cousin. Father's sister is paternal aunt; her son is Anu's cousin.\n\nD. Incorrect. Uncle does not match the derived Cousin. Father's sister is paternal aunt; her son is Anu's cousin.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Identify same-date weekday after ordinary non-leap year",
+    "difficulty": "easy",
+    "text": "If 14 July 2025 fell on Monday, on which weekday did 14 July 2026 fall?",
+    "options": [
+      "Tuesday",
+      "Sunday",
+      "Wednesday",
+      "Monday"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "365 days=52 weeks+1 day; Monday+1=Tuesday.",
+      "Sunday does not match the derived Tuesday. 365 days=52 weeks+1 day; Monday+1=Tuesday.",
+      "Wednesday does not match the derived Tuesday. 365 days=52 weeks+1 day; Monday+1=Tuesday.",
+      "Monday does not match the derived Tuesday. 365 days=52 weeks+1 day; Monday+1=Tuesday."
+    ],
+    "rationale": "A. Correct. 365 days=52 weeks+1 day; Monday+1=Tuesday.\n\nB. Incorrect. Sunday does not match the derived Tuesday. 365 days=52 weeks+1 day; Monday+1=Tuesday.\n\nC. Incorrect. Wednesday does not match the derived Tuesday. 365 days=52 weeks+1 day; Monday+1=Tuesday.\n\nD. Incorrect. Monday does not match the derived Tuesday. 365 days=52 weeks+1 day; Monday+1=Tuesday.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "clock-reasoning",
+    "objective": "Find time interval between different displayed time on two synchronized clocks after given offsets",
+    "difficulty": "medium",
+    "text": "Clock A is always 7 minutes fast; B is always 11 minutes slow. When B displays 10:35, what does A display?",
+    "options": [
+      "10:31",
+      "10:53",
+      "10:46",
+      "10:39"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "10:31 does not match the derived 10:53. True time=10:46; A adds 7 minutes=10:53. Difference between displays 18 min.",
+      "True time=10:46; A adds 7 minutes=10:53. Difference between displays 18 min.",
+      "10:46 does not match the derived 10:53. True time=10:46; A adds 7 minutes=10:53. Difference between displays 18 min.",
+      "10:39 does not match the derived 10:53. True time=10:46; A adds 7 minutes=10:53. Difference between displays 18 min."
+    ],
+    "rationale": "A. Incorrect. 10:31 does not match the derived 10:53. True time=10:46; A adds 7 minutes=10:53. Difference between displays 18 min.\n\nB. Correct. True time=10:46; A adds 7 minutes=10:53. Difference between displays 18 min.\n\nC. Incorrect. 10:46 does not match the derived 10:53. True time=10:46; A adds 7 minutes=10:53. Difference between displays 18 min.\n\nD. Incorrect. 10:39 does not match the derived 10:53. True time=10:46; A adds 7 minutes=10:53. Difference between displays 18 min.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-analogy",
+    "objective": "Infer cube plus second input relation",
+    "difficulty": "easy",
+    "text": "A rule maps 3 to 30 and 4 to 68 by adding the original number to its cube. What does it map 6 to?",
+    "options": [
+      "216",
+      "222",
+      "252",
+      "228"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "216 does not match the derived 222. 3³+3=30; 6³+6=222.",
+      "3³+3=30; 6³+6=222.",
+      "252 does not match the derived 222. 3³+3=30; 6³+6=222.",
+      "228 does not match the derived 222. 3³+3=30; 6³+6=222."
+    ],
+    "rationale": "A. Incorrect. 216 does not match the derived 222. 3³+3=30; 6³+6=222.\n\nB. Correct. 3³+3=30; 6³+6=222.\n\nC. Incorrect. 252 does not match the derived 222. 3³+3=30; 6³+6=222.\n\nD. Incorrect. 228 does not match the derived 222. 3³+3=30; 6³+6=222.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-classification",
+    "objective": "Identify ordinary integer not divisible by digit-sum",
+    "difficulty": "medium",
+    "text": "Which number is not divisible by the sum of its digits: 135, 126, 162, 143?",
+    "options": [
+      "162",
+      "135",
+      "143",
+      "126"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "162 does not match the derived 143. 135/9=15,126/9=14,162/9=18; 143/(1+4+3)=143/8 not whole.",
+      "135 does not match the derived 143. 135/9=15,126/9=14,162/9=18; 143/(1+4+3)=143/8 not whole.",
+      "135/9=15,126/9=14,162/9=18; 143/(1+4+3)=143/8 not whole.",
+      "126 does not match the derived 143. 135/9=15,126/9=14,162/9=18; 143/(1+4+3)=143/8 not whole."
+    ],
+    "rationale": "A. Incorrect. 162 does not match the derived 143. 135/9=15,126/9=14,162/9=18; 143/(1+4+3)=143/8 not whole.\n\nB. Incorrect. 135 does not match the derived 143. 135/9=15,126/9=14,162/9=18; 143/(1+4+3)=143/8 not whole.\n\nC. Correct. 135/9=15,126/9=14,162/9=18; 143/(1+4+3)=143/8 not whole.\n\nD. Incorrect. 126 does not match the derived 143. 135/9=15,126/9=14,162/9=18; 143/(1+4+3)=143/8 not whole.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "data-sufficiency",
+    "objective": "Determine if one statement alone gives number after simple sum",
+    "difficulty": "difficult",
+    "text": "Find x. Statement I: x+y=18. Statement II: y=7. Which information is sufficient?",
+    "options": [
+      "Neither together",
+      "II alone",
+      "Both together",
+      "I alone"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Neither together does not match the derived Both together. I alone leaves y unknown, II alone leaves x unknown; together x=11.",
+      "II alone does not match the derived Both together. I alone leaves y unknown, II alone leaves x unknown; together x=11.",
+      "I alone leaves y unknown, II alone leaves x unknown; together x=11.",
+      "I alone does not match the derived Both together. I alone leaves y unknown, II alone leaves x unknown; together x=11."
+    ],
+    "rationale": "A. Incorrect. Neither together does not match the derived Both together. I alone leaves y unknown, II alone leaves x unknown; together x=11.\n\nB. Incorrect. II alone does not match the derived Both together. I alone leaves y unknown, II alone leaves x unknown; together x=11.\n\nC. Correct. I alone leaves y unknown, II alone leaves x unknown; together x=11.\n\nD. Incorrect. I alone does not match the derived Both together. I alone leaves y unknown, II alone leaves x unknown; together x=11.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "objective": "Check available repeated letter in source string",
+    "difficulty": "medium",
+    "text": "Which word cannot be formed from ACCOUNTABILITY, using letters only as available?",
+    "options": [
+      "TAIL",
+      "ABILITY",
+      "COUNT",
+      "CATTLEMAN"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "T,A,I,L each occurs, so TAIL can be formed.",
+      "A,B,I,L,I,T,Y are available, including two I occurrences.",
+      "The letters C,O,U,N,T each occur in ACCOUNTABILITY.",
+      "CATTLEMAN needs E and M, neither is present. Other words use existing letters within their counts."
+    ],
+    "rationale": "A. Incorrect. T,A,I,L each occurs, so TAIL can be formed.\n\nB. Incorrect. A,B,I,L,I,T,Y are available, including two I occurrences.\n\nC. Incorrect. The letters C,O,U,N,T each occur in ACCOUNTABILITY.\n\nD. Correct. CATTLEMAN needs E and M, neither is present. Other words use existing letters within their counts.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "decision-making",
+    "objective": "Select compliant combination under two explicit constraints",
+    "difficulty": "easy",
+    "text": "Entry requires a valid pass and either a photo ID or supervisor approval. R has a valid pass, no photo ID, and written supervisor approval. Should R enter under this rule?",
+    "options": [
+      "No, both alternative conditions are mandatory",
+      "Yes, pass and approval suffice",
+      "Only if R owns the building",
+      "No, photo ID is always mandatory"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "No, both alternative conditions are mandatory does not match the derived Yes, pass and approval suffice. Pass mandatory; either ID or approval suffices. R meets pass+approval.",
+      "Pass mandatory; either ID or approval suffices. R meets pass+approval.",
+      "Only if R owns the building does not match the derived Yes, pass and approval suffice. Pass mandatory; either ID or approval suffices. R meets pass+approval.",
+      "No, photo ID is always mandatory does not match the derived Yes, pass and approval suffice. Pass mandatory; either ID or approval suffices. R meets pass+approval."
+    ],
+    "rationale": "A. Incorrect. No, both alternative conditions are mandatory does not match the derived Yes, pass and approval suffice. Pass mandatory; either ID or approval suffices. R meets pass+approval.\n\nB. Correct. Pass mandatory; either ID or approval suffices. R meets pass+approval.\n\nC. Incorrect. Only if R owns the building does not match the derived Yes, pass and approval suffice. Pass mandatory; either ID or approval suffices. R meets pass+approval.\n\nD. Incorrect. No, photo ID is always mandatory does not match the derived Yes, pass and approval suffice. Pass mandatory; either ID or approval suffices. R meets pass+approval.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Infer letter-number code using reflected alphabet positions",
+    "difficulty": "easy",
+    "text": "A=26, B=25, ..., Z=1. Value of DOG as sum of the three letters?",
+    "options": [
+      "52",
+      "56",
+      "55",
+      "45"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "52 does not match the derived 55. D=23, O=12, G=20; sum=55.",
+      "56 does not match the derived 55. D=23, O=12, G=20; sum=55.",
+      "D=23, O=12, G=20; sum=55.",
+      "45 does not match the derived 55. D=23, O=12, G=20; sum=55."
+    ],
+    "rationale": "A. Incorrect. 52 does not match the derived 55. D=23, O=12, G=20; sum=55.\n\nB. Incorrect. 56 does not match the derived 55. D=23, O=12, G=20; sum=55.\n\nC. Correct. D=23, O=12, G=20; sum=55.\n\nD. Incorrect. 45 does not match the derived 55. D=23, O=12, G=20; sum=55.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Find minimum trips over elevator capacity with fixed persons",
+    "difficulty": "easy",
+    "text": "A lift can carry at most 6 persons per trip. 29 persons wait; one operator always occupies one place. Minimum passenger trips?",
+    "options": [
+      "5",
+      "8",
+      "7",
+      "6"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "5 does not match the derived 6. Each trip carries 5 passengers; ceil(29/5)=6.",
+      "8 does not match the derived 6. Each trip carries 5 passengers; ceil(29/5)=6.",
+      "7 does not match the derived 6. Each trip carries 5 passengers; ceil(29/5)=6.",
+      "Each trip carries 5 passengers; ceil(29/5)=6."
+    ],
+    "rationale": "A. Incorrect. 5 does not match the derived 6. Each trip carries 5 passengers; ceil(29/5)=6.\n\nB. Incorrect. 8 does not match the derived 6. Each trip carries 5 passengers; ceil(29/5)=6.\n\nC. Incorrect. 7 does not match the derived 6. Each trip carries 5 passengers; ceil(29/5)=6.\n\nD. Correct. Each trip carries 5 passengers; ceil(29/5)=6.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "symbolic-classification",
+    "objective": "Recognize one expression whose value differs from other expressions",
+    "difficulty": "easy",
+    "text": "Which expression differs in value from the other three?",
+    "options": [
+      "2³+4",
+      "3×4",
+      "20−8",
+      "(16−4)/2"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "2³+4 does not match the derived (16−4)/2. First expression=6; other three each equal 12.",
+      "3×4 does not match the derived (16−4)/2. First expression=6; other three each equal 12.",
+      "20−8 does not match the derived (16−4)/2. First expression=6; other three each equal 12.",
+      "First expression=6; other three each equal 12."
+    ],
+    "rationale": "A. Incorrect. 2³+4 does not match the derived (16−4)/2. First expression=6; other three each equal 12.\n\nB. Incorrect. 3×4 does not match the derived (16−4)/2. First expression=6; other three each equal 12.\n\nC. Incorrect. 20−8 does not match the derived (16−4)/2. First expression=6; other three each equal 12.\n\nD. Correct. First expression=6; other three each equal 12.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "statement-inference",
+    "objective": "Derive implication in conditional chain without affirming consequent",
+    "difficulty": "medium",
+    "text": "If a file is approved, it is stamped. If it is stamped, it is filed. File X has not been filed. What must be true?",
+    "options": [
+      "X was not approved",
+      "X must be stamped",
+      "X was approved but not stamped",
+      "X was filed"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Approved implies stamped implies filed. Not filed contradicts approval; by contraposition not approved.",
+      "X must be stamped does not match the derived X was not approved. Approved implies stamped implies filed. Not filed contradicts approval; by contraposition not approved.",
+      "X was approved but not stamped does not match the derived X was not approved. Approved implies stamped implies filed. Not filed contradicts approval; by contraposition not approved.",
+      "X was filed does not match the derived X was not approved. Approved implies stamped implies filed. Not filed contradicts approval; by contraposition not approved."
+    ],
+    "rationale": "A. Correct. Approved implies stamped implies filed. Not filed contradicts approval; by contraposition not approved.\n\nB. Incorrect. X must be stamped does not match the derived X was not approved. Approved implies stamped implies filed. Not filed contradicts approval; by contraposition not approved.\n\nC. Incorrect. X was approved but not stamped does not match the derived X was not approved. Approved implies stamped implies filed. Not filed contradicts approval; by contraposition not approved.\n\nD. Incorrect. X was filed does not match the derived X was not approved. Approved implies stamped implies filed. Not filed contradicts approval; by contraposition not approved.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-r21",
+    "chapterId": "reasoning-logical",
+    "topicId": "semantic-analogy",
+    "objective": "Relate protractor to angles and odometer to measured cumulative distance",
+    "difficulty": "easy",
+    "text": "Protractor : Angle :: Odometer : ?",
+    "options": [
+      "Mass",
+      "Air temperature",
+      "Elapsed time",
+      "Distance travelled"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Mass does not match the derived Distance travelled. An odometer records cumulative distance travelled, just as a protractor measures angle.",
+      "Air temperature does not match the derived Distance travelled. An odometer records cumulative distance travelled, just as a protractor measures angle.",
+      "Elapsed time does not match the derived Distance travelled. An odometer records cumulative distance travelled, just as a protractor measures angle.",
+      "An odometer records cumulative distance travelled, just as a protractor measures angle."
+    ],
+    "rationale": "A. Incorrect. Mass does not match the derived Distance travelled. An odometer records cumulative distance travelled, just as a protractor measures angle.\n\nB. Incorrect. Air temperature does not match the derived Distance travelled. An odometer records cumulative distance travelled, just as a protractor measures angle.\n\nC. Incorrect. Elapsed time does not match the derived Distance travelled. An odometer records cumulative distance travelled, just as a protractor measures angle.\n\nD. Correct. An odometer records cumulative distance travelled, just as a protractor measures angle.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-r22",
+    "chapterId": "reasoning-logical",
+    "topicId": "critical-thinking",
+    "objective": "Distinguish evidence that confirms claim from unrelated statistics",
+    "difficulty": "easy",
+    "text": "A claim says the office queue became shorter after adding a counter. Which evidence best tests it?",
+    "options": [
+      "Address of the office",
+      "Number of chairs purchased",
+      "Comparable queue lengths before and after",
+      "Colour of counter"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Address of the office does not match the derived Comparable queue lengths before and after. Before/after queue lengths under comparable demand directly assess the claim; other details do not.",
+      "Number of chairs purchased does not match the derived Comparable queue lengths before and after. Before/after queue lengths under comparable demand directly assess the claim; other details do not.",
+      "Before/after queue lengths under comparable demand directly assess the claim; other details do not.",
+      "Colour of counter does not match the derived Comparable queue lengths before and after. Before/after queue lengths under comparable demand directly assess the claim; other details do not."
+    ],
+    "rationale": "A. Incorrect. Address of the office does not match the derived Comparable queue lengths before and after. Before/after queue lengths under comparable demand directly assess the claim; other details do not.\n\nB. Incorrect. Number of chairs purchased does not match the derived Comparable queue lengths before and after. Before/after queue lengths under comparable demand directly assess the claim; other details do not.\n\nC. Correct. Before/after queue lengths under comparable demand directly assess the claim; other details do not.\n\nD. Incorrect. Colour of counter does not match the derived Comparable queue lengths before and after. Before/after queue lengths under comparable demand directly assess the claim; other details do not.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-r23",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Extend second differences increasing by a constant",
+    "difficulty": "difficult",
+    "text": "Find the next term: 2, 7, 16, 31, 54, ?",
+    "options": [
+      "79",
+      "89",
+      "87",
+      "81"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "79 does not match the derived 87. Differences 5,9,15,23; increase 4,6,8 so next increase 10: next gap33; 54+33=87.",
+      "89 does not match the derived 87. Differences 5,9,15,23; increase 4,6,8 so next increase 10: next gap33; 54+33=87.",
+      "Differences 5,9,15,23; increase 4,6,8 so next increase 10: next gap33; 54+33=87.",
+      "81 does not match the derived 87. Differences 5,9,15,23; increase 4,6,8 so next increase 10: next gap33; 54+33=87."
+    ],
+    "rationale": "A. Incorrect. 79 does not match the derived 87. Differences 5,9,15,23; increase 4,6,8 so next increase 10: next gap33; 54+33=87.\n\nB. Incorrect. 89 does not match the derived 87. Differences 5,9,15,23; increase 4,6,8 so next increase 10: next gap33; 54+33=87.\n\nC. Correct. Differences 5,9,15,23; increase 4,6,8 so next increase 10: next gap33; 54+33=87.\n\nD. Incorrect. 81 does not match the derived 87. Differences 5,9,15,23; increase 4,6,8 so next increase 10: next gap33; 54+33=87.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-r24",
+    "chapterId": "reasoning-logical",
+    "topicId": "indexing",
+    "objective": "Identify alphabetical position after sorting given distinct words",
+    "difficulty": "easy",
+    "text": "Sort these words alphabetically: GLOVE, GLOW, GLAZE, GLEAM, GLIDE. Which is third?",
+    "options": [
+      "GLIDE",
+      "GLOVE",
+      "GLEAM",
+      "GLOW"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Order GLAZE, GLEAM, GLIDE, GLOVE, GLOW; third GLIDE.",
+      "GLOVE does not match the derived GLIDE. Order GLAZE, GLEAM, GLIDE, GLOVE, GLOW; third GLIDE.",
+      "GLEAM does not match the derived GLIDE. Order GLAZE, GLEAM, GLIDE, GLOVE, GLOW; third GLIDE.",
+      "GLOW does not match the derived GLIDE. Order GLAZE, GLEAM, GLIDE, GLOVE, GLOW; third GLIDE."
+    ],
+    "rationale": "A. Correct. Order GLAZE, GLEAM, GLIDE, GLOVE, GLOW; third GLIDE.\n\nB. Incorrect. GLOVE does not match the derived GLIDE. Order GLAZE, GLEAM, GLIDE, GLOVE, GLOW; third GLIDE.\n\nC. Incorrect. GLEAM does not match the derived GLIDE. Order GLAZE, GLEAM, GLIDE, GLOVE, GLOW; third GLIDE.\n\nD. Incorrect. GLOW does not match the derived GLIDE. Order GLAZE, GLEAM, GLIDE, GLOVE, GLOW; third GLIDE.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-r25",
+    "chapterId": "reasoning-logical",
+    "topicId": "spatial-orientation",
+    "objective": "Identify facing direction after unequal right and left turns",
+    "difficulty": "medium",
+    "text": "A guard faces west, turns 90° clockwise, then 180° anticlockwise, then 90° clockwise. Finally faces?",
+    "options": [
+      "North",
+      "South",
+      "East",
+      "West"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "North does not match the derived West. Net angle +90−180+90=0; initial west.",
+      "South does not match the derived West. Net angle +90−180+90=0; initial west.",
+      "East does not match the derived West. Net angle +90−180+90=0; initial west.",
+      "Net angle +90−180+90=0; initial west."
+    ],
+    "rationale": "A. Incorrect. North does not match the derived West. Net angle +90−180+90=0; initial west.\n\nB. Incorrect. South does not match the derived West. Net angle +90−180+90=0; initial west.\n\nC. Incorrect. East does not match the derived West. Net angle +90−180+90=0; initial west.\n\nD. Correct. Net angle +90−180+90=0; initial west.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  }
+]

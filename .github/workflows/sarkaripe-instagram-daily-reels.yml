@@ -1,23 +1,22 @@
 name: SarkariPe Nursing daily Reels
 run-name: ${{ github.event_name == 'issue_comment' && format('Owner comment {0}', github.event.comment.id) || github.workflow }}
 
-# Date-effective 06:00 MCQ, 18:00 clinical-priority MCQ, 20:00 MCQ, 22:00 animated concept Asia/Kolkata.
-# Independent of two carousels; historical recovery preserved; same shared publication lock.
+# From 2027-01-01 IST: 06:00 and 16:00 MCQ, 20:00 concept.
+# Independent of one 10:00 carousel; historical recovery preserved; same publication lock.
 on:
   schedule:
     - cron: '30 0 * * *'
-    - cron: '30 12 * * *'
+    - cron: '30 10 * * *'
     - cron: '30 14 * * *'
-    - cron: '30 16 * * *'
   issue_comment:
     types: [created]
   workflow_dispatch:
     inputs:
       slot:
-        description: 'Read-only Gemini preview: MCQ (20) or concept (22)'
+        description: 'Read-only Gemini preview: MCQ (6) or concept (20)'
         type: choice
-        default: '20'
-        options: ['20', '22']
+        default: '6'
+        options: ['6', '20']
   pull_request:
     paths:
       - 'social_carousel/**'
@@ -41,7 +40,7 @@ jobs:
         run: |
           /usr/bin/python3 -m unittest discover -s social_carousel -p 'test_daily_reel*.py' -v
           /usr/bin/python3 -m unittest discover -s social_carousel -p 'test_gemini_*.py' -v
-          preview_day=$(/usr/bin/python3 -c 'import datetime as d; from zoneinfo import ZoneInfo; print(max(d.date(2026,12,31),d.datetime.now(ZoneInfo("Asia/Kolkata")).date()).isoformat())')
+          preview_day=$(/usr/bin/python3 -c 'import datetime as d; from zoneinfo import ZoneInfo; print(max(d.date(2027,1,1),d.datetime.now(ZoneInfo("Asia/Kolkata")).date()).isoformat())')
           /usr/bin/python3 social_carousel/daily_reel_publisher.py --date "$preview_day" --preview-all daily-reel-preview
       - uses: actions/upload-artifact@v4
         with:
@@ -65,7 +64,7 @@ jobs:
       - name: Verify live Gemini and render approved Reel template without account access
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          PREVIEW_SLOT: ${{ inputs.slot || '20' }}
+          PREVIEW_SLOT: ${{ inputs.slot || '6' }}
         run: /usr/bin/python3 social_carousel/daily_reel_publisher.py --verify-gemini gemini-preview --gemini-slot "$PREVIEW_SLOT"
       - uses: actions/upload-artifact@v4
         with:

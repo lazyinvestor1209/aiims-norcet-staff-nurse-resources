@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m09-g01",
+    "chapterId": "ga-neighbours",
+    "topicId": "national-symbols",
+    "objective": "Identify the capital of Bangladesh",
+    "difficulty": "easy",
+    "text": "What is the official capital of India's neighbouring country Bangladesh?",
+    "options": [
+      "Colombo",
+      "Thimphu",
+      "Kathmandu",
+      "Dhaka"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Colombo is not the official capital of Bangladesh.\n\nB. Incorrect. Thimphu is not the official capital of Bangladesh.\n\nC. Incorrect. Kathmandu is associated with another city or country, not the official capital of Bangladesh.\n\nD. Correct. Dhaka is the official capital of Bangladesh.",
+    "optionRationales": [
+      "Colombo is not the official capital of Bangladesh.",
+      "Thimphu is not the official capital of Bangladesh.",
+      "Kathmandu is associated with another city or country, not the official capital of Bangladesh.",
+      "Dhaka is the official capital of Bangladesh."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-g02",
+    "chapterId": "ga-neighbours",
+    "topicId": "national-symbols",
+    "objective": "Identify the capital of Bhutan",
+    "difficulty": "easy",
+    "text": "What is the official capital of India's neighbouring country Bhutan?",
+    "options": [
+      "Thimphu",
+      "Naypyidaw",
+      "Kathmandu",
+      "Dhaka"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Thimphu is the official capital of Bhutan.\n\nB. Incorrect. Naypyidaw is not the official capital of Bhutan.\n\nC. Incorrect. Kathmandu is not the official capital of Bhutan.\n\nD. Incorrect. Dhaka is associated with another city or country, not the official capital of Bhutan.",
+    "optionRationales": [
+      "Thimphu is the official capital of Bhutan.",
+      "Naypyidaw is not the official capital of Bhutan.",
+      "Kathmandu is not the official capital of Bhutan.",
+      "Dhaka is associated with another city or country, not the official capital of Bhutan."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-g03",
+    "chapterId": "ga-neighbours",
+    "topicId": "national-symbols",
+    "objective": "Identify the capital of Nepal",
+    "difficulty": "easy",
+    "text": "What is the official capital of India's neighbouring country Nepal?",
+    "options": [
+      "Thimphu",
+      "Lhasa",
+      "Kathmandu",
+      "Pokhara"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Thimphu is not the official capital of Nepal.\n\nB. Incorrect. Lhasa is not the official capital of Nepal.\n\nC. Correct. Kathmandu is the official capital of Nepal.\n\nD. Incorrect. Pokhara is associated with another city or country, not the official capital of Nepal.",
+    "optionRationales": [
+      "Thimphu is not the official capital of Nepal.",
+      "Lhasa is not the official capital of Nepal.",
+      "Kathmandu is the official capital of Nepal.",
+      "Pokhara is associated with another city or country, not the official capital of Nepal."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-g04",
+    "chapterId": "ga-neighbours",
+    "topicId": "national-symbols",
+    "objective": "Identify the capital of Myanmar",
+    "difficulty": "easy",
+    "text": "What is the official capital of India's neighbouring country Myanmar?",
+    "options": [
+      "Yangon",
+      "Naypyidaw",
+      "Bangkok",
+      "Mandalay"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Yangon is not the official capital of Myanmar.\n\nB. Correct. Naypyidaw is the official capital of Myanmar.\n\nC. Incorrect. Bangkok is not the official capital of Myanmar.\n\nD. Incorrect. Mandalay is associated with another city or country, not the official capital of Myanmar.",
+    "optionRationales": [
+      "Yangon is not the official capital of Myanmar.",
+      "Naypyidaw is the official capital of Myanmar.",
+      "Bangkok is not the official capital of Myanmar.",
+      "Mandalay is associated with another city or country, not the official capital of Myanmar."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-g05",
+    "chapterId": "ga-neighbours",
+    "topicId": "national-symbols",
+    "objective": "Identify the capital of Afghanistan",
+    "difficulty": "easy",
+    "text": "What is the official capital of India's neighbouring country Afghanistan?",
+    "options": [
+      "Kandahar",
+      "Tehran",
+      "Islamabad",
+      "Kabul"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Kandahar is associated with another city or country, not the official capital of Afghanistan.\n\nB. Incorrect. Tehran is not the official capital of Afghanistan.\n\nC. Incorrect. Islamabad is not the official capital of Afghanistan.\n\nD. Correct. Kabul is the official capital of Afghanistan.",
+    "optionRationales": [
+      "Kandahar is associated with another city or country, not the official capital of Afghanistan.",
+      "Tehran is not the official capital of Afghanistan.",
+      "Islamabad is not the official capital of Afghanistan.",
+      "Kabul is the official capital of Afghanistan."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-g06",
+    "chapterId": "ga-neighbours",
+    "topicId": "national-symbols",
+    "objective": "Identify the capital of Pakistan",
+    "difficulty": "easy",
+    "text": "What is the official capital of India's neighbouring country Pakistan?",
+    "options": [
+      "Kabul",
+      "Lahore",
+      "Karachi",
+      "Islamabad"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Kabul is not the official capital of Pakistan.\n\nB. Incorrect. Lahore is associated with another city or country, not the official capital of Pakistan.\n\nC. Incorrect. Karachi is not the official capital of Pakistan.\n\nD. Correct. Islamabad is the official capital of Pakistan.",
+    "optionRationales": [
+      "Kabul is not the official capital of Pakistan.",
+      "Lahore is associated with another city or country, not the official capital of Pakistan.",
+      "Karachi is not the official capital of Pakistan.",
+      "Islamabad is the official capital of Pakistan."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-g07",
+    "chapterId": "ga-neighbours",
+    "topicId": "national-symbols",
+    "objective": "Identify the capital of China",
+    "difficulty": "easy",
+    "text": "What is the official capital of India's neighbouring country China?",
+    "options": [
+      "Guangzhou",
+      "Beijing",
+      "Hong Kong",
+      "Shanghai"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Guangzhou is associated with another city or country, not the official capital of China.\n\nB. Correct. Beijing is the official capital of China.\n\nC. Incorrect. Hong Kong is not the official capital of China.\n\nD. Incorrect. Shanghai is not the official capital of China.",
+    "optionRationales": [
+      "Guangzhou is associated with another city or country, not the official capital of China.",
+      "Beijing is the official capital of China.",
+      "Hong Kong is not the official capital of China.",
+      "Shanghai is not the official capital of China."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-g08",
+    "chapterId": "ga-neighbours",
+    "topicId": "currencies",
+    "objective": "Identify the currency of Sri Lanka",
+    "difficulty": "easy",
+    "text": "What is the official currency of India's neighbouring country Sri Lanka?",
+    "options": [
+      "Ngultrum",
+      "Sri Lankan rupee",
+      "Kyat",
+      "Taka"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Ngultrum is associated with another city or country, not the official currency of Sri Lanka.\n\nB. Correct. Sri Lankan rupee is the official currency of Sri Lanka.\n\nC. Incorrect. Kyat is not the official currency of Sri Lanka.\n\nD. Incorrect. Taka is not the official currency of Sri Lanka.",
+    "optionRationales": [
+      "Ngultrum is associated with another city or country, not the official currency of Sri Lanka.",
+      "Sri Lankan rupee is the official currency of Sri Lanka.",
+      "Kyat is not the official currency of Sri Lanka.",
+      "Taka is not the official currency of Sri Lanka."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-g09",
+    "chapterId": "ga-neighbours",
+    "topicId": "currencies",
+    "objective": "Identify the currency of Bangladesh",
+    "difficulty": "easy",
+    "text": "What is the official currency of India's neighbouring country Bangladesh?",
+    "options": [
+      "Ngultrum",
+      "Rupee",
+      "Kyat",
+      "Bangladeshi taka"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Ngultrum is associated with another city or country, not the official currency of Bangladesh.\n\nB. Incorrect. Rupee is not the official currency of Bangladesh.\n\nC. Incorrect. Kyat is not the official currency of Bangladesh.\n\nD. Correct. Bangladeshi taka is the official currency of Bangladesh.",
+    "optionRationales": [
+      "Ngultrum is associated with another city or country, not the official currency of Bangladesh.",
+      "Rupee is not the official currency of Bangladesh.",
+      "Kyat is not the official currency of Bangladesh.",
+      "Bangladeshi taka is the official currency of Bangladesh."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-g10",
+    "chapterId": "ga-neighbours",
+    "topicId": "currencies",
+    "objective": "Identify the currency of Bhutan",
+    "difficulty": "easy",
+    "text": "What is the official currency of India's neighbouring country Bhutan?",
+    "options": [
+      "Kyat",
+      "Yuan",
+      "Taka",
+      "Ngultrum"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Kyat is associated with another city or country, not the official currency of Bhutan.\n\nB. Incorrect. Yuan is not the official currency of Bhutan.\n\nC. Incorrect. Taka is not the official currency of Bhutan.\n\nD. Correct. Ngultrum is the official currency of Bhutan.",
+    "optionRationales": [
+      "Kyat is associated with another city or country, not the official currency of Bhutan.",
+      "Yuan is not the official currency of Bhutan.",
+      "Taka is not the official currency of Bhutan.",
+      "Ngultrum is the official currency of Bhutan."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-g11",
+    "chapterId": "ga-economy",
+    "topicId": "national-income",
+    "objective": "Define fiscal deficit",
+    "difficulty": "medium",
+    "text": "In public finance, what does 'fiscal deficit' equal?",
+    "options": [
+      "Total revenue minus total exports",
+      "Direct taxes minus indirect taxes",
+      "Total expenditure minus total receipts excluding borrowings",
+      "Foreign exchange reserves minus imports"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Exports minus imports relates to the trade balance.\n\nB. Incorrect. Direct minus indirect taxes is not fiscal deficit.\n\nC. Correct. Fiscal deficit measures the government's total borrowing requirement: total expenditure minus non-debt receipts.\n\nD. Incorrect. Foreign exchange minus imports is not a budget deficit measure.",
+    "optionRationales": [
+      "Exports minus imports relates to the trade balance.",
+      "Direct minus indirect taxes is not fiscal deficit.",
+      "Fiscal deficit measures the government's total borrowing requirement: total expenditure minus non-debt receipts.",
+      "Foreign exchange minus imports is not a budget deficit measure."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-g12",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-basics",
+    "objective": "Identify the pH of neutral pure water",
+    "difficulty": "medium",
+    "text": "At 25°C, what is the pH value of pure neutral water?",
+    "options": [
+      "5.5",
+      "7",
+      "0",
+      "14"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. pH 5.5 is mildly acidic (like unpolluted rainwater).\n\nB. Correct. Pure water at 25°C has equal H⁺ and OH⁻ concentrations, giving pH 7.\n\nC. Incorrect. pH 0 is strongly acidic.\n\nD. Incorrect. pH 14 is strongly alkaline.",
+    "optionRationales": [
+      "pH 5.5 is mildly acidic (like unpolluted rainwater).",
+      "Pure water at 25°C has equal H⁺ and OH⁻ concentrations, giving pH 7.",
+      "pH 0 is strongly acidic.",
+      "pH 14 is strongly alkaline."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-g13",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-basics",
+    "objective": "Identify the lightest chemical element",
+    "difficulty": "medium",
+    "text": "Which is the lightest element in the periodic table?",
+    "options": [
+      "Hydrogen",
+      "Nitrogen",
+      "Helium",
+      "Lithium"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Hydrogen has atomic number 1 and atomic mass ~1.008 u, making it the lightest element.\n\nB. Incorrect. Nitrogen has atomic number 7.\n\nC. Incorrect. Helium is heavier than hydrogen (atomic mass ~4 u).\n\nD. Incorrect. Lithium is a metal with atomic number 3.",
+    "optionRationales": [
+      "Hydrogen has atomic number 1 and atomic mass ~1.008 u, making it the lightest element.",
+      "Nitrogen has atomic number 7.",
+      "Helium is heavier than hydrogen (atomic mass ~4 u).",
+      "Lithium is a metal with atomic number 3."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-g14",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-basics",
+    "objective": "Identify the chemical symbol of Gold",
+    "difficulty": "medium",
+    "text": "What is the chemical symbol for the element Gold?",
+    "options": [
+      "Gd",
+      "Go",
+      "Ag",
+      "Au"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Gd stands for gadolinium.\n\nB. Incorrect. Go is not a valid element symbol.\n\nC. Incorrect. Ag stands for silver (argentum).\n\nD. Correct. Au comes from the Latin word 'aurum' meaning gold.",
+    "optionRationales": [
+      "Gd stands for gadolinium.",
+      "Go is not a valid element symbol.",
+      "Ag stands for silver (argentum).",
+      "Au comes from the Latin word 'aurum' meaning gold."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-g15",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-basics",
+    "objective": "Identify the chemical formula of baking soda",
+    "difficulty": "medium",
+    "text": "What is the chemical name of common baking soda (NaHCO₃)?",
+    "options": [
+      "Sodium carbonate",
+      "Sodium chloride",
+      "Calcium carbonate",
+      "Sodium bicarbonate (sodium hydrogen carbonate)"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Sodium carbonate (Na₂CO₃) is washing soda.\n\nB. Incorrect. Sodium chloride (NaCl) is common table salt.\n\nC. Incorrect. Calcium carbonate (CaCO₃) is limestone/chalk.\n\nD. Correct. Baking soda is sodium hydrogen carbonate (NaHCO₃).",
+    "optionRationales": [
+      "Sodium carbonate (Na₂CO₃) is washing soda.",
+      "Sodium chloride (NaCl) is common table salt.",
+      "Calcium carbonate (CaCO₃) is limestone/chalk.",
+      "Baking soda is sodium hydrogen carbonate (NaHCO₃)."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-g16",
+    "chapterId": "ga-science",
+    "topicId": "human-biology",
+    "objective": "Identify the powerhouse of the cell",
+    "difficulty": "medium",
+    "text": "Which cell organelle is known as the 'powerhouse of the cell' because it synthesises ATP?",
+    "options": [
+      "Lysosome",
+      "Golgi apparatus",
+      "Mitochondrion",
+      "Ribosome"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Lysosomes digest cellular waste.\n\nB. Incorrect. The Golgi apparatus modifies and packages proteins.\n\nC. Correct. Mitochondria generate most cellular ATP through aerobic respiration.\n\nD. Incorrect. Ribosomes synthesise proteins.",
+    "optionRationales": [
+      "Lysosomes digest cellular waste.",
+      "The Golgi apparatus modifies and packages proteins.",
+      "Mitochondria generate most cellular ATP through aerobic respiration.",
+      "Ribosomes synthesise proteins."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-g17",
+    "chapterId": "ga-science",
+    "topicId": "human-biology",
+    "objective": "Identify the universal donor blood group",
+    "difficulty": "medium",
+    "text": "Which ABO/Rh blood group is generally considered the universal red-cell donor for emergencies?",
+    "options": [
+      "AB positive",
+      "O negative",
+      "B negative",
+      "A positive"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. AB positive is considered the universal red-cell recipient.\n\nB. Correct. O negative red cells lack A, B, and Rh(D) antigens, minimising ABO/Rh haemolytic reactions.\n\nC. Incorrect. B negative carries the B antigen.\n\nD. Incorrect. A positive carries A and D antigens.",
+    "optionRationales": [
+      "AB positive is considered the universal red-cell recipient.",
+      "O negative red cells lack A, B, and Rh(D) antigens, minimising ABO/Rh haemolytic reactions.",
+      "B negative carries the B antigen.",
+      "A positive carries A and D antigens."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-g18",
+    "chapterId": "ga-science",
+    "topicId": "plant-biology",
+    "objective": "Identify the gas released in photosynthesis",
+    "difficulty": "medium",
+    "text": "Which gas is released as a by-product during oxygenic photosynthesis in green plants?",
+    "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon dioxide",
+      "Methane"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Splitting of water in the light reactions releases oxygen (O₂).\n\nB. Incorrect. Nitrogen is not produced by photosynthesis.\n\nC. Incorrect. Carbon dioxide is absorbed, not released, during photosynthesis.\n\nD. Incorrect. Methane is produced by methanogenic microbes, not photosynthesis.",
+    "optionRationales": [
+      "Splitting of water in the light reactions releases oxygen (O₂).",
+      "Nitrogen is not produced by photosynthesis.",
+      "Carbon dioxide is absorbed, not released, during photosynthesis.",
+      "Methane is produced by methanogenic microbes, not photosynthesis."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-g19",
+    "chapterId": "ga-science",
+    "topicId": "physics-optics",
+    "objective": "Identify the mirror used in vehicle headlights",
+    "difficulty": "medium",
+    "text": "Which type of mirror is commonly used in vehicle headlights to produce a parallel beam of light?",
+    "options": [
+      "Convex mirror",
+      "Plane mirror",
+      "Concave mirror",
+      "Cylindrical mirror"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Convex mirrors are used as rear-view mirrors for a wider field of view.\n\nB. Incorrect. Plane mirrors do not focus light into a parallel beam.\n\nC. Correct. A bulb placed at the focus of a concave mirror reflects light as a parallel beam.\n\nD. Incorrect. Cylindrical mirrors are not standard for headlight reflectors.",
+    "optionRationales": [
+      "Convex mirrors are used as rear-view mirrors for a wider field of view.",
+      "Plane mirrors do not focus light into a parallel beam.",
+      "A bulb placed at the focus of a concave mirror reflects light as a parallel beam.",
+      "Cylindrical mirrors are not standard for headlight reflectors."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-g20",
+    "chapterId": "ga-science",
+    "topicId": "physics-optics",
+    "objective": "Identify the phenomenon behind sky's blue colour",
+    "difficulty": "medium",
+    "text": "Which optical phenomenon primarily explains why the daytime sky appears blue?",
+    "options": [
+      "Diffraction",
+      "Total internal reflection",
+      "Dispersion",
+      "Scattering of light (Rayleigh scattering)"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Diffraction is bending of waves around obstacles.\n\nB. Incorrect. Total internal reflection explains mirages and optical fibres.\n\nC. Incorrect. Dispersion produces rainbows through refraction.\n\nD. Correct. Shorter blue wavelengths are scattered much more strongly by atmospheric molecules.",
+    "optionRationales": [
+      "Diffraction is bending of waves around obstacles.",
+      "Total internal reflection explains mirages and optical fibres.",
+      "Dispersion produces rainbows through refraction.",
+      "Shorter blue wavelengths are scattered much more strongly by atmospheric molecules."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-g21",
+    "chapterId": "ga-history",
+    "topicId": "modern-india",
+    "objective": "Analyse advanced SSC General Awareness concept in modern-india",
+    "difficulty": "difficult",
+    "text": "The Lucknow Pact of 1916 brought together the Indian National Congress and:",
+    "options": [
+      "Swaraj Party",
+      "Ghadar Party",
+      "Justice Party",
+      "All-India Muslim League"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Swaraj Party is incorrect for this question.\n\nB. Incorrect. Ghadar Party does not satisfy the stated constitutional, historical, or scientific criterion.\n\nC. Incorrect. Justice Party belongs to a different context.\n\nD. Correct. All-India Muslim League is the accurate, standard-reference answer.",
+    "optionRationales": [
+      "Swaraj Party is incorrect for this question.",
+      "Ghadar Party does not satisfy the stated constitutional, historical, or scientific criterion.",
+      "Justice Party belongs to a different context.",
+      "All-India Muslim League is the accurate, standard-reference answer."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-g22",
+    "chapterId": "ga-history",
+    "topicId": "ancient-india",
+    "objective": "Analyse advanced SSC General Awareness concept in ancient-india",
+    "difficulty": "difficult",
+    "text": "Which Ashokan rock edict describes his remorse after the Kalinga War?",
+    "options": [
+      "Major Rock Edict XIII",
+      "Major Rock Edict I",
+      "Minor Rock Edict I",
+      "Major Rock Edict VII"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Major Rock Edict XIII is the accurate, standard-reference answer.\n\nB. Incorrect. Major Rock Edict I does not satisfy the stated constitutional, historical, or scientific criterion.\n\nC. Incorrect. Minor Rock Edict I belongs to a different context.\n\nD. Incorrect. Major Rock Edict VII is incorrect for this question.",
+    "optionRationales": [
+      "Major Rock Edict XIII is the accurate, standard-reference answer.",
+      "Major Rock Edict I does not satisfy the stated constitutional, historical, or scientific criterion.",
+      "Minor Rock Edict I belongs to a different context.",
+      "Major Rock Edict VII is incorrect for this question."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-g23",
+    "chapterId": "ga-history",
+    "topicId": "ancient-india",
+    "objective": "Analyse advanced SSC General Awareness concept in ancient-india",
+    "difficulty": "difficult",
+    "text": "Which dynasty constructed the rock-cut Kailasa temple at Ellora?",
+    "options": [
+      "Chola dynasty",
+      "Rashtrakuta dynasty",
+      "Pallava dynasty",
+      "Gupta dynasty"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Chola dynasty is incorrect for this question.\n\nB. Correct. Rashtrakuta dynasty is the accurate, standard-reference answer.\n\nC. Incorrect. Pallava dynasty does not satisfy the stated constitutional, historical, or scientific criterion.\n\nD. Incorrect. Gupta dynasty belongs to a different context.",
+    "optionRationales": [
+      "Chola dynasty is incorrect for this question.",
+      "Rashtrakuta dynasty is the accurate, standard-reference answer.",
+      "Pallava dynasty does not satisfy the stated constitutional, historical, or scientific criterion.",
+      "Gupta dynasty belongs to a different context."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-g24",
+    "chapterId": "ga-history",
+    "topicId": "ancient-india",
+    "objective": "Analyse advanced SSC General Awareness concept in ancient-india",
+    "difficulty": "difficult",
+    "text": "Who built the Brihadisvara Temple at Thanjavur?",
+    "options": [
+      "Narasimhavarman I",
+      "Rajaraja Chola I",
+      "Pulakeshin II",
+      "Rajendra Chola I"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Narasimhavarman I is incorrect for this question.\n\nB. Correct. Rajaraja Chola I is the accurate, standard-reference answer.\n\nC. Incorrect. Pulakeshin II belongs to a different context.\n\nD. Incorrect. Rajendra Chola I does not satisfy the stated constitutional, historical, or scientific criterion.",
+    "optionRationales": [
+      "Narasimhavarman I is incorrect for this question.",
+      "Rajaraja Chola I is the accurate, standard-reference answer.",
+      "Pulakeshin II belongs to a different context.",
+      "Rajendra Chola I does not satisfy the stated constitutional, historical, or scientific criterion."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-g25",
+    "chapterId": "ga-history",
+    "topicId": "medieval-india",
+    "objective": "Analyse advanced SSC General Awareness concept in medieval-india",
+    "difficulty": "difficult",
+    "text": "Which ruler of the Tughlaq dynasty introduced token copper currency?",
+    "options": [
+      "Muhammad bin Tughlaq",
+      "Alauddin Khilji",
+      "Ghiyasuddin Tughlaq",
+      "Firoz Shah Tughlaq"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Muhammad bin Tughlaq is the accurate, standard-reference answer.\n\nB. Incorrect. Alauddin Khilji belongs to a different context.\n\nC. Incorrect. Ghiyasuddin Tughlaq does not satisfy the stated constitutional, historical, or scientific criterion.\n\nD. Incorrect. Firoz Shah Tughlaq is incorrect for this question.",
+    "optionRationales": [
+      "Muhammad bin Tughlaq is the accurate, standard-reference answer.",
+      "Alauddin Khilji belongs to a different context.",
+      "Ghiyasuddin Tughlaq does not satisfy the stated constitutional, historical, or scientific criterion.",
+      "Firoz Shah Tughlaq is incorrect for this question."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  }
+]
