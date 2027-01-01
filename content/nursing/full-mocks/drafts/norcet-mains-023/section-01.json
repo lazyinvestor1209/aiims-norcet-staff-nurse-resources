@@ -1,0 +1,1291 @@
+{
+  "schema": 1,
+  "kind": "nursing-json-master-section",
+  "paperId": "norcet-mains-023",
+  "version": 1,
+  "section": 1,
+  "minutes": 45,
+  "state": "draft-pending-review",
+  "questions": [
+    {
+      "id": "norcet-mains-023-q001",
+      "chapter": "Respiratory-System",
+      "topic": "Oxygen cylinder duration calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An E-size oxygen cylinder (tank factor 0.28) shows a gauge pressure of 1400 psi. With a safe residual pressure of 200 psi and oxygen delivered at 8 L/min, how many minutes of oxygen remain?",
+      "options": {
+        "A": "62 min",
+        "B": "49 min",
+        "C": "42 min",
+        "D": "22 min"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Using ((Gauge − 200) × 0.28) ÷ Flow gives 42 min, not 62 min.",
+        "B": "This omits subtracting the 200 psi safe residual pressure.",
+        "C": "Duration = (1400 − 200) × 0.28 ÷ 8 = 1200 × 0.28 ÷ 8 = 42 min.",
+        "D": "This underestimates the remaining oxygen supply of 42 min."
+      },
+      "references": [
+        {
+          "sourceId": "copd",
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=67",
+          "title": "NICE NG115 COPD in over 16s",
+          "date": "2018, updated 2019",
+          "scope": "1.3.11 nebuliser driving gas during exacerbation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q002",
+      "chapter": "Nursing-Foundations",
+      "topic": "Electronic IV pump rate calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient is ordered 100 mL of 0.9% normal saline to infuse via an electronic IV pump over 10 hours. What rate (in mL/h) should the nurse programme?",
+      "options": {
+        "A": "20 mL/h",
+        "B": "10 mL/h",
+        "C": "5 mL/h",
+        "D": "35 mL/h"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Setting 20 mL/h delivers twice the ordered rate and risks fluid overload.",
+        "B": "Pump rate = Total volume ÷ Infusion time = 100 mL ÷ 10 h = 10 mL/h.",
+        "C": "Setting 5 mL/h delivers half the prescribed volume per hour.",
+        "D": "Dividing 100 mL by 10 hours yields 10 mL/h, not 35 mL/h."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q003",
+      "chapter": "Hepatobiliary-and-Pancreatic-System",
+      "topic": "Lactulose in hepatic encephalopathy",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At shift handover (Case 7), why is lactulose prescribed to a patient with cirrhosis and hepatic encephalopathy?",
+      "options": {
+        "A": "To trap ammonia in the gut lumen and promote excretion in stool",
+        "B": "To reduce biliary stone size",
+        "C": "To increase dietary protein absorption",
+        "D": "To directly replace missing clotting factors"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Acidifying colonic contents converts NH₃ to non-absorbable NH₄⁺, lowering serum ammonia levels.",
+        "B": "'To reduce biliary stone size' is incorrect based on standard clinical guidelines.",
+        "C": "'To increase dietary protein absorption' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "'To directly replace missing clotting factors' does not address the primary clinical mechanism or priority required here."
+      },
+      "references": [
+        {
+          "sourceId": "s2-51",
+          "url": "https://www.nice.org.uk/guidance/ng104/resources/pancreatitis-pdf-66141537952453#page=11",
+          "title": "NICE NG104 Pancreatitis full guideline",
+          "date": "2018",
+          "scope": "Etiological assessment of chronic pancreatitis",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q004",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Isotonic fluid example",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At shift handover (Case 7), which intravenous solution is classified as an isotonic crystalloid?",
+      "options": {
+        "A": "3% sodium chloride",
+        "B": "0.45% sodium chloride",
+        "C": "10% dextrose in water",
+        "D": "0.9% sodium chloride (normal saline)"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "'3% sodium chloride' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "'0.45% sodium chloride' does not address the primary clinical mechanism or priority required here.",
+        "C": "'10% dextrose in water' is incorrect based on standard clinical guidelines.",
+        "D": "0.9% NaCl closely matches plasma osmolality (~308 mOsm/L) and stays mainly in the extracellular compartment."
+      },
+      "references": [
+        {
+          "sourceId": "icu-physicochemical-sig-study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC270679/",
+          "title": "Conventional or physicochemical approach in intensive care unit patients with metabolic acidosis",
+          "date": "2003",
+          "scope": "Methods: measured apparent strong ion difference, effective strong ion difference and positive strong ion gap; original synthetic two-record calculations",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q005",
+      "chapter": "Nursing-Foundations",
+      "topic": "Electronic IV pump rate calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient is ordered 2000 mL of 5% dextrose in water to infuse via an electronic IV pump over 5 hours. What rate (in mL/h) should the nurse programme?",
+      "options": {
+        "A": "425 mL/h",
+        "B": "200 mL/h",
+        "C": "400 mL/h",
+        "D": "800 mL/h"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Dividing 2000 mL by 5 hours yields 400 mL/h, not 425 mL/h.",
+        "B": "Setting 200 mL/h delivers half the prescribed volume per hour.",
+        "C": "Pump rate = Total volume ÷ Infusion time = 2000 mL ÷ 5 h = 400 mL/h.",
+        "D": "Setting 800 mL/h delivers twice the ordered rate and risks fluid overload."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q006",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 250 mg of metronidazole. The vial/suspension on hand supplies 100 mg per 2 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "7 mL",
+        "B": "5 mL",
+        "C": "10 mL",
+        "D": "2.5 mL"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This adds an extra 2 mL (100 mg) above the prescribed dose.",
+        "B": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (250 ÷ 100) × 2 = 5 mL.",
+        "C": "Administering 10 mL would deliver twice the prescribed dose (500 mg), risking toxicity.",
+        "D": "Administering 2.5 mL would deliver only half the ordered dose (125 mg)."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q007",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 2000 mg of ibuprofen. The vial/suspension on hand supplies 500 mg per 5 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "10 mL",
+        "B": "20 mL",
+        "C": "40 mL",
+        "D": "25 mL"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Administering 10 mL would deliver only half the ordered dose (1000 mg).",
+        "B": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (2000 ÷ 500) × 5 = 20 mL.",
+        "C": "Administering 40 mL would deliver twice the prescribed dose (4000 mg), risking toxicity.",
+        "D": "This adds an extra 5 mL (500 mg) above the prescribed dose."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q008",
+      "chapter": "Nursing-Foundations",
+      "topic": "Electronic IV pump rate calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient is ordered 600 mL of Lactated Ringer's to infuse via an electronic IV pump over 20 hours. What rate (in mL/h) should the nurse programme?",
+      "options": {
+        "A": "60 mL/h",
+        "B": "55 mL/h",
+        "C": "15 mL/h",
+        "D": "30 mL/h"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Setting 60 mL/h delivers twice the ordered rate and risks fluid overload.",
+        "B": "Dividing 600 mL by 20 hours yields 30 mL/h, not 55 mL/h.",
+        "C": "Setting 15 mL/h delivers half the prescribed volume per hour.",
+        "D": "Pump rate = Total volume ÷ Infusion time = 600 mL ÷ 20 h = 30 mL/h."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q009",
+      "chapter": "Nursing-Foundations",
+      "topic": "Electronic IV pump rate calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient is ordered 2000 mL of Lactated Ringer's to infuse via an electronic IV pump over 8 hours. What rate (in mL/h) should the nurse programme?",
+      "options": {
+        "A": "125 mL/h",
+        "B": "250 mL/h",
+        "C": "500 mL/h",
+        "D": "275 mL/h"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Setting 125 mL/h delivers half the prescribed volume per hour.",
+        "B": "Pump rate = Total volume ÷ Infusion time = 2000 mL ÷ 8 h = 250 mL/h.",
+        "C": "Setting 500 mL/h delivers twice the ordered rate and risks fluid overload.",
+        "D": "Dividing 2000 mL by 8 hours yields 250 mL/h, not 275 mL/h."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q010",
+      "chapter": "Nursing-Foundations",
+      "topic": "Electronic IV pump rate calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient is ordered 250 mL of 5% dextrose in water to infuse via an electronic IV pump over 2 hours. What rate (in mL/h) should the nurse programme?",
+      "options": {
+        "A": "125 mL/h",
+        "B": "150 mL/h",
+        "C": "250 mL/h",
+        "D": "62 mL/h"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Pump rate = Total volume ÷ Infusion time = 250 mL ÷ 2 h = 125 mL/h.",
+        "B": "Dividing 250 mL by 2 hours yields 125 mL/h, not 150 mL/h.",
+        "C": "Setting 250 mL/h delivers twice the ordered rate and risks fluid overload.",
+        "D": "Setting 62 mL/h delivers half the prescribed volume per hour."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q011",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 750 mg of gentamicin. The vial/suspension on hand supplies 500 mg per 1 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "0.75 mL",
+        "B": "3 mL",
+        "C": "1.5 mL",
+        "D": "2.5 mL"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Administering 0.75 mL would deliver only half the ordered dose (375 mg).",
+        "B": "Administering 3 mL would deliver twice the prescribed dose (1500 mg), risking toxicity.",
+        "C": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (750 ÷ 500) × 1 = 1.5 mL.",
+        "D": "This adds an extra 1 mL (500 mg) above the prescribed dose."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q012",
+      "chapter": "Nursing-Foundations",
+      "topic": "Electronic IV pump rate calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient is ordered 1200 mL of 0.9% normal saline to infuse via an electronic IV pump over 4 hours. What rate (in mL/h) should the nurse programme?",
+      "options": {
+        "A": "300 mL/h",
+        "B": "150 mL/h",
+        "C": "325 mL/h",
+        "D": "600 mL/h"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Pump rate = Total volume ÷ Infusion time = 1200 mL ÷ 4 h = 300 mL/h.",
+        "B": "Setting 150 mL/h delivers half the prescribed volume per hour.",
+        "C": "Dividing 1200 mL by 4 hours yields 300 mL/h, not 325 mL/h.",
+        "D": "Setting 600 mL/h delivers twice the ordered rate and risks fluid overload."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q013",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Albumin-corrected serum calcium calculation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A malnourished patient has a measured serum total calcium of 6.6 mg/dL and a serum albumin of 3.5 g/dL (normal albumin 4.0 g/dL). What is the albumin-corrected serum calcium?",
+      "options": {
+        "A": "7.1 mg/dL",
+        "B": "6.2 mg/dL",
+        "C": "7.0 mg/dL",
+        "D": "6.6 mg/dL"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "This adds 1.0 mg/dL per g/dL albumin drop instead of the standard 0.8 factor.",
+        "B": "Hypoalbuminaemia requires adding—not subtracting—0.8 × (4.0 − albumin).",
+        "C": "Corrected Ca = 6.6 + 0.8 × (4.0 − 3.5) = 6.6 + 0.4 = 7.0 mg/dL.",
+        "D": "This reports the uncorrected total calcium and ignores the hypoalbuminaemia adjustment."
+      },
+      "references": [
+        {
+          "sourceId": "icu-physicochemical-sig-study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC270679/",
+          "title": "Conventional or physicochemical approach in intensive care unit patients with metabolic acidosis",
+          "date": "2003",
+          "scope": "Methods: measured apparent strong ion difference, effective strong ion difference and positive strong ion gap; original synthetic two-record calculations",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q014",
+      "chapter": "Nursing-Foundations",
+      "topic": "Electronic IV pump rate calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient is ordered 1500 mL of 5% dextrose in water to infuse via an electronic IV pump over 4 hours. What rate (in mL/h) should the nurse programme?",
+      "options": {
+        "A": "400 mL/h",
+        "B": "750 mL/h",
+        "C": "187 mL/h",
+        "D": "375 mL/h"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Dividing 1500 mL by 4 hours yields 375 mL/h, not 400 mL/h.",
+        "B": "Setting 750 mL/h delivers twice the ordered rate and risks fluid overload.",
+        "C": "Setting 187 mL/h delivers half the prescribed volume per hour.",
+        "D": "Pump rate = Total volume ÷ Infusion time = 1500 mL ÷ 4 h = 375 mL/h."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q015",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "topic": "Anaphylaxis first-line drug",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At shift handover (Case 7), what is the immediate first-line drug and route for a patient developing acute anaphylaxis with stridor and hypotension?",
+      "options": {
+        "A": "Oral antihistamine syrup",
+        "B": "Subcutaneous insulin",
+        "C": "Intramuscular epinephrine (adrenaline) in the mid-outer thigh",
+        "D": "Slow oral corticosteroid tablet"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "'Oral antihistamine syrup' does not address the primary clinical mechanism or priority required here.",
+        "B": "'Subcutaneous insulin' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "C": "IM epinephrine rapidly reverses bronchospasm, upper airway oedema, and distributive shock.",
+        "D": "'Slow oral corticosteroid tablet' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "shock",
+          "url": "https://hlh.who.int/docs/librariesprovider4/clinical-care/who-icrc-basic-emergency-care.pdf#page=109",
+          "title": "WHO-ICRC Basic Emergency Care participant workbook",
+          "date": "2018",
+          "scope": "Shock assessment, perfusion and secondary exam",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q016",
+      "chapter": "Nursing-Foundations",
+      "topic": "Electronic IV pump rate calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient is ordered 1200 mL of 0.45% normal saline to infuse via an electronic IV pump over 3 hours. What rate (in mL/h) should the nurse programme?",
+      "options": {
+        "A": "400 mL/h",
+        "B": "200 mL/h",
+        "C": "800 mL/h",
+        "D": "425 mL/h"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Pump rate = Total volume ÷ Infusion time = 1200 mL ÷ 3 h = 400 mL/h.",
+        "B": "Setting 200 mL/h delivers half the prescribed volume per hour.",
+        "C": "Setting 800 mL/h delivers twice the ordered rate and risks fluid overload.",
+        "D": "Dividing 1200 mL by 3 hours yields 400 mL/h, not 425 mL/h."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q017",
+      "chapter": "Nursing-Foundations",
+      "topic": "Electronic IV pump rate calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient is ordered 2000 mL of 0.45% normal saline to infuse via an electronic IV pump over 5 hours. What rate (in mL/h) should the nurse programme?",
+      "options": {
+        "A": "200 mL/h",
+        "B": "400 mL/h",
+        "C": "425 mL/h",
+        "D": "800 mL/h"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Setting 200 mL/h delivers half the prescribed volume per hour.",
+        "B": "Pump rate = Total volume ÷ Infusion time = 2000 mL ÷ 5 h = 400 mL/h.",
+        "C": "Dividing 2000 mL by 5 hours yields 400 mL/h, not 425 mL/h.",
+        "D": "Setting 800 mL/h delivers twice the ordered rate and risks fluid overload."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q018",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Hypokalaemia ECG sign",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At shift handover (Case 7), which ECG feature typically suggests clinically significant hypokalaemia?",
+      "options": {
+        "A": "Regular narrow tachycardia",
+        "B": "Flattened T waves with prominent U waves",
+        "C": "Widened peaked T waves",
+        "D": "Elevated J-point in V1"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "'Regular narrow tachycardia' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "Low potassium delays repolarisation, flattening T waves and making U waves visible.",
+        "C": "'Widened peaked T waves' does not address the primary clinical mechanism or priority required here.",
+        "D": "'Elevated J-point in V1' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q019",
+      "chapter": "Nursing-Foundations",
+      "topic": "Electronic IV pump rate calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient is ordered 600 mL of D5 0.9% NaCl to infuse via an electronic IV pump over 10 hours. What rate (in mL/h) should the nurse programme?",
+      "options": {
+        "A": "85 mL/h",
+        "B": "60 mL/h",
+        "C": "30 mL/h",
+        "D": "120 mL/h"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Dividing 600 mL by 10 hours yields 60 mL/h, not 85 mL/h.",
+        "B": "Pump rate = Total volume ÷ Infusion time = 600 mL ÷ 10 h = 60 mL/h.",
+        "C": "Setting 30 mL/h delivers half the prescribed volume per hour.",
+        "D": "Setting 120 mL/h delivers twice the ordered rate and risks fluid overload."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q020",
+      "chapter": "Nursing-Foundations",
+      "topic": "Electronic IV pump rate calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient is ordered 200 mL of 0.9% normal saline to infuse via an electronic IV pump over 4 hours. What rate (in mL/h) should the nurse programme?",
+      "options": {
+        "A": "75 mL/h",
+        "B": "100 mL/h",
+        "C": "25 mL/h",
+        "D": "50 mL/h"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Dividing 200 mL by 4 hours yields 50 mL/h, not 75 mL/h.",
+        "B": "Setting 100 mL/h delivers twice the ordered rate and risks fluid overload.",
+        "C": "Setting 25 mL/h delivers half the prescribed volume per hour.",
+        "D": "Pump rate = Total volume ÷ Infusion time = 200 mL ÷ 4 h = 50 mL/h."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q021",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Albumin-corrected serum calcium calculation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A malnourished patient has a measured serum total calcium of 7.0 mg/dL and a serum albumin of 2.0 g/dL (normal albumin 4.0 g/dL). What is the albumin-corrected serum calcium?",
+      "options": {
+        "A": "9.0 mg/dL",
+        "B": "7.0 mg/dL",
+        "C": "5.4 mg/dL",
+        "D": "8.6 mg/dL"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "This adds 1.0 mg/dL per g/dL albumin drop instead of the standard 0.8 factor.",
+        "B": "This reports the uncorrected total calcium and ignores the hypoalbuminaemia adjustment.",
+        "C": "Hypoalbuminaemia requires adding—not subtracting—0.8 × (4.0 − albumin).",
+        "D": "Corrected Ca = 7.0 + 0.8 × (4.0 − 2.0) = 7.0 + 1.6 = 8.6 mg/dL."
+      },
+      "references": [
+        {
+          "sourceId": "icu-physicochemical-sig-study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC270679/",
+          "title": "Conventional or physicochemical approach in intensive care unit patients with metabolic acidosis",
+          "date": "2003",
+          "scope": "Methods: measured apparent strong ion difference, effective strong ion difference and positive strong ion gap; original synthetic two-record calculations",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q022",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Albumin-corrected serum calcium calculation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A malnourished patient has a measured serum total calcium of 6.6 mg/dL and a serum albumin of 2.5 g/dL (normal albumin 4.0 g/dL). What is the albumin-corrected serum calcium?",
+      "options": {
+        "A": "5.4 mg/dL",
+        "B": "7.8 mg/dL",
+        "C": "6.6 mg/dL",
+        "D": "8.1 mg/dL"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Hypoalbuminaemia requires adding—not subtracting—0.8 × (4.0 − albumin).",
+        "B": "Corrected Ca = 6.6 + 0.8 × (4.0 − 2.5) = 6.6 + 1.2 = 7.8 mg/dL.",
+        "C": "This reports the uncorrected total calcium and ignores the hypoalbuminaemia adjustment.",
+        "D": "This adds 1.0 mg/dL per g/dL albumin drop instead of the standard 0.8 factor."
+      },
+      "references": [
+        {
+          "sourceId": "icu-physicochemical-sig-study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC270679/",
+          "title": "Conventional or physicochemical approach in intensive care unit patients with metabolic acidosis",
+          "date": "2003",
+          "scope": "Methods: measured apparent strong ion difference, effective strong ion difference and positive strong ion gap; original synthetic two-record calculations",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q023",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Albumin-corrected serum calcium calculation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A malnourished patient has a measured serum total calcium of 6.4 mg/dL and a serum albumin of 3.5 g/dL (normal albumin 4.0 g/dL). What is the albumin-corrected serum calcium?",
+      "options": {
+        "A": "6.9 mg/dL",
+        "B": "6.8 mg/dL",
+        "C": "6.0 mg/dL",
+        "D": "6.4 mg/dL"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This adds 1.0 mg/dL per g/dL albumin drop instead of the standard 0.8 factor.",
+        "B": "Corrected Ca = 6.4 + 0.8 × (4.0 − 3.5) = 6.4 + 0.4 = 6.8 mg/dL.",
+        "C": "Hypoalbuminaemia requires adding—not subtracting—0.8 × (4.0 − albumin).",
+        "D": "This reports the uncorrected total calcium and ignores the hypoalbuminaemia adjustment."
+      },
+      "references": [
+        {
+          "sourceId": "icu-physicochemical-sig-study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC270679/",
+          "title": "Conventional or physicochemical approach in intensive care unit patients with metabolic acidosis",
+          "date": "2003",
+          "scope": "Methods: measured apparent strong ion difference, effective strong ion difference and positive strong ion gap; original synthetic two-record calculations",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q024",
+      "chapter": "Nursing-Foundations",
+      "topic": "Electronic IV pump rate calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient is ordered 1000 mL of Lactated Ringer's to infuse via an electronic IV pump over 10 hours. What rate (in mL/h) should the nurse programme?",
+      "options": {
+        "A": "125 mL/h",
+        "B": "100 mL/h",
+        "C": "200 mL/h",
+        "D": "50 mL/h"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Dividing 1000 mL by 10 hours yields 100 mL/h, not 125 mL/h.",
+        "B": "Pump rate = Total volume ÷ Infusion time = 1000 mL ÷ 10 h = 100 mL/h.",
+        "C": "Setting 200 mL/h delivers twice the ordered rate and risks fluid overload.",
+        "D": "Setting 50 mL/h delivers half the prescribed volume per hour."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q025",
+      "chapter": "Nursing-Foundations",
+      "topic": "Electronic IV pump rate calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient is ordered 750 mL of 5% dextrose in water to infuse via an electronic IV pump over 10 hours. What rate (in mL/h) should the nurse programme?",
+      "options": {
+        "A": "75 mL/h",
+        "B": "100 mL/h",
+        "C": "37 mL/h",
+        "D": "150 mL/h"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Pump rate = Total volume ÷ Infusion time = 750 mL ÷ 10 h = 75 mL/h.",
+        "B": "Dividing 750 mL by 10 hours yields 75 mL/h, not 100 mL/h.",
+        "C": "Setting 37 mL/h delivers half the prescribed volume per hour.",
+        "D": "Setting 150 mL/h delivers twice the ordered rate and risks fluid overload."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q026",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 100 mg of metronidazole. The vial/suspension on hand supplies 200 mg per 5 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "7.5 mL",
+        "B": "2.5 mL",
+        "C": "5 mL",
+        "D": "1.25 mL"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This adds an extra 5 mL (200 mg) above the prescribed dose.",
+        "B": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (100 ÷ 200) × 5 = 2.5 mL.",
+        "C": "Administering 5 mL would deliver twice the prescribed dose (200 mg), risking toxicity.",
+        "D": "Administering 1.25 mL would deliver only half the ordered dose (50 mg)."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q027",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Albumin-corrected serum calcium calculation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A malnourished patient has a measured serum total calcium of 6.2 mg/dL and a serum albumin of 3.0 g/dL (normal albumin 4.0 g/dL). What is the albumin-corrected serum calcium?",
+      "options": {
+        "A": "7.2 mg/dL",
+        "B": "7.0 mg/dL",
+        "C": "6.2 mg/dL",
+        "D": "5.4 mg/dL"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This adds 1.0 mg/dL per g/dL albumin drop instead of the standard 0.8 factor.",
+        "B": "Corrected Ca = 6.2 + 0.8 × (4.0 − 3.0) = 6.2 + 0.8 = 7.0 mg/dL.",
+        "C": "This reports the uncorrected total calcium and ignores the hypoalbuminaemia adjustment.",
+        "D": "Hypoalbuminaemia requires adding—not subtracting—0.8 × (4.0 − albumin)."
+      },
+      "references": [
+        {
+          "sourceId": "icu-physicochemical-sig-study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC270679/",
+          "title": "Conventional or physicochemical approach in intensive care unit patients with metabolic acidosis",
+          "date": "2003",
+          "scope": "Methods: measured apparent strong ion difference, effective strong ion difference and positive strong ion gap; original synthetic two-record calculations",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q028",
+      "chapter": "Cardiovascular-System",
+      "topic": "Suspected MI initial priority",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At shift handover (Case 7), a patient arrives with crushing substernal chest pain radiating to the left arm. Which nursing diagnostic step should be performed immediately?",
+      "options": {
+        "A": "Schedule an outpatient stress test",
+        "B": "Obtain a 12-lead ECG within 10 minutes",
+        "C": "Offer a heavy meal",
+        "D": "Ambulate the patient to ease tension"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "'Schedule an outpatient stress test' does not address the primary clinical mechanism or priority required here.",
+        "B": "Rapid 12-lead ECG acquisition identifies ST-elevation myocardial infarction requiring urgent reperfusion.",
+        "C": "'Offer a heavy meal' is incorrect based on standard clinical guidelines.",
+        "D": "'Ambulate the patient to ease tension' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "s2-58",
+          "url": "https://www.nice.org.uk/guidance/ng158/resources/venous-thromboembolic-diseases-diagnosis-management-and-thrombophilia-testing-pdf-66141847001797#page=7",
+          "title": "NICE NG158 Venous thromboembolic diseases",
+          "date": "2020, updated 2023",
+          "scope": "Likely DVT delayed ultrasound pathway",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q029",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Naegele's rule estimated due date",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A pregnant woman with regular 28-day cycles reports her last menstrual period (LMP) began on 18 February 2026. Using Naegele's rule (LMP + 280 days / 40 weeks), what is her estimated date of delivery (EDD)?",
+      "options": {
+        "A": "26 October 2026",
+        "B": "18 November 2026",
+        "C": "25 November 2026",
+        "D": "15 December 2026"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "This underestimates the full 40-week (280-day) gestational length.",
+        "B": "Adding only 273 days (39 weeks) omits the standard +7 days in Naegele's rule.",
+        "C": "Adding 280 days (40 weeks) to the LMP of 18 February 2026 yields an estimated delivery date of 25 November 2026.",
+        "D": "This extends beyond 40 weeks to nearly 43 weeks of gestation."
+      },
+      "references": [
+        {
+          "sourceId": "ng25-information",
+          "url": "https://www.nice.org.uk/guidance/ng25/resources/preterm-labour-and-birth-pdf-1837333576645#page=6",
+          "title": "NICE NG25 Preterm labour and birth",
+          "date": "2022",
+          "scope": "Recommendation 1.1.1 information provided early",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q030",
+      "chapter": "Mental-Health-Nursing",
+      "topic": "Therapeutic communication",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At shift handover (Case 7), a depressed patient says, 'I feel completely useless.' Which nursing response uses therapeutic communication?",
+      "options": {
+        "A": "'Others have much worse problems than you.'",
+        "B": "'Stop thinking that way and cheer up.'",
+        "C": "'Why would you say something silly?'",
+        "D": "'It sounds like you are feeling overwhelmed right now; tell me more about it.'"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "''Others have much worse problems than you.'' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "''Stop thinking that way and cheer up.'' does not address the primary clinical mechanism or priority required here.",
+        "C": "''Why would you say something silly?'' is incorrect based on standard clinical guidelines.",
+        "D": "Reflecting feelings and inviting elaboration validates the patient without dismissing their distress."
+      },
+      "references": [
+        {
+          "sourceId": "deescalate",
+          "url": "https://www.nice.org.uk/guidance/ng10/resources/violence-and-aggression-shorttermmanagement-in-mental-health-health-and-community-settings-1837264712389#page=31",
+          "title": "NICE NG10 Violence and aggression",
+          "date": "2015",
+          "scope": "1.3.12–1.3.15 de-escalation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q031",
+      "chapter": "Endocrine-System",
+      "topic": "DKA potassium rule",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During preoperative review (Case 10), in diabetic ketoacidosis (DKA), why must the nurse confirm adequate urine output and check serum potassium before starting potassium replacement?",
+      "options": {
+        "A": "Because insulin always increases serum potassium",
+        "B": "Because potassium stops ketone production directly",
+        "C": "To prevent life-threatening hyperkalaemia in oliguric renal impairment",
+        "D": "To avoid mild skin flushing"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "'Because insulin always increases serum potassium' does not address the primary clinical mechanism or priority required here.",
+        "B": "'Because potassium stops ketone production directly' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "C": "Insulin drives potassium into cells, but impaired renal excretion can cause dangerous hyperkalaemia if K⁺ is given blindly.",
+        "D": "'To avoid mild skin flushing' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "foot",
+          "url": "https://www.nice.org.uk/guidance/ng19/resources/visual-summary-pdf-6954030109#page=1",
+          "title": "NICE NG19 Diabetic foot infection visual summary",
+          "date": "2024-09-19",
+          "scope": "Urgent referral when limb- or life-threatening",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q032",
+      "chapter": "Oncology-and-Palliative-Care",
+      "topic": "Neutropenic fever emergency",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During preoperative review (Case 10), a chemotherapy patient with an absolute neutrophil count of 300/µL develops an oral temperature of 38.4°C. What is the priority nursing action?",
+      "options": {
+        "A": "Notify the physician urgently for blood cultures and prompt empiric IV antibiotics",
+        "B": "Offer an over-the-counter antipyretic and send home",
+        "C": "Delay evaluation until morning rounds",
+        "D": "Place the patient in a shared ward with coughing visitors"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Febrile neutropenia is an oncologic emergency due to high risk of rapid sepsis.",
+        "B": "'Offer an over-the-counter antipyretic and send home' does not address the primary clinical mechanism or priority required here.",
+        "C": "'Delay evaluation until morning rounds' is incorrect based on standard clinical guidelines.",
+        "D": "'Place the patient in a shared ward with coughing visitors' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "s2-52",
+          "url": "https://www.nice.org.uk/guidance/ng31/evidence/full-guideline-2240610301#page=158",
+          "title": "NICE NG31 Care of dying adults",
+          "date": "2015",
+          "scope": "Clinically assisted hydration review",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q033",
+      "chapter": "Nutrition-and-Dietetics",
+      "topic": "BMI calculation and interpretation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult clinic patient weighs 88 kg and stands 200 cm (2 m) tall. What is the calculated Body Mass Index (BMI)?",
+      "options": {
+        "A": "44 kg/m²",
+        "B": "22 kg/m²",
+        "C": "26 kg/m²",
+        "D": "18 kg/m²"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This divides by height in metres instead of height squared (m²).",
+        "B": "BMI = 88 ÷ (2 × 2) = 22 kg/m² (WHO category: normal).",
+        "C": "Dividing weight (88 kg) by height squared (4 m²) gives 22 kg/m², not 26.",
+        "D": "Using BMI = weight(kg) / height(m)² gives 22 kg/m²."
+      },
+      "references": [
+        {
+          "sourceId": "replacement009",
+          "url": "https://cdn.who.int/media/docs/default-source/nutritionlibrary/team-technical-expert-advisory-group-on-nutrition-monitoring/research-agenda/research-agenda-brief3-age-collection.pdf#page=1",
+          "title": "WHO/UNICEF Age collection for child anthropometry",
+          "date": "2023",
+          "scope": "Effect of age errors on nutrition indicators",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q034",
+      "chapter": "Nursing-Foundations",
+      "topic": "Electronic IV pump rate calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient is ordered 1000 mL of 0.45% normal saline to infuse via an electronic IV pump over 5 hours. What rate (in mL/h) should the nurse programme?",
+      "options": {
+        "A": "200 mL/h",
+        "B": "100 mL/h",
+        "C": "400 mL/h",
+        "D": "225 mL/h"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Pump rate = Total volume ÷ Infusion time = 1000 mL ÷ 5 h = 200 mL/h.",
+        "B": "Setting 100 mL/h delivers half the prescribed volume per hour.",
+        "C": "Setting 400 mL/h delivers twice the ordered rate and risks fluid overload.",
+        "D": "Dividing 1000 mL by 5 hours yields 200 mL/h, not 225 mL/h."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q035",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Albumin-corrected serum calcium calculation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A malnourished patient has a measured serum total calcium of 7.0 mg/dL and a serum albumin of 2.5 g/dL (normal albumin 4.0 g/dL). What is the albumin-corrected serum calcium?",
+      "options": {
+        "A": "7.0 mg/dL",
+        "B": "8.2 mg/dL",
+        "C": "5.8 mg/dL",
+        "D": "8.5 mg/dL"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This reports the uncorrected total calcium and ignores the hypoalbuminaemia adjustment.",
+        "B": "Corrected Ca = 7.0 + 0.8 × (4.0 − 2.5) = 7.0 + 1.2 = 8.2 mg/dL.",
+        "C": "Hypoalbuminaemia requires adding—not subtracting—0.8 × (4.0 − albumin).",
+        "D": "This adds 1.0 mg/dL per g/dL albumin drop instead of the standard 0.8 factor."
+      },
+      "references": [
+        {
+          "sourceId": "icu-physicochemical-sig-study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC270679/",
+          "title": "Conventional or physicochemical approach in intensive care unit patients with metabolic acidosis",
+          "date": "2003",
+          "scope": "Methods: measured apparent strong ion difference, effective strong ion difference and positive strong ion gap; original synthetic two-record calculations",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q036",
+      "chapter": "Neurological-System",
+      "topic": "FAST stroke warning",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At shift handover (Case 7), which sudden symptom cluster signals an acute stroke requiring immediate emergency activation?",
+      "options": {
+        "A": "Facial droop, unilateral arm weakness, and slurred speech",
+        "B": "Mild bilateral itchy eyes",
+        "C": "Gradual knee stiffness over 6 months",
+        "D": "Low-grade evening ankle swelling"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Sudden focal neurological deficits indicate possible acute cerebral ischaemia or haemorrhage.",
+        "B": "'Mild bilateral itchy eyes' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "C": "'Gradual knee stiffness over 6 months' does not address the primary clinical mechanism or priority required here.",
+        "D": "'Low-grade evening ankle swelling' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q037",
+      "chapter": "Nursing-Foundations",
+      "topic": "Electronic IV pump rate calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient is ordered 600 mL of Lactated Ringer's to infuse via an electronic IV pump over 2 hours. What rate (in mL/h) should the nurse programme?",
+      "options": {
+        "A": "150 mL/h",
+        "B": "300 mL/h",
+        "C": "325 mL/h",
+        "D": "600 mL/h"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Setting 150 mL/h delivers half the prescribed volume per hour.",
+        "B": "Pump rate = Total volume ÷ Infusion time = 600 mL ÷ 2 h = 300 mL/h.",
+        "C": "Dividing 600 mL by 2 hours yields 300 mL/h, not 325 mL/h.",
+        "D": "Setting 600 mL/h delivers twice the ordered rate and risks fluid overload."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q038",
+      "chapter": "Nursing-Foundations",
+      "topic": "Electronic IV pump rate calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient is ordered 750 mL of 0.45% normal saline to infuse via an electronic IV pump over 3 hours. What rate (in mL/h) should the nurse programme?",
+      "options": {
+        "A": "250 mL/h",
+        "B": "500 mL/h",
+        "C": "275 mL/h",
+        "D": "125 mL/h"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Pump rate = Total volume ÷ Infusion time = 750 mL ÷ 3 h = 250 mL/h.",
+        "B": "Setting 500 mL/h delivers twice the ordered rate and risks fluid overload.",
+        "C": "Dividing 750 mL by 3 hours yields 250 mL/h, not 275 mL/h.",
+        "D": "Setting 125 mL/h delivers half the prescribed volume per hour."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q039",
+      "chapter": "Respiratory-System",
+      "topic": "Oxygen cylinder duration calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An E-size oxygen cylinder (tank factor 0.28) shows a gauge pressure of 1000 psi. With a safe residual pressure of 200 psi and oxygen delivered at 2 L/min, how many minutes of oxygen remain?",
+      "options": {
+        "A": "140 min",
+        "B": "112 min",
+        "C": "92 min",
+        "D": "132 min"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This omits subtracting the 200 psi safe residual pressure.",
+        "B": "Duration = (1000 − 200) × 0.28 ÷ 2 = 800 × 0.28 ÷ 2 = 112 min.",
+        "C": "This underestimates the remaining oxygen supply of 112 min.",
+        "D": "Using ((Gauge − 200) × 0.28) ÷ Flow gives 112 min, not 132 min."
+      },
+      "references": [
+        {
+          "sourceId": "copd",
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=67",
+          "title": "NICE NG115 COPD in over 16s",
+          "date": "2018, updated 2019",
+          "scope": "1.3.11 nebuliser driving gas during exacerbation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-023-q040",
+      "chapter": "Nursing-Foundations",
+      "topic": "Electronic IV pump rate calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient is ordered 800 mL of Lactated Ringer's to infuse via an electronic IV pump over 10 hours. What rate (in mL/h) should the nurse programme?",
+      "options": {
+        "A": "40 mL/h",
+        "B": "105 mL/h",
+        "C": "80 mL/h",
+        "D": "160 mL/h"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Setting 40 mL/h delivers half the prescribed volume per hour.",
+        "B": "Dividing 800 mL by 10 hours yields 80 mL/h, not 105 mL/h.",
+        "C": "Pump rate = Total volume ÷ Infusion time = 800 mL ÷ 10 h = 80 mL/h.",
+        "D": "Setting 160 mL/h delivers twice the ordered rate and risks fluid overload."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

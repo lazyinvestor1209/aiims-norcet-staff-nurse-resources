@@ -1,0 +1,1291 @@
+{
+  "schema": 1,
+  "kind": "nursing-json-master-section",
+  "paperId": "norcet-mains-018",
+  "version": 1,
+  "section": 4,
+  "minutes": 45,
+  "state": "draft-pending-review",
+  "questions": [
+    {
+      "id": "norcet-mains-018-q121",
+      "chapter": "Neonatal-Nursing",
+      "topic": "APGAR newborn assessment scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At 1 minute after birth, a newborn shows: pink body with blue extremities, absent heart rate, weak grimace on stimulation, limp/flaccid muscle tone, and absent breathing. What is the newborn's APGAR score?",
+      "options": {
+        "A": "3/10",
+        "B": "1/10",
+        "C": "4/10",
+        "D": "2/10"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Adding the five component scores (1+0+1+0+0) gives 2/10, not 3/10.",
+        "B": "Rechecking each domain yields 2/10 rather than 1/10.",
+        "C": "This over-scores two domains; the correct total is 2/10.",
+        "D": "Appearance 1 + Pulse 0 + Grimace 1 + Activity 0 + Respiration 0 = 2/10."
+      },
+      "references": [
+        {
+          "sourceId": "fBNC",
+          "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=25",
+          "title": "India Facility Based Newborn Care Operational Guidelines",
+          "date": "2025",
+          "scope": "Admission / care at different levels",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q122",
+      "chapter": "Neonatal-Nursing",
+      "topic": "APGAR newborn assessment scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At 1 minute after birth, a newborn shows: blue/pale all over, heart rate above 100/min, no response to stimulation, active movement, and absent breathing. What is the newborn's APGAR score?",
+      "options": {
+        "A": "3/10",
+        "B": "5/10",
+        "C": "6/10",
+        "D": "4/10"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Rechecking each domain yields 4/10 rather than 3/10.",
+        "B": "Adding the five component scores (0+2+0+2+0) gives 4/10, not 5/10.",
+        "C": "This over-scores two domains; the correct total is 4/10.",
+        "D": "Appearance 0 + Pulse 2 + Grimace 0 + Activity 2 + Respiration 0 = 4/10."
+      },
+      "references": [
+        {
+          "sourceId": "fBNC",
+          "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=25",
+          "title": "India Facility Based Newborn Care Operational Guidelines",
+          "date": "2025",
+          "scope": "Admission / care at different levels",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q123",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 1500 mg of ibuprofen. The vial/suspension on hand supplies 500 mg per 1 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "1.5 mL",
+        "B": "6 mL",
+        "C": "3 mL",
+        "D": "4 mL"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Administering 1.5 mL would deliver only half the ordered dose (750 mg).",
+        "B": "Administering 6 mL would deliver twice the prescribed dose (3000 mg), risking toxicity.",
+        "C": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (1500 ÷ 500) × 1 = 3 mL.",
+        "D": "This adds an extra 1 mL (500 mg) above the prescribed dose."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q124",
+      "chapter": "Neonatal-Nursing",
+      "topic": "APGAR newborn assessment scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At 1 minute after birth, a newborn shows: pink body with blue extremities, heart rate above 100/min, no response to stimulation, active movement, and good, strong cry. What is the newborn's APGAR score?",
+      "options": {
+        "A": "8/10",
+        "B": "6/10",
+        "C": "7/10",
+        "D": "9/10"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Adding the five component scores (1+2+0+2+2) gives 7/10, not 8/10.",
+        "B": "Rechecking each domain yields 7/10 rather than 6/10.",
+        "C": "Appearance 1 + Pulse 2 + Grimace 0 + Activity 2 + Respiration 2 = 7/10.",
+        "D": "This over-scores two domains; the correct total is 7/10."
+      },
+      "references": [
+        {
+          "sourceId": "fBNC",
+          "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=25",
+          "title": "India Facility Based Newborn Care Operational Guidelines",
+          "date": "2025",
+          "scope": "Admission / care at different levels",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q125",
+      "chapter": "Neonatal-Nursing",
+      "topic": "APGAR newborn assessment scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At 1 minute after birth, a newborn shows: pink body with blue extremities, heart rate above 100/min, vigorous cry/cough on stimulation, some flexion of extremities, and absent breathing. What is the newborn's APGAR score?",
+      "options": {
+        "A": "6/10",
+        "B": "8/10",
+        "C": "7/10",
+        "D": "5/10"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Appearance 1 + Pulse 2 + Grimace 2 + Activity 1 + Respiration 0 = 6/10.",
+        "B": "This over-scores two domains; the correct total is 6/10.",
+        "C": "Adding the five component scores (1+2+2+1+0) gives 6/10, not 7/10.",
+        "D": "Rechecking each domain yields 6/10 rather than 5/10."
+      },
+      "references": [
+        {
+          "sourceId": "fBNC",
+          "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=25",
+          "title": "India Facility Based Newborn Care Operational Guidelines",
+          "date": "2025",
+          "scope": "Admission / care at different levels",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q126",
+      "chapter": "Neonatal-Nursing",
+      "topic": "APGAR newborn assessment scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At 1 minute after birth, a newborn shows: completely pink, heart rate below 100/min, weak grimace on stimulation, limp/flaccid muscle tone, and good, strong cry. What is the newborn's APGAR score?",
+      "options": {
+        "A": "5/10",
+        "B": "8/10",
+        "C": "6/10",
+        "D": "7/10"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Rechecking each domain yields 6/10 rather than 5/10.",
+        "B": "This over-scores two domains; the correct total is 6/10.",
+        "C": "Appearance 2 + Pulse 1 + Grimace 1 + Activity 0 + Respiration 2 = 6/10.",
+        "D": "Adding the five component scores (2+1+1+0+2) gives 6/10, not 7/10."
+      },
+      "references": [
+        {
+          "sourceId": "fBNC",
+          "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=25",
+          "title": "India Facility Based Newborn Care Operational Guidelines",
+          "date": "2025",
+          "scope": "Admission / care at different levels",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q127",
+      "chapter": "Perioperative-Nursing",
+      "topic": "WHO surgical time-out",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the surgical unit (Case 2), when does the 'Time-Out' phase of the WHO Surgical Safety Checklist take place?",
+      "options": {
+        "A": "Just before the surgical skin incision",
+        "B": "Two days before admission",
+        "C": "During outpatient suture removal",
+        "D": "After the patient wakes up in recovery"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "The pre-incision time-out confirms patient identity, correct site, procedure, and key safety steps.",
+        "B": "'Two days before admission' does not address the primary clinical mechanism or priority required here.",
+        "C": "'During outpatient suture removal' is incorrect based on standard clinical guidelines.",
+        "D": "'After the patient wakes up in recovery' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "ng180-function",
+          "url": "https://www.nice.org.uk/guidance/ng180/resources/perioperative-care-in-adults-pdf-66142014963397#page=13",
+          "title": "NICE NG180 Perioperative care in adults",
+          "date": "2020",
+          "scope": "1.6.10 pain relief supporting functional recovery",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q128",
+      "chapter": "Eye-and-ENT-Nursing",
+      "topic": "Ear drop instillation adult",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the surgical unit (Case 2), how should the nurse pull the auricle (pinna) when instilling ear drops into an adult patient?",
+      "options": {
+        "A": "Downward and backward",
+        "B": "Forward toward the cheek",
+        "C": "Upward and backward",
+        "D": "Straight downward only"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "'Downward and backward' does not address the primary clinical mechanism or priority required here.",
+        "B": "'Forward toward the cheek' is incorrect based on standard clinical guidelines.",
+        "C": "Pulling upward and backward straightens the adult external auditory canal.",
+        "D": "'Straight downward only' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "s2-41",
+          "url": "https://www.nice.org.uk/guidance/ng98/evidence/full-guideline-pdf-4852693117#page=131",
+          "title": "NICE NG98 Hearing loss in adults",
+          "date": "2018",
+          "scope": "Earwax removal contraindications",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q129",
+      "chapter": "Neonatal-Nursing",
+      "topic": "APGAR newborn assessment scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At 1 minute after birth, a newborn shows: blue/pale all over, heart rate above 100/min, weak grimace on stimulation, some flexion of extremities, and good, strong cry. What is the newborn's APGAR score?",
+      "options": {
+        "A": "6/10",
+        "B": "5/10",
+        "C": "7/10",
+        "D": "8/10"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Appearance 0 + Pulse 2 + Grimace 1 + Activity 1 + Respiration 2 = 6/10.",
+        "B": "Rechecking each domain yields 6/10 rather than 5/10.",
+        "C": "Adding the five component scores (0+2+1+1+2) gives 6/10, not 7/10.",
+        "D": "This over-scores two domains; the correct total is 6/10."
+      },
+      "references": [
+        {
+          "sourceId": "fBNC",
+          "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=25",
+          "title": "India Facility Based Newborn Care Operational Guidelines",
+          "date": "2025",
+          "scope": "Admission / care at different levels",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q130",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 144 mEq/L, Cl⁻ 96 mEq/L, and HCO₃⁻ 22 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "30 mEq/L",
+        "B": "22 mEq/L",
+        "C": "26 mEq/L",
+        "D": "48 mEq/L"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Subtracting Cl⁻ + HCO₃⁻ (118) from Na⁺ (144) yields 26 mEq/L, not 30 mEq/L.",
+        "B": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 26 mEq/L.",
+        "C": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 144 - (96 + 22) = 26 mEq/L, which is elevated (high anion gap).",
+        "D": "This omits bicarbonate (HCO₃⁻ = 22 mEq/L) from the anion gap formula."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q131",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 300 mg of piperacillin. The vial/suspension on hand supplies 200 mg per 2 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "6 mL",
+        "B": "5 mL",
+        "C": "1.5 mL",
+        "D": "3 mL"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Administering 6 mL would deliver twice the prescribed dose (600 mg), risking toxicity.",
+        "B": "This adds an extra 2 mL (200 mg) above the prescribed dose.",
+        "C": "Administering 1.5 mL would deliver only half the ordered dose (150 mg).",
+        "D": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (300 ÷ 200) × 2 = 3 mL."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q132",
+      "chapter": "Neonatal-Nursing",
+      "topic": "APGAR newborn assessment scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At 1 minute after birth, a newborn shows: blue/pale all over, heart rate below 100/min, no response to stimulation, some flexion of extremities, and slow, irregular cry. What is the newborn's APGAR score?",
+      "options": {
+        "A": "4/10",
+        "B": "3/10",
+        "C": "2/10",
+        "D": "5/10"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Adding the five component scores (0+1+0+1+1) gives 3/10, not 4/10.",
+        "B": "Appearance 0 + Pulse 1 + Grimace 0 + Activity 1 + Respiration 1 = 3/10.",
+        "C": "Rechecking each domain yields 3/10 rather than 2/10.",
+        "D": "This over-scores two domains; the correct total is 3/10."
+      },
+      "references": [
+        {
+          "sourceId": "fBNC",
+          "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=25",
+          "title": "India Facility Based Newborn Care Operational Guidelines",
+          "date": "2025",
+          "scope": "Admission / care at different levels",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q133",
+      "chapter": "Neonatal-Nursing",
+      "topic": "APGAR newborn assessment scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At 1 minute after birth, a newborn shows: completely pink, heart rate above 100/min, no response to stimulation, active movement, and good, strong cry. What is the newborn's APGAR score?",
+      "options": {
+        "A": "8/10",
+        "B": "10/10",
+        "C": "7/10",
+        "D": "9/10"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Appearance 2 + Pulse 2 + Grimace 0 + Activity 2 + Respiration 2 = 8/10.",
+        "B": "This over-scores two domains; the correct total is 8/10.",
+        "C": "Rechecking each domain yields 8/10 rather than 7/10.",
+        "D": "Adding the five component scores (2+2+0+2+2) gives 8/10, not 9/10."
+      },
+      "references": [
+        {
+          "sourceId": "fBNC",
+          "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=25",
+          "title": "India Facility Based Newborn Care Operational Guidelines",
+          "date": "2025",
+          "scope": "Admission / care at different levels",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q134",
+      "chapter": "Anatomy-and-Physiology",
+      "topic": "Heart valve anatomy",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the surgical unit (Case 2), which heart valve lies between the left atrium and the left ventricle?",
+      "options": {
+        "A": "Mitral (bicuspid) valve",
+        "B": "Aortic semilunar valve",
+        "C": "Tricuspid valve",
+        "D": "Pulmonary semilunar valve"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "The mitral (bicuspid) valve prevents backflow from the left ventricle into the left atrium during systole.",
+        "B": "'Aortic semilunar valve' is incorrect based on standard clinical guidelines.",
+        "C": "'Tricuspid valve' does not address the primary clinical mechanism or priority required here.",
+        "D": "'Pulmonary semilunar valve' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "s2-50",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+          "title": "OpenStax Anatomy and Physiology 2e",
+          "date": "2022",
+          "scope": "Respiratory membrane and gas diffusion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q135",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 50 mg of furosemide. The vial/suspension on hand supplies 100 mg per 2 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "0.5 mL",
+        "B": "1 mL",
+        "C": "2 mL",
+        "D": "3 mL"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Administering 0.5 mL would deliver only half the ordered dose (25 mg).",
+        "B": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (50 ÷ 100) × 2 = 1 mL.",
+        "C": "Administering 2 mL would deliver twice the prescribed dose (100 mg), risking toxicity.",
+        "D": "This adds an extra 2 mL (100 mg) above the prescribed dose."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q136",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 142 mEq/L, Cl⁻ 104 mEq/L, and HCO₃⁻ 16 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "22 mEq/L",
+        "B": "38 mEq/L",
+        "C": "18 mEq/L",
+        "D": "26 mEq/L"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 142 - (104 + 16) = 22 mEq/L, which is elevated (high anion gap).",
+        "B": "This omits bicarbonate (HCO₃⁻ = 16 mEq/L) from the anion gap formula.",
+        "C": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 22 mEq/L.",
+        "D": "Subtracting Cl⁻ + HCO₃⁻ (120) from Na⁺ (142) yields 22 mEq/L, not 26 mEq/L."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q137",
+      "chapter": "Neonatal-Nursing",
+      "topic": "APGAR newborn assessment scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At 1 minute after birth, a newborn shows: completely pink, heart rate above 100/min, vigorous cry/cough on stimulation, limp/flaccid muscle tone, and slow, irregular cry. What is the newborn's APGAR score?",
+      "options": {
+        "A": "8/10",
+        "B": "7/10",
+        "C": "6/10",
+        "D": "9/10"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Adding the five component scores (2+2+2+0+1) gives 7/10, not 8/10.",
+        "B": "Appearance 2 + Pulse 2 + Grimace 2 + Activity 0 + Respiration 1 = 7/10.",
+        "C": "Rechecking each domain yields 7/10 rather than 6/10.",
+        "D": "This over-scores two domains; the correct total is 7/10."
+      },
+      "references": [
+        {
+          "sourceId": "fBNC",
+          "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=25",
+          "title": "India Facility Based Newborn Care Operational Guidelines",
+          "date": "2025",
+          "scope": "Admission / care at different levels",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q138",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 134 mEq/L, Cl⁻ 100 mEq/L, and HCO₃⁻ 10 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "28 mEq/L",
+        "B": "20 mEq/L",
+        "C": "24 mEq/L",
+        "D": "34 mEq/L"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Subtracting Cl⁻ + HCO₃⁻ (110) from Na⁺ (134) yields 24 mEq/L, not 28 mEq/L.",
+        "B": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 24 mEq/L.",
+        "C": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 134 - (100 + 10) = 24 mEq/L, which is elevated (high anion gap).",
+        "D": "This omits bicarbonate (HCO₃⁻ = 10 mEq/L) from the anion gap formula."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q139",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 138 mEq/L, Cl⁻ 98 mEq/L, and HCO₃⁻ 10 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "34 mEq/L",
+        "B": "40 mEq/L",
+        "C": "30 mEq/L",
+        "D": "26 mEq/L"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Subtracting Cl⁻ + HCO₃⁻ (108) from Na⁺ (138) yields 30 mEq/L, not 34 mEq/L.",
+        "B": "This omits bicarbonate (HCO₃⁻ = 10 mEq/L) from the anion gap formula.",
+        "C": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 138 - (98 + 10) = 30 mEq/L, which is elevated (high anion gap).",
+        "D": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 30 mEq/L."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q140",
+      "chapter": "Neurological-System",
+      "topic": "FAST stroke warning",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the surgical unit (Case 2), which sudden symptom cluster signals an acute stroke requiring immediate emergency activation?",
+      "options": {
+        "A": "Gradual knee stiffness over 6 months",
+        "B": "Low-grade evening ankle swelling",
+        "C": "Mild bilateral itchy eyes",
+        "D": "Facial droop, unilateral arm weakness, and slurred speech"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "'Gradual knee stiffness over 6 months' does not address the primary clinical mechanism or priority required here.",
+        "B": "'Low-grade evening ankle swelling' is incorrect based on standard clinical guidelines.",
+        "C": "'Mild bilateral itchy eyes' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "Sudden focal neurological deficits indicate possible acute cerebral ischaemia or haemorrhage."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q141",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 144 mEq/L, Cl⁻ 98 mEq/L, and HCO₃⁻ 16 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "30 mEq/L",
+        "B": "34 mEq/L",
+        "C": "46 mEq/L",
+        "D": "26 mEq/L"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 144 - (98 + 16) = 30 mEq/L, which is elevated (high anion gap).",
+        "B": "Subtracting Cl⁻ + HCO₃⁻ (114) from Na⁺ (144) yields 30 mEq/L, not 34 mEq/L.",
+        "C": "This omits bicarbonate (HCO₃⁻ = 16 mEq/L) from the anion gap formula.",
+        "D": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 30 mEq/L."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q142",
+      "chapter": "Neonatal-Nursing",
+      "topic": "APGAR newborn assessment scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At 1 minute after birth, a newborn shows: pink body with blue extremities, absent heart rate, vigorous cry/cough on stimulation, some flexion of extremities, and absent breathing. What is the newborn's APGAR score?",
+      "options": {
+        "A": "5/10",
+        "B": "6/10",
+        "C": "3/10",
+        "D": "4/10"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Adding the five component scores (1+0+2+1+0) gives 4/10, not 5/10.",
+        "B": "This over-scores two domains; the correct total is 4/10.",
+        "C": "Rechecking each domain yields 4/10 rather than 3/10.",
+        "D": "Appearance 1 + Pulse 0 + Grimace 2 + Activity 1 + Respiration 0 = 4/10."
+      },
+      "references": [
+        {
+          "sourceId": "fBNC",
+          "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=25",
+          "title": "India Facility Based Newborn Care Operational Guidelines",
+          "date": "2025",
+          "scope": "Admission / care at different levels",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q143",
+      "chapter": "Neonatal-Nursing",
+      "topic": "APGAR newborn assessment scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At 1 minute after birth, a newborn shows: completely pink, absent heart rate, no response to stimulation, active movement, and good, strong cry. What is the newborn's APGAR score?",
+      "options": {
+        "A": "5/10",
+        "B": "7/10",
+        "C": "6/10",
+        "D": "8/10"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Rechecking each domain yields 6/10 rather than 5/10.",
+        "B": "Adding the five component scores (2+0+0+2+2) gives 6/10, not 7/10.",
+        "C": "Appearance 2 + Pulse 0 + Grimace 0 + Activity 2 + Respiration 2 = 6/10.",
+        "D": "This over-scores two domains; the correct total is 6/10."
+      },
+      "references": [
+        {
+          "sourceId": "fBNC",
+          "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=25",
+          "title": "India Facility Based Newborn Care Operational Guidelines",
+          "date": "2025",
+          "scope": "Admission / care at different levels",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q144",
+      "chapter": "Neonatal-Nursing",
+      "topic": "APGAR newborn assessment scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At 1 minute after birth, a newborn shows: completely pink, heart rate above 100/min, no response to stimulation, active movement, and absent breathing. What is the newborn's APGAR score?",
+      "options": {
+        "A": "7/10",
+        "B": "6/10",
+        "C": "5/10",
+        "D": "8/10"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Adding the five component scores (2+2+0+2+0) gives 6/10, not 7/10.",
+        "B": "Appearance 2 + Pulse 2 + Grimace 0 + Activity 2 + Respiration 0 = 6/10.",
+        "C": "Rechecking each domain yields 6/10 rather than 5/10.",
+        "D": "This over-scores two domains; the correct total is 6/10."
+      },
+      "references": [
+        {
+          "sourceId": "fBNC",
+          "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=25",
+          "title": "India Facility Based Newborn Care Operational Guidelines",
+          "date": "2025",
+          "scope": "Admission / care at different levels",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q145",
+      "chapter": "Neonatal-Nursing",
+      "topic": "APGAR newborn assessment scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At 1 minute after birth, a newborn shows: pink body with blue extremities, absent heart rate, vigorous cry/cough on stimulation, some flexion of extremities, and good, strong cry. What is the newborn's APGAR score?",
+      "options": {
+        "A": "5/10",
+        "B": "7/10",
+        "C": "6/10",
+        "D": "8/10"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Rechecking each domain yields 6/10 rather than 5/10.",
+        "B": "Adding the five component scores (1+0+2+1+2) gives 6/10, not 7/10.",
+        "C": "Appearance 1 + Pulse 0 + Grimace 2 + Activity 1 + Respiration 2 = 6/10.",
+        "D": "This over-scores two domains; the correct total is 6/10."
+      },
+      "references": [
+        {
+          "sourceId": "fBNC",
+          "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=25",
+          "title": "India Facility Based Newborn Care Operational Guidelines",
+          "date": "2025",
+          "scope": "Admission / care at different levels",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q146",
+      "chapter": "Neonatal-Nursing",
+      "topic": "APGAR newborn assessment scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At 1 minute after birth, a newborn shows: blue/pale all over, absent heart rate, vigorous cry/cough on stimulation, active movement, and absent breathing. What is the newborn's APGAR score?",
+      "options": {
+        "A": "4/10",
+        "B": "5/10",
+        "C": "3/10",
+        "D": "6/10"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Appearance 0 + Pulse 0 + Grimace 2 + Activity 2 + Respiration 0 = 4/10.",
+        "B": "Adding the five component scores (0+0+2+2+0) gives 4/10, not 5/10.",
+        "C": "Rechecking each domain yields 4/10 rather than 3/10.",
+        "D": "This over-scores two domains; the correct total is 4/10."
+      },
+      "references": [
+        {
+          "sourceId": "fBNC",
+          "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=25",
+          "title": "India Facility Based Newborn Care Operational Guidelines",
+          "date": "2025",
+          "scope": "Admission / care at different levels",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q147",
+      "chapter": "Neonatal-Nursing",
+      "topic": "APGAR newborn assessment scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At 1 minute after birth, a newborn shows: pink body with blue extremities, heart rate below 100/min, weak grimace on stimulation, limp/flaccid muscle tone, and absent breathing. What is the newborn's APGAR score?",
+      "options": {
+        "A": "3/10",
+        "B": "5/10",
+        "C": "2/10",
+        "D": "4/10"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Appearance 1 + Pulse 1 + Grimace 1 + Activity 0 + Respiration 0 = 3/10.",
+        "B": "This over-scores two domains; the correct total is 3/10.",
+        "C": "Rechecking each domain yields 3/10 rather than 2/10.",
+        "D": "Adding the five component scores (1+1+1+0+0) gives 3/10, not 4/10."
+      },
+      "references": [
+        {
+          "sourceId": "fBNC",
+          "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=25",
+          "title": "India Facility Based Newborn Care Operational Guidelines",
+          "date": "2025",
+          "scope": "Admission / care at different levels",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q148",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 136 mEq/L, Cl⁻ 96 mEq/L, and HCO₃⁻ 14 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "22 mEq/L",
+        "B": "30 mEq/L",
+        "C": "40 mEq/L",
+        "D": "26 mEq/L"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 26 mEq/L.",
+        "B": "Subtracting Cl⁻ + HCO₃⁻ (110) from Na⁺ (136) yields 26 mEq/L, not 30 mEq/L.",
+        "C": "This omits bicarbonate (HCO₃⁻ = 14 mEq/L) from the anion gap formula.",
+        "D": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 136 - (96 + 14) = 26 mEq/L, which is elevated (high anion gap)."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q149",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 140 mEq/L, Cl⁻ 100 mEq/L, and HCO₃⁻ 12 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "40 mEq/L",
+        "B": "28 mEq/L",
+        "C": "32 mEq/L",
+        "D": "24 mEq/L"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This omits bicarbonate (HCO₃⁻ = 12 mEq/L) from the anion gap formula.",
+        "B": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 140 - (100 + 12) = 28 mEq/L, which is elevated (high anion gap).",
+        "C": "Subtracting Cl⁻ + HCO₃⁻ (112) from Na⁺ (140) yields 28 mEq/L, not 32 mEq/L.",
+        "D": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 28 mEq/L."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q150",
+      "chapter": "Cardiovascular-System",
+      "topic": "Mean arterial pressure calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient in the high-dependency unit has a blood pressure reading of 162/87 mmHg. What is the calculated Mean Arterial Pressure (MAP)?",
+      "options": {
+        "A": "75 mmHg",
+        "B": "118 mmHg",
+        "C": "124 mmHg",
+        "D": "112 mmHg"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "75 mmHg is the pulse pressure, not the Mean Arterial Pressure.",
+        "B": "Using MAP = (SBP + 2×DBP)/3 gives 112 mmHg, not 118 mmHg.",
+        "C": "Taking the simple average (162+87)/2 ignores that diastole lasts roughly twice as long as systole.",
+        "D": "MAP = (SBP + 2 × DBP) ÷ 3 = (162 + 2 × 87) ÷ 3 = 336 ÷ 3 = 112 mmHg."
+      },
+      "references": [
+        {
+          "sourceId": "s2-58",
+          "url": "https://www.nice.org.uk/guidance/ng158/resources/venous-thromboembolic-diseases-diagnosis-management-and-thrombophilia-testing-pdf-66141847001797#page=7",
+          "title": "NICE NG158 Venous thromboembolic diseases",
+          "date": "2020, updated 2023",
+          "scope": "Likely DVT delayed ultrasound pathway",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q151",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "topic": "Anaphylaxis first-line drug",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the surgical unit (Case 2), what is the immediate first-line drug and route for a patient developing acute anaphylaxis with stridor and hypotension?",
+      "options": {
+        "A": "Subcutaneous insulin",
+        "B": "Oral antihistamine syrup",
+        "C": "Intramuscular epinephrine (adrenaline) in the mid-outer thigh",
+        "D": "Slow oral corticosteroid tablet"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "'Subcutaneous insulin' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "'Oral antihistamine syrup' does not address the primary clinical mechanism or priority required here.",
+        "C": "IM epinephrine rapidly reverses bronchospasm, upper airway oedema, and distributive shock.",
+        "D": "'Slow oral corticosteroid tablet' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "shock",
+          "url": "https://hlh.who.int/docs/librariesprovider4/clinical-care/who-icrc-basic-emergency-care.pdf#page=109",
+          "title": "WHO-ICRC Basic Emergency Care participant workbook",
+          "date": "2018",
+          "scope": "Shock assessment, perfusion and secondary exam",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q152",
+      "chapter": "Neonatal-Nursing",
+      "topic": "APGAR newborn assessment scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At 1 minute after birth, a newborn shows: pink body with blue extremities, heart rate above 100/min, weak grimace on stimulation, active movement, and good, strong cry. What is the newborn's APGAR score?",
+      "options": {
+        "A": "10/10",
+        "B": "7/10",
+        "C": "9/10",
+        "D": "8/10"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "This over-scores two domains; the correct total is 8/10.",
+        "B": "Rechecking each domain yields 8/10 rather than 7/10.",
+        "C": "Adding the five component scores (1+2+1+2+2) gives 8/10, not 9/10.",
+        "D": "Appearance 1 + Pulse 2 + Grimace 1 + Activity 2 + Respiration 2 = 8/10."
+      },
+      "references": [
+        {
+          "sourceId": "fBNC",
+          "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=25",
+          "title": "India Facility Based Newborn Care Operational Guidelines",
+          "date": "2025",
+          "scope": "Admission / care at different levels",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q153",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 250 mg of ondansetron. The vial/suspension on hand supplies 100 mg per 5 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "25 mL",
+        "B": "6.25 mL",
+        "C": "12.5 mL",
+        "D": "17.5 mL"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Administering 25 mL would deliver twice the prescribed dose (500 mg), risking toxicity.",
+        "B": "Administering 6.25 mL would deliver only half the ordered dose (125 mg).",
+        "C": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (250 ÷ 100) × 5 = 12.5 mL.",
+        "D": "This adds an extra 5 mL (100 mg) above the prescribed dose."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q154",
+      "chapter": "Neonatal-Nursing",
+      "topic": "APGAR newborn assessment scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At 1 minute after birth, a newborn shows: completely pink, heart rate above 100/min, weak grimace on stimulation, active movement, and slow, irregular cry. What is the newborn's APGAR score?",
+      "options": {
+        "A": "7/10",
+        "B": "8/10",
+        "C": "10/10",
+        "D": "9/10"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Rechecking each domain yields 8/10 rather than 7/10.",
+        "B": "Appearance 2 + Pulse 2 + Grimace 1 + Activity 2 + Respiration 1 = 8/10.",
+        "C": "This over-scores two domains; the correct total is 8/10.",
+        "D": "Adding the five component scores (2+2+1+2+1) gives 8/10, not 9/10."
+      },
+      "references": [
+        {
+          "sourceId": "fBNC",
+          "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=25",
+          "title": "India Facility Based Newborn Care Operational Guidelines",
+          "date": "2025",
+          "scope": "Admission / care at different levels",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q155",
+      "chapter": "Nursing-Management-and-Education",
+      "topic": "SBAR communication",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the surgical unit (Case 2), in the SBAR clinical handover tool, what does the letter 'R' represent?",
+      "options": {
+        "A": "Registration",
+        "B": "Reimbursement",
+        "C": "Recommendation",
+        "D": "Restriction"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "'Registration' does not address the primary clinical mechanism or priority required here.",
+        "B": "'Reimbursement' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "C": "SBAR stands for Situation, Background, Assessment, and Recommendation.",
+        "D": "'Restriction' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-training-process",
+          "url": "https://www.cdc.gov/training-development/php/about/evaluate-training-building-an-evaluation-plan.html",
+          "title": "CDC Evaluate Training: Building an Evaluation Plan",
+          "date": "2026-05-21",
+          "scope": "Process evaluation versus outcome evaluation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q156",
+      "chapter": "Neonatal-Nursing",
+      "topic": "APGAR newborn assessment scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At 1 minute after birth, a newborn shows: blue/pale all over, absent heart rate, weak grimace on stimulation, active movement, and slow, irregular cry. What is the newborn's APGAR score?",
+      "options": {
+        "A": "5/10",
+        "B": "3/10",
+        "C": "6/10",
+        "D": "4/10"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Adding the five component scores (0+0+1+2+1) gives 4/10, not 5/10.",
+        "B": "Rechecking each domain yields 4/10 rather than 3/10.",
+        "C": "This over-scores two domains; the correct total is 4/10.",
+        "D": "Appearance 0 + Pulse 0 + Grimace 1 + Activity 2 + Respiration 1 = 4/10."
+      },
+      "references": [
+        {
+          "sourceId": "fBNC",
+          "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=25",
+          "title": "India Facility Based Newborn Care Operational Guidelines",
+          "date": "2025",
+          "scope": "Admission / care at different levels",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q157",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 2000 mg of ceftriaxone. The vial/suspension on hand supplies 500 mg per 2 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "16 mL",
+        "B": "4 mL",
+        "C": "10 mL",
+        "D": "8 mL"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Administering 16 mL would deliver twice the prescribed dose (4000 mg), risking toxicity.",
+        "B": "Administering 4 mL would deliver only half the ordered dose (1000 mg).",
+        "C": "This adds an extra 2 mL (500 mg) above the prescribed dose.",
+        "D": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (2000 ÷ 500) × 2 = 8 mL."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q158",
+      "chapter": "Community-Health-Nursing",
+      "topic": "Cold chain temperature",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the surgical unit (Case 2), at what temperature range are most routine national immunisation vaccines stored inside an Ice-Lined Refrigerator (ILR)?",
+      "options": {
+        "A": "+2°C to +8°C",
+        "B": "Room temperature (22°C)",
+        "C": "+10°C to +18°C",
+        "D": "−25°C to −15°C"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Standard cold-chain guidelines maintain routine vaccines strictly between +2°C and +8°C.",
+        "B": "'Room temperature (22°C)' is incorrect based on standard clinical guidelines.",
+        "C": "'+10°C to +18°C' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "'−25°C to −15°C' does not address the primary clinical mechanism or priority required here."
+      },
+      "references": [
+        {
+          "sourceId": "ncdc-vad-lab",
+          "url": "https://ncdc.mohfw.gov.in/includes/About/CentresAndDivision/CMEVM.php",
+          "title": "NCDC Centre for Medical Entomology and Vector Management",
+          "date": "undated",
+          "scope": "Virus Antigen Detection Laboratory mosquito-vector molecular testing targets",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q159",
+      "chapter": "Neonatal-Nursing",
+      "topic": "APGAR newborn assessment scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At 1 minute after birth, a newborn shows: pink body with blue extremities, heart rate above 100/min, weak grimace on stimulation, limp/flaccid muscle tone, and absent breathing. What is the newborn's APGAR score?",
+      "options": {
+        "A": "3/10",
+        "B": "4/10",
+        "C": "5/10",
+        "D": "6/10"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Rechecking each domain yields 4/10 rather than 3/10.",
+        "B": "Appearance 1 + Pulse 2 + Grimace 1 + Activity 0 + Respiration 0 = 4/10.",
+        "C": "Adding the five component scores (1+2+1+0+0) gives 4/10, not 5/10.",
+        "D": "This over-scores two domains; the correct total is 4/10."
+      },
+      "references": [
+        {
+          "sourceId": "fBNC",
+          "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=25",
+          "title": "India Facility Based Newborn Care Operational Guidelines",
+          "date": "2025",
+          "scope": "Admission / care at different levels",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-018-q160",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 140 mEq/L, Cl⁻ 100 mEq/L, and HCO₃⁻ 20 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "16 mEq/L",
+        "B": "20 mEq/L",
+        "C": "24 mEq/L",
+        "D": "40 mEq/L"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 20 mEq/L.",
+        "B": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 140 - (100 + 20) = 20 mEq/L, which is elevated (high anion gap).",
+        "C": "Subtracting Cl⁻ + HCO₃⁻ (120) from Na⁺ (140) yields 20 mEq/L, not 24 mEq/L.",
+        "D": "This omits bicarbonate (HCO₃⁻ = 20 mEq/L) from the anion gap formula."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:mts-2025-m04-g01",
+    "chapterId": "ga-geography",
+    "topicId": "drainage-basins",
+    "objective": "Identify the origin of the Yamuna river",
+    "difficulty": "easy",
+    "text": "The Yamuna river originates from which of the following locations?",
+    "options": [
+      "Amarkantak",
+      "Rohtang Pass",
+      "Yamunotri glacier",
+      "Gangotri glacier"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Amarkantak is not where the Yamuna originates.\n\nB. Incorrect. Rohtang Pass belongs to another drainage basin.\n\nC. Correct. The Yamuna river rises near Yamunotri glacier.\n\nD. Incorrect. Gangotri glacier is the source of a different river system.",
+    "optionRationales": [
+      "Amarkantak is not where the Yamuna originates.",
+      "Rohtang Pass belongs to another drainage basin.",
+      "The Yamuna river rises near Yamunotri glacier.",
+      "Gangotri glacier is the source of a different river system."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-g02",
+    "chapterId": "ga-geography",
+    "topicId": "drainage-basins",
+    "objective": "Identify the origin of the Ganga river",
+    "difficulty": "easy",
+    "text": "The Ganga river originates from which of the following locations?",
+    "options": [
+      "Gangotri glacier (as Bhagirathi)",
+      "Kaveri hills",
+      "Mahabaleshwar",
+      "Yamunotri glacier"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The Ganga river rises near Gangotri glacier (as Bhagirathi).\n\nB. Incorrect. Kaveri hills belongs to another drainage basin.\n\nC. Incorrect. Mahabaleshwar is not where the Ganga originates.\n\nD. Incorrect. Yamunotri glacier is the source of a different river system.",
+    "optionRationales": [
+      "The Ganga river rises near Gangotri glacier (as Bhagirathi).",
+      "Kaveri hills belongs to another drainage basin.",
+      "Mahabaleshwar is not where the Ganga originates.",
+      "Yamunotri glacier is the source of a different river system."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-g03",
+    "chapterId": "ga-geography",
+    "topicId": "drainage-basins",
+    "objective": "Identify the origin of the Tapi (Tapti) river",
+    "difficulty": "easy",
+    "text": "The Tapi (Tapti) river originates from which of the following locations?",
+    "options": [
+      "Amarkantak",
+      "Gangotri",
+      "Multai in Satpura range",
+      "Nashik"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Amarkantak is the source of a different river system.\n\nB. Incorrect. Gangotri belongs to another drainage basin.\n\nC. Correct. The Tapi (Tapti) river rises near Multai in Satpura range.\n\nD. Incorrect. Nashik is not where the Tapi (Tapti) originates.",
+    "optionRationales": [
+      "Amarkantak is the source of a different river system.",
+      "Gangotri belongs to another drainage basin.",
+      "The Tapi (Tapti) river rises near Multai in Satpura range.",
+      "Nashik is not where the Tapi (Tapti) originates."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-g04",
+    "chapterId": "ga-geography",
+    "topicId": "drainage-basins",
+    "objective": "Identify the origin of the Brahmaputra river",
+    "difficulty": "easy",
+    "text": "The Brahmaputra river originates from which of the following locations?",
+    "options": [
+      "Yamunotri",
+      "Satpura",
+      "Mahabaleshwar",
+      "Angsi glacier near Mansarovar (as Yarlung Tsangpo)"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Yamunotri is the source of a different river system.\n\nB. Incorrect. Satpura belongs to another drainage basin.\n\nC. Incorrect. Mahabaleshwar is not where the Brahmaputra originates.\n\nD. Correct. The Brahmaputra river rises near Angsi glacier near Mansarovar (as Yarlung Tsangpo).",
+    "optionRationales": [
+      "Yamunotri is the source of a different river system.",
+      "Satpura belongs to another drainage basin.",
+      "Mahabaleshwar is not where the Brahmaputra originates.",
+      "The Brahmaputra river rises near Angsi glacier near Mansarovar (as Yarlung Tsangpo)."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-g05",
+    "chapterId": "ga-geography",
+    "topicId": "drainage-basins",
+    "objective": "Identify the origin of the Beas river",
+    "difficulty": "easy",
+    "text": "The Beas river originates from which of the following locations?",
+    "options": [
+      "Sikkim",
+      "Amarkantak",
+      "Near Rohtang Pass in Himachal Pradesh",
+      "Nashik"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Sikkim belongs to another drainage basin.\n\nB. Incorrect. Amarkantak is the source of a different river system.\n\nC. Correct. The Beas river rises near Near Rohtang Pass in Himachal Pradesh.\n\nD. Incorrect. Nashik is not where the Beas originates.",
+    "optionRationales": [
+      "Sikkim belongs to another drainage basin.",
+      "Amarkantak is the source of a different river system.",
+      "The Beas river rises near Near Rohtang Pass in Himachal Pradesh.",
+      "Nashik is not where the Beas originates."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-g06",
+    "chapterId": "ga-geography",
+    "topicId": "drainage-basins",
+    "objective": "Identify the origin of the Ravi river",
+    "difficulty": "easy",
+    "text": "The Ravi river originates from which of the following locations?",
+    "options": [
+      "Gangotri",
+      "Satpura",
+      "Mahabaleshwar",
+      "Near Rohtang Pass in Kullu hills"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Gangotri is not where the Ravi originates.\n\nB. Incorrect. Satpura belongs to another drainage basin.\n\nC. Incorrect. Mahabaleshwar is the source of a different river system.\n\nD. Correct. The Ravi river rises near Near Rohtang Pass in Kullu hills.",
+    "optionRationales": [
+      "Gangotri is not where the Ravi originates.",
+      "Satpura belongs to another drainage basin.",
+      "Mahabaleshwar is the source of a different river system.",
+      "The Ravi river rises near Near Rohtang Pass in Kullu hills."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-g07",
+    "chapterId": "ga-geography",
+    "topicId": "drainage-basins",
+    "objective": "Identify the origin of the Mahanadi river",
+    "difficulty": "easy",
+    "text": "The Mahanadi river originates from which of the following locations?",
+    "options": [
+      "Rohtang Pass",
+      "Sihawa in Chhattisgarh",
+      "Yamunotri",
+      "Nashik"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Rohtang Pass belongs to another drainage basin.\n\nB. Correct. The Mahanadi river rises near Sihawa in Chhattisgarh.\n\nC. Incorrect. Yamunotri is the source of a different river system.\n\nD. Incorrect. Nashik is not where the Mahanadi originates.",
+    "optionRationales": [
+      "Rohtang Pass belongs to another drainage basin.",
+      "The Mahanadi river rises near Sihawa in Chhattisgarh.",
+      "Yamunotri is the source of a different river system.",
+      "Nashik is not where the Mahanadi originates."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-g08",
+    "chapterId": "ga-geography",
+    "topicId": "drainage-basins",
+    "objective": "Identify the origin of the Chambal river",
+    "difficulty": "easy",
+    "text": "The Chambal river originates from which of the following locations?",
+    "options": [
+      "Brahmagiri",
+      "Janapav hills in Madhya Pradesh",
+      "Gangotri",
+      "Sikkim"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Brahmagiri is not where the Chambal originates.\n\nB. Correct. The Chambal river rises near Janapav hills in Madhya Pradesh.\n\nC. Incorrect. Gangotri belongs to another drainage basin.\n\nD. Incorrect. Sikkim is the source of a different river system.",
+    "optionRationales": [
+      "Brahmagiri is not where the Chambal originates.",
+      "The Chambal river rises near Janapav hills in Madhya Pradesh.",
+      "Gangotri belongs to another drainage basin.",
+      "Sikkim is the source of a different river system."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-g09",
+    "chapterId": "ga-polity",
+    "topicId": "fundamental-rights",
+    "objective": "Recall the constitutional provision under Article 14",
+    "difficulty": "easy",
+    "text": "In the Constitution of India, Article 14 primarily deals with which provision?",
+    "options": [
+      "Abolition of untouchability",
+      "Freedom of speech",
+      "Equality before the law",
+      "Right to life"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Abolition of untouchability is not the subject of Article 14.\n\nB. Incorrect. Freedom of speech is dealt with elsewhere in the Constitution.\n\nC. Correct. Article 14 provides for: Equality before the law.\n\nD. Incorrect. Right to life is covered under a different article of the Constitution.",
+    "optionRationales": [
+      "Abolition of untouchability is not the subject of Article 14.",
+      "Freedom of speech is dealt with elsewhere in the Constitution.",
+      "Article 14 provides for: Equality before the law.",
+      "Right to life is covered under a different article of the Constitution."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-g10",
+    "chapterId": "ga-polity",
+    "topicId": "fundamental-rights",
+    "objective": "Recall the constitutional provision under Article 17",
+    "difficulty": "easy",
+    "text": "In the Constitution of India, Article 17 primarily deals with which provision?",
+    "options": [
+      "Right to education",
+      "Equality of opportunity",
+      "Abolition of untouchability",
+      "Freedom of religion"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Right to education is not the subject of Article 17.\n\nB. Incorrect. Equality of opportunity is covered under a different article of the Constitution.\n\nC. Correct. Article 17 provides for: Abolition of untouchability.\n\nD. Incorrect. Freedom of religion is dealt with elsewhere in the Constitution.",
+    "optionRationales": [
+      "Right to education is not the subject of Article 17.",
+      "Equality of opportunity is covered under a different article of the Constitution.",
+      "Article 17 provides for: Abolition of untouchability.",
+      "Freedom of religion is dealt with elsewhere in the Constitution."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-g11",
+    "chapterId": "ga-geography",
+    "topicId": "atmosphere",
+    "objective": "Verify key SSC General Awareness fact in atmosphere",
+    "difficulty": "medium",
+    "text": "In which atmospheric layer does most weather phenomenon occur?",
+    "options": [
+      "Stratosphere",
+      "Mesosphere",
+      "Thermosphere",
+      "Troposphere"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Stratosphere does not match this factual criterion.\n\nB. Incorrect. Mesosphere is incorrect for this question.\n\nC. Incorrect. Thermosphere is not the correct answer.\n\nD. Correct. Troposphere is the verified correct answer.",
+    "optionRationales": [
+      "Stratosphere does not match this factual criterion.",
+      "Mesosphere is incorrect for this question.",
+      "Thermosphere is not the correct answer.",
+      "Troposphere is the verified correct answer."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-g12",
+    "chapterId": "ga-geography",
+    "topicId": "atmosphere",
+    "objective": "Verify key SSC General Awareness fact in atmosphere",
+    "difficulty": "medium",
+    "text": "The ozone layer is concentrated primarily in which atmospheric layer?",
+    "options": [
+      "Exosphere",
+      "Stratosphere",
+      "Mesosphere",
+      "Troposphere"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Exosphere is not the correct answer.\n\nB. Correct. Stratosphere is the verified correct answer.\n\nC. Incorrect. Mesosphere is incorrect for this question.\n\nD. Incorrect. Troposphere does not match this factual criterion.",
+    "optionRationales": [
+      "Exosphere is not the correct answer.",
+      "Stratosphere is the verified correct answer.",
+      "Mesosphere is incorrect for this question.",
+      "Troposphere does not match this factual criterion."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-g13",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-corrosion",
+    "objective": "Verify key SSC General Awareness fact in chemistry-corrosion",
+    "difficulty": "medium",
+    "text": "Galvanisation protects iron from rusting by coating it with:",
+    "options": [
+      "Zinc",
+      "Lead",
+      "Silver",
+      "Copper"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Zinc is the verified correct answer.\n\nB. Incorrect. Lead is not the correct answer.\n\nC. Incorrect. Silver is incorrect for this question.\n\nD. Incorrect. Copper does not match this factual criterion.",
+    "optionRationales": [
+      "Zinc is the verified correct answer.",
+      "Lead is not the correct answer.",
+      "Silver is incorrect for this question.",
+      "Copper does not match this factual criterion."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-g14",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-alloys",
+    "objective": "Verify key SSC General Awareness fact in chemistry-alloys",
+    "difficulty": "medium",
+    "text": "Brass is an alloy primarily composed of copper and:",
+    "options": [
+      "Nickel",
+      "Zinc",
+      "Tin",
+      "Aluminium"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Nickel is incorrect for this question.\n\nB. Correct. Zinc is the verified correct answer.\n\nC. Incorrect. Tin does not match this factual criterion.\n\nD. Incorrect. Aluminium is not the correct answer.",
+    "optionRationales": [
+      "Nickel is incorrect for this question.",
+      "Zinc is the verified correct answer.",
+      "Tin does not match this factual criterion.",
+      "Aluminium is not the correct answer."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-g15",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-alloys",
+    "objective": "Verify key SSC General Awareness fact in chemistry-alloys",
+    "difficulty": "medium",
+    "text": "Bronze is an alloy primarily composed of copper and:",
+    "options": [
+      "Tin",
+      "Iron",
+      "Lead",
+      "Zinc"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Tin is the verified correct answer.\n\nB. Incorrect. Iron is incorrect for this question.\n\nC. Incorrect. Lead is not the correct answer.\n\nD. Incorrect. Zinc does not match this factual criterion.",
+    "optionRationales": [
+      "Tin is the verified correct answer.",
+      "Iron is incorrect for this question.",
+      "Lead is not the correct answer.",
+      "Zinc does not match this factual criterion."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-g16",
+    "chapterId": "ga-science",
+    "topicId": "physics-sound",
+    "objective": "Verify key SSC General Awareness fact in physics-sound",
+    "difficulty": "medium",
+    "text": "What is the approximate speed of sound in dry air at 20°C?",
+    "options": [
+      "1500 m/s",
+      "3 × 10⁸ m/s",
+      "34 m/s",
+      "343 m/s"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 1500 m/s is incorrect for this question.\n\nB. Incorrect. 3 × 10⁸ m/s does not match this factual criterion.\n\nC. Incorrect. 34 m/s is not the correct answer.\n\nD. Correct. 343 m/s is the verified correct answer.",
+    "optionRationales": [
+      "1500 m/s is incorrect for this question.",
+      "3 × 10⁸ m/s does not match this factual criterion.",
+      "34 m/s is not the correct answer.",
+      "343 m/s is the verified correct answer."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-g17",
+    "chapterId": "ga-science",
+    "topicId": "physics-electricity",
+    "objective": "Verify key SSC General Awareness fact in physics-electricity",
+    "difficulty": "medium",
+    "text": "Ohm's Law states that V is proportional to:",
+    "options": [
+      "Resistance squared",
+      "Current (I) at constant temperature",
+      "Charge per minute",
+      "Magnetic flux"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Resistance squared does not match this factual criterion.\n\nB. Correct. Current (I) at constant temperature is the verified correct answer.\n\nC. Incorrect. Charge per minute is incorrect for this question.\n\nD. Incorrect. Magnetic flux is not the correct answer.",
+    "optionRationales": [
+      "Resistance squared does not match this factual criterion.",
+      "Current (I) at constant temperature is the verified correct answer.",
+      "Charge per minute is incorrect for this question.",
+      "Magnetic flux is not the correct answer."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-g18",
+    "chapterId": "ga-science",
+    "topicId": "physics-space",
+    "objective": "Verify key SSC General Awareness fact in physics-space",
+    "difficulty": "medium",
+    "text": "Which planet in our Solar System is known as the 'Morning Star'?",
+    "options": [
+      "Jupiter",
+      "Saturn",
+      "Venus",
+      "Mars"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Jupiter is incorrect for this question.\n\nB. Incorrect. Saturn is not the correct answer.\n\nC. Correct. Venus is the verified correct answer.\n\nD. Incorrect. Mars does not match this factual criterion.",
+    "optionRationales": [
+      "Jupiter is incorrect for this question.",
+      "Saturn is not the correct answer.",
+      "Venus is the verified correct answer.",
+      "Mars does not match this factual criterion."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-g19",
+    "chapterId": "ga-science",
+    "topicId": "physics-space",
+    "objective": "Verify key SSC General Awareness fact in physics-space",
+    "difficulty": "medium",
+    "text": "Which is the largest planet in our Solar System?",
+    "options": [
+      "Saturn",
+      "Neptune",
+      "Jupiter",
+      "Earth"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Saturn does not match this factual criterion.\n\nB. Incorrect. Neptune is incorrect for this question.\n\nC. Correct. Jupiter is the verified correct answer.\n\nD. Incorrect. Earth is not the correct answer.",
+    "optionRationales": [
+      "Saturn does not match this factual criterion.",
+      "Neptune is incorrect for this question.",
+      "Jupiter is the verified correct answer.",
+      "Earth is not the correct answer."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-g20",
+    "chapterId": "ga-science",
+    "topicId": "human-biology",
+    "objective": "Verify key SSC General Awareness fact in human-biology",
+    "difficulty": "medium",
+    "text": "Which hormone secreted by the pancreas lowers blood glucose levels?",
+    "options": [
+      "Adrenaline",
+      "Thyroxine",
+      "Insulin",
+      "Glucagon"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Adrenaline is not the correct answer.\n\nB. Incorrect. Thyroxine is incorrect for this question.\n\nC. Correct. Insulin is the verified correct answer.\n\nD. Incorrect. Glucagon does not match this factual criterion.",
+    "optionRationales": [
+      "Adrenaline is not the correct answer.",
+      "Thyroxine is incorrect for this question.",
+      "Insulin is the verified correct answer.",
+      "Glucagon does not match this factual criterion."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-g21",
+    "chapterId": "ga-geography",
+    "topicId": "indian-climate",
+    "objective": "Analyse advanced SSC General Awareness concept in indian-climate",
+    "difficulty": "difficult",
+    "text": "The winter rainfall in northwestern India (Punjab, Haryana) is primarily caused by:",
+    "options": [
+      "Retreating Monsoon",
+      "Southwest Monsoon",
+      "Loo winds",
+      "Western Disturbances"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Retreating Monsoon is incorrect for this question.\n\nB. Incorrect. Southwest Monsoon does not satisfy the stated constitutional, historical, or scientific criterion.\n\nC. Incorrect. Loo winds belongs to a different context.\n\nD. Correct. Western Disturbances is the accurate, standard-reference answer.",
+    "optionRationales": [
+      "Retreating Monsoon is incorrect for this question.",
+      "Southwest Monsoon does not satisfy the stated constitutional, historical, or scientific criterion.",
+      "Loo winds belongs to a different context.",
+      "Western Disturbances is the accurate, standard-reference answer."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-g22",
+    "chapterId": "ga-geography",
+    "topicId": "indian-climate",
+    "objective": "Analyse advanced SSC General Awareness concept in indian-climate",
+    "difficulty": "difficult",
+    "text": "The retreating (Northeast) monsoon brings the bulk of annual rainfall to:",
+    "options": [
+      "Rann of Kutch",
+      "Tamil Nadu coast",
+      "Thar Desert",
+      "Ladakh plateau"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Rann of Kutch belongs to a different context.\n\nB. Correct. Tamil Nadu coast is the accurate, standard-reference answer.\n\nC. Incorrect. Thar Desert does not satisfy the stated constitutional, historical, or scientific criterion.\n\nD. Incorrect. Ladakh plateau is incorrect for this question.",
+    "optionRationales": [
+      "Rann of Kutch belongs to a different context.",
+      "Tamil Nadu coast is the accurate, standard-reference answer.",
+      "Thar Desert does not satisfy the stated constitutional, historical, or scientific criterion.",
+      "Ladakh plateau is incorrect for this question."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-g23",
+    "chapterId": "ga-geography",
+    "topicId": "plate-tectonics",
+    "objective": "Analyse advanced SSC General Awareness concept in plate-tectonics",
+    "difficulty": "difficult",
+    "text": "The Himalayas were formed primarily due to the collision of:",
+    "options": [
+      "Indo-Australian and Antarctic Plates",
+      "African Plate and Arabian Plate",
+      "Indian Plate and Eurasian Plate",
+      "Pacific Plate and Nazca Plate"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Indo-Australian and Antarctic Plates belongs to a different context.\n\nB. Incorrect. African Plate and Arabian Plate is incorrect for this question.\n\nC. Correct. Indian Plate and Eurasian Plate is the accurate, standard-reference answer.\n\nD. Incorrect. Pacific Plate and Nazca Plate does not satisfy the stated constitutional, historical, or scientific criterion.",
+    "optionRationales": [
+      "Indo-Australian and Antarctic Plates belongs to a different context.",
+      "African Plate and Arabian Plate is incorrect for this question.",
+      "Indian Plate and Eurasian Plate is the accurate, standard-reference answer.",
+      "Pacific Plate and Nazca Plate does not satisfy the stated constitutional, historical, or scientific criterion."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-g24",
+    "chapterId": "ga-geography",
+    "topicId": "wetlands",
+    "objective": "Analyse advanced SSC General Awareness concept in wetlands",
+    "difficulty": "difficult",
+    "text": "The Ramsar Convention (1971) is an international treaty for the conservation of:",
+    "options": [
+      "Endangered marine mammals",
+      "Ozone layer",
+      "Wetlands",
+      "Antarctic minerals"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Endangered marine mammals is incorrect for this question.\n\nB. Incorrect. Ozone layer does not satisfy the stated constitutional, historical, or scientific criterion.\n\nC. Correct. Wetlands is the accurate, standard-reference answer.\n\nD. Incorrect. Antarctic minerals belongs to a different context.",
+    "optionRationales": [
+      "Endangered marine mammals is incorrect for this question.",
+      "Ozone layer does not satisfy the stated constitutional, historical, or scientific criterion.",
+      "Wetlands is the accurate, standard-reference answer.",
+      "Antarctic minerals belongs to a different context."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-g25",
+    "chapterId": "ga-culture",
+    "topicId": "unesco",
+    "objective": "Analyse advanced SSC General Awareness concept in unesco",
+    "difficulty": "difficult",
+    "text": "The Ajanta Caves in Maharashtra are primarily famous for:",
+    "options": [
+      "Mughal pietra dura",
+      "Buddhist rock-cut architecture and mural paintings",
+      "Indus Valley seals",
+      "Chola bronze sculptures"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Mughal pietra dura is incorrect for this question.\n\nB. Correct. Buddhist rock-cut architecture and mural paintings is the accurate, standard-reference answer.\n\nC. Incorrect. Indus Valley seals belongs to a different context.\n\nD. Incorrect. Chola bronze sculptures does not satisfy the stated constitutional, historical, or scientific criterion.",
+    "optionRationales": [
+      "Mughal pietra dura is incorrect for this question.",
+      "Buddhist rock-cut architecture and mural paintings is the accurate, standard-reference answer.",
+      "Indus Valley seals belongs to a different context.",
+      "Chola bronze sculptures does not satisfy the stated constitutional, historical, or scientific criterion."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  }
+]

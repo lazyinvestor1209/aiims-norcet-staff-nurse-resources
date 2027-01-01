@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m10-g01",
+    "chapterId": "ga-neighbours",
+    "topicId": "currencies",
+    "objective": "Identify the currency of Myanmar",
+    "difficulty": "easy",
+    "text": "What is the official currency of India's neighbouring country Myanmar?",
+    "options": [
+      "Taka",
+      "Baht",
+      "Ngultrum",
+      "Kyat"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Taka is not the official currency of Myanmar.\n\nB. Incorrect. Baht is associated with another city or country, not the official currency of Myanmar.\n\nC. Incorrect. Ngultrum is not the official currency of Myanmar.\n\nD. Correct. Kyat is the official currency of Myanmar.",
+    "optionRationales": [
+      "Taka is not the official currency of Myanmar.",
+      "Baht is associated with another city or country, not the official currency of Myanmar.",
+      "Ngultrum is not the official currency of Myanmar.",
+      "Kyat is the official currency of Myanmar."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-g02",
+    "chapterId": "ga-neighbours",
+    "topicId": "currencies",
+    "objective": "Identify the currency of Nepal",
+    "difficulty": "easy",
+    "text": "What is the official currency of India's neighbouring country Nepal?",
+    "options": [
+      "Rufiyaa",
+      "Nepalese rupee",
+      "Kyat",
+      "Taka"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Rufiyaa is not the official currency of Nepal.\n\nB. Correct. Nepalese rupee is the official currency of Nepal.\n\nC. Incorrect. Kyat is associated with another city or country, not the official currency of Nepal.\n\nD. Incorrect. Taka is not the official currency of Nepal.",
+    "optionRationales": [
+      "Rufiyaa is not the official currency of Nepal.",
+      "Nepalese rupee is the official currency of Nepal.",
+      "Kyat is associated with another city or country, not the official currency of Nepal.",
+      "Taka is not the official currency of Nepal."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-g03",
+    "chapterId": "ga-neighbours",
+    "topicId": "national-symbols",
+    "objective": "Identify the capital of Maldives",
+    "difficulty": "easy",
+    "text": "What is the official capital of India's neighbouring country Maldives?",
+    "options": [
+      "Kochi",
+      "Colombo",
+      "Male",
+      "Thimphu"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Kochi is not the official capital of Maldives.\n\nB. Incorrect. Colombo is not the official capital of Maldives.\n\nC. Correct. Male is the official capital of Maldives.\n\nD. Incorrect. Thimphu is associated with another city or country, not the official capital of Maldives.",
+    "optionRationales": [
+      "Kochi is not the official capital of Maldives.",
+      "Colombo is not the official capital of Maldives.",
+      "Male is the official capital of Maldives.",
+      "Thimphu is associated with another city or country, not the official capital of Maldives."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-g04",
+    "chapterId": "ga-neighbours",
+    "topicId": "currencies",
+    "objective": "Identify the currency of Maldives",
+    "difficulty": "easy",
+    "text": "What is the official currency of India's neighbouring country Maldives?",
+    "options": [
+      "Rufiyaa",
+      "Rupee",
+      "Taka",
+      "Kyat"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Rufiyaa is the official currency of Maldives.\n\nB. Incorrect. Rupee is not the official currency of Maldives.\n\nC. Incorrect. Taka is associated with another city or country, not the official currency of Maldives.\n\nD. Incorrect. Kyat is not the official currency of Maldives.",
+    "optionRationales": [
+      "Rufiyaa is the official currency of Maldives.",
+      "Rupee is not the official currency of Maldives.",
+      "Taka is associated with another city or country, not the official currency of Maldives.",
+      "Kyat is not the official currency of Maldives."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-g05",
+    "chapterId": "ga-neighbours",
+    "topicId": "currencies",
+    "objective": "Identify the currency of China",
+    "difficulty": "easy",
+    "text": "What is the official currency of India's neighbouring country China?",
+    "options": [
+      "Yen",
+      "Baht",
+      "Won",
+      "Renminbi (yuan)"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Yen is not the official currency of China.\n\nB. Incorrect. Baht is not the official currency of China.\n\nC. Incorrect. Won is associated with another city or country, not the official currency of China.\n\nD. Correct. Renminbi (yuan) is the official currency of China.",
+    "optionRationales": [
+      "Yen is not the official currency of China.",
+      "Baht is not the official currency of China.",
+      "Won is associated with another city or country, not the official currency of China.",
+      "Renminbi (yuan) is the official currency of China."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-g06",
+    "chapterId": "ga-neighbours",
+    "topicId": "currencies",
+    "objective": "Identify the currency of Afghanistan",
+    "difficulty": "easy",
+    "text": "What is the official currency of India's neighbouring country Afghanistan?",
+    "options": [
+      "Dinar",
+      "Rupee",
+      "Afghani",
+      "Rial"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Dinar is associated with another city or country, not the official currency of Afghanistan.\n\nB. Incorrect. Rupee is not the official currency of Afghanistan.\n\nC. Correct. Afghani is the official currency of Afghanistan.\n\nD. Incorrect. Rial is not the official currency of Afghanistan.",
+    "optionRationales": [
+      "Dinar is associated with another city or country, not the official currency of Afghanistan.",
+      "Rupee is not the official currency of Afghanistan.",
+      "Afghani is the official currency of Afghanistan.",
+      "Rial is not the official currency of Afghanistan."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-g07",
+    "chapterId": "ga-science",
+    "topicId": "human-biology",
+    "objective": "Link deficiency of Vitamin A to its condition",
+    "difficulty": "easy",
+    "text": "Deficiency of Vitamin A is classically associated with which condition?",
+    "options": [
+      "Rickets",
+      "Night blindness",
+      "Beriberi",
+      "Scurvy"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Rickets is not primarily caused by Vitamin A deficiency.\n\nB. Correct. Lack of Vitamin A leads to night blindness.\n\nC. Incorrect. Beriberi results from another deficiency rather than Vitamin A.\n\nD. Incorrect. Scurvy is linked to a different nutrient deficiency, not Vitamin A.",
+    "optionRationales": [
+      "Rickets is not primarily caused by Vitamin A deficiency.",
+      "Lack of Vitamin A leads to night blindness.",
+      "Beriberi results from another deficiency rather than Vitamin A.",
+      "Scurvy is linked to a different nutrient deficiency, not Vitamin A."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-g08",
+    "chapterId": "ga-science",
+    "topicId": "human-biology",
+    "objective": "Link deficiency of Vitamin B1 (Thiamine) to its condition",
+    "difficulty": "easy",
+    "text": "Deficiency of Vitamin B1 (Thiamine) is classically associated with which condition?",
+    "options": [
+      "Scurvy",
+      "Pellagra",
+      "Rickets",
+      "Beriberi"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Scurvy is not primarily caused by Vitamin B1 (Thiamine) deficiency.\n\nB. Incorrect. Pellagra is linked to a different nutrient deficiency, not Vitamin B1 (Thiamine).\n\nC. Incorrect. Rickets results from another deficiency rather than Vitamin B1 (Thiamine).\n\nD. Correct. Lack of Vitamin B1 (Thiamine) leads to beriberi.",
+    "optionRationales": [
+      "Scurvy is not primarily caused by Vitamin B1 (Thiamine) deficiency.",
+      "Pellagra is linked to a different nutrient deficiency, not Vitamin B1 (Thiamine).",
+      "Rickets results from another deficiency rather than Vitamin B1 (Thiamine).",
+      "Lack of Vitamin B1 (Thiamine) leads to beriberi."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-g09",
+    "chapterId": "ga-science",
+    "topicId": "human-biology",
+    "objective": "Link deficiency of Vitamin B3 (Niacin) to its condition",
+    "difficulty": "easy",
+    "text": "Deficiency of Vitamin B3 (Niacin) is classically associated with which condition?",
+    "options": [
+      "Night blindness",
+      "Goitre",
+      "Beriberi",
+      "Pellagra"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Night blindness is not primarily caused by Vitamin B3 (Niacin) deficiency.\n\nB. Incorrect. Goitre results from another deficiency rather than Vitamin B3 (Niacin).\n\nC. Incorrect. Beriberi is linked to a different nutrient deficiency, not Vitamin B3 (Niacin).\n\nD. Correct. Lack of Vitamin B3 (Niacin) leads to pellagra.",
+    "optionRationales": [
+      "Night blindness is not primarily caused by Vitamin B3 (Niacin) deficiency.",
+      "Goitre results from another deficiency rather than Vitamin B3 (Niacin).",
+      "Beriberi is linked to a different nutrient deficiency, not Vitamin B3 (Niacin).",
+      "Lack of Vitamin B3 (Niacin) leads to pellagra."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-g10",
+    "chapterId": "ga-science",
+    "topicId": "human-biology",
+    "objective": "Link deficiency of Vitamin C to its condition",
+    "difficulty": "easy",
+    "text": "Deficiency of Vitamin C is classically associated with which condition?",
+    "options": [
+      "Anaemia",
+      "Pellagra",
+      "Rickets",
+      "Scurvy"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Anaemia is not primarily caused by Vitamin C deficiency.\n\nB. Incorrect. Pellagra results from another deficiency rather than Vitamin C.\n\nC. Incorrect. Rickets is linked to a different nutrient deficiency, not Vitamin C.\n\nD. Correct. Lack of Vitamin C leads to scurvy.",
+    "optionRationales": [
+      "Anaemia is not primarily caused by Vitamin C deficiency.",
+      "Pellagra results from another deficiency rather than Vitamin C.",
+      "Rickets is linked to a different nutrient deficiency, not Vitamin C.",
+      "Lack of Vitamin C leads to scurvy."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-g11",
+    "chapterId": "ga-geography",
+    "topicId": "indian-climate",
+    "objective": "Identify the largest freshwater lake in India",
+    "difficulty": "medium",
+    "text": "Which is the largest freshwater lake in India?",
+    "options": [
+      "Chilika Lake",
+      "Sambhar Lake",
+      "Wular Lake",
+      "Pulicat Lake"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Chilika Lake is a brackish coastal lagoon in Odisha.\n\nB. Incorrect. Sambhar Lake is an inland saltwater lake in Rajasthan.\n\nC. Correct. Wular Lake in Jammu & Kashmir is India's largest freshwater lake.\n\nD. Incorrect. Pulicat Lake is a brackish lagoon.",
+    "optionRationales": [
+      "Chilika Lake is a brackish coastal lagoon in Odisha.",
+      "Sambhar Lake is an inland saltwater lake in Rajasthan.",
+      "Wular Lake in Jammu & Kashmir is India's largest freshwater lake.",
+      "Pulicat Lake is a brackish lagoon."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-g12",
+    "chapterId": "ga-geography",
+    "topicId": "national-parks",
+    "objective": "Match Kaziranga National Park",
+    "difficulty": "medium",
+    "text": "Kaziranga National Park, famous for the greater one-horned rhinoceros, is located in which state?",
+    "options": [
+      "Gujarat",
+      "Assam",
+      "Uttarakhand",
+      "West Bengal"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Gujarat has Gir National Park.\n\nB. Correct. Kaziranga lies in Assam along the Brahmaputra floodplain.\n\nC. Incorrect. Uttarakhand has Jim Corbett National Park.\n\nD. Incorrect. West Bengal has Sundarbans and Jaldapara.",
+    "optionRationales": [
+      "Gujarat has Gir National Park.",
+      "Kaziranga lies in Assam along the Brahmaputra floodplain.",
+      "Uttarakhand has Jim Corbett National Park.",
+      "West Bengal has Sundarbans and Jaldapara."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-g13",
+    "chapterId": "ga-geography",
+    "topicId": "national-parks",
+    "objective": "Match Gir National Park",
+    "difficulty": "medium",
+    "text": "Gir National Park, the only wild habitat of the Asiatic lion, is located in which Indian state?",
+    "options": [
+      "Maharashtra",
+      "Rajasthan",
+      "Gujarat",
+      "Madhya Pradesh"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Maharashtra has Tadoba.\n\nB. Incorrect. Rajasthan has Ranthambore and Sariska.\n\nC. Correct. Gir is located in the Saurashtra region of Gujarat.\n\nD. Incorrect. Madhya Pradesh has Kanha and Bandhavgarh.",
+    "optionRationales": [
+      "Maharashtra has Tadoba.",
+      "Rajasthan has Ranthambore and Sariska.",
+      "Gir is located in the Saurashtra region of Gujarat.",
+      "Madhya Pradesh has Kanha and Bandhavgarh."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-g14",
+    "chapterId": "ga-geography",
+    "topicId": "mountain-peaks",
+    "objective": "Identify the highest peak entirely in India",
+    "difficulty": "medium",
+    "text": "Which is the highest mountain peak located in India (Sikkim/Nepal border)?",
+    "options": [
+      "Nanda Devi",
+      "Anamudi",
+      "Kangchenjunga",
+      "Kamet"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Nanda Devi (7,816 m) is the second highest in India (highest wholly within India).\n\nB. Incorrect. Anamudi (2,695 m) is the highest peak in South India.\n\nC. Correct. Kangchenjunga (8,586 m) is the highest peak in India and third highest in the world.\n\nD. Incorrect. Kamet (7,756 m) lies in Uttarakhand.",
+    "optionRationales": [
+      "Nanda Devi (7,816 m) is the second highest in India (highest wholly within India).",
+      "Anamudi (2,695 m) is the highest peak in South India.",
+      "Kangchenjunga (8,586 m) is the highest peak in India and third highest in the world.",
+      "Kamet (7,756 m) lies in Uttarakhand."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-g15",
+    "chapterId": "ga-geography",
+    "topicId": "tropic-of-cancer",
+    "objective": "Count states crossed by Tropic of Cancer",
+    "difficulty": "medium",
+    "text": "The Tropic of Cancer passes through how many Indian states?",
+    "options": [
+      "7",
+      "9",
+      "8",
+      "6"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 7 omits one state.\n\nB. Incorrect. 9 adds an extra state.\n\nC. Correct. It passes through 8 states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram.\n\nD. Incorrect. 6 omits two states.",
+    "optionRationales": [
+      "7 omits one state.",
+      "9 adds an extra state.",
+      "It passes through 8 states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram.",
+      "6 omits two states."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-g16",
+    "chapterId": "ga-culture",
+    "topicId": "temple-architecture",
+    "objective": "Locate the Konark Sun Temple",
+    "difficulty": "medium",
+    "text": "The 13th-century Konark Sun Temple is located in which Indian state?",
+    "options": [
+      "Odisha",
+      "Karnataka",
+      "Madhya Pradesh",
+      "Tamil Nadu"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The Konark Sun Temple sits on the coast of Odisha.\n\nB. Incorrect. Karnataka has Hampi and Halebidu.\n\nC. Incorrect. Madhya Pradesh has Khajuraho.\n\nD. Incorrect. Tamil Nadu is home to Brihadisvara Temple.",
+    "optionRationales": [
+      "The Konark Sun Temple sits on the coast of Odisha.",
+      "Karnataka has Hampi and Halebidu.",
+      "Madhya Pradesh has Khajuraho.",
+      "Tamil Nadu is home to Brihadisvara Temple."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-g17",
+    "chapterId": "ga-culture",
+    "topicId": "festivals",
+    "objective": "Match Pongal festival",
+    "difficulty": "medium",
+    "text": "Pongal is a major harvest festival celebrated primarily in which state?",
+    "options": [
+      "Assam",
+      "Kerala",
+      "Tamil Nadu",
+      "Punjab"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Bihu is the harvest festival of Assam.\n\nB. Incorrect. Onam is the major harvest festival of Kerala.\n\nC. Correct. Pongal is the four-day harvest festival of Tamil Nadu.\n\nD. Incorrect. Lohri and Baisakhi are celebrated in Punjab.",
+    "optionRationales": [
+      "Bihu is the harvest festival of Assam.",
+      "Onam is the major harvest festival of Kerala.",
+      "Pongal is the four-day harvest festival of Tamil Nadu.",
+      "Lohri and Baisakhi are celebrated in Punjab."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-g18",
+    "chapterId": "ga-culture",
+    "topicId": "festivals",
+    "objective": "Match Hornbill Festival",
+    "difficulty": "medium",
+    "text": "The annual Hornbill Festival is celebrated in which northeastern state of India?",
+    "options": [
+      "Mizoram",
+      "Manipur",
+      "Tripura",
+      "Nagaland"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Mizoram celebrates Chapchar Kut.\n\nB. Incorrect. Manipur celebrates Sangai Festival.\n\nC. Incorrect. Tripura celebrates Kharchi Puja.\n\nD. Correct. The Hornbill Festival is held every December in Kohima, Nagaland.",
+    "optionRationales": [
+      "Mizoram celebrates Chapchar Kut.",
+      "Manipur celebrates Sangai Festival.",
+      "Tripura celebrates Kharchi Puja.",
+      "The Hornbill Festival is held every December in Kohima, Nagaland."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-g19",
+    "chapterId": "ga-static",
+    "topicId": "international-organisations",
+    "objective": "Locate the WHO headquarters",
+    "difficulty": "medium",
+    "text": "Where is the headquarters of the World Health Organization (WHO) located?",
+    "options": [
+      "Paris, France",
+      "New York, USA",
+      "Geneva, Switzerland",
+      "Vienna, Austria"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Paris hosts UNESCO.\n\nB. Incorrect. New York hosts UN Headquarters and UNICEF.\n\nC. Correct. WHO is headquartered in Geneva, Switzerland.\n\nD. Incorrect. Vienna hosts IAEA.",
+    "optionRationales": [
+      "Paris hosts UNESCO.",
+      "New York hosts UN Headquarters and UNICEF.",
+      "WHO is headquartered in Geneva, Switzerland.",
+      "Vienna hosts IAEA."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-g20",
+    "chapterId": "ga-static",
+    "topicId": "international-organisations",
+    "objective": "Locate UNESCO headquarters",
+    "difficulty": "medium",
+    "text": "Where is the headquarters of UNESCO located?",
+    "options": [
+      "Geneva, Switzerland",
+      "Paris, France",
+      "Rome, Italy",
+      "London, UK"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Geneva hosts WHO, WTO, and ILO.\n\nB. Correct. UNESCO is headquartered in Paris, France.\n\nC. Incorrect. Rome hosts FAO.\n\nD. Incorrect. London hosts IMO.",
+    "optionRationales": [
+      "Geneva hosts WHO, WTO, and ILO.",
+      "UNESCO is headquartered in Paris, France.",
+      "Rome hosts FAO.",
+      "London hosts IMO."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-g21",
+    "chapterId": "ga-economy",
+    "topicId": "monetary-policy",
+    "objective": "Analyse advanced SSC General Awareness concept in monetary-policy",
+    "difficulty": "difficult",
+    "text": "What happens to market liquidity when the RBI increases the Cash Reserve Ratio (CRR)?",
+    "options": [
+      "Fiscal deficit automatically drops to zero",
+      "Liquidity increases sharply",
+      "GST rates increase",
+      "Liquidity decreases as banks must hold more reserves with the RBI"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Fiscal deficit automatically drops to zero is incorrect for this question.\n\nB. Incorrect. Liquidity increases sharply does not satisfy the stated constitutional, historical, or scientific criterion.\n\nC. Incorrect. GST rates increase belongs to a different context.\n\nD. Correct. Liquidity decreases as banks must hold more reserves with the RBI is the accurate, standard-reference answer.",
+    "optionRationales": [
+      "Fiscal deficit automatically drops to zero is incorrect for this question.",
+      "Liquidity increases sharply does not satisfy the stated constitutional, historical, or scientific criterion.",
+      "GST rates increase belongs to a different context.",
+      "Liquidity decreases as banks must hold more reserves with the RBI is the accurate, standard-reference answer."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-g22",
+    "chapterId": "ga-economy",
+    "topicId": "public-finance",
+    "objective": "Analyse advanced SSC General Awareness concept in public-finance",
+    "difficulty": "difficult",
+    "text": "A tax whose rate increases as the taxable income rises is called a:",
+    "options": [
+      "Proportional tax",
+      "Progressive tax",
+      "Specific tax",
+      "Regressive tax"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Proportional tax is incorrect for this question.\n\nB. Correct. Progressive tax is the accurate, standard-reference answer.\n\nC. Incorrect. Specific tax belongs to a different context.\n\nD. Incorrect. Regressive tax does not satisfy the stated constitutional, historical, or scientific criterion.",
+    "optionRationales": [
+      "Proportional tax is incorrect for this question.",
+      "Progressive tax is the accurate, standard-reference answer.",
+      "Specific tax belongs to a different context.",
+      "Regressive tax does not satisfy the stated constitutional, historical, or scientific criterion."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-g23",
+    "chapterId": "ga-economy",
+    "topicId": "national-income",
+    "objective": "Analyse advanced SSC General Awareness concept in national-income",
+    "difficulty": "difficult",
+    "text": "Net National Product (NNP) at factor cost is equal to:",
+    "options": [
+      "GNP at factor cost minus depreciation",
+      "GDP minus direct taxes",
+      "GNP plus subsidies",
+      "GDP plus exports"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. GNP at factor cost minus depreciation is the accurate, standard-reference answer.\n\nB. Incorrect. GDP minus direct taxes is incorrect for this question.\n\nC. Incorrect. GNP plus subsidies belongs to a different context.\n\nD. Incorrect. GDP plus exports does not satisfy the stated constitutional, historical, or scientific criterion.",
+    "optionRationales": [
+      "GNP at factor cost minus depreciation is the accurate, standard-reference answer.",
+      "GDP minus direct taxes is incorrect for this question.",
+      "GNP plus subsidies belongs to a different context.",
+      "GDP plus exports does not satisfy the stated constitutional, historical, or scientific criterion."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-g24",
+    "chapterId": "ga-economy",
+    "topicId": "inflation",
+    "objective": "Analyse advanced SSC General Awareness concept in inflation",
+    "difficulty": "difficult",
+    "text": "Stagflation refers to a macroeconomic situation combining:",
+    "options": [
+      "Falling prices with booming output",
+      "High exports with low tariffs",
+      "Zero inflation with full employment",
+      "High inflation with stagnant growth and high unemployment"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Falling prices with booming output does not satisfy the stated constitutional, historical, or scientific criterion.\n\nB. Incorrect. High exports with low tariffs belongs to a different context.\n\nC. Incorrect. Zero inflation with full employment is incorrect for this question.\n\nD. Correct. High inflation with stagnant growth and high unemployment is the accurate, standard-reference answer.",
+    "optionRationales": [
+      "Falling prices with booming output does not satisfy the stated constitutional, historical, or scientific criterion.",
+      "High exports with low tariffs belongs to a different context.",
+      "Zero inflation with full employment is incorrect for this question.",
+      "High inflation with stagnant growth and high unemployment is the accurate, standard-reference answer."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-g25",
+    "chapterId": "ga-economy",
+    "topicId": "balance-of-payments",
+    "objective": "Analyse advanced SSC General Awareness concept in balance-of-payments",
+    "difficulty": "difficult",
+    "text": "Which item belongs to the Current Account of the Balance of Payments?",
+    "options": [
+      "Portfolio equity inflows",
+      "External commercial borrowings",
+      "Merchandise trade and remittances",
+      "Foreign Direct Investment"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Portfolio equity inflows belongs to a different context.\n\nB. Incorrect. External commercial borrowings is incorrect for this question.\n\nC. Correct. Merchandise trade and remittances is the accurate, standard-reference answer.\n\nD. Incorrect. Foreign Direct Investment does not satisfy the stated constitutional, historical, or scientific criterion.",
+    "optionRationales": [
+      "Portfolio equity inflows belongs to a different context.",
+      "External commercial borrowings is incorrect for this question.",
+      "Merchandise trade and remittances is the accurate, standard-reference answer.",
+      "Foreign Direct Investment does not satisfy the stated constitutional, historical, or scientific criterion."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2, p21: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified factual solution; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  }
+]
