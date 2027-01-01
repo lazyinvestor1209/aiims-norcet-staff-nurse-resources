@@ -1,0 +1,1674 @@
+[
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-challenge-a-18",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Synonyms",
+      "difficulty": "hard",
+      "text": "Choose the closest synonym of “obdurate”.",
+      "options": [
+        "Unyielding",
+        "Adaptable",
+        "Cautious",
+        "Generous"
+      ],
+      "answer": 0,
+      "explanation": "Obdurate means stubbornly refusing to change.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-challenge-a-19",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Spelling",
+      "difficulty": "easy",
+      "text": "Choose the correctly spelled word for a place where meals are served to customers.",
+      "options": [
+        "Restaraunt",
+        "Restuarant",
+        "Restaurent",
+        "Restaurant"
+      ],
+      "answer": 3,
+      "explanation": "Restaurant is spelled with the sequence -taurant.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-challenge-a-20",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Homonyms",
+      "difficulty": "medium",
+      "text": "Which word fits both “a wheelchair ___” and “to ___ up production”?",
+      "options": [
+        "climb",
+        "ramp",
+        "rise",
+        "lift"
+      ],
+      "answer": 1,
+      "explanation": "Ramp denotes an incline; ramp up means increase.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-8-1",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Algebra",
+      "difficulty": "easy",
+      "text": "A number doubled and then decreased by 9 equals 13. What is the number?",
+      "options": [
+        "11",
+        "13",
+        "9",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "Let x be the number; 2x−9=13 gives x=11.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-8-2",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Geometry",
+      "difficulty": "medium",
+      "text": "An isosceles triangle has vertex angle 44°. What is each base angle?",
+      "options": [
+        "72°",
+        "44°",
+        "136°",
+        "68°"
+      ],
+      "answer": 3,
+      "explanation": "Equal base angles total 136°.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-8-3",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mensuration",
+      "difficulty": "hard",
+      "text": "A cone of radius 6 cm and height 10 cm has the same volume as a cylinder of radius 4 cm. Find cylinder height.",
+      "options": [
+        "12 cm",
+        "10 cm",
+        "7.5 cm",
+        "15 cm"
+      ],
+      "answer": 2,
+      "explanation": "120π=16πh, so h=7.5.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-8-4",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Trigonometry",
+      "difficulty": "easy",
+      "text": "For acute θ, cot θ=1. Find θ.",
+      "options": [
+        "15°",
+        "60°",
+        "30°",
+        "45°"
+      ],
+      "answer": 3,
+      "explanation": "Cotangent equals one when adjacent and opposite sides are equal.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-8-5",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Algebra",
+      "difficulty": "medium",
+      "text": "If x−y=7 and xy=18, find x²+y².",
+      "options": [
+        "49",
+        "85",
+        "67",
+        "121"
+      ],
+      "answer": 1,
+      "explanation": "(x−y)²+2xy=49+36=85.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-8-6",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Geometry",
+      "difficulty": "hard",
+      "text": "Circle diameter PQ has point R on the circle with PR=12 cm and QR=16 cm. Find PQ.",
+      "options": [
+        "24 cm",
+        "14 cm",
+        "28 cm",
+        "20 cm"
+      ],
+      "answer": 3,
+      "explanation": "Angle PRQ=90°; PQ=√(144+256)=20.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-8-7",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mensuration",
+      "difficulty": "easy",
+      "text": "A sphere has radius 5 cm. Surface area in terms of π?",
+      "options": [
+        "125π cm²",
+        "100π cm²",
+        "50π cm²",
+        "25π cm²"
+      ],
+      "answer": 1,
+      "explanation": "4πr²=100π.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-8-8",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Trigonometry",
+      "difficulty": "medium",
+      "text": "A right triangle has hypotenuse 25 and adjacent side 7 relative to acute θ. Find sin θ.",
+      "options": [
+        "24/7",
+        "7/25",
+        "7/24",
+        "24/25"
+      ],
+      "answer": 3,
+      "explanation": "Opposite=√(625−49)=24.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-8-9",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Algebra",
+      "difficulty": "hard",
+      "text": "The positive roots of x²−11x+24=0 are p and q. Find 1/p+1/q.",
+      "options": [
+        "24/11",
+        "1/11",
+        "3/8",
+        "11/24"
+      ],
+      "answer": 3,
+      "explanation": "Vieta gives p+q=11, pq=24; reciprocal sum=11/24.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-8-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Geometry",
+      "difficulty": "easy",
+      "text": "A parallelogram has an interior angle of 112°. What is an adjacent angle?",
+      "options": [
+        "58°",
+        "78°",
+        "68°",
+        "112°"
+      ],
+      "answer": 2,
+      "explanation": "Adjacent angles are supplementary.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-8-11",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mensuration",
+      "difficulty": "medium",
+      "text": "A square-based prism has base side 4 cm and volume 144 cm³. Find its vertical height.",
+      "options": [
+        "8 cm",
+        "6 cm",
+        "9 cm",
+        "12 cm"
+      ],
+      "answer": 2,
+      "explanation": "Base area=16; height=144/16=9.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-8-12",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Trigonometry",
+      "difficulty": "hard",
+      "text": "A tower's elevation angle is 45° from a point 24 m from its base on level ground. A second point has angle 60°. Its distance from base?",
+      "options": [
+        "24√3 m",
+        "8√3 m",
+        "16√3 m",
+        "12 m"
+      ],
+      "answer": 1,
+      "explanation": "Tower height=24; 24/tan60°=8√3.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-8-13",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Algebra",
+      "difficulty": "easy",
+      "text": "Simplify 3(2x+5)−x.",
+      "options": [
+        "5x+5",
+        "5x+15",
+        "6x+5",
+        "7x+15"
+      ],
+      "answer": 1,
+      "explanation": "Expand and combine like terms.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-8-14",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Geometry",
+      "difficulty": "medium",
+      "text": "An inscribed angle intercepts a semicircle. What is the angle?",
+      "options": [
+        "45°",
+        "60°",
+        "90°",
+        "180°"
+      ],
+      "answer": 2,
+      "explanation": "A semicircle subtends 180° at the centre; the inscribed angle is half.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-8-15",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mensuration",
+      "difficulty": "hard",
+      "text": "A hollow spherical shell has outer radius 3 cm and inner radius 2 cm. What is its material volume?",
+      "options": [
+        "76π/3 cm³",
+        "4π/3 cm³",
+        "36π cm³",
+        "20π cm³"
+      ],
+      "answer": 0,
+      "explanation": "Volume=4π(27−8)/3=76π/3.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-8-1",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Figure series",
+      "difficulty": "easy",
+      "text": "A pattern repeats ▲ ○ ■ in that order. What is the eighth figure?",
+      "options": [
+        "□",
+        "■",
+        "○",
+        "▲"
+      ],
+      "answer": 2,
+      "explanation": "Position eight is the second in a repeating three-symbol block.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-8-2",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Figural classification",
+      "difficulty": "medium",
+      "text": "Which figure lacks any line of reflection symmetry?",
+      "options": [
+        "A circle",
+        "A non-square rectangle",
+        "A square",
+        "A scalene triangle"
+      ],
+      "answer": 3,
+      "explanation": "Scalene triangles have no reflection axis.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-8-3",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Spatial orientation",
+      "difficulty": "hard",
+      "text": "A cube is resting with face A on the bottom. Face B is opposite A, and C is opposite D. Which statement is certain?",
+      "options": [
+        "C is on the bottom.",
+        "C and D share an edge.",
+        "D is on top.",
+        "B is on top."
+      ],
+      "answer": 3,
+      "explanation": "Opposite faces cannot share an edge; the face opposite bottom is top.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-8-4",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Paper folding",
+      "difficulty": "easy",
+      "text": "A square sheet is folded once vertically at its centre. A hole is punched away from the fold through both layers. How many holes when unfolded?",
+      "options": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "answer": 3,
+      "explanation": "One per overlapping layer.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-8-5",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Figure series",
+      "difficulty": "medium",
+      "text": "An arrow rotates clockwise 90° per step, starting left. Where does it point after three rotations?",
+      "options": [
+        "Right",
+        "Left",
+        "Up",
+        "Down"
+      ],
+      "answer": 3,
+      "explanation": "Left becomes up, right, then down.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-8-6",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Embedded figures",
+      "difficulty": "hard",
+      "text": "A rectangle has one diagonal drawn and a horizontal line through its centre joining its two vertical sides. How many triangles of any size are formed?",
+      "options": [
+        "8",
+        "2",
+        "4",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "The diagonal forms two large triangles; the centre line forms two smaller ones.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-8-7",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Mirror images",
+      "difficulty": "easy",
+      "text": "A vertical mirror stands to the right of an arrow pointing left. Which direction does its reflected arrow point?",
+      "options": [
+        "Right",
+        "Left",
+        "Down",
+        "Up"
+      ],
+      "answer": 0,
+      "explanation": "Vertical reflection reverses horizontal direction.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-8-8",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Figure series",
+      "difficulty": "medium",
+      "text": "A sequence starts with pentagon, hexagon, heptagon and continues by adding a side. What is the fifth shape?",
+      "options": [
+        "Nonagon",
+        "Pentagon",
+        "Octagon",
+        "Decagon"
+      ],
+      "answer": 0,
+      "explanation": "Sides progress 5,6,7,8,9.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-8-9",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Spatial orientation",
+      "difficulty": "hard",
+      "text": "A 2×3×4 rectangular block of unit cubes has all outside faces painted. How many cubes have exactly three painted faces?",
+      "options": [
+        "24",
+        "12",
+        "4",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "Exactly the eight corner cubes meet three outer faces.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-8-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Figural classification",
+      "difficulty": "easy",
+      "text": "Which figure has no straight edge?",
+      "options": [
+        "Pentagon",
+        "Rectangle",
+        "Circle",
+        "Triangle"
+      ],
+      "answer": 2,
+      "explanation": "A circle has a continuous curved boundary.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-8-11",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Paper folding",
+      "difficulty": "medium",
+      "text": "A square sheet is folded along horizontal and vertical midlines. A hole is punched through all layers away from both folds. How many holes unfolded?",
+      "options": [
+        "4",
+        "2",
+        "6",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "Two folds form four reflected layers.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-8-12",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Spatial orientation",
+      "difficulty": "hard",
+      "text": "A square tile has a dot at top-left. Rotate 90° clockwise, then reflect across a horizontal line through its centre. Where is the dot?",
+      "options": [
+        "Bottom-left",
+        "Top-right",
+        "Top-left",
+        "Bottom-right"
+      ],
+      "answer": 3,
+      "explanation": "Rotation gives top-right; reflection gives bottom-right.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-8-13",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Figure series",
+      "difficulty": "easy",
+      "text": "A pattern alternates outline circle and filled circle, starting outline. What is the sixth figure?",
+      "options": [
+        "Filled triangle",
+        "Outline square",
+        "Outline circle",
+        "Filled circle"
+      ],
+      "answer": 3,
+      "explanation": "Even positions are filled circles.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-8-14",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Mirror images",
+      "difficulty": "medium",
+      "text": "A rectangular card has a mark at upper-right. Reflect it across a vertical line through its centre. Where is the mark?",
+      "options": [
+        "Upper-right",
+        "Lower-right",
+        "Upper-left",
+        "Lower-left"
+      ],
+      "answer": 2,
+      "explanation": "Vertical-axis reflection reverses left/right only.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-8-15",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Spatial orientation",
+      "difficulty": "hard",
+      "text": "A 4×4×4 cube is painted on all outer faces then divided into unit cubes. How many have no paint?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "32"
+      ],
+      "answer": 1,
+      "explanation": "Interior side=4−2=2; 2³=8.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-8-1",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "difficulty": "easy",
+      "text": "Which SI unit measures frequency?",
+      "options": [
+        "Joule",
+        "Hertz",
+        "Tesla",
+        "Pascal"
+      ],
+      "answer": 1,
+      "explanation": "One hertz is one cycle per second.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-8-2",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "difficulty": "medium",
+      "text": "Two solutions have pH 5 and pH 7 at room temperature. How many times greater is hydrogen-ion activity in the pH 5 solution?",
+      "options": [
+        "10",
+        "2",
+        "1000",
+        "100"
+      ],
+      "answer": 3,
+      "explanation": "pH difference 2 corresponds to 10²=100 in activity.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-8-3",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "hard",
+      "text": "Why can a mature human red blood cell not divide by mitosis?",
+      "options": [
+        "It cannot transport oxygen.",
+        "It contains no proteins.",
+        "It lacks a nucleus containing chromosomes.",
+        "It lacks a membrane."
+      ],
+      "answer": 2,
+      "explanation": "Mature human erythrocytes lack nuclei and cannot perform chromosome segregation.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-8-4",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "difficulty": "easy",
+      "text": "Which mirror is commonly used as a vehicle's side mirror to widen the field of view?",
+      "options": [
+        "Concave mirror",
+        "Plane mirror only",
+        "Convex mirror",
+        "Concave lens"
+      ],
+      "answer": 2,
+      "explanation": "Convex mirrors give diminished upright virtual images over a wide field.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-8-5",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "difficulty": "medium",
+      "text": "Which method best retrieves insoluble sand from a mixture of sand and water?",
+      "options": [
+        "Filtration",
+        "Distillation of sand",
+        "Magnetic separation",
+        "Sublimation"
+      ],
+      "answer": 0,
+      "explanation": "A filter retains insoluble sand while water passes through.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-8-6",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "hard",
+      "text": "Why does a resting skeletal muscle still require ATP?",
+      "options": [
+        "To maintain ion gradients and basic cellular processes.",
+        "It uses no energy while resting.",
+        "ATP replaces all cellular proteins.",
+        "ATP is stored only in bones."
+      ],
+      "answer": 0,
+      "explanation": "Cells expend ATP to maintain gradients and metabolism even at rest.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-8-7",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "difficulty": "easy",
+      "text": "Light travels fastest through which?",
+      "options": [
+        "Diamond",
+        "Water",
+        "Vacuum",
+        "Glass"
+      ],
+      "answer": 2,
+      "explanation": "Light speed is c in vacuum and lower in these materials.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-8-8",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "difficulty": "medium",
+      "text": "What happens to a neutral atom when it loses one electron?",
+      "options": [
+        "It gains a proton automatically.",
+        "Its nucleus splits.",
+        "It becomes a negative ion.",
+        "It becomes a positive ion."
+      ],
+      "answer": 3,
+      "explanation": "Loss of negative charge leaves excess positive charge.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-8-9",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "difficulty": "hard",
+      "text": "A heater rated 1.5 kW runs for 40 minutes. Find energy consumed.",
+      "options": [
+        "0.6 kWh",
+        "1 kWh",
+        "60 kWh",
+        "1.5 kWh"
+      ],
+      "answer": 1,
+      "explanation": "1.5×(40/60)=1 kWh.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-8-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "easy",
+      "text": "Which plant structure protects the root tip as it grows through soil?",
+      "options": [
+        "Petiole",
+        "Root cap",
+        "Stoma",
+        "Anther"
+      ],
+      "answer": 1,
+      "explanation": "The root cap covers and protects the growing tip.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-8-11",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "difficulty": "medium",
+      "text": "What distinguishes an element from a compound?",
+      "options": [
+        "All elements are gases.",
+        "An element always exists as free atoms.",
+        "An element contains atoms of one atomic number.",
+        "A compound contains no bonds."
+      ],
+      "answer": 2,
+      "explanation": "An element is defined by proton number; compounds contain chemically combined elements.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-8-12",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "difficulty": "hard",
+      "text": "An object of mass 4 kg moves at 3 m/s. If its speed doubles, by what factor does kinetic energy change?",
+      "options": [
+        "8",
+        "1",
+        "4",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "Kinetic energy is proportional to speed squared.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-8-13",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "easy",
+      "text": "Which blood protein carries most oxygen in human circulation?",
+      "options": [
+        "Haemoglobin",
+        "Insulin",
+        "Albumin",
+        "Fibrinogen"
+      ],
+      "answer": 0,
+      "explanation": "Haemoglobin in red cells binds oxygen reversibly.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-8-14",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "difficulty": "medium",
+      "text": "Why does powdered calcium carbonate react faster with the same acid than an equal mass of large chips?",
+      "options": [
+        "Changed chemical formula",
+        "Greater exposed surface area",
+        "Its temperature must be higher",
+        "It contains no calcium"
+      ],
+      "answer": 1,
+      "explanation": "Larger surface area increases contact and collision opportunities.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-8-15",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "difficulty": "hard",
+      "text": "Three identical 6 Ω resistors are connected in parallel. Equivalent resistance?",
+      "options": [
+        "18 Ω",
+        "2 Ω",
+        "3 Ω",
+        "6 Ω"
+      ],
+      "answer": 1,
+      "explanation": "1/R=1/6+1/6+1/6=1/2, so R=2 Ω.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-8"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-extended-a-1",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Number system",
+      "difficulty": "easy",
+      "text": "A positive integer is seven less than the next higher multiple of 13, which is 65. What is the integer?",
+      "options": [
+        "52",
+        "72",
+        "58",
+        "45"
+      ],
+      "answer": 2,
+      "explanation": "Subtract 7 from 65.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "fa8809d4",
+      "localization_status": "verified",
+      "text": "एक धनात्मक पूर्णांक, 13 के उससे अगले बड़े गुणज 65 से सात कम है। वह पूर्णांक क्या है?",
+      "options": [
+        "52",
+        "72",
+        "58",
+        "45"
+      ],
+      "explanation": "65 में से 7 घटाएँ: 58।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-extended-a-2",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Percentages",
+      "difficulty": "medium",
+      "text": "After a hall reduced its seating capacity by 20%, it had 240 seats. How many seats were removed?",
+      "options": [
+        "48",
+        "80",
+        "50",
+        "60"
+      ],
+      "answer": 3,
+      "explanation": "240 is 80% of original 300, so 60 removed.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "44c26be2",
+      "localization_status": "verified",
+      "text": "एक सभागार की बैठने की क्षमता 20% घटाने के बाद 240 सीटें रह गईं। कितनी सीटें हटाई गईं?",
+      "options": [
+        "48",
+        "80",
+        "50",
+        "60"
+      ],
+      "explanation": "240 मूल 300 का 80% है। अतः 60 सीटें हटाई गईं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

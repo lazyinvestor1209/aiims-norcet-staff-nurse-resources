@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "releases": [
+    {
+      "paperId": "norcet-mains-new-year-2027-special",
+      "version": 1,
+      "manifest": {
+        "path": "content/nursing/full-mocks/released/norcet-mains-new-year-2027-special/v1/manifest.json",
+        "sha256": "8755443d7ce41b7000ccb3584349084bc9012ed19062b4a0ef63403e0593c6f4"
+      },
+      "sections": [
+        {
+          "path": "content/nursing/full-mocks/released/norcet-mains-new-year-2027-special/v1/section-01.json",
+          "sha256": "1c656589d8ff5db5e14a2fd0d055f7188bb140c35d64a0914f4f2771a4aba277"
+        },
+        {
+          "path": "content/nursing/full-mocks/released/norcet-mains-new-year-2027-special/v1/section-02.json",
+          "sha256": "285d44132d095d3563a5b149ca1bfdcb2df4b2765b3031183d1de1183658083c"
+        },
+        {
+          "path": "content/nursing/full-mocks/released/norcet-mains-new-year-2027-special/v1/section-03.json",
+          "sha256": "34fc2385fec7b32bcf2fe895bb6bec2020593532dc18110cdfd2369981e13755"
+        },
+        {
+          "path": "content/nursing/full-mocks/released/norcet-mains-new-year-2027-special/v1/section-04.json",
+          "sha256": "ad9263ef3d9371a429a13cf09c1996eeaccf15829f1043c09b8ef2786a7a6643"
+        }
+      ],
+      "review": {
+        "sourceCommit": "8df2c2c3327ef16ee9b3023283098e0ff9bd18cf",
+        "clinical": "9f410daf54c24edc56dba85962375c79cc832067",
+        "semantic": "8732bdd4d9c3c8cff103ca007a0dec2b457de752",
+        "coaching": "17b7988b37df9e57e87b38b0d832098090553d20",
+        "workflow": "1b16c5a5aa95620fbfae439b15ba524566b0cb79",
+        "difficulty": {
+          "level": "L3",
+          "confidence": "medium",
+          "method": "weighted-five-factor-v1",
+          "evidenceBlob": "fcb72bfabbd0d2ad8301cad9275b4ffa435c71a7"
+        }
+      }
+    }
+  ]
+}

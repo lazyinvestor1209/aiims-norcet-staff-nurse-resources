@@ -1,0 +1,809 @@
+{
+  "status": "unreviewed-draft-not-published",
+  "section": "quant",
+  "title": "SSC CGL Tier I Mock 13 — Quantitative Aptitude candidate section",
+  "examProfile": "cgl-2026-tier1",
+  "questions": [
+    {
+      "id": "ssc:cgl-t1-m13-q01",
+      "chapterId": "quant-arithmetic",
+      "topicId": "percentages",
+      "objective": "successive discounts in an original SSC CGL Tier-I scenario",
+      "difficulty": "easy",
+      "text": "A coat marked at ₹2,400 is sold after consecutive discounts of 15% and 10%. Find the payable amount.",
+      "options": [
+        "₹1,800",
+        "₹1,860",
+        "₹1,836",
+        "₹2,040"
+      ],
+      "answer": 2,
+      "rationale": "Method: 2400 × 85/100 × 90/100 = ₹1,836.\n\nA. ₹1,800 incorrectly adds 15% and 10% to obtain a single 25% discount.\n\nB. ₹1,860 is not the result of applying both reductions.\n\nC. Correct: both successive discounts are applied to the reduced price.\n\nD. ₹2,040 applies only the first discount.",
+      "optionRationales": [
+        "₹1,800 incorrectly adds 15% and 10% to obtain a single 25% discount.",
+        "₹1,860 is not the result of applying both reductions.",
+        "Correct: both successive discounts are applied to the reduced price.",
+        "₹2,040 applies only the first discount."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original SSC CGL Tier-I mock candidate; NOT a PYQ and NOT independently reviewed. Official scope: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-q02",
+      "chapterId": "quant-arithmetic",
+      "topicId": "ratio-proportion",
+      "objective": "recover total from ratio difference in an original SSC CGL Tier-I scenario",
+      "difficulty": "easy",
+      "text": "The ratio of red to blue balls is 7:5. There are 18 more red than blue balls. Find the total number.",
+      "options": [
+        "108",
+        "96",
+        "126",
+        "90"
+      ],
+      "answer": 0,
+      "rationale": "Method: Two parts represent 18 balls, so one part is 9 and twelve parts give 108 balls.\n\nA. Correct: (7+5) × (18÷2) = 108.\n\nB. 96 is not a multiple of 12 with a part size of 9.\n\nC. 126 assumes fourteen parts, though the ratio has twelve.\n\nD. 90 assumes ten parts, rather than twelve.",
+      "optionRationales": [
+        "Correct: (7+5) × (18÷2) = 108.",
+        "96 is not a multiple of 12 with a part size of 9.",
+        "126 assumes fourteen parts, though the ratio has twelve.",
+        "90 assumes ten parts, rather than twelve."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original SSC CGL Tier-I mock candidate; NOT a PYQ and NOT independently reviewed. Official scope: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-q03",
+      "chapterId": "quant-arithmetic",
+      "topicId": "simple-interest",
+      "objective": "Add interest from two independent simple-interest deposits with unequal rates and durations",
+      "difficulty": "medium",
+      "text": "Two equal deposits of ₹6,000 each earn simple interest: one at 6% yearly for 3 years, and the other at 9% yearly for 2 years. Find their combined interest.",
+      "options": [
+        "₹1,620",
+        "₹2,160",
+        "₹1,980",
+        "₹2,400"
+      ],
+      "answer": 1,
+      "rationale": "First interest=6000×6×3/100=1080. Second=6000×9×2/100=1080. Combined interest=₹2,160.\n\nA. Incorrect: Understates the combined interest by ₹540.\n\nB. Correct: First interest=6000×6×3/100=1080. Second=6000×9×2/100=1080. Combined interest=₹2,160.\n\nC. Incorrect: Does not equal the sum of the two computed ₹1,080 interests.\n\nD. Incorrect: Overstates the combined interest by ₹240.",
+      "optionRationales": [
+        "Incorrect: Understates the combined interest by ₹540.",
+        "Correct: First interest=6000×6×3/100=1080. Second=6000×9×2/100=1080. Combined interest=₹2,160.",
+        "Incorrect: Does not equal the sum of the two computed ₹1,080 interests.",
+        "Incorrect: Overstates the combined interest by ₹240."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original SSC CGL Tier-I mock candidate; NOT a PYQ and NOT independently reviewed. Official scope: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-q04",
+      "chapterId": "quant-arithmetic",
+      "topicId": "averages",
+      "objective": "recover missing value from mean in an original SSC CGL Tier-I scenario",
+      "difficulty": "easy",
+      "text": "Six integers have mean 18. Five have sum 83. Find the sixth integer.",
+      "options": [
+        "18",
+        "22",
+        "25",
+        "24"
+      ],
+      "answer": 2,
+      "rationale": "Method: Total = 6 × 18 = 108; missing number = 108 − 83 = 25.\n\nA. 18 is the mean, not necessarily the missing value.\n\nB. 22 gives total 105, not 108.\n\nC. Correct: 25 makes the total 108.\n\nD. 24 gives total 107, not 108.",
+      "optionRationales": [
+        "18 is the mean, not necessarily the missing value.",
+        "22 gives total 105, not 108.",
+        "Correct: 25 makes the total 108.",
+        "24 gives total 107, not 108."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original SSC CGL Tier-I mock candidate; NOT a PYQ and NOT independently reviewed. Official scope: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-q05",
+      "chapterId": "quant-arithmetic",
+      "topicId": "time-distance",
+      "objective": "convert metres per second to kilometres per hour in an original SSC CGL Tier-I scenario",
+      "difficulty": "easy",
+      "text": "A cyclist covers 240 m in 20 seconds at uniform speed. What is the speed in km/h?",
+      "options": [
+        "36",
+        "48",
+        "12",
+        "43.2"
+      ],
+      "answer": 3,
+      "rationale": "Method: 240÷20 = 12 m/s; convert to km/h using 18/5: 12 × 18/5 = 43.2 km/h.\n\nA. 36 km/h is 10 m/s.\n\nB. 48 km/h exceeds the measured 12 m/s.\n\nC. 12 is expressed in m/s, not km/h.\n\nD. Correct: 43.2 km/h is 12 m/s.",
+      "optionRationales": [
+        "36 km/h is 10 m/s.",
+        "48 km/h exceeds the measured 12 m/s.",
+        "12 is expressed in m/s, not km/h.",
+        "Correct: 43.2 km/h is 12 m/s."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original SSC CGL Tier-I mock candidate; NOT a PYQ and NOT independently reviewed. Official scope: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-q06",
+      "chapterId": "quant-number-system",
+      "topicId": "remainders",
+      "objective": "Solve two simultaneous modular remainder constraints by listing candidates",
+      "difficulty": "medium",
+      "text": "What is the smallest positive integer that leaves remainder 2 on division by 5 and remainder 3 on division by 7?",
+      "options": [
+        "12",
+        "17",
+        "23",
+        "32"
+      ],
+      "answer": 1,
+      "rationale": "Numbers congruent to 2 modulo 5 are 2,7,12,17,...; 17 also leaves 3 on division by 7 (17=14+3). The earlier candidates fail the second condition.\n\nA. Incorrect: 12 mod 7=5, not 3.\n\nB. Correct: Numbers congruent to 2 modulo 5 are 2,7,12,17,...; 17 also leaves 3 on division by 7 (17=14+3). The earlier candidates fail the second condition.\n\nC. Incorrect: 23 mod 5=3, not 2.\n\nD. Incorrect: 32 mod 7=4, not 3.",
+      "optionRationales": [
+        "Incorrect: 12 mod 7=5, not 3.",
+        "Correct: Numbers congruent to 2 modulo 5 are 2,7,12,17,...; 17 also leaves 3 on division by 7 (17=14+3). The earlier candidates fail the second condition.",
+        "Incorrect: 23 mod 5=3, not 2.",
+        "Incorrect: 32 mod 7=4, not 3."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original SSC CGL Tier-I mock candidate; NOT a PYQ and NOT independently reviewed. Official scope: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-q07",
+      "chapterId": "quant-algebra",
+      "topicId": "linear-equations",
+      "objective": "solve linear equation with grouping in an original SSC CGL Tier-I scenario",
+      "difficulty": "easy",
+      "text": "If 3(2x−5)=27, find x.",
+      "options": [
+        "5",
+        "7",
+        "6",
+        "8"
+      ],
+      "answer": 1,
+      "rationale": "Method: Divide by 3: 2x−5=9; thus 2x=14 and x=7.\n\nA. x=5 yields 15 on the left, not 27.\n\nB. Correct: x=7 gives 3(14−5)=27.\n\nC. x=6 yields 21 on the left.\n\nD. x=8 gives 33 on the left.",
+      "optionRationales": [
+        "x=5 yields 15 on the left, not 27.",
+        "Correct: x=7 gives 3(14−5)=27.",
+        "x=6 yields 21 on the left.",
+        "x=8 gives 33 on the left."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original SSC CGL Tier-I mock candidate; NOT a PYQ and NOT independently reviewed. Official scope: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-q08",
+      "chapterId": "quant-mensuration",
+      "topicId": "circle-areas",
+      "objective": "find area of an annulus in an original SSC CGL Tier-I scenario",
+      "difficulty": "easy",
+      "text": "A circular garden has radius 7 m, and its concentric pond has radius 3 m. Find the area of land between them.",
+      "options": [
+        "16π m²",
+        "58π m²",
+        "40π m²",
+        "100π m²"
+      ],
+      "answer": 2,
+      "rationale": "Method: Area = π(R²−r²) = π(49−9) = 40π m².\n\nA. 16π uses the square of the radius difference, which is invalid.\n\nB. 58π is not the difference of 49 and 9.\n\nC. Correct: subtract the inner disk area from the outer disk area.\n\nD. 100π uses the squared sum of radii.",
+      "optionRationales": [
+        "16π uses the square of the radius difference, which is invalid.",
+        "58π is not the difference of 49 and 9.",
+        "Correct: subtract the inner disk area from the outer disk area.",
+        "100π uses the squared sum of radii."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original SSC CGL Tier-I mock candidate; NOT a PYQ and NOT independently reviewed. Official scope: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-q09",
+      "chapterId": "quant-arithmetic",
+      "topicId": "profit-loss",
+      "objective": "reverse profit percentage to cost in an original SSC CGL Tier-I scenario",
+      "difficulty": "easy",
+      "text": "An article sells for ₹1,380 at 15% profit on its cost price. Find its cost price.",
+      "options": [
+        "₹1,170",
+        "₹1,250",
+        "₹1,587",
+        "₹1,200"
+      ],
+      "answer": 3,
+      "rationale": "Method: Selling price = 1.15 × cost; cost = 1380÷1.15 = ₹1,200.\n\nA. ₹1,170 wrongly subtracts 15% of selling price.\n\nB. ₹1,250 would yield 10.4% profit, not 15%.\n\nC. ₹1,587 adds profit to the selling price instead of reversing it.\n\nD. Correct: ₹1,200 produces ₹180 profit, which is 15% of cost.",
+      "optionRationales": [
+        "₹1,170 wrongly subtracts 15% of selling price.",
+        "₹1,250 would yield 10.4% profit, not 15%.",
+        "₹1,587 adds profit to the selling price instead of reversing it.",
+        "Correct: ₹1,200 produces ₹180 profit, which is 15% of cost."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original SSC CGL Tier-I mock candidate; NOT a PYQ and NOT independently reviewed. Official scope: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-q10",
+      "chapterId": "quant-geometry",
+      "topicId": "triangle-properties",
+      "objective": "Find the altitude to the base of an isosceles triangle using a right triangle of half the base",
+      "difficulty": "easy",
+      "text": "An isosceles triangle has equal sides of 10 cm each and a base of 12 cm. What is its perpendicular height to the base?",
+      "options": [
+        "8 cm",
+        "6 cm",
+        "10 cm",
+        "12 cm"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct: the altitude bisects the 12-cm base into 6-cm halves; h=√(10²−6²)=8 cm.\n\nB. Incorrect: 6 cm is half the base, not the altitude.\n\nC. Incorrect: 10 cm is a sloping equal side, not the perpendicular height.\n\nD. Incorrect: 12 cm is the base length, not the height.",
+      "optionRationales": [
+        "Correct: the altitude bisects the 12-cm base into 6-cm halves; h=√(10²−6²)=8 cm.",
+        "Incorrect: 6 cm is half the base, not the altitude.",
+        "Incorrect: 10 cm is a sloping equal side, not the perpendicular height.",
+        "Incorrect: 12 cm is the base length, not the height."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original SSC CGL Tier-I mock candidate; NOT a PYQ and NOT independently reviewed. Official scope: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-q11",
+      "chapterId": "quant-arithmetic",
+      "topicId": "time-work",
+      "objective": "Deduce an individual worker's full-task rate from partial work and joint completion",
+      "difficulty": "medium",
+      "text": "Worker A can finish a job alone in 12 days. After A works alone for 3 days, A and B together finish the rest in 3 more days. How many days would B alone require?",
+      "options": [
+        "4 days",
+        "6 days",
+        "8 days",
+        "9 days"
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect: 4 days would give B a rate of 1/4 per day, making the combined finish faster than stated.\n\nB. Correct: A completes 3/12=1/4 first; remaining 3/4 over 3 days requires combined rate 1/4/day. Subtract A's 1/12, yielding B's 1/6/day, or 6 days.\n\nC. Incorrect: 8 days gives B rate 1/8, so combined rate 5/24, insufficient for 3/4 in 3 days.\n\nD. Incorrect: 9 days gives B rate 1/9, too slow to finish the remaining 3/4 in 3 days.",
+      "optionRationales": [
+        "Incorrect: 4 days would give B a rate of 1/4 per day, making the combined finish faster than stated.",
+        "Correct: A completes 3/12=1/4 first; remaining 3/4 over 3 days requires combined rate 1/4/day. Subtract A's 1/12, yielding B's 1/6/day, or 6 days.",
+        "Incorrect: 8 days gives B rate 1/8, so combined rate 5/24, insufficient for 3/4 in 3 days.",
+        "Incorrect: 9 days gives B rate 1/9, too slow to finish the remaining 3/4 in 3 days."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original SSC CGL Tier-I mock candidate; NOT a PYQ and NOT independently reviewed. Official scope: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-q12",
+      "chapterId": "quant-arithmetic",
+      "topicId": "mixture-alligation",
+      "objective": "dilute fixed salt volume in an original SSC CGL Tier-I scenario",
+      "difficulty": "medium",
+      "text": "A 30 L solution contains 40% salt. How many litres of water must be added to reduce the concentration to 25%?",
+      "options": [
+        "12 L",
+        "15 L",
+        "18 L",
+        "16 L"
+      ],
+      "answer": 2,
+      "rationale": "Method: Salt remains 30×0.4=12 L; final volume must be 12÷0.25=48 L; add 48−30=18 L.\n\nA. Adding 12 L leaves a concentration 12/42≈28.6%.\n\nB. Adding 15 L leaves 12/45≈26.7%.\n\nC. Correct: 18 L makes 12/48=25%.\n\nD. Adding 16 L leaves 12/46≈26.1%.",
+      "optionRationales": [
+        "Adding 12 L leaves a concentration 12/42≈28.6%.",
+        "Adding 15 L leaves 12/45≈26.7%.",
+        "Correct: 18 L makes 12/48=25%.",
+        "Adding 16 L leaves 12/46≈26.1%."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original SSC CGL Tier-I mock candidate; NOT a PYQ and NOT independently reviewed. Official scope: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-q13",
+      "chapterId": "quant-arithmetic",
+      "topicId": "compound-interest",
+      "objective": "Compute compound growth when successive annual interest rates differ",
+      "difficulty": "medium",
+      "text": "A deposit of ₹8,000 grows by 10% during the first year and 5% during the second year, compounded on the previous year's balance. Find the total interest.",
+      "options": [
+        "₹840",
+        "₹1,200",
+        "₹1,240",
+        "₹1,280"
+      ],
+      "answer": 2,
+      "rationale": "Final amount=8000×1.10×1.05=₹9,240; interest=₹9,240−₹8,000=₹1,240.\n\nA. Incorrect: Does not include the full first-year 10% interest and second-year growth.\n\nB. Incorrect: Adds 10% and 5% of original principal without compounding.\n\nC. Correct: Final amount=8000×1.10×1.05=₹9,240; interest=₹9,240−₹8,000=₹1,240.\n\nD. Incorrect: Uses an inflated second-year return.",
+      "optionRationales": [
+        "Incorrect: Does not include the full first-year 10% interest and second-year growth.",
+        "Incorrect: Adds 10% and 5% of original principal without compounding.",
+        "Correct: Final amount=8000×1.10×1.05=₹9,240; interest=₹9,240−₹8,000=₹1,240.",
+        "Incorrect: Uses an inflated second-year return."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original SSC CGL Tier-I mock candidate; NOT a PYQ and NOT independently reviewed. Official scope: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-q14",
+      "chapterId": "quant-algebra",
+      "topicId": "algebraic-identities",
+      "objective": "calculate sum of squares from sum and product in an original SSC CGL Tier-I scenario",
+      "difficulty": "medium",
+      "text": "If a+b=11 and ab=24, calculate a²+b².",
+      "options": [
+        "73",
+        "169",
+        "49",
+        "121"
+      ],
+      "answer": 0,
+      "rationale": "Method: a²+b²=(a+b)²−2ab=121−48=73.\n\nA. Correct: subtract twice the product from the squared sum.\n\nB. 169 does not equal 121−48.\n\nC. 49 is not the resulting difference.\n\nD. 121 is (a+b)²; it still contains 2ab.",
+      "optionRationales": [
+        "Correct: subtract twice the product from the squared sum.",
+        "169 does not equal 121−48.",
+        "49 is not the resulting difference.",
+        "121 is (a+b)²; it still contains 2ab."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original SSC CGL Tier-I mock candidate; NOT a PYQ and NOT independently reviewed. Official scope: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-q15",
+      "chapterId": "quant-arithmetic",
+      "topicId": "time-distance",
+      "objective": "find time to pass entire platform in an original SSC CGL Tier-I scenario",
+      "difficulty": "medium",
+      "text": "A 180 m train moving at 54 km/h passes a stationary 120 m platform. Find the time to clear it completely.",
+      "options": [
+        "12 s",
+        "20 s",
+        "16 s",
+        "24 s"
+      ],
+      "answer": 1,
+      "rationale": "Method: Distance =180+120=300 m; speed=54×5/18=15 m/s; time=300÷15=20 seconds.\n\nA. 12 seconds only covers the length of the train.\n\nB. Correct: the entire train must pass the full platform.\n\nC. 16 seconds would cover 240 m, not 300 m.\n\nD. 24 seconds would cover 360 m at 15 m/s.",
+      "optionRationales": [
+        "12 seconds only covers the length of the train.",
+        "Correct: the entire train must pass the full platform.",
+        "16 seconds would cover 240 m, not 300 m.",
+        "24 seconds would cover 360 m at 15 m/s."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original SSC CGL Tier-I mock candidate; NOT a PYQ and NOT independently reviewed. Official scope: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-q16",
+      "chapterId": "quant-arithmetic",
+      "topicId": "percentages",
+      "objective": "Apply a two-slab commission to separate portions of the sales total",
+      "difficulty": "medium",
+      "text": "A sales commission is 4% on the first ₹50,000 sold and 6% on the amount above ₹50,000. How much commission is payable on ₹80,000 in sales?",
+      "options": [
+        "₹3,200",
+        "₹3,600",
+        "₹3,800",
+        "₹4,800"
+      ],
+      "answer": 2,
+      "rationale": "Commission=4% of ₹50,000 (₹2,000) plus 6% of the remaining ₹30,000 (₹1,800), total ₹3,800.\n\nA. Incorrect: Charges 4% on the entire amount, ignoring the higher slab.\n\nB. Incorrect: Omits ₹200 of the slab-based commission.\n\nC. Correct: Commission=4% of ₹50,000 (₹2,000) plus 6% of the remaining ₹30,000 (₹1,800), total ₹3,800.\n\nD. Incorrect: Charges 6% on the entire amount, ignoring the first slab.",
+      "optionRationales": [
+        "Incorrect: Charges 4% on the entire amount, ignoring the higher slab.",
+        "Incorrect: Omits ₹200 of the slab-based commission.",
+        "Correct: Commission=4% of ₹50,000 (₹2,000) plus 6% of the remaining ₹30,000 (₹1,800), total ₹3,800.",
+        "Incorrect: Charges 6% on the entire amount, ignoring the first slab."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original SSC CGL Tier-I mock candidate; NOT a PYQ and NOT independently reviewed. Official scope: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-q17",
+      "chapterId": "quant-arithmetic",
+      "topicId": "percentages",
+      "objective": "invert sequential population changes in an original SSC CGL Tier-I scenario",
+      "difficulty": "medium",
+      "text": "A town grows by 20% and then shrinks by 10%. Its final population is 10,800. Find its initial population.",
+      "options": [
+        "9,900",
+        "10,200",
+        "12,000",
+        "10,000"
+      ],
+      "answer": 3,
+      "rationale": "Method: Final = initial×1.20×0.90 =initial×1.08; initial=10,800÷1.08=10,000.\n\nA. 9,900 would become 10,692.\n\nB. 10,200 would become 11,016.\n\nC. 12,000 would become 12,960.\n\nD. Correct: 10,000 becomes 12,000, then 10,800.",
+      "optionRationales": [
+        "9,900 would become 10,692.",
+        "10,200 would become 11,016.",
+        "12,000 would become 12,960.",
+        "Correct: 10,000 becomes 12,000, then 10,800."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original SSC CGL Tier-I mock candidate; NOT a PYQ and NOT independently reviewed. Official scope: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-q18",
+      "chapterId": "quant-trigonometry",
+      "topicId": "right-triangle-ratios",
+      "objective": "derive tangent from sine of acute angle in an original SSC CGL Tier-I scenario",
+      "difficulty": "medium",
+      "text": "For an acute angle θ, sinθ=3/5. Find tanθ.",
+      "options": [
+        "3/4",
+        "4/3",
+        "5/4",
+        "3/5"
+      ],
+      "answer": 0,
+      "rationale": "Method: Take opposite 3 and hypotenuse 5; adjacent =√(25−9)=4; tangent=opposite/adjacent=3/4.\n\nA. Correct: opposite divided by adjacent =3/4.\n\nB. 4/3 is cotangent.\n\nC. 5/4 is secant.\n\nD. 3/5 is sine, not tangent.",
+      "optionRationales": [
+        "Correct: opposite divided by adjacent =3/4.",
+        "4/3 is cotangent.",
+        "5/4 is secant.",
+        "3/5 is sine, not tangent."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original SSC CGL Tier-I mock candidate; NOT a PYQ and NOT independently reviewed. Official scope: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-q19",
+      "chapterId": "quant-data-interpretation",
+      "topicId": "bar-diagrams",
+      "objective": "compute quarterly percentage share in an original SSC CGL Tier-I scenario",
+      "difficulty": "medium",
+      "text": "Quarterly sales are 80, 120, 150 and 50 units. What percentage of annual sales falls in the third quarter?",
+      "options": [
+        "30%",
+        "37.5%",
+        "35%",
+        "40%"
+      ],
+      "answer": 1,
+      "rationale": "Method: Annual sales =80+120+150+50=400; third quarter share=150/400×100=37.5%.\n\nA. 30% is the second-quarter share 120/400.\n\nB. Correct: 150 of 400 equals 37.5%.\n\nC. 35% would require 140 third-quarter units.\n\nD. 40% would require 160 third-quarter units.",
+      "optionRationales": [
+        "30% is the second-quarter share 120/400.",
+        "Correct: 150 of 400 equals 37.5%.",
+        "35% would require 140 third-quarter units.",
+        "40% would require 160 third-quarter units."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original SSC CGL Tier-I mock candidate; NOT a PYQ and NOT independently reviewed. Official scope: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-q20",
+      "chapterId": "quant-mensuration",
+      "topicId": "quadrilaterals",
+      "objective": "use Pythagoras to find rectangle perimeter in an original SSC CGL Tier-I scenario",
+      "difficulty": "medium",
+      "text": "A rectangle has diagonal 13 cm and one side 5 cm. Find its perimeter.",
+      "options": [
+        "26 cm",
+        "30 cm",
+        "34 cm",
+        "36 cm"
+      ],
+      "answer": 2,
+      "rationale": "Method: Other side =√(13²−5²)=√144=12 cm. Perimeter=2(5+12)=34 cm.\n\nA. 26 cm doubles the diagonal and ignores the sides.\n\nB. 30 cm assumes other side 10 cm.\n\nC. Correct: the rectangle sides are 5 and 12 cm.\n\nD. 36 cm would imply side sum 18 rather than 17.",
+      "optionRationales": [
+        "26 cm doubles the diagonal and ignores the sides.",
+        "30 cm assumes other side 10 cm.",
+        "Correct: the rectangle sides are 5 and 12 cm.",
+        "36 cm would imply side sum 18 rather than 17."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original SSC CGL Tier-I mock candidate; NOT a PYQ and NOT independently reviewed. Official scope: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-q21",
+      "chapterId": "quant-arithmetic",
+      "topicId": "pipes-cisterns",
+      "objective": "Compute net flow with two inlet pipes, leakage, and nonzero initial volume",
+      "difficulty": "medium",
+      "text": "An initially partly filled 450-litre tank already contains 90 litres. Two inlets add 20 L/min and 15 L/min while a leak removes 5 L/min. If all flow rates are constant, how long until the tank fills?",
+      "options": [
+        "9 min",
+        "10 min",
+        "12 min",
+        "15 min"
+      ],
+      "answer": 2,
+      "rationale": "Unfilled capacity=450−90=360 litres. Net inflow=20+15−5=30 L/min. Time=360/30=12 minutes.\n\nA. Incorrect: Would fill only 270 of 360 required litres.\n\nB. Incorrect: Would fill only 300 litres, leaving 60 litres.\n\nC. Correct: Unfilled capacity=450−90=360 litres. Net inflow=20+15−5=30 L/min. Time=360/30=12 minutes.\n\nD. Incorrect: At 30 L/min would add 450 litres, exceeding remaining capacity.",
+      "optionRationales": [
+        "Incorrect: Would fill only 270 of 360 required litres.",
+        "Incorrect: Would fill only 300 litres, leaving 60 litres.",
+        "Correct: Unfilled capacity=450−90=360 litres. Net inflow=20+15−5=30 L/min. Time=360/30=12 minutes.",
+        "Incorrect: At 30 L/min would add 450 litres, exceeding remaining capacity."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original SSC CGL Tier-I mock candidate; NOT a PYQ and NOT independently reviewed. Official scope: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-q22",
+      "chapterId": "quant-arithmetic",
+      "topicId": "mixture-alligation",
+      "objective": "compute milk replacement to target fraction in an original SSC CGL Tier-I scenario",
+      "difficulty": "medium",
+      "text": "A vessel holds 40 L pure milk. How many litres should be replaced with water to leave 70% milk by volume?",
+      "options": [
+        "12 L",
+        "10 L",
+        "14 L",
+        "16 L"
+      ],
+      "answer": 0,
+      "rationale": "Method: Desired milk=70% of 40=28 L; remove 40−28=12 L and replace it with water.\n\nA. Correct: 28÷40=70% after replacing 12 L.\n\nB. 10 L removal leaves 75% milk.\n\nC. 14 L removal leaves 65% milk.\n\nD. 16 L removal leaves 60% milk.",
+      "optionRationales": [
+        "Correct: 28÷40=70% after replacing 12 L.",
+        "10 L removal leaves 75% milk.",
+        "14 L removal leaves 65% milk.",
+        "16 L removal leaves 60% milk."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original SSC CGL Tier-I mock candidate; NOT a PYQ and NOT independently reviewed. Official scope: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-q23",
+      "chapterId": "quant-number-system",
+      "topicId": "divisibility",
+      "objective": "exclude common multiples under a bound in an original SSC CGL Tier-I scenario",
+      "difficulty": "difficult",
+      "text": "How many positive integers less than 500 are divisible by both 12 and 18 but not by 72?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "13"
+      ],
+      "answer": 1,
+      "rationale": "Method: LCM(12,18)=36. Multiples of 36 below 500: floor(499/36)=13. Multiples of 72: floor(499/72)=6. Valid count=13−6=7.\n\nA. 6 counts excluded multiples of 72, not allowed ones.\n\nB. Correct: count the multiples of 36, then exclude those of 72.\n\nC. 8 overcounts valid integers by one.\n\nD. 13 includes all multiples of 36, including the excluded six.",
+      "optionRationales": [
+        "6 counts excluded multiples of 72, not allowed ones.",
+        "Correct: count the multiples of 36, then exclude those of 72.",
+        "8 overcounts valid integers by one.",
+        "13 includes all multiples of 36, including the excluded six."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original SSC CGL Tier-I mock candidate; NOT a PYQ and NOT independently reviewed. Official scope: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-q24",
+      "chapterId": "quant-algebra",
+      "topicId": "coordinates",
+      "objective": "apply Cartesian distance formula in an original SSC CGL Tier-I scenario",
+      "difficulty": "medium",
+      "text": "Calculate the distance between (−3,4) and (5,−2).",
+      "options": [
+        "√52",
+        "12",
+        "10",
+        "14"
+      ],
+      "answer": 2,
+      "rationale": "Method: Distance=√[(5−(−3))²+(−2−4)²]=√(8²+(-6)²)=√100=10 units.\n\nA. √52 omits part of the squared coordinate difference.\n\nB. 12 is not the square root of 100.\n\nC. Correct: both coordinate differences contribute squares 64 and 36.\n\nD. 14 overstates the actual Euclidean distance.",
+      "optionRationales": [
+        "√52 omits part of the squared coordinate difference.",
+        "12 is not the square root of 100.",
+        "Correct: both coordinate differences contribute squares 64 and 36.",
+        "14 overstates the actual Euclidean distance."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original SSC CGL Tier-I mock candidate; NOT a PYQ and NOT independently reviewed. Official scope: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-q25",
+      "chapterId": "quant-geometry",
+      "topicId": "circle-tangents",
+      "objective": "Compute the length of a direct common tangent between two externally disjoint circles using their radii and centre distance",
+      "difficulty": "difficult",
+      "text": "Two circles have radii 8 cm and 3 cm. Their centres are 13 cm apart. What is the length of a direct common external tangent segment between its points of contact?",
+      "options": [
+        "10 cm",
+        "11 cm",
+        "15 cm",
+        "12 cm"
+      ],
+      "answer": 3,
+      "rationale": "For a direct common external tangent, the radii difference (8−3)=5 cm is perpendicular to the tangent segment and the centre distance 13 cm is the hypotenuse. Therefore tangent length = √[13²−(8−3)²] = √(169−25)=√144=12 cm.\n\nA. Incorrect. 10 cm does not satisfy the direct tangent right triangle with legs 5 and 12.\n\nB. Incorrect. 11 cm is less than the computed tangent length.\n\nC. Incorrect. 15 cm exceeds centre separation 13 cm and cannot be the direct common tangent segment.\n\nD. Correct. The radii difference is 8−3=5 cm; the tangent length is √(13²−5²)=√144=12 cm.",
+      "optionRationales": [
+        "Incorrect. 10 cm does not satisfy the direct tangent right triangle with legs 5 and 12.",
+        "Incorrect. 11 cm is less than the computed tangent length.",
+        "Incorrect. 15 cm exceeds centre separation 13 cm and cannot be the direct common tangent segment.",
+        "Correct. The radii difference is 8−3=5 cm; the tangent length is √(13²−5²)=√144=12 cm."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original SSC CGL Tier-I mock candidate; NOT a PYQ and NOT independently reviewed. Official scope: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    }
+  ],
+  "qualityNote": "Question/answer calculations have been spot-checked during authoring. Independent review, topic metadata matching, cross-catalog semantic comparison, and final 100-question completion are still required."
+}

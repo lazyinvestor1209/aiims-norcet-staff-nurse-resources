@@ -1,0 +1,59 @@
+{
+  "id": "rrb-level1-cen09-2025-cbt",
+  "examFamily": "railway",
+  "title": "RRB Group D / Level-1 CBT",
+  "basis": "Official CEN 09/2025; preparation for 2027, no CEN 10/2026 exam pattern claim",
+  "notice": "https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28",
+  "mediumNotice": "https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31",
+  "corroboration": [
+    "https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28",
+    "https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31"
+  ],
+  "questions": 100,
+  "minutes": 90,
+  "eligibleScribeMinutes": 120,
+  "timing": "overall",
+  "sectionalLock": false,
+  "correctMarks": {
+    "numerator": 1,
+    "denominator": 1
+  },
+  "incorrectMarks": {
+    "numerator": -1,
+    "denominator": 3
+  },
+  "blankMarks": {
+    "numerator": 0,
+    "denominator": 1
+  },
+  "scoreFormula": "(3*correct - incorrect)/3; use integer thirds internally, round only display",
+  "sections": [
+    {
+      "id": "science",
+      "count": 25,
+      "officialDistribution": "indicative"
+    },
+    {
+      "id": "quant",
+      "count": 25,
+      "officialDistribution": "indicative"
+    },
+    {
+      "id": "reasoning",
+      "count": 30,
+      "officialDistribution": "indicative"
+    },
+    {
+      "id": "general-awareness",
+      "count": 20,
+      "officialDistribution": "indicative"
+    }
+  ],
+  "supportedPracticeLanguages": [
+    "en",
+    "hi"
+  ],
+  "officialMedia": "English, Hindi, 13 regional languages; selected language and English are displayed; additional languages not implemented",
+  "languageParity": "one stable question ID and one key; language switch changes only content, never choice index, timing or score",
+  "scope": "CBT only; PET/DV/medical not simulated; 120-minute scribe accommodation requires separate verified support before claiming available"
+}

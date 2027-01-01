@@ -1,0 +1,1872 @@
+[
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-3-1",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Sentence order",
+      "text": "Arrange the fragments into a statement. P: the gate Q: at dawn R: the guard S: unlocked",
+      "options": [
+        "PSRQ",
+        "QRPS",
+        "RSPQ",
+        "SQRP"
+      ],
+      "answer": 2,
+      "explanation": "The subject the guard precedes unlocked, its object the gate and the time phrase at dawn.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-3-2",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Cloze test",
+      "text": "The road was flooded. Drivers were advised to use an ___ route.",
+      "options": [
+        "alternation",
+        "alternative",
+        "alter",
+        "alternatively"
+      ],
+      "answer": 1,
+      "explanation": "The noun route needs an adjective meaning another possible choice.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-3-3",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Reading comprehension",
+      "text": "A pilot programme offered free fares on Saturdays only. Saturday ridership doubled, but surveys showed that many riders merely shifted journeys from Friday. Which conclusion is justified?",
+      "options": [
+        "Friday journeys stopped completely.",
+        "Weekly travel doubled.",
+        "All Saturday riders were new passengers.",
+        "Saturday figures alone cannot establish the total increase in weekly travel."
+      ],
+      "answer": 3,
+      "explanation": "Shifting a trip changes daily totals without increasing weekly travel. The weekly net effect needs more data.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-4-1",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Reading comprehension",
+      "text": "Renu packed all the red files and left the blue ones on the shelf. Which files remained on the shelf?",
+      "options": [
+        "Blue",
+        "No files",
+        "Both colours",
+        "Red"
+      ],
+      "answer": 0,
+      "explanation": "The passage explicitly says she left the blue files on the shelf.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-4-2",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Sentence order",
+      "text": "Choose the coherent order. A: It sprouted a week later. B: Dev planted a seed. C: He then moved the seedling outdoors.",
+      "options": [
+        "ACB",
+        "BCA",
+        "CAB",
+        "BAC"
+      ],
+      "answer": 3,
+      "explanation": "The seed must be planted before it sprouts and becomes a seedling.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-4-3",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Cloze test",
+      "text": "The proposal was rejected, not because it was costly, ___ because its estimates could not be verified. The panel asked for evidence ___ the figures could be checked.",
+      "options": [
+        "but, so that",
+        "and, although",
+        "rather, unless",
+        "yet, despite"
+      ],
+      "answer": 0,
+      "explanation": "Not because pairs with but because. So that introduces the purpose of requesting evidence.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-5-1",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Reading comprehension",
+      "text": "Read: 'The community workshop charged no fee, but visitors had to reserve a place because only twelve seats were available.' Why was advance reservation required?",
+      "options": [
+        "To limit attendance to available seats",
+        "To collect payment in advance",
+        "To select only experienced visitors",
+        "To prevent visitors attending for free"
+      ],
+      "answer": 0,
+      "explanation": "The passage explicitly links reservations to limited seating, not to payment or experience.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-5-2",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Cloze test",
+      "text": "Complete: 'The old map showed several paths that had since disappeared. Before using it, the surveyor compared it with a recent map to identify the ___.'",
+      "options": [
+        "similarities alone",
+        "headings",
+        "discrepancies",
+        "decorations"
+      ],
+      "answer": 2,
+      "explanation": "Discrepancies are differences between the old and current maps, exactly what the surveyor needs to identify.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-5-3",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Reading comprehension",
+      "text": "Read: 'Two clinics sent the same appointment reminder. One sent it the evening before, the other two days before. The second clinic recorded fewer missed appointments, but the clinics served different patient groups.' Which conclusion is best supported?",
+      "options": [
+        "Earlier reminders caused fewer missed appointments in every clinic.",
+        "Reminder timing had no relationship with attendance.",
+        "The two patient groups were identical.",
+        "Fewer missed appointments were observed at the second clinic, but the cause is uncertain."
+      ],
+      "answer": 3,
+      "explanation": "The observation is clear, but the different patient groups could explain the result. A causal effect of timing cannot be isolated.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-5-4",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Sentence order",
+      "text": "Arrange the fragments: P: for tomorrow's inspection; Q: the caretaker; R: the courtyard; S: swept.",
+      "options": [
+        "Q-P-S-R",
+        "Q-S-R-P",
+        "P-R-Q-S",
+        "R-S-Q-P"
+      ],
+      "answer": 1,
+      "explanation": "Q-S-R-P forms the grammatical sentence: The caretaker swept the courtyard for tomorrow's inspection.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-5-5",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Reading comprehension",
+      "text": "Read: 'For three years the orchard sold only fresh apples. This year it started drying unsold apples at the end of each market day. Its fresh-apple sales did not rise, but less fruit was discarded.' What change did drying achieve?",
+      "options": [
+        "More fresh apples were sold.",
+        "The orchard stopped selling fruit.",
+        "Less fruit went to waste.",
+        "Market days became shorter."
+      ],
+      "answer": 2,
+      "explanation": "The passage states that fresh sales did not increase and discarded fruit decreased.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-5-6",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Sentence order",
+      "text": "Order the sentences coherently. P: The address on the replacement envelope was now legible. Q: The postal worker noticed that rain had blurred the written address. R: She checked the sender's receipt for the missing details. S: With those details she prepared a replacement envelope.",
+      "options": [
+        "R-Q-P-S",
+        "Q-S-R-P",
+        "S-Q-R-P",
+        "Q-R-S-P"
+      ],
+      "answer": 3,
+      "explanation": "The blurred address is noticed first, the receipt supplies the details, a replacement envelope is prepared, and its address is finally readable.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-5-7",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Cloze test",
+      "text": "Complete: 'The stack of sheets was heavy, so the librarian divided it into smaller ___ that could be carried safely.'",
+      "options": [
+        "bundles",
+        "windows",
+        "silences",
+        "shelves"
+      ],
+      "answer": 0,
+      "explanation": "Bundles are groups of sheets that can be carried together.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-5-8",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Sentence order",
+      "text": "Arrange the fragments into a sentence. P: is included in the final estimate; Q: the cost of transport; R: unless the seller has agreed; S: to bear that expense.",
+      "options": [
+        "Q-P-S-R",
+        "R-Q-S-P",
+        "Q-P-R-S",
+        "P-R-S-Q"
+      ],
+      "answer": 2,
+      "explanation": "Q-P-R-S gives a complete statement with a conditional clause: The cost of transport is included in the final estimate unless the seller has agreed to bear that expense.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-5-9",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Cloze test",
+      "text": "Choose the best pair: 'The draft was circulated ___ the meeting so that members could read it. Several comments arrived ___ the vote, making it possible to address them before a decision was taken.'",
+      "options": [
+        "after / after",
+        "before / before",
+        "during / after",
+        "instead of / despite"
+      ],
+      "answer": 1,
+      "explanation": "Circulation must precede the meeting to allow reading, and the comments must arrive before the vote if they can be addressed before the decision.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-6-1",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Reading comprehension",
+      "text": "Read: “The town introduced a bus lane on a road with frequent delays. Bus travel times fell, but average car journey times stayed almost the same.” What changed after the bus lane was introduced?",
+      "options": [
+        "Car journeys became much faster.",
+        "Bus journeys became faster.",
+        "Buses were withdrawn.",
+        "All journeys took longer."
+      ],
+      "answer": 1,
+      "explanation": "The passage states that bus travel times fell, while car times remained nearly unchanged.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-6-2",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Cloze test",
+      "text": "Complete: “The instructions appeared complicated at first. After reading the worked example, however, the apprentice found them much more ___.”",
+      "options": [
+        "fragile",
+        "expensive",
+        "distant",
+        "straightforward"
+      ],
+      "answer": 3,
+      "explanation": "The example makes the initially complicated instructions easier to understand, so straightforward fits.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-6-3",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Sentence order",
+      "text": "Choose the coherent order. P: The seedlings began to wilt. Q: The gardener noticed that their pots had dried out. R: She watered each pot thoroughly. S: By evening the leaves had recovered.",
+      "options": [
+        "Q-S-P-R",
+        "R-S-Q-P",
+        "P-Q-R-S",
+        "S-R-P-Q"
+      ],
+      "answer": 2,
+      "explanation": "Wilting prompts inspection; the cause is found, watering follows, and recovery occurs afterwards.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-6-4",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Reading comprehension",
+      "text": "Read: “The library will waive late fees on books returned during the first week of January. The rule does not apply to books reported lost.” Which borrower qualifies for the waiver?",
+      "options": [
+        "A person returning an overdue book in February.",
+        "A person reporting a lost book in January.",
+        "A person returning an overdue book in the first week of January.",
+        "A person borrowing a new book in March."
+      ],
+      "answer": 2,
+      "explanation": "The stated waiver covers returns in the specified week and excludes lost books.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-6-5",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Cloze test",
+      "text": "Complete: “The department compared the two proposals on cost, reliability and ease of maintenance. Only after this ___ did it select a supplier.”",
+      "options": [
+        "evaluation",
+        "interruption",
+        "migration",
+        "imitation"
+      ],
+      "answer": 0,
+      "explanation": "The comparison against criteria is an evaluation that informs the decision.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-6-6",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Sentence order",
+      "text": "Arrange the fragments into one sentence: P: only if it is signed; Q: the application; R: will be considered; S: by the applicant.",
+      "options": [
+        "S-Q-P-R",
+        "P-R-Q-S",
+        "Q-R-P-S",
+        "R-S-P-Q"
+      ],
+      "answer": 2,
+      "explanation": "The coherent sentence is: The application will be considered only if it is signed by the applicant.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-6-7",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Reading comprehension",
+      "text": "Read: “A farmer saved rainwater in a pond. During a dry month she used it to irrigate half her field, but the pond was too small to supply the entire farm.” What limitation does the passage identify?",
+      "options": [
+        "The farmer did not irrigate any crops.",
+        "Rainwater cannot be used for irrigation.",
+        "The pond was never filled.",
+        "The stored water was insufficient for the whole field."
+      ],
+      "answer": 3,
+      "explanation": "The pond supplied part of the field but lacked enough capacity for the entire farm.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-6-8",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Cloze test",
+      "text": "Complete: “The survey team could not interview every household. It therefore selected a ___ sample that included families from each neighbourhood.”",
+      "options": [
+        "decorative",
+        "temporary",
+        "representative",
+        "redundant"
+      ],
+      "answer": 2,
+      "explanation": "A sample reflecting the different neighbourhoods is intended to represent the larger population.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-6-9",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Sentence order",
+      "text": "Arrange the sentences logically. P: This prevented the damaged page from being scanned. Q: An archivist found that a book's binding was torn. R: After securing the loose page, she scanned it successfully. S: One page kept slipping out of place whenever the book was opened.",
+      "options": [
+        "R-S-Q-P",
+        "P-R-Q-S",
+        "Q-S-P-R",
+        "Q-P-S-R"
+      ],
+      "answer": 2,
+      "explanation": "The torn binding causes the page to slip, which prevents scanning; the archivist secures it and then scans it.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-6-10",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Reading comprehension",
+      "text": "Read: “The classroom windows were replaced with better-insulated ones. Winter heating bills fell, although the building was occupied for fewer hours that winter.” Which conclusion is most justified?",
+      "options": [
+        "The windows alone explain every rupee saved.",
+        "Heating costs fell, but the passage does not isolate the effect of the windows.",
+        "The change made heating bills increase.",
+        "Fewer hours of use must have had no effect."
+      ],
+      "answer": 1,
+      "explanation": "Both insulation and shorter occupation could affect bills; the observation cannot isolate one cause.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-6-11",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Cloze test",
+      "text": "Complete: “Although the initial results were encouraging, the researchers described their findings as ___ until a larger study could confirm them.”",
+      "options": [
+        "provisional",
+        "irrelevant",
+        "indisputable",
+        "permanent"
+      ],
+      "answer": 0,
+      "explanation": "Provisional means subject to future confirmation or revision.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-6-12",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Sentence order",
+      "text": "Choose the coherent order. P: Accordingly, the board postponed the decision. Q: The auditor raised a question about the forecast. R: The newly requested figures were not yet available. S: The board asked the finance team to provide the supporting figures.",
+      "options": [
+        "Q-S-R-P",
+        "Q-R-P-S",
+        "P-Q-S-R",
+        "R-P-S-Q"
+      ],
+      "answer": 0,
+      "explanation": "The forecast is questioned, figures requested, their absence identified, and the decision postponed as a result.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-6-13",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Reading comprehension",
+      "text": "Read: “The exhibition displayed copies of fragile documents rather than the originals. The curator explained that prolonged exposure to light could damage the originals, though researchers could still request supervised access.” Why were copies displayed?",
+      "options": [
+        "To prevent researchers from ever seeing the originals.",
+        "Because the originals were all lost.",
+        "To protect the original documents from damage while permitting viewing.",
+        "Because copies were considered more historically valuable."
+      ],
+      "answer": 2,
+      "explanation": "The curator explicitly links using copies with protecting the originals from light exposure.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-6-14",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Cloze test",
+      "text": "Complete: “The volunteers had collected enough blankets, but there was no reliable list of recipients. They decided to ___ distribution until the list had been verified.”",
+      "options": [
+        "repeat",
+        "defer",
+        "improvise",
+        "accelerate"
+      ],
+      "answer": 1,
+      "explanation": "Defer means postpone; the group waits for the verified list before distributing.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-6-15",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Sentence order",
+      "text": "Choose the logically ordered paragraph. P: Nevertheless, the total output fell because one machine was taken offline. Q: A factory installed a sensor that reduced errors on each active machine. R: The manager therefore separated the effects of quality improvement and reduced capacity. S: The error rate on the machines still running improved.",
+      "options": [
+        "Q-S-P-R",
+        "Q-P-R-S",
+        "S-Q-P-R",
+        "P-R-Q-S"
+      ],
+      "answer": 0,
+      "explanation": "The sensor is introduced, its quality effect noted, the contrasting overall output effect explained, and the manager distinguishes the two measures.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-1-1",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Biology",
+      "text": "Which part of a plant usually absorbs most water from soil?",
+      "options": [
+        "Fruit wall",
+        "Petals",
+        "Root hairs",
+        "Pollen grains"
+      ],
+      "answer": 2,
+      "explanation": "Root hairs increase the surface in contact with soil water.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "55055034",
+      "localization_status": "verified",
+      "text": "पौधे का कौन-सा भाग सामान्यतः मिट्टी से अधिकांश जल अवशोषित करता है?",
+      "options": [
+        "फल भित्ति",
+        "पंखुड़ियाँ",
+        "मूल रोम",
+        "परागकण"
+      ],
+      "explanation": "मूल रोम मिट्टी के जल के संपर्क में आने वाला पृष्ठीय क्षेत्रफल बढ़ाते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-1-2",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Physics",
+      "text": "A hydraulic lift has piston areas of 5 cm² and 120 cm². Ignoring losses and height differences, what force on the small piston supports a 1,800 N load on the large piston?",
+      "options": [
+        "90 N",
+        "360 N",
+        "75 N",
+        "45 N"
+      ],
+      "answer": 2,
+      "explanation": "Equal pressure gives F/5 = 1800/120. The required force is 75 N.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "707b272a",
+      "localization_status": "verified",
+      "text": "एक हाइड्रॉलिक लिफ्ट के पिस्टनों के क्षेत्रफल 5 cm² और 120 cm² हैं। हानियों और ऊँचाई के अंतर को अनदेखा करें। बड़े पिस्टन पर 1,800 N के भार को सहारा देने के लिए छोटे पिस्टन पर कितना बल लगाना होगा?",
+      "options": [
+        "90 N",
+        "360 N",
+        "75 N",
+        "45 N"
+      ],
+      "explanation": "समान दाब से F/5 = 1800/120। आवश्यक बल 75 N है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-1-3",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Chemistry",
+      "text": "A solution has pH 3. If its hydrogen ion concentration falls to one thousandth of its initial value, what is its new pH under ideal dilute conditions?",
+      "options": [
+        "0",
+        "9",
+        "6",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "pH is minus the base-10 logarithm of hydrogen ion activity. A thousandfold decrease raises pH by 3.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "471fd6ea",
+      "localization_status": "verified",
+      "text": "एक विलयन का pH 3 है। यदि उसके हाइड्रोजन आयन की सांद्रता प्रारंभिक मान के एक हजारवें भाग तक घट जाए, तो आदर्श तनु परिस्थितियों में नया pH कितना होगा?",
+      "options": [
+        "0",
+        "9",
+        "6",
+        "4"
+      ],
+      "explanation": "pH हाइड्रोजन आयन की सक्रियता के आधार-10 लघुगणक का ऋणात्मक मान है। हजार गुना कमी से pH 3 बढ़ता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-2-1",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Science",
+      "text": "Which change of state occurs when dew forms on grass?",
+      "options": [
+        "Condensation",
+        "Melting",
+        "Evaporation",
+        "Sublimation"
+      ],
+      "answer": 0,
+      "explanation": "Water vapour changes to liquid droplets on the cool grass.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "8d0e888a",
+      "localization_status": "verified",
+      "text": "घास पर ओस बनने के समय अवस्था का कौन-सा परिवर्तन होता है?",
+      "options": [
+        "संघनन",
+        "गलन",
+        "वाष्पन",
+        "ऊर्ध्वपातन"
+      ],
+      "explanation": "जलवाष्प ठंडी घास पर द्रव बूँदों में बदलती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-2-2",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Chemistry",
+      "text": "An atom contains 17 protons and 18 neutrons. How many electrons does its singly negative ion contain?",
+      "options": [
+        "18",
+        "16",
+        "35",
+        "17"
+      ],
+      "answer": 0,
+      "explanation": "A neutral atom has 17 electrons. One extra electron gives a charge of −1.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "59a6332",
+      "localization_status": "verified",
+      "text": "एक परमाणु में 17 प्रोटॉन और 18 न्यूट्रॉन हैं। उसके एकल ऋणावेशित आयन में कितने इलेक्ट्रॉन हैं?",
+      "options": [
+        "18",
+        "16",
+        "35",
+        "17"
+      ],
+      "explanation": "उदासीन परमाणु में 17 इलेक्ट्रॉन हैं। एक अतिरिक्त इलेक्ट्रॉन से −1 आवेश मिलता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-2-3",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Biology",
+      "text": "A tall pea plant crossed with a dwarf plant produces roughly equal numbers of tall and dwarf plants. Under single-gene complete dominance of T, which cross fits?",
+      "options": [
+        "Tt × Tt",
+        "Tt × tt",
+        "TT × Tt",
+        "TT × tt"
+      ],
+      "answer": 1,
+      "explanation": "The dwarf parent gives t only. A heterozygous tall parent gives T and t equally often.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "307cc785",
+      "localization_status": "verified",
+      "text": "मटर के एक ऊँचे पौधे का बौने पौधे से संकरण करने पर ऊँचे और बौने पौधे लगभग समान संख्या में प्राप्त होते हैं। एक जीन में T के पूर्ण प्रभावी होने पर कौन-सा संकरण सही है?",
+      "options": [
+        "Tt × Tt",
+        "Tt × tt",
+        "TT × Tt",
+        "TT × tt"
+      ],
+      "explanation": "बौना जनक केवल t देता है; विषमयुग्मजी ऊँचा जनक T और t समान आवृत्ति से देता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "check-normalized-options",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-3-1",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Physics",
+      "text": "What is the SI unit of electrical resistance?",
+      "options": [
+        "Watt",
+        "Volt",
+        "Ohm",
+        "Coulomb"
+      ],
+      "answer": 2,
+      "explanation": "An ohm is one volt per ampere.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "32fd0abd",
+      "localization_status": "verified",
+      "text": "विद्युत प्रतिरोध का SI मात्रक कौन-सा है?",
+      "options": [
+        "वाट",
+        "वोल्ट",
+        "ओम",
+        "कूलॉम"
+      ],
+      "explanation": "एक ओम एक वोल्ट प्रति ऐम्पियर है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-3-2",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Biology",
+      "text": "Which structure prevents food entering the windpipe during swallowing?",
+      "options": [
+        "Bronchiole",
+        "Epiglottis",
+        "Alveolus",
+        "Diaphragm"
+      ],
+      "answer": 1,
+      "explanation": "The epiglottis folds over the laryngeal opening during swallowing.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "586c550f",
+      "localization_status": "verified",
+      "text": "निगलने के समय कौन-सी संरचना भोजन को श्वासनली में जाने से रोकती है?",
+      "options": [
+        "श्वसनिका",
+        "अधिजिह्विका (एपिग्लॉटिस)",
+        "वायुकोष",
+        "मध्यपट"
+      ],
+      "explanation": "अधिजिह्विका निगलते समय स्वरयंत्र के मुख को ढकती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-3-3",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Physics",
+      "text": "A 6 Ω and a 3 Ω resistor in parallel are connected in series with a 4 Ω resistor across 12 V. What is the current through the 3 Ω resistor?",
+      "options": [
+        "2/3 A",
+        "4/3 A",
+        "2 A",
+        "4 A"
+      ],
+      "answer": 1,
+      "explanation": "The parallel pair is 2 Ω. The total current is 2 A, giving 4 V across the pair and 4/3 A through 3 Ω.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "a8478e6d",
+      "localization_status": "verified",
+      "text": "6 Ω और 3 Ω के प्रतिरोधक समानांतर हैं और यह संयोजन 4 Ω के प्रतिरोधक के साथ श्रेणीक्रम में 12 V स्रोत से जुड़ा है। 3 Ω से कितनी धारा गुजरती है?",
+      "options": [
+        "2/3 A",
+        "4/3 A",
+        "2 A",
+        "4 A"
+      ],
+      "explanation": "समानांतर प्रतिरोध 2 Ω है। कुल धारा 2 A है, इसलिए समानांतर सिरों पर 4 V और 3 Ω में 4/3 A धारा है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-4-1",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Chemistry",
+      "text": "Which gas is released when vinegar reacts with baking soda?",
+      "options": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Hydrogen",
+        "Nitrogen"
+      ],
+      "answer": 1,
+      "explanation": "An acid reacting with a bicarbonate produces salt, water and carbon dioxide.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b69b0b50",
+      "localization_status": "verified",
+      "text": "सिरका खाने के सोडे से अभिक्रिया करता है, तो कौन-सी गैस निकलती है?",
+      "options": [
+        "ऑक्सीजन",
+        "कार्बन डाइऑक्साइड",
+        "हाइड्रोजन",
+        "नाइट्रोजन"
+      ],
+      "explanation": "अम्ल और बाइकार्बोनेट से लवण, जल और कार्बन डाइऑक्साइड बनते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-4-2",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Science",
+      "text": "Why does a wet earthen pot cool its contents in dry air?",
+      "options": [
+        "The pot stops all heat transfer.",
+        "The water becomes denser as it escapes.",
+        "Water evaporating through pores takes heat away.",
+        "Clay creates ice crystals."
+      ],
+      "answer": 2,
+      "explanation": "Evaporation needs latent heat, which is drawn from the pot and remaining water.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ced58b64",
+      "localization_status": "verified",
+      "text": "शुष्क हवा में गीला मिट्टी का घड़ा अपने अंदर के पानी को ठंडा क्यों करता है?",
+      "options": [
+        "घड़ा हर तरह के ऊष्मा स्थानांतरण को रोकता है।",
+        "बाहर जाते समय जल का घनत्व बढ़ता है।",
+        "छिद्रों से जल वाष्पित होकर ऊष्मा ले जाता है।",
+        "मिट्टी बर्फ के क्रिस्टल बनाती है।"
+      ],
+      "explanation": "वाष्पन के लिए गुप्त ऊष्मा घड़े और बचे जल से ली जाती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-4-3",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Physics",
+      "text": "An object is placed 30 cm in front of a thin convex lens of focal length 20 cm. What image forms?",
+      "options": [
+        "Real, inverted, twice as tall",
+        "Real, inverted, half as tall",
+        "Virtual, upright, twice as tall",
+        "Real, upright, same size"
+      ],
+      "answer": 0,
+      "explanation": "1/v = 1/20 − 1/30 = 1/60. Magnification is 60/(−30) = −2.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ae1fadec",
+      "localization_status": "verified",
+      "text": "20 cm फोकस दूरी के पतले उत्तल लेंस से 30 cm सामने वस्तु रखी है। कैसा प्रतिबिंब बनेगा?",
+      "options": [
+        "वास्तविक, उलटा, दोगुनी ऊँचाई वाला",
+        "वास्तविक, उलटा, आधी ऊँचाई वाला",
+        "आभासी, सीधा, दोगुनी ऊँचाई वाला",
+        "वास्तविक, सीधा, समान आकार वाला"
+      ],
+      "explanation": "1/v = 1/20 − 1/30 = 1/60। आवर्धन 60/(−30) = −2 है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-5-1",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Biology",
+      "text": "Which is the largest organ of the human body in the usual anatomical classification?",
+      "options": [
+        "Liver",
+        "Brain",
+        "Skin",
+        "Lung"
+      ],
+      "answer": 2,
+      "explanation": "The skin is conventionally identified as the largest organ of the human body; it covers the external body.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b217ff20",
+      "localization_status": "verified",
+      "text": "सामान्य शारीरिक रचना वर्गीकरण के अनुसार मानव शरीर का सबसे बड़ा अंग कौन-सा है?",
+      "options": [
+        "यकृत",
+        "मस्तिष्क",
+        "त्वचा",
+        "फेफड़ा"
+      ],
+      "explanation": "त्वचा को सामान्यतः मानव शरीर का सबसे बड़ा अंग माना जाता है। यह शरीर की बाहरी सतह को ढकती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-5-2",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Physics",
+      "text": "A tuning fork vibrates at 250 Hz. What is the time taken for one complete vibration?",
+      "options": [
+        "0.004 s",
+        "0.025 s",
+        "0.25 s",
+        "4 s"
+      ],
+      "answer": 0,
+      "explanation": "The period is the reciprocal of frequency: 1/250 s = 0.004 s.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "22ee2389",
+      "localization_status": "verified",
+      "text": "एक स्वरित्र द्विशाख (ट्यूनिंग फोर्क) 250 Hz की आवृत्ति से कंपन करता है। एक पूर्ण कंपन में कितना समय लगता है?",
+      "options": [
+        "0.004 s",
+        "0.025 s",
+        "0.25 s",
+        "4 s"
+      ],
+      "explanation": "आवर्तकाल आवृत्ति का व्युत्क्रम है: 1/250 s = 0.004 s।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-5-3",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Chemistry",
+      "text": "A student dilutes 250 mL of a 0.20 mol/L solution to a total volume of 1.0 L without adding or losing solute. What is the new concentration?",
+      "options": [
+        "0.80 mol/L",
+        "0.20 mol/L",
+        "0.10 mol/L",
+        "0.05 mol/L"
+      ],
+      "answer": 3,
+      "explanation": "The amount of solute remains 0.20 × 0.250 = 0.050 mol. Dividing by the final volume 1.0 L gives 0.050 mol/L.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ff0812a2",
+      "localization_status": "verified",
+      "text": "एक विद्यार्थी 0.20 mol/L सांद्रता वाले 250 mL विलयन को बिना विलेय मिलाए या खोए कुल 1.0 L तक तनु करता है। नई सांद्रता कितनी है?",
+      "options": [
+        "0.80 mol/L",
+        "0.20 mol/L",
+        "0.10 mol/L",
+        "0.05 mol/L"
+      ],
+      "explanation": "विलेय की मात्रा 0.20 × 0.250 = 0.050 mol बनी रहती है। अंतिम आयतन 1.0 L से भाग देने पर 0.050 mol/L मिलता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-5-4",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Chemistry",
+      "text": "Which of these gases is a noble gas?",
+      "options": [
+        "Nitrogen",
+        "Argon",
+        "Oxygen",
+        "Hydrogen"
+      ],
+      "answer": 1,
+      "explanation": "Argon belongs to group 18 of the periodic table, the noble gases.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b2d3322b",
+      "localization_status": "verified",
+      "text": "इनमें से कौन-सी गैस उत्कृष्ट गैस है?",
+      "options": [
+        "नाइट्रोजन",
+        "आर्गन",
+        "ऑक्सीजन",
+        "हाइड्रोजन"
+      ],
+      "explanation": "आर्गन आवर्त सारणी के समूह 18 की उत्कृष्ट गैसों में शामिल है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-5-5",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Biology",
+      "text": "A young shoot growing beside a window bends towards the light. Under the usual phototropism response, why does the shoot bend?",
+      "options": [
+        "Cells on the lit side elongate faster.",
+        "The shaded side stops all growth.",
+        "Cells on the shaded side elongate more than cells on the lit side.",
+        "The roots physically pull the shoot towards the window."
+      ],
+      "answer": 2,
+      "explanation": "In ordinary positive shoot phototropism, unequal auxin distribution promotes greater elongation on the shaded side, causing the shoot to bend towards light.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "46cc3bb8",
+      "localization_status": "verified",
+      "text": "खिड़की के पास बढ़ता हुआ एक कोमल प्ररोह प्रकाश की ओर झुकता है। सामान्य प्रकाशानुवर्तन प्रतिक्रिया में वह क्यों झुकता है?",
+      "options": [
+        "प्रकाश वाली ओर की कोशिकाएँ अधिक तेजी से लंबी होती हैं।",
+        "छाया वाली ओर वृद्धि पूरी तरह रुक जाती है।",
+        "छाया वाली ओर की कोशिकाएँ प्रकाश वाली ओर से अधिक लंबी होती हैं।",
+        "जड़ें प्ररोह को भौतिक रूप से खिड़की की ओर खींचती हैं।"
+      ],
+      "explanation": "सामान्य धनात्मक प्रकाशानुवर्तन में ऑक्सिन के असमान वितरण से छाया वाली ओर अधिक कोशिका दीर्घीकरण होता है। इसलिए प्ररोह प्रकाश की ओर झुकता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-5-6",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Physics",
+      "text": "A uniform lever is pivoted at its centre. A downward force of 150 N acts 0.4 m to the left. What downward force applied 1.2 m to the right balances the lever?",
+      "options": [
+        "50 N",
+        "75 N",
+        "180 N",
+        "450 N"
+      ],
+      "answer": 0,
+      "explanation": "Balance the opposing moments about the pivot: 150 × 0.4 = F × 1.2. Therefore F = 50 N.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "3d625ed4",
+      "localization_status": "verified",
+      "text": "एक समान उत्तोलक को उसके केंद्र पर धुरी से टिकाया गया है। धुरी के 0.4 m बाईं ओर 150 N का नीचे की ओर बल लगता है। संतुलन के लिए 1.2 m दाईं ओर कितना नीचे की ओर बल लगेगा?",
+      "options": [
+        "50 N",
+        "75 N",
+        "180 N",
+        "450 N"
+      ],
+      "explanation": "धुरी के सापेक्ष विपरीत बल आघूर्ण बराबर हों: 150 × 0.4 = F × 1.2। अतः F = 50 N।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-5-7",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Science",
+      "text": "A person rubs a dry balloon on a woollen cloth and it then attracts small pieces of paper. Which phenomenon explains the attraction?",
+      "options": [
+        "Magnetic induction",
+        "Nuclear decay",
+        "Convection",
+        "Electrostatic interaction"
+      ],
+      "answer": 3,
+      "explanation": "Rubbing transfers electric charge. The charged balloon polarises nearby neutral paper and attracts it electrostatically.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "4a7584b4",
+      "localization_status": "verified",
+      "text": "एक व्यक्ति सूखे गुब्बारे को ऊनी कपड़े से रगड़ता है, जिसके बाद गुब्बारा कागज के छोटे टुकड़ों को आकर्षित करता है। कौन-सी घटना इस आकर्षण की व्याख्या करती है?",
+      "options": [
+        "चुंबकीय प्रेरण",
+        "नाभिकीय क्षय",
+        "संवहन",
+        "स्थिरवैद्युत अंतःक्रिया"
+      ],
+      "explanation": "रगड़ने से विद्युत आवेश का स्थानांतरण होता है। आवेशित गुब्बारा पास के उदासीन कागज को ध्रुवित करके स्थिरवैद्युत बल से आकर्षित करता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-5-8",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Chemistry",
+      "text": "What are the smallest whole-number coefficients of Al, O₂ and Al₂O₃ in that order for the balanced reaction Al + O₂ → Al₂O₃?",
+      "options": [
+        "2, 3, 1",
+        "4, 3, 2",
+        "2, 1, 2",
+        "3, 2, 1"
+      ],
+      "answer": 1,
+      "explanation": "Four Al atoms and six O atoms occur on both sides in 4Al + 3O₂ → 2Al₂O₃.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "4cb74edd",
+      "localization_status": "verified",
+      "text": "Al + O₂ → Al₂O₃ अभिक्रिया को संतुलित करने पर Al, O₂ और Al₂O₃ के इसी क्रम में न्यूनतम पूर्णांक गुणांक क्या होंगे?",
+      "options": [
+        "2, 3, 1",
+        "4, 3, 2",
+        "2, 1, 2",
+        "3, 2, 1"
+      ],
+      "explanation": "4Al + 3O₂ → 2Al₂O₃ में दोनों ओर चार Al परमाणु और छह O परमाणु हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

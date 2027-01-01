@@ -14,6 +14,17 @@ manifest = json.loads((site / "ssc-data/v2/manifest.json").read_bytes())
 series_id = "cgl-2026-tier1"
 mocks = [m for m in manifest["mocks"] if m["seriesId"] == series_id]
 assert mocks, "A reviewed CGL series is required"
+# Exact admitted special is not an ordinary serial slot. Keep the reviewed
+# regular schedule unchanged; only a genuine active pointer can add CGL14.
+special_id="cgl-2026-tier1-mock-14"
+literals=re.findall(r"(?m)^\s*const SPECIAL_RELEASE=(null|\{[^\n]*\});\s*$",(site/"practice-schedule.js").read_text())
+assert len(literals)==1
+release=json.loads(literals[0])
+special_admitted=release is not None
+if special_admitted:
+    exact=[r for r in release["admissions"] if r["id"]==special_id and r["group"]==series_id]
+    assert len(exact)==1 and all(exact[0][k] is True for k in ("reviewed","nativeVerified","languageVerified","scoringVerified","releaseVerified"))
+assert sum(m["id"]==special_id for m in mocks)==int(special_admitted)
 server = ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, directory=str(site)))
 Thread(target=server.serve_forever, daemon=True).start()
 base = f"http://127.0.0.1:{server.server_port}/exams.html?"
@@ -24,16 +35,28 @@ def route(**params):
 def no_overflow(page):
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"), page.url
 
+def chapter_cta_geometry(page):
+    nav=page.locator('nav.master-chapter-actions:visible')
+    expect(nav).to_have_count(1)
+    cards=nav.locator(':scope > .master-chapter-action')
+    expect(cards).to_have_count(2)
+    expect(nav.locator('.studio-action,.progress-focus-card')).to_have_count(0)
+    geometry=nav.evaluate("""e=>{const cards=[...e.querySelectorAll(':scope > .master-chapter-action')],r=cards.map(x=>x.getBoundingClientRect()),titles=cards.map(x=>x.querySelector('strong').getBoundingClientRect()),counts=cards.map(x=>x.querySelector('small').getBoundingClientRect());return {aligned:Math.abs(r[0].top-r[1].top)<=1&&Math.abs(r[0].height-r[1].height)<=1&&Math.abs(r[0].width-r[1].width)<=1&&Math.abs(titles[0].top-titles[1].top)<=1&&Math.abs(counts[0].bottom-counts[1].bottom)<=1,fit:r.every(x=>x.height>=44&&x.left>=-1&&x.right<=innerWidth+1),sideBySide:r[0].right<=r[1].left+1,rects:r.map(x=>[x.x,x.y,x.width,x.height]),titleTops:titles.map(x=>x.top),countBottoms:counts.map(x=>x.bottom),styles:cards.map(x=>{const s=getComputedStyle(x);return [s.width,s.height,s.padding,s.alignItems,s.justifyContent,s.gridTemplateRows]})}}""")
+    assert geometry["aligned"] and geometry["fit"] and geometry["sideBySide"],(page.url,geometry)
+    no_overflow(page)
+
 def rank_notice(page):
     notice=page.locator(".exam-rank-notice")
     expect(notice).to_have_count(1,timeout=30000)
     expect(notice).to_be_visible()
     expect(notice.locator(".exam-rank-label")).to_have_text("All India Rank · Coming soon")
-    expect(notice.locator(".exam-rank-copy")).to_have_text("National ranks and leaderboards are not available yet.")
+    compact=notice.evaluate("e=>Boolean(e.closest('.practice-series-context'))")
+    if compact: expect(notice.locator(".exam-rank-copy")).to_have_count(0)
+    else: expect(notice.locator(".exam-rank-copy")).to_have_text("National ranks and leaderboards are not available yet.")
     expect(notice.locator("a,button,input,[tabindex]")).to_have_count(0)
     box=notice.evaluate("""e=>{
-      const r=e.getBoundingClientRect(),label=e.querySelector('.exam-rank-label'),copy=e.querySelector('.exam-rank-copy'),a=label.getBoundingClientRect(),b=copy.getBoundingClientRect(),s=getComputedStyle(e);
-      return {fit:r.left>=-2&&r.right<=innerWidth+2&&a.left>=r.left&&a.right<=r.right&&b.left>=r.left&&b.right<=r.right,
+      const r=e.getBoundingClientRect(),label=e.querySelector('.exam-rank-label'),copy=e.querySelector('.exam-rank-copy'),a=label.getBoundingClientRect(),b=copy?.getBoundingClientRect(),s=getComputedStyle(e);
+      return {fit:r.left>=-2&&r.right<=innerWidth+2&&a.left>=r.left&&a.right<=r.right&&(!b||b.left>=r.left&&b.right<=r.right),
               ink:s.color,paper:s.backgroundColor,label:getComputedStyle(label).color,labelBg:getComputedStyle(label).backgroundColor};
     }""")
     assert box["fit"] and box["ink"]!=box["paper"] and box["label"]!=box["labelBg"],(page.url,box)
@@ -139,38 +162,97 @@ try:
                     assert abs(g["left"]-gutter)<=2,(width,title,g)
                     shared_action(top.get_by_role("link",name="Library",exact=True))
                     no_overflow(page)
+                # The study progress assertions above use their original fixed day.
+                # Move only this catalogue phase to the fixed IST release anchor.
+                page.clock.set_system_time(datetime(2026,12,31,5,30,tzinfo=timezone.utc))
                 visit(page,route(mocks=1,series=series_id),mocks[0]["seriesTitle"])
                 series,geometry=header(page,mocks[0]["seriesTitle"],kicker_visible)
                 assert abs(geometry["left"]-gutter)<=2,(width,gutter,geometry)
-                compact_stats(series.locator(".exam-overview-stats"),width,{"Published full mocks":str(len(mocks)),"Tests attempted":"2","Strict best score":"-1.5","Flexible best score":"—"})
+                rules=page.locator(".ssc-mock-series .compact-series-rules")
+                expect(rules).not_to_have_attribute("open","")
+                rules.locator(":scope > summary").click()
+                compact_stats(rules.locator(".exam-overview-stats"),width,{"Published full mocks":str(len(mocks)),"Tests attempted":"2","Strict best score":"-1.5","Flexible best score":"—"})
+                rules.locator(":scope > summary").click()
+                expect(rules).not_to_have_attribute("open","")
                 expect(series).to_contain_text("100 questions · 60 min · +2 correct / −0.5 incorrect")
                 rank_notice(page)
+                # Whole-mock labels are distinct from question difficulty.
+                cards=page.locator(".ssc-mock-series-card")
+                reviewed=page.locator(".ssc-mock-series-card[data-ssc-mock='cgl-2026-tier1-mock-01'] .mock-difficulty-badge")
+                expect(reviewed).to_have_text("L3 Moderate")
+                expect(reviewed.locator("rect")).to_have_count(6)
+                expect(reviewed.locator("rect.mock-difficulty-filled")).to_have_count(3)
+                expect(reviewed.locator("svg")).to_have_attribute("aria-hidden","true")
+                difficulty_filter=page.get_by_label("Mock difficulty",exact=True)
+                expect(page.get_by_role("combobox",name="Mock difficulty",exact=True)).to_have_count(1)
+                filter_geometry=page.locator(".ssc-mock-series .series-filter-toolbar>.mock-difficulty-controls").evaluate("e=>{const c=e.querySelector('.mock-difficulty-count').getBoundingClientRect(),s=e.querySelector('select').getBoundingClientRect();return {aligned:c.right<=s.left+1,compact:s.width<e.clientWidth,touchTarget:s.height>=44,countRight:c.right,selectLeft:s.left,selectWidth:s.width,selectHeight:s.height,controlsWidth:e.clientWidth}}")
+                assert filter_geometry["aligned"] and filter_geometry["compact"] and filter_geometry["touchTarget"],(width,filter_geometry)
+                difficulty_filter.select_option("L3")
+                assert page.locator(".ssc-mock-series-card:visible").count()>=1
+                assert page.locator(".ssc-mock-series-card:visible:not([data-mock-difficulty=L3])").count()==0
+                difficulty_filter.select_option("pending")
+                assert page.locator(".ssc-mock-series-card:visible:not([data-mock-difficulty=pending])").count()==0
+                difficulty_filter.select_option("all")
+                expect(cards.locator(".mock-difficulty-badge")).to_have_count(len(mocks))
+                assert state_snapshot(page)==snapshot
                 actions=page.locator(".exam-series-grid .exam-series-card-actions").get_by_role("link",name="Open Mock Test",exact=True)
-                expect(actions).to_have_count(len(mocks))
+                scheduled=page.evaluate("ids=>Object.fromEntries(ids.map(id=>[id,SarkariPePracticeSchedule.state('cgl-2026-tier1',id).phase]))",[m["id"] for m in mocks])
+                assert set(scheduled)=={m["id"] for m in mocks}
+                assert {i for i,v in scheduled.items() if v=="live"}=={"cgl-2026-tier1-mock-05"}
+                regular_upcoming={'cgl-2026-tier1-mock-%02d'%n for n in (6,7,8,9,10,11,12)}
+                expected_upcoming=regular_upcoming|({special_id} if special_admitted else set())
+                assert {i for i,v in scheduled.items() if v=="upcoming"}==expected_upcoming
+                if special_admitted:
+                    special_card=page.locator('[data-ssc-mock="'+special_id+'"]')
+                    expect(special_card).to_contain_text('SSC CGL Tier I · New Year 2027 Special Mock')
+                    expect(special_card.locator('.practice-window-status')).to_have_text('Locked')
+                assert {i for i,v in scheduled.items() if v=="past"}=={'cgl-2026-tier1-mock-%02d'%n for n in (1,2,3,4)}
+                expect(cards).to_have_count(len(mocks))
+                for m in mocks:
+                    exact=page.locator('[data-ssc-mock="'+m["id"]+'"]')
+                    expect(exact).to_have_count(1)
+                    expect(exact.locator(".practice-window")).to_have_attribute("data-practice-phase",scheduled[m["id"]])
+                    if scheduled[m["id"]]=="upcoming":
+                        expect(exact.get_by_role("link",name="Open Mock Test",exact=True)).to_have_count(0)
+                        expect(exact.locator(".practice-window-status")).to_have_text("Locked")
+                        expect(exact.locator(".practice-lock-icon")).to_be_visible()
+                        expect(exact.locator(".practice-window-lock")).to_have_count(0)
+                    else:
+                        expect(exact.get_by_role("link",name="Open Mock Test",exact=True)).to_have_count(1)
+                expect(actions).to_have_count(sum(phase!="upcoming" for phase in scheduled.values()))
+                primary=page.locator('[data-ssc-mock="cgl-2026-tier1-mock-01"]').get_by_role("link",name="Open Mock Test",exact=True)
                 for action in actions.all():
                     visual=shared_action(action)
                     assert visual["font"]==library_action["font"] and visual["weight"]==library_action["weight"],visual
                 for preset in ("system","sky","mint","sand","midnight","forest"):
                     page.evaluate("p=>SarkariPeThemes.set(p)",preset)
-                    shared_action(actions.first)
+                    shared_action(primary)
                     shared_action(series.get_by_role("link",name="← All SSC test series",exact=True))
                     rank_notice(page)
+                    chapter_cta_geometry(page)
                     no_overflow(page)
                 # Keyboard focus and the actual Open Mock Test route. Do not start a test.
-                actions.first.focus()
+                primary.focus()
                 page.keyboard.press("Tab")
                 page.keyboard.press("Shift+Tab")
-                expect(actions.first).to_be_focused()
-                assert actions.first.evaluate("a=>parseFloat(getComputedStyle(a).outlineWidth)>=2")
-                target=actions.first.get_attribute("href")
-                assert "mock=" in target and f"series={series_id}" in target
-                assert actions.first.get_attribute("aria-describedby")
+                expect(primary).to_be_focused()
+                assert primary.evaluate("a=>parseFloat(getComputedStyle(a).outlineWidth)>=2")
+                target=primary.get_attribute("href")
+                assert f"/ssc/mock-tests/{series_id}-mock-" in target and "?" not in target
+                assert primary.get_attribute("aria-describedby")
                 page.keyboard.press("Enter")
                 expect(page.locator("#ssc-mock-reader")).to_be_visible(timeout=30000)
                 expect(page.locator(".ssc-mock-landing-heading")).to_be_visible(timeout=30000)
+                expect(page.locator(".ssc-mock-landing-heading .mock-difficulty-badge")).to_have_text("L3 Moderate")
+                page.get_by_role("button",name="Open Mock Test",exact=True).click()
+                dialog=page.locator("dialog.exam-instructions[open]")
+                expect(dialog.locator(".mock-difficulty-badge")).to_have_text("L3 Moderate")
+                dialog.get_by_role("button",name="Next",exact=True).click()
+                expect(dialog.locator(".mock-difficulty-badge")).to_have_text("L3 Moderate")
+                dialog.get_by_role("button",name="Cancel",exact=True).click()
                 assert state_snapshot(page)==snapshot
                 visit(page,route(mocks=1,series=series_id),mocks[0]["seriesTitle"])
-                card=page.locator(".ssc-mock-series-card").first
+                card=page.locator('[data-ssc-mock="cgl-2026-tier1-mock-01"]')
                 expect(card).to_have_class(re.compile("exam-clickable-card"))
                 expect(card.locator("a")).to_have_count(1)
                 expect(card.locator("[tabindex],button")).to_have_count(0)
@@ -192,12 +274,12 @@ try:
                 expect(primary).to_be_visible()
                 assert primary.get_attribute("aria-describedby")
                 target=primary.get_attribute("href")
-                assert "series="+series_id in target
+                assert target.endswith(f"/ssc/mock-tests/{series_id}/")
                 cgl.evaluate("el=>{el.closest('main').tabIndex=-1}")
                 if width<600: cgl.locator("h2").tap()
                 else: cgl.locator("h2").click()
                 expect(page.locator(".ssc-mock-series")).to_be_visible(timeout=30000)
-                assert "series="+series_id in page.url and state_snapshot(page)==snapshot
+                assert page.url.endswith(f"/ssc/mock-tests/{series_id}/") and state_snapshot(page)==snapshot
                 # Secondary official-source link retains its own action, not the card's primary navigation.
                 origin=base.split('/exams.html?',1)[0]
                 page.goto(origin+'/exams.html?exam=all&mocks=1',wait_until="domcontentloaded")
@@ -219,9 +301,21 @@ try:
                 for url in (route(mocks=1),origin+'/exams.html?exam=all&mocks=1',origin+'/master-series.html'):
                     page.goto(url,wait_until='domcontentloaded')
                     rank_notice(page)
+                    if url.endswith('/master-series.html'):
+                        nursing_badge=page.locator("#catalog .card[data-paper='Mock-Tests/NORCET-Mains-Test-Series-001-160-v2.md'] .mock-difficulty-badge")
+                        expect(nursing_badge).to_have_text("L3 Moderate",timeout=30000)
+                        expect(nursing_badge.locator("rect")).to_have_count(6)
+                        expect(nursing_badge.locator("rect.mock-difficulty-filled")).to_have_count(3)
+                        master_filter=page.get_by_label("Mock difficulty",exact=True)
+                        expect(page.get_by_role("combobox",name="Mock difficulty",exact=True)).to_have_count(1)
+                        master_filter.select_option("L3")
+                        assert page.locator("#catalog .card[data-paper]:visible:not([data-archived]):not([data-mock-difficulty=L3])").count()==0
+                        master_filter.select_option("all")
+                        no_overflow(page)
                     for preset in ('system','sky','mint','sand','midnight','forest'):
                         page.evaluate('p=>SarkariPeThemes.set(p)',preset)
                         rank_notice(page)
+                        if url.endswith('/master-series.html') or url==route(mocks=1): chapter_cta_geometry(page)
                 assert state_snapshot(page)==snapshot,'Catalog-only rank notice changed learner history'
                 print(f"SSC progress/header/series shared controls: {width}px, inventory and synthetic study/score/attempt state preserved",flush=True)
         browser.close()

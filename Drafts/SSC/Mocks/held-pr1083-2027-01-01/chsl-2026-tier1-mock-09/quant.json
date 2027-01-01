@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m09-q01",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+    "difficulty": "easy",
+    "text": "A small trader pays a fixed daily stall rent of ₹750 and buys each notebook for ₹35. If each notebook sells for ₹41, how many notebooks must be sold to exactly break even?",
+    "options": [
+      "115",
+      "6",
+      "135",
+      "125"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Selling that many notebooks yields a contribution of ₹690, which does not equal the ₹750 fixed rent.\n\nB. Incorrect. 6 is the profit contribution per notebook, not the break-even quantity.\n\nC. Incorrect. Selling 135 notebooks yields ₹810, which exceeds the fixed rent by ₹60.\n\nD. Correct. Each notebook contributes 41 - 35 = ₹6 toward the fixed rent. Dividing 750 by 6 gives 125 notebooks to break even.",
+    "optionRationales": [
+      "Selling that many notebooks yields a contribution of ₹690, which does not equal the ₹750 fixed rent.",
+      "6 is the profit contribution per notebook, not the break-even quantity.",
+      "Selling 135 notebooks yields ₹810, which exceeds the fixed rent by ₹60.",
+      "Each notebook contributes 41 - 35 = ₹6 toward the fixed rent. Dividing 750 by 6 gives 125 notebooks to break even."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-q02",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+    "difficulty": "easy",
+    "text": "A small trader pays a fixed daily stall rent of ₹840 and buys each notebook for ₹38. If each notebook sells for ₹68, how many notebooks must be sold to exactly break even?",
+    "options": [
+      "18",
+      "28",
+      "30",
+      "38"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Selling that many notebooks yields a contribution of ₹540, which does not equal the ₹840 fixed rent.\n\nB. Correct. Each notebook contributes 68 - 38 = ₹30 toward the fixed rent. Dividing 840 by 30 gives 28 notebooks to break even.\n\nC. Incorrect. 30 is the profit contribution per notebook, not the break-even quantity.\n\nD. Incorrect. Selling 38 notebooks yields ₹1,140, which exceeds the fixed rent by ₹300.",
+    "optionRationales": [
+      "Selling that many notebooks yields a contribution of ₹540, which does not equal the ₹840 fixed rent.",
+      "Each notebook contributes 68 - 38 = ₹30 toward the fixed rent. Dividing 840 by 30 gives 28 notebooks to break even.",
+      "30 is the profit contribution per notebook, not the break-even quantity.",
+      "Selling 38 notebooks yields ₹1,140, which exceeds the fixed rent by ₹300."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-q03",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+    "difficulty": "easy",
+    "text": "A small trader pays a fixed daily stall rent of ₹840 and buys each notebook for ₹28. If each notebook sells for ₹52, how many notebooks must be sold to exactly break even?",
+    "options": [
+      "25",
+      "24",
+      "45",
+      "35"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Selling that many notebooks yields a contribution of ₹600, which does not equal the ₹840 fixed rent.\n\nB. Incorrect. 24 is the profit contribution per notebook, not the break-even quantity.\n\nC. Incorrect. Selling 45 notebooks yields ₹1,080, which exceeds the fixed rent by ₹240.\n\nD. Correct. Each notebook contributes 52 - 28 = ₹24 toward the fixed rent. Dividing 840 by 24 gives 35 notebooks to break even.",
+    "optionRationales": [
+      "Selling that many notebooks yields a contribution of ₹600, which does not equal the ₹840 fixed rent.",
+      "24 is the profit contribution per notebook, not the break-even quantity.",
+      "Selling 45 notebooks yields ₹1,080, which exceeds the fixed rent by ₹240.",
+      "Each notebook contributes 52 - 28 = ₹24 toward the fixed rent. Dividing 840 by 24 gives 35 notebooks to break even."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-q04",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+    "difficulty": "easy",
+    "text": "A small trader pays a fixed daily stall rent of ₹720 and buys each notebook for ₹32. If each notebook sells for ₹47, how many notebooks must be sold to exactly break even?",
+    "options": [
+      "15",
+      "58",
+      "38",
+      "48"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 15 is the profit contribution per notebook, not the break-even quantity.\n\nB. Incorrect. Selling 58 notebooks yields ₹870, which exceeds the fixed rent by ₹150.\n\nC. Incorrect. Selling that many notebooks yields a contribution of ₹570, which does not equal the ₹720 fixed rent.\n\nD. Correct. Each notebook contributes 47 - 32 = ₹15 toward the fixed rent. Dividing 720 by 15 gives 48 notebooks to break even.",
+    "optionRationales": [
+      "15 is the profit contribution per notebook, not the break-even quantity.",
+      "Selling 58 notebooks yields ₹870, which exceeds the fixed rent by ₹150.",
+      "Selling that many notebooks yields a contribution of ₹570, which does not equal the ₹720 fixed rent.",
+      "Each notebook contributes 47 - 32 = ₹15 toward the fixed rent. Dividing 720 by 15 gives 48 notebooks to break even."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-q05",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+    "difficulty": "easy",
+    "text": "A small trader pays a fixed daily stall rent of ₹960 and buys each notebook for ₹32. If each notebook sells for ₹47, how many notebooks must be sold to exactly break even?",
+    "options": [
+      "15",
+      "74",
+      "54",
+      "64"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 15 is the profit contribution per notebook, not the break-even quantity.\n\nB. Incorrect. Selling 74 notebooks yields ₹1,110, which exceeds the fixed rent by ₹150.\n\nC. Incorrect. Selling that many notebooks yields a contribution of ₹810, which does not equal the ₹960 fixed rent.\n\nD. Correct. Each notebook contributes 47 - 32 = ₹15 toward the fixed rent. Dividing 960 by 15 gives 64 notebooks to break even.",
+    "optionRationales": [
+      "15 is the profit contribution per notebook, not the break-even quantity.",
+      "Selling 74 notebooks yields ₹1,110, which exceeds the fixed rent by ₹150.",
+      "Selling that many notebooks yields a contribution of ₹810, which does not equal the ₹960 fixed rent.",
+      "Each notebook contributes 47 - 32 = ₹15 toward the fixed rent. Dividing 960 by 15 gives 64 notebooks to break even."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-q06",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+    "difficulty": "easy",
+    "text": "A small trader pays a fixed daily stall rent of ₹600 and buys each notebook for ₹32. If each notebook sells for ₹52, how many notebooks must be sold to exactly break even?",
+    "options": [
+      "30",
+      "20",
+      "40",
+      "15"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Each notebook contributes 52 - 32 = ₹20 toward the fixed rent. Dividing 600 by 20 gives 30 notebooks to break even.\n\nB. Incorrect. 20 is the profit contribution per notebook, not the break-even quantity.\n\nC. Incorrect. Selling 40 notebooks yields ₹800, which exceeds the fixed rent by ₹200.\n\nD. Incorrect. That quantity only covers part of the fixed rent and leaves a shortfall.",
+    "optionRationales": [
+      "Each notebook contributes 52 - 32 = ₹20 toward the fixed rent. Dividing 600 by 20 gives 30 notebooks to break even.",
+      "20 is the profit contribution per notebook, not the break-even quantity.",
+      "Selling 40 notebooks yields ₹800, which exceeds the fixed rent by ₹200.",
+      "That quantity only covers part of the fixed rent and leaves a shortfall."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-q07",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+    "difficulty": "easy",
+    "text": "A small trader pays a fixed daily stall rent of ₹960 and buys each notebook for ₹35. If each notebook sells for ₹55, how many notebooks must be sold to exactly break even?",
+    "options": [
+      "48",
+      "58",
+      "20",
+      "38"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Each notebook contributes 55 - 35 = ₹20 toward the fixed rent. Dividing 960 by 20 gives 48 notebooks to break even.\n\nB. Incorrect. Selling 58 notebooks yields ₹1,160, which exceeds the fixed rent by ₹200.\n\nC. Incorrect. 20 is the profit contribution per notebook, not the break-even quantity.\n\nD. Incorrect. Selling that many notebooks yields a contribution of ₹760, which does not equal the ₹960 fixed rent.",
+    "optionRationales": [
+      "Each notebook contributes 55 - 35 = ₹20 toward the fixed rent. Dividing 960 by 20 gives 48 notebooks to break even.",
+      "Selling 58 notebooks yields ₹1,160, which exceeds the fixed rent by ₹200.",
+      "20 is the profit contribution per notebook, not the break-even quantity.",
+      "Selling that many notebooks yields a contribution of ₹760, which does not equal the ₹960 fixed rent."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-q08",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Divide a given sum among three shares in a specified ratio",
+    "difficulty": "easy",
+    "text": "A sum of ₹1,680 is divided among P, Q, and R in the ratio 2:5:7. What is Q's share?",
+    "options": [
+      "₹240",
+      "₹720",
+      "₹600",
+      "₹840"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. ₹240 is P's share (2 parts), not Q's share.\n\nB. Incorrect. ₹720 overestimates Q's share by 1 part (₹120).\n\nC. Correct. The sum has 2+5+7 = 14 equal parts. One part equals 1680/14 = ₹120, so Q's share (5 parts) is ₹600.\n\nD. Incorrect. ₹840 is R's share (7 parts), not Q's share.",
+    "optionRationales": [
+      "₹240 is P's share (2 parts), not Q's share.",
+      "₹720 overestimates Q's share by 1 part (₹120).",
+      "The sum has 2+5+7 = 14 equal parts. One part equals 1680/14 = ₹120, so Q's share (5 parts) is ₹600.",
+      "₹840 is R's share (7 parts), not Q's share."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-q09",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Divide a given sum among three shares in a specified ratio",
+    "difficulty": "easy",
+    "text": "A sum of ₹6,400 is divided among P, Q, and R in the ratio 3:5:8. What is Q's share?",
+    "options": [
+      "₹1,200",
+      "₹3,200",
+      "₹2,000",
+      "₹2,400"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. ₹1,200 is P's share (3 parts), not Q's share.\n\nB. Incorrect. ₹3,200 is R's share (8 parts), not Q's share.\n\nC. Correct. The sum has 3+5+8 = 16 equal parts. One part equals 6400/16 = ₹400, so Q's share (5 parts) is ₹2,000.\n\nD. Incorrect. ₹2,400 overestimates Q's share by 1 part (₹400).",
+    "optionRationales": [
+      "₹1,200 is P's share (3 parts), not Q's share.",
+      "₹3,200 is R's share (8 parts), not Q's share.",
+      "The sum has 3+5+8 = 16 equal parts. One part equals 6400/16 = ₹400, so Q's share (5 parts) is ₹2,000.",
+      "₹2,400 overestimates Q's share by 1 part (₹400)."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-q10",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Divide a given sum among three shares in a specified ratio",
+    "difficulty": "easy",
+    "text": "A sum of ₹5,600 is divided among P, Q, and R in the ratio 2:5:7. What is Q's share?",
+    "options": [
+      "₹2,000",
+      "₹800",
+      "₹2,400",
+      "₹2,800"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The sum has 2+5+7 = 14 equal parts. One part equals 5600/14 = ₹400, so Q's share (5 parts) is ₹2,000.\n\nB. Incorrect. ₹800 is P's share (2 parts), not Q's share.\n\nC. Incorrect. ₹2,400 overestimates Q's share by 1 part (₹400).\n\nD. Incorrect. ₹2,800 is R's share (7 parts), not Q's share.",
+    "optionRationales": [
+      "The sum has 2+5+7 = 14 equal parts. One part equals 5600/14 = ₹400, so Q's share (5 parts) is ₹2,000.",
+      "₹800 is P's share (2 parts), not Q's share.",
+      "₹2,400 overestimates Q's share by 1 part (₹400).",
+      "₹2,800 is R's share (7 parts), not Q's share."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Find the 2-year difference between annual compound interest and simple interest",
+    "difficulty": "medium",
+    "text": "What is the difference between compound interest (compounded annually) and simple interest on ₹2,500 at 4% per annum for 2 years?",
+    "options": [
+      "₹100",
+      "₹19",
+      "₹4",
+      "₹8"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. ₹100 is one year of simple interest, not the CI-SI difference.\n\nB. Incorrect. This does not match the interest-on-interest earned during the second year.\n\nC. Correct. For 2 years at annual compounding, CI - SI = P × (R/100)² = 2500 × (4/100)² = ₹4.\n\nD. Incorrect. This doubles the required difference; for 2 years, CI - SI = P(R/100)², not 2P(R/100)².",
+    "optionRationales": [
+      "₹100 is one year of simple interest, not the CI-SI difference.",
+      "This does not match the interest-on-interest earned during the second year.",
+      "For 2 years at annual compounding, CI - SI = P × (R/100)² = 2500 × (4/100)² = ₹4.",
+      "This doubles the required difference; for 2 years, CI - SI = P(R/100)², not 2P(R/100)²."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-q12",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Find the 2-year difference between annual compound interest and simple interest",
+    "difficulty": "medium",
+    "text": "What is the difference between compound interest (compounded annually) and simple interest on ₹10,000 at 4% per annum for 2 years?",
+    "options": [
+      "₹32",
+      "₹400",
+      "₹31",
+      "₹16"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This doubles the required difference; for 2 years, CI - SI = P(R/100)², not 2P(R/100)².\n\nB. Incorrect. ₹400 is one year of simple interest, not the CI-SI difference.\n\nC. Incorrect. This does not match the interest-on-interest earned during the second year.\n\nD. Correct. For 2 years at annual compounding, CI - SI = P × (R/100)² = 10000 × (4/100)² = ₹16.",
+    "optionRationales": [
+      "This doubles the required difference; for 2 years, CI - SI = P(R/100)², not 2P(R/100)².",
+      "₹400 is one year of simple interest, not the CI-SI difference.",
+      "This does not match the interest-on-interest earned during the second year.",
+      "For 2 years at annual compounding, CI - SI = P × (R/100)² = 10000 × (4/100)² = ₹16."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-q13",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Find the 2-year difference between annual compound interest and simple interest",
+    "difficulty": "medium",
+    "text": "What is the difference between compound interest (compounded annually) and simple interest on ₹7,500 at 4% per annum for 2 years?",
+    "options": [
+      "₹27",
+      "₹12",
+      "₹24",
+      "₹300"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This does not match the interest-on-interest earned during the second year.\n\nB. Correct. For 2 years at annual compounding, CI - SI = P × (R/100)² = 7500 × (4/100)² = ₹12.\n\nC. Incorrect. This doubles the required difference; for 2 years, CI - SI = P(R/100)², not 2P(R/100)².\n\nD. Incorrect. ₹300 is one year of simple interest, not the CI-SI difference.",
+    "optionRationales": [
+      "This does not match the interest-on-interest earned during the second year.",
+      "For 2 years at annual compounding, CI - SI = P × (R/100)² = 7500 × (4/100)² = ₹12.",
+      "This doubles the required difference; for 2 years, CI - SI = P(R/100)², not 2P(R/100)².",
+      "₹300 is one year of simple interest, not the CI-SI difference."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-q14",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Find the 2-year difference between annual compound interest and simple interest",
+    "difficulty": "medium",
+    "text": "What is the difference between compound interest (compounded annually) and simple interest on ₹15,000 at 6% per annum for 2 years?",
+    "options": [
+      "₹900",
+      "₹69",
+      "₹54",
+      "₹108"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. ₹900 is one year of simple interest, not the CI-SI difference.\n\nB. Incorrect. This does not match the interest-on-interest earned during the second year.\n\nC. Correct. For 2 years at annual compounding, CI - SI = P × (R/100)² = 15000 × (6/100)² = ₹54.\n\nD. Incorrect. This doubles the required difference; for 2 years, CI - SI = P(R/100)², not 2P(R/100)².",
+    "optionRationales": [
+      "₹900 is one year of simple interest, not the CI-SI difference.",
+      "This does not match the interest-on-interest earned during the second year.",
+      "For 2 years at annual compounding, CI - SI = P × (R/100)² = 15000 × (6/100)² = ₹54.",
+      "This doubles the required difference; for 2 years, CI - SI = P(R/100)², not 2P(R/100)²."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-q15",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Find the 2-year difference between annual compound interest and simple interest",
+    "difficulty": "medium",
+    "text": "What is the difference between compound interest (compounded annually) and simple interest on ₹4,000 at 20% per annum for 2 years?",
+    "options": [
+      "₹160",
+      "₹320",
+      "₹175",
+      "₹800"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. For 2 years at annual compounding, CI - SI = P × (R/100)² = 4000 × (20/100)² = ₹160.\n\nB. Incorrect. This doubles the required difference; for 2 years, CI - SI = P(R/100)², not 2P(R/100)².\n\nC. Incorrect. This does not match the interest-on-interest earned during the second year.\n\nD. Incorrect. ₹800 is one year of simple interest, not the CI-SI difference.",
+    "optionRationales": [
+      "For 2 years at annual compounding, CI - SI = P × (R/100)² = 4000 × (20/100)² = ₹160.",
+      "This doubles the required difference; for 2 years, CI - SI = P(R/100)², not 2P(R/100)².",
+      "This does not match the interest-on-interest earned during the second year.",
+      "₹800 is one year of simple interest, not the CI-SI difference."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-q16",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Find the 2-year difference between annual compound interest and simple interest",
+    "difficulty": "medium",
+    "text": "What is the difference between compound interest (compounded annually) and simple interest on ₹2,500 at 8% per annum for 2 years?",
+    "options": [
+      "₹32",
+      "₹200",
+      "₹16",
+      "₹31"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This doubles the required difference; for 2 years, CI - SI = P(R/100)², not 2P(R/100)².\n\nB. Incorrect. ₹200 is one year of simple interest, not the CI-SI difference.\n\nC. Correct. For 2 years at annual compounding, CI - SI = P × (R/100)² = 2500 × (8/100)² = ₹16.\n\nD. Incorrect. This does not match the interest-on-interest earned during the second year.",
+    "optionRationales": [
+      "This doubles the required difference; for 2 years, CI - SI = P(R/100)², not 2P(R/100)².",
+      "₹200 is one year of simple interest, not the CI-SI difference.",
+      "For 2 years at annual compounding, CI - SI = P × (R/100)² = 2500 × (8/100)² = ₹16.",
+      "This does not match the interest-on-interest earned during the second year."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-q17",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Find the 2-year difference between annual compound interest and simple interest",
+    "difficulty": "medium",
+    "text": "What is the difference between compound interest (compounded annually) and simple interest on ₹20,000 at 5% per annum for 2 years?",
+    "options": [
+      "₹65",
+      "₹1,000",
+      "₹100",
+      "₹50"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This does not match the interest-on-interest earned during the second year.\n\nB. Incorrect. ₹1,000 is one year of simple interest, not the CI-SI difference.\n\nC. Incorrect. This doubles the required difference; for 2 years, CI - SI = P(R/100)², not 2P(R/100)².\n\nD. Correct. For 2 years at annual compounding, CI - SI = P × (R/100)² = 20000 × (5/100)² = ₹50.",
+    "optionRationales": [
+      "This does not match the interest-on-interest earned during the second year.",
+      "₹1,000 is one year of simple interest, not the CI-SI difference.",
+      "This doubles the required difference; for 2 years, CI - SI = P(R/100)², not 2P(R/100)².",
+      "For 2 years at annual compounding, CI - SI = P × (R/100)² = 20000 × (5/100)² = ₹50."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-q18",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Find the 2-year difference between annual compound interest and simple interest",
+    "difficulty": "medium",
+    "text": "What is the difference between compound interest (compounded annually) and simple interest on ₹5,000 at 10% per annum for 2 years?",
+    "options": [
+      "₹50",
+      "₹65",
+      "₹100",
+      "₹500"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. For 2 years at annual compounding, CI - SI = P × (R/100)² = 5000 × (10/100)² = ₹50.\n\nB. Incorrect. This does not match the interest-on-interest earned during the second year.\n\nC. Incorrect. This doubles the required difference; for 2 years, CI - SI = P(R/100)², not 2P(R/100)².\n\nD. Incorrect. ₹500 is one year of simple interest, not the CI-SI difference.",
+    "optionRationales": [
+      "For 2 years at annual compounding, CI - SI = P × (R/100)² = 5000 × (10/100)² = ₹50.",
+      "This does not match the interest-on-interest earned during the second year.",
+      "This doubles the required difference; for 2 years, CI - SI = P(R/100)², not 2P(R/100)².",
+      "₹500 is one year of simple interest, not the CI-SI difference."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-q19",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Find the 2-year difference between annual compound interest and simple interest",
+    "difficulty": "medium",
+    "text": "What is the difference between compound interest (compounded annually) and simple interest on ₹6,250 at 4% per annum for 2 years?",
+    "options": [
+      "₹250",
+      "₹25",
+      "₹20",
+      "₹10"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. ₹250 is one year of simple interest, not the CI-SI difference.\n\nB. Incorrect. This does not match the interest-on-interest earned during the second year.\n\nC. Incorrect. This doubles the required difference; for 2 years, CI - SI = P(R/100)², not 2P(R/100)².\n\nD. Correct. For 2 years at annual compounding, CI - SI = P × (R/100)² = 6250 × (4/100)² = ₹10.",
+    "optionRationales": [
+      "₹250 is one year of simple interest, not the CI-SI difference.",
+      "This does not match the interest-on-interest earned during the second year.",
+      "This doubles the required difference; for 2 years, CI - SI = P(R/100)², not 2P(R/100)².",
+      "For 2 years at annual compounding, CI - SI = P × (R/100)² = 6250 × (4/100)² = ₹10."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-q20",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Find the 2-year difference between annual compound interest and simple interest",
+    "difficulty": "medium",
+    "text": "What is the difference between compound interest (compounded annually) and simple interest on ₹4,000 at 5% per annum for 2 years?",
+    "options": [
+      "₹25",
+      "₹20",
+      "₹200",
+      "₹10"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This does not match the interest-on-interest earned during the second year.\n\nB. Incorrect. This doubles the required difference; for 2 years, CI - SI = P(R/100)², not 2P(R/100)².\n\nC. Incorrect. ₹200 is one year of simple interest, not the CI-SI difference.\n\nD. Correct. For 2 years at annual compounding, CI - SI = P × (R/100)² = 4000 × (5/100)² = ₹10.",
+    "optionRationales": [
+      "This does not match the interest-on-interest earned during the second year.",
+      "This doubles the required difference; for 2 years, CI - SI = P(R/100)², not 2P(R/100)².",
+      "₹200 is one year of simple interest, not the CI-SI difference.",
+      "For 2 years at annual compounding, CI - SI = P × (R/100)² = 4000 × (5/100)² = ₹10."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-q21",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Determine still-water boat speed from round-trip time and stream speed",
+    "difficulty": "difficult",
+    "text": "A boat travels 112 km downstream and returns the same 112 km upstream in a total of 11 hours. If the speed of the stream is 6 km/h, what is the boat's speed in still water?",
+    "options": [
+      "22 km/h",
+      "20 km/h",
+      "24 km/h",
+      "28 km/h"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Checking still-water speed v = 22 km/h: downstream speed = 28 km/h (time 4 h), upstream speed = 16 km/h (time 7 h), total = 11 hours.\n\nB. Incorrect. At 20 km/h in still water, the round trip would take longer than 11 hours.\n\nC. Incorrect. At 24 km/h in still water, the round trip would take less than 11 hours.\n\nD. Incorrect. 28 km/h is the downstream speed, not the speed in still water.",
+    "optionRationales": [
+      "Checking still-water speed v = 22 km/h: downstream speed = 28 km/h (time 4 h), upstream speed = 16 km/h (time 7 h), total = 11 hours.",
+      "At 20 km/h in still water, the round trip would take longer than 11 hours.",
+      "At 24 km/h in still water, the round trip would take less than 11 hours.",
+      "28 km/h is the downstream speed, not the speed in still water."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-q22",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Determine still-water boat speed from round-trip time and stream speed",
+    "difficulty": "difficult",
+    "text": "A boat travels 24 km downstream and returns the same 24 km upstream in a total of 3 hours. If the speed of the stream is 6 km/h, what is the boat's speed in still water?",
+    "options": [
+      "24 km/h",
+      "18 km/h",
+      "16 km/h",
+      "20 km/h"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 24 km/h is the downstream speed, not the speed in still water.\n\nB. Correct. Checking still-water speed v = 18 km/h: downstream speed = 24 km/h (time 1 h), upstream speed = 12 km/h (time 2 h), total = 3 hours.\n\nC. Incorrect. At 16 km/h in still water, the round trip would take longer than 3 hours.\n\nD. Incorrect. At 20 km/h in still water, the round trip would take less than 3 hours.",
+    "optionRationales": [
+      "24 km/h is the downstream speed, not the speed in still water.",
+      "Checking still-water speed v = 18 km/h: downstream speed = 24 km/h (time 1 h), upstream speed = 12 km/h (time 2 h), total = 3 hours.",
+      "At 16 km/h in still water, the round trip would take longer than 3 hours.",
+      "At 20 km/h in still water, the round trip would take less than 3 hours."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-q23",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Determine still-water boat speed from round-trip time and stream speed",
+    "difficulty": "difficult",
+    "text": "A boat travels 48 km downstream and returns the same 48 km upstream in a total of 5 hours. If the speed of the stream is 4 km/h, what is the boat's speed in still water?",
+    "options": [
+      "24 km/h",
+      "18 km/h",
+      "20 km/h",
+      "22 km/h"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 24 km/h is the downstream speed, not the speed in still water.\n\nB. Incorrect. At 18 km/h in still water, the round trip would take longer than 5 hours.\n\nC. Correct. Checking still-water speed v = 20 km/h: downstream speed = 24 km/h (time 2 h), upstream speed = 16 km/h (time 3 h), total = 5 hours.\n\nD. Incorrect. At 22 km/h in still water, the round trip would take less than 5 hours.",
+    "optionRationales": [
+      "24 km/h is the downstream speed, not the speed in still water.",
+      "At 18 km/h in still water, the round trip would take longer than 5 hours.",
+      "Checking still-water speed v = 20 km/h: downstream speed = 24 km/h (time 2 h), upstream speed = 16 km/h (time 3 h), total = 5 hours.",
+      "At 22 km/h in still water, the round trip would take less than 5 hours."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-q24",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Calculate the 3-year difference between annual compound interest and simple interest",
+    "difficulty": "difficult",
+    "text": "Find the difference between compound interest (compounded annually) and simple interest on ₹25,000 at 10% per annum for 3 years.",
+    "options": [
+      "₹750",
+      "₹775",
+      "₹3,275",
+      "₹250"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This omits the third-year interest-on-interest term P(R/100)³.\n\nB. Correct. For 3 years, CI - SI = P(R/100)²(3 + R/100) = ₹250 × (3 + 0.1) = ₹775.\n\nC. Incorrect. This adds an extra year of simple interest beyond the CI-SI gap.\n\nD. Incorrect. ₹250 is only the 2-year CI-SI difference, not 3 years.",
+    "optionRationales": [
+      "This omits the third-year interest-on-interest term P(R/100)³.",
+      "For 3 years, CI - SI = P(R/100)²(3 + R/100) = ₹250 × (3 + 0.1) = ₹775.",
+      "This adds an extra year of simple interest beyond the CI-SI gap.",
+      "₹250 is only the 2-year CI-SI difference, not 3 years."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:chsl-t1-m09-q25",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Calculate the 3-year difference between annual compound interest and simple interest",
+    "difficulty": "difficult",
+    "text": "Find the difference between compound interest (compounded annually) and simple interest on ₹12,000 at 20% per annum for 3 years.",
+    "options": [
+      "₹1,536",
+      "₹1,440",
+      "₹3,936",
+      "₹480"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. For 3 years, CI - SI = P(R/100)²(3 + R/100) = ₹480 × (3 + 0.2) = ₹1,536.\n\nB. Incorrect. This omits the third-year interest-on-interest term P(R/100)³.\n\nC. Incorrect. This adds an extra year of simple interest beyond the CI-SI gap.\n\nD. Incorrect. ₹480 is only the 2-year CI-SI difference, not 3 years.",
+    "optionRationales": [
+      "For 3 years, CI - SI = P(R/100)²(3 + R/100) = ₹480 × (3 + 0.2) = ₹1,536.",
+      "This omits the third-year interest-on-interest term P(R/100)³.",
+      "This adds an extra year of simple interest beyond the CI-SI gap.",
+      "₹480 is only the 2-year CI-SI difference, not 3 years."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-09"
+  }
+]

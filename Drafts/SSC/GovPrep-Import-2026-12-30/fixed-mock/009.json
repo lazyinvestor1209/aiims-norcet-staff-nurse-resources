@@ -1,0 +1,1657 @@
+[
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-challenge-a-8",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Compound interest",
+      "difficulty": "medium",
+      "text": "A machine valued at ₹80,000 loses 15% of its value each year. Value after two years?",
+      "options": [
+        "₹68,000",
+        "₹59,500",
+        "₹57,800",
+        "₹56,000"
+      ],
+      "answer": 2,
+      "explanation": "80000×0.85²=57800.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-challenge-a-9",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and distance",
+      "difficulty": "hard",
+      "text": "Two cyclists travel towards each other from towns 102 km apart at 16 km/h and 18 km/h. At their meeting, how far has the faster cyclist travelled?",
+      "options": [
+        "54 km",
+        "48 km",
+        "57 km",
+        "51 km"
+      ],
+      "answer": 0,
+      "explanation": "Meeting time=102/34=3 hours; distance=18×3.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-challenge-a-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Number system",
+      "difficulty": "easy",
+      "text": "Which number is divisible by 9?",
+      "options": [
+        "5,427",
+        "5,428",
+        "5,429",
+        "5,426"
+      ],
+      "answer": 0,
+      "explanation": "Its digits sum to 18, a multiple of nine.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [
+      {
+        "id": "ssc:cgl-t1-m11-q01",
+        "pr": 950
+      }
+    ],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-challenge-a-11",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Partnership",
+      "difficulty": "medium",
+      "text": "Partners A and B share ₹32,000 proportional to equal-duration investments. B receives ₹20,000 and invested ₹50,000. How much did A invest?",
+      "options": [
+        "₹40,000",
+        "₹32,000",
+        "₹25,000",
+        "₹30,000"
+      ],
+      "answer": 3,
+      "explanation": "A receives ₹12,000; A:B=3:5, so A invested ₹30,000.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-challenge-a-12",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Profit and loss",
+      "difficulty": "hard",
+      "text": "A dealer offers successive discounts of 15% and 12%. What single discount is equivalent?",
+      "options": [
+        "27%",
+        "25.2%",
+        "24%",
+        "23.8%"
+      ],
+      "answer": 1,
+      "explanation": "Remaining fraction=0.85×0.88=0.748.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-challenge-a-13",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Ratio",
+      "difficulty": "easy",
+      "text": "Express 0.75 hours to 30 minutes as a simplest ratio.",
+      "options": [
+        "1:2",
+        "2:3",
+        "5:2",
+        "3:2"
+      ],
+      "answer": 3,
+      "explanation": "0.75 hours=45 minutes; 45:30=3:2.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-challenge-a-14",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Average",
+      "difficulty": "medium",
+      "text": "A factory's average daily production over eight days is 135 units. During the first seven days it produced 980 units. How many on the eighth day?",
+      "options": [
+        "120",
+        "135",
+        "100",
+        "110"
+      ],
+      "answer": 2,
+      "explanation": "Total=8×135=1080; subtract 980.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-challenge-a-15",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and work",
+      "difficulty": "hard",
+      "text": "A job requires 12 workers for 18 days. After six days, three leave. At the same individual rate, how many additional days are required?",
+      "options": [
+        "24 days",
+        "18 days",
+        "12 days",
+        "16 days"
+      ],
+      "answer": 3,
+      "explanation": "Remaining work=144 worker-days; 144/9=16.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-challenge-a-16",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Percentages",
+      "difficulty": "easy",
+      "text": "A jar contains 72 marbles, of which 18 are green. What percentage are not green?",
+      "options": [
+        "54%",
+        "80%",
+        "75%",
+        "25%"
+      ],
+      "answer": 2,
+      "explanation": "54 of 72 are not green.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-challenge-a-17",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and distance",
+      "difficulty": "medium",
+      "text": "A boat's still-water speed is 13 km/h and current is 3 km/h. How long to travel 35 km upstream?",
+      "options": [
+        "4 hours",
+        "3.5 hours",
+        "3 hours",
+        "2.5 hours"
+      ],
+      "answer": 1,
+      "explanation": "Upstream speed=10 km/h; time=35/10.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-challenge-a-18",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Number system",
+      "difficulty": "hard",
+      "text": "Find the least integer greater than 100 leaving remainder 2 when divided by both 9 and 14.",
+      "options": [
+        "142",
+        "116",
+        "128",
+        "126"
+      ],
+      "answer": 2,
+      "explanation": "Subtract 2 to obtain a common multiple; LCM=126.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-challenge-a-19",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Profit and loss",
+      "difficulty": "easy",
+      "text": "A retailer earns ₹50 on each of 12 items but loses ₹100 on another item. Find total profit.",
+      "options": [
+        "₹450",
+        "₹500",
+        "₹600",
+        "₹700"
+      ],
+      "answer": 1,
+      "explanation": "12×50−100=500.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-challenge-a-20",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Average",
+      "difficulty": "medium",
+      "text": "The average mass of six parcels is 4.8 kg. A parcel weighing 2.8 kg is removed. What is the new average?",
+      "options": [
+        "5.0 kg",
+        "5.6 kg",
+        "4.4 kg",
+        "5.2 kg"
+      ],
+      "answer": 3,
+      "explanation": "Remaining mass=28.8−2.8=26; divide by five.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-challenge-a-1",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Analogy",
+      "difficulty": "easy",
+      "text": "Gloves relate to hands as spectacles relate to what?",
+      "options": [
+        "Nose",
+        "Ears",
+        "Feet",
+        "Eyes"
+      ],
+      "answer": 3,
+      "explanation": "Both are worn to serve the named body part.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-challenge-a-2",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Classification",
+      "difficulty": "medium",
+      "text": "Which item differs in function from the other three?",
+      "options": [
+        "Introduction",
+        "Foreword",
+        "Preface",
+        "Bibliography"
+      ],
+      "answer": 3,
+      "explanation": "A bibliography lists sources; the others introduce a work.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-challenge-a-3",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Coding-decoding",
+      "difficulty": "hard",
+      "text": "A code sums the alphabet positions of a word's letters. What is the code for PLANT?",
+      "options": [
+        "65",
+        "61",
+        "67",
+        "63"
+      ],
+      "answer": 3,
+      "explanation": "16+12+1+14+20=63.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-challenge-a-4",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Blood relations",
+      "difficulty": "easy",
+      "text": "Rita is Dev's mother. Dev is Kavya's father. How is Rita related to Kavya?",
+      "options": [
+        "Sister",
+        "Paternal grandmother",
+        "Aunt",
+        "Maternal grandmother"
+      ],
+      "answer": 1,
+      "explanation": "Rita is the mother of Kavya's father.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-challenge-a-5",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Direction",
+      "difficulty": "medium",
+      "text": "Mira walks 6 km east, turns left for 8 km, then left for 6 km. Where is she relative to the start?",
+      "options": [
+        "8 km north",
+        "10 km northeast",
+        "6 km east",
+        "8 km south"
+      ],
+      "answer": 0,
+      "explanation": "East and west legs cancel; north remains.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-challenge-a-6",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Syllogism",
+      "difficulty": "hard",
+      "text": "All violins in a museum are instruments. At least one violin is present. Some instruments are antiques. What necessarily follows?",
+      "options": [
+        "Some violins are antiques.",
+        "Some instruments in the museum are violins.",
+        "All antiques are violins.",
+        "No violin is antique."
+      ],
+      "answer": 1,
+      "explanation": "The stated violin exists and is an instrument; antique overlap is unknown.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-challenge-a-7",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Series",
+      "difficulty": "easy",
+      "text": "Find the next term: 8, 13, 18, 23, __.",
+      "options": [
+        "29",
+        "30",
+        "28",
+        "27"
+      ],
+      "answer": 2,
+      "explanation": "Each increases by five.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-challenge-a-8",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Order and ranking",
+      "difficulty": "medium",
+      "text": "Eight runners finish a race without ties. K finishes ahead of exactly five others. What is K’s rank?",
+      "options": [
+        "5th",
+        "3rd",
+        "2nd",
+        "4th"
+      ],
+      "answer": 1,
+      "explanation": "Two finish ahead of K, so K ranks third.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-challenge-a-9",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Problem solving",
+      "difficulty": "hard",
+      "text": "Four consecutive sessions P, Q, R and S occur once. Q immediately follows R; P precedes R; S is last. Which sequence is valid?",
+      "options": [
+        "R P Q S",
+        "P R Q S",
+        "R Q P S",
+        "P Q R S"
+      ],
+      "answer": 1,
+      "explanation": "Only P R Q S satisfies all rules.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-challenge-a-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Analogy",
+      "difficulty": "easy",
+      "text": "Bud is to flower as seed is to what, in the sense of development?",
+      "options": [
+        "Root hair",
+        "Pollen",
+        "Plant",
+        "Fruit peel"
+      ],
+      "answer": 2,
+      "explanation": "A bud develops into a flower; a seed can develop into a plant.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-challenge-a-11",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Drawing inferences",
+      "difficulty": "medium",
+      "text": "Every applicant with a valid pass may enter. Lila has a valid pass. What follows?",
+      "options": [
+        "Only Lila may enter.",
+        "Lila may enter.",
+        "Lila issued the pass.",
+        "Lila must enter."
+      ],
+      "answer": 1,
+      "explanation": "The rule grants permission, not an obligation or exclusivity.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-challenge-a-12",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Critical reasoning",
+      "difficulty": "hard",
+      "text": "A shop's sales rise after advertising and a nearby competitor closes. Which finding best strengthens the advertising explanation?",
+      "options": [
+        "The shop opened early.",
+        "Ads used bright colours.",
+        "Sales also rose in similar areas with ads but no competitor closure.",
+        "The competitor was nearby."
+      ],
+      "answer": 2,
+      "explanation": "Comparison controls for competitor closure.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-challenge-a-13",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Classification",
+      "difficulty": "easy",
+      "text": "Which word is not a unit of length?",
+      "options": [
+        "Litre",
+        "Metre",
+        "Kilometre",
+        "Centimetre"
+      ],
+      "answer": 0,
+      "explanation": "Litre measures volume.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-challenge-a-14",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Coding-decoding",
+      "difficulty": "medium",
+      "text": "A code reverses a word and replaces vowels with X. How is MARKET written?",
+      "options": [
+        "TXKRMX",
+        "TXKRXM",
+        "MARKXT",
+        "TXXKRM"
+      ],
+      "answer": 1,
+      "explanation": "MARKET reversed is TEKRAM; replace E and A.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-challenge-a-15",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Syllogism",
+      "difficulty": "hard",
+      "text": "No copper objects in a collection are plastic. All keys in the collection are copper. What follows?",
+      "options": [
+        "Some keys are plastic.",
+        "All plastic objects are keys.",
+        "No key in the collection is plastic.",
+        "No key is copper."
+      ],
+      "answer": 2,
+      "explanation": "Keys are in the copper set, disjoint from plastic.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-challenge-a-16",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Blood relations",
+      "difficulty": "easy",
+      "text": "Nikhil and Sana share the same parents. Sana is female. What is Sana to Nikhil?",
+      "options": [
+        "Aunt",
+        "Daughter",
+        "Sister",
+        "Mother"
+      ],
+      "answer": 2,
+      "explanation": "They are siblings; Sana is his sister.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-challenge-a-17",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Direction",
+      "difficulty": "medium",
+      "text": "A traveller faces east. After a 180° turn, the traveller turns 90° anticlockwise. Which way now?",
+      "options": [
+        "East",
+        "South",
+        "North",
+        "West"
+      ],
+      "answer": 1,
+      "explanation": "East reverses to west; anticlockwise from west is south.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-challenge-a-18",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Series",
+      "difficulty": "hard",
+      "text": "Find the next term: 3, 10, 21, 36, 55, __.",
+      "options": [
+        "81",
+        "78",
+        "80",
+        "76"
+      ],
+      "answer": 1,
+      "explanation": "Differences 7,11,15,19 increase by four; next 23.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-challenge-a-19",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Order and ranking",
+      "difficulty": "easy",
+      "text": "Cards from left to right are K, M, L, P, N. Which lies immediately right of L?",
+      "options": [
+        "M",
+        "K",
+        "P",
+        "N"
+      ],
+      "answer": 2,
+      "explanation": "P follows L directly.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-challenge-a-20",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Emotional and social intelligence",
+      "difficulty": "medium",
+      "text": "A leader receives conflicting suggestions. Which action best encourages fair evaluation?",
+      "options": [
+        "Vote before hearing reasons.",
+        "Summarise both views accurately and compare against agreed criteria.",
+        "Avoid recording disagreement.",
+        "Accept the louder suggestion."
+      ],
+      "answer": 1,
+      "explanation": "Accurate summaries and shared criteria support fairness.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-challenge-a-1",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Synonyms",
+      "difficulty": "easy",
+      "text": "Choose the closest synonym of “placid”.",
+      "options": [
+        "Calm",
+        "Harsh",
+        "Rash",
+        "Agitated"
+      ],
+      "answer": 0,
+      "explanation": "Placid means calm or tranquil.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-challenge-a-2",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Antonyms",
+      "difficulty": "medium",
+      "text": "Choose the opposite of “opaque” when describing a material.",
+      "options": [
+        "Transparent",
+        "Solid",
+        "Dark",
+        "Cloudy"
+      ],
+      "answer": 0,
+      "explanation": "Transparent materials transmit visible light clearly.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-challenge-a-3",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "One-word substitution",
+      "difficulty": "hard",
+      "text": "Which word denotes a person who studies coins and medals?",
+      "options": [
+        "Lexicographer",
+        "Numismatist",
+        "Philatelist",
+        "Cartographer"
+      ],
+      "answer": 1,
+      "explanation": "Numismatics studies coins and related objects.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-challenge-a-4",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Idioms",
+      "difficulty": "easy",
+      "text": "What does “under the weather” usually mean?",
+      "options": [
+        "Feeling unwell",
+        "Feeling wealthy",
+        "Being very busy",
+        "Standing outdoors"
+      ],
+      "answer": 0,
+      "explanation": "The idiom means feeling ill.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-challenge-a-5",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Homonyms",
+      "difficulty": "medium",
+      "text": "Which word fits both “to ___ a meeting” and “a wooden ___ with arms”?",
+      "options": [
+        "chair",
+        "bench",
+        "seat",
+        "table"
+      ],
+      "answer": 0,
+      "explanation": "Chair means preside or a piece of furniture.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-challenge-a-6",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Spelling",
+      "difficulty": "hard",
+      "text": "Choose the standard spelling of the word meaning necessary to support an argument.",
+      "options": [
+        "Indespensable",
+        "Indispensible",
+        "Indispenzable",
+        "Indispensable"
+      ],
+      "answer": 3,
+      "explanation": "Indispensable is spelled with -sable after indispen-.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-challenge-a-7",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Antonyms",
+      "difficulty": "easy",
+      "text": "Choose the opposite of “generous”.",
+      "options": [
+        "Kind",
+        "Helpful",
+        "Liberal",
+        "Stingy"
+      ],
+      "answer": 3,
+      "explanation": "Stingy describes unwillingness to give.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-challenge-a-8",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Synonyms",
+      "difficulty": "medium",
+      "text": "In “The engineer rectified the fault”, what does rectified mean?",
+      "options": [
+        "Detected only",
+        "Corrected",
+        "Repeated",
+        "Concealed"
+      ],
+      "answer": 1,
+      "explanation": "Rectify means put right or correct.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-challenge-a-9",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Idioms",
+      "difficulty": "hard",
+      "text": "If a manager “moves the goalposts” after a team meets a target, what has happened?",
+      "options": [
+        "Achievement was celebrated.",
+        "The manager moved offices.",
+        "Workload was reduced in advance.",
+        "Requirements changed after the effort."
+      ],
+      "answer": 3,
+      "explanation": "The phrase means changing criteria during or after an effort.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-challenge-a-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "One-word substitution",
+      "difficulty": "easy",
+      "text": "What is a person who studies weather called?",
+      "options": [
+        "Archaeologist",
+        "Meteorologist",
+        "Botanist",
+        "Geologist"
+      ],
+      "answer": 1,
+      "explanation": "Meteorology studies the atmosphere and weather.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-challenge-a-11",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Spelling",
+      "difficulty": "medium",
+      "text": "Choose the standard spelling.",
+      "options": [
+        "Maintainance",
+        "Maintenance",
+        "Maintenence",
+        "Maintanence"
+      ],
+      "answer": 1,
+      "explanation": "Maintenance is the correct noun form.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-challenge-a-12",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Antonyms",
+      "difficulty": "hard",
+      "text": "Select the antonym of “incessant”.",
+      "options": [
+        "Ceaseless",
+        "Intermittent",
+        "Continuous",
+        "Unending"
+      ],
+      "answer": 1,
+      "explanation": "Incessant means without interruption; intermittent has breaks.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-challenge-a-13",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Homonyms",
+      "difficulty": "easy",
+      "text": "Which word fits both “to ___ a parcel” and “a rubber ___”?",
+      "options": [
+        "mail",
+        "labelled",
+        "stamp",
+        "sealant"
+      ],
+      "answer": 2,
+      "explanation": "Stamp means affix postage or an impression-making device.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-challenge-a-14",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Synonyms",
+      "difficulty": "medium",
+      "text": "In “The witness gave a candid account”, choose the closest meaning of candid.",
+      "options": [
+        "Misleading",
+        "Frank",
+        "Hasty",
+        "Secretive"
+      ],
+      "answer": 1,
+      "explanation": "Candid means open and honest.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-challenge-a-15",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "One-word substitution",
+      "difficulty": "hard",
+      "text": "Which word describes an inscription in memory of someone on a tomb?",
+      "options": [
+        "Epitaph",
+        "Appendix",
+        "Epigram",
+        "Monograph"
+      ],
+      "answer": 0,
+      "explanation": "An epitaph is an inscription commemorating the dead.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-challenge-a-16",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Idioms",
+      "difficulty": "easy",
+      "text": "What does “on the same page” mean figuratively?",
+      "options": [
+        "Reading the same book literally",
+        "Working in different cities",
+        "Arguing loudly",
+        "In agreement or shared understanding"
+      ],
+      "answer": 3,
+      "explanation": "The phrase describes shared understanding.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-challenge-a-17",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Antonyms",
+      "difficulty": "medium",
+      "text": "Choose the opposite of “docile”.",
+      "options": [
+        "Compliant",
+        "Obedient",
+        "Unruly",
+        "Submissive"
+      ],
+      "answer": 2,
+      "explanation": "Docile means easily managed; unruly means resistant to control.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

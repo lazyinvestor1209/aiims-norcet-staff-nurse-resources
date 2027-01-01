@@ -1,0 +1,1850 @@
+[
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-extended-a-3",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Compound interest",
+      "difficulty": "hard",
+      "text": "An investment grows 21% in two years at a constant positive annual compound rate. What is that annual rate?",
+      "options": [
+        "9%",
+        "11%",
+        "10%",
+        "10.5%"
+      ],
+      "answer": 2,
+      "explanation": "(1+r)²=1.21; positive factor=1.10.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "25a9907a",
+      "localization_status": "verified",
+      "text": "एक निवेश स्थिर धनात्मक वार्षिक चक्रवृद्धि दर पर दो वर्षों में 21% बढ़ता है। वार्षिक दर कितनी है?",
+      "options": [
+        "9%",
+        "11%",
+        "10%",
+        "10.5%"
+      ],
+      "explanation": "(1+r)² = 1.21; धनात्मक गुणक 1.10 है, इसलिए दर 10% है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-extended-a-4",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Ratio",
+      "difficulty": "easy",
+      "text": "Express the ratio 250 g to 1.5 kg in simplest form.",
+      "options": [
+        "1:6",
+        "2:3",
+        "6:1",
+        "1:5"
+      ],
+      "answer": 0,
+      "explanation": "Convert 1.5 kg to 1500 g; 250:1500=1:6.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "a275b4bb",
+      "localization_status": "verified",
+      "text": "250 g और 1.5 kg का अनुपात सरलतम रूप में लिखिए।",
+      "options": [
+        "1:6",
+        "2:3",
+        "6:1",
+        "1:5"
+      ],
+      "explanation": "1.5 kg = 1500 g; अतः 250:1500 = 1:6।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-extended-a-5",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and work",
+      "difficulty": "medium",
+      "text": "A machine processes 360 sheets in 45 minutes. A second machine works at half its rate. How many sheets can both process together in 20 minutes?",
+      "options": [
+        "180",
+        "240",
+        "200",
+        "160"
+      ],
+      "answer": 1,
+      "explanation": "First rate=8 per minute; second=4; total 12×20=240.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "9d92f6df",
+      "localization_status": "verified",
+      "text": "एक मशीन 45 मिनट में 360 शीट संसाधित करती है। दूसरी मशीन इसकी आधी दर से कार्य करती है। दोनों मिलकर 20 मिनट में कितनी शीट संसाधित कर सकती हैं?",
+      "options": [
+        "180",
+        "240",
+        "200",
+        "160"
+      ],
+      "explanation": "पहली की दर 8 शीट प्रति मिनट और दूसरी की 4 है; कुल 12 × 20 = 240 शीट।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-extended-a-6",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mixture and alligation",
+      "difficulty": "hard",
+      "text": "A juice mixture of 48 L has juice:water=5:3. If 12 L of homogeneous mixture is drawn off and replaced by water, find the new juice-to-water ratio.",
+      "options": [
+        "5:3",
+        "17:15",
+        "15:17",
+        "5:4"
+      ],
+      "answer": 2,
+      "explanation": "Juice initially 30 L; after removal 30×3/4=22.5 L. Water=25.5 L; ratio=15:17.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "72669de",
+      "localization_status": "verified",
+      "text": "48 L फलों के रस के मिश्रण में रस और पानी का अनुपात 5:3 है। यदि 12 L समान रूप से मिला मिश्रण निकालकर उसकी जगह पानी भर दिया जाए, तो रस और पानी का नया अनुपात ज्ञात कीजिए।",
+      "options": [
+        "5:3",
+        "17:15",
+        "15:17",
+        "5:4"
+      ],
+      "explanation": "शुरू में रस 30 L है। निकालने के बाद 30 × 3/4 = 22.5 L रस शेष है। पानी 25.5 L है; अनुपात 15:17 है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-extended-a-7",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Average",
+      "difficulty": "easy",
+      "text": "The total weight of 16 identical bags is 56 kg. What is the weight of each?",
+      "options": [
+        "4.5 kg",
+        "3.5 kg",
+        "3 kg",
+        "4 kg"
+      ],
+      "answer": 1,
+      "explanation": "56/16=3.5 kg.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "59f3c50e",
+      "localization_status": "verified",
+      "text": "16 समान वजन वाले थैलों का कुल वजन 56 kg है। प्रत्येक का वजन कितना है?",
+      "options": [
+        "4.5 kg",
+        "3.5 kg",
+        "3 kg",
+        "4 kg"
+      ],
+      "explanation": "56/16 = 3.5 kg।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-extended-a-8",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Simple interest",
+      "difficulty": "medium",
+      "text": "A sum of ₹10,000 earns 5% simple interest annually for two years. If the annual rate is raised to 8% for the third year, how much total interest is earned over three years?",
+      "options": [
+        "₹2,100",
+        "₹1,800",
+        "₹2,000",
+        "₹1,500"
+      ],
+      "answer": 1,
+      "explanation": "First two years yield 2×500=1000; third yields 800.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "706cbcb1",
+      "localization_status": "verified",
+      "text": "₹10,000 पर दो वर्षों तक 5% वार्षिक साधारण ब्याज मिलता है। तीसरे वर्ष वार्षिक दर बढ़ाकर 8% कर दी जाए, तो तीन वर्षों में कुल कितना ब्याज मिलेगा?",
+      "options": [
+        "₹2,100",
+        "₹1,800",
+        "₹2,000",
+        "₹1,500"
+      ],
+      "explanation": "पहले दो वर्षों में 2 × 500 = ₹1,000 और तीसरे में ₹800 मिलते हैं। कुल ₹1,800 है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-extended-a-9",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Partnership",
+      "difficulty": "hard",
+      "text": "A partnership agreement gives a working partner a ₹6,000 salary from a total profit of ₹36,000. Remaining profit is split 2:3 between A and working partner B. What does B receive including salary?",
+      "options": [
+        "₹18,000",
+        "₹20,000",
+        "₹21,600",
+        "₹24,000"
+      ],
+      "answer": 3,
+      "explanation": "After salary ₹30,000 remains; B receives 3/5×30000+6000=24000.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "85f3d790",
+      "localization_status": "verified",
+      "text": "एक साझेदारी समझौते में ₹36,000 के कुल लाभ में से सक्रिय साझेदार को ₹6,000 वेतन दिया जाता है। शेष लाभ A और सक्रिय साझेदार B के बीच 2:3 में बाँटा जाता है। वेतन सहित B को कितना मिलेगा?",
+      "options": [
+        "₹18,000",
+        "₹20,000",
+        "₹21,600",
+        "₹24,000"
+      ],
+      "explanation": "वेतन के बाद ₹30,000 बचता है। B को 3/5 × 30000 + 6000 = ₹24,000 मिलता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-extended-a-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Profit and loss",
+      "difficulty": "easy",
+      "text": "A trader bundles two goods costing ₹140 and ₹85 and sells the bundle for ₹250. How much gross profit is made?",
+      "options": [
+        "₹35",
+        "₹15",
+        "₹45",
+        "₹25"
+      ],
+      "answer": 3,
+      "explanation": "Total cost=225; gross profit=250−225=25.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "d0c4feb4",
+      "localization_status": "verified",
+      "text": "एक व्यापारी ₹140 और ₹85 लागत वाली दो वस्तुओं को एक साथ ₹250 में बेचता है। कुल सकल लाभ कितना होगा?",
+      "options": [
+        "₹35",
+        "₹15",
+        "₹45",
+        "₹25"
+      ],
+      "explanation": "कुल लागत ₹225 है; सकल लाभ 250 − 225 = ₹25 है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-extended-a-1",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Analogy",
+      "difficulty": "easy",
+      "text": "A glossary is used to explain terms. Which item is similarly used to identify places on maps?",
+      "options": [
+        "Metronome",
+        "Gazetteer",
+        "Thermometer",
+        "Calculator"
+      ],
+      "answer": 1,
+      "explanation": "A gazetteer is a geographical dictionary listing places.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "535390b0",
+      "localization_status": "verified",
+      "text": "शब्दावली (Glossary) का उपयोग शब्दों को समझाने के लिए किया जाता है। इसी तरह मानचित्रों पर स्थानों की पहचान करने के लिए किसका उपयोग होता है?",
+      "options": [
+        "मेट्रोनोम",
+        "गजेटियर (भौगोलिक शब्दकोश)",
+        "थर्मामीटर",
+        "कैलकुलेटर"
+      ],
+      "explanation": "गजेटियर स्थानों की सूची देने वाला भौगोलिक शब्दकोश है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-extended-a-2",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Numerical operations",
+      "difficulty": "medium",
+      "text": "Define x ⊙ y as x²−y. Find 7 ⊙ (3 ⊙ 2).",
+      "options": [
+        "44",
+        "47",
+        "42",
+        "40"
+      ],
+      "answer": 2,
+      "explanation": "3⊙2=7; 7⊙7=49−7=42.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "f22f4f79",
+      "localization_status": "verified",
+      "text": "यदि x ⊙ y का अर्थ x²−y है, तो 7 ⊙ (3 ⊙ 2) का मान ज्ञात कीजिए।",
+      "options": [
+        "44",
+        "47",
+        "42",
+        "40"
+      ],
+      "explanation": "3 ⊙ 2 = 7; 7 ⊙ 7 = 49 − 7 = 42।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-extended-a-3",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Venn diagrams",
+      "difficulty": "hard",
+      "text": "Among 100 participants, 40 chose drawing, 55 chose music and 20 chose both. If 12 of those choosing neither selected dance only, how many selected none of the three?",
+      "options": [
+        "17",
+        "32",
+        "25",
+        "13"
+      ],
+      "answer": 3,
+      "explanation": "Drawing or music=75; 25 chose neither; 25−12=13.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "1303a588",
+      "localization_status": "verified",
+      "text": "100 प्रतिभागियों में से 40 ने चित्रकला, 55 ने संगीत और 20 ने दोनों चुने। दोनों में से कोई नहीं चुनने वालों में 12 ने केवल नृत्य चुना। कितनों ने तीनों में से कुछ नहीं चुना?",
+      "options": [
+        "17",
+        "32",
+        "25",
+        "13"
+      ],
+      "explanation": "चित्रकला या संगीत चुनने वाले 75 हैं। दोनों में से कोई नहीं चुनने वाले 25 हैं; 25 − 12 = 13।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-extended-a-4",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Classification",
+      "difficulty": "easy",
+      "text": "Which word does not represent a two-dimensional shape?",
+      "options": [
+        "Cube",
+        "Rhombus",
+        "Ellipse",
+        "Pentagon"
+      ],
+      "answer": 0,
+      "explanation": "A cube is a three-dimensional solid.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "7ca61d93",
+      "localization_status": "verified",
+      "text": "कौन-सा शब्द द्विविमीय आकृति को नहीं दर्शाता है?",
+      "options": [
+        "घन",
+        "समचतुर्भुज",
+        "दीर्घवृत्त",
+        "पंचभुज"
+      ],
+      "explanation": "घन एक त्रिविमीय ठोस है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-extended-a-5",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Coding-decoding",
+      "difficulty": "medium",
+      "text": "A code replaces every consonant with the next alphabet letter and leaves vowels unchanged. How is FINE coded?",
+      "options": [
+        "GJOF",
+        "FIOE",
+        "GINE",
+        "GIOE"
+      ],
+      "answer": 3,
+      "explanation": "F→G, I unchanged, N→O, E unchanged.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "22b03672",
+      "localization_status": "verified",
+      "text": "एक कूट में हर अंग्रेजी व्यंजन के स्थान पर वर्णमाला का अगला अक्षर आता है और स्वर अपरिवर्तित रहते हैं। FINE को कैसे कूटबद्ध किया जाएगा?",
+      "options": [
+        "GJOF",
+        "FIOE",
+        "GINE",
+        "GIOE"
+      ],
+      "explanation": "F→G, I अपरिवर्तित, N→O, E अपरिवर्तित।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-extended-a-6",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Problem solving",
+      "difficulty": "hard",
+      "text": "Three storage bins X, Y and Z are labelled incorrectly as exclusively pens, exclusively pencils and mixed respectively. Pulling one item from the bin labelled mixed gives a pen. What actually belongs in that bin?",
+      "options": [
+        "Pens only",
+        "Pencils only",
+        "Mixed stationery",
+        "Impossible to tell"
+      ],
+      "answer": 0,
+      "explanation": "Because every label is wrong, the mixed-labelled bin is not mixed; drawing a pen proves it contains pens only.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "e910fbb3",
+      "localization_status": "verified",
+      "text": "तीन भंडारण डिब्बों X, Y और Z पर क्रमशः केवल पेन, केवल पेंसिल और मिश्रित के गलत लेबल लगे हैं। मिश्रित लेबल वाले डिब्बे से एक पेन निकलता है। वास्तव में उसमें क्या है?",
+      "options": [
+        "केवल पेन",
+        "केवल पेंसिल",
+        "मिश्रित लेखन सामग्री",
+        "निर्धारित नहीं किया जा सकता"
+      ],
+      "explanation": "हर लेबल गलत है, इसलिए मिश्रित लेबल वाला डिब्बा मिश्रित नहीं है। एक पेन मिलने से सिद्ध होता है कि उसमें केवल पेन हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-extended-a-7",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Series",
+      "difficulty": "easy",
+      "text": "Which term continues X1, Y2, Z3, X4, Y5, __?",
+      "options": [
+        "Y6",
+        "Z5",
+        "X6",
+        "Z6"
+      ],
+      "answer": 3,
+      "explanation": "Letters repeat X,Y,Z and numbers increase by one.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "24bc05de",
+      "localization_status": "verified",
+      "text": "श्रृंखला X1, Y2, Z3, X4, Y5, __ में अगला पद कौन-सा है?",
+      "options": [
+        "Y6",
+        "Z5",
+        "X6",
+        "Z6"
+      ],
+      "explanation": "अक्षर X,Y,Z दोहराते हैं और संख्याएँ हर बार एक बढ़ती हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-extended-a-8",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Order and ranking",
+      "difficulty": "medium",
+      "text": "In a row of 16 lockers, the sixth from the left and the fifth from the right are open. How many lockers are strictly between them?",
+      "options": [
+        "4",
+        "5",
+        "7",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "The fifth from right is 12th from left; 12−6−1=5.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "3142b46b",
+      "localization_status": "verified",
+      "text": "16 लॉकरों की पंक्ति में बाएँ से छठा और दाएँ से पाँचवाँ लॉकर खुला है। इन दोनों के ठीक बीच कुल कितने लॉकर हैं?",
+      "options": [
+        "4",
+        "5",
+        "7",
+        "6"
+      ],
+      "explanation": "दाएँ से पाँचवाँ लॉकर बाएँ से 12वाँ है। 12 − 6 − 1 = 5।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-extended-a-9",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Syllogism",
+      "difficulty": "hard",
+      "text": "All electric kettles are appliances. Some appliances are imported. No imported appliance is repairable locally. Which must follow?",
+      "options": [
+        "Some electric kettles are imported.",
+        "Some appliances are not repairable locally.",
+        "All appliances are imported.",
+        "No kettle is repairable locally."
+      ],
+      "answer": 1,
+      "explanation": "The imported appliances are a nonempty group that cannot be repaired locally.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "3bf6ad8",
+      "localization_status": "verified",
+      "text": "सभी इलेक्ट्रिक केतलियाँ उपकरण हैं। कुछ उपकरण आयातित हैं। कोई आयातित उपकरण स्थानीय स्तर पर मरम्मत योग्य नहीं है। कौन-सा निष्कर्ष अवश्य सही है?",
+      "options": [
+        "कुछ इलेक्ट्रिक केतलियाँ आयातित हैं।",
+        "कुछ उपकरण स्थानीय स्तर पर मरम्मत योग्य नहीं हैं।",
+        "सभी उपकरण आयातित हैं।",
+        "कोई केतली स्थानीय स्तर पर मरम्मत योग्य नहीं है।"
+      ],
+      "explanation": "कुछ आयातित उपकरण अवश्य हैं और वे स्थानीय स्तर पर मरम्मत योग्य नहीं हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-extended-a-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Emotional and social intelligence",
+      "difficulty": "easy",
+      "text": "A team member says they did not understand your instructions. What is the most constructive immediate action?",
+      "options": [
+        "Criticise them in front of the team.",
+        "Ignore the question.",
+        "Repeat the same unclear wording louder.",
+        "Clarify the instructions and confirm understanding."
+      ],
+      "answer": 3,
+      "explanation": "Clarification and checking understanding support collaboration.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "4d2744d7",
+      "localization_status": "verified",
+      "text": "एक टीम सदस्य कहता है कि उसे आपके निर्देश समझ नहीं आए। तत्काल सबसे रचनात्मक कार्रवाई क्या होगी?",
+      "options": [
+        "टीम के सामने उसकी आलोचना करना।",
+        "उसके प्रश्न की अनदेखी करना।",
+        "उन्हीं अस्पष्ट शब्दों को अधिक ऊँची आवाज में दोहराना।",
+        "निर्देश स्पष्ट करना और पुष्टि करना कि वह समझ गया है।"
+      ],
+      "explanation": "स्पष्टीकरण देना और समझ की पुष्टि करना सहयोग को बढ़ावा देता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-extended-a-1",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Synonyms",
+      "difficulty": "easy",
+      "text": "Choose the closest meaning of “ample”.",
+      "options": [
+        "Meagre",
+        "Narrow",
+        "Sufficient",
+        "Fragile"
+      ],
+      "answer": 2,
+      "explanation": "Ample means enough or more than enough.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-extended-a-2",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Antonyms",
+      "difficulty": "medium",
+      "text": "Choose the opposite of “sluggish”.",
+      "options": [
+        "Lethargic",
+        "Slow",
+        "Brisk",
+        "Inactive"
+      ],
+      "answer": 2,
+      "explanation": "Sluggish indicates slow movement; brisk indicates quick and energetic movement.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-extended-a-3",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "One-word substitution",
+      "difficulty": "hard",
+      "text": "Which single word denotes a formal written accusation that a person has committed a crime?",
+      "options": [
+        "Indictment",
+        "Enrollment",
+        "Testament",
+        "Assessment"
+      ],
+      "answer": 0,
+      "explanation": "An indictment is a formal criminal accusation.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-extended-a-4",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Idioms",
+      "difficulty": "easy",
+      "text": "What does “call it a day” mean?",
+      "options": [
+        "Celebrate a birthday",
+        "Stop working for the time being",
+        "Cancel every future project",
+        "Schedule a meeting at dawn"
+      ],
+      "answer": 1,
+      "explanation": "The idiom means conclude the current period of work.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-extended-a-5",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Homonyms",
+      "difficulty": "medium",
+      "text": "Which word fits both “a ten-rupee ___” and “___ the reference number before filing the form”?",
+      "options": [
+        "mark",
+        "letter",
+        "note",
+        "bill"
+      ],
+      "answer": 2,
+      "explanation": "A note is a banknote; the verb note means record information.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-extended-a-6",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Spelling",
+      "difficulty": "hard",
+      "text": "Choose the correct spelling of the word meaning a noticeable inconsistency between two records.",
+      "options": [
+        "Discrepency",
+        "Discrepansy",
+        "Discrepancy",
+        "Discrepanncy"
+      ],
+      "answer": 2,
+      "explanation": "The correct spelling ends in -pancy, with one n.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-extended-a-7",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Antonyms",
+      "difficulty": "easy",
+      "text": "Choose the opposite of “expand” in “expand the storage area”.",
+      "options": [
+        "Enlarge",
+        "Contract",
+        "Broaden",
+        "Extend"
+      ],
+      "answer": 1,
+      "explanation": "Contract means become or make smaller.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-extended-a-8",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Synonyms",
+      "difficulty": "medium",
+      "text": "In “The proposal was sent for scrutiny”, what is scrutiny?",
+      "options": [
+        "Casual dismissal",
+        "Close examination",
+        "Public celebration",
+        "Immediate acceptance"
+      ],
+      "answer": 1,
+      "explanation": "Scrutiny means careful, critical examination.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-extended-a-9",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Idioms",
+      "difficulty": "hard",
+      "text": "When someone “throws cold water on an idea”, what do they do figuratively?",
+      "options": [
+        "Discourage enthusiasm for it",
+        "Make it legally binding",
+        "Fund its implementation",
+        "Explain it with pictures"
+      ],
+      "answer": 0,
+      "explanation": "The phrase refers to damping enthusiasm by criticism or doubt.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-extended-a-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "One-word substitution",
+      "difficulty": "easy",
+      "text": "A person who professionally interprets and translates oral speech between languages is called an ___.",
+      "options": [
+        "Proofreader",
+        "Illustrator",
+        "Editor",
+        "Interpreter"
+      ],
+      "answer": 3,
+      "explanation": "An interpreter conveys spoken meaning between languages.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-extended-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-challenge-a-1",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Articles",
+      "difficulty": "easy",
+      "text": "Complete: “We saw ___ owl perched on the fence.”",
+      "options": [
+        "an",
+        "no article",
+        "a",
+        "some"
+      ],
+      "answer": 0,
+      "explanation": "Owl begins with a vowel sound, taking an.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-challenge-a-2",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Prepositions",
+      "difficulty": "medium",
+      "text": "Complete: “The accountant insisted ___ checking every entry.”",
+      "options": [
+        "on",
+        "for",
+        "at",
+        "of"
+      ],
+      "answer": 0,
+      "explanation": "Insist on is followed by a noun or gerund.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-challenge-a-3",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Tenses",
+      "difficulty": "hard",
+      "text": "Complete: “If the driver had followed the diversion, we ___ on time.”",
+      "options": [
+        "will arrive",
+        "would have arrived",
+        "would arrive yesterday",
+        "had arriving"
+      ],
+      "answer": 1,
+      "explanation": "The third conditional describes an unreal past result: would have + past participle.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-challenge-a-4",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Subject–verb agreement",
+      "difficulty": "easy",
+      "text": "Choose: “The cattle ___ grazing in the field.”",
+      "options": [
+        "are",
+        "is",
+        "was",
+        "has"
+      ],
+      "answer": 0,
+      "explanation": "Cattle is a grammatically plural collective noun.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-challenge-a-5",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Voice",
+      "difficulty": "medium",
+      "text": "Change to active: “The parcel was being examined by the customs officer.”",
+      "options": [
+        "The customs officer was examined by the parcel.",
+        "The customs officer will examine the parcel.",
+        "The customs officer was examining the parcel.",
+        "The customs officer has examined the parcel."
+      ],
+      "answer": 2,
+      "explanation": "Past continuous passive converts to was + present participle in active.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-challenge-a-6",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Narration",
+      "difficulty": "hard",
+      "text": "Choose the conventional reported statement for an observer not included in the group: The director said on Monday, “We may postpone the launch until next week.”",
+      "options": [
+        "The director ordered them to postpone the launch immediately.",
+        "The director said that they might postpone the launch until the following week.",
+        "The director said that we may postpone the launch yesterday.",
+        "The director asked whether the launch was postponed last week."
+      ],
+      "answer": 1,
+      "explanation": "May backshifts to might; we becomes they for an outside reporter, next week becomes the following week.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-challenge-a-7",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Conjunctions",
+      "difficulty": "easy",
+      "text": "Complete: “Hurry up, ___ you will miss the train.”",
+      "options": [
+        "or",
+        "because",
+        "although",
+        "as if"
+      ],
+      "answer": 0,
+      "explanation": "Or introduces the adverse alternative.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-challenge-a-8",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence improvement",
+      "difficulty": "medium",
+      "text": "Choose a replacement: “I look forward [to meet] your team.”",
+      "options": [
+        "for meeting",
+        "meet",
+        "to meeting",
+        "to met"
+      ],
+      "answer": 2,
+      "explanation": "Look forward to is followed by a noun or gerund.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-challenge-a-9",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Error detection",
+      "difficulty": "hard",
+      "text": "Identify the incorrect segment: “Each of the documents / contain / an official seal / on the first page.”",
+      "options": [
+        "on the first page",
+        "contain",
+        "Each of the documents",
+        "an official seal"
+      ],
+      "answer": 1,
+      "explanation": "Each is singular; use contains.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-challenge-a-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Tenses",
+      "difficulty": "easy",
+      "text": "Complete: “Every Sunday, Ravi ___ his grandparents.”",
+      "options": [
+        "have visited",
+        "visited tomorrow",
+        "visits",
+        "is visit"
+      ],
+      "answer": 2,
+      "explanation": "Habitual action with third-person singular takes visits.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-challenge-a-11",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Articles",
+      "difficulty": "medium",
+      "text": "Complete: “The hikers followed ___ Ganges downstream.”",
+      "options": [
+        "the",
+        "no article",
+        "an",
+        "a"
+      ],
+      "answer": 0,
+      "explanation": "Names of rivers normally take the definite article.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-challenge-a-12",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Voice",
+      "difficulty": "hard",
+      "text": "Change to passive beginning with the object receiving the action: “The courier did not deliver the parcel.”",
+      "options": [
+        "The parcel was not delivered by the courier.",
+        "The parcel has not delivered the courier.",
+        "The parcel was not delivering by the courier.",
+        "The parcel did not deliver by the courier."
+      ],
+      "answer": 0,
+      "explanation": "Negative past simple passive uses was not + past participle.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-challenge-a-13",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Prepositions",
+      "difficulty": "easy",
+      "text": "Complete: “The ball rolled ___ the table and stopped out of sight beneath it.”",
+      "options": [
+        "among",
+        "during",
+        "under",
+        "above"
+      ],
+      "answer": 2,
+      "explanation": "Under means below something.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-challenge-a-14",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Subject–verb agreement",
+      "difficulty": "medium",
+      "text": "Complete: “A pair of gloves ___ lying beside the sink.”",
+      "options": [
+        "are",
+        "have",
+        "were",
+        "is"
+      ],
+      "answer": 3,
+      "explanation": "Pair is singular and governs the verb.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-challenge-a-15",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Narration",
+      "difficulty": "hard",
+      "text": "Report with conventional backshift: The teacher asked Imran, “How many pages have you read so far?”",
+      "options": [
+        "The teacher asked Imran how many pages had he read.",
+        "The teacher asked Imran how many pages did he read tomorrow.",
+        "The teacher told Imran read how many pages.",
+        "The teacher asked Imran how many pages he had read up to then."
+      ],
+      "answer": 3,
+      "explanation": "Indirect questions use statement order and present perfect backshifts to past perfect.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-challenge-a-16",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence completion",
+      "difficulty": "easy",
+      "text": "Complete: “The window was open, and a gentle breeze entered the ___.”",
+      "options": [
+        "receipt",
+        "room",
+        "argument",
+        "calendar"
+      ],
+      "answer": 1,
+      "explanation": "A breeze enters a physical space.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-challenge-a-17",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Conjunctions",
+      "difficulty": "medium",
+      "text": "Complete: “She lent me her copy ___ I could finish the assignment.”",
+      "options": [
+        "nor",
+        "so that",
+        "whereas",
+        "unless"
+      ],
+      "answer": 1,
+      "explanation": "So that introduces the purpose of lending.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-challenge-a-18",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence improvement",
+      "difficulty": "hard",
+      "text": "Choose the best replacement: “Were I in your position, I [will seek] clarification first.”",
+      "options": [
+        "will have seek",
+        "am seeking",
+        "have sought",
+        "would seek"
+      ],
+      "answer": 3,
+      "explanation": "Inverted hypothetical condition Were I requires would + base verb.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-challenge-a-19",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Error detection",
+      "difficulty": "easy",
+      "text": "Identify the incorrect segment: “She / go / to the office / by bus.”",
+      "options": [
+        "to the office",
+        "by bus",
+        "She",
+        "go"
+      ],
+      "answer": 3,
+      "explanation": "Third-person singular present simple requires goes.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-challenge-a-20",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Tenses",
+      "difficulty": "medium",
+      "text": "Complete: “While the children were playing outside, their father ___ dinner.”",
+      "options": [
+        "has prepare",
+        "will prepare",
+        "was preparing",
+        "prepare"
+      ],
+      "answer": 2,
+      "explanation": "Past continuous describes another action taking place at that time.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-challenge-a-1",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "easy",
+      "text": "Passage: “A community centre introduced online registration while keeping a staffed desk for visitors without internet access. Queues shortened on weekdays, although Saturday arrivals still peaked at opening time.” Which resource remained available?",
+      "options": [
+        "A delivery service",
+        "A staffed registration desk",
+        "Paper-only registration for everyone",
+        "A new Saturday library"
+      ],
+      "answer": 1,
+      "explanation": "The centre continued providing a staffed desk.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-challenge-a-2",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "medium",
+      "text": "Passage: “A community centre introduced online registration while keeping a staffed desk for visitors without internet access. Queues shortened on weekdays, although Saturday arrivals still peaked at opening time.” Which improvement was specifically observed?",
+      "options": [
+        "Shorter weekday queues",
+        "Removal of all waiting time",
+        "Fewer Saturday arrivals",
+        "Elimination of the assistance desk"
+      ],
+      "answer": 0,
+      "explanation": "The measured improvement was on weekdays; Saturday congestion remained.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

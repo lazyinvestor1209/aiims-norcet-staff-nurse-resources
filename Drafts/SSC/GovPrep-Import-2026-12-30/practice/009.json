@@ -1,0 +1,1630 @@
+[
+  {
+    "question": {
+      "id": "CGL26-B10-P-073",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Prepositions",
+      "difficulty": "easy",
+      "text": "Choose the correct preposition: She was accused ___ altering the record.",
+      "options": [
+        "for",
+        "with",
+        "of",
+        "at"
+      ],
+      "answer": 2,
+      "explanation": "The verb accuse takes of before the alleged act.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-074",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Prepositions",
+      "difficulty": "medium",
+      "text": "Choose the correct preposition: He subscribed ___ the journal last month.",
+      "options": [
+        "on",
+        "to",
+        "for",
+        "with"
+      ],
+      "answer": 1,
+      "explanation": "Subscribe to is the conventional construction for a publication.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-075",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Prepositions",
+      "difficulty": "medium",
+      "text": "Choose the correct preposition: The committee is averse ___ taking unnecessary risks.",
+      "options": [
+        "from",
+        "against",
+        "to",
+        "with"
+      ],
+      "answer": 2,
+      "explanation": "Averse is followed by to, not from or against.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-076",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Prepositions",
+      "difficulty": "hard",
+      "text": "Complete the sentence: The application must reach us ___ Friday at the latest; the helpdesk remains open ___ Friday evening.",
+      "options": [
+        "by; until",
+        "since; during",
+        "during; by",
+        "until; by"
+      ],
+      "answer": 0,
+      "explanation": "By specifies a deadline; until indicates how long a continuing state lasts.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-077",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Articles",
+      "difficulty": "easy",
+      "text": "Choose the correct article: She bought ___ umbrella because it was raining.",
+      "options": [
+        "the",
+        "an",
+        "a",
+        "no article"
+      ],
+      "answer": 1,
+      "explanation": "Umbrella begins with a vowel sound. An introduces a nonspecific singular countable noun.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-078",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Articles",
+      "difficulty": "medium",
+      "text": "Fill in the blank: We travelled across ___ United Kingdom last summer.",
+      "options": [
+        "the",
+        "no article",
+        "a",
+        "an"
+      ],
+      "answer": 0,
+      "explanation": "The official country name United Kingdom conventionally takes the definite article.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-079",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Articles",
+      "difficulty": "medium",
+      "text": "Choose the correct article: ___ honesty is an important virtue.",
+      "options": [
+        "An",
+        "No article",
+        "A",
+        "The"
+      ],
+      "answer": 1,
+      "explanation": "Honesty is an abstract uncountable noun used in a general sense, so no article is required.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-080",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Articles",
+      "difficulty": "hard",
+      "text": "Choose the articles: At breakfast, she described ___ unusual incident involving ___ one-way street that we had never heard of before.",
+      "options": [
+        "a; a",
+        "a; an",
+        "an; an",
+        "an; a"
+      ],
+      "answer": 3,
+      "explanation": "Unusual starts with a vowel sound; one-way starts with /w/, a consonant sound.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-081",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Tenses",
+      "difficulty": "easy",
+      "text": "Complete: When the lights went out, the children ___ their homework.",
+      "options": [
+        "have done",
+        "were doing",
+        "will do",
+        "do"
+      ],
+      "answer": 1,
+      "explanation": "Past continuous describes an action already in progress when a past event happened.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-082",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Tenses",
+      "difficulty": "medium",
+      "text": "Complete: She ___ in this town since 2018 and still lives here.",
+      "options": [
+        "had lived",
+        "lived",
+        "will live",
+        "has lived"
+      ],
+      "answer": 3,
+      "explanation": "Present perfect connects an action beginning in the past with the present.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-083",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Tenses",
+      "difficulty": "medium",
+      "text": "Complete: By the end of next month, the team ___ the survey.",
+      "options": [
+        "completes",
+        "has completed",
+        "will have completed",
+        "had completed"
+      ],
+      "answer": 2,
+      "explanation": "Future perfect shows completion by a specified future time.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-084",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Tenses",
+      "difficulty": "hard",
+      "text": "Complete: If Arun ___ the timetable yesterday, he would not have missed the bus.",
+      "options": [
+        "has checked",
+        "had checked",
+        "checks",
+        "will check"
+      ],
+      "answer": 1,
+      "explanation": "A third conditional uses past perfect in the if-clause and would have plus past participle in the result.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-085",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence completion",
+      "difficulty": "easy",
+      "text": "Complete logically: The path was slippery after the rain, so we walked ___.",
+      "options": [
+        "recklessly",
+        "impatiently",
+        "carefully",
+        "loudly"
+      ],
+      "answer": 2,
+      "explanation": "Carefully directly responds to the risk of slipping.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-086",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence completion",
+      "difficulty": "medium",
+      "text": "Complete logically: Although the instructions appeared complicated, the task itself was quite ___.",
+      "options": [
+        "straightforward",
+        "unclear",
+        "irrelevant",
+        "impossible"
+      ],
+      "answer": 0,
+      "explanation": "Although signals contrast; straightforward contrasts with complicated.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-087",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence completion",
+      "difficulty": "medium",
+      "text": "Complete: The manager requested a revised report because the figures in the original were ___.",
+      "options": [
+        "obedient",
+        "inconsistent",
+        "courageous",
+        "generous"
+      ],
+      "answer": 1,
+      "explanation": "Inconsistent means the figures did not agree, providing a reason to revise the report.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-088",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence completion",
+      "difficulty": "hard",
+      "text": "Complete: The researchers did not reject the hypothesis outright; they regarded it as ___ until further evidence became available.",
+      "options": [
+        "provisional",
+        "infallible",
+        "unconditional",
+        "irreversible"
+      ],
+      "answer": 0,
+      "explanation": "Provisional means tentative and subject to later confirmation or revision.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-089",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Voice",
+      "difficulty": "easy",
+      "text": "Choose the passive form of: The gardener waters the plants every morning.",
+      "options": [
+        "The gardener is watered by the plants every morning.",
+        "The plants are watered by the gardener every morning.",
+        "The plants have watered the gardener every morning.",
+        "The plants were watered by the gardener every morning."
+      ],
+      "answer": 1,
+      "explanation": "Simple present passive uses are plus watered with the plural subject plants.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-090",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Voice",
+      "difficulty": "medium",
+      "text": "Choose the passive form of: Can the team repair the machine today?",
+      "options": [
+        "Could the machine have been repaired by the team today?",
+        "Can the machine repair the team today?",
+        "Can the machine be repaired by the team today?",
+        "Is the machine repaired by the team today?"
+      ],
+      "answer": 2,
+      "explanation": "The modal can stays at the start, followed by the passive subject, be, and the past participle repaired.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-091",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Voice",
+      "difficulty": "medium",
+      "text": "Choose the active form of: The parcel will be delivered by the courier.",
+      "options": [
+        "The parcel will deliver the courier.",
+        "The courier delivered the parcel.",
+        "The courier will have delivered the parcel.",
+        "The courier will deliver the parcel."
+      ],
+      "answer": 3,
+      "explanation": "Preserve the simple future tense and make the courier the subject.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-092",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Voice",
+      "difficulty": "hard",
+      "text": "Choose the passive form of: The supervisor must examine all the documents before noon.",
+      "options": [
+        "All the documents must be examined by the supervisor before noon.",
+        "All the documents must have examined the supervisor before noon.",
+        "All the documents must be examining before noon.",
+        "The documents were examined by the supervisor before noon."
+      ],
+      "answer": 0,
+      "explanation": "After a modal, passive voice uses modal + be + past participle.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-093",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Narration",
+      "difficulty": "easy",
+      "text": "Choose the conventional backshifted indirect speech: Mira said, “I am ready.”",
+      "options": [
+        "Mira said that she would be ready.",
+        "Mira said that she had been ready.",
+        "Mira said that I was ready.",
+        "Mira said that she was ready."
+      ],
+      "answer": 3,
+      "explanation": "With a past reporting verb, am normally backshifts to was; I refers to Mira.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-094",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Narration",
+      "difficulty": "medium",
+      "text": "Choose the conventional backshifted indirect speech: The coach said to Ravi, “Close the gate.”",
+      "options": [
+        "The coach asked Ravi whether he closed the gate.",
+        "The coach told Ravi to close the gate.",
+        "The coach told Ravi that he closed the gate.",
+        "The coach told Ravi closing the gate."
+      ],
+      "answer": 1,
+      "explanation": "A reported command uses told + object + to-infinitive.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-095",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Narration",
+      "difficulty": "medium",
+      "text": "Choose the conventional backshifted indirect speech: She asked me, “Where do you work?”",
+      "options": [
+        "She asked me where I worked.",
+        "She asked me whether I worked.",
+        "She asked me where she worked.",
+        "She asked me where did I work."
+      ],
+      "answer": 0,
+      "explanation": "Reported wh-questions use statement order and normally backshift present to past.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-096",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Narration",
+      "difficulty": "hard",
+      "text": "Choose the conventional backshifted indirect speech: He said on Monday, “I will submit the form tomorrow.”",
+      "options": [
+        "He said on Monday that he will submit the form the previous day.",
+        "He asked on Monday whether he submitted the form tomorrow.",
+        "He said on Monday that he would submit the form the following day.",
+        "He said on Monday that he had submitted the form the following day."
+      ],
+      "answer": 2,
+      "explanation": "Will backshifts to would, and tomorrow becomes the following day.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-097",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "One-word substitution",
+      "difficulty": "easy",
+      "text": "A person who studies the weather and atmosphere is called a ___.",
+      "options": [
+        "Seismologist",
+        "Hydrologist",
+        "Astronomer",
+        "Meteorologist"
+      ],
+      "answer": 3,
+      "explanation": "Meteorology studies the atmosphere and weather; seismology studies earthquakes.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-098",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "One-word substitution",
+      "difficulty": "medium",
+      "text": "Choose the word for a person who studies insects.",
+      "options": [
+        "Ornithologist",
+        "Geologist",
+        "Etymologist",
+        "Entomologist"
+      ],
+      "answer": 3,
+      "explanation": "Entomology concerns insects; etymology concerns word origins.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-099",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "One-word substitution",
+      "difficulty": "medium",
+      "text": "Choose one word for a speech delivered without prior preparation.",
+      "options": [
+        "Soliloquy",
+        "Monologue",
+        "Obituary",
+        "Impromptu"
+      ],
+      "answer": 3,
+      "explanation": "Impromptu means done without preparation; the other words describe different speech or writing types.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-100",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "One-word substitution",
+      "difficulty": "hard",
+      "text": "Choose the word for the official suppression of material considered objectionable.",
+      "options": [
+        "Plagiarism",
+        "Cryptography",
+        "Compilation",
+        "Censorship"
+      ],
+      "answer": 3,
+      "explanation": "Censorship concerns suppression or restriction of expression; plagiarism is passing off others' work.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-101",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Antonyms",
+      "difficulty": "easy",
+      "text": "Choose the antonym of 'lenient' when describing a judge's approach.",
+      "options": [
+        "Strict",
+        "Merciful",
+        "Tolerant",
+        "Forgiving"
+      ],
+      "answer": 0,
+      "explanation": "Lenient means not severe; strict describes an approach with firm standards.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-102",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Antonyms",
+      "difficulty": "medium",
+      "text": "Choose the antonym of 'stagnant' in the phrase 'a stagnant economy'.",
+      "options": [
+        "Dormant",
+        "Inert",
+        "Growing",
+        "Motionless"
+      ],
+      "answer": 2,
+      "explanation": "Stagnant denotes a lack of progress or growth; growing is the opposite.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-103",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Antonyms",
+      "difficulty": "medium",
+      "text": "Choose the antonym of hostile in the phrase 'a hostile reception'.",
+      "options": [
+        "Aggressive",
+        "Unwelcoming",
+        "Friendly",
+        "Antagonistic"
+      ],
+      "answer": 2,
+      "explanation": "Hostile means unfriendly or antagonistic; friendly gives the opposite sense.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-104",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Antonyms",
+      "difficulty": "hard",
+      "text": "Choose the antonym of ephemeral.",
+      "options": [
+        "Fleeting",
+        "Enduring",
+        "Temporary",
+        "Transient"
+      ],
+      "answer": 1,
+      "explanation": "Ephemeral means short-lived, whereas enduring means lasting.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-105",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Spelling",
+      "difficulty": "easy",
+      "text": "Choose the correct spelling: Do not let the mistake ___ you.",
+      "options": [
+        "embarass",
+        "embarras",
+        "embaras",
+        "embarrass"
+      ],
+      "answer": 3,
+      "explanation": "Embarrass has double r and double s.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-106",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Spelling",
+      "difficulty": "medium",
+      "text": "Choose the correctly spelled word meaning a written assurance of quality or performance.",
+      "options": [
+        "Garantee",
+        "Guarentee",
+        "Guarrantee",
+        "Guarantee"
+      ],
+      "answer": 3,
+      "explanation": "Guarantee is spelled g-u-a-r-a-n-t-e-e.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-107",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Spelling",
+      "difficulty": "medium",
+      "text": "Choose the correctly spelled word for a written set of survey questions.",
+      "options": [
+        "Questionaire",
+        "Questionnair",
+        "Questinnnaire",
+        "Questionnaire"
+      ],
+      "answer": 3,
+      "explanation": "Questionnaire uses double n after question and ends in aire.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-108",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Spelling",
+      "difficulty": "hard",
+      "text": "Choose the correctly spelled word meaning a person or thing of the same age or period.",
+      "options": [
+        "Contemporery",
+        "Contemprary",
+        "Contemporary",
+        "Contemporeary"
+      ],
+      "answer": 2,
+      "explanation": "Contemporary is spelled c-o-n-t-e-m-p-o-r-a-r-y.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-109",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence order",
+      "difficulty": "easy",
+      "text": "Arrange the actions in order: P. Pour the tea into a cup. Q. Boil the water. R. Add tea leaves to the hot water. S. Let the leaves steep.",
+      "options": [
+        "S R Q P",
+        "P S Q R",
+        "Q R S P",
+        "R Q P S"
+      ],
+      "answer": 2,
+      "explanation": "Boil water first, add leaves, let them steep and finally pour the tea.",
+      "chapter": "Comprehension"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-110",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence order",
+      "difficulty": "medium",
+      "text": "Arrange the sentences: P. Consequently, the match was postponed. Q. Rain began to fall heavily. R. Soon the field was waterlogged. S. The players had arrived at the ground.",
+      "options": [
+        "R Q S P",
+        "S Q R P",
+        "Q P S R",
+        "S R P Q"
+      ],
+      "answer": 1,
+      "explanation": "Arrival precedes the rain, which causes waterlogging and the postponement.",
+      "chapter": "Comprehension"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-111",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence order",
+      "difficulty": "medium",
+      "text": "Arrange the sentences: P. The librarian then issued her a membership card. Q. Nisha wanted to borrow a book. R. With the card, she borrowed her first book. S. She completed the registration form.",
+      "options": [
+        "Q P R S",
+        "P Q S R",
+        "R S Q P",
+        "Q S P R"
+      ],
+      "answer": 3,
+      "explanation": "The wish to borrow leads to registration, card issuance and borrowing.",
+      "chapter": "Comprehension"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-112",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence order",
+      "difficulty": "hard",
+      "text": "Arrange the sentences: P. This unexpected result prompted a second experiment. Q. The team predicted that the seed would germinate faster in warmer soil. R. However, the first trial showed the opposite. S. The second trial confirmed the initial observation.",
+      "options": [
+        "R Q S P",
+        "P S Q R",
+        "Q P R S",
+        "Q R P S"
+      ],
+      "answer": 3,
+      "explanation": "Prediction comes before the contrary result; that result prompts a second trial, which confirms it.",
+      "chapter": "Comprehension"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-113",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "History",
+      "difficulty": "easy",
+      "text": "Which Harappan site in present-day Gujarat is known for its elaborate water storage and reservoir system?",
+      "options": [
+        "Dholavira",
+        "Kalibangan",
+        "Harappa",
+        "Rakhigarhi"
+      ],
+      "answer": 0,
+      "explanation": "Dholavira, on Khadir island in Kutch, is renowned for its water management and reservoirs.",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "cec66b20",
+      "localization_status": "verified",
+      "text": "वर्तमान गुजरात का कौन-सा हड़प्पा स्थल अपनी विस्तृत जल भंडारण और जलाशय प्रणाली के लिए प्रसिद्ध है?",
+      "options": [
+        "धोलावीरा",
+        "कालीबंगा",
+        "हड़प्पा",
+        "राखीगढ़ी"
+      ],
+      "explanation": "कच्छ के खादिर द्वीप पर धोलावीरा जल प्रबंधन और जलाशयों के लिए प्रसिद्ध है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-114",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "History",
+      "difficulty": "medium",
+      "text": "Which Chola ruler commissioned the Brihadisvara Temple at Thanjavur?",
+      "options": [
+        "Rajaraja I",
+        "Vijayalaya",
+        "Rajendra III",
+        "Kulottunga III"
+      ],
+      "answer": 0,
+      "explanation": "Rajaraja I commissioned the monumental temple, a landmark of Chola architecture.",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "40ad79f5",
+      "localization_status": "verified",
+      "text": "तंजावुर का बृहदीश्वर मंदिर किस चोल शासक ने बनवाया?",
+      "options": [
+        "राजराज प्रथम",
+        "विजयालय",
+        "राजेंद्र तृतीय",
+        "कुलोत्तुंग तृतीय"
+      ],
+      "explanation": "राजराज प्रथम ने चोल वास्तुकला का प्रमुख यह विशाल मंदिर बनवाया।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-115",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "History",
+      "difficulty": "medium",
+      "text": "Which social reformer helped found the Brahmo Sabha, later associated with the Brahmo Samaj, in 1828?",
+      "options": [
+        "Jyotirao Phule",
+        "Swami Dayanand Saraswati",
+        "Ishwar Chandra Vidyasagar",
+        "Raja Ram Mohan Roy"
+      ],
+      "answer": 3,
+      "explanation": "Roy helped establish the Brahmo Sabha in Calcutta in 1828; it promoted religious and social reform.",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "57460d60",
+      "localization_status": "verified",
+      "text": "1828 में बाद में ब्रह्म समाज से जुड़ी ब्रह्म सभा की स्थापना में किस समाज सुधारक ने सहायता की?",
+      "options": [
+        "ज्योतिराव फुले",
+        "स्वामी दयानंद सरस्वती",
+        "ईश्वरचंद्र विद्यासागर",
+        "राजा राममोहन राय"
+      ],
+      "explanation": "राय ने 1828 में कलकत्ता में ब्रह्म सभा स्थापित करने में सहयोग दिया; इसने धार्मिक और सामाजिक सुधारों को बढ़ावा दिया।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-116",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "History",
+      "difficulty": "hard",
+      "text": "Under which Governor-General was the Permanent Settlement of Bengal introduced in 1793?",
+      "options": [
+        "Lord Dalhousie",
+        "Lord Cornwallis",
+        "Warren Hastings",
+        "Lord Wellesley"
+      ],
+      "answer": 1,
+      "explanation": "Cornwallis introduced the Permanent Settlement, fixing the land revenue demand on zamindars.",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ea1ee77",
+      "localization_status": "verified",
+      "text": "1793 में बंगाल का स्थायी बंदोबस्त किस गवर्नर-जनरल के समय शुरू हुआ?",
+      "options": [
+        "लॉर्ड डलहौजी",
+        "लॉर्ड कॉर्नवालिस",
+        "वॉरेन हेस्टिंग्स",
+        "लॉर्ड वेलेजली"
+      ],
+      "explanation": "कॉर्नवालिस ने स्थायी बंदोबस्त लागू किया, जिसमें जमींदारों से लिए जाने वाला भू-राजस्व निश्चित था।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-117",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Current affairs",
+      "difficulty": "easy",
+      "text": "Heart Lamp, winner of the 2025 International Booker Prize, was translated into English from which language?",
+      "options": [
+        "Marathi",
+        "Kannada",
+        "Malayalam",
+        "Bengali"
+      ],
+      "answer": 1,
+      "explanation": "Banu Mushtaq wrote the collection in Kannada; Deepa Bhasthi translated it into English.",
+      "factDate": "2025-05-20",
+      "source": "https://thebookerprizes.com/media-centre/press-releases/heart-lamp-wins-the-international-booker-prize-2025",
+      "sourceReviewed": "2026-12-25",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-118",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Current affairs",
+      "difficulty": "medium",
+      "text": "The 2025 Nobel Prize in Chemistry recognised the development of which class of materials?",
+      "options": [
+        "Conducting polymers",
+        "Metal-organic frameworks",
+        "Carbon nanotubes",
+        "Perovskite solar cells"
+      ],
+      "answer": 1,
+      "explanation": "The prize recognised the development of metal-organic frameworks, porous materials built from metal centres and organic linkers.",
+      "factDate": "2025-10-08",
+      "source": "https://www.nobelprize.org/uploads/2025/10/press-chemistryprize2025.pdf",
+      "sourceReviewed": "2026-12-25",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-119",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Current affairs",
+      "difficulty": "medium",
+      "text": "What was the theme of India's National Science Day in 2026?",
+      "options": [
+        "Integrated Approach in Science and Technology for Sustainable Future",
+        "Global Science for Global Wellbeing",
+        "Indigenous Technologies for Viksit Bharat",
+        "Women in Science: Catalysing Viksit Bharat"
+      ],
+      "answer": 3,
+      "explanation": "The 2026 theme highlighted women's contributions to science and India's development.",
+      "factDate": "2026-02-28",
+      "source": "https://www.ursc.gov.in/science-promotion/nsd-2026/summary.jsp",
+      "sourceReviewed": "2026-12-25",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-120",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Current affairs",
+      "difficulty": "hard",
+      "text": "The United Nations designated 2026 as the International Year of which linked landscapes and livelihoods?",
+      "options": [
+        "Millets and Smallholders",
+        "Rangelands and Pastoralists",
+        "Coral Reefs and Fisheries",
+        "Forests and Beekeepers"
+      ],
+      "answer": 1,
+      "explanation": "UN General Assembly resolution 76/253 proclaimed 2026 the International Year of Rangelands and Pastoralists.",
+      "factDate": "2026-01-01",
+      "source": "https://digitallibrary.un.org/record/3965711?ln=en",
+      "sourceReviewed": "2026-12-25",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-001",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Ratio",
+      "difficulty": "easy",
+      "text": "A recipe uses 180 g of oats for every 120 g of flour. Express the ratio of oats to total oats and flour in its simplest form.",
+      "options": [
+        "3:2",
+        "5:3",
+        "2:5",
+        "3:5"
+      ],
+      "answer": 3,
+      "explanation": "The total is 300 g. The ratio 180:300 reduces to 3:5.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "97d3099d",
+      "localization_status": "verified",
+      "text": "एक व्यंजन में 120 g आटे के लिए 180 g ओट्स इस्तेमाल होते हैं। ओट्स और कुल ओट्स-आटे का अनुपात सरलतम रूप में लिखिए।",
+      "options": [
+        "3:2",
+        "5:3",
+        "2:5",
+        "3:5"
+      ],
+      "explanation": "कुल 300 g है। अनुपात 180:300 घटकर 3:5 है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-002",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Ratio",
+      "difficulty": "medium",
+      "text": "The ratio of the lengths of two ribbons is 7:9. The longer ribbon exceeds the shorter by 26 cm. What is their combined length?",
+      "options": [
+        "234 cm",
+        "182 cm",
+        "208 cm",
+        "156 cm"
+      ],
+      "answer": 2,
+      "explanation": "Two ratio units equal 26 cm, so 16 units equal 208 cm.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "190cd47c",
+      "localization_status": "verified",
+      "text": "दो रिबन की लंबाइयों का अनुपात 7:9 है। लंबा रिबन छोटे से 26 cm अधिक है। उनकी संयुक्त लंबाई कितनी है?",
+      "options": [
+        "234 cm",
+        "182 cm",
+        "208 cm",
+        "156 cm"
+      ],
+      "explanation": "दो अनुपात भाग 26 cm हैं, इसलिए 16 भाग 208 cm हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

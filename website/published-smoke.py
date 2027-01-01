@@ -430,6 +430,15 @@ def verify_inventory_donut(page):
     assert page.evaluate("""async()=>{const d=await getMetrics(),id=document.querySelector('#progress-chapter').value,rows=d.chapters.filter(c=>!id||c.id===id).flatMap(c=>c.records),seen=new Set(),expected=[];for(const kinds of [['mcq','imported','embedded'],['mock'],['pyq']]){const old=seen.size;for(const r of rows.filter(r=>kinds.includes(r.category)))for(const k of r.questionKeys)seen.add(k);expected.push(seen.size-old)}const displayed=[...document.querySelectorAll('.inventory-tile-count')].map(x=>Number(x.textContent.replace(/,/g,'')));const expectedUnscored=rows.reduce((n,r)=>n+Math.max(0,r.slots-r.scoreable),0);const note=document.querySelector('.inventory-unscored');return expected.join()===displayed.join()&&(expectedUnscored?note?.textContent.startsWith(expectedUnscored.toLocaleString('en-IN')+' '):!note)}""")
     assert page.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
 
+def expect_foundation_video_chooser(page, status):
+    # The deployed test may run at a GitHub Pages project mount as well as
+    # the custom domain root. Derive the exact expected origin and mount
+    # from SITE_URL, not from the page or the links under test.
+    expect(page.locator("#chapter-videos")).to_be_visible(timeout=30000)
+    expected_url=urljoin(base,"nursing/nursing-foundations/?"+urlencode({"videoStatus":status})+"#chapter-videos")
+    expect(page).to_have_url(expected_url,timeout=30000)
+
+
 def verify_video_folders(page):
     verify_inventory_donut(page)
     # Exercise zero inventory even if every real chapter has questions. Restore the
@@ -543,9 +552,9 @@ def verify_video_folders(page):
         metric_status=tile.locator(".video-overall-status")
         expect(metric_status).to_have_attribute("data-video-total",str(page.evaluate("async()=>new Set((await getMetrics()).videoCatalog['Nursing-Foundations'].map(v=>v.id)).size")))
         metric_before=int(metric_status.get_attribute("data-video-completed"))
-        expect(tile.get_by_role("link",name="All videos")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=all&chapter=Nursing-Foundations")
+        expect(tile.get_by_role("link",name="All videos")).to_have_attribute("href","./nursing/nursing-foundations/#chapter-videos")
         if metric_before==0: expect(tile.locator("[data-pending-videos]")).to_be_hidden()
-        expect(tile.locator("[data-pending-videos]")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=pending&chapter=Nursing-Foundations")
+        expect(tile.locator("[data-pending-videos]")).to_have_attribute("href","./nursing/nursing-foundations/?videoStatus=pending#chapter-videos")
         chapter_panel=metrics_page.locator("#metrics-video-chapters")
         expect(chapter_panel).to_be_visible()
         assert chapter_panel.get_attribute("open") is None
@@ -555,7 +564,7 @@ def verify_video_folders(page):
         chapter_status=chapter_row.locator(".chapter-video-status")
         expect(chapter_status).to_have_attribute("data-video-total",metric_status.get_attribute("data-video-total"))
         expect(chapter_status).to_have_attribute("data-video-completed",str(metric_before))
-        expect(chapter_row.locator("[data-pending-videos]")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=pending&chapter=Nursing-Foundations")
+        expect(chapter_row.locator("[data-pending-videos]")).to_have_attribute("href","./nursing/nursing-foundations/?videoStatus=pending#chapter-videos")
         assert metrics_page.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
         done.click()
         expect(video_status).to_have_attribute("data-video-completed",str(completed_before+1))
@@ -572,8 +581,18 @@ def verify_video_folders(page):
         if kind=="theory":
             other=page.context.new_page()
             other.goto(page.url)
-            expect(other.locator("#progress-summary .progress-video-summary")).to_be_visible(timeout=30000)
+            # The scoped legacy Progress URL now resolves to its canonical chapter video chooser.
+            expect_foundation_video_chooser(other,"all")
+            theory_tile=other.locator('#chapter-videos a[data-video-kind="theory"]')
+            expect(theory_tile).to_be_visible(timeout=30000)
+            assert theory_tile.bounding_box()['height']>=44
+            assert other.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
+            theory_tile.click()
+            expect(other.locator("#reader-concept-videos")).to_be_visible(timeout=30000)
+            expect(other.locator(f'button[data-video-done="{vid}"]')).to_have_attribute("aria-pressed","true")
             assert other.evaluate("id=>loadVideoDone().has(id)",vid)
+            # Restore synthetic reader navigation bookkeeping only.
+            other.evaluate("before=>{for(const k of ['nursing-last','nursing-recent-v1']){if(Object.hasOwn(before,k))localStorage.setItem(k,before[k]);else localStorage.removeItem(k)}}",saved_before)
             other.close()
         done.click()
         expect(video_status).to_have_attribute("data-video-completed",str(completed_before))
@@ -598,24 +617,35 @@ def verify_video_folders(page):
             expect(tile.locator("[data-pending-videos]")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=pending")
             expect(chapter_panel.locator(".chapter-video-row")).to_have_count(metrics_page.evaluate("async()=> (await getMetrics()).chapters.length"))
             metrics_page.evaluate("()=>{const s=document.querySelector('#metrics-chapter');s.value='Nursing-Foundations';s.dispatchEvent(new Event('change'))}")
-            expect(tile.locator("[data-pending-videos]")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=pending&chapter=Nursing-Foundations")
+            expect(tile.locator("[data-pending-videos]")).to_have_attribute("href","./nursing/nursing-foundations/?videoStatus=pending#chapter-videos")
             expect(chapter_panel.locator(".chapter-video-row")).to_have_count(1)
             storage_before_link=metrics_page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
+            # When every video is pending the quick link is intentionally hidden; the chapter row still exposes the same pending filter.
             (tile.locator("[data-pending-videos]") if metric_before else chapter_row.locator("[data-pending-videos]")).click()
-            expect(metrics_page.locator("#progress-kind")).to_have_value("videos",timeout=30000)
-            expect(metrics_page.locator("#progress-chapter")).to_have_value("Nursing-Foundations")
-            expect(metrics_page.locator("#progress-filter")).to_have_value("pending")
+            expect_foundation_video_chooser(metrics_page,"pending")
+            study_base=urlsplit(urljoin(base,"nursing/nursing-foundations/study/"))
+            for link_kind, href in metrics_page.locator("#chapter-videos a[data-video-kind]").evaluate_all("els=>els.map(a=>[a.dataset.videoKind,a.href])"):
+                target=urlsplit(href)
+                assert (target.scheme,target.netloc)==(study_base.scheme,study_base.netloc)
+                assert target.path.startswith(study_base.path) and target.path!=study_base.path
+                assert target.query=="videoStatus=pending"
+                assert target.fragment==("reader-concept-videos" if link_kind=="theory" else "reader-practice-videos")
             expected_pending=metrics_page.evaluate("async()=>{const d=await getMetrics();return videoCompletionMetrics(d.videoCatalog['Nursing-Foundations'],loadVideoDone()).pending}")
-            expect(metrics_page.locator("#progress-status")).to_have_text(f"{expected_pending} linked videos")
-            assert metrics_page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")==storage_before_link
+            assert expected_pending>0
+            assert metrics_page.locator("#chapter-videos a[href]").count()>0
+            expected_kinds=metrics_page.evaluate("""async()=>{const d=await getMetrics(),v=d.videoCatalog['Nursing-Foundations'],done=loadVideoDone();return Object.fromEntries(['theory','mcq','pyq'].map(k=>[k,videoCompletionMetrics(v,done,k).pending]).filter(([,count])=>count>0))}""")
+            actual_kinds=metrics_page.locator("#chapter-videos [data-video-kind]").evaluate_all("els=>Object.fromEntries(els.map(a=>[a.dataset.videoKind,Number(a.querySelector('[data-video-total]').dataset.videoTotal)]))")
+            assert actual_kinds==expected_kinds
+            nav_keys={"nursing-last","nursing-recent-v1"}
+            assert {k:v for k,v in metrics_page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))").items() if k not in nav_keys}=={k:v for k,v in storage_before_link.items() if k not in nav_keys}
             metrics_page.goto(page.url.split("?")[0]+"?metrics=1&chapter=Nursing-Foundations")
             expect(chapter_panel).to_be_visible(timeout=30000)
             chapter_panel.locator(":scope > summary").click()
             chapter_row.locator("[data-pending-videos]").click()
-            expect(metrics_page.locator("#progress-filter")).to_have_value("pending",timeout=30000)
-            expect(metrics_page.locator("#progress-chapter")).to_have_value("Nursing-Foundations")
-            expect(metrics_page.locator("#progress-status")).to_have_text(f"{expected_pending} linked videos")
-            assert metrics_page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")==storage_before_link
+            expect_foundation_video_chooser(metrics_page,"pending")
+            assert {k:v for k,v in metrics_page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))").items() if k not in nav_keys}=={k:v for k,v in storage_before_link.items() if k not in nav_keys}
+            # Revert only synthetic navigation bookkeeping so the enclosing video-state test retains its original exact baseline.
+            metrics_page.evaluate("before=>{for(const k of ['nursing-last','nursing-recent-v1']){if(Object.hasOwn(before,k))localStorage.setItem(k,before[k]);else localStorage.removeItem(k)}}",storage_before_link)
         metrics_page.close()
         expect(done).to_have_attribute("aria-pressed","false")
         assert not page.evaluate("id=>JSON.parse(localStorage.getItem('nursing-video-done-v1')).includes(id)",vid)
@@ -652,14 +682,15 @@ def verify_video_folders(page):
     assert "kind=videos" in page.url and "videoStatus=pending" in page.url and "chapter=Nursing-Foundations" in page.url
     restored=page.context.new_page()
     restored.goto(page.url)
-    expect(restored.locator("#progress-status")).to_have_text(f"{total} linked videos",timeout=30000)
-    expect(restored.locator("#progress-chapter")).to_have_value("Nursing-Foundations")
-    expect(restored.locator("#progress-kind")).to_have_value("videos")
-    expect(restored.locator("#progress-filter")).to_have_value("pending")
+    expect_foundation_video_chooser(restored,"pending")
+    expected_kinds=restored.evaluate("""async()=>{const d=await getMetrics(),v=d.videoCatalog['Nursing-Foundations'],done=loadVideoDone();return Object.fromEntries(['theory','mcq','pyq'].map(k=>[k,videoCompletionMetrics(v,done,k).pending]).filter(([,count])=>count>0))}""")
+    actual_kinds=restored.locator("#chapter-videos [data-video-kind]").evaluate_all("els=>Object.fromEntries(els.map(a=>[a.dataset.videoKind,Number(a.querySelector('[data-video-total]').dataset.videoTotal)]))")
+    assert actual_kinds==expected_kinds
     restored.reload()
-    expect(restored.locator("#progress-filter")).to_have_value("pending",timeout=30000)
-    expect(restored.locator("#progress-status")).to_have_text(f"{total} linked videos")
-    expect(restored.locator(".progress-video-summary [data-pending-videos]")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=pending&chapter=Nursing-Foundations")
+    expect_foundation_video_chooser(restored,"pending")
+    nav_keys={"nursing-last","nursing-recent-v1"}
+    assert {k:v for k,v in restored.evaluate("()=>Object.fromEntries(Object.entries(localStorage))").items() if k not in nav_keys}=={k:v for k,v in saved_storage.items() if k not in nav_keys}
+    restored.evaluate("before=>{for(const k of ['nursing-last','nursing-recent-v1']){if(Object.hasOwn(before,k))localStorage.setItem(k,before[k]);else localStorage.removeItem(k)}}",saved_storage)
     restored.close()
     assert page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")==saved_storage
     page.locator("#progress-filter").select_option("")
@@ -771,8 +802,11 @@ def verify_master_series(page, inventory):
         entry=exam.locator("#master-series-entry")
         expect(entry).to_be_visible(timeout=30000)
         entry.click()
-        card=exam.locator("[data-paper]").filter(has_text=rec["title"])
-        expect(card).to_be_visible(timeout=30000)
+        expected_title=f"NORCET 12 · 2027 Mains Full Mock {rec['number']:02d}"
+        card=exam.locator("#catalog .card[data-paper="+json.dumps(rec["path"])+"]")
+        expect(card).to_have_count(1,timeout=30000)
+        expect(card).to_be_visible()
+        expect(card.locator(".exam-series-card-title")).to_have_text(expected_title)
         nav=exam.locator(".master-topbar .studio-nav")
         expect(nav).to_be_visible()
         if exam.viewport_size["width"]>=701:
@@ -802,9 +836,8 @@ def verify_master_series(page, inventory):
             more.get_by_role("link",name="Saved").press("Escape")
             expect(more.locator(".nav-more-links")).to_be_hidden()
         weekly=exam.locator(".weekly-feature")
-        expect(weekly.get_by_role("heading",name="This week's mock")).to_be_visible()
-        expect(weekly.locator(".weekly-available")).to_have_text("Available now")
-        expect(weekly.locator(".card[data-paper]")).to_have_count(1)
+        expect(weekly.get_by_role("heading",name="Live mock tests")).to_be_visible()
+        assert weekly.locator(".practice-window[data-practice-phase=live]").count()<=1
         expect(exam.get_by_role("heading",name="Past mocks")).to_be_visible()
         assert exam.locator("#catalog .card[data-paper]").evaluate_all("els=>new Set(els.map(e=>e.dataset.paper)).size===els.length")
         start=card.get_by_role("button",name="Open Mock Test")
@@ -867,6 +900,7 @@ def verify_master_series(page, inventory):
         expect(completion.get_by_role("heading",name="Test Completed",exact=True)).to_be_visible(timeout=10000)
         completion.get_by_role("button",name="OK",exact=True).click()
         expect(exam.locator("#results")).to_be_visible(timeout=10000)
+        expect(exam.locator("#results .result-title")).to_have_text(expected_title)
         expect(nav).to_be_visible()
         expect(exam.locator("#results")).to_contain_text("Score: 0.67 / 160")
         expect(exam.locator("#results")).to_contain_text("Exam duration: 3h 0m 0s")
@@ -1225,7 +1259,7 @@ with sync_playwright() as p:
         expect(page.locator(".studio-search-box input")).to_be_focused()
         assert page.locator(".studio-search-box button").bounding_box()["height"]>=44
         page.locator(".studio-search-box input").fill("respiratory")
-        expect(page.locator(".studio-search-results a[href*='/nursing/respiratory-system/study/overview/readme-']")).to_be_visible()
+        expect(page.locator(".studio-search-results a[href='./nursing/respiratory-system/']")).to_be_visible()
         expect(page.locator(".studio-search-results a[href*='/nursing/respiratory-system/study/folders/mcqs-']")).to_be_visible()
         page.keyboard.press("Escape")
         expect(page.locator(".studio-search-dialog")).to_be_hidden()
@@ -1304,16 +1338,17 @@ with sync_playwright() as p:
         expect(page.locator("#question-breakdown")).to_be_visible()
         expect(page.locator("#question-breakdown")).not_to_contain_text("practice slots")
         assert page.locator(".stats").bounding_box()["height"]<=(255 if width<600 else 110)
-        expect(page.locator("#library .library-toolbar h1")).to_have_text("Chapters")
+        expect(page.locator("#library .library-toolbar h1")).to_have_text("Nursing chapter library")
         expect(page.locator("#chapters .chapter").first).to_be_visible(timeout=30000)
         assert page.locator("#chapters .chapter-card, #chapters .chapter-links a").evaluate_all("els=>els.length>0&&els.every(e=>parseFloat(getComputedStyle(e).borderTopWidth)<=1)")
         expect(page.locator("#home")).to_be_hidden()
         expect(page.locator("#library-link")).to_have_attribute("aria-current","page")
-        assert "?library=1" in page.url
+        assert urlsplit(page.url).path.endswith("/nursing/")
         page.goto(base+"?build="+commit+"#library")
         expect(page.locator("#chapters .chapter").first).to_be_visible(timeout=30000)
         expect(page.locator("#home")).to_be_hidden()
         assert "library=1" in page.url and not page.url.endswith("#library")
+        expect(page.locator("#library .library-toolbar h1")).to_have_text("Chapters")
         library_min=overview_filter_target(page)
         expect(page.locator("#library .library-toolbar :is(#library-search-toggle,#library-panel-toggle)")).to_have_count(2)
         assert page.locator("#library .library-toolbar .panel-icon").evaluate_all("""(els,min)=>els.every(e=>{const floor=['library-search-toggle','library-panel-toggle'].includes(e.id)?min:44,r=e.getBoundingClientRect();return r.width>=floor&&r.height>=floor})""",library_min), "Library toolbar targets must follow the exact pointer/viewport policy"
@@ -1474,8 +1509,13 @@ with sync_playwright() as p:
         go({"doc":"Chapters/Respiratory-System/README.md"})
         ready()
         expect(page.locator("#resource-subtitle .resource-question-count")).to_have_count(0)
-        expect(page.locator(".chapter-destination-list a[data-study-section=MCQs] .resource-question-count")).to_contain_text("MCQs")
-        expect(page.locator(".chapter-destination-list")).to_be_visible()
+        primary=page.locator('nav.chapter-destination-list[aria-label="Study this chapter"]')
+        expect(primary).to_have_count(1)
+        expect(primary.locator("a[data-study-section=MCQs] .resource-question-count")).to_contain_text("MCQs")
+        expect(primary).to_be_visible()
+        videos=page.locator('#chapter-videos[aria-label="Chapter YouTube videos"] > .chapter-destination-list')
+        expect(videos).to_have_count(1)
+        expect(videos).to_be_visible()
         expect(page.locator("#reader-sections-panel")).to_be_hidden()
         expect(page.locator("#content h1:visible")).to_have_count(0)
         expect(page.locator(".chapter-topic-disclosure")).to_have_attribute("open","")
@@ -1637,8 +1677,12 @@ with sync_playwright() as p:
 
         go({"doc":"Chapters/Nursing-Foundations/README.md"})
         ready()
-        primary=page.locator(".chapter-destination-list")
+        primary=page.locator('nav.chapter-destination-list[aria-label="Study this chapter"]')
+        expect(primary).to_have_count(1)
         expect(primary).to_be_visible()
+        videos=page.locator('#chapter-videos[aria-label="Chapter YouTube videos"] > .chapter-destination-list')
+        expect(videos).to_have_count(1)
+        expect(videos).to_be_visible()
         for folder in ("MCQs","Concepts","Mock-Tests","Previous-Year-Questions"):
             expect(primary.locator(f"[data-study-section='{folder}']")).to_be_visible()
         expect(page.locator("#reader-sections-panel")).to_be_hidden()

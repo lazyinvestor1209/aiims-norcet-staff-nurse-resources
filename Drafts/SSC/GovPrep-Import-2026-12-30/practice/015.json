@@ -1,0 +1,1928 @@
+[
+  {
+    "question": {
+      "id": "CGL26-B13-P-100",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Simple interest",
+      "difficulty": "medium",
+      "text": "A debt at simple interest grows from ₹7,200 after one year to ₹8,400 after three years. Find the original principal.",
+      "options": [
+        "₹6,000",
+        "₹6,800",
+        "₹6,600",
+        "₹7,000"
+      ],
+      "answer": 2,
+      "explanation": "Two-year difference ₹1,200 gives annual interest ₹600; subtract one year's interest from ₹7,200.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "92802fc5",
+      "localization_status": "verified",
+      "text": "एक ऋण की राशि साधारण ब्याज पर एक वर्ष बाद ₹7,200 से तीन वर्ष बाद ₹8,400 हो जाती है। मूलधन ज्ञात कीजिए।",
+      "options": [
+        "₹6,000",
+        "₹6,800",
+        "₹6,600",
+        "₹7,000"
+      ],
+      "explanation": "दो वर्षों का अंतर ₹1,200 है, इसलिए वार्षिक ब्याज ₹600 है। ₹7,200 में से एक वर्ष का ब्याज घटाएँ।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-101",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and distance",
+      "difficulty": "hard",
+      "text": "Two runners start simultaneously on a 420 m circular track in the same direction at speeds 8 m/s and 5 m/s. After how many seconds does the faster first lap the slower?",
+      "options": [
+        "52.5",
+        "140",
+        "210",
+        "84"
+      ],
+      "answer": 1,
+      "explanation": "Relative speed=3 m/s; one complete relative lap takes 420/3=140 s.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-102",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Algebra",
+      "difficulty": "hard",
+      "text": "If x+1/x=5 for nonzero x, what is x³+1/x³?",
+      "options": [
+        "120",
+        "125",
+        "100",
+        "110"
+      ],
+      "answer": 3,
+      "explanation": "(x+1/x)³−3(x+1/x)=125−15=110.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-103",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Drawing inferences",
+      "difficulty": "medium",
+      "text": "A school announces that its library will close whenever a power failure lasts more than two hours. On Tuesday the library closed early. What can be inferred from this information alone?",
+      "options": [
+        "A qualifying power failure is possible but not established.",
+        "A power failure definitely lasted over two hours.",
+        "The library never opens on Tuesdays.",
+        "The library always stays open in power failures."
+      ],
+      "answer": 0,
+      "explanation": "The rule gives a sufficient condition, not the sole cause of closure.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-104",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Subject–verb agreement",
+      "difficulty": "medium",
+      "text": "Complete: “The furniture in the dormitories ___ inspected once every month.”",
+      "options": [
+        "are",
+        "have been",
+        "were",
+        "is"
+      ],
+      "answer": 3,
+      "explanation": "Furniture is an uncountable singular noun; use is for habitual passive.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-105",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Error detection",
+      "difficulty": "medium",
+      "text": "Identify the incorrect segment: “The clerk / explained me / the procedure / yesterday.”",
+      "options": [
+        "explained me",
+        "The clerk",
+        "the procedure",
+        "yesterday"
+      ],
+      "answer": 0,
+      "explanation": "Explain takes the thing explained and to + recipient; use explained the procedure to me.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-106",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence improvement",
+      "difficulty": "medium",
+      "text": "Replace the bracketed phrase: “This problem is [more simpler] than the last one.”",
+      "options": [
+        "too simple",
+        "as simple",
+        "simpler",
+        "simplest"
+      ],
+      "answer": 2,
+      "explanation": "Simpler already marks the comparative; more is redundant.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-107",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Vocabulary",
+      "difficulty": "medium",
+      "text": "In “The witness gave a terse reply”, what does terse imply?",
+      "options": [
+        "Completely silent",
+        "Long and elaborate",
+        "Brief and possibly abrupt",
+        "Unusually cheerful"
+      ],
+      "answer": 2,
+      "explanation": "Terse means concise, often with an abrupt tone.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-108",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Idioms",
+      "difficulty": "medium",
+      "text": "What does “keep the wolf from the door” mean in a financial context?",
+      "options": [
+        "Protect a livestock shed from animals",
+        "Refuse to earn a living",
+        "Save enough to buy a luxury item",
+        "Earn enough to avoid hunger or extreme poverty"
+      ],
+      "answer": 3,
+      "explanation": "The idiom means have just enough to meet basic needs.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-109",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "medium",
+      "text": "Read: “The bus company added an early service after shift workers complained. The change did not reduce the number of midday buses.” What can be concluded?",
+      "options": [
+        "The new service was added without removing midday services.",
+        "All commuters work early shifts.",
+        "Midday services were cancelled.",
+        "The company replaced buses with trains."
+      ],
+      "answer": 0,
+      "explanation": "The passage explicitly separates the added early service from unchanged midday operations.",
+      "chapter": "Comprehension"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-110",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Cloze test",
+      "difficulty": "hard",
+      "text": "Complete the passage: “The field team noted that its first estimate relied on a small sample. It therefore repeated the observations at several sites to ___ the reliability of the finding.”",
+      "options": [
+        "improve",
+        "jeopardise",
+        "abandon",
+        "conceal"
+      ],
+      "answer": 0,
+      "explanation": "Repeating observations across sites is intended to improve reliability.",
+      "chapter": "Comprehension"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-111",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "History",
+      "difficulty": "medium",
+      "text": "Which ancient ruler issued edicts using the title Devanampiya Piyadasi, as attested in inscriptions such as the Lumbini pillar?",
+      "options": [
+        "Ashoka",
+        "Kanishka",
+        "Harsha",
+        "Samudragupta"
+      ],
+      "answer": 0,
+      "explanation": "The Piyadasi inscriptions, including the Lumbini pillar, are associated with Mauryan emperor Ashoka.",
+      "source": "https://whc.unesco.org/document/185683",
+      "sourceReviewed": "2026-12-26",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "e47ffa1f",
+      "localization_status": "verified",
+      "text": "किस प्राचीन शासक ने देवानंपिय पियदस्सी उपाधि से अभिलेख जारी किए, जिसका प्रमाण लुंबिनी स्तंभ जैसे अभिलेखों में मिलता है?",
+      "options": [
+        "अशोक",
+        "कनिष्क",
+        "हर्ष",
+        "समुद्रगुप्त"
+      ],
+      "explanation": "पियदस्सी के अभिलेख, लुंबिनी स्तंभ सहित, मौर्य सम्राट अशोक से जुड़े हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B14-P-001",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Number system",
+      "difficulty": "medium",
+      "text": "What is the least positive integer that leaves remainder 2 when divided by 7 and remainder 5 when divided by 9?",
+      "options": [
+        "23",
+        "32",
+        "41",
+        "59"
+      ],
+      "answer": 0,
+      "explanation": "Numbers of the form 7k + 2 begin 2, 9, 16, 23. The first of these that leaves remainder 5 on division by 9 is 23.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "be0a9561",
+      "localization_status": "verified",
+      "text": "वह सबसे छोटी धनात्मक पूर्णांक संख्या कौन-सी है जिसे 7 से भाग देने पर शेष 2 और 9 से भाग देने पर शेष 5 मिले?",
+      "options": [
+        "23",
+        "32",
+        "41",
+        "59"
+      ],
+      "explanation": "7k + 2 के क्रम में 2, 9, 16, 23 आते हैं। 23 = 9 × 2 + 5, इसलिए उत्तर 23 है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B14-P-002",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Compound interest",
+      "difficulty": "medium",
+      "text": "A deposit earns 8% compound interest per annum, compounded annually. If its value after two years is ₹11,664, what was the original deposit?",
+      "options": [
+        "₹9,600",
+        "₹10,200",
+        "₹10,000",
+        "₹10,800"
+      ],
+      "answer": 2,
+      "explanation": "Principal = 11,664/(1.08)² = ₹10,000.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "47c88f6a",
+      "localization_status": "verified",
+      "text": "किसी जमा राशि पर 8% वार्षिक चक्रवृद्धि ब्याज मिलता है और ब्याज का संयोजन वार्षिक है। दो वर्ष बाद राशि ₹11,664 है। मूलधन कितना था?",
+      "options": [
+        "₹9,600",
+        "₹10,200",
+        "₹10,000",
+        "₹10,800"
+      ],
+      "explanation": "मूलधन = 11,664/(1.08)² = ₹10,000।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B14-P-003",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Partnership",
+      "difficulty": "medium",
+      "text": "A invests ₹18,000 for a year. B joins after four months with ₹27,000. What is B's share out of a year-end profit of ₹14,400?",
+      "options": [
+        "₹7,200",
+        "₹8,640",
+        "₹6,400",
+        "₹9,600"
+      ],
+      "answer": 0,
+      "explanation": "Capital-time ratio A:B = 18,000 × 12 : 27,000 × 8 = 1:1. B receives half the profit.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "5492a216",
+      "localization_status": "verified",
+      "text": "A एक वर्ष के लिए ₹18,000 लगाता है। चार महीने बाद B ₹27,000 के साथ शामिल होता है। वर्ष के अंत में ₹14,400 के लाभ में B का हिस्सा कितना होगा?",
+      "options": [
+        "₹7,200",
+        "₹8,640",
+        "₹6,400",
+        "₹9,600"
+      ],
+      "explanation": "पूँजी-समय अनुपात A:B = 18,000 × 12 : 27,000 × 8 = 1:1। B को आधा लाभ मिलेगा।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B14-P-004",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mixture and alligation",
+      "difficulty": "hard",
+      "text": "A vessel contains 30 L of a solution that is 40% salt by volume. How much solution must be removed and replaced with the same volume of water to make it 28% salt?",
+      "options": [
+        "6 L",
+        "7.5 L",
+        "10 L",
+        "9 L"
+      ],
+      "answer": 3,
+      "explanation": "After replacement of x litres, salt remaining is 0.4(30 − x). Set this equal to 0.28 × 30 = 8.4; x = 9.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c80bf12b",
+      "localization_status": "verified",
+      "text": "एक बर्तन में 30 L ऐसा घोल है जिसमें आयतन के अनुसार 40% नमक है। कितना घोल निकालकर उतनी ही मात्रा में पानी डालना होगा ताकि नमक 28% रह जाए?",
+      "options": [
+        "6 L",
+        "7.5 L",
+        "10 L",
+        "9 L"
+      ],
+      "explanation": "x लीटर बदलने पर बचा नमक 0.4(30 − x) होगा। इसे 0.28 × 30 = 8.4 के बराबर रखने पर x = 9 मिलता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B14-P-005",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Geometry",
+      "difficulty": "medium",
+      "text": "The exterior angles of a convex pentagon, one at each vertex, are in the ratio 2:3:4:4:5. Find its largest exterior angle.",
+      "options": [
+        "80°",
+        "90°",
+        "100°",
+        "120°"
+      ],
+      "answer": 2,
+      "explanation": "Exterior angles sum to 360°. There are 18 ratio units; each is 20°, so the largest is 100°.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "4ec5a46d",
+      "localization_status": "verified",
+      "text": "एक उत्तल पंचभुज के बाह्य कोण, प्रत्येक शीर्ष पर एक, 2:3:4:4:5 के अनुपात में हैं। सबसे बड़ा बाह्य कोण ज्ञात कीजिए।",
+      "options": [
+        "80°",
+        "90°",
+        "100°",
+        "120°"
+      ],
+      "explanation": "बाह्य कोणों का योग 360° है। कुल 18 अनुपात भाग हैं; हर भाग 20° है। अतः सबसे बड़ा कोण 100° है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B14-P-006",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Data interpretation",
+      "difficulty": "medium",
+      "text": "A shop sold 80, 120 and 100 notebooks on Monday, Tuesday and Wednesday respectively. On Thursday, sales were 25% above the average of those three days. What percentage of the four-day total was sold on Thursday, to one decimal place?",
+      "options": [
+        "25.0%",
+        "29.4%",
+        "31.3%",
+        "41.7%"
+      ],
+      "answer": 1,
+      "explanation": "The first three days total 300, so Thursday sales are 125. The percentage is 125/425 × 100 ≈ 29.4%.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "bd6fc213",
+      "localization_status": "verified",
+      "text": "एक दुकान ने सोमवार, मंगलवार और बुधवार को क्रमशः 80, 120 और 100 नोटबुक बेचीं। गुरुवार की बिक्री इन तीन दिनों के औसत से 25% अधिक थी। चार दिनों की कुल बिक्री का कितना प्रतिशत गुरुवार को हुआ? एक दशमलव स्थान तक बताइए।",
+      "options": [
+        "25.0%",
+        "29.4%",
+        "31.3%",
+        "41.7%"
+      ],
+      "explanation": "पहले तीन दिनों का योग 300 है, इसलिए गुरुवार की बिक्री 125 है। प्रतिशत = 125/425 × 100 ≈ 29.4%।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B14-P-007",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Venn diagrams",
+      "difficulty": "medium",
+      "text": "Of 48 trainees, 27 use Excel, 19 use Python and 8 use neither. How many use both Excel and Python?",
+      "options": [
+        "4",
+        "8",
+        "14",
+        "6"
+      ],
+      "answer": 3,
+      "explanation": "The union contains 48 − 8 = 40 trainees. Intersection = 27 + 19 − 40 = 6.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "9149d685",
+      "localization_status": "verified",
+      "text": "48 प्रशिक्षुओं में से 27 Excel, 19 Python का उपयोग करते हैं और 8 किसी का भी नहीं। कितने दोनों का उपयोग करते हैं?",
+      "options": [
+        "4",
+        "8",
+        "14",
+        "6"
+      ],
+      "explanation": "कम-से-कम एक का प्रयोग करने वाले 48 − 8 = 40 हैं। दोनों का प्रयोग करने वाले = 27 + 19 − 40 = 6।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B14-P-008",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Order and ranking",
+      "difficulty": "medium",
+      "text": "Rita is 17th from the front in a queue of 42. Kavya is six places behind Rita. What is Kavya's position from the back?",
+      "options": [
+        "20th",
+        "19th",
+        "21st",
+        "24th"
+      ],
+      "answer": 0,
+      "explanation": "Kavya is 23rd from the front, so her position from the back is 42 − 23 + 1 = 20th.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "e0775bc",
+      "localization_status": "verified",
+      "text": "42 लोगों की कतार में रीता आगे से 17वें स्थान पर है। काव्या रीता से छह स्थान पीछे है। काव्या पीछे से किस स्थान पर है?",
+      "options": [
+        "20वाँ",
+        "19वाँ",
+        "21वाँ",
+        "24वाँ"
+      ],
+      "explanation": "काव्या आगे से 23वें स्थान पर है। पीछे से स्थान = 42 − 23 + 1 = 20वाँ।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B14-P-009",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Numerical operations",
+      "difficulty": "medium",
+      "text": "If @ means add the square of the second number to the first, and # means subtract the second number from the first, find (7 @ 3) # 5.",
+      "options": [
+        "13",
+        "10",
+        "11",
+        "21"
+      ],
+      "answer": 2,
+      "explanation": "7 @ 3 = 7 + 9 = 16, and 16 # 5 = 16 − 5 = 11.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "6c46cf5e",
+      "localization_status": "verified",
+      "text": "यदि @ का अर्थ पहली संख्या में दूसरी संख्या का वर्ग जोड़ना और # का अर्थ पहली संख्या में से दूसरी संख्या घटाना है, तो (7 @ 3) # 5 का मान ज्ञात कीजिए।",
+      "options": [
+        "13",
+        "10",
+        "11",
+        "21"
+      ],
+      "explanation": "7 @ 3 = 7 + 9 = 16 और 16 # 5 = 16 − 5 = 11।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B14-P-010",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Word building",
+      "difficulty": "medium",
+      "text": "Which word cannot be formed using letters of the word NOTEBOOK, with no letter used more often than it occurs there?",
+      "options": [
+        "TOKEN",
+        "BOOK",
+        "TONE",
+        "BOOTS"
+      ],
+      "answer": 3,
+      "explanation": "BOOTS requires an S, but NOTEBOOK contains no S.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b4bbbef",
+      "localization_status": "verified",
+      "text": "NOTEBOOK शब्द के अक्षरों का उपयोग करके कौन-सा शब्द नहीं बनाया जा सकता, यदि किसी अक्षर का प्रयोग उसकी मूल आवृत्ति से अधिक न हो?",
+      "options": [
+        "TOKEN",
+        "BOOK",
+        "TONE",
+        "BOOTS"
+      ],
+      "explanation": "BOOTS में S चाहिए, लेकिन NOTEBOOK में S नहीं है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B14-P-011",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Paper folding",
+      "difficulty": "medium",
+      "text": "A strip of paper runs from 0 cm to 20 cm. It is folded at 8 cm, placing the shorter end over the longer part. Punches are made at positions 14 cm and 18 cm of the stationary part, through all layers present. At which positions are holes found when it is unfolded?",
+      "options": [
+        "2, 12, 14 and 18 cm",
+        "2, 14 and 18 cm",
+        "6, 14 and 18 cm",
+        "14 and 18 cm"
+      ],
+      "answer": 1,
+      "explanation": "The folded flap covers positions 8–16 cm. The hole at 14 cm pierces both layers, reflecting to 16 − 14 = 2 cm; the hole at 18 cm pierces only one layer.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "54a86f91",
+      "localization_status": "verified",
+      "text": "कागज की एक पट्टी 0 cm से 20 cm तक है। उसे 8 cm पर इस प्रकार मोड़ा जाता है कि छोटा सिरा लंबे भाग पर आ जाए। स्थिर भाग के 14 cm और 18 cm स्थानों पर वहाँ उपस्थित सभी परतों में छेद किए जाते हैं। खोलने पर किन स्थानों पर छेद होंगे?",
+      "options": [
+        "2, 12, 14 और 18 cm",
+        "2, 14 और 18 cm",
+        "6, 14 और 18 cm",
+        "14 और 18 cm"
+      ],
+      "explanation": "मुड़ा हुआ भाग 8–16 cm तक ढकता है। 14 cm का छेद दोनों परतों में बनता है, जिसका परावर्तित स्थान 16 − 14 = 2 cm है। 18 cm पर केवल एक परत में छेद होता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B14-P-012",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Critical reasoning",
+      "difficulty": "medium",
+      "text": "A rule states that all applicants who submit incomplete forms receive a correction notice. Some applicants with complete forms receive one too. Applicant Neha did not receive a correction notice. What must follow?",
+      "options": [
+        "Neha applied before the deadline",
+        "Neha submitted a complete form",
+        "Neha did not apply",
+        "All complete forms avoid notices"
+      ],
+      "answer": 1,
+      "explanation": "Every incomplete applicant receives a notice. An applicant without one therefore cannot have submitted an incomplete form.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "a71fa50a",
+      "localization_status": "verified",
+      "text": "एक नियम के अनुसार अधूरा आवेदन जमा करने वाले सभी आवेदकों को सुधार सूचना मिलती है। पूरा आवेदन देने वाले कुछ आवेदकों को भी यह सूचना मिलती है। आवेदक नेहा को सुधार सूचना नहीं मिली। कौन-सा निष्कर्ष अवश्य निकलता है?",
+      "options": [
+        "नेहा ने अंतिम तिथि से पहले आवेदन किया",
+        "नेहा का आवेदन पूरा था",
+        "नेहा ने आवेदन नहीं किया",
+        "सभी पूरे आवेदनों पर सूचना नहीं मिलती"
+      ],
+      "explanation": "हर अधूरे आवेदन पर सूचना मिलती है। इसलिए यदि किसी आवेदक को सूचना नहीं मिली, तो उसका आवेदन अधूरा नहीं हो सकता।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B14-P-013",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "medium",
+      "text": "Which organ stores and concentrates bile produced by the liver?",
+      "options": [
+        "Pancreas",
+        "Gallbladder",
+        "Spleen",
+        "Stomach"
+      ],
+      "answer": 1,
+      "explanation": "The gallbladder stores and concentrates bile before it is released into the small intestine.",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "f46012e8",
+      "localization_status": "verified",
+      "text": "यकृत द्वारा निर्मित पित्त को कौन-सा अंग संग्रहित और सांद्रित करता है?",
+      "options": [
+        "अग्न्याशय",
+        "पित्ताशय",
+        "प्लीहा",
+        "आमाशय"
+      ],
+      "explanation": "पित्ताशय पित्त को छोटी आँत में छोड़ने से पहले संग्रहित और सांद्रित करता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B14-P-014",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Neighbouring countries",
+      "difficulty": "easy",
+      "text": "Which neighbouring country has both the Bay of Bengal and the Andaman Sea along its coastline?",
+      "options": [
+        "Nepal",
+        "Bhutan",
+        "Myanmar",
+        "Afghanistan"
+      ],
+      "answer": 2,
+      "explanation": "Myanmar has a coastline along the Bay of Bengal and the Andaman Sea.",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "642def18",
+      "localization_status": "verified",
+      "text": "भारत के किस पड़ोसी देश की तटरेखा बंगाल की खाड़ी और अंडमान सागर दोनों के साथ लगती है?",
+      "options": [
+        "नेपाल",
+        "भूटान",
+        "म्यांमार",
+        "अफगानिस्तान"
+      ],
+      "explanation": "म्यांमार की तटरेखा बंगाल की खाड़ी और अंडमान सागर दोनों से लगती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B14-P-015",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Static GK",
+      "difficulty": "easy",
+      "text": "In badminton singles, a player serves from the right service court when their score is which of the following?",
+      "options": [
+        "An even number",
+        "An odd number",
+        "A multiple of three only",
+        "Always, regardless of score"
+      ],
+      "answer": 0,
+      "explanation": "In badminton singles, the right service court is used when the server's score is even, including zero.",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "8265a8a0",
+      "localization_status": "verified",
+      "text": "बैडमिंटन एकल में खिलाड़ी अपने कितने अंक होने पर दाएँ सर्विस कोर्ट से सर्विस करता है?",
+      "options": [
+        "सम संख्या",
+        "विषम संख्या",
+        "केवल तीन के गुणज",
+        "अंकों की परवाह किए बिना हमेशा"
+      ],
+      "explanation": "एकल बैडमिंटन में सर्वर के अंक सम होने पर, शून्य सहित, दाएँ सर्विस कोर्ट से सर्विस की जाती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B14-P-016",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Art and culture",
+      "difficulty": "medium",
+      "text": "Which type of architectural structure is the Sanchi Great Stupa primarily an example of?",
+      "options": [
+        "A Mughal garden tomb",
+        "A Hindu rock-cut cave temple",
+        "A medieval stepwell",
+        "A Buddhist relic monument"
+      ],
+      "answer": 3,
+      "explanation": "Stupas are Buddhist commemorative structures associated with relics; Sanchi is a prominent example.",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "38485f69",
+      "localization_status": "verified",
+      "text": "साँची का महान स्तूप मुख्य रूप से किस प्रकार की वास्तु संरचना का उदाहरण है?",
+      "options": [
+        "मुगल उद्यान मकबरा",
+        "हिंदू शैलकृत गुफा मंदिर",
+        "मध्यकालीन बावड़ी",
+        "बौद्ध अवशेष स्मारक"
+      ],
+      "explanation": "स्तूप बौद्ध स्मारक संरचनाएँ हैं जिनका संबंध पवित्र अवशेषों से है; साँची इसका प्रमुख उदाहरण है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B14-P-017",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Environment",
+      "difficulty": "medium",
+      "text": "Which method of maintaining biodiversity conserves species within their natural ecosystems?",
+      "options": [
+        "Seed banking",
+        "Captive breeding",
+        "In situ conservation",
+        "Cryopreservation"
+      ],
+      "answer": 2,
+      "explanation": "In situ conservation protects biodiversity within its natural habitat, unlike ex situ methods.",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "913a7f2d",
+      "localization_status": "verified",
+      "text": "जैव विविधता बनाए रखने की कौन-सी विधि प्रजातियों को उनके प्राकृतिक पारिस्थितिकी तंत्र में संरक्षित करती है?",
+      "options": [
+        "बीज बैंक",
+        "बंदी प्रजनन",
+        "प्राकृतिक आवास में संरक्षण (in situ)",
+        "अति-निम्न ताप पर संरक्षण"
+      ],
+      "explanation": "In situ संरक्षण में प्रजातियों को उनके प्राकृतिक आवास में सुरक्षित रखा जाता है, जबकि ex situ में आवास के बाहर।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B14-P-018",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Science",
+      "difficulty": "medium",
+      "text": "A passenger standing in a bus tends to fall forward when the moving bus suddenly stops. Which physical principle explains this?",
+      "options": [
+        "Conservation of charge",
+        "Inertia of motion",
+        "Archimedes’ principle",
+        "Refraction"
+      ],
+      "answer": 1,
+      "explanation": "The passenger’s body tends to continue its previous motion when the bus stops, due to inertia.",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ae76ac78",
+      "localization_status": "verified",
+      "text": "चलती बस अचानक रुकने पर उसमें खड़ा यात्री आगे की ओर गिरने लगता है। कौन-सा भौतिक सिद्धांत इसे समझाता है?",
+      "options": [
+        "आवेश संरक्षण",
+        "गति का जड़त्व",
+        "आर्किमिडीज का सिद्धांत",
+        "अपवर्तन"
+      ],
+      "explanation": "बस रुकने पर यात्री का शरीर जड़त्व के कारण अपनी पूर्व गति बनाए रखने की प्रवृत्ति रखता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B14-P-019",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Subject–verb agreement",
+      "difficulty": "medium",
+      "text": "Select the correct completion: “Neither the supervisor nor the assistants ___ willing to postpone the meeting.”",
+      "options": [
+        "is",
+        "has",
+        "was",
+        "are"
+      ],
+      "answer": 3,
+      "explanation": "With neither...nor, the verb typically agrees with the nearer subject, assistants, which is plural.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B14-P-020",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Prepositions",
+      "difficulty": "medium",
+      "text": "Complete: “The committee is accountable ___ the board for its decisions.”",
+      "options": [
+        "to",
+        "at",
+        "among",
+        "by"
+      ],
+      "answer": 0,
+      "explanation": "Accountable to identifies the person or body to whom one must answer.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B14-P-021",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Articles",
+      "difficulty": "easy",
+      "text": "Choose the correct articles: “She was appointed ___ honorary member of ___ committee that selected the winners.”",
+      "options": [
+        "a / a",
+        "an / the",
+        "the / an",
+        "an / an"
+      ],
+      "answer": 1,
+      "explanation": "Use an before honorary, whose h is silent, and the for the specified committee.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B14-P-022",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Conjunctions",
+      "difficulty": "medium",
+      "text": "Choose the correct paired conjunction: “Scarcely had the guests arrived ___ the lights went out.”",
+      "options": [
+        "than",
+        "as",
+        "when",
+        "because"
+      ],
+      "answer": 2,
+      "explanation": "Scarcely ... when connects two events that follow almost immediately, with inversion in the first clause.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B14-P-023",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Idioms",
+      "difficulty": "medium",
+      "text": "What does “at sixes and sevens” mean in “The office was at sixes and sevens after the sudden move”?",
+      "options": [
+        "Perfectly organised",
+        "In a state of confusion",
+        "Extremely expensive",
+        "Completely empty"
+      ],
+      "answer": 1,
+      "explanation": "At sixes and sevens describes disorder or confusion.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B14-P-024",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "One-word substitution",
+      "difficulty": "medium",
+      "text": "Choose the word for a person who walks while asleep.",
+      "options": [
+        "Cartographer",
+        "Biographer",
+        "Calligrapher",
+        "Somnambulist"
+      ],
+      "answer": 3,
+      "explanation": "A somnambulist is a sleepwalker.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B15-P-001",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mensuration",
+      "difficulty": "medium",
+      "text": "A rectangular sheet of dimensions 44 cm by 22 cm is rolled, without overlap, so that the 44 cm edge becomes the circumference of a cylinder. Taking π = 22/7, what is the volume of the cylinder?",
+      "options": [
+        "2,156 cm³",
+        "3,388 cm³",
+        "1,694 cm³",
+        "6,776 cm³"
+      ],
+      "answer": 1,
+      "explanation": "The radius is 44/(2π) = 7 cm and the height is 22 cm. Volume = π × 7² × 22 = 3,388 cm³.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "cbaa86d1",
+      "localization_status": "verified",
+      "text": "44 cm × 22 cm की एक आयताकार चादर को बिना ओवरलैप के इस प्रकार बेलन में मोड़ा गया है कि 44 cm वाला किनारा बेलन की परिधि बनता है। π = 22/7 लेने पर बेलन का आयतन कितना है?",
+      "options": [
+        "2,156 cm³",
+        "3,388 cm³",
+        "1,694 cm³",
+        "6,776 cm³"
+      ],
+      "explanation": "त्रिज्या 44/(2π) = 7 cm और ऊँचाई 22 cm है। आयतन = π × 7² × 22 = 3,388 cm³।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B15-P-002",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Trigonometry",
+      "difficulty": "medium",
+      "text": "For an acute angle θ, sin θ = 3/7. What is the value of (1 − cos²θ)/sin θ?",
+      "options": [
+        "7/3",
+        "40/49",
+        "3/49",
+        "3/7"
+      ],
+      "answer": 3,
+      "explanation": "Using 1 − cos²θ = sin²θ, the expression simplifies to sin θ, which is 3/7.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "d08c19fa",
+      "localization_status": "verified",
+      "text": "न्यून कोण θ के लिए sin θ = 3/7 है। (1 − cos²θ)/sin θ का मान क्या होगा?",
+      "options": [
+        "7/3",
+        "40/49",
+        "3/49",
+        "3/7"
+      ],
+      "explanation": "1 − cos²θ = sin²θ का उपयोग करने पर व्यंजक सरल होकर sin θ बन जाता है, जिसका मान 3/7 है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B15-P-003",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Ratio",
+      "difficulty": "medium",
+      "text": "A bag contains ₹2 and ₹5 coins in the ratio 7:4 by number. If the total value is ₹170, how many ₹5 coins are there?",
+      "options": [
+        "20",
+        "28",
+        "35",
+        "40"
+      ],
+      "answer": 0,
+      "explanation": "Let the numbers be 7k and 4k. Total value = 14k + 20k = 34k = 170, so k = 5 and the number of ₹5 coins is 20.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "1fdb3276",
+      "localization_status": "verified",
+      "text": "एक थैले में ₹2 और ₹5 के सिक्कों की संख्या का अनुपात 7:4 है। यदि कुल मूल्य ₹170 है, तो ₹5 के कितने सिक्के हैं?",
+      "options": [
+        "20",
+        "28",
+        "35",
+        "40"
+      ],
+      "explanation": "सिक्कों की संख्या 7k और 4k मानें। कुल मूल्य = 14k + 20k = 34k = 170, इसलिए k = 5 और ₹5 के सिक्के 20 हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B15-P-004",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Simple interest",
+      "difficulty": "hard",
+      "text": "Two sums totalling ₹12,000 are invested at annual simple interest rates of 5% and 8% respectively. The total interest after three years is ₹2,340. How much was invested at 8%?",
+      "options": [
+        "₹5,000",
+        "₹5,500",
+        "₹6,000",
+        "₹7,000"
+      ],
+      "answer": 2,
+      "explanation": "Let ₹x be invested at 8%. The annual interest is 780, hence 0.05(12,000 − x) + 0.08x = 780. Thus 0.03x = 180, x = 6,000.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "15d66877",
+      "localization_status": "verified",
+      "text": "कुल ₹12,000 की दो राशियाँ क्रमशः 5% और 8% वार्षिक साधारण ब्याज पर निवेश की गईं। तीन वर्षों का कुल ब्याज ₹2,340 है। 8% पर कितनी राशि निवेश की गई?",
+      "options": [
+        "₹5,000",
+        "₹5,500",
+        "₹6,000",
+        "₹7,000"
+      ],
+      "explanation": "8% पर निवेश ₹x मानें। वार्षिक ब्याज 780 है, अतः 0.05(12,000 − x) + 0.08x = 780। इसलिए 0.03x = 180, x = 6,000।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B15-P-005",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Algebra",
+      "difficulty": "medium",
+      "text": "If a + b = 11 and a² + b² = 65, find ab.",
+      "options": [
+        "22",
+        "28",
+        "30",
+        "56"
+      ],
+      "answer": 1,
+      "explanation": "Since (a + b)² = a² + b² + 2ab, 121 = 65 + 2ab, so ab = 28.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "3563ddb0",
+      "localization_status": "verified",
+      "text": "यदि a + b = 11 और a² + b² = 65 है, तो ab ज्ञात कीजिए।",
+      "options": [
+        "22",
+        "28",
+        "30",
+        "56"
+      ],
+      "explanation": "(a + b)² = a² + b² + 2ab होने से 121 = 65 + 2ab, इसलिए ab = 28।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B15-P-006",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and work",
+      "difficulty": "hard",
+      "text": "Eight workers can paint a hall in 15 days. They work for five days, then two leave. At the same individual rate, how many additional days will the remaining workers need to finish the hall?",
+      "options": [
+        "10",
+        "12",
+        "13⅓",
+        "15"
+      ],
+      "answer": 2,
+      "explanation": "Total work = 120 worker-days. Completed = 8 × 5 = 40 worker-days; remaining 80 divided by 6 gives 13⅓ days.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "7873f823",
+      "localization_status": "verified",
+      "text": "आठ मजदूर एक हॉल में 15 दिनों में पेंट कर सकते हैं। वे पाँच दिन काम करते हैं, फिर दो मजदूर चले जाते हैं। प्रति मजदूर कार्य दर समान रहने पर शेष मजदूरों को हॉल पूरा करने में कितने अतिरिक्त दिन लगेंगे?",
+      "options": [
+        "10",
+        "12",
+        "13⅓",
+        "15"
+      ],
+      "explanation": "कुल काम 120 मजदूर-दिन है। पूरा काम 8 × 5 = 40 मजदूर-दिन है; शेष 80 को 6 से भाग देने पर 13⅓ दिन मिलते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B15-P-007",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Mirror images",
+      "difficulty": "medium",
+      "text": "A card has two horizontal rows of arrows: top row ↑ →, bottom row ↘ ←. A horizontal mirror is placed beneath the card. What is the reflected top row, read from left to right?",
+      "options": [
+        "↗ ←",
+        "↙ →",
+        "↓ →",
+        "↘ ←"
+      ],
+      "answer": 0,
+      "explanation": "A horizontal reflection interchanges the top and bottom rows, reverses the vertical component and preserves the horizontal component. The original bottom row ↘ ← becomes ↗ ←.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "517a7fd",
+      "localization_status": "verified",
+      "text": "एक कार्ड पर तीरों की दो क्षैतिज पंक्तियाँ हैं: ऊपरी पंक्ति ↑ →, निचली पंक्ति ↘ ←। कार्ड के नीचे क्षैतिज दर्पण रखा जाता है। प्रतिबिंब की ऊपरी पंक्ति में बाएँ से दाएँ क्या दिखेगा?",
+      "options": [
+        "↗ ←",
+        "↙ →",
+        "↓ →",
+        "↘ ←"
+      ],
+      "explanation": "क्षैतिज परावर्तन ऊपरी और निचली पंक्तियों की जगह बदलता है, ऊर्ध्वाधर घटक उलटता है और क्षैतिज घटक समान रखता है। मूल निचली पंक्ति ↘ ← अब ↗ ← हो जाती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B15-P-008",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Figure series",
+      "difficulty": "medium",
+      "text": "A figure series contains a repeating cycle of three shapes: triangle, circle, square. Independently, the figures alternate between filled and unfilled, starting with filled. What is figure 8?",
+      "options": [
+        "Filled circle",
+        "Unfilled square",
+        "Unfilled triangle",
+        "Unfilled circle"
+      ],
+      "answer": 3,
+      "explanation": "Position 8 has remainder 2 on division by 3, so it is a circle. Its even position makes it unfilled.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "7653186e",
+      "localization_status": "verified",
+      "text": "एक आकृति श्रेणी में त्रिभुज, वृत्त, वर्ग का चक्र दोहराया जाता है। स्वतंत्र रूप से आकृतियाँ भरी और खाली बारी-बारी आती हैं, पहली भरी है। आठवीं आकृति क्या होगी?",
+      "options": [
+        "भरा वृत्त",
+        "खाली वर्ग",
+        "खाली त्रिभुज",
+        "खाली वृत्त"
+      ],
+      "explanation": "8 को 3 से भाग देने पर शेष 2 है, इसलिए आकृति वृत्त है। सम स्थान पर होने से वह खाली है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B15-P-009",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Spatial orientation",
+      "difficulty": "medium",
+      "text": "A cube has A on top, B in front and C on the right. Their opposite faces are D, E and F respectively. Without tilting, turn the cube so that its original right face comes to the front. Which face is then on the right?",
+      "options": [
+        "B",
+        "E",
+        "F",
+        "D"
+      ],
+      "answer": 1,
+      "explanation": "A horizontal quarter-turn moves the original right to front and the original back, E, to right.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "3f06c3a6",
+      "localization_status": "verified",
+      "text": "एक घन के ऊपर A, सामने B और दाईं ओर C है। उनके विपरीत फलक क्रमशः D, E और F हैं। बिना झुकाए घन को ऐसा घुमाएँ कि मूल दायाँ फलक सामने आ जाए। तब दाईं ओर कौन-सा फलक होगा?",
+      "options": [
+        "B",
+        "E",
+        "F",
+        "D"
+      ],
+      "explanation": "क्षैतिज 90° घुमाव मूल दाएँ फलक को सामने और मूल पिछले फलक E को दाईं ओर ले आता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B15-P-010",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Indexing",
+      "difficulty": "medium",
+      "text": "An index sorts product codes by the final two digits as a number, breaking ties by the initial letter alphabetically. In what order are C-09, A-12, B-09 and D-03 listed?",
+      "options": [
+        "C-09, B-09, D-03, A-12",
+        "D-03, C-09, B-09, A-12",
+        "D-03, B-09, C-09, A-12",
+        "A-12, B-09, C-09, D-03"
+      ],
+      "answer": 2,
+      "explanation": "The numerical values are 3, 9, 9, 12. For the tie at 9, B precedes C.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "1f431b3c",
+      "localization_status": "verified",
+      "text": "एक सूचकांक उत्पाद कूटों को अंतिम दो अंकों के संख्यात्मक मान से क्रमबद्ध करता है। समान मान होने पर पहले अक्षर का वर्णमाला क्रम लिया जाता है। C-09, A-12, B-09 और D-03 किस क्रम में होंगे?",
+      "options": [
+        "C-09, B-09, D-03, A-12",
+        "D-03, C-09, B-09, A-12",
+        "D-03, B-09, C-09, A-12",
+        "A-12, B-09, C-09, D-03"
+      ],
+      "explanation": "संख्यात्मक मान 3, 9, 9, 12 हैं। 9 पर समानता होने पर B, C से पहले आता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B15-P-011",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Embedded figures",
+      "difficulty": "medium",
+      "text": "A rectangular grid consists of 3 rows and 4 columns of unit squares, with every grid line drawn. How many rectangular figures of exactly 2 rows and 3 columns can be traced, without rotation?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "There are 3 − 2 + 1 = 2 choices of starting row and 4 − 3 + 1 = 2 choices of starting column, giving 4.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "f6d7d760",
+      "localization_status": "verified",
+      "text": "एक आयताकार ग्रिड में इकाई वर्गों की 3 पंक्तियाँ और 4 स्तंभ हैं तथा सभी ग्रिड रेखाएँ खींची गई हैं। बिना घुमाए ठीक 2 पंक्ति और 3 स्तंभ वाले कितने आयत बनाए जा सकते हैं?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "explanation": "आरंभिक पंक्ति के 3 − 2 + 1 = 2 विकल्प और आरंभिक स्तंभ के 4 − 3 + 1 = 2 विकल्प हैं, अतः कुल 4 आयत हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B15-P-012",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Drawing inferences",
+      "difficulty": "medium",
+      "text": "A college reports that 90 of 150 registered participants attended a workshop. Of the attendees, 60 completed a feedback form. Which statement must be true?",
+      "options": [
+        "60 registered participants neither attended nor completed feedback",
+        "All absent participants opposed the workshop",
+        "90 participants completed feedback",
+        "30 attendees did not complete a feedback form"
+      ],
+      "answer": 3,
+      "explanation": "Among the 90 attendees, 60 submitted the form, leaving 30 attendees who did not submit it.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "d3d3670d",
+      "localization_status": "verified",
+      "text": "एक कॉलेज ने बताया कि 150 पंजीकृत प्रतिभागियों में से 90 ने कार्यशाला में भाग लिया। उपस्थित लोगों में से 60 ने प्रतिक्रिया प्रपत्र भरा। कौन-सा कथन अनिवार्य रूप से सत्य है?",
+      "options": [
+        "60 पंजीकृत प्रतिभागी न उपस्थित हुए न प्रतिक्रिया प्रपत्र भरा",
+        "सभी अनुपस्थित प्रतिभागियों ने कार्यशाला का विरोध किया",
+        "90 प्रतिभागियों ने प्रतिक्रिया प्रपत्र भरा",
+        "30 उपस्थित प्रतिभागियों ने प्रतिक्रिया प्रपत्र नहीं भरा"
+      ],
+      "explanation": "90 उपस्थित लोगों में से 60 ने प्रपत्र भरा। शेष 30 उपस्थित लोगों ने प्रपत्र नहीं भरा।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B15-P-013",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "difficulty": "medium",
+      "text": "A person standing near a cliff hears an echo 2 seconds after making a sharp sound. If the speed of sound is 340 m/s, how far away is the cliff?",
+      "options": [
+        "170 m",
+        "340 m",
+        "680 m",
+        "1,360 m"
+      ],
+      "answer": 1,
+      "explanation": "Sound travels to the cliff and back, so the one-way distance is 340 × 2 / 2 = 340 m.",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "812fe34d",
+      "localization_status": "verified",
+      "text": "एक चट्टान के पास खड़ा व्यक्ति तेज ध्वनि उत्पन्न करने के 2 सेकंड बाद प्रतिध्वनि सुनता है। यदि ध्वनि की चाल 340 m/s है, तो चट्टान कितनी दूर है?",
+      "options": [
+        "170 m",
+        "340 m",
+        "680 m",
+        "1,360 m"
+      ],
+      "explanation": "ध्वनि चट्टान तक जाकर वापस आती है, इसलिए एक ओर की दूरी 340 × 2 / 2 = 340 m है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B15-P-014",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "difficulty": "medium",
+      "text": "When the equation Al + O₂ → Al₂O₃ is balanced using the smallest positive whole-number coefficients, what is the coefficient of O₂?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "The balanced equation is 4Al + 3O₂ → 2Al₂O₃. Both sides contain four aluminium atoms and six oxygen atoms.",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "9e68f337",
+      "localization_status": "verified",
+      "text": "समीकरण Al + O₂ → Al₂O₃ को न्यूनतम धनात्मक पूर्णांक गुणांकों से संतुलित करने पर O₂ का गुणांक कितना होगा?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "explanation": "संतुलित समीकरण 4Al + 3O₂ → 2Al₂O₃ है। दोनों पक्षों में एल्युमिनियम के चार और ऑक्सीजन के छह परमाणु हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

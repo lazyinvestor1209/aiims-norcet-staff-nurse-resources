@@ -277,10 +277,32 @@ const sourceLookup=row=>{
  return {q,category:'mcq',reviewable:true,blob,digest:createHash('sha256').update(raw).digest('hex'),active:true};
 };
 const masterSeries=buildMasterCatalog(masterFiles,chapters.map(c=>c.id),reviewedDigests,{parseBank,countSlots,questionDifficulty,practiceKey,bankSignature,digest:s=>createHash('sha256').update(s,'utf8').digest('hex'),sourceLookup,chapterMockStems},[...missionStems],masterArchiveManifest,masterComposites.papers);
+// Exact reviewed whole-mock difficulty is additive metadata only. Existing
+// item difficulty histograms, grading identities and question counts stay intact.
+const difficultyRecords=[...chapters.flatMap(c=>c.records),...historicalRecords,...masterSeries.records,...masterSeries.archives];
+let reviewedMockCount=require('../deployment/mock-difficulty.cjs').applyNursingReviews(root,difficultyRecords,{parseBank,bankSignature,questionDifficulty,countSlots},{activeDigests:reviewedDigests,archiveManifest:masterArchiveManifest,profiles:masterSeries.profiles});
+const jsonAdmission=require('../deployment/nursing/verify-json-master-reviews.cjs');
+const jsonIndex=JSON.parse(fs.readFileSync(path.join(root,'deployment/nursing/json-master-releases.json'),'utf8'));
+const typed=jsonAdmission.buildReviewedJsonMasters(root,jsonIndex,jsonAdmission.reviewedCorpus(root,jsonIndex,chapters.map(c=>c.id)));
+const jsonPayloadDir=path.join(__dirname,'master-json-data');
+if(fs.existsSync(jsonPayloadDir)&&fs.lstatSync(jsonPayloadDir).isSymbolicLink())throw Error('Unsafe JSON master generated path');
+fs.rmSync(jsonPayloadDir,{recursive:true,force:true});
+if(typed.payloads.length)fs.mkdirSync(jsonPayloadDir,{recursive:true});
+for(const payload of typed.payloads)fs.writeFileSync(path.join(__dirname,payload.path),payload.bytes,{flag:'wx'});
+masterSeries.records.push(...typed.records);masterSeries.slots+=typed.slots;masterSeries.banks+=typed.banks;
+difficultyRecords.push(...typed.records);reviewedMockCount+=typed.banks;
+console.log('NURSING WHOLE-MOCK DIFFICULTY:',reviewedMockCount,'reviewed;',difficultyRecords.filter(r=>r.category==='mock').length-reviewedMockCount,'pending');
 const beforeMaster=missionStems.size;
 for(const record of masterSeries.records){
- const file=masterFiles.find(f=>f.path===record.path);
- for(const item of parseBank(file.markdown).items)missionStems.add(normalizeMissionStem(item.stem));
+ if(record.format==='nursing-json-v1'){
+  const exact=typed.payloads.find(x=>x.record===record);
+  if(!exact)throw Error('Missing admitted JSON master payload');
+  const items=require('./master-json-paper.js').validatePayload(JSON.parse(exact.bytes.toString('utf8')));
+  for(const item of items)missionStems.add(normalizeMissionStem(item.stem));
+ }else{
+  const file=masterFiles.find(f=>f.path===record.path);
+  for(const item of parseBank(file.markdown).items)missionStems.add(normalizeMissionStem(item.stem));
+ }
 }
 const reusedActive=masterSeries.records.reduce((n,r)=>n+(r.composition?.activeReusedQuestions??0),0);
 assert.equal(missionStems.size-beforeMaster,masterSeries.slots-reusedActive,'Master series adds every fresh stem and only previously inactive reused stems');
@@ -301,7 +323,9 @@ assert(chapters.some(c=>c.records.some(r=>r.path==='Chapters/Eye-and-ENT-Nursing
 assert(heldSummary.uniqueStemsExcluded<=heldSummary.scoreable);
 console.log('PUBLICATION HOLD:',JSON.stringify(heldSummary));
 console.log('MISSION GOAL:',JSON.stringify(missionGoal));
-const output={schema:1,missionGoal,masterSeries,videoCatalog,historicalRecords,draftRecords,publicationHolds:heldSummary,generatedAt:new Date().toISOString(),sourceCommit:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),method:'Counts include questions with four answer choices in published chapter study files and reviewed root full-syllabus mocks, excluding unfinished draft question sets. Chapter totals and banks below exclude the separate master series. Draft records remain separately available. Some questions appear in both topic practice and mock tests. Reported exam questions may not be official papers. Theory counts use published theory documents, one topic per document; indexes, research notes and drafts are excluded. Notes without questions do not add to question counts.',chapters,totals,banks,resources};
+const homeLibraryIndex=fs.readFileSync(path.join(root,'Chapters','NORCET-Full-Chapter-Index.md'),'utf8').split(/\r?\n/).map(line=>line.match(/^## Workstream\s+\d+\s+[—–-]\s+(.+)$/)?.[0]||line.match(/^\| \[([^\]]+)\]\(([A-Za-z0-9-]+)\/README\.md\)/)?.[0]||'').filter(Boolean).join('\n');
+assert(homeLibraryIndex.includes('## Workstream')&&homeLibraryIndex.includes('/README.md)'),'Home library index projection is empty');
+const output={schema:1,homeLibraryIndex,missionGoal,masterSeries,videoCatalog,historicalRecords,draftRecords,publicationHolds:heldSummary,generatedAt:new Date().toISOString(),sourceCommit:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),method:'Counts include questions with four answer choices in published chapter study files and reviewed root full-syllabus mocks, excluding unfinished draft question sets. Chapter totals and banks below exclude the separate master series. Draft records remain separately available. Some questions appear in both topic practice and mock tests. Reported exam questions may not be official papers. Theory counts use published theory documents, one topic per document; indexes, research notes and drafts are excluded. Notes without questions do not add to question counts.',chapters,totals,banks,resources};
 fs.writeFileSync(path.join(__dirname,'study-metrics.json'),JSON.stringify(output));
 // Fresh Home views only need count, title and video-ID metadata. Keep the exact
 // full inventory for readers, practice, personal progress and detailed insights.

@@ -1,6 +1,6 @@
 {
-  "policyVersion": "2026-12-31",
-  "ownerPriority": "100 complete independent SSC exam-pattern mocks; one full paper per content batch/PR",
+  "policyVersion": "2027-01-01",
+  "ownerPriority": "100 complete independently reviewed regular SSC full mocks; separately track scheduled special papers; prioritize high-applicant-volume SSC profiles",
   "storage": {
     "newQuestionFormat": "json-only",
     "markdownQuestionStorage": "prohibited",
@@ -11,18 +11,20 @@
     "previousYearIntakeFolder": "Drafts/SSC/Previous-Year-Questions/",
     "separationRule": "Original practice, mock questions and verified PYQs must not be stored together or relabelled interchangeably",
     "preserveHistoricalQuestionFiles": true,
-    "noBulkLegacyConversionWithoutReview": true
+    "noBulkLegacyConversionWithoutReview": true,
+    "verifiedPreviousYearFolderPolicy": "Reserved, not an active source path until the strict catalog admits an independently verified PYQ schema."
   },
   "completeness": {
-    "oneMockPerBatch": true,
+    "oneMockPerBatch": false,
     "examPatternMustBeCheckedFromOfficialExamCycle": true,
     "requireSectionCounts": true,
     "requireSectionTiming": true,
     "requireMarksAndPenalty": true,
     "requireQuestionIdentityAndDistinctOptions": true,
     "countOnlyPublishedReviewedCompleteMockPapers": true,
-    "currentCandidate": "Drafts/SSC/Mocks/cgl-2026-tier1-mock-14/",
-    "currentCandidateStatus": "100 questions in complete first draft; unpublished pending independent editorial and eligible Hindi localization review"
+    "currentCandidate": "Drafts/SSC-CGL-2026-Tier-I-Mock-13/",
+    "currentCandidateStatus": "held unpublished, review and uniqueness required",
+    "batchRule": "Each full paper is an independent release unit; explicitly requested multi-paper batches must pass all per-paper gates."
   },
   "difficulty": {
     "wholeMockLevels": [
@@ -73,7 +75,13 @@
     "allowedNonLanguageSections": "English and independently reviewed Hindi equivalents where official SSC pattern permits",
     "englishComprehension": "English only",
     "preserveOptionToAnswerMapping": true,
-    "hindiReviewRequiredBeforeLanguageOption": true
+    "hindiReviewRequiredBeforeLanguageOption": true,
+    "presentationModes": [
+      "en",
+      "hi",
+      "bilingual_en_hi"
+    ],
+    "rememberPreferenceAndPerQuestionOverride": true
   },
   "quality": {
     "uniqueQuestionsAcrossBanks": true,
@@ -92,16 +100,21 @@
     ".github/MOCK-DIFFICULTY-STANDARD.md",
     "Drafts/SSC/Mocks/AGENTS.md"
   ],
-  "checkpoint": "Drafts/SSC/Mocks/cgl-2026-tier1-mock-14/review-status.json",
+  "checkpoint": "Evidence/PR-Reconciliation/2027-01-01-ssc-held-and-reviewed.json",
   "note": "Context is durable policy, not a verified live inventory or authorization to publish held questions. Recheck current main and open PRs each batch.",
   "localizationCheckpoint": {
     "mockId": "cgl-2026-tier1-mock-14",
     "originalQuestionCount": 100,
     "hindiEligibleCount": 75,
     "hindiTranslatedDraftCount": 75,
-    "hindiIndependentlyReviewedCount": 0,
-    "englishComprehension": "English-only",
-    "draftStatus": "not indexed/not live",
-    "report": "Drafts/SSC/Mocks/cgl-2026-tier1-mock-14/review-status.json"
+    "canonicalReviewedSuccessorPR": 1078,
+    "canonicalIdentityStatus": "Already admitted as New Year special; do not replace approved canonical bytes with old held source."
+  },
+  "indexAtRecovery": {
+    "sourceIndexBlob": "cef95edcc9884a2e14482bd4e5467a635b6815c9",
+    "canonicalFullPapers": 27,
+    "regularFullPapers": 23,
+    "specialFullPapers": 4,
+    "notProductionClaim": true
   }
 }

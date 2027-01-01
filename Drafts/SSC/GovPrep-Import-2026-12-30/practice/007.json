@@ -1,0 +1,1750 @@
+[
+  {
+    "question": {
+      "id": "CGL26-B9-P-53",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Homonyms",
+      "difficulty": "medium",
+      "text": "Choose the correct homophones: “Snow covered the mountain's ___.” “She took a quick ___ through the curtain.”",
+      "options": [
+        "pique / peek",
+        "peek / peak",
+        "peak / peek",
+        "peak / pique"
+      ],
+      "answer": 2,
+      "explanation": "A peak is a summit; a peek is a brief look. Pique can mean irritation or aroused interest.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-54",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Homonyms",
+      "difficulty": "hard",
+      "text": "Choose the correct homophones: “The painter mixed colours on a ___.” “The taster found the flavour pleasing to the ___.”",
+      "options": [
+        "palette / palate",
+        "palette / pallet",
+        "pallet / palette",
+        "palate / palette"
+      ],
+      "answer": 0,
+      "explanation": "A palette holds or represents colours; the palate relates to taste. A pallet is a platform.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-55",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Homonyms",
+      "difficulty": "hard",
+      "text": "Choose the correct pair: “The town ___ adopted the proposal.” “The defendant sought legal ___.”",
+      "options": [
+        "counsel / counsel",
+        "council / council",
+        "council / counsel",
+        "counsel / council"
+      ],
+      "answer": 2,
+      "explanation": "Council is a deliberative body, while counsel means legal guidance or a legal adviser.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-56",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Cloze test",
+      "difficulty": "easy",
+      "text": "Complete: “The room was dim, so Mira opened the curtains to let in more ___.”",
+      "options": [
+        "heat",
+        "light",
+        "dust",
+        "noise"
+      ],
+      "answer": 1,
+      "explanation": "The contrast with dimness calls for light.",
+      "chapter": "Comprehension"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-57",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Cloze test",
+      "difficulty": "medium",
+      "text": "Complete: “The museum lends instruments to schools, but borrowers must return them in good ___.”",
+      "options": [
+        "occasion",
+        "position",
+        "condition",
+        "relation"
+      ],
+      "answer": 2,
+      "explanation": "In good condition is the standard expression for undamaged, properly maintained items.",
+      "chapter": "Comprehension"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-58",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Cloze test",
+      "difficulty": "medium",
+      "text": "Complete: “The library's older catalogue listed books that had been withdrawn. A new catalogue was compiled to make the records more ___.”",
+      "options": [
+        "accurate",
+        "costly",
+        "remote",
+        "ornate"
+      ],
+      "answer": 0,
+      "explanation": "Accurate records correctly reflect the current collection rather than obsolete entries.",
+      "chapter": "Comprehension"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-59",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Cloze test",
+      "difficulty": "hard",
+      "text": "Complete: “The water supply is limited during the dry season; ___, the cooperative has asked residents to avoid washing vehicles with a hose.”",
+      "options": [
+        "instead",
+        "consequently",
+        "nevertheless",
+        "similarly"
+      ],
+      "answer": 1,
+      "explanation": "Consequently signals that the conservation request is a result of the limited supply.",
+      "chapter": "Comprehension"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-60",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Cloze test",
+      "difficulty": "hard",
+      "text": "Complete: “The first experiment produced an unexpected result. Rather than ___ it as an error, the researchers repeated the procedure to determine whether the effect was consistent.”",
+      "options": [
+        "dismissing",
+        "measuring",
+        "embracing",
+        "amplifying"
+      ],
+      "answer": 0,
+      "explanation": "Dismissing it as an error would mean rejecting the finding prematurely; repetition tests its reliability.",
+      "chapter": "Comprehension"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-61",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Neighbouring countries",
+      "difficulty": "easy",
+      "text": "Which is the capital city of Bhutan?",
+      "options": [
+        "Kathmandu",
+        "Dhaka",
+        "Naypyidaw",
+        "Thimphu"
+      ],
+      "answer": 3,
+      "explanation": "Thimphu is Bhutan's capital; the other cities are capitals of Nepal, Bangladesh and Myanmar.",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-62",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Neighbouring countries",
+      "difficulty": "medium",
+      "text": "Which strait lies between the Indian peninsula and northern Sri Lanka?",
+      "options": [
+        "Strait of Hormuz",
+        "Strait of Malacca",
+        "Bab el-Mandeb",
+        "Palk Strait"
+      ],
+      "answer": 3,
+      "explanation": "The Palk Strait separates Tamil Nadu from the northern part of Sri Lanka.",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-63",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Neighbouring countries",
+      "difficulty": "medium",
+      "text": "Which currency is issued by Bangladesh?",
+      "options": [
+        "Taka",
+        "Kyat",
+        "Ngultrum",
+        "Rufiyaa"
+      ],
+      "answer": 0,
+      "explanation": "The taka is the currency of Bangladesh; the alternatives are associated with Bhutan, Myanmar and the Maldives.",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-64",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Neighbouring countries",
+      "difficulty": "hard",
+      "text": "Which country is landlocked between India and China and has Kathmandu as its capital?",
+      "options": [
+        "Myanmar",
+        "Nepal",
+        "Bangladesh",
+        "Sri Lanka"
+      ],
+      "answer": 1,
+      "explanation": "Nepal has no coastline and shares borders with India and China.",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-65",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Neighbouring countries",
+      "difficulty": "hard",
+      "text": "Which pair correctly matches a neighbouring country with its capital?",
+      "options": [
+        "Nepal – Thimphu",
+        "Maldives – Colombo",
+        "Bhutan – Dhaka",
+        "Myanmar – Naypyidaw"
+      ],
+      "answer": 3,
+      "explanation": "Naypyidaw is Myanmar's capital; the capitals of the Maldives, Nepal and Bhutan are Malé, Kathmandu and Thimphu.",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-66",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Art and culture",
+      "difficulty": "easy",
+      "text": "The Kuchipudi classical dance tradition takes its name from a village in which state?",
+      "options": [
+        "Punjab",
+        "Assam",
+        "Andhra Pradesh",
+        "Rajasthan"
+      ],
+      "answer": 2,
+      "explanation": "Kuchipudi is named after the village in Andhra Pradesh linked to the classical dance tradition.",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-67",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Art and culture",
+      "difficulty": "medium",
+      "text": "Rani-ki-Vav at Patan, Gujarat, belongs primarily to which type of architecture?",
+      "options": [
+        "Stepwell",
+        "Rock-cut chariot",
+        "Hill fortress",
+        "Buddhist cave monastery"
+      ],
+      "answer": 0,
+      "explanation": "Rani-ki-Vav is an elaborately sculpted stepwell built to provide access to water.",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-68",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Art and culture",
+      "difficulty": "medium",
+      "text": "Which Indian musical instrument is primarily a bamboo flute?",
+      "options": [
+        "Mridangam",
+        "Bansuri",
+        "Sarangi",
+        "Veena"
+      ],
+      "answer": 1,
+      "explanation": "The bansuri is a flute traditionally made of bamboo and commonly played transversely; the other instruments are string or percussion instruments.",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-69",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Art and culture",
+      "difficulty": "hard",
+      "text": "Which architectural feature is especially characteristic of a traditional South Indian Dravidian temple complex?",
+      "options": [
+        "A minaret used for the call to prayer",
+        "A towering gopuram at an entrance",
+        "A hemispherical Buddhist stupa without an entrance tower",
+        "A Gothic flying buttress"
+      ],
+      "answer": 1,
+      "explanation": "Gopurams are monumental gateway towers widely associated with South Indian temple complexes.",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-70",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Art and culture",
+      "difficulty": "hard",
+      "text": "Which of the following instruments is played by drawing a bow across strings in the traditional Hindustani repertoire?",
+      "options": [
+        "Pakhawaj",
+        "Manjira",
+        "Sarangi",
+        "Shehnai"
+      ],
+      "answer": 2,
+      "explanation": "The sarangi is a bowed string instrument. Pakhawaj and manjira are percussion instruments, while shehnai is a wind instrument.",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-71",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Environment",
+      "difficulty": "easy",
+      "text": "Which practice directly reduces the amount of organic kitchen waste sent to landfill?",
+      "options": [
+        "Composting food scraps",
+        "Burning all household waste",
+        "Mixing them with plastic packaging",
+        "Increasing single-use packaging"
+      ],
+      "answer": 0,
+      "explanation": "Composting transforms biodegradable organic residues into useful soil amendment.",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-72",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Environment",
+      "difficulty": "medium",
+      "text": "Why can removal of mangroves increase coastal vulnerability during storms?",
+      "options": [
+        "Mangrove removal instantly eliminates salt from seawater.",
+        "Their roots and vegetation help reduce wave energy and erosion.",
+        "They prevent all rainfall over the coast.",
+        "Their leaves stop tides completely."
+      ],
+      "answer": 1,
+      "explanation": "Mangroves can absorb some wave energy and stabilise coastal sediment, reducing erosion and storm impacts.",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-73",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Environment",
+      "difficulty": "medium",
+      "text": "Which atmospheric pollutants are major precursors of acid rain?",
+      "options": [
+        "Sulfur dioxide and nitrogen oxides",
+        "Oxygen and helium",
+        "Hydrogen and neon",
+        "Methane and argon"
+      ],
+      "answer": 0,
+      "explanation": "SO₂ and nitrogen oxides can react in the atmosphere to form acids that contribute to acid deposition.",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-74",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Environment",
+      "difficulty": "hard",
+      "text": "An isolated population has very little genetic variation. Why can this increase its extinction risk as conditions change?",
+      "options": [
+        "All individuals become immune to disease.",
+        "The population automatically gains more habitats.",
+        "There may be fewer potentially useful inherited variants for adaptation.",
+        "Genetic variation has no relationship to adaptation."
+      ],
+      "answer": 2,
+      "explanation": "Low genetic diversity may limit the range of inherited traits available for survival under changing conditions.",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-75",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Environment",
+      "difficulty": "hard",
+      "text": "A city replaces dark asphalt on suitable roofs with high-reflectance roofing. Which effect is directly intended?",
+      "options": [
+        "Reduce absorption of incoming solar radiation",
+        "Stop all atmospheric convection",
+        "Increase the release of carbon dioxide from roofs",
+        "Increase urban heat storage"
+      ],
+      "answer": 0,
+      "explanation": "Reflective roofs absorb less solar energy and can reduce roof temperatures and cooling demand.",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-76",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Science",
+      "difficulty": "easy",
+      "text": "Which of these materials is strongly attracted to an ordinary permanent magnet?",
+      "options": [
+        "Iron",
+        "Wood",
+        "Copper",
+        "Glass"
+      ],
+      "answer": 0,
+      "explanation": "Iron is ferromagnetic at ordinary temperatures. Wood, copper and glass are not strongly attracted to an ordinary magnet.",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-77",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Science",
+      "difficulty": "medium",
+      "text": "A tightly sealed plastic bottle filled with water splits after being frozen. What property of water best explains this?",
+      "options": [
+        "Water loses all its mass on freezing.",
+        "Water expands as it freezes.",
+        "Freezing converts water to a gas.",
+        "Ice is denser than liquid water."
+      ],
+      "answer": 1,
+      "explanation": "Ordinary ice is less dense than liquid water; the volume increases in a confined container during freezing.",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-78",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Science",
+      "difficulty": "medium",
+      "text": "Why does a prism separate white light into different colours?",
+      "options": [
+        "The prism generates new chemical pigments.",
+        "The prism changes light into sound.",
+        "Different wavelengths are refracted by different amounts.",
+        "All wavelengths travel at exactly the same speed inside glass."
+      ],
+      "answer": 2,
+      "explanation": "The refractive index of glass varies with wavelength, causing dispersion.",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-79",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Science",
+      "difficulty": "hard",
+      "text": "A solar cooker uses a glass cover over its dark cooking chamber. Which combination helps it reach a higher temperature?",
+      "options": [
+        "Reflection by the dark surface and increased ventilation",
+        "Increasing the chamber's heat loss to the air",
+        "Complete blocking of sunlight and cooling by evaporation",
+        "Absorption by the dark surface and reduced convective heat loss through the cover"
+      ],
+      "answer": 3,
+      "explanation": "Dark surfaces absorb solar energy; covering the chamber limits warm air escaping by convection.",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-80",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Science",
+      "difficulty": "hard",
+      "text": "A beam balance compares an unknown object with standard masses. If both pans and arms are identical, why will the balance give the same mass comparison on the Moon?",
+      "options": [
+        "Only the unknown object's weight changes.",
+        "The object's mass becomes zero on the Moon.",
+        "Standard masses generate their own Earth gravity.",
+        "Both weights and turning moments scale by the same local gravitational acceleration."
+      ],
+      "answer": 3,
+      "explanation": "For equal arms, equilibrium requires equal weights. Both weights have the same factor g, so the comparison depends on mass.",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-001",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Percentages",
+      "difficulty": "easy",
+      "text": "A shop lists an item at ₹1,250 before an 18% tax is applied. What is the final invoice amount?",
+      "options": [
+        "₹1,268",
+        "₹1,475",
+        "₹1,450",
+        "₹1,225"
+      ],
+      "answer": 1,
+      "explanation": "Tax is 0.18 × 1,250 = ₹225. The final invoice is ₹1,475.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "d3e4806b",
+      "localization_status": "verified",
+      "text": "किसी दुकान में एक वस्तु का कर से पहले मूल्य ₹1,250 है। उस पर 18% कर लगने के बाद अंतिम बिल कितना है?",
+      "options": [
+        "₹1,268",
+        "₹1,475",
+        "₹1,450",
+        "₹1,225"
+      ],
+      "explanation": "कर 0.18 × 1,250 = ₹225 है। अंतिम बिल ₹1,475 है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-002",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Percentages",
+      "difficulty": "medium",
+      "text": "The price of flour increases by 25%. By what percentage must a household reduce its quantity purchased to keep spending unchanged?",
+      "options": [
+        "30%",
+        "25%",
+        "20%",
+        "16%"
+      ],
+      "answer": 2,
+      "explanation": "New quantity must be 1/1.25 = 0.8 times the original. The reduction is 20%.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c70eab95",
+      "localization_status": "verified",
+      "text": "आटे की कीमत 25% बढ़ती है। खर्च अपरिवर्तित रखने के लिए परिवार को खरीदी जाने वाली मात्रा कितने प्रतिशत घटानी चाहिए?",
+      "options": [
+        "30%",
+        "25%",
+        "20%",
+        "16%"
+      ],
+      "explanation": "नई मात्रा मूल की 1/1.25 = 0.8 गुना होनी चाहिए। कमी 20% है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-003",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Percentages",
+      "difficulty": "medium",
+      "text": "A factory's defect rate falls from 8% to 6%. What is the relative percentage reduction in the defect rate?",
+      "options": [
+        "33⅓%",
+        "25%",
+        "20%",
+        "2%"
+      ],
+      "answer": 1,
+      "explanation": "The decrease is 2 percentage points; relative to the initial 8%, it is 2/8 × 100 = 25%.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "58fa888c",
+      "localization_status": "verified",
+      "text": "एक कारखाने में दोषपूर्ण उत्पादों की दर 8% से घटकर 6% हो गई। दोष दर में सापेक्ष प्रतिशत कमी कितनी है?",
+      "options": [
+        "33⅓%",
+        "25%",
+        "20%",
+        "2%"
+      ],
+      "explanation": "कमी 2 प्रतिशत अंक है; प्रारंभिक 8% के सापेक्ष 2/8 × 100 = 25% है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-004",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Percentages",
+      "difficulty": "hard",
+      "text": "In a class, 60% of students are boys. Of the boys, 75% passed; of the girls, 90% passed. What percentage of all students passed?",
+      "options": [
+        "81%",
+        "82.5%",
+        "78%",
+        "84%"
+      ],
+      "answer": 0,
+      "explanation": "Out of 100 students, 45 boys and 36 girls passed. The total is 81%.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "82c90d5b",
+      "localization_status": "verified",
+      "text": "एक कक्षा में 60% विद्यार्थी लड़के हैं। लड़कों में 75% और लड़कियों में 90% उत्तीर्ण हुए। सभी विद्यार्थियों में कितने प्रतिशत उत्तीर्ण हुए?",
+      "options": [
+        "81%",
+        "82.5%",
+        "78%",
+        "84%"
+      ],
+      "explanation": "100 विद्यार्थियों में 45 लड़के और 36 लड़कियाँ उत्तीर्ण हुईं। कुल 81% है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-005",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Series",
+      "difficulty": "easy",
+      "text": "Complete the sequence: 4, 9, 25, 49, 121, ?",
+      "options": [
+        "225",
+        "196",
+        "144",
+        "169"
+      ],
+      "answer": 3,
+      "explanation": "These are the squares of consecutive primes 2, 3, 5, 7, 11 and 13.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "8d16e1c1",
+      "localization_status": "verified",
+      "text": "श्रृंखला पूरी कीजिए: 4, 9, 25, 49, 121, ?",
+      "options": [
+        "225",
+        "196",
+        "144",
+        "169"
+      ],
+      "explanation": "ये क्रमागत अभाज्य संख्याओं 2, 3, 5, 7, 11 और 13 के वर्ग हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-006",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Series",
+      "difficulty": "medium",
+      "text": "Complete the sequence: AZ, CX, FU, JQ, ?",
+      "options": [
+        "NM",
+        "PK",
+        "OL",
+        "OM"
+      ],
+      "answer": 2,
+      "explanation": "First letters advance by 2, 3, 4, 5 and second letters retreat by the same steps; J + 5 = O and Q − 5 = L.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "e274400f",
+      "localization_status": "verified",
+      "text": "श्रृंखला पूरी कीजिए: AZ, CX, FU, JQ, ?",
+      "options": [
+        "NM",
+        "PK",
+        "OL",
+        "OM"
+      ],
+      "explanation": "पहले अक्षर 2, 3, 4, 5 स्थान आगे और दूसरे अक्षर उतने ही स्थान पीछे जाते हैं। J + 5 = O तथा Q − 5 = L।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-007",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Series",
+      "difficulty": "medium",
+      "text": "Find the next number: 2, 10, 6, 30, 26, 130, ?",
+      "options": [
+        "124",
+        "126",
+        "650",
+        "134"
+      ],
+      "answer": 1,
+      "explanation": "The alternating operations are ×5 and −4. After 130, subtract 4.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "597d6aca",
+      "localization_status": "verified",
+      "text": "अगली संख्या ज्ञात कीजिए: 2, 10, 6, 30, 26, 130, ?",
+      "options": [
+        "124",
+        "126",
+        "650",
+        "134"
+      ],
+      "explanation": "बारी-बारी ×5 और −4 की क्रियाएँ होती हैं। 130 के बाद 4 घटाएँ।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-008",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Series",
+      "difficulty": "hard",
+      "text": "Complete the sequence: 3, 7, 16, 32, 57, ?",
+      "options": [
+        "93",
+        "82",
+        "89",
+        "99"
+      ],
+      "answer": 0,
+      "explanation": "The successive increments are 4, 9, 16, 25 and 36, the squares of 2 through 6. Add 36 to 57.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "1c3c973d",
+      "localization_status": "verified",
+      "text": "श्रृंखला पूरी कीजिए: 3, 7, 16, 32, 57, ?",
+      "options": [
+        "93",
+        "82",
+        "89",
+        "99"
+      ],
+      "explanation": "क्रमिक वृद्धियाँ 4, 9, 16, 25 और 36 हैं, जो 2 से 6 तक के वर्ग हैं। 57 में 36 जोड़ें।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-009",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Analogy",
+      "difficulty": "easy",
+      "text": "Seed is to seedling as egg is to which stage in a hen's life cycle?",
+      "options": [
+        "Feather",
+        "Nest",
+        "Chick",
+        "Shell"
+      ],
+      "answer": 2,
+      "explanation": "The seed develops into a seedling, while a fertilised hen's egg develops into a chick.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "41fdf905",
+      "localization_status": "verified",
+      "text": "बीज का संबंध नन्हे पौधे से है, उसी प्रकार अंडे का संबंध मुर्गी के जीवनचक्र की किस अवस्था से है?",
+      "options": [
+        "पंख",
+        "घोंसला",
+        "चूजा",
+        "अंडे का छिलका"
+      ],
+      "explanation": "बीज से नन्हा पौधा विकसित होता है और मुर्गी के निषेचित अंडे से चूजा विकसित होता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-010",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Analogy",
+      "difficulty": "medium",
+      "text": "Sculptor : chisel :: weaver : ?",
+      "options": [
+        "Kiln",
+        "Compass",
+        "Anvil",
+        "Loom"
+      ],
+      "answer": 3,
+      "explanation": "A chisel is a sculptor's tool; a loom is used by a weaver.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "4244bdcd",
+      "localization_status": "verified",
+      "text": "मूर्तिकार : छेनी :: बुनकर : ?",
+      "options": [
+        "भट्ठी",
+        "परकार",
+        "निहाई",
+        "करघा"
+      ],
+      "explanation": "छेनी मूर्तिकार का औजार है और करघे का उपयोग बुनकर करता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-011",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Analogy",
+      "difficulty": "medium",
+      "text": "If 8 : 60 follows the rule n : (n² − 4), then 13 : ?",
+      "options": [
+        "156",
+        "173",
+        "165",
+        "169"
+      ],
+      "answer": 2,
+      "explanation": "13² − 4 = 169 − 4 = 165.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "2202c383",
+      "localization_status": "verified",
+      "text": "यदि 8 : 60 में n : (n² − 4) का नियम लागू है, तो 13 : ?",
+      "options": [
+        "156",
+        "173",
+        "165",
+        "169"
+      ],
+      "explanation": "13² − 4 = 169 − 4 = 165।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-012",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Analogy",
+      "difficulty": "hard",
+      "text": "DEG : GFH follows a shift of +3, +1, +1 in the respective positions. By the same rule, JNP : ?",
+      "options": [
+        "MOQ",
+        "MOP",
+        "LOR",
+        "NMQ"
+      ],
+      "answer": 0,
+      "explanation": "J + 3 = M, N + 1 = O and P + 1 = Q.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "dcc3a25b",
+      "localization_status": "verified",
+      "text": "DEG : GFH में संबंधित स्थानों पर +3, +1, +1 का परिवर्तन है। इसी नियम से JNP : ?",
+      "options": [
+        "MOQ",
+        "MOP",
+        "LOR",
+        "NMQ"
+      ],
+      "explanation": "J + 3 = M, N + 1 = O और P + 1 = Q।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-013",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Classification",
+      "difficulty": "easy",
+      "text": "Which pair does not belong with the other three?",
+      "options": [
+        "41, 59",
+        "16, 84",
+        "38, 64",
+        "27, 73"
+      ],
+      "answer": 2,
+      "explanation": "Three pairs sum to 100; 38 + 64 = 102.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-014",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Classification",
+      "difficulty": "medium",
+      "text": "Which group of letters does not follow the pattern of the others?",
+      "options": [
+        "CDDC",
+        "ABBA",
+        "FGGF",
+        "KLLM"
+      ],
+      "answer": 3,
+      "explanation": "The other groups have identical first and fourth letters and identical second and third letters.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-015",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Classification",
+      "difficulty": "medium",
+      "text": "Identify the number with a different digit property.",
+      "options": [
+        "248",
+        "624",
+        "361",
+        "426"
+      ],
+      "answer": 2,
+      "explanation": "In 248, 426 and 624 every digit is even. 361 contains odd digits.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-016",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Classification",
+      "difficulty": "hard",
+      "text": "Which ordered triple does not have the same relationship between first, second and third entries?",
+      "options": [
+        "7, 4, 54",
+        "5, 2, 29",
+        "8, 5, 89",
+        "6, 3, 45"
+      ],
+      "answer": 0,
+      "explanation": "For the other triples, the third equals the sum of squares of the first two. For 7 and 4 it should be 65, not 54.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-017",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Direction",
+      "difficulty": "easy",
+      "text": "Lata faces west. She turns 90° anticlockwise and then 180°. Which direction does she face?",
+      "options": [
+        "North",
+        "East",
+        "West",
+        "South"
+      ],
+      "answer": 0,
+      "explanation": "West anticlockwise by 90° gives south; the half-turn gives north.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b1d4839d",
+      "localization_status": "verified",
+      "text": "लता पश्चिम की ओर मुँह करके खड़ी है। वह 90° वामावर्त और फिर 180° मुड़ती है। अब उसका मुँह किस दिशा में है?",
+      "options": [
+        "उत्तर",
+        "पूर्व",
+        "पश्चिम",
+        "दक्षिण"
+      ],
+      "explanation": "पश्चिम से 90° वामावर्त मुड़ने पर दक्षिण और फिर आधा चक्कर लगाने पर उत्तर मिलता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-018",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Direction",
+      "difficulty": "medium",
+      "text": "A library is south of a clinic. A bank is directly east of the library. In which direction is the bank from the clinic?",
+      "options": [
+        "North-west",
+        "South-east",
+        "North-east",
+        "South-west"
+      ],
+      "answer": 1,
+      "explanation": "From the clinic go south to the library, then east to the bank.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "6d71f97e",
+      "localization_status": "verified",
+      "text": "एक पुस्तकालय एक क्लिनिक के दक्षिण में है। एक बैंक पुस्तकालय के ठीक पूर्व में है। क्लिनिक से बैंक किस दिशा में है?",
+      "options": [
+        "उत्तर-पश्चिम",
+        "दक्षिण-पूर्व",
+        "उत्तर-पूर्व",
+        "दक्षिण-पश्चिम"
+      ],
+      "explanation": "क्लिनिक से पुस्तकालय तक दक्षिण में और फिर बैंक तक पूर्व में जाना है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-019",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Direction",
+      "difficulty": "medium",
+      "text": "A hiker starts at a junction, heads north for 6 km and then east for 8 km. Which direction should she travel to return directly to the junction?",
+      "options": [
+        "North-west",
+        "South-east",
+        "South-west",
+        "North-east"
+      ],
+      "answer": 2,
+      "explanation": "The junction is both west and south of her current position.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "1046b6cd",
+      "localization_status": "verified",
+      "text": "एक यात्री चौराहे से 6 km उत्तर और फिर 8 km पूर्व जाती है। सीधे चौराहे पर लौटने के लिए उसे किस दिशा में जाना चाहिए?",
+      "options": [
+        "उत्तर-पश्चिम",
+        "दक्षिण-पूर्व",
+        "दक्षिण-पश्चिम",
+        "उत्तर-पूर्व"
+      ],
+      "explanation": "चौराहा उसकी वर्तमान स्थिति से पश्चिम और दक्षिण दोनों ओर है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-020",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Direction",
+      "difficulty": "hard",
+      "text": "A cyclist rides 12 km east, turns left for 9 km, turns left for 4 km and then right for 6 km. What is the straight-line distance from the start?",
+      "options": [
+        "15 km",
+        "23 km",
+        "19 km",
+        "17 km"
+      ],
+      "answer": 3,
+      "explanation": "Net east is 8 km and net north is 15 km. The displacement is √(8² + 15²) = 17 km.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "a83be223",
+      "localization_status": "verified",
+      "text": "एक साइकिल सवार 12 km पूर्व चलता है, बाएँ मुड़कर 9 km, फिर बाएँ मुड़कर 4 km और फिर दाएँ मुड़कर 6 km चलता है। प्रारंभ बिंदु से सीधी दूरी कितनी है?",
+      "options": [
+        "15 km",
+        "23 km",
+        "19 km",
+        "17 km"
+      ],
+      "explanation": "कुल पूर्वी विस्थापन 8 km और उत्तरी विस्थापन 15 km है। दूरी √(8² + 15²) = 17 km है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-021",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Coding-decoding",
+      "difficulty": "easy",
+      "text": "A code swaps each adjacent pair of letters: MATE becomes AMET. How is FISH written?",
+      "options": [
+        "SIHF",
+        "IFSH",
+        "IFHS",
+        "HSIF"
+      ],
+      "answer": 2,
+      "explanation": "Swap F and I, then S and H, giving IFHS.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "93c83481",
+      "localization_status": "verified",
+      "text": "एक कूट प्रत्येक सटे हुए अक्षर-युग्म को आपस में बदलता है: MATE का कूट AMET है। FISH को कैसे लिखा जाएगा?",
+      "options": [
+        "SIHF",
+        "IFSH",
+        "IFHS",
+        "HSIF"
+      ],
+      "explanation": "F और I, फिर S और H आपस में बदलें; IFHS मिलता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-022",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Coding-decoding",
+      "difficulty": "medium",
+      "text": "In a code, each letter is shifted forward by its position in the word: COLD becomes DQOH. What is the code for BARK?",
+      "options": [
+        "CBUN",
+        "CCUO",
+        "CCVO",
+        "DCUP"
+      ],
+      "answer": 1,
+      "explanation": "B + 1 = C, A + 2 = C, R + 3 = U and K + 4 = O.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "58120372",
+      "localization_status": "verified",
+      "text": "एक कूट में प्रत्येक अक्षर को शब्द में उसके क्रमांक के बराबर स्थान आगे बढ़ाया जाता है: COLD का कूट DQOH है। BARK का कूट क्या है?",
+      "options": [
+        "CBUN",
+        "CCUO",
+        "CCVO",
+        "DCUP"
+      ],
+      "explanation": "B + 1 = C, A + 2 = C, R + 3 = U तथा K + 4 = O।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]
