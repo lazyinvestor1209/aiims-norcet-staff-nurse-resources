@@ -1,0 +1,26 @@
+{
+ "date": "2027-01-01",
+ "mainCommit": "30eada61f5cceaa5c77b5ef58b6418ac0097f75e",
+ "scope": {
+  "refs": 2443,
+  "includes": "all branches and all pull-request heads, open and closed"
+ },
+ "heldBatch016to025": {
+  "rows": 1600,
+  "templateRepeatsWithinBatch": 922,
+  "boilerplateRationaleRows": 461,
+  "recommendation": "do not admit"
+ },
+ "newCandidates": {
+  "written": 40,
+  "rejectedOnManualReview": 31,
+  "retained": 9
+ },
+ "notCovered": [
+  "questions held in JS, TS, Python or SQL source",
+  "other repositories including GovPrep",
+  "paraphrase or translation detection beyond TF-IDF and manual review",
+  "independent clinical review"
+ ],
+ "uniquenessClaim": false
+}

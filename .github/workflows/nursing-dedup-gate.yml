@@ -1,0 +1,26 @@
+name: Nursing duplicate gate
+on:
+  pull_request:
+    paths:
+      - 'content/nursing/full-mocks/drafts/**'
+      - 'Drafts/Exam-Intake/NORCET/**'
+      - 'deployment/nursing/dedup_gate.py'
+      - '.github/workflows/nursing-dedup-gate.yml'
+permissions:
+  contents: read
+jobs:
+  dedup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch every branch and pull-request head
+        run: git fetch --depth=1 origin '+refs/heads/*:refs/remotes/origin/*' '+refs/pull/*/head:refs/remotes/pr/*'
+      - name: Check newly added question files
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git fetch --depth=1 origin "$BASE_SHA"
+          mapfile -t files < <(git diff --name-only --diff-filter=A "$BASE_SHA" HEAD -- 'content/nursing/full-mocks/drafts/*section-*.json' 'Drafts/Exam-Intake/NORCET/*candidates.json')
+          if [ "${#files[@]}" -eq 0 ]; then echo "No new question files"; exit 0; fi
+          python3 deployment/nursing/dedup_gate.py "${files[@]}"

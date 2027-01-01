@@ -1,0 +1,306 @@
+{
+ "schema": 1,
+ "kind": "nursing-question-candidates",
+ "paperId": "norcet-mains-026",
+ "state": "draft-review-required",
+ "note": "Surviving candidates only. Not a section or a playable test. Needs independent clinical review and fuller rationales.",
+ "questions": [
+  {
+   "id": "norcet-mains-026-q005",
+   "chapter": "Emergency-and-Critical-Care-Nursing",
+   "topic": "Tryptase sampling after anaphylaxis",
+   "difficulty": "Medium",
+   "scenario": true,
+   "origin": "original-practice",
+   "stem": "A nurse has taken the first mast cell tryptase sample after emergency treatment of suspected anaphylaxis. When should the second sample ideally be taken?",
+   "options": {
+    "A": "At 12 hours after symptoms began",
+    "B": "Only after 24 hours of complete recovery",
+    "C": "At 1 to 2 hours after symptoms began, and no later than 4 hours",
+    "D": "Immediately after the next meal"
+   },
+   "answer": "C",
+   "rationales": {
+    "A": "By this time the level may have fallen back and the rise would be missed.",
+    "B": "That timing is for the third, baseline sample.",
+    "C": "This captures the rise in tryptase that supports the diagnosis.",
+    "D": "Food intake does not determine tryptase timing."
+   },
+   "estimatedSeconds": 65,
+   "references": [
+    {
+     "sourceId": "m026-ana",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9345203/",
+     "title": "Emergency treatment of anaphylaxis: concise guidance (Resuscitation Council UK 2021 basis)",
+     "date": "2022",
+     "scope": "Tryptase sampling after anaphylaxis",
+     "checked": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "norcet-mains-026-q007",
+   "chapter": "Respiratory-System",
+   "topic": "Cuff deflation when catheter will not pass",
+   "difficulty": "Medium",
+   "scenario": true,
+   "origin": "original-practice",
+   "stem": "During a tracheostomy emergency the inner tube has been removed, but a suction catheter will not pass. The tube has an inflated cuff. What should be done next according to the emergency algorithm?",
+   "options": {
+    "A": "Deflate the cuff so gas may pass around the tube",
+    "B": "Inflate the cuff further",
+    "C": "Force the suction catheter through the resistance",
+    "D": "Increase ventilator pressure until the tube opens"
+   },
+   "answer": "A",
+   "rationales": {
+    "A": "If the tube is blocked or displaced, deflating the cuff can allow airflow past it through the upper airway.",
+    "B": "A fuller cuff can close the remaining route for air.",
+    "C": "Force can create or enter a false passage.",
+    "D": "High pressure through a displaced tube can push gas into the tissues."
+   },
+   "estimatedSeconds": 65,
+   "references": [
+    {
+     "sourceId": "m026-tra",
+     "url": "https://www.bsuh.nhs.uk/library/wp-content/uploads/sites/8/2024/01/Emergency-ITU-tracheostomy-algorithm.pdf",
+     "title": "NTSP-based emergency ICU tracheostomy algorithm, University Hospitals Sussex",
+     "date": "2024",
+     "scope": "Cuff deflation when catheter will not pass",
+     "checked": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "norcet-mains-026-q012",
+   "chapter": "Obstetric-and-Midwifery-Nursing",
+   "topic": "MOTIVE bundle completeness",
+   "difficulty": "Difficult",
+   "scenario": true,
+   "origin": "original-practice",
+   "stem": "Postpartum haemorrhage is diagnosed. The team has started uterine massage, an oxytocic and intravenous fluids. Which omission in the MOTIVE first-response bundle should be corrected at once?",
+   "options": {
+    "A": "Routine antibiotic and a urine culture",
+    "B": "Tranexamic acid and examination of the vagina and genital tract, with escalation if bleeding persists",
+    "C": "Anti-D immunoglobulin and a Kleihauer test",
+    "D": "Breast pumping and a glucose tolerance test"
+   },
+   "answer": "B",
+   "rationales": {
+    "A": "These are not parts of the MOTIVE bundle.",
+    "B": "MOTIVE covers massage, oxytocic, tranexamic acid, intravenous fluids, vaginal and genital tract examination and escalation.",
+    "C": "These relate to rhesus sensitisation and do not stop haemorrhage.",
+    "D": "Neither is a first-response haemorrhage measure in this bundle."
+   },
+   "estimatedSeconds": 90,
+   "references": [
+    {
+     "sourceId": "m026-pph",
+     "url": "https://www.who.int/news/item/05-10-2025-global-health-agencies-issue-new-recommendations-to-help-end-deaths-from-postpartum-haemorrhage",
+     "title": "WHO and partners: new recommendations on postpartum haemorrhage",
+     "date": "2025",
+     "scope": "MOTIVE bundle completeness",
+     "checked": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "norcet-mains-026-q015",
+   "chapter": "Obstetric-and-Midwifery-Nursing",
+   "topic": "Duration of magnesium after a fit",
+   "difficulty": "Medium",
+   "scenario": true,
+   "origin": "original-practice",
+   "stem": "Magnesium sulfate was started before birth. The woman had her last eclamptic fit at 10:00 today. For how long should the infusion normally continue?",
+   "options": {
+    "A": "Until the baby is born, then stop at once",
+    "B": "Until 10:00 tomorrow, which is 24 hours after the last fit",
+    "C": "Until 16:00 today",
+    "D": "For seven days after the fit"
+   },
+   "answer": "B",
+   "rationales": {
+    "A": "Fits can occur after birth, so birth is not the stopping point.",
+    "B": "After an eclamptic fit the infusion continues for 24 hours after the most recent fit.",
+    "C": "Six hours is shorter than advised.",
+    "D": "Prolonged use is not routine and beyond 5 to 7 days raises concern for the fetus or neonate."
+   },
+   "estimatedSeconds": 65,
+   "references": [
+    {
+     "sourceId": "m026-pre",
+     "url": "https://www.nice.org.uk/guidance/NG133/chapter/Recommendations",
+     "title": "NICE NG133 Hypertension in pregnancy",
+     "date": "checked 2027",
+     "scope": "Duration of magnesium after a fit",
+     "checked": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "norcet-mains-026-q019",
+   "chapter": "Fluids-Electrolytes-and-Acid-Base",
+   "topic": "Severity bands of hyperkalaemia",
+   "difficulty": "Easy",
+   "scenario": true,
+   "origin": "original-practice",
+   "stem": "Under the UK Kidney Association bands, a potassium result of 6.7 mmol/L is classed as which severity?",
+   "options": {
+    "A": "Mild",
+    "B": "Moderate",
+    "C": "Normal",
+    "D": "Severe"
+   },
+   "answer": "D",
+   "rationales": {
+    "A": "Mild hyperkalaemia is 5.5 to 5.9 mmol/L.",
+    "B": "Moderate hyperkalaemia is 6.0 to 6.4 mmol/L.",
+    "C": "This value is well above the normal range.",
+    "D": "The severe band begins at 6.5 mmol/L."
+   },
+   "estimatedSeconds": 45,
+   "references": [
+    {
+     "sourceId": "m026-k",
+     "url": "https://www.ukkidney.org/sites/default/files/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026_0.pdf",
+     "title": "UK Kidney Association: Management of hyperkalaemia in adults",
+     "date": "2026",
+     "scope": "Severity bands of hyperkalaemia",
+     "checked": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "norcet-mains-026-q024",
+   "chapter": "Hematology-and-Blood-Disorders",
+   "topic": "Mild allergic reaction",
+   "difficulty": "Easy",
+   "scenario": true,
+   "origin": "original-practice",
+   "stem": "During a transfusion a stable patient develops a few itchy urticarial patches with no other features. The transfusion has been stopped. Which management is appropriate?",
+   "options": {
+    "A": "Treat as haemolysis and send the patient to dialysis",
+    "B": "Give a prescribed antihistamine and, if symptoms settle and the unit is still viable, restart slowly with observation",
+    "C": "Give an antibiotic and restart at a faster rate",
+    "D": "Ignore the rash and finish the unit quickly"
+   },
+   "answer": "B",
+   "rationales": {
+    "A": "There are no features of haemolysis or renal failure.",
+    "B": "An isolated mild allergic reaction may allow a careful restart.",
+    "C": "Urticaria alone is not infection, and faster delivery is unsafe.",
+    "D": "A reaction must be assessed and may progress."
+   },
+   "estimatedSeconds": 45,
+   "references": [
+    {
+     "sourceId": "m026-tx",
+     "url": "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions",
+     "title": "Australian Red Cross Lifeblood: Management of suspected transfusion reactions",
+     "date": "checked 2027",
+     "scope": "Mild allergic reaction",
+     "checked": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "norcet-mains-026-q027",
+   "chapter": "Hematology-and-Blood-Disorders",
+   "topic": "Febrile rise with rigors",
+   "difficulty": "Medium",
+   "scenario": true,
+   "origin": "original-practice",
+   "stem": "A patient's temperature rises from 37.4 to 39.2 degrees Celsius during red cell transfusion and is accompanied by rigors. What should the nurse do with the unit after stopping it?",
+   "options": {
+    "A": "Restart it once paracetamol lowers the temperature",
+    "B": "Do not restart it, and report it for investigation including possible bacterial contamination or incompatibility",
+    "C": "Discard it without telling the laboratory",
+    "D": "Warm the unit and continue"
+   },
+   "answer": "B",
+   "rationales": {
+    "A": "Antipyretics can hide a serious reaction.",
+    "B": "A large temperature rise with rigors is a moderate or severe febrile reaction that needs exclusion of serious causes.",
+    "C": "The unit and paperwork are needed for investigation.",
+    "D": "Warming does not address infection or incompatibility."
+   },
+   "estimatedSeconds": 65,
+   "references": [
+    {
+     "sourceId": "m026-tx",
+     "url": "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions",
+     "title": "Australian Red Cross Lifeblood: Management of suspected transfusion reactions",
+     "date": "checked 2027",
+     "scope": "Febrile rise with rigors",
+     "checked": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "norcet-mains-026-q037",
+   "chapter": "Child-Health-Nursing",
+   "topic": "Intravenous Plan C timing in an infant",
+   "difficulty": "Medium",
+   "scenario": true,
+   "origin": "original-practice",
+   "stem": "An 8-month-old has severe dehydration and intravenous access is available at once. How is the 100 mL per kg of Ringer's lactate divided under IMCI Plan C?",
+   "options": {
+    "A": "30 mL per kg over 30 minutes, then 70 mL per kg over 2 and a half hours",
+    "B": "70 mL per kg over 1 hour, then 30 mL per kg over 5 hours",
+    "C": "30 mL per kg over 1 hour, then 70 mL per kg over 5 hours",
+    "D": "100 mL per kg evenly over 24 hours"
+   },
+   "answer": "C",
+   "rationales": {
+    "A": "This faster schedule is for children aged 12 months to 5 years.",
+    "B": "The two portions are reversed.",
+    "C": "This is the schedule for infants under 12 months.",
+    "D": "This is far too slow for severe dehydration."
+   },
+   "estimatedSeconds": 65,
+   "references": [
+    {
+     "sourceId": "m026-imci",
+     "url": "https://www.afro.who.int/sites/default/files/2017-06/chartbooklet.pdf",
+     "title": "WHO IMCI chart booklet",
+     "date": "2017 upload",
+     "scope": "Intravenous Plan C timing in an infant",
+     "checked": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "norcet-mains-026-q038",
+   "chapter": "Child-Health-Nursing",
+   "topic": "Severe dehydration without intravenous access",
+   "difficulty": "Difficult",
+   "scenario": true,
+   "origin": "original-practice",
+   "stem": "At a rural clinic a 2-year-old has severe dehydration and cannot drink well. No intravenous treatment is available within 30 minutes. A nurse is trained to pass a nasogastric tube. What should be started?",
+   "options": {
+    "A": "Home fluids and zinc with review tomorrow",
+    "B": "ORS 75 mL per kg over 4 hours by cup only",
+    "C": "Plain water by tube at 5 mL per kg per hour",
+    "D": "ORS by nasogastric tube at 20 mL per kg per hour for 6 hours with regular reassessment"
+   },
+   "answer": "D",
+   "rationales": {
+    "A": "This is treatment for a child without dehydration.",
+    "B": "This is Plan B and relies on a child who can drink adequately.",
+    "C": "Plain water does not replace the lost salts.",
+    "D": "This is the Plan C alternative when intravenous fluid is not available and a trained person can use a tube."
+   },
+   "estimatedSeconds": 90,
+   "references": [
+    {
+     "sourceId": "m026-imci",
+     "url": "https://www.afro.who.int/sites/default/files/2017-06/chartbooklet.pdf",
+     "title": "WHO IMCI chart booklet",
+     "date": "2017 upload",
+     "scope": "Severe dehydration without intravenous access",
+     "checked": "2027-01-01"
+    }
+   ]
+  }
+ ]
+}
