@@ -9,6 +9,7 @@ from threading import Thread
 from urllib.parse import urlsplit, quote
 from xml.etree import ElementTree as ET
 from playwright.sync_api import sync_playwright
+from crawler_links import short_title
 from public_index_policy import PUBLIC_ORIGINS, RAILWAY_PUBLIC_ROUTES, public_rule, validate_public_index_policy
 
 ROOT = Path(__file__).resolve().parent / "public"
@@ -47,6 +48,10 @@ def check_page(page, width, route, canonical):
     response = page.goto(route, wait_until="load")
     assert response and response.status == 200, route
     assert page.locator("h1").count() == 1, route
+    assert len(page.title()) < 70, (route, page.title())
+    if page.locator("base").count():
+        for href in page.locator("a[href]").evaluate_all("els => els.map(e => e.getAttribute(\'href\'))"):
+            assert not href or href.startswith(("/", "#")) or urlsplit(href).scheme, (route, href)
     assert page.locator("link[rel=canonical]").get_attribute("href") == canonical, route
     assert page.locator("meta[name=robots][content*=noindex]").count() == 0, route
     assert page.locator('footer a[href="/disclaimer"]').count() == 1, route
@@ -100,9 +105,9 @@ def check_page(page, width, route, canonical):
         def stable(r):
             if r.get("paperId")=="norcet-mains-new-year-2027-special":
                 assert r["profile"]=="norcet-mains-practice" and r["format"]=="nursing-json-v1" and r["number"] is None and r["path"]=="Mock-Tests/norcet-mains-new-year-2027-special-v1.json"
-                return "./norcet/mock-tests/norcet-mains-new-year-2027-special/"
+                return "/norcet/mock-tests/norcet-mains-new-year-2027-special/"
             assert isinstance(r["number"],int)
-            return "./norcet/mock-tests/" + ("mock-" if r["profile"]=="norcet-mains-practice" else "prelims-mock-") + f'{r["number"]:03d}/'
+            return "/norcet/mock-tests/" + ("mock-" if r["profile"]=="norcet-mains-practice" else "prelims-mock-") + f'{r["number"]:03d}/'
         paths = cards.evaluate_all("els=>els.map(e=>e.getAttribute('href'))")
         assert paths == [stable(r) for r in active]
         first = main.get_by_role("link", name="Open Full Mock Test", exact=True)
@@ -115,14 +120,14 @@ def check_page(page, width, route, canonical):
         chapters=json.loads((ROOT/"study-metrics.json").read_text())["chapters"]
         assert page.locator("#library").is_visible() and not page.locator("#home").is_visible()
         assert page.locator("h1").inner_text()=="Nursing chapter library"
-        expected={"./nursing/"+c["id"].lower()+"/" for c in chapters}
+        expected={"/nursing/"+c["id"].lower()+"/" for c in chapters}
         observed=set(page.locator("#chapters a").evaluate_all("els=>els.map(el=>el.getAttribute('href'))"))
         assert expected==observed and len(expected)==36, observed
         assert page.locator("base").get_attribute("href")=="../"
     if canonical.startswith(ORIGIN+"/nursing/") and canonical!=ORIGIN+"/nursing/":
         chapters=json.loads((ROOT/"study-metrics.json").read_text())["chapters"]
         chapter=next(c for c in chapters if canonical==ORIGIN+"/nursing/"+c["id"].lower()+"/")
-        assert page.title()==chapter["name"]+" | Nursing MCQs & Revision | JustMockAI"
+        assert page.title()==short_title(chapter["name"]+" | Nursing MCQs & Revision | JustMockAI")
         intro=page.locator("#chapter-guide-intro")
         assert intro.is_visible() and len(intro.inner_text())>20
         assert page.locator(".study-example").count()==0
@@ -131,7 +136,7 @@ def check_page(page, width, route, canonical):
         if chapter["id"]!="General-Knowledge-and-Aptitude":
             assert guide.get_by_role("link",name="Practise the original question bank",exact=True).is_visible()
             assert guide.locator('a[href^="https://"]').first.is_visible()
-        assert guide.locator('a[href^="./nursing/"]').first.is_visible()
+        assert guide.locator('a[href^="/nursing/"]').first.is_visible()
         guide.locator("summary").click()
     if canonical.startswith(ORIGIN + "/nursing/"):
         links = page.locator("main").get_by_role("link",name="Free NORCET full mock tests",exact=True)
@@ -159,7 +164,7 @@ def check_page(page, width, route, canonical):
         for pid,mocks in groups.items():
             row=compare.locator('[data-ssc-series-profile="'+pid+'"]')
             series=row.locator("h3>a")
-            assert series.get_attribute("href")=="./ssc/mock-tests/"+pid+"/"
+            assert series.get_attribute("href")=="/ssc/mock-tests/"+pid+"/"
             assert series.inner_text()==mocks[0]["seriesTitle"]
             assert row.locator(".ssc-comparison-count").inner_text()==f'{len(mocks)} published {"mock" if len(mocks)==1 else "mocks"}'
             assert f'{mocks[0]["questions"]} questions · {mocks[0]["minutes"]} minutes' in row.locator(".ssc-comparison-format").inner_text()
@@ -188,7 +193,7 @@ def check_page(page, width, route, canonical):
             manifest=json.loads((ROOT/"railway-manifest.json").read_text())
             assert guide.locator("ul[data-ssc-fallback] a").count()==len(manifest["mocks"])
             assert guide.locator("ul[data-ssc-fallback] a").evaluate_all("els=>els.map(e=>e.getAttribute('href'))")==[
-                "./railway/mock-tests/"+m["id"]+"/" for m in manifest["mocks"]]
+                "/railway/mock-tests/"+m["id"]+"/" for m in manifest["mocks"]]
             assert "English or Hindi" in guide.inner_text()
         else:
             assert guide.get_by_role("link",name="Open free Railway Group D mock tests",exact=True).is_visible()

@@ -40,6 +40,7 @@ jobs:
         run: |
           python3 deployment/cloudflare/test_build.py
           python3 deployment/cloudflare/test_asset_fingerprints.py
+          python3 deployment/cloudflare/test_crawler_links.py
       - name: Build complete static candidate from exact checkout
         run: python3 deployment/cloudflare/build.py
       - name: Install Chromium for native public guide checks
