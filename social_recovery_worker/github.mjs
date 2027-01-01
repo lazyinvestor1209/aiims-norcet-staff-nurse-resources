@@ -18,12 +18,47 @@ export const MIDDLE_APPROVAL_KEYS=Object.freeze({
   "exams": "c83032cce6dbd596cd8cccccd806328dde752e8e:85be67c571df685707fb515f91c7b6384d32272f:3bca4a1c5655bd4aa0e86257f4f7789ac46c34f6:7245826b234e13f68fb9077ad7c740736ddbde5eadf13cbd57f33af85c88b459:e0e072a2bc6310d584b72b735df9d1cd88e64951ca5613c1e0231f99d89ea429:05a0504b7dac16aafe88156d3354ccd5fce444dcc1631feec42d57712d422f0e"
 });
 export const approvedPriorKey=(slot,key)=>key===approvalKey(slot.route)||(slot.day<THREE_REELS_CUTOVER_DAY&&key===MIDDLE_APPROVAL_KEYS[slot.route.id])||(slot.day<SCHEDULE_CUTOVER_DAY&&key===LEGACY_APPROVAL_KEYS[slot.route.id]);
+const READ_TARGETS=new Set(["authenticated-user","repository-metadata","main-ref","publisher-state-ref","publisher-ledger","workflow-source","publisher-gate-source","publisher-contract-source","repository-variables","workflow-metadata","workflow-runs","workflow-jobs","issue-metadata","issue-comments","issue-comment","other-read"]);
+const READ_STAGES=new Set(["transport","http","response","decode","parse"]);
+const RATE_HINTS=new Set(["primary-exhausted","retry-after-present","not-reported"]);
 export class Closed extends Error {
-  constructor(code) { super(code); this.code=code; }
+  constructor(code,diagnostic=null) {
+    super(code);this.code=code;
+    // Fixed enumerations and a numeric HTTP status only. Never retain URLs,
+    // raw response text, exception messages, token values or response headers.
+    if(diagnostic&&READ_TARGETS.has(diagnostic.target)&&READ_STAGES.has(diagnostic.stage)&&
+      (diagnostic.httpStatus===null||Number.isSafeInteger(diagnostic.httpStatus)&&diagnostic.httpStatus>=100&&diagnostic.httpStatus<=599)&&RATE_HINTS.has(diagnostic.rateLimitHint))
+      this.diagnostic=Object.freeze({target:diagnostic.target,stage:diagnostic.stage,httpStatus:diagnostic.httpStatus,rateLimitHint:diagnostic.rateLimitHint});
+  }
 }
-const fail=code=>{throw new Closed(code);};
+const fail=(code,diagnostic=null)=>{throw new Closed(code,diagnostic);};
 const enc=encodeURIComponent;
 const repoPath="/repos/"+REPO;
+function readTarget(path){
+  const name=path.split("?")[0];
+  if(name==="/user")return "authenticated-user";
+  if(name===repoPath)return "repository-metadata";
+  if(!name.startsWith(repoPath+"/"))return "other-read";
+  const tail=name.slice(repoPath.length);
+  if(tail==="/git/ref/heads/main")return "main-ref";
+  if(tail.startsWith("/git/ref/heads/"))return "publisher-state-ref";
+  if(tail==="/contents/ledger.json")return "publisher-ledger";
+  if(tail.startsWith("/contents/.github/workflows/"))return "workflow-source";
+  if(tail.startsWith("/contents/")&&(tail.endsWith("_event.py")||tail.endsWith("/manual_publish_event.py")))return "publisher-gate-source";
+  if(tail.startsWith("/contents/"))return "publisher-contract-source";
+  if(tail==="/actions/variables")return "repository-variables";
+  if(tail.endsWith("/jobs")&&tail.startsWith("/actions/runs/"))return "workflow-jobs";
+  if(tail==="/actions/runs"||tail.endsWith("/runs")&&tail.startsWith("/actions/workflows/"))return "workflow-runs";
+  if(tail.startsWith("/actions/workflows/"))return "workflow-metadata";
+  if(tail.startsWith("/issues/comments/"))return "issue-comment";
+  if(/^\/issues\/\d+\/comments$/.test(tail))return "issue-comments";
+  if(/^\/issues\/\d+$/.test(tail))return "issue-metadata";
+  return "other-read";
+}
+function readDiagnostic(path,stage,response=null){
+  return {target:readTarget(path),stage,httpStatus:response?.status>=100&&response?.status<=599?response.status:null,
+    rateLimitHint:response?.headers?.get("x-ratelimit-remaining")==="0"?"primary-exhausted":response?.headers?.has("retry-after")?"retry-after-present":"not-reported"};
+}
 const ts=x=>typeof x==="string" && Number.isFinite(Date.parse(x))?Date.parse(x):NaN;
 export class GitHub {
   // Native Workers fetch requires the global receiver. A stored bare function
@@ -37,9 +72,9 @@ export class GitHub {
     if(++this.calls>48)fail("github-request-budget");
     const controller=new AbortController();
     const timer=setTimeout(()=>controller.abort(),12_000);
-    let stage="transport";
+    let stage="transport",response=null;
     try {
-      const response=await this.fetcher(API+path,{
+      response=await this.fetcher(API+path,{
         method,redirect:"error",signal:controller.signal,
         headers:{accept:raw?"application/vnd.github.raw+json":"application/vnd.github+json",
           authorization:"Bearer "+this.token,"x-github-api-version":"2022-11-28",
@@ -49,15 +84,17 @@ export class GitHub {
       });
       if (response.status!==(method==="POST"?201:200)) {
         if(method==="POST")fail("comment-response-unconfirmed");
-        if(response.status===401)fail("github-token-invalid-or-expired");
-        if(response.status===403)fail("github-permission-or-rate-limit");
-        if(response.status===429)fail("github-rate-limited");
-        if(response.status===404)fail("github-read-not-found");
-        if(response.status>=500&&response.status<=599)fail("github-read-server-error");
-        fail("github-read-unavailable");
+        const detail=readDiagnostic(path,"http",response);
+        if(response.status===401)fail("github-token-invalid-or-expired",detail);
+        if(response.status===403)fail("github-permission-or-rate-limit",detail);
+        if(response.status===429)fail("github-rate-limited",detail);
+        if(response.status===404)fail("github-read-not-found",detail);
+        if(response.status===422)fail("github-read-invalid-request",detail);
+        if(response.status>=500&&response.status<=599)fail("github-read-server-error",detail);
+        fail("github-read-unavailable",detail);
       }
       stage="response";
-      if(!response.body) fail("github-empty-response");
+      if(!response.body) fail("github-empty-response",method==="GET"?readDiagnostic(path,stage,response):null);
       const reader=response.body.getReader();
       const dec=new TextDecoder("utf-8",{fatal:true});
       let length=0, text="";
@@ -65,7 +102,7 @@ export class GitHub {
         const {value,done}=await reader.read();
         if(done)break;
         length+=value.byteLength;
-        if(length>MAX_JSON) { await reader.cancel(); fail("response-too-large"); }
+        if(length>MAX_JSON) { await reader.cancel(); fail("response-too-large",method==="GET"?readDiagnostic(path,stage,response):null); }
         stage="decode";text+=dec.decode(value,{stream:true});stage="response";
       }
       stage="decode";text+=dec.decode();
@@ -74,7 +111,7 @@ export class GitHub {
     } catch(e) {
       if(e instanceof Closed) throw e;
       // Fixed classifications only; never log exception text, URL, body or token.
-      fail(method==="POST"?"comment-response-unconfirmed":stage==="transport"?"github-read-transport":stage==="decode"?"github-read-invalid-utf8":stage==="parse"?"github-read-invalid-json":"github-read-response-failed");
+      fail(method==="POST"?"comment-response-unconfirmed":stage==="transport"?"github-read-transport":stage==="decode"?"github-read-invalid-utf8":stage==="parse"?"github-read-invalid-json":"github-read-response-failed",method==="GET"?readDiagnostic(path,stage,response):null);
     } finally { clearTimeout(timer); }
   }
   async get(path,options) { return (await this.request(path,options)).value; }
@@ -109,12 +146,21 @@ export class GitHub {
     return workflow.id;
   }
   async variables(route) {
-    const {value,next}=await this.request(repoPath+"/actions/variables?per_page=100");
-    if(next||!object(value)||!Array.isArray(value.variables)||value.total_count!==value.variables.length||
-       value.variables.some(v=>!object(v)||typeof v.name!=="string"||typeof v.value!=="string")||
-       new Set(value.variables.map(v=>v.name)).size!==value.variables.length)
-      fail("variables-unavailable");
-    const vars=new Map(value.variables.map(v=>[v.name,v.value]));
+    // GitHub documents max 30 repository variables per page. Bound the
+    // complete read (never assume a partial or changing inventory is safe).
+    const vars=new Map();let total=null,next=true;
+    for(let page=1;next&&page<=3;page++){
+      const response=await this.request(repoPath+"/actions/variables?per_page=30&page="+page);
+      const value=response.value;next=response.next;
+      if(!object(value)||!Number.isSafeInteger(value.total_count)||value.total_count<0||value.total_count>90||
+         (total!==null&&value.total_count!==total)||!Array.isArray(value.variables)||value.variables.length>30||
+         value.variables.some(v=>!object(v)||typeof v.name!=="string"||
+            typeof v.value!=="string"||vars.has(v.name)))fail("variables-unavailable");
+      total=value.total_count;
+      for(const v of value.variables){if(vars.has(v.name))fail("variables-unavailable");vars.set(v.name,v.value)}
+      if(vars.size>total||next&&vars.size>=total||!next&&vars.size!==total)fail("variables-unavailable");
+    }
+    if(next||total===null||vars.size!==total)fail("variables-unavailable");
     if(route.account==="exams") {
       if(vars.get("EXAMS_IG_PUBLISH_ENABLED")!=="true"||vars.get("EXAMS_IG_TOKEN_SOURCE")!=="dedicated"||
          vars.get("EXAMS_IG_USER_ID")!==ASSET_IDS.exams) fail("publisher-paused-or-unconfigured");

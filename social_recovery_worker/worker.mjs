@@ -1,10 +1,12 @@
 import {ACCOUNTS,CUTOVER,ROUTES,catchupSlots,slotFromKey,isDue,ownerWaiver} from "./registry.mjs";
-import {GitHub,Closed,approvalKey} from "./github.mjs";
+import {Closed,approvalKey} from "./github.mjs";
 import {slotStatus} from "./ledger.mjs";
+import {AUDIT_MODE,AuditGitHub,AuditStorage,auditAccount} from "./audit.mjs";
 
 const CRON="*/5 * * * *",INTERNAL="https://recovery.internal/run",SCAN="https://recovery.internal/scan";
 const result=(slot,status,extra={})=>({route:slot.route.id,slot:slot.nominalKey,status,...extra});
 const stopped=error=>error instanceof Closed?error.code:"internal-error";
+const safeDetails=error=>error instanceof Closed&&error.diagnostic?{diagnostic:error.diagnostic}:{};
 const MINUTE=60_000;
 function previousIds(prior){return prior?.commentIds??(prior?.commentId?[prior.commentId]:[])}
 function nextAttempt(prior,slot,now){
@@ -123,7 +125,7 @@ export async function runRecovery({slot,github,storage,clock=Date.now,armed=fals
     reason:code,attempt,commentId:prior?.commentId??null,commentIds:previousIds(prior),approvedMain:prior?.approvedMain??null,contractVersion:prior?.contractVersion??null,approvalKey:prior?.approvalKey??null,at:new Date(clock()).toISOString()});
    await storage.sync();
   }catch{/* Sending claim remains; never infer absence. */}}
-  return result(slot,postAttempted?"comment-outcome-unknown":code);
+  return result(slot,postAttempted?"comment-outcome-unknown":code,safeDetails(error));
  }
 }
 // A frontier records which nominal slots were examined. A pending record
@@ -198,15 +200,18 @@ export class RecoveryCoordinator {
   try{
    const raw=await request.text();if(raw.length>256)return new Response("Bad request",{status:400});
    const body=JSON.parse(raw);if(!body||Object.keys(body).length!==1)return new Response("Bad request",{status:400});
-   const armed=this.env.RECOVERY_ARMED==="true";
+   // Never use RECOVERY_ARMED on this held audit release. The independent
+   // HTTP client also denies all non-GET; even accidental arm cannot send.
+   const armed=false;const storage=new AuditStorage(this.ctx.storage);
    let outcome;
    if(request.url===SCAN){
     if(!ACCOUNTS.includes(body.account))return new Response("Bad request",{status:400});
-    if(this.scanning)return Response.json({account:body.account,status:"account-scan-active"});
-    this.scanning=true;
+    if(this.scanning)return Response.json({account:body.account,status:"account-scan-active",mode:AUDIT_MODE,githubWrites:false,durableWrites:false});
+    this.scanning=true;let audit=null,github=null;
     try{
-     const github=new GitHub(this.env.GH_RECOVERY_TOKEN);
-     outcome=await scanAccount({account:body.account,github,storage:this.ctx.storage,armed,
+     github=new AuditGitHub(this.env.GH_RECOVERY_TOKEN);
+     audit=await auditAccount(body.account,github);
+     outcome=await scanAccount({account:body.account,github,storage,armed,
       runSlot:async slot=>{
        const id=this.env.RECOVERY_COORDINATOR.idFromName(slot.recoveryKey);
        const response=await this.env.RECOVERY_COORDINATOR.get(id).fetch(INTERNAL,{method:"POST",
@@ -214,13 +219,16 @@ export class RecoveryCoordinator {
        if(!response.ok)throw new Closed("coordinator-unavailable");
        return response.json();
       }});
-    }catch(error){outcome={account:body.account,status:stopped(error)}}finally{this.scanning=false}
+     const previewStatus=outcome.status==="verified-cursor-advanced"?"audit-verified-frontier-preview":outcome.status==="owner-waived-no-recovery"?"audit-owner-waiver-preview":outcome.status;
+     outcome={...outcome,status:previewStatus,audit,githubReadsTotal:github.calls,scanPreview:true};
+    }catch(error){outcome={account:body.account,status:stopped(error),...safeDetails(error),audit:audit??{status:"audit-read-failed"},githubReadsTotal:github?.calls??0}}finally{this.scanning=false}
    }else{
     const slot=slotFromKey(body.key);
-    if(!slot||!isDue(slot,Date.now()))return Response.json({status:"not-yet-due"});
-    try{outcome=await runRecovery({slot,github:new GitHub(this.env.GH_RECOVERY_TOKEN),storage:this.ctx.storage,armed})}
-    catch(error){outcome=result(slot,stopped(error))}
+    if(!slot||!isDue(slot,Date.now()))return Response.json({status:"not-yet-due",mode:AUDIT_MODE,githubWrites:false,durableWrites:false});
+    try{outcome=await runRecovery({slot,github:new AuditGitHub(this.env.GH_RECOVERY_TOKEN),storage,armed})}
+    catch(error){outcome=result(slot,stopped(error),safeDetails(error))}
    }
+   outcome={...outcome,mode:AUDIT_MODE,githubWrites:false,durableWrites:false};
    console.log(JSON.stringify(outcome));return Response.json(outcome);
   }catch{return new Response("Bad request",{status:400})}
  }
@@ -230,14 +238,14 @@ export default {
  async fetch(){return new Response("Not found",{status:404})},
  async scheduled(controller,env){
   if(controller.cron!==CRON||!Number.isFinite(controller.scheduledTime)||controller.scheduledTime>Date.now()+2000)return [];
-  // Fixed per-account scanners persist a verified cursor; each wakes only
-  // one oldest eligible slot, including yesterday or earlier.
+  // Preserve existing account/slot Durable Object names. Simulate the
+  // original oldest-slot scan against read-only durable storage.
   return Promise.all(ACCOUNTS.map(async account=>{
    try{const id=env.RECOVERY_COORDINATOR.idFromName("catchup-v3:"+account);
     const response=await env.RECOVERY_COORDINATOR.get(id).fetch(SCAN,{method:"POST",
       headers:{"content-type":"application/json"},body:JSON.stringify({account})});
     if(!response.ok)throw Error("coordinator-unavailable");return response.json();
-   }catch{const fallback={account,status:"coordinator-unavailable"};console.log(JSON.stringify(fallback));return fallback}
+   }catch{const fallback={account,status:"coordinator-unavailable",mode:AUDIT_MODE,githubWrites:false,durableWrites:false};console.log(JSON.stringify(fallback));return fallback}
   }));
  }
 };
