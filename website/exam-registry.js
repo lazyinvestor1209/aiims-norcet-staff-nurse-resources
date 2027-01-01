@@ -286,7 +286,7 @@
   const desc=head.querySelector('meta[name="description"]');
   if(desc&&selection.id==='ssc')desc.content=pending?'Explore upcoming SSC exam preparation on JustMockAI. SSC study resources are being prepared.':'Prepare for SSC exams on JustMockAI. Browse reviewed practice questions and currently published mock tests.';
   else if(desc&&selection.id==='railway')desc.content='Free Railway RRB Group D 2027 preparation using the prior CEN 09/2025 CBT pattern; check each paper for availability.';
-  else if(desc&&selection.id==='all')desc.content='Prepare for SSC, NORCET and Staff Nurse with JustMockAI. Find free chapter-wise practice, mock tests, answer explanations and independent study resources.';
+  else if(desc&&selection.id==='all')desc.content='Free SSC, NORCET, Staff Nurse and Railway Group D preparation. Explore exam-pattern mock tests, detailed answer explanations and independent study tools.';
  }
  // Hold the real workspace until its initial asynchronous render is settled.
  // One centered icon irrespective of route. Missing scripts/no-JS retain the

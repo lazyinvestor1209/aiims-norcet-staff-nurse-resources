@@ -5,6 +5,7 @@
  if(id==='nursing')return;
  const list=id==='all'?E.families:[selected];
  const main=document.getElementById('exam-main'),nav=document.getElementById('exam-navigation'),routeTitle=document.getElementById('exam-route-title');
+ const allExamGuide=id==='all'&&view==='home'?document.getElementById('all-exam-preparation-guide'):null;
  const nativeGuide=selection.native?document.getElementById(id==='railway'?'railway-native-guide':'ssc-native-guide'):null;
  const nativeGuideTitle=nativeGuide?.querySelector('h1')?.textContent||'';
  function attachNativeGuide(surface){
@@ -51,7 +52,7 @@
  function frame(){
   document.getElementById('exam-brand-context').textContent=selected?selected.name.toUpperCase():'EXAMS';
   document.getElementById('exam-brand-home').href=E.href(id);
-  if(!selection.native)document.title=id==='all'&&view==='home'?'JustMockAI Exams | Free Government Exam Practice':(view==='home'?(selected?selected.name+' preparation':'JustMockAI Exams'):labels[view]+' · '+(selected?selected.name:'All exams'))+' | JustMockAI';
+  if(!selection.native)document.title=id==='all'&&view==='home'?'Free SSC, NORCET & Railway Mock Tests | JustMockAI':(view==='home'?(selected?selected.name+' preparation':'JustMockAI Exams'):labels[view]+' · '+(selected?selected.name:'All exams'))+' | JustMockAI';
   routeTitle.textContent=labels[view]||'Home';
   const wide=matchMedia('(min-width:701px)'),navLink=key=>{const a=link('',E.href(id,key));a.title=labels[key];if(view===key)a.setAttribute('aria-current','page');a.append(icon(key),n('span',labels[key]));return a};
   const drawNav=()=>{
@@ -405,6 +406,7 @@
    }
    else{const grid=n('div','','chapter-grid exam-family-grid');for(const key of (id==='railway'?['mocks','progress','metrics']:['library','mocks','progress','metrics']))grid.append(card(labels[key],rows[0].upcoming?'Coming soon':'Study workspace',E.href(id,key),key));surface.append(panel('Your workspace',grid))}
    surface.append(panel('Daily study',studyActivity(rows)),panel('My performance',studyPerformance(rows)),panel('Recent study',historyList(rows,'resume',3)),panel('Saved questions',historyList(rows,'saved',3)));
+   if(allExamGuide)surface.append(allExamGuide);
    if(id==='railway'&&rows[0]?.loaded)compactNativeGuide(surface);
   }else if(view==='progress')surface.append(panel('Cross-exam activity',studyPerformance(rows)),panel('Progress by exam',progress(rows)));
   else if(view==='metrics'){metricsActivity(surface,rows);surface.append(panel('Exam resources',familyCards(rows)))}
