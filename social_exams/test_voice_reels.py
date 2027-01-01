@@ -41,10 +41,13 @@ class VoiceTests(unittest.TestCase):
         before=cutover-dt.timedelta(seconds=1)
         api=Mock(base="https://graph.facebook.com/v27.0/")
         env={"EXAMS_VOICE_ENABLED":"true","EXAMS_VOICE_FREE_TIER_VERIFIED":"true","EXAMS_VOICE_PROJECT_ISOLATED":"true","EXAMS_GEMINI_API_KEY":"mock"}
-        self.assertFalse(voice_required(before));self.assertTrue(voice_required(cutover))
+        self.assertFalse(voice_required(before));self.assertFalse(voice_required(cutover))
+        with patch("voice_reels.VOICE_RELEASE_DATE",THREE_REELS_CUTOVER):
+            self.assertFalse(voice_required(before));self.assertTrue(voice_required(cutover))
         self.assertFalse(voice_enabled({},api,{},now=before))
         self.assertFalse(voice_enabled({},api,env,now=before)) # preconfigured does not activate
-        with self.assertRaises(RuntimeError):voice_enabled({},api,{},now=cutover)
+        with patch("voice_reels.VOICE_RELEASE_DATE",THREE_REELS_CUTOVER):
+            with self.assertRaises(RuntimeError):voice_enabled({},api,{},now=cutover)
         self.assertTrue(voice_enabled({},api,env,now=cutover))
         with self.assertRaises(RuntimeError):voice_enabled({},api,{**env,"EXAMS_VOICE_PROJECT_ISOLATED":"false"},now=cutover)
         self.reserve("2027-01-01-0600",3)
