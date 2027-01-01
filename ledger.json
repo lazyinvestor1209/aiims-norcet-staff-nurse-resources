@@ -492,6 +492,34 @@
       ],
       "trigger": "owner_recovery",
       "verified_at": "2026-12-31T16:55:58.370889+00:00"
+    },
+    "2027-01-01-0600": {
+      "asset_sha256": {
+        "cover.jpg": "4c1287f81e2b2926cfba0f2a22a5e93550faa34127c45a830c2296277cc75306",
+        "reel.mp4": "dc34d59a1099c4ee68c59b9af03f5583092178d5f5167a249accdf657ae5c626"
+      },
+      "kind": "mcq_reel",
+      "questions": [
+        "en-vocab-8",
+        "en-oneword-10"
+      ],
+      "source": "gemini",
+      "status": "reserved",
+      "topic_evidence": {
+        "One-word substitution": [
+          "https://cdn.testbook.com/1771253443352-SSC%20CGL%202024%20Tier-I%20Official%20Paper%20%28Held%20On%2013%20Sept%202024%20Shift%202%29%20English.pdf/1771253445.pdf",
+          "https://www.uttarmala.com/exams/ssc-cgl/analysis/"
+        ],
+        "Vocabulary": [
+          "https://cdn.testbook.com/1771253443352-SSC%20CGL%202024%20Tier-I%20Official%20Paper%20%28Held%20On%2013%20Sept%202024%20Shift%202%29%20English.pdf/1771253445.pdf",
+          "https://www.uttarmala.com/exams/ssc-cgl/analysis/"
+        ]
+      },
+      "topics": [
+        "Vocabulary",
+        "One-word substitution"
+      ],
+      "trigger": "owner_recovery"
     }
   },
   "used_ids": [
@@ -531,7 +559,9 @@
     "reason-code-64",
     "gk-history-8",
     "math-average-30",
-    "math-percent-51"
+    "math-percent-51",
+    "en-vocab-8",
+    "en-oneword-10"
   ],
   "used_stems": [
     "9772e7de30e7938c49c9e46fd3ec6638cf10674edd3c0ac556792d5f09abac5d",
@@ -570,7 +600,9 @@
     "84faf32870ee6cc6da57497d19af89bbb77cf8236844209ab011b61ff80995d1",
     "39fe03e0829103ec1f1d84c3527e4807214af3f05d0f621700f712b4ae460898",
     "7bdd1a5b8006dc531a224893ac5ac880627d936ddf244257b2dde4df6b4b2f45",
-    "f7b7bc48b44c576f048b8a483025fad9f371a94f7cdd9713d97a86ba6c1c14f3"
+    "f7b7bc48b44c576f048b8a483025fad9f371a94f7cdd9713d97a86ba6c1c14f3",
+    "1f5ad637b6b39ccec999514a1df1489b277ccb6e9afc70bd9c7e14015e688ee1",
+    "10fb785e0c590a142d80b113e2e53c104949272b4ad0a7f2032e63b65ee3f8e2"
   ],
   "version": 1
 }
