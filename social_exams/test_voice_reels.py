@@ -48,16 +48,17 @@ class VoiceTests(unittest.TestCase):
         self.assertFalse(voice_enabled({},api,env,now=before)) # preconfigured does not activate
         with patch("voice_reels.VOICE_RELEASE_DATE",THREE_REELS_CUTOVER):
             with self.assertRaises(RuntimeError):voice_enabled({},api,{},now=cutover)
-        self.assertTrue(voice_enabled({},api,env,now=cutover))
-        with self.assertRaises(RuntimeError):voice_enabled({},api,{**env,"EXAMS_VOICE_PROJECT_ISOLATED":"false"},now=cutover)
-        self.reserve("2027-01-01-0600",3)
-        with self.assertRaises(RuntimeError):voice_enabled(self.data,api,{},now=cutover)
-        with self.assertRaises(RuntimeError):voice_enabled(self.data,api,env,now=before)
-        require_voice_epoch("mcq_reel",False,before)
-        require_voice_epoch("mcq_reel",True,cutover)
-        with self.assertRaises(RuntimeError):require_voice_epoch("mcq_reel",False,cutover)
-        with self.assertRaises(RuntimeError):require_voice_epoch("mcq_reel",True,before)
-        require_voice_epoch("carousel",False,cutover)
+        with patch("voice_reels.VOICE_RELEASE_DATE",THREE_REELS_CUTOVER):
+            self.assertTrue(voice_enabled({},api,env,now=cutover))
+            with self.assertRaises(RuntimeError):voice_enabled({},api,{**env,"EXAMS_VOICE_PROJECT_ISOLATED":"false"},now=cutover)
+            self.reserve("2027-01-01-0600",3)
+            with self.assertRaises(RuntimeError):voice_enabled(self.data,api,{},now=cutover)
+            with self.assertRaises(RuntimeError):voice_enabled(self.data,api,env,now=before)
+            require_voice_epoch("mcq_reel",False,before)
+            require_voice_epoch("mcq_reel",True,cutover)
+            with self.assertRaises(RuntimeError):require_voice_epoch("mcq_reel",False,cutover)
+            with self.assertRaises(RuntimeError):require_voice_epoch("mcq_reel",True,before)
+            require_voice_epoch("carousel",False,cutover)
 
     def test_live_silent_reel_straddling_cutover_never_publishes(self):
         from bank import THREE_REELS_CUTOVER
@@ -90,6 +91,7 @@ class VoiceTests(unittest.TestCase):
                         "render_voice":Mock(),"reserve_voice_attempt":Mock()}
                 with ExitStack() as stack:
                     stack.enter_context(patch.object(p.dt,"datetime",Clock))
+                    stack.enter_context(patch("voice_reels.VOICE_RELEASE_DATE",THREE_REELS_CUTOVER))
                     stack.enter_context(patch.dict(os.environ,{"EXAMS_VOICE_ENABLED":"true","EXAMS_VOICE_FREE_TIER_VERIFIED":"true","EXAMS_VOICE_PROJECT_ISOLATED":"true","EXAMS_GEMINI_API_KEY":"mock"}))
                     stack.enter_context(patch.object(p.tempfile,"TemporaryDirectory",return_value=SimpleNamespace(name="/tmp/exams-voice-gate",cleanup=lambda:None)))
                     for key,value in values.items():stack.enter_context(patch.object(p,key,value))
