@@ -193,7 +193,7 @@ def check_page(page, width, route, canonical):
             manifest=json.loads((ROOT/"railway-manifest.json").read_text())
             assert guide.locator("ul[data-ssc-fallback] a").count()==len(manifest["mocks"])
             assert guide.locator("ul[data-ssc-fallback] a").evaluate_all("els=>els.map(e=>e.getAttribute('href'))")==[
-                "./railway/mock-tests/"+m["id"]+"/" for m in manifest["mocks"]]
+                "/railway/mock-tests/"+m["id"]+"/" for m in manifest["mocks"]]
             assert "English or Hindi" in guide.inner_text()
         else:
             assert guide.get_by_role("link",name="Open free Railway Group D mock tests",exact=True).is_visible()
