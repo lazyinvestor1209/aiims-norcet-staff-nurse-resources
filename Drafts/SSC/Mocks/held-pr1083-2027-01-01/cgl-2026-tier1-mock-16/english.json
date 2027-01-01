@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m16-e01",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Select the closest synonym of LUCID",
+    "difficulty": "easy",
+    "text": "Select the most appropriate synonym of the word 'LUCID'.",
+    "options": [
+      "Dark",
+      "Confusing",
+      "Old",
+      "Clear"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 'Dark' expresses a different idea from 'LUCID'.\n\nB. Incorrect. 'Confusing' does not mean the same as 'LUCID'.\n\nC. Incorrect. 'Old' is unrelated to the meaning of 'LUCID'.\n\nD. Correct. 'Clear' shares the same core meaning as 'LUCID'.",
+    "optionRationales": [
+      "'Dark' expresses a different idea from 'LUCID'.",
+      "'Confusing' does not mean the same as 'LUCID'.",
+      "'Old' is unrelated to the meaning of 'LUCID'.",
+      "'Clear' shares the same core meaning as 'LUCID'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.4, p31, English Comprehension syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-16"
+  },
+  {
+    "id": "ssc:cgl-t1-m16-e02",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Select the closest synonym of MANDATORY",
+    "difficulty": "easy",
+    "text": "Select the most appropriate synonym of the word 'MANDATORY'.",
+    "options": [
+      "Secret",
+      "Optional",
+      "Compulsory",
+      "Brief"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 'Secret' expresses a different idea from 'MANDATORY'.\n\nB. Incorrect. 'Optional' does not mean the same as 'MANDATORY'.\n\nC. Correct. 'Compulsory' shares the same core meaning as 'MANDATORY'.\n\nD. Incorrect. 'Brief' is unrelated to the meaning of 'MANDATORY'.",
+    "optionRationales": [
+      "'Secret' expresses a different idea from 'MANDATORY'.",
+      "'Optional' does not mean the same as 'MANDATORY'.",
+      "'Compulsory' shares the same core meaning as 'MANDATORY'.",
+      "'Brief' is unrelated to the meaning of 'MANDATORY'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.4, p31, English Comprehension syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-16"
+  },
+  {
+    "id": "ssc:cgl-t1-m16-e03",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Select the closest synonym of NOVICE",
+    "difficulty": "easy",
+    "text": "Select the most appropriate synonym of the word 'NOVICE'.",
+    "options": [
+      "Beginner",
+      "Expert",
+      "Rival",
+      "Leader"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 'Beginner' shares the same core meaning as 'NOVICE'.\n\nB. Incorrect. 'Expert' does not mean the same as 'NOVICE'.\n\nC. Incorrect. 'Rival' is unrelated to the meaning of 'NOVICE'.\n\nD. Incorrect. 'Leader' expresses a different idea from 'NOVICE'.",
+    "optionRationales": [
+      "'Beginner' shares the same core meaning as 'NOVICE'.",
+      "'Expert' does not mean the same as 'NOVICE'.",
+      "'Rival' is unrelated to the meaning of 'NOVICE'.",
+      "'Leader' expresses a different idea from 'NOVICE'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.4, p31, English Comprehension syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-16"
+  },
+  {
+    "id": "ssc:cgl-t1-m16-e04",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Select the closest synonym of OBSCURE",
+    "difficulty": "easy",
+    "text": "Select the most appropriate synonym of the word 'OBSCURE'.",
+    "options": [
+      "Unclear",
+      "Bright",
+      "Simple",
+      "Famous"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 'Unclear' shares the same core meaning as 'OBSCURE'.\n\nB. Incorrect. 'Bright' expresses a different idea from 'OBSCURE'.\n\nC. Incorrect. 'Simple' is unrelated to the meaning of 'OBSCURE'.\n\nD. Incorrect. 'Famous' does not mean the same as 'OBSCURE'.",
+    "optionRationales": [
+      "'Unclear' shares the same core meaning as 'OBSCURE'.",
+      "'Bright' expresses a different idea from 'OBSCURE'.",
+      "'Simple' is unrelated to the meaning of 'OBSCURE'.",
+      "'Famous' does not mean the same as 'OBSCURE'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.4, p31, English Comprehension syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-16"
+  },
+  {
+    "id": "ssc:cgl-t1-m16-e05",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Select the closest synonym of PROMPT",
+    "difficulty": "easy",
+    "text": "Select the most appropriate synonym of the word 'PROMPT'.",
+    "options": [
+      "Delayed",
+      "Vague",
+      "Quick",
+      "Rude"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 'Delayed' does not mean the same as 'PROMPT'.\n\nB. Incorrect. 'Vague' is unrelated to the meaning of 'PROMPT'.\n\nC. Correct. 'Quick' shares the same core meaning as 'PROMPT'.\n\nD. Incorrect. 'Rude' expresses a different idea from 'PROMPT'.",
+    "optionRationales": [
+      "'Delayed' does not mean the same as 'PROMPT'.",
+      "'Vague' is unrelated to the meaning of 'PROMPT'.",
+      "'Quick' shares the same core meaning as 'PROMPT'.",
+      "'Rude' expresses a different idea from 'PROMPT'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.4, p31, English Comprehension syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-16"
+  },
+  {
+    "id": "ssc:cgl-t1-m16-e06",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Select the closest synonym of RELUCTANT",
+    "difficulty": "easy",
+    "text": "Select the most appropriate synonym of the word 'RELUCTANT'.",
+    "options": [
+      "Certain",
+      "Unwilling",
+      "Eager",
+      "Polite"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 'Certain' expresses a different idea from 'RELUCTANT'.\n\nB. Correct. 'Unwilling' shares the same core meaning as 'RELUCTANT'.\n\nC. Incorrect. 'Eager' does not mean the same as 'RELUCTANT'.\n\nD. Incorrect. 'Polite' is unrelated to the meaning of 'RELUCTANT'.",
+    "optionRationales": [
+      "'Certain' expresses a different idea from 'RELUCTANT'.",
+      "'Unwilling' shares the same core meaning as 'RELUCTANT'.",
+      "'Eager' does not mean the same as 'RELUCTANT'.",
+      "'Polite' is unrelated to the meaning of 'RELUCTANT'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.4, p31, English Comprehension syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-16"
+  },
+  {
+    "id": "ssc:cgl-t1-m16-e07",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Select the closest synonym of SCARCE",
+    "difficulty": "easy",
+    "text": "Select the most appropriate synonym of the word 'SCARCE'.",
+    "options": [
+      "Cheap",
+      "Rare",
+      "Common",
+      "Broad"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 'Cheap' expresses a different idea from 'SCARCE'.\n\nB. Correct. 'Rare' shares the same core meaning as 'SCARCE'.\n\nC. Incorrect. 'Common' does not mean the same as 'SCARCE'.\n\nD. Incorrect. 'Broad' is unrelated to the meaning of 'SCARCE'.",
+    "optionRationales": [
+      "'Cheap' expresses a different idea from 'SCARCE'.",
+      "'Rare' shares the same core meaning as 'SCARCE'.",
+      "'Common' does not mean the same as 'SCARCE'.",
+      "'Broad' is unrelated to the meaning of 'SCARCE'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.4, p31, English Comprehension syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-16"
+  },
+  {
+    "id": "ssc:cgl-t1-m16-e08",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Select the closest synonym of TRANQUIL",
+    "difficulty": "easy",
+    "text": "Select the most appropriate synonym of the word 'TRANQUIL'.",
+    "options": [
+      "Chaotic",
+      "Peaceful",
+      "Swift",
+      "Loud"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 'Chaotic' does not mean the same as 'TRANQUIL'.\n\nB. Correct. 'Peaceful' shares the same core meaning as 'TRANQUIL'.\n\nC. Incorrect. 'Swift' is unrelated to the meaning of 'TRANQUIL'.\n\nD. Incorrect. 'Loud' expresses a different idea from 'TRANQUIL'.",
+    "optionRationales": [
+      "'Chaotic' does not mean the same as 'TRANQUIL'.",
+      "'Peaceful' shares the same core meaning as 'TRANQUIL'.",
+      "'Swift' is unrelated to the meaning of 'TRANQUIL'.",
+      "'Loud' expresses a different idea from 'TRANQUIL'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.4, p31, English Comprehension syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-16"
+  },
+  {
+    "id": "ssc:cgl-t1-m16-e09",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Select the closest synonym of VIVID",
+    "difficulty": "easy",
+    "text": "Select the most appropriate synonym of the word 'VIVID'.",
+    "options": [
+      "Plain",
+      "Bright",
+      "Pale",
+      "Stale"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 'Plain' expresses a different idea from 'VIVID'.\n\nB. Correct. 'Bright' shares the same core meaning as 'VIVID'.\n\nC. Incorrect. 'Pale' does not mean the same as 'VIVID'.\n\nD. Incorrect. 'Stale' is unrelated to the meaning of 'VIVID'.",
+    "optionRationales": [
+      "'Plain' expresses a different idea from 'VIVID'.",
+      "'Bright' shares the same core meaning as 'VIVID'.",
+      "'Pale' does not mean the same as 'VIVID'.",
+      "'Stale' is unrelated to the meaning of 'VIVID'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.4, p31, English Comprehension syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-16"
+  },
+  {
+    "id": "ssc:cgl-t1-m16-e10",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Select the closest synonym of WEALTHY",
+    "difficulty": "easy",
+    "text": "Select the most appropriate synonym of the word 'WEALTHY'.",
+    "options": [
+      "Needy",
+      "Humble",
+      "Quiet",
+      "Affluent"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 'Needy' does not mean the same as 'WEALTHY'.\n\nB. Incorrect. 'Humble' expresses a different idea from 'WEALTHY'.\n\nC. Incorrect. 'Quiet' is unrelated to the meaning of 'WEALTHY'.\n\nD. Correct. 'Affluent' shares the same core meaning as 'WEALTHY'.",
+    "optionRationales": [
+      "'Needy' does not mean the same as 'WEALTHY'.",
+      "'Humble' expresses a different idea from 'WEALTHY'.",
+      "'Quiet' is unrelated to the meaning of 'WEALTHY'.",
+      "'Affluent' shares the same core meaning as 'WEALTHY'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.4, p31, English Comprehension syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-16"
+  },
+  {
+    "id": "ssc:cgl-t1-m16-e11",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Substitute phrase with 'Omnipotent'",
+    "difficulty": "medium",
+    "text": "Select the option that can be used as a one-word substitute for: 'One who is all-powerful'.",
+    "options": [
+      "Omnipresent",
+      "Omnipotent",
+      "Autocrat",
+      "Omniscient"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 'Omnipresent' does not match the given description.\n\nB. Correct. 'Omnipotent' accurately means 'one who is all-powerful'.\n\nC. Incorrect. 'Autocrat' means something else.\n\nD. Incorrect. 'Omniscient' refers to a different concept.",
+    "optionRationales": [
+      "'Omnipresent' does not match the given description.",
+      "'Omnipotent' accurately means 'one who is all-powerful'.",
+      "'Autocrat' means something else.",
+      "'Omniscient' refers to a different concept."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.4, p31, English Comprehension syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-16"
+  },
+  {
+    "id": "ssc:cgl-t1-m16-e12",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Substitute phrase with 'Omnipresent'",
+    "difficulty": "medium",
+    "text": "Select the option that can be used as a one-word substitute for: 'One who is present everywhere'.",
+    "options": [
+      "Nomad",
+      "Omniscient",
+      "Omnipresent",
+      "Omnipotent"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 'Nomad' means something else.\n\nB. Incorrect. 'Omniscient' does not match the given description.\n\nC. Correct. 'Omnipresent' accurately means 'one who is present everywhere'.\n\nD. Incorrect. 'Omnipotent' refers to a different concept.",
+    "optionRationales": [
+      "'Nomad' means something else.",
+      "'Omniscient' does not match the given description.",
+      "'Omnipresent' accurately means 'one who is present everywhere'.",
+      "'Omnipotent' refers to a different concept."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.4, p31, English Comprehension syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-16"
+  },
+  {
+    "id": "ssc:cgl-t1-m16-e13",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Substitute phrase with 'Somnambulist'",
+    "difficulty": "medium",
+    "text": "Select the option that can be used as a one-word substitute for: 'A person who walks in sleep'.",
+    "options": [
+      "Somnambulist",
+      "Ventiloquist",
+      "Insomniac",
+      "Pessimist"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 'Somnambulist' accurately means 'a person who walks in sleep'.\n\nB. Incorrect. 'Ventiloquist' does not match the given description.\n\nC. Incorrect. 'Insomniac' refers to a different concept.\n\nD. Incorrect. 'Pessimist' means something else.",
+    "optionRationales": [
+      "'Somnambulist' accurately means 'a person who walks in sleep'.",
+      "'Ventiloquist' does not match the given description.",
+      "'Insomniac' refers to a different concept.",
+      "'Pessimist' means something else."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.4, p31, English Comprehension syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-16"
+  },
+  {
+    "id": "ssc:cgl-t1-m16-e14",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Substitute phrase with 'Illegible'",
+    "difficulty": "medium",
+    "text": "Select the option that can be used as a one-word substitute for: 'A handwriting that cannot be read'.",
+    "options": [
+      "Indelible",
+      "Invisible",
+      "Eligible",
+      "Illegible"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 'Indelible' means something else.\n\nB. Incorrect. 'Invisible' does not match the given description.\n\nC. Incorrect. 'Eligible' refers to a different concept.\n\nD. Correct. 'Illegible' accurately means 'a handwriting that cannot be read'.",
+    "optionRationales": [
+      "'Indelible' means something else.",
+      "'Invisible' does not match the given description.",
+      "'Eligible' refers to a different concept.",
+      "'Illegible' accurately means 'a handwriting that cannot be read'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.4, p31, English Comprehension syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-16"
+  },
+  {
+    "id": "ssc:cgl-t1-m16-e15",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Substitute phrase with 'Indelible'",
+    "difficulty": "medium",
+    "text": "Select the option that can be used as a one-word substitute for: 'A mark that cannot be erased'.",
+    "options": [
+      "Audible",
+      "Indelible",
+      "Illegible",
+      "Fragile"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 'Audible' means something else.\n\nB. Correct. 'Indelible' accurately means 'a mark that cannot be erased'.\n\nC. Incorrect. 'Illegible' refers to a different concept.\n\nD. Incorrect. 'Fragile' does not match the given description.",
+    "optionRationales": [
+      "'Audible' means something else.",
+      "'Indelible' accurately means 'a mark that cannot be erased'.",
+      "'Illegible' refers to a different concept.",
+      "'Fragile' does not match the given description."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.4, p31, English Comprehension syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-16"
+  },
+  {
+    "id": "ssc:cgl-t1-m16-e16",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Substitute phrase with 'Atheist'",
+    "difficulty": "medium",
+    "text": "Select the option that can be used as a one-word substitute for: 'One who does not believe in the existence of God'.",
+    "options": [
+      "Atheist",
+      "Agnostic",
+      "Theist",
+      "Monk"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 'Atheist' accurately means 'one who does not believe in the existence of god'.\n\nB. Incorrect. 'Agnostic' does not match the given description.\n\nC. Incorrect. 'Theist' refers to a different concept.\n\nD. Incorrect. 'Monk' means something else.",
+    "optionRationales": [
+      "'Atheist' accurately means 'one who does not believe in the existence of god'.",
+      "'Agnostic' does not match the given description.",
+      "'Theist' refers to a different concept.",
+      "'Monk' means something else."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.4, p31, English Comprehension syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-16"
+  },
+  {
+    "id": "ssc:cgl-t1-m16-e17",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Substitute phrase with 'Autocracy'",
+    "difficulty": "medium",
+    "text": "Select the option that can be used as a one-word substitute for: 'A government by a single ruler with absolute power'.",
+    "options": [
+      "Autocracy",
+      "Oligarchy",
+      "Theocracy",
+      "Democracy"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 'Autocracy' accurately means 'a government by a single ruler with absolute power'.\n\nB. Incorrect. 'Oligarchy' does not match the given description.\n\nC. Incorrect. 'Theocracy' means something else.\n\nD. Incorrect. 'Democracy' refers to a different concept.",
+    "optionRationales": [
+      "'Autocracy' accurately means 'a government by a single ruler with absolute power'.",
+      "'Oligarchy' does not match the given description.",
+      "'Theocracy' means something else.",
+      "'Democracy' refers to a different concept."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.4, p31, English Comprehension syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-16"
+  },
+  {
+    "id": "ssc:cgl-t1-m16-e18",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Substitute phrase with 'Democracy'",
+    "difficulty": "medium",
+    "text": "Select the option that can be used as a one-word substitute for: 'A government by the people'.",
+    "options": [
+      "Aristocracy",
+      "Autocracy",
+      "Democracy",
+      "Bureaucracy"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 'Aristocracy' means something else.\n\nB. Incorrect. 'Autocracy' refers to a different concept.\n\nC. Correct. 'Democracy' accurately means 'a government by the people'.\n\nD. Incorrect. 'Bureaucracy' does not match the given description.",
+    "optionRationales": [
+      "'Aristocracy' means something else.",
+      "'Autocracy' refers to a different concept.",
+      "'Democracy' accurately means 'a government by the people'.",
+      "'Bureaucracy' does not match the given description."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.4, p31, English Comprehension syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-16"
+  },
+  {
+    "id": "ssc:cgl-t1-m16-e19",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Substitute phrase with 'Bureaucracy'",
+    "difficulty": "medium",
+    "text": "Select the option that can be used as a one-word substitute for: 'A government by officials'.",
+    "options": [
+      "Plutocracy",
+      "Monarchy",
+      "Democracy",
+      "Bureaucracy"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 'Plutocracy' does not match the given description.\n\nB. Incorrect. 'Monarchy' means something else.\n\nC. Incorrect. 'Democracy' refers to a different concept.\n\nD. Correct. 'Bureaucracy' accurately means 'a government by officials'.",
+    "optionRationales": [
+      "'Plutocracy' does not match the given description.",
+      "'Monarchy' means something else.",
+      "'Democracy' refers to a different concept.",
+      "'Bureaucracy' accurately means 'a government by officials'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.4, p31, English Comprehension syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-16"
+  },
+  {
+    "id": "ssc:cgl-t1-m16-e20",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Substitute phrase with 'Plutocracy'",
+    "difficulty": "medium",
+    "text": "Select the option that can be used as a one-word substitute for: 'A government by the wealthy'.",
+    "options": [
+      "Autocracy",
+      "Anarchy",
+      "Plutocracy",
+      "Theocracy"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 'Autocracy' does not match the given description.\n\nB. Incorrect. 'Anarchy' means something else.\n\nC. Correct. 'Plutocracy' accurately means 'a government by the wealthy'.\n\nD. Incorrect. 'Theocracy' refers to a different concept.",
+    "optionRationales": [
+      "'Autocracy' does not match the given description.",
+      "'Anarchy' means something else.",
+      "'Plutocracy' accurately means 'a government by the wealthy'.",
+      "'Theocracy' refers to a different concept."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.4, p31, English Comprehension syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-16"
+  },
+  {
+    "id": "ssc:cgl-t1-m16-e21",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Extract supported conclusion from short passage",
+    "difficulty": "difficult",
+    "text": "Read the passage: 'Although electric ferries are quieter than diesel vessels, island operators still keep one backup diesel ferry for weeks with unusually heavy cargo loads.' Why do operators retain a backup diesel ferry?",
+    "options": [
+      "Because electric ferries are louder",
+      "Because passengers dislike quiet rides",
+      "To handle unusually heavy cargo loads",
+      "To replace all electric ferries next month"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This exaggerates or contradicts the passage.\n\nB. Incorrect. The passage says the opposite or omits this claim.\n\nC. Correct. The passage directly states this outcome.\n\nD. Incorrect. This is not supported by the text.",
+    "optionRationales": [
+      "This exaggerates or contradicts the passage.",
+      "The passage says the opposite or omits this claim.",
+      "The passage directly states this outcome.",
+      "This is not supported by the text."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.4, p31, English Comprehension syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-16"
+  },
+  {
+    "id": "ssc:cgl-t1-m16-e22",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Extract supported conclusion from short passage",
+    "difficulty": "difficult",
+    "text": "Read the passage: 'The museum eliminated paper brochures and placed QR plaques next to exhibits. Visitor complaints dropped after staff installed free Wi-Fi inside the galleries.' What enabled the reduction in visitor complaints about QR plaques?",
+    "options": [
+      "Printing thicker paper brochures",
+      "Increasing ticket prices",
+      "Removal of all exhibits",
+      "Installation of free Wi-Fi inside the galleries"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This is not supported by the text.\n\nB. Incorrect. The passage says the opposite or omits this claim.\n\nC. Incorrect. This exaggerates or contradicts the passage.\n\nD. Correct. The passage directly states this outcome.",
+    "optionRationales": [
+      "This is not supported by the text.",
+      "The passage says the opposite or omits this claim.",
+      "This exaggerates or contradicts the passage.",
+      "The passage directly states this outcome."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.4, p31, English Comprehension syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-16"
+  },
+  {
+    "id": "ssc:cgl-t1-m16-e23",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Extract supported conclusion from short passage",
+    "difficulty": "difficult",
+    "text": "Read the passage: 'A municipal study showed that households given two separate bins—wet and dry—increased recycling rates by 22% compared with single-bin streets.' What intervention raised household recycling rates?",
+    "options": [
+      "Mixing all waste at the kerb",
+      "Providing two separate bins for wet and dry waste",
+      "Reducing waste collection days",
+      "Charging fines for using two bins"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This is not supported by the text.\n\nB. Correct. The passage directly states this outcome.\n\nC. Incorrect. This exaggerates or contradicts the passage.\n\nD. Incorrect. The passage says the opposite or omits this claim.",
+    "optionRationales": [
+      "This is not supported by the text.",
+      "The passage directly states this outcome.",
+      "This exaggerates or contradicts the passage.",
+      "The passage says the opposite or omits this claim."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.4, p31, English Comprehension syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-16"
+  },
+  {
+    "id": "ssc:cgl-t1-m16-e24",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Extract supported conclusion from short passage",
+    "difficulty": "difficult",
+    "text": "Read the passage: 'While online courses expanded access for remote learners, completion rates remained lower when students lacked regular mentor check-ins.' What factor is linked to higher persistence in online courses according to the passage?",
+    "options": [
+      "Longer recorded lectures without feedback",
+      "Blocking remote learners",
+      "Removing deadlines",
+      "Regular mentor check-ins"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This exaggerates or contradicts the passage.\n\nB. Incorrect. The passage says the opposite or omits this claim.\n\nC. Incorrect. This is not supported by the text.\n\nD. Correct. The passage directly states this outcome.",
+    "optionRationales": [
+      "This exaggerates or contradicts the passage.",
+      "The passage says the opposite or omits this claim.",
+      "This is not supported by the text.",
+      "The passage directly states this outcome."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.4, p31, English Comprehension syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-16"
+  },
+  {
+    "id": "ssc:cgl-t1-m16-e25",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Extract supported conclusion from short passage",
+    "difficulty": "difficult",
+    "text": "Read the passage: 'The village school started serving hot breakfasts at 8 a.m. Within a semester, late arrivals fell by half and morning reading scores improved modestly.' Which change followed the introduction of hot breakfasts?",
+    "options": [
+      "No change in punctuality",
+      "Fewer late arrivals and modest gains in morning reading",
+      "Cancellation of morning classes",
+      "A sharp drop in attendance"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The passage says the opposite or omits this claim.\n\nB. Correct. The passage directly states this outcome.\n\nC. Incorrect. This is not supported by the text.\n\nD. Incorrect. This exaggerates or contradicts the passage.",
+    "optionRationales": [
+      "The passage says the opposite or omits this claim.",
+      "The passage directly states this outcome.",
+      "This is not supported by the text.",
+      "This exaggerates or contradicts the passage."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.4, p31, English Comprehension syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-16"
+  }
+]

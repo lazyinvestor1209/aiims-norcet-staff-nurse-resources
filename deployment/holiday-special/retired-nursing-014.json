@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "kind": "retired-nursing-original-allocation",
+  "previousPaperId": "norcet-mains-014",
+  "previousPR": 1036,
+  "previousCommit": "96f1c14ae56bfeb040df9c83c8b6b8c5823bf850",
+  "replacementId": "norcet-mains-new-year-2027-special",
+  "replacementCommit": "8df2c2c3327ef16ee9b3023283098e0ff9bd18cf",
+  "status": "retired-never-admit-old-candidate",
+  "sourcePins": [
+    {
+      "path": "content/nursing/full-mocks/drafts/norcet-mains-014/manifest.json",
+      "sha256": "dd0ae352f2aae06b7a01d77f70d94c8b863dbcffe948ef6ce80bb4a3b4619cf7",
+      "blob": "40fdd46ea71e5e17b83f3e1d9f6038995baee02f"
+    },
+    {
+      "path": "content/nursing/full-mocks/drafts/norcet-mains-014/section-01.json",
+      "sha256": "ecd01905fe2595a33304b9970575e34af0a8244c4d7fa00dd0b27b09055f1f56",
+      "blob": "e5265d63f9407dc2c9e058bc79e36baf07f9a157"
+    },
+    {
+      "path": "content/nursing/full-mocks/drafts/norcet-mains-014/section-02.json",
+      "sha256": "04e2ba18178399a58268c8b13da4dbe6d0be80abf1785d1f2469542e22eefe30",
+      "blob": "4013a42d1e98814396a2996155dfefe95ce2cbc1"
+    },
+    {
+      "path": "content/nursing/full-mocks/drafts/norcet-mains-014/section-03.json",
+      "sha256": "7760d3919178b9087521e68e598325d38a7a6a05cea1affbbce1635b2597dfa3",
+      "blob": "e0cb456ba70555826458f2518a183f56616cd66d"
+    },
+    {
+      "path": "content/nursing/full-mocks/drafts/norcet-mains-014/section-04.json",
+      "sha256": "a818d7572d43f2ecb0270513cf7a94792a9863aea25b88ec638e673f52d8179d",
+      "blob": "69aa41108101f1f152bfcdc3a5b8204c7c1cf270"
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "date": "2027-01-01",
+  "purpose": "Owner requested safe PR backlog reconciliation. Preserve isolated review candidates, NOT activate any publishing feature.",
+  "source_prs": [
+    {
+      "pr": 1082,
+      "head": "d39afab7d9e07c7ac0b500a0ef04a65aa0b91555",
+      "original_paths": [
+        {
+          "path": ".github/workflows/social-visuals-offline.yml",
+          "sha": "5f4bb9f7492ff048d5912fc8e978382cdcec0206"
+        },
+        {
+          "path": "social_visuals/README.md",
+          "sha": "970c42ab012ad46fca1a5eb1c8dd237efd27f4e4"
+        },
+        {
+          "path": "social_visuals/__init__.py",
+          "sha": "6123c2aeb2d1aeb9b44e6757a40863d33ec63092"
+        },
+        {
+          "path": "social_visuals/concept_3d.py",
+          "sha": "f23b4e796287a951ed7611fa4e5940c460b2f40a"
+        },
+        {
+          "path": "social_visuals/preview.py",
+          "sha": "fa372577149cea3fbbd04ee02be3191a070762ea"
+        },
+        {
+          "path": "social_visuals/test_concept_3d.py",
+          "sha": "c56b6685e724e1d5f5aa5a5489bd70e75f06624e"
+        }
+      ]
+    },
+    {
+      "pr": 1063,
+      "head": "f608df81b979f08a5b5b68616d7ddf28dd1383dd",
+      "original_paths": [
+        {
+          "path": "social_nursing_visual/concepts/README.md",
+          "sha": "43e226dc8b13a94c8935c235c1bec0c23133ad49"
+        },
+        {
+          "path": "social_nursing_visual/concepts/concepts.json",
+          "sha": "c0c77724e0805d09ed6dc164b3cb07e8aba89d61"
+        },
+        {
+          "path": "social_nursing_visual/concepts/motion.py",
+          "sha": "4e97a9d31f6c8d9858d0c61bd17211c053ea0ef8"
+        },
+        {
+          "path": "social_nursing_visual/concepts/motion_raster.py",
+          "sha": "0e9fcfa556f6ce507705de8100910d18e05fa644"
+        },
+        {
+          "path": "social_nursing_visual/concepts/preview.html",
+          "sha": "b4b238794ff3e5cdd585bae06a15cc258ba338d0"
+        },
+        {
+          "path": "social_nursing_visual/concepts/scenes.json",
+          "sha": "c565e72517235f239f76c6668b83e8f3ade97e1b"
+        },
+        {
+          "path": "social_nursing_visual/concepts/test_motion.py",
+          "sha": "041af08c727d86550663b0b02fe5b0f80d4bb80b"
+        }
+      ]
+    },
+    {
+      "pr": 1062,
+      "head": "e0eeb24ab153a2e322b36bb2a5efff58d2718a18",
+      "original_paths": [
+        {
+          "path": "social_nursing_visual/README.md",
+          "sha": "26c797b3699b8986764311960620f1fb4252ac0b"
+        },
+        {
+          "path": "social_nursing_visual/assets/pilot-001.svg",
+          "sha": "1f6d66daf1e7beb5a6bd22ba760f88d3f4190ce7"
+        },
+        {
+          "path": "social_nursing_visual/assets/pilot-002.svg",
+          "sha": "aaa055221cc5c90bf72d46d66e837fb32c03d7b7"
+        },
+        {
+          "path": "social_nursing_visual/assets/pilot-003.svg",
+          "sha": "6875186f5df555d76eab3dd39cae706807e67afd"
+        },
+        {
+          "path": "social_nursing_visual/assets/pilot-004.svg",
+          "sha": "c93a02a54609022bdb9bca1a0f7a80f8cb932c2d"
+        },
+        {
+          "path": "social_nursing_visual/pilot.json",
+          "sha": "b0f17ccaa268b4fbbc28cdb777296acac468e1e5"
+        },
+        {
+          "path": "social_nursing_visual/preview.html",
+          "sha": "051e2d71ccdc3433264fe70bd84a3c47b3cde6cf"
+        },
+        {
+          "path": "social_nursing_visual/test_pilot.py",
+          "sha": "6cd6c8a144868e0650d4caa6e17b3e70c0ac3233"
+        },
+        {
+          "path": "social_nursing_visual/validate_pilot.py",
+          "sha": "bc58681897920fe3a0d82bc180b3cecdbeec13b6"
+        }
+      ]
+    },
+    {
+      "pr": 1060,
+      "head": "79763b9f7540c0402a19487fc4c3cb9d20a96127",
+      "original_paths": [
+        {
+          "path": "social_motion/README.md",
+          "sha": "ef73a730d0d5b1a0a2c13c51b465292228ef9407"
+        },
+        {
+          "path": "social_motion/demo.py",
+          "sha": "5dbacea11e9eacb57647c8dac1ac5fcf95b652b5"
+        },
+        {
+          "path": "social_motion/effects.py",
+          "sha": "e1780fd8b88b9625aea6f88ceaf7a3a1da22d8c2"
+        },
+        {
+          "path": "social_motion/test_effects.py",
+          "sha": "cb5a1b7340c7681372a5970ef31ae917a5c518de"
+        }
+      ]
+    },
+    {
+      "pr": 1058,
+      "head": "18c20fa87caa1680736bc6d9704f9364acd72d6d",
+      "original_paths": [
+        {
+          "path": "social_geography/README.md",
+          "sha": "5af337eb0b7dd9877a1c6c992a7609c1c95d461d"
+        },
+        {
+          "path": "social_geography/THEORY_INTEGRATION.md",
+          "sha": "faae8192bc23e54a8ccbe698234b846c077df8e8"
+        },
+        {
+          "path": "social_geography/rain-shadow-preview.html",
+          "sha": "1b90b1f027d6438149bb0ce89c9c3746ff8be227"
+        },
+        {
+          "path": "social_geography/render_fixture.py",
+          "sha": "dd26bf1c6651a8843d73ffdf2757b8b9de0b333f"
+        },
+        {
+          "path": "social_geography/test-rain-shadow.mjs",
+          "sha": "801e2d8e2cb878fceb089b6aaf6e03faef575b9e"
+        },
+        {
+          "path": "social_geography/test_theory_engine.py",
+          "sha": "8e4824db84f04a136607c57cd93be76e9df64006"
+        },
+        {
+          "path": "social_geography/theory_catalog.json",
+          "sha": "ec4b3255751115c8ed6d817cc4abba387a10f1c1"
+        },
+        {
+          "path": "social_geography/theory_engine.py",
+          "sha": "87d2fae3cad136451edbf3025258bc689aea97d0"
+        }
+      ]
+    },
+    {
+      "pr": 1055,
+      "head": "7255e8166e79832832d010963c7f677b7e5e79e8",
+      "original_paths": [
+        {
+          "path": "social_news/README.md",
+          "sha": "8506b41f014f8ae532674c6605cc484eeb35f896"
+        },
+        {
+          "path": "social_news/selector.py",
+          "sha": "3e06bb365103644ae568bd57e02dae8df130e28e"
+        },
+        {
+          "path": "social_news/test_selector.py",
+          "sha": "9102b38aa38ee2dc5d33cdaf8d5947e108a431d2"
+        }
+      ]
+    }
+  ],
+  "integration": {
+    "tests": "41 local tests across six exact-source branches passed, including actual silent video, raster and JS frame checks. PR-only offline workflow expanded to run those tests; no scheduled or push trigger, credential use, publication or TTS.",
+    "clinical_and_editorial": "Not a certification of candidate lesson content. Retain source, visual, narrated-media and editorial release holds.",
+    "runtime": "No existing publisher, website, schedule, Worker, recovery state, source allowlist, voice calls or account permissions changed. News selector production allowlist remains empty. No live use authorized.",
+    "production": "No source here under website/Chapters/Assets/content, no public scoring or inventory additions. Any future runtime hookup requires a separately reviewed PR."
+  }
+}

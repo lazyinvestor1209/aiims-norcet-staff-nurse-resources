@@ -15,7 +15,7 @@ import hashlib
 from urllib import request,error,parse
 from zoneinfo import ZoneInfo
 from publisher import Meta, NoRedirect, run_git, validate_public_images, write_media, DEFAULT_API_VERSION
-from bank import CRONS, SLOTS, NEW_SLOTS, SCHEDULE_CUTOVER, slots_for, format_for, choose, history_dates
+from bank import CRONS, SLOTS, NEW_SLOTS, THREE_REEL_SLOTS, SCHEDULE_CUTOVER, THREE_REELS_CUTOVER, slots_for, format_for, choose, history_dates
 from exams_recovery_event import event_mode
 from priority import TOPICS
 from reels import timed_plan, concept_plan, encode, reel_caption, MCQ_SECONDS, CONCEPT_SECONDS
@@ -427,7 +427,7 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument("mode",choices=["preview","verify-account","verify-gemini","publish","manual"])
-    ap.add_argument("--slot",type=int,choices=list(NEW_SLOTS),default=6)
+    ap.add_argument("--slot",type=int,choices=sorted(set(NEW_SLOTS)|set(THREE_REEL_SLOTS)),default=6)
     ap.add_argument("--output",type=Path,default=Path("exams-preview"))
     args=ap.parse_args()
     if args.mode=="verify-account":
@@ -445,7 +445,7 @@ def main():
                 if "[exams-gemini-check]" not in payload.get("head_commit",{}).get("message",""):
                     raise RuntimeError("Gemini verification push marker missing.")
                 current_main(ROOT)
-        preview_day=max(dt.datetime.now(TZ).date(),SCHEDULE_CUTOVER)
+        preview_day=max(dt.datetime.now(TZ).date(),THREE_REELS_CUTOVER)
         q,images,cap,mode=build(args.slot,preview_day,[],require=require,preview=not require)
         if slots_for(preview_day)[args.slot]=="carousel":write_media(images,args.output)
         else:encode(images,args.output)

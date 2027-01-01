@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "kind": "nursing-json-master-release",
+  "paperId": "norcet-mains-018",
+  "version": 1,
+  "profile": {
+    "id": "norcet-mains-practice",
+    "questions": 160,
+    "nursing": 160,
+    "general": 0,
+    "minutes": 180,
+    "sections": 4,
+    "sectionQuestions": 40,
+    "sectionMinutes": 45,
+    "penalty": 0.3333333333333333
+  },
+  "sections": [
+    "cad03336f0fa46c2157fe59f2ae3c797ce6bc773b9fc7cec32df3def2a242f8f",
+    "324e9cbbba2a8dada3939aac0947da59ff3dbdd778bb0acceeb169d3ab2392f3",
+    "d3e18dadb998b03c4864e3862cb839b19e0be76e69b9488528b0fe34cd79737a",
+    "c7e4b4d724a8170daa3c545033c17a653ffb0a939e0c243a0ce65f0200335b03"
+  ],
+  "editorialDifficulty": {
+    "easy": 48,
+    "medium": 80,
+    "difficult": 32
+  },
+  "state": "draft-pending-review",
+  "origin": "original-practice"
+}

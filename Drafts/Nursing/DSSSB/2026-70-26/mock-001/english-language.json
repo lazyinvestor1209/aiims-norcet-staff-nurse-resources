@@ -1,0 +1,642 @@
+[
+  {
+    "id": "dsssb:70-26:m001:e01",
+    "section": "english-language",
+    "topic": "zero-article-language",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "Choose the correct article in ordinary standard English, referring to a language generally: 'The visitor speaks ___ French fluently.'",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "optionRationales": [
+          "A is not used before the ordinary name of a language here.",
+          "An is likewise inappropriate before this proper language name.",
+          "The would need a special identifying context, not French generally.",
+          "Names of languages are normally used without an article in this construction."
+        ],
+        "rationale": "A. Incorrect: A is not used before the ordinary name of a language here.\n\nB. Incorrect: An is likewise inappropriate before this proper language name.\n\nC. Incorrect: The would need a special identifying context, not French generally.\n\nD. Correct: Names of languages are normally used without an article in this construction."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e02",
+    "section": "english-language",
+    "topic": "preposition",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "Choose the correct word: 'The notice was pinned ___ the board.'",
+        "options": [
+          "on",
+          "at",
+          "in",
+          "through"
+        ],
+        "optionRationales": [
+          "'On the board' describes its attachment to the surface.",
+          "'At' identifies a location but not attachment to the surface.",
+          "'In the board' would imply inside the board.",
+          "'Through' describes passage from one side to another."
+        ],
+        "rationale": "A. Correct: 'On the board' describes its attachment to the surface.\n\nB. Incorrect: 'At' identifies a location but not attachment to the surface.\n\nC. Incorrect: 'In the board' would imply inside the board.\n\nD. Incorrect: 'Through' describes passage from one side to another."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e03",
+    "section": "english-language",
+    "topic": "synonym-fragrant",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "What does 'fragrant' mean in 'A fragrant flower stood beside the window'?",
+        "options": [
+          "Sweet-smelling",
+          "Very heavy",
+          "Nearly dry",
+          "Unusually cold"
+        ],
+        "optionRationales": [
+          "Fragrant means having a pleasant smell.",
+          "Weight is not described by fragrant.",
+          "Dryness is unrelated to its smell.",
+          "Cold describes temperature, not fragrance."
+        ],
+        "rationale": "A. Correct: Fragrant means having a pleasant smell.\n\nB. Incorrect: Weight is not described by fragrant.\n\nC. Incorrect: Dryness is unrelated to its smell.\n\nD. Incorrect: Cold describes temperature, not fragrance."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e04",
+    "section": "english-language",
+    "topic": "antonym-courteous",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "Choose the opposite of 'courteous' in 'a courteous reply'.",
+        "options": [
+          "Polite",
+          "Rude",
+          "Patient",
+          "Helpful"
+        ],
+        "optionRationales": [
+          "Polite is similar to courteous, not its opposite.",
+          "Rude means lacking polite and respectful behaviour, the opposite here.",
+          "Patient means willing to wait calmly, not the opposite of courtesy.",
+          "Helpful describes assistance; it does not oppose courtesy."
+        ],
+        "rationale": "A. Incorrect: Polite is similar to courteous, not its opposite.\n\nB. Correct: Rude means lacking polite and respectful behaviour, the opposite here.\n\nC. Incorrect: Patient means willing to wait calmly, not the opposite of courtesy.\n\nD. Incorrect: Helpful describes assistance; it does not oppose courtesy."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e05",
+    "section": "english-language",
+    "topic": "spelling-unanimous",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "Which is the standard spelling of the adjective meaning fully agreed by every member of a group?",
+        "options": [
+          "Unanymous",
+          "Unanimus",
+          "Unanimmous",
+          "Unanimous"
+        ],
+        "optionRationales": [
+          "The correct word has i in the middle, not y.",
+          "The correct ending is -mous, not -mus.",
+          "Only one m appears before -ous.",
+          "Unanimous is the standard spelling of the word meaning full agreement."
+        ],
+        "rationale": "A. Incorrect: The correct word has i in the middle, not y.\n\nB. Incorrect: The correct ending is -mous, not -mus.\n\nC. Incorrect: Only one m appears before -ous.\n\nD. Correct: Unanimous is the standard spelling of the word meaning full agreement."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e06",
+    "section": "english-language",
+    "topic": "subject-verb-agreement",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "Choose the sentence with correct subject–verb agreement.",
+        "options": [
+          "The records are ready.",
+          "The records is ready.",
+          "The records be ready.",
+          "The records has ready."
+        ],
+        "optionRationales": [
+          "'Records' is plural, so 'are' agrees with it.",
+          "The plural subject 'records' does not agree with 'is'.",
+          "The uninflected 'be' is not the correct finite verb here.",
+          "'Has' is singular and does not form this adjective construction."
+        ],
+        "rationale": "A. Correct: 'Records' is plural, so 'are' agrees with it.\n\nB. Incorrect: The plural subject 'records' does not agree with 'is'.\n\nC. Incorrect: The uninflected 'be' is not the correct finite verb here.\n\nD. Incorrect: 'Has' is singular and does not form this adjective construction."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e07",
+    "section": "english-language",
+    "topic": "homophone-weather",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "Choose the word that refers to atmospheric conditions: 'The organiser checked the ___ forecast before arranging the outdoor event.'",
+        "options": [
+          "Whether",
+          "Weather",
+          "Weathered",
+          "Weathering"
+        ],
+        "optionRationales": [
+          "Whether introduces alternatives or an indirect question, not atmospheric conditions.",
+          "Weather means atmospheric conditions such as rain and wind; a weather forecast predicts those conditions.",
+          "Weathered describes a surface changed by exposure to the elements.",
+          "Weathering is the process of deterioration through exposure, not the conditions being forecast."
+        ],
+        "rationale": "A. Incorrect: Whether introduces alternatives or an indirect question, not atmospheric conditions.\n\nB. Correct: Weather means atmospheric conditions such as rain and wind; a weather forecast predicts those conditions.\n\nC. Incorrect: Weathered describes a surface changed by exposure to the elements.\n\nD. Incorrect: Weathering is the process of deterioration through exposure, not the conditions being forecast."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e08",
+    "section": "english-language",
+    "topic": "tense",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "Choose the correct verb: 'Yesterday, the office ___ at six o'clock.'",
+        "options": [
+          "closes",
+          "closing",
+          "close",
+          "closed"
+        ],
+        "optionRationales": [
+          "'Closes' is simple present, not the stated past.",
+          "'Closing' is not a complete finite verb by itself.",
+          "The base form does not express this completed past event.",
+          "The time word 'yesterday' indicates the completed past event; use 'closed'."
+        ],
+        "rationale": "A. Incorrect: 'Closes' is simple present, not the stated past.\n\nB. Incorrect: 'Closing' is not a complete finite verb by itself.\n\nC. Incorrect: The base form does not express this completed past event.\n\nD. Correct: The time word 'yesterday' indicates the completed past event; use 'closed'."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e09",
+    "section": "english-language",
+    "topic": "passive-gerund",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "Choose the sentence that preserves the meaning of 'She dislikes people interrupting her', with the action expressed in a passive gerund.",
+        "options": [
+          "She dislikes being interrupting.",
+          "She dislikes to be interrupt.",
+          "She dislikes being interrupted.",
+          "She dislikes interrupting people."
+        ],
+        "optionRationales": [
+          "A passive gerund needs being followed by a past participle, not -ing.",
+          "Interrupt must be interrupted in a passive; this does not use a gerund.",
+          "Being + interrupted expresses receiving the action, preserving her dislike.",
+          "This reverses the roles: she would be the one interrupting others."
+        ],
+        "rationale": "A. Incorrect: A passive gerund needs being followed by a past participle, not -ing.\n\nB. Incorrect: Interrupt must be interrupted in a passive; this does not use a gerund.\n\nC. Correct: Being + interrupted expresses receiving the action, preserving her dislike.\n\nD. Incorrect: This reverses the roles: she would be the one interrupting others."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e10",
+    "section": "english-language",
+    "topic": "reported-speech",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "Change to indirect speech using conventional backshift: Maya said, 'I am waiting outside.'",
+        "options": [
+          "Maya said that she had waited outside.",
+          "Maya said that she was waiting outside.",
+          "Maya said that she will wait outside.",
+          "Maya said that I was waiting outside."
+        ],
+        "optionRationales": [
+          "Past perfect suggests an earlier completed action rather than the ongoing one.",
+          "The pronoun changes to she and present continuous backshifts to past continuous.",
+          "This replaces the ongoing action with a future action.",
+          "'I' incorrectly points to the reporter, not Maya."
+        ],
+        "rationale": "A. Incorrect: Past perfect suggests an earlier completed action rather than the ongoing one.\n\nB. Correct: The pronoun changes to she and present continuous backshifts to past continuous.\n\nC. Incorrect: This replaces the ongoing action with a future action.\n\nD. Incorrect: 'I' incorrectly points to the reporter, not Maya."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e11",
+    "section": "english-language",
+    "topic": "idiom",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "In the sentence 'The supervisor kept an eye on the stockroom', what does 'kept an eye on' mean?",
+        "options": [
+          "Ignored completely",
+          "Placed a picture inside",
+          "Watched or monitored",
+          "Moved the room"
+        ],
+        "optionRationales": [
+          "Ignoring is the opposite of watching carefully.",
+          "The expression is figurative, not about placing an object.",
+          "The idiom means watched or monitored attentively.",
+          "There is no reference to moving a physical room."
+        ],
+        "rationale": "A. Incorrect: Ignoring is the opposite of watching carefully.\n\nB. Incorrect: The expression is figurative, not about placing an object.\n\nC. Correct: The idiom means watched or monitored attentively.\n\nD. Incorrect: There is no reference to moving a physical room."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e12",
+    "section": "english-language",
+    "topic": "imply-versus-infer",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "The report did not state the cause directly, but its figures ___ a shortage. From those figures, readers could ___ that conclusion. Choose the pair.",
+        "options": [
+          "implied; infer",
+          "inferred; imply",
+          "implied; imply",
+          "inferred; infer"
+        ],
+        "optionRationales": [
+          "Evidence implies or suggests a conclusion; a reader infers or draws the conclusion from that evidence.",
+          "This reverses the direction: the figures suggest the conclusion and the readers draw it.",
+          "The first verb works, but readers in this context draw the conclusion rather than suggest it.",
+          "The report's figures suggest a shortage rather than themselves deducing it."
+        ],
+        "rationale": "A. Correct: Evidence implies or suggests a conclusion; a reader infers or draws the conclusion from that evidence.\n\nB. Incorrect: This reverses the direction: the figures suggest the conclusion and the readers draw it.\n\nC. Incorrect: The first verb works, but readers in this context draw the conclusion rather than suggest it.\n\nD. Incorrect: The report's figures suggest a shortage rather than themselves deducing it."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e13",
+    "section": "english-language",
+    "topic": "temporal-once",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "The gate will open ___ the maintenance check is complete; it must remain closed until that point.",
+        "options": [
+          "while",
+          "whereas",
+          "once",
+          "unless"
+        ],
+        "optionRationales": [
+          "While indicates simultaneous events, not opening after a completed check.",
+          "Whereas marks a contrast and does not express the stated sequence.",
+          "Once indicates opening after the check has been completed, matching the restriction.",
+          "Unless expresses an exception and reverses the intended condition."
+        ],
+        "rationale": "A. Incorrect: While indicates simultaneous events, not opening after a completed check.\n\nB. Incorrect: Whereas marks a contrast and does not express the stated sequence.\n\nC. Correct: Once indicates opening after the check has been completed, matching the restriction.\n\nD. Incorrect: Unless expresses an exception and reverses the intended condition."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e14",
+    "section": "english-language",
+    "topic": "word-formation",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "Choose the noun formed from the adjective 'available'.",
+        "options": [
+          "Availability",
+          "Avail",
+          "Availablely",
+          "Availably"
+        ],
+        "optionRationales": [
+          "Availability is the noun referring to the state of being available.",
+          "Avail does not denote the state of being available in this context.",
+          "Availablely is not the standard noun form.",
+          "Availably is an adverbial form, not the requested noun."
+        ],
+        "rationale": "A. Correct: Availability is the noun referring to the state of being available.\n\nB. Incorrect: Avail does not denote the state of being available in this context.\n\nC. Incorrect: Availablely is not the standard noun form.\n\nD. Incorrect: Availably is an adverbial form, not the requested noun."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e15",
+    "section": "english-language",
+    "topic": "go-on-infinitive-new-activity",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "The lecturer finished describing the first experiment and then moved to the results of a different experiment. Choose the version that explicitly marks this move to a new activity: 'The lecturer went on ___.'",
+        "options": [
+          "explaining the first experiment",
+          "to explain the second experiment",
+          "to explaining the second experiment",
+          "explain the second experiment"
+        ],
+        "optionRationales": [
+          "Go on doing something means continuing the same activity; the first experiment has already been described.",
+          "Go on to do something marks the next different action: explaining the second experiment.",
+          "In this construction, to takes the base form of the verb, not explaining.",
+          "Go on needs an appropriate complement, not the bare verb explain in this sentence."
+        ],
+        "rationale": "A. Incorrect: Go on doing something means continuing the same activity; the first experiment has already been described.\n\nB. Correct: Go on to do something marks the next different action: explaining the second experiment.\n\nC. Incorrect: In this construction, to takes the base form of the verb, not explaining.\n\nD. Incorrect: Go on needs an appropriate complement, not the bare verb explain in this sentence."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e16",
+    "section": "english-language",
+    "topic": "economic-versus-economical",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "The new vehicle uses less fuel than the old one for the same journey. Which word describes it in this sense?",
+        "options": [
+          "Economic",
+          "Economically",
+          "Economy",
+          "Economical"
+        ],
+        "optionRationales": [
+          "Economic ordinarily relates to economic activity or the economy; economical is the precise adjective for efficient resource use.",
+          "Economically is an adverb, not the requested adjective describing the vehicle.",
+          "Economy is a noun; it does not supply the requested adjective.",
+          "Economical describes using money, fuel or other resources efficiently."
+        ],
+        "rationale": "A. Incorrect: Economic ordinarily relates to economic activity or the economy; economical is the precise adjective for efficient resource use.\n\nB. Incorrect: Economically is an adverb, not the requested adjective describing the vehicle.\n\nC. Incorrect: Economy is a noun; it does not supply the requested adjective.\n\nD. Correct: Economical describes using money, fuel or other resources efficiently."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e17",
+    "section": "english-language",
+    "topic": "only-focus-recipient",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "Choose the sentence in which only clearly restricts the recipient of the report, not the sender, the action or the item sent.",
+        "options": [
+          "Only the assistant sent the report to the supervisor.",
+          "The assistant only sent the report to the supervisor.",
+          "The assistant sent only the report to the supervisor.",
+          "The assistant sent the report only to the supervisor."
+        ],
+        "optionRationales": [
+          "Only stands before the assistant, so it restricts the sender.",
+          "Only stands before sent; this does not unambiguously restrict the recipient.",
+          "Only stands before the report, so it restricts the item sent.",
+          "Only stands before to the supervisor, clearly restricting the recipient."
+        ],
+        "rationale": "A. Incorrect: Only stands before the assistant, so it restricts the sender.\n\nB. Incorrect: Only stands before sent; this does not unambiguously restrict the recipient.\n\nC. Incorrect: Only stands before the report, so it restricts the item sent.\n\nD. Correct: Only stands before to the supervisor, clearly restricting the recipient."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e18",
+    "section": "english-language",
+    "topic": "explain-recipient-preposition",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "Choose the standard English sentence meaning that the guide made the route clear to us.",
+        "options": [
+          "The guide explained us the route.",
+          "The guide explained the route to us.",
+          "The guide explained to the route us.",
+          "The guide explained the route us."
+        ],
+        "optionRationales": [
+          "Explain does not take this double-object construction in standard English.",
+          "Use explain + thing + to + recipient: the route is the thing explained and us identifies the recipients.",
+          "This reverses the structure: the route is not the recipient.",
+          "The recipient requires the preposition to in this construction."
+        ],
+        "rationale": "A. Incorrect: Explain does not take this double-object construction in standard English.\n\nB. Correct: Use explain + thing + to + recipient: the route is the thing explained and us identifies the recipients.\n\nC. Incorrect: This reverses the structure: the route is not the recipient.\n\nD. Incorrect: The recipient requires the preposition to in this construction."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e19",
+    "section": "english-language",
+    "topic": "reading-comprehension",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "Read the passage: 'A training centre began recording how often learners revisited a topic after making mistakes. It discovered that a high number of visits did not always mean better understanding. The instructors therefore added a short follow-up task requiring learners to explain their answers.' What was the purpose of the follow-up task?",
+        "options": [
+          "To prevent all revisits",
+          "To increase the number of visits without regard to learning",
+          "To assess understanding rather than relying only on visit counts",
+          "To replace all explanations with attendance records"
+        ],
+        "optionRationales": [
+          "The passage does not say revisits were prohibited.",
+          "The centre had already found that visit counts alone were unreliable.",
+          "The task asks learners to explain answers, providing evidence of understanding beyond visit frequency.",
+          "The task adds explanations rather than replacing them with records."
+        ],
+        "rationale": "A. Incorrect: The passage does not say revisits were prohibited.\n\nB. Incorrect: The centre had already found that visit counts alone were unreliable.\n\nC. Correct: The task asks learners to explain answers, providing evidence of understanding beyond visit frequency.\n\nD. Incorrect: The task adds explanations rather than replacing them with records."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e20",
+    "section": "english-language",
+    "topic": "punctuation-complex-list",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "Which sentence correctly punctuates a list of three city-and-state pairs?",
+        "options": [
+          "The centres are Jaipur; Rajasthan, Kochi; Kerala, and Pune; Maharashtra.",
+          "The centres are Jaipur Rajasthan; Kochi Kerala; and Pune Maharashtra.",
+          "The centres are Jaipur, Rajasthan; Kochi, Kerala; and Pune, Maharashtra.",
+          "The centres are Jaipur; Rajasthan; Kochi; Kerala; and Pune; Maharashtra."
+        ],
+        "optionRationales": [
+          "Semicolons separate each city from its own state, not the pairs.",
+          "Each pair lacks its internal comma between city and state.",
+          "Commas join city with its state while semicolons separate the three complex list items.",
+          "Each place is separated as though there were six separate items rather than three pairs."
+        ],
+        "rationale": "A. Incorrect: Semicolons separate each city from its own state, not the pairs.\n\nB. Incorrect: Each pair lacks its internal comma between city and state.\n\nC. Correct: Commas join city with its state while semicolons separate the three complex list items.\n\nD. Incorrect: Each place is separated as though there were six separate items rather than three pairs."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  }
+]

@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m11-e01",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Identify correct spelling of accommodate",
+    "difficulty": "easy",
+    "text": "Spelling check (1/25): Select the correctly spelt option corresponding to the word beginning with 'AC' and ending with 'TE'.",
+    "options": [
+      "ACCOMMODATE",
+      "ACCOMODATE",
+      "ACOMMODATE",
+      "ACCOMMODAT"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 'ACCOMMODATE' is the standard dictionary spelling.\n\nB. Incorrect. 'ACCOMODATE' is misspelt.\n\nC. Incorrect. 'ACOMMODATE' is misspelt.\n\nD. Incorrect. 'ACCOMMODAT' is misspelt.",
+    "optionRationales": [
+      "'ACCOMMODATE' is the standard dictionary spelling.",
+      "'ACCOMODATE' is misspelt.",
+      "'ACOMMODATE' is misspelt.",
+      "'ACCOMMODAT' is misspelt."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-e02",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Identify correct spelling of definitely",
+    "difficulty": "easy",
+    "text": "Spelling check (2/25): Select the correctly spelt option corresponding to the word beginning with 'DE' and ending with 'LY'.",
+    "options": [
+      "DEFINITELY",
+      "DEFENITELY",
+      "DEFINATELY",
+      "DEFINITLY"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 'DEFINITELY' is the standard dictionary spelling.\n\nB. Incorrect. 'DEFENITELY' is misspelt.\n\nC. Incorrect. 'DEFINATELY' is misspelt.\n\nD. Incorrect. 'DEFINITLY' is misspelt.",
+    "optionRationales": [
+      "'DEFINITELY' is the standard dictionary spelling.",
+      "'DEFENITELY' is misspelt.",
+      "'DEFINATELY' is misspelt.",
+      "'DEFINITLY' is misspelt."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-e03",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Identify correct spelling of separate",
+    "difficulty": "easy",
+    "text": "Spelling check (3/25): Select the correctly spelt option corresponding to the word beginning with 'SE' and ending with 'TE'.",
+    "options": [
+      "SEPERATE",
+      "SEPARETE",
+      "SEPARATE",
+      "SEPRATE"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 'SEPERATE' is misspelt.\n\nB. Incorrect. 'SEPARETE' is misspelt.\n\nC. Correct. 'SEPARATE' is the standard dictionary spelling.\n\nD. Incorrect. 'SEPRATE' is misspelt.",
+    "optionRationales": [
+      "'SEPERATE' is misspelt.",
+      "'SEPARETE' is misspelt.",
+      "'SEPARATE' is the standard dictionary spelling.",
+      "'SEPRATE' is misspelt."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-e04",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Identify correct spelling of necessary",
+    "difficulty": "easy",
+    "text": "Spelling check (4/25): Select the correctly spelt option corresponding to the word beginning with 'NE' and ending with 'RY'.",
+    "options": [
+      "NECCESSARY",
+      "NECESSERY",
+      "NECESSARY",
+      "NECESARY"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 'NECCESSARY' is misspelt.\n\nB. Incorrect. 'NECESSERY' is misspelt.\n\nC. Correct. 'NECESSARY' is the standard dictionary spelling.\n\nD. Incorrect. 'NECESARY' is misspelt.",
+    "optionRationales": [
+      "'NECCESSARY' is misspelt.",
+      "'NECESSERY' is misspelt.",
+      "'NECESSARY' is the standard dictionary spelling.",
+      "'NECESARY' is misspelt."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-e05",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Identify correct spelling of committee",
+    "difficulty": "easy",
+    "text": "Spelling check (5/25): Select the correctly spelt option corresponding to the word beginning with 'CO' and ending with 'EE'.",
+    "options": [
+      "COMMITEE",
+      "COMMITTEE",
+      "COMITTEE",
+      "COMMMITTEE"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 'COMMITEE' is misspelt.\n\nB. Correct. 'COMMITTEE' is the standard dictionary spelling.\n\nC. Incorrect. 'COMITTEE' is misspelt.\n\nD. Incorrect. 'COMMMITTEE' is misspelt.",
+    "optionRationales": [
+      "'COMMITEE' is misspelt.",
+      "'COMMITTEE' is the standard dictionary spelling.",
+      "'COMITTEE' is misspelt.",
+      "'COMMMITTEE' is misspelt."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-e06",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Identify correct spelling of occurrence",
+    "difficulty": "easy",
+    "text": "Spelling check (6/25): Select the correctly spelt option corresponding to the word beginning with 'OC' and ending with 'CE'.",
+    "options": [
+      "OCURRENCE",
+      "OCCURRENCE",
+      "OCCURRANCE",
+      "OCCURENCE"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 'OCURRENCE' is misspelt.\n\nB. Correct. 'OCCURRENCE' is the standard dictionary spelling.\n\nC. Incorrect. 'OCCURRANCE' is misspelt.\n\nD. Incorrect. 'OCCURENCE' is misspelt.",
+    "optionRationales": [
+      "'OCURRENCE' is misspelt.",
+      "'OCCURRENCE' is the standard dictionary spelling.",
+      "'OCCURRANCE' is misspelt.",
+      "'OCCURENCE' is misspelt."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-e07",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Identify correct spelling of government",
+    "difficulty": "easy",
+    "text": "Spelling check (7/25): Select the correctly spelt option corresponding to the word beginning with 'GO' and ending with 'NT'.",
+    "options": [
+      "GOVERMENT",
+      "GOVERNMANT",
+      "GOVERNMENT",
+      "GOVRNMENT"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 'GOVERMENT' is misspelt.\n\nB. Incorrect. 'GOVERNMANT' is misspelt.\n\nC. Correct. 'GOVERNMENT' is the standard dictionary spelling.\n\nD. Incorrect. 'GOVRNMENT' is misspelt.",
+    "optionRationales": [
+      "'GOVERMENT' is misspelt.",
+      "'GOVERNMANT' is misspelt.",
+      "'GOVERNMENT' is the standard dictionary spelling.",
+      "'GOVRNMENT' is misspelt."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-e08",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Identify correct spelling of environment",
+    "difficulty": "easy",
+    "text": "Spelling check (8/25): Select the correctly spelt option corresponding to the word beginning with 'EN' and ending with 'NT'.",
+    "options": [
+      "ENVRONMENT",
+      "ENVIRONMANT",
+      "ENVIRONMENT",
+      "ENVIROMENT"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 'ENVRONMENT' is misspelt.\n\nB. Incorrect. 'ENVIRONMANT' is misspelt.\n\nC. Correct. 'ENVIRONMENT' is the standard dictionary spelling.\n\nD. Incorrect. 'ENVIROMENT' is misspelt.",
+    "optionRationales": [
+      "'ENVRONMENT' is misspelt.",
+      "'ENVIRONMANT' is misspelt.",
+      "'ENVIRONMENT' is the standard dictionary spelling.",
+      "'ENVIROMENT' is misspelt."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-e09",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Identify correct spelling of embarrass",
+    "difficulty": "easy",
+    "text": "Spelling check (9/25): Select the correctly spelt option corresponding to the word beginning with 'EM' and ending with 'SS'.",
+    "options": [
+      "EMBARRASSE",
+      "EMBARRASS",
+      "EMBARAS",
+      "EMBARASS"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 'EMBARRASSE' is misspelt.\n\nB. Correct. 'EMBARRASS' is the standard dictionary spelling.\n\nC. Incorrect. 'EMBARAS' is misspelt.\n\nD. Incorrect. 'EMBARASS' is misspelt.",
+    "optionRationales": [
+      "'EMBARRASSE' is misspelt.",
+      "'EMBARRASS' is the standard dictionary spelling.",
+      "'EMBARAS' is misspelt.",
+      "'EMBARASS' is misspelt."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-e10",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Identify correct spelling of privilege",
+    "difficulty": "easy",
+    "text": "Spelling check (10/25): Select the correctly spelt option corresponding to the word beginning with 'PR' and ending with 'GE'.",
+    "options": [
+      "PRIVILEDGE",
+      "PRIVILAGE",
+      "PRIVILEGE",
+      "PRIVELEGE"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 'PRIVILEDGE' is misspelt.\n\nB. Incorrect. 'PRIVILAGE' is misspelt.\n\nC. Correct. 'PRIVILEGE' is the standard dictionary spelling.\n\nD. Incorrect. 'PRIVELEGE' is misspelt.",
+    "optionRationales": [
+      "'PRIVILEDGE' is misspelt.",
+      "'PRIVILAGE' is misspelt.",
+      "'PRIVILEGE' is the standard dictionary spelling.",
+      "'PRIVELEGE' is misspelt."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-e11",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Explain the idiom 'Read between the lines'",
+    "difficulty": "medium",
+    "text": "Select the most appropriate meaning of the idiom: 'Read between the lines'.",
+    "options": [
+      "To read aloud",
+      "To write neatly",
+      "To skip pages",
+      "To understand the hidden or implied meaning"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 'To read aloud' is incorrect.\n\nB. Incorrect. 'To write neatly' does not match the idiomatic meaning.\n\nC. Incorrect. 'To skip pages' is a literal or unrelated misreading.\n\nD. Correct. The idiom 'Read between the lines' figuratively means: to understand the hidden or implied meaning.",
+    "optionRationales": [
+      "'To read aloud' is incorrect.",
+      "'To write neatly' does not match the idiomatic meaning.",
+      "'To skip pages' is a literal or unrelated misreading.",
+      "The idiom 'Read between the lines' figuratively means: to understand the hidden or implied meaning."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-e12",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Explain the idiom 'Sit on the fence'",
+    "difficulty": "medium",
+    "text": "Select the most appropriate meaning of the idiom: 'Sit on the fence'.",
+    "options": [
+      "To climb quickly",
+      "To avoid taking a side in a dispute",
+      "To agree immediately",
+      "To guard a farm"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 'To climb quickly' does not match the idiomatic meaning.\n\nB. Correct. The idiom 'Sit on the fence' figuratively means: to avoid taking a side in a dispute.\n\nC. Incorrect. 'To agree immediately' is incorrect.\n\nD. Incorrect. 'To guard a farm' is a literal or unrelated misreading.",
+    "optionRationales": [
+      "'To climb quickly' does not match the idiomatic meaning.",
+      "The idiom 'Sit on the fence' figuratively means: to avoid taking a side in a dispute.",
+      "'To agree immediately' is incorrect.",
+      "'To guard a farm' is a literal or unrelated misreading."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-e13",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Explain the idiom 'Speak of the devil'",
+    "difficulty": "medium",
+    "text": "Select the most appropriate meaning of the idiom: 'Speak of the devil'.",
+    "options": [
+      "To make a promise",
+      "To shout angrily",
+      "Said when the person being talked about appears",
+      "To tell a ghost story"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 'To make a promise' is incorrect.\n\nB. Incorrect. 'To shout angrily' does not match the idiomatic meaning.\n\nC. Correct. The idiom 'Speak of the devil' figuratively means: said when the person being talked about appears.\n\nD. Incorrect. 'To tell a ghost story' is a literal or unrelated misreading.",
+    "optionRationales": [
+      "'To make a promise' is incorrect.",
+      "'To shout angrily' does not match the idiomatic meaning.",
+      "The idiom 'Speak of the devil' figuratively means: said when the person being talked about appears.",
+      "'To tell a ghost story' is a literal or unrelated misreading."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-e14",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Explain the idiom 'The ball is in your court'",
+    "difficulty": "medium",
+    "text": "Select the most appropriate meaning of the idiom: 'The ball is in your court'.",
+    "options": [
+      "It is now your responsibility to decide or act",
+      "The game has ended",
+      "Someone else must decide",
+      "You must throw high"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The idiom 'The ball is in your court' figuratively means: it is now your responsibility to decide or act.\n\nB. Incorrect. 'The game has ended' is a literal or unrelated misreading.\n\nC. Incorrect. 'Someone else must decide' is incorrect.\n\nD. Incorrect. 'You must throw high' does not match the idiomatic meaning.",
+    "optionRationales": [
+      "The idiom 'The ball is in your court' figuratively means: it is now your responsibility to decide or act.",
+      "'The game has ended' is a literal or unrelated misreading.",
+      "'Someone else must decide' is incorrect.",
+      "'You must throw high' does not match the idiomatic meaning."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-e15",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Explain the idiom 'Throw in the towel'",
+    "difficulty": "medium",
+    "text": "Select the most appropriate meaning of the idiom: 'Throw in the towel'.",
+    "options": [
+      "To celebrate early",
+      "To buy linen",
+      "To admit defeat and give up",
+      "To start cleaning"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 'To celebrate early' does not match the idiomatic meaning.\n\nB. Incorrect. 'To buy linen' is incorrect.\n\nC. Correct. The idiom 'Throw in the towel' figuratively means: to admit defeat and give up.\n\nD. Incorrect. 'To start cleaning' is a literal or unrelated misreading.",
+    "optionRationales": [
+      "'To celebrate early' does not match the idiomatic meaning.",
+      "'To buy linen' is incorrect.",
+      "The idiom 'Throw in the towel' figuratively means: to admit defeat and give up.",
+      "'To start cleaning' is a literal or unrelated misreading."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-e16",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Explain the idiom 'Time flies'",
+    "difficulty": "medium",
+    "text": "Select the most appropriate meaning of the idiom: 'Time flies'.",
+    "options": [
+      "Time seems to pass very quickly",
+      "A clock is broken",
+      "Days feel endless",
+      "Flights are delayed"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The idiom 'Time flies' figuratively means: time seems to pass very quickly.\n\nB. Incorrect. 'A clock is broken' is a literal or unrelated misreading.\n\nC. Incorrect. 'Days feel endless' is incorrect.\n\nD. Incorrect. 'Flights are delayed' does not match the idiomatic meaning.",
+    "optionRationales": [
+      "The idiom 'Time flies' figuratively means: time seems to pass very quickly.",
+      "'A clock is broken' is a literal or unrelated misreading.",
+      "'Days feel endless' is incorrect.",
+      "'Flights are delayed' does not match the idiomatic meaning."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-e17",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Explain the idiom 'Turn a deaf ear'",
+    "difficulty": "medium",
+    "text": "Select the most appropriate meaning of the idiom: 'Turn a deaf ear'.",
+    "options": [
+      "To answer politely",
+      "To listen carefully",
+      "To ignore advice or requests",
+      "To shout back"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 'To answer politely' does not match the idiomatic meaning.\n\nB. Incorrect. 'To listen carefully' is a literal or unrelated misreading.\n\nC. Correct. The idiom 'Turn a deaf ear' figuratively means: to ignore advice or requests.\n\nD. Incorrect. 'To shout back' is incorrect.",
+    "optionRationales": [
+      "'To answer politely' does not match the idiomatic meaning.",
+      "'To listen carefully' is a literal or unrelated misreading.",
+      "The idiom 'Turn a deaf ear' figuratively means: to ignore advice or requests.",
+      "'To shout back' is incorrect."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-e18",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Explain the idiom 'Up in the air'",
+    "difficulty": "medium",
+    "text": "Select the most appropriate meaning of the idiom: 'Up in the air'.",
+    "options": [
+      "Clearly confirmed",
+      "Completely cancelled",
+      "Uncertain or not yet decided",
+      "Fully completed"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 'Clearly confirmed' is a literal or unrelated misreading.\n\nB. Incorrect. 'Completely cancelled' is incorrect.\n\nC. Correct. The idiom 'Up in the air' figuratively means: uncertain or not yet decided.\n\nD. Incorrect. 'Fully completed' does not match the idiomatic meaning.",
+    "optionRationales": [
+      "'Clearly confirmed' is a literal or unrelated misreading.",
+      "'Completely cancelled' is incorrect.",
+      "The idiom 'Up in the air' figuratively means: uncertain or not yet decided.",
+      "'Fully completed' does not match the idiomatic meaning."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-e19",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Explain the idiom 'Wild goose chase'",
+    "difficulty": "medium",
+    "text": "Select the most appropriate meaning of the idiom: 'Wild goose chase'.",
+    "options": [
+      "A successful journey",
+      "A pointless or hopeless search",
+      "Bird watching",
+      "A morning jog"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 'A successful journey' is a literal or unrelated misreading.\n\nB. Correct. The idiom 'Wild goose chase' figuratively means: a pointless or hopeless search.\n\nC. Incorrect. 'Bird watching' does not match the idiomatic meaning.\n\nD. Incorrect. 'A morning jog' is incorrect.",
+    "optionRationales": [
+      "'A successful journey' is a literal or unrelated misreading.",
+      "The idiom 'Wild goose chase' figuratively means: a pointless or hopeless search.",
+      "'Bird watching' does not match the idiomatic meaning.",
+      "'A morning jog' is incorrect."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-e20",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Explain the idiom 'A stone's throw'",
+    "difficulty": "medium",
+    "text": "Select the most appropriate meaning of the idiom: 'A stone's throw'.",
+    "options": [
+      "A heavy burden",
+      "A dangerous path",
+      "A long voyage",
+      "A very short distance"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 'A heavy burden' does not match the idiomatic meaning.\n\nB. Incorrect. 'A dangerous path' is incorrect.\n\nC. Incorrect. 'A long voyage' is a literal or unrelated misreading.\n\nD. Correct. The idiom 'A stone's throw' figuratively means: a very short distance.",
+    "optionRationales": [
+      "'A heavy burden' does not match the idiomatic meaning.",
+      "'A dangerous path' is incorrect.",
+      "'A long voyage' is a literal or unrelated misreading.",
+      "The idiom 'A stone's throw' figuratively means: a very short distance."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-e21",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify the meaning of advanced word SCRUPULOUS",
+    "difficulty": "difficult",
+    "text": "Select the option closest in meaning to 'SCRUPULOUS'.",
+    "options": [
+      "Diligent, thorough, and honest",
+      "Dishonest",
+      "Negligent",
+      "Impulsive"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 'SCRUPULOUS' means 'diligent, thorough, and honest'.\n\nB. Incorrect. 'Dishonest' is opposite or unrelated to 'SCRUPULOUS'.\n\nC. Incorrect. 'Negligent' does not convey the meaning of 'SCRUPULOUS'.\n\nD. Incorrect. 'Impulsive' is incorrect.",
+    "optionRationales": [
+      "'SCRUPULOUS' means 'diligent, thorough, and honest'.",
+      "'Dishonest' is opposite or unrelated to 'SCRUPULOUS'.",
+      "'Negligent' does not convey the meaning of 'SCRUPULOUS'.",
+      "'Impulsive' is incorrect."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-e22",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify the meaning of advanced word TACITURN",
+    "difficulty": "difficult",
+    "text": "Select the option closest in meaning to 'TACITURN'.",
+    "options": [
+      "Loquacious",
+      "Cheerful",
+      "Aggressive",
+      "Reserved and habitually silent"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 'Loquacious' is opposite or unrelated to 'TACITURN'.\n\nB. Incorrect. 'Cheerful' is incorrect.\n\nC. Incorrect. 'Aggressive' does not convey the meaning of 'TACITURN'.\n\nD. Correct. 'TACITURN' means 'reserved and habitually silent'.",
+    "optionRationales": [
+      "'Loquacious' is opposite or unrelated to 'TACITURN'.",
+      "'Cheerful' is incorrect.",
+      "'Aggressive' does not convey the meaning of 'TACITURN'.",
+      "'TACITURN' means 'reserved and habitually silent'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-e23",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify the meaning of advanced word VENERABLE",
+    "difficulty": "difficult",
+    "text": "Select the option closest in meaning to 'VENERABLE'.",
+    "options": [
+      "Commanding great respect due to age or wisdom",
+      "Youthful",
+      "Trivial",
+      "Disrespectful"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 'VENERABLE' means 'commanding great respect due to age or wisdom'.\n\nB. Incorrect. 'Youthful' is incorrect.\n\nC. Incorrect. 'Trivial' does not convey the meaning of 'VENERABLE'.\n\nD. Incorrect. 'Disrespectful' is opposite or unrelated to 'VENERABLE'.",
+    "optionRationales": [
+      "'VENERABLE' means 'commanding great respect due to age or wisdom'.",
+      "'Youthful' is incorrect.",
+      "'Trivial' does not convey the meaning of 'VENERABLE'.",
+      "'Disrespectful' is opposite or unrelated to 'VENERABLE'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-e24",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify the meaning of advanced word ZEALOUS",
+    "difficulty": "difficult",
+    "text": "Select the option closest in meaning to 'ZEALOUS'.",
+    "options": [
+      "Filled with intense enthusiasm",
+      "Lazy",
+      "Sceptical",
+      "Apathetic"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 'ZEALOUS' means 'filled with intense enthusiasm'.\n\nB. Incorrect. 'Lazy' does not convey the meaning of 'ZEALOUS'.\n\nC. Incorrect. 'Sceptical' is incorrect.\n\nD. Incorrect. 'Apathetic' is opposite or unrelated to 'ZEALOUS'.",
+    "optionRationales": [
+      "'ZEALOUS' means 'filled with intense enthusiasm'.",
+      "'Lazy' does not convey the meaning of 'ZEALOUS'.",
+      "'Sceptical' is incorrect.",
+      "'Apathetic' is opposite or unrelated to 'ZEALOUS'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-e25",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify the meaning of advanced word ALACRITY",
+    "difficulty": "difficult",
+    "text": "Select the option closest in meaning to 'ALACRITY'.",
+    "options": [
+      "Reluctance",
+      "Confusion",
+      "Anger",
+      "Brisk and cheerful readiness"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 'Reluctance' is opposite or unrelated to 'ALACRITY'.\n\nB. Incorrect. 'Confusion' is incorrect.\n\nC. Incorrect. 'Anger' does not convey the meaning of 'ALACRITY'.\n\nD. Correct. 'ALACRITY' means 'brisk and cheerful readiness'.",
+    "optionRationales": [
+      "'Reluctance' is opposite or unrelated to 'ALACRITY'.",
+      "'Confusion' is incorrect.",
+      "'Anger' does not convey the meaning of 'ALACRITY'.",
+      "'ALACRITY' means 'brisk and cheerful readiness'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  }
+]
