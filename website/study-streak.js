@@ -15,7 +15,8 @@
   for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}
   return (h>>>0).toString(16)+'-'+s.length;
  }
- function answerPath(path){return typeof path==='string'&&/^(?:Chapters\/[^/]+\/.+|Mock-Tests\/.+)\.md$/i.test(path)&&!/[?#%\\\u0000-\u001f]/.test(path)&&!path.split('/').some(x=>x==='..'||x==='.')}
+ function jsonMasterId(path){return typeof path==='string'?(/^Mock-Tests\/(norcet-mains-(?:00[1-9]|0[1-9]\d|100|new-year-2027-special))-v1\.json$/.exec(path)?.[1]||null):null}
+ function answerPath(path){return typeof path==='string'&&(jsonMasterId(path)||/^(?:Chapters\/[^/]+\/.+|Mock-Tests\/.+)\.md$/i.test(path))&&!/[?#%\\\u0000-\u001f]/.test(path)&&!path.split('/').some(x=>x==='..'||x==='.')}
  function validAnswerEvent(event){return event&&dayOrdinal(event.day)!==null&&Number.isFinite(event.at)&&event.at>=0}
  function captureAnswer(events,q,now=new Date()){
   if(!Object.hasOwn(events,q.id)){const day=localStudyDay(now);if(day)events[q.id]={day,at:now.getTime()}}
@@ -38,6 +39,7 @@
   return out;
  }
  function saveAnswerEvent(path,q,event,attemptId,{store,outcome}={}){
+  const paper=jsonMasterId(path);if(paper&&(!q||typeof q.id!=='string'||!q.id.startsWith(paper+'-q')||!/^(?:00[1-9]|0[1-9]\d|1[0-5]\d|160)$/.test(q.id.slice(paper.length+2))))return false;
   if(!answerPath(path)||!validAnswerEvent(event)||typeof attemptId!=='string'||!attemptId||!q||!Array.isArray(q.options)||!['A','B','C','D'].includes(q.key))return false;
   store=resolveStore(store);if(!store)return false;
   const fingerprint=answerFingerprint(q),key=ANSWER_PREFIX+JSON.stringify([event.day,path,fingerprint]);

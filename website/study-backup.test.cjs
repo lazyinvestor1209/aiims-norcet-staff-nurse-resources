@@ -134,3 +134,42 @@ const restored=S.load(mtsDest);assert.equal(restored.length,3);assert.equal(rest
 const tampered=structuredClone(mtsStrict);tampered.profileSnapshot.timedWindows[0].private='not allowed';assert.throws(()=>B.decode(withEntry({key:sscAttempts,value:J([tampered])})));
 const wrongMts=structuredClone(mtsStrict);wrongMts.profileSnapshot.subjectPenalties[0]=1;assert.throws(()=>B.decode(withEntry({key:sscAttempts,value:J([wrongMts])})));
 console.log('MTS grouped-session backup round-trip and tampered snapshot rejection passed.');
+
+const Rail=require('./railway-catalog.js'),RailBuilder=require('../deployment/railway/build-catalog.cjs'),fs=require('node:fs'),nodePath=require('node:path');
+const railData=JSON.parse(RailBuilder.compose({read:p=>fs.readFileSync(nodePath.join(__dirname,'../content/railway',p),'utf8')}));
+const railStore=store({'nursing-last':path,'sarkaripe-exam-v1':'railway'});
+const rail=Rail.makeAttempt(railData,railData.mocks[0].id,now,'strict','bilingual_en_hi');
+Rail.choose(rail,0,rail.questionOrder[0].answer,now);Rail.choose(rail,1,(rail.questionOrder[1].answer+1)%4,now);Rail.finish(rail,now+2000);Rail.save(railStore,rail);
+const railFile=B.decode(J(B.snapshot(railStore,sourceOrigin,new Date(now)))),railDest=store({'nursing-last':paper});
+B.apply(B.plan(railFile,railDest),railDest);
+assert.equal(railDest.getItem(Rail.storageKey),railStore.getItem(Rail.storageKey));
+assert.equal(railDest.getItem('nursing-last'),paper);
+assert.equal(Rail.load(railDest)[0].result.scoreThirds,2);
+assert.equal(railDest.getItem('sarkaripe-exam-v1'),'railway');
+const railCorrupt=structuredClone(rail);railCorrupt.questionOrder[0].private='not allowed';assert.throws(()=>B.decode(withEntry({key:Rail.storageKey,value:J([railCorrupt])})));
+assert.throws(()=>B.decode(withEntry({key:Rail.storageKey,value:J([rail,rail])})));
+console.log('Railway real bilingual local snapshot backup and duplicate/unknown field rejection passed.');
+
+
+// Typed JSON Mains v1 keeps exact strict and flexible saved attempts and answer ledger through explicit transfer.
+for(const id of ['norcet-mains-014','norcet-mains-new-year-2027-special']){
+ const typedPath='Mock-Tests/'+id+'-v1.json',qid=id+'-q001',signature='a'.repeat(64)+'-160';
+ const base={id:'typed-active',signature,start:now,lastSeen:now+1000,answers:{[qid]:'A'},marked:{[qid]:true},answerActivity:{[qid]:{day,at:now}},timing:{version:1,partial:false,questionMs:{[qid]:500},sectionMs:{0:500}},current:0};
+ const flex={...base,id:'typed-flex',mode:'flexible',pausedAt:now+1000,pausedMs:0,clockRevision:1};
+ const done={...base,id:'typed-complete',finishedAt:now+1000,outcome:{score:1,total:160,correct:1,wrong:0,skipped:159}};
+ const flexDone={...flex,id:'typed-flex-complete',finishedAt:now+1000,outcome:done.outcome};
+ const typedAnswer={...answer,path:typedPath,fingerprint:'abc-9',attemptId:base.id};
+ const typedKeys={[prefix+'active:'+typedPath]:J(base),[prefix+'history:'+typedPath]:J([done]),[prefix+'flex:active:'+typedPath]:J(flex),[prefix+'flex:history:'+typedPath]:J([flexDone]),['nursing-study-answer-v1:'+J([day,typedPath,typedAnswer.fingerprint])]:J(typedAnswer)};
+ const typedSource=store(typedKeys),typedDest=store();
+ const typedFile=B.decode(J(B.snapshot(typedSource,sourceOrigin,new Date(now))));
+ assert.equal(typedFile.omitted,0);assert.equal(typedFile.entries.length,5);
+ const plan=B.plan(typedFile,typedDest);assert.deepEqual(typedDest.dump(),{});B.apply(plan,typedDest);
+ assert.deepEqual(typedDest.dump(),typedKeys);assert.deepEqual(typedSource.dump(),typedKeys);
+ for(const e of [
+  {key:prefix+'active:'+typedPath,value:J({...base,answers:{'norcet-mains-015-q001':'A'}})},
+  {key:prefix+'history:'+typedPath,value:J([{...done,signature:'unknown'}])},
+  {key:prefix+'active:'+typedPath.replace('-v1','-v2'),value:J(base)},
+  {key:prefix+'active:Mock-Tests/arbitrary.json',value:J(base)},
+  {key:prefix+'history:'+typedPath,value:J([{...done,outcome:{...done.outcome,total:159,skipped:158}}])}
+ ])assert.throws(()=>B.decode(withEntry(e)));
+}

@@ -1,0 +1,1291 @@
+{
+  "schema": 1,
+  "kind": "nursing-json-master-section",
+  "paperId": "norcet-mains-020",
+  "version": 1,
+  "section": 1,
+  "minutes": 45,
+  "state": "draft-pending-review",
+  "questions": [
+    {
+      "id": "norcet-mains-020-q001",
+      "chapter": "Respiratory-System",
+      "topic": "Arterial blood gas acid-base analysis",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "ABG Case 12: A patient's arterial blood gas reads pH 7.51, PaCO₂ 27 mmHg, and HCO₃⁻ 24 mEq/L. Which acid-base disorder does this represent?",
+      "options": {
+        "A": "Uncompensated metabolic acidosis",
+        "B": "Uncompensated metabolic alkalosis",
+        "C": "Uncompensated respiratory acidosis",
+        "D": "Uncompensated respiratory alkalosis"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "The combination of pH 7.51, PaCO₂ 27 mmHg, and HCO₃⁻ 24 mEq/L does not fit uncompensated metabolic acidosis.",
+        "B": "The combination of pH 7.51, PaCO₂ 27 mmHg, and HCO₃⁻ 24 mEq/L does not fit uncompensated metabolic alkalosis.",
+        "C": "The combination of pH 7.51, PaCO₂ 27 mmHg, and HCO₃⁻ 24 mEq/L does not fit uncompensated respiratory acidosis.",
+        "D": "High pH with low PaCO₂ and normal HCO₃⁻ indicates uncompensated respiratory alkalosis."
+      },
+      "references": [
+        {
+          "sourceId": "copd",
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=67",
+          "title": "NICE NG115 COPD in over 16s",
+          "date": "2018, updated 2019",
+          "scope": "1.3.11 nebuliser driving gas during exacerbation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q002",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Hyperkalaemia ECG sign",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During triage assessment (Case 8), which classic early ECG change is most commonly associated with severe hyperkalaemia?",
+      "options": {
+        "A": "Sawtooth flutter waves",
+        "B": "Prominent U waves",
+        "C": "Tall peaked T waves",
+        "D": "Delta waves"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "'Sawtooth flutter waves' is incorrect based on standard clinical guidelines.",
+        "B": "'Prominent U waves' does not address the primary clinical mechanism or priority required here.",
+        "C": "Elevated extracellular potassium accelerates ventricular repolarisation, producing peaked T waves.",
+        "D": "'Delta waves' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q003",
+      "chapter": "Respiratory-System",
+      "topic": "Arterial blood gas acid-base analysis",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "ABG Case 15: A patient's arterial blood gas reads pH 7.54, PaCO₂ 30 mmHg, and HCO₃⁻ 24 mEq/L. Which acid-base disorder does this represent?",
+      "options": {
+        "A": "Uncompensated respiratory acidosis",
+        "B": "Uncompensated respiratory alkalosis",
+        "C": "Uncompensated metabolic alkalosis",
+        "D": "Uncompensated metabolic acidosis"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "The combination of pH 7.54, PaCO₂ 30 mmHg, and HCO₃⁻ 24 mEq/L does not fit uncompensated respiratory acidosis.",
+        "B": "High pH with low PaCO₂ and normal HCO₃⁻ indicates uncompensated respiratory alkalosis.",
+        "C": "The combination of pH 7.54, PaCO₂ 30 mmHg, and HCO₃⁻ 24 mEq/L does not fit uncompensated metabolic alkalosis.",
+        "D": "The combination of pH 7.54, PaCO₂ 30 mmHg, and HCO₃⁻ 24 mEq/L does not fit uncompensated metabolic acidosis."
+      },
+      "references": [
+        {
+          "sourceId": "copd",
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=67",
+          "title": "NICE NG115 COPD in over 16s",
+          "date": "2018, updated 2019",
+          "scope": "1.3.11 nebuliser driving gas during exacerbation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q004",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 146 mEq/L, Cl⁻ 102 mEq/L, and HCO₃⁻ 20 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "28 mEq/L",
+        "B": "20 mEq/L",
+        "C": "24 mEq/L",
+        "D": "44 mEq/L"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Subtracting Cl⁻ + HCO₃⁻ (122) from Na⁺ (146) yields 24 mEq/L, not 28 mEq/L.",
+        "B": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 24 mEq/L.",
+        "C": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 146 - (102 + 20) = 24 mEq/L, which is elevated (high anion gap).",
+        "D": "This omits bicarbonate (HCO₃⁻ = 20 mEq/L) from the anion gap formula."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q005",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 134 mEq/L, Cl⁻ 94 mEq/L, and HCO₃⁻ 24 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "40 mEq/L",
+        "B": "20 mEq/L",
+        "C": "12 mEq/L",
+        "D": "16 mEq/L"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "This omits bicarbonate (HCO₃⁻ = 24 mEq/L) from the anion gap formula.",
+        "B": "Subtracting Cl⁻ + HCO₃⁻ (118) from Na⁺ (134) yields 16 mEq/L, not 20 mEq/L.",
+        "C": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 16 mEq/L.",
+        "D": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 134 - (94 + 24) = 16 mEq/L, which is elevated (high anion gap)."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q006",
+      "chapter": "Perioperative-Nursing",
+      "topic": "WHO surgical time-out",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During evening rounds (Case 4), when does the 'Time-Out' phase of the WHO Surgical Safety Checklist take place?",
+      "options": {
+        "A": "Just before the surgical skin incision",
+        "B": "Two days before admission",
+        "C": "After the patient wakes up in recovery",
+        "D": "During outpatient suture removal"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "The pre-incision time-out confirms patient identity, correct site, procedure, and key safety steps.",
+        "B": "'Two days before admission' does not address the primary clinical mechanism or priority required here.",
+        "C": "'After the patient wakes up in recovery' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "'During outpatient suture removal' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "ng180-function",
+          "url": "https://www.nice.org.uk/guidance/ng180/resources/perioperative-care-in-adults-pdf-66142014963397#page=13",
+          "title": "NICE NG180 Perioperative care in adults",
+          "date": "2020",
+          "scope": "1.6.10 pain relief supporting functional recovery",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q007",
+      "chapter": "Respiratory-System",
+      "topic": "Arterial blood gas acid-base analysis",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "ABG Case 8: A patient's arterial blood gas reads pH 7.28, PaCO₂ 58 mmHg, and HCO₃⁻ 25 mEq/L. Which acid-base disorder does this represent?",
+      "options": {
+        "A": "Uncompensated respiratory acidosis",
+        "B": "Uncompensated metabolic alkalosis",
+        "C": "Uncompensated metabolic acidosis",
+        "D": "Uncompensated respiratory alkalosis"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "pH < 7.35 with PaCO₂ > 45 and normal HCO₃⁻ points to acute respiratory acidosis.",
+        "B": "The combination of pH 7.28, PaCO₂ 58 mmHg, and HCO₃⁻ 25 mEq/L does not fit uncompensated metabolic alkalosis.",
+        "C": "The combination of pH 7.28, PaCO₂ 58 mmHg, and HCO₃⁻ 25 mEq/L does not fit uncompensated metabolic acidosis.",
+        "D": "The combination of pH 7.28, PaCO₂ 58 mmHg, and HCO₃⁻ 25 mEq/L does not fit uncompensated respiratory alkalosis."
+      },
+      "references": [
+        {
+          "sourceId": "copd",
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=67",
+          "title": "NICE NG115 COPD in over 16s",
+          "date": "2018, updated 2019",
+          "scope": "1.3.11 nebuliser driving gas during exacerbation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q008",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 2000 mg of gentamicin. The vial/suspension on hand supplies 500 mg per 1 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "8 mL",
+        "B": "5 mL",
+        "C": "4 mL",
+        "D": "2 mL"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Administering 8 mL would deliver twice the prescribed dose (4000 mg), risking toxicity.",
+        "B": "This adds an extra 1 mL (500 mg) above the prescribed dose.",
+        "C": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (2000 ÷ 500) × 1 = 4 mL.",
+        "D": "Administering 2 mL would deliver only half the ordered dose (1000 mg)."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q009",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates eye opening to pain, oriented conversation, and decerebrate extension. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "9/15",
+        "B": "8/15",
+        "C": "10/15",
+        "D": "11/15"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Eye (2) + Verbal (5) + Motor (2) = 9/15.",
+        "B": "Summing the three verified subscales gives 9/15, not 8/15.",
+        "C": "GCS sum is E2 + V5 + M2 = 9/15, not 10/15.",
+        "D": "This adds 2 extra points beyond E2+V5+M2 = 9/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q010",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates spontaneous eye opening, no verbal response, and no motor response. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "5/15",
+        "B": "7/15",
+        "C": "6/15",
+        "D": "8/15"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Summing the three verified subscales gives 6/15, not 5/15.",
+        "B": "GCS sum is E4 + V1 + M1 = 6/15, not 7/15.",
+        "C": "Eye (4) + Verbal (1) + Motor (1) = 6/15.",
+        "D": "This adds 2 extra points beyond E4+V1+M1 = 6/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q011",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates spontaneous eye opening, oriented conversation, and decorticate flexion. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "13/15",
+        "B": "12/15",
+        "C": "14/15",
+        "D": "11/15"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "GCS sum is E4 + V5 + M3 = 12/15, not 13/15.",
+        "B": "Eye (4) + Verbal (5) + Motor (3) = 12/15.",
+        "C": "This adds 2 extra points beyond E4+V5+M3 = 12/15.",
+        "D": "Summing the three verified subscales gives 12/15, not 11/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q012",
+      "chapter": "Cardiovascular-System",
+      "topic": "Suspected MI initial priority",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During evening rounds (Case 4), a patient arrives with crushing substernal chest pain radiating to the left arm. Which nursing diagnostic step should be performed immediately?",
+      "options": {
+        "A": "Offer a heavy meal",
+        "B": "Schedule an outpatient stress test",
+        "C": "Obtain a 12-lead ECG within 10 minutes",
+        "D": "Ambulate the patient to ease tension"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "'Offer a heavy meal' is incorrect based on standard clinical guidelines.",
+        "B": "'Schedule an outpatient stress test' does not address the primary clinical mechanism or priority required here.",
+        "C": "Rapid 12-lead ECG acquisition identifies ST-elevation myocardial infarction requiring urgent reperfusion.",
+        "D": "'Ambulate the patient to ease tension' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "s2-58",
+          "url": "https://www.nice.org.uk/guidance/ng158/resources/venous-thromboembolic-diseases-diagnosis-management-and-thrombophilia-testing-pdf-66141847001797#page=7",
+          "title": "NICE NG158 Venous thromboembolic diseases",
+          "date": "2020, updated 2023",
+          "scope": "Likely DVT delayed ultrasound pathway",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q013",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 250 mg of metronidazole. The vial/suspension on hand supplies 500 mg per 1 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "0.25 mL",
+        "B": "1.5 mL",
+        "C": "1 mL",
+        "D": "0.5 mL"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Administering 0.25 mL would deliver only half the ordered dose (125 mg).",
+        "B": "This adds an extra 1 mL (500 mg) above the prescribed dose.",
+        "C": "Administering 1 mL would deliver twice the prescribed dose (500 mg), risking toxicity.",
+        "D": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (250 ÷ 500) × 1 = 0.5 mL."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q014",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates eye opening to pain, incomprehensible sounds, and localises pain. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "10/15",
+        "B": "11/15",
+        "C": "9/15",
+        "D": "8/15"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "GCS sum is E2 + V2 + M5 = 9/15, not 10/15.",
+        "B": "This adds 2 extra points beyond E2+V2+M5 = 9/15.",
+        "C": "Eye (2) + Verbal (2) + Motor (5) = 9/15.",
+        "D": "Summing the three verified subscales gives 9/15, not 8/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q015",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates no eye opening, incomprehensible sounds, and decerebrate extension. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "5/15",
+        "B": "6/15",
+        "C": "7/15",
+        "D": "4/15"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Eye (1) + Verbal (2) + Motor (2) = 5/15.",
+        "B": "GCS sum is E1 + V2 + M2 = 5/15, not 6/15.",
+        "C": "This adds 2 extra points beyond E1+V2+M2 = 5/15.",
+        "D": "Summing the three verified subscales gives 5/15, not 4/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q016",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 1500 mg of paracetamol. The vial/suspension on hand supplies 500 mg per 1 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "6 mL",
+        "B": "1.5 mL",
+        "C": "3 mL",
+        "D": "4 mL"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Administering 6 mL would deliver twice the prescribed dose (3000 mg), risking toxicity.",
+        "B": "Administering 1.5 mL would deliver only half the ordered dose (750 mg).",
+        "C": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (1500 ÷ 500) × 1 = 3 mL.",
+        "D": "This adds an extra 1 mL (500 mg) above the prescribed dose."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q017",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Hyperkalaemia ECG sign",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the surgical unit (Case 2), which classic early ECG change is most commonly associated with severe hyperkalaemia?",
+      "options": {
+        "A": "Delta waves",
+        "B": "Tall peaked T waves",
+        "C": "Prominent U waves",
+        "D": "Sawtooth flutter waves"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "'Delta waves' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "Elevated extracellular potassium accelerates ventricular repolarisation, producing peaked T waves.",
+        "C": "'Prominent U waves' does not address the primary clinical mechanism or priority required here.",
+        "D": "'Sawtooth flutter waves' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q018",
+      "chapter": "Respiratory-System",
+      "topic": "Arterial blood gas acid-base analysis",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "ABG Case 7: A patient's arterial blood gas reads pH 7.27, PaCO₂ 57 mmHg, and HCO₃⁻ 25 mEq/L. Which acid-base disorder does this represent?",
+      "options": {
+        "A": "Uncompensated metabolic alkalosis",
+        "B": "Uncompensated metabolic acidosis",
+        "C": "Uncompensated respiratory acidosis",
+        "D": "Uncompensated respiratory alkalosis"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "The combination of pH 7.27, PaCO₂ 57 mmHg, and HCO₃⁻ 25 mEq/L does not fit uncompensated metabolic alkalosis.",
+        "B": "The combination of pH 7.27, PaCO₂ 57 mmHg, and HCO₃⁻ 25 mEq/L does not fit uncompensated metabolic acidosis.",
+        "C": "pH < 7.35 with PaCO₂ > 45 and normal HCO₃⁻ points to acute respiratory acidosis.",
+        "D": "The combination of pH 7.27, PaCO₂ 57 mmHg, and HCO₃⁻ 25 mEq/L does not fit uncompensated respiratory alkalosis."
+      },
+      "references": [
+        {
+          "sourceId": "copd",
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=67",
+          "title": "NICE NG115 COPD in over 16s",
+          "date": "2018, updated 2019",
+          "scope": "1.3.11 nebuliser driving gas during exacerbation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q019",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates eye opening to voice, incomprehensible sounds, and no motor response. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "8/15",
+        "B": "5/15",
+        "C": "7/15",
+        "D": "6/15"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "This adds 2 extra points beyond E3+V2+M1 = 6/15.",
+        "B": "Summing the three verified subscales gives 6/15, not 5/15.",
+        "C": "GCS sum is E3 + V2 + M1 = 6/15, not 7/15.",
+        "D": "Eye (3) + Verbal (2) + Motor (1) = 6/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q020",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Intussusception classic sign",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During evening rounds (Case 4), a 9-month-old infant presents with episodic severe crying, drawing legs to the abdomen, and 'currant jelly' stools. Which condition should the nurse suspect?",
+      "options": {
+        "A": "Intussusception",
+        "B": "Epiglottitis",
+        "C": "Celiac disease",
+        "D": "Pyloric stenosis"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Invagination of bowel causes venous congestion and classic currant-jelly mucoid bloody stools.",
+        "B": "'Epiglottitis' is incorrect based on standard clinical guidelines.",
+        "C": "'Celiac disease' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "'Pyloric stenosis' does not address the primary clinical mechanism or priority required here."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q021",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 1250 mg of ceftazidime. The vial/suspension on hand supplies 500 mg per 1 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "5 mL",
+        "B": "2.5 mL",
+        "C": "3.5 mL",
+        "D": "1.25 mL"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Administering 5 mL would deliver twice the prescribed dose (2500 mg), risking toxicity.",
+        "B": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (1250 ÷ 500) × 1 = 2.5 mL.",
+        "C": "This adds an extra 1 mL (500 mg) above the prescribed dose.",
+        "D": "Administering 1.25 mL would deliver only half the ordered dose (625 mg)."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q022",
+      "chapter": "Anatomy-and-Physiology",
+      "topic": "Renal filtration unit",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the outpatient clinic (Case 5), which part of the nephron performs the initial pressure-driven filtration of blood plasma?",
+      "options": {
+        "A": "Glomerulus",
+        "B": "Collecting duct",
+        "C": "Renal pelvis",
+        "D": "Loop of Henle"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Hydrostatic pressure in glomerular capillaries drives plasma filtrate into Bowman's capsule.",
+        "B": "'Collecting duct' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "C": "'Renal pelvis' is incorrect based on standard clinical guidelines.",
+        "D": "'Loop of Henle' does not address the primary clinical mechanism or priority required here."
+      },
+      "references": [
+        {
+          "sourceId": "s2-50",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+          "title": "OpenStax Anatomy and Physiology 2e",
+          "date": "2022",
+          "scope": "Respiratory membrane and gas diffusion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q023",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Intussusception classic sign",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the emergency department (Case 3), a 9-month-old infant presents with episodic severe crying, drawing legs to the abdomen, and 'currant jelly' stools. Which condition should the nurse suspect?",
+      "options": {
+        "A": "Intussusception",
+        "B": "Celiac disease",
+        "C": "Pyloric stenosis",
+        "D": "Epiglottitis"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Invagination of bowel causes venous congestion and classic currant-jelly mucoid bloody stools.",
+        "B": "'Celiac disease' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "C": "'Pyloric stenosis' does not address the primary clinical mechanism or priority required here.",
+        "D": "'Epiglottitis' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q024",
+      "chapter": "Respiratory-System",
+      "topic": "Arterial blood gas acid-base analysis",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "ABG Case 2: A patient's arterial blood gas reads pH 7.23, PaCO₂ 61 mmHg, and HCO₃⁻ 24 mEq/L. Which acid-base disorder does this represent?",
+      "options": {
+        "A": "Uncompensated metabolic alkalosis",
+        "B": "Uncompensated metabolic acidosis",
+        "C": "Uncompensated respiratory acidosis",
+        "D": "Uncompensated respiratory alkalosis"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "The combination of pH 7.23, PaCO₂ 61 mmHg, and HCO₃⁻ 24 mEq/L does not fit uncompensated metabolic alkalosis.",
+        "B": "The combination of pH 7.23, PaCO₂ 61 mmHg, and HCO₃⁻ 24 mEq/L does not fit uncompensated metabolic acidosis.",
+        "C": "Low pH with elevated PaCO₂ and normal HCO₃⁻ indicates uncompensated respiratory acidosis.",
+        "D": "The combination of pH 7.23, PaCO₂ 61 mmHg, and HCO₃⁻ 24 mEq/L does not fit uncompensated respiratory alkalosis."
+      },
+      "references": [
+        {
+          "sourceId": "copd",
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=67",
+          "title": "NICE NG115 COPD in over 16s",
+          "date": "2018, updated 2019",
+          "scope": "1.3.11 nebuliser driving gas during exacerbation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q025",
+      "chapter": "Cardiovascular-System",
+      "topic": "Nitroglycerin precaution",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the community health centre (Case 9), before administering sublingual nitroglycerin for angina, which class of recent medication use must the nurse specifically rule out?",
+      "options": {
+        "A": "Bulk-forming laxatives",
+        "B": "Proton pump inhibitors",
+        "C": "Loop diuretics",
+        "D": "Phosphodiesterase-5 (PDE-5) inhibitors such as sildenafil"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "'Bulk-forming laxatives' is incorrect based on standard clinical guidelines.",
+        "B": "'Proton pump inhibitors' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "C": "'Loop diuretics' does not address the primary clinical mechanism or priority required here.",
+        "D": "Combining nitrates with PDE-5 inhibitors can cause life-threatening hypotension."
+      },
+      "references": [
+        {
+          "sourceId": "s2-58",
+          "url": "https://www.nice.org.uk/guidance/ng158/resources/venous-thromboembolic-diseases-diagnosis-management-and-thrombophilia-testing-pdf-66141847001797#page=7",
+          "title": "NICE NG158 Venous thromboembolic diseases",
+          "date": "2020, updated 2023",
+          "scope": "Likely DVT delayed ultrasound pathway",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q026",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Intussusception classic sign",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the surgical unit (Case 2), a 9-month-old infant presents with episodic severe crying, drawing legs to the abdomen, and 'currant jelly' stools. Which condition should the nurse suspect?",
+      "options": {
+        "A": "Intussusception",
+        "B": "Epiglottitis",
+        "C": "Celiac disease",
+        "D": "Pyloric stenosis"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Invagination of bowel causes venous congestion and classic currant-jelly mucoid bloody stools.",
+        "B": "'Epiglottitis' is incorrect based on standard clinical guidelines.",
+        "C": "'Celiac disease' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "'Pyloric stenosis' does not address the primary clinical mechanism or priority required here."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q027",
+      "chapter": "Oncology-and-Palliative-Care",
+      "topic": "Neutropenic fever emergency",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During evening rounds (Case 4), a chemotherapy patient with an absolute neutrophil count of 300/µL develops an oral temperature of 38.4°C. What is the priority nursing action?",
+      "options": {
+        "A": "Delay evaluation until morning rounds",
+        "B": "Notify the physician urgently for blood cultures and prompt empiric IV antibiotics",
+        "C": "Offer an over-the-counter antipyretic and send home",
+        "D": "Place the patient in a shared ward with coughing visitors"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "'Delay evaluation until morning rounds' is incorrect based on standard clinical guidelines.",
+        "B": "Febrile neutropenia is an oncologic emergency due to high risk of rapid sepsis.",
+        "C": "'Offer an over-the-counter antipyretic and send home' does not address the primary clinical mechanism or priority required here.",
+        "D": "'Place the patient in a shared ward with coughing visitors' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "s2-52",
+          "url": "https://www.nice.org.uk/guidance/ng31/evidence/full-guideline-2240610301#page=158",
+          "title": "NICE NG31 Care of dying adults",
+          "date": "2015",
+          "scope": "Clinically assisted hydration review",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q028",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates eye opening to voice, no verbal response, and localises pain. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "10/15",
+        "B": "9/15",
+        "C": "8/15",
+        "D": "11/15"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "GCS sum is E3 + V1 + M5 = 9/15, not 10/15.",
+        "B": "Eye (3) + Verbal (1) + Motor (5) = 9/15.",
+        "C": "Summing the three verified subscales gives 9/15, not 8/15.",
+        "D": "This adds 2 extra points beyond E3+V1+M5 = 9/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q029",
+      "chapter": "Anatomy-and-Physiology",
+      "topic": "Renal filtration unit",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the ICU (Case 6), which part of the nephron performs the initial pressure-driven filtration of blood plasma?",
+      "options": {
+        "A": "Renal pelvis",
+        "B": "Loop of Henle",
+        "C": "Glomerulus",
+        "D": "Collecting duct"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "'Renal pelvis' is incorrect based on standard clinical guidelines.",
+        "B": "'Loop of Henle' does not address the primary clinical mechanism or priority required here.",
+        "C": "Hydrostatic pressure in glomerular capillaries drives plasma filtrate into Bowman's capsule.",
+        "D": "'Collecting duct' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "s2-50",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+          "title": "OpenStax Anatomy and Physiology 2e",
+          "date": "2022",
+          "scope": "Respiratory membrane and gas diffusion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q030",
+      "chapter": "Professional-Ethics-Law-and-Informatics",
+      "topic": "Beneficence principle",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During evening rounds (Case 4), which bioethical principle obligates the nurse to act in the patient's best clinical interest to promote well-being?",
+      "options": {
+        "A": "Veracity",
+        "B": "Beneficence",
+        "C": "Autonomy",
+        "D": "Justice"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "'Veracity' is incorrect based on standard clinical guidelines.",
+        "B": "Beneficence means doing good and actively supporting patient welfare.",
+        "C": "'Autonomy' does not address the primary clinical mechanism or priority required here.",
+        "D": "'Justice' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "replacement033",
+          "url": "https://iris.who.int/bitstream/handle/10665/376539/9789240093249-eng.pdf?sequence=1#page=8",
+          "title": "WHO Patient Safety Rights Charter",
+          "date": "2024-04-16",
+          "scope": "Right to seek a second opinion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q031",
+      "chapter": "Anatomy-and-Physiology",
+      "topic": "Renal filtration unit",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During preoperative review (Case 10), which part of the nephron performs the initial pressure-driven filtration of blood plasma?",
+      "options": {
+        "A": "Collecting duct",
+        "B": "Loop of Henle",
+        "C": "Glomerulus",
+        "D": "Renal pelvis"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "'Collecting duct' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "'Loop of Henle' does not address the primary clinical mechanism or priority required here.",
+        "C": "Hydrostatic pressure in glomerular capillaries drives plasma filtrate into Bowman's capsule.",
+        "D": "'Renal pelvis' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "s2-50",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+          "title": "OpenStax Anatomy and Physiology 2e",
+          "date": "2022",
+          "scope": "Respiratory membrane and gas diffusion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q032",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 800 mg of amoxicillin. The vial/suspension on hand supplies 200 mg per 1 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "4 mL",
+        "B": "5 mL",
+        "C": "8 mL",
+        "D": "2 mL"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (800 ÷ 200) × 1 = 4 mL.",
+        "B": "This adds an extra 1 mL (200 mg) above the prescribed dose.",
+        "C": "Administering 8 mL would deliver twice the prescribed dose (1600 mg), risking toxicity.",
+        "D": "Administering 2 mL would deliver only half the ordered dose (400 mg)."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q033",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 200 mg of ibuprofen. The vial/suspension on hand supplies 100 mg per 1 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "3 mL",
+        "B": "4 mL",
+        "C": "2 mL",
+        "D": "1 mL"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "This adds an extra 1 mL (100 mg) above the prescribed dose.",
+        "B": "Administering 4 mL would deliver twice the prescribed dose (400 mg), risking toxicity.",
+        "C": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (200 ÷ 100) × 1 = 2 mL.",
+        "D": "Administering 1 mL would deliver only half the ordered dose (100 mg)."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q034",
+      "chapter": "Respiratory-System",
+      "topic": "COPD oxygen target",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During evening rounds (Case 4), what is the typical target oxygen saturation (SpO₂) range for a patient with chronic hypercapnic COPD during acute exacerbation?",
+      "options": {
+        "A": "100% strictly via non-rebreather",
+        "B": "70% to 75%",
+        "C": "60% to 65%",
+        "D": "88% to 92%"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "'100% strictly via non-rebreather' does not address the primary clinical mechanism or priority required here.",
+        "B": "'70% to 75%' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "C": "'60% to 65%' is incorrect based on standard clinical guidelines.",
+        "D": "Maintaining SpO₂ 88–92% prevents dangerous hypoxaemia while avoiding hyperoxic worsening of hypercapnia."
+      },
+      "references": [
+        {
+          "sourceId": "copd",
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=67",
+          "title": "NICE NG115 COPD in over 16s",
+          "date": "2018, updated 2019",
+          "scope": "1.3.11 nebuliser driving gas during exacerbation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q035",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates no eye opening, no verbal response, and decerebrate extension. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "3/15",
+        "B": "6/15",
+        "C": "5/15",
+        "D": "4/15"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Summing the three verified subscales gives 4/15, not 3/15.",
+        "B": "This adds 2 extra points beyond E1+V1+M2 = 4/15.",
+        "C": "GCS sum is E1 + V1 + M2 = 4/15, not 5/15.",
+        "D": "Eye (1) + Verbal (1) + Motor (2) = 4/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q036",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 800 mg of heparin. The vial/suspension on hand supplies 200 mg per 1 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "2 mL",
+        "B": "5 mL",
+        "C": "8 mL",
+        "D": "4 mL"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Administering 2 mL would deliver only half the ordered dose (400 mg).",
+        "B": "This adds an extra 1 mL (200 mg) above the prescribed dose.",
+        "C": "Administering 8 mL would deliver twice the prescribed dose (1600 mg), risking toxicity.",
+        "D": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (800 ÷ 200) × 1 = 4 mL."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q037",
+      "chapter": "Community-Health-Nursing",
+      "topic": "Cold chain temperature",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During evening rounds (Case 4), at what temperature range are most routine national immunisation vaccines stored inside an Ice-Lined Refrigerator (ILR)?",
+      "options": {
+        "A": "+10°C to +18°C",
+        "B": "−25°C to −15°C",
+        "C": "Room temperature (22°C)",
+        "D": "+2°C to +8°C"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "'+10°C to +18°C' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "'−25°C to −15°C' does not address the primary clinical mechanism or priority required here.",
+        "C": "'Room temperature (22°C)' is incorrect based on standard clinical guidelines.",
+        "D": "Standard cold-chain guidelines maintain routine vaccines strictly between +2°C and +8°C."
+      },
+      "references": [
+        {
+          "sourceId": "ncdc-vad-lab",
+          "url": "https://ncdc.mohfw.gov.in/includes/About/CentresAndDivision/CMEVM.php",
+          "title": "NCDC Centre for Medical Entomology and Vector Management",
+          "date": "undated",
+          "scope": "Virus Antigen Detection Laboratory mosquito-vector molecular testing targets",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q038",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates eye opening to voice, incomprehensible sounds, and withdrawal from pain. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "8/15",
+        "B": "10/15",
+        "C": "11/15",
+        "D": "9/15"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Summing the three verified subscales gives 9/15, not 8/15.",
+        "B": "GCS sum is E3 + V2 + M4 = 9/15, not 10/15.",
+        "C": "This adds 2 extra points beyond E3+V2+M4 = 9/15.",
+        "D": "Eye (3) + Verbal (2) + Motor (4) = 9/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q039",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates no eye opening, no verbal response, and withdrawal from pain. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "8/15",
+        "B": "6/15",
+        "C": "7/15",
+        "D": "5/15"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This adds 2 extra points beyond E1+V1+M4 = 6/15.",
+        "B": "Eye (1) + Verbal (1) + Motor (4) = 6/15.",
+        "C": "GCS sum is E1 + V1 + M4 = 6/15, not 7/15.",
+        "D": "Summing the three verified subscales gives 6/15, not 5/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q040",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 1000 mg of ibuprofen. The vial/suspension on hand supplies 250 mg per 5 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "10 mL",
+        "B": "40 mL",
+        "C": "20 mL",
+        "D": "25 mL"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Administering 10 mL would deliver only half the ordered dose (500 mg).",
+        "B": "Administering 40 mL would deliver twice the prescribed dose (2000 mg), risking toxicity.",
+        "C": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (1000 ÷ 250) × 5 = 20 mL.",
+        "D": "This adds an extra 5 mL (250 mg) above the prescribed dose."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

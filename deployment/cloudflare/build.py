@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Build a Cloudflare Pages candidate without changing the GitHub Pages pipeline."""
 import json
+import hashlib
+import re
 import shutil
 import subprocess
 import tempfile
@@ -32,6 +34,8 @@ def public_file(relative):
     if any(part.startswith(".") or part in {"__pycache__", "node_modules"}
            for part in parts):
         return False
+    if parts[0] == "master-json-data":
+        return len(parts)==2 and bool(re.fullmatch(r"[0-9a-f]{64}\.json",parts[1]))
     if parts[0] in {"source-cache", "media-cache"}:
         # The canonical build defines these public namespaces, including Markdown.
         return relative.suffix.lower() in PUBLIC_EXTENSIONS
@@ -58,6 +62,23 @@ def package(site, destination, source_commit):
     # Validate parseability, not clinical accuracy or independent question counts.
     for name in ("site-catalog.json", "ssc-catalog.json", "source-audit.json", "title-audit.json"):
         json.loads((site / name).read_text(encoding="utf-8"))
+    # Exact generated typed master payload inventory; no arbitrary drafts or stale payloads.
+    expected={}
+    for row in metrics.get("masterSeries",{}).get("records",[]):
+        if row.get("format")!="nursing-json-v1":continue
+        digest=row.get("payloadDigest")
+        if not isinstance(digest,str) or not re.fullmatch(r"[0-9a-f]{64}",digest) or digest+".json" in expected or type(row.get("payloadBytes")) is not int or not 0<row["payloadBytes"]<=2_000_000:
+            raise RuntimeError("Invalid typed master payload identity")
+        expected[digest+".json"]=row.get("payloadBytes")
+    typed_dir=site/"master-json-data"
+    if typed_dir.exists():
+        if typed_dir.is_symlink() or not typed_dir.is_dir():raise RuntimeError("Unsafe typed master directory")
+        actual={p.name:p for p in typed_dir.iterdir()}
+    else:actual={}
+    if set(actual)!=set(expected):raise RuntimeError("Unexpected typed master payload inventory")
+    for name,p in actual.items():
+        if p.is_symlink() or not p.is_file() or p.stat().st_size!=expected[name] or hashlib.sha256(p.read_bytes()).hexdigest()+".json"!=name:
+            raise RuntimeError("Typed master payload mismatch")
     count = size = 0
     for src in sorted(site.rglob("*")):
         if src.is_symlink():

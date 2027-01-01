@@ -9,7 +9,7 @@ const {practiceKey}=require(path.join(site,'routine.js')), {countSlots}=require(
 const {explicitRationales,legacyBank}=require('./verify.cjs');
 const json=p=>JSON.parse(fs.readFileSync(p,'utf8'));
 const sha=(s,alg='sha256')=>createHash(alg).update(s).digest('hex');
-const git=(args)=>execFileSync('git',args,{cwd:root,encoding:'utf8',maxBuffer:16*1024*1024});
+const git=(args)=>execFileSync('git',args,{cwd:root,encoding:'utf8',maxBuffer:16*1024*1024,env:{...process.env,GIT_NO_LAZY_FETCH:'1',GIT_NO_REPLACE_OBJECTS:'1'}});
 const commit=git(['rev-parse','HEAD']).trim();
 const inventory=json(path.join(site,'study-metrics.json'));
 assert.equal(inventory.schema,1);assert.equal(inventory.sourceCommit,commit);
@@ -25,7 +25,7 @@ const legacy=new Set(inventory.historicalRecords.map(r=>r.path));
 const masters=new Set(inventory.masterSeries.archives.map(r=>r.path));
 const active=[
  ...inventory.chapters.flatMap(c=>c.records.map(record=>({record,chapterId:c.id,scope:'chapter',state:'active'}))),
- ...inventory.masterSeries.records.map(record=>({record,chapterId:null,scope:'master',state:'active'}))
+ ...inventory.masterSeries.records.filter(record=>record.format!=='nursing-json-v1').map(record=>({record,chapterId:null,scope:'master',state:'active'}))
 ];
 const archives=[
  ...inventory.historicalRecords.map(record=>({record,chapterId:record.path.split('/')[1],scope:'chapter',state:'historical'})),
@@ -100,6 +100,30 @@ function make(row){
  }
  return {candidate,eligibleForLaterReview:pure};
 }
+// JSON-first full mocks are already native typed releases, not legacy
+// Markdown migration candidates. Independently reconstruct their admitted
+// payload/record from the complete reviewed source corpus and compare every
+// emitted byte. Include their exact counts and identities in the full mission
+// parity below; never fabricate a Markdown projection or skip their inventory.
+const typedAdapter=require('../verify-json-master-reviews.cjs'),typedReader=require(path.join(site,'master-json-paper.js'));
+const typedIndex=json(path.join(root,'deployment/nursing/json-master-releases.json'));
+const typed=typedAdapter.buildReviewedJsonMasters(root,typedIndex,typedAdapter.reviewedCorpus(root,typedIndex,inventory.chapters.map(c=>c.id)));
+const typedRecords=inventory.masterSeries.records.filter(record=>record.format==='nursing-json-v1');
+assert.deepEqual(typed.records,typedRecords,'Typed full-paper catalogue parity');
+const typedNativeReferences=[];
+for(const payload of typed.payloads){
+ const r=payload.record,p=r.path;assert(!publishedPaths.has(p)&&!held.has(p)&&!drafts.has(p),'Inactive or duplicate typed paper');publishedPaths.add(p);
+ const bytes=fs.readFileSync(path.join(site,payload.path));assert.deepEqual(bytes,payload.bytes,'Typed full-paper payload byte drift');
+ assert.equal(sha(bytes),r.payloadDigest);assert.equal(bytes.length,r.payloadBytes);
+ const identity=typedReader.recordIdentity(r);assert(identity,'Invalid typed paper record');
+ const items=typedReader.validatePayload(JSON.parse(bytes.toString('utf8')));assert.equal(items.length,r.scoreable);
+ const keys=items.map(practiceKey);assert.deepEqual(keys,r.questionKeys,'Typed full-paper question identity drift');
+ for(const q of items){assert(!questionIds.has(q.id),'Duplicate typed occurrence ID');questionIds.add(q.id);const stem=String(q.stem).normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();if(stem)normalizedStems.add(stem)}
+ for(const k of keys)parserKeys.add(k);
+ const count=counters.active;count.banks++;count.slots+=r.slots;count.scoreable+=items.length;count.explicitOptionRationaleArrays+=items.length;
+ const cat=categoryCounts['active:master:mock']||={banks:0,slots:0,scoreable:0};cat.banks++;cat.slots+=r.slots;cat.scoreable+=items.length;
+ typedNativeReferences.push({paperId:identity.paperId,version:identity.version,path:p,payload:payload.path,sha256:r.payloadDigest,bytes:r.payloadBytes,scoreable:r.scoreable,signature:r.signature});
+}
 const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'nursing-structured-shadow-'));
 try{
  const entries=[];
@@ -110,18 +134,18 @@ try{
   const actual=fs.readFileSync(dest);assert.equal(sha(actual),digest);assert.deepEqual(JSON.parse(actual),candidate);
   entries.push({bankId:candidate.bankId,legacyPath:candidate.legacy.path,state:candidate.state,scope:candidate.scope,purpose:candidate.purpose,eligibleForLaterReview,signature:candidate.legacy.signature,file:name,bytes:actual.length,sha256:digest});
  }
- assert.equal(counters.active.banks,active.length);assert.equal(counters.historical.banks,archives.length);
+ assert.equal(counters.active.banks,active.length+typed.records.length);assert.equal(counters.historical.banks,archives.length);
  assert.equal(counters.active.slots,inventory.missionGoal.activeSlots);
  assert.equal(counters.active.scoreable,inventory.missionGoal.scoreableOccurrences);
  assert.equal(normalizedStems.size,inventory.missionGoal.distinctStems);
  assert.equal(parserKeys.size,inventory.missionGoal.distinctParserKeys);
  assert.equal(questionIds.size,counters.active.scoreable+counters.historical.scoreable);
- assert.equal(entries.length,publishedPaths.size);
+ assert.equal(entries.length+typedNativeReferences.length,publishedPaths.size);
  for(const p of [...held,...drafts])assert(!publishedPaths.has(p));
- const manifest={schema:1,kind:'nursing-structured-shadow',status:'private-not-published',sourceCommit:commit,entries,counters,categoryCounts,distinctActiveStems:normalizedStems.size,distinctActivePracticeKeys:parserKeys.size};
+ const manifest={schema:1,kind:'nursing-structured-shadow',status:'private-not-published',sourceCommit:commit,entries,typedNativeReferences,counters,categoryCounts,distinctActiveStems:normalizedStems.size,distinctActivePracticeKeys:parserKeys.size};
  const manifestPath=path.join(tmp,'manifest.json'),payload=JSON.stringify(manifest)+'\n';
  fs.writeFileSync(manifestPath,payload,{flag:'wx',mode:0o600});
  assert.deepEqual(json(manifestPath),manifest);
  for(const e of manifest.entries){const bytes=fs.readFileSync(path.join(tmp,e.file));assert.equal(bytes.length,e.bytes);assert.equal(sha(bytes),e.sha256);}
- console.log('STRUCTURED NURSING SHADOW PARITY:',JSON.stringify({sourceCommit:commit,counters,categoryCounts,distinctActiveStems:normalizedStems.size,distinctActivePracticeKeys:parserKeys.size,manifestSha256:sha(payload),shards:entries.length,bytes:entries.reduce((n,e)=>n+e.bytes,0)}));
+ console.log('STRUCTURED NURSING SHADOW PARITY:',JSON.stringify({sourceCommit:commit,counters,categoryCounts,distinctActiveStems:normalizedStems.size,distinctActivePracticeKeys:parserKeys.size,manifestSha256:sha(payload),shards:entries.length,typedNativeReferences:typedNativeReferences.length,bytes:entries.reduce((n,e)=>n+e.bytes,0)}));
 }finally{fs.rmSync(tmp,{recursive:true,force:true});}
