@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "status": "HELD_NOT_ADMITTED",
+  "basisCommit": "9211bc900e3e90a6bf8954713064fedca09746a8",
+  "scanBase": "5226d792691b57c14a58ff180bd25a32548862fd",
+  "comparedCurrentMain": "4bf4f06933a2437d1e3c72cae4d0433bbafb26a3",
+  "currentMainDelta": "Only website/exam-ssc-workspace.js, website/progress.js, website/progress.test.cjs; no question-content changes observed.",
+  "scope": "100 original bilingual Group D CBT questions only; prior release path and historical evidence unchanged",
+  "officialBasis": "CEN 09/2025 section 14.1 p28 and section 16.3(d) p31; no claim about future 2027 pattern",
+  "counts": {
+    "questions": 100,
+    "english": 100,
+    "hindi": 100,
+    "options": 800,
+    "individualOptionRationales": 800,
+    "sections": {
+      "science": 25,
+      "quant": 25,
+      "reasoning": 30,
+      "general-awareness": 20
+    },
+    "answerPositions": [
+      25,
+      25,
+      25,
+      25
+    ],
+    "difficulty": {
+      "easy": 51,
+      "medium": 42,
+      "difficult": 7
+    }
+  },
+  "oldIndependentReview": "Section peers solved all 100 keys and reviewed both languages and 800 option rationales at original evidence commit; 16 newly authored replacement rows deliberately have reviewed:false pending independent exact final review.",
+  "replacements": {
+    "s03": "Old-xylem waste",
+    "s06": "Root pressure under low transpiration",
+    "s09": "Stem cutting genetic similarity",
+    "s13": "Photochemical decomposition fixes prior mistranslation and same-reaction overlap",
+    "s14": "Matter cycling vs energy flow",
+    "s21": "Reverberation reduction",
+    "q23": "Ramp derived trig expression",
+    "r07": "Nested negative syllogism",
+    "r10": "Range of feasible intersection, replacing previously identified duplicate fixed-count formula; prior corpus has min-only example, investigate exact objective distinction in independent final review",
+    "r14": "Two-axis fold and unpierced cells",
+    "r26": "Immediate adjacency scheduling",
+    "g04": "Nilgiri traction",
+    "g08": "Kolleru flood balancing",
+    "g12": "National Soil Resources Atlas scale",
+    "g17": "Western DFC endpoint pair",
+    "g18": "CATCH 2.0 clinical domain, no answer cue"
+  },
+  "corrections": [
+    "q15 explicit minimum",
+    "q18 no chart claimed",
+    "r09 baked-bread translation",
+    "s20 source explanation reviewed",
+    "s23 exact power reference",
+    "g06 accessible official PMJDY",
+    "g14 accessible official Constitution"
+  ],
+  "scan": {
+    "trackedFiles": 4408,
+    "corpusRows": 147954,
+    "canonicalMarkdownQuestions": 50784,
+    "distinctOtherPaperStems": 93553,
+    "openHeldQuestions": 260,
+    "openHeldCommits": [
+      "a103b2c3494a80e7688aece975641eddc8fa696e",
+      "5aea36283e3f7a117f0dda68cdc00ed089e18df6",
+      "bdea2aeab1e8678dc92d636dce0b6daff67a2f1d"
+    ],
+    "unreadable": 0,
+    "methods": [
+      "actual Markdown parseBank",
+      "raw Markdown fallback",
+      "JSON recursive",
+      "Python literal bank",
+      "normalized stem",
+      "number mask",
+      "option set with minimum length",
+      "objective",
+      "char TF-IDF nearest stems and answer-objective combinations"
+    ],
+    "exactOtherPaperHitsBeforeFinalR10": 0,
+    "finalR10TargetedExactMaskedOptionHits": {
+      "en": 0,
+      "hi": 0
+    },
+    "finalR10TargetedCandidates": 673,
+    "limitations": "Not an all-ref gate. Current scan covers tracked main and three held Markdown PRs. Earlier same-paper M02 source lineage separate. Remaining near matches require independent adjudication; absence of lexical hits is not proof of semantic uniqueness. Other recent held M15 replacement objectives compared from peer description; verify exact head before admission."
+  },
+  "runtimeCheck": "Existing Railway catalog validator rejected held rows as designed. A temporary in-memory structure-only copy with reviewed flags set for testing (not source) passed validation and bilingual strict attempt with 1 correct,1 wrong,98 blank: scoreThirds=2; no persistent admission.",
+  "releaseBlockers": [
+    "Independent exact-text content and Hindi review of replacement rows and corrected source citations",
+    "All-reference and current-corpus semantic decision evidence, including concurrent held full papers and own-lineage treatment",
+    "No public catalog registration; root approval and exact current CI/release gates required"
+  ],
+  "candidateBlobs": [
+    {
+      "f": "science.json",
+      "sha": "817a5728817ab85042ad5bb79a139142f0098a1d"
+    },
+    {
+      "f": "quant.json",
+      "sha": "9d90ff474a640e72b60cfe8ca47a47cfb87f4401"
+    },
+    {
+      "f": "reasoning.json",
+      "sha": "11f43dbe28e4b61739e43af5cd0028eb63641c7e"
+    },
+    {
+      "f": "general-awareness.json",
+      "sha": "f0cca275118a78a77928801f1c55e4aed2c2c997"
+    },
+    {
+      "f": "manifest.json",
+      "sha": "cf8141816210673c6b5d8a0d57363a3c0a5dde7a"
+    },
+    {
+      "f": "profile.json",
+      "sha": "1a7d050c189c74c2b74d1ea00d3d4b71e9a808f3"
+    }
+  ]
+}
