@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import {planDue,dispatchInput,attemptDispatch,DISPATCH_FEATURE_ARMED} from "./due_dispatch_plan.mjs";
-import {REPO_ID} from "./registry.mjs";
+import {planDue,dispatchInput,attemptDispatch,DISPATCH_FEATURE_ARMED,DISPATCH_API_VERSION} from "./due_dispatch_plan.mjs";
+import {REPO_ID,REPO} from "./registry.mjs";
 const day="2027-01-01",stamp=h=>Date.parse(day+"T"+h+":00:00+05:30");
 const first=REPO_ID+":exams:"+day+"-0600", second=REPO_ID+":exams:"+day+"-1000";
 const ledger=()=>({version:1,account:"sarkaripe.exams",slots:{},used_ids:[],used_stems:[]});
@@ -51,13 +51,13 @@ function storage(){
 test("durable claim precedes dispatch and parallel ticks cannot send twice",async()=>{
  const state=storage();let calls=0;
  const args={proposal:planDue(options()),head,requestId,clock:()=>stamp("11"),storage:state,
-  recheck:async()=>true,transport:async(workflow,payload)=>{
+  recheck:async()=>true,transport:async(workflow,payload,options)=>{
     calls++;assert.equal((await state.get(first)).status,"sending");
-    assert.equal(payload.inputs.slot_key,first);return {status:204};}};
+    assert.equal(payload.inputs.slot_key,first);assert.equal(options.apiVersion,DISPATCH_API_VERSION);return {status:200,body:{workflow_run_id:99,run_url:"https://api.github.com/repos/"+REPO+"/actions/runs/99",html_url:"https://github.com/"+REPO+"/actions/runs/99"}};}};
  assert.equal((await attemptDispatch(args)).status,"held");
  const results=await Promise.all([attemptDispatch({...args,reviewed:true}),attemptDispatch({...args,reviewed:true})]);
  assert.equal(calls,1);assert.deepEqual(results.map(x=>x.status).sort(),["accepted-not-published","already-claimed"]);
- assert.equal((await state.get(first)).status,"accepted");
+ assert.equal((await state.get(first)).status,"accepted");assert.equal((await state.get(first)).runId,99);
 });
 test("uncertain POST remains held and never retried",async()=>{
  const state=storage();let calls=0;
@@ -73,4 +73,13 @@ test("fresh safety check before claim and again immediately before dispatch",asy
   reviewed:true,recheck:async()=>++n===1,transport:async()=>{throw Error("must not call");}};
  assert.equal((await attemptDispatch(args)).status,"claim-held-before-dispatch");
  assert.equal((await state.get(first)).status,"sending");
+});
+
+test("old 204 or mismatched run receipt is ambiguous under the pinned 200 API",async()=>{
+ for(const response of [{status:204},{status:200,body:{workflow_run_id:99,run_url:"https://bad.invalid",html_url:"https://bad.invalid"}}]){
+  const state=storage();
+  const result=await attemptDispatch({proposal:planDue(options()),head,requestId,clock:()=>stamp("11"),storage:state,
+   recheck:async()=>true,reviewed:true,transport:async()=>response});
+  assert.equal(result.status,"dispatch-outcome-unresolved");assert.equal((await state.get(first)).status,"uncertain");
+ }
 });

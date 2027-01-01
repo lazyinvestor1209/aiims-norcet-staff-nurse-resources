@@ -2,10 +2,11 @@
  * Held transport-neutral dispatch pilot. Not imported by Worker or any live publisher.
  * Existing comment recovery stays unchanged. No credential reads or network here.
  */
-import {ACCOUNTS,CUTOVER,catchupSlots,slotFromKey,isDue,ownerWaiver,isSha} from "./registry.mjs";
+import {ACCOUNTS,CUTOVER,REPO,catchupSlots,slotFromKey,isDue,ownerWaiver,isSha} from "./registry.mjs";
 import {slotStatus} from "./ledger.mjs";
 
 export const ROUTER_WORKFLOW="publish-due-held.yml";
+export const DISPATCH_API_VERSION="2026-03-10";
 export const DISPATCH_FEATURE_ARMED=false;
 const obj=x=>x!==null&&typeof x==="object"&&!Array.isArray(x);
 const knownPark=new Set(["voice-attempt-pending","slot-known-preintent-failure","paired-parent-missing"]);
@@ -53,7 +54,7 @@ export function dispatchInput(slotKey,now,head,requestId){
  return {ref:"main",inputs:{slot_key:slot.recoveryKey,approved_head:head,request_id:requestId}};
 }
 
-// An HTTP 204 only confirms acceptance, not a run or publication.
+// The pinned current API returns HTTP 200 and a run ID; neither is publication.
 // This injectable adapter is exercised using mocks only. No live entrypoint
 // imports it. Durable write-ahead and exact immutable evidence are mandatory.
 export async function attemptDispatch({proposal,head,requestId,clock=Date.now,storage,recheck,transport,reviewed=false}){
@@ -77,11 +78,14 @@ export async function attemptDispatch({proposal,head,requestId,clock=Date.now,st
  // reservation is conservatively held; do not delete the durable claim.
  if(await recheck(key,head)!==true)return {status:"claim-held-before-dispatch"};
  try{
-  const response=await transport(ROUTER_WORKFLOW,payload);
-  if(response?.status!==204)throw Error("dispatch-unconfirmed");
-  await storage.put(key,{key,status:"accepted",requestId,head,at:clock()});
+  const response=await transport(ROUTER_WORKFLOW,payload,{apiVersion:DISPATCH_API_VERSION});
+  const receipt=response?.body,id=receipt?.workflow_run_id;
+  if(response?.status!==200||!Number.isSafeInteger(id)||id<=0||
+     receipt.run_url!=="https://api.github.com/repos/"+REPO+"/actions/runs/"+id||
+     receipt.html_url!=="https://github.com/"+REPO+"/actions/runs/"+id)throw Error("dispatch-unconfirmed");
+  await storage.put(key,{key,status:"accepted",requestId,head,runId:id,at:clock()});
   await storage.sync();
-  return {status:"accepted-not-published",requestId};
+  return {status:"accepted-not-published",requestId,runId:id};
  }catch{
   try{await storage.put(key,{key,status:"uncertain",requestId,head,at:clock()});await storage.sync()}catch{}
   return {status:"dispatch-outcome-unresolved"};
