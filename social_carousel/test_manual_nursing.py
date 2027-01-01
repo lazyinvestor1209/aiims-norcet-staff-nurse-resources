@@ -22,8 +22,8 @@ def context(workflow):
             "GITHUB_WORKFLOW_REF":REPO+"/.github/workflows/"+workflow+"@refs/heads/main",
             "GITHUB_RUN_ID":"11112222","GITHUB_RUN_ATTEMPT":"1"}
 
-def event(command):
-    created=NOW.astimezone(dt.timezone.utc).isoformat().replace("+00:00","Z")
+def event(command,now=NOW):
+    created=now.astimezone(dt.timezone.utc).isoformat().replace("+00:00","Z")
     return {"action":"created","repository":{"id":1471139370,"full_name":REPO,
             "owner":OWNER,"fork":False,"default_branch":"main"},
             "issue":{"number":800,"locked":True,"state":"open"},
@@ -68,13 +68,16 @@ class ManualNursing(unittest.TestCase):
 
     def test_real_gate_routes_both_reels(self):
         env=context("sarkaripe-instagram-daily-reels.yml")
+        historical=dt.datetime(2027,1,1,12,0,tzinfo=TZ)
         for cmd,h in (("quiz",6),("reel",20)):
-            trigger=validate(event(cmd),NOW,env)
+            with self.assertRaisesRegex(ValueError,"NURSING_GENERIC_MANUAL_REEL_HELD"):
+                validate(event(cmd),NOW,env)
+            trigger=validate(event(cmd,historical),historical,env)
             self.assertEqual("manual",trigger.mode)
             self.assertEqual(h,trigger.hour)
             self.assertEqual(cmd,trigger.manual_command)
             self.assertTrue(trigger.slot.startswith("reel-"))
-            self.assertNotEqual(f"reel-{NOW.date()}-{h:02d}",trigger.slot)
+            self.assertNotEqual(f"reel-{historical.date()}-{h:02d}",trigger.slot)
             # The media-host key validator must accept the manual namespace before any Git work.
             from daily_reel_publisher import TemporaryDailyReelMedia
             with patch("daily_reel_publisher.run_git",side_effect=RuntimeError("offline sentinel")) as git:
@@ -88,7 +91,8 @@ class ManualNursing(unittest.TestCase):
         state=Mock()
         for command in ("mcq","concept","visual","quiz","reel"):
             if command in ("quiz","reel"):
-                trigger=validate(event(command),NOW,context("sarkaripe-instagram-daily-reels.yml"))
+                historical=dt.datetime(2027,1,1,12,0,tzinfo=TZ)
+                trigger=validate(event(command,historical),historical,context("sarkaripe-instagram-daily-reels.yml"))
                 state.data={"slots":{trigger.slot:{"status":"published","permalink_verified":True,
                                                    "permalink":"https://www.instagram.com/reel/preview/"}}}
                 with patch.object(reels,"require_trigger",return_value=trigger),patch.object(reels,"paused",return_value=False),patch.object(reels,"connected_meta") as meta,patch.object(reels,"check_checkout"),patch.object(reels,"State",return_value=state),patch.object(reels,"reel_bootstrap_confirmed",return_value=True),patch.object(reels,"prepare_reel") as render:
