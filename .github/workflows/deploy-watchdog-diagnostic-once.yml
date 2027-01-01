@@ -1,0 +1,40 @@
+name: Deploy exact read-only recovery watchdog diagnostic once
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: sarkaripe-recovery-watchdog-deployment-once
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: github.event_name == 'workflow_dispatch' && github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && github.repository_id == 1471139370 && github.ref == 'refs/heads/main' && github.actor == 'lazyinvestor1209' && github.actor_id == 360935507 && github.triggering_actor == 'lazyinvestor1209' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Check out immutable reviewed workflow source
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          path: helper
+          persist-credentials: false
+      - name: Check out exact reviewed read-only diagnostic
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 2d35d1fe0d164ee6d0bf615fefc46342c7b43c0c
+          path: diagnostic
+          persist-credentials: false
+      - name: Offline reviewed-source and transport verification
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git -C diagnostic rev-parse HEAD)" = 2d35d1fe0d164ee6d0bf615fefc46342c7b43c0c
+          test "$(git -C helper rev-parse HEAD)" = "$GITHUB_SHA"
+          DIAGNOSTIC_SOURCE_DIR="$GITHUB_WORKSPACE/diagnostic/social_recovery_worker" python3 -I helper/social_recovery_deploy/test_deploy_watchdog_diagnostic.py
+      - name: Deploy exact reviewed diagnostic only
+        env:
+          CF_WATCHDOG_DEPLOY_TOKEN: ${{ secrets.CF_WATCHDOG_DEPLOY_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -I helper/social_recovery_deploy/deploy_watchdog_diagnostic.py "$GITHUB_WORKSPACE/diagnostic/social_recovery_worker"
