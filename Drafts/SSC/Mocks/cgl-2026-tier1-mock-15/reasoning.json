@@ -233,15 +233,15 @@
     "options": [
       "Author : novel",
       "Stanza : poem",
-      "Ingredient : recipe",
+      "Ingredient : kitchen",
       "Painter : portrait"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. An author creates a novel, showing a creator-to-work link rather than a subdivision inside a larger work.\n\nB. Correct. A stanza is a structured division forming part of a poem, matching how a chapter is a structured division of a book.\n\nC. Incorrect. An ingredient is a raw input combined to make food, not a numbered section inside a written recipe.\n\nD. Incorrect. A painter produces a portrait, which represents creator-to-work instead of part-to-whole.",
+    "rationale": "A. Incorrect. An author creates a novel, showing a creator-to-work link rather than a subdivision inside a larger work.\n\nB. Correct. A stanza is a structured division forming part of a poem, matching how a chapter is a structured division of a book.\n\nC. Incorrect. An ingredient may be used in a kitchen, but a kitchen is a place rather than a structured section of a written work.\n\nD. Incorrect. A painter produces a portrait, which represents creator-to-work instead of part-to-whole.",
     "optionRationales": [
       "An author creates a novel, showing a creator-to-work link rather than a subdivision inside a larger work.",
       "A stanza is a structured division forming part of a poem, matching how a chapter is a structured division of a book.",
-      "An ingredient is a raw input combined to make food, not a numbered section inside a written recipe.",
+      "An ingredient may be used in a kitchen, but a kitchen is a place rather than a structured section of a written work.",
       "A painter produces a portrait, which represents creator-to-work instead of part-to-whole."
     ],
     "reviewed": true,
@@ -393,15 +393,15 @@
     "options": [
       "Humidity",
       "Light intensity",
-      "Sound intensity",
+      "Sound level",
       "Wind speed"
     ],
     "answer": 0,
-    "rationale": "A. Correct. A barometer measures atmospheric pressure, and a hygrometer measures atmospheric humidity or moisture.\n\nB. Incorrect. Light intensity is measured using a lux meter or photometer, not a hygrometer.\n\nC. Incorrect. Sound intensity is measured with a sound-level meter in decibels rather than a hygrometer.\n\nD. Incorrect. Wind speed is measured using an anemometer, not a hygrometer.",
+    "rationale": "A. Correct. A barometer measures atmospheric pressure, and a hygrometer measures atmospheric humidity or moisture.\n\nB. Incorrect. Light intensity is measured using a lux meter or photometer, not a hygrometer.\n\nC. Incorrect. A sound-level meter measures sound level in decibels, not atmospheric humidity.\n\nD. Incorrect. Wind speed is measured using an anemometer, not a hygrometer.",
     "optionRationales": [
       "A barometer measures atmospheric pressure, and a hygrometer measures atmospheric humidity or moisture.",
       "Light intensity is measured using a lux meter or photometer, not a hygrometer.",
-      "Sound intensity is measured with a sound-level meter in decibels rather than a hygrometer.",
+      "A sound-level meter measures sound level in decibels, not atmospheric humidity.",
       "Wind speed is measured using an anemometer, not a hygrometer."
     ],
     "reviewed": true,
