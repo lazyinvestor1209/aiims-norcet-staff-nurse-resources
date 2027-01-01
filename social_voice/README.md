@@ -132,3 +132,23 @@ tones used for media timing measurement, not real released speech.
 Every video must meet the [permanent visual teaching and rights policy](VISUAL_TEACHING_POLICY.md): at least one valid source-reviewed teaching cue, regular Nursing image-ID, original/cleared illustrations, and subtle original nonmusical sounds only in speech gaps. Do not activate until exact script/visual/source QA passes.
 
 Permanent concept Reel pacing (both Instagram accounts): aim for 50–60 seconds total to teach a complete, focused, source-reviewed theory concept, with an original clear visual example and a valid exam-specific recognition clue, memory tip or common trap. Keep approved JustMockAI branding and the same stock Kore Indian female voice; read precise Indian English terms naturally as English and explain in simple spoken Hindi. Use natural speech pacing and purposeful visual timing. Do not artificially stretch audio, rush or cut off explanation, fabricate a clue, or pad the lesson. If the complete accurate scope cannot fit, select a narrower concept that can be taught completely or hold it for review rather than truncate it. This is a permanent production target, not permission to change existing posts, schedules, voice/provider quotas or website content.
+
+## Offline motion and transition staging
+The shared timeline accepts source-specific typed 3D concept cards only when
+an independently reviewed literal admission binds the account, selected source
+ID and URL, exact transcript digest and scene word counts. The production
+admission registry is intentionally empty; the existing original Moon Phases
+and heart-flow pilots are **not** live lesson admissions. Unsupported lessons
+retain their topic-appropriate reviewed 2D visuals; an admitted lesson fails
+closed on any identity, transcript, scene-order, frame-count or encode error.
+The timeline measures the returned actual WAV before expanding each motion
+scene, enforces 50–60 seconds for admitted concepts without artificial speech
+padding or acceleration, and reads real decoded frames back from the MP4.
+Motion uses deterministic perspective geometry at 10 distinct visual updates
+per second on the 30 fps video timeline. Exact word-level sync, voice quality
+and independent source review remain separate gates.
+The optional original quiet clap/pop is confined to the final nonspoken hold;
+the existing countdown ticks and Q2 answer protection are not changed.
+Offline tests use synthetic PCM and deliberately patched test-only admissions;
+they prove assembly mechanics, not provider pronunciation, clinical/editorial
+approval, production quotas, Meta disclosure, or permission to publish.

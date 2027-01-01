@@ -12,6 +12,7 @@ from bank import quiz_pair_distinct
 from quality import accepted
 from render import does_not_disclose
 from social_voice.narration import MODEL, VOICE, SpeechPhase, CountdownPhase, HoldPhase, VoiceClient, assemble_reel
+from social_voice.motion_admissions import apply_reviewed_motion
 
 PT=ZoneInfo("America/Los_Angeles")
 DAILY_CALLS=7
@@ -139,16 +140,17 @@ def voice_plan(kind,questions):
                 SpeechPhase(ans,(labeled(answer_frame(a,b)),),language=lb),
                 SpeechPhase(qb,(listening(b,True),),language=lc),
                 CountdownPhase(tuple(labeled(question_frame(b,n,True)) for n in range(15,0,-1))),
-                HoldPhase((labeled(promo_frame(save_tip=True)),),seconds=2))
+                HoldPhase((labeled(promo_frame(save_tip=True)),),seconds=2,effect="clap"))
     if kind!="concept_reel" or len(questions)!=1:raise RuntimeError("Invalid voice concept.")
     q=questions[0]
     english,_=question_script(q,concept=True)
     hindi,_=answer_script(q)
     # One mixed-language request: English question/options, then Hindi teaching.
     # Its visual cues follow that order; a concept does not have a quiz countdown.
-    return (SpeechPhase(english+" "+hindi,(listening(q,concept=True),labeled(answer_frame(q))),
-                        language="en_hi",weights=(max(1,len(english.split())),max(1,len(hindi.split())))),
-            HoldPhase((labeled(promo_frame("Save this concept for revision.")),),seconds=2))
+    phase=SpeechPhase(english+" "+hindi,(listening(q,concept=True),labeled(answer_frame(q))),
+                      language="en_hi",weights=(max(1,len(english.split())),max(1,len(hindi.split()))))
+    phase=apply_reviewed_motion(phase,account="exams",source_id=q.id,source=q.evidence)
+    return (phase,HoldPhase((labeled(promo_frame("Save this concept for revision.")),),seconds=2,effect="pop"))
 
 def render_voice(phases,folder,reserve_calls,key):
     client=VoiceClient(key,free_tier_confirmed=True,reserve_calls=reserve_calls,call_limit=3)
@@ -157,4 +159,8 @@ def render_voice(phases,folder,reserve_calls,key):
              "seconds":result.seconds,"phase_seconds":list(result.phase_seconds),
              "speech_receipts":[asdict(r) for r in result.speech_receipts],
              "video_sha256":result.video_sha256,"cover_sha256":result.cover_sha256,"ai_generated":True}
+    if result.motion_receipt is not None:
+        if result.motion_receipt.account!="exams":raise RuntimeError("Wrong motion account.")
+        receipt["motion"]=asdict(result.motion_receipt)
+    if result.final_effect is not None:receipt["final_effect"]=result.final_effect
     return {"reel.mp4":result.video_sha256,"cover.jpg":result.cover_sha256},receipt

@@ -6,6 +6,7 @@ Visual motion is tied to measured speech-card frame counts by expand_card.
 from __future__ import annotations
 from dataclasses import dataclass
 from hashlib import sha256
+from functools import lru_cache
 from pathlib import Path
 import math
 import re
@@ -80,6 +81,7 @@ def reviewed_cards(*, lesson, account, source, transcript, approved_transcript_s
         raise MotionError("VISUAL_TRANSCRIPT_PIN_MISMATCH")
     return tuple(MotionCard(lesson,i) for i in range(len(spec.scenes)))
 
+@lru_cache(maxsize=32)
 def _font(size,bold=False):
     path="/usr/share/fonts/truetype/dejavu/DejaVuSans"+("-Bold" if bold else "")+".ttf"
     try:return ImageFont.truetype(path,size)
@@ -179,7 +181,7 @@ def _arrow(draw,a,b,color):
     midx,midy=(ax+bx)/2,(ay+by)/2
     draw.polygon(((midx+ux*18,midy+uy*18),(midx-ux*14-uy*13,midy-uy*14+ux*13),(midx-ux*14+uy*13,midy-uy*14-ux*13)),fill=CREAM)
 
-def _heart(draw,path):
+def _heart_static(draw):
     for i in range(6):
         a,b,color=heart_edge(i);_arrow(draw,a,b,color)
     # Return arrow shown outside heart, direction toward body entry.
@@ -191,6 +193,16 @@ def _heart(draw,path):
         # opaque captions sit below geometry, never across the chamber.
         draw.rounded_rectangle((x-133,y+82,x+133,y+141),radius=16,fill=NAVY,outline=(45,60,90))
         draw.text((x,y+111),HEART_LABELS[i],font=_font(27,True),fill=CREAM,anchor="mm")
+
+@lru_cache(maxsize=1)
+def _heart_layer():
+    layer=Image.new("RGBA",SIZE,(0,0,0,0))
+    _heart_static(ImageDraw.Draw(layer))
+    return layer
+
+def _heart(im,draw,path):
+    layer=_heart_layer()
+    im.paste(layer,(0,0),layer)
     p=max(0,min(6.999,path));i=int(p);t=p-i
     a,b,color=heart_edge(i)
     x,y=_lerp(a[0],b[0],t),_lerp(a[1],b[1],t)
@@ -198,7 +210,7 @@ def _heart(draw,path):
     draw.text((540,1510),"Patient's right is at left · illustrative",font=_font(28),fill=MUTED,anchor="mm")
     draw.text((540,1564),"Blue/red = oxygen status, not blood colour",font=_font(27),fill=MUTED,anchor="mm")
 
-def render(card,progress,resolution=SIZE):
+def render(card,progress,resolution=SIZE,*,narrated=False):
     validate_card(card)
     if not isinstance(progress,(float,int)) or not math.isfinite(progress) or not 0<=progress<=1:raise MotionError("VISUAL_PROGRESS_INVALID")
     if type(resolution) is not tuple or len(resolution)!=2 or any(type(x) is not int or x<2 or x%2 for x in resolution) or resolution[0]*16!=resolution[1]*9 or resolution[0]>1080:
@@ -207,20 +219,22 @@ def render(card,progress,resolution=SIZE):
     im=Image.new("RGB",SIZE,NAVY);draw=ImageDraw.Draw(im)
     draw.text((70,84),"JustMockAI",font=_font(48,True),fill=CREAM)
     draw.text((1010,105),spec.account.upper(),font=_font(30,True),fill=VIOLET,anchor="rm")
+    if narrated:
+        draw.text((1010,137),"AI narration",font=_font(24,True),fill=MUTED,anchor="rm")
     draw.rounded_rectangle((70,166,1010,176),radius=5,fill=(39,51,87))
     draw.rounded_rectangle((70,166,70+round(940*((card.scene+progress)/len(spec.scenes))),176),radius=5,fill=VIOLET)
     draw.text((70,220),spec.name.upper(),font=_font(29,True),fill=GOLD)
     _text(draw,(70,275),scene.title,48,940,bold=True)
     value=_lerp(*scene.angles,_smooth(progress))
     if card.lesson=="moon-phases":_moon(draw,value)
-    else:_heart(draw,value)
+    else:_heart(im,draw,value)
     draw.rounded_rectangle((60,1680,1020,1834),radius=30,fill=(29,37,62),outline=(54,70,109),width=2)
     _text(draw,(92,1705),scene.explanation,32,892,fill=CREAM,bold=True)
     draw.text((70,1870),"Original 3D study visual · "+("NASA Science" if spec.account=="exams" else "NIH NHLBI"),font=_font(24),fill=MUTED)
     if resolution!=SIZE:im=im.resize(resolution,Image.Resampling.LANCZOS)
     return im
 
-def expand_card(card,frame_count,resolution,directory:Path,stem:str):
+def expand_card(card,frame_count,resolution,directory:Path,stem:str,*,narrated=False):
     """Bridge to existing concat timeline. No audio, speech or duration changes.
     Return [(local relative PNG name, exact count at 30fps), ...].
     Preflight frame 0 before calling TTS; call this only after measured counts.
@@ -235,7 +249,7 @@ def expand_card(card,frame_count,resolution,directory:Path,stem:str):
         name=f"{stem}-{start:04}.png";target=directory/name
         if target.exists():raise MotionError("VISUAL_OUTPUT_NOT_FRESH")
         progress=min(1,start/max(1,frame_count-1))
-        render(card,progress,resolution).save(target,format="PNG",compress_level=2)
+        render(card,progress,resolution,narrated=narrated).save(target,format="PNG",compress_level=2)
         result.append((name,n))
     if sum(n for _,n in result)!=frame_count:raise MotionError("VISUAL_FRAME_COUNT_MISMATCH")
     return tuple(result)

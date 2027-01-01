@@ -25,7 +25,10 @@ import urllib.error
 import urllib.request
 import wave
 
-from PIL import Image
+from PIL import Image, ImageChops, ImageStat
+from social_visuals.concept_3d import MotionCard, MotionError, render as render_motion, expand_card
+from social_voice.motion_admissions import MotionAdmission, validate_motion
+from social_motion.effects import Cue, render_effects, pcm16
 
 MODEL = "gemini-3.8-flash-lite-tts"
 VOICE = "Kore"
@@ -90,6 +93,7 @@ class SpeechPhase:
     min_seconds: float = 0
     weights: tuple[float, ...] = ()
     speed: float = 1.0
+    motion_review: MotionAdmission | None = None
 
 
 @dataclass(frozen=True)
@@ -103,6 +107,7 @@ class HoldPhase:
     """Optional final reviewed card(s) shown silently after the last spoken phase."""
     visual_frames: tuple
     seconds: float = 2
+    effect: str | None = None
 
 
 @dataclass(frozen=True)
@@ -111,6 +116,17 @@ class SpeechReceipt:
     audio_sha256: str
     language: str
     seconds: float
+
+
+@dataclass(frozen=True)
+class MotionReceipt:
+    account: str
+    source_id: str
+    lesson: str
+    source: str
+    transcript_sha256: str
+    frame_counts: tuple[int, ...]
+    renderer_sha256: str
 
 
 @dataclass(frozen=True)
@@ -124,6 +140,8 @@ class AssemblyResult:
     speech_receipts: tuple[SpeechReceipt, ...]
     video_sha256: str
     cover_sha256: str | None
+    motion_receipt: MotionReceipt | None = None
+    final_effect: str | None = None
 
 
 def _sha(data: bytes) -> str:
@@ -324,6 +342,16 @@ def _validate_plan(phases, resolution, allow_single_question_preview=False):
         frames = phase.visual_frames
         if not isinstance(frames, (tuple, list)) or not 1 <= len(frames) <= 20:
             raise VoiceError("VOICE_FRAME_COUNT_INVALID")
+        has_motion = any(type(frame) is MotionCard for frame in frames)
+        if has_motion or (isinstance(phase, SpeechPhase) and phase.motion_review is not None):
+            # Dynamic cards are concept-only and must have exact independent
+            # production admission. No motion can obscure questions/countdowns.
+            if not isinstance(phase, SpeechPhase) or shape not in (concept, concept+(HoldPhase,)):
+                raise VoiceError("VOICE_MOTION_CONCEPT_ONLY")
+            try:
+                validate_motion(phase)
+            except (MotionError, TypeError, ValueError) as e:
+                raise VoiceError("VOICE_MOTION_ADMISSION_INVALID") from None
         if isinstance(phase, SpeechPhase):
             _validate_transcript(phase.transcript, phase.language)
             if not _finite(phase.min_seconds, 0, MAX_WAV_SECONDS) or not _finite(phase.speed, 1, 1.18):
@@ -336,7 +364,7 @@ def _validate_plan(phases, resolution, allow_single_question_preview=False):
         elif isinstance(phase, CountdownPhase):
             if len(frames) != COUNTDOWN_SECONDS:
                 raise VoiceError("VOICE_COUNTDOWN_INVALID")
-        elif len(frames) != 1 or not _finite(phase.seconds, 1, 10):
+        elif len(frames) != 1 or not _finite(phase.seconds, 1, 10) or phase.effect not in (None,"clap","pop"):
             raise VoiceError("VOICE_HOLD_INVALID")
     if sum(len(phase.visual_frames) for phase in phases) > 64:
         raise VoiceError("VOICE_FRAME_COUNT_INVALID")
@@ -344,7 +372,9 @@ def _validate_plan(phases, resolution, allow_single_question_preview=False):
 
 def _save_frame(source, target: Path, resolution):
     try:
-        if isinstance(source, Image.Image):
+        if type(source) is MotionCard:
+            render_motion(source,0.0,resolution,narrated=True).save(target,format="PNG")
+        elif isinstance(source, Image.Image):
             if source.size != resolution:
                 raise ValueError
             source.convert("RGB").save(target, format="PNG")
@@ -420,6 +450,52 @@ def _countdown_pcm() -> bytes:
     if sys.byteorder != "little":
         pcm.byteswap()
     return pcm.tobytes()
+
+
+def _hold_pcm(count, effect):
+    if effect is None:
+        return b"\0\0" * (count*SAMPLES_PER_FRAME)
+    # A HoldPhase is an independent final visual transition. Leave >=80ms
+    # before/after the effect even across the immediately preceding phase.
+    seconds=count/FPS
+    if effect not in ("clap","pop") or seconds < 1:
+        raise VoiceError("VOICE_TRANSITION_INVALID")
+    try:
+        data=pcm16(render_effects(seconds,(Cue(effect,.15,.30),)))
+        if len(data)!=count*SAMPLES_PER_FRAME:
+            raise ValueError
+        if sys.byteorder!="little":
+            data.byteswap()
+        return data.tobytes()
+    except (ValueError,TypeError):
+        raise VoiceError("VOICE_TRANSITION_INVALID") from None
+
+
+def _verify_motion_output(candidate, tmp, samples, resolution):
+    """Read actual decoded frames. Compare sampled scenes against exact
+    rendered PNGs, and confirm geometry changes inside every sampled scene.
+    This is frame/visual validation, not word-level speech synchronization.
+    """
+    for first, last in samples:
+        decoded=[]
+        for time_frame,name in (first,last):
+            try:
+                raw=subprocess.check_output(["ffmpeg","-v","error","-ss",f"{(time_frame+.3)/FPS:.9f}",
+                          "-i",str(candidate),"-frames:v","1","-f","image2pipe","-vcodec","png","-"],
+                          stderr=subprocess.DEVNULL,timeout=25)
+                with Image.open(io.BytesIO(raw)) as im, Image.open(tmp/name) as exp:
+                    if im.size!=resolution: raise ValueError
+                    actual=im.convert("RGB")
+                    expected=exp.convert("RGB")
+                    if sum(ImageStat.Stat(ImageChops.difference(actual.resize((90,160)),expected.resize((90,160)))).mean)/3>8:
+                        raise ValueError
+                    decoded.append(actual)
+            except (ValueError,OSError,subprocess.SubprocessError):
+                raise VoiceError("VOICE_MOTION_FRAME_READBACK_FAILED") from None
+        w,h=resolution
+        geo=(0,round(h*.22),w,round(h*.83))
+        if ImageChops.difference(decoded[0].crop(geo),decoded[1].crop(geo)).getbbox() is None:
+            raise VoiceError("VOICE_MOTION_STATIC_OUTPUT")
 
 
 def _mp4_boxes(reader, start, end):
@@ -508,6 +584,9 @@ def assemble_reel(phases, output_path, client: VoiceClient, *,
     with tempfile.TemporaryDirectory(prefix="narrated-reel-", dir=output.parent) as td:
         tmp = Path(td).resolve()
         phase_files = []
+        motion_receipt = None
+        motion_samples = []
+        final_effect = None
         frame_index = 0
         for phase in phases:
             names = []
@@ -536,6 +615,17 @@ def assemble_reel(phases, output_path, client: VoiceClient, *,
                     samples = len(pcm)//2
                     counts = _speech_frame_counts(phase, samples)
                     length = sum(counts)*SAMPLES_PER_FRAME
+                    if phase.motion_review is not None:
+                        # Never pad, speed up, or truncate speech to fake 50-60s.
+                        hold_frames=sum(math.ceil(p.seconds*FPS) for p in phases if isinstance(p,HoldPhase))
+                        if not 50 <= (sum(counts)+hold_frames)/FPS <= 60:
+                            raise VoiceError("VOICE_MOTION_CONCEPT_DURATION")
+                        if abs(sum(counts)/FPS-samples/RATE) > .05:
+                            raise VoiceError("VOICE_MOTION_SPEECH_PAD")
+                        admission=phase.motion_review
+                        import social_visuals.concept_3d as renderer
+                        motion_receipt=MotionReceipt(admission.account,admission.source_id,admission.lesson,admission.source,
+                            admission.transcript_sha256,tuple(counts),_sha(Path(renderer.__file__).read_bytes()))
                     assert samples <= length
                     wav_data = pcm + b"\0\0" * (length-samples)
                     receipts.append(SpeechReceipt(
@@ -548,7 +638,8 @@ def assemble_reel(phases, output_path, client: VoiceClient, *,
                     wav_data = _countdown_pcm()
                 else:
                     counts = (math.ceil(phase.seconds*FPS),)
-                    wav_data = b"\0\0" * (counts[0]*SAMPLES_PER_FRAME)
+                    final_effect=phase.effect
+                    wav_data = _hold_pcm(counts[0],phase.effect)
                 elapsed_frames += sum(counts)
                 if elapsed_frames > MAX_REEL_SECONDS*FPS:
                     raise VoiceError("VOICE_REEL_TOO_LONG")
@@ -556,9 +647,25 @@ def assemble_reel(phases, output_path, client: VoiceClient, *,
                 if len(wav_data) != sum(counts)*SAMPLES_PER_FRAME*2:
                     raise VoiceError("VOICE_TIMELINE_INVALID")
                 w.writeframes(wav_data)
-                for name, count in zip(names, counts):
-                    # filenames are generated locally, no user/remote paths.
-                    lines += [f"file '{name}'", "option framerate 30", f"duration {count/FPS:.9f}"]
+                phase_start=elapsed_frames-sum(counts)
+                for j,(name,count,source) in enumerate(zip(names,counts,phase.visual_frames)):
+                    if type(source) is MotionCard:
+                        try:
+                            expanded=expand_card(source,count,resolution,tmp,f"motion-{j:02}",narrated=True)
+                        except (MotionError,ValueError,OSError):
+                            raise VoiceError("VOICE_MOTION_RENDER_FAILED") from None
+                        if sum(n for _,n in expanded)!=count:
+                            raise VoiceError("VOICE_MOTION_FRAME_COUNT_INVALID")
+                        offsets=[];offset=0
+                        for real_name,n in expanded:
+                            offsets.append((phase_start+offset,real_name))
+                            offset+=n
+                            lines += [f"file '{real_name}'","option framerate 30",f"duration {n/FPS:.9f}"]
+                        motion_samples.append((offsets[len(offsets)//5],offsets[4*len(offsets)//5]))
+                        name=expanded[-1][0]
+                    else:
+                        lines += [f"file '{name}'","option framerate 30",f"duration {count/FPS:.9f}"]
+                    phase_start+=count
         # The last duplicate + tpad guarantees final still covers padded audio.
         lines += [f"file '{name}'", "option framerate 30"]
         manifest = tmp/"timeline.ffconcat"
@@ -575,6 +682,8 @@ def assemble_reel(phases, output_path, client: VoiceClient, *,
             "-movflags","+faststart","-use_editlist","0","-t",f"{seconds:.9f}","-threads","2",str(candidate),
         ], timeout=240)
         _verify_video(candidate, resolution, seconds)
+        if motion_samples:
+            _verify_motion_output(candidate,tmp,motion_samples,resolution)
         cover_digest = None
         if cover is not None:
             cover_candidate = tmp/"cover.jpg"
@@ -585,4 +694,4 @@ def assemble_reel(phases, output_path, client: VoiceClient, *,
         video_digest = _sha(candidate.read_bytes())
         os.replace(candidate, output)
     return AssemblyResult(output, seconds, MODEL, VOICE, client.attempted,
-                          tuple(phase_seconds), tuple(receipts), video_digest, cover_digest)
+                          tuple(phase_seconds), tuple(receipts), video_digest, cover_digest, motion_receipt, final_effect)

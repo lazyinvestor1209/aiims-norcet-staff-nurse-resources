@@ -22,6 +22,8 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0,str(ROOT))
 from social_voice.narration import (MODEL,VOICE,VoiceClient,VoiceError,SpeechPhase,
                                    CountdownPhase,HoldPhase,assemble_reel)
+from social_voice.motion_admissions import apply_reviewed_motion
+from social_visuals.concept_3d import MotionCard, render as render_motion
 
 PACIFIC=ZoneInfo("America/Los_Angeles")
 IST=ZoneInfo("Asia/Kolkata")
@@ -149,7 +151,7 @@ def quiz_plan(q,second,day):
         SpeechPhase(spoken_answer(q),(disclose(answer_frame(base,q)),),language="hi",min_seconds=6),
         SpeechPhase(spoken_question(second),(listening_frame(base,second,True),),language="en",min_seconds=4),
         CountdownPhase(tuple(disclose(question_frame(base,second,n,second=True)) for n in range(15,0,-1))),
-        HoldPhase((disclose(daily_promo(base,day)),),seconds=3),
+        HoldPhase((disclose(daily_promo(base,day)),),seconds=3,effect="clap"),
     )
 
 def concept_plan(lesson,day):
@@ -167,11 +169,11 @@ def concept_plan(lesson,day):
     if sections is None:
         raise VoiceError("NURSING_HINDI_CONCEPT_REVIEW_REQUIRED")
     spoken=[lesson["topic"].rstrip(".")+". "+sections[0],*sections[1:]]
-    return (
-        SpeechPhase(" ".join(spoken),tuple(disclose(teaching_frame(base,lesson,i,0.0)) for i in range(5)),
-                    language="hi",min_seconds=30,weights=tuple(len(s.split()) for s in spoken)),
-        HoldPhase((disclose(daily_promo(base,day)),),seconds=3),
-    )
+    phase=SpeechPhase(" ".join(spoken),tuple(disclose(teaching_frame(base,lesson,i,0.0)) for i in range(5)),
+                      language="hi",min_seconds=30,weights=tuple(len(s.split()) for s in spoken))
+    phase=apply_reviewed_motion(phase,account="nursing",source_id=lesson["id"],source=lesson["source"])
+    return (phase,HoldPhase((disclose(daily_promo(base,day)),),seconds=3,effect="pop"))
+
 
 def verify_phase_frames(folder,phases,result):
     """Decode representative timing boundaries and exact branded cover.
@@ -188,12 +190,19 @@ def verify_phase_frames(folder,phases,result):
         if isinstance(phase,CountdownPhase):
             for i in (0,7,14):
                 expected.append((start+i+.5,phase.visual_frames[i]))
+        elif isinstance(phase,SpeechPhase) and phase.motion_review is not None:
+            if result.motion_receipt is None or result.motion_receipt.account!="nursing":
+                raise VoiceError("NURSING_VOICE_MOTION_RECEIPT_MISSING")
+            # Shared assembler already decoded and verified every moving scene.
         else:
             expected.append((start+.35,phase.visual_frames[0]))
             expected.append((start+length-.35,phase.visual_frames[-1]))
         start+=length
+    cover_source=phases[0].visual_frames[0]
+    if type(cover_source) is MotionCard:
+        cover_source=render_motion(cover_source,0.0,(1080,1920),narrated=True)
     with Image.open(folder/"cover.jpg") as cover:
-        if any(delta(cover.convert("RGB"),phases[0].visual_frames[0],r)>10 for r in regions):
+        if any(delta(cover.convert("RGB"),cover_source,r)>10 for r in regions):
             raise VoiceError("NURSING_VOICE_COVER_MISMATCH")
     for at,frame in expected:
         try:
@@ -233,5 +242,7 @@ def render_verified(folder,phases,caption,client):
               "video_sha256":result.video_sha256,"cover_sha256":result.cover_sha256,
               "disclosure":DISCLOSURE,"meta_ai_generated":True,
               "spoken_languages":list(expected_languages),"narration_provenance":"source-pinned-reviewed-hindi-v1"}
+    if result.motion_receipt is not None:metadata["motion"]=asdict(result.motion_receipt)
+    if result.final_effect is not None:metadata["final_effect"]=result.final_effect
     (folder/"caption.txt").write_text(caption,encoding="utf-8")
     return caption,hashes,metadata
