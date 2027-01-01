@@ -1,0 +1,7 @@
+# Native village animation benchmark (experimental PR only)
+
+This original scene uses authored Blender geometry, materials, camera and character keyframes. 120 real independent 720p Cycles/OIDN frames at 24 fps, 3 render chunks, 5s final sequence; no upscale, frame interpolation, media download, copied music, or text-to-speech. Hindi subtitles and original procedural footsteps, wind and bell foley. No claim of photorealism or speech. The public GitHub standard runner benchmark uses no secrets, publishing, scheduled job, paid API or website build integration.
+
+Official pinned Blender 4.5.3 Linux x64 release and SHA256: https://download.blender.org/release/Blender4.5/blender-4.5.3.sha256 . CPU OIDN: https://docs.blender.org/manual/en/4.5/render/cycles/render_settings/sampling.html . The entire native PNG set is checked before encoding, then video is decoded and verified. Actual CPU, RAM, elapsed and peak RSS recorded per chunk. Source files only in this draft, final artifact retained 7 days. This does not establish feasibility of full-length daily production; evaluate timing and quality first.
+
+The direct binary endpoint returned HTTP403 on GitHub runner. The official Blender mirror is tried with the same immutable SHA. If the mirror is inaccessible, Ubuntu signed package repository Blender and native-resolution FFmpeg spatial noise reduction are used; receipt names the actual backend and runner version, and mixed backend chunks are rejected.
