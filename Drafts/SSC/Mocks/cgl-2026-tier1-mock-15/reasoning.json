@@ -3,27 +3,27 @@
     "id": "ssc:cgl-t1-m15-r01",
     "chapterId": "reasoning-logical",
     "topicId": "spatial-orientation",
-    "objective": "Determine final compass heading after consecutive clockwise and anticlockwise quarter-turns",
+    "objective": "Infer a compass position reflected horizontally on a north-up transparent map",
     "difficulty": "easy",
-    "text": "A walker facing west turns 90° clockwise, then 180° anticlockwise. Which way is the walker facing?",
+    "text": "On a north-up transparent map, a clinic lies southeast of a school. The map is viewed through its back without changing which edge is north. Where does the clinic appear relative to the school?",
     "options": [
-      "North",
-      "East",
-      "South",
-      "West"
+      "Northeast",
+      "Southeast",
+      "Southwest",
+      "Northwest"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. Turning 90 degrees clockwise from west faces north, and then turning 180 degrees anticlockwise reverses that direction to south rather than north.\n\nB. Incorrect. East would be reached by turning 180 degrees from west without the initial 90 degree clockwise turn.\n\nC. Correct. Starting west, a 90 degree clockwise turn points north. Turning 180 degrees anticlockwise from north reverses heading directly to south.\n\nD. Incorrect. West is the starting direction, so a net rotation of 90 degrees anticlockwise cannot leave the walker facing west.",
+    "rationale": "A. Incorrect. Northeast would reverse both the north-south and east-west components, but the north edge has not moved.\n\nB. Incorrect. Southeast preserves the original east component, which must reverse when the map is seen from its back.\n\nC. Correct. Viewing the reverse side while keeping north at the top mirrors east and west. South remains south, so southeast becomes southwest.\n\nD. Incorrect. Northwest would also reverse south to north, which contradicts the specified north-up orientation.",
     "optionRationales": [
-      "Turning 90 degrees clockwise from west faces north, and then turning 180 degrees anticlockwise reverses that direction to south rather than north.",
-      "East would be reached by turning 180 degrees from west without the initial 90 degree clockwise turn.",
-      "Starting west, a 90 degree clockwise turn points north. Turning 180 degrees anticlockwise from north reverses heading directly to south.",
-      "West is the starting direction, so a net rotation of 90 degrees anticlockwise cannot leave the walker facing west."
+      "Northeast would reverse both the north-south and east-west components, but the north edge has not moved.",
+      "Southeast preserves the original east component, which must reverse when the map is seen from its back.",
+      "Viewing the reverse side while keeping north at the top mirrors east and west. South remains south, so southeast becomes southwest.",
+      "Northwest would also reverse south to north, which contradicts the specified north-up orientation."
     ],
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m1-reason-02 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Directional turn verification complete."
+      "reference": "Original mock-exclusive replacement after 2027-01-02 held-content duplicate audit, not PYQ. Pending independent peer review and eligible Hindi localization. SSC CGL 2026 Tier I syllabus (notice §13.10): https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original reflection problem; former turn-sequence template overlapped CGL M06 and CPO New Year."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -195,27 +195,27 @@
     "id": "ssc:cgl-t1-m15-r07",
     "chapterId": "reasoning-logical",
     "topicId": "number-series",
-    "objective": "Complete a pronic-number progression obeying n multiplied by n plus 1",
+    "objective": "Continue a decreasing progression with successively increasing consecutive subtraction steps",
     "difficulty": "easy",
-    "text": "Find the missing term: 2, 6, 12, 20, __, 42.",
+    "text": "Complete the descending sequence: 41, 38, 34, 29, __, 16.",
     "options": [
-      "26",
-      "28",
-      "30",
-      "24"
+      "20",
+      "24",
+      "23",
+      "25"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. Twenty-six adds only 6 to 20 instead of adding the next required gap of 10.\n\nB. Incorrect. Twenty-eight adds 8 to 20, repeating the earlier difference rather than advancing it by 2.\n\nC. Correct. Each term follows n times (n plus 1): 1×2=2, 2×3=6, 3×4=12, 4×5=20, 5×6=30 and 6×7=42.\n\nD. Incorrect. Twenty-four fails to follow the increasing gaps of 4, 6, 8, 10 and 12 between adjacent terms.",
+    "rationale": "A. Incorrect. Subtracting 9 from 29 gives 20, but the differences are 3, 4, 5 and should next be 6.\n\nB. Incorrect. Subtracting 5 twice would yield 24 and break the increasing-difference rule.\n\nC. Correct. The successive subtractions are 3, 4, 5, 6 and 7. Thus 29 − 6 = 23 and 23 − 7 = 16.\n\nD. Incorrect. Subtracting 4 would yield 25 rather than the next required difference of 6.",
     "optionRationales": [
-      "Twenty-six adds only 6 to 20 instead of adding the next required gap of 10.",
-      "Twenty-eight adds 8 to 20, repeating the earlier difference rather than advancing it by 2.",
-      "Each term follows n times (n plus 1): 1×2=2, 2×3=6, 3×4=12, 4×5=20, 5×6=30 and 6×7=42.",
-      "Twenty-four fails to follow the increasing gaps of 4, 6, 8, 10 and 12 between adjacent terms."
+      "Subtracting 9 from 29 gives 20, but the differences are 3, 4, 5 and should next be 6.",
+      "Subtracting 5 twice would yield 24 and break the increasing-difference rule.",
+      "The successive subtractions are 3, 4, 5, 6 and 7. Thus 29 − 6 = 23 and 23 − 7 = 16.",
+      "Subtracting 4 would yield 25 rather than the next required difference of 6."
     ],
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MA-REASON-03 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Number series check complete."
+      "reference": "Original mock-exclusive replacement after 2027-01-02 held-content duplicate audit, not PYQ. Pending independent peer review and eligible Hindi localization. SSC CGL 2026 Tier I syllabus (notice §13.10): https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original decreasing arithmetic pattern replaces exact pronic-sequence duplicate in RRB M02 reasoning01."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -291,27 +291,27 @@
     "id": "ssc:cgl-t1-m15-r10",
     "chapterId": "reasoning-logical",
     "topicId": "word-building",
-    "objective": "Check letter multiplicity to detect a word unbuildable from DOCUMENTARY",
+    "objective": "Count unchanged positions after alphabetically sorting the letters of a distinct six-letter word",
     "difficulty": "easy",
-    "text": "Which word cannot be formed from the letters of DOCUMENTARY, using each letter at most as often as it occurs there?",
+    "text": "Arrange the letters of PLANET in English alphabetical order. How many positions contain the same letter before and after sorting?",
     "options": [
-      "CEMENT",
-      "COUNT",
-      "DREAM",
-      "MOUNT"
+      "2",
+      "1",
+      "3",
+      "4"
     ],
     "answer": 0,
-    "rationale": "A. Correct. CEMENT requires two occurrences of E, whereas DOCUMENTARY contains only one E, so CEMENT cannot be built.\n\nB. Incorrect. COUNT uses C, O, U, N and T, each present at least once inside DOCUMENTARY.\n\nC. Incorrect. DREAM uses D, R, E, A and M, all available once each inside DOCUMENTARY.\n\nD. Incorrect. MOUNT uses M, O, U, N and T, every one of which appears in DOCUMENTARY.",
+    "rationale": "A. Correct. The sorted order is A, E, L, N, P, T. Only N at position 4 and T at position 6 stay unchanged, so there are two.\n\nB. Incorrect. Counting only the final T misses N, which also remains in position 4.\n\nC. Incorrect. There is no third unchanged position because the first, second, third and fifth letters all move.\n\nD. Incorrect. Four letters change positions. The question asks for the two that remain unchanged.",
     "optionRationales": [
-      "CEMENT requires two occurrences of E, whereas DOCUMENTARY contains only one E, so CEMENT cannot be built.",
-      "COUNT uses C, O, U, N and T, each present at least once inside DOCUMENTARY.",
-      "DREAM uses D, R, E, A and M, all available once each inside DOCUMENTARY.",
-      "MOUNT uses M, O, U, N and T, every one of which appears in DOCUMENTARY."
+      "The sorted order is A, E, L, N, P, T. Only N at position 4 and T at position 6 stay unchanged, so there are two.",
+      "Counting only the final T misses N, which also remains in position 4.",
+      "There is no third unchanged position because the first, second, third and fifth letters all move.",
+      "Four letters change positions. The question asks for the two that remain unchanged."
     ],
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-FULL-07 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Letter count check complete."
+      "reference": "Original mock-exclusive replacement after 2027-01-02 held-content duplicate audit, not PYQ. Pending independent peer review and eligible Hindi localization. SSC CGL 2026 Tier I syllabus (notice §13.10): https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original fixed-position sorting objective replaces word-multiplicity template overlapping CHSL M02 R12."
     },
     "examProfiles": [
       "cgl-2026-tier1"

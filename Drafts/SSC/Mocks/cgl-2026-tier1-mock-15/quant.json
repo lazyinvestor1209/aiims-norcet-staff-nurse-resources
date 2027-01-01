@@ -13,9 +13,9 @@
       "56π cm²"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. 112π cm² equals the volume πr²h = π × 16 × 7 instead of the curved surface area.\n\nB. Incorrect. 28π cm² equals π × r × h, forgetting the factor of 2 in the circumference formula 2πr.\n\nC. Incorrect. 44π cm² mixes up the area or uses wrong arithmetic for 2 × 4 × 7.\n\nD. Correct. Curved surface area = 2πrh = 2 × π × 4 × 7 = 56π cm².",
+    "rationale": "A. Incorrect. The numerical expression 112π corresponds to πr²h for these dimensions, but that computes volume in cm³ rather than curved surface area in cm².\n\nB. Incorrect. 28π cm² equals π × r × h, forgetting the factor of 2 in the circumference formula 2πr.\n\nC. Incorrect. 44π cm² mixes up the area or uses wrong arithmetic for 2 × 4 × 7.\n\nD. Correct. Curved surface area = 2πrh = 2 × π × 4 × 7 = 56π cm².",
     "optionRationales": [
-      "112π cm² equals the volume πr²h = π × 16 × 7 instead of the curved surface area.",
+      "The numerical expression 112π corresponds to πr²h for these dimensions, but that computes volume in cm³ rather than curved surface area in cm².",
       "28π cm² equals π × r × h, forgetting the factor of 2 in the circumference formula 2πr.",
       "44π cm² mixes up the area or uses wrong arithmetic for 2 × 4 × 7.",
       "Curved surface area = 2πrh = 2 × π × 4 × 7 = 56π cm²."
@@ -163,27 +163,27 @@
     "id": "ssc:cgl-t1-m15-q06",
     "chapterId": "quant-arithmetic",
     "topicId": "percentages",
-    "objective": "Calculate a direct percentage increase on an integer base amount",
+    "objective": "Find occupancy as a percentage of fixed total seating after a known number of attendees leave",
     "difficulty": "easy",
-    "text": "A monthly library pass costs ₹400. If the fee is raised by 15%, what is the new monthly fee?",
+    "text": "An auditorium has 180 seats, of which 80% are occupied. Eighteen attendees leave without anyone entering. What percentage of all seats are now occupied?",
     "options": [
-      "₹480",
-      "₹415",
-      "₹445",
-      "₹460"
+      "60%",
+      "72%",
+      "62%",
+      "70%"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. ₹480 corresponds to a 20% increase rather than 15%.\n\nB. Incorrect. ₹415 adds a flat ₹15 instead of 15% of ₹400.\n\nC. Incorrect. ₹445 reflects an arithmetic error while calculating 15% of 400 (which is 60, not 45).\n\nD. Correct. 15% of ₹400 equals (15/100) × 400 = ₹60. Adding ₹60 to ₹400 gives a new fee of ₹460.",
+    "rationale": "A. Incorrect. Sixty percent would mean 108 occupied seats, requiring 36 departures from the original 144 rather than 18.\n\nB. Incorrect. Seventy-two percent would imply 129.6 occupied seats, which is incompatible with the whole-seat counts.\n\nC. Incorrect. Sixty-two percent comes from subtracting 18 as percentage points instead of as a count of people.\n\nD. Correct. Initially 0.8 × 180 = 144 seats are occupied. After 18 people leave, 126 seats remain occupied, and 126 ÷ 180 × 100 = 70%.",
     "optionRationales": [
-      "₹480 corresponds to a 20% increase rather than 15%.",
-      "₹415 adds a flat ₹15 instead of 15% of ₹400.",
-      "₹445 reflects an arithmetic error while calculating 15% of 400 (which is 60, not 45).",
-      "15% of ₹400 equals (15/100) × 400 = ₹60. Adding ₹60 to ₹400 gives a new fee of ₹460."
+      "Sixty percent would mean 108 occupied seats, requiring 36 departures from the original 144 rather than 18.",
+      "Seventy-two percent would imply 129.6 occupied seats, which is incompatible with the whole-seat counts.",
+      "Sixty-two percent comes from subtracting 18 as percentage points instead of as a count of people.",
+      "Initially 0.8 × 180 = 144 seats are occupied. After 18 people leave, 126 seats remain occupied, and 126 ÷ 180 × 100 = 70%."
     ],
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Percentage verified: 400*1.15=460."
+      "reference": "Original mock-exclusive replacement after 2027-01-02 held-content duplicate audit, not PYQ. Pending independent peer review and eligible Hindi localization. SSC CGL 2026 Tier I syllabus (notice §13.10): https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original occupancy denominator objective replaces direct 15% price-rise clone overlapping MTS M03 Q06."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -258,28 +258,28 @@
   {
     "id": "ssc:cgl-t1-m15-q09",
     "chapterId": "quant-number-system",
-    "topicId": "factors",
-    "objective": "Compute the least common multiple of two small two-digit integers sharing a factor",
+    "topicId": "remainders",
+    "objective": "Find the smallest integer beyond a lower bound satisfying two equal remainder constraints",
     "difficulty": "easy",
-    "text": "What is the least common multiple (LCM) of 18 and 24?",
+    "text": "Find the smallest integer greater than 50 that leaves remainder 2 when divided by both 6 and 9.",
     "options": [
-      "6",
-      "48",
-      "72",
-      "432"
+      "54",
+      "52",
+      "56",
+      "62"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. Six is the highest common factor (HCF) of 18 and 24, not their LCM.\n\nB. Incorrect. Forty-eight is divisible by 24 but leaves a remainder of 12 when divided by 18.\n\nC. Correct. Prime factorising gives 18 = 2 × 3² and 24 = 2³ × 3. Taking the highest power of each prime gives LCM = 2³ × 3² = 8 × 9 = 72.\n\nD. Incorrect. 432 is the raw product 18 × 24, which overcounts by the common factor HCF = 6.",
+    "rationale": "A. Incorrect. 54 is divisible by both 6 and 9 and therefore leaves remainder 0, not 2.\n\nB. Incorrect. 52 leaves remainder 4 on division by 6 and remainder 7 on division by 9.\n\nC. Correct. Subtract 2 from the desired number. It must be a multiple of LCM(6,9) = 18. The next such multiple above 48 is 54, so the number is 56.\n\nD. Incorrect. 62 leaves remainder 2 on division by 6 but remainder 8 on division by 9, so it fails one condition.",
     "optionRationales": [
-      "Six is the highest common factor (HCF) of 18 and 24, not their LCM.",
-      "Forty-eight is divisible by 24 but leaves a remainder of 12 when divided by 18.",
-      "Prime factorising gives 18 = 2 × 3² and 24 = 2³ × 3. Taking the highest power of each prime gives LCM = 2³ × 3² = 8 × 9 = 72.",
-      "432 is the raw product 18 × 24, which overcounts by the common factor HCF = 6."
+      "54 is divisible by both 6 and 9 and therefore leaves remainder 0, not 2.",
+      "52 leaves remainder 4 on division by 6 and remainder 7 on division by 9.",
+      "Subtract 2 from the desired number. It must be a multiple of LCM(6,9) = 18. The next such multiple above 48 is 54, so the number is 56.",
+      "62 leaves remainder 2 on division by 6 but remainder 8 on division by 9, so it fails one condition."
     ],
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. LCM verified: lcm(18,24)=72."
+      "reference": "Original mock-exclusive replacement after 2027-01-02 held-content duplicate audit, not PYQ. Pending independent peer review and eligible Hindi localization. SSC CGL 2026 Tier I syllabus (notice §13.10): https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original constrained remainder problem replaces simple direct LCM template overlapping MTS M01 Q02."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -289,29 +289,29 @@
   },
   {
     "id": "ssc:cgl-t1-m15-q10",
-    "chapterId": "quant-mensuration",
-    "topicId": "regular-polygons",
-    "objective": "Compute each interior angle of a regular nine-sided polygon from its exterior angle",
+    "chapterId": "quant-geometry",
+    "topicId": "rectangle-properties",
+    "objective": "Use orthogonality at a rectangle vertex to determine the complementary acute diagonal angle",
     "difficulty": "easy",
-    "text": "What is the measure of each interior angle of a regular nonagon (a 9-sided regular polygon)?",
+    "text": "A rectangle's diagonal makes an angle of 28° with its longer side. What acute angle does the same diagonal make with the shorter side at that vertex?",
     "options": [
-      "135°",
-      "120°",
-      "150°",
-      "140°"
+      "28°",
+      "118°",
+      "56°",
+      "62°"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. 135° is the interior angle of a regular octagon (8 sides), not a nonagon.\n\nB. Incorrect. 120° is the interior angle of a regular hexagon (6 sides).\n\nC. Incorrect. 150° is the interior angle of a regular dodecagon (12 sides).\n\nD. Correct. Sum of exterior angles of any convex polygon is 360°. Each exterior angle of a regular nonagon is 360° ÷ 9 = 40°, so each interior angle is 180° − 40° = 140°.",
+    "rationale": "A. Incorrect. 28° is the given angle with the longer side, not the angle with the shorter side.\n\nB. Incorrect. 118° exceeds 90° and lies outside the right angle at the stated vertex.\n\nC. Incorrect. Doubling 28° gives 56°, but the two parts of the right angle are complementary, not equal multiples.\n\nD. Correct. Adjacent sides of a rectangle meet at 90°. The diagonal divides that angle into two parts, so the other part is 90° − 28° = 62°.",
     "optionRationales": [
-      "135° is the interior angle of a regular octagon (8 sides), not a nonagon.",
-      "120° is the interior angle of a regular hexagon (6 sides).",
-      "150° is the interior angle of a regular dodecagon (12 sides).",
-      "Sum of exterior angles of any convex polygon is 360°. Each exterior angle of a regular nonagon is 360° ÷ 9 = 40°, so each interior angle is 180° − 40° = 140°."
+      "28° is the given angle with the longer side, not the angle with the shorter side.",
+      "118° exceeds 90° and lies outside the right angle at the stated vertex.",
+      "Doubling 28° gives 56°, but the two parts of the right angle are complementary, not equal multiples.",
+      "Adjacent sides of a rectangle meet at 90°. The diagonal divides that angle into two parts, so the other part is 90° − 28° = 62°."
     ],
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Regular polygon verified: (9-2)*180/9=140."
+      "reference": "Original mock-exclusive replacement after 2027-01-02 held-content duplicate audit, not PYQ. Pending independent peer review and eligible Hindi localization. SSC CGL 2026 Tier I syllabus (notice §13.10): https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original rectangle diagonal angle objective replaces direct regular polygon interior-angle template overlapping CGL M07 Q14."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -545,29 +545,29 @@
   },
   {
     "id": "ssc:cgl-t1-m15-q18",
-    "chapterId": "quant-arithmetic",
-    "topicId": "time-distance",
-    "objective": "Compute harmonic-mean average speed for equal outward and return distances",
+    "chapterId": "quant-algebra",
+    "topicId": "polynomial-terms",
+    "objective": "Determine an unknown linear coefficient by equating a quadratic polynomial at two distinct integer inputs",
     "difficulty": "medium",
-    "text": "A rider covers the same distance at 30 km/h outward and 60 km/h on the return. What is the average speed for the whole trip?",
+    "text": "A quadratic polynomial P(x) = 2x² + ax − 3 takes equal values at inputs 2 and −1. Determine its linear coefficient.",
     "options": [
-      "45 km/h",
-      "50 km/h",
-      "35 km/h",
-      "40 km/h"
+      "1",
+      "−3",
+      "6",
+      "−2"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. 45 km/h is the arithmetic mean (30 + 60)/2, which ignores that more time is spent travelling at the slower 30 km/h speed.\n\nB. Incorrect. 50 km/h exceeds even the arithmetic mean of the two leg speeds.\n\nC. Incorrect. 35 km/h understates the true harmonic mean of 30 and 60 km/h.\n\nD. Correct. For equal distances, average speed = 2ab / (a + b) = (2 × 30 × 60) / (30 + 60) = 3600 / 90 = 40 km/h.",
+    "rationale": "A. Incorrect. Substituting a = 1 gives P(2) = 7 and P(−1) = −2, which are not equal.\n\nB. Incorrect. Substituting a = −3 gives P(2) = −1 and P(−1) = 2, so it fails the condition.\n\nC. Incorrect. 6 is the difference between the numeric terms 5 and −1, but does not account for the coefficient of a or the required sign.\n\nD. Correct. P(2) = 5 + 2a and P(−1) = −1 − a. Equating gives 5 + 2a = −1 − a, so 3a = −6 and a = −2.",
     "optionRationales": [
-      "45 km/h is the arithmetic mean (30 + 60)/2, which ignores that more time is spent travelling at the slower 30 km/h speed.",
-      "50 km/h exceeds even the arithmetic mean of the two leg speeds.",
-      "35 km/h understates the true harmonic mean of 30 and 60 km/h.",
-      "For equal distances, average speed = 2ab / (a + b) = (2 × 30 × 60) / (30 + 60) = 3600 / 90 = 40 km/h."
+      "Substituting a = 1 gives P(2) = 7 and P(−1) = −2, which are not equal.",
+      "Substituting a = −3 gives P(2) = −1 and P(−1) = 2, so it fails the condition.",
+      "6 is the difference between the numeric terms 5 and −1, but does not account for the coefficient of a or the required sign.",
+      "P(2) = 5 + 2a and P(−1) = −1 − a. Equating gives 5 + 2a = −1 − a, so 3a = −6 and a = −2."
     ],
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-quant-04 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Average speed verified: 3600/90=40."
+      "reference": "Original mock-exclusive replacement after 2027-01-02 held-content duplicate audit, not PYQ. Pending independent peer review and eligible Hindi localization. SSC CGL 2026 Tier I syllabus (notice §13.10): https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. This new algebra coefficient problem broadens coverage and replaces the original equal-distance average-speed duplicate overlapping CHSL M01 Q13."
     },
     "examProfiles": [
       "cgl-2026-tier1"

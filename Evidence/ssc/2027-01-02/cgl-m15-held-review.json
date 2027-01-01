@@ -1,0 +1,270 @@
+{
+  "base": "5226d792691b57c14a58ff180bd25a32548862fd",
+  "rows": 100,
+  "uniqueIds": 100,
+  "uniqueNormalizedStems": 100,
+  "uniqueNormalizedObjectives": 100,
+  "sections": {
+    "english.json": {
+      "n": 25,
+      "answers": {
+        "0": 6,
+        "1": 6,
+        "2": 6,
+        "3": 7
+      },
+      "difficulty": {
+        "easy": 10,
+        "medium": 10,
+        "difficult": 5
+      }
+    },
+    "general-awareness.json": {
+      "n": 25,
+      "answers": {
+        "0": 6,
+        "1": 7,
+        "2": 6,
+        "3": 6
+      },
+      "difficulty": {
+        "easy": 10,
+        "medium": 10,
+        "difficult": 5
+      }
+    },
+    "quant.json": {
+      "n": 25,
+      "answers": {
+        "0": 6,
+        "1": 6,
+        "2": 7,
+        "3": 6
+      },
+      "difficulty": {
+        "easy": 10,
+        "medium": 10,
+        "difficult": 5
+      }
+    },
+    "reasoning.json": {
+      "n": 25,
+      "answers": {
+        "0": 7,
+        "1": 6,
+        "2": 6,
+        "3": 6
+      },
+      "difficulty": {
+        "easy": 10,
+        "medium": 10,
+        "difficult": 5
+      }
+    }
+  },
+  "errors": [],
+  "exactMatches": [],
+  "semanticCandidates": [
+    {
+      "q": "ssc:cgl-t1-m15-e03",
+      "a": "ssc:cgl-t1-m09-e05",
+      "stem": 0.5,
+      "objective": 0
+    },
+    {
+      "q": "ssc:cgl-t1-m15-e04",
+      "a": "ssc:mts-2025-ny2027-e16",
+      "stem": 0.714,
+      "objective": 0.067
+    },
+    {
+      "q": "ssc:cgl-t1-m15-q07",
+      "a": "ssc:cgl-t1-m02-q08",
+      "stem": 0.474,
+      "objective": 0.533
+    },
+    {
+      "q": "ssc:cgl-t1-m15-q12",
+      "a": "ssc:mts-2025-m01-q15",
+      "stem": 0.452,
+      "objective": 0.211
+    },
+    {
+      "q": "ssc:cgl-t1-m15-q19",
+      "a": "ssc:cgl-t1-m03-q15",
+      "stem": 0.452,
+      "objective": 0.158
+    },
+    {
+      "q": "ssc:cgl-t1-m15-r02",
+      "a": "ssc:cgl-t1-m04-q01",
+      "stem": 0.5,
+      "objective": 0
+    },
+    {
+      "q": "ssc:cgl-t1-m15-r02",
+      "a": "ssc:chsl-t1-m08-q04",
+      "stem": 0.455,
+      "objective": 0.235
+    },
+    {
+      "q": "ssc:cgl-t1-m15-r09",
+      "a": "ssc:chsl-t1-m07-r02",
+      "stem": 0.533,
+      "objective": 0.1
+    },
+    {
+      "q": "ssc:cgl-t1-m15-r09",
+      "a": "ssc:cpo-2026-p1-ny2027-r19",
+      "stem": 0.538,
+      "objective": 0
+    }
+  ],
+  "changedItemMaxima": [
+    {
+      "id": "ssc:cgl-t1-m15-e22",
+      "stem": 0.2,
+      "stemAgainst": "ssc:chsl-t1-m02-e13",
+      "objective": 0.429,
+      "objectiveAgainst": "ssc:chsl-t1-m02-e13"
+    },
+    {
+      "id": "ssc:cgl-t1-m15-g08",
+      "stem": 0.179,
+      "stemAgainst": "ssc:cgl-t1-m02-g09",
+      "objective": 0.231,
+      "objectiveAgainst": "ssc:cgl-t1-m01-g10"
+    },
+    {
+      "id": "ssc:cgl-t1-m15-g11",
+      "stem": 0.194,
+      "stemAgainst": "ssc:cgl-t1-m11-g03",
+      "objective": 0.25,
+      "objectiveAgainst": "ssc:chsl-t1-m05-g02"
+    },
+    {
+      "id": "ssc:cgl-t1-m15-q06",
+      "stem": 0.2,
+      "stemAgainst": "ssc:mts-2025-m02-q16",
+      "objective": 0.316,
+      "objectiveAgainst": "ssc:chsl-t1-m06-q11"
+    },
+    {
+      "id": "ssc:cgl-t1-m15-q09",
+      "stem": 0.423,
+      "stemAgainst": "ssc:cgl-t1-m06-q24",
+      "objective": 0.294,
+      "objectiveAgainst": "ssc:mts-2025-ny2027-q09"
+    },
+    {
+      "id": "ssc:cgl-t1-m15-q10",
+      "stem": 0.263,
+      "stemAgainst": "ssc:quant-geo-trig-p01-008",
+      "objective": 0.263,
+      "objectiveAgainst": "ssc:cgl-t1-m02-q05"
+    },
+    {
+      "id": "ssc:cgl-t1-m15-q18",
+      "stem": 0.2,
+      "stemAgainst": "ssc:cgl-t1-m14-q17",
+      "objective": 0.3,
+      "objectiveAgainst": "ssc:cgl-t1-m02-q13"
+    },
+    {
+      "id": "ssc:cgl-t1-m15-r01",
+      "stem": 0.226,
+      "stemAgainst": "ssc:mts-2025-m01-r05",
+      "objective": 0.294,
+      "objectiveAgainst": "ssc:chsl-t1-m02-r05"
+    },
+    {
+      "id": "ssc:cgl-t1-m15-r07",
+      "stem": 0.267,
+      "stemAgainst": "ssc:cgl-t1-m14-r08",
+      "objective": 0.267,
+      "objectiveAgainst": "ssc:chsl-t1-m01-r02"
+    },
+    {
+      "id": "ssc:cgl-t1-m15-r10",
+      "stem": 0.3,
+      "stemAgainst": "ssc:mts-2025-m02-r09",
+      "objective": 0.286,
+      "objectiveAgainst": "ssc:reasoning-practice-002-004"
+    }
+  ],
+  "activeComparisonRows": 2900,
+  "railwayM02Rows": 100,
+  "translations": {
+    "eligible": 75,
+    "created": 0
+  },
+  "sixLevelCalibration": "pending",
+  "crossRepositoryNursingAndUnindexedHeldDrafts": "incomplete; no universal uniqueness claim",
+  "status": "HELD content-only correction candidate; not admitted/published",
+  "officialScheme": "SSC official 2026 CGL notice §§13.8–13.8.2 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=25 : 100 questions / four 25-slot sections / 15 min per section, 60 min total / +2,-0.5 / Hindi eligible except English comprehension.",
+  "baselineDraft": "Drafts/SSC/Mocks/cgl-2026-tier1-mock-15; merged #1040 staged under Drafts, not source-index; 74 previously migrated GovPrep originals and 26 new items at baseline, no PYQ claim.",
+  "sourceBlobs": {
+    "manifest.json": "a971d772881007c8e62e7a2858bc82957cb164f0",
+    "english.json": "be674e2b982dbdb9ab30060c029bcc2f667d6d36",
+    "general-awareness.json": "2a7bc12e35efc594c4ee48be29800cf88574e34a",
+    "quant.json": "72bfc152c5ef4c0fcd12369daf97064bec260182",
+    "reasoning.json": "34a694ee0912a5b368cd8706b22e1ea7cf834ba2"
+  },
+  "activeIndexBlob": "cef95edcc9884a2e14482bd4e5467a635b6815c9",
+  "rrbM02SourceBlobs": {
+    "general-awareness": "d127b8a5476991e9023da8417f5a4393ee24086b",
+    "quant": "ba74ec034befb4b345e8f8817ec7a551f377c61e",
+    "reasoning": "74b9a3e1a476dbbf39d1ced1408ef2d86df16fa2",
+    "science": "99f8358c4214507b6ff86e9436ef739d34272d01"
+  },
+  "replacedIds": [
+    "ssc:cgl-t1-m15-r01",
+    "ssc:cgl-t1-m15-r07",
+    "ssc:cgl-t1-m15-r10",
+    "ssc:cgl-t1-m15-q06",
+    "ssc:cgl-t1-m15-q09",
+    "ssc:cgl-t1-m15-q10",
+    "ssc:cgl-t1-m15-q18",
+    "ssc:cgl-t1-m15-g08",
+    "ssc:cgl-t1-m15-g11",
+    "ssc:cgl-t1-m15-e22"
+  ],
+  "replacementNote": "R01 turn pattern, R07 pronic sequence (RRB M02 reasoning01), R10 word-multiplicity pattern, Q06 direct percentage increase, Q09 direct LCM, Q10 regular polygon angle, Q18 equal-distance average speed, G08 platelet plug, G11 Mauryan founder were concrete duplicate/parameter-variant concerns. E22 corrected dialect/mandative ambiguity. Replacement content is original and draft-held, not copied PYQ.",
+  "correctedOptionRationale": "Q01 option A volume numerical expression and cubic vs square unit distinction.",
+  "strengthenedExistingGaSourceIds": [
+    "g01",
+    "g05",
+    "g09",
+    "g13",
+    "g18",
+    "g19",
+    "g21",
+    "g22",
+    "g23",
+    "g24",
+    "g25"
+  ],
+  "replacementGaPinnedSources": [
+    "g08",
+    "g11"
+  ],
+  "screenMethod": "All 120 active SSC questionBatches at pinned source-index count 2900 and current merged-but-held RRB Group D Mock02 four files (100). NFKC lowercase alphanumeric normalization for exact stems/objectives; distinct option check; unigram Jaccard >=0.45 stem or >=0.55 objective for bounded lexical review; no embeddings or universal repo scan. Additional GA same-answer comparison triggered G08/G11 corrections. All changed items have stem <0.45, objective <0.55 against these 3000 comparison rows.",
+  "remainingLexicalDisposition": [
+    "E03 studies fossils vs active map-making specialist; distinct target term.",
+    "E04 meticulous vs alleviate; generic synonym prompt, distinct target word.",
+    "Q07 rhombus perimeter from diagonals using Pythagoras vs area using half-product; different operation.",
+    "Q12 direct joint work time vs infer individual work time from ratio and combined rate; different requested calculation.",
+    "Q19 circle central-to-inscribed angle vs equal arc length across unequal radii; distinct theorem.",
+    "R02 prime identification vs irrational number and prime factorization; distinct target.",
+    "R09 calendar month-length classification vs arithmetic-expression/turn-direction classifications; distinct topic."
+  ],
+  "unresolved": [
+    "75 eligible Hindi JSON localizations with native independent review and exact English/options parity; English section stays English",
+    "Dominant older three-level difficulty labels present; independently calibrate actual six-level mock difficulty, no forced quotas",
+    "Independent full-paper answer/key and rationale review, CGL exam-relative breadth/difficulty and actual 15 min sectional timing through target profile; additional GA primary-source pins for 12 remaining chapter-only references",
+    "Cross-corpus uniqueness against all Nursing, other unindexed/held SSC and Railway drafts and GovPrep provenance/semantic objectives before release; bounded current 3000-row comparison is not repository-wide guarantee",
+    "Draft-only reviewed:true is legacy schema marker, not completed independent editorial admission; never add source-index/schedule/release until all gates pass"
+  ],
+  "noPublication": true,
+  "noProviderCalls": true
+}

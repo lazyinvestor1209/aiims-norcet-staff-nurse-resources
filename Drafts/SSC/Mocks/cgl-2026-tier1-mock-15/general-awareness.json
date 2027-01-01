@@ -23,7 +23,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m1-ga-01 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class X Science Ch 10 Human Eye."
+      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m1-ga-01 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class X Science Ch 10 Human Eye. Source corroboration: NCBI Bookshelf, How Does the Eye Work, accommodation: https://www.ncbi.nlm.nih.gov/books/NBK279248/?report=printable ."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -151,7 +151,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-ga-01 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class X Science Life Processes."
+      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-ga-01 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class X Science Life Processes. Direct NCERT Class X Science Life Processes, p86/ PDF p8: https://ncert.nic.in/textbook/pdf/jesc105.pdf#page=8 ."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -225,29 +225,29 @@
   },
   {
     "id": "ssc:cgl-t1-m15-g08",
-    "chapterId": "ga-science",
-    "topicId": "human-physiology",
-    "objective": "Identify platelets as the blood element initiating the primary haemostatic plug",
+    "chapterId": "ga-culture",
+    "topicId": "traditional-textiles",
+    "objective": "Identify the resist substance in batik textile dyeing",
     "difficulty": "easy",
-    "text": "Which blood component forms the initial plug at a cut in a small blood vessel?",
+    "text": "In traditional batik printing, what is applied to selected areas of fabric to keep dye from colouring those areas?",
     "options": [
-      "Red blood cells",
-      "Plasma water",
-      "Platelets",
-      "Lymphocytes"
+      "Iron filings",
+      "Fine sand",
+      "Wax",
+      "Oil paint"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. Red blood cells primarily transport oxygen bound to haemoglobin rather than sealing vessel injuries.\n\nB. Incorrect. Plasma water serves as the liquid medium carrying solutes and blood cells, not the solid cellular plug.\n\nC. Correct. Platelets (thrombocytes) adhere to exposed damaged vessel walls and clump together to form the initial plug that slows bleeding.\n\nD. Incorrect. Lymphocytes are white blood cells responsible for adaptive immune defence rather than acute clotting.",
+    "rationale": "A. Incorrect. Iron filings are not the traditional masking substance in batik printing.\n\nB. Incorrect. Fine sand does not create the protective patterned coating used in this method.\n\nC. Correct. Batik uses a wax coating to resist the dye on selected fabric areas. Removing the wax reveals the reserved pattern.\n\nD. Incorrect. Oil paint directly adds colour rather than acting as the typical wax resist in batik.",
     "optionRationales": [
-      "Red blood cells primarily transport oxygen bound to haemoglobin rather than sealing vessel injuries.",
-      "Plasma water serves as the liquid medium carrying solutes and blood cells, not the solid cellular plug.",
-      "Platelets (thrombocytes) adhere to exposed damaged vessel walls and clump together to form the initial plug that slows bleeding.",
-      "Lymphocytes are white blood cells responsible for adaptive immune defence rather than acute clotting."
+      "Iron filings are not the traditional masking substance in batik printing.",
+      "Fine sand does not create the protective patterned coating used in this method.",
+      "Batik uses a wax coating to resist the dye on selected fabric areas. Removing the wax reveals the reserved pattern.",
+      "Oil paint directly adds colour rather than acting as the typical wax resist in batik."
     ],
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MA-GA-02 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class XI Biology Body Fluids."
+      "reference": "Original mock-exclusive replacement after 2027-01-02 held-content duplicate audit, not PYQ. Pending independent peer review and eligible Hindi localization. SSC CGL 2026 Tier I syllabus (notice §13.10): https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Factual source: National Portal of India, Batik print: https://www.india.gov.in/explore-india/odop/details/batik-print ; Puducherry District Industries Centre https://dic.py.gov.in/bathik-printing-hand-printing-clothes . Replaces platelet recall duplicated in CPO M01 G05."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -279,7 +279,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MA-GA-03 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class IX Geography Ch 2."
+      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MA-GA-03 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class IX Geography Ch 2. Direct NCERT Contemporary India I, Peninsular Plateau section: https://www.ncert.nic.in/textbook/pdf/iess102.pdf#page=6 ."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -322,28 +322,28 @@
   {
     "id": "ssc:cgl-t1-m15-g11",
     "chapterId": "ga-history",
-    "topicId": "mauryan-empire",
-    "objective": "Attribute the founding of the Mauryan Empire to Chandragupta Maurya",
+    "topicId": "mauryan-monuments",
+    "objective": "Associate the inscribed Karna Chaupar cave in the Barabar Hills with the Ajivika sect",
     "difficulty": "medium",
-    "text": "Who founded the Mauryan Empire?",
+    "text": "The Karna Chaupar rock-cut cave in Bihar's Barabar Hills dates to the Mauryan period. According to archaeological records, it was excavated as shelter for members of which sect?",
     "options": [
-      "Chandragupta Maurya",
-      "Kanishka",
-      "Bindusara",
-      "Ashoka"
+      "Ajivikas",
+      "Lingayats",
+      "Nath yogis",
+      "Sufis"
     ],
     "answer": 0,
-    "rationale": "A. Correct. Chandragupta Maurya overthrew the Nanda dynasty around 321 BCE with Kautilya's guidance and founded the Mauryan Empire.\n\nB. Incorrect. Kanishka belonged to the Kushana dynasty centuries after the Mauryan period.\n\nC. Incorrect. Bindusara was the second Mauryan ruler and son of Chandragupta Maurya rather than the dynasty's founder.\n\nD. Incorrect. Ashoka was the grandson of Chandragupta Maurya who ruled later during the empire's peak expansion.",
+    "rationale": "A. Correct. The Archaeological Survey of India describes Karna Chaupar at Barabar as a shelter for the Ajivika sect, including an inscription from Ashoka's reign.\n\nB. Incorrect. Lingayatism developed much later and is not the sect identified in the Mauryan cave record.\n\nC. Incorrect. The Nath tradition is not identified as the intended community in the cited Mauryan inscription.\n\nD. Incorrect. Sufi orders belong to a later historical context and are not recorded as this Mauryan cave's intended users.",
     "optionRationales": [
-      "Chandragupta Maurya overthrew the Nanda dynasty around 321 BCE with Kautilya's guidance and founded the Mauryan Empire.",
-      "Kanishka belonged to the Kushana dynasty centuries after the Mauryan period.",
-      "Bindusara was the second Mauryan ruler and son of Chandragupta Maurya rather than the dynasty's founder.",
-      "Ashoka was the grandson of Chandragupta Maurya who ruled later during the empire's peak expansion."
+      "The Archaeological Survey of India describes Karna Chaupar at Barabar as a shelter for the Ajivika sect, including an inscription from Ashoka's reign.",
+      "Lingayatism developed much later and is not the sect identified in the Mauryan cave record.",
+      "The Nath tradition is not identified as the intended community in the cited Mauryan inscription.",
+      "Sufi orders belong to a later historical context and are not recorded as this Mauryan cave's intended users."
     ],
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m1-ga-04 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class VI History From a Kingdom to an Empire."
+      "reference": "Original mock-exclusive replacement after 2027-01-02 held-content duplicate audit, not PYQ. Pending independent peer review and eligible Hindi localization. SSC CGL 2026 Tier I syllabus (notice §13.10): https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Factual source: Archaeological Survey of India Patna Circle monument details, item 17: https://www.asipatnacircle.gov.in/public/monuments-details . Replaces founder recall duplicated in CGL M11 G02."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -407,7 +407,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MA-GA-04 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. Constitution of India https://legislative.gov.in/constitution-of-india/ Article 123."
+      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MA-GA-04 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice §13.10.2. Legislative Department official Constitution Article 123(1), p44: https://www.legislative.gov.in/static/uploads/2025/08/c78ce4e13be9942f8011d79b6044b875.pdf#page=139 . Text confirms exception only when both Houses are in session; immediate-action satisfaction required."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -567,7 +567,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-FULL-18 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class XI Biology Chemical Coordination."
+      "reference": "Migrated and enriched from GovPrep staging ID CGL26-FULL-18 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class XI Biology Chemical Coordination. Physiology source corroboration, pancreatic beta-cell insulin and glucose uptake: https://www.ncbi.nlm.nih.gov/books/NBK459261/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC4892884/ ."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -599,7 +599,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-FULL-19 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. Constitution of India Article 280."
+      "reference": "Migrated and enriched from GovPrep staging ID CGL26-FULL-19 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice §13.10.2. Legislative Department official Constitution Article 280(3)(a): https://www.legislative.gov.in/static/uploads/2025/07/ca7ce5c746fa7480804bbdeb6cb704f0.pdf#page=193 ."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -663,7 +663,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. Constitution of India https://legislative.gov.in/constitution-of-india/ Article 368(2) proviso."
+      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice §13.10.2. Legislative Department official Constitution Article 368(2) proviso (d): https://www.legislative.gov.in/static/uploads/2025/08/7af1daa22d65f9d04c00ae9b9aa5a799.pdf#page=468 ."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -695,7 +695,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class XII Themes in Indian History Part III / Spectrum Modern India."
+      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice §13.10.2. Maharashtra State Gazetteer, Greater Bombay district history, records Lytton's March 1878 enactment: https://www.gazetteers.maharashtra.gov.in/cultural.maharashtra.gov.in/english/gazetteer/greater_bombay/history.html ; IGNCA-hosted British Viceroys in India p65 confirms repeal by Ripon in 1882: https://ignca.gov.in/Asi_data/46527.pdf#page=76 ."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -727,7 +727,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. Reserve Bank of India Monetary Policy Report https://www.rbi.org.in/."
+      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice §13.10.2. Reserve Bank of India, Statement on Developmental and Regulatory Policies, 8 Apr 2022, liquidity measures 1: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=53536 ; official Standing Deposit Facility scheme tenor: https://www.rbi.org.in/hindi1/Upload/content/PDFs/PR41_AN.pdf#page=1 . Overnight facility; RBI retains flexibility for longer tenors."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -759,7 +759,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class XI India Physical Environment Ch 4 Climate."
+      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice §13.10.2. NCERT Geography Manual for PGT, p34, Coriolis force and monsoon: https://www.ncert.nic.in/pdf/announcement/otherannouncements/teachersandresearchers/Geography%20Manual%20_PGT_.pdf#page=34 ."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -791,7 +791,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class XII Biology Ch 5 Principles of Inheritance."
+      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class XII Biology Ch 5 Principles of Inheritance. NHGRI official genetics glossary, exact example of codominant AB blood type: https://www.genome.gov/genetics-glossary/Codominance ."
     },
     "examProfiles": [
       "cgl-2026-tier1"
