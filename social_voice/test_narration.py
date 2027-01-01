@@ -96,6 +96,20 @@ class VoiceTests(unittest.TestCase):
             client.generate_many(phases[:1])
         self.assertIsNone(voice.NoRedirect().redirect_request(None, None, 302, "moved", {}, "https://other.test"))
 
+    def test_mixed_english_hindi_concept_is_one_exact_stock_voice_call(self):
+        client, opener, events = self.client([response(make_wav(5))])
+        text="Which sea lies west of the Western Ghats? Option A. Arabian Sea. सही जवाब अरब सागर है।"
+        phase=voice.SpeechPhase(text, (), "en_hi")
+        self.assertEqual(len(client.generate_many((phase,))),1)
+        self.assertEqual(events,[("reserve",1),"request"])
+        body=json.loads(opener.requests[0].data)
+        self.assertEqual(body["generation_config"]["speech_config"],[{"voice":"Kore"}])
+        view=body["input"][0]["content"][0]
+        self.assertEqual(view["text"],text)
+        self.assertEqual(view["annotations"][0]["style"],voice.STYLES["en_hi"])
+        self.assertIn("Indian English",voice.STYLES["en_hi"])
+        self.assertIn("Hindi",voice.STYLES["en_hi"])
+
     def test_no_calls_without_free_approval_or_budget(self):
         with self.assertRaisesRegex(voice.VoiceError, "FREE_TIER_CONFIRMATION"):
             voice.VoiceClient("test-only-value")
@@ -145,6 +159,14 @@ class VoiceTests(unittest.TestCase):
         client, _, _ = self.client([response(make_wav(seconds=1))])
         with self.assertRaisesRegex(voice.VoiceError, "^VOICE_RESPONSE_INVALID$"):
             client.generate_many((voice.SpeechPhase("A long transcript with many words is definitely being omitted here.", ()),))
+
+    def test_approved_moon_length_and_natural_delivery(self):
+        self.assertAlmostEqual(voice._inspect_wav(make_wav(seconds=55.46))[0],55.46,places=2)
+        self.assertEqual(voice.SpeechPhase("Exact reviewed transcript only.",()).speed,1.0)
+        for style in voice.STYLES.values():
+            self.assertIn("curious energetic opening",style)
+            self.assertIn("no music",style)
+            self.assertIn("without adding words",style)
 
     def test_original_tick_windows(self):
         pcm = array.array("h")
