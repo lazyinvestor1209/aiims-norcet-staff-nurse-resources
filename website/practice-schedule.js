@@ -8,10 +8,9 @@
  // Once a corrected slot ends it is past permanently; never recycle automatically.
  const groups=Object.freeze({
   'norcet-mains-practice':Object.freeze(['mock-005','mock-006','mock-007','mock-008','mock-009','mock-010','mock-011','mock-012','mock-013']),
-  'cgl-2026-tier1':Object.freeze(['cgl-2026-tier1-mock-05','cgl-2026-tier1-mock-06','cgl-2026-tier1-mock-07','cgl-2026-tier1-mock-08','cgl-2026-tier1-mock-09','cgl-2026-tier1-mock-10','cgl-2026-tier1-mock-11','cgl-2026-tier1-mock-12','cgl-2026-tier1-mock-15','cgl-2026-tier1-mock-16','cgl-2026-tier1-mock-17']),
-  'chsl-2026-tier1':Object.freeze(['chsl-2026-tier1-mock-05','chsl-2026-tier1-mock-06','chsl-2026-tier1-mock-07','chsl-2026-tier1-mock-09','chsl-2026-tier1-mock-10','chsl-2026-tier1-mock-11']),
-  'cpo-2026-paper1':Object.freeze(['cpo-2026-paper1-mock-02','cpo-2026-paper1-mock-03']),
-  'mts-2025-cbe':Object.freeze(['mts-2025-cbe-mock-03','mts-2025-cbe-mock-04','mts-2025-cbe-mock-05'])
+  'cgl-2026-tier1':Object.freeze(['cgl-2026-tier1-mock-05','cgl-2026-tier1-mock-06','cgl-2026-tier1-mock-07','cgl-2026-tier1-mock-08','cgl-2026-tier1-mock-09','cgl-2026-tier1-mock-10','cgl-2026-tier1-mock-11','cgl-2026-tier1-mock-12']),
+  'chsl-2026-tier1':Object.freeze(['chsl-2026-tier1-mock-05','chsl-2026-tier1-mock-06','chsl-2026-tier1-mock-07']),
+  'mts-2025-cbe':Object.freeze(['mts-2025-cbe-mock-03'])
  });
  // Reserved identities are inert until every exact paper/deployment gate is approved.
  // They must never be inserted into a regular 48-hour group.

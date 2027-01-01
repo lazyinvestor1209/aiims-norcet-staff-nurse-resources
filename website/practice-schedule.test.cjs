@@ -5,10 +5,9 @@ const a=Date.parse('2026-12-31T11:00:00+05:30'),w=172800000;
 assert.equal(C.anchor,a);assert.equal(C.windowMs,w);
 const reviewedPlan={
  'norcet-mains-practice':['mock-005','mock-006','mock-007','mock-008','mock-009','mock-010','mock-011','mock-012','mock-013'],
- 'cgl-2026-tier1':['cgl-2026-tier1-mock-05','cgl-2026-tier1-mock-06','cgl-2026-tier1-mock-07','cgl-2026-tier1-mock-08','cgl-2026-tier1-mock-09','cgl-2026-tier1-mock-10','cgl-2026-tier1-mock-11','cgl-2026-tier1-mock-12','cgl-2026-tier1-mock-15','cgl-2026-tier1-mock-16','cgl-2026-tier1-mock-17'],
- 'chsl-2026-tier1':['chsl-2026-tier1-mock-05','chsl-2026-tier1-mock-06','chsl-2026-tier1-mock-07','chsl-2026-tier1-mock-09','chsl-2026-tier1-mock-10','chsl-2026-tier1-mock-11'],
- 'cpo-2026-paper1':['cpo-2026-paper1-mock-02','cpo-2026-paper1-mock-03'],
- 'mts-2025-cbe':['mts-2025-cbe-mock-03','mts-2025-cbe-mock-04','mts-2025-cbe-mock-05']
+ 'cgl-2026-tier1':['cgl-2026-tier1-mock-05','cgl-2026-tier1-mock-06','cgl-2026-tier1-mock-07','cgl-2026-tier1-mock-08','cgl-2026-tier1-mock-09','cgl-2026-tier1-mock-10','cgl-2026-tier1-mock-11','cgl-2026-tier1-mock-12'],
+ 'chsl-2026-tier1':['chsl-2026-tier1-mock-05','chsl-2026-tier1-mock-06','chsl-2026-tier1-mock-07'],
+ 'mts-2025-cbe':['mts-2025-cbe-mock-03']
 };
 assert.deepEqual(C.groups,reviewedPlan);
 assert.equal(C.state('norcet-mains-practice','mock-005',a).start,a);
