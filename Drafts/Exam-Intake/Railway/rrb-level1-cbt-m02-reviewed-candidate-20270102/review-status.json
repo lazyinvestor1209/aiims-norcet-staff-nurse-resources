@@ -57,7 +57,8 @@
     "s20 source explanation reviewed",
     "s23 exact power reference",
     "g06 accessible official PMJDY",
-    "g14 accessible official Constitution"
+    "g14 accessible official Constitution",
+    "s09 simple Hindi grammar corrected: पौधे के तने"
   ],
   "scan": {
     "trackedFiles": 4408,
@@ -99,7 +100,7 @@
   "candidateBlobs": [
     {
       "f": "science.json",
-      "sha": "817a5728817ab85042ad5bb79a139142f0098a1d"
+      "sha": "ce5cca9f51a9c2cf1fb5334deed06bb92af489db"
     },
     {
       "f": "quant.json",
@@ -121,5 +122,6 @@
       "f": "profile.json",
       "sha": "1a7d050c189c74c2b74d1ea00d3d4b71e9a808f3"
     }
-  ]
+  ],
+  "independentReviewProgress": "Science and GA replacement author's readback factual and language QA passed on d25db64c7; independent exact review still required. This follow-up only fixes S09 Hindi grammar and retains held flags."
 }
