@@ -208,7 +208,8 @@ def manual_caption(questions,command):
     elif lesson.hindi and not accepted(questions[0]):additional+="\nआसान हिंदी: "+lesson.hindi
     bonus=questions[2] if command=="mcq" and len(questions)>2 else None
     if not does_not_disclose(additional,bonus):additional=""
-    beginning=f"SSC CGL-style {topic} | SSC syllabus topic • {provenance}\n\n{lead}\n\n{notes}\n\n"
+    topic_label="Past-exam topic" if legacy_carousel_active() else "SSC syllabus topic"
+    beginning=f"SSC CGL-style {topic} | {topic_label} • {provenance}\n\n{lead}\n\n{notes}\n\n"
     citation=source_reference(questions[0]);citation=citation if does_not_disclose(citation,bonus) else "Topic reference: official SSC syllabus."
     ending=(citation+"\n\n"+f"Follow {current_handle()} for daily revision. Visit {DOMAIN} for free {NAME} practice.\n\n"
             f"{provenance}, not an official previous-year paper. Independent exam preparation.\n"
