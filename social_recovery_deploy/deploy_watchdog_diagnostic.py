@@ -201,7 +201,8 @@ def deploy(api,mods):
     post=api.call("GET",WORKER_PATH+"/versions/"+new+"?include=modules")
     require(post.get("id")==new and post.get("migration_tag")=="v1" and stable_config(post)==config,"post-deployment-config-unconfirmed")
     verify_modules(post,mods)
-    require(get_worker(api).get("id")==existing.get("id") and get_schedules(api)==schedules,"post-deployment-worker-config-unconfirmed")
+    verify_no_migration(post,deployed=True)
+    require(worker_config(get_worker(api))==worker_config(existing) and get_schedules(api)==schedules,"post-deployment-worker-config-unconfirmed")
     return new
 
 def main():
