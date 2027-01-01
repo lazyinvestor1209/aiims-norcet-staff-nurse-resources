@@ -196,7 +196,32 @@
   "railwayM02Rows": 100,
   "translations": {
     "eligible": 75,
-    "created": 0
+    "created": 75,
+    "independentlyReviewed": 0,
+    "sections": [
+      {
+        "section": "reasoning",
+        "rows": 25,
+        "sourceBlob": "b541dcfe80367dce485f892c3f5c045b17f8075b",
+        "translationBlob": "8fdebeadf1edf44145706cb255ec3aaf776f0a96",
+        "independentlyReviewed": 0
+      },
+      {
+        "section": "quant",
+        "rows": 25,
+        "sourceBlob": "05aac0748397c381e81c90e88f813cd3bffce37a",
+        "translationBlob": "48c94940ace67afa699bb1aeb9b13645f16ebb4e",
+        "independentlyReviewed": 0
+      },
+      {
+        "section": "general-awareness",
+        "rows": 25,
+        "sourceBlob": "c57c8bce51b02bed3fa06c072b5492276017f2e4",
+        "translationBlob": "4e37ba97525cdb47219372c1a1c07e505f8bac1f",
+        "independentlyReviewed": 0
+      }
+    ],
+    "note": "Exact-row ID/order/answer and 4-option/rationale count parity read back from 7a36f6c08899a88b7f757102232f5ed8123771ac; language fidelity and naturalness remain independent QA gates. No English locale file."
   },
   "sixLevelCalibration": "pending",
   "crossRepositoryNursingAndUnindexedHeldDrafts": "incomplete; no universal uniqueness claim",
@@ -259,12 +284,19 @@
     "R09 calendar month-length classification vs arithmetic-expression/turn-direction classifications; distinct topic."
   ],
   "unresolved": [
-    "75 eligible Hindi JSON localizations with native independent review and exact English/options parity; English section stays English",
+    "Independent Hindi review of all 75 staged eligible JSON localizations, exact English/options semantic parity and correction of any detected defects; English section stays English",
     "Dominant older three-level difficulty labels present; independently calibrate actual six-level mock difficulty, no forced quotas",
     "Independent full-paper answer/key and rationale review, CGL exam-relative breadth/difficulty and actual 15 min sectional timing through target profile; additional GA primary-source pins for 12 remaining chapter-only references",
     "Cross-corpus uniqueness against all Nursing, other unindexed/held SSC and Railway drafts and GovPrep provenance/semantic objectives before release; bounded current 3000-row comparison is not repository-wide guarantee",
     "Draft-only reviewed:true is legacy schema marker, not completed independent editorial admission; never add source-index/schedule/release until all gates pass"
   ],
   "noPublication": true,
-  "noProviderCalls": true
+  "noProviderCalls": true,
+  "peerFollowup": {
+    "peerReviewedKeys": 11,
+    "peerRationaleDefectCorrected": "R01 option A, northeast changes north-south only",
+    "gaSourceAdded": "G08 government Odisha crafts and CBSE textile reference",
+    "gaRationalePrecision": "G05 long-chain fats first enter lymph; other nutrients blood",
+    "quantQ23": "English stem's repeat-procedure assumes subsequent homogeneous mixture draws; independent editorial reviewer should confirm clarity."
+  }
 }
