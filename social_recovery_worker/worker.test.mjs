@@ -6,6 +6,7 @@ import worker,{RecoveryCoordinator,runRecovery,scanAccount} from "./worker.mjs";
 import {GitHub,approvalKey,approvedPriorKey,LEGACY_APPROVAL_KEYS,MIDDLE_APPROVAL_KEYS} from "./github.mjs";
 import {dueSlots,catchupSlots,slotFromKey,isDue,CUTOVER,SCHEDULE_CUTOVER_DAY,THREE_REELS_CUTOVER_DAY,routeHours,OWNER_WAIVERS,ownerWaiver,qualityHeld,QUALITY_HOLD,HELPER_SHA,ROUTES,REPO,REPO_ID,OWNER,OWNER_ID,ASSET_IDS} from "./registry.mjs";
 import {slotStatus} from "./ledger.mjs";
+import {AuditGitHub,AUDIT_MODE} from "./audit.mjs";
 
 const BASE="https://api.github.com/repos/"+REPO;
 const DAY="2027-01-01";
@@ -38,7 +39,7 @@ function fake(slot) {
   const ctx={slot,posts:[],reads:[],comments:[],runs:{},vars:{IG_USER_ID:ASSET_IDS.nursing,IG_PUBLISH_ENABLED:"true",
     IG_REEL_PUBLISH_ENABLED:"true",EXAMS_IG_USER_ID:ASSET_IDS.exams,EXAMS_IG_PUBLISH_ENABLED:"true",EXAMS_IG_TOKEN_SOURCE:"dedicated"},
     ledger:ledgerFor(slot.route.account),repo:{id:REPO_ID,full_name:REPO,owner:person,default_branch:"main",archived:false,fork:false,disabled:false},
-    owner:person,mainCount:0,issueLocked:true,drift:false,pinMismatch:false,failPost:false,failReadback:false,
+    owner:person,stateSha:state,mainCount:0,issueLocked:true,drift:false,pinMismatch:false,failPost:false,failReadback:false,
     jobs:{total_count:1,jobs:[{name:"publish",status:"completed",conclusion:"skipped"}]},commentStamp:null,commentTruncated:false,workflowReads:0};
   if(slot.route.account==="nursing"&&slot.day==="2026-12-30"&&slot.hour===6) delete ctx.ledger.slots["2026-12-30-06"];
   const workflowId=route=>100+ROUTES.indexOf(route);
@@ -67,9 +68,9 @@ function fake(slot) {
       ctx.mainCount++;
       return json({ref:"refs/heads/main",object:{type:"commit",sha:ctx.drift&&ctx.mainCount>=3?"d".repeat(40):main}});
     }
-    if(tail==="/git/ref/heads/"+slot.route.branch)return json({ref:"refs/heads/"+slot.route.branch,object:{type:"commit",sha:state}});
+    if(tail==="/git/ref/heads/"+slot.route.branch)return json({ref:"refs/heads/"+slot.route.branch,object:{type:"commit",sha:ctx.stateSha}});
     if(tail==="/contents/ledger.json") {
-      assert.equal(u.searchParams.get("ref"),state);return json(ctx.ledger);
+      assert.equal(u.searchParams.get("ref"),ctx.stateSha);return json(ctx.ledger);
     }
     if(tail.startsWith("/contents/")) {
       const name=tail.slice("/contents/".length);
@@ -83,8 +84,14 @@ function fake(slot) {
       assert.ok(route);assert.equal(u.searchParams.get("ref"),main);
       return json({type:"file",path:name,sha:ctx.pinMismatch?"e".repeat(40):name===route.gate?route.gateSha:route.workflowSha});
     }
-    if(tail==="/actions/variables")return json({total_count:Object.keys(ctx.vars).length,
-      variables:Object.entries(ctx.vars).map(([name,value])=>({name,value}))});
+    if(tail==="/actions/variables"){
+      assert.equal(u.searchParams.get("per_page"),"30");
+      const page=Number(u.searchParams.get("page"));assert.ok(page>=1&&page<=3);
+      const all=Object.entries(ctx.vars).map(([name,value])=>({name,value}));
+      const values=all.slice((page-1)*30,page*30);
+      if(ctx.variableDuplicate&&page===2)values[0]=all[0];
+      return json({total_count:all.length,variables:values},200,!ctx.variableTruncated&&all.length>page*30?{link:'<?page='+String(page+1)+'>; rel="next"'}:{});
+    }
     if(tail==="/actions/runs"){
       assert.equal(u.searchParams.get("created"),null,"active runs must be independent of creation age");
       const source=ctx.runsAfterClaim&&ctx.mainCount>=3?{...ctx.runs,...ctx.runsAfterClaim}:ctx.runs;
@@ -101,7 +108,7 @@ function fake(slot) {
         let runs=ctx.runsAfterClaim&&ctx.mainCount>=3?(ctx.runsAfterClaim[route.id]??ctx.runs[route.id]??[]):(ctx.runs[route.id]??[]);
         if(u.searchParams.get("event"))runs=runs.filter(r=>r.event===u.searchParams.get("event"));
         const range=u.searchParams.get("created")?.split("..");if(range?.length===2)runs=runs.filter(r=>Date.parse(r.created_at)>=Date.parse(range[0])&&Date.parse(r.created_at)<=Date.parse(range[1]));
-        return json({total_count:ctx.truncated?101:runs.length,workflow_runs:runs});
+        return json({total_count:ctx.truncated?101:runs.length,workflow_runs:u.searchParams.get("per_page")==="1"?runs.slice(0,1):runs});
       }
       ctx.workflowReads++;
       return json({id:workflowId(route),path:".github/workflows/"+route.workflow,state:ctx.inactiveAfter&&ctx.workflowReads>=ctx.inactiveAfter?"disabled_manually":"active"});
@@ -176,33 +183,44 @@ test("Jan2 quality hold parks all old Reel routes and still checks/carousel rout
  assert.equal(out.slot,carousel.nominalKey);assert.deepEqual(seen,[6,10]);
  assert.ok((await store.get("pending")).some(row=>row.key===first.recoveryKey&&row.reason==="legacy-reel-quality-hold"));
 });
-test("real Cron uses per-account scanners, preserved oldest-slot cursor and no public route",async()=>{
-  const originalFetch=globalThis.fetch,originalNow=Date.now;
-  const s=due("exams",10),ctx=fake(s); Date.now=()=>at(10);
-  // Real Workers native fetch rejects a receiver other than globalThis.
-  // This exercises the actual default constructor, scanner and slot object.
-  globalThis.fetch=function(...args){assert.equal(this,globalThis,"native fetch receiver");return ctx.fetch(...args)};const objects=new Map();
-  try{
-    const env={GH_RECOVERY_TOKEN:"test-only-owner-token",RECOVERY_COORDINATOR:{
-      idFromName:key=>key,get:key=>({fetch:async(url,init)=>{
-        if(!objects.has(key)){
-          const storage=new MemoryStorage();
-          if(key==="catchup-v3:exams")await storage.put("cursor",s.nominal);
-          if(key==="catchup-v3:nursing")await storage.put("cursor",at(10));
-          objects.set(key,new RecoveryCoordinator({storage},env));
-        }
-        return objects.get(key).fetch(new Request(url,init));
-      }})}};
-    const out=await worker.scheduled({cron:"*/5 * * * *",scheduledTime:at(10)},env);
-    assert.equal(out.length,2);assert.equal(out.find(v=>v.route==="exams")?.status,"audit-would-recover");
-    assert.equal(out.find(v=>v.account==="nursing")?.status,"no-due-slot");
-    assert.deepEqual(await worker.scheduled({cron:"0 * * * *",scheduledTime:at(10)},env),[]);
-    assert.equal((await worker.fetch()).status,404);assert.equal(ctx.posts.length,0);
-    Date.now=()=>at(10,180)+86400000;
-    const later=await worker.scheduled({cron:"*/5 * * * *",scheduledTime:at(10)},env);
-    assert.equal(later.find(v=>v.route==="exams")?.slot,s.nominalKey);
-    assert.equal(ctx.posts.length,0);
-  }finally{Date.now=originalNow;globalThis.fetch=originalFetch;}
+test("real Cron checks both accounts even with no due slots, armed env cannot write or touch durable state",async()=>{
+ const originalFetch=globalThis.fetch,originalNow=Date.now;
+ const exams=fake(due("exams",10)),nursing=fake(due("nursing-carousel",10)),reel=fake(due("nursing-reel",16));
+ nursing.stateSha="c".repeat(40);
+ Date.now=()=>at(5);
+ globalThis.fetch=function(input,init){
+   assert.equal(this,globalThis);assert.equal(init.method,"GET");assert.equal(init.body,undefined);
+   const u=new URL(input),target=decodeURIComponent(u.pathname);
+   const nursingState=target.endsWith("/git/ref/heads/"+nursing.slot.route.branch)||u.searchParams.get("ref")===nursing.stateSha;
+   const issue=target.includes("/issues/820")?reel:target.includes("/issues/800")?nursing:null;
+   return (nursingState?nursing:issue??exams).fetch(input,init);
+ };
+ const objects=new Map(),names=[];
+ try{
+   const env={GH_RECOVERY_TOKEN:"test-only-owner-token",RECOVERY_ARMED:"true",RECOVERY_COORDINATOR:{
+     idFromName:key=>{names.push(key);return key},get:key=>({fetch:async(url,init)=>{
+       if(!objects.has(key))objects.set(key,new RecoveryCoordinator({get storage(){throw Error("storage forbidden")}},env));
+       return objects.get(key).fetch(new Request(url,init));
+     }})}};
+   const out=await worker.scheduled({cron:"*/5 * * * *",scheduledTime:at(5)},env);
+   assert.deepEqual(names,["catchup-v3:nursing","catchup-v3:exams"]);
+   assert.equal(out.length,2);
+   for(const v of out){
+     assert.equal(v.status,"audit-read-ok");assert.equal(v.audit.status,"audit-read-ok");assert.equal(v.mode,AUDIT_MODE);
+     assert.equal(v.githubWrites,false);assert.equal(v.durableWrites,false);
+     assert.ok(v.githubReadsTotal<=48);
+   }
+   assert.equal(out.find(v=>v.account==="nursing").audit.checkedRoutes,2);
+   assert.equal(out.find(v=>v.account==="exams").audit.checkedRoutes,1);
+   assert.equal((await objects.get("catchup-v3:nursing").fetch(new Request("https://recovery.internal/run",{method:"POST",body:"{}"}))).status,404);
+   assert.equal((await worker.fetch()).status,404);
+   assert.deepEqual(await worker.scheduled({cron:"0 * * * *",scheduledTime:at(5)},env),[]);
+   exams.pinMismatch=true;
+   const drift=await worker.scheduled({cron:"*/5 * * * *",scheduledTime:at(5)},env);
+   assert.equal(drift.find(v=>v.account==="exams").status,"audit-pin-drift");
+   assert.equal(drift.find(v=>v.account==="exams").audit.reason,"reviewed-interface-drift");
+   assert.equal(exams.posts.length+nursing.posts.length+reel.posts.length,0);
+ }finally{globalThis.fetch=originalFetch;Date.now=originalNow}
 });
 test("default global fetch uses the global receiver; GET errors expose only fixed safe codes",async()=>{
   const original=globalThis.fetch;
@@ -633,4 +651,54 @@ test("durable voice reservation blocks nominal and alias recovery without blocki
   ctx.ledger.slots[k]=publishEntry(s.route,s);
   assert.equal(slotStatus(ctx.ledger,s),"already-published");
  }
+});
+
+test("read-only client denies all external non-GET and body requests before fetch",async()=>{
+  let fetches=0;const client=new AuditGitHub("fixture",async()=>{fetches++;return new Response("{}")});
+  for(const method of ["POST","PUT","PATCH","DELETE"])await assert.rejects(client.request("/user",{method}),e=>e.code==="audit-http-write-disabled");
+  await assert.rejects(client.request("/user",{body:{fixture:true}}),e=>e.code==="audit-http-write-disabled");
+  await assert.rejects(client.postRecovery(),e=>e.code==="audit-http-write-disabled");
+  assert.equal(fetches,0);
+});
+test("variable inventory uses documented 30/page with complete bounded pagination and no duplicate/truncation",async()=>{
+  const s=due("exams",10),ctx=fake(s);for(let i=0;i<31;i++)ctx.vars["FAKE_"+i]="fixture";
+  const client=new AuditGitHub("fixture",ctx.fetch);await client.variables(s.route);
+  assert.equal(client.calls,2);
+  for(const flag of ["variableDuplicate","variableTruncated"]){
+    ctx[flag]=true;
+    await assert.rejects(new AuditGitHub("fixture",ctx.fetch).variables(s.route),e=>e.code==="variables-unavailable");
+    ctx[flag]=false;
+  }
+});
+test("safe read diagnostics report only fixed category, stage and HTTP/rate hint; never body or header values",async()=>{
+  const fixtures=[
+    ["/repos/"+REPO+"/contents/ledger.json?ref=x",404,{},"github-read-not-found","publisher-ledger","not-reported"],
+    ["/repos/"+REPO,429,{},"github-rate-limited","repository-metadata","not-reported"],
+    ["/user",401,{},"github-token-invalid-or-expired","authenticated-user","not-reported"],
+    ["/repos/"+REPO+"/actions/variables?per_page=30&page=1",422,{},"github-read-invalid-request","repository-variables","not-reported"],
+    ["/repos/"+REPO+"/actions/workflows/x/runs",403,{"x-ratelimit-remaining":"0"},"github-permission-or-rate-limit","workflow-runs","primary-exhausted"],
+    ["/repos/"+REPO+"/issues/886/comments",403,{"retry-after":"private-untrusted-header"},"github-permission-or-rate-limit","issue-comments","retry-after-present"],
+    ["/repos/"+REPO+"/git/ref/heads/main",304,{},"github-read-unavailable","main-ref","not-reported"]
+  ];
+  for(const [path,httpStatus,headers,code,target,rateLimitHint] of fixtures){
+    const client=new AuditGitHub("synthetic-private-key",async()=>new Response(httpStatus===304?null:"private fixture body",{status:httpStatus,headers}));
+    await assert.rejects(client.get(path),e=>{
+      assert.equal(e.code,code);assert.deepEqual(e.diagnostic,{target,stage:"http",httpStatus,rateLimitHint});
+      assert.doesNotMatch(JSON.stringify(e),/private|fixture|synthetic|https:\/\//);return true;
+    });
+  }
+});
+
+test("actual Worker JSON contains only safe diagnostic details for a transport exception",async()=>{
+ const oldFetch=globalThis.fetch;
+ try{
+  globalThis.fetch=async()=>{throw Error("private synthetic credential and URL")};
+  const obj=new RecoveryCoordinator({get storage(){throw Error("storage forbidden")}}, {GH_RECOVERY_TOKEN:"fixture-token",RECOVERY_ARMED:"true"});
+  const response=await obj.fetch(new Request("https://recovery.internal/scan",{method:"POST",body:JSON.stringify({account:"exams"})}));
+  assert.equal(response.status,200);const body=await response.json();
+  assert.equal(body.status,"github-read-transport");assert.equal(body.diagnostic.stage,"transport");
+  assert.ok(["repository-metadata","authenticated-user"].includes(body.diagnostic.target));
+  assert.equal(body.githubWrites,false);assert.equal(body.durableWrites,false);
+  assert.doesNotMatch(JSON.stringify(body),/private|synthetic|fixture-token|https:/);
+ }finally{globalThis.fetch=oldFetch}
 });
