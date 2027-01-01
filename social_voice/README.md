@@ -33,6 +33,25 @@ stock voice identifier is the consistency guarantee.
 - A full two-question voiced quiz may run longer than the earlier 60-second
   single-question voice sample. Do not artificially speed speech just to fit.
 
+## Current project verification (2027-01-01)
+
+The owner confirmed the signed-in account's **Default Gemini Project** is on
+**Free tier**. Its Google AI Studio one-day usage view shows **11 requests across
+multiple model types**, including text models and Flash Lite TTS. That number
+is **not** a verified TTS requests-per-day rate limit. No second independent
+project has been demonstrated. Until its project ID and TTS allowance are
+verified, treat the Nursing and Exams keys as potentially sharing a project,
+**never add two separate seven-call allowances**, and do not activate either
+publisher's voice path.
+
+The existing exam schedule cutover is NOT the voice cutover. Both staging
+integrations set `VOICE_RELEASE_DATE = datetime.date.max`; a future release
+must update this constant in both `social_carousel/nursing_voice.py` and
+`social_exams/voice_reels.py` only after verified provider quota, account-level
+reservation, exact-head CI and disclosure validation. This separate explicit
+release prevents automatic failure of existing scheduled Reels if the staging
+code is later integrated before the owner approves audio production.
+
 ## Activation is separate
 
 This package does not alter accounts, publishing paths, schedule, secrets,
