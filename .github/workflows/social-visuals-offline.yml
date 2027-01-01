@@ -1,0 +1,26 @@
+name: Original 3D concept visuals offline
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'social_visuals/**'
+      - '.github/workflows/social-visuals-offline.yml'
+permissions:
+  contents: read
+concurrency:
+  group: original-social-visuals-pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  visual-review-offline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Install offline render test dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends python3-pil fonts-dejavu-core ffmpeg
+      - name: Run source-bound geometry and timeline tests
+        run: /usr/bin/python3 -m unittest social_visuals.test_concept_3d -v
