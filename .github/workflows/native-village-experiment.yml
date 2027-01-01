@@ -1,0 +1,112 @@
+name: Experimental native village render
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - 'video_experiments/village/**'
+      - '.github/workflows/native-village-experiment.yml'
+permissions:
+  contents: read
+concurrency:
+  group: village-native-experiment-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  render:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'experiment/native-village-20270101'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 70
+    strategy:
+      fail-fast: true
+      max-parallel: 3
+      matrix:
+        include:
+          - { first: 0, last: 39 }
+          - { first: 40, last: 79 }
+          - { first: 80, last: 119 }
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+          sparse-checkout: video_experiments/village
+      - name: Install pinned official Blender
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --fail --show-error --silent --location --retry 2 --max-time 300 -o blender.tar.xz https://download.blender.org/release/Blender4.5/blender-4.5.3-linux-x64.tar.xz
+          echo '975c58fcb244273838534bba771e64ad87739216b0f9b39a888531a49a72d845  blender.tar.xz' | sha256sum -c -
+          tar -xf blender.tar.xz
+          echo "$RUNNER_TEMP/blender-4.5.3-linux-x64" >> "$GITHUB_PATH"
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libgl1 libxi6 libxrender1 libxxf86vm1 time
+      - name: Render 40 genuine native frames
+        working-directory: video_experiments/village
+        env:
+          FIRST_FRAME: ${{ matrix.first }}
+          LAST_FRAME: ${{ matrix.last }}
+          OMP_NUM_THREADS: 4
+        shell: bash
+        run: |
+          set -euo pipefail
+          export FRAME_DIR="$RUNNER_TEMP/frames"
+          mkdir -p "$FRAME_DIR"
+          RECEIPT="$FRAME_DIR/runner-${FIRST_FRAME}.txt"
+          { date -u; nproc; lscpu; free -m; blender --version; } > "$RECEIPT"
+          BUILD_ONLY=1 ENGINE=CYCLES blender -b -t 4 --python-exit-code 1 --python village.py
+          /usr/bin/time -v -a -o "$RECEIPT" blender -b village.blend -t 4 --python-exit-code 1 --python native_render.py
+          test "$(find "$FRAME_DIR" -name 'sharp_*.png' | wc -l)" -eq 40
+          cat "$RECEIPT"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-frames-${{ matrix.first }}
+          path: ${{ runner.temp }}/frames/
+          retention-days: 2
+          compression-level: 0
+          if-no-files-found: error
+  assemble:
+    needs: render
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+          sparse-checkout: video_experiments/village
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          pattern: native-frames-*
+          path: ${{ runner.temp }}/chunks
+      - name: Verify, encode, and generate receipt
+        working-directory: video_experiments/village
+        env:
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg fonts-noto-core python3-numpy python3-scipy python3-pil
+          export FRAME_DIR="$RUNNER_TEMP/output/frames" FOLEY_PATH="$RUNNER_TEMP/output/foley.wav"
+          mkdir -p "$FRAME_DIR"
+          for part in 0 40 80; do
+            src="$RUNNER_TEMP/chunks/native-frames-$part"
+            test "$(find "$src" -name 'sharp_*.png' | wc -l)" -eq 40
+            for p in "$src"/sharp_*.png; do
+              test ! -e "$FRAME_DIR/$(basename "$p")"
+              cp "$p" "$FRAME_DIR/"
+            done
+            cp "$src/runner-$part.txt" "$FRAME_DIR/../"
+          done
+          VERIFY_ONLY=1 /usr/bin/python3 verify.py
+          /usr/bin/python3 foley.py
+          bash encode_native.sh
+          /usr/bin/python3 verify.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-village-5s-final
+          path: |
+            ${{ runner.temp }}/output/village-sharp-native-5s.mp4
+            ${{ runner.temp }}/output/receipt.json
+          retention-days: 7
+          if-no-files-found: error
