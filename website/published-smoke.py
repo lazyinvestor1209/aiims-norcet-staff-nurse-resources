@@ -837,7 +837,20 @@ def verify_master_series(page, inventory):
             expect(more.locator(".nav-more-links")).to_be_hidden()
         weekly=exam.locator(".weekly-feature")
         expect(weekly.get_by_role("heading",name="Live mock tests")).to_be_visible()
-        assert weekly.locator(".practice-window[data-practice-phase=live]").count()<=1
+        # One ordinary weekly window remains the invariant. The explicitly
+        # admitted New Year 2027 paper has its own five-day window and may overlap
+        # one regular live paper; no other extra live slot is allowed.
+        live=weekly.locator(".practice-window[data-practice-phase=live]")
+        observed=live.evaluate_all("""els=>({now:Date.now(),regular:els.filter(e=>!e.dataset.practiceSpecial).length,special:els.filter(e=>e.dataset.practiceSpecial).map(e=>({id:e.dataset.practiceId,group:e.dataset.practiceGroup,kind:e.dataset.practiceSpecial}))})""")
+        assert observed["regular"]<=1,observed
+        special_id="norcet-mains-new-year-2027-special"
+        special_slot=exam.evaluate("""({id,now})=>SarkariPePracticeSchedule.state('norcet-mains-practice',id,now)""",{"id":special_id,"now":observed["now"]})
+        assert special_slot["scheduled"] and special_slot["special"] and special_slot["eventId"]=="new-year-special-2027",special_slot
+        # 1 Jan 11:00 IST through 6 Jan 11:00 IST, exact admitted dates.
+        # Do not allow arbitrary additional live papers or change the schedule.
+        assert special_slot["start"]==1798781400000 and special_slot["end"]==1799213400000,special_slot
+        expected_special=[{"id":special_id,"group":"norcet-mains-practice","kind":"new-year"}] if special_slot["start"]<=observed["now"]<special_slot["end"] else []
+        assert observed["special"]==expected_special,observed
         expect(exam.get_by_role("heading",name="Past mocks")).to_be_visible()
         assert exam.locator("#catalog .card[data-paper]").evaluate_all("els=>new Set(els.map(e=>e.dataset.paper)).size===els.length")
         start=card.get_by_role("button",name="Open Mock Test")
