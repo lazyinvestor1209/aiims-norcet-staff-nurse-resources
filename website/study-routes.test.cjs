@@ -173,3 +173,26 @@ assert.equal(cycles.norcetPrelimsDays(new Date('2027-04-09T18:29:59Z')),1);
 assert.equal(cycles.norcetPrelimsDays(new Date('2027-04-09T18:30:00Z')),0);
 assert.equal(cycles.norcetPrelimsDays(new Date('2027-04-10T18:30:00Z')),null);
 assert.equal(cycles.norcetPrelimsDays(new Date(NaN)),null);
+
+// Exact readable chapter mock pilot. Keep v1 and the original v2 hash identities separate.
+for(let i=1;i<=5;i++){
+ const id=String(i).padStart(2,'0'),source='Chapters/Anatomy-and-Physiology/Mock-Tests/Anatomy-and-Physiology-Mock-'+id+'-120-v2.md',archive=source.replace('-v2.md','.md');
+ const readable='/nursing/anatomy-and-physiology/mock-tests/mock-'+id+'/',hashed=routes.nativePath(source),archivePath=routes.nativePath(archive);
+ assert.notEqual(readable,hashed);assert.notEqual(hashed,archivePath);assert.equal(routes.preferredPath(source),readable);assert.equal(routes.preferredPath(archive),archivePath);
+ assert.equal(routes.nativeHref(source,'&session=saved#question-one'),'.'+readable+'?session=saved#question-one');
+ for(const pathname of [readable,hashed,readable+'index.html'])assert.equal(routes.nativeSourceFromDocument(new URL('https://www.justmockai.com'+pathname),doc(source)),source);
+ assert.equal(routes.nativeSourceFromDocument(new URL('https://www.justmockai.com'+readable),doc(archive)),null);
+ assert.equal(routes.sourceFromURL(new URL('https://www.justmockai.com'+readable)),source);assert.equal(routes.sourceFromURL(new URL('https://www.justmockai.com'+archivePath),doc(archive)),archive);
+ const legacy=new URL('https://www.justmockai.com/?doc='+encodeURIComponent(source)+'&session=saved#question-one');
+ assert.equal(routes.publishedLegacyDestination(legacy,{schema:1,routes:{[hashed]:source,[readable]:source}},legacy.origin+'/').href,legacy.origin+readable+'?session=saved#question-one');
+ assert.equal(routes.publishedLegacyDestination(legacy,{schema:1,routes:{[hashed]:source,[readable]:archive}},legacy.origin+'/').pathname,hashed);
+}
+const unknownMock='/nursing/anatomy-and-physiology/mock-tests/mock-06/';assert.equal(routes.nativeRoute(unknownMock),null);assert.equal(routes.nativeNamespace(unknownMock),true);assert.equal(routes.sourceFromURL(new URL('https://www.justmockai.com'+unknownMock+'?doc='+encodeURIComponent(sample)),doc(sample)),null);
+
+const shortSource='Chapters/Anatomy-and-Physiology/Mock-Tests/Anatomy-and-Physiology-Mock-01-120-v2.md',shortPath=routes.preferredPath(shortSource),shortHash=routes.nativePath(shortSource),shortArchive=shortSource.replace('-v2.md','.md');
+const retainedURL=new URL('https://www.justmockai.com'+shortHash+'?session=saved&question=Q%20one&extra=1&extra=2#section');
+const completeManifest={schema:1,routes:{[shortHash]:shortSource,[shortPath]:shortSource}};
+assert.equal(routes.publishedNativeMockDestination(retainedURL,shortSource,completeManifest,retainedURL.origin+'/').href,retainedURL.origin+shortPath+retainedURL.search+retainedURL.hash);
+for(const manifest of [null,{schema:1,routes:{[shortHash]:shortSource}},{schema:1,routes:{[shortPath]:shortSource}},{schema:1,routes:{[shortHash]:shortSource,[shortPath]:shortArchive}},{schema:1,routes:{[shortHash]:shortArchive,[shortPath]:shortSource}}])assert.equal(routes.publishedNativeMockDestination(retainedURL,shortSource,manifest,retainedURL.origin+'/'),null);
+assert.equal(routes.publishedNativeMockDestination(retainedURL,shortArchive,completeManifest,retainedURL.origin+'/'),null);
+assert.equal(routes.publishedNativeMockDestination(retainedURL,shortSource,completeManifest,'https://invalid.example/'),null);

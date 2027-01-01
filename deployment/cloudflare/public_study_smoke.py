@@ -135,6 +135,30 @@ def check_page(page, width, route, canonical):
             link = page.locator("main").get_by_role("link", name=label, exact=True)
             assert link.count() == 1 and link.is_visible() and link.get_attribute("href") == href, label
         assert page.locator('main a[href="ssc/"], main a[href="ssc/mock-tests/"], main a[href="./ssc/"], main a[href="./ssc/mock-tests/"]').count() == 0
+    if canonical == ORIGIN+"/ssc/mock-tests/":
+        data=json.loads((ROOT/"ssc-catalog.json").read_text())
+        groups={}
+        for mock in data["mocks"]: groups.setdefault(mock["seriesId"],[]).append(mock)
+        compare=page.locator(".ssc-series-comparison")
+        assert compare.count()==1 and compare.is_visible()
+        assert compare.get_by_role("heading",name="Compare published SSC mock test patterns").count()==1
+        rows=compare.locator("[data-ssc-series-profile]")
+        assert rows.count()==len(groups)
+        assert set(rows.evaluate_all("els=>els.map(e=>e.dataset.sscSeriesProfile)"))==set(groups)
+        assert "not a guarantee of the official 2027 pattern" in compare.inner_text()
+        for pid,mocks in groups.items():
+            row=compare.locator('[data-ssc-series-profile="'+pid+'"]')
+            series=row.locator("h3>a")
+            assert series.get_attribute("href")=="./ssc/mock-tests/"+pid+"/"
+            assert series.inner_text()==mocks[0]["seriesTitle"]
+            assert row.locator(".ssc-comparison-count").inner_text()==f'{len(mocks)} published {"mock" if len(mocks)==1 else "mocks"}'
+            assert f'{mocks[0]["questions"]} questions · {mocks[0]["minutes"]} minutes' in row.locator(".ssc-comparison-format").inner_text()
+            source=row.locator(".ssc-comparison-source>a")
+            assert source.count()==1 and source.get_attribute("href").startswith("https://") and source.get_attribute("rel")=="noopener noreferrer"
+            r=series.bounding_box()
+            assert r and r["height"]>=44 and r["x"]>=0 and r["x"]+r["width"]<=width+1,(pid,width,r)
+        assert compare.locator('a[href*=".md"], a[href*="?paper="]').count()==0
+        assert page.locator("#ssc-native-guide h1").count()==1
     if canonical.startswith(ORIGIN + "/ssc/chapters/"):
         guide=page.locator("#ssc-native-guide")
         assert guide.is_visible() and guide.locator("h1").count()==1
@@ -641,6 +665,19 @@ def main():
                         page.locator(".ssc-native-guide-disclosure").wait_for(state="visible",timeout=30000)
                         assert not page.locator("#ssc-native-guide").is_visible()
                         assert page.locator("h1:visible").count()==1
+                        if guide_route=="/ssc/mock-tests/":
+                            assert page.locator(".ssc-series-comparison").count()==1
+                            assert not page.locator(".ssc-series-comparison").is_visible()
+                            page.locator(".ssc-native-guide-disclosure>summary").click()
+                            comparison=page.locator(".ssc-series-comparison")
+                            assert comparison.is_visible() and comparison.locator("[data-ssc-series-profile]").count()>0
+                            assert page.locator("h1:visible").count()==1
+                            profile=comparison.locator("h3>a").first
+                            target=urlsplit(profile.evaluate("e=>e.href")).path
+                            profile.click()
+                            assert urlsplit(page.url).path==target
+                            page.locator(".ssc-mock-series").wait_for(state="visible",timeout=30000)
+                            assert page.locator("h1:visible").count()==1
                     for guide_route in RAILWAY_PUBLIC_ROUTES:
                         page.goto(base+guide_route,wait_until="domcontentloaded")
                         disclosure=page.locator(".ssc-native-guide-disclosure")

@@ -1,0 +1,356 @@
+{
+  "schema": 1,
+  "kind": "held-official-source-inventory-and-original-mock-blueprint",
+  "releaseState": "held",
+  "reviewedAt": "2026-12-31",
+  "family": "nursing",
+  "profileId": "dsssb-2026-70-26",
+  "title": "DSSSB Nursing Officer 2027 preparation",
+  "examCycle": {
+    "advertisement": "07/2026",
+    "postCode": "70/26",
+    "noticeDate": "2026-12-30",
+    "noticeUrl": "https://dsssb.delhi.gov.in/dsssb/vacancy-noticeadvertisement-no-072026",
+    "patternSources": [
+      "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24",
+      "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=25",
+      "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=30"
+    ],
+    "sourceNote": "Row 2 technical continues on page 25 including post 70/26. The new cycle is not the 2024 post 02/24 or a NORCET profile. Verify changes and official subject-specific syllabus for 70/26 before public release; no new 70/26 indicative syllabus located in this pass."
+  },
+  "pattern": {
+    "questions": 200,
+    "minutes": 120,
+    "correctMarks": 1,
+    "wrongMarks": -0.25,
+    "blankMarks": 0,
+    "timer": "single whole-paper timer; no separately timed section verified",
+    "sections": [
+      {
+        "id": "general-awareness",
+        "section": "A",
+        "questions": 20,
+        "language": "en_hi"
+      },
+      {
+        "id": "reasoning",
+        "section": "A",
+        "questions": 20,
+        "language": "en_hi"
+      },
+      {
+        "id": "quant",
+        "section": "A",
+        "questions": 20,
+        "language": "en_hi"
+      },
+      {
+        "id": "hindi-language",
+        "section": "A",
+        "questions": 20,
+        "language": "hi_only"
+      },
+      {
+        "id": "english-language",
+        "section": "A",
+        "questions": 20,
+        "language": "en_only"
+      },
+      {
+        "id": "nursing",
+        "section": "B",
+        "questions": 100,
+        "language": "en_hi"
+      }
+    ],
+    "languagePolicy": "Preference modes en, hi, bilingual_en_hi; 160 eligible questions with both reviewed translations, the 20 Hindi and 20 English language questions remain in their own languages in every mode.",
+    "qualifyingNote": "Official p25 applies minimum qualifying marks to the technical domain and to cumulative marks; not Section A alone. Mock score is not eligibility, official rank, normalized result, or expected cutoff."
+  },
+  "historicPattern": {
+    "advertisement": "04/2024",
+    "postCode": "02/24",
+    "schemeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt._no_04-2024_1.pdf#page=8",
+    "indicativeSyllabusUrl": "https://dsssb.delhi.gov.in/node/63280",
+    "syllabusPdfUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_in_h_fw_deptt.pdf",
+    "syllabusStatus": "Official listing verified, underlying PDF inaccessible to research tool in this pass; do not imply every subtopic verified. Treat 2024 syllabus as prior-cycle reference only."
+  },
+  "historicalOfficialSources": {
+    "copyrightPolicyUrl": "https://dsssb.delhi.gov.in/copyright-policy",
+    "rights": "DSSSB requires permission for full or partial reproduction of site content and acknowledgment of references. Official access does not establish a right to republish. Store source metadata only; no copied stems/options/answers/screenshots or reconstructed official papers. Before exposing an outbound-link catalogue, recheck link terms and current URLs. If permission for reproduction obtained, record exact scope and permitted use; never infer it from accessible PDFs.",
+    "directoryUrls": [
+      "https://dsssb.delhi.gov.in/doit/tab-content/question-bank-online-exam-2019?page=5",
+      "https://dsssb.delhi.gov.in/doit/tab-content/question-bank-online-exam-2019?page=7",
+      "https://dsssb.delhi.gov.in/doit/tab-content/question-bank-online-exam-2019?page=3"
+    ],
+    "directoryNote": "Nine distinct date/shift papers verified from official index and previously archived cover metadata. On 2019 directory page 3 row 62 is labeled 28 August S3 but opens the S2 PDF whose cover explicitly identifies S2; row 63 separately lists S3. Deduplicate by verified cover/date/shift and URL, not the repeated display label. Multiple index entries or bilingual forms are not additional papers.",
+    "paperCount": 9,
+    "expectedTotalQuestionSlots": 1800,
+    "countNote": "Each previously reviewed 2019 official cover reports 200 marks, 120 minutes. Prior source evidence identifies discipline Q101–200, with published actual-answer-key marking; separate post-objection final key not verified. Count 1800 expected source slots, not hosted or independently re-extracted questions; no new PYQ released.",
+    "papers": [
+      {
+        "date": "2019-08-27",
+        "shift": 3,
+        "sourceUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_27th_august_2019_s3.pdf",
+        "sourceSha256PreviouslyRecorded": "ddfe8350796e20c2d74e244114d3310f2fb0f893e46e6bc1538b4e0c21612995",
+        "sourceEvidencePath": "Evidence/PYQ-Research/DSSSB-Nursing-Officer-2019-08-27-S3-Dec26-Evidence.md",
+        "sourceEvidenceBlob": "10dcc336253881cb4bd689c0de3826caabc0c78c",
+        "adaptationItemsPreviouslyDocumented": 13,
+        "repositoryAdaptationFiles": 8,
+        "kind": "official-source-reference-only",
+        "expectedQuestions": 200,
+        "minutes": 120,
+        "answerKeyState": "source-cover-reports-actual-key; final-key-not-verified"
+      },
+      {
+        "date": "2019-08-28",
+        "shift": 1,
+        "sourceUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_28th_august_2019_s1_1.pdf",
+        "sourceSha256PreviouslyRecorded": "2e844701dab5fd27a85084f67ea2999b903d21abd3c61282a1adc41fb833454b",
+        "sourceEvidencePath": "Evidence/PYQ-Research/DSSSB-Nursing-Officer-2019-08-28-S1-Dec26-Evidence.md",
+        "sourceEvidenceBlob": "bed531ea36e4a6198e427412106c6cc2904b644e",
+        "adaptationItemsPreviouslyDocumented": 18,
+        "repositoryAdaptationFiles": 11,
+        "kind": "official-source-reference-only",
+        "expectedQuestions": 200,
+        "minutes": 120,
+        "answerKeyState": "source-cover-reports-actual-key; final-key-not-verified"
+      },
+      {
+        "date": "2019-08-28",
+        "shift": 2,
+        "sourceUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_28th_august_2019_s2_1.pdf",
+        "sourceSha256PreviouslyRecorded": "19b47ab317f4ffafa3c520f317093c0cb2bbde1674856fc7beef0a8b79830b0f",
+        "sourceEvidencePath": "Evidence/PYQ-Research/DSSSB-Nursing-Officer-2019-08-28-S2-Dec26-Evidence.md",
+        "sourceEvidenceBlob": "7ae02d5b31cfc644d32c9114d806e2096dab044b",
+        "adaptationItemsPreviouslyDocumented": 15,
+        "repositoryAdaptationFiles": 10,
+        "kind": "official-source-reference-only",
+        "expectedQuestions": 200,
+        "minutes": 120,
+        "answerKeyState": "source-cover-reports-actual-key; final-key-not-verified"
+      },
+      {
+        "date": "2019-08-28",
+        "shift": 3,
+        "sourceUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_28th_august_2019_s3.pdf",
+        "sourceSha256PreviouslyRecorded": "2bcae6d9f759562b45c9d55cba55fa1294e39afaff519b57a60b0f593a2afdba",
+        "sourceEvidencePath": "Evidence/PYQ-Research/DSSSB-Nursing-Officer-2019-08-28-S3-Dec26-Evidence.md",
+        "sourceEvidenceBlob": "3a47fff3823bde1dd0711771e5174edc1a76a8df",
+        "adaptationItemsPreviouslyDocumented": 13,
+        "repositoryAdaptationFiles": 10,
+        "kind": "official-source-reference-only",
+        "expectedQuestions": 200,
+        "minutes": 120,
+        "answerKeyState": "source-cover-reports-actual-key; final-key-not-verified"
+      },
+      {
+        "date": "2019-08-29",
+        "shift": 1,
+        "sourceUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_29th_august_2019_s1_1.pdf",
+        "sourceSha256PreviouslyRecorded": "621c0ae4914d236d72c20f3c34c6dca1e59e0c2fa37b6af66968e7fd09884b03",
+        "sourceEvidencePath": "Evidence/PYQ-Research/DSSSB-Nursing-Officer-2019-08-29-S1-Dec26-Evidence.md",
+        "sourceEvidenceBlob": "625b3723e6198f5aa36888d9631a0fa6e890d294",
+        "adaptationItemsPreviouslyDocumented": 18,
+        "repositoryAdaptationFiles": 12,
+        "kind": "official-source-reference-only",
+        "expectedQuestions": 200,
+        "minutes": 120,
+        "answerKeyState": "source-cover-reports-actual-key; final-key-not-verified"
+      },
+      {
+        "date": "2019-08-29",
+        "shift": 2,
+        "sourceUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_29th_august_2019_s2_3.pdf",
+        "sourceSha256PreviouslyRecorded": "9dd9fbe32a4ff7fa77ce20aa2d1ba3f6ecc041c6730c56b92bcad788e77586cc",
+        "sourceEvidencePath": "Evidence/PYQ-Research/DSSSB-Nursing-Officer-2019-08-29-S2-Dec26-Evidence.md",
+        "sourceEvidenceBlob": "1f238e941722de601ee6af88a3e7a222e61df5a4",
+        "adaptationItemsPreviouslyDocumented": 19,
+        "repositoryAdaptationFiles": 9,
+        "kind": "official-source-reference-only",
+        "expectedQuestions": 200,
+        "minutes": 120,
+        "answerKeyState": "source-cover-reports-actual-key; final-key-not-verified"
+      },
+      {
+        "date": "2019-08-29",
+        "shift": 3,
+        "sourceUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_29th_august_2019_s3_1.pdf",
+        "sourceSha256PreviouslyRecorded": "a27a2bb89f82381fe0bcdd56aebbc3b765d1a4c809b615ed681193fff3327bbb",
+        "sourceEvidencePath": "Evidence/PYQ-Research/DSSSB-Nursing-Officer-2019-08-29-S3-Dec26-Evidence.md",
+        "sourceEvidenceBlob": "cdc51d6fa8b93de4c516db9908731fd34a3e7cd6",
+        "adaptationItemsPreviouslyDocumented": 18,
+        "repositoryAdaptationFiles": 11,
+        "kind": "official-source-reference-only",
+        "expectedQuestions": 200,
+        "minutes": 120,
+        "answerKeyState": "source-cover-reports-actual-key; final-key-not-verified"
+      },
+      {
+        "date": "2019-08-30",
+        "shift": 1,
+        "sourceUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_30th_august_2019_s1.pdf",
+        "sourceSha256PreviouslyRecorded": "a7f3e64ade6abd6dff02ecb6d09f4a2ace4df4133788cf2dcda76edaa2081d6d",
+        "sourceEvidencePath": "Evidence/PYQ-Research/DSSSB-Nursing-Officer-2019-08-30-S1-Dec26-Evidence.md",
+        "sourceEvidenceBlob": "cdfe70bb6369c7029b5e825bf01bc2821e78968a",
+        "adaptationItemsPreviouslyDocumented": 16,
+        "repositoryAdaptationFiles": 10,
+        "kind": "official-source-reference-only",
+        "expectedQuestions": 200,
+        "minutes": 120,
+        "answerKeyState": "source-cover-reports-actual-key; final-key-not-verified"
+      },
+      {
+        "date": "2019-09-30",
+        "shift": 1,
+        "sourceUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_30th_september_2019_s1.pdf",
+        "sourceSha256PreviouslyRecorded": "9aad60ef0cbbd4c465ad443dfde53dba7292826675802952e98d623d09b03bc8",
+        "sourceEvidencePath": "Evidence/PYQ-Research/DSSSB-Nursing-Officer-2019-09-30-S1-Dec26-Evidence.md",
+        "sourceEvidenceBlob": "58460ae8a42a6bf88820d60817e88b07d1104b0f",
+        "adaptationItemsPreviouslyDocumented": 15,
+        "repositoryAdaptationFiles": 10,
+        "kind": "official-source-reference-only",
+        "expectedQuestions": 200,
+        "minutes": 120,
+        "answerKeyState": "source-cover-reports-actual-key; final-key-not-verified"
+      }
+    ],
+    "repositoryInventory": {
+      "ref": "4d699b4d777973632810a1b606f16a2c5fbdc48c",
+      "adaptations": 145,
+      "adaptationFiles": 91,
+      "countScope": "Documented prior authored adaptations across nine evidence files; not complete past papers or fresh live distinct count. Do not silently duplicate them in new mock.",
+      "reportedExamples": [
+        "Chapters/Nervous-System/Previous-Year-Questions/DSSSB-2024-Neuro-Reported.md",
+        "Chapters/Anatomy-and-Physiology/Previous-Year-Questions/Anatomy-and-Physiology-PGIMER-SGPGI-DSSSB-Reported-PYQs.md",
+        "Chapters/Nursing-Foundations/Previous-Year-Questions/Nursing-Foundations-ESIC-RRB-DSSSB-Reported-PYQs.md"
+      ],
+      "reportedRule": "Reported or adaptation content stays labeled separately; never upgrade to verified exact PYQ based on topic matching."
+    },
+    "relatedPapers": [
+      {
+        "label": "2013 Staff Nurse / Nurse Grade A",
+        "postCodes": [
+          "20/13",
+          "21/13",
+          "22/13"
+        ],
+        "sourceUrl": "https://dsssb.delhi.gov.in/node/20050",
+        "state": "official booklet listing; cover count/key not newly confirmed; separate older profile"
+      },
+      {
+        "label": "2015 ANM booklet Set A",
+        "sourceUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/anm.pdf#page=1",
+        "directoryUrl": "https://dsssb.delhi.gov.in/doit/tab-content/question-bank?page=7",
+        "state": "official cover 200Q/120m; separate ANM not Nursing Officer; verify post code mismatch and answer-key identity before any scored use"
+      },
+      {
+        "label": "2015 Public Health Nurse",
+        "sourceUrl": "https://dsssb.delhi.gov.in/node/19451",
+        "state": "official answer-key listing 39/14, not verified complete booklet; separate role, not current Nursing Officer"
+      }
+    ],
+    "year2024": {
+      "officialNoticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/scan20250326_0227.pdf#page=1",
+      "examDates": [
+        "2024-08-12",
+        "2024-08-13",
+        "2024-08-14",
+        "2024-08-16",
+        "2024-09-05",
+        "2024-09-06",
+        "2024-10-06",
+        "2024-10-24"
+      ],
+      "publicCompletePapersConfirmed": 0,
+      "shiftCount": null,
+      "state": "Eight historical exam dates and multiple shifts documented by the 2025 notices. Seven dates listed in a separate historical final-key notice; candidate viewing window expired. Complete public papers and final key files not verified, exact shift count unknown. Eight dates are not eight papers. No candidate login, marks or personal records accessed.",
+      "resultNoticeUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/scan20250502_0288.pdf#page=1",
+      "finalKeyNotice": {
+        "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/img_0001_3.pdf#page=1",
+        "noticeDate": "2024-12-03",
+        "listedExamDates": [
+          "2024-08-12",
+          "2024-08-13",
+          "2024-08-14",
+          "2024-08-16",
+          "2024-09-05",
+          "2024-10-06",
+          "2024-10-24"
+        ],
+        "viewingPeriod": {
+          "from": "2024-12-03",
+          "through": "2024-12-07"
+        },
+        "accessState": "notice confirms candidate portal final-key viewing window, historical; public key file not located or accessed",
+        "discrepancy": "6 September 2024 appears in both 2025 exam/result notices but is absent from the 3 December 2024 final-key notice's Nursing Officer 02/24 row; do not infer key availability or missing exam from this difference"
+      },
+      "publicQuestionBankUrl": "https://dsssb.delhi.gov.in/doit/tab-content/question-bank-online-exam-2024",
+      "publicQuestionBankState": "No entries displayed in official public 2024 directory on 2026-12-31; unrelated candidate portal access not attempted."
+    },
+    "directoryLabelMismatch": {
+      "indexUrl": "https://dsssb.delhi.gov.in/doit/tab-content/question-bank-online-exam-2019?page=3",
+      "row": 62,
+      "listedDate": "2019-08-28",
+      "listedShift": 3,
+      "actualCoverShift": 2,
+      "actualPdfUrl": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_28th_august_2019_s2_1.pdf",
+      "sourceCoverPage": 1,
+      "disposition": "count once as S2; distinguish row63 S3; no paper content copied"
+    }
+  },
+  "firstOriginalMock": {
+    "id": "dsssb-2026-70-26-mock-001",
+    "status": "planned-not-authored",
+    "questionCount": 0,
+    "goalQuestions": 200,
+    "originalQuestionPolicy": "Independently authored from current syllabus and authoritative clinical/academic sources; not a paraphrased reconstruction of any old DSSSB paper. No copying or rearranging existing PYQs. Later dedup against current nursing and SSC catalogs + held mocks. Keep all existing questions and history unchanged.",
+    "proposedMix": {
+      "easy": 80,
+      "medium": 80,
+      "difficult": 40,
+      "note": "Editorial target only. Reassess actual exam-relative L1–L6 from completed mock, not arbitrary rating."
+    },
+    "nursingBlueprint": {
+      "note": "Editorial provisional distribution, not official published topic-wise weightage. Reconcile with accessible latest 70/26 subject syllabus and clinical references before authorship.",
+      "proposedCounts": {
+        "nursingFoundations": 15,
+        "medicalSurgicalAndEmergency": 25,
+        "obstetricAndGynecology": 15,
+        "childAndNeonatal": 12,
+        "communityAndPublicHealth": 12,
+        "pharmacology": 6,
+        "mentalHealth": 5,
+        "anatomyPhysiologyPathologyNutrition": 7,
+        "managementEthicsResearch": 3
+      }
+    },
+    "releaseGates": [
+      "Complete 200 original JSON items with stable IDs and provenance, unique four options, exact correct key, plain explanations for each option.",
+      "Independently review all medical items against current authoritative guidance, calculate numerical and reasoning keys, verify every general-awareness fact and language item.",
+      "All 160 eligible items have reviewed Hindi and English versions preserving exact ID, options, key, section and explanation; English/Hindi language items stay in their own language.",
+      "Separate exam profile in shared Nursing mock-test shell; no new duplicate SEO directory, native clean per-paper paths, use whole-paper timer and exact scoring, preserve existing NORCET data and learner state.",
+      "Test schema, all counts, language preference, scoring, start/resume/navigation, mobile, result history, and exact direct-route identity before public inventory registration. Do not schedule/publish until exact CI and independent review pass."
+    ]
+  },
+  "futurePublicUx": {
+    "mockTab": "DSSSB Nursing Officer",
+    "scope": "Separate profile in existing Nursing section; preserve NORCET/Staff Nurse series; do not present link-only references as attemptable mock tests.",
+    "pyqTab": "Official previous papers",
+    "status": "source references only pending rights and link-policy verification; original practice mocks separate. No full-paper reproduction unless permission.",
+    "rank": "no fake ranking or new backend"
+  },
+  "integrationPlan": {
+    "location": "A single DSSSB Nursing Officer entry in the NORCET/Nursing mock area, linking to a separate native exam profile route within Nursing.",
+    "tabs": [
+      {
+        "label": "Original Mock Tests",
+        "state": "release only complete original 200Q, 120m, +1/-0.25, stable scoring and history keys specific to this profile"
+      },
+      {
+        "label": "Official Papers",
+        "state": "metadata and verified official links only when permission and link policy allow; 2019 nine distinct official source references, 2024 dates only/no verified publicly accessible complete papers or keys"
+      }
+    ],
+    "requirements": "Separate profile identities, route, mock attempts, timer and scoring from NORCET. No cloned directory UI; no unlicensed copy, candidate data, automatic login or fabricated PYQs; hold release until independent verification and actual complete mock."
+  }
+}

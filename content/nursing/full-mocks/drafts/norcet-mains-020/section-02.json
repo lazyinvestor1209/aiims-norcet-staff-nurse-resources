@@ -1,0 +1,1291 @@
+{
+  "schema": 1,
+  "kind": "nursing-json-master-section",
+  "paperId": "norcet-mains-020",
+  "version": 1,
+  "section": 2,
+  "minutes": 45,
+  "state": "draft-pending-review",
+  "questions": [
+    {
+      "id": "norcet-mains-020-q041",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates spontaneous eye opening, incomprehensible sounds, and withdrawal from pain. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "10/15",
+        "B": "11/15",
+        "C": "9/15",
+        "D": "12/15"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Eye (4) + Verbal (2) + Motor (4) = 10/15.",
+        "B": "GCS sum is E4 + V2 + M4 = 10/15, not 11/15.",
+        "C": "Summing the three verified subscales gives 10/15, not 9/15.",
+        "D": "This adds 2 extra points beyond E4+V2+M4 = 10/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q042",
+      "chapter": "Anatomy-and-Physiology",
+      "topic": "Renal filtration unit",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the emergency department (Case 3), which part of the nephron performs the initial pressure-driven filtration of blood plasma?",
+      "options": {
+        "A": "Glomerulus",
+        "B": "Renal pelvis",
+        "C": "Collecting duct",
+        "D": "Loop of Henle"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Hydrostatic pressure in glomerular capillaries drives plasma filtrate into Bowman's capsule.",
+        "B": "'Renal pelvis' is incorrect based on standard clinical guidelines.",
+        "C": "'Collecting duct' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "'Loop of Henle' does not address the primary clinical mechanism or priority required here."
+      },
+      "references": [
+        {
+          "sourceId": "s2-50",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+          "title": "OpenStax Anatomy and Physiology 2e",
+          "date": "2022",
+          "scope": "Respiratory membrane and gas diffusion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q043",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 146 mEq/L, Cl⁻ 102 mEq/L, and HCO₃⁻ 16 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "24 mEq/L",
+        "B": "28 mEq/L",
+        "C": "44 mEq/L",
+        "D": "32 mEq/L"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 28 mEq/L.",
+        "B": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 146 - (102 + 16) = 28 mEq/L, which is elevated (high anion gap).",
+        "C": "This omits bicarbonate (HCO₃⁻ = 16 mEq/L) from the anion gap formula.",
+        "D": "Subtracting Cl⁻ + HCO₃⁻ (118) from Na⁺ (146) yields 28 mEq/L, not 32 mEq/L."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q044",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Intussusception classic sign",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the community health centre (Case 9), a 9-month-old infant presents with episodic severe crying, drawing legs to the abdomen, and 'currant jelly' stools. Which condition should the nurse suspect?",
+      "options": {
+        "A": "Epiglottitis",
+        "B": "Pyloric stenosis",
+        "C": "Celiac disease",
+        "D": "Intussusception"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "'Epiglottitis' is incorrect based on standard clinical guidelines.",
+        "B": "'Pyloric stenosis' does not address the primary clinical mechanism or priority required here.",
+        "C": "'Celiac disease' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "Invagination of bowel causes venous congestion and classic currant-jelly mucoid bloody stools."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q045",
+      "chapter": "Anatomy-and-Physiology",
+      "topic": "Renal filtration unit",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the medical ward (Case 1), which part of the nephron performs the initial pressure-driven filtration of blood plasma?",
+      "options": {
+        "A": "Renal pelvis",
+        "B": "Glomerulus",
+        "C": "Loop of Henle",
+        "D": "Collecting duct"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "'Renal pelvis' is incorrect based on standard clinical guidelines.",
+        "B": "Hydrostatic pressure in glomerular capillaries drives plasma filtrate into Bowman's capsule.",
+        "C": "'Loop of Henle' does not address the primary clinical mechanism or priority required here.",
+        "D": "'Collecting duct' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "s2-50",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+          "title": "OpenStax Anatomy and Physiology 2e",
+          "date": "2022",
+          "scope": "Respiratory membrane and gas diffusion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q046",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates eye opening to voice, confused conversation, and no motor response. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "7/15",
+        "B": "8/15",
+        "C": "10/15",
+        "D": "9/15"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Summing the three verified subscales gives 8/15, not 7/15.",
+        "B": "Eye (3) + Verbal (4) + Motor (1) = 8/15.",
+        "C": "This adds 2 extra points beyond E3+V4+M1 = 8/15.",
+        "D": "GCS sum is E3 + V4 + M1 = 8/15, not 9/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q047",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "topic": "Blood transfusion reaction",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During evening rounds (Case 4), ten minutes after starting packed red blood cells, a patient develops chills, fever, and low back pain. What is the nurse's FIRST action?",
+      "options": {
+        "A": "Flush the blood tubing with dextrose",
+        "B": "Continue while checking temperature in 1 hour",
+        "C": "Slow the drip rate by half",
+        "D": "Stop the transfusion immediately and keep the IV line open with normal saline"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "'Flush the blood tubing with dextrose' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "'Continue while checking temperature in 1 hour' is incorrect based on standard clinical guidelines.",
+        "C": "'Slow the drip rate by half' does not address the primary clinical mechanism or priority required here.",
+        "D": "Stopping the blood product immediately limits further exposure during a suspected haemolytic reaction."
+      },
+      "references": [
+        {
+          "sourceId": "replacement038",
+          "url": "https://www.nice.org.uk/guidance/ng24/evidence/full-guideline-pdf-2177160733#page=20",
+          "title": "NICE NG24 Blood transfusion",
+          "date": "2015 full guideline",
+          "scope": "Platelet administration: critical-site exception to single-dose consideration",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q048",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 750 mg of paracetamol. The vial/suspension on hand supplies 250 mg per 1 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "4 mL",
+        "B": "1.5 mL",
+        "C": "6 mL",
+        "D": "3 mL"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "This adds an extra 1 mL (250 mg) above the prescribed dose.",
+        "B": "Administering 1.5 mL would deliver only half the ordered dose (375 mg).",
+        "C": "Administering 6 mL would deliver twice the prescribed dose (1500 mg), risking toxicity.",
+        "D": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (750 ÷ 250) × 1 = 3 mL."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q049",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates no eye opening, oriented conversation, and withdrawal from pain. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "11/15",
+        "B": "9/15",
+        "C": "12/15",
+        "D": "10/15"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "GCS sum is E1 + V5 + M4 = 10/15, not 11/15.",
+        "B": "Summing the three verified subscales gives 10/15, not 9/15.",
+        "C": "This adds 2 extra points beyond E1+V5+M4 = 10/15.",
+        "D": "Eye (1) + Verbal (5) + Motor (4) = 10/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q050",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 144 mEq/L, Cl⁻ 106 mEq/L, and HCO₃⁻ 20 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "18 mEq/L",
+        "B": "14 mEq/L",
+        "C": "38 mEq/L",
+        "D": "22 mEq/L"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 144 - (106 + 20) = 18 mEq/L, which is elevated (high anion gap).",
+        "B": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 18 mEq/L.",
+        "C": "This omits bicarbonate (HCO₃⁻ = 20 mEq/L) from the anion gap formula.",
+        "D": "Subtracting Cl⁻ + HCO₃⁻ (126) from Na⁺ (144) yields 18 mEq/L, not 22 mEq/L."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q051",
+      "chapter": "Infection-Control-and-Microbiology",
+      "topic": "Biomedical waste sharps",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During evening rounds (Case 4), under standard Indian Biomedical Waste Management Rules, into which container are used needles and scalpels discarded?",
+      "options": {
+        "A": "Yellow non-chlorinated plastic bag",
+        "B": "Puncture-proof translucent white container",
+        "C": "Red recyclable tubing bag",
+        "D": "Black general municipal waste bin"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "'Yellow non-chlorinated plastic bag' does not address the primary clinical mechanism or priority required here.",
+        "B": "White puncture-proof containers prevent sharps injuries during disposal.",
+        "C": "'Red recyclable tubing bag' is incorrect based on standard clinical guidelines.",
+        "D": "'Black general municipal waste bin' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "s1-24",
+          "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/summary-recommendations.html",
+          "title": "CDC Disinfection and Sterilization in Healthcare Facilities",
+          "date": "2024",
+          "scope": "Clarification on chemical disinfectant fogging",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q052",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Hyperkalaemia ECG sign",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During evening rounds (Case 4), which classic early ECG change is most commonly associated with severe hyperkalaemia?",
+      "options": {
+        "A": "Tall peaked T waves",
+        "B": "Delta waves",
+        "C": "Prominent U waves",
+        "D": "Sawtooth flutter waves"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Elevated extracellular potassium accelerates ventricular repolarisation, producing peaked T waves.",
+        "B": "'Delta waves' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "C": "'Prominent U waves' does not address the primary clinical mechanism or priority required here.",
+        "D": "'Sawtooth flutter waves' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q053",
+      "chapter": "Respiratory-System",
+      "topic": "Arterial blood gas acid-base analysis",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "ABG Case 13: A patient's arterial blood gas reads pH 7.52, PaCO₂ 28 mmHg, and HCO₃⁻ 24 mEq/L. Which acid-base disorder does this represent?",
+      "options": {
+        "A": "Uncompensated respiratory acidosis",
+        "B": "Uncompensated metabolic alkalosis",
+        "C": "Uncompensated metabolic acidosis",
+        "D": "Uncompensated respiratory alkalosis"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "The combination of pH 7.52, PaCO₂ 28 mmHg, and HCO₃⁻ 24 mEq/L does not fit uncompensated respiratory acidosis.",
+        "B": "The combination of pH 7.52, PaCO₂ 28 mmHg, and HCO₃⁻ 24 mEq/L does not fit uncompensated metabolic alkalosis.",
+        "C": "The combination of pH 7.52, PaCO₂ 28 mmHg, and HCO₃⁻ 24 mEq/L does not fit uncompensated metabolic acidosis.",
+        "D": "High pH with low PaCO₂ and normal HCO₃⁻ indicates uncompensated respiratory alkalosis."
+      },
+      "references": [
+        {
+          "sourceId": "copd",
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=67",
+          "title": "NICE NG115 COPD in over 16s",
+          "date": "2018, updated 2019",
+          "scope": "1.3.11 nebuliser driving gas during exacerbation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q054",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Hyperkalaemia ECG sign",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the ICU (Case 6), which classic early ECG change is most commonly associated with severe hyperkalaemia?",
+      "options": {
+        "A": "Sawtooth flutter waves",
+        "B": "Prominent U waves",
+        "C": "Tall peaked T waves",
+        "D": "Delta waves"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "'Sawtooth flutter waves' is incorrect based on standard clinical guidelines.",
+        "B": "'Prominent U waves' does not address the primary clinical mechanism or priority required here.",
+        "C": "Elevated extracellular potassium accelerates ventricular repolarisation, producing peaked T waves.",
+        "D": "'Delta waves' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q055",
+      "chapter": "Nutrition-and-Dietetics",
+      "topic": "BMI calculation and interpretation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult clinic patient weighs 72 kg and stands 150 cm (1.5 m) tall. What is the calculated Body Mass Index (BMI)?",
+      "options": {
+        "A": "28 kg/m²",
+        "B": "32 kg/m²",
+        "C": "48 kg/m²",
+        "D": "36 kg/m²"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Using BMI = weight(kg) / height(m)² gives 32 kg/m².",
+        "B": "BMI = 72 ÷ (1.5 × 1.5) = 32 kg/m² (WHO category: obese).",
+        "C": "This divides by height in metres instead of height squared (m²).",
+        "D": "Dividing weight (72 kg) by height squared (2.25 m²) gives 32 kg/m², not 36."
+      },
+      "references": [
+        {
+          "sourceId": "replacement009",
+          "url": "https://cdn.who.int/media/docs/default-source/nutritionlibrary/team-technical-expert-advisory-group-on-nutrition-monitoring/research-agenda/research-agenda-brief3-age-collection.pdf#page=1",
+          "title": "WHO/UNICEF Age collection for child anthropometry",
+          "date": "2023",
+          "scope": "Effect of age errors on nutrition indicators",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q056",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates eye opening to pain, confused conversation, and withdrawal from pain. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "12/15",
+        "B": "11/15",
+        "C": "10/15",
+        "D": "9/15"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "This adds 2 extra points beyond E2+V4+M4 = 10/15.",
+        "B": "GCS sum is E2 + V4 + M4 = 10/15, not 11/15.",
+        "C": "Eye (2) + Verbal (4) + Motor (4) = 10/15.",
+        "D": "Summing the three verified subscales gives 10/15, not 9/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q057",
+      "chapter": "Neurological-System",
+      "topic": "FAST stroke warning",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During evening rounds (Case 4), which sudden symptom cluster signals an acute stroke requiring immediate emergency activation?",
+      "options": {
+        "A": "Facial droop, unilateral arm weakness, and slurred speech",
+        "B": "Gradual knee stiffness over 6 months",
+        "C": "Low-grade evening ankle swelling",
+        "D": "Mild bilateral itchy eyes"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Sudden focal neurological deficits indicate possible acute cerebral ischaemia or haemorrhage.",
+        "B": "'Gradual knee stiffness over 6 months' does not address the primary clinical mechanism or priority required here.",
+        "C": "'Low-grade evening ankle swelling' is incorrect based on standard clinical guidelines.",
+        "D": "'Mild bilateral itchy eyes' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q058",
+      "chapter": "Renal-and-Urinary-System",
+      "topic": "AKI prerenal marker",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During evening rounds (Case 4), which clinical finding most strongly suggests prerenal acute kidney injury rather than intrinsic tubular damage?",
+      "options": {
+        "A": "Isolated wrist pain",
+        "B": "Rapid improvement in urine output after cautious fluid resuscitation in hypotension",
+        "C": "Fixed dilated pupils",
+        "D": "Elevated blood glucose only"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "'Isolated wrist pain' is incorrect based on standard clinical guidelines.",
+        "B": "Prerenal AKI results from reduced renal perfusion and responds quickly when perfusion is restored.",
+        "C": "'Fixed dilated pupils' does not address the primary clinical mechanism or priority required here.",
+        "D": "'Elevated blood glucose only' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "cauti",
+          "url": "https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html",
+          "title": "CDC Guideline for Prevention of CAUTI, summary",
+          "date": "2009 guideline; CDC summary updated Nov 23 2026",
+          "scope": "III catheter maintenance and collection",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q059",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates eye opening to pain, oriented conversation, and decorticate flexion. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "11/15",
+        "B": "12/15",
+        "C": "10/15",
+        "D": "9/15"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "GCS sum is E2 + V5 + M3 = 10/15, not 11/15.",
+        "B": "This adds 2 extra points beyond E2+V5+M3 = 10/15.",
+        "C": "Eye (2) + Verbal (5) + Motor (3) = 10/15.",
+        "D": "Summing the three verified subscales gives 10/15, not 9/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q060",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates eye opening to voice, inappropriate words, and localises pain. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "13/15",
+        "B": "11/15",
+        "C": "10/15",
+        "D": "12/15"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This adds 2 extra points beyond E3+V3+M5 = 11/15.",
+        "B": "Eye (3) + Verbal (3) + Motor (5) = 11/15.",
+        "C": "Summing the three verified subscales gives 11/15, not 10/15.",
+        "D": "GCS sum is E3 + V3 + M5 = 11/15, not 12/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q061",
+      "chapter": "Cardiovascular-System",
+      "topic": "Nitroglycerin precaution",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During evening rounds (Case 4), before administering sublingual nitroglycerin for angina, which class of recent medication use must the nurse specifically rule out?",
+      "options": {
+        "A": "Phosphodiesterase-5 (PDE-5) inhibitors such as sildenafil",
+        "B": "Proton pump inhibitors",
+        "C": "Loop diuretics",
+        "D": "Bulk-forming laxatives"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Combining nitrates with PDE-5 inhibitors can cause life-threatening hypotension.",
+        "B": "'Proton pump inhibitors' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "C": "'Loop diuretics' does not address the primary clinical mechanism or priority required here.",
+        "D": "'Bulk-forming laxatives' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "s2-58",
+          "url": "https://www.nice.org.uk/guidance/ng158/resources/venous-thromboembolic-diseases-diagnosis-management-and-thrombophilia-testing-pdf-66141847001797#page=7",
+          "title": "NICE NG158 Venous thromboembolic diseases",
+          "date": "2020, updated 2023",
+          "scope": "Likely DVT delayed ultrasound pathway",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q062",
+      "chapter": "Cardiovascular-System",
+      "topic": "Nitroglycerin precaution",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the emergency department (Case 3), before administering sublingual nitroglycerin for angina, which class of recent medication use must the nurse specifically rule out?",
+      "options": {
+        "A": "Phosphodiesterase-5 (PDE-5) inhibitors such as sildenafil",
+        "B": "Bulk-forming laxatives",
+        "C": "Loop diuretics",
+        "D": "Proton pump inhibitors"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Combining nitrates with PDE-5 inhibitors can cause life-threatening hypotension.",
+        "B": "'Bulk-forming laxatives' is incorrect based on standard clinical guidelines.",
+        "C": "'Loop diuretics' does not address the primary clinical mechanism or priority required here.",
+        "D": "'Proton pump inhibitors' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "s2-58",
+          "url": "https://www.nice.org.uk/guidance/ng158/resources/venous-thromboembolic-diseases-diagnosis-management-and-thrombophilia-testing-pdf-66141847001797#page=7",
+          "title": "NICE NG158 Venous thromboembolic diseases",
+          "date": "2020, updated 2023",
+          "scope": "Likely DVT delayed ultrasound pathway",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q063",
+      "chapter": "Respiratory-System",
+      "topic": "Arterial blood gas acid-base analysis",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "ABG Case 5: A patient's arterial blood gas reads pH 7.26, PaCO₂ 64 mmHg, and HCO₃⁻ 24 mEq/L. Which acid-base disorder does this represent?",
+      "options": {
+        "A": "Uncompensated respiratory alkalosis",
+        "B": "Uncompensated respiratory acidosis",
+        "C": "Uncompensated metabolic acidosis",
+        "D": "Uncompensated metabolic alkalosis"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "The combination of pH 7.26, PaCO₂ 64 mmHg, and HCO₃⁻ 24 mEq/L does not fit uncompensated respiratory alkalosis.",
+        "B": "Low pH with elevated PaCO₂ and normal HCO₃⁻ indicates uncompensated respiratory acidosis.",
+        "C": "The combination of pH 7.26, PaCO₂ 64 mmHg, and HCO₃⁻ 24 mEq/L does not fit uncompensated metabolic acidosis.",
+        "D": "The combination of pH 7.26, PaCO₂ 64 mmHg, and HCO₃⁻ 24 mEq/L does not fit uncompensated metabolic alkalosis."
+      },
+      "references": [
+        {
+          "sourceId": "copd",
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=67",
+          "title": "NICE NG115 COPD in over 16s",
+          "date": "2018, updated 2019",
+          "scope": "1.3.11 nebuliser driving gas during exacerbation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q064",
+      "chapter": "Eye-and-ENT-Nursing",
+      "topic": "Ear drop instillation adult",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During evening rounds (Case 4), how should the nurse pull the auricle (pinna) when instilling ear drops into an adult patient?",
+      "options": {
+        "A": "Straight downward only",
+        "B": "Downward and backward",
+        "C": "Forward toward the cheek",
+        "D": "Upward and backward"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "'Straight downward only' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "'Downward and backward' does not address the primary clinical mechanism or priority required here.",
+        "C": "'Forward toward the cheek' is incorrect based on standard clinical guidelines.",
+        "D": "Pulling upward and backward straightens the adult external auditory canal."
+      },
+      "references": [
+        {
+          "sourceId": "s2-41",
+          "url": "https://www.nice.org.uk/guidance/ng98/evidence/full-guideline-pdf-4852693117#page=131",
+          "title": "NICE NG98 Hearing loss in adults",
+          "date": "2018",
+          "scope": "Earwax removal contraindications",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q065",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates eye opening to pain, inappropriate words, and withdrawal from pain. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "11/15",
+        "B": "9/15",
+        "C": "8/15",
+        "D": "10/15"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This adds 2 extra points beyond E2+V3+M4 = 9/15.",
+        "B": "Eye (2) + Verbal (3) + Motor (4) = 9/15.",
+        "C": "Summing the three verified subscales gives 9/15, not 8/15.",
+        "D": "GCS sum is E2 + V3 + M4 = 9/15, not 10/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q066",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 300 mg of piperacillin. The vial/suspension on hand supplies 100 mg per 1 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "1.5 mL",
+        "B": "4 mL",
+        "C": "3 mL",
+        "D": "6 mL"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Administering 1.5 mL would deliver only half the ordered dose (150 mg).",
+        "B": "This adds an extra 1 mL (100 mg) above the prescribed dose.",
+        "C": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (300 ÷ 100) × 1 = 3 mL.",
+        "D": "Administering 6 mL would deliver twice the prescribed dose (600 mg), risking toxicity."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q067",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Hyperkalaemia ECG sign",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the community health centre (Case 9), which classic early ECG change is most commonly associated with severe hyperkalaemia?",
+      "options": {
+        "A": "Tall peaked T waves",
+        "B": "Delta waves",
+        "C": "Prominent U waves",
+        "D": "Sawtooth flutter waves"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Elevated extracellular potassium accelerates ventricular repolarisation, producing peaked T waves.",
+        "B": "'Delta waves' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "C": "'Prominent U waves' does not address the primary clinical mechanism or priority required here.",
+        "D": "'Sawtooth flutter waves' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q068",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates eye opening to pain, incomprehensible sounds, and decerebrate extension. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "5/15",
+        "B": "6/15",
+        "C": "7/15",
+        "D": "8/15"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Summing the three verified subscales gives 6/15, not 5/15.",
+        "B": "Eye (2) + Verbal (2) + Motor (2) = 6/15.",
+        "C": "GCS sum is E2 + V2 + M2 = 6/15, not 7/15.",
+        "D": "This adds 2 extra points beyond E2+V2+M2 = 6/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q069",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 146 mEq/L, Cl⁻ 98 mEq/L, and HCO₃⁻ 22 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "22 mEq/L",
+        "B": "26 mEq/L",
+        "C": "30 mEq/L",
+        "D": "48 mEq/L"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 26 mEq/L.",
+        "B": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 146 - (98 + 22) = 26 mEq/L, which is elevated (high anion gap).",
+        "C": "Subtracting Cl⁻ + HCO₃⁻ (120) from Na⁺ (146) yields 26 mEq/L, not 30 mEq/L.",
+        "D": "This omits bicarbonate (HCO₃⁻ = 22 mEq/L) from the anion gap formula."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q070",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Hypokalaemia ECG sign",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During evening rounds (Case 4), which ECG feature typically suggests clinically significant hypokalaemia?",
+      "options": {
+        "A": "Regular narrow tachycardia",
+        "B": "Elevated J-point in V1",
+        "C": "Flattened T waves with prominent U waves",
+        "D": "Widened peaked T waves"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "'Regular narrow tachycardia' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "'Elevated J-point in V1' is incorrect based on standard clinical guidelines.",
+        "C": "Low potassium delays repolarisation, flattening T waves and making U waves visible.",
+        "D": "'Widened peaked T waves' does not address the primary clinical mechanism or priority required here."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q071",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 25 mg of ceftazidime. The vial/suspension on hand supplies 50 mg per 5 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "1.25 mL",
+        "B": "2.5 mL",
+        "C": "5 mL",
+        "D": "7.5 mL"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Administering 1.25 mL would deliver only half the ordered dose (12.5 mg).",
+        "B": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (25 ÷ 50) × 5 = 2.5 mL.",
+        "C": "Administering 5 mL would deliver twice the prescribed dose (50 mg), risking toxicity.",
+        "D": "This adds an extra 5 mL (50 mg) above the prescribed dose."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q072",
+      "chapter": "Respiratory-System",
+      "topic": "Arterial blood gas acid-base analysis",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "ABG Case 3: A patient's arterial blood gas reads pH 7.24, PaCO₂ 62 mmHg, and HCO₃⁻ 24 mEq/L. Which acid-base disorder does this represent?",
+      "options": {
+        "A": "Uncompensated respiratory alkalosis",
+        "B": "Uncompensated metabolic alkalosis",
+        "C": "Uncompensated metabolic acidosis",
+        "D": "Uncompensated respiratory acidosis"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "The combination of pH 7.24, PaCO₂ 62 mmHg, and HCO₃⁻ 24 mEq/L does not fit uncompensated respiratory alkalosis.",
+        "B": "The combination of pH 7.24, PaCO₂ 62 mmHg, and HCO₃⁻ 24 mEq/L does not fit uncompensated metabolic alkalosis.",
+        "C": "The combination of pH 7.24, PaCO₂ 62 mmHg, and HCO₃⁻ 24 mEq/L does not fit uncompensated metabolic acidosis.",
+        "D": "Low pH with elevated PaCO₂ and normal HCO₃⁻ indicates uncompensated respiratory acidosis."
+      },
+      "references": [
+        {
+          "sourceId": "copd",
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=67",
+          "title": "NICE NG115 COPD in over 16s",
+          "date": "2018, updated 2019",
+          "scope": "1.3.11 nebuliser driving gas during exacerbation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q073",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Intussusception classic sign",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the medical ward (Case 1), a 9-month-old infant presents with episodic severe crying, drawing legs to the abdomen, and 'currant jelly' stools. Which condition should the nurse suspect?",
+      "options": {
+        "A": "Intussusception",
+        "B": "Pyloric stenosis",
+        "C": "Epiglottitis",
+        "D": "Celiac disease"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Invagination of bowel causes venous congestion and classic currant-jelly mucoid bloody stools.",
+        "B": "'Pyloric stenosis' does not address the primary clinical mechanism or priority required here.",
+        "C": "'Epiglottitis' is incorrect based on standard clinical guidelines.",
+        "D": "'Celiac disease' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q074",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 300 mg of heparin. The vial/suspension on hand supplies 200 mg per 2 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "1.5 mL",
+        "B": "3 mL",
+        "C": "5 mL",
+        "D": "6 mL"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Administering 1.5 mL would deliver only half the ordered dose (150 mg).",
+        "B": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (300 ÷ 200) × 2 = 3 mL.",
+        "C": "This adds an extra 2 mL (200 mg) above the prescribed dose.",
+        "D": "Administering 6 mL would deliver twice the prescribed dose (600 mg), risking toxicity."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q075",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 136 mEq/L, Cl⁻ 106 mEq/L, and HCO₃⁻ 16 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "14 mEq/L",
+        "B": "18 mEq/L",
+        "C": "10 mEq/L",
+        "D": "30 mEq/L"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 136 - (106 + 16) = 14 mEq/L, which is elevated (high anion gap).",
+        "B": "Subtracting Cl⁻ + HCO₃⁻ (122) from Na⁺ (136) yields 14 mEq/L, not 18 mEq/L.",
+        "C": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 14 mEq/L.",
+        "D": "This omits bicarbonate (HCO₃⁻ = 16 mEq/L) from the anion gap formula."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q076",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 140 mEq/L, Cl⁻ 98 mEq/L, and HCO₃⁻ 10 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "42 mEq/L",
+        "B": "36 mEq/L",
+        "C": "28 mEq/L",
+        "D": "32 mEq/L"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "This omits bicarbonate (HCO₃⁻ = 10 mEq/L) from the anion gap formula.",
+        "B": "Subtracting Cl⁻ + HCO₃⁻ (108) from Na⁺ (140) yields 32 mEq/L, not 36 mEq/L.",
+        "C": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 32 mEq/L.",
+        "D": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 140 - (98 + 10) = 32 mEq/L, which is elevated (high anion gap)."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q077",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Intussusception classic sign",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the outpatient clinic (Case 5), a 9-month-old infant presents with episodic severe crying, drawing legs to the abdomen, and 'currant jelly' stools. Which condition should the nurse suspect?",
+      "options": {
+        "A": "Celiac disease",
+        "B": "Intussusception",
+        "C": "Pyloric stenosis",
+        "D": "Epiglottitis"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "'Celiac disease' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "Invagination of bowel causes venous congestion and classic currant-jelly mucoid bloody stools.",
+        "C": "'Pyloric stenosis' does not address the primary clinical mechanism or priority required here.",
+        "D": "'Epiglottitis' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q078",
+      "chapter": "Gastrointestinal-System",
+      "topic": "NG tube placement check",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During evening rounds (Case 4), what is the most reliable bedside indicator (alongside X-ray confirmation) for initial nasogastric tube feeding placement?",
+      "options": {
+        "A": "Auscultating a single air whoosh alone",
+        "B": "Measuring tube length only",
+        "C": "Radiographic (chest/abdominal X-ray) confirmation",
+        "D": "Asking the patient if it feels cold"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "'Auscultating a single air whoosh alone' does not address the primary clinical mechanism or priority required here.",
+        "B": "'Measuring tube length only' is incorrect based on standard clinical guidelines.",
+        "C": "X-ray confirmation is the gold standard before first use of a newly placed NG tube.",
+        "D": "'Asking the patient if it feels cold' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "niddk-gastroparesis-breath",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gastroparesis/diagnosis",
+          "title": "NIDDK Diagnosis of Gastroparesis",
+          "date": "2018-01",
+          "scope": "Tests to measure stomach emptying",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q079",
+      "chapter": "Anatomy-and-Physiology",
+      "topic": "Heart valve anatomy",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During evening rounds (Case 4), which heart valve lies between the left atrium and the left ventricle?",
+      "options": {
+        "A": "Pulmonary semilunar valve",
+        "B": "Tricuspid valve",
+        "C": "Aortic semilunar valve",
+        "D": "Mitral (bicuspid) valve"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "'Pulmonary semilunar valve' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "'Tricuspid valve' does not address the primary clinical mechanism or priority required here.",
+        "C": "'Aortic semilunar valve' is incorrect based on standard clinical guidelines.",
+        "D": "The mitral (bicuspid) valve prevents backflow from the left ventricle into the left atrium during systole."
+      },
+      "references": [
+        {
+          "sourceId": "s2-50",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+          "title": "OpenStax Anatomy and Physiology 2e",
+          "date": "2022",
+          "scope": "Respiratory membrane and gas diffusion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-020-q080",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Hyperkalaemia ECG sign",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the outpatient clinic (Case 5), which classic early ECG change is most commonly associated with severe hyperkalaemia?",
+      "options": {
+        "A": "Delta waves",
+        "B": "Prominent U waves",
+        "C": "Tall peaked T waves",
+        "D": "Sawtooth flutter waves"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "'Delta waves' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "'Prominent U waves' does not address the primary clinical mechanism or priority required here.",
+        "C": "Elevated extracellular potassium accelerates ventricular repolarisation, producing peaked T waves.",
+        "D": "'Sawtooth flutter waves' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

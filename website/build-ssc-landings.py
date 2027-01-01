@@ -8,6 +8,7 @@ on the static pages. Scored question stems, options and answers stay only in the
 import json
 import re
 import shutil
+import subprocess
 import tempfile
 from html import escape
 from html.parser import HTMLParser
@@ -91,6 +92,83 @@ def published_mock_overview(mocks):
 
 def official_link(href, text):
     return f'<a href="{e(href)}" rel="noopener noreferrer">{e(text)}</a>'
+
+
+def reviewed_mock_profiles():
+    """Read the same immutable, validated profile definitions as the exam engine."""
+    engine = Path(__file__).resolve().with_name("ssc-catalog.js")
+    raw = subprocess.run(
+        ["node", "-e", "process.stdout.write(JSON.stringify(require(process.argv[1]).profiles))", str(engine)],
+        check=True, capture_output=True, text=True, timeout=15,
+    ).stdout
+    profiles = json.loads(raw)
+    need(isinstance(profiles, list) and all(safe_id(p.get("id")) for p in profiles)
+         and len({p["id"] for p in profiles}) == len(profiles), "Invalid reviewed SSC profiles")
+    return {p["id"]: p for p in profiles}
+
+
+def compare_mock_series(series_rows, profiles):
+    """Original comparison of actual published series; never duplicate question content."""
+    subjects = {**SUBJECTS, "computer": "Computer Knowledge"}
+    tips = {
+        "cgl-2026-tier1": "Practise moving from reasoning to general awareness, then maths and English. In strict mode, finish each section before its timer closes.",
+        "chsl-2026-tier1": "In our published CHSL mock series, English is first; the official notice does not specify the order.",
+        "mts-2025-cbe": "Session I is qualifying. Merit practice uses Session II (up to 150 marks); a wrong answer costs one mark in Session II only.",
+        "cpo-2026-paper1": "Use the CPO Paper I series rather than CGL or CHSL: the marks per answer differ even though the question and time totals match.",
+    }
+    rows = []
+    for pid, mocks in series_rows.items():
+        profile = profiles.get(pid)
+        need(profile is not None and mocks and all(m["profileId"] == pid and m["seriesId"] == pid
+             and m["seriesTitle"] == mocks[0]["seriesTitle"] and m["questions"] == profile["questions"]
+             and m["minutes"] == profile["minutes"] and m["correctMarks"] == profile["mark"]
+             and m.get("penalty") == profile.get("penalty") and m.get("timedWindows") == profile.get("timedWindows")
+             and m.get("subjectPenalties") == profile.get("subjectPenalties") for m in mocks),
+             "SSC comparison is not bound to the published pattern: " + pid)
+        year = re.fullmatch(r"[a-z]+-(20[0-9]{2})-[a-z0-9-]+", pid)
+        official = urlsplit(profile["notice"])
+        need(year and official.scheme == "https" and official.hostname in {"ssc.gov.in", "sscmpr.gov.in"}
+             and official.netloc == official.hostname and not official.query and re.fullmatch(r"page=[1-9][0-9]*", official.fragment)
+             and official.path.lower().endswith(".pdf"), "Review SSC profile source caption: " + pid)
+        pattern_year = year.group(1)
+        subject_ids, counts = profile["subjects"], profile["counts"]
+        need(len(subject_ids) == len(counts) and all(s in subjects for s in subject_ids)
+             and all(type(c) is int and c > 0 for c in counts) and sum(counts) == profile["questions"],
+             "Invalid SSC subject counts: " + pid)
+        subject_counts = dict(zip(subject_ids, counts))
+        if profile.get("timedWindows"):
+            penalties = dict(zip(subject_ids, profile["subjectPenalties"]))
+            chunks = []
+            for window in profile["timedWindows"]:
+                ws = window["subjects"]
+                need(ws and all(s in subject_counts for s in ws), "Invalid SSC timed window")
+                detail = ", ".join(f"{subjects[s]} {subject_counts[s]}" for s in ws)
+                values = [penalties[s] for s in ws]
+                penalty = (("no negative marking" if values[0] == 0 else f"−{values[0]} wrong")
+                           if len(set(values)) == 1 else ", ".join(f"{subjects[s]}: −{penalties[s]} wrong" for s in ws))
+                qualifier = " · qualifying subjects" if all(s in profile["qualifying"] for s in ws) else ""
+                chunks.append(f'{window["label"]}: {sum(subject_counts[s] for s in ws)} questions / {window["minutes"]} min ({detail}) · {penalty}{qualifier}')
+            format_text = "; ".join(chunks)
+            mark = f'+{profile["mark"]} correct; wrong-answer marking varies by session'
+        else:
+            need(len(profile["mins"]) == len(subject_ids) and sum(profile["mins"]) == profile["minutes"],
+                 "Invalid SSC sectional timing: " + pid)
+            format_text = "; ".join(f"{subjects[s]}: {count} questions / {mins} min"
+                                    for s, count, mins in zip(subject_ids, counts, profile["mins"]))
+            mark = f'+{profile["mark"]} correct / −{profile["penalty"]} wrong' if profile["penalty"] else f'+{profile["mark"]} correct / no negative marking'
+        source_label = f"Official {pattern_year} pattern notice"
+        rows.append(
+            f'<li class="ssc-comparison-row" data-ssc-series-profile="{e(pid)}">'
+            f'<h3>{link("/ssc/mock-tests/"+pid+"/", mocks[0]["seriesTitle"])} '
+            f'<span class="ssc-comparison-count">{len(mocks)} published {"mock" if len(mocks)==1 else "mocks"}</span></h3>'
+            f'<p class="ssc-comparison-format">{profile["questions"]} questions · {profile["minutes"]} minutes · {e(mark)}</p>'
+            f'<p class="ssc-comparison-sections">{e(format_text)}.</p>'
+            + (f'<p class="ssc-comparison-tip">{e(tips[pid])}</p>' if pid in tips else "")
+            + f'<p class="ssc-comparison-source">{official_link(profile["notice"], source_label)}</p></li>')
+    return ('<section class="ssc-series-comparison" aria-labelledby="ssc-series-comparison-title">'
+            '<h2 id="ssc-series-comparison-title">Compare published SSC mock test patterns</h2>'
+            '<p>Choose the series for your exam. All published papers are free; counts include scheduled papers that may not be open yet. The timings and marks follow the linked reviewed notices, not a guarantee of the official 2027 pattern.</p>'
+            '<ul class="ssc-comparison-list">' + "".join(rows) + "</ul></section>")
 
 
 def common_syllabus_section():
@@ -209,7 +287,7 @@ def render_page(prefix, route, title, description, heading, body, shell, private
                   lambda _: '<meta name="description" content="'+e(description)+'">', html, count=1)
     index_canonical=ORIGIN+"/ssc/mock-tests/" if private else canonical
     robots='<meta name="robots" content="noindex, follow">' if private else ''
-    html = html.replace('</head>', f'{robots}<link rel="canonical" href="{e(index_canonical)}"><link rel="stylesheet" href="./public-study.css?v=3-compact-native-ssc-guide"></head>', 1)
+    html = html.replace('</head>', f'{robots}<link rel="canonical" href="{e(index_canonical)}"><link rel="stylesheet" href="./public-study.css?v=4-ssc-pattern-comparison"></head>', 1)
     html = html.replace('<head>', f'<head><base href="{prefix}">', 1)
     html = html.replace('class="exam-workspace-page"', 'class="exam-workspace-page public-study-page ssc-native-page"', 1)
     html = html.replace('href="#exam-main"', 'href="./'+route.lstrip('/')+'#exam-main"', 1)
@@ -423,6 +501,7 @@ def build(site, guides_path=None):
                   + ('SSC GD 2027 preparation mocks are available. ' if gd_published else 'SSC GD 2027 mocks are coming soon. ')
                   + 'Check the newest official notice for any pattern changes before your exam.</p>'
                  + published_mock_overview(mocks)
+                 + compare_mock_series(series_rows, reviewed_mock_profiles())
                  + f'<div data-ssc-fallback><h2>Published full mock tests</h2><ul class="public-study-grid">{"".join(rows)}</ul></div>'
                  '<h2>How to use a mock test</h2><p>Read the instructions and choose the available practice or simulation mode before starting. '
                  'Review unanswered or marked questions using the question navigation, subject to the selected mode. '

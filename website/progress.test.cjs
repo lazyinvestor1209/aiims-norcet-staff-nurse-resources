@@ -295,3 +295,36 @@ assert.equal(coldKeyReads,2,'Returning learners still use exact current keys');
 assert.equal(completionState(coldRecord,{[p]:{mode:'pending',slots:2}},checked).done,false);
 assert.equal(completionState(coldRecord,{[p]:{slots:2,signature:'old'}},{banks:{}}).changed,true);
 console.log('Library scope index parity, source replacement, mixed-folder semantics and fresh/returning completion fast path passed.');
+
+
+ // Library's actual draw and card helpers share one fresh snapshot, including filter redraws.
+{
+ const fs=require('node:fs'),vm=require('node:vm');
+ const app=fs.readFileSync(require.resolve('./app.js'),'utf8'),source=fs.readFileSync(require.resolve('./progress.js'),'utf8');
+ const draw=app.slice(app.indexOf(" function draw(){const q=$('search')"),app.indexOf("\n $('search').oninput=draw;"));
+ const link=app.match(/^function chapterStudyLink\(.*$/m)[0];
+ assert(draw.startsWith(' function draw()'));
+ const node=(tag,textContent='',className='')=>({tag,textContent,className,dataset:{},children:[],isConnected:true,value:'',append(...items){for(const item of items){const i=this.children.indexOf(item);if(i>=0)this.children.splice(i,1);this.children.push(item)}},replaceChildren(){this.children=[]},closest(){return null},setAttribute(){},addEventListener(){}});
+ const controls=Object.fromEntries(['search','group-filter','chapters','count','clear-library'].map(id=>[id,node('div')]));
+ const chapters=Array.from({length:36},(_,i)=>({id:'X'+i,name:'Chapter '+i,group:'General'}));
+ const groups=['General'],records=chapters.map(c=>({path:'Chapters/'+c.id+'/MCQs/A.md',chapter:c.id,kind:'mcq',slots:2,scoreable:2,questionKeys:['a','b']}));
+ let reads=0,completionReads=0,answered=false;
+ const context=vm.createContext({document:{addEventListener(){}},window:{addEventListener(){},SarkariPeStudyRoutes:require('./study-routes.js')},learnerLinkCatalog:{directories:{}},metrics:{videoCatalog:{}},node,$:id=>controls[id],chapters,groups,groupStates:new Map(),cardStates:new Map(),groupIcons:['+'],catalog:{},primaryStudyFolders:['MCQs/'],availableSections:()=>[['Overview','README.md'],['MCQs','MCQs/']],route:p=>p,countPhrase:(n,s)=>n+' '+s,queueMicrotask(){},localStorage:{getItem(){completionReads++;return '{}'}},loadRoutine(){reads++;return {banks:Object.fromEntries(records.map(r=>[r.path,{questions:answered?{a:{},b:{}}:{a:{}}}]))}},records});
+ vm.runInContext(source+'\nprogressCatalog=records; inventoryLabelParts=()=>[{kind:"mcq",text:"2 MCQs"}];\n'+link+'\n'+draw+'\n',context);
+ const descendants=(n,cls)=>[...(n.className===cls?[n]:[]),...n.children.flatMap(x=>descendants(x,cls))];
+ vm.runInContext('draw()',context);
+ assert.equal(reads,1);assert.equal(completionReads,1);
+ const statuses=descendants(controls.chapters,'folder-progress-status');assert.equal(statuses.length,36);assert(statuses.every(s=>s.textContent==='In progress · 50%'));
+ const cards=descendants(controls.chapters,'chapter-card-progress');assert.equal(cards.length,36);assert(cards.every(c=>c.children[1].value===50));
+ answered=true;controls.search.value='Chapter 12';vm.runInContext('draw()',context);
+ assert.equal(reads,2);assert.equal(completionReads,2);assert.equal(descendants(controls.chapters,'folder-progress-status')[0].textContent,'Completed · 100%');assert.equal(descendants(controls.chapters,'chapter-card-progress')[0].children[1].value,100);
+ controls.search.value='no-match';vm.runInContext('draw()',context);assert.equal(reads,2);assert.equal(completionReads,2);
+ // A group filter is also a new synchronous draw; all matching cards reuse one snapshot.
+ controls.search.value='';controls['group-filter'].value='General';vm.runInContext('draw()',context);
+ assert.equal(reads,3);assert.equal(completionReads,3);
+ assert.equal(descendants(controls.chapters,'chapter-card-progress').length,36);
+ // Existing standalone callers still perform a fresh initial snapshot when not passed one.
+ vm.runInContext("chapterCardProgress('X0'); addInventoryCount(node('a'),'Chapters/X0/MCQs/',{compact:true})",context);
+ assert.equal(reads,5);assert.equal(completionReads,5);
+ console.log('Library initial and filtered draws share one fresh progress read each; direct callers preserve default reads.');
+}

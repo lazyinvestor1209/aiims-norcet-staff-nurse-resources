@@ -1,0 +1,1106 @@
+{
+  "schema": 1,
+  "state": "held-pending-independent-editorial-review",
+  "sourceCommit": "b73a44cd6d09a490a3c89dfc90a53045b9882a02",
+  "sourcePR": 1083,
+  "reason": "Exact catalog validation rejects 51 repeated normalized learning objectives. All ten new papers contain affected items; no release or reviewed claim. Replace genuinely repeated objectives, verify fact/key/rationale/source and Hindi eligibility, calibrate difficulty and run full gates before re-admission.",
+  "draftMockCount": 10,
+  "draftQuestionCount": 980,
+  "duplicateObjectiveGroups": 51,
+  "rowsInRepeatedGroups": 635,
+  "excessOccurrences": 584,
+  "duplicates": [
+    {
+      "objective": "Complete a number series with linearly increasing differences",
+      "ids": [
+        "ssc:cgl-t1-m15-r01",
+        "ssc:cgl-t1-m15-r02",
+        "ssc:cgl-t1-m15-r03",
+        "ssc:cgl-t1-m15-r04",
+        "ssc:cgl-t1-m15-r05",
+        "ssc:cgl-t1-m15-r06",
+        "ssc:cgl-t1-m15-r07",
+        "ssc:cgl-t1-m15-r08",
+        "ssc:cgl-t1-m15-r09",
+        "ssc:cgl-t1-m15-r10",
+        "ssc:cgl-t1-m16-r01",
+        "ssc:cgl-t1-m16-r02",
+        "ssc:cgl-t1-m16-r03",
+        "ssc:cgl-t1-m16-r04",
+        "ssc:cgl-t1-m16-r05",
+        "ssc:cgl-t1-m16-r06",
+        "ssc:cgl-t1-m16-r07",
+        "ssc:cgl-t1-m16-r08",
+        "ssc:cgl-t1-m16-r09",
+        "ssc:cgl-t1-m16-r10",
+        "ssc:cgl-t1-m17-r01",
+        "ssc:cgl-t1-m17-r02",
+        "ssc:cgl-t1-m17-r03",
+        "ssc:cgl-t1-m17-r04",
+        "ssc:cgl-t1-m17-r05",
+        "ssc:cgl-t1-m17-r06",
+        "ssc:cgl-t1-m17-r07",
+        "ssc:cgl-t1-m17-r08",
+        "ssc:cgl-t1-m17-r09",
+        "ssc:cgl-t1-m17-r10",
+        "ssc:chsl-t1-m09-r01",
+        "ssc:chsl-t1-m09-r02"
+      ]
+    },
+    {
+      "objective": "Calculate straight-line displacement after two perpendicular moves",
+      "ids": [
+        "ssc:cgl-t1-m15-r11",
+        "ssc:cgl-t1-m15-r12",
+        "ssc:cgl-t1-m15-r13",
+        "ssc:cgl-t1-m15-r14",
+        "ssc:cgl-t1-m15-r15",
+        "ssc:cgl-t1-m15-r16",
+        "ssc:cgl-t1-m15-r17",
+        "ssc:cgl-t1-m15-r18",
+        "ssc:cgl-t1-m15-r19",
+        "ssc:cgl-t1-m15-r20",
+        "ssc:cgl-t1-m16-r11",
+        "ssc:cgl-t1-m16-r12",
+        "ssc:cgl-t1-m16-r13",
+        "ssc:cgl-t1-m16-r14",
+        "ssc:cgl-t1-m16-r15",
+        "ssc:cgl-t1-m16-r16",
+        "ssc:cgl-t1-m16-r17",
+        "ssc:cgl-t1-m16-r18",
+        "ssc:cgl-t1-m16-r19",
+        "ssc:cgl-t1-m16-r20",
+        "ssc:cgl-t1-m17-r11",
+        "ssc:cgl-t1-m17-r12",
+        "ssc:cgl-t1-m17-r13",
+        "ssc:cgl-t1-m17-r14",
+        "ssc:cgl-t1-m17-r15",
+        "ssc:cgl-t1-m17-r16",
+        "ssc:cgl-t1-m17-r17",
+        "ssc:cgl-t1-m17-r18",
+        "ssc:cgl-t1-m17-r19",
+        "ssc:cgl-t1-m17-r20",
+        "ssc:chsl-t1-m09-r11",
+        "ssc:chsl-t1-m09-r12",
+        "ssc:chsl-t1-m09-r13",
+        "ssc:chsl-t1-m09-r14",
+        "ssc:chsl-t1-m09-r15",
+        "ssc:chsl-t1-m09-r16",
+        "ssc:chsl-t1-m09-r17",
+        "ssc:chsl-t1-m09-r18",
+        "ssc:chsl-t1-m09-r19",
+        "ssc:chsl-t1-m09-r20",
+        "ssc:chsl-t1-m10-r11",
+        "ssc:chsl-t1-m10-r12",
+        "ssc:chsl-t1-m10-r13",
+        "ssc:chsl-t1-m10-r14",
+        "ssc:chsl-t1-m10-r15",
+        "ssc:chsl-t1-m10-r16",
+        "ssc:chsl-t1-m10-r17",
+        "ssc:chsl-t1-m10-r18",
+        "ssc:chsl-t1-m10-r19",
+        "ssc:chsl-t1-m10-r20",
+        "ssc:chsl-t1-m11-r11",
+        "ssc:chsl-t1-m11-r12",
+        "ssc:chsl-t1-m11-r13",
+        "ssc:chsl-t1-m11-r14",
+        "ssc:chsl-t1-m11-r15",
+        "ssc:chsl-t1-m11-r16",
+        "ssc:chsl-t1-m11-r17",
+        "ssc:chsl-t1-m11-r18"
+      ]
+    },
+    {
+      "objective": "Identify a quadratic or cubic pattern to predict the next term",
+      "ids": [
+        "ssc:cgl-t1-m15-r21",
+        "ssc:cgl-t1-m15-r22",
+        "ssc:cgl-t1-m15-r23",
+        "ssc:cgl-t1-m15-r24",
+        "ssc:cgl-t1-m15-r25",
+        "ssc:cgl-t1-m16-r21",
+        "ssc:cgl-t1-m16-r22",
+        "ssc:cgl-t1-m16-r23",
+        "ssc:cgl-t1-m16-r24",
+        "ssc:cgl-t1-m16-r25",
+        "ssc:cgl-t1-m17-r21",
+        "ssc:cgl-t1-m17-r22",
+        "ssc:cgl-t1-m17-r23",
+        "ssc:cgl-t1-m17-r24",
+        "ssc:cgl-t1-m17-r25",
+        "ssc:chsl-t1-m09-r21",
+        "ssc:chsl-t1-m09-r22",
+        "ssc:chsl-t1-m09-r23",
+        "ssc:chsl-t1-m09-r24",
+        "ssc:chsl-t1-m09-r25",
+        "ssc:chsl-t1-m10-r21",
+        "ssc:chsl-t1-m10-r22",
+        "ssc:chsl-t1-m10-r23",
+        "ssc:chsl-t1-m10-r24",
+        "ssc:chsl-t1-m10-r25",
+        "ssc:chsl-t1-m11-r21",
+        "ssc:chsl-t1-m11-r22",
+        "ssc:chsl-t1-m11-r23",
+        "ssc:chsl-t1-m11-r24",
+        "ssc:chsl-t1-m11-r25",
+        "ssc:cpo-2026-p1-m02-r21",
+        "ssc:cpo-2026-p1-m02-r22",
+        "ssc:cpo-2026-p1-m02-r23",
+        "ssc:cpo-2026-p1-m02-r24",
+        "ssc:cpo-2026-p1-m02-r25",
+        "ssc:cpo-2026-p1-m03-r21",
+        "ssc:cpo-2026-p1-m03-r22",
+        "ssc:cpo-2026-p1-m03-r23",
+        "ssc:cpo-2026-p1-m03-r24",
+        "ssc:cpo-2026-p1-m03-r25",
+        "ssc:mts-2025-m04-r17",
+        "ssc:mts-2025-m04-r18",
+        "ssc:mts-2025-m04-r19",
+        "ssc:mts-2025-m04-r20",
+        "ssc:mts-2025-m05-r17",
+        "ssc:mts-2025-m05-r18",
+        "ssc:mts-2025-m05-r19",
+        "ssc:mts-2025-m05-r20"
+      ]
+    },
+    {
+      "objective": "Analyse advanced SSC General Awareness concept in constitutional-amendment",
+      "ids": [
+        "ssc:cgl-t1-m15-g22",
+        "ssc:cgl-t1-m15-g23"
+      ]
+    },
+    {
+      "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+      "ids": [
+        "ssc:cgl-t1-m15-q01",
+        "ssc:cgl-t1-m15-q02",
+        "ssc:cgl-t1-m15-q03",
+        "ssc:cgl-t1-m15-q04",
+        "ssc:cgl-t1-m15-q05",
+        "ssc:cgl-t1-m15-q06",
+        "ssc:cgl-t1-m15-q07",
+        "ssc:cgl-t1-m15-q08",
+        "ssc:cgl-t1-m15-q09",
+        "ssc:cgl-t1-m15-q10",
+        "ssc:cgl-t1-m16-q01",
+        "ssc:cgl-t1-m16-q02",
+        "ssc:cgl-t1-m16-q03",
+        "ssc:cgl-t1-m16-q04",
+        "ssc:cgl-t1-m16-q05",
+        "ssc:cgl-t1-m16-q06",
+        "ssc:cgl-t1-m16-q07",
+        "ssc:cgl-t1-m16-q08",
+        "ssc:cgl-t1-m16-q09",
+        "ssc:cgl-t1-m16-q10",
+        "ssc:cgl-t1-m17-q01",
+        "ssc:cgl-t1-m17-q02",
+        "ssc:cgl-t1-m17-q03",
+        "ssc:cgl-t1-m17-q04",
+        "ssc:cgl-t1-m17-q05",
+        "ssc:cgl-t1-m17-q06",
+        "ssc:cgl-t1-m17-q07",
+        "ssc:cgl-t1-m17-q08",
+        "ssc:cgl-t1-m17-q09",
+        "ssc:cgl-t1-m17-q10",
+        "ssc:chsl-t1-m09-q01",
+        "ssc:chsl-t1-m09-q02",
+        "ssc:chsl-t1-m09-q03",
+        "ssc:chsl-t1-m09-q04",
+        "ssc:chsl-t1-m09-q05",
+        "ssc:chsl-t1-m09-q06",
+        "ssc:chsl-t1-m09-q07"
+      ]
+    },
+    {
+      "objective": "Compute net selling price after two successive percentage discounts",
+      "ids": [
+        "ssc:cgl-t1-m15-q11",
+        "ssc:cgl-t1-m15-q12",
+        "ssc:cgl-t1-m15-q13",
+        "ssc:cgl-t1-m15-q14",
+        "ssc:cgl-t1-m15-q15",
+        "ssc:cgl-t1-m15-q16",
+        "ssc:cgl-t1-m15-q17",
+        "ssc:cgl-t1-m15-q18",
+        "ssc:cgl-t1-m15-q19",
+        "ssc:cgl-t1-m15-q20",
+        "ssc:cgl-t1-m16-q11",
+        "ssc:cgl-t1-m16-q12",
+        "ssc:cgl-t1-m16-q13",
+        "ssc:cgl-t1-m16-q14",
+        "ssc:cgl-t1-m16-q15",
+        "ssc:cgl-t1-m16-q16",
+        "ssc:cgl-t1-m16-q17",
+        "ssc:cgl-t1-m16-q18",
+        "ssc:cgl-t1-m16-q19",
+        "ssc:cgl-t1-m16-q20",
+        "ssc:cgl-t1-m17-q11",
+        "ssc:cgl-t1-m17-q12",
+        "ssc:cgl-t1-m17-q13",
+        "ssc:cgl-t1-m17-q14",
+        "ssc:cgl-t1-m17-q15",
+        "ssc:cgl-t1-m17-q16",
+        "ssc:cgl-t1-m17-q17",
+        "ssc:cgl-t1-m17-q18",
+        "ssc:cgl-t1-m17-q19"
+      ]
+    },
+    {
+      "objective": "Evaluate a³ + 1/a³ from a + 1/a using the cubic identity",
+      "ids": [
+        "ssc:cgl-t1-m15-q21",
+        "ssc:cgl-t1-m15-q22",
+        "ssc:cgl-t1-m15-q23",
+        "ssc:cgl-t1-m15-q24",
+        "ssc:cgl-t1-m15-q25",
+        "ssc:cgl-t1-m16-q21",
+        "ssc:cgl-t1-m16-q22",
+        "ssc:cgl-t1-m16-q23"
+      ]
+    },
+    {
+      "objective": "Extract supported conclusion from short passage",
+      "ids": [
+        "ssc:cgl-t1-m15-e21",
+        "ssc:cgl-t1-m15-e22",
+        "ssc:cgl-t1-m15-e23",
+        "ssc:cgl-t1-m15-e24",
+        "ssc:cgl-t1-m15-e25",
+        "ssc:cgl-t1-m16-e21",
+        "ssc:cgl-t1-m16-e22",
+        "ssc:cgl-t1-m16-e23",
+        "ssc:cgl-t1-m16-e24",
+        "ssc:cgl-t1-m16-e25",
+        "ssc:cgl-t1-m17-e21",
+        "ssc:cgl-t1-m17-e22",
+        "ssc:cgl-t1-m17-e23",
+        "ssc:cgl-t1-m17-e24",
+        "ssc:cgl-t1-m17-e25"
+      ]
+    },
+    {
+      "objective": "Analyse advanced SSC General Awareness concept in public-funds",
+      "ids": [
+        "ssc:cgl-t1-m16-g21",
+        "ssc:cgl-t1-m16-g22"
+      ]
+    },
+    {
+      "objective": "Determine still-water boat speed from round-trip time and stream speed",
+      "ids": [
+        "ssc:cgl-t1-m16-q24",
+        "ssc:cgl-t1-m16-q25",
+        "ssc:cgl-t1-m17-q21",
+        "ssc:cgl-t1-m17-q22",
+        "ssc:cgl-t1-m17-q23",
+        "ssc:cgl-t1-m17-q24",
+        "ssc:cgl-t1-m17-q25",
+        "ssc:chsl-t1-m09-q21",
+        "ssc:chsl-t1-m09-q22",
+        "ssc:chsl-t1-m09-q23"
+      ]
+    },
+    {
+      "objective": "Analyse advanced SSC General Awareness concept in modern-india",
+      "ids": [
+        "ssc:cgl-t1-m17-g21",
+        "ssc:cgl-t1-m17-g22",
+        "ssc:cgl-t1-m17-g23",
+        "ssc:cgl-t1-m17-g24",
+        "ssc:cgl-t1-m17-g25",
+        "ssc:chsl-t1-m09-g21"
+      ]
+    },
+    {
+      "objective": "Find the 2-year difference between annual compound interest and simple interest",
+      "ids": [
+        "ssc:cgl-t1-m17-q20",
+        "ssc:chsl-t1-m09-q11",
+        "ssc:chsl-t1-m09-q12",
+        "ssc:chsl-t1-m09-q13",
+        "ssc:chsl-t1-m09-q14",
+        "ssc:chsl-t1-m09-q15",
+        "ssc:chsl-t1-m09-q16",
+        "ssc:chsl-t1-m09-q17",
+        "ssc:chsl-t1-m09-q18",
+        "ssc:chsl-t1-m09-q19",
+        "ssc:chsl-t1-m09-q20",
+        "ssc:chsl-t1-m10-q11",
+        "ssc:chsl-t1-m10-q12",
+        "ssc:chsl-t1-m10-q13",
+        "ssc:chsl-t1-m10-q14",
+        "ssc:chsl-t1-m10-q15",
+        "ssc:chsl-t1-m10-q16",
+        "ssc:chsl-t1-m10-q17",
+        "ssc:chsl-t1-m10-q18",
+        "ssc:chsl-t1-m10-q19",
+        "ssc:chsl-t1-m10-q20",
+        "ssc:chsl-t1-m11-q11"
+      ]
+    },
+    {
+      "objective": "Apply a constant alphabetical shift cipher to decode a word",
+      "ids": [
+        "ssc:chsl-t1-m09-r03",
+        "ssc:chsl-t1-m09-r04",
+        "ssc:chsl-t1-m09-r05",
+        "ssc:chsl-t1-m09-r06",
+        "ssc:chsl-t1-m09-r07",
+        "ssc:chsl-t1-m09-r08",
+        "ssc:chsl-t1-m09-r09",
+        "ssc:chsl-t1-m09-r10",
+        "ssc:chsl-t1-m10-r01",
+        "ssc:chsl-t1-m10-r02",
+        "ssc:chsl-t1-m10-r03",
+        "ssc:chsl-t1-m10-r04",
+        "ssc:chsl-t1-m10-r05",
+        "ssc:chsl-t1-m10-r06",
+        "ssc:chsl-t1-m10-r07",
+        "ssc:chsl-t1-m10-r08",
+        "ssc:chsl-t1-m10-r09",
+        "ssc:chsl-t1-m10-r10",
+        "ssc:chsl-t1-m11-r01",
+        "ssc:chsl-t1-m11-r02",
+        "ssc:chsl-t1-m11-r03",
+        "ssc:chsl-t1-m11-r04",
+        "ssc:chsl-t1-m11-r05",
+        "ssc:chsl-t1-m11-r06",
+        "ssc:chsl-t1-m11-r07",
+        "ssc:chsl-t1-m11-r08",
+        "ssc:chsl-t1-m11-r09",
+        "ssc:chsl-t1-m11-r10",
+        "ssc:cpo-2026-p1-m02-r01",
+        "ssc:cpo-2026-p1-m02-r02",
+        "ssc:cpo-2026-p1-m02-r03",
+        "ssc:cpo-2026-p1-m02-r04",
+        "ssc:cpo-2026-p1-m02-r05",
+        "ssc:cpo-2026-p1-m02-r06"
+      ]
+    },
+    {
+      "objective": "Analyse advanced SSC General Awareness concept in ancient-india",
+      "ids": [
+        "ssc:chsl-t1-m09-g22",
+        "ssc:chsl-t1-m09-g23",
+        "ssc:chsl-t1-m09-g24"
+      ]
+    },
+    {
+      "objective": "Divide a given sum among three shares in a specified ratio",
+      "ids": [
+        "ssc:chsl-t1-m09-q08",
+        "ssc:chsl-t1-m09-q09",
+        "ssc:chsl-t1-m09-q10",
+        "ssc:chsl-t1-m10-q01",
+        "ssc:chsl-t1-m10-q02",
+        "ssc:chsl-t1-m10-q03",
+        "ssc:chsl-t1-m10-q04",
+        "ssc:chsl-t1-m10-q05",
+        "ssc:chsl-t1-m10-q06",
+        "ssc:chsl-t1-m10-q07",
+        "ssc:chsl-t1-m10-q08",
+        "ssc:chsl-t1-m10-q09",
+        "ssc:chsl-t1-m10-q10",
+        "ssc:chsl-t1-m11-q01"
+      ]
+    },
+    {
+      "objective": "Calculate the 3-year difference between annual compound interest and simple interest",
+      "ids": [
+        "ssc:chsl-t1-m09-q24",
+        "ssc:chsl-t1-m09-q25",
+        "ssc:chsl-t1-m10-q21",
+        "ssc:chsl-t1-m10-q22",
+        "ssc:chsl-t1-m10-q23",
+        "ssc:chsl-t1-m10-q24",
+        "ssc:chsl-t1-m10-q25",
+        "ssc:chsl-t1-m11-q21",
+        "ssc:chsl-t1-m11-q22",
+        "ssc:chsl-t1-m11-q23",
+        "ssc:chsl-t1-m11-q24",
+        "ssc:chsl-t1-m11-q25",
+        "ssc:cpo-2026-p1-m02-q21",
+        "ssc:cpo-2026-p1-m02-q22",
+        "ssc:cpo-2026-p1-m02-q23",
+        "ssc:cpo-2026-p1-m02-q24"
+      ]
+    },
+    {
+      "objective": "Compute the smaller angle between clock hands using |30H - 5.5M|",
+      "ids": [
+        "ssc:chsl-t1-m11-r19",
+        "ssc:chsl-t1-m11-r20",
+        "ssc:cpo-2026-p1-m02-r11",
+        "ssc:cpo-2026-p1-m02-r12",
+        "ssc:cpo-2026-p1-m02-r13",
+        "ssc:cpo-2026-p1-m02-r14",
+        "ssc:cpo-2026-p1-m02-r15",
+        "ssc:cpo-2026-p1-m02-r16",
+        "ssc:cpo-2026-p1-m02-r17",
+        "ssc:cpo-2026-p1-m02-r18",
+        "ssc:cpo-2026-p1-m02-r19",
+        "ssc:cpo-2026-p1-m02-r20",
+        "ssc:cpo-2026-p1-m03-r11",
+        "ssc:cpo-2026-p1-m03-r12",
+        "ssc:cpo-2026-p1-m03-r13",
+        "ssc:cpo-2026-p1-m03-r14",
+        "ssc:cpo-2026-p1-m03-r15",
+        "ssc:cpo-2026-p1-m03-r16",
+        "ssc:cpo-2026-p1-m03-r17",
+        "ssc:cpo-2026-p1-m03-r18",
+        "ssc:cpo-2026-p1-m03-r19",
+        "ssc:cpo-2026-p1-m03-r20",
+        "ssc:mts-2025-m04-r09",
+        "ssc:mts-2025-m04-r10",
+        "ssc:mts-2025-m04-r11",
+        "ssc:mts-2025-m04-r12",
+        "ssc:mts-2025-m04-r13",
+        "ssc:mts-2025-m04-r14",
+        "ssc:mts-2025-m04-r15",
+        "ssc:mts-2025-m04-r16",
+        "ssc:mts-2025-m05-r09",
+        "ssc:mts-2025-m05-r10",
+        "ssc:mts-2025-m05-r11",
+        "ssc:mts-2025-m05-r12",
+        "ssc:mts-2025-m05-r13",
+        "ssc:mts-2025-m05-r14",
+        "ssc:mts-2025-m05-r15",
+        "ssc:mts-2025-m05-r16"
+      ]
+    },
+    {
+      "objective": "Verify key SSC General Awareness fact in ancient-literature",
+      "ids": [
+        "ssc:chsl-t1-m11-g11",
+        "ssc:chsl-t1-m11-g12"
+      ]
+    },
+    {
+      "objective": "Verify key SSC General Awareness fact in modern-india",
+      "ids": [
+        "ssc:chsl-t1-m11-g13",
+        "ssc:chsl-t1-m11-g14",
+        "ssc:chsl-t1-m11-g15",
+        "ssc:chsl-t1-m11-g16",
+        "ssc:chsl-t1-m11-g17",
+        "ssc:chsl-t1-m11-g18"
+      ]
+    },
+    {
+      "objective": "Verify key SSC General Awareness fact in medieval-india",
+      "ids": [
+        "ssc:chsl-t1-m11-g19",
+        "ssc:chsl-t1-m11-g20"
+      ]
+    },
+    {
+      "objective": "Analyse advanced SSC General Awareness concept in chemistry-laws",
+      "ids": [
+        "ssc:chsl-t1-m11-g22",
+        "ssc:chsl-t1-m11-g23"
+      ]
+    },
+    {
+      "objective": "Calculate a direct percentage allocation of a given total",
+      "ids": [
+        "ssc:chsl-t1-m11-q02",
+        "ssc:chsl-t1-m11-q03",
+        "ssc:chsl-t1-m11-q04",
+        "ssc:chsl-t1-m11-q05",
+        "ssc:chsl-t1-m11-q06",
+        "ssc:chsl-t1-m11-q07",
+        "ssc:chsl-t1-m11-q08",
+        "ssc:chsl-t1-m11-q09",
+        "ssc:chsl-t1-m11-q10",
+        "ssc:cpo-2026-p1-m02-q01",
+        "ssc:cpo-2026-p1-m02-q02",
+        "ssc:cpo-2026-p1-m02-q03",
+        "ssc:cpo-2026-p1-m02-q04",
+        "ssc:cpo-2026-p1-m02-q05",
+        "ssc:cpo-2026-p1-m02-q06",
+        "ssc:cpo-2026-p1-m02-q07",
+        "ssc:cpo-2026-p1-m02-q08",
+        "ssc:cpo-2026-p1-m02-q09",
+        "ssc:cpo-2026-p1-m02-q10",
+        "ssc:cpo-2026-p1-m03-q01",
+        "ssc:cpo-2026-p1-m03-q02",
+        "ssc:cpo-2026-p1-m03-q03",
+        "ssc:cpo-2026-p1-m03-q04",
+        "ssc:cpo-2026-p1-m03-q05",
+        "ssc:cpo-2026-p1-m03-q06",
+        "ssc:cpo-2026-p1-m03-q07",
+        "ssc:cpo-2026-p1-m03-q08",
+        "ssc:cpo-2026-p1-m03-q09",
+        "ssc:cpo-2026-p1-m03-q10",
+        "ssc:mts-2025-m04-q01",
+        "ssc:mts-2025-m04-q02"
+      ]
+    },
+    {
+      "objective": "Calculate combined time to complete work from individual durations",
+      "ids": [
+        "ssc:chsl-t1-m11-q12",
+        "ssc:chsl-t1-m11-q13",
+        "ssc:chsl-t1-m11-q14",
+        "ssc:chsl-t1-m11-q15",
+        "ssc:chsl-t1-m11-q16",
+        "ssc:chsl-t1-m11-q17",
+        "ssc:chsl-t1-m11-q18"
+      ]
+    },
+    {
+      "objective": "Calculate net filling time with one inlet and one outlet pipe open",
+      "ids": [
+        "ssc:chsl-t1-m11-q19",
+        "ssc:chsl-t1-m11-q20",
+        "ssc:cpo-2026-p1-m02-q11",
+        "ssc:cpo-2026-p1-m02-q12",
+        "ssc:cpo-2026-p1-m02-q13",
+        "ssc:cpo-2026-p1-m02-q14",
+        "ssc:cpo-2026-p1-m02-q15",
+        "ssc:cpo-2026-p1-m02-q16",
+        "ssc:cpo-2026-p1-m02-q17",
+        "ssc:cpo-2026-p1-m02-q18",
+        "ssc:cpo-2026-p1-m02-q19",
+        "ssc:cpo-2026-p1-m02-q20",
+        "ssc:cpo-2026-p1-m03-q11",
+        "ssc:cpo-2026-p1-m03-q12",
+        "ssc:cpo-2026-p1-m03-q13",
+        "ssc:cpo-2026-p1-m03-q14"
+      ]
+    },
+    {
+      "objective": "Identify the number that violates the n² + k pattern",
+      "ids": [
+        "ssc:cpo-2026-p1-m02-r07",
+        "ssc:cpo-2026-p1-m02-r08",
+        "ssc:cpo-2026-p1-m02-r09",
+        "ssc:cpo-2026-p1-m02-r10",
+        "ssc:cpo-2026-p1-m03-r01",
+        "ssc:cpo-2026-p1-m03-r02",
+        "ssc:cpo-2026-p1-m03-r03",
+        "ssc:cpo-2026-p1-m03-r04",
+        "ssc:cpo-2026-p1-m03-r05",
+        "ssc:cpo-2026-p1-m03-r06",
+        "ssc:cpo-2026-p1-m03-r07",
+        "ssc:cpo-2026-p1-m03-r08",
+        "ssc:cpo-2026-p1-m03-r09",
+        "ssc:cpo-2026-p1-m03-r10",
+        "ssc:mts-2025-m04-r01",
+        "ssc:mts-2025-m04-r02",
+        "ssc:mts-2025-m04-r03",
+        "ssc:mts-2025-m04-r04",
+        "ssc:mts-2025-m04-r05",
+        "ssc:mts-2025-m04-r06",
+        "ssc:mts-2025-m04-r07",
+        "ssc:mts-2025-m04-r08",
+        "ssc:mts-2025-m05-r01",
+        "ssc:mts-2025-m05-r02",
+        "ssc:mts-2025-m05-r03",
+        "ssc:mts-2025-m05-r04",
+        "ssc:mts-2025-m05-r05"
+      ]
+    },
+    {
+      "objective": "Verify key SSC General Awareness fact in emergency",
+      "ids": [
+        "ssc:cpo-2026-p1-m02-g17",
+        "ssc:cpo-2026-p1-m02-g18"
+      ]
+    },
+    {
+      "objective": "Verify key SSC General Awareness fact in banking",
+      "ids": [
+        "ssc:cpo-2026-p1-m02-g19",
+        "ssc:cpo-2026-p1-m02-g20"
+      ]
+    },
+    {
+      "objective": "Analyse advanced SSC General Awareness concept in physics-optics",
+      "ids": [
+        "ssc:cpo-2026-p1-m02-g23",
+        "ssc:cpo-2026-p1-m02-g24"
+      ]
+    },
+    {
+      "objective": "Find remaining days to complete a task after one worker leaves",
+      "ids": [
+        "ssc:cpo-2026-p1-m02-q25",
+        "ssc:cpo-2026-p1-m03-q21",
+        "ssc:cpo-2026-p1-m03-q22",
+        "ssc:cpo-2026-p1-m03-q23",
+        "ssc:cpo-2026-p1-m03-q24",
+        "ssc:cpo-2026-p1-m03-q25",
+        "ssc:mts-2025-m04-q17",
+        "ssc:mts-2025-m04-q18",
+        "ssc:mts-2025-m04-q19",
+        "ssc:mts-2025-m04-q20",
+        "ssc:mts-2025-m05-q17",
+        "ssc:mts-2025-m05-q18"
+      ]
+    },
+    {
+      "objective": "Transform sentence voice or narration accurately",
+      "ids": [
+        "ssc:cpo-2026-p1-m02-e11",
+        "ssc:cpo-2026-p1-m02-e12",
+        "ssc:cpo-2026-p1-m02-e13",
+        "ssc:cpo-2026-p1-m02-e14",
+        "ssc:cpo-2026-p1-m02-e15",
+        "ssc:cpo-2026-p1-m02-e16",
+        "ssc:cpo-2026-p1-m02-e17",
+        "ssc:cpo-2026-p1-m02-e18",
+        "ssc:cpo-2026-p1-m02-e19",
+        "ssc:cpo-2026-p1-m02-e20",
+        "ssc:cpo-2026-p1-m03-e11",
+        "ssc:cpo-2026-p1-m03-e12",
+        "ssc:cpo-2026-p1-m03-e13",
+        "ssc:cpo-2026-p1-m03-e14",
+        "ssc:cpo-2026-p1-m03-e15",
+        "ssc:cpo-2026-p1-m03-e16",
+        "ssc:cpo-2026-p1-m03-e17",
+        "ssc:cpo-2026-p1-m03-e18",
+        "ssc:cpo-2026-p1-m03-e19",
+        "ssc:cpo-2026-p1-m03-e20"
+      ]
+    },
+    {
+      "objective": "Verify key SSC General Awareness fact in money-banking",
+      "ids": [
+        "ssc:cpo-2026-p1-m03-g12",
+        "ssc:cpo-2026-p1-m03-g13"
+      ]
+    },
+    {
+      "objective": "Verify key SSC General Awareness fact in mountain-passes",
+      "ids": [
+        "ssc:cpo-2026-p1-m03-g16",
+        "ssc:cpo-2026-p1-m03-g17"
+      ]
+    },
+    {
+      "objective": "Verify key SSC General Awareness fact in soils",
+      "ids": [
+        "ssc:cpo-2026-p1-m03-g18",
+        "ssc:cpo-2026-p1-m03-g19"
+      ]
+    },
+    {
+      "objective": "Analyse advanced SSC General Awareness concept in human-biology",
+      "ids": [
+        "ssc:cpo-2026-p1-m03-g21",
+        "ssc:cpo-2026-p1-m03-g22",
+        "ssc:cpo-2026-p1-m03-g23"
+      ]
+    },
+    {
+      "objective": "Find the mixing ratio of two concentrations using alligation",
+      "ids": [
+        "ssc:cpo-2026-p1-m03-q15",
+        "ssc:cpo-2026-p1-m03-q16",
+        "ssc:cpo-2026-p1-m03-q17",
+        "ssc:cpo-2026-p1-m03-q18",
+        "ssc:cpo-2026-p1-m03-q19",
+        "ssc:cpo-2026-p1-m03-q20",
+        "ssc:mts-2025-m04-q09",
+        "ssc:mts-2025-m04-q10",
+        "ssc:mts-2025-m04-q11",
+        "ssc:mts-2025-m04-q12"
+      ]
+    },
+    {
+      "objective": "Select the grammatically correct word",
+      "ids": [
+        "ssc:cpo-2026-p1-m03-e06",
+        "ssc:cpo-2026-p1-m03-e07",
+        "ssc:cpo-2026-p1-m03-e08",
+        "ssc:cpo-2026-p1-m03-e09",
+        "ssc:cpo-2026-p1-m03-e10",
+        "ssc:mts-2025-m04-e01",
+        "ssc:mts-2025-m04-e02",
+        "ssc:mts-2025-m04-e03",
+        "ssc:mts-2025-m04-e04",
+        "ssc:mts-2025-m04-e05",
+        "ssc:mts-2025-m04-e06",
+        "ssc:mts-2025-m04-e07",
+        "ssc:mts-2025-m04-e08",
+        "ssc:mts-2025-m04-e09",
+        "ssc:mts-2025-m04-e10",
+        "ssc:mts-2025-m05-e01",
+        "ssc:mts-2025-m05-e02",
+        "ssc:mts-2025-m05-e03",
+        "ssc:mts-2025-m05-e04",
+        "ssc:mts-2025-m05-e05",
+        "ssc:mts-2025-m05-e06",
+        "ssc:mts-2025-m05-e07",
+        "ssc:mts-2025-m05-e08",
+        "ssc:mts-2025-m05-e09",
+        "ssc:mts-2025-m05-e10"
+      ]
+    },
+    {
+      "objective": "Arrange sentences into a coherent paragraph",
+      "ids": [
+        "ssc:cpo-2026-p1-m03-e21",
+        "ssc:cpo-2026-p1-m03-e22",
+        "ssc:cpo-2026-p1-m03-e23",
+        "ssc:cpo-2026-p1-m03-e24",
+        "ssc:cpo-2026-p1-m03-e25",
+        "ssc:mts-2025-m04-e21",
+        "ssc:mts-2025-m04-e22",
+        "ssc:mts-2025-m04-e23",
+        "ssc:mts-2025-m04-e24",
+        "ssc:mts-2025-m04-e25",
+        "ssc:mts-2025-m05-e21",
+        "ssc:mts-2025-m05-e22",
+        "ssc:mts-2025-m05-e23",
+        "ssc:mts-2025-m05-e24",
+        "ssc:mts-2025-m05-e25"
+      ]
+    },
+    {
+      "objective": "Compute simple interest using SI = PRT/100",
+      "ids": [
+        "ssc:mts-2025-m04-q03",
+        "ssc:mts-2025-m04-q04",
+        "ssc:mts-2025-m04-q05",
+        "ssc:mts-2025-m04-q06",
+        "ssc:mts-2025-m04-q07",
+        "ssc:mts-2025-m04-q08",
+        "ssc:mts-2025-m05-q01",
+        "ssc:mts-2025-m05-q02",
+        "ssc:mts-2025-m05-q03",
+        "ssc:mts-2025-m05-q04",
+        "ssc:mts-2025-m05-q05",
+        "ssc:mts-2025-m05-q06",
+        "ssc:mts-2025-m05-q07",
+        "ssc:mts-2025-m05-q08"
+      ]
+    },
+    {
+      "objective": "Evaluate x² + 1/x² from x + 1/x using the square identity",
+      "ids": [
+        "ssc:mts-2025-m04-q13",
+        "ssc:mts-2025-m04-q14",
+        "ssc:mts-2025-m04-q15",
+        "ssc:mts-2025-m04-q16",
+        "ssc:mts-2025-m05-q09",
+        "ssc:mts-2025-m05-q10",
+        "ssc:mts-2025-m05-q11",
+        "ssc:mts-2025-m05-q12",
+        "ssc:mts-2025-m05-q13",
+        "ssc:mts-2025-m05-q14",
+        "ssc:mts-2025-m05-q15",
+        "ssc:mts-2025-m05-q16"
+      ]
+    },
+    {
+      "objective": "Verify key SSC General Awareness fact in atmosphere",
+      "ids": [
+        "ssc:mts-2025-m04-g11",
+        "ssc:mts-2025-m04-g12"
+      ]
+    },
+    {
+      "objective": "Verify key SSC General Awareness fact in chemistry-alloys",
+      "ids": [
+        "ssc:mts-2025-m04-g14",
+        "ssc:mts-2025-m04-g15"
+      ]
+    },
+    {
+      "objective": "Verify key SSC General Awareness fact in physics-space",
+      "ids": [
+        "ssc:mts-2025-m04-g18",
+        "ssc:mts-2025-m04-g19"
+      ]
+    },
+    {
+      "objective": "Verify key SSC General Awareness fact in human-biology",
+      "ids": [
+        "ssc:mts-2025-m04-g20",
+        "ssc:mts-2025-m05-g11",
+        "ssc:mts-2025-m05-g12",
+        "ssc:mts-2025-m05-g13"
+      ]
+    },
+    {
+      "objective": "Analyse advanced SSC General Awareness concept in indian-climate",
+      "ids": [
+        "ssc:mts-2025-m04-g21",
+        "ssc:mts-2025-m04-g22"
+      ]
+    },
+    {
+      "objective": "Choose the grammatically correct replacement",
+      "ids": [
+        "ssc:mts-2025-m04-e11",
+        "ssc:mts-2025-m04-e12",
+        "ssc:mts-2025-m04-e13",
+        "ssc:mts-2025-m04-e14",
+        "ssc:mts-2025-m04-e15",
+        "ssc:mts-2025-m04-e16",
+        "ssc:mts-2025-m04-e17",
+        "ssc:mts-2025-m04-e18",
+        "ssc:mts-2025-m04-e19",
+        "ssc:mts-2025-m04-e20",
+        "ssc:mts-2025-m05-e11",
+        "ssc:mts-2025-m05-e12",
+        "ssc:mts-2025-m05-e13",
+        "ssc:mts-2025-m05-e14",
+        "ssc:mts-2025-m05-e15",
+        "ssc:mts-2025-m05-e16",
+        "ssc:mts-2025-m05-e17",
+        "ssc:mts-2025-m05-e18",
+        "ssc:mts-2025-m05-e19",
+        "ssc:mts-2025-m05-e20"
+      ]
+    },
+    {
+      "objective": "Compute slant height via Pythagoras and find cone curved surface area",
+      "ids": [
+        "ssc:mts-2025-m05-q19",
+        "ssc:mts-2025-m05-q20"
+      ]
+    },
+    {
+      "objective": "Calculate position from the opposite end of a linear row",
+      "ids": [
+        "ssc:mts-2025-m05-r06",
+        "ssc:mts-2025-m05-r07",
+        "ssc:mts-2025-m05-r08"
+      ]
+    },
+    {
+      "objective": "Verify key SSC General Awareness fact in national-institutions",
+      "ids": [
+        "ssc:mts-2025-m05-g14",
+        "ssc:mts-2025-m05-g15"
+      ]
+    },
+    {
+      "objective": "Verify key SSC General Awareness fact in sports",
+      "ids": [
+        "ssc:mts-2025-m05-g17",
+        "ssc:mts-2025-m05-g18"
+      ]
+    },
+    {
+      "objective": "Verify key SSC General Awareness fact in international-organisations",
+      "ids": [
+        "ssc:mts-2025-m05-g19",
+        "ssc:mts-2025-m05-g20"
+      ]
+    },
+    {
+      "objective": "Analyse advanced SSC General Awareness concept in environment",
+      "ids": [
+        "ssc:mts-2025-m05-g24",
+        "ssc:mts-2025-m05-g25"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "cgl-2026-tier1-mock-15/english.json",
+      "gitBlob": "d0404af446fd3457ca57e1e5423beac1af0816de"
+    },
+    {
+      "path": "cgl-2026-tier1-mock-15/general-awareness.json",
+      "gitBlob": "40a4aacb8a75b0958d85bc06c7cc62f6f011182e"
+    },
+    {
+      "path": "cgl-2026-tier1-mock-15/manifest.json",
+      "gitBlob": "a971d772881007c8e62e7a2858bc82957cb164f0"
+    },
+    {
+      "path": "cgl-2026-tier1-mock-15/quant.json",
+      "gitBlob": "7fb8a1dcc8bfefd9e60bceb364d434ce1c17fced"
+    },
+    {
+      "path": "cgl-2026-tier1-mock-15/reasoning.json",
+      "gitBlob": "bd31183a038ecf5627a0161e4083df243d91f0c0"
+    },
+    {
+      "path": "cgl-2026-tier1-mock-16/english.json",
+      "gitBlob": "08a137751a44bca4d55aa077f36800baa0d891df"
+    },
+    {
+      "path": "cgl-2026-tier1-mock-16/general-awareness.json",
+      "gitBlob": "914f2854788f888ea0fcc6455aa57824bc224e73"
+    },
+    {
+      "path": "cgl-2026-tier1-mock-16/manifest.json",
+      "gitBlob": "bf2131a03fbe3655b7c2a274c35e263633d0af03"
+    },
+    {
+      "path": "cgl-2026-tier1-mock-16/quant.json",
+      "gitBlob": "5566880823a7bf233a20395597142facc24a9269"
+    },
+    {
+      "path": "cgl-2026-tier1-mock-16/reasoning.json",
+      "gitBlob": "bfcb3ff032ed928a56bccaf9771752f5f2c27474"
+    },
+    {
+      "path": "cgl-2026-tier1-mock-17/english.json",
+      "gitBlob": "743b171df2c3ef530861ab2909bece237eea2e8d"
+    },
+    {
+      "path": "cgl-2026-tier1-mock-17/general-awareness.json",
+      "gitBlob": "4705afee67ee839799ca746cd602b43f5e0b2085"
+    },
+    {
+      "path": "cgl-2026-tier1-mock-17/manifest.json",
+      "gitBlob": "85b150f83095ab71e4f4de2e1ffabe009ff96f1e"
+    },
+    {
+      "path": "cgl-2026-tier1-mock-17/quant.json",
+      "gitBlob": "55f61bfd7c7c35cbabaa9ac007a83638bcaa6b80"
+    },
+    {
+      "path": "cgl-2026-tier1-mock-17/reasoning.json",
+      "gitBlob": "721d704363a55f4551dd4c4d369e06f29966efdb"
+    },
+    {
+      "path": "chsl-2026-tier1-mock-09/english.json",
+      "gitBlob": "198d2c34a0feed64b640018ec28bd0e3ba25f486"
+    },
+    {
+      "path": "chsl-2026-tier1-mock-09/general-awareness.json",
+      "gitBlob": "585ac2386aa5df9b92c586b14edcb4eac4da0adf"
+    },
+    {
+      "path": "chsl-2026-tier1-mock-09/manifest.json",
+      "gitBlob": "da1504e25e21224380af1ce6cec90c4ea93e0c36"
+    },
+    {
+      "path": "chsl-2026-tier1-mock-09/quant.json",
+      "gitBlob": "1e0f7c4e6d75292c0fa30a36a659c53fd9cbcc91"
+    },
+    {
+      "path": "chsl-2026-tier1-mock-09/reasoning.json",
+      "gitBlob": "1b6e274efc912f3a3b4c89a55476941943cf1a4a"
+    },
+    {
+      "path": "chsl-2026-tier1-mock-10/english.json",
+      "gitBlob": "04ee378b9d85c3f2d34083962a0fb4c6efe8e04e"
+    },
+    {
+      "path": "chsl-2026-tier1-mock-10/general-awareness.json",
+      "gitBlob": "4388e0082293328d7304f7957c320475183e8c96"
+    },
+    {
+      "path": "chsl-2026-tier1-mock-10/manifest.json",
+      "gitBlob": "b8dfbbc2dcfb6a92935bc3e3b2f45b76785cf068"
+    },
+    {
+      "path": "chsl-2026-tier1-mock-10/quant.json",
+      "gitBlob": "6270a21e963bfd873c94eab97297e36d23b69587"
+    },
+    {
+      "path": "chsl-2026-tier1-mock-10/reasoning.json",
+      "gitBlob": "f7a5954f5440bce951c1c236926d709388f823b0"
+    },
+    {
+      "path": "chsl-2026-tier1-mock-11/english.json",
+      "gitBlob": "59e7a7f741119b03c54f1af0923b538e43f5042d"
+    },
+    {
+      "path": "chsl-2026-tier1-mock-11/general-awareness.json",
+      "gitBlob": "0be0dcb27fc19658567f92b6e67ce6a06bd22edd"
+    },
+    {
+      "path": "chsl-2026-tier1-mock-11/manifest.json",
+      "gitBlob": "db5a93e147fcd8208ee16b7ef1848531de5fe970"
+    },
+    {
+      "path": "chsl-2026-tier1-mock-11/quant.json",
+      "gitBlob": "cba5bef2919e5fcf71b92b73370facaba02e52b2"
+    },
+    {
+      "path": "chsl-2026-tier1-mock-11/reasoning.json",
+      "gitBlob": "e3fdc0425027afff9b568b7449ac3d580fd66dd3"
+    },
+    {
+      "path": "cpo-2026-paper1-mock-02/english.json",
+      "gitBlob": "eb258a5fd7465db71a582b7e898339d1bca947ff"
+    },
+    {
+      "path": "cpo-2026-paper1-mock-02/general-awareness.json",
+      "gitBlob": "36266c1629d0b3884e456159e0f020e7c3e19389"
+    },
+    {
+      "path": "cpo-2026-paper1-mock-02/manifest.json",
+      "gitBlob": "c7001007277abe28d2850b9a6ea71fb6faf21733"
+    },
+    {
+      "path": "cpo-2026-paper1-mock-02/quant.json",
+      "gitBlob": "a543d4e7eda75e410b52c67e4105a4275aa4779a"
+    },
+    {
+      "path": "cpo-2026-paper1-mock-02/reasoning.json",
+      "gitBlob": "8e5d3e5f5273195906511d9ac82bae5bc7331668"
+    },
+    {
+      "path": "cpo-2026-paper1-mock-03/english.json",
+      "gitBlob": "0d60403ec10f3c5bfb0a47435401883a8d6c8872"
+    },
+    {
+      "path": "cpo-2026-paper1-mock-03/general-awareness.json",
+      "gitBlob": "ee4a0995833aba11e9d30d40c4024afea08a5778"
+    },
+    {
+      "path": "cpo-2026-paper1-mock-03/manifest.json",
+      "gitBlob": "bc666dc56735ba25787043f0c4de7d92cc94db10"
+    },
+    {
+      "path": "cpo-2026-paper1-mock-03/quant.json",
+      "gitBlob": "bfecd50a0256e86897212cc93ade67d183c84729"
+    },
+    {
+      "path": "cpo-2026-paper1-mock-03/reasoning.json",
+      "gitBlob": "3db91a307dd3e3d8bec3993404e32e2840fe7a1d"
+    },
+    {
+      "path": "mts-2025-cbe-mock-04/english.json",
+      "gitBlob": "4b2e134d245bac039a85c6474f93e0723750344c"
+    },
+    {
+      "path": "mts-2025-cbe-mock-04/general-awareness.json",
+      "gitBlob": "bbc37687bd78515cefc61b3dbdf34c2d86fa0bae"
+    },
+    {
+      "path": "mts-2025-cbe-mock-04/manifest.json",
+      "gitBlob": "4ddc1ab6c869b23114b6c96310f05b8a1db2be35"
+    },
+    {
+      "path": "mts-2025-cbe-mock-04/quant.json",
+      "gitBlob": "ec344413767cc92236262cd6d5d0b8c58161ceae"
+    },
+    {
+      "path": "mts-2025-cbe-mock-04/reasoning.json",
+      "gitBlob": "fe6f60de11328ac7c050f6ec2fa3335b13662a5b"
+    },
+    {
+      "path": "mts-2025-cbe-mock-05/english.json",
+      "gitBlob": "4cf1d0f8fb465770e1302147d7d5c8edebf147a4"
+    },
+    {
+      "path": "mts-2025-cbe-mock-05/general-awareness.json",
+      "gitBlob": "800979edf1ce4507b78f46f340dfd375d2ad1f43"
+    },
+    {
+      "path": "mts-2025-cbe-mock-05/manifest.json",
+      "gitBlob": "33221d39618ecfa0804cc0902fadd40fed92312b"
+    },
+    {
+      "path": "mts-2025-cbe-mock-05/quant.json",
+      "gitBlob": "407bb22472068813d3d1fae43eef0b77a0eafedc"
+    },
+    {
+      "path": "mts-2025-cbe-mock-05/reasoning.json",
+      "gitBlob": "97fa3c7d12b6eb70c3a01438e0d033b64780106e"
+    }
+  ]
+}
