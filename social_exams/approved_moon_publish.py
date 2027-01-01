@@ -17,7 +17,15 @@ OWNER_ID=360935507
 OWNER="lazyinvestor1209"
 WORKFLOW="approved-exams-moon-20270101.yml"
 ISSUE=886
-COMMAND="approved-moon-reel-2027-01-01"
+COMMAND="approved-moon-reel-2027-01-01-retry1"
+# Original attempt was independently reviewed: Python import raised
+# FileNotFoundError(inkscape) before creating Meta client or opening state.
+# Only this single new explicit owner command may retry that proven no-send.
+FAILED_RUN_ID=53162086630
+FAILED_JOB_ID=164624787680
+FAILED_OWNER_COMMENT_ID=8284904077
+FAILED_HEAD="8bab020b6ec19e32e47b10f4c30d1d91bb2d2a64"
+FAILED_COMPLETED="2027-01-01T15:56:56Z"
 KEY="2027-01-01-manual-exams-approved-moon"
 DAY=dt.date(2027,1,1)
 TZ=ZoneInfo("Asia/Kolkata")
@@ -59,6 +67,8 @@ def validate_event(payload,now,env,*,initial=True):
     if not isinstance(stamp,str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z",stamp) or comment.get("updated_at")!=stamp:
         raise ValueError("Moon comment must be fresh and unchanged.")
     created=dt.datetime.fromisoformat(stamp[:-1]+"+00:00")
+    if comment["id"]==FAILED_OWNER_COMMENT_ID or created<=dt.datetime.fromisoformat(FAILED_COMPLETED[:-1]+"+00:00"):
+        raise ValueError("Retry must be a new owner command after the reviewed no-send run.")
     if now.astimezone(TZ).date()!=DAY or created.astimezone(TZ).date()!=DAY or not dt.timedelta(0)<=now-created<=dt.timedelta(minutes=30 if initial else 60):
         raise ValueError("Moon owner command expired.")
     return (comment["id"],run_id,stamp)
@@ -72,6 +82,32 @@ def validate_live(event,comment,issue):
         or issue.get("number")!=ISSUE or issue.get("locked") is not True or issue.get("state")!="open" or "pull_request" in issue):
         raise ValueError("Moon command authorization changed.")
 
+def validate_failed_predecessor(run,jobs):
+    # Metadata is a consistency check of the exact independently inspected
+    # immutable failure, not a general proof that a failed Action did not post.
+    # Never accept a different, rerun, active, or successful prior attempt.
+    if (run.get("id")!=FAILED_RUN_ID or run.get("head_sha")!=FAILED_HEAD
+        or run.get("head_branch")!="main" or run.get("event")!="issue_comment"
+        or run.get("run_attempt")!=1 or run.get("status")!="completed" or run.get("conclusion")!="failure"
+        or run.get("display_title")!=f"Owner approved Moon comment {FAILED_OWNER_COMMENT_ID}"
+        or run.get("path")!=f".github/workflows/{WORKFLOW}"
+        or obj(run.get("repository")).get("id")!=REPOSITORY_ID
+        or obj(run.get("actor")).get("id")!=OWNER_ID):
+        raise ValueError("Reviewed original Moon failure not confirmed.")
+    records=jobs.get("jobs")
+    if not isinstance(records,list) or jobs.get("total_count")!=len(records):
+        raise ValueError("Original Moon jobs incomplete.")
+    matches=[j for j in records if isinstance(j,dict) and j.get("name")=="publish"]
+    if len(matches)!=1:
+        raise ValueError("Original Moon failed job not unique.")
+    job=matches[0]
+    steps=job.get("steps",[])
+    if (job.get("id")!=FAILED_JOB_ID or job.get("run_id")!=FAILED_RUN_ID
+        or job.get("status")!="completed" or job.get("conclusion")!="failure"
+        or not any(isinstance(step,dict) and step.get("name")=="Publish exact approved asset with current Meta disclosure"
+                   and step.get("status")=="completed" and step.get("conclusion")=="failure" for step in steps)):
+        raise ValueError("Reviewed original Moon publish failure not confirmed.")
+
 def authorize(*,initial=True):
     if os.environ.get("EXAMS_IG_PUBLISH_ENABLED")!="true" or os.environ.get("EXAMS_IG_TOKEN_SOURCE")!="dedicated":
         raise ValueError("Exams publication paused or token not dedicated.")
@@ -80,6 +116,8 @@ def authorize(*,initial=True):
     token=os.environ.get("MOON_READ_TOKEN","")
     if not token or any(c.isspace() for c in token):raise ValueError("Moon gate read token unavailable.")
     validate_live(event,_read_manual_json(f"/issues/comments/{event[0]}",token),_read_manual_json(f"/issues/{ISSUE}",token))
+    validate_failed_predecessor(_read_manual_json(f"/actions/runs/{FAILED_RUN_ID}",token),
+                                _read_manual_json(f"/actions/runs/{FAILED_RUN_ID}/jobs?filter=latest&per_page=100",token))
     return event
 
 def verify_asset(opener):
