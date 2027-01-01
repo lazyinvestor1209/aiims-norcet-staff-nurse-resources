@@ -1518,10 +1518,14 @@ def verify_master_series(page, inventory):
             # synthetic catalog/source. Published paper bytes and learner state are unchanged.
             flex_ctx=page.context.browser.new_context(viewport={"width":390,"height":844},is_mobile=True,has_touch=True,reduced_motion="reduce")
             try:
+                # Isolate regular-series behaviour from the independently tested special overlay.
+                # Use a fixed date inside regular Mock 05's window, not the runner's wall clock.
+                from datetime import datetime, timezone
+                flex_ctx.route(re.compile(r".*/practice-schedule\.js(?:\?.*)?$"),lambda route:route.fulfill(content_type="application/javascript",body=held_calendar))
                 flex_page=flex_ctx.new_page()
-                flex_page.clock.install()
-                weekly_path=exam.locator(".weekly-card-grid [data-paper]").get_attribute("data-paper")
-                flex_rec=next(r for r in records if r["path"]!=weekly_path)
+                flex_page.clock.install(time=datetime(2026,12,31,6,0,tzinfo=timezone.utc))
+                weekly_path=next(r["path"] for r in records if r["number"]==5)
+                flex_rec=next(r for r in records if r["number"]<5)
                 asset="Chapters/Perioperative-Nursing/Assets/ibq-pilot-fixture.svg"
                 fixture=exam.evaluate("""async ([path,asset])=>{const source=await(await fetch('./source-cache/'+path)).text();const line='![Simple circle with a diagonal line](../'+asset+')';const changed=source.replace(/^(- A\\..*)$/m,line+'\\n\\n$1');const b=parseBank(changed),bad=parseBank(changed.replace('../'+asset,'https://example.invalid/forbidden.svg'));if(b.items.length!==160||!b.items[0].extra.includes('!['))throw Error('Synthetic image was not parsed');return {source:changed,signature:bankSignature(b.items),badSource:changed.replace('../'+asset,'https://example.invalid/forbidden.svg'),badSignature:bankSignature(bad.items),firstId:b.items[0].id,firstKey:b.items[0].key,secondSectionKey:b.items[40].key}}""",[flex_rec["path"],asset])
                 flex_version=dict(flex_rec,signature=fixture["signature"])
@@ -1535,8 +1539,11 @@ def verify_master_series(page, inventory):
                 flex_page.goto(base+"master-series.html",wait_until="domcontentloaded")
                 flex_card=flex_page.locator('#catalog [data-paper="'+flex_rec["path"]+'"]')
                 expect(flex_card.get_by_role("button",name="Open Mock Test",exact=True)).to_be_visible(timeout=30000)
-                expect(flex_page.locator(".weekly-card-grid").get_by_role("button",name="Open Mock Test",exact=True)).to_be_visible()
-                flex_page.locator(".weekly-card-grid").get_by_role("button",name="Open Mock Test",exact=True).click()
+                weekly_card=flex_page.locator(f'.weekly-card-grid [data-paper="{weekly_path}"]')
+                expect(weekly_card).to_have_count(1)
+                expect(weekly_card.locator(".practice-window-status")).to_have_text("LIVE")
+                expect(weekly_card.get_by_role("button",name="Open Mock Test",exact=True)).to_be_visible()
+                weekly_card.get_by_role("button",name="Open Mock Test",exact=True).click()
                 acknowledge_exam_instructions(flex_page,expected_mode="Flexible practice")
                 expect(flex_page.locator("main h1")).to_have_text("Flexible practice")
                 flex_page.get_by_role("button",name="Next Section",exact=True).click()
@@ -1544,7 +1551,7 @@ def verify_master_series(page, inventory):
                 flex_page.get_by_role("button",name="Previous Section",exact=True).click()
                 expect(flex_page.locator("#exam .question>p").first).to_have_text("Question 1 of 160")
                 flex_page.get_by_role("button",name="Save and Leave").click()
-                expect(flex_page.locator(".weekly-card-grid").get_by_role("button",name="Resume flexible practice",exact=True)).to_be_visible()
+                expect(weekly_card.get_by_role("button",name="Resume flexible practice",exact=True)).to_be_visible()
 
                 strict_key="nursing-master-series-v1:active:"+flex_rec["path"]
                 strict_history="nursing-master-series-v1:history:"+flex_rec["path"]
@@ -1570,6 +1577,7 @@ def verify_master_series(page, inventory):
                 flex_page.get_by_role("button",name="Mark for Review",exact=True).click()
                 peer=flex_ctx.new_page()
                 try:
+                    peer.clock.install(time=flex_page.evaluate("()=>Date.now()"))
                     peer.route("**/study-metrics.json",lambda route:route.fulfill(json=flex_payload))
                     peer.route("**/source-cache/"+flex_rec["path"],lambda route:route.fulfill(content_type="text/markdown;charset=utf-8",body=flex_source["bytes"]))
                     peer.route("**/site-catalog.json",lambda route:route.fulfill(json={"assets":[asset]}))
