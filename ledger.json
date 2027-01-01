@@ -932,6 +932,63 @@
       "topic": "Skeletal muscle layers",
       "trigger": "recover"
     },
+    "reel-2027-01-01-06": {
+      "asset_sha256": {
+        "cover.jpg": "c296d3c4474476784be97d1f601b91a3a2dd476c1c378112bea34de4f94056dd",
+        "reel.mp4": "ef758da060d965abbdfbf7dbcb05f6c53fe8a69df7d18f9e1a8b1defcde203c1"
+      },
+      "caption": "NORCET-style nursing MCQ \u2022 Easy | Digestive System\n\nQuestion 1: Which part of the small intestine connects to the large intestine?\n1. Correct answer: B. Ileum\n2. Why this is right: The ileum is the correct option because it is the final segment of the small intestine. It joins directly with the large intestine at the ileocecal junction.\n3. Remember: Ileum is the last small-intestinal part.\nOther choices (A. Duodenum; C. Esophagus; D. Jejunum) do not satisfy the specific clue in this question. Compare them with the reason above.\nReviewed source(s): https://training.seer.cancer.gov/anatomy/digestive/regions/intestine.html\n\nYour turn \u2014 comment A, B, C or D for question 2. No answer reveal for question 2.\nSave this for your next revision; follow for free daily nursing practice. Free nursing mock tests: https://www.justmockai.com/ (link in bio). Follow @justmockai.nursing for more.\nOriginal exam-pattern practice, not an official PYQ.\n#NORCET #StaffNurse #NursingOfficer #JustMockAINursing",
+      "clinical_scenario_selected": false,
+      "content_mode": "daily_reel",
+      "eligible_reel_candidates_remaining": 62,
+      "evidence": [
+        {
+          "answer_reveal_seconds": 15,
+          "difficulty": "Easy",
+          "duration_seconds": 53,
+          "links": [
+            "https://training.seer.cancer.gov/anatomy/digestive/regions/intestine.html"
+          ],
+          "path": "social_carousel/verified_facts.tsv",
+          "source_blob": "e259cb40fc4c861f5c5f959d4c9364d937446af5",
+          "source_locator": "fact:digest-ileum"
+        },
+        {
+          "answer_revealed": false,
+          "difficulty": "Easy",
+          "question_seconds": 15,
+          "question_start_seconds": 30,
+          "source_blob": "e259cb40fc4c861f5c5f959d4c9364d937446af5",
+          "source_locator": "fact:cell-cytoplasm"
+        }
+      ],
+      "github_run_id": "53063235305",
+      "local_date": "2027-01-01",
+      "nominal_ist": "06:00",
+      "nominal_slot": false,
+      "owner_comment_id": 8269198270,
+      "permalink_verified": false,
+      "question_generation": {
+        "draft_model": "gemini-3.8-flash",
+        "origin": "gemini-reviewed",
+        "review_model": "gemini-3.5-flash-lite",
+        "source_stem_hash": "805aaa9ac1db6aa63fa9fb54a979138d4776a9e792463d5775dccbcf482dad20"
+      },
+      "questions": [
+        "fact:digest-ileum",
+        "fact:cell-cytoplasm"
+      ],
+      "second_question_generation": {
+        "answer_revealed": false,
+        "origin": "verified-bank"
+      },
+      "status": "reserved",
+      "stems": [
+        "e1a24f479f75d8bc8349967e302f5c0b590b72dafb7d4b920674e8c6a0e76926",
+        "c69cfe381b61dd795ca94de996b32a380c01e4ec060fa4f55a16115d614b9ce1"
+      ],
+      "trigger": "recover"
+    },
     "reel-test-2026-12-28": {
       "asset_sha256": {
         "cover.jpg": "599a31b53f4ef0fdfeeed8bb82cba058872d230a92fa108e65331ae7a940d5ba",
@@ -988,7 +1045,9 @@
     "fact:repro-gonads",
     "fact:skeletal-tissue",
     "fact:cell-nucleus",
-    "fact:digest-accessory"
+    "fact:digest-accessory",
+    "fact:digest-ileum",
+    "fact:cell-cytoplasm"
   ],
   "used_stem_texts": [
     "a cerebrospinal fluid tube is designated for bacterial culture in suspected acute meningococcal meningitis a porter may be delayed which handling plan should the nurse question immediately",
@@ -1008,12 +1067,15 @@
     "which meningeal layer is closely attached to the surface of the brain",
     "which organ is the female gonad",
     "which pair makes up the central nervous system",
+    "which part of the small intestine connects to the large intestine",
     "which recent medication exposure can make candidiasis more likely by disturbing the body s normal microbial balance",
+    "which small intestinal segment joins the large intestine",
     "which structure contains most of the genetic material of a typical human cell",
     "which structure forms clusters of lymphatic tissue near the throat openings",
     "which structure usually carries a nerve impulse away from its cell body",
     "which structures form the internal lattice of spongy bone",
     "which term describes dense bone tissue built from closely arranged osteons",
+    "which term describes the cell contents between the membrane and nucleus",
     "which term describes the end portion of a long bone",
     "which term describes the fluid filled interconnected cavities inside the brain",
     "which term describes the primary organs that produce reproductive cells and sex hormones",
@@ -1046,7 +1108,10 @@
     "a3844d9843650dc384a2c3b5dd50334b9979bfaf99cd3ee537f9bd4c5fd058fd",
     "32690fa9f4568c28078dcd23b5c34eb0ee72ab12d357631c048e4c01f8fc884b",
     "ed02ee9da1f1eec96e9ad16e58dd22be48704f267b9c1ae69ac4287b848d284d",
-    "8550de7911401519a62d94678b1ea64140f08096f132e300b0df78ec6d5a1749"
+    "8550de7911401519a62d94678b1ea64140f08096f132e300b0df78ec6d5a1749",
+    "e1a24f479f75d8bc8349967e302f5c0b590b72dafb7d4b920674e8c6a0e76926",
+    "c69cfe381b61dd795ca94de996b32a380c01e4ec060fa4f55a16115d614b9ce1",
+    "805aaa9ac1db6aa63fa9fb54a979138d4776a9e792463d5775dccbcf482dad20"
   ],
   "version": 1
 }
