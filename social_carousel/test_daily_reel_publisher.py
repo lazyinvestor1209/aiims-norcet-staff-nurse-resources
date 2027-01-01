@@ -95,6 +95,21 @@ class DailyGateTests(unittest.TestCase):
             data=recovery();data["comment"].update(body=f"reel-recover 2027-01-02 {hour:02d}",created_at=stamp.isoformat(),updated_at=stamp.isoformat())
             with self.assertRaisesRegex(ValueError,"NURSING_NOMINAL_REEL_HELD"):
                 validate(data,stamp,RECOVER_ENV)
+    def test_generic_manual_reels_held_on_actual_jan2_including_late_comment(self):
+        env={**RECOVER_ENV,"GITHUB_ACTOR_ID":str(OWNER_ID)}
+        for command in ("quiz","reel"):
+            before=dt.datetime(2027,1,1,23,59,tzinfo=TZ)
+            data=recovery();data["issue"]["number"]=800
+            stamp=(before-dt.timedelta(minutes=1)).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            data["comment"].update(body=command,created_at=stamp,updated_at=stamp)
+            self.assertEqual(validate(data,before,env).mode,"manual")
+            after=before+dt.timedelta(minutes=2)
+            with self.assertRaisesRegex(ValueError,"NURSING_GENERIC_MANUAL_REEL_HELD"):
+                validate(data,after,env,initial=False)
+            fresh=after.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            data["comment"].update(created_at=fresh,updated_at=fresh)
+            with self.assertRaisesRegex(ValueError,"NURSING_GENERIC_MANUAL_REEL_HELD"):
+                validate(data,after,env)
     def test_wrong_runner_context_rejected(self):
         for key,val in (("GITHUB_EVENT_NAME","workflow_dispatch"),("GITHUB_EVENT_NAME","push"),
                         ("GITHUB_EVENT_NAME","pull_request"),("GITHUB_REF","refs/heads/other"),
@@ -471,5 +486,25 @@ class DailyPublisherTests(unittest.TestCase):
         self.assertEqual(self.state.data["slots"][TRIGGER.slot]["status"],"publishing")
         self.assertNotIn("failed_before_publish",[x["slots"][TRIGGER.slot]["status"] for x in self.state.saved])
         self.meta.publish.assert_not_called()
+
+class HeldProgramTests(unittest.TestCase):
+    def test_future_19_route_preserves_old_slots(self):
+        from schedule_profile import program,reel_hours,reel_kind,nominal_aliases
+        day=dt.date(2027,1,5)
+        self.assertIsNone(program.CUTOVER)
+        self.assertEqual(reel_hours(day),(6,16,20))
+        with patch.object(program,"CUTOVER",day):
+            self.assertEqual(reel_hours(day),(6,16,19))
+            self.assertEqual([reel_kind(day,h) for h in (6,16,19)],["clinical_mcq_reel","concept_reel","mcq_reel"])
+            # Actual interim hold remains mandatory even if schedule is edited.
+            with self.assertRaisesRegex(ValueError,"NURSING_NOMINAL_REEL_HELD"):
+                validate({"schedule":"30 13 * * *"},dt.datetime.combine(day,dt.time(19,5),tzinfo=TZ),ENV)
+            # Exercise prospective route only in a test-only mock of the later coordinated hold retirement.
+            with patch("daily_reel_event.LEGACY_NOMINAL_REELS_HELD_FROM",dt.date.max):
+                self.assertEqual(validate({"schedule":"30 13 * * *"},dt.datetime.combine(day,dt.time(19,5),tzinfo=TZ),ENV).slot,"reel-2027-01-05-19")
+            self.assertEqual(nominal_aliases("reel-2027-01-05-19"),("reel-2027-01-05-19","2027-01-05-19"))
+            self.assertEqual(reel_hours(day-dt.timedelta(days=1)),(6,16,20))
+            with self.assertRaisesRegex(ValueError,"Unexpected daily Reel cron"):
+                validate({"schedule":"30 14 * * *"},dt.datetime.combine(day,dt.time(20,5),tzinfo=TZ),ENV)
 
 if __name__=="__main__":unittest.main()

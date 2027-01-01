@@ -33,13 +33,13 @@ class TestRecoveryEvent(unittest.TestCase):
     def test_all_slots_on_future_calendar_date(self):
         for hour in (7,10,13):
             with self.subTest(hour=hour):
-                now=dt.datetime(2027,1,1,hour,10,tzinfo=TZ)
+                now=dt.datetime(2027,1,2,hour,10,tzinfo=TZ)
                 candidate=copy.deepcopy(self.payload)
-                candidate["comment"]["body"]=f"recover 2027-01-01 {hour:02d}"
+                candidate["comment"]["body"]=f"recover 2027-01-02 {hour:02d}"
                 stamp=(now-dt.timedelta(minutes=1)).astimezone(dt.timezone.utc).isoformat()
                 candidate["comment"]["created_at"]=candidate["comment"]["updated_at"]=stamp
                 if hour==10:
-                    self.assertEqual(validate(candidate,now,self.env),("recover","2027-01-01",hour))
+                    self.assertEqual(validate(candidate,now,self.env),("recover","2027-01-02",hour))
                 else:
                     with self.assertRaises(ValueError):validate(candidate,now,self.env)
     def test_latest_concept_recovery_uses_original_key_and_old_slots_stay_valid(self):

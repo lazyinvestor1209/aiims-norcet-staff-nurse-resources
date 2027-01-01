@@ -20,6 +20,7 @@ on:
   pull_request:
     paths:
       - 'social_carousel/**'
+      - 'social_voice/**'
       - '.github/workflows/sarkaripe-instagram-daily-reels.yml'
 
 permissions:
@@ -120,5 +121,7 @@ jobs:
           IG_USER_ID: ${{ vars.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_GEMINI_ENABLED: ${{ vars.IG_GEMINI_ENABLED }}
+          IG_VOICE_FREE_TIER_VERIFIED: ${{ vars.IG_VOICE_FREE_TIER_VERIFIED }}
+          IG_VOICE_PROJECT_ISOLATED: ${{ vars.IG_VOICE_PROJECT_ISOLATED }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: /usr/bin/python3 social_carousel/daily_reel_publisher.py
