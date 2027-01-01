@@ -699,6 +699,6 @@ test("actual Worker JSON contains only safe diagnostic details for a transport e
   assert.equal(body.status,"github-read-transport");assert.equal(body.diagnostic.stage,"transport");
   assert.ok(["repository-metadata","authenticated-user"].includes(body.diagnostic.target));
   assert.equal(body.githubWrites,false);assert.equal(body.durableWrites,false);
-  assert.doesNotMatch(JSON.stringify(body),/private|synthetic|fixture-token|https:\\//);
+  assert.doesNotMatch(JSON.stringify(body),/private|synthetic|fixture-token|https:/);
  }finally{globalThis.fetch=oldFetch}
 });
