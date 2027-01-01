@@ -1,0 +1,502 @@
+[
+ {
+  "id": "ssc:gd-2026-m02-e01",
+  "chapterId": "english",
+  "topicId": "synonym",
+  "difficulty": "easy",
+  "text": "The word nearest in meaning to 'abandon' is:",
+  "options": [
+   "Adopt",
+   "Protect",
+   "Collect",
+   "Desert"
+  ],
+  "answer": 3,
+  "rationale": "To abandon is to desert.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-02"
+ },
+ {
+  "id": "ssc:gd-2026-m02-e02",
+  "chapterId": "english",
+  "topicId": "antonym",
+  "difficulty": "easy",
+  "text": "The opposite of 'scarce' is:",
+  "options": [
+   "Plentiful",
+   "Small",
+   "Costly",
+   "Rare"
+  ],
+  "answer": 0,
+  "rationale": "Scarce means in short supply.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-02"
+ },
+ {
+  "id": "ssc:gd-2026-m02-e03",
+  "chapterId": "english",
+  "topicId": "spelling",
+  "difficulty": "easy",
+  "text": "Pick the word that is written correctly.",
+  "options": [
+   "Accommodate",
+   "Accomodate",
+   "Acomodate",
+   "Acommodate"
+  ],
+  "answer": 0,
+  "rationale": "Double c and double m.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-02"
+ },
+ {
+  "id": "ssc:gd-2026-m02-e04",
+  "chapterId": "english",
+  "topicId": "one-word",
+  "difficulty": "easy",
+  "text": "A place where bees are kept is called:",
+  "options": [
+   "Nursery",
+   "Aquarium",
+   "Aviary",
+   "Apiary"
+  ],
+  "answer": 3,
+  "rationale": "An apiary houses beehives.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-02"
+ },
+ {
+  "id": "ssc:gd-2026-m02-e05",
+  "chapterId": "english",
+  "topicId": "idiom",
+  "difficulty": "easy",
+  "text": "'To break the ice' means to:",
+  "options": [
+   "end a friendship",
+   "start a conversation in an awkward situation",
+   "damage something",
+   "work in the cold"
+  ],
+  "answer": 1,
+  "rationale": "It eases initial stiffness.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-02"
+ },
+ {
+  "id": "ssc:gd-2026-m02-e06",
+  "chapterId": "english",
+  "topicId": "article",
+  "difficulty": "easy",
+  "text": "Mount Everest is ___ highest peak in the world.",
+  "options": [
+   "a",
+   "an",
+   "no article",
+   "the"
+  ],
+  "answer": 3,
+  "rationale": "Superlatives take the.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-02"
+ },
+ {
+  "id": "ssc:gd-2026-m02-e07",
+  "chapterId": "english",
+  "topicId": "preposition",
+  "difficulty": "easy",
+  "text": "The train will arrive ___ 6 o'clock.",
+  "options": [
+   "on",
+   "at",
+   "by means of",
+   "in"
+  ],
+  "answer": 1,
+  "rationale": "Use at for clock time.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-02"
+ },
+ {
+  "id": "ssc:gd-2026-m02-e08",
+  "chapterId": "english",
+  "topicId": "agreement",
+  "difficulty": "easy",
+  "text": "The quality of these mangoes ___ good.",
+  "options": [
+   "have been",
+   "were",
+   "are",
+   "is"
+  ],
+  "answer": 3,
+  "rationale": "The subject is 'quality', which is singular.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-02"
+ },
+ {
+  "id": "ssc:gd-2026-m02-e09",
+  "chapterId": "english",
+  "topicId": "tense",
+  "difficulty": "medium",
+  "text": "By the time the doctor came, the patient ___.",
+  "options": [
+   "recovers",
+   "has recovered",
+   "had recovered",
+   "will recover"
+  ],
+  "answer": 2,
+  "rationale": "The earlier past action takes the past perfect.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-02"
+ },
+ {
+  "id": "ssc:gd-2026-m02-e10",
+  "chapterId": "english",
+  "topicId": "error-spotting",
+  "difficulty": "easy",
+  "text": "Find the part with an error: (Each of the boys) / (have brought) / (his own) / (lunch box.)",
+  "options": [
+   "Each of the boys",
+   "have brought",
+   "lunch box",
+   "his own"
+  ],
+  "answer": 1,
+  "rationale": "'Each' takes has.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-02"
+ },
+ {
+  "id": "ssc:gd-2026-m02-e11",
+  "chapterId": "english",
+  "topicId": "improvement",
+  "difficulty": "easy",
+  "text": "Improve the bracketed part: He is (more taller) than his brother.",
+  "options": [
+   "most tall",
+   "No improvement",
+   "taller",
+   "more tall"
+  ],
+  "answer": 2,
+  "rationale": "Do not double the comparative.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-02"
+ },
+ {
+  "id": "ssc:gd-2026-m02-e12",
+  "chapterId": "english",
+  "topicId": "passive",
+  "difficulty": "easy",
+  "text": "Passive voice of 'Rina is writing a letter':",
+  "options": [
+   "A letter is being written by Rina.",
+   "A letter has been written by Rina.",
+   "A letter was being written by Rina.",
+   "A letter is written by Rina."
+  ],
+  "answer": 0,
+  "rationale": "Present continuous becomes is being + participle.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-02"
+ },
+ {
+  "id": "ssc:gd-2026-m02-e13",
+  "chapterId": "english",
+  "topicId": "narration",
+  "difficulty": "medium",
+  "text": "Reported form: She said to me, \"Where do you live?\"",
+  "options": [
+   "She asked me where did I live.",
+   "She told me where I live.",
+   "She asked me where I lived.",
+   "She asked me where do I live."
+  ],
+  "answer": 2,
+  "rationale": "Reported questions use statement word order.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-02"
+ },
+ {
+  "id": "ssc:gd-2026-m02-e14",
+  "chapterId": "english",
+  "topicId": "conjunction",
+  "difficulty": "easy",
+  "text": "___ it was raining, the match continued.",
+  "options": [
+   "Unless",
+   "Therefore",
+   "Although",
+   "Because"
+  ],
+  "answer": 2,
+  "rationale": "Although shows contrast.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-02"
+ },
+ {
+  "id": "ssc:gd-2026-m02-e15",
+  "chapterId": "english",
+  "topicId": "phrasal-verb",
+  "difficulty": "easy",
+  "text": "Firefighters \"put out\" the blaze. Here the phrase means:",
+  "options": [
+   "reported",
+   "extinguished",
+   "watched",
+   "spread"
+  ],
+  "answer": 1,
+  "rationale": "To put out a fire is to extinguish it.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-02"
+ },
+ {
+  "id": "ssc:gd-2026-m02-e16",
+  "chapterId": "english",
+  "topicId": "passage-definition",
+  "difficulty": "easy",
+  "text": "A stepwell is a structure in which steps lead down to water. Many were built in western India, where rainfall is seasonal. As the water level fell in summer, people simply walked further down. Several stepwells also offered travellers a cool place to rest.\n\nWhat is a stepwell?",
+  "options": [
+   "A structure with steps leading down to water",
+   "A tower for storing grain",
+   "A canal across fields",
+   "A hilltop fort"
+  ],
+  "answer": 0,
+  "rationale": "Stated in the first sentence.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-02"
+ },
+ {
+  "id": "ssc:gd-2026-m02-e17",
+  "chapterId": "english",
+  "topicId": "passage-reason",
+  "difficulty": "easy",
+  "text": "A stepwell is a structure in which steps lead down to water. Many were built in western India, where rainfall is seasonal. As the water level fell in summer, people simply walked further down. Several stepwells also offered travellers a cool place to rest.\n\nWhy could people use a stepwell in summer?",
+  "options": [
+   "Water was pumped upward.",
+   "Rain fell heavily then.",
+   "They could walk further down to the water.",
+   "A river filled it daily."
+  ],
+  "answer": 2,
+  "rationale": "The third sentence explains this.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-02"
+ },
+ {
+  "id": "ssc:gd-2026-m02-e18",
+  "chapterId": "english",
+  "topicId": "passage-use",
+  "difficulty": "easy",
+  "text": "A stepwell is a structure in which steps lead down to water. Many were built in western India, where rainfall is seasonal. As the water level fell in summer, people simply walked further down. Several stepwells also offered travellers a cool place to rest.\n\nBesides providing water, some stepwells served as:",
+  "options": [
+   "schools",
+   "granaries",
+   "markets",
+   "resting places"
+  ],
+  "answer": 3,
+  "rationale": "Travellers could rest there.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-02"
+ },
+ {
+  "id": "ssc:gd-2026-m02-e19",
+  "chapterId": "english",
+  "topicId": "cloze",
+  "difficulty": "easy",
+  "text": "The sun ___ in the east.",
+  "options": [
+   "rises",
+   "rising",
+   "rise",
+   "rose up to"
+  ],
+  "answer": 0,
+  "rationale": "A general truth takes the simple present.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-02"
+ },
+ {
+  "id": "ssc:gd-2026-m02-e20",
+  "chapterId": "english",
+  "topicId": "sentence-order",
+  "difficulty": "easy",
+  "text": "Order the parts: P. a new library / Q. last month / R. our school / S. opened",
+  "options": [
+   "SQRP",
+   "RSPQ",
+   "PRSQ",
+   "QPSR"
+  ],
+  "answer": 1,
+  "rationale": "Our school opened a new library last month.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-02"
+ }
+]
