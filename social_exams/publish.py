@@ -16,7 +16,7 @@ from urllib import request,error,parse
 from zoneinfo import ZoneInfo
 from publisher import Meta, NoRedirect, run_git, validate_public_images, write_media, DEFAULT_API_VERSION
 from bank import CRONS, SLOTS, NEW_SLOTS, THREE_REEL_SLOTS, SCHEDULE_CUTOVER, THREE_REELS_CUTOVER, slots_for, format_for, choose, history_dates
-from exams_recovery_event import event_mode
+from exams_recovery_event import event_mode, require_nominal_slot_open
 from priority import TOPICS
 from reels import timed_plan, concept_plan, encode, reel_caption, MCQ_SECONDS, CONCEPT_SECONDS
 from ai import prepare
@@ -120,7 +120,9 @@ def authorize(now):
         raise RuntimeError("Exams scheduled publishing is disabled.")
     if os.environ.get("EXAMS_IG_TOKEN_SOURCE")!="dedicated":
         raise RuntimeError("Select verified Exams token source before publishing.")
-    return slot_for(now,os.environ.get("EXAMS_IG_CRON",""))
+    slot,hour=slot_for(now,os.environ.get("EXAMS_IG_CRON",""))
+    require_nominal_slot_open(now,dt.date.fromisoformat(slot[:10]),hour)
+    return slot,hour
 
 def authorize_owner(now):
     main_context("issue_comment")
