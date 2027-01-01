@@ -2,7 +2,7 @@ import datetime as dt
 from hashlib import sha256
 import unittest
 from unittest.mock import patch
-from preview import authorize,DAY,TZ,proof_for,PreviewError,MODEL,WORKFLOW,REPO,REPO_ID,OWNER_ID,exact_manifest,frame_counts,RATE
+from preview import authorize,DAY,TZ,PROVIDER_DAY,proof_for,PreviewError,MODEL,WORKFLOW,REPO,REPO_ID,OWNER_ID,exact_manifest,frame_counts,RATE
 
 class MorningPreviewTests(unittest.TestCase):
     def test_exact_source_fixtures(self):
@@ -11,15 +11,26 @@ class MorningPreviewTests(unittest.TestCase):
         with self.assertRaisesRegex(PreviewError,"MORNING_PREVIEW_RELEASE_HELD"):proof_for("nursing",{})
     def test_two_distinct_project_mapping(self):
         keys={"nursing":"synthetic-key-not-real-N001","exams":"synthetic-key-not-real-E002"}
-        proofs={a:{"project":f"gen-lang-client-{i+10}","hint_hash":sha256(keys[a][-4:].encode()).hexdigest(),
-                   "day":DAY.isoformat(),"free":True,"model":MODEL,"remaining":2,"owner_evidence":"synthetic-review"} for i,a in enumerate(keys)}
+        now=dt.datetime.combine(DAY,dt.time(6,5),tzinfo=TZ)
+        self.assertEqual(PROVIDER_DAY,dt.date(2027,1,1))
+        proofs={a:{"project_sha256":sha256(f"synthetic-project-{i}".encode()).hexdigest(),"hint_hash":sha256(keys[a][-4:].encode()).hexdigest(),
+                   "nominal_day":DAY.isoformat(),"provider_day":PROVIDER_DAY.isoformat(),"free":True,"model":MODEL,"remaining":2,"owner_evidence":"synthetic-review"} for i,a in enumerate(keys)}
         with patch("preview.N_KEY_HINT_PIN",proofs["nursing"]["hint_hash"]):
-            self.assertEqual(proof_for("nursing",keys,proofs,True),proofs["nursing"]["project"])
-            self.assertEqual(proof_for("exams",keys,proofs,True),proofs["exams"]["project"])
-            proofs["exams"]["project"]=proofs["nursing"]["project"]
-            with self.assertRaises(PreviewError):proof_for("exams",keys,proofs,True)
-            proofs["exams"]["project"]="gen-lang-client-11";proofs["exams"]["remaining"]=0
-            with self.assertRaises(PreviewError):proof_for("exams",keys,proofs,True)
+            self.assertEqual(proof_for("nursing",keys,proofs,True,now),proofs["nursing"]["project_sha256"])
+            self.assertEqual(proof_for("exams",keys,proofs,True,now),proofs["exams"]["project_sha256"])
+            proofs["exams"]["project_sha256"]=proofs["nursing"]["project_sha256"]
+            with self.assertRaises(PreviewError):proof_for("exams",keys,proofs,True,now)
+            proofs["exams"]["project_sha256"]=sha256(b"synthetic-project-1").hexdigest()
+            boundary=dt.datetime.combine(DAY,dt.time(13,29),tzinfo=TZ)
+            with self.assertRaisesRegex(PreviewError,"MORNING_PROVIDER_RESET_BOUNDARY_HELD"):
+                proof_for("exams",keys,proofs,True,boundary)
+            wrong_day=dt.datetime.combine(DAY,dt.time(13,31),tzinfo=TZ)
+            with self.assertRaisesRegex(PreviewError,"MORNING_PROVIDER_QUOTA_DAY_CHANGED_NO_RETRY"):
+                proof_for("exams",keys,proofs,True,wrong_day)
+            proofs["exams"]["provider_day"]=DAY.isoformat()
+            with self.assertRaises(PreviewError):proof_for("exams",keys,proofs,True,now)
+            proofs["exams"]["provider_day"]=PROVIDER_DAY.isoformat();proofs["exams"]["remaining"]=0
+            with self.assertRaises(PreviewError):proof_for("exams",keys,proofs,True,now)
     def test_exact_date_and_trigger(self):
         env={"GITHUB_REPOSITORY":REPO,"GITHUB_REPOSITORY_ID":REPO_ID,"GITHUB_REF":"refs/heads/main","GITHUB_WORKFLOW_REF":WORKFLOW,
              "GITHUB_RUN_ATTEMPT":"1","GITHUB_ACTOR_ID":OWNER_ID,"GITHUB_RUN_ID":"123","GITHUB_EVENT_NAME":"schedule"}

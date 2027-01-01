@@ -25,6 +25,8 @@ OWNER_ID="360935507"
 WORKFLOW=f"{REPO}/.github/workflows/morning-reel-preview.yml@refs/heads/main"
 DAY=dt.date(2027,1,2)
 TZ=ZoneInfo("Asia/Kolkata")
+PT=ZoneInfo("America/Los_Angeles")
+PROVIDER_DAY=dt.datetime.combine(DAY,dt.time(6),TZ).astimezone(PT).date()
 NOMINAL="2027-01-02-06"
 MODEL="gemini-3.8-flash-lite-tts"
 VOICE="Kore"
@@ -67,31 +69,38 @@ def exact_manifest(account):
         raise PreviewError("MORNING_TRANSCRIPT_MISMATCH")
     return m
 
-def proof_for(account,keys,proofs=None,enabled=None):
+def proof_for(account,keys,proofs=None,enabled=None,now=None):
     if enabled is None:enabled=LIVE_ENABLED
     if proofs is None:proofs=FREE_PROOFS
     if enabled is not True:raise PreviewError("MORNING_PREVIEW_RELEASE_HELD")
+    instant=now if now is not None else dt.datetime.now(dt.timezone.utc)
+    if instant.tzinfo is None or instant.astimezone(PT).date()!=PROVIDER_DAY:
+        raise PreviewError("MORNING_PROVIDER_QUOTA_DAY_CHANGED_NO_RETRY")
+    reset=dt.datetime.combine(PROVIDER_DAY+dt.timedelta(days=1),dt.time(),PT)
+    if reset.astimezone(dt.timezone.utc)-instant.astimezone(dt.timezone.utc)<=dt.timedelta(minutes=3):
+        raise PreviewError("MORNING_PROVIDER_RESET_BOUNDARY_HELD")
     if type(proofs) is not dict or set(proofs)!={"nursing","exams"}:
         raise PreviewError("MORNING_DISTINCT_FREE_PROJECTS_MISSING")
     projects=[]
     for a in ("nursing","exams"):
         proof=proofs[a];key=keys.get(a)
         if (not isinstance(key,str) or len(key)<20 or key.strip()!=key or any(c.isspace() for c in key)
-            or type(proof) is not dict or set(proof)!={"project","hint_hash","day","free","model","remaining","owner_evidence"}
-            or proof["free"] is not True or proof["model"]!=MODEL or proof["day"]!=DAY.isoformat()
+            or type(proof) is not dict or set(proof)!={"project_sha256","hint_hash","nominal_day","provider_day","free","model","remaining","owner_evidence"}
+            or proof["free"] is not True or proof["model"]!=MODEL or proof["nominal_day"]!=DAY.isoformat()
+            or proof["provider_day"]!=PROVIDER_DAY.isoformat()
             or type(proof["remaining"]) is not int or not 1<=proof["remaining"]<=10
-            or not isinstance(proof["project"],str) or not re.fullmatch(r"gen-lang-client-[0-9]+",proof["project"])
+            or not isinstance(proof["project_sha256"],str) or not re.fullmatch(r"[0-9a-f]{64}",proof["project_sha256"])
             or not isinstance(proof["owner_evidence"],str) or not proof["owner_evidence"]
             or proof["hint_hash"]!=sha256(key[-4:].encode()).hexdigest()):
             raise PreviewError("MORNING_FREE_PROJECT_BINDING_UNVERIFIED")
         if a=="nursing" and proof["hint_hash"]!=N_KEY_HINT_PIN:
             raise PreviewError("MORNING_NURSING_PROJECT_BINDING_CHANGED")
-        projects.append(proof["project"])
+        projects.append(proof["project_sha256"])
     if projects[0]==projects[1] or keys["nursing"]==keys["exams"] or proofs["nursing"]["hint_hash"]==proofs["exams"]["hint_hash"]:
         raise PreviewError("MORNING_DISTINCT_FREE_PROJECTS_REQUIRED")
     # Masked suffix correlation is not cryptographic project identity. An
     # independent owner-reviewed exact project mapping is required in proof.
-    return proofs[account]["project"]
+    return proofs[account]["project_sha256"]
 
 def authorize(now,env,payload):
     if (env.get("GITHUB_REPOSITORY")!=REPO or env.get("GITHUB_REPOSITORY_ID")!=REPO_ID
@@ -147,8 +156,9 @@ def env_keys():
     return {"nursing":os.environ.get("MORNING_NURSING_KEY",""),"exams":os.environ.get("MORNING_EXAMS_KEY","")}
 
 def live_auth(account):
-    event=authorize(dt.datetime.now(dt.timezone.utc),os.environ,json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text()))
-    project=proof_for(account,env_keys())
+    now=dt.datetime.now(dt.timezone.utc)
+    event=authorize(now,os.environ,json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text()))
+    project=proof_for(account,env_keys(),now=now)
     head=current_main()
     existing_slot(account)
     return event,project,head
@@ -159,7 +169,7 @@ def reserve(count,account,auth):
     ref=f"refs/heads/preview-voice-reservations/{NOMINAL}/{account}"
     if git("ls-remote","--heads","origin",ref):raise PreviewError("MORNING_CALL_ALREADY_RESERVED_NO_RETRY")
     receipt={"schema":1,"status":"reserved-do-not-replay","preview_only":True,"nominal":NOMINAL,
-             "account":account,"project":project,"model":MODEL,"voice":VOICE,"calls":1,
+             "account":account,"project_sha256":project,"provider_day":PROVIDER_DAY.isoformat(),"model":MODEL,"voice":VOICE,"calls":1,
              "run_id":event,"source_head":head,"source_id":SOURCE_ID[account],
              "transcript_sha256":TRANSCRIPT[account],"created_utc":dt.datetime.now(dt.timezone.utc).isoformat()}
     blob=git("hash-object","-w","--stdin",stdin=(json.dumps(receipt,sort_keys=True)+"\n").encode())
