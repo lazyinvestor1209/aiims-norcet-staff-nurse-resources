@@ -1577,7 +1577,7 @@ def verify_master_series(page, inventory):
                 flex_page.get_by_role("button",name="Mark for Review",exact=True).click()
                 peer=flex_ctx.new_page()
                 try:
-                    peer.clock.install(time=flex_page.evaluate("()=>Date.now()"))
+                    # BrowserContext clock already applies to this peer tab.
                     peer.route("**/study-metrics.json",lambda route:route.fulfill(json=flex_payload))
                     peer.route("**/source-cache/"+flex_rec["path"],lambda route:route.fulfill(content_type="text/markdown;charset=utf-8",body=flex_source["bytes"]))
                     peer.route("**/site-catalog.json",lambda route:route.fulfill(json={"assets":[asset]}))
