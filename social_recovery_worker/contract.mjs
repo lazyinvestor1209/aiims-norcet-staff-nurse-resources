@@ -27,13 +27,13 @@ export const CONTRACTS=Object.freeze({
     markers:['if slot in state.data["slots"] or (not manual and slot.endswith("00") and slot[:-2]+"30" in state.data["slots"]):',
       'narrated=planned_kind!="carousel" and voice_enabled(state.data,api,now=dt.datetime.now(TZ))','reserve_voice_attempt(state.data,slot,os.environ.get("GITHUB_RUN_ID",""),dt.datetime.now(dt.timezone.utc),calls)','state.save("Reserve Exams voice quota "+slot)','hashes,narration=render_voice(phases,folder,reserve_calls,os.environ["EXAMS_GEMINI_API_KEY"])','state.data["slots"][slot]=entry','state.save("Reserve Exams slot "+slot)','entry.update(status="publishing",creation_id=container)',
       'state.save("Record Exams publish intent "+slot)','mid=api.publish(user,container)'],
-    digest:"307f4f69dfbc260dc8a4a013134b1c3654a2429cf1106d0a39af07310a5cdcd9"
+    digest:"80cc635289670a08ef9cff9f137763eef5580fedb5f255486e8ef3813b74f943"
   },
   "social_carousel/nursing_voice.py": {
-    blocks:["voice_required","require_voice_evidence","reserve_voice_calls","narration_client"],constants:['CAP=7','VOICE_RELEASE_DATE=dt.date.max'],markers:[],digest:"af7537c7743716a779c2d02ad151d7b6c3cd5ffdbdee68fc97e8f682cf81cc1e"
+    blocks:["voice_required","require_voice_evidence","reserve_voice_calls","narration_client"],constants:['CAP=7','VOICE_RELEASE_DATE=dt.date.max'],markers:[],digest:"1569c761dba7fcdf90439d2da47bf0908d18edefeaf044b5577e762cd56173da"
   },
   "social_exams/voice_reels.py": {
-    blocks:["validate_voice_attempts","reserve_voice_attempt","voice_required","require_voice_epoch","voice_enabled"],constants:['DAILY_CALLS=7','VOICE_RELEASE_DATE=dt.date.max'],markers:[],digest:"0d4aee3fed61a36d18dcc25bdacee886036310f9ce46c603e7578c03406d0335"
+    blocks:["validate_voice_attempts","reserve_voice_attempt","voice_required","require_voice_epoch","voice_enabled"],constants:['DAILY_CALLS=7','VOICE_RELEASE_DATE=dt.date.max'],markers:[],digest:"c7f0a5c071d56d9a479e5ab7fc0e28f60545b8fdf9eb40307713b3d12a2d6227"
   },
   "social_carousel/nursing_brand.py": {
     blocks:["confirmed_username","bind_verified_username"],
@@ -45,12 +45,13 @@ export const CONTRACTS=Object.freeze({
     constants:['EXACT_EXAMS_ID="17841476010893269"','LEGACY_ACCOUNT="sarkaripe.exams"','RENAMED_ACCOUNT="justmockai.exams"'],
     markers:[],digest:"05a0504b7dac16aafe88156d3354ccd5fce444dcc1631feec42d57712d422f0e"
   },
-  "social_carousel/schedule_profile.py": {blocks:["carousel_hours","reel_hours","reel_kind","requires_pair","delivery_minutes","nominal_aliases"],constants:['SCHEDULE_CUTOVER=dt.date(2026,12,31)','LEGACY_CAROUSEL_HOURS=(6,13,18)','CAROUSEL_HOURS=(7,13)','LEGACY_REEL_HOURS=(7,20,22)','REEL_HOURS=(6,18,20,22)','THREE_REELS_CUTOVER=dt.date(2027,1,1)','THREE_REEL_CAROUSEL_HOURS=(10,)','THREE_REEL_HOURS=(6,16,20)'],markers:[],digest:"a24e7a09ef3764b99286c6ca831013cb13170a79645e029c47e72c8f03d5f905"},
-  "social_exams/bank.py": {blocks:["slots_for"],constants:['SCHEDULE_CUTOVER=Date(2026,12,31)','SLOTS={6:"carousel",10:"concept_reel",14:"carousel",18:"mcq_reel"}','NEW_SLOTS={6:"mcq_reel",10:"carousel",14:"carousel",18:"mcq_reel",20:"mcq_reel",22:"concept_reel"}','THREE_REELS_CUTOVER=Date(2027,1,1)','THREE_REEL_SLOTS={6:"mcq_reel",10:"carousel",16:"mcq_reel",20:"concept_reel"}','CRONS={"30 0 * * *":6,"30 4 * * *":10,"30 8 * * *":14,"30 10 * * *":16,"30 12 * * *":18,"30 14 * * *":20,"30 16 * * *":22}'],markers:[],digest:"38df308e5c0cbcb8bcaab0f5603ee01d541bbf46dfda6b7721186db201b6337a"}
+  "social_carousel/schedule_profile.py": {blocks:["carousel_hours","reel_hours","reel_kind","requires_pair","delivery_minutes","nominal_aliases"],constants:['SCHEDULE_CUTOVER=dt.date(2026,12,31)','LEGACY_CAROUSEL_HOURS=(6,13,18)','CAROUSEL_HOURS=(7,13)','LEGACY_REEL_HOURS=(7,20,22)','REEL_HOURS=(6,18,20,22)','THREE_REELS_CUTOVER=dt.date(2027,1,1)','THREE_REEL_CAROUSEL_HOURS=(10,)','THREE_REEL_HOURS=(6,16,20)'],markers:[],digest:"817d0a411dcfac8d58ea85d47e9f76cec965005e2d660039531e26c36c534b01"},
+  "social_program.py": {blocks:["active","needs_3d","require_program_reel"],constants:['CUTOVER = None','REEL_HOURS=(6,16,19)','CAROUSEL_HOURS=(10,)','EXAMS_SLOTS={6:"mcq_reel",10:"carousel",16:"concept_reel",19:"mcq_reel"}','NURSING_REELS={6:"clinical_mcq_reel",16:"concept_reel",19:"mcq_reel"}','REEL_CRONS={"30 0 * * *":6,"30 10 * * *":16,"30 13 * * *":19}'],markers:[],digest:"9e20cda37284187090cf8dbcb60fda1172a0743dc17832da84bc90fa72c442bf"},
+  "social_exams/bank.py": {blocks:["slots_for"],constants:['SCHEDULE_CUTOVER=Date(2026,12,31)','SLOTS={6:"carousel",10:"concept_reel",14:"carousel",18:"mcq_reel"}','NEW_SLOTS={6:"mcq_reel",10:"carousel",14:"carousel",18:"mcq_reel",20:"mcq_reel",22:"concept_reel"}','THREE_REELS_CUTOVER=Date(2027,1,1)','THREE_REEL_SLOTS={6:"mcq_reel",10:"carousel",16:"mcq_reel",20:"concept_reel"}','CRONS={"30 0 * * *":6,"30 4 * * *":10,"30 8 * * *":14,"30 10 * * *":16,"30 12 * * *":18,"30 14 * * *":20,"30 16 * * *":22,"30 13 * * *":19}'],markers:[],digest:"6d5aab7d3287abe7ee9b10683367dcd8f952b1320d858065db591ef5f394f641"}
 });
 export const contractPaths=account=>account==="nursing"?
-  ["social_carousel/publisher.py","social_carousel/daily_reel_publisher.py","social_carousel/nursing_brand.py","social_carousel/schedule_profile.py","social_carousel/nursing_voice.py"]:
-  ["social_exams/publish.py","social_exams/bank.py","social_exams/branding.py","social_exams/voice_reels.py"];
+  ["social_carousel/publisher.py","social_carousel/daily_reel_publisher.py","social_carousel/nursing_brand.py","social_carousel/schedule_profile.py","social_carousel/nursing_voice.py","social_program.py"]:
+  ["social_exams/publish.py","social_exams/bank.py","social_exams/branding.py","social_exams/voice_reels.py","social_program.py"];
 export function contractText(path,source){
   const contract=CONTRACTS[path];
   if(!contract||typeof source!=="string")throw new Error("contract-source-missing");

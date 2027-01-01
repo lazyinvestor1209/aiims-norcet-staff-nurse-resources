@@ -30,10 +30,10 @@ export const ROUTES = Object.freeze([
     "social_carousel/recovery_event.py", "9766cdc595d6df05359acd52243162776fd08dea"),
   make("nursing-reel", "nursing", 820, "reel-recover", "sarkaripe-social-publisher-state",
     "reel", [7,20,22], [6,18,20,22], [6,16,20], "sarkaripe-instagram-daily-reels.yml", "5372392e93b73e96f8ac59796ee6145351621c6b",
-    "social_carousel/daily_reel_event.py", "d4e4663c817e84deb4b3d5ab00c21fd5a203fc57"),
+    "social_carousel/daily_reel_event.py", "d713b49fa865fab717ad6a84c394bf309e19297a"),
   make("exams", "exams", 886, "exams-recover", "sarkaripe-exams-publisher-state",
     "mixed", [6,10,14,18], [6,10,14,18,20,22], [6,10,16,20], "sarkaripe-exams-instagram.yml", "8292940dea6058556451fe6a6f62565e1dff12cd",
-    "social_exams/exams_recovery_event.py", "753a1d9a4b4746426cd2af939a234bbb055bc57a"),
+    "social_exams/exams_recovery_event.py", "775ce79a6137cdf676ae0f412d2e14622d7d1c5d"),
 ]);
 const SHA = /^[a-f0-9]{40}$/;
 const OFFSET=330*60_000,DAY_MS=86_400_000;
