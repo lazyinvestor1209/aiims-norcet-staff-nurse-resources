@@ -78,12 +78,23 @@ class DailyGateTests(unittest.TestCase):
             cron=f"30 {(hour-6)%24} * * *"
             data=recovery();data["comment"].update(body=f"reel-recover {day.isoformat()} {hour:02d}",created_at=stamp.isoformat(),updated_at=stamp.isoformat())
             self.assertEqual(validate({"schedule":cron},stamp,ENV).slot,f"reel-{day.isoformat()}-{hour:02d}")
-            self.assertEqual(validate(data,stamp+dt.timedelta(days=2),RECOVER_ENV).slot,f"reel-{day.isoformat()}-{hour:02d}")
+            before_hold=dt.datetime(2027,1,1,23,59,tzinfo=TZ)
+            self.assertEqual(validate(data,before_hold,RECOVER_ENV).slot,f"reel-{day.isoformat()}-{hour:02d}")
+            with self.assertRaisesRegex(ValueError,"NURSING_NOMINAL_REEL_HELD"):
+                validate(data,dt.datetime(2027,1,2,0,0,tzinfo=TZ),RECOVER_ENV)
         for day,hour in ((old,16),(THREE_REELS_CUTOVER,18),(THREE_REELS_CUTOVER,22)):
             stamp=dt.datetime.combine(day,dt.time(hour,5),tzinfo=TZ)
             data=recovery();data["comment"].update(body=f"reel-recover {day.isoformat()} {hour:02d}",created_at=stamp.isoformat(),updated_at=stamp.isoformat())
             with self.assertRaises(ValueError):validate({"schedule":f"30 {(hour-6)%24} * * *"},stamp,ENV)
             with self.assertRaises(ValueError):validate(data,stamp+dt.timedelta(days=2),RECOVER_ENV)
+    def test_new_nominal_reels_held_before_network_from_jan2(self):
+        for cron,hour in THREE_REEL_CRONS.items():
+            stamp=dt.datetime(2027,1,2,hour,5,tzinfo=TZ)
+            with self.assertRaisesRegex(ValueError,"NURSING_NOMINAL_REEL_HELD"):
+                validate({"schedule":cron},stamp,ENV)
+            data=recovery();data["comment"].update(body=f"reel-recover 2027-01-02 {hour:02d}",created_at=stamp.isoformat(),updated_at=stamp.isoformat())
+            with self.assertRaisesRegex(ValueError,"NURSING_NOMINAL_REEL_HELD"):
+                validate(data,stamp,RECOVER_ENV)
     def test_wrong_runner_context_rejected(self):
         for key,val in (("GITHUB_EVENT_NAME","workflow_dispatch"),("GITHUB_EVENT_NAME","push"),
                         ("GITHUB_EVENT_NAME","pull_request"),("GITHUB_REF","refs/heads/other"),
@@ -274,9 +285,6 @@ class StateStub:
 
 class DailyPublisherTests(unittest.TestCase):
     def setUp(self):
-        # Historical silent fixture; narration has a dedicated offline integration suite.
-        voice_patcher=patch("nursing_voice.voice_required",return_value=False)
-        voice_patcher.start();self.addCleanup(voice_patcher.stop)
         self.state=StateStub();self.old=copy.deepcopy(self.state.data["slots"])
         self.q=next(x for x in load_facts(p.ROOT) if x.id=="fact:neuro-cns")
         from daily_reel_preview import distinct_second
@@ -473,7 +481,12 @@ class HeldProgramTests(unittest.TestCase):
         with patch.object(program,"CUTOVER",day):
             self.assertEqual(reel_hours(day),(6,16,19))
             self.assertEqual([reel_kind(day,h) for h in (6,16,19)],["clinical_mcq_reel","concept_reel","mcq_reel"])
-            self.assertEqual(validate({"schedule":"30 13 * * *"},dt.datetime.combine(day,dt.time(19,5),tzinfo=TZ),ENV).slot,"reel-2027-01-05-19")
+            # Actual interim hold remains mandatory even if schedule is edited.
+            with self.assertRaisesRegex(ValueError,"NURSING_NOMINAL_REEL_HELD"):
+                validate({"schedule":"30 13 * * *"},dt.datetime.combine(day,dt.time(19,5),tzinfo=TZ),ENV)
+            # Exercise prospective route only in a test-only mock of the later coordinated hold retirement.
+            with patch("daily_reel_event.LEGACY_NOMINAL_REELS_HELD_FROM",dt.date.max):
+                self.assertEqual(validate({"schedule":"30 13 * * *"},dt.datetime.combine(day,dt.time(19,5),tzinfo=TZ),ENV).slot,"reel-2027-01-05-19")
             self.assertEqual(nominal_aliases("reel-2027-01-05-19"),("reel-2027-01-05-19","2027-01-05-19"))
             self.assertEqual(reel_hours(day-dt.timedelta(days=1)),(6,16,20))
             with self.assertRaisesRegex(ValueError,"Unexpected daily Reel cron"):

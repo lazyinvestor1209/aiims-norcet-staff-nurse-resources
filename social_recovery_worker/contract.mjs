@@ -27,7 +27,7 @@ export const CONTRACTS=Object.freeze({
     markers:['if slot in state.data["slots"] or (not manual and slot.endswith("00") and slot[:-2]+"30" in state.data["slots"]):',
       'narrated=planned_kind!="carousel" and voice_enabled(state.data,api,now=dt.datetime.now(TZ))','reserve_voice_attempt(state.data,slot,os.environ.get("GITHUB_RUN_ID",""),dt.datetime.now(dt.timezone.utc),calls)','state.save("Reserve Exams voice quota "+slot)','hashes,narration=render_voice(phases,folder,reserve_calls,os.environ["EXAMS_GEMINI_API_KEY"])','state.data["slots"][slot]=entry','state.save("Reserve Exams slot "+slot)','entry.update(status="publishing",creation_id=container)',
       'state.save("Record Exams publish intent "+slot)','mid=api.publish(user,container)'],
-    digest:"80cc635289670a08ef9cff9f137763eef5580fedb5f255486e8ef3813b74f943"
+    digest:"1fb2fd82cf80b5a1f262fdf5eeb699a4d8a88ef338f7f69fbc1f19743714be91"
   },
   "social_carousel/nursing_voice.py": {
     blocks:["voice_required","require_voice_evidence","reserve_voice_calls","narration_client"],constants:['CAP=7','VOICE_RELEASE_DATE=dt.date.max'],markers:[],digest:"1569c761dba7fcdf90439d2da47bf0908d18edefeaf044b5577e762cd56173da"

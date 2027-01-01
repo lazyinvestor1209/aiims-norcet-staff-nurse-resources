@@ -126,6 +126,28 @@ class ExamsTests(unittest.TestCase):
             cron=next(k for k,v in CRONS.items() if v==hour)
             with self.assertRaises(RuntimeError):p.slot_for(dt.datetime(2026,12,30,hour,tzinfo=p.TZ),cron)
             self.assertEqual(p.slot_for(dt.datetime(2026,12,31,hour,tzinfo=p.TZ),cron),(f"2026-12-31-{hour:02d}00",hour))
+    def test_nominal_publisher_reels_hold_carousel_continues(self):
+        env={"GITHUB_REPOSITORY":p.REPOSITORY,"GITHUB_REPOSITORY_ID":p.REPOSITORY_ID,
+            "GITHUB_REF":"refs/heads/main","GITHUB_EVENT_NAME":"schedule","GITHUB_RUN_ATTEMPT":"1",
+            "EXAMS_IG_PUBLISH_ENABLED":"true","EXAMS_IG_TOKEN_SOURCE":"dedicated"}
+        for hour in (6,10,16,20):
+            cron=next(k for k,v in CRONS.items() if v==hour)
+            now=dt.datetime(2027,1,2,hour,5,tzinfo=p.TZ)
+            with patch.dict(os.environ,{**env,"EXAMS_IG_CRON":cron},clear=True):
+                if hour==10:
+                    self.assertEqual(p.authorize(now),("2027-01-02-1000",10))
+                else:
+                    with self.assertRaisesRegex(ValueError,"EXAMS_NOMINAL_REEL_HELD"):
+                        p.authorize(now)
+    def test_verified_archived_oneoff_stays_compatible(self):
+        from bank import history_dates
+        data=p.fresh()
+        data["slots"]["2027-01-01-manual-exams-approved-moon"]={"status":"published","kind":"concept_reel",
+          "trigger":"owner_approved_prerendered","nominal_slot":False,"media_id":"123","permalink_verified":True,
+          "permalink":"https://www.instagram.com/reel/TestExample/","voice":"Kore"}
+        p.validate_state(data)
+        self.assertEqual(history_dates(data["slots"]),{})
+        self.assertNotIn("2027-01-02-1000",data["slots"])
     def test_latest_four_slots_and_old_cron_rejected(self):
         for cron,hour in CRONS.items():
             now=dt.datetime.combine(THREE_REELS_CUTOVER,dt.time(hour,5),tzinfo=p.TZ)

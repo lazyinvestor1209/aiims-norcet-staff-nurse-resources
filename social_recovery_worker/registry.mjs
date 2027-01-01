@@ -13,6 +13,9 @@ export const SCHEDULE_CUTOVER_DAY = "2026-12-31";
 export const THREE_REELS_CUTOVER_DAY = "2027-01-01";
 // Match both held publisher VOICE_RELEASE_DATE constants.
 export const VOICE_RELEASE_DAY = "9999-12-31";
+// Temporary quality hold applies to actual IST day, never rewrites slot keys.
+export const QUALITY_HOLD_DAY="2027-01-02";
+export const QUALITY_HOLD=Date.parse(QUALITY_HOLD_DAY+"T00:00:00+05:30");
 // Explicit owner request at 13:09 IST on this single cutover day, not an
 // expiry, recurring exception, publication claim, or mutable scheduler input.
 export const OWNER_WAIVERS=Object.freeze({
@@ -30,10 +33,10 @@ export const ROUTES = Object.freeze([
     "social_carousel/recovery_event.py", "9766cdc595d6df05359acd52243162776fd08dea"),
   make("nursing-reel", "nursing", 820, "reel-recover", "sarkaripe-social-publisher-state",
     "reel", [7,20,22], [6,18,20,22], [6,16,20], "sarkaripe-instagram-daily-reels.yml", "5372392e93b73e96f8ac59796ee6145351621c6b",
-    "social_carousel/daily_reel_event.py", "d713b49fa865fab717ad6a84c394bf309e19297a"),
+    "social_carousel/daily_reel_event.py", "e2ee1191c3a2acb5cafed023558284e531eab4f5"),
   make("exams", "exams", 886, "exams-recover", "sarkaripe-exams-publisher-state",
     "mixed", [6,10,14,18], [6,10,14,18,20,22], [6,10,16,20], "sarkaripe-exams-instagram.yml", "8292940dea6058556451fe6a6f62565e1dff12cd",
-    "social_exams/exams_recovery_event.py", "775ce79a6137cdf676ae0f412d2e14622d7d1c5d"),
+    "social_exams/exams_recovery_event.py", "d58ceb40a98e3813a39f2a13f1d91360ddb44f81"),
 ]);
 const SHA = /^[a-f0-9]{40}$/;
 const OFFSET=330*60_000,DAY_MS=86_400_000;
@@ -69,6 +72,18 @@ export function slotFromKey(key){
 export function isDue(slot,now){
  const exact=slotFromKey(slot?.recoveryKey);
  return !!exact&&Number.isFinite(now)&&exact.nominal===slot.nominal&&now>=exact.nominal+FIRST_MINUTE*60_000;
+}
+// A nominal Reel stays historically addressable but may not be recovered
+// after the temporary quality hold. An exact published ledger still wins.
+// This mirrors the publisher's date-effective format lookup.
+export function qualityHeld(slot,now){
+ const exact=slotFromKey(slot?.recoveryKey);
+ if(!exact || exact.nominal!==slot.nominal || !Number.isFinite(now))return false;
+ if(now<QUALITY_HOLD)return false;
+ if(exact.route.kind==="reel")return true;
+ if(exact.route.kind==="carousel")return false;
+ const carousel=exact.day<SCHEDULE_CUTOVER_DAY?[6,14]:exact.day<THREE_REELS_CUTOVER_DAY?[10,14]:[10];
+ return !carousel.includes(exact.hour);
 }
 // Bounded chronological enumeration. Cursor is the inclusive next nominal
 // timestamp; only durable ledger-verified publication advances it.
