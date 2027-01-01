@@ -30,7 +30,7 @@ PINS = {
     "wrangler.toml": "6778f8cf11dfd3f2c33d0e8c04425b61cb137c0d",
 }
 CONFIG_KEYS = ("env", "bindings", "exports", "compatibility_date", "compatibility_flags",
-               "limits", "assets", "usage_model", "placement", "cache_options", "package_dependencies")
+               "limits", "assets", "usage_model", "placement", "cache_options", "package_dependencies", "containers")
 UUID = re.compile(r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}")
 
 class Hold(Exception):
@@ -107,6 +107,9 @@ def get_worker(api):
     require(isinstance(refs,dict) and not refs.get("domains"),"unexpected-custom-domain")
     return w
 
+def worker_config(w):
+    return {k:w.get(k) for k in ("id","name","subdomain","observability","logpush","tags","tail_consumers","previews_base_config","references")}
+
 def get_schedules(api):
     rows=api.call("GET",SCRIPT_PATH+"/schedules")
     require(isinstance(rows,dict) and isinstance(rows.get("schedules"),list),"cron-read-unconfirmed")
@@ -175,10 +178,10 @@ def deploy(api,mods):
     # No second writer; check current active version and latest draft again.
     require(active_version(api)==OLD_VERSION,"active-version-changed-no-deploy")
     require(api.call("GET",WORKER_PATH+"/versions/latest").get("id")==new,"latest-version-changed-no-deploy")
-    require(get_worker(api).get("id")==existing.get("id") and get_schedules(api)==schedules,"worker-config-changed-no-deploy")
+    require(worker_config(get_worker(api))==worker_config(existing) and get_schedules(api)==schedules,"worker-config-changed-no-deploy")
     # Deploy exact verified immutable version once. Never force or retry.
     deployed=api.call("POST",SCRIPT_PATH+"/deployments",{"strategy":"percentage","versions":[{"version_id":new,"percentage":100}]})
-    require(isinstance(deployed,dict) and UUID.fullmatch(str(deployed.get("id",""))),"deployment-receipt-unconfirmed")
+    require(isinstance(deployed,dict) and UUID.fullmatch(str(deployed.get("id",""))) and deployed.get("strategy")=="percentage" and deployed.get("versions")==[{"version_id":new,"percentage":100}],"deployment-receipt-unconfirmed")
     require(active_version(api)==new,"deployment-readback-unconfirmed")
     post=api.call("GET",WORKER_PATH+"/versions/"+new+"?include=modules")
     require(post.get("id")==new and post.get("migration_tag")=="v1" and stable_config(post)==config,"post-deployment-config-unconfirmed")
