@@ -30,10 +30,10 @@ export const CONTRACTS=Object.freeze({
     digest:"307f4f69dfbc260dc8a4a013134b1c3654a2429cf1106d0a39af07310a5cdcd9"
   },
   "social_carousel/nursing_voice.py": {
-    blocks:["voice_required","require_voice_evidence","reserve_voice_calls","narration_client"],constants:['CAP=7'],markers:[],digest:"26fd71cd4f7ba16b92d9f31be54681b151eaaee296217910281bd283b3b822c1"
+    blocks:["voice_required","require_voice_evidence","reserve_voice_calls","narration_client"],constants:['CAP=7','VOICE_RELEASE_DATE=dt.date.max'],markers:[],digest:"af7537c7743716a779c2d02ad151d7b6c3cd5ffdbdee68fc97e8f682cf81cc1e"
   },
   "social_exams/voice_reels.py": {
-    blocks:["validate_voice_attempts","reserve_voice_attempt","voice_required","require_voice_epoch","voice_enabled"],constants:['DAILY_CALLS=7'],markers:[],digest:"62f8f342c280cc9459295c4761923c54fd78c622cd4b01aca23508505254862c"
+    blocks:["validate_voice_attempts","reserve_voice_attempt","voice_required","require_voice_epoch","voice_enabled"],constants:['DAILY_CALLS=7','VOICE_RELEASE_DATE=dt.date.max'],markers:[],digest:"0d4aee3fed61a36d18dcc25bdacee886036310f9ce46c603e7578c03406d0335"
   },
   "social_carousel/nursing_brand.py": {
     blocks:["confirmed_username","bind_verified_username"],
@@ -45,8 +45,8 @@ export const CONTRACTS=Object.freeze({
     constants:['EXACT_EXAMS_ID="17841476010893269"','LEGACY_ACCOUNT="sarkaripe.exams"','RENAMED_ACCOUNT="justmockai.exams"'],
     markers:[],digest:"05a0504b7dac16aafe88156d3354ccd5fce444dcc1631feec42d57712d422f0e"
   },
-  "social_carousel/schedule_profile.py": {blocks:["carousel_hours","reel_hours","reel_kind","requires_pair","delivery_minutes","nominal_aliases"],constants:['SCHEDULE_CUTOVER=dt.date(2026,12,31)','LEGACY_CAROUSEL_HOURS=(6,13,18)','CAROUSEL_HOURS=(7,13)','LEGACY_REEL_HOURS=(7,20,22)','REEL_HOURS=(6,18,20,22)','THREE_REELS_CUTOVER=dt.date(2027,1,2)','THREE_REEL_CAROUSEL_HOURS=(10,)','THREE_REEL_HOURS=(6,16,20)'],markers:[],digest:"86f96c7e5975bf8eb13c359c58d38a8a6f6109c3a41882493e174160814e93a7"},
-  "social_exams/bank.py": {blocks:["slots_for"],constants:['SCHEDULE_CUTOVER=Date(2026,12,31)','SLOTS={6:"carousel",10:"concept_reel",14:"carousel",18:"mcq_reel"}','NEW_SLOTS={6:"mcq_reel",10:"carousel",14:"carousel",18:"mcq_reel",20:"mcq_reel",22:"concept_reel"}','THREE_REELS_CUTOVER=Date(2027,1,2)','THREE_REEL_SLOTS={6:"mcq_reel",10:"carousel",16:"mcq_reel",20:"concept_reel"}','CRONS={"30 0 * * *":6,"30 4 * * *":10,"30 8 * * *":14,"30 10 * * *":16,"30 12 * * *":18,"30 14 * * *":20,"30 16 * * *":22}'],markers:[],digest:"ffd9184767fb1f5ff0bef91d2c9bdb40a7abef4a2693f0d5d83f795c3abc53fe"}
+  "social_carousel/schedule_profile.py": {blocks:["carousel_hours","reel_hours","reel_kind","requires_pair","delivery_minutes","nominal_aliases"],constants:['SCHEDULE_CUTOVER=dt.date(2026,12,31)','LEGACY_CAROUSEL_HOURS=(6,13,18)','CAROUSEL_HOURS=(7,13)','LEGACY_REEL_HOURS=(7,20,22)','REEL_HOURS=(6,18,20,22)','THREE_REELS_CUTOVER=dt.date(2027,1,1)','THREE_REEL_CAROUSEL_HOURS=(10,)','THREE_REEL_HOURS=(6,16,20)'],markers:[],digest:"a24e7a09ef3764b99286c6ca831013cb13170a79645e029c47e72c8f03d5f905"},
+  "social_exams/bank.py": {blocks:["slots_for"],constants:['SCHEDULE_CUTOVER=Date(2026,12,31)','SLOTS={6:"carousel",10:"concept_reel",14:"carousel",18:"mcq_reel"}','NEW_SLOTS={6:"mcq_reel",10:"carousel",14:"carousel",18:"mcq_reel",20:"mcq_reel",22:"concept_reel"}','THREE_REELS_CUTOVER=Date(2027,1,1)','THREE_REEL_SLOTS={6:"mcq_reel",10:"carousel",16:"mcq_reel",20:"concept_reel"}','CRONS={"30 0 * * *":6,"30 4 * * *":10,"30 8 * * *":14,"30 10 * * *":16,"30 12 * * *":18,"30 14 * * *":20,"30 16 * * *":22}'],markers:[],digest:"38df308e5c0cbcb8bcaab0f5603ee01d541bbf46dfda6b7721186db201b6337a"}
 });
 export const contractPaths=account=>account==="nursing"?
   ["social_carousel/publisher.py","social_carousel/daily_reel_publisher.py","social_carousel/nursing_brand.py","social_carousel/schedule_profile.py","social_carousel/nursing_voice.py"]:

@@ -1,0 +1,502 @@
+[
+ {
+  "id": "ssc:gd-2026-m01-g01",
+  "chapterId": "general-awareness",
+  "topicId": "polity-rights",
+  "difficulty": "easy",
+  "text": "Which Article of the Constitution abolishes untouchability?",
+  "options": [
+   "Article 14",
+   "Article 21",
+   "Article 17",
+   "Article 23"
+  ],
+  "answer": 2,
+  "rationale": "Article 17 abolishes untouchability.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-01"
+ },
+ {
+  "id": "ssc:gd-2026-m01-g02",
+  "chapterId": "general-awareness",
+  "topicId": "polity-rajya-sabha",
+  "difficulty": "easy",
+  "text": "What is the minimum age to become a member of the Rajya Sabha?",
+  "options": [
+   "30 years",
+   "25 years",
+   "35 years",
+   "21 years"
+  ],
+  "answer": 0,
+  "rationale": "Article 84 sets 30 years for the Rajya Sabha.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-01"
+ },
+ {
+  "id": "ssc:gd-2026-m01-g03",
+  "chapterId": "general-awareness",
+  "topicId": "polity-amendment",
+  "difficulty": "easy",
+  "text": "Which amendment added the Fundamental Duties to the Constitution?",
+  "options": [
+   "44th",
+   "61st",
+   "42nd",
+   "73rd"
+  ],
+  "answer": 2,
+  "rationale": "The 42nd Amendment (1976) added Part IVA.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-01"
+ },
+ {
+  "id": "ssc:gd-2026-m01-g04",
+  "chapterId": "general-awareness",
+  "topicId": "polity-finance",
+  "difficulty": "easy",
+  "text": "Who presents the Union Budget in Parliament?",
+  "options": [
+   "President",
+   "RBI Governor",
+   "Prime Minister",
+   "Finance Minister"
+  ],
+  "answer": 3,
+  "rationale": "The Finance Minister presents it on the government’s behalf.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-01"
+ },
+ {
+  "id": "ssc:gd-2026-m01-g05",
+  "chapterId": "general-awareness",
+  "topicId": "history-1857",
+  "difficulty": "easy",
+  "text": "From which cantonment did the Revolt of 1857 break out on 10 May?",
+  "options": [
+   "Lucknow",
+   "Jhansi",
+   "Kanpur",
+   "Meerut"
+  ],
+  "answer": 3,
+  "rationale": "Sepoys rose at Meerut on 10 May 1857.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-01"
+ },
+ {
+  "id": "ssc:gd-2026-m01-g06",
+  "chapterId": "general-awareness",
+  "topicId": "history-dandi",
+  "difficulty": "easy",
+  "text": "In which year did Gandhi lead the Dandi March?",
+  "options": [
+   "1919",
+   "1930",
+   "1920",
+   "1942"
+  ],
+  "answer": 1,
+  "rationale": "The Salt March took place in March–April 1930.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-01"
+ },
+ {
+  "id": "ssc:gd-2026-m01-g07",
+  "chapterId": "general-awareness",
+  "topicId": "history-mughal",
+  "difficulty": "easy",
+  "text": "Who built the Buland Darwaza at Fatehpur Sikri?",
+  "options": [
+   "Shah Jahan",
+   "Aurangzeb",
+   "Akbar",
+   "Humayun"
+  ],
+  "answer": 2,
+  "rationale": "Akbar built it to mark his Gujarat victory.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-01"
+ },
+ {
+  "id": "ssc:gd-2026-m01-g08",
+  "chapterId": "general-awareness",
+  "topicId": "history-ancient",
+  "difficulty": "medium",
+  "text": "The Iron Pillar at Mehrauli is associated with which dynasty?",
+  "options": [
+   "Chola",
+   "Gupta",
+   "Kushan",
+   "Maurya"
+  ],
+  "answer": 1,
+  "rationale": "Its inscription praises King Chandra, identified with Chandragupta II.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-01"
+ },
+ {
+  "id": "ssc:gd-2026-m01-g09",
+  "chapterId": "general-awareness",
+  "topicId": "geography-river",
+  "difficulty": "easy",
+  "text": "Which of these peninsular rivers flows west into the Arabian Sea?",
+  "options": [
+   "Godavari",
+   "Mahanadi",
+   "Krishna",
+   "Narmada"
+  ],
+  "answer": 3,
+  "rationale": "The Narmada flows west; the others drain into the Bay of Bengal.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-01"
+ },
+ {
+  "id": "ssc:gd-2026-m01-g10",
+  "chapterId": "general-awareness",
+  "topicId": "geography-soil",
+  "difficulty": "easy",
+  "text": "Which soil is especially suited to cotton?",
+  "options": [
+   "Black soil",
+   "Desert soil",
+   "Laterite soil",
+   "Mountain soil"
+  ],
+  "answer": 0,
+  "rationale": "Black soil holds moisture well.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-01"
+ },
+ {
+  "id": "ssc:gd-2026-m01-g11",
+  "chapterId": "general-awareness",
+  "topicId": "geography-pass",
+  "difficulty": "easy",
+  "text": "Nathu La pass is in which state?",
+  "options": [
+   "Uttarakhand",
+   "Arunachal Pradesh",
+   "Himachal Pradesh",
+   "Sikkim"
+  ],
+  "answer": 3,
+  "rationale": "Nathu La links Sikkim with Tibet.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-01"
+ },
+ {
+  "id": "ssc:gd-2026-m01-g12",
+  "chapterId": "general-awareness",
+  "topicId": "geography-latitude",
+  "difficulty": "easy",
+  "text": "Which important line of latitude passes through India?",
+  "options": [
+   "Tropic of Capricorn",
+   "Equator",
+   "Tropic of Cancer",
+   "Arctic Circle"
+  ],
+  "answer": 2,
+  "rationale": "The Tropic of Cancer crosses eight Indian states.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-01"
+ },
+ {
+  "id": "ssc:gd-2026-m01-g13",
+  "chapterId": "general-awareness",
+  "topicId": "science-vitamin",
+  "difficulty": "easy",
+  "text": "Deficiency of which vitamin causes scurvy?",
+  "options": [
+   "Vitamin D",
+   "Vitamin C",
+   "Vitamin K",
+   "Vitamin A"
+  ],
+  "answer": 1,
+  "rationale": "Scurvy results from lack of vitamin C.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-01"
+ },
+ {
+  "id": "ssc:gd-2026-m01-g14",
+  "chapterId": "general-awareness",
+  "topicId": "science-unit",
+  "difficulty": "easy",
+  "text": "What is the SI unit of electric resistance?",
+  "options": [
+   "Ohm",
+   "Volt",
+   "Watt",
+   "Ampere"
+  ],
+  "answer": 0,
+  "rationale": "Resistance is measured in ohms.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-01"
+ },
+ {
+  "id": "ssc:gd-2026-m01-g15",
+  "chapterId": "general-awareness",
+  "topicId": "science-cell",
+  "difficulty": "easy",
+  "text": "Which cell organelle is called the powerhouse of the cell?",
+  "options": [
+   "Mitochondrion",
+   "Golgi body",
+   "Ribosome",
+   "Nucleus"
+  ],
+  "answer": 0,
+  "rationale": "Mitochondria release energy as ATP.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-01"
+ },
+ {
+  "id": "ssc:gd-2026-m01-g16",
+  "chapterId": "general-awareness",
+  "topicId": "science-gas",
+  "difficulty": "easy",
+  "text": "Which gas do plants take in for photosynthesis?",
+  "options": [
+   "Oxygen",
+   "Nitrogen",
+   "Carbon dioxide",
+   "Hydrogen"
+  ],
+  "answer": 2,
+  "rationale": "Carbon dioxide and water form glucose in light.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-01"
+ },
+ {
+  "id": "ssc:gd-2026-m01-g17",
+  "chapterId": "general-awareness",
+  "topicId": "economy-rbi",
+  "difficulty": "easy",
+  "text": "Which institution issues most Indian currency notes?",
+  "options": [
+   "Reserve Bank of India",
+   "SEBI",
+   "State Bank of India",
+   "Ministry of Commerce"
+  ],
+  "answer": 0,
+  "rationale": "The RBI issues notes; the one-rupee note is issued by the Government of India.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-01"
+ },
+ {
+  "id": "ssc:gd-2026-m01-g18",
+  "chapterId": "general-awareness",
+  "topicId": "culture-dance",
+  "difficulty": "easy",
+  "text": "Sattriya is a classical dance of which state?",
+  "options": [
+   "Odisha",
+   "Assam",
+   "Kerala",
+   "Manipur"
+  ],
+  "answer": 1,
+  "rationale": "Sattriya grew in the Vaishnavite monasteries of Assam.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-01"
+ },
+ {
+  "id": "ssc:gd-2026-m01-g19",
+  "chapterId": "general-awareness",
+  "topicId": "sports-trophy",
+  "difficulty": "easy",
+  "text": "The Durand Cup is associated with which sport?",
+  "options": [
+   "Hockey",
+   "Badminton",
+   "Cricket",
+   "Football"
+  ],
+  "answer": 3,
+  "rationale": "It is a football tournament begun in 1888.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-01"
+ },
+ {
+  "id": "ssc:gd-2026-m01-g20",
+  "chapterId": "general-awareness",
+  "topicId": "forces-hq",
+  "difficulty": "medium",
+  "text": "The Border Security Force was raised in which year?",
+  "options": [
+   "1971",
+   "1965",
+   "1962",
+   "1947"
+  ],
+  "answer": 1,
+  "rationale": "The BSF was raised on 1 December 1965.",
+  "reviewed": false,
+  "source": {
+   "kind": "original",
+   "reference": "Original SSC GD practice; not a PYQ; independent review pending."
+  },
+  "examProfiles": [
+   "gd-2026-cbe"
+  ],
+  "purpose": "mock",
+  "mockId": "gd-2026-cbe-mock-01"
+ }
+]

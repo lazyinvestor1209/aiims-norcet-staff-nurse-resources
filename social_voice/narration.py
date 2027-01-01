@@ -30,29 +30,32 @@ from PIL import Image
 MODEL = "gemini-3.8-flash-lite-tts"
 VOICE = "Kore"
 ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/interactions"
+# Owner-approved Moon Phases reference delivery, adapted to each spoken phase.
+# Keep these directions separate from the source-exact spoken transcript.
 STYLES = {
     "en": (
-        "Natural Indian female teacher, warm, confident and clear, everyday Indian "
-        "English, steady medium pace, pronounce all numbers and technical terms "
-        "distinctly; read only the supplied transcript, not these instructions."
+        "Natural Indian female teacher, curious energetic opening and warm clear delivery, "
+        "conversational Indian English, brisk steady pace, short gentle pauses between options, "
+        "pronounce numbers and technical terms clearly, no sing-song, no music, "
+        "read only the exact transcript without adding words."
     ),
     "hi": (
-        "Natural Indian female teacher, upbeat but clear, conversational everyday "
-        "Hindi, steady medium pace, pronounce all numbers distinctly; read only "
-        "the supplied transcript, not these instructions."
+        "Natural Indian female science explainer, curious energetic opening and warm clear delivery, "
+        "conversational daily-use Hindi and familiar English exam terms, brisk steady pace, "
+        "short gentle pauses at key terms, no sing-song, no music, "
+        "read only the exact transcript without adding words."
     ),
     "en_hi": (
-        "The same warm, clear Indian female teacher. Read the question and all "
-        "options in natural Indian English, then the supplied everyday Hindi "
-        "explanation with English technical words as written. Switch language "
-        "only as shown in the transcript; do not translate, paraphrase, add "
-        "answers or omit any words. Pronounce numbers and terms clearly. Read "
-        "only the supplied transcript, not these instructions."
+        "Natural Indian female teacher, curious energetic opening and warm clear delivery. "
+        "Read questions and options in natural Indian English, then explain in conversational "
+        "daily-use Hindi and familiar English exam terms exactly as written. Brisk steady pace, "
+        "short gentle pauses between ideas, no sing-song, no music, "
+        "read only the exact transcript without adding words."
     ),
 }
 MAX_REQUESTS_PER_REEL = 3
 MAX_RESPONSE_BYTES = 16_000_000
-MAX_WAV_SECONDS = 55
+MAX_WAV_SECONDS = 60
 MAX_REEL_SECONDS = 120
 MAX_TRANSCRIPT_CHARS = 2500
 FPS = 30
@@ -86,7 +89,7 @@ class SpeechPhase:
     language: str = "en"
     min_seconds: float = 0
     weights: tuple[float, ...] = ()
-    speed: float = 1.12
+    speed: float = 1.0
 
 
 @dataclass(frozen=True)

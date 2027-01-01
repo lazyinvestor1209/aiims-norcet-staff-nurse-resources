@@ -80,12 +80,15 @@
  // interaction, account or estimate is provided by this announcement.
  // Display only: no source, attempt or route identity is rewritten.
  function nursingMockTitle(record){
+  if(record?.profile==='norcet-mains-practice'&&record?.paperId==='norcet-mains-new-year-2027-special')return 'NORCET 12 Mains · New Year 2027 Special Mock';
   const number=record?.number,stage=record?.profile==='norcet-mains-practice'?'Mains':record?.profile==='norcet-prelims-practice'?'Prelims':null;
   if(!stage||!Number.isSafeInteger(number)||number<1||number>100)return 'Nursing full mock';
   const title='NORCET 12 · 2027 '+stage+' Full Mock '+String(number).padStart(2,'0');
   return record.archived===true?title+' · Earlier version':title;
  }
  function sscMockTitle(profile,id){
+  const special={'cgl-2026-tier1-mock-14':['cgl-2026-tier1','SSC CGL Tier I'],'chsl-2026-tier1-mock-08':['chsl-2026-tier1','SSC CHSL Tier I'],'mts-2025-cbe-new-year-2027':['mts-2025-cbe','SSC MTS CBE'],'cpo-2026-paper1-new-year-2027':['cpo-2026-paper1','SSC CPO Paper I']}[id];
+  if(special&&special[0]===profile)return special[1]+' · New Year 2027 Special Mock';
   const match=/^((cgl|chsl|mts|cpo)-\d{4}-(tier1|cbe|paper1))-mock-(\d{2,3})$/.exec(typeof id==='string'?id:'');
   const known={cgl:['tier1','Tier I'],chsl:['tier1','Tier I'],mts:['cbe','CBE'],cpo:['paper1','Paper I']};
   const stage=match&&known[match[2]];
@@ -122,6 +125,30 @@
   return true;
  }
  function seriesGrid(className=''){return node('div',undefined,(className+' exam-series-grid').trim())}
+ // Catalog-only presentation helpers. Reuse native controls and engine-owned
+ // elements; no attempt, calendar, filter or route state is duplicated.
+ function seriesToolIcon(kind){
+  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('fill','none');svg.setAttribute('stroke','currentColor');svg.setAttribute('stroke-width','1.7');svg.setAttribute('stroke-linecap','round');svg.setAttribute('stroke-linejoin','round');svg.setAttribute('aria-hidden','true');svg.setAttribute('focusable','false');svg.setAttribute('class','series-tool-icon');
+  const paths={rules:['M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z','M9 8h6M9 12h6M9 16h4'],chapter:['M4 6h6a2 2 0 0 1 2 2v12a4 4 0 0 0-3-1H4z','M20 6h-6a2 2 0 0 0-2 2v12a4 4 0 0 1 3-1h5z','M7 10h2M15 10h2'],practice:['M5 5h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z','m7 12 3 3 6-6']};
+  for(const d of paths[kind]||paths.rules){const p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',d);svg.append(p)}return svg;
+ }
+ function seriesTools(rules,studyNav){
+  const dock=node('section',undefined,'series-study-tools');dock.setAttribute('aria-label','Study tools');
+  const header=node('div',undefined,'series-tools-heading');header.append(node('h3','Study tools'),node('span','Keep practising','series-tools-subtitle'));dock.append(header);
+  studyNav.classList.add('series-tools-links');
+  for(const item of studyNav.children){const kind=item.classList.contains('series-tool-practice')?'practice':'chapter';const icon=node('span',undefined,'series-tool-art');icon.append(seriesToolIcon(kind));item.prepend(icon)}
+  rules.classList.add('series-tools-rules');const summary=rules.querySelector('summary');if(summary){const icon=node('span',undefined,'series-tool-art');icon.append(seriesToolIcon('rules'));summary.prepend(icon)}
+  dock.append(studyNav,rules);return dock;
+ }
+ function seriesSectionNav(buckets){
+  const nav=node('nav',undefined,'series-jump-nav');nav.setAttribute('aria-label','Jump to mock test sections');
+  const update=()=>{for(const button of nav.children){const part=buckets[button.dataset.phase];button.hidden=part.region.hidden;button.querySelector('.series-jump-count').textContent=part.count.textContent}};
+  for(const [phase,label] of [['live','Live'],['upcoming','Upcoming'],['past','Past']]){
+   const part=buckets[phase],button=node('button',undefined,'series-jump-button');button.type='button';button.dataset.phase=phase;button.append(node('span',label),node('span',part.count.textContent,'series-jump-count'));
+   button.addEventListener('click',()=>{if(part.region.hidden)return;const heading=part.region.querySelector('h2');if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true})}part.region.scrollIntoView({block:'start',behavior:'auto'})});nav.append(button);
+  }
+  update();return {nav,update};
+ }
  function paletteDisclosure(label,className=''){const details=node('details',undefined,(className+' exam-simulator-palette-disclosure').trim());details.open=true;details.append(node('summary',label));return details}
  // Decorate the existing engine-owned nodes; no moving or serializing learner
  // state. The caller retains its original DOM IDs, ordering and event handlers.
@@ -135,6 +162,8 @@
   const trigger=document.activeElement,dialog=node('dialog',undefined,'exam-instructions'),panel=node('div',undefined,'exam-instructions-panel');
   dialog.setAttribute('aria-labelledby','exam-instructions-title');dialog.setAttribute('aria-describedby','exam-instructions-summary');
   let started=false,page=1,chosen=config.initialMode||'default',current=config.modeOptions?.[chosen]||config;
+  const languages=JSON.stringify(config.languageOptions)===JSON.stringify(['en','hi','bilingual_en_hi'])?config.languageOptions:null;
+  let selectedLanguage=languages?(languages.includes(config.preferredLanguage)?config.preferredLanguage:''):'en';
   const heading=(title,subtitle)=>{const head=node('header',undefined,'exam-instructions-head');head.append(node('span','Step '+page+' of 2','exam-instructions-badge'));const h=node('h2',title,'exam-instructions-title');h.id='exam-instructions-title';h.tabIndex=-1;const desc=node('p',subtitle,'exam-instructions-paper');desc.id='exam-instructions-summary';head.append(h,desc);if(config.mockDifficulty!==undefined)head.append(mockDifficultyBadge(config.mockDifficulty));panel.append(head);return h};
   const button=(label,callback,cls)=>{const b=node('button',label,cls);b.type='button';b.addEventListener('click',callback);return b};
   function render(){
@@ -154,6 +183,11 @@
    }else{
     h=heading(config.title||'Timed test',current.stage||current.modeLabel);
     if(config.modeOptions){const modes=node('fieldset',undefined,'exam-instructions-modes');modes.append(node('legend','Test mode'));for(const [key,mode] of Object.entries(config.modeOptions)){const label=node('label'),input=node('input');input.type='radio';input.name='exam-instructions-mode';input.value=key;input.checked=key===chosen;input.addEventListener('change',()=>{chosen=key;render();panel.querySelector('input[name=exam-instructions-mode]:checked')?.focus()});label.append(input,node('span',mode.modeLabel));modes.append(label)}panel.append(modes)}
+    let languageSelect;
+    if(languages){const wrap=node('div',undefined,'exam-instructions-language'),label=node('label','Test language'),select=node('select');select.id='exam-instructions-language';label.htmlFor=select.id;select.required=true;
+     for(const [value,display] of [['','Choose a language'],['en','English'],['hi','Hindi (हिन्दी)'],['bilingual_en_hi','English + Hindi']]){const option=node('option',display);option.value=value;option.disabled=value==='';select.append(option)}
+     select.value=selectedLanguage;languageSelect=select;wrap.append(label,select,node('small','English Language questions always stay in English. You can change the display of translated questions during the test.','muted'));panel.append(wrap);
+    }
     const facts=node('dl',undefined,'exam-instructions-facts');
     const fact=(label,value)=>{const cell=node('div');cell.append(node('dt',label),node('dd',value));facts.append(cell)};
     fact('Questions',String(current.questions));fact('Time limit',current.minutes+' min');fact('Maximum marks',current.maximumMarksLabel||String(current.questions*current.correctMarks));fact('Correct answer','+'+marks(current.correctMarks));fact('Incorrect answer',current.penaltyLabel||(current.penalty>0?'−'+marks(current.penalty):'0'));fact('Unanswered','0');
@@ -166,7 +200,8 @@
     if(saved)panel.append(node('p',saved,'exam-instructions-saved'));
     panel.append(node('p',current.disclaimer,'exam-instructions-disclaimer'));
     const controls=node('div',undefined,'exam-instructions-actions'),label=node('label',undefined,'exam-instructions-ack'),check=node('input'),ack=node('span','I have read and understood the instructions.');check.type='checkbox';label.append(check,ack);controls.append(label);
-    const actionRow=node('div',undefined,'exam-instructions-buttons'),start=button('I am ready to begin',()=>{if(started||!check.checked)return;started=true;start.disabled=true;dialog.close();config.onStart(chosen)},'exam-instructions-start');start.disabled=true;check.addEventListener('change',()=>{start.disabled=!check.checked});
+    const actionRow=node('div',undefined,'exam-instructions-buttons'),ready=()=>check.checked&&(!languages||languages.includes(selectedLanguage)),start=button('I am ready to begin',()=>{if(started||!ready())return;started=true;start.disabled=true;dialog.close();config.onStart(chosen,selectedLanguage)},'exam-instructions-start');
+    const refreshStart=()=>{start.disabled=!ready()};refreshStart();check.addEventListener('change',refreshStart);languageSelect?.addEventListener('change',()=>{selectedLanguage=languageSelect.value;refreshStart()});
     actionRow.append(button('Previous',()=>{page=1;render()}),button('Cancel',()=>dialog.close()),start);controls.append(actionRow);panel.append(controls);
    }
    panel.scrollTop=0;dialog.scrollTop=0;h.focus({preventScroll:true});
@@ -301,5 +336,5 @@
  document.addEventListener('fullscreenchange',syncControls);
  document.addEventListener('visibilitychange',()=>{if(document.hidden)stopCamera()});
  window.addEventListener('pagehide',event=>{if(actionDialog?.dialog.open)dismissAction(actionDialog.owner);if(event?.persisted){stopCamera();exitFullscreen()}else endSession()});
- window.SarkariPeExamInstructions=Object.freeze({open,confirmAction,completedAction,dismissAction,masterRules,chapterRules,guest,beginSession,endSession,focusControls,stopCamera,seriesCard,seriesGrid,linkCard,nursingMockTitle,sscMockTitle,rankNotice,paletteDisclosure,decorateSimulator,mockDifficultyLevel,mockDifficultyBadge,mockDifficultyForMasterResult,mockDifficultyForSSCResult,mockDifficultyMatches,mockDifficultyFilter,SSC_CGL_TIER1});
+ window.SarkariPeExamInstructions=Object.freeze({open,confirmAction,completedAction,dismissAction,masterRules,chapterRules,guest,beginSession,endSession,focusControls,stopCamera,seriesCard,seriesGrid,seriesTools,seriesSectionNav,linkCard,nursingMockTitle,sscMockTitle,rankNotice,paletteDisclosure,decorateSimulator,mockDifficultyLevel,mockDifficultyBadge,mockDifficultyForMasterResult,mockDifficultyForSSCResult,mockDifficultyMatches,mockDifficultyFilter,SSC_CGL_TIER1});
 })();

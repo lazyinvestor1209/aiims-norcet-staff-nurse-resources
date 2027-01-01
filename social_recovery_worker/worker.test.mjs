@@ -4,7 +4,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import worker,{RecoveryCoordinator,runRecovery,scanAccount} from "./worker.mjs";
 import {GitHub,approvalKey,approvedPriorKey,LEGACY_APPROVAL_KEYS,MIDDLE_APPROVAL_KEYS} from "./github.mjs";
-import {dueSlots,catchupSlots,slotFromKey,isDue,CUTOVER,SCHEDULE_CUTOVER_DAY,THREE_REELS_CUTOVER_DAY,routeHours,OWNER_WAIVERS,ownerWaiver,HELPER_SHA,ROUTES,REPO,REPO_ID,OWNER,OWNER_ID,ASSET_IDS} from "./registry.mjs";
+import {dueSlots,catchupSlots,slotFromKey,isDue,CUTOVER,SCHEDULE_CUTOVER_DAY,THREE_REELS_CUTOVER_DAY,VOICE_RELEASE_DAY,voiceRequired,routeHours,OWNER_WAIVERS,ownerWaiver,HELPER_SHA,ROUTES,REPO,REPO_ID,OWNER,OWNER_ID,ASSET_IDS} from "./registry.mjs";
 import {slotStatus} from "./ledger.mjs";
 
 const BASE="https://api.github.com/repos/"+REPO;
@@ -605,7 +605,7 @@ test("durable voice reservation blocks nominal and alias recovery without blocki
 });
 
 test("missing voice configuration parks current or historical Reel without GET-budget increase; carousel unaffected",async()=>{
- const after=Date.parse(THREE_REELS_CUTOVER_DAY+"T06:10:00+05:30");
+ const after=Date.parse(VOICE_RELEASE_DAY+"T06:10:00+05:30");
  for(const [route,hour,day,keys] of [
    ["nursing-reel",6,DAY,["IG_VOICE_FREE_TIER_VERIFIED","IG_VOICE_PROJECT_ISOLATED","IG_API_VERSION"]],
    ["exams",6,DAY,["EXAMS_VOICE_ENABLED","EXAMS_VOICE_FREE_TIER_VERIFIED","EXAMS_VOICE_PROJECT_ISOLATED","EXAMS_IG_API_VERSION"]],
@@ -624,4 +624,6 @@ test("missing voice configuration parks current or historical Reel without GET-b
  assert.equal((await run(nursing,nc)).status,"recovery-comment-confirmed");
 });
 
-test("recheck rejects revoked voice permission after initial snapshot",async()=>{const slot=due("exams",6),ctx=fake(slot);ctx.revokeVoiceAfterFirst=true;assert.equal((await run(slot,ctx)).status,"voice-config-pending");assert.equal(ctx.posts.length,0)});
+test("recheck rejects revoked voice permission after initial snapshot",async()=>{const slot=due("exams",6),ctx=fake(slot);ctx.revokeVoiceAfterFirst=true;assert.equal((await run(slot,ctx,{clock:()=>Date.parse(VOICE_RELEASE_DAY+"T06:10:00+05:30")})).status,"voice-config-pending");assert.equal(ctx.posts.length,0)});
+
+test("schedule bridge does not activate narration; separate release covers old Reel slots only",()=>{const s=due("exams",6),old=due("nursing-reel",22,"2026-12-31"),carousel=due("exams",10);const before=Date.parse("2031-05-02T06:10:00+05:30"),after=Date.parse(VOICE_RELEASE_DAY+"T06:10:00+05:30");assert.equal(voiceRequired(s,before),false);assert.equal(voiceRequired(s,after),true);assert.equal(voiceRequired(old,after),true);assert.equal(voiceRequired(carousel,after),false)});

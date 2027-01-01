@@ -800,6 +800,9 @@ def verify_result_share_fixture(browser):
         verify_result_share(page,"Session II merit practice score: -1 / 150","Strict simulation",native=True)
 
 def expected_ssc_mock_title(mock):
+    special_titles={"cgl-2026-tier1-mock-14":"SSC CGL Tier I", "chsl-2026-tier1-mock-08":"SSC CHSL Tier I", "mts-2025-cbe-new-year-2027":"SSC MTS CBE", "cpo-2026-paper1-new-year-2027":"SSC CPO Paper I"}
+    if mock["id"] in special_titles:
+        return special_titles[mock["id"]]+" · New Year 2027 Special Mock"
     profile, family, year, stage, num = re.fullmatch(r"((cgl|chsl|mts|cpo)-(\d{4})-(tier1|cbe|paper1))-mock-(\d{2,3})", mock["id"]).groups()
     assert profile == mock["profileId"]
     label = {"tier1":"Tier I","cbe":"CBE","paper1":"Paper I"}[stage]
@@ -819,47 +822,86 @@ def verify_compact_mock_series(browser):
                 ("norcet/mock-tests/","#catalog",".weekly-card-grid [data-paper]","https://www.aiimsexams.ac.in/landingpage/key-dates"),
                 ("ssc/mock-tests/cgl-2026-tier1/",".ssc-mock-series","[data-schedule-section=live] [data-ssc-mock]","https://ssc.gov.in/for-candidates/examination-calendar"),
             ):
+                import time
+                started=time.monotonic()
                 page.goto(base+path,wait_until="domcontentloaded")
                 root=page.locator(selector)
                 live=root.locator(live_selector)
                 expect(live).to_have_count(1,timeout=30000)
                 expect(live).to_be_visible()
                 page.wait_for_function("!document.documentElement.dataset.workspaceBoot")
+                print(f'PREMIUM_MOCK_RENDER {path} width={width} elapsed_ms={round((time.monotonic()-started)*1000)}',flush=True)
                 if screenshot_dir: page.screenshot(path=str(Path(screenshot_dir)/f"{'norcet' if path.startswith('norcet') else 'ssc'}-{width}.png"),animations="disabled")
                 expect(root.locator(".series-calendar-link")).to_have_attribute("href",calendar_url)
                 expect(root.locator(".series-calendar-link")).to_have_attribute("target","_blank")
                 expect(root.locator(".exam-rank-label")).to_have_text("All India Rank · Coming soon")
-                rules=root.locator(".series-rules")
+                dock=root.locator(".series-study-tools")
+                expect(dock).to_have_count(1)
+                expect(dock.locator(".series-tools-heading h3")).to_have_text("Study tools")
+                rules=dock.locator(".series-tools-rules")
                 expect(rules).not_to_have_attribute("open","")
-                chapter=root.locator(".master-chapter-action")
+                chapter=dock.locator(".master-chapter-action")
                 expect(chapter).to_have_count(2)
                 assert abs(chapter.nth(0).bounding_box()["height"]-chapter.nth(1).bounding_box()["height"])<=2
                 assert root.locator(".series-calendar-link").bounding_box()["height"]>=44
                 assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
+                nav=root.locator(".series-jump-nav")
+                expect(nav).to_have_count(1)
+                expect(nav.locator("[data-phase=live] .series-jump-count")).to_have_text("1")
+                assert nav.locator("button:visible").evaluate_all("els=>els.every(e=>e.getBoundingClientRect().height>=44)")
                 action=live.get_by_text("Open Mock Test",exact=True)
                 box=action.bounding_box()
                 visible_bottom=page.evaluate("""()=>{const nav=document.querySelector('.studio-nav');const r=nav?.getBoundingClientRect(),style=nav&&getComputedStyle(nav);return r&&style&&(style.position==='fixed'||style.position==='sticky')&&r.top>innerHeight/2?Math.min(innerHeight,r.top):innerHeight}""")
                 # Bottom navigation can be fixed even when the target itself is technically visible.
-                # Test the actual primary action AND hit-testing for typical widths, and the live title at320.
-                if width>=390:
-                    assert box and box["y"]>=0 and box["y"]+box["height"]<=visible_bottom+1, f"Live action obscured: {path}, width={width}, box={box}, bottom={visible_bottom}"
-                    assert action.evaluate("""e=>{const r=e.getBoundingClientRect(),top=document.elementFromPoint(r.x+r.width/2,r.y+r.height/2);return Boolean(top&&(top===e||e.contains(top)))}"""),f"Live action hit blocked: {path}, width={width}"
-                else:
-                    title_box=live.locator(".exam-series-card-title").bounding_box()
-                    assert title_box and title_box["y"]+title_box["height"]<visible_bottom, f"Live title must be visible before the bottom nav: {path}, {title_box}, {visible_bottom}"
+                # Primary action and hit testing are required at every viewport, including 320px.
+                assert box and box["y"]>=0 and box["y"]+box["height"]<=visible_bottom+1, f"Live action obscured: {path}, width={width}, box={box}, bottom={visible_bottom}"
+                assert action.evaluate("""e=>{const r=e.getBoundingClientRect(),top=document.elementFromPoint(r.x+r.width/2,r.y+r.height/2);return Boolean(top&&(top===e||e.contains(top)))}"""),f"Live action hit blocked: {path}, width={width}"
                 assert live.evaluate("""e=>Boolean(e.compareDocumentPosition(document.querySelector('nav.master-chapter-actions'))&Node.DOCUMENT_POSITION_FOLLOWING)"""),"Live card must precede secondary chapter actions"
                 expect(live.locator(".exam-series-card-title")).to_contain_text("2027")
                 before=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
-                rules.locator(":scope > summary").click()
+                nav.get_by_role("button",name="Past",exact=False).press("Enter")
+                expect(root.locator("[data-schedule-section=past] > .practice-section-heading h2")).to_be_focused()
+                nav.get_by_role("button",name="Live",exact=False).press("Enter")
+                expect(root.locator("[data-schedule-section=live] > .practice-section-heading h2")).to_be_focused()
+                rules.locator(":scope > summary").press("Enter")
                 expect(rules).to_have_attribute("open","")
-                rules.locator(":scope > summary").click()
+                rules.locator(":scope > summary").press("Enter")
                 expect(rules).not_to_have_attribute("open","")
                 assert page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")==before
 
 
+    # Every available SSC family uses the same discovery surface; navigate the
+    # actual published directory links instead of manufacturing future routes.
+    with browser.new_context(viewport={"width":390,"height":844},is_mobile=True,has_touch=True,reduced_motion="reduce",service_workers="block") as context:
+        page=context.new_page()
+        page.clock.set_fixed_time(datetime(2026,12,31,5,30,tzinfo=timezone.utc))
+        page.goto(base+"ssc/mock-tests/",wait_until="domcontentloaded")
+        directory=page.locator(".ts-catalog")
+        expect(directory).to_be_visible(timeout=30000)
+        page.wait_for_function("!document.documentElement.dataset.workspaceBoot")
+        series_links=directory.locator('.ts-card[data-status=available] a.ts-open').evaluate_all("els=>els.map(a=>a.href)")
+        assert series_links,"Expected currently published SSC series"
+        assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
+        if screenshot_dir:page.screenshot(path=str(Path(screenshot_dir)/"ssc-directory-390.png"),animations="disabled")
+        for url in series_links:
+            page.goto(url,wait_until="domcontentloaded")
+            series=page.locator(".ssc-mock-series.mock-series-premium")
+            expect(series).to_be_visible(timeout=30000)
+            page.wait_for_function("!document.documentElement.dataset.workspaceBoot")
+            expect(series.locator(".series-study-tools")).to_have_count(1)
+            expect(series.locator(".series-jump-nav")).to_have_count(1)
+            assert series.locator("[data-ssc-mock]").count()>0
+            assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
+            for locked in series.locator('[data-schedule-section=upcoming] [data-ssc-mock]').all():
+                expect(locked.get_by_text("Open Mock Test",exact=True)).to_have_count(0)
+            if screenshot_dir:
+                phase=series.get_attribute("data-ssc-series")
+                page.screenshot(path=str(Path(screenshot_dir)/f"ssc-{phase}-390.png"),animations="disabled")
+
+
 def verify_master_series(page, inventory):
     masters=inventory.get("masterSeries", {})
-    records=[r for r in masters.get("records", []) if r["profile"]=="norcet-mains-practice"]
+    records=[r for r in masters.get("records", []) if r["profile"]=="norcet-mains-practice" and r.get("paperId")!="norcet-mains-new-year-2027-special"]
     if not records:
         return
     rec=records[0]
@@ -867,6 +909,9 @@ def verify_master_series(page, inventory):
     assert profile["questions"]==160 and profile["minutes"]==180 and profile["sections"]==4
     assert profile["sectionQuestions"]==40 and profile["sectionMinutes"]==45 and abs(profile["penalty"]-1/3)<1e-9
     ctx=page.context.browser.new_context(viewport=page.viewport_size, is_mobile=page.viewport_size["width"]<600, has_touch=page.viewport_size["width"]<600)
+    held_calendar,count=re.subn(r"(?m)^\s*const SPECIAL_RELEASE=(?:null|\{[^\n]*\});\s*$"," const SPECIAL_RELEASE=null;\n",(site/"practice-schedule.js").read_text())
+    assert count==1
+    ctx.route(re.compile(r".*/practice-schedule\.js(?:\?.*)?$"),lambda route:route.fulfill(content_type="application/javascript",body=held_calendar))
     try:
         if all(any(r['number']==n for r in records) for n in range(5,14)):
             from datetime import datetime, timezone
@@ -874,6 +919,9 @@ def verify_master_series(page, inventory):
             week_ctx=page.context.browser.new_context(viewport=page.viewport_size)
             week_page=week_ctx.new_page()
             try:
+                held_calendar,count=re.subn(r"(?m)^\s*const SPECIAL_RELEASE=(?:null|\{[^\n]*\});\s*$"," const SPECIAL_RELEASE=null;\n",(site/"practice-schedule.js").read_text())
+                assert count==1
+                week_ctx.route(re.compile(r".*/practice-schedule\.js(?:\?.*)?$"),lambda route:route.fulfill(content_type="application/javascript",body=held_calendar))
                 expected={r['number']:r['path'] for r in records}
                 week_page.clock.set_fixed_time(datetime(2026,12,31,5,30,tzinfo=timezone.utc))
                 week_page.goto(base+"norcet/mock-tests/")
@@ -882,7 +930,7 @@ def verify_master_series(page, inventory):
                 expect(live).to_have_attribute("data-paper",expected[5])
                 expect(upcoming).to_have_count(8)
                 assert upcoming.evaluate_all("els=>els.map(e=>e.dataset.paper)")==[expected[n] for n in (6,7,8,9,10,11,12,13)]
-                retained=week_page.locator('#catalog > .cards [data-paper]:not([data-archived])')
+                retained=week_page.locator('#catalog [data-schedule-section=past] .cards [data-paper]:not([data-archived])')
                 expect(retained).to_have_count(4)
                 assert set(retained.evaluate_all('els=>els.map(e=>e.dataset.paper)'))=={expected[n] for n in (1,2,3,4)}
                 assert set(week_page.locator('#catalog [data-paper]:not([data-archived])').evaluate_all('els=>els.map(e=>e.dataset.paper)'))==set(expected.values())
@@ -904,7 +952,7 @@ def verify_master_series(page, inventory):
                 # Tick updates only the clock text; the catalog/lock/status nodes stay mounted.
                 week_page.evaluate("()=>{window.__clockCard=document.querySelector('.weekly-card-grid [data-paper]');window.__clockStatus=window.__clockCard.querySelector('.practice-window-status')}")
                 difficulty=week_page.get_by_label("Mock difficulty",exact=True)
-                assert week_page.locator("#catalog>.mock-difficulty-controls").evaluate("e=>{const c=e.querySelector('.mock-difficulty-count').getBoundingClientRect(),s=e.querySelector('select').getBoundingClientRect();return c.right<=s.left+1&&s.width<e.clientWidth&&s.height>=44}")
+                assert week_page.locator("#catalog .series-filter-toolbar>.mock-difficulty-controls").evaluate("e=>{const c=e.querySelector('.mock-difficulty-count').getBoundingClientRect(),s=e.querySelector('select').getBoundingClientRect();return c.right<=s.left+1&&s.width<e.clientWidth&&s.height>=44}")
                 difficulty.focus()
                 week_page.clock.set_fixed_time(datetime(2026,12,31,5,30,1,tzinfo=timezone.utc))
                 expect(live.locator("[data-practice-countdown]")).to_have_text("Ends in 1d 23h 59m 59s",timeout=5000)
@@ -1470,10 +1518,14 @@ def verify_master_series(page, inventory):
             # synthetic catalog/source. Published paper bytes and learner state are unchanged.
             flex_ctx=page.context.browser.new_context(viewport={"width":390,"height":844},is_mobile=True,has_touch=True,reduced_motion="reduce")
             try:
+                # Isolate regular-series behaviour from the independently tested special overlay.
+                # Use a fixed date inside regular Mock 05's window, not the runner's wall clock.
+                from datetime import datetime, timezone
+                flex_ctx.route(re.compile(r".*/practice-schedule\.js(?:\?.*)?$"),lambda route:route.fulfill(content_type="application/javascript",body=held_calendar))
                 flex_page=flex_ctx.new_page()
-                flex_page.clock.install()
-                weekly_path=exam.locator(".weekly-card-grid [data-paper]").get_attribute("data-paper")
-                flex_rec=next(r for r in records if r["path"]!=weekly_path)
+                flex_page.clock.install(time=datetime(2026,12,31,6,0,tzinfo=timezone.utc))
+                weekly_path=next(r["path"] for r in records if r["number"]==5)
+                flex_rec=next(r for r in records if r["number"]<5)
                 asset="Chapters/Perioperative-Nursing/Assets/ibq-pilot-fixture.svg"
                 fixture=exam.evaluate("""async ([path,asset])=>{const source=await(await fetch('./source-cache/'+path)).text();const line='![Simple circle with a diagonal line](../'+asset+')';const changed=source.replace(/^(- A\\..*)$/m,line+'\\n\\n$1');const b=parseBank(changed),bad=parseBank(changed.replace('../'+asset,'https://example.invalid/forbidden.svg'));if(b.items.length!==160||!b.items[0].extra.includes('!['))throw Error('Synthetic image was not parsed');return {source:changed,signature:bankSignature(b.items),badSource:changed.replace('../'+asset,'https://example.invalid/forbidden.svg'),badSignature:bankSignature(bad.items),firstId:b.items[0].id,firstKey:b.items[0].key,secondSectionKey:b.items[40].key}}""",[flex_rec["path"],asset])
                 flex_version=dict(flex_rec,signature=fixture["signature"])
@@ -1487,8 +1539,11 @@ def verify_master_series(page, inventory):
                 flex_page.goto(base+"master-series.html",wait_until="domcontentloaded")
                 flex_card=flex_page.locator('#catalog [data-paper="'+flex_rec["path"]+'"]')
                 expect(flex_card.get_by_role("button",name="Open Mock Test",exact=True)).to_be_visible(timeout=30000)
-                expect(flex_page.locator(".weekly-card-grid").get_by_role("button",name="Open Mock Test",exact=True)).to_be_visible()
-                flex_page.locator(".weekly-card-grid").get_by_role("button",name="Open Mock Test",exact=True).click()
+                weekly_card=flex_page.locator(f'.weekly-card-grid [data-paper="{weekly_path}"]')
+                expect(weekly_card).to_have_count(1)
+                expect(weekly_card.locator(".practice-window-status")).to_have_text("LIVE")
+                expect(weekly_card.get_by_role("button",name="Open Mock Test",exact=True)).to_be_visible()
+                weekly_card.get_by_role("button",name="Open Mock Test",exact=True).click()
                 acknowledge_exam_instructions(flex_page,expected_mode="Flexible practice")
                 expect(flex_page.locator("main h1")).to_have_text("Flexible practice")
                 flex_page.get_by_role("button",name="Next Section",exact=True).click()
@@ -1496,7 +1551,7 @@ def verify_master_series(page, inventory):
                 flex_page.get_by_role("button",name="Previous Section",exact=True).click()
                 expect(flex_page.locator("#exam .question>p").first).to_have_text("Question 1 of 160")
                 flex_page.get_by_role("button",name="Save and Leave").click()
-                expect(flex_page.locator(".weekly-card-grid").get_by_role("button",name="Resume flexible practice",exact=True)).to_be_visible()
+                expect(weekly_card.get_by_role("button",name="Resume flexible practice",exact=True)).to_be_visible()
 
                 strict_key="nursing-master-series-v1:active:"+flex_rec["path"]
                 strict_history="nursing-master-series-v1:history:"+flex_rec["path"]
@@ -1522,6 +1577,7 @@ def verify_master_series(page, inventory):
                 flex_page.get_by_role("button",name="Mark for Review",exact=True).click()
                 peer=flex_ctx.new_page()
                 try:
+                    # BrowserContext clock already applies to this peer tab.
                     peer.route("**/study-metrics.json",lambda route:route.fulfill(json=flex_payload))
                     peer.route("**/source-cache/"+flex_rec["path"],lambda route:route.fulfill(content_type="text/markdown;charset=utf-8",body=flex_source["bytes"]))
                     peer.route("**/site-catalog.json",lambda route:route.fulfill(json={"assets":[asset]}))
@@ -1761,6 +1817,105 @@ def expand_folders(page, kind="metric", only=None):
                 group.locator(":scope > summary").click()
     return card
 
+def verify_railway_native_mock(browser):
+    data=json.loads((site/"railway-catalog.json").read_bytes())
+    mock=data["mocks"][0]
+    questions={q["id"]:q for q in data["questions"]}
+    q1,q2=(questions[i] for i in mock["questionIds"][:2])
+    route=base+"railway/mock-tests/"+mock["id"]+"/"
+    for width,height in [(1440,900),(430,932),(390,844),(320,720)]:
+        with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce") as context:
+            p=context.new_page()
+            p.goto(route+"result/",wait_until="domcontentloaded")
+            expect(p.get_by_text("No matching completed result is saved on this device.",exact=False)).to_be_visible(timeout=30000)
+            assert p.evaluate("localStorage.getItem('justmockai-exam:railway:attempts:v1')") is None
+            p.goto(base+"exams.html?exam=railway&mocks=1",wait_until="domcontentloaded")
+            expect(p.get_by_role("heading",name="RRB Group D · Level 1",exact=True)).to_be_visible(timeout=30000)
+            assert p.url==base+"railway/mock-tests/"
+            rail_series=p.locator(".railway-mock-series.mock-series-premium")
+            expect(rail_series.locator("[data-schedule-section=available] .exam-series-card")).to_have_count(1)
+            rail_card=rail_series.locator(".exam-series-card")
+            expect(rail_card.locator(".mock-difficulty-badge")).to_have_count(1)
+            expect(rail_card.locator(".exam-series-card-meta")).to_contain_text("90 min")
+            expect(rail_series.locator("[data-schedule-section=live],[data-schedule-section=upcoming],.practice-window-countdown")).to_have_count(0)
+            open_series=rail_card.get_by_role("link",name="Open Mock Test",exact=True)
+            expect(open_series).to_be_visible()
+            assert open_series.bounding_box()["height"]>=44
+            assert rail_card.evaluate("e=>parseFloat(getComputedStyle(e).borderRadius)>=14")
+            if width>=701:
+                assert abs(rail_card.bounding_box()["width"]-rail_card.locator("..").bounding_box()["width"])<=2
+            assert open_series.evaluate("e=>e.href")==route
+            if width<701:
+                assert open_series.bounding_box()["y"]+open_series.bounding_box()["height"] <= p.locator("#exam-navigation").bounding_box()["y"]+1
+            expect(rail_series.locator(".series-study-tools")).to_be_visible()
+            expect(rail_series.get_by_role("link",name="My Progress",exact=False)).to_be_visible()
+            expect(rail_series.get_by_role("link",name="Resume study",exact=False)).to_be_visible()
+            difficulty=rail_series.get_by_role("combobox",name="Mock difficulty")
+            difficulty.select_option("L6")
+            expect(rail_card).to_be_hidden()
+            expect(rail_series.get_by_text("No mock tests match this difficulty.")).to_be_visible()
+            difficulty.select_option("all")
+            expect(rail_card).to_be_visible()
+            no_overflow(p)
+            import os
+            screenshot_dir=os.environ.get("MOCK_SERIES_SCREENSHOTS")
+            if screenshot_dir:
+                Path(screenshot_dir).mkdir(parents=True,exist_ok=True)
+                p.screenshot(path=str(Path(screenshot_dir)/f"railway-full-series-{width}.png"),animations="disabled")
+            assert p.evaluate("localStorage.getItem('justmockai-exam:railway:attempts:v1')") is None
+            p.goto(route,wait_until="domcontentloaded")
+            p.evaluate("""()=>{localStorage.setItem('nursing-last','fixture nursing');localStorage.setItem('sarkaripe-exam:ssc:attempts:v1','fixture ssc')}""")
+            open_test=p.get_by_role("button",name="Open Mock Test",exact=True)
+            expect(open_test).to_be_disabled(timeout=30000)
+            facts=p.locator(".ssc-mock-landing-facts")
+            expect(facts.locator("span")).to_have_count(4)
+            assert facts.evaluate("e=>getComputedStyle(e).display==='flex'&&parseFloat(getComputedStyle(e).gap)>=6")
+            assert p.get_by_role("combobox",name="Question language").bounding_box()["height"]>=44
+            no_overflow(p)
+            p.get_by_role("combobox",name="Question language").select_option("bilingual_en_hi")
+            expect(open_test).to_be_enabled()
+            open_test.click()
+            acknowledge_exam_instructions(p,expected_mode="Strict exam simulation")
+            expect(p.locator(".ssc-mock-number")).to_have_count(100)
+            assert p.locator(".ssc-mock-layout").evaluate("e=>getComputedStyle(e).display==='grid'")
+            assert p.locator(".ssc-mock-palette").evaluate("e=>getComputedStyle(e).display==='grid'")
+            assert p.locator(".ssc-practice-options").evaluate("e=>getComputedStyle(e).display==='grid'")
+            no_overflow(p)
+            expect(p.locator("#ssc-mock-section-timer")).to_have_count(0)
+            expect(p.locator(".ssc-mock-stem")).to_contain_text(q1["text"])
+            expect(p.locator(".ssc-mock-stem")).to_contain_text(q1["translations"]["hi"]["text"])
+            p.locator("input[name=ssc-mock-choice]").nth(q1["answer"]).check()
+            p.get_by_role("combobox",name="Question language").select_option("hi")
+            expect(p.locator(".ssc-mock-stem")).to_have_text(q1["translations"]["hi"]["text"])
+            expect(p.locator("input[name=ssc-mock-choice]").nth(q1["answer"])).to_be_checked()
+            p.get_by_role("button",name="Next Question",exact=True).click()
+            p.locator("input[name=ssc-mock-choice]").nth((q2["answer"]+1)%4).check()
+            submit_full_mock(p)
+            expect(p.locator("#ssc-mock-result")).to_be_visible(timeout=30000)
+            expect(p.locator("#ssc-mock-result")).to_have_attribute("data-right","1")
+            expect(p.locator("#ssc-mock-result")).to_have_attribute("data-wrong","1")
+            expect(p.locator("#ssc-mock-result")).to_have_attribute("data-blank","98")
+            assert p.locator(".ssc-mock-result-grid").evaluate("e=>getComputedStyle(e).display==='grid'")
+            assert p.url==route+"result/"
+            assert p.evaluate("JSON.parse(localStorage.getItem('justmockai-exam:railway:attempts:v1'))[0].result.scoreThirds")==2
+            before=p.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
+            p.reload(wait_until="domcontentloaded")
+            expect(p.locator("#ssc-mock-result")).to_be_visible(timeout=30000)
+            assert p.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")==before
+            p.get_by_role("combobox",name="Question language").select_option("en")
+            assert p.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")==before
+            assert before["nursing-last"]=="fixture nursing" and before["sarkaripe-exam:ssc:attempts:v1"]=="fixture ssc"
+            no_overflow(p)
+            # Known published papers from Resume use their exact native result paths; private IDs never appear in URLs.
+            p.get_by_role("link",name="Back to Mock Series",exact=True).click()
+            p.goto(base+"exams.html?exam=railway&resume=1",wait_until="domcontentloaded")
+            entry=p.locator(".recent-card").filter(has_text="Completed mock result")
+            expect(entry).to_be_visible(timeout=30000)
+            expect(entry).to_have_attribute("href","./railway/mock-tests/"+mock["id"]+"/result/")
+            entry.click()
+            expect(p.locator("#ssc-mock-result")).to_be_visible(timeout=30000)
+            assert p.url==route+"result/"
+
 def verify_exam_switcher(browser):
     manifest=json.loads((site/'ssc-data/v2/manifest.json').read_bytes())
     practice_chapters=[c for c in manifest['chapters'] if c['practiceCount']>0]
@@ -1788,29 +1943,51 @@ def verify_exam_switcher(browser):
             assert page.locator(".exam-family-count[data-family=nursing]").inner_text().replace(",","")==str(expected)+" questions"
             selector=page.get_by_role("combobox",name="Switch exam")
             assert selector.bounding_box()["width"] >= (90 if width<600 else 135),"Exam selector is too narrow"
-            expect(selector.locator("option")).to_have_text(["All exams","SSC","Nursing"])
-            expect(page.locator(".exam-chooser-grid .exam-family-count")).to_have_count(2)
-            assert page.locator(".exam-chooser-grid .exam-family-count").evaluate_all("nodes=>nodes.map(n=>n.dataset.family)")==["ssc","nursing"]
-            for name in ("Open Nursing","Open SSC"):
+            expect(selector.locator("option")).to_have_text(["All exams","SSC","Railway","Nursing"])
+            expect(page.locator(".exam-chooser-grid .exam-family-count")).to_have_count(3)
+            assert page.locator(".exam-chooser-grid .exam-family-count").evaluate_all("nodes=>nodes.map(n=>n.dataset.family)")==["ssc","railway","nursing"]
+            for name in ("Open Nursing","Open SSC","Open Railway"):
                 action=page.get_by_role("link",name=__import__("re").compile("^"+name))
                 expect(action).to_be_visible()
                 assert action.bounding_box()["height"] >= 40
                 assert action.evaluate("a=>getComputedStyle(a,'::before').backgroundColor===getComputedStyle(a).getPropertyValue('--ds-action').trim()||getComputedStyle(a,'::before').backgroundColor!=='rgba(0, 0, 0, 0)'"),"Chooser CTA missing primary accent"
             expect(page.locator(".exam-chooser-grid .chapter[href]")).to_have_count(0)
             expect(page.locator(".exam-overview-stats")).to_have_count(0)
-            expect(page.locator(".exam-chooser-grid img.ts-family-image")).to_have_count(2)
+            expect(page.locator(".exam-chooser-grid img.ts-family-image")).to_have_count(3)
             page.wait_for_function("""()=>[...document.querySelectorAll('.exam-chooser-grid img.ts-family-image')].every(img=>img.complete&&img.naturalWidth>0&&img.alt==='')""")
             expect(page.get_by_text("Questions solved today",exact=True)).to_be_visible()
             expect(page.get_by_text("Daily study streak",exact=True)).to_be_visible()
             expect(page.locator(".exam-family-count[data-family=ssc]")).to_have_text(f"{manifest['questionCount']:,} questions")
-            # The Railway teaser selects the existing all-exam mock catalog, never a new indexable page.
-            railway_home=page.get_by_role("link",name="Railway · Group D coming soon ›")
-            expect(railway_home).to_be_visible()
-            railway_home.click()
-            expect(page.locator('.ts-filter[data-family="railway"]')).to_have_attribute("aria-pressed","true")
-            expect(page.locator('[data-upcoming-family="railway"]')).to_be_visible()
-            expect(page.locator(".ts-card")).to_have_count(0)
-            page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Home",exact=True).click()
+            # Railway is a separate validated family; discovery must not create an attempt.
+            expect(page.get_by_role("link",name="Open Railway ›",exact=True)).to_be_visible()
+            expect(page.locator(".exam-family-count[data-family=railway]")).to_have_text("100 questions")
+            saved_before=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
+            selector.select_option("railway")
+            expect(page.locator("html")).to_have_attribute("data-exam","railway")
+            expect(page.get_by_role("heading",name="Railway preparation",exact=True)).to_be_visible()
+            expect(page.locator("meta[name=robots][content*=noindex]")).to_have_count(0)
+            expect(page.locator("link[rel=canonical]")).to_have_attribute("href","https://www.justmockai.com/railway/")
+            expect(page.locator(".ssc-native-guide-disclosure")).to_be_visible()
+            expect(page.locator("h1:visible")).to_have_count(1)
+            page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Mock series",exact=True).click()
+            expect(page.get_by_role("heading",name="RRB Group D · Level 1",exact=True)).to_be_visible()
+            expect(page.locator(".railway-mock-series .exam-series-card")).to_have_count(1)
+            expect(page.locator(".railway-mock-series .exam-series-card")).to_contain_text("90 min")
+            expect(page.locator("meta[name=robots][content*=noindex]")).to_have_count(0)
+            expect(page.locator("link[rel=canonical]")).to_have_attribute("href","https://www.justmockai.com/railway/mock-tests/")
+            expect(page.locator(".ssc-native-guide-disclosure")).to_be_visible()
+            expect(page.locator("h1:visible")).to_have_count(1)
+            # Query variants and private result/paper routes remain private to indexing.
+            if width==390:
+                page.goto(base+"railway/mock-tests/?mock=rrb-level1-cen09-2025-cbt-mock-01",wait_until="domcontentloaded")
+                expect(page.locator("meta[name=robots]")).to_have_attribute("content","noindex, follow")
+                expect(page.locator("link[rel=canonical]")).to_have_attribute("href","https://www.justmockai.com/railway/mock-tests/")
+                page.goto(base+"railway/mock-tests/",wait_until="domcontentloaded")
+                expect(page.locator(".railway-mock-series .exam-series-card")).to_have_count(1)
+                expect(page.locator(".ssc-native-guide-disclosure")).to_be_visible()
+            assert page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")==dict(saved_before,**{"sarkaripe-exam-v1":"railway"})
+            page.get_by_role("combobox",name="Switch exam").select_option("all")
+            expect(page.locator(".exam-chooser-grid img.ts-family-image")).to_have_count(3)
             # Cross-exam discovery uses real active records and remains read-only.
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Test series",exact=True).click()
             expect(page.get_by_role("heading",name="Test series",exact=True)).to_be_visible(timeout=30000)
@@ -1829,7 +2006,7 @@ def verify_exam_switcher(browser):
             expect(page.locator('[data-upcoming-family="railway"]')).to_contain_text("Coming soon")
             expect(page.locator('[data-upcoming-family="railway"] a,[data-upcoming-family="railway"] button')).to_have_count(0)
             expect(page.locator(".ts-heading")).to_contain_text("2027")
-            expect(page.locator(".ts-filter")).to_have_text(["All exams","SSC","Nursing","Railway"])
+            expect(page.locator(".ts-filter")).to_have_text(["All exams","SSC","Railway","Nursing"])
             # A detached real catalog render exercises partial and completely unavailable inventories without modifying learner state.
             outage=page.evaluate("""()=>{
               const host=document.createElement('div'),api=window.SarkariPeTestCatalog;
@@ -1847,7 +2024,7 @@ def verify_exam_switcher(browser):
             assert outage["single"]=="Mock test inventory temporarily unavailable",outage
 
             families=page.locator(".ts-card .ts-family").all_text_contents()
-            assert families and families[0]=="SSC" and families[-1]=="Nursing" and families==sorted(families,key=lambda x:x!="SSC"), families
+            assert families and set(families)=={"SSC","Railway","Nursing"} and families==sorted(families,key=lambda x:{"SSC":0,"Railway":1,"Nursing":2}[x]), families
             expect(mains.locator("img.ts-family-image")).to_have_count(1)
             page.wait_for_function("""()=>[...document.querySelectorAll('.ts-card img.ts-family-image')].every(img=>img.complete&&img.naturalWidth>0&&img.alt==='')""")
             expect(mains.locator(".ts-fact strong").first).to_have_text(str(expected_mains))
@@ -1855,12 +2032,13 @@ def verify_exam_switcher(browser):
             expect(page.locator(".ts-card[data-status=upcoming] .ts-open")).to_have_count(0)
             expect(page.locator(".ts-card[data-status=upcoming]")).to_have_count(0)
             expected_series=page.evaluate("""async()=>{const data=await (await fetch(\'./study-metrics.json\')).json();return new Set(data.masterSeries.records.map(r=>r.profile)).size}""")
-            expect(page.locator(".ts-result")).to_have_text(str(expected_series+expected_ssc_series)+" available series")
+            expect(page.locator(".ts-result")).to_have_text(str(expected_series+expected_ssc_series+1)+" available series")
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"),"Test-series catalog overflow"
             if width<600: assert mains.locator(".ts-open").bounding_box()["height"]>=44,"Catalog CTA target too small"
             page.get_by_role("button",name="Railway",exact=True).click()
-            expect(page.locator(".ts-card")).to_have_count(0)
-            expect(page.locator(".ts-result")).to_have_text("0 available series")
+            expect(page.locator(".ts-card")).to_have_count(1)
+            expect(page.locator(".ts-result")).to_have_text("1 available series")
+            expect(page.locator(".ts-card[data-series-id=rrb-level1-cen09-2025-cbt] .ts-open")).to_have_attribute("href","./railway/mock-tests/")
             expect(page.locator('[data-upcoming-family="railway"]')).to_be_visible()
             expect(page.locator('[data-chapter-mocks]')).to_be_hidden()
             expect(page.locator("[data-upcoming-family]")).to_have_count(1)
@@ -3188,10 +3366,12 @@ def verify_cgl_m08_mock(browser):
             page.goto(base+'exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1',wait_until='domcontentloaded')
             expect(card.locator('.practice-window')).to_have_attribute('data-practice-phase','past')
             expect(card.get_by_role('link',name='Open Mock Test')).to_be_visible()
-            # At the 8 January boundary mocks 01–08 are past, 09 live and 10–12 upcoming.
-            expect(page.locator('[data-schedule-section=past] [data-ssc-mock]')).to_have_count(8)
-            expect(page.locator('[data-schedule-section=live] [data-ssc-mock]')).to_have_count(1)
-            expect(page.locator('[data-schedule-section=upcoming] [data-ssc-mock]')).to_have_count(3)
+            # Exact ordinary allocation remains 01–08 past, 09 live, 10–12 upcoming;
+            # the separately tested New Year paper never changes regular counts.
+            ordinary='[data-ssc-mock]:not([data-ssc-mock="cgl-2026-tier1-mock-14"])'
+            expect(page.locator('[data-schedule-section=past] '+ordinary)).to_have_count(8)
+            expect(page.locator('[data-schedule-section=live] '+ordinary)).to_have_count(1)
+            expect(page.locator('[data-schedule-section=upcoming] '+ordinary)).to_have_count(3)
             assert page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)==saved
             no_overflow(page)
             print(f'CGL M08 requeued lock, active resume, exact options, scoring and saved result {width}x{height} passed.',flush=True)
@@ -3326,6 +3506,29 @@ def verify_progress_filter_loading(browser):
                 assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
                 assert page.evaluate("()=>SarkariPeStudyRoutes.nativeSourceFromDocument(new URL(location.href),document)")=="Chapters/Anatomy-and-Physiology/"+folder+"/"
                 page.wait_for_function("p=>localStorage.getItem('nursing-last')===p",arg="Chapters/Anatomy-and-Physiology/"+folder+"/")
+                if kind=="mock":
+                    # Follow the same concrete bank from the two actual
+                    # entrypoint links at desktop and both mobile widths.
+                    short_href="./nursing/anatomy-and-physiology/mock-tests/mock-01/"
+                    bank_source="Chapters/Anatomy-and-Physiology/Mock-Tests/Anatomy-and-Physiology-Mock-01-120-v2.md"
+                    lib_folder=ctx.new_page()
+                    try:
+                        lib_folder.goto(base+target.removeprefix("./"),wait_until="domcontentloaded")
+                        for reader_page in (page,lib_folder):
+                            expect(reader_page.locator("#reader")).to_have_attribute("data-surface","folder",timeout=30000)
+                            bank=reader_page.locator('a[href="'+short_href+'"]:visible').first
+                            expect(bank).to_be_visible(timeout=30000)
+                            bank.click()
+                            expect(reader_page.locator(".practice-start-actions button").first).to_be_visible(timeout=30000)
+                            assert reader_page.url.endswith(short_href[1:])
+                            assert reader_page.evaluate("()=>SarkariPeStudyRoutes.nativeSourceFromDocument(new URL(location.href),document)")==bank_source
+                            no_overflow(reader_page)
+                        assert page.url==lib_folder.url
+                        expect(page.locator("#reader-title")).to_have_text(lib_folder.locator("#reader-title").inner_text())
+                    finally:
+                        lib_folder.close()
+                    page.go_back(wait_until="domcontentloaded")
+                    expect(page.locator("#reader")).to_have_attribute("data-surface","folder",timeout=30000)
                 page.go_back(wait_until="domcontentloaded")
                 expect(page.locator(".progress-focus-card")).to_have_count(3,timeout=30000)
                 assert "/nursing-progress/chapters/anatomy-and-physiology/" in page.url
@@ -3575,6 +3778,11 @@ def verify_held_ssc_mocks(browser):
     with browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,service_workers='block') as context:
         page=context.new_page()
         page.clock.set_fixed_time(datetime(2026,12,31,5,30,tzinfo=timezone.utc))
+        # This is an ordinary-calendar regression; the real special is tested separately.
+        held_calendar,count=re.subn(r"(?m)^\s*const SPECIAL_RELEASE=(?:null|\{[^\n]*\});\s*$"," const SPECIAL_RELEASE=null;\n",(site/"practice-schedule.js").read_text())
+        assert count==1
+        context.route(re.compile(r".*/practice-schedule\.js(?:\?.*)?$"),lambda route:route.fulfill(content_type="application/javascript",body=held_calendar))
+        special_ids={"cgl-2026-tier1-mock-14","chsl-2026-tier1-mock-08","mts-2025-cbe-new-year-2027","cpo-2026-paper1-new-year-2027"}
         # Other published series keep their existing dates and exact past/open inventory.
         for family,live_numbers,upcoming_numbers,past_numbers in (
             ('chsl-2026-tier1',(5,),(6,7),(1,2,3,4)),
@@ -3591,7 +3799,7 @@ def verify_held_ssc_mocks(browser):
                 expect(cards).to_have_count(len(ids))
                 assert set(cards.evaluate_all('els=>els.map(e=>e.dataset.sscMock)'))==ids
                 expect(cards.get_by_role('link',name='Open Mock Test')).to_have_count(0 if phase=='upcoming' else len(ids))
-            assert expected_ids=={m['id'] for m in data['mocks'] if m['profileId']==family}
+            assert expected_ids=={m['id'] for m in data['mocks'] if m['profileId']==family and m['id'] not in special_ids}
             assert page.evaluate('k=>localStorage.getItem(k)',attempt_key) is None
         route=base+'exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1'
         page.goto(route,wait_until='domcontentloaded')
@@ -3603,7 +3811,7 @@ def verify_held_ssc_mocks(browser):
         past=page.locator('[data-schedule-section=past] [data-ssc-mock]')
         expect(past).to_have_count(4)
         assert set(past.evaluate_all('els=>els.map(e=>e.dataset.sscMock)'))=={'cgl-2026-tier1-mock-%02d'%n for n in (1,2,3,4)}
-        assert set(page.locator('[data-ssc-mock]').evaluate_all('els=>els.map(e=>e.dataset.sscMock)'))=={m['id'] for m in data['mocks'] if m['profileId']=='cgl-2026-tier1'}
+        assert set(page.locator('[data-ssc-mock]').evaluate_all('els=>els.map(e=>e.dataset.sscMock)'))=={m['id'] for m in data['mocks'] if m['profileId']=='cgl-2026-tier1' and m['id'] not in special_ids}
         expect(future.get_by_role('link',name='Open Mock Test')).to_have_count(0)
         expect(live.locator('.practice-window-status')).to_have_text('LIVE')
         expect(live.locator('[data-practice-countdown]')).to_have_text('Ends in 2d 00h 00m 00s')
@@ -3987,6 +4195,7 @@ try:
         verify_centered_route_data_gate(browser)
         verify_canonical_chapter_pyq(browser)
         verify_progress_filter_loading(browser)
+        verify_railway_native_mock(browser)
         verify_exam_switcher(browser)
         verify_ssc_full_mock_fixture(browser)
         verify_ssc_v2_network_and_offline(browser)
@@ -5106,6 +5315,54 @@ try:
             assert page.locator(".reader-head").bounding_box()["height"]<265
             assert page.locator("#resource-subtitle").evaluate("e=>!e.textContent.includes('Resource collection')")
             no_overflow(page)
+        # Readable chapter mock paths are launch aliases, not new banks.
+        with browser.new_context(viewport={"width":390,"height":844},is_mobile=True,has_touch=True,reduced_motion="reduce") as short_ctx:
+            short_page=short_ctx.new_page()
+            short_manifest=json.loads((site/"native-nursing-study-routes.json").read_text(encoding="utf-8"))["routes"]
+            short_source="Chapters/Anatomy-and-Physiology/Mock-Tests/Anatomy-and-Physiology-Mock-01-120-v2.md"
+            original_source=short_source.replace("-v2.md",".md")
+            short_route="/nursing/anatomy-and-physiology/mock-tests/mock-01/"
+            old_hash=next(r for r,p in short_manifest.items() if p==short_source and "/study/" in r)
+            archive_hash=next(r for r,p in short_manifest.items() if p==original_source and "/study/" in r)
+            folder_route=next(r for r,p in short_manifest.items() if p=="Chapters/Anatomy-and-Physiology/Mock-Tests/")
+            assert short_manifest[short_route]==short_source and old_hash!=archive_hash
+            short_page.goto(base+folder_route.lstrip("/"),wait_until="domcontentloaded")
+            ready(short_page)
+            href=short_page.locator("a[href='./"+short_route.lstrip("/")+"']:visible").first
+            expect(href).to_be_visible(timeout=30000)
+            before=short_page.evaluate("()=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>/attempt|answer|completion|routine|history|bookmark/i.test(k)))")
+            href.click()
+            expect(short_page.locator(".practice-start-actions button").first).to_be_visible(timeout=30000)
+            assert short_page.url.endswith(short_route)
+            assert short_page.evaluate("()=>SarkariPeStudyRoutes.nativeSourceFromDocument(new URL(location.href),document)")==short_source
+            short_page.reload(wait_until="domcontentloaded")
+            expect(short_page.locator(".practice-start-actions button").first).to_be_visible(timeout=30000)
+            assert short_page.url.endswith(short_route)
+            short_page.go_back(wait_until="domcontentloaded")
+            ready(short_page)
+            assert short_page.url.endswith(folder_route)
+            short_page.goto(base+old_hash.lstrip("/"),wait_until="domcontentloaded")
+            expect(short_page.locator(".practice-start-actions button").first).to_be_visible(timeout=30000)
+            assert short_page.url.endswith(short_route),short_page.url
+            # A stale/missing current manifest is not permission to redirect a
+            # retained hash. The old exact reader must still be usable.
+            alias_mask="**/native-nursing-study-routes.json"
+            for bad_manifest in (None,{"schema":1,"routes":{old_hash:short_source,short_route:original_source}}):
+                def reject_alias(route):
+                    if bad_manifest is None: route.fulfill(status=404,body="Missing")
+                    else: route.fulfill(status=200,content_type="application/json",body=json.dumps(bad_manifest))
+                short_page.route(alias_mask,reject_alias)
+                short_page.goto(base+old_hash.lstrip("/")+"?section=1#old-link",wait_until="domcontentloaded")
+                expect(short_page.locator(".practice-start-actions button").first).to_be_visible(timeout=30000)
+                assert short_page.url.endswith(old_hash+"?section=1#old-link"),short_page.url
+                assert short_page.evaluate("()=>SarkariPeStudyRoutes.nativeSourceFromDocument(new URL(location.href),document)")==short_source
+                short_page.unroute(alias_mask,reject_alias)
+            short_page.goto(base+archive_hash.lstrip("/"),wait_until="domcontentloaded")
+            ready(short_page)
+            assert short_page.url.endswith(archive_hash) and short_page.evaluate("()=>SarkariPeStudyRoutes.nativeSourceFromDocument(new URL(location.href),document)")==original_source
+            after=short_page.evaluate("()=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>/attempt|answer|completion|routine|history|bookmark/i.test(k)))")
+            assert before==after,(before,after)
+            print("Readable chapter mock aliases, refresh/Back, old archive and no attempt mutation passed.",flush=True)
         page.goto(base+"?"+urlencode({"doc":"Chapters/Anatomy-and-Physiology/Mock-Tests/Anatomy-and-Physiology-Mock-01-120-v2.md"}))
         ready(page)
         expect(page.locator(".practice-start-actions button").first).to_be_visible()
@@ -5675,7 +5932,8 @@ try:
             assert native_page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
 
             expect(native_page.locator("#catalog .card[data-paper]:not([data-archived])")).to_have_count(native_inventory["masterSeries"]["banks"],timeout=30000)
-            expect(native_page.locator(".series-overview")).to_contain_text("NORCET 12 2027 preparation · Free mock tests")
+            expect(native_page.locator(".series-overview")).to_contain_text("NORCET 12 · 2027 free mocks")
+            expect(native_page.get_by_role("heading",name="Free NORCET 12 Mains Mock Tests",exact=True)).to_be_visible()
             expect(native_page.locator("#catalog .card[data-paper]:not([data-archived]) .card-meta").filter(has_text="NORCET 12 2027 preparation")).to_have_count(0)
             expect(native_page.locator('[data-upcoming-family="nursing"]')).to_contain_text("More NORCET Mains mock tests in preparation")
             assert native_page.evaluate("""()=>{const featured=document.querySelector(".weekly-feature"),upcoming=document.querySelector("[data-scheduled-upcoming]"),past=[...document.querySelectorAll(".catalog-heading")].find(e=>e.textContent.includes("Past mocks"));return Boolean(featured&&upcoming&&past&&(featured.compareDocumentPosition(upcoming)&Node.DOCUMENT_POSITION_FOLLOWING)&&(upcoming.compareDocumentPosition(past)&Node.DOCUMENT_POSITION_FOLLOWING))}"""),"Current mock, upcoming, then past mocks expected"
@@ -6133,6 +6391,68 @@ try:
             finally:
                 psy_ctx.close()
             print(f"Psychology exact difficulty successor, historic resume/result and separate new start passed at {width}x{height}.",flush=True)
+            # Respiratory revision successors retain historical attempts on the exact former item.
+            for resp_old,old_sig,new_sig,slots,overlap,replaced_at in (
+                ("Chapters/Respiratory-System/MCQs/Day-01-Final-Mock-15.md","45a933a6-15","3484a190-15",15,12,1),
+                ("Chapters/Respiratory-System/MCQs/Day-03-Final-Mock-30.md","754df042-30","5a2c3b5e-30",30,29,9),
+            ):
+                resp_new=resp_old.replace(".md","-v2.md")
+                resp_legacy=next(r for r in inventory["historicalRecords"] if r["path"]==resp_old)
+                resp_current=next(r for c in inventory["chapters"] for r in c["records"] if r["path"]==resp_new)
+                assert resp_legacy["signature"]==old_sig and resp_current["signature"]==new_sig
+                assert resp_legacy["slots"]==resp_current["slots"]==slots
+                assert len(set(resp_legacy["questionKeys"])&set(resp_current["questionKeys"]))==overlap
+                assert not any(r["path"]==resp_old for c in inventory["chapters"] for r in c["records"])
+                resp_ctx=browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce")
+                try:
+                    resp=resp_ctx.new_page()
+                    resp.goto(base+"?"+urlencode({"doc":resp_old}),wait_until="domcontentloaded")
+                    ready(resp)
+                    expect(resp.locator(".version-notice")).to_contain_text("Historical bank")
+                    expect(resp.get_by_role("button",name="Start timed practice",exact=True)).to_have_count(0)
+                    expect(resp.get_by_role("button",name="Learn with instant feedback",exact=True)).to_have_count(0)
+                    seed=resp.evaluate("""async ({p,at})=>{
+                      const items=parseBank(await read(p)).items,q=items[at],now=Date.now();
+                      const attempt={signature:bankSignature(items),selected:{[q.id]:q.key},at,deadline:now+600000,penalty:0,finished:false};
+                      localStorage.setItem('nursing-attempt-v1:'+p,JSON.stringify(attempt));
+                      return {attempt,stem:q.stem,id:q.id,key:q.key};
+                    }""",{"p":resp_old,"at":replaced_at})
+                    assert seed["attempt"]["signature"]==old_sig
+                    resp.reload(wait_until="domcontentloaded")
+                    ready(resp)
+                    resp.get_by_role("button",name="Resume saved attempt",exact=True).click()
+                    expect(resp.locator(".question-stem")).to_contain_text(seed["stem"])
+                    resp.goto(base+"?"+urlencode({"doc":resp_new}),wait_until="domcontentloaded")
+                    ready(resp)
+                    expect(resp.locator(".version-notice")).to_contain_text("Current version")
+                    expect(resp.get_by_role("button",name="Start timed practice",exact=True)).to_be_visible()
+                    expect(resp.get_by_role("button",name="Resume saved attempt",exact=True)).to_have_count(0)
+                    assert resp.evaluate("""({oldPath,newPath,seed})=>{
+                      const a=JSON.parse(localStorage.getItem('nursing-attempt-v1:'+oldPath));
+                      return a.signature===seed.attempt.signature&&a.deadline===seed.attempt.deadline&&a.selected[seed.id]===seed.key
+                        &&localStorage.getItem('nursing-attempt-v1:'+newPath)===null;
+                    }""",{"oldPath":resp_old,"newPath":resp_new,"seed":seed})
+                    resp.evaluate("""({p,seed})=>{
+                      localStorage.setItem('nursing-attempt-v1:'+p,JSON.stringify({...seed.attempt,finished:true}));
+                    }""",{"p":resp_old,"seed":seed})
+                    resp.goto(base+"?"+urlencode({"doc":resp_old}),wait_until="domcontentloaded")
+                    ready(resp)
+                    resp.get_by_role("button",name="Review saved result",exact=True).click()
+                    # Review shows eight questions per page. Navigate to the actual historical item.
+                    expect(resp.locator(".review-range")).to_contain_text(f"Showing 1–8 of {slots} questions")
+                    for page_index in range(replaced_at // 8):
+                        resp.get_by_role("button",name="Next review page →",exact=True).click()
+                        low=(page_index+1)*8+1
+                        high=min((page_index+2)*8,slots)
+                        expect(resp.locator(".review-range")).to_contain_text(f"Showing {low}–{high} of {slots} questions")
+                    old_card=resp.locator(".review-card").filter(has=resp.get_by_role("heading",name=f"Question {replaced_at+1} of {slots}",exact=True))
+                    expect(old_card).to_have_count(1)
+                    expect(old_card.locator(".question-stem")).to_contain_text(seed["stem"])
+                    expect(old_card.locator(".answer-comparison")).to_contain_text("Correct answer: "+seed["key"])
+                    expect(resp.get_by_role("button",name="Try again",exact=True)).to_have_count(0)
+                finally:
+                    resp_ctx.close()
+            print(f"Respiratory revision historical attempts and separate successors passed at {width}x{height}.",flush=True)
             # Study insights: independently exercise new UI with synthetic, browser-local data.
             audit_page.goto(base+"?"+urlencode({"doc":sample}),wait_until="domcontentloaded")
             ready(audit_page)

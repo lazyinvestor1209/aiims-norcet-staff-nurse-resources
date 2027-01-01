@@ -212,7 +212,7 @@ def bank():
 SUBJECTS=("Quantitative aptitude","Reasoning","English","General awareness")
 # Preserve every nominal slot and format before the coordinated owner cutover.
 SCHEDULE_CUTOVER=Date(2026,12,31)
-THREE_REELS_CUTOVER=Date(2027,1,2)
+THREE_REELS_CUTOVER=Date(2027,1,1)
 SLOTS={6:"carousel",10:"concept_reel",14:"carousel",18:"mcq_reel"}
 NEW_SLOTS={6:"mcq_reel",10:"carousel",14:"carousel",18:"mcq_reel",20:"mcq_reel",22:"concept_reel"}
 THREE_REEL_SLOTS={6:"mcq_reel",10:"carousel",16:"mcq_reel",20:"concept_reel"}

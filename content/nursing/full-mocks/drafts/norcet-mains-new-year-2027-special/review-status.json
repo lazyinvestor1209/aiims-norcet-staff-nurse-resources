@@ -1,0 +1,829 @@
+{
+  "schema": 1,
+  "paperId": "norcet-mains-new-year-2027-special",
+  "status": "candidate-complete-preliminary-screen-only",
+  "sourceCandidate": {
+    "pr": 1036,
+    "head": "96f1c14ae56bfeb040df9c83c8b6b8c5823bf850"
+  },
+  "corpusExactBase": "b025b24418c6ef5cc964632afe489e6b78548abe",
+  "scope": "Canonical runtime parser over main plus held PR data accessible through authorized connector. This is a screening receipt, not independent review or semantic certification.",
+  "counts": {
+    "files": 2480,
+    "scoreable": 50579,
+    "headingOnly": 904,
+    "json": 40,
+    "heldFiles": 0,
+    "missing": [],
+    "exact": []
+  },
+  "heldSourceQuestions": 425,
+  "screenedOriginal": 160,
+  "replacementPassPreliminary": [
+    1,
+    4,
+    5,
+    8,
+    14,
+    22,
+    23,
+    26,
+    27,
+    29,
+    30,
+    32,
+    44,
+    59,
+    61,
+    62,
+    70,
+    75,
+    82,
+    90,
+    98,
+    99,
+    101,
+    104,
+    111,
+    112,
+    117,
+    120,
+    121,
+    123,
+    124,
+    125,
+    126,
+    129,
+    139
+  ],
+  "remainingReplacementOrReconcilation": [],
+  "otherReviewCandidates": [
+    4,
+    8,
+    15,
+    21,
+    29,
+    34,
+    48,
+    52,
+    70,
+    99,
+    127,
+    145
+  ],
+  "difficultyActual": {
+    "Easy": 64,
+    "Medium": 64,
+    "Difficult": 32
+  },
+  "difficultyTarget": {
+    "Easy": 64,
+    "Medium": 64,
+    "Difficult": 32,
+    "section": {
+      "Easy": 16,
+      "Medium": 16,
+      "Difficult": 8
+    },
+    "status": "Five retained items were made genuinely multi-step; full independent difficulty calibration pending. Counts only are not proof of quality."
+  },
+  "reviewRequirements": [
+    "Recheck current main and all other relevant exact held content before admission; exclude old #1036 only after its exclusive nonrelease decision.",
+    "Independent clinical and semantic review of all 160 exact questions, every key, rationale, numerical value and source.",
+    "Independent review: confirm actual replacement and retained item difficulty, each section 16/16/8; no relabelling for quota.",
+    "Complete native JSON adapter support, exact SHA-pinned admission and independent CI/actual public route verification before release."
+  ],
+  "sectionDifficultyActual": [
+    {
+      "Easy": 16,
+      "Medium": 16,
+      "Difficult": 8
+    },
+    {
+      "Easy": 16,
+      "Medium": 16,
+      "Difficult": 8
+    },
+    {
+      "Easy": 16,
+      "Medium": 16,
+      "Difficult": 8
+    },
+    {
+      "Easy": 16,
+      "Medium": 16,
+      "Difficult": 8
+    }
+  ],
+  "retainedAfterSourceAndNearestReview": [
+    {
+      "number": 152,
+      "reason": "Original improving-course counselling is corroborated by NICE NG141 patient guidance. Nearest canonical matches were different conditions and different teaching objectives; retained at Medium, independent review still required.",
+      "url": "https://www.nice.org.uk/guidance/ng141/resources/cellulitis-and-erysipelas-antimicrobial-prescribing-pdf-8953287101125#page=2"
+    }
+  ],
+  "heldExactStemMatches": 0,
+  "heldNearestPairsScoreAtLeast020": 0,
+  "withinPaperPairsScoreAtLeast025": [
+    {
+      "a": "norcet-mains-new-year-2027-special-q064",
+      "b": "norcet-mains-new-year-2027-special-q079",
+      "score": 0.25,
+      "decision": "Distinct mathematics: prevalence impact vs serial-test combination; independent semantic review pending."
+    }
+  ],
+  "reviewerAttention": [
+    4,
+    15,
+    21,
+    23,
+    28,
+    29,
+    34,
+    48,
+    52,
+    58,
+    64,
+    65,
+    66,
+    70,
+    72,
+    79,
+    83,
+    90,
+    99,
+    113,
+    115,
+    127,
+    132,
+    136,
+    145,
+    147,
+    149,
+    155,
+    158
+  ],
+  "structuralCheck": {
+    "total": 160,
+    "uniqueStems": 160,
+    "uniqueIds": 160,
+    "keyBalance": [
+      {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      },
+      {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      },
+      {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      },
+      {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      }
+    ],
+    "errors": []
+  },
+  "additionalTargetedChecks": [
+    {
+      "number": 8,
+      "reason": "Direct VVM objective found in canonical Infection-Control-and-Microbiology MCQ #23. Replaced by NCDC mosquito-virus molecular surveillance after two other candidates were rejected as existing objectives."
+    },
+    {
+      "number": 29,
+      "reason": "Targeted keyword search found blunt neck injury hoarseness prompt in Emergency and Critical Care MCQ 13. Replacement instead tests oesophageal injury suspicion with swallowing symptoms, distinct from laryngeal examination precaution."
+    }
+  ],
+  "authorArithmeticRechecks": {
+    "4": "X SIDa 148−104−3=41, SIG 8, Y SIDa 148−112−3=33, SIG 0",
+    "23": "5+4 eligible at 08:30; 2 at 09:30",
+    "28": "21/(240−30)=10%; (30−12+21−7)/240=13.3%",
+    "64": "80/170=47.06%; 400/450=88.89%; sensitivity and specificity unchanged",
+    "65": "DE=1+(20-1)*0.05=1.95, ceil(195/20)=10 clinics",
+    "66": "SV 70/80 mL, both 5.6 L/min, EF 50%/66.67%",
+    "70": "P=5, Q=4, R=5, S=5 group counts; 3/4=75%",
+    "79": "Series sensitivity 0.9*0.8=.72; specificity 1-(.1*.2)=.98",
+    "90": "(15×5+10×7)×2=290 L; 340−290=50 L",
+    "113": "166−154=12;165−152=13",
+    "132": "P +29,−31,+30 = 2/3; Q −29,+31,missed =1/3;3/6=50%",
+    "136": "(6+4)/(3+8)=.91;(800+1500)/(1000+1000)=1.15",
+    "147": "A 20 and B 10 per1,000; IRR2; pooled10/800=12.5 per1,000",
+    "149": "Pooled 18/300 vs 6/300; ARI .04; NNH25",
+    "155": "(180-.75*120)/.25=360 per100,000"
+  },
+  "independentReviewCorrections": [
+    {
+      "number": 4,
+      "reviewedHead": "91fa449c169fa4d8e2ba1329f20ebe7a10a946ba",
+      "change": "Superseded by full q004 replacement due to canonical semantic overlap. Rejected EFWC alternative due to existing FEA-M01-024; accepted candidate distinct strong-ion-gap objective."
+    },
+    {
+      "number": 70,
+      "reviewedHead": "91fa449c169fa4d8e2ba1329f20ebe7a10a946ba",
+      "change": "Explicit unintentional weight losses in stem, correct option and rationale per NICE CG32."
+    },
+    {
+      "number": 155,
+      "reviewedHead": "91fa449c169fa4d8e2ba1329f20ebe7a10a946ba",
+      "change": "Replaced incorrect/ambiguous facility-specific citation and group labels with direct WHO standard MMR definition and explicit mutually exclusive, same-period synthetic matched groups. Key/math unchanged; no claim of official institutional statistic."
+    },
+    {
+      "number": 90,
+      "reviewedHead": "91fa449c169fa4d8e2ba1329f20ebe7a10a946ba",
+      "change": "Replaced apixaban late-imaging repeat; rejected second neck vessel angiography alternative because NEURO-M06-20261228-105 repeats that objective; final two-phase oxygen transfer gas planning with mechanical drive and doubled supply policy. Existing simple contingency/time reserve exercise identified and consciously distinguished; independent peer judgment required."
+    },
+    {
+      "number": 29,
+      "change": "Replaced nonclinical distractors with alternative trauma findings absent in stem; correct oesophageal-suspicion cue retained."
+    },
+    {
+      "number": 70,
+      "reviewedHead": "037704f0c1db2c453c3454e93d95340f12d585c4",
+      "change": "Full replacement after independent unresolved same refeeding-risk objective. FAO/WHO GIFT MDD-W quant intake group aggregation, eligibility, inclusive 15g threshold and population percentage. Existing child MDD is a different age group, method and objective."
+    },
+    {
+      "number": 99,
+      "reviewedHead": "037704f0c1db2c453c3454e93d95340f12d585c4",
+      "change": "Full replacement after independent overlap with previous irrigation objective. NICE NG125 1.3.1–2 surgical team hand decontamination first versus subsequent list operations, visibly soiled hands; source and rationale pin. Canonical nearby routine hand hygiene and surgical skin prep are distinct."
+    },
+    {
+      "number": 99,
+      "reviewedHead": "26efd9a19a6225315a4f001671e240c3c997cde1",
+      "change": "Independent primary NICE p9 recommendations 1.3.1–2 verified. Canonical source hyperlink corrected only; wording, correct answer and rationales unchanged.",
+      "canonicalSource": "https://www.nice.org.uk/guidance/ng125/resources/surgical-site-infections-prevention-and-treatment-pdf-66141660564421#page=9",
+      "correctedSectionBlob": "191391c42c3711578c88e2a02ac809a15c781f06"
+    }
+  ],
+  "corpusCurrentBase": "cc30e846a5b4dd5e50cc63979ec44800b060c327",
+  "currentBaseDelta": {
+    "change": "Only Railway Mock 01 content added; no nursing source changed",
+    "railwayQuestions": 100,
+    "heldQuestions": 425,
+    "exact": 0,
+    "nearestAtLeast020": 0
+  },
+  "difficultyEnhancements": [
+    {
+      "number": 23,
+      "change": "Three competing deadlines and inventory withdrawals across two observation times"
+    },
+    {
+      "number": 28,
+      "change": "Different incidence/prevalence denominators; resolution of old/new cases"
+    },
+    {
+      "number": 113,
+      "change": "Paired children and full-day trend versus subinterval fall"
+    },
+    {
+      "number": 132,
+      "change": "Six prescribed doses, midnight rollover, exact window boundaries and missed-dose denominator"
+    },
+    {
+      "number": 136,
+      "change": "Compute both pooled ratios with different predicted denominators, not an unweighted mean"
+    }
+  ],
+  "optionParallelization": {
+    "reviewedNumbers": [
+      9,
+      16,
+      18,
+      21,
+      24,
+      34,
+      35,
+      38,
+      41,
+      43,
+      49,
+      58,
+      70,
+      72,
+      76,
+      80,
+      83,
+      91,
+      95,
+      97,
+      101,
+      110,
+      111,
+      121,
+      130,
+      133,
+      135,
+      141,
+      145,
+      152,
+      160
+    ],
+    "previousCorrectLongest": 113,
+    "correctLongestIncludingTies": 100,
+    "correctOverOneAndHalfEveryDistractor": 0,
+    "limitations": "No statistical assurance of blind option plausibility; independent review still required."
+  },
+  "section1AnswerPositionRebalance": {
+    "previousHead": "64e35d6635edcd4e1dc90de4b5cd3b4999d93f34",
+    "method": "Fixed seed permutation with balanced counts, no run of three, at most two four-item all-distinct blocks, at least nine distinct four-item blocks; paired option/rationale permutation.",
+    "before": "BDACCADBDBACABDCDBACABDCDBACCADBABDCCADB",
+    "after": "CACDADCBABDACDADDBDBCDCCBDDABABBACCBACAB",
+    "positionCounts": {
+      "A": 10,
+      "B": 10,
+      "C": 10,
+      "D": 10
+    },
+    "rowsVerified": 40,
+    "unchangedFields": [
+      "id",
+      "chapter",
+      "topic",
+      "difficulty",
+      "scenario",
+      "origin",
+      "stem",
+      "references"
+    ],
+    "mapping": [
+      {
+        "id": "norcet-mains-new-year-2027-special-q001",
+        "oldAnswer": "B",
+        "newAnswer": "C",
+        "newToOld": {
+          "A": "A",
+          "B": "D",
+          "C": "B",
+          "D": "C"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q002",
+        "oldAnswer": "D",
+        "newAnswer": "A",
+        "newToOld": {
+          "A": "D",
+          "B": "C",
+          "C": "B",
+          "D": "A"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q003",
+        "oldAnswer": "A",
+        "newAnswer": "C",
+        "newToOld": {
+          "A": "B",
+          "B": "D",
+          "C": "A",
+          "D": "C"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q004",
+        "oldAnswer": "C",
+        "newAnswer": "D",
+        "newToOld": {
+          "A": "B",
+          "B": "D",
+          "C": "A",
+          "D": "C"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q005",
+        "oldAnswer": "C",
+        "newAnswer": "A",
+        "newToOld": {
+          "A": "C",
+          "B": "B",
+          "C": "A",
+          "D": "D"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q006",
+        "oldAnswer": "A",
+        "newAnswer": "D",
+        "newToOld": {
+          "A": "D",
+          "B": "C",
+          "C": "B",
+          "D": "A"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q007",
+        "oldAnswer": "D",
+        "newAnswer": "C",
+        "newToOld": {
+          "A": "C",
+          "B": "B",
+          "C": "D",
+          "D": "A"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q008",
+        "oldAnswer": "B",
+        "newAnswer": "B",
+        "newToOld": {
+          "A": "D",
+          "B": "B",
+          "C": "C",
+          "D": "A"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q009",
+        "oldAnswer": "D",
+        "newAnswer": "A",
+        "newToOld": {
+          "A": "D",
+          "B": "A",
+          "C": "B",
+          "D": "C"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q010",
+        "oldAnswer": "B",
+        "newAnswer": "B",
+        "newToOld": {
+          "A": "D",
+          "B": "B",
+          "C": "C",
+          "D": "A"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q011",
+        "oldAnswer": "A",
+        "newAnswer": "D",
+        "newToOld": {
+          "A": "B",
+          "B": "D",
+          "C": "C",
+          "D": "A"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q012",
+        "oldAnswer": "C",
+        "newAnswer": "A",
+        "newToOld": {
+          "A": "C",
+          "B": "A",
+          "C": "B",
+          "D": "D"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q013",
+        "oldAnswer": "A",
+        "newAnswer": "C",
+        "newToOld": {
+          "A": "C",
+          "B": "B",
+          "C": "A",
+          "D": "D"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q014",
+        "oldAnswer": "B",
+        "newAnswer": "D",
+        "newToOld": {
+          "A": "C",
+          "B": "D",
+          "C": "A",
+          "D": "B"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q015",
+        "oldAnswer": "D",
+        "newAnswer": "A",
+        "newToOld": {
+          "A": "D",
+          "B": "C",
+          "C": "B",
+          "D": "A"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q016",
+        "oldAnswer": "C",
+        "newAnswer": "D",
+        "newToOld": {
+          "A": "B",
+          "B": "A",
+          "C": "D",
+          "D": "C"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q017",
+        "oldAnswer": "D",
+        "newAnswer": "D",
+        "newToOld": {
+          "A": "B",
+          "B": "C",
+          "C": "A",
+          "D": "D"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q018",
+        "oldAnswer": "B",
+        "newAnswer": "B",
+        "newToOld": {
+          "A": "C",
+          "B": "B",
+          "C": "D",
+          "D": "A"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q019",
+        "oldAnswer": "A",
+        "newAnswer": "D",
+        "newToOld": {
+          "A": "D",
+          "B": "B",
+          "C": "C",
+          "D": "A"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q020",
+        "oldAnswer": "C",
+        "newAnswer": "B",
+        "newToOld": {
+          "A": "A",
+          "B": "C",
+          "C": "D",
+          "D": "B"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q021",
+        "oldAnswer": "A",
+        "newAnswer": "C",
+        "newToOld": {
+          "A": "C",
+          "B": "B",
+          "C": "A",
+          "D": "D"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q022",
+        "oldAnswer": "B",
+        "newAnswer": "D",
+        "newToOld": {
+          "A": "D",
+          "B": "A",
+          "C": "C",
+          "D": "B"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q023",
+        "oldAnswer": "D",
+        "newAnswer": "C",
+        "newToOld": {
+          "A": "B",
+          "B": "A",
+          "C": "D",
+          "D": "C"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q024",
+        "oldAnswer": "C",
+        "newAnswer": "C",
+        "newToOld": {
+          "A": "A",
+          "B": "B",
+          "C": "C",
+          "D": "D"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q025",
+        "oldAnswer": "D",
+        "newAnswer": "B",
+        "newToOld": {
+          "A": "C",
+          "B": "D",
+          "C": "B",
+          "D": "A"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q026",
+        "oldAnswer": "B",
+        "newAnswer": "D",
+        "newToOld": {
+          "A": "D",
+          "B": "C",
+          "C": "A",
+          "D": "B"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q027",
+        "oldAnswer": "A",
+        "newAnswer": "D",
+        "newToOld": {
+          "A": "C",
+          "B": "B",
+          "C": "D",
+          "D": "A"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q028",
+        "oldAnswer": "C",
+        "newAnswer": "A",
+        "newToOld": {
+          "A": "C",
+          "B": "A",
+          "C": "B",
+          "D": "D"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q029",
+        "oldAnswer": "C",
+        "newAnswer": "B",
+        "newToOld": {
+          "A": "B",
+          "B": "C",
+          "C": "A",
+          "D": "D"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q030",
+        "oldAnswer": "A",
+        "newAnswer": "A",
+        "newToOld": {
+          "A": "A",
+          "B": "C",
+          "C": "B",
+          "D": "D"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q031",
+        "oldAnswer": "D",
+        "newAnswer": "B",
+        "newToOld": {
+          "A": "A",
+          "B": "D",
+          "C": "C",
+          "D": "B"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q032",
+        "oldAnswer": "B",
+        "newAnswer": "B",
+        "newToOld": {
+          "A": "D",
+          "B": "B",
+          "C": "A",
+          "D": "C"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q033",
+        "oldAnswer": "A",
+        "newAnswer": "A",
+        "newToOld": {
+          "A": "A",
+          "B": "B",
+          "C": "C",
+          "D": "D"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q034",
+        "oldAnswer": "B",
+        "newAnswer": "C",
+        "newToOld": {
+          "A": "D",
+          "B": "A",
+          "C": "B",
+          "D": "C"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q035",
+        "oldAnswer": "D",
+        "newAnswer": "C",
+        "newToOld": {
+          "A": "C",
+          "B": "B",
+          "C": "D",
+          "D": "A"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q036",
+        "oldAnswer": "C",
+        "newAnswer": "B",
+        "newToOld": {
+          "A": "B",
+          "B": "C",
+          "C": "D",
+          "D": "A"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q037",
+        "oldAnswer": "C",
+        "newAnswer": "A",
+        "newToOld": {
+          "A": "C",
+          "B": "A",
+          "C": "B",
+          "D": "D"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q038",
+        "oldAnswer": "A",
+        "newAnswer": "C",
+        "newToOld": {
+          "A": "B",
+          "B": "D",
+          "C": "A",
+          "D": "C"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q039",
+        "oldAnswer": "D",
+        "newAnswer": "A",
+        "newToOld": {
+          "A": "D",
+          "B": "A",
+          "C": "C",
+          "D": "B"
+        }
+      },
+      {
+        "id": "norcet-mains-new-year-2027-special-q040",
+        "oldAnswer": "B",
+        "newAnswer": "B",
+        "newToOld": {
+          "A": "C",
+          "B": "B",
+          "C": "A",
+          "D": "D"
+        }
+      }
+    ]
+  },
+  "heldReaderPreflight": {
+    "base": "55b8d532",
+    "test": "Exact typed reader, in-memory only, no source admission or registry writes. Original host guard rejects q008. Candidate-shaped payload succeeds with minimal exact authoritative host list supplied only in memory. New FAO host requires exact independent source review; no wildcard or URL-policy relaxation.",
+    "requiredHostAliases": [
+      "archive.cdc.gov",
+      "cdc.gov",
+      "dailymed.nlm.nih.gov",
+      "doclibrary-rcht.cornwall.nhs.uk",
+      "ncdc.mohfw.gov.in",
+      "tbcindia.mohfw.gov.in",
+      "trauma.reach.vic.gov.au",
+      "www.fao.org",
+      "www.heart.org",
+      "www.icn.ch",
+      "www.ipc.gov.in",
+      "www.niddk.nih.gov",
+      "www2.cdc.gov"
+    ],
+    "items": 160,
+    "scopes": 35,
+    "bytes": 233868,
+    "sha256": "da5e7786f02f2cf548a8b2a56b2cd1a3864262622c6e4c8931cc74843a8341d9",
+    "roundTripExact": true,
+    "tamperAndSpoofRejected": true,
+    "gate": "Historical structural proof for exact candidateHead only; Q099 canonical URL correction changes payload bytes and digest. Repeat preflight before any admission. No clinical or release approval.",
+    "candidateHead": "26efd9a19a6225315a4f001671e240c3c997cde1"
+  }
+}

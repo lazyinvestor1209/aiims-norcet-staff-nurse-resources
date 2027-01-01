@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m15-q01",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+    "difficulty": "easy",
+    "text": "A small trader pays a fixed daily stall rent of ₹1,500 and buys each notebook for ₹42. If each notebook sells for ₹54, how many notebooks must be sold to exactly break even?",
+    "options": [
+      "12",
+      "125",
+      "115",
+      "135"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 12 is the profit contribution per notebook, not the break-even quantity.\n\nB. Correct. Each notebook contributes 54 - 42 = ₹12 toward the fixed rent. Dividing 1500 by 12 gives 125 notebooks to break even.\n\nC. Incorrect. Selling that many notebooks yields a contribution of ₹1,380, which does not equal the ₹1,500 fixed rent.\n\nD. Incorrect. Selling 135 notebooks yields ₹1,620, which exceeds the fixed rent by ₹120.",
+    "optionRationales": [
+      "12 is the profit contribution per notebook, not the break-even quantity.",
+      "Each notebook contributes 54 - 42 = ₹12 toward the fixed rent. Dividing 1500 by 12 gives 125 notebooks to break even.",
+      "Selling that many notebooks yields a contribution of ₹1,380, which does not equal the ₹1,500 fixed rent.",
+      "Selling 135 notebooks yields ₹1,620, which exceeds the fixed rent by ₹120."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-q02",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+    "difficulty": "easy",
+    "text": "A small trader pays a fixed daily stall rent of ₹540 and buys each notebook for ₹38. If each notebook sells for ₹68, how many notebooks must be sold to exactly break even?",
+    "options": [
+      "28",
+      "8",
+      "18",
+      "30"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Selling 28 notebooks yields ₹840, which exceeds the fixed rent by ₹300.\n\nB. Incorrect. Selling that many notebooks yields a contribution of ₹240, which does not equal the ₹540 fixed rent.\n\nC. Correct. Each notebook contributes 68 - 38 = ₹30 toward the fixed rent. Dividing 540 by 30 gives 18 notebooks to break even.\n\nD. Incorrect. 30 is the profit contribution per notebook, not the break-even quantity.",
+    "optionRationales": [
+      "Selling 28 notebooks yields ₹840, which exceeds the fixed rent by ₹300.",
+      "Selling that many notebooks yields a contribution of ₹240, which does not equal the ₹540 fixed rent.",
+      "Each notebook contributes 68 - 38 = ₹30 toward the fixed rent. Dividing 540 by 30 gives 18 notebooks to break even.",
+      "30 is the profit contribution per notebook, not the break-even quantity."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-q03",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+    "difficulty": "easy",
+    "text": "A small trader pays a fixed daily stall rent of ₹420 and buys each notebook for ₹28. If each notebook sells for ₹34, how many notebooks must be sold to exactly break even?",
+    "options": [
+      "6",
+      "70",
+      "60",
+      "80"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 6 is the profit contribution per notebook, not the break-even quantity.\n\nB. Correct. Each notebook contributes 34 - 28 = ₹6 toward the fixed rent. Dividing 420 by 6 gives 70 notebooks to break even.\n\nC. Incorrect. Selling that many notebooks yields a contribution of ₹360, which does not equal the ₹420 fixed rent.\n\nD. Incorrect. Selling 80 notebooks yields ₹480, which exceeds the fixed rent by ₹60.",
+    "optionRationales": [
+      "6 is the profit contribution per notebook, not the break-even quantity.",
+      "Each notebook contributes 34 - 28 = ₹6 toward the fixed rent. Dividing 420 by 6 gives 70 notebooks to break even.",
+      "Selling that many notebooks yields a contribution of ₹360, which does not equal the ₹420 fixed rent.",
+      "Selling 80 notebooks yields ₹480, which exceeds the fixed rent by ₹60."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-q04",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+    "difficulty": "easy",
+    "text": "A small trader pays a fixed daily stall rent of ₹750 and buys each notebook for ₹42. If each notebook sells for ₹52, how many notebooks must be sold to exactly break even?",
+    "options": [
+      "65",
+      "10",
+      "85",
+      "75"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Selling that many notebooks yields a contribution of ₹650, which does not equal the ₹750 fixed rent.\n\nB. Incorrect. 10 is the profit contribution per notebook, not the break-even quantity.\n\nC. Incorrect. Selling 85 notebooks yields ₹850, which exceeds the fixed rent by ₹100.\n\nD. Correct. Each notebook contributes 52 - 42 = ₹10 toward the fixed rent. Dividing 750 by 10 gives 75 notebooks to break even.",
+    "optionRationales": [
+      "Selling that many notebooks yields a contribution of ₹650, which does not equal the ₹750 fixed rent.",
+      "10 is the profit contribution per notebook, not the break-even quantity.",
+      "Selling 85 notebooks yields ₹850, which exceeds the fixed rent by ₹100.",
+      "Each notebook contributes 52 - 42 = ₹10 toward the fixed rent. Dividing 750 by 10 gives 75 notebooks to break even."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-q05",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+    "difficulty": "easy",
+    "text": "A small trader pays a fixed daily stall rent of ₹1,200 and buys each notebook for ₹25. If each notebook sells for ₹33, how many notebooks must be sold to exactly break even?",
+    "options": [
+      "150",
+      "8",
+      "140",
+      "160"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Each notebook contributes 33 - 25 = ₹8 toward the fixed rent. Dividing 1200 by 8 gives 150 notebooks to break even.\n\nB. Incorrect. 8 is the profit contribution per notebook, not the break-even quantity.\n\nC. Incorrect. Selling that many notebooks yields a contribution of ₹1,120, which does not equal the ₹1,200 fixed rent.\n\nD. Incorrect. Selling 160 notebooks yields ₹1,280, which exceeds the fixed rent by ₹80.",
+    "optionRationales": [
+      "Each notebook contributes 33 - 25 = ₹8 toward the fixed rent. Dividing 1200 by 8 gives 150 notebooks to break even.",
+      "8 is the profit contribution per notebook, not the break-even quantity.",
+      "Selling that many notebooks yields a contribution of ₹1,120, which does not equal the ₹1,200 fixed rent.",
+      "Selling 160 notebooks yields ₹1,280, which exceeds the fixed rent by ₹80."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-q06",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+    "difficulty": "easy",
+    "text": "A small trader pays a fixed daily stall rent of ₹480 and buys each notebook for ₹24. If each notebook sells for ₹48, how many notebooks must be sold to exactly break even?",
+    "options": [
+      "30",
+      "24",
+      "10",
+      "20"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Selling 30 notebooks yields ₹720, which exceeds the fixed rent by ₹240.\n\nB. Incorrect. 24 is the profit contribution per notebook, not the break-even quantity.\n\nC. Incorrect. Selling that many notebooks yields a contribution of ₹240, which does not equal the ₹480 fixed rent.\n\nD. Correct. Each notebook contributes 48 - 24 = ₹24 toward the fixed rent. Dividing 480 by 24 gives 20 notebooks to break even.",
+    "optionRationales": [
+      "Selling 30 notebooks yields ₹720, which exceeds the fixed rent by ₹240.",
+      "24 is the profit contribution per notebook, not the break-even quantity.",
+      "Selling that many notebooks yields a contribution of ₹240, which does not equal the ₹480 fixed rent.",
+      "Each notebook contributes 48 - 24 = ₹24 toward the fixed rent. Dividing 480 by 24 gives 20 notebooks to break even."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-q07",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+    "difficulty": "easy",
+    "text": "A small trader pays a fixed daily stall rent of ₹480 and buys each notebook for ₹42. If each notebook sells for ₹57, how many notebooks must be sold to exactly break even?",
+    "options": [
+      "32",
+      "42",
+      "22",
+      "15"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Each notebook contributes 57 - 42 = ₹15 toward the fixed rent. Dividing 480 by 15 gives 32 notebooks to break even.\n\nB. Incorrect. Selling 42 notebooks yields ₹630, which exceeds the fixed rent by ₹150.\n\nC. Incorrect. Selling that many notebooks yields a contribution of ₹330, which does not equal the ₹480 fixed rent.\n\nD. Incorrect. 15 is the profit contribution per notebook, not the break-even quantity.",
+    "optionRationales": [
+      "Each notebook contributes 57 - 42 = ₹15 toward the fixed rent. Dividing 480 by 15 gives 32 notebooks to break even.",
+      "Selling 42 notebooks yields ₹630, which exceeds the fixed rent by ₹150.",
+      "Selling that many notebooks yields a contribution of ₹330, which does not equal the ₹480 fixed rent.",
+      "15 is the profit contribution per notebook, not the break-even quantity."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-q08",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+    "difficulty": "easy",
+    "text": "A small trader pays a fixed daily stall rent of ₹1,500 and buys each notebook for ₹22. If each notebook sells for ₹37, how many notebooks must be sold to exactly break even?",
+    "options": [
+      "90",
+      "100",
+      "15",
+      "110"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Selling that many notebooks yields a contribution of ₹1,350, which does not equal the ₹1,500 fixed rent.\n\nB. Correct. Each notebook contributes 37 - 22 = ₹15 toward the fixed rent. Dividing 1500 by 15 gives 100 notebooks to break even.\n\nC. Incorrect. 15 is the profit contribution per notebook, not the break-even quantity.\n\nD. Incorrect. Selling 110 notebooks yields ₹1,650, which exceeds the fixed rent by ₹150.",
+    "optionRationales": [
+      "Selling that many notebooks yields a contribution of ₹1,350, which does not equal the ₹1,500 fixed rent.",
+      "Each notebook contributes 37 - 22 = ₹15 toward the fixed rent. Dividing 1500 by 15 gives 100 notebooks to break even.",
+      "15 is the profit contribution per notebook, not the break-even quantity.",
+      "Selling 110 notebooks yields ₹1,650, which exceeds the fixed rent by ₹150."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-q09",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+    "difficulty": "easy",
+    "text": "A small trader pays a fixed daily stall rent of ₹900 and buys each notebook for ₹22. If each notebook sells for ₹37, how many notebooks must be sold to exactly break even?",
+    "options": [
+      "50",
+      "70",
+      "60",
+      "15"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Selling that many notebooks yields a contribution of ₹750, which does not equal the ₹900 fixed rent.\n\nB. Incorrect. Selling 70 notebooks yields ₹1,050, which exceeds the fixed rent by ₹150.\n\nC. Correct. Each notebook contributes 37 - 22 = ₹15 toward the fixed rent. Dividing 900 by 15 gives 60 notebooks to break even.\n\nD. Incorrect. 15 is the profit contribution per notebook, not the break-even quantity.",
+    "optionRationales": [
+      "Selling that many notebooks yields a contribution of ₹750, which does not equal the ₹900 fixed rent.",
+      "Selling 70 notebooks yields ₹1,050, which exceeds the fixed rent by ₹150.",
+      "Each notebook contributes 37 - 22 = ₹15 toward the fixed rent. Dividing 900 by 15 gives 60 notebooks to break even.",
+      "15 is the profit contribution per notebook, not the break-even quantity."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-q10",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even quantity from fixed overhead and unit contribution",
+    "difficulty": "easy",
+    "text": "A small trader pays a fixed daily stall rent of ₹1,080 and buys each notebook for ₹25. If each notebook sells for ₹40, how many notebooks must be sold to exactly break even?",
+    "options": [
+      "62",
+      "72",
+      "82",
+      "15"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Selling that many notebooks yields a contribution of ₹930, which does not equal the ₹1,080 fixed rent.\n\nB. Correct. Each notebook contributes 40 - 25 = ₹15 toward the fixed rent. Dividing 1080 by 15 gives 72 notebooks to break even.\n\nC. Incorrect. Selling 82 notebooks yields ₹1,230, which exceeds the fixed rent by ₹150.\n\nD. Incorrect. 15 is the profit contribution per notebook, not the break-even quantity.",
+    "optionRationales": [
+      "Selling that many notebooks yields a contribution of ₹930, which does not equal the ₹1,080 fixed rent.",
+      "Each notebook contributes 40 - 25 = ₹15 toward the fixed rent. Dividing 1080 by 15 gives 72 notebooks to break even.",
+      "Selling 82 notebooks yields ₹1,230, which exceeds the fixed rent by ₹150.",
+      "15 is the profit contribution per notebook, not the break-even quantity."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute net selling price after two successive percentage discounts",
+    "difficulty": "medium",
+    "text": "An article marked at ₹1,600 is sold after two successive discounts of 15% and 15%. What is the selling price?",
+    "options": [
+      "₹1,360",
+      "₹1,156",
+      "₹1,120",
+      "₹1,176"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This applies only the first discount of 15% and ignores the second discount of 15%.\n\nB. Correct. After 15% off, price = 1600 × 85/100 = ₹1,360. After 15% off that, selling price = ₹1,156.\n\nC. Incorrect. This wrongly adds the two discounts directly (30%) instead of applying 15% on the reduced price.\n\nD. Incorrect. This exceeds the net price obtained after applying both successive discounts.",
+    "optionRationales": [
+      "This applies only the first discount of 15% and ignores the second discount of 15%.",
+      "After 15% off, price = 1600 × 85/100 = ₹1,360. After 15% off that, selling price = ₹1,156.",
+      "This wrongly adds the two discounts directly (30%) instead of applying 15% on the reduced price.",
+      "This exceeds the net price obtained after applying both successive discounts."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-q12",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute net selling price after two successive percentage discounts",
+    "difficulty": "medium",
+    "text": "An article marked at ₹800 is sold after two successive discounts of 25% and 20%. What is the selling price?",
+    "options": [
+      "₹500",
+      "₹600",
+      "₹480",
+      "₹440"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This exceeds the net price obtained after applying both successive discounts.\n\nB. Incorrect. This applies only the first discount of 25% and ignores the second discount of 20%.\n\nC. Correct. After 25% off, price = 800 × 75/100 = ₹600. After 20% off that, selling price = ₹480.\n\nD. Incorrect. This wrongly adds the two discounts directly (45%) instead of applying 20% on the reduced price.",
+    "optionRationales": [
+      "This exceeds the net price obtained after applying both successive discounts.",
+      "This applies only the first discount of 25% and ignores the second discount of 20%.",
+      "After 25% off, price = 800 × 75/100 = ₹600. After 20% off that, selling price = ₹480.",
+      "This wrongly adds the two discounts directly (45%) instead of applying 20% on the reduced price."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-q13",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute net selling price after two successive percentage discounts",
+    "difficulty": "medium",
+    "text": "An article marked at ₹2,500 is sold after two successive discounts of 20% and 5%. What is the selling price?",
+    "options": [
+      "₹2,000",
+      "₹1,920",
+      "₹1,875",
+      "₹1,900"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This applies only the first discount of 20% and ignores the second discount of 5%.\n\nB. Incorrect. This exceeds the net price obtained after applying both successive discounts.\n\nC. Incorrect. This wrongly adds the two discounts directly (25%) instead of applying 5% on the reduced price.\n\nD. Correct. After 20% off, price = 2500 × 80/100 = ₹2,000. After 5% off that, selling price = ₹1,900.",
+    "optionRationales": [
+      "This applies only the first discount of 20% and ignores the second discount of 5%.",
+      "This exceeds the net price obtained after applying both successive discounts.",
+      "This wrongly adds the two discounts directly (25%) instead of applying 5% on the reduced price.",
+      "After 20% off, price = 2500 × 80/100 = ₹2,000. After 5% off that, selling price = ₹1,900."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-q14",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute net selling price after two successive percentage discounts",
+    "difficulty": "medium",
+    "text": "An article marked at ₹1,000 is sold after two successive discounts of 25% and 20%. What is the selling price?",
+    "options": [
+      "₹620",
+      "₹600",
+      "₹550",
+      "₹750"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This exceeds the net price obtained after applying both successive discounts.\n\nB. Correct. After 25% off, price = 1000 × 75/100 = ₹750. After 20% off that, selling price = ₹600.\n\nC. Incorrect. This wrongly adds the two discounts directly (45%) instead of applying 20% on the reduced price.\n\nD. Incorrect. This applies only the first discount of 25% and ignores the second discount of 20%.",
+    "optionRationales": [
+      "This exceeds the net price obtained after applying both successive discounts.",
+      "After 25% off, price = 1000 × 75/100 = ₹750. After 20% off that, selling price = ₹600.",
+      "This wrongly adds the two discounts directly (45%) instead of applying 20% on the reduced price.",
+      "This applies only the first discount of 25% and ignores the second discount of 20%."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-q15",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute net selling price after two successive percentage discounts",
+    "difficulty": "medium",
+    "text": "An article marked at ₹1,000 is sold after two successive discounts of 10% and 10%. What is the selling price?",
+    "options": [
+      "₹830",
+      "₹900",
+      "₹810",
+      "₹800"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This exceeds the net price obtained after applying both successive discounts.\n\nB. Incorrect. This applies only the first discount of 10% and ignores the second discount of 10%.\n\nC. Correct. After 10% off, price = 1000 × 90/100 = ₹900. After 10% off that, selling price = ₹810.\n\nD. Incorrect. This wrongly adds the two discounts directly (20%) instead of applying 10% on the reduced price.",
+    "optionRationales": [
+      "This exceeds the net price obtained after applying both successive discounts.",
+      "This applies only the first discount of 10% and ignores the second discount of 10%.",
+      "After 10% off, price = 1000 × 90/100 = ₹900. After 10% off that, selling price = ₹810.",
+      "This wrongly adds the two discounts directly (20%) instead of applying 10% on the reduced price."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-q16",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute net selling price after two successive percentage discounts",
+    "difficulty": "medium",
+    "text": "An article marked at ₹2,400 is sold after two successive discounts of 10% and 5%. What is the selling price?",
+    "options": [
+      "₹2,072",
+      "₹2,040",
+      "₹2,160",
+      "₹2,052"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This exceeds the net price obtained after applying both successive discounts.\n\nB. Incorrect. This wrongly adds the two discounts directly (15%) instead of applying 5% on the reduced price.\n\nC. Incorrect. This applies only the first discount of 10% and ignores the second discount of 5%.\n\nD. Correct. After 10% off, price = 2400 × 90/100 = ₹2,160. After 5% off that, selling price = ₹2,052.",
+    "optionRationales": [
+      "This exceeds the net price obtained after applying both successive discounts.",
+      "This wrongly adds the two discounts directly (15%) instead of applying 5% on the reduced price.",
+      "This applies only the first discount of 10% and ignores the second discount of 5%.",
+      "After 10% off, price = 2400 × 90/100 = ₹2,160. After 5% off that, selling price = ₹2,052."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-q17",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute net selling price after two successive percentage discounts",
+    "difficulty": "medium",
+    "text": "An article marked at ₹1,200 is sold after two successive discounts of 30% and 5%. What is the selling price?",
+    "options": [
+      "₹780",
+      "₹840",
+      "₹818",
+      "₹798"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This wrongly adds the two discounts directly (35%) instead of applying 5% on the reduced price.\n\nB. Incorrect. This applies only the first discount of 30% and ignores the second discount of 5%.\n\nC. Incorrect. This exceeds the net price obtained after applying both successive discounts.\n\nD. Correct. After 30% off, price = 1200 × 70/100 = ₹840. After 5% off that, selling price = ₹798.",
+    "optionRationales": [
+      "This wrongly adds the two discounts directly (35%) instead of applying 5% on the reduced price.",
+      "This applies only the first discount of 30% and ignores the second discount of 5%.",
+      "This exceeds the net price obtained after applying both successive discounts.",
+      "After 30% off, price = 1200 × 70/100 = ₹840. After 5% off that, selling price = ₹798."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-q18",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute net selling price after two successive percentage discounts",
+    "difficulty": "medium",
+    "text": "An article marked at ₹1,000 is sold after two successive discounts of 10% and 25%. What is the selling price?",
+    "options": [
+      "₹695",
+      "₹900",
+      "₹675",
+      "₹650"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This exceeds the net price obtained after applying both successive discounts.\n\nB. Incorrect. This applies only the first discount of 10% and ignores the second discount of 25%.\n\nC. Correct. After 10% off, price = 1000 × 90/100 = ₹900. After 25% off that, selling price = ₹675.\n\nD. Incorrect. This wrongly adds the two discounts directly (35%) instead of applying 25% on the reduced price.",
+    "optionRationales": [
+      "This exceeds the net price obtained after applying both successive discounts.",
+      "This applies only the first discount of 10% and ignores the second discount of 25%.",
+      "After 10% off, price = 1000 × 90/100 = ₹900. After 25% off that, selling price = ₹675.",
+      "This wrongly adds the two discounts directly (35%) instead of applying 25% on the reduced price."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-q19",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute net selling price after two successive percentage discounts",
+    "difficulty": "medium",
+    "text": "An article marked at ₹1,500 is sold after two successive discounts of 12% and 10%. What is the selling price?",
+    "options": [
+      "₹1,208",
+      "₹1,320",
+      "₹1,188",
+      "₹1,170"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This exceeds the net price obtained after applying both successive discounts.\n\nB. Incorrect. This applies only the first discount of 12% and ignores the second discount of 10%.\n\nC. Correct. After 12% off, price = 1500 × 88/100 = ₹1,320. After 10% off that, selling price = ₹1,188.\n\nD. Incorrect. This wrongly adds the two discounts directly (22%) instead of applying 10% on the reduced price.",
+    "optionRationales": [
+      "This exceeds the net price obtained after applying both successive discounts.",
+      "This applies only the first discount of 12% and ignores the second discount of 10%.",
+      "After 12% off, price = 1500 × 88/100 = ₹1,320. After 10% off that, selling price = ₹1,188.",
+      "This wrongly adds the two discounts directly (22%) instead of applying 10% on the reduced price."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-q20",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute net selling price after two successive percentage discounts",
+    "difficulty": "medium",
+    "text": "An article marked at ₹2,400 is sold after two successive discounts of 25% and 15%. What is the selling price?",
+    "options": [
+      "₹1,530",
+      "₹1,800",
+      "₹1,550",
+      "₹1,440"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. After 25% off, price = 2400 × 75/100 = ₹1,800. After 15% off that, selling price = ₹1,530.\n\nB. Incorrect. This applies only the first discount of 25% and ignores the second discount of 15%.\n\nC. Incorrect. This exceeds the net price obtained after applying both successive discounts.\n\nD. Incorrect. This wrongly adds the two discounts directly (40%) instead of applying 15% on the reduced price.",
+    "optionRationales": [
+      "After 25% off, price = 2400 × 75/100 = ₹1,800. After 15% off that, selling price = ₹1,530.",
+      "This applies only the first discount of 25% and ignores the second discount of 15%.",
+      "This exceeds the net price obtained after applying both successive discounts.",
+      "This wrongly adds the two discounts directly (40%) instead of applying 15% on the reduced price."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-q21",
+    "chapterId": "quant-algebra",
+    "topicId": "algebraic-identities",
+    "objective": "Evaluate a³ + 1/a³ from a + 1/a using the cubic identity",
+    "difficulty": "difficult",
+    "text": "If a + 1/a = 6, find the value of a³ + 1/a³.",
+    "options": [
+      "216",
+      "204",
+      "198",
+      "234"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This ignores the -3a(1/a)(a + 1/a) = -18 term from the cubic expansion.\n\nB. Incorrect. The identity is k³ - 3k, which equals 198, not 204.\n\nC. Correct. Using (a + 1/a)³ = a³ + 1/a³ + 3(a + 1/a), we get a³ + 1/a³ = 6³ - 3(6) = 216 - 18 = 198.\n\nD. Incorrect. For a + 1/a = 6, we subtract 3k, not add 3k.",
+    "optionRationales": [
+      "This ignores the -3a(1/a)(a + 1/a) = -18 term from the cubic expansion.",
+      "The identity is k³ - 3k, which equals 198, not 204.",
+      "Using (a + 1/a)³ = a³ + 1/a³ + 3(a + 1/a), we get a³ + 1/a³ = 6³ - 3(6) = 216 - 18 = 198.",
+      "For a + 1/a = 6, we subtract 3k, not add 3k."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-q22",
+    "chapterId": "quant-algebra",
+    "topicId": "algebraic-identities",
+    "objective": "Evaluate a³ + 1/a³ from a + 1/a using the cubic identity",
+    "difficulty": "difficult",
+    "text": "If a + 1/a = 3, find the value of a³ + 1/a³.",
+    "options": [
+      "36",
+      "27",
+      "18",
+      "21"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. For a + 1/a = 3, we subtract 3k, not add 3k.\n\nB. Incorrect. This ignores the -3a(1/a)(a + 1/a) = -9 term from the cubic expansion.\n\nC. Correct. Using (a + 1/a)³ = a³ + 1/a³ + 3(a + 1/a), we get a³ + 1/a³ = 3³ - 3(3) = 27 - 9 = 18.\n\nD. Incorrect. The identity is k³ - 3k, which equals 18, not 21.",
+    "optionRationales": [
+      "For a + 1/a = 3, we subtract 3k, not add 3k.",
+      "This ignores the -3a(1/a)(a + 1/a) = -9 term from the cubic expansion.",
+      "Using (a + 1/a)³ = a³ + 1/a³ + 3(a + 1/a), we get a³ + 1/a³ = 3³ - 3(3) = 27 - 9 = 18.",
+      "The identity is k³ - 3k, which equals 18, not 21."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-q23",
+    "chapterId": "quant-algebra",
+    "topicId": "algebraic-identities",
+    "objective": "Evaluate a³ + 1/a³ from a + 1/a using the cubic identity",
+    "difficulty": "difficult",
+    "text": "If a + 1/a = 4, find the value of a³ + 1/a³.",
+    "options": [
+      "64",
+      "52",
+      "56",
+      "76"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This ignores the -3a(1/a)(a + 1/a) = -12 term from the cubic expansion.\n\nB. Correct. Using (a + 1/a)³ = a³ + 1/a³ + 3(a + 1/a), we get a³ + 1/a³ = 4³ - 3(4) = 64 - 12 = 52.\n\nC. Incorrect. The identity is k³ - 3k, which equals 52, not 56.\n\nD. Incorrect. For a + 1/a = 4, we subtract 3k, not add 3k.",
+    "optionRationales": [
+      "This ignores the -3a(1/a)(a + 1/a) = -12 term from the cubic expansion.",
+      "Using (a + 1/a)³ = a³ + 1/a³ + 3(a + 1/a), we get a³ + 1/a³ = 4³ - 3(4) = 64 - 12 = 52.",
+      "The identity is k³ - 3k, which equals 52, not 56.",
+      "For a + 1/a = 4, we subtract 3k, not add 3k."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-q24",
+    "chapterId": "quant-algebra",
+    "topicId": "algebraic-identities",
+    "objective": "Evaluate a³ + 1/a³ from a + 1/a using the cubic identity",
+    "difficulty": "difficult",
+    "text": "If a + 1/a = 9, find the value of a³ + 1/a³.",
+    "options": [
+      "756",
+      "729",
+      "702",
+      "711"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. For a + 1/a = 9, we subtract 3k, not add 3k.\n\nB. Incorrect. This ignores the -3a(1/a)(a + 1/a) = -27 term from the cubic expansion.\n\nC. Correct. Using (a + 1/a)³ = a³ + 1/a³ + 3(a + 1/a), we get a³ + 1/a³ = 9³ - 3(9) = 729 - 27 = 702.\n\nD. Incorrect. The identity is k³ - 3k, which equals 702, not 711.",
+    "optionRationales": [
+      "For a + 1/a = 9, we subtract 3k, not add 3k.",
+      "This ignores the -3a(1/a)(a + 1/a) = -27 term from the cubic expansion.",
+      "Using (a + 1/a)³ = a³ + 1/a³ + 3(a + 1/a), we get a³ + 1/a³ = 9³ - 3(9) = 729 - 27 = 702.",
+      "The identity is k³ - 3k, which equals 702, not 711."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-q25",
+    "chapterId": "quant-algebra",
+    "topicId": "algebraic-identities",
+    "objective": "Evaluate a³ + 1/a³ from a + 1/a using the cubic identity",
+    "difficulty": "difficult",
+    "text": "If a + 1/a = 10, find the value of a³ + 1/a³.",
+    "options": [
+      "980",
+      "1030",
+      "1000",
+      "970"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The identity is k³ - 3k, which equals 970, not 980.\n\nB. Incorrect. For a + 1/a = 10, we subtract 3k, not add 3k.\n\nC. Incorrect. This ignores the -3a(1/a)(a + 1/a) = -30 term from the cubic expansion.\n\nD. Correct. Using (a + 1/a)³ = a³ + 1/a³ + 3(a + 1/a), we get a³ + 1/a³ = 10³ - 3(10) = 1000 - 30 = 970.",
+    "optionRationales": [
+      "The identity is k³ - 3k, which equals 970, not 980.",
+      "For a + 1/a = 10, we subtract 3k, not add 3k.",
+      "This ignores the -3a(1/a)(a + 1/a) = -30 term from the cubic expansion.",
+      "Using (a + 1/a)³ = a³ + 1/a³ + 3(a + 1/a), we get a³ + 1/a³ = 10³ - 3(10) = 1000 - 30 = 970."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, Quantitative Aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  }
+]

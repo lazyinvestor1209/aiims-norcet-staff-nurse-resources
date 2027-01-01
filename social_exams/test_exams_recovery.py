@@ -39,7 +39,7 @@ class ExamsRecoveryTests(unittest.TestCase):
 
     def test_latest_16_20_slots_and_historical_14_18_22(self):
         after=dt.datetime(2027,1,2,23,0,tzinfo=r.TZ)
-        for day in (dt.date(2026,12,31),dt.date(2027,1,2)):
+        for day in (dt.date(2026,12,31),dt.date(2027,1,1)):
             for hour in (6,10,14,16,18,20,22):
                 stamp=dt.datetime.combine(day,dt.time(hour,5),tzinfo=r.TZ)
                 payload,env=fixture(f"exams-recover {day.isoformat()} {hour:02d}",stamp)

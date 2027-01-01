@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Preview only | Western Ghats</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e9e5f1;color:#281c42;font:16px system-ui,sans-serif;display:grid;justify-items:center;padding:12px;gap:10px}
+h1{font-size:18px;margin:0}.stage{width:min(100%,405px);aspect-ratio:9/16;background:white;box-shadow:0 6px 25px #30234835}.stage svg{display:block;width:100%;height:100%}.controls{width:min(100%,405px);display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+button{font:inherit;border:1px solid #b3a0cc;background:white;border-radius:8px;min-height:44px;padding:8px 12px;cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid #704bb1;outline-offset:2px}input{min-width:100px;flex:1}
+p{font-size:14px;max-width:405px;margin:0;line-height:1.5}.time{font-variant-numeric:tabular-nums}
+</style>
+<h1>Silent editorial animation preview</h1><div class="stage" id="stage"></div>
+<div class="controls"><button id="play" type="button">Play</button><button id="reset" type="button">Replay</button><input id="seek" type="range" min="0" max="53" step="0.1" value="0" aria-label="Preview position"><span class="time" id="time">0.0s</span></div>
+<p>Preview only. No audio, no live publication, no external requests. Drag the timeline to review all scenes. The illustration is an original cross-section, not a geographic boundary map.</p>
+<script id="frame-renderer">
+function rainShadowFrame(seconds) {
+  if(!Number.isFinite(seconds)) throw new Error("Invalid frame time");
+  const t=Math.max(0, Math.min(52.999,seconds));
+  const phase=t<3?"hook":t<18?"question":t<36?"explain":t<51?"challenge":"end";
+  const escape=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  const txt=(x,y,s,size=44,fill="#17213c",weight=600,anchor="start")=>'<text x="'+x+'" y="'+y+'" font-family="Arial,sans-serif" font-size="'+size+'" font-weight="'+weight+'" fill="'+fill+'" text-anchor="'+anchor+'">'+escape(s)+'</text>';
+  const lines=(x,y,ls,size=48,step=64,fill="#17213c",weight=600,anchor="start")=>ls.map((s,i)=>txt(x,y+i*step,s,size,fill,weight,anchor)).join("");
+  const box=(x,y,w,h,fill,stroke="none",r=24)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="3"/>';
+  const opts=(options)=>options.map((s,i)=>box(92,677+i*157,896,126,"#f3f0fa","#d0c4e4")+txt(126,755+i*157,"ABCD"[i]+".",40,"#58348f",700)+txt(205,755+i*157,s,38)).join("");
+  const bar=(left,total)=>box(92,1454,896,14,"#e1d8ed","none",7)+box(92,1454,896*left/total,14,"#6d45ad","none",7);
+  const head=box(0,0,1080,1920,"#f6f4fc","none",0)+box(44,52,992,1816,"#fff","#ded4ee",40)
+    +txt(92,153,"JustMockAI",53,"#4d267e",800)+txt(988,153,"SSC · RRB",37,"#4d267e",700,"end")
+    +box(92,190,896,4,"#6d45ad","none",0);
+  const footer=txt(540,1650,"Original exam-style practice • Free",33,"#4b4763",600,"middle")
+    +txt(540,1720,"justmockai.com",43,"#4d267e",800,"middle");
+  let inner="";
+  if(phase==="hook") {
+    inner=txt(540,380,"INDIAN GEOGRAPHY",42,"#6d45ad",800,"middle")
+      +lines(540,580,["Same mountain range.","Why does one side","receive less rain?"],66,92,"#17213c",800,"middle")
+      +'<path d="M170 1150 L480 900 L610 1040 L850 1150Z" fill="#b5c6a7" stroke="#65836a" stroke-width="6"/>'
+      +txt(540,1350,"Can you explain it?",46,"#6d45ad",700,"middle");
+  } else if(phase==="question") {
+    inner=txt(92,322,"QUESTION 1 • Easy–Medium",40,"#6d45ad",800)
+      +lines(92,440,["Why is the region east of","the Western Ghats generally","drier during the monsoon?"],54,67)
+      +opts(["Air sinks and warms","Sea winds stop completely","East slopes are higher","The region has no rivers"])
+      +txt(540,1400,Math.ceil(18-t)+(Math.ceil(18-t)===1?" second":" seconds"),48,"#4d267e",800,"middle")+bar(18-t,15);
+  } else if(phase==="explain") {
+    const p=t-18;
+    const wet=p>=5, dry=p>=10;
+    // Original west-to-east cross section; arrows are explanatory, not a scale map.
+    const n=6;
+    const rain=wet?Array.from({length:n},(_,i)=>'<line x1="'+(300+i*33)+'" y1="'+(789+(i%2)*24)+'" x2="'+(290+i*33)+'" y2="'+(866+(i%2)*24)+'" stroke="#1870bb" stroke-width="7" stroke-linecap="round"/>').join(""):"";
+    const marker='<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#205c91"/></marker><marker id="dryArrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#a4512c"/></marker></defs>';
+    const flow=(d,c,id)=>'<path d="'+d+'" fill="none" stroke="'+c+'" stroke-width="13" stroke-linecap="round" marker-end="url(#'+id+')" stroke-dasharray="22 12" stroke-dashoffset="'+(-Math.floor(p*22)%34)+'"/>';
+    inner=txt(92,315,"ANSWER A",47,"#246a4c",800)+txt(92,382,"Air sinks and warms",55,"#17213c",800)
+      +box(92,460,896,712,"#edf6fb","#cadce9")
+      +marker
+      +'<path d="M112 1040 L290 1040 L540 642 L730 1000 L968 975 L968 1140 L112 1140Z" fill="#c9d6a7" stroke="#71865e" stroke-width="4"/>'
+      +'<path d="M112 1040 L290 1040 L290 1140 L112 1140Z" fill="#98d6f2"/>'
+      +'<path d="M540 642 L730 1000 L968 975 L968 1140 L730 1140Z" fill="#e6c9a5" opacity=".72"/>'
+      +txt(132,537,"WEST",37,"#205c91",800)+txt(947,537,"EAST",37,"#a4512c",800,"end")
+      +txt(540,599,"Western Ghats",40,"#17213c",800,"middle")
+      +lines(192,1091,["Arabian","Sea"],30,39,"#205c91",700,"middle")
+      +lines(403,980,["Windward"],31,39,"#1e684f",700,"middle")
+      +lines(805,1045,["Leeward"],31,39,"#93482a",700,"middle")
+      +flow("M145 937 Q265 918 360 811 Q435 720 500 678","#205c91","arrow")
+      +txt(133,697,"Moist wind rises",34,"#205c91",700)
+      +(wet?'<g><ellipse cx="382" cy="748" rx="70" ry="31" fill="#fff" stroke="#93b4d2" stroke-width="3"/><ellipse cx="427" cy="731" rx="56" ry="33" fill="#fff" stroke="#93b4d2" stroke-width="3"/>'+rain+'</g>'+txt(133,777,"Cools → rain",35,"#205c91",800):"")
+      +(dry?flow("M585 689 Q696 760 777 881 Q850 929 918 927","#a4512c","dryArrow")+lines(728,757,["Sinks + warms","Less rain"],33,43,"#93482a",800):"")
+      +txt(540,1207,"Schematic, not to scale",28,"#4b4763",500,"middle")
+      +(p<5?lines(92,1323,["1. Sea wind meets the hills.","Moist air is pushed upward."],42,58):p<10?lines(92,1323,["2. Rising air cools.","Water vapour condenses; rain falls."],42,58):lines(92,1323,["3. Air descends on the east.","It warms, so less rain forms."],42,58))
+      +txt(92,1490,"This is called a rain-shadow region.",37,"#6d45ad",700);
+  } else if(phase==="challenge") {
+    inner=txt(92,322,"QUESTION 2 • Try it",41,"#6d45ad",800)
+      +lines(92,440,["Which of these rivers flows","westward into the Arabian Sea?"],54,68)
+      +opts(["Godavari","Mahanadi","Narmada","Krishna"])
+      +txt(540,1400,Math.ceil(51-t)+(Math.ceil(51-t)===1?" second":" seconds"),48,"#4d267e",800,"middle")+bar(51-t,15)
+      +txt(540,1533,"Comment your choice (A, B, C or D)",35,"#6d45ad",700,"middle");
+  } else {
+    inner=lines(540,580,["Your turn.","Which option did you choose?"],60,94,"#17213c",800,"middle")
+      +lines(540,940,["Save for revision.","Try free mock tests."],49,69,"#4d267e",700,"middle");
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Original Western Ghats geography quiz, '+phase+'" width="1080" height="1920" viewBox="0 0 1080 1920">'+head+inner+footer+'</svg>';
+}
+</script>
+<script>
+const stage=document.getElementById("stage"),seek=document.getElementById("seek"),time=document.getElementById("time"),play=document.getElementById("play"),reset=document.getElementById("reset");
+let position=0,running=false,start=0,handle=0;
+function show(p){position=Math.max(0,Math.min(53,p));stage.innerHTML=rainShadowFrame(position);seek.value=position;time.textContent=position.toFixed(1)+"s"}
+function stop(){running=false;cancelAnimationFrame(handle);play.textContent="Play"}
+function tick(now){if(!running)return;show((now-start)/1000);if(position>=53)stop();else handle=requestAnimationFrame(tick)}
+function begin(){if(position>=53)show(0);start=performance.now()-position*1000;running=true;play.textContent="Pause";handle=requestAnimationFrame(tick)}
+play.addEventListener("click",()=>running?stop():begin());
+reset.addEventListener("click",()=>{stop();show(0);begin()});
+seek.addEventListener("input",()=>{stop();show(Number(seek.value))});
+show(0);
+</script></html>

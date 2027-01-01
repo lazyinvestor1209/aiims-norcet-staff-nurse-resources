@@ -46,7 +46,7 @@ class DailyGateTests(unittest.TestCase):
         with self.assertRaises(ValueError):validate({"schedule":"45 14 * * *"},NOW,ENV)
         with self.assertRaises(ValueError):validate({"schedule":"30 14 * * *","repository":{**repository(),"fork":True}},NOW,ENV)
     def test_date_effective_slots_and_no_wrong_day_route(self):
-        for day,crons in ((DAY,LEGACY_CRONS),(dt.date(2026,12,31),CRONS),(dt.date(2027,1,2),THREE_REEL_CRONS)):
+        for day,crons in ((DAY,LEGACY_CRONS),(dt.date(2026,12,31),CRONS),(dt.date(2027,1,1),THREE_REEL_CRONS)):
             for cron,hour in crons.items():
                 now=dt.datetime.combine(day,dt.time(hour,5),tzinfo=TZ)
                 trigger=validate({"schedule":cron},now,ENV)

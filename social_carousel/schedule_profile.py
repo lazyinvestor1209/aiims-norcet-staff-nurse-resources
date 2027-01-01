@@ -6,7 +6,7 @@ import re
 # A later release must move this date through a reviewed migration.
 SCHEDULE_CUTOVER=dt.date(2026,12,31)
 # Third profile: both accounts have identical four nominal slots. Keep Dec31 intact.
-THREE_REELS_CUTOVER=dt.date(2027,1,2)
+THREE_REELS_CUTOVER=dt.date(2027,1,1)
 LEGACY_CAROUSEL_HOURS=(6,13,18)
 CAROUSEL_HOURS=(7,13)
 LEGACY_REEL_HOURS=(7,20,22)

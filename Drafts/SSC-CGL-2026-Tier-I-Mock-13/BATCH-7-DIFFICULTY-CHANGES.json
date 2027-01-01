@@ -1,0 +1,195 @@
+{
+  "policy": "Provisional triage; not a reviewed whole-mock 6-level assessment",
+  "changes": [
+    {
+      "id": "ssc:cgl-t1-m13-q22",
+      "previous": "difficult",
+      "now": "medium"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-q24",
+      "previous": "difficult",
+      "now": "medium"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r02",
+      "previous": "easy",
+      "now": "medium"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r03",
+      "previous": "easy",
+      "now": "medium"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r04",
+      "previous": "easy",
+      "now": "medium"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r07",
+      "previous": "easy",
+      "now": "medium"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r10",
+      "previous": "easy",
+      "now": "medium"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r12",
+      "previous": "medium",
+      "now": "easy"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r17",
+      "previous": "medium",
+      "now": "easy"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r20",
+      "previous": "medium",
+      "now": "easy"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r21",
+      "previous": "difficult",
+      "now": "easy"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r22",
+      "previous": "difficult",
+      "now": "easy"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r23",
+      "previous": "difficult",
+      "now": "easy"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r24",
+      "previous": "difficult",
+      "now": "medium"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r25",
+      "previous": "difficult",
+      "now": "easy"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e10",
+      "previous": "easy",
+      "now": "medium"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e12",
+      "previous": "medium",
+      "now": "easy"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e15",
+      "previous": "medium",
+      "now": "easy"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e18",
+      "previous": "medium",
+      "now": "easy"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e19",
+      "previous": "medium",
+      "now": "easy"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e21",
+      "previous": "difficult",
+      "now": "easy"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e22",
+      "previous": "difficult",
+      "now": "easy"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e23",
+      "previous": "difficult",
+      "now": "easy"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e24",
+      "previous": "difficult",
+      "now": "medium"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e25",
+      "previous": "difficult",
+      "now": "medium"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-g03",
+      "previous": "easy",
+      "now": "medium"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-g12",
+      "previous": "medium",
+      "now": "easy"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-g13",
+      "previous": "medium",
+      "now": "easy"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-g14",
+      "previous": "medium",
+      "now": "easy"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-g17",
+      "previous": "medium",
+      "now": "easy"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-g18",
+      "previous": "medium",
+      "now": "easy"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-g19",
+      "previous": "medium",
+      "now": "easy"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-g20",
+      "previous": "medium",
+      "now": "easy"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-g21",
+      "previous": "difficult",
+      "now": "easy"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-g22",
+      "previous": "difficult",
+      "now": "easy"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-g23",
+      "previous": "difficult",
+      "now": "easy"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-g24",
+      "previous": "difficult",
+      "now": "medium"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-g25",
+      "previous": "difficult",
+      "now": "easy"
+    }
+  ]
+}

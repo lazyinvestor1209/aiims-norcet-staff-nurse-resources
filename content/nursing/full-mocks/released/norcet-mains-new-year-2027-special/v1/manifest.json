@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "kind": "nursing-json-master-release",
+  "paperId": "norcet-mains-new-year-2027-special",
+  "version": 1,
+  "profile": {
+    "id": "norcet-mains-practice",
+    "questions": 160,
+    "nursing": 160,
+    "general": 0,
+    "minutes": 180,
+    "sections": 4,
+    "sectionQuestions": 40,
+    "sectionMinutes": 45,
+    "penalty": 0.3333333333333333
+  },
+  "sections": [
+    "1c656589d8ff5db5e14a2fd0d055f7188bb140c35d64a0914f4f2771a4aba277",
+    "285d44132d095d3563a5b149ca1bfdcb2df4b2765b3031183d1de1183658083c",
+    "34fc2385fec7b32bcf2fe895bb6bec2020593532dc18110cdfd2369981e13755",
+    "ad9263ef3d9371a429a13cf09c1996eeaccf15829f1043c09b8ef2786a7a6643"
+  ],
+  "editorialDifficulty": {
+    "easy": 64,
+    "medium": 64,
+    "difficult": 32
+  },
+  "state": "reviewed-release",
+  "origin": "original-practice"
+}

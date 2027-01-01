@@ -45,7 +45,7 @@ class TestRecoveryEvent(unittest.TestCase):
     def test_latest_concept_recovery_uses_original_key_and_old_slots_stay_valid(self):
         after=dt.datetime(2027,1,2,12,0,tzinfo=TZ)
         for day,hour,valid in ((dt.date(2026,12,31),7,True),(dt.date(2026,12,31),13,True),(dt.date(2026,12,31),10,False),
-                              (dt.date(2027,1,2),7,False),(dt.date(2027,1,2),13,False),(dt.date(2027,1,2),10,True)):
+                              (dt.date(2027,1,1),7,False),(dt.date(2027,1,1),13,False),(dt.date(2027,1,1),10,True)):
             stamp=dt.datetime.combine(day,dt.time(hour,5),tzinfo=TZ).isoformat()
             data=copy.deepcopy(self.payload);data["comment"].update(body=f"recover {day.isoformat()} {hour:02d}",created_at=stamp,updated_at=stamp)
             if valid:

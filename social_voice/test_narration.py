@@ -160,6 +160,14 @@ class VoiceTests(unittest.TestCase):
         with self.assertRaisesRegex(voice.VoiceError, "^VOICE_RESPONSE_INVALID$"):
             client.generate_many((voice.SpeechPhase("A long transcript with many words is definitely being omitted here.", ()),))
 
+    def test_approved_moon_length_and_natural_delivery(self):
+        self.assertAlmostEqual(voice._inspect_wav(make_wav(seconds=55.46))[0],55.46,places=2)
+        self.assertEqual(voice.SpeechPhase("Exact reviewed transcript only.",()).speed,1.0)
+        for style in voice.STYLES.values():
+            self.assertIn("curious energetic opening",style)
+            self.assertIn("no music",style)
+            self.assertIn("without adding words",style)
+
     def test_original_tick_windows(self):
         pcm = array.array("h")
         pcm.frombytes(voice._countdown_pcm())

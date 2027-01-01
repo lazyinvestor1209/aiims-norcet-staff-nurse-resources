@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m10-e01",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Select the antonym of WISDOM",
+    "difficulty": "easy",
+    "text": "Select the most appropriate antonym of the word 'WISDOM'.",
+    "options": [
+      "Sense",
+      "Folly",
+      "Logic",
+      "Insight"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 'Sense' does not express the opposite of 'WISDOM'.\n\nB. Correct. 'Folly' has the opposite meaning to 'WISDOM'.\n\nC. Incorrect. 'Logic' is not an antonym of 'WISDOM'.\n\nD. Incorrect. 'Insight' is similar in meaning rather than opposite to 'WISDOM'.",
+    "optionRationales": [
+      "'Sense' does not express the opposite of 'WISDOM'.",
+      "'Folly' has the opposite meaning to 'WISDOM'.",
+      "'Logic' is not an antonym of 'WISDOM'.",
+      "'Insight' is similar in meaning rather than opposite to 'WISDOM'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-e02",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Select the antonym of ASCEND",
+    "difficulty": "easy",
+    "text": "Select the most appropriate antonym of the word 'ASCEND'.",
+    "options": [
+      "Soar",
+      "Climb",
+      "Descend",
+      "Rise"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 'Soar' is not an antonym of 'ASCEND'.\n\nB. Incorrect. 'Climb' is similar in meaning rather than opposite to 'ASCEND'.\n\nC. Correct. 'Descend' has the opposite meaning to 'ASCEND'.\n\nD. Incorrect. 'Rise' does not express the opposite of 'ASCEND'.",
+    "optionRationales": [
+      "'Soar' is not an antonym of 'ASCEND'.",
+      "'Climb' is similar in meaning rather than opposite to 'ASCEND'.",
+      "'Descend' has the opposite meaning to 'ASCEND'.",
+      "'Rise' does not express the opposite of 'ASCEND'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-e03",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Select the antonym of CONCEAL",
+    "difficulty": "easy",
+    "text": "Select the most appropriate antonym of the word 'CONCEAL'.",
+    "options": [
+      "Hide",
+      "Cover",
+      "Reveal",
+      "Mask"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 'Hide' is similar in meaning rather than opposite to 'CONCEAL'.\n\nB. Incorrect. 'Cover' does not express the opposite of 'CONCEAL'.\n\nC. Correct. 'Reveal' has the opposite meaning to 'CONCEAL'.\n\nD. Incorrect. 'Mask' is not an antonym of 'CONCEAL'.",
+    "optionRationales": [
+      "'Hide' is similar in meaning rather than opposite to 'CONCEAL'.",
+      "'Cover' does not express the opposite of 'CONCEAL'.",
+      "'Reveal' has the opposite meaning to 'CONCEAL'.",
+      "'Mask' is not an antonym of 'CONCEAL'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-e04",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Select the antonym of CRUEL",
+    "difficulty": "easy",
+    "text": "Select the most appropriate antonym of the word 'CRUEL'.",
+    "options": [
+      "Merciful",
+      "Cold",
+      "Brutal",
+      "Stern"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 'Merciful' has the opposite meaning to 'CRUEL'.\n\nB. Incorrect. 'Cold' is not an antonym of 'CRUEL'.\n\nC. Incorrect. 'Brutal' is similar in meaning rather than opposite to 'CRUEL'.\n\nD. Incorrect. 'Stern' does not express the opposite of 'CRUEL'.",
+    "optionRationales": [
+      "'Merciful' has the opposite meaning to 'CRUEL'.",
+      "'Cold' is not an antonym of 'CRUEL'.",
+      "'Brutal' is similar in meaning rather than opposite to 'CRUEL'.",
+      "'Stern' does not express the opposite of 'CRUEL'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-e05",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Select the antonym of DEFEND",
+    "difficulty": "easy",
+    "text": "Select the most appropriate antonym of the word 'DEFEND'.",
+    "options": [
+      "Guard",
+      "Shield",
+      "Protect",
+      "Attack"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 'Guard' is similar in meaning rather than opposite to 'DEFEND'.\n\nB. Incorrect. 'Shield' does not express the opposite of 'DEFEND'.\n\nC. Incorrect. 'Protect' is not an antonym of 'DEFEND'.\n\nD. Correct. 'Attack' has the opposite meaning to 'DEFEND'.",
+    "optionRationales": [
+      "'Guard' is similar in meaning rather than opposite to 'DEFEND'.",
+      "'Shield' does not express the opposite of 'DEFEND'.",
+      "'Protect' is not an antonym of 'DEFEND'.",
+      "'Attack' has the opposite meaning to 'DEFEND'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-e06",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Select the antonym of ENTRANCE",
+    "difficulty": "easy",
+    "text": "Select the most appropriate antonym of the word 'ENTRANCE'.",
+    "options": [
+      "Door",
+      "Gate",
+      "Exit",
+      "Portal"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 'Door' is not an antonym of 'ENTRANCE'.\n\nB. Incorrect. 'Gate' is similar in meaning rather than opposite to 'ENTRANCE'.\n\nC. Correct. 'Exit' has the opposite meaning to 'ENTRANCE'.\n\nD. Incorrect. 'Portal' does not express the opposite of 'ENTRANCE'.",
+    "optionRationales": [
+      "'Door' is not an antonym of 'ENTRANCE'.",
+      "'Gate' is similar in meaning rather than opposite to 'ENTRANCE'.",
+      "'Exit' has the opposite meaning to 'ENTRANCE'.",
+      "'Portal' does not express the opposite of 'ENTRANCE'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-e07",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Select the antonym of INCLUDE",
+    "difficulty": "easy",
+    "text": "Select the most appropriate antonym of the word 'INCLUDE'.",
+    "options": [
+      "Involve",
+      "Exclude",
+      "Contain",
+      "Embrace"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 'Involve' does not express the opposite of 'INCLUDE'.\n\nB. Correct. 'Exclude' has the opposite meaning to 'INCLUDE'.\n\nC. Incorrect. 'Contain' is similar in meaning rather than opposite to 'INCLUDE'.\n\nD. Incorrect. 'Embrace' is not an antonym of 'INCLUDE'.",
+    "optionRationales": [
+      "'Involve' does not express the opposite of 'INCLUDE'.",
+      "'Exclude' has the opposite meaning to 'INCLUDE'.",
+      "'Contain' is similar in meaning rather than opposite to 'INCLUDE'.",
+      "'Embrace' is not an antonym of 'INCLUDE'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-e08",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Select the antonym of MINOR",
+    "difficulty": "easy",
+    "text": "Select the most appropriate antonym of the word 'MINOR'.",
+    "options": [
+      "Small",
+      "Major",
+      "Slight",
+      "Petty"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 'Small' is similar in meaning rather than opposite to 'MINOR'.\n\nB. Correct. 'Major' has the opposite meaning to 'MINOR'.\n\nC. Incorrect. 'Slight' does not express the opposite of 'MINOR'.\n\nD. Incorrect. 'Petty' is not an antonym of 'MINOR'.",
+    "optionRationales": [
+      "'Small' is similar in meaning rather than opposite to 'MINOR'.",
+      "'Major' has the opposite meaning to 'MINOR'.",
+      "'Slight' does not express the opposite of 'MINOR'.",
+      "'Petty' is not an antonym of 'MINOR'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-e09",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Select the antonym of NATURAL",
+    "difficulty": "easy",
+    "text": "Select the most appropriate antonym of the word 'NATURAL'.",
+    "options": [
+      "Organic",
+      "Wild",
+      "Artificial",
+      "Pure"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 'Organic' is similar in meaning rather than opposite to 'NATURAL'.\n\nB. Incorrect. 'Wild' is not an antonym of 'NATURAL'.\n\nC. Correct. 'Artificial' has the opposite meaning to 'NATURAL'.\n\nD. Incorrect. 'Pure' does not express the opposite of 'NATURAL'.",
+    "optionRationales": [
+      "'Organic' is similar in meaning rather than opposite to 'NATURAL'.",
+      "'Wild' is not an antonym of 'NATURAL'.",
+      "'Artificial' has the opposite meaning to 'NATURAL'.",
+      "'Pure' does not express the opposite of 'NATURAL'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-e10",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Select the antonym of PRAISE",
+    "difficulty": "easy",
+    "text": "Select the most appropriate antonym of the word 'PRAISE'.",
+    "options": [
+      "Commend",
+      "Criticise",
+      "Admire",
+      "Applaud"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 'Commend' is not an antonym of 'PRAISE'.\n\nB. Correct. 'Criticise' has the opposite meaning to 'PRAISE'.\n\nC. Incorrect. 'Admire' does not express the opposite of 'PRAISE'.\n\nD. Incorrect. 'Applaud' is similar in meaning rather than opposite to 'PRAISE'.",
+    "optionRationales": [
+      "'Commend' is not an antonym of 'PRAISE'.",
+      "'Criticise' has the opposite meaning to 'PRAISE'.",
+      "'Admire' does not express the opposite of 'PRAISE'.",
+      "'Applaud' is similar in meaning rather than opposite to 'PRAISE'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-e11",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Explain the idiom 'Cost an arm and a leg'",
+    "difficulty": "medium",
+    "text": "Select the most appropriate meaning of the idiom: 'Cost an arm and a leg'.",
+    "options": [
+      "To be completely free",
+      "To require surgery",
+      "To save money",
+      "To be extremely expensive"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 'To be completely free' is a literal or unrelated misreading.\n\nB. Incorrect. 'To require surgery' does not match the idiomatic meaning.\n\nC. Incorrect. 'To save money' is incorrect.\n\nD. Correct. The idiom 'Cost an arm and a leg' figuratively means: to be extremely expensive.",
+    "optionRationales": [
+      "'To be completely free' is a literal or unrelated misreading.",
+      "'To require surgery' does not match the idiomatic meaning.",
+      "'To save money' is incorrect.",
+      "The idiom 'Cost an arm and a leg' figuratively means: to be extremely expensive."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-e12",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Explain the idiom 'Let the cat out of the bag'",
+    "difficulty": "medium",
+    "text": "Select the most appropriate meaning of the idiom: 'Let the cat out of the bag'.",
+    "options": [
+      "To start running",
+      "To adopt a pet",
+      "To reveal a secret accidentally",
+      "To close a shop"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 'To start running' is incorrect.\n\nB. Incorrect. 'To adopt a pet' is a literal or unrelated misreading.\n\nC. Correct. The idiom 'Let the cat out of the bag' figuratively means: to reveal a secret accidentally.\n\nD. Incorrect. 'To close a shop' does not match the idiomatic meaning.",
+    "optionRationales": [
+      "'To start running' is incorrect.",
+      "'To adopt a pet' is a literal or unrelated misreading.",
+      "The idiom 'Let the cat out of the bag' figuratively means: to reveal a secret accidentally.",
+      "'To close a shop' does not match the idiomatic meaning."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-e13",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Explain the idiom 'Call it a day'",
+    "difficulty": "medium",
+    "text": "Select the most appropriate meaning of the idiom: 'Call it a day'.",
+    "options": [
+      "To miss a bus",
+      "To wake up early",
+      "To cancel a holiday",
+      "To stop working on something for the day"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 'To miss a bus' is incorrect.\n\nB. Incorrect. 'To wake up early' is a literal or unrelated misreading.\n\nC. Incorrect. 'To cancel a holiday' does not match the idiomatic meaning.\n\nD. Correct. The idiom 'Call it a day' figuratively means: to stop working on something for the day.",
+    "optionRationales": [
+      "'To miss a bus' is incorrect.",
+      "'To wake up early' is a literal or unrelated misreading.",
+      "'To cancel a holiday' does not match the idiomatic meaning.",
+      "The idiom 'Call it a day' figuratively means: to stop working on something for the day."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-e14",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Explain the idiom 'Cut corners'",
+    "difficulty": "medium",
+    "text": "Select the most appropriate meaning of the idiom: 'Cut corners'.",
+    "options": [
+      "To drive carefully",
+      "To do something poorly to save time or money",
+      "To work extra hours",
+      "To trim paper neatly"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 'To drive carefully' does not match the idiomatic meaning.\n\nB. Correct. The idiom 'Cut corners' figuratively means: to do something poorly to save time or money.\n\nC. Incorrect. 'To work extra hours' is incorrect.\n\nD. Incorrect. 'To trim paper neatly' is a literal or unrelated misreading.",
+    "optionRationales": [
+      "'To drive carefully' does not match the idiomatic meaning.",
+      "The idiom 'Cut corners' figuratively means: to do something poorly to save time or money.",
+      "'To work extra hours' is incorrect.",
+      "'To trim paper neatly' is a literal or unrelated misreading."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-e15",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Explain the idiom 'Face the music'",
+    "difficulty": "medium",
+    "text": "Select the most appropriate meaning of the idiom: 'Face the music'.",
+    "options": [
+      "To sing aloud",
+      "To attend a concert",
+      "To ignore criticism",
+      "To accept the unpleasant consequences of one's actions"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 'To sing aloud' does not match the idiomatic meaning.\n\nB. Incorrect. 'To attend a concert' is a literal or unrelated misreading.\n\nC. Incorrect. 'To ignore criticism' is incorrect.\n\nD. Correct. The idiom 'Face the music' figuratively means: to accept the unpleasant consequences of one's actions.",
+    "optionRationales": [
+      "'To sing aloud' does not match the idiomatic meaning.",
+      "'To attend a concert' is a literal or unrelated misreading.",
+      "'To ignore criticism' is incorrect.",
+      "The idiom 'Face the music' figuratively means: to accept the unpleasant consequences of one's actions."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-e16",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Explain the idiom 'Give someone the cold shoulder'",
+    "difficulty": "medium",
+    "text": "Select the most appropriate meaning of the idiom: 'Give someone the cold shoulder'.",
+    "options": [
+      "To offer a warm coat",
+      "To lend money",
+      "To deliberately ignore someone",
+      "To greet warmly"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 'To offer a warm coat' is a literal or unrelated misreading.\n\nB. Incorrect. 'To lend money' is incorrect.\n\nC. Correct. The idiom 'Give someone the cold shoulder' figuratively means: to deliberately ignore someone.\n\nD. Incorrect. 'To greet warmly' does not match the idiomatic meaning.",
+    "optionRationales": [
+      "'To offer a warm coat' is a literal or unrelated misreading.",
+      "'To lend money' is incorrect.",
+      "The idiom 'Give someone the cold shoulder' figuratively means: to deliberately ignore someone.",
+      "'To greet warmly' does not match the idiomatic meaning."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-e17",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Explain the idiom 'Keep an eye on'",
+    "difficulty": "medium",
+    "text": "Select the most appropriate meaning of the idiom: 'Keep an eye on'.",
+    "options": [
+      "To forget quickly",
+      "To watch carefully",
+      "To close one's eyes",
+      "To walk past"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 'To forget quickly' does not match the idiomatic meaning.\n\nB. Correct. The idiom 'Keep an eye on' figuratively means: to watch carefully.\n\nC. Incorrect. 'To close one's eyes' is a literal or unrelated misreading.\n\nD. Incorrect. 'To walk past' is incorrect.",
+    "optionRationales": [
+      "'To forget quickly' does not match the idiomatic meaning.",
+      "The idiom 'Keep an eye on' figuratively means: to watch carefully.",
+      "'To close one's eyes' is a literal or unrelated misreading.",
+      "'To walk past' is incorrect."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-e18",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Explain the idiom 'Make ends meet'",
+    "difficulty": "medium",
+    "text": "Select the most appropriate meaning of the idiom: 'Make ends meet'.",
+    "options": [
+      "To tie a rope",
+      "To avoid work",
+      "To earn just enough money to pay basic expenses",
+      "To win a prize"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 'To tie a rope' is a literal or unrelated misreading.\n\nB. Incorrect. 'To avoid work' is incorrect.\n\nC. Correct. The idiom 'Make ends meet' figuratively means: to earn just enough money to pay basic expenses.\n\nD. Incorrect. 'To win a prize' does not match the idiomatic meaning.",
+    "optionRationales": [
+      "'To tie a rope' is a literal or unrelated misreading.",
+      "'To avoid work' is incorrect.",
+      "The idiom 'Make ends meet' figuratively means: to earn just enough money to pay basic expenses.",
+      "'To win a prize' does not match the idiomatic meaning."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-e19",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Explain the idiom 'On cloud nine'",
+    "difficulty": "medium",
+    "text": "Select the most appropriate meaning of the idiom: 'On cloud nine'.",
+    "options": [
+      "Very tired",
+      "Deeply worried",
+      "Extremely happy",
+      "Fast asleep"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 'Very tired' is incorrect.\n\nB. Incorrect. 'Deeply worried' is a literal or unrelated misreading.\n\nC. Correct. The idiom 'On cloud nine' figuratively means: extremely happy.\n\nD. Incorrect. 'Fast asleep' does not match the idiomatic meaning.",
+    "optionRationales": [
+      "'Very tired' is incorrect.",
+      "'Deeply worried' is a literal or unrelated misreading.",
+      "The idiom 'On cloud nine' figuratively means: extremely happy.",
+      "'Fast asleep' does not match the idiomatic meaning."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-e20",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Explain the idiom 'Pull someone's leg'",
+    "difficulty": "medium",
+    "text": "Select the most appropriate meaning of the idiom: 'Pull someone's leg'.",
+    "options": [
+      "To lend support",
+      "To joke or tease playfully",
+      "To push forward",
+      "To hurt someone"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 'To lend support' is incorrect.\n\nB. Correct. The idiom 'Pull someone's leg' figuratively means: to joke or tease playfully.\n\nC. Incorrect. 'To push forward' does not match the idiomatic meaning.\n\nD. Incorrect. 'To hurt someone' is a literal or unrelated misreading.",
+    "optionRationales": [
+      "'To lend support' is incorrect.",
+      "The idiom 'Pull someone's leg' figuratively means: to joke or tease playfully.",
+      "'To push forward' does not match the idiomatic meaning.",
+      "'To hurt someone' is a literal or unrelated misreading."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-e21",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify the meaning of advanced word LACONIC",
+    "difficulty": "difficult",
+    "text": "Select the option closest in meaning to 'LACONIC'.",
+    "options": [
+      "Using very few words",
+      "Overly talkative",
+      "Confusing",
+      "Emotional"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 'LACONIC' means 'using very few words'.\n\nB. Incorrect. 'Overly talkative' is opposite or unrelated to 'LACONIC'.\n\nC. Incorrect. 'Confusing' does not convey the meaning of 'LACONIC'.\n\nD. Incorrect. 'Emotional' is incorrect.",
+    "optionRationales": [
+      "'LACONIC' means 'using very few words'.",
+      "'Overly talkative' is opposite or unrelated to 'LACONIC'.",
+      "'Confusing' does not convey the meaning of 'LACONIC'.",
+      "'Emotional' is incorrect."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-e22",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify the meaning of advanced word MAGNANIMOUS",
+    "difficulty": "difficult",
+    "text": "Select the option closest in meaning to 'MAGNANIMOUS'.",
+    "options": [
+      "Petty and revengeful",
+      "Timid",
+      "Selfish",
+      "Generous and forgiving"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 'Petty and revengeful' is opposite or unrelated to 'MAGNANIMOUS'.\n\nB. Incorrect. 'Timid' is incorrect.\n\nC. Incorrect. 'Selfish' does not convey the meaning of 'MAGNANIMOUS'.\n\nD. Correct. 'MAGNANIMOUS' means 'generous and forgiving'.",
+    "optionRationales": [
+      "'Petty and revengeful' is opposite or unrelated to 'MAGNANIMOUS'.",
+      "'Timid' is incorrect.",
+      "'Selfish' does not convey the meaning of 'MAGNANIMOUS'.",
+      "'MAGNANIMOUS' means 'generous and forgiving'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-e23",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify the meaning of advanced word OBSOLETE",
+    "difficulty": "difficult",
+    "text": "Select the option closest in meaning to 'OBSOLETE'.",
+    "options": [
+      "Essential",
+      "Brand new",
+      "Popular",
+      "No longer produced or used"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 'Essential' does not convey the meaning of 'OBSOLETE'.\n\nB. Incorrect. 'Brand new' is opposite or unrelated to 'OBSOLETE'.\n\nC. Incorrect. 'Popular' is incorrect.\n\nD. Correct. 'OBSOLETE' means 'no longer produced or used'.",
+    "optionRationales": [
+      "'Essential' does not convey the meaning of 'OBSOLETE'.",
+      "'Brand new' is opposite or unrelated to 'OBSOLETE'.",
+      "'Popular' is incorrect.",
+      "'OBSOLETE' means 'no longer produced or used'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-e24",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify the meaning of advanced word QUINTESSENTIAL",
+    "difficulty": "difficult",
+    "text": "Select the option closest in meaning to 'QUINTESSENTIAL'.",
+    "options": [
+      "Minor",
+      "Representing the most perfect example",
+      "Imperfect",
+      "Unusual"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 'Minor' is incorrect.\n\nB. Correct. 'QUINTESSENTIAL' means 'representing the most perfect example'.\n\nC. Incorrect. 'Imperfect' does not convey the meaning of 'QUINTESSENTIAL'.\n\nD. Incorrect. 'Unusual' is opposite or unrelated to 'QUINTESSENTIAL'.",
+    "optionRationales": [
+      "'Minor' is incorrect.",
+      "'QUINTESSENTIAL' means 'representing the most perfect example'.",
+      "'Imperfect' does not convey the meaning of 'QUINTESSENTIAL'.",
+      "'Unusual' is opposite or unrelated to 'QUINTESSENTIAL'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:chsl-t1-m10-e25",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify the meaning of advanced word RESILIENT",
+    "difficulty": "difficult",
+    "text": "Select the option closest in meaning to 'RESILIENT'.",
+    "options": [
+      "Defeated",
+      "Able to recover quickly from setbacks",
+      "Rigid",
+      "Brittle"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 'Defeated' does not convey the meaning of 'RESILIENT'.\n\nB. Correct. 'RESILIENT' means 'able to recover quickly from setbacks'.\n\nC. Incorrect. 'Rigid' is incorrect.\n\nD. Incorrect. 'Brittle' is opposite or unrelated to 'RESILIENT'.",
+    "optionRationales": [
+      "'Defeated' does not convey the meaning of 'RESILIENT'.",
+      "'RESILIENT' means 'able to recover quickly from setbacks'.",
+      "'Rigid' is incorrect.",
+      "'Brittle' is opposite or unrelated to 'RESILIENT'."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.4, p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-verified scenario and rationale; automated duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-10"
+  }
+]

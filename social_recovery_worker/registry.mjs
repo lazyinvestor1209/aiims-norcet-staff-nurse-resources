@@ -10,7 +10,9 @@ export const CUTOVER_DAY = "2026-12-30";
 export const CUTOVER = Date.parse(CUTOVER_DAY+"T00:00:00+05:30");
 // The old nominal schedule stays authoritative through 30 December, including catch-up.
 export const SCHEDULE_CUTOVER_DAY = "2026-12-31";
-export const THREE_REELS_CUTOVER_DAY = "2027-01-02";
+export const THREE_REELS_CUTOVER_DAY = "2027-01-01";
+// Match both held publisher VOICE_RELEASE_DATE constants.
+export const VOICE_RELEASE_DAY = "9999-12-31";
 // Explicit owner request at 13:09 IST on this single cutover day, not an
 // expiry, recurring exception, publication claim, or mutable scheduler input.
 export const OWNER_WAIVERS=Object.freeze({
@@ -24,13 +26,13 @@ const make = (id, account, issue, prefix, branch, kind, legacyHours, middleHours
   Object.freeze({id, account, issue, prefix, branch, kind, legacyHours:Object.freeze(legacyHours), middleHours:Object.freeze(middleHours), hours:Object.freeze(hours), workflow, workflowSha, gate, gateSha});
 export const ROUTES = Object.freeze([
   make("nursing-carousel", "nursing", 800, "recover", "sarkaripe-social-publisher-state",
-    "carousel", [6,13,18], [7,13], [10], "sarkaripe-instagram-carousels.yml", "e9842d45fc21d26424b802cefffae2cb4418acd3",
+    "carousel", [6,13,18], [7,13], [10], "sarkaripe-instagram-carousels.yml", "805a02be1de2ae81efdad40277215912fa5e7e69",
     "social_carousel/recovery_event.py", "9766cdc595d6df05359acd52243162776fd08dea"),
   make("nursing-reel", "nursing", 820, "reel-recover", "sarkaripe-social-publisher-state",
-    "reel", [7,20,22], [6,18,20,22], [6,16,20], "sarkaripe-instagram-daily-reels.yml", "38da411f270ac8b4e3b1c75dadf89439da5720cc",
+    "reel", [7,20,22], [6,18,20,22], [6,16,20], "sarkaripe-instagram-daily-reels.yml", "5372392e93b73e96f8ac59796ee6145351621c6b",
     "social_carousel/daily_reel_event.py", "d4e4663c817e84deb4b3d5ab00c21fd5a203fc57"),
   make("exams", "exams", 886, "exams-recover", "sarkaripe-exams-publisher-state",
-    "mixed", [6,10,14,18], [6,10,14,18,20,22], [6,10,16,20], "sarkaripe-exams-instagram.yml", "ffcb74817fcd05290ba8af6ba886b88ccc4739eb",
+    "mixed", [6,10,14,18], [6,10,14,18,20,22], [6,10,16,20], "sarkaripe-exams-instagram.yml", "8292940dea6058556451fe6a6f62565e1dff12cd",
     "social_exams/exams_recovery_event.py", "753a1d9a4b4746426cd2af939a234bbb055bc57a"),
 ]);
 const SHA = /^[a-f0-9]{40}$/;
@@ -40,7 +42,7 @@ export const routeHours=(route,day)=>day<SCHEDULE_CUTOVER_DAY?route.legacyHours:
 export function voiceRequired(slot,now){
   if(!Number.isFinite(now))throw new Error("voice-clock-invalid");
   const actualDay=new Date(now+OFFSET).toISOString().slice(0,10);
-  if(actualDay<THREE_REELS_CUTOVER_DAY)return false;
+  if(actualDay<THREE_REELS_CUTOVER_DAY||actualDay<VOICE_RELEASE_DAY)return false;
   if(slot.route.account==="nursing")return slot.route.kind==="reel";
   return (slot.day<SCHEDULE_CUTOVER_DAY?[10,18]:slot.day<THREE_REELS_CUTOVER_DAY?[6,18,20,22]:[6,16,20]).includes(slot.hour);
 }

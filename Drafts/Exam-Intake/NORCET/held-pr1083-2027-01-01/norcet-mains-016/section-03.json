@@ -1,0 +1,1291 @@
+{
+  "schema": 1,
+  "kind": "nursing-json-master-section",
+  "paperId": "norcet-mains-016",
+  "version": 1,
+  "section": 3,
+  "minutes": 45,
+  "state": "draft-pending-review",
+  "questions": [
+    {
+      "id": "norcet-mains-016-q081",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 300 mg of amoxicillin. The vial/suspension on hand supplies 200 mg per 2 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "6 mL",
+        "B": "1.5 mL",
+        "C": "5 mL",
+        "D": "3 mL"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Administering 6 mL would deliver twice the prescribed dose (600 mg), risking toxicity.",
+        "B": "Administering 1.5 mL would deliver only half the ordered dose (150 mg).",
+        "C": "This adds an extra 2 mL (200 mg) above the prescribed dose.",
+        "D": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (300 ÷ 200) × 2 = 3 mL."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q082",
+      "chapter": "Integumentary-System-and-Burns",
+      "topic": "Parkland burn fluid resuscitation calculation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A 75 kg adult sustains deep partial-thickness thermal burns covering 40% TBSA. Using the Parkland formula (4 mL × kg × %TBSA), what hourly Lactated Ringer's infusion rate is required during the first 8 hours from the time of burn?",
+      "options": {
+        "A": "750 mL/h",
+        "B": "6000 mL/h",
+        "C": "500 mL/h",
+        "D": "1500 mL/h"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "24-hour total = 4 × 75 × 40 = 12000 mL. Half is given in the first 8 hours (6000 mL ÷ 8 = 750 mL/h).",
+        "B": "6000 mL is the total volume for the first 8 hours, not the hourly rate.",
+        "C": "This divides the 24-hour total evenly by 24 hours instead of giving half during the first 8 hours.",
+        "D": "This administers the entire 24-hour fluid volume in the first 8 hours, causing severe fluid overload."
+      },
+      "references": [
+        {
+          "sourceId": "s2-42",
+          "url": "https://www.nice.org.uk/guidance/ng12/resources/suspected-cancer-recognition-and-referral-pdf-1837268071621#page=29",
+          "title": "NICE NG12 Suspected cancer",
+          "date": "2015, updated 2026",
+          "scope": "Recommendation 1.7.1 weighted checklist",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q083",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric weight-based medication dosing",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A child weighing 28 kg is prescribed a medication at 15 mg/kg/day divided into two equal doses every 12 hours. How many milligrams should the nurse administer per dose?",
+      "options": {
+        "A": "220 mg",
+        "B": "420 mg",
+        "C": "210 mg",
+        "D": "105 mg"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Adding 10 mg exceeds the safe weight-based single dose for a 28 kg child.",
+        "B": "420 mg is the full 24-hour total daily dose, not the single 12-hourly divided dose.",
+        "C": "Total daily dose = 28 kg × 15 mg/kg/day = 420 mg/day. Divided into 2 equal doses = 210 mg per dose.",
+        "D": "This does not equal half of the calculated daily dose (420 mg ÷ 2 = 210 mg)."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q084",
+      "chapter": "Integumentary-System-and-Burns",
+      "topic": "Parkland burn fluid resuscitation calculation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A 100 kg adult sustains deep partial-thickness thermal burns covering 30% TBSA. Using the Parkland formula (4 mL × kg × %TBSA), what hourly Lactated Ringer's infusion rate is required during the first 8 hours from the time of burn?",
+      "options": {
+        "A": "500 mL/h",
+        "B": "6000 mL/h",
+        "C": "1500 mL/h",
+        "D": "750 mL/h"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "This divides the 24-hour total evenly by 24 hours instead of giving half during the first 8 hours.",
+        "B": "6000 mL is the total volume for the first 8 hours, not the hourly rate.",
+        "C": "This administers the entire 24-hour fluid volume in the first 8 hours, causing severe fluid overload.",
+        "D": "24-hour total = 4 × 100 × 30 = 12000 mL. Half is given in the first 8 hours (6000 mL ÷ 8 = 750 mL/h)."
+      },
+      "references": [
+        {
+          "sourceId": "s2-42",
+          "url": "https://www.nice.org.uk/guidance/ng12/resources/suspected-cancer-recognition-and-referral-pdf-1837268071621#page=29",
+          "title": "NICE NG12 Suspected cancer",
+          "date": "2015, updated 2026",
+          "scope": "Recommendation 1.7.1 weighted checklist",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q085",
+      "chapter": "Nursing-Foundations",
+      "topic": "IV drip rate calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 1200 mL of isotonic IV fluid to infuse over 4 hours. The IV administration set has a drop factor of 20 gtt/mL. What flow rate in drops per minute (gtt/min) should the nurse set?",
+      "options": {
+        "A": "100 gtt/min",
+        "B": "200 gtt/min",
+        "C": "110 gtt/min",
+        "D": "50 gtt/min"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Flow rate = (Volume × Drop factor) ÷ (Hours × 60) = (1200 × 20) ÷ (4 × 60) = 100 gtt/min.",
+        "B": "Setting 200 gtt/min doubles the prescribed rate and finishes the infusion in half the time, risking fluid overload.",
+        "C": "This rate exceeds the calculated value of (1200 × 20) / (4 × 60) = 100 gtt/min.",
+        "D": "Setting 50 gtt/min delivers only half of the ordered rate and delays therapy."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q086",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 200 mg of furosemide. The vial/suspension on hand supplies 50 mg per 5 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "25 mL",
+        "B": "20 mL",
+        "C": "10 mL",
+        "D": "40 mL"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This adds an extra 5 mL (50 mg) above the prescribed dose.",
+        "B": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (200 ÷ 50) × 5 = 20 mL.",
+        "C": "Administering 10 mL would deliver only half the ordered dose (100 mg).",
+        "D": "Administering 40 mL would deliver twice the prescribed dose (400 mg), risking toxicity."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q087",
+      "chapter": "Nursing-Foundations",
+      "topic": "IV drip rate calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 900 mL of isotonic IV fluid to infuse over 2 hours. The IV administration set has a drop factor of 10 gtt/mL. What flow rate in drops per minute (gtt/min) should the nurse set?",
+      "options": {
+        "A": "37 gtt/min",
+        "B": "150 gtt/min",
+        "C": "85 gtt/min",
+        "D": "75 gtt/min"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Setting 37 gtt/min delivers only half of the ordered rate and delays therapy.",
+        "B": "Setting 150 gtt/min doubles the prescribed rate and finishes the infusion in half the time, risking fluid overload.",
+        "C": "This rate exceeds the calculated value of (900 × 10) / (2 × 60) = 75 gtt/min.",
+        "D": "Flow rate = (Volume × Drop factor) ÷ (Hours × 60) = (900 × 10) ÷ (2 × 60) = 75 gtt/min."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q088",
+      "chapter": "Integumentary-System-and-Burns",
+      "topic": "Parkland burn fluid resuscitation calculation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A 70 kg adult sustains deep partial-thickness thermal burns covering 40% TBSA. Using the Parkland formula (4 mL × kg × %TBSA), what hourly Lactated Ringer's infusion rate is required during the first 8 hours from the time of burn?",
+      "options": {
+        "A": "700 mL/h",
+        "B": "1400 mL/h",
+        "C": "5600 mL/h",
+        "D": "466 mL/h"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "24-hour total = 4 × 70 × 40 = 11200 mL. Half is given in the first 8 hours (5600 mL ÷ 8 = 700 mL/h).",
+        "B": "This administers the entire 24-hour fluid volume in the first 8 hours, causing severe fluid overload.",
+        "C": "5600 mL is the total volume for the first 8 hours, not the hourly rate.",
+        "D": "This divides the 24-hour total evenly by 24 hours instead of giving half during the first 8 hours."
+      },
+      "references": [
+        {
+          "sourceId": "s2-42",
+          "url": "https://www.nice.org.uk/guidance/ng12/resources/suspected-cancer-recognition-and-referral-pdf-1837268071621#page=29",
+          "title": "NICE NG12 Suspected cancer",
+          "date": "2015, updated 2026",
+          "scope": "Recommendation 1.7.1 weighted checklist",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q089",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric weight-based medication dosing",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A child weighing 18 kg is prescribed a medication at 20 mg/kg/day divided into two equal doses every 12 hours. How many milligrams should the nurse administer per dose?",
+      "options": {
+        "A": "360 mg",
+        "B": "190 mg",
+        "C": "180 mg",
+        "D": "90 mg"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "360 mg is the full 24-hour total daily dose, not the single 12-hourly divided dose.",
+        "B": "Adding 10 mg exceeds the safe weight-based single dose for a 18 kg child.",
+        "C": "Total daily dose = 18 kg × 20 mg/kg/day = 360 mg/day. Divided into 2 equal doses = 180 mg per dose.",
+        "D": "This does not equal half of the calculated daily dose (360 mg ÷ 2 = 180 mg)."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q090",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric weight-based medication dosing",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A child weighing 8 kg is prescribed a medication at 20 mg/kg/day divided into two equal doses every 12 hours. How many milligrams should the nurse administer per dose?",
+      "options": {
+        "A": "90 mg",
+        "B": "80 mg",
+        "C": "160 mg",
+        "D": "40 mg"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Adding 10 mg exceeds the safe weight-based single dose for a 8 kg child.",
+        "B": "Total daily dose = 8 kg × 20 mg/kg/day = 160 mg/day. Divided into 2 equal doses = 80 mg per dose.",
+        "C": "160 mg is the full 24-hour total daily dose, not the single 12-hourly divided dose.",
+        "D": "This does not equal half of the calculated daily dose (160 mg ÷ 2 = 80 mg)."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q091",
+      "chapter": "Nursing-Foundations",
+      "topic": "IV drip rate calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 600 mL of isotonic IV fluid to infuse over 2 hours. The IV administration set has a drop factor of 15 gtt/mL. What flow rate in drops per minute (gtt/min) should the nurse set?",
+      "options": {
+        "A": "150 gtt/min",
+        "B": "85 gtt/min",
+        "C": "75 gtt/min",
+        "D": "37 gtt/min"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Setting 150 gtt/min doubles the prescribed rate and finishes the infusion in half the time, risking fluid overload.",
+        "B": "This rate exceeds the calculated value of (600 × 15) / (2 × 60) = 75 gtt/min.",
+        "C": "Flow rate = (Volume × Drop factor) ÷ (Hours × 60) = (600 × 15) ÷ (2 × 60) = 75 gtt/min.",
+        "D": "Setting 37 gtt/min delivers only half of the ordered rate and delays therapy."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q092",
+      "chapter": "Nursing-Foundations",
+      "topic": "IV drip rate calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 250 mL of isotonic IV fluid to infuse over 2 hours. The IV administration set has a drop factor of 60 gtt/mL. What flow rate in drops per minute (gtt/min) should the nurse set?",
+      "options": {
+        "A": "135 gtt/min",
+        "B": "62 gtt/min",
+        "C": "250 gtt/min",
+        "D": "125 gtt/min"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "This rate exceeds the calculated value of (250 × 60) / (2 × 60) = 125 gtt/min.",
+        "B": "Setting 62 gtt/min delivers only half of the ordered rate and delays therapy.",
+        "C": "Setting 250 gtt/min doubles the prescribed rate and finishes the infusion in half the time, risking fluid overload.",
+        "D": "Flow rate = (Volume × Drop factor) ÷ (Hours × 60) = (250 × 60) ÷ (2 × 60) = 125 gtt/min."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q093",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Naegele's rule estimated due date",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A pregnant woman with regular 28-day cycles reports her last menstrual period (LMP) began on 05 January 2026. Using Naegele's rule (LMP + 280 days / 40 weeks), what is her estimated date of delivery (EDD)?",
+      "options": {
+        "A": "12 October 2026",
+        "B": "01 November 2026",
+        "C": "05 October 2026",
+        "D": "12 September 2026"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Adding 280 days (40 weeks) to the LMP of 05 January 2026 yields an estimated delivery date of 12 October 2026.",
+        "B": "This extends beyond 40 weeks to nearly 43 weeks of gestation.",
+        "C": "Adding only 273 days (39 weeks) omits the standard +7 days in Naegele's rule.",
+        "D": "This underestimates the full 40-week (280-day) gestational length."
+      },
+      "references": [
+        {
+          "sourceId": "ng25-information",
+          "url": "https://www.nice.org.uk/guidance/ng25/resources/preterm-labour-and-birth-pdf-1837333576645#page=6",
+          "title": "NICE NG25 Preterm labour and birth",
+          "date": "2022",
+          "scope": "Recommendation 1.1.1 information provided early",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q094",
+      "chapter": "Perioperative-Nursing",
+      "topic": "WHO surgical time-out",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "When does the 'Time-Out' phase of the WHO Surgical Safety Checklist take place?",
+      "options": {
+        "A": "After the patient wakes up in recovery",
+        "B": "During outpatient suture removal",
+        "C": "Just before the surgical skin incision",
+        "D": "Two days before admission"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "'After the patient wakes up in recovery' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "'During outpatient suture removal' is incorrect based on standard clinical guidelines.",
+        "C": "The pre-incision time-out confirms patient identity, correct site, procedure, and key safety steps.",
+        "D": "'Two days before admission' does not address the primary clinical mechanism or priority required here."
+      },
+      "references": [
+        {
+          "sourceId": "ng180-function",
+          "url": "https://www.nice.org.uk/guidance/ng180/resources/perioperative-care-in-adults-pdf-66142014963397#page=13",
+          "title": "NICE NG180 Perioperative care in adults",
+          "date": "2020",
+          "scope": "1.6.10 pain relief supporting functional recovery",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q095",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 200 mg of amoxicillin. The vial/suspension on hand supplies 100 mg per 2 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "4 mL",
+        "B": "6 mL",
+        "C": "2 mL",
+        "D": "8 mL"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (200 ÷ 100) × 2 = 4 mL.",
+        "B": "This adds an extra 2 mL (100 mg) above the prescribed dose.",
+        "C": "Administering 2 mL would deliver only half the ordered dose (100 mg).",
+        "D": "Administering 8 mL would deliver twice the prescribed dose (400 mg), risking toxicity."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q096",
+      "chapter": "Integumentary-System-and-Burns",
+      "topic": "Parkland burn fluid resuscitation calculation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A 70 kg adult sustains deep partial-thickness thermal burns covering 60% TBSA. Using the Parkland formula (4 mL × kg × %TBSA), what hourly Lactated Ringer's infusion rate is required during the first 8 hours from the time of burn?",
+      "options": {
+        "A": "1050 mL/h",
+        "B": "700 mL/h",
+        "C": "8400 mL/h",
+        "D": "2100 mL/h"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "24-hour total = 4 × 70 × 60 = 16800 mL. Half is given in the first 8 hours (8400 mL ÷ 8 = 1050 mL/h).",
+        "B": "This divides the 24-hour total evenly by 24 hours instead of giving half during the first 8 hours.",
+        "C": "8400 mL is the total volume for the first 8 hours, not the hourly rate.",
+        "D": "This administers the entire 24-hour fluid volume in the first 8 hours, causing severe fluid overload."
+      },
+      "references": [
+        {
+          "sourceId": "s2-42",
+          "url": "https://www.nice.org.uk/guidance/ng12/resources/suspected-cancer-recognition-and-referral-pdf-1837268071621#page=29",
+          "title": "NICE NG12 Suspected cancer",
+          "date": "2015, updated 2026",
+          "scope": "Recommendation 1.7.1 weighted checklist",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q097",
+      "chapter": "Nursing-Foundations",
+      "topic": "IV drip rate calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 900 mL of isotonic IV fluid to infuse over 4 hours. The IV administration set has a drop factor of 20 gtt/mL. What flow rate in drops per minute (gtt/min) should the nurse set?",
+      "options": {
+        "A": "150 gtt/min",
+        "B": "75 gtt/min",
+        "C": "85 gtt/min",
+        "D": "37 gtt/min"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Setting 150 gtt/min doubles the prescribed rate and finishes the infusion in half the time, risking fluid overload.",
+        "B": "Flow rate = (Volume × Drop factor) ÷ (Hours × 60) = (900 × 20) ÷ (4 × 60) = 75 gtt/min.",
+        "C": "This rate exceeds the calculated value of (900 × 20) / (4 × 60) = 75 gtt/min.",
+        "D": "Setting 37 gtt/min delivers only half of the ordered rate and delays therapy."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q098",
+      "chapter": "Nursing-Foundations",
+      "topic": "IV drip rate calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 300 mL of isotonic IV fluid to infuse over 5 hours. The IV administration set has a drop factor of 10 gtt/mL. What flow rate in drops per minute (gtt/min) should the nurse set?",
+      "options": {
+        "A": "20 gtt/min",
+        "B": "10 gtt/min",
+        "C": "15 gtt/min",
+        "D": "5 gtt/min"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Setting 20 gtt/min doubles the prescribed rate and finishes the infusion in half the time, risking fluid overload.",
+        "B": "Flow rate = (Volume × Drop factor) ÷ (Hours × 60) = (300 × 10) ÷ (5 × 60) = 10 gtt/min.",
+        "C": "Using the drip-rate formula yields 10 gtt/min, not 15 gtt/min.",
+        "D": "Setting 5 gtt/min delivers only half of the ordered rate and delays therapy."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q099",
+      "chapter": "Cardiovascular-System",
+      "topic": "Suspected MI initial priority",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient arrives with crushing substernal chest pain radiating to the left arm. Which nursing diagnostic step should be performed immediately?",
+      "options": {
+        "A": "Ambulate the patient to ease tension",
+        "B": "Offer a heavy meal",
+        "C": "Schedule an outpatient stress test",
+        "D": "Obtain a 12-lead ECG within 10 minutes"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "'Ambulate the patient to ease tension' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "'Offer a heavy meal' is incorrect based on standard clinical guidelines.",
+        "C": "'Schedule an outpatient stress test' does not address the primary clinical mechanism or priority required here.",
+        "D": "Rapid 12-lead ECG acquisition identifies ST-elevation myocardial infarction requiring urgent reperfusion."
+      },
+      "references": [
+        {
+          "sourceId": "s2-58",
+          "url": "https://www.nice.org.uk/guidance/ng158/resources/venous-thromboembolic-diseases-diagnosis-management-and-thrombophilia-testing-pdf-66141847001797#page=7",
+          "title": "NICE NG158 Venous thromboembolic diseases",
+          "date": "2020, updated 2023",
+          "scope": "Likely DVT delayed ultrasound pathway",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q100",
+      "chapter": "Nursing-Foundations",
+      "topic": "IV drip rate calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 1500 mL of isotonic IV fluid to infuse over 2 hours. The IV administration set has a drop factor of 10 gtt/mL. What flow rate in drops per minute (gtt/min) should the nurse set?",
+      "options": {
+        "A": "250 gtt/min",
+        "B": "125 gtt/min",
+        "C": "135 gtt/min",
+        "D": "62 gtt/min"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Setting 250 gtt/min doubles the prescribed rate and finishes the infusion in half the time, risking fluid overload.",
+        "B": "Flow rate = (Volume × Drop factor) ÷ (Hours × 60) = (1500 × 10) ÷ (2 × 60) = 125 gtt/min.",
+        "C": "This rate exceeds the calculated value of (1500 × 10) / (2 × 60) = 125 gtt/min.",
+        "D": "Setting 62 gtt/min delivers only half of the ordered rate and delays therapy."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q101",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric weight-based medication dosing",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A child weighing 30 kg is prescribed a medication at 20 mg/kg/day divided into two equal doses every 12 hours. How many milligrams should the nurse administer per dose?",
+      "options": {
+        "A": "150 mg",
+        "B": "300 mg",
+        "C": "600 mg",
+        "D": "310 mg"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This does not equal half of the calculated daily dose (600 mg ÷ 2 = 300 mg).",
+        "B": "Total daily dose = 30 kg × 20 mg/kg/day = 600 mg/day. Divided into 2 equal doses = 300 mg per dose.",
+        "C": "600 mg is the full 24-hour total daily dose, not the single 12-hourly divided dose.",
+        "D": "Adding 10 mg exceeds the safe weight-based single dose for a 30 kg child."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q102",
+      "chapter": "Nervous-System",
+      "topic": "Autonomic dysreflexia trigger",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient with a T4 spinal cord injury suddenly develops a pounding headache, flushing above the lesion, and BP 210/118 mmHg. What is the FIRST bedside action?",
+      "options": {
+        "A": "Lay the patient flat in Trendelenburg position",
+        "B": "Sit the patient upright and check for a kinked urinary catheter or full bladder",
+        "C": "Give a rapid IV bolus of dextrose",
+        "D": "Turn off all lights and leave the room"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "'Lay the patient flat in Trendelenburg position' does not address the primary clinical mechanism or priority required here.",
+        "B": "Sitting upright lowers cerebral blood pressure immediately while identifying the noxious stimulus (often bladder distension).",
+        "C": "'Give a rapid IV bolus of dextrose' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "'Turn off all lights and leave the room' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "stroke",
+          "url": "https://www.nice.org.uk/guidance/ng236/resources/stroke-rehabilitation-in-adults-pdf-66143899492549#page=23",
+          "title": "NICE NG236 Stroke rehabilitation in adults",
+          "date": "2023",
+          "scope": "1.11 swallowing",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q103",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric weight-based medication dosing",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A child weighing 15 kg is prescribed a medication at 10 mg/kg/day divided into two equal doses every 12 hours. How many milligrams should the nurse administer per dose?",
+      "options": {
+        "A": "37 mg",
+        "B": "75 mg",
+        "C": "85 mg",
+        "D": "150 mg"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This does not equal half of the calculated daily dose (150 mg ÷ 2 = 75 mg).",
+        "B": "Total daily dose = 15 kg × 10 mg/kg/day = 150 mg/day. Divided into 2 equal doses = 75 mg per dose.",
+        "C": "Adding 10 mg exceeds the safe weight-based single dose for a 15 kg child.",
+        "D": "150 mg is the full 24-hour total daily dose, not the single 12-hourly divided dose."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q104",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Isotonic fluid example",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "Which intravenous solution is classified as an isotonic crystalloid?",
+      "options": {
+        "A": "0.45% sodium chloride",
+        "B": "10% dextrose in water",
+        "C": "3% sodium chloride",
+        "D": "0.9% sodium chloride (normal saline)"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "'0.45% sodium chloride' does not address the primary clinical mechanism or priority required here.",
+        "B": "'10% dextrose in water' is incorrect based on standard clinical guidelines.",
+        "C": "'3% sodium chloride' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "0.9% NaCl closely matches plasma osmolality (~308 mOsm/L) and stays mainly in the extracellular compartment."
+      },
+      "references": [
+        {
+          "sourceId": "icu-physicochemical-sig-study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC270679/",
+          "title": "Conventional or physicochemical approach in intensive care unit patients with metabolic acidosis",
+          "date": "2003",
+          "scope": "Methods: measured apparent strong ion difference, effective strong ion difference and positive strong ion gap; original synthetic two-record calculations",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q105",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric weight-based medication dosing",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A child weighing 12 kg is prescribed a medication at 20 mg/kg/day divided into two equal doses every 12 hours. How many milligrams should the nurse administer per dose?",
+      "options": {
+        "A": "120 mg",
+        "B": "240 mg",
+        "C": "60 mg",
+        "D": "130 mg"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Total daily dose = 12 kg × 20 mg/kg/day = 240 mg/day. Divided into 2 equal doses = 120 mg per dose.",
+        "B": "240 mg is the full 24-hour total daily dose, not the single 12-hourly divided dose.",
+        "C": "This does not equal half of the calculated daily dose (240 mg ÷ 2 = 120 mg).",
+        "D": "Adding 10 mg exceeds the safe weight-based single dose for a 12 kg child."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q106",
+      "chapter": "Nursing-Foundations",
+      "topic": "IV drip rate calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 400 mL of isotonic IV fluid to infuse over 4 hours. The IV administration set has a drop factor of 15 gtt/mL. What flow rate in drops per minute (gtt/min) should the nurse set?",
+      "options": {
+        "A": "35 gtt/min",
+        "B": "25 gtt/min",
+        "C": "50 gtt/min",
+        "D": "12 gtt/min"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This rate exceeds the calculated value of (400 × 15) / (4 × 60) = 25 gtt/min.",
+        "B": "Flow rate = (Volume × Drop factor) ÷ (Hours × 60) = (400 × 15) ÷ (4 × 60) = 25 gtt/min.",
+        "C": "Setting 50 gtt/min doubles the prescribed rate and finishes the infusion in half the time, risking fluid overload.",
+        "D": "Setting 12 gtt/min delivers only half of the ordered rate and delays therapy."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q107",
+      "chapter": "Integumentary-System-and-Burns",
+      "topic": "Parkland burn fluid resuscitation calculation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A 100 kg adult sustains deep partial-thickness thermal burns covering 45% TBSA. Using the Parkland formula (4 mL × kg × %TBSA), what hourly Lactated Ringer's infusion rate is required during the first 8 hours from the time of burn?",
+      "options": {
+        "A": "1125 mL/h",
+        "B": "2250 mL/h",
+        "C": "750 mL/h",
+        "D": "9000 mL/h"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "24-hour total = 4 × 100 × 45 = 18000 mL. Half is given in the first 8 hours (9000 mL ÷ 8 = 1125 mL/h).",
+        "B": "This administers the entire 24-hour fluid volume in the first 8 hours, causing severe fluid overload.",
+        "C": "This divides the 24-hour total evenly by 24 hours instead of giving half during the first 8 hours.",
+        "D": "9000 mL is the total volume for the first 8 hours, not the hourly rate."
+      },
+      "references": [
+        {
+          "sourceId": "s2-42",
+          "url": "https://www.nice.org.uk/guidance/ng12/resources/suspected-cancer-recognition-and-referral-pdf-1837268071621#page=29",
+          "title": "NICE NG12 Suspected cancer",
+          "date": "2015, updated 2026",
+          "scope": "Recommendation 1.7.1 weighted checklist",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q108",
+      "chapter": "Oncology-and-Palliative-Care",
+      "topic": "Neutropenic fever emergency",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A chemotherapy patient with an absolute neutrophil count of 300/µL develops an oral temperature of 38.4°C. What is the priority nursing action?",
+      "options": {
+        "A": "Delay evaluation until morning rounds",
+        "B": "Offer an over-the-counter antipyretic and send home",
+        "C": "Place the patient in a shared ward with coughing visitors",
+        "D": "Notify the physician urgently for blood cultures and prompt empiric IV antibiotics"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "'Delay evaluation until morning rounds' is incorrect based on standard clinical guidelines.",
+        "B": "'Offer an over-the-counter antipyretic and send home' does not address the primary clinical mechanism or priority required here.",
+        "C": "'Place the patient in a shared ward with coughing visitors' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "Febrile neutropenia is an oncologic emergency due to high risk of rapid sepsis."
+      },
+      "references": [
+        {
+          "sourceId": "s2-52",
+          "url": "https://www.nice.org.uk/guidance/ng31/evidence/full-guideline-2240610301#page=158",
+          "title": "NICE NG31 Care of dying adults",
+          "date": "2015",
+          "scope": "Clinically assisted hydration review",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q109",
+      "chapter": "Nursing-Foundations",
+      "topic": "IV drip rate calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 1000 mL of isotonic IV fluid to infuse over 10 hours. The IV administration set has a drop factor of 60 gtt/mL. What flow rate in drops per minute (gtt/min) should the nurse set?",
+      "options": {
+        "A": "110 gtt/min",
+        "B": "200 gtt/min",
+        "C": "100 gtt/min",
+        "D": "50 gtt/min"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "This rate exceeds the calculated value of (1000 × 60) / (10 × 60) = 100 gtt/min.",
+        "B": "Setting 200 gtt/min doubles the prescribed rate and finishes the infusion in half the time, risking fluid overload.",
+        "C": "Flow rate = (Volume × Drop factor) ÷ (Hours × 60) = (1000 × 60) ÷ (10 × 60) = 100 gtt/min.",
+        "D": "Setting 50 gtt/min delivers only half of the ordered rate and delays therapy."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q110",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric weight-based medication dosing",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A child weighing 6 kg is prescribed a medication at 10 mg/kg/day divided into two equal doses every 12 hours. How many milligrams should the nurse administer per dose?",
+      "options": {
+        "A": "60 mg",
+        "B": "40 mg",
+        "C": "15 mg",
+        "D": "30 mg"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "60 mg is the full 24-hour total daily dose, not the single 12-hourly divided dose.",
+        "B": "Adding 10 mg exceeds the safe weight-based single dose for a 6 kg child.",
+        "C": "This does not equal half of the calculated daily dose (60 mg ÷ 2 = 30 mg).",
+        "D": "Total daily dose = 6 kg × 10 mg/kg/day = 60 mg/day. Divided into 2 equal doses = 30 mg per dose."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q111",
+      "chapter": "Nursing-Foundations",
+      "topic": "IV drip rate calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 600 mL of isotonic IV fluid to infuse over 5 hours. The IV administration set has a drop factor of 15 gtt/mL. What flow rate in drops per minute (gtt/min) should the nurse set?",
+      "options": {
+        "A": "15 gtt/min",
+        "B": "60 gtt/min",
+        "C": "30 gtt/min",
+        "D": "40 gtt/min"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Setting 15 gtt/min delivers only half of the ordered rate and delays therapy.",
+        "B": "Setting 60 gtt/min doubles the prescribed rate and finishes the infusion in half the time, risking fluid overload.",
+        "C": "Flow rate = (Volume × Drop factor) ÷ (Hours × 60) = (600 × 15) ÷ (5 × 60) = 30 gtt/min.",
+        "D": "This rate exceeds the calculated value of (600 × 15) / (5 × 60) = 30 gtt/min."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q112",
+      "chapter": "Nursing-Management-and-Education",
+      "topic": "SBAR communication",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the SBAR clinical handover tool, what does the letter 'R' represent?",
+      "options": {
+        "A": "Registration",
+        "B": "Reimbursement",
+        "C": "Restriction",
+        "D": "Recommendation"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "'Registration' does not address the primary clinical mechanism or priority required here.",
+        "B": "'Reimbursement' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "C": "'Restriction' is incorrect based on standard clinical guidelines.",
+        "D": "SBAR stands for Situation, Background, Assessment, and Recommendation."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-training-process",
+          "url": "https://www.cdc.gov/training-development/php/about/evaluate-training-building-an-evaluation-plan.html",
+          "title": "CDC Evaluate Training: Building an Evaluation Plan",
+          "date": "2026-05-21",
+          "scope": "Process evaluation versus outcome evaluation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q113",
+      "chapter": "Integumentary-System-and-Burns",
+      "topic": "Parkland burn fluid resuscitation calculation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A 60 kg adult sustains deep partial-thickness thermal burns covering 40% TBSA. Using the Parkland formula (4 mL × kg × %TBSA), what hourly Lactated Ringer's infusion rate is required during the first 8 hours from the time of burn?",
+      "options": {
+        "A": "4800 mL/h",
+        "B": "600 mL/h",
+        "C": "400 mL/h",
+        "D": "1200 mL/h"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "4800 mL is the total volume for the first 8 hours, not the hourly rate.",
+        "B": "24-hour total = 4 × 60 × 40 = 9600 mL. Half is given in the first 8 hours (4800 mL ÷ 8 = 600 mL/h).",
+        "C": "This divides the 24-hour total evenly by 24 hours instead of giving half during the first 8 hours.",
+        "D": "This administers the entire 24-hour fluid volume in the first 8 hours, causing severe fluid overload."
+      },
+      "references": [
+        {
+          "sourceId": "s2-42",
+          "url": "https://www.nice.org.uk/guidance/ng12/resources/suspected-cancer-recognition-and-referral-pdf-1837268071621#page=29",
+          "title": "NICE NG12 Suspected cancer",
+          "date": "2015, updated 2026",
+          "scope": "Recommendation 1.7.1 weighted checklist",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q114",
+      "chapter": "Nursing-Foundations",
+      "topic": "IV drip rate calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 300 mL of isotonic IV fluid to infuse over 10 hours. The IV administration set has a drop factor of 10 gtt/mL. What flow rate in drops per minute (gtt/min) should the nurse set?",
+      "options": {
+        "A": "2 gtt/min",
+        "B": "10 gtt/min",
+        "C": "5 gtt/min",
+        "D": "15 gtt/min"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Setting 2 gtt/min delivers only half of the ordered rate and delays therapy.",
+        "B": "Setting 10 gtt/min doubles the prescribed rate and finishes the infusion in half the time, risking fluid overload.",
+        "C": "Flow rate = (Volume × Drop factor) ÷ (Hours × 60) = (300 × 10) ÷ (10 × 60) = 5 gtt/min.",
+        "D": "This rate exceeds the calculated value of (300 × 10) / (10 × 60) = 5 gtt/min."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q115",
+      "chapter": "Immunology-Allergy-and-Rheumatology",
+      "topic": "Rheumatoid arthritis hallmark",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "Which symptom pattern classically distinguishes rheumatoid arthritis from osteoarthritis?",
+      "options": {
+        "A": "Isolated heel spur pain only",
+        "B": "Symmetric small-joint swelling with prolonged morning stiffness (>1 hour)",
+        "C": "Unilateral weight-bearing knee pain worse at evening",
+        "D": "Pain relieved instantly by heavy lifting"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "'Isolated heel spur pain only' is incorrect based on standard clinical guidelines.",
+        "B": "RA is a systemic autoimmune synovitis presenting with symmetric joint involvement and prolonged morning stiffness.",
+        "C": "'Unilateral weight-bearing knee pain worse at evening' does not address the primary clinical mechanism or priority required here.",
+        "D": "'Pain relieved instantly by heavy lifting' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "s2-48",
+          "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations",
+          "title": "NICE NG100 Rheumatoid arthritis in adults",
+          "date": "2018, updated 2020",
+          "scope": "Recommendations 1.8.3–1.8.4",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q116",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric weight-based medication dosing",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A child weighing 25 kg is prescribed a medication at 10 mg/kg/day divided into two equal doses every 12 hours. How many milligrams should the nurse administer per dose?",
+      "options": {
+        "A": "62 mg",
+        "B": "250 mg",
+        "C": "125 mg",
+        "D": "135 mg"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "This does not equal half of the calculated daily dose (250 mg ÷ 2 = 125 mg).",
+        "B": "250 mg is the full 24-hour total daily dose, not the single 12-hourly divided dose.",
+        "C": "Total daily dose = 25 kg × 10 mg/kg/day = 250 mg/day. Divided into 2 equal doses = 125 mg per dose.",
+        "D": "Adding 10 mg exceeds the safe weight-based single dose for a 25 kg child."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q117",
+      "chapter": "Integumentary-System-and-Burns",
+      "topic": "Parkland burn fluid resuscitation calculation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A 55 kg adult sustains deep partial-thickness thermal burns covering 60% TBSA. Using the Parkland formula (4 mL × kg × %TBSA), what hourly Lactated Ringer's infusion rate is required during the first 8 hours from the time of burn?",
+      "options": {
+        "A": "550 mL/h",
+        "B": "1650 mL/h",
+        "C": "6600 mL/h",
+        "D": "825 mL/h"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "This divides the 24-hour total evenly by 24 hours instead of giving half during the first 8 hours.",
+        "B": "This administers the entire 24-hour fluid volume in the first 8 hours, causing severe fluid overload.",
+        "C": "6600 mL is the total volume for the first 8 hours, not the hourly rate.",
+        "D": "24-hour total = 4 × 55 × 60 = 13200 mL. Half is given in the first 8 hours (6600 mL ÷ 8 = 825 mL/h)."
+      },
+      "references": [
+        {
+          "sourceId": "s2-42",
+          "url": "https://www.nice.org.uk/guidance/ng12/resources/suspected-cancer-recognition-and-referral-pdf-1837268071621#page=29",
+          "title": "NICE NG12 Suspected cancer",
+          "date": "2015, updated 2026",
+          "scope": "Recommendation 1.7.1 weighted checklist",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q118",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric weight-based medication dosing",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A child weighing 28 kg is prescribed a medication at 5 mg/kg/day divided into two equal doses every 12 hours. How many milligrams should the nurse administer per dose?",
+      "options": {
+        "A": "140 mg",
+        "B": "35 mg",
+        "C": "70 mg",
+        "D": "80 mg"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "140 mg is the full 24-hour total daily dose, not the single 12-hourly divided dose.",
+        "B": "This does not equal half of the calculated daily dose (140 mg ÷ 2 = 70 mg).",
+        "C": "Total daily dose = 28 kg × 5 mg/kg/day = 140 mg/day. Divided into 2 equal doses = 70 mg per dose.",
+        "D": "Adding 10 mg exceeds the safe weight-based single dose for a 28 kg child."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q119",
+      "chapter": "Eye-and-ENT-Nursing",
+      "topic": "Ear drop instillation adult",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "How should the nurse pull the auricle (pinna) when instilling ear drops into an adult patient?",
+      "options": {
+        "A": "Upward and backward",
+        "B": "Downward and backward",
+        "C": "Straight downward only",
+        "D": "Forward toward the cheek"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Pulling upward and backward straightens the adult external auditory canal.",
+        "B": "'Downward and backward' does not address the primary clinical mechanism or priority required here.",
+        "C": "'Straight downward only' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "'Forward toward the cheek' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "s2-41",
+          "url": "https://www.nice.org.uk/guidance/ng98/evidence/full-guideline-pdf-4852693117#page=131",
+          "title": "NICE NG98 Hearing loss in adults",
+          "date": "2018",
+          "scope": "Earwax removal contraindications",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-016-q120",
+      "chapter": "Nursing-Foundations",
+      "topic": "IV drip rate calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 900 mL of isotonic IV fluid to infuse over 6 hours. The IV administration set has a drop factor of 20 gtt/mL. What flow rate in drops per minute (gtt/min) should the nurse set?",
+      "options": {
+        "A": "25 gtt/min",
+        "B": "50 gtt/min",
+        "C": "100 gtt/min",
+        "D": "60 gtt/min"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Setting 25 gtt/min delivers only half of the ordered rate and delays therapy.",
+        "B": "Flow rate = (Volume × Drop factor) ÷ (Hours × 60) = (900 × 20) ÷ (6 × 60) = 50 gtt/min.",
+        "C": "Setting 100 gtt/min doubles the prescribed rate and finishes the infusion in half the time, risking fluid overload.",
+        "D": "This rate exceeds the calculated value of (900 × 20) / (6 × 60) = 50 gtt/min."
+      },
+      "references": [
+        {
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}
