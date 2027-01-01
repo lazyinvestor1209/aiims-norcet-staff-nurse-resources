@@ -76,7 +76,8 @@ class Cloudflare:
         # This isn't a generic Cloudflare client. Only the specific existing
         # Worker endpoints used by this reviewed deployment are reachable.
         allowed_get={WORKER_PATH,WORKER_PATH+"/versions/latest",
-                     SCRIPT_PATH+"/schedules",SCRIPT_PATH+"/deployments"}
+                     SCRIPT_PATH+"/schedules",SCRIPT_PATH+"/deployments",
+                     SCRIPT_PATH+"/settings",SCRIPT_PATH+"/secrets/GH_RECOVERY_TOKEN"}
         version_get=method=="GET" and re.fullmatch(re.escape(WORKER_PATH)+r"/versions/"+UUID.pattern+r"\?include=modules",path)
         allowed_write=(method,path) in {("PATCH",WORKER_PATH+"/versions/latest?deploy=false"),
                                          ("POST",SCRIPT_PATH+"/deployments")}
@@ -125,27 +126,73 @@ def active_version(api):
     require(isinstance(versions,list) and len(versions)==1 and versions[0].get("percentage")==100 and UUID.fullmatch(str(versions[0].get("version_id",""))),"unexpected-gradual-or-invalid-deployment")
     return versions[0]["version_id"]
 
+def binding_map(rows):
+    require(isinstance(rows,list),"binding-array-unconfirmed")
+    out={}
+    for row in rows:
+        require(isinstance(row,dict) and isinstance(row.get("name"),str),"binding-entry-unconfirmed")
+        name=row["name"]
+        require(name not in out,"duplicate-binding")
+        out[name]={k:v for k,v in row.items() if k!="name"}
+    return out
+
+def binding_identity(bindings):
+    # Live owner-authorized probe confirmed exactly these two bindings.
+    # Unknown additions, including any RECOVERY_ARMED override, are held.
+    require(isinstance(bindings,dict) and set(bindings)=={"GH_RECOVERY_TOKEN","RECOVERY_COORDINATOR"},"unexpected-binding-inventory")
+    secret=bindings["GH_RECOVERY_TOKEN"]; do=bindings["RECOVERY_COORDINATOR"]
+    require(isinstance(secret,dict) and secret.get("type")=="secret_text" and not any(k in secret for k in ("text","value")),"recovery-token-not-secret")
+    require(isinstance(do,dict) and do.get("type")=="durable_object_namespace" and do.get("class_name")=="RecoveryCoordinator" and do.get("script_name") in (None,WORKER),"unexpected-do-binding")
+    namespace=do.get("namespace_id")
+    require(isinstance(namespace,str) and bool(namespace) and len(namespace)<=256,"do-namespace-unconfirmed")
+    # Different endpoint schemas may omit the local script name; compare the
+    # same normalized identity while preserving all original fields per endpoint.
+    return ("secret_text","durable_object_namespace","RecoveryCoordinator",WORKER,namespace)
+
+def normalized_binding_metadata(bindings):
+    binding_identity(bindings)
+    return {
+        "GH_RECOVERY_TOKEN": dict(bindings["GH_RECOVERY_TOKEN"]),
+        "RECOVERY_COORDINATOR": {**bindings["RECOVERY_COORDINATOR"],"script_name":WORKER},
+    }
+
+def verify_exports(obj):
+    # The GA read schema documents optional exports. Owner probe confirms the
+    # field absent on all three live read surfaces. Explicit null/empty/unknown
+    # exports are NOT equivalent to absence. A present export must be exact.
+    if "exports" not in obj:
+        return
+    exports=obj["exports"]
+    require(isinstance(exports,dict) and set(exports)=={"RecoveryCoordinator"},"unexpected-exports-inventory")
+    export=exports["RecoveryCoordinator"]
+    require(isinstance(export,dict) and export.get("type")=="durable-object" and export.get("storage")=="sqlite" and export.get("state","created")=="created" and set(export)<={"type","storage","state"},"unexpected-do-export")
+
 def stable_config(version):
     require(isinstance(version,dict),"version-metadata-unconfirmed")
-    env=version.get("env")
-    bindings=version.get("bindings")
-    exports=version.get("exports")
-    require(isinstance(env,dict) and isinstance(bindings,list) and isinstance(exports,dict),"binding-metadata-unconfirmed")
-    # The API omits secret values. Never access or log plain or secret text
-    # except explicit non-sensitive RECOVERY_ARMED flag when present.
-    secret=env.get("GH_RECOVERY_TOKEN",{})
-    do=env.get("RECOVERY_COORDINATOR",{})
-    require(secret.get("type")=="secret_text","recovery-token-not-secret")
-    require(do.get("type")=="durable_object_namespace" and do.get("class_name")=="RecoveryCoordinator" and do.get("script_name") in (None,WORKER),"unexpected-do-binding")
-    require(exports.get("RecoveryCoordinator",{}).get("type")=="durable-object" and exports.get("RecoveryCoordinator",{}).get("storage")=="sqlite","unexpected-do-export")
-    armed=env.get("RECOVERY_ARMED")
-    require(armed is None or (armed.get("type")=="plain_text" and armed.get("text") in ("","false")),"disable-recovery-arming-before-diagnostic")
+    env=version.get("env"); rows=version.get("bindings")
+    require(isinstance(env,dict),"binding-metadata-unconfirmed")
+    mapped=binding_map(rows)
+    require(normalized_binding_metadata(env)==normalized_binding_metadata(mapped),"binding-projections-disagree")
+    verify_exports(version)
     require(version.get("compatibility_date")=="2026-01-01","unexpected-compatibility-date")
-    config={k:version.get(k) for k in CONFIG_KEYS}
-    # Compare binding details privately in memory, not in logs. Ordering is
-    # not meaningful for a binding array; all fields otherwise must match.
-    config["bindings"]=sorted(bindings,key=lambda b:b["name"])
+    # Preserve key presence separately and compare entire returned env/array,
+    # including namespace IDs and all other metadata, in memory only.
+    config={k:version[k] for k in CONFIG_KEYS if k in version}
+    config["bindings"]=sorted(rows,key=lambda b:b["name"])
     return config
+
+def get_settings(api,version):
+    settings=api.call("GET",SCRIPT_PATH+"/settings")
+    require(isinstance(settings,dict),"script-settings-unconfirmed")
+    mapped=binding_map(settings.get("bindings"))
+    require(normalized_binding_metadata(mapped)==normalized_binding_metadata(version.get("env")),"settings-bindings-disagree")
+    require(settings.get("compatibility_date")==version.get("compatibility_date") and settings.get("compatibility_flags",[])==version.get("compatibility_flags",[]),"settings-compatibility-disagrees")
+    verify_exports(settings)
+    require(("exports" in settings)==("exports" in version) and settings.get("exports")==version.get("exports"),"settings-exports-disagree")
+    secret=api.call("GET",SCRIPT_PATH+"/secrets/GH_RECOVERY_TOKEN")
+    require(isinstance(secret,dict) and secret.get("name")=="GH_RECOVERY_TOKEN" and secret.get("type")=="secret_text" and not any(k in secret for k in ("text","value")),"secret-metadata-unconfirmed")
+    # Do not print settings, bindings, secret metadata, or namespace.
+    return {**settings,"bindings":sorted(settings["bindings"],key=lambda b:b["name"])},secret
 
 def verify_no_migration(version, *, deployed=False):
     # Cloudflare documents that migration_tag is omitted on an undeployed
@@ -175,7 +222,12 @@ def deploy(api,mods):
     old=api.call("GET",WORKER_PATH+"/versions/latest")
     require(old.get("id")==OLD_VERSION,"latest-version-changed-no-write")
     config=stable_config(old)
-    require(old.get("migration_tag")=="v1","existing-migration-unconfirmed")
+    verify_no_migration(old,deployed=True)
+    old_exact=api.call("GET",WORKER_PATH+"/versions/"+OLD_VERSION+"?include=modules")
+    require(old_exact.get("id")==OLD_VERSION and stable_config(old_exact)==config,"initial-version-projections-disagree")
+    verify_no_migration(old_exact,deployed=True)
+    settings,secret=get_settings(api,old)
+    require(active_version(api)==OLD_VERSION and api.call("GET",WORKER_PATH+"/versions/latest").get("id")==OLD_VERSION,"preupload-version-changed")
     # No request containing bindings, vars, secrets, migrations, limits,
     # cron, routes or settings. GA JSON Merge Patch inherits omitted fields.
     # This creates a new version only, NOT a deployment.
@@ -192,7 +244,11 @@ def deploy(api,mods):
     require(active_version(api)==OLD_VERSION,"active-version-changed-no-deploy")
     old_again=api.call("GET",WORKER_PATH+"/versions/"+OLD_VERSION+"?include=modules")
     require(old_again.get("id")==OLD_VERSION and old_again.get("migration_tag")=="v1" and stable_config(old_again)==config,"active-migration-or-config-changed-no-deploy")
-    require(api.call("GET",WORKER_PATH+"/versions/latest").get("id")==new,"latest-version-changed-no-deploy")
+    verify_no_migration(old_again,deployed=True)
+    latest=api.call("GET",WORKER_PATH+"/versions/latest")
+    require(latest.get("id")==new and stable_config(latest)==config,"latest-version-changed-no-deploy")
+    verify_no_migration(latest)
+    require(get_settings(api,old_again)==(settings,secret),"active-settings-changed-no-deploy")
     require(worker_config(get_worker(api))==worker_config(existing) and get_schedules(api)==schedules,"worker-config-changed-no-deploy")
     # Deploy exact verified immutable version once. Never force or retry.
     deployed=api.call("POST",SCRIPT_PATH+"/deployments",{"strategy":"percentage","versions":[{"version_id":new,"percentage":100}]})
@@ -203,6 +259,7 @@ def deploy(api,mods):
     verify_modules(post,mods)
     verify_no_migration(post,deployed=True)
     require(worker_config(get_worker(api))==worker_config(existing) and get_schedules(api)==schedules,"post-deployment-worker-config-unconfirmed")
+    require(get_settings(api,post)==(settings,secret),"post-deployment-settings-unconfirmed")
     return new
 
 def main():
