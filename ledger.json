@@ -1016,11 +1016,13 @@
       "media_id": "18125004236046488",
       "nominal_slot": false,
       "owner_comment_id": 8287034881,
-      "permalink_verified": false,
+      "permalink": "https://www.instagram.com/reel/DhqXan3uu8i/",
+      "permalink_verified": true,
       "source": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
       "status": "published",
       "transcript_sha256": "181d41be20ccfa1bf934ff95145b094a87c7a6c8755d015565e47f19988261c4",
       "trigger": "owner_approved_prerendered",
+      "verified_at": "2027-01-01T17:44:11.093140+00:00",
       "voice": "Kore"
     },
     "reel-test-2026-12-28": {
