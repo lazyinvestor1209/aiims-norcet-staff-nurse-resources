@@ -20,10 +20,18 @@ class API:
         self.old={"id":d.OLD_VERSION,"env":self.env,"bindings":[dict(v,name=k) for k,v in self.env.items()],
             "exports":{"RecoveryCoordinator":{"type":"durable-object","storage":"sqlite","state":"created"}},
             "compatibility_date":"2026-01-01","migration_tag":"v1"}
-        self.new=None
+        self.new=None; self.bad_exports=False; self.bad_binding_type=False; self.bad_settings=False; self.bad_initial_exact=False; self.bad_candidate_metadata=False; self.missing_secret=False; self.bad_post_settings=False
     def call(self,m,p,b=None):
         self.calls.append((m,p,copy.deepcopy(b)))
         if p==d.WORKER_PATH:return {"name":d.WORKER,"id":"0"*32,"subdomain":{"enabled":False,"previews_enabled":False},"references":{"domains":[]},"observability":{"enabled":not (self.changed_worker and self.active==NEW)},"updated_on":"later" if self.active==NEW else "earlier","deployed_on":"later" if self.active==NEW else "earlier"}
+        if p==d.SCRIPT_PATH+"/settings":
+            config=self.old if self.active==d.OLD_VERSION else self.new
+            result={k:copy.deepcopy(config[k]) for k in ("bindings","exports","compatibility_date","compatibility_flags") if k in config}
+            if self.bad_settings or (self.bad_post_settings and self.active==NEW):
+                next(x for x in result["bindings"] if x["name"]=="RECOVERY_COORDINATOR")["namespace_id"]="wrong"
+            return result
+        if p==d.SCRIPT_PATH+"/secrets/GH_RECOVERY_TOKEN":
+            return {"name":"GH_RECOVERY_TOKEN","type":"plain_text" if self.missing_secret else "secret_text"}
         if p==d.SCRIPT_PATH+"/schedules":return {"schedules":[{"cron":"*/5 * * * *"}]}
         if p==d.SCRIPT_PATH+"/deployments" and m=="GET":return {"deployments":[{"versions":[{"version_id":self.active,"percentage":100}]}]}
         if p==d.WORKER_PATH+"/versions/latest":return copy.deepcopy(self.old if self.latest==d.OLD_VERSION else self.new)
@@ -37,9 +45,19 @@ class API:
             if self.bad_reconcile:self.new["exports_reconciliation"]={"deleted":["RecoveryCoordinator"]}
             if self.bad_tag:self.new["migration_tag"]="v2"
             if self.bad_config:self.new["env"]["RECOVERY_COORDINATOR"]["namespace_id"]="other"
+            if self.bad_exports:self.new["exports"]={"Other":{"type":"durable-object","storage":"sqlite"}}
+            if self.bad_binding_type:self.new["bindings"][0]["type"]="plain_text"
+            if self.bad_candidate_metadata:
+                self.new["env"]["RECOVERY_COORDINATOR"]["namespace_id"]="other"
+                next(x for x in self.new["bindings"] if x["name"]=="RECOVERY_COORDINATOR")["namespace_id"]="other"
             if self.bad_code:self.new["modules"][0]["content_base64"]="bad"
             return {"id":NEW}
-        if p.endswith(d.OLD_VERSION+"?include=modules"):return copy.deepcopy(self.old)
+        if p.endswith(d.OLD_VERSION+"?include=modules"):
+            value=copy.deepcopy(self.old)
+            if self.bad_initial_exact:
+                value["env"]["RECOVERY_COORDINATOR"]["namespace_id"]="different"
+                next(x for x in value["bindings"] if x["name"]=="RECOVERY_COORDINATOR")["namespace_id"]="different"
+            return value
         if p.endswith(NEW+"?include=modules"):return copy.deepcopy(self.new)
         if p==d.SCRIPT_PATH+"/deployments" and m=="POST":
             assert b=={"strategy":"percentage","versions":[{"version_id":NEW,"percentage":100}]}
@@ -55,6 +73,38 @@ class Tests(unittest.TestCase):
         api=API();self.assertEqual(d.deploy(api,MODS),NEW)
         self.assertEqual(api.writes(),["PATCH","POST"])
         self.assertEqual(api.active,NEW)
+    def test_observed_absent_exports_and_local_script_name(self):
+        api=API();api.old.pop("exports")
+        next(x for x in api.old["bindings"] if x["name"]=="RECOVERY_COORDINATOR")["script_name"]=d.WORKER
+        self.assertEqual(d.deploy(api,MODS),NEW)
+        self.assertEqual(api.writes(),["PATCH","POST"])
+        self.assertNotIn("exports",api.new)
+    def test_unexpected_or_null_exports_fail_before_write(self):
+        for exports in (None,{},{"Other":{"type":"durable-object","storage":"sqlite"}},{"RecoveryCoordinator":{"type":"durable-object","storage":"kv"}}):
+            api=API();api.old["exports"]=exports
+            with self.assertRaises(d.Hold):d.deploy(api,MODS)
+            self.assertEqual(api.writes(),[])
+    def test_initial_binding_projections_and_settings_and_secret_held(self):
+        for kind in ("bad_settings","bad_initial_exact","missing_secret"):
+            api=API();api.old.pop("exports");setattr(api,kind,True)
+            with self.assertRaises(d.Hold):d.deploy(api,MODS)
+            self.assertEqual(api.writes(),[])
+        for drift in ("namespace_id","type","unknown"):
+            api=API();api.old.pop("exports")
+            do=next(x for x in api.old["bindings"] if x["name"]=="RECOVERY_COORDINATOR")
+            do[drift]="drift"
+            with self.assertRaises(d.Hold):d.deploy(api,MODS)
+            self.assertEqual(api.writes(),[])
+    def test_candidate_drift_fails_before_deploy(self):
+        for kind in ("bad_exports","bad_binding_type","bad_candidate_metadata"):
+            api=API();api.old.pop("exports");setattr(api,kind,True)
+            with self.assertRaises(d.Hold):d.deploy(api,MODS)
+            self.assertEqual(api.writes(),["PATCH"])
+            self.assertEqual(api.active,d.OLD_VERSION)
+    def test_post_settings_must_stay_same(self):
+        api=API();api.old.pop("exports");api.bad_post_settings=True
+        with self.assertRaises(d.Hold):d.deploy(api,MODS)
+        self.assertEqual(api.writes(),["PATCH","POST"])
     def test_wrong_active_or_latest_stops_before_write(self):
         for kind in ("active","latest"):
             api=API();setattr(api,kind,NEW)

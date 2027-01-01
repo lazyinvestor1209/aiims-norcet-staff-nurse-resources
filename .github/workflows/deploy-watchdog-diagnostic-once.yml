@@ -1,4 +1,4 @@
-name: Deploy exact read-only recovery watchdog diagnostic once
+name: Deploy exact read-only watchdog diagnostic (metadata-reviewed)
 on:
   workflow_dispatch:
 permissions:
