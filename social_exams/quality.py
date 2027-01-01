@@ -2,6 +2,8 @@
 Legacy IDs remain intact; only future, quality-reviewed selections are changed.
 """
 from dataclasses import replace
+from contextlib import contextmanager
+from contextvars import ContextVar
 from hashlib import sha256
 from datetime import date
 from math import gcd,lcm
@@ -13,6 +15,20 @@ from priority import SYLLABUS, eligible
 # explicitly selects reviewed content after all program and voice gates pass.
 # Scheduled carousels must not inherit quality policy merely from calendar time.
 QUALITY_CUTOVER=None
+_LEGACY_CAROUSEL=ContextVar("exams_legacy_carousel",default=False)
+
+def legacy_carousel_active():
+    return _LEGACY_CAROUSEL.get()
+
+@contextmanager
+def legacy_carousel_scope():
+    token=_LEGACY_CAROUSEL.set(True)
+    try:yield
+    finally:_LEGACY_CAROUSEL.reset(token)
+
+def render_accepted(q):
+    return not legacy_carousel_active() and accepted(q)
+
 KEYS={"Percentage":"appliedpercent","Averages":"appliedaverage","Ratio and proportion":"appliedratio",
       "Profit and loss":"appliedprofit","Time and work":"appliedwork","Number series":"appliedseries",
       "Number analogy":"appliedanalogy","Coding and decoding":"appliedcode","Grammar and error spotting":"appliedgrammar"}

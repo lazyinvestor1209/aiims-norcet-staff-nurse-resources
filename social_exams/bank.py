@@ -377,7 +377,7 @@ def choose_quiz_pair(day,used,prior_stems=(),history=None,*,hour=18,manual_key=N
         if pool:groups[topic]=pool
     # A future narrated quiz must also avoid giving away the challenge in
     # its reviewed Hindi explanation. Historical silent slot replay is unchanged.
-    voice_epoch=bool(force_quality or manual_key or day>=THREE_REELS_CUTOVER)
+    voice_epoch=bool(force_quality or manual_key)
     if voice_epoch:from voice_hindi import reviewed_voice_pair
     # Two different topics teach different objectives and prevent the reveal
     # from directly supplying Q2's answer. Both are from one actual exam subject.

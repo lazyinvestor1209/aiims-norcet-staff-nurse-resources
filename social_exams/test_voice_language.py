@@ -65,7 +65,7 @@ class SpokenLanguageTests(unittest.TestCase):
         # Every source-selected narrated pair remains safe under its expanded
         # Hindi answer, including English vocabulary with exact English words.
         for hour in (6,16):
-            pair=choose_quiz_pair(THREE_REELS_CUTOVER,set(),hour=hour)
+            pair=choose_quiz_pair(THREE_REELS_CUTOVER,set(),hour=hour,force_quality=True)
             self.assertTrue(quiz_pair_distinct(*pair))
             self.assertTrue(reviewed_voice_pair(*pair))
             phases=voice_plan("mcq_reel",pair)

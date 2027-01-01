@@ -331,6 +331,16 @@ def caption_for(questions,hour,day):
     return reel_caption(questions,fmt)
 
 def build(hour,date,used,prior_stems=(),require=False,preview=False,history=None,*,force_quality=False):
+    # Keep both historical and present ten-AM carousel in its existing lane.
+    # Explicit offline reviewed-bank tests may exercise future carousel visuals;
+    # production calls never force quality for a carousel.
+    if slots_for(date)[hour]=="carousel" and not force_quality:
+        from quality import legacy_carousel_scope
+        with legacy_carousel_scope():
+            return _build(hour,date,used,prior_stems,require,preview,history,force_quality=False)
+    return _build(hour,date,used,prior_stems,require,preview,history,force_quality=force_quality)
+
+def _build(hour,date,used,prior_stems=(),require=False,preview=False,history=None,*,force_quality=False):
     from quality import accepted
     try: originals=choose(hour,date,used,prior_stems,history,force_quality=True) if force_quality else choose(hour,date,used,prior_stems,history)
     except RuntimeError:
@@ -354,7 +364,14 @@ def build(hour,date,used,prior_stems=(),require=False,preview=False,history=None
     return questions,images,caption_for(questions,hour,date),mode
 
 def build_manual(event,used,prior_stems=()):
-    from quality import accepted
+    if manual_content.KINDS[event.command]=="carousel":
+        from quality import legacy_carousel_scope
+        with legacy_carousel_scope():
+            return _build_manual(event,used,prior_stems)
+    return _build_manual(event,used,prior_stems)
+
+def _build_manual(event,used,prior_stems=()):
+    from quality import accepted, legacy_carousel_active
     command=event.command
     originals=manual_content.select(command,event.key,used,prior_stems)
     renderer=manual_content.renderer(command)
@@ -368,7 +385,7 @@ def build_manual(event,used,prior_stems=()):
         raise RuntimeError("Manual Exams content must be fresh.")
     if mode=="reviewed_bank" and any(q.id.startswith("renew-") for q in questions):
         mode="validated_generator"
-    if not all(accepted(q) for q in questions):raise RuntimeError("SSC editorial quality gate rejected manual content.")
+    if not legacy_carousel_active() and not all(accepted(q) for q in questions):raise RuntimeError("SSC editorial quality gate rejected manual content.")
     return questions,images,manual_content.manual_caption(questions,command),mode
 
 def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):

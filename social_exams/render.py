@@ -8,7 +8,7 @@ import json
 import approved_template as t
 from bank import subject_for
 from priority import eligible
-from quality import accepted
+from quality import render_accepted as accepted, legacy_carousel_active
 from carousel_lessons import LESSONS,hindi_fit,translated_question,hindi_answer,answer_detail,carousel_bonus_safe,source_reference
 from branding import NAME, DOMAIN, current_handle, paste_logo, wordmark, WORDMARK_NAVY
 
@@ -88,7 +88,7 @@ def page(number,topic=None):
     if topic:
         if not eligible(topic): raise ValueError("No supported historical topic.")
         t.rr(d,(60,199,424,251),18,AMBER)
-        t.tx(d,(81,213),LABEL,24,NAVY,True)
+        t.tx(d,(81,213),"CGL PAST-EXAM TOPIC" if legacy_carousel_active() else LABEL,24,NAVY,True)
         t.tx(d,(1020,214),("SPACED REVISION" if topic.revision_of else PROVENANCE),22,MUTED,True,"rt")
         t.tx(d,(60,274),topic.topic.upper(),27,NAVY,True)
         difficulty=topic.difficulty
@@ -263,7 +263,7 @@ def lesson_summary(q,number):
     t.rr(d,(60,593,1020,1168),22,MINT)
     if lesson.hindi:
         hindi_fit(d,89,625,lesson.hindi_title,902,75,(43,40,37),GREEN,True)
-        hindi_fit(d,89,735,q.hindi_explanation or lesson.hindi,902,388,(43,40,37,34,32),NAVY)
+        hindi_fit(d,89,735,(q.hindi_explanation if not legacy_carousel_active() else "") or lesson.hindi,902,388,(43,40,37,34,32),NAVY)
     else:
         t.tx(d,(89,625),"HOW TO APPLY IT",28,GREEN,True)
         fit(d,89,691,q.explanation if upgraded else lesson.method,902,260,(44,41,38,35),NAVY,False,1.25)
@@ -313,7 +313,8 @@ def caption(questions,hour,day=None,*,forced_mode=None):
     if accepted(questions[0]) and questions[0].hindi_explanation:additional+="\nआसान हिंदी: "+questions[0].hindi_explanation
     elif lesson.hindi and not accepted(questions[0]):additional+="\nआसान हिंदी: "+lesson.hindi
     if not does_not_disclose(additional,bonus):additional=""
-    beginning=(f"SSC CGL-style {subject_for(hour,day).lower()} | SSC syllabus topics • {provenance}\n\n"
+    topic_label="Past-exam topics" if legacy_carousel_active() else "SSC syllabus topics"
+    beginning=(f"SSC CGL-style {subject_for(hour,day).lower()} | {topic_label} • {provenance}\n\n"
         +lead+"\n\n"+revealed_answer_notes(questions if formula else questions[:2],bonus)+"\n\n")
     citation=source_reference(questions[0]);citation=citation if does_not_disclose(citation,bonus) else "Topic reference: official SSC syllabus."
     ending=(citation+"\n\n"+f"Save this for your next revision. Follow {current_handle()} for more. Visit {DOMAIN} to explore the free {NAME} study workspace.\n\n"
