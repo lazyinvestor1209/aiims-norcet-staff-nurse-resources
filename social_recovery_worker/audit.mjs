@@ -1,11 +1,10 @@
 // Deliberately non-writing release gate. This module is the only production
-// entrypoint's GitHub client and storage adapter; there is no env escape hatch.
+// entrypoint's GET-only GitHub client; there is no env escape hatch.
 import {GitHub,Closed} from "./github.mjs";
 import {ACCOUNTS,ROUTES,REPO} from "./registry.mjs";
 
 export const AUDIT_MODE="audit-only";
 const obj=x=>x&&typeof x==="object"&&!Array.isArray(x);
-const clone=x=>x===undefined?undefined:structuredClone(x);
 export class AuditGitHub extends GitHub {
   async request(path,options={}){
     if((options.method??"GET")!=="GET"||options.body!==undefined)throw new Closed("audit-http-write-disabled");
