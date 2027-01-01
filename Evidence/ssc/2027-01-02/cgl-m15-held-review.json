@@ -197,31 +197,36 @@
   "translations": {
     "eligible": 75,
     "created": 75,
-    "independentlyReviewed": 0,
+    "independentlyAIReviewedFirstPass": 75,
+    "independentNativeHumanReviewed": 0,
     "sections": [
       {
         "section": "reasoning",
         "rows": 25,
-        "sourceBlob": "b541dcfe80367dce485f892c3f5c045b17f8075b",
-        "translationBlob": "8fdebeadf1edf44145706cb255ec3aaf776f0a96",
-        "independentlyReviewed": 0
-      },
-      {
-        "section": "quant",
-        "rows": 25,
-        "sourceBlob": "05aac0748397c381e81c90e88f813cd3bffce37a",
-        "translationBlob": "48c94940ace67afa699bb1aeb9b13645f16ebb4e",
-        "independentlyReviewed": 0
+        "sourceBlob": "e0e8b2db8295e48fbf427763fa95366a7b449eb9",
+        "translationBlob": "e214fac771174ca5e15c757e9ab8983ee0afdd51",
+        "independentAIReview": "First pass complete on earlier head; defects fixed, exact corrected-rows re-review pending",
+        "nativeHumanReview": false
       },
       {
         "section": "general-awareness",
         "rows": 25,
         "sourceBlob": "c57c8bce51b02bed3fa06c072b5492276017f2e4",
-        "translationBlob": "4e37ba97525cdb47219372c1a1c07e505f8bac1f",
-        "independentlyReviewed": 0
+        "translationBlob": "8cf5649143f639704e7c118e84e9b944f0b4438c",
+        "independentAIReview": "First pass complete on earlier head; defects fixed, exact corrected-rows re-review pending",
+        "nativeHumanReview": false
+      },
+      {
+        "section": "quant",
+        "rows": 25,
+        "sourceBlob": "4396777b7a0347b5b1b3a36ff19f726a1c35d9d6",
+        "translationBlob": "0cbbd10537e1ff5477c456aa8fbc2441cf253014",
+        "independentAIReview": "First pass complete on earlier head; defects fixed, exact corrected-rows re-review pending",
+        "nativeHumanReview": false
       }
     ],
-    "note": "Exact-row ID/order/answer and 4-option/rationale count parity read back from 7a36f6c08899a88b7f757102232f5ed8123771ac; language fidelity and naturalness remain independent QA gates. No English locale file."
+    "correctionsValidatedAt": "eae09d05ba8113b9742a239fcbde7ac6d1e323de",
+    "note": "Both peer agents manually reviewed English-Hindi meaning and option rationales at earlier head 68f00a7e; corrected specific issues and read back current 75 exact IDs, answer indices, option/rationale structures. All locale reviewed:false; corrected rows await independent readback and native human QA. English fixed language, manifest unchanged."
   },
   "sixLevelCalibration": "pending",
   "crossRepositoryNursingAndUnindexedHeldDrafts": "incomplete; no universal uniqueness claim",
@@ -284,7 +289,7 @@
     "R09 calendar month-length classification vs arithmetic-expression/turn-direction classifications; distinct topic."
   ],
   "unresolved": [
-    "Independent Hindi review of all 75 staged eligible JSON localizations, exact English/options semantic parity and correction of any detected defects; English section stays English",
+    "Fresh independent corrected-rows readback and native-human Hindi review all 75 staged eligible JSON localizations; English section remains English.",
     "Dominant older three-level difficulty labels present; independently calibrate actual six-level mock difficulty, no forced quotas",
     "Independent full-paper answer/key and rationale review, CGL exam-relative breadth/difficulty and actual 15 min sectional timing through target profile; additional GA primary-source pins for 12 remaining chapter-only references",
     "Cross-corpus uniqueness against all Nursing, other unindexed/held SSC and Railway drafts and GovPrep provenance/semantic objectives before release; bounded current 3000-row comparison is not repository-wide guarantee",
@@ -297,6 +302,45 @@
     "peerRationaleDefectCorrected": "R01 option A, northeast changes north-south only",
     "gaSourceAdded": "G08 government Odisha crafts and CBSE textile reference",
     "gaRationalePrecision": "G05 long-chain fats first enter lymph; other nutrients blood",
-    "quantQ23": "English stem's repeat-procedure assumes subsequent homogeneous mixture draws; independent editorial reviewer should confirm clarity."
+    "quantQ23": "English stem's repeat-procedure assumes subsequent homogeneous mixture draws; independent editorial reviewer should confirm clarity.",
+    "secondPass": {
+      "reference": "eae09d05ba8113b9742a239fcbde7ac6d1e323de",
+      "manifestBlob": "a971d772881007c8e62e7a2858bc82957cb164f0",
+      "answerPositionCounts": [
+        25,
+        25,
+        25,
+        25
+      ],
+      "sourceRowsChanged": [
+        "ssc:cgl-t1-m15-r08",
+        "ssc:cgl-t1-m15-r13",
+        "ssc:cgl-t1-m15-q04",
+        "ssc:cgl-t1-m15-q12",
+        "ssc:cgl-t1-m15-q23",
+        "ssc:cgl-t1-m15-q24",
+        "ssc:cgl-t1-m15-q25"
+      ],
+      "reasoning": [
+        "R08 distractor ingredient/kitchen avoids plausible part-of-recipe reading",
+        "R13 sound level instead of intensity (decibels)"
+      ],
+      "quant": [
+        "Q02 Hindi circumscribed-cylinder wording",
+        "Q04 no unsupported bar chart",
+        "Q12 different constant rates and accurate average distractor",
+        "Q23 well-mixed draw-and-replace volumes explicit",
+        "Q24 collinear observer and tower base",
+        "Q25 quantified volume comparison and Hindi grammar"
+      ],
+      "generalAwareness": [
+        "G13 Article 123 one House not in session",
+        "G21 exact parliamentary and state-legislature wording",
+        "G12/G24 phrasing",
+        "G01/G02/G09 completeness",
+        "G25 standard terminology"
+      ],
+      "nativeHumanReview": false
+    }
   }
 }
