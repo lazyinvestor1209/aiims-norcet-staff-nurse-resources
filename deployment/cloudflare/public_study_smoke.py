@@ -59,6 +59,16 @@ def check_page(page, width, route, canonical):
         assert form.get_by_role("button", name="Open email draft").bounding_box()["height"] >= 44
         assert form.locator("textarea").get_attribute("maxlength") == "1000"
         # No actual mailto navigation or email send during public browser checks.
+    assert page.locator('a[href*="instagram.com/sarkaripe."]').count() == 0, route
+    if canonical.startswith(ORIGIN + "/ssc/"):
+        link = page.locator('footer a[href="https://www.instagram.com/justmockai.exams/"]')
+        assert link.count() == 1 and link.is_visible() and link.inner_text() == "Exams Instagram", route
+    if canonical == ORIGIN + "/contact":
+        community = page.get_by_role("navigation", name="Public community channels")
+        links = community.locator("a")
+        assert [link.get_attribute("href") for link in links.all()] == [
+            "https://www.instagram.com/justmockai.exams/", "https://instagram.com/justmockai.nursing", "https://t.me/sarkaripenursing"], route
+        assert [link.inner_text() for link in links.all()] == ["Exams Instagram", "Nursing Instagram", "Telegram"], route
     dims = page.evaluate("""() => ({
       actual: document.documentElement.clientWidth,
       width: document.documentElement.scrollWidth,

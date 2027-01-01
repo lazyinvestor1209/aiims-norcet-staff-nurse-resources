@@ -6383,6 +6383,68 @@ try:
             finally:
                 psy_ctx.close()
             print(f"Psychology exact difficulty successor, historic resume/result and separate new start passed at {width}x{height}.",flush=True)
+            # Respiratory revision successors retain historical attempts on the exact former item.
+            for resp_old,old_sig,new_sig,slots,overlap,replaced_at in (
+                ("Chapters/Respiratory-System/MCQs/Day-01-Final-Mock-15.md","45a933a6-15","3484a190-15",15,12,1),
+                ("Chapters/Respiratory-System/MCQs/Day-03-Final-Mock-30.md","754df042-30","5a2c3b5e-30",30,29,9),
+            ):
+                resp_new=resp_old.replace(".md","-v2.md")
+                resp_legacy=next(r for r in inventory["historicalRecords"] if r["path"]==resp_old)
+                resp_current=next(r for c in inventory["chapters"] for r in c["records"] if r["path"]==resp_new)
+                assert resp_legacy["signature"]==old_sig and resp_current["signature"]==new_sig
+                assert resp_legacy["slots"]==resp_current["slots"]==slots
+                assert len(set(resp_legacy["questionKeys"])&set(resp_current["questionKeys"]))==overlap
+                assert not any(r["path"]==resp_old for c in inventory["chapters"] for r in c["records"])
+                resp_ctx=browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce")
+                try:
+                    resp=resp_ctx.new_page()
+                    resp.goto(base+"?"+urlencode({"doc":resp_old}),wait_until="domcontentloaded")
+                    ready(resp)
+                    expect(resp.locator(".version-notice")).to_contain_text("Historical bank")
+                    expect(resp.get_by_role("button",name="Start timed practice",exact=True)).to_have_count(0)
+                    expect(resp.get_by_role("button",name="Learn with instant feedback",exact=True)).to_have_count(0)
+                    seed=resp.evaluate("""async ({p,at})=>{
+                      const items=parseBank(await read(p)).items,q=items[at],now=Date.now();
+                      const attempt={signature:bankSignature(items),selected:{[q.id]:q.key},at,deadline:now+600000,penalty:0,finished:false};
+                      localStorage.setItem('nursing-attempt-v1:'+p,JSON.stringify(attempt));
+                      return {attempt,stem:q.stem,id:q.id,key:q.key};
+                    }""",{"p":resp_old,"at":replaced_at})
+                    assert seed["attempt"]["signature"]==old_sig
+                    resp.reload(wait_until="domcontentloaded")
+                    ready(resp)
+                    resp.get_by_role("button",name="Resume saved attempt",exact=True).click()
+                    expect(resp.locator(".question-stem")).to_contain_text(seed["stem"])
+                    resp.goto(base+"?"+urlencode({"doc":resp_new}),wait_until="domcontentloaded")
+                    ready(resp)
+                    expect(resp.locator(".version-notice")).to_contain_text("Current version")
+                    expect(resp.get_by_role("button",name="Start timed practice",exact=True)).to_be_visible()
+                    expect(resp.get_by_role("button",name="Resume saved attempt",exact=True)).to_have_count(0)
+                    assert resp.evaluate("""({oldPath,newPath,seed})=>{
+                      const a=JSON.parse(localStorage.getItem('nursing-attempt-v1:'+oldPath));
+                      return a.signature===seed.attempt.signature&&a.deadline===seed.attempt.deadline&&a.selected[seed.id]===seed.key
+                        &&localStorage.getItem('nursing-attempt-v1:'+newPath)===null;
+                    }""",{"oldPath":resp_old,"newPath":resp_new,"seed":seed})
+                    resp.evaluate("""({p,seed})=>{
+                      localStorage.setItem('nursing-attempt-v1:'+p,JSON.stringify({...seed.attempt,finished:true}));
+                    }""",{"p":resp_old,"seed":seed})
+                    resp.goto(base+"?"+urlencode({"doc":resp_old}),wait_until="domcontentloaded")
+                    ready(resp)
+                    resp.get_by_role("button",name="Review saved result",exact=True).click()
+                    # Review shows eight questions per page. Navigate to the actual historical item.
+                    expect(resp.locator(".review-range")).to_contain_text(f"Showing 1–8 of {slots} questions")
+                    for page_index in range(replaced_at // 8):
+                        resp.get_by_role("button",name="Next review page →",exact=True).click()
+                        low=(page_index+1)*8+1
+                        high=min((page_index+2)*8,slots)
+                        expect(resp.locator(".review-range")).to_contain_text(f"Showing {low}–{high} of {slots} questions")
+                    old_card=resp.locator(".review-card").filter(has=resp.get_by_role("heading",name=f"Question {replaced_at+1} of {slots}",exact=True))
+                    expect(old_card).to_have_count(1)
+                    expect(old_card.locator(".question-stem")).to_contain_text(seed["stem"])
+                    expect(old_card.locator(".answer-comparison")).to_contain_text("Correct answer: "+seed["key"])
+                    expect(resp.get_by_role("button",name="Try again",exact=True)).to_have_count(0)
+                finally:
+                    resp_ctx.close()
+            print(f"Respiratory revision historical attempts and separate successors passed at {width}x{height}.",flush=True)
             # Study insights: independently exercise new UI with synthetic, browser-local data.
             audit_page.goto(base+"?"+urlencode({"doc":sample}),wait_until="domcontentloaded")
             ready(audit_page)

@@ -8,6 +8,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 from seo import add_seo_metadata
+from public_presentation import audit_public
 from public_index_policy import validate_public_index_policy
 from trust import apply_trust_footers
 from library_alias import apply_library_alias
@@ -132,6 +133,7 @@ def main():
             raise RuntimeError("Invalid packaged ICO favicon")
         add_seo_metadata(stage)
         validate_public_index_policy(stage)
+        audit_public(stage)
         size = sum(p.stat().st_size for p in stage.rglob("*") if p.is_file())
         if OUTPUT.is_symlink() or (OUTPUT.exists() and not OUTPUT.is_dir()):
             raise RuntimeError("Unsafe Cloudflare output path")
