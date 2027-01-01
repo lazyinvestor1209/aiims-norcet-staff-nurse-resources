@@ -1,0 +1,29 @@
+name: Cloudflare diagnostic deployment helper offline tests
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/deploy-watchdog-diagnostic-once.yml'
+      - '.github/workflows/deploy-watchdog-diagnostic-offline.yml'
+      - 'social_recovery_deploy/**'
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          path: helper
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 2d35d1fe0d164ee6d0bf615fefc46342c7b43c0c
+          path: diagnostic
+          persist-credentials: false
+      - name: Test without any Cloudflare credentials or network
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git -C diagnostic rev-parse HEAD)" = 2d35d1fe0d164ee6d0bf615fefc46342c7b43c0c
+          DIAGNOSTIC_SOURCE_DIR="$GITHUB_WORKSPACE/diagnostic/social_recovery_worker" python3 -I helper/social_recovery_deploy/test_deploy_watchdog_diagnostic.py
