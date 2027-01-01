@@ -1,0 +1,642 @@
+[
+  {
+    "id": "dsssb:70-26:m001:h01",
+    "section": "hindi-language",
+    "topic": "वर्तनी",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "hi_only",
+    "answer": 0,
+    "locales": {
+      "hi": {
+        "text": "निम्न में से किस शब्द की वर्तनी सही है?",
+        "options": [
+          "आशीर्वाद",
+          "आर्शिवाद",
+          "आशीरवाद",
+          "आर्शीवाद"
+        ],
+        "optionRationales": [
+          "सही शब्द 'आशीर्वाद' है।",
+          "'शि' की जगह 'शी' और 'र्' का सही स्थान जरूरी है।",
+          "इसमें 'शी' के बाद आवश्यक 'र्' नहीं है।",
+          "इस रूप में 'र्' गलत स्थान पर है।"
+        ],
+        "rationale": "A. सही। सही शब्द 'आशीर्वाद' है।\n\nB. गलत। 'शि' की जगह 'शी' और 'र्' का सही स्थान जरूरी है।\n\nC. गलत। इसमें 'शी' के बाद आवश्यक 'र्' नहीं है।\n\nD. गलत। इस रूप में 'र्' गलत स्थान पर है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:h02",
+    "section": "hindi-language",
+    "topic": "विलोम",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "hi_only",
+    "answer": 3,
+    "locales": {
+      "hi": {
+        "text": "'उदय' का विलोम शब्द कौन-सा है?",
+        "options": [
+          "प्रकाश",
+          "सुबह",
+          "शुरुआत",
+          "अस्त"
+        ],
+        "optionRationales": [
+          "प्रकाश उजाले का अर्थ देता है, उदय का विलोम नहीं।",
+          "सुबह एक समय है, विलोम शब्द नहीं।",
+          "शुरुआत उदय के अर्थ के निकट है, विपरीत नहीं।",
+          "उदय का अर्थ निकलना या उगना है; उसका विलोम अस्त है।"
+        ],
+        "rationale": "A. गलत। प्रकाश उजाले का अर्थ देता है, उदय का विलोम नहीं।\n\nB. गलत। सुबह एक समय है, विलोम शब्द नहीं।\n\nC. गलत। शुरुआत उदय के अर्थ के निकट है, विपरीत नहीं।\n\nD. सही। उदय का अर्थ निकलना या उगना है; उसका विलोम अस्त है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:h03",
+    "section": "hindi-language",
+    "topic": "पर्यायवाची",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "hi_only",
+    "answer": 3,
+    "locales": {
+      "hi": {
+        "text": "'नदी' का पर्यायवाची शब्द कौन-सा है?",
+        "options": [
+          "कुआँ",
+          "झील",
+          "सागर",
+          "सरिता"
+        ],
+        "optionRationales": [
+          "कुआँ भूमिगत जल प्राप्त करने का साधन है।",
+          "झील ठहरे पानी का निकाय है, बहती नदी नहीं।",
+          "सागर विशाल जलराशि है, नदी नहीं।",
+          "सरिता का अर्थ नदी होता है।"
+        ],
+        "rationale": "A. गलत। कुआँ भूमिगत जल प्राप्त करने का साधन है।\n\nB. गलत। झील ठहरे पानी का निकाय है, बहती नदी नहीं।\n\nC. गलत। सागर विशाल जलराशि है, नदी नहीं।\n\nD. सही। सरिता का अर्थ नदी होता है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:h04",
+    "section": "hindi-language",
+    "topic": "संज्ञा",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "hi_only",
+    "answer": 0,
+    "locales": {
+      "hi": {
+        "text": "वाक्य 'रीमा ने पुस्तक पढ़ी।' में व्यक्तिवाचक संज्ञा कौन-सी है?",
+        "options": [
+          "रीमा",
+          "ने",
+          "पुस्तक",
+          "पढ़ी"
+        ],
+        "optionRationales": [
+          "रीमा एक खास व्यक्ति का नाम है, इसलिए व्यक्तिवाचक संज्ञा है।",
+          "'ने' परसर्ग है।",
+          "पुस्तक एक वस्तु की जाति बताती है, किसी खास व्यक्ति का नाम नहीं।",
+          "'पढ़ी' क्रिया है।"
+        ],
+        "rationale": "A. सही। रीमा एक खास व्यक्ति का नाम है, इसलिए व्यक्तिवाचक संज्ञा है।\n\nB. गलत। 'ने' परसर्ग है।\n\nC. गलत। पुस्तक एक वस्तु की जाति बताती है, किसी खास व्यक्ति का नाम नहीं।\n\nD. गलत। 'पढ़ी' क्रिया है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:h05",
+    "section": "hindi-language",
+    "topic": "सर्वनाम",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "hi_only",
+    "answer": 1,
+    "locales": {
+      "hi": {
+        "text": "'वह कल आएगा।' में 'वह' किस प्रकार का शब्द है?",
+        "options": [
+          "विशेषण",
+          "सर्वनाम",
+          "क्रिया",
+          "संज्ञा"
+        ],
+        "optionRationales": [
+          "विशेषण संज्ञा या सर्वनाम की विशेषता बताता है; यहाँ 'वह' स्वयं सर्वनाम है।",
+          "'वह' किसी व्यक्ति के नाम की जगह आया है, इसलिए सर्वनाम है।",
+          "क्रिया 'आएगा' है।",
+          "'वह' सीधा नाम नहीं है।"
+        ],
+        "rationale": "A. गलत। विशेषण संज्ञा या सर्वनाम की विशेषता बताता है; यहाँ 'वह' स्वयं सर्वनाम है।\n\nB. सही। 'वह' किसी व्यक्ति के नाम की जगह आया है, इसलिए सर्वनाम है।\n\nC. गलत। क्रिया 'आएगा' है।\n\nD. गलत। 'वह' सीधा नाम नहीं है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:h06",
+    "section": "hindi-language",
+    "topic": "लिंग",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "hi_only",
+    "answer": 2,
+    "locales": {
+      "hi": {
+        "text": "'शेर' का मानक स्त्रीलिंग रूप कौन-सा है?",
+        "options": [
+          "शेरा",
+          "शेरों",
+          "शेरनी",
+          "शेरीन"
+        ],
+        "optionRationales": [
+          "'शेरा' मानक स्त्रीलिंग नहीं है।",
+          "'शेरों' बहुवचन का रूप है, जैसे 'शेरों को'; यह स्त्रीलिंग नहीं है।",
+          "मादा शेर को 'शेरनी' कहते हैं।",
+          "'शेरीन' इस शब्द का मानक रूप नहीं।"
+        ],
+        "rationale": "A. गलत। 'शेरा' मानक स्त्रीलिंग नहीं है।\n\nB. गलत। 'शेरों' बहुवचन का रूप है, जैसे 'शेरों को'; यह स्त्रीलिंग नहीं है।\n\nC. सही। मादा शेर को 'शेरनी' कहते हैं।\n\nD. गलत। 'शेरीन' इस शब्द का मानक रूप नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:h07",
+    "section": "hindi-language",
+    "topic": "वचन",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "hi_only",
+    "answer": 1,
+    "locales": {
+      "hi": {
+        "text": "'बच्चा मैदान में खेल रहा है।' में 'बच्चा' का बहुवचन क्या होगा?",
+        "options": [
+          "बच्चियाँ",
+          "बच्चे",
+          "बच्ची",
+          "बच्चों"
+        ],
+        "optionRationales": [
+          "बच्चियाँ स्त्रीलिंग बहुवचन है।",
+          "'बच्चा' का कर्ता के रूप में सामान्य बहुवचन 'बच्चे' है।",
+          "बच्ची एक लड़की का एकवचन रूप है।",
+          "'बच्चों' परसर्गयुक्त बहुवचन है, सीधे कर्ता के स्थान पर 'बच्चे' चाहिए।"
+        ],
+        "rationale": "A. गलत। बच्चियाँ स्त्रीलिंग बहुवचन है।\n\nB. सही। 'बच्चा' का कर्ता के रूप में सामान्य बहुवचन 'बच्चे' है।\n\nC. गलत। बच्ची एक लड़की का एकवचन रूप है।\n\nD. गलत। 'बच्चों' परसर्गयुक्त बहुवचन है, सीधे कर्ता के स्थान पर 'बच्चे' चाहिए।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:h08",
+    "section": "hindi-language",
+    "topic": "क्रिया",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "hi_only",
+    "answer": 2,
+    "locales": {
+      "hi": {
+        "text": "'कर्मचारी ने दरवाज़ा बंद किया।' में क्रिया पद कौन-सा है?",
+        "options": [
+          "कर्मचारी",
+          "दरवाज़ा",
+          "बंद किया",
+          "ने"
+        ],
+        "optionRationales": [
+          "कर्मचारी संज्ञा है।",
+          "दरवाज़ा संज्ञा और कर्म है।",
+          "'बंद किया' कार्य बताने वाला क्रिया पद है।",
+          "'ने' परसर्ग है।"
+        ],
+        "rationale": "A. गलत। कर्मचारी संज्ञा है।\n\nB. गलत। दरवाज़ा संज्ञा और कर्म है।\n\nC. सही। 'बंद किया' कार्य बताने वाला क्रिया पद है।\n\nD. गलत। 'ने' परसर्ग है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:h09",
+    "section": "hindi-language",
+    "topic": "मुहावरा",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "hi_only",
+    "answer": 0,
+    "locales": {
+      "hi": {
+        "text": "'कमर कसना' मुहावरे का सही अर्थ क्या है?",
+        "options": [
+          "किसी कार्य के लिए तैयार होना",
+          "झगड़ा करना",
+          "आराम करना",
+          "कपड़े सिलना"
+        ],
+        "optionRationales": [
+          "मुहावरे में इसका अर्थ किसी काम को करने की पूरी तैयारी करना है।",
+          "मुहावरा आवश्यक रूप से झगड़े का संकेत नहीं करता।",
+          "आराम करना इसका उल्टा भाव देता है।",
+          "कमर कसना इस अर्थ में कपड़े सिलने की बात नहीं करता।"
+        ],
+        "rationale": "A. सही। मुहावरे में इसका अर्थ किसी काम को करने की पूरी तैयारी करना है।\n\nB. गलत। मुहावरा आवश्यक रूप से झगड़े का संकेत नहीं करता।\n\nC. गलत। आराम करना इसका उल्टा भाव देता है।\n\nD. गलत। कमर कसना इस अर्थ में कपड़े सिलने की बात नहीं करता।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:h10",
+    "section": "hindi-language",
+    "topic": "संधि",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "hi_only",
+    "answer": 1,
+    "locales": {
+      "hi": {
+        "text": "'विद्यालय' का उचित संधि-विच्छेद कौन-सा है?",
+        "options": [
+          "विद्य + लय",
+          "विद्या + आलय",
+          "विद्या + लय",
+          "विद् + यालय"
+        ],
+        "optionRationales": [
+          "यह दोनों मूल शब्दों का सही रूप नहीं देता।",
+          "विद्या + आलय में आ + आ से आ बनता है और विद्यालय बनता है।",
+          "आलय का आरंभिक आ हटाने से संधि-विच्छेद अधूरा रहता है।",
+          "'यालय' यहाँ मानक स्वतंत्र पद नहीं है।"
+        ],
+        "rationale": "A. गलत। यह दोनों मूल शब्दों का सही रूप नहीं देता।\n\nB. सही। विद्या + आलय में आ + आ से आ बनता है और विद्यालय बनता है।\n\nC. गलत। आलय का आरंभिक आ हटाने से संधि-विच्छेद अधूरा रहता है।\n\nD. गलत। 'यालय' यहाँ मानक स्वतंत्र पद नहीं है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:h11",
+    "section": "hindi-language",
+    "topic": "समास",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "hi_only",
+    "answer": 0,
+    "locales": {
+      "hi": {
+        "text": "'राजपुत्र' का उचित समास-विग्रह क्या है?",
+        "options": [
+          "राजा का पुत्र",
+          "राजा के लिए पुत्र",
+          "राजा और पुत्र",
+          "पुत्र जैसा राजा"
+        ],
+        "optionRationales": [
+          "राजपुत्र = राजा का पुत्र; यह संबंध सूचक तत्पुरुष है।",
+          "'राजा के लिए' संबंध इस शब्द में अभिप्रेत नहीं है।",
+          "दो बराबर पदों का योग नहीं, संबंध है।",
+          "यह उपमा का अर्थ नहीं देता।"
+        ],
+        "rationale": "A. सही। राजपुत्र = राजा का पुत्र; यह संबंध सूचक तत्पुरुष है।\n\nB. गलत। 'राजा के लिए' संबंध इस शब्द में अभिप्रेत नहीं है।\n\nC. गलत। दो बराबर पदों का योग नहीं, संबंध है।\n\nD. गलत। यह उपमा का अर्थ नहीं देता।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:h12",
+    "section": "hindi-language",
+    "topic": "काल",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "hi_only",
+    "answer": 3,
+    "locales": {
+      "hi": {
+        "text": "'मैं अगली सुबह रिपोर्ट तैयार करूँगा।' वाक्य में कौन-सा काल है?",
+        "options": [
+          "पूर्ण भूतकाल",
+          "सामान्य वर्तमानकाल",
+          "अपूर्ण वर्तमानकाल",
+          "भविष्यत्काल"
+        ],
+        "optionRationales": [
+          "काम हो चुका है ऐसा नहीं कहा गया।",
+          "नियमित वर्तमान क्रिया नहीं बताई गई।",
+          "वर्तमान में काम चालू नहीं बताया गया।",
+          "'करूँगा' आगे होने वाले कार्य का संकेत है, इसलिए भविष्यत्काल है।"
+        ],
+        "rationale": "A. गलत। काम हो चुका है ऐसा नहीं कहा गया।\n\nB. गलत। नियमित वर्तमान क्रिया नहीं बताई गई।\n\nC. गलत। वर्तमान में काम चालू नहीं बताया गया।\n\nD. सही। 'करूँगा' आगे होने वाले कार्य का संकेत है, इसलिए भविष्यत्काल है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:h13",
+    "section": "hindi-language",
+    "topic": "उपसर्ग",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "hi_only",
+    "answer": 2,
+    "locales": {
+      "hi": {
+        "text": "'असफल' शब्द में उपसर्ग कौन-सा है?",
+        "options": [
+          "स",
+          "फल",
+          "अ",
+          "अस"
+        ],
+        "optionRationales": [
+          "'स' मूल शब्द सफल का हिस्सा है।",
+          "'फल' शब्द के भीतर है, आरंभ का उपसर्ग नहीं।",
+          "मूल शब्द 'सफल' से पहले 'अ' जुड़कर विपरीत अर्थ देता है।",
+          "'अस' लेने पर मूल शब्द सफल नहीं बचता।"
+        ],
+        "rationale": "A. गलत। 'स' मूल शब्द सफल का हिस्सा है।\n\nB. गलत। 'फल' शब्द के भीतर है, आरंभ का उपसर्ग नहीं।\n\nC. सही। मूल शब्द 'सफल' से पहले 'अ' जुड़कर विपरीत अर्थ देता है।\n\nD. गलत। 'अस' लेने पर मूल शब्द सफल नहीं बचता।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:h14",
+    "section": "hindi-language",
+    "topic": "प्रत्यय",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "hi_only",
+    "answer": 2,
+    "locales": {
+      "hi": {
+        "text": "'ईमानदार' शब्द में कौन-सा प्रत्यय जुड़ा है?",
+        "options": [
+          "र",
+          "मान",
+          "दार",
+          "ई"
+        ],
+        "optionRationales": [
+          "केवल 'र' लेने से जुड़ा पूरा प्रत्यय नहीं मिलता।",
+          "'मान' मूल शब्द ईमान का हिस्सा है, प्रत्यय नहीं।",
+          "ईमान + दार से ईमानदार बनता है; जुड़ा प्रत्यय 'दार' है।",
+          "'ई' शब्द की शुरुआत में है, अंत में जुड़ा प्रत्यय नहीं।"
+        ],
+        "rationale": "A. गलत। केवल 'र' लेने से जुड़ा पूरा प्रत्यय नहीं मिलता।\n\nB. गलत। 'मान' मूल शब्द ईमान का हिस्सा है, प्रत्यय नहीं।\n\nC. सही। ईमान + दार से ईमानदार बनता है; जुड़ा प्रत्यय 'दार' है।\n\nD. गलत। 'ई' शब्द की शुरुआत में है, अंत में जुड़ा प्रत्यय नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:h15",
+    "section": "hindi-language",
+    "topic": "वाक्य-शुद्धि",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "hi_only",
+    "answer": 1,
+    "locales": {
+      "hi": {
+        "text": "कौन-सा वाक्य व्याकरण की दृष्टि से सही है?",
+        "options": [
+          "मुझे दो पुस्तकें पढ़ना हैं।",
+          "मुझे दो पुस्तकें पढ़नी हैं।",
+          "मुझे दो पुस्तक पढ़नी है।",
+          "मुझे दो पुस्तकों पढ़नी हैं।"
+        ],
+        "optionRationales": [
+          "स्त्रीलिंग बहुवचन 'पुस्तकें' के साथ 'पढ़नी हैं' उचित है।",
+          "'पुस्तकें', 'पढ़नी' और 'हैं' का वचन और लिंग उचित है।",
+          "संख्या दो होने से संज्ञा और सहायक क्रिया का बहुवचन चाहिए।",
+          "परसर्ग न होने पर 'पुस्तकों' की जगह 'पुस्तकें' चाहिए।"
+        ],
+        "rationale": "A. गलत। स्त्रीलिंग बहुवचन 'पुस्तकें' के साथ 'पढ़नी हैं' उचित है।\n\nB. सही। 'पुस्तकें', 'पढ़नी' और 'हैं' का वचन और लिंग उचित है।\n\nC. गलत। संख्या दो होने से संज्ञा और सहायक क्रिया का बहुवचन चाहिए।\n\nD. गलत। परसर्ग न होने पर 'पुस्तकों' की जगह 'पुस्तकें' चाहिए।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:h16",
+    "section": "hindi-language",
+    "topic": "विराम-चिह्न",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "hi_only",
+    "answer": 3,
+    "locales": {
+      "hi": {
+        "text": "सीधे उद्धृत प्रश्न वाले वाक्य में विराम-चिह्नों का सही प्रयोग कहाँ है?",
+        "options": [
+          "उसने पूछा कि बैठक कब शुरू होगी?",
+          "उसने पूछा, कि बैठक कब शुरू होगी।",
+          "उसने पूछा, “बैठक कब शुरू होगी।”",
+          "उसने पूछा, “बैठक कब शुरू होगी?”"
+        ],
+        "optionRationales": [
+          "यह अप्रत्यक्ष प्रश्न है। कथन को सामान्यतः पूर्णविराम से समाप्त करते हैं, प्रश्नवाचक चिह्न से नहीं।",
+          "यह अप्रत्यक्ष प्रश्न है और कि से पहले लगाया गया अल्पविराम अनावश्यक है।",
+          "यह सीधे उद्धृत प्रश्न है, इसलिए उद्धरण के अंदर प्रश्नवाचक चिह्न होना चाहिए।",
+          "पूछा के बाद अल्पविराम, सीधे प्रश्न के चारों ओर उद्धरण चिह्न और अंदर प्रश्नवाचक चिह्न सही हैं।"
+        ],
+        "rationale": "A. गलत। यह अप्रत्यक्ष प्रश्न है। कथन को सामान्यतः पूर्णविराम से समाप्त करते हैं, प्रश्नवाचक चिह्न से नहीं।\n\nB. गलत। यह अप्रत्यक्ष प्रश्न है और कि से पहले लगाया गया अल्पविराम अनावश्यक है।\n\nC. गलत। यह सीधे उद्धृत प्रश्न है, इसलिए उद्धरण के अंदर प्रश्नवाचक चिह्न होना चाहिए।\n\nD. सही। पूछा के बाद अल्पविराम, सीधे प्रश्न के चारों ओर उद्धरण चिह्न और अंदर प्रश्नवाचक चिह्न सही हैं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:h17",
+    "section": "hindi-language",
+    "topic": "वाक्य-रूपांतरण",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "hi_only",
+    "answer": 1,
+    "locales": {
+      "hi": {
+        "text": "‘जो कर्मचारी आज प्रशिक्षण में उपस्थित नहीं हैं, केवल उन्हीं को कल फिर बुलाया जाएगा।’ ऐसा सरल वाक्य चुनें जिसमें केवल, निषेध और समय का अर्थ ठीक रहे।",
+        "options": [
+          "आज प्रशिक्षण में उपस्थित कर्मचारियों को ही कल फिर बुलाया जाएगा।",
+          "आज प्रशिक्षण में अनुपस्थित कर्मचारियों को ही कल फिर बुलाया जाएगा।",
+          "आज प्रशिक्षण में अनुपस्थित कर्मचारियों को आज ही फिर बुलाया जाएगा।",
+          "सभी कर्मचारियों को कल फिर बुलाया जाएगा।"
+        ],
+        "optionRationales": [
+          "यह उपस्थित कर्मचारियों की बात करता है, जबकि मूल वाक्य अनुपस्थित कर्मचारियों के बारे में है।",
+          "अनुपस्थित शब्द निषेध का अर्थ, ही शब्द केवल का अर्थ और कल शब्द समय का अर्थ बनाए रखते हैं। आश्रित उपवाक्य हटने से यह सरल वाक्य है।",
+          "यह कल के बजाय आज बुलाने की बात करता है।",
+          "यह केवल अनुपस्थित कर्मचारियों की शर्त हटा देता है।"
+        ],
+        "rationale": "A. गलत। यह उपस्थित कर्मचारियों की बात करता है, जबकि मूल वाक्य अनुपस्थित कर्मचारियों के बारे में है।\n\nB. सही। अनुपस्थित शब्द निषेध का अर्थ, ही शब्द केवल का अर्थ और कल शब्द समय का अर्थ बनाए रखते हैं। आश्रित उपवाक्य हटने से यह सरल वाक्य है।\n\nC. गलत। यह कल के बजाय आज बुलाने की बात करता है।\n\nD. गलत। यह केवल अनुपस्थित कर्मचारियों की शर्त हटा देता है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:h18",
+    "section": "hindi-language",
+    "topic": "समास",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "hi_only",
+    "answer": 3,
+    "locales": {
+      "hi": {
+        "text": "'नीलकमल' का अर्थ है ऐसा कमल जो नीला है। इस आधार पर समास का प्रकार कौन-सा है?",
+        "options": [
+          "द्वंद्व",
+          "अव्ययीभाव",
+          "बहुव्रीहि",
+          "कर्मधारय"
+        ],
+        "optionRationales": [
+          "इसमें नीला और कमल बराबर स्वतंत्र पदों के रूप में नहीं जुड़े हैं।",
+          "पहला पद कोई अव्यय नहीं है।",
+          "शब्द किसी तीसरी वस्तु का संकेत नहीं करता।",
+          "नीला विशेषण है और कमल विशेष्य; दोनों एक ही वस्तु बताते हैं, इसलिए कर्मधारय है।"
+        ],
+        "rationale": "A. गलत। इसमें नीला और कमल बराबर स्वतंत्र पदों के रूप में नहीं जुड़े हैं।\n\nB. गलत। पहला पद कोई अव्यय नहीं है।\n\nC. गलत। शब्द किसी तीसरी वस्तु का संकेत नहीं करता।\n\nD. सही। नीला विशेषण है और कमल विशेष्य; दोनों एक ही वस्तु बताते हैं, इसलिए कर्मधारय है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:h19",
+    "section": "hindi-language",
+    "topic": "गद्यांश-बोध",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "hi_only",
+    "answer": 0,
+    "locales": {
+      "hi": {
+        "text": "गद्यांश: 'अस्पताल की पुस्तकालय समिति ने लोकप्रिय किताबों की अतिरिक्त प्रतियाँ खरीदीं। पाठकों का इंतज़ार घटा, इसलिए उसने अगले महीने भी माँग के हिसाब से खरीद करने का निर्णय लिया।' निर्णय का मुख्य आधार क्या था?",
+        "options": [
+          "अतिरिक्त प्रतियों से पाठकों का इंतज़ार कम हुआ।",
+          "पुस्तकालय बंद करना था।",
+          "सभी किताबों की कीमत समान थी।",
+          "पाठक पुस्तकें लेना छोड़ चुके थे।"
+        ],
+        "optionRationales": [
+          "अतिरिक्त प्रतियों से प्रतीक्षा घटने का परिणाम बताया गया है, और उसी के कारण अगली खरीद का निर्णय हुआ।",
+          "गद्यांश में पुस्तकालय बंद करने की बात नहीं है।",
+          "किताबों की कीमत का कोई उल्लेख नहीं है।",
+          "इसके विपरीत, समिति ने पाठकों की माँग को ध्यान में रखा।"
+        ],
+        "rationale": "A. सही। अतिरिक्त प्रतियों से प्रतीक्षा घटने का परिणाम बताया गया है, और उसी के कारण अगली खरीद का निर्णय हुआ।\n\nB. गलत। गद्यांश में पुस्तकालय बंद करने की बात नहीं है।\n\nC. गलत। किताबों की कीमत का कोई उल्लेख नहीं है।\n\nD. गलत। इसके विपरीत, समिति ने पाठकों की माँग को ध्यान में रखा।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:h20",
+    "section": "hindi-language",
+    "topic": "अर्थ-बोध",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "hi_only",
+    "answer": 2,
+    "locales": {
+      "hi": {
+        "text": "'यदि बिजली का उपयोग कम हो, तो खर्च घट सकता है।' इस वाक्य से कौन-सा निष्कर्ष सही है?",
+        "options": [
+          "खर्च घटने की कोई संभावना नहीं।",
+          "बिजली का उपयोग बढ़ाना आवश्यक है।",
+          "कम उपयोग से खर्च घटने की संभावना है, गारंटी नहीं।",
+          "खर्च हर स्थिति में निश्चित रूप से घटेगा।"
+        ],
+        "optionRationales": [
+          "'घट सकता है' स्पष्ट रूप से संभावना बताता है।",
+          "वाक्य में उपयोग कम करने की शर्त है, बढ़ाने की नहीं।",
+          "वाक्य केवल संभावित परिणाम बताता है, बिना गारंटी के।",
+          "'सकता है' निश्चित परिणाम नहीं बताता।"
+        ],
+        "rationale": "A. गलत। 'घट सकता है' स्पष्ट रूप से संभावना बताता है।\n\nB. गलत। वाक्य में उपयोग कम करने की शर्त है, बढ़ाने की नहीं।\n\nC. सही। वाक्य केवल संभावित परिणाम बताता है, बिना गारंटी के।\n\nD. गलत। 'सकता है' निश्चित परिणाम नहीं बताता।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  }
+]

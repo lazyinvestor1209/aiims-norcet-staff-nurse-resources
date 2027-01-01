@@ -1,0 +1,962 @@
+[
+  {
+    "id": "dsssb:70-26:m001:r01",
+    "section": "reasoning",
+    "topic": "analogy",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "A thermometer displays temperature. Which pair represents the same instrument-to-measured-quantity relationship?",
+        "options": [
+          "Balance : speed",
+          "Compass : distance",
+          "Clock : mass",
+          "Barometer : pressure"
+        ],
+        "optionRationales": [
+          "A balance measures mass, not speed.",
+          "A compass indicates direction, not distance.",
+          "A clock measures time, not mass.",
+          "A barometer measures atmospheric pressure, just as a thermometer measures temperature."
+        ],
+        "rationale": "A. Incorrect: A balance measures mass, not speed.\n\nB. Incorrect: A compass indicates direction, not distance.\n\nC. Incorrect: A clock measures time, not mass.\n\nD. Correct: A barometer measures atmospheric pressure, just as a thermometer measures temperature."
+      },
+      "hi": {
+        "text": "थर्मामीटर तापमान दिखाता है। कौन-सा जोड़ा यंत्र और उससे मापी जाने वाली राशि के इसी संबंध को दर्शाता है?",
+        "options": [
+          "तराजू : चाल",
+          "कंपास : दूरी",
+          "घड़ी : द्रव्यमान",
+          "बैरोमीटर : दबाव"
+        ],
+        "optionRationales": [
+          "तराजू द्रव्यमान मापता है, चाल नहीं।",
+          "कंपास दिशा बताता है, दूरी नहीं।",
+          "घड़ी समय मापती है, द्रव्यमान नहीं।",
+          "बैरोमीटर वायुमंडलीय दबाव मापता है, जैसे थर्मामीटर तापमान मापता है।"
+        ],
+        "rationale": "A. गलत। तराजू द्रव्यमान मापता है, चाल नहीं।\n\nB. गलत। कंपास दिशा बताता है, दूरी नहीं।\n\nC. गलत। घड़ी समय मापती है, द्रव्यमान नहीं।\n\nD. सही। बैरोमीटर वायुमंडलीय दबाव मापता है, जैसे थर्मामीटर तापमान मापता है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:r02",
+    "section": "reasoning",
+    "topic": "number-series",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "Complete the sequence: 7, 16, 25, 34, ___.",
+        "options": [
+          "43",
+          "42",
+          "45",
+          "41"
+        ],
+        "optionRationales": [
+          "Each term increases by 9; 34+9=43.",
+          "42 would add 8, unlike the repeated increment.",
+          "45 would add 11, not 9.",
+          "41 would add 7, not 9."
+        ],
+        "rationale": "A. Correct: Each term increases by 9; 34+9=43.\n\nB. Incorrect: 42 would add 8, unlike the repeated increment.\n\nC. Incorrect: 45 would add 11, not 9.\n\nD. Incorrect: 41 would add 7, not 9."
+      },
+      "hi": {
+        "text": "क्रम पूरा कीजिए: 7, 16, 25, 34, ___.",
+        "options": [
+          "43",
+          "42",
+          "45",
+          "41"
+        ],
+        "optionRationales": [
+          "हर पद 9 बढ़ता है; 34+9=43।",
+          "42 में 8 जोड़ा गया है, जबकि वृद्धि समान होनी चाहिए।",
+          "45 में 11 जोड़ा है, 9 नहीं।",
+          "41 में 7 जोड़ा है, 9 नहीं।"
+        ],
+        "rationale": "A. सही। हर पद 9 बढ़ता है; 34+9=43।\n\nB. गलत। 42 में 8 जोड़ा गया है, जबकि वृद्धि समान होनी चाहिए।\n\nC. गलत। 45 में 11 जोड़ा है, 9 नहीं।\n\nD. गलत। 41 में 7 जोड़ा है, 9 नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:r03",
+    "section": "reasoning",
+    "topic": "letter-series",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "What letter comes next in the sequence D, G, J, M, ___?",
+        "options": [
+          "Q",
+          "P",
+          "O",
+          "N"
+        ],
+        "optionRationales": [
+          "Q is four positions after M.",
+          "The positions are 4,7,10,13,16; the 16th letter is P.",
+          "O is two positions after M, not three.",
+          "N is one position after M."
+        ],
+        "rationale": "A. Incorrect: Q is four positions after M.\n\nB. Correct: The positions are 4,7,10,13,16; the 16th letter is P.\n\nC. Incorrect: O is two positions after M, not three.\n\nD. Incorrect: N is one position after M."
+      },
+      "hi": {
+        "text": "क्रम D, G, J, M, ___ में अगला अक्षर कौन-सा है?",
+        "options": [
+          "Q",
+          "P",
+          "O",
+          "N"
+        ],
+        "optionRationales": [
+          "Q, M से चार स्थान बाद है।",
+          "स्थान 4,7,10,13,16 हैं; 16वाँ अक्षर P है।",
+          "O, M से दो स्थान बाद है, तीन नहीं।",
+          "N, M से एक स्थान बाद है।"
+        ],
+        "rationale": "A. गलत। Q, M से चार स्थान बाद है।\n\nB. सही। स्थान 4,7,10,13,16 हैं; 16वाँ अक्षर P है।\n\nC. गलत। O, M से दो स्थान बाद है, तीन नहीं।\n\nD. गलत। N, M से एक स्थान बाद है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:r04",
+    "section": "reasoning",
+    "topic": "directions",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "A student walks 12 m east, then 5 m west along the same straight road. In which direction and how far is the student from the start?",
+        "options": [
+          "7 m east",
+          "7 m west",
+          "17 m west",
+          "17 m east"
+        ],
+        "optionRationales": [
+          "The net displacement is 12−5=7 m east.",
+          "The eastward distance exceeds the westward distance.",
+          "The movements are opposite and should be subtracted.",
+          "17 m is the total distance walked, not the displacement."
+        ],
+        "rationale": "A. Correct: The net displacement is 12−5=7 m east.\n\nB. Incorrect: The eastward distance exceeds the westward distance.\n\nC. Incorrect: The movements are opposite and should be subtracted.\n\nD. Incorrect: 17 m is the total distance walked, not the displacement."
+      },
+      "hi": {
+        "text": "एक विद्यार्थी सीधी सड़क पर 12 मीटर पूर्व, फिर 5 मीटर पश्चिम चलता है। प्रारंभिक स्थान से वह किस दिशा में कितनी दूर है?",
+        "options": [
+          "7 मीटर पूर्व",
+          "7 मीटर पश्चिम",
+          "17 मीटर पश्चिम",
+          "17 मीटर पूर्व"
+        ],
+        "optionRationales": [
+          "कुल विस्थापन 12−5=7 मीटर पूर्व है।",
+          "पूर्व की दूरी पश्चिम से अधिक है।",
+          "विपरीत दिशाओं की दूरियाँ घटानी हैं।",
+          "17 मीटर कुल चली दूरी है, विस्थापन नहीं।"
+        ],
+        "rationale": "A. सही। कुल विस्थापन 12−5=7 मीटर पूर्व है।\n\nB. गलत। पूर्व की दूरी पश्चिम से अधिक है।\n\nC. गलत। विपरीत दिशाओं की दूरियाँ घटानी हैं।\n\nD. गलत। 17 मीटर कुल चली दूरी है, विस्थापन नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:r05",
+    "section": "reasoning",
+    "topic": "classification",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "Three of these are units of length. Which one is different?",
+        "options": [
+          "Kilometre",
+          "Metre",
+          "Centimetre",
+          "Second"
+        ],
+        "optionRationales": [
+          "A kilometre is a unit of length.",
+          "A metre is a unit of length.",
+          "A centimetre is a unit of length.",
+          "A second measures time, not length."
+        ],
+        "rationale": "A. Incorrect: A kilometre is a unit of length.\n\nB. Incorrect: A metre is a unit of length.\n\nC. Incorrect: A centimetre is a unit of length.\n\nD. Correct: A second measures time, not length."
+      },
+      "hi": {
+        "text": "इनमें तीन लंबाई की इकाइयाँ हैं। कौन-सी अलग है?",
+        "options": [
+          "किलोमीटर",
+          "मीटर",
+          "सेंटीमीटर",
+          "सेकंड"
+        ],
+        "optionRationales": [
+          "किलोमीटर लंबाई की इकाई है।",
+          "मीटर लंबाई की इकाई है।",
+          "सेंटीमीटर लंबाई की इकाई है।",
+          "सेकंड समय मापता है, लंबाई नहीं।"
+        ],
+        "rationale": "A. गलत। किलोमीटर लंबाई की इकाई है।\n\nB. गलत। मीटर लंबाई की इकाई है।\n\nC. गलत। सेंटीमीटर लंबाई की इकाई है।\n\nD. सही। सेकंड समय मापता है, लंबाई नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:r06",
+    "section": "reasoning",
+    "topic": "blood-relation",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "Dev is the brother of Tara's mother. How is Dev related to Tara?",
+        "options": [
+          "Father",
+          "Maternal uncle",
+          "Brother",
+          "Paternal uncle"
+        ],
+        "optionRationales": [
+          "He is the mother's brother, not her spouse.",
+          "A mother's brother is a maternal uncle.",
+          "His sister is Tara's mother, so he is one generation above Tara.",
+          "A paternal uncle is the father's brother, not the mother's brother."
+        ],
+        "rationale": "A. Incorrect: He is the mother's brother, not her spouse.\n\nB. Correct: A mother's brother is a maternal uncle.\n\nC. Incorrect: His sister is Tara's mother, so he is one generation above Tara.\n\nD. Incorrect: A paternal uncle is the father's brother, not the mother's brother."
+      },
+      "hi": {
+        "text": "देव, तारा की माँ का भाई है। देव का तारा से क्या रिश्ता है?",
+        "options": [
+          "पिता",
+          "मामा",
+          "भाई",
+          "चाचा"
+        ],
+        "optionRationales": [
+          "वह माँ का भाई है, उसका पति नहीं।",
+          "माँ का भाई मामा होता है।",
+          "उसकी बहन तारा की माँ है, इसलिए वह तारा से एक पीढ़ी ऊपर है।",
+          "चाचा पिता का भाई होता है, माँ का नहीं।"
+        ],
+        "rationale": "A. गलत। वह माँ का भाई है, उसका पति नहीं।\n\nB. सही। माँ का भाई मामा होता है।\n\nC. गलत। उसकी बहन तारा की माँ है, इसलिए वह तारा से एक पीढ़ी ऊपर है।\n\nD. गलत। चाचा पिता का भाई होता है, माँ का नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:r07",
+    "section": "reasoning",
+    "topic": "ordering",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "Five patients are assigned token numbers 28, 14, 31, 22 and 19. If called in increasing numerical order, what is the third token number?",
+        "options": [
+          "19",
+          "28",
+          "31",
+          "22"
+        ],
+        "optionRationales": [
+          "19 is the second number.",
+          "28 is the fourth number.",
+          "31 is the fifth number.",
+          "The increasing order is 14,19,22,28,31; the third number is 22."
+        ],
+        "rationale": "A. Incorrect: 19 is the second number.\n\nB. Incorrect: 28 is the fourth number.\n\nC. Incorrect: 31 is the fifth number.\n\nD. Correct: The increasing order is 14,19,22,28,31; the third number is 22."
+      },
+      "hi": {
+        "text": "पाँच मरीजों को टोकन संख्या 28, 14, 31, 22 और 19 मिली हैं। बढ़ते क्रम में बुलाने पर तीसरा टोकन कौन-सा होगा?",
+        "options": [
+          "19",
+          "28",
+          "31",
+          "22"
+        ],
+        "optionRationales": [
+          "19 दूसरी संख्या है।",
+          "28 चौथी संख्या है।",
+          "31 पाँचवीं संख्या है।",
+          "बढ़ता क्रम 14,19,22,28,31 है; तीसरी संख्या 22 है।"
+        ],
+        "rationale": "A. गलत। 19 दूसरी संख्या है।\n\nB. गलत। 28 चौथी संख्या है।\n\nC. गलत। 31 पाँचवीं संख्या है।\n\nD. सही। बढ़ता क्रम 14,19,22,28,31 है; तीसरी संख्या 22 है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:r08",
+    "section": "reasoning",
+    "topic": "coding",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "The code for BIRD is C J S E, formed by shifting every letter one step forward. What is the code for FROG?",
+        "options": [
+          "GSQH",
+          "EQNF",
+          "GSPH",
+          "GQPH"
+        ],
+        "optionRationales": [
+          "O becomes P, not Q.",
+          "This shifts letters backward, not forward.",
+          "F→G, R→S, O→P, G→H; the code is GSPH.",
+          "R becomes S, not Q."
+        ],
+        "rationale": "A. Incorrect: O becomes P, not Q.\n\nB. Incorrect: This shifts letters backward, not forward.\n\nC. Correct: F→G, R→S, O→P, G→H; the code is GSPH.\n\nD. Incorrect: R becomes S, not Q."
+      },
+      "hi": {
+        "text": "प्रत्येक अक्षर को एक स्थान आगे बढ़ाने पर BIRD का कोड C J S E है। FROG का कोड क्या होगा?",
+        "options": [
+          "GSQH",
+          "EQNF",
+          "GSPH",
+          "GQPH"
+        ],
+        "optionRationales": [
+          "O से P बनेगा, Q नहीं।",
+          "इसमें अक्षर पीछे बढ़ाए गए हैं, आगे नहीं।",
+          "F→G, R→S, O→P, G→H; कोड GSPH है।",
+          "R से S बनेगा, Q नहीं।"
+        ],
+        "rationale": "A. गलत। O से P बनेगा, Q नहीं।\n\nB. गलत। इसमें अक्षर पीछे बढ़ाए गए हैं, आगे नहीं।\n\nC. सही। F→G, R→S, O→P, G→H; कोड GSPH है।\n\nD. गलत। R से S बनेगा, Q नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:r09",
+    "section": "reasoning",
+    "topic": "coded-comparison",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "In a code, X ★ Y means X≤Y, X ◆ Y means X>Y, and X ○ Y means X=Y. Given A ★ B, B ○ C and C ◆ D, which statement must be true?",
+        "options": [
+          "A>D",
+          "A=B",
+          "B>D",
+          "A<D"
+        ],
+        "optionRationales": [
+          "A is at most B, but its relationship with D is not fixed; for example A may equal D.",
+          "A≤B allows equality or a smaller value, so A=B is not guaranteed.",
+          "B=C and C>D, so B>D necessarily.",
+          "A may be less than, equal to or greater than D within the stated conditions."
+        ],
+        "rationale": "A. Incorrect: A is at most B, but its relationship with D is not fixed; for example A may equal D.\n\nB. Incorrect: A≤B allows equality or a smaller value, so A=B is not guaranteed.\n\nC. Correct: B=C and C>D, so B>D necessarily.\n\nD. Incorrect: A may be less than, equal to or greater than D within the stated conditions."
+      },
+      "hi": {
+        "text": "एक कोड में X ★ Y का अर्थ X≤Y, X ◆ Y का अर्थ X>Y, और X ○ Y का अर्थ X=Y है। यदि A ★ B, B ○ C और C ◆ D हैं, तो कौन-सा कथन निश्चित रूप से सही है?",
+        "options": [
+          "A>D",
+          "A=B",
+          "B>D",
+          "A<D"
+        ],
+        "optionRationales": [
+          "A अधिकतम B के बराबर है, लेकिन D से उसका संबंध तय नहीं; जैसे A=D हो सकता है।",
+          "A≤B में बराबर या छोटा दोनों संभव हैं, इसलिए A=B तय नहीं।",
+          "B=C और C>D हैं, इसलिए B>D निश्चित है।",
+          "दी गई शर्तों में A, D से छोटा, बराबर या बड़ा हो सकता है।"
+        ],
+        "rationale": "A. गलत। A अधिकतम B के बराबर है, लेकिन D से उसका संबंध तय नहीं; जैसे A=D हो सकता है।\n\nB. गलत। A≤B में बराबर या छोटा दोनों संभव हैं, इसलिए A=B तय नहीं।\n\nC. सही। B=C और C>D हैं, इसलिए B>D निश्चित है।\n\nD. गलत। दी गई शर्तों में A, D से छोटा, बराबर या बड़ा हो सकता है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:r10",
+    "section": "reasoning",
+    "topic": "number-series",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "Complete 3, 8, 18, 38, 78, ___.",
+        "options": [
+          "148",
+          "158",
+          "156",
+          "160"
+        ],
+        "optionRationales": [
+          "148 is not 78×2+2.",
+          "The rule is previous term×2+2; 78×2+2=158.",
+          "156 doubles 78 but omits the added 2.",
+          "160 adds 4 after doubling rather than 2."
+        ],
+        "rationale": "A. Incorrect: 148 is not 78×2+2.\n\nB. Correct: The rule is previous term×2+2; 78×2+2=158.\n\nC. Incorrect: 156 doubles 78 but omits the added 2.\n\nD. Incorrect: 160 adds 4 after doubling rather than 2."
+      },
+      "hi": {
+        "text": "क्रम पूरा कीजिए: 3, 8, 18, 38, 78, ___.",
+        "options": [
+          "148",
+          "158",
+          "156",
+          "160"
+        ],
+        "optionRationales": [
+          "148, 78×2+2 नहीं है।",
+          "नियम पिछला पद×2+2 है; 78×2+2=158।",
+          "156 में 78 का दुगुना है, 2 नहीं जोड़ा।",
+          "160 में दुगुना करके 4 जोड़ा है, 2 नहीं।"
+        ],
+        "rationale": "A. गलत। 148, 78×2+2 नहीं है।\n\nB. सही। नियम पिछला पद×2+2 है; 78×2+2=158।\n\nC. गलत। 156 में 78 का दुगुना है, 2 नहीं जोड़ा।\n\nD. गलत। 160 में दुगुना करके 4 जोड़ा है, 2 नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:r11",
+    "section": "reasoning",
+    "topic": "calendar-closure-count",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "A 31-day month starts on Wednesday. An office closes every Sunday and on the third Saturday of the month, but on no other days. On how many days is the office open that month?",
+        "options": [
+          "26",
+          "25",
+          "27",
+          "24"
+        ],
+        "optionRationales": [
+          "Sundays are the 5th, 12th, 19th and 26th; the third Saturday is the 18th. There are five distinct closure days, so 31−5=26 open days.",
+          "25 would require six closure days, but there are only five.",
+          "27 subtracts the four Sundays but misses the separate Saturday closure.",
+          "24 would require seven closure days, which the schedule does not specify."
+        ],
+        "rationale": "A. Correct: Sundays are the 5th, 12th, 19th and 26th; the third Saturday is the 18th. There are five distinct closure days, so 31−5=26 open days.\n\nB. Incorrect: 25 would require six closure days, but there are only five.\n\nC. Incorrect: 27 subtracts the four Sundays but misses the separate Saturday closure.\n\nD. Incorrect: 24 would require seven closure days, which the schedule does not specify."
+      },
+      "hi": {
+        "text": "31 दिनों का एक महीना बुधवार से शुरू होता है। एक कार्यालय हर रविवार और महीने के तीसरे शनिवार को बंद रहता है। किसी अन्य दिन बंद नहीं रहता। उस महीने कार्यालय कितने दिन खुला रहता है?",
+        "options": [
+          "26",
+          "25",
+          "27",
+          "24"
+        ],
+        "optionRationales": [
+          "रविवार 5, 12, 19 और 26 तारीख को हैं। तीसरा शनिवार 18 तारीख को है। बंद रहने के 5 अलग दिन हैं, इसलिए 31−5=26 दिन कार्यालय खुला है।",
+          "25 दिन होने के लिए 6 दिन बंद होना चाहिए, जबकि केवल 5 दिन बंद है।",
+          "27 में चार रविवार घटाए गए हैं, लेकिन तीसरा शनिवार नहीं घटाया गया।",
+          "24 के लिए 7 दिन बंद होना चाहिए, जो नियम में नहीं हैं।"
+        ],
+        "rationale": "A. सही। रविवार 5, 12, 19 और 26 तारीख को हैं। तीसरा शनिवार 18 तारीख को है। बंद रहने के 5 अलग दिन हैं, इसलिए 31−5=26 दिन कार्यालय खुला है।\n\nB. गलत। 25 दिन होने के लिए 6 दिन बंद होना चाहिए, जबकि केवल 5 दिन बंद है।\n\nC. गलत। 27 में चार रविवार घटाए गए हैं, लेकिन तीसरा शनिवार नहीं घटाया गया।\n\nD. गलत। 24 के लिए 7 दिन बंद होना चाहिए, जो नियम में नहीं हैं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:r12",
+    "section": "reasoning",
+    "topic": "directions",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "A technician walks 9 m north, turns right and walks 12 m, then turns right and walks 9 m. What is the straight-line distance from the starting point?",
+        "options": [
+          "15 m",
+          "12 m",
+          "30 m",
+          "9 m"
+        ],
+        "optionRationales": [
+          "15 m is the distance after the first two legs only.",
+          "The 9 m north and 9 m south cancel; the remaining displacement is 12 m east.",
+          "30 m is the route length, not the straight-line displacement.",
+          "The two north-south legs cancel."
+        ],
+        "rationale": "A. Incorrect: 15 m is the distance after the first two legs only.\n\nB. Correct: The 9 m north and 9 m south cancel; the remaining displacement is 12 m east.\n\nC. Incorrect: 30 m is the route length, not the straight-line displacement.\n\nD. Incorrect: The two north-south legs cancel."
+      },
+      "hi": {
+        "text": "एक तकनीशियन 9 मीटर उत्तर चलता है, दाएँ मुड़कर 12 मीटर चलता है, फिर दाएँ मुड़कर 9 मीटर चलता है। प्रारंभिक स्थान से सीधी दूरी कितनी है?",
+        "options": [
+          "15 मीटर",
+          "12 मीटर",
+          "30 मीटर",
+          "9 मीटर"
+        ],
+        "optionRationales": [
+          "15 मीटर केवल पहली दो चालों के बाद की दूरी है।",
+          "9 मीटर उत्तर और 9 मीटर दक्षिण कट जाते हैं; शेष विस्थापन 12 मीटर पूर्व है।",
+          "30 मीटर पूरी चली दूरी है, सीधी दूरी नहीं।",
+          "उत्तर-दक्षिण की दोनों दूरियाँ एक-दूसरे को समाप्त करती हैं।"
+        ],
+        "rationale": "A. गलत। 15 मीटर केवल पहली दो चालों के बाद की दूरी है।\n\nB. सही। 9 मीटर उत्तर और 9 मीटर दक्षिण कट जाते हैं; शेष विस्थापन 12 मीटर पूर्व है।\n\nC. गलत। 30 मीटर पूरी चली दूरी है, सीधी दूरी नहीं।\n\nD. गलत। उत्तर-दक्षिण की दोनों दूरियाँ एक-दूसरे को समाप्त करती हैं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:r13",
+    "section": "reasoning",
+    "topic": "ranking",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "In a queue of 27 people, Ritu is 11th from the front. What is her position from the back?",
+        "options": [
+          "16th",
+          "18th",
+          "15th",
+          "17th"
+        ],
+        "optionRationales": [
+          "27−11=16 counts people behind her, excluding Ritu.",
+          "18 adds one too many to the correct position.",
+          "15 subtracts too much and excludes her position.",
+          "Position from back=27−11+1=17."
+        ],
+        "rationale": "A. Incorrect: 27−11=16 counts people behind her, excluding Ritu.\n\nB. Incorrect: 18 adds one too many to the correct position.\n\nC. Incorrect: 15 subtracts too much and excludes her position.\n\nD. Correct: Position from back=27−11+1=17."
+      },
+      "hi": {
+        "text": "27 लोगों की कतार में रितु आगे से 11वीं है। पीछे से उसका स्थान क्या है?",
+        "options": [
+          "16वाँ",
+          "18वाँ",
+          "15वाँ",
+          "17वाँ"
+        ],
+        "optionRationales": [
+          "27−11=16 उसके पीछे के लोग हैं, रितु शामिल नहीं।",
+          "18 में सही स्थान से एक अधिक जोड़ दिया।",
+          "15 में अधिक घटाया गया है और उसका स्थान नहीं गिना।",
+          "पीछे से स्थान=27−11+1=17।"
+        ],
+        "rationale": "A. गलत। 27−11=16 उसके पीछे के लोग हैं, रितु शामिल नहीं।\n\nB. गलत। 18 में सही स्थान से एक अधिक जोड़ दिया।\n\nC. गलत। 15 में अधिक घटाया गया है और उसका स्थान नहीं गिना।\n\nD. सही। पीछे से स्थान=27−11+1=17।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:r14",
+    "section": "reasoning",
+    "topic": "coding",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "Each letter's alphabet position is multiplied by 2 and then reduced by 1. What is the total code for the two letters L and C?",
+        "options": [
+          "28",
+          "29",
+          "27",
+          "30"
+        ],
+        "optionRationales": [
+          "L gives 2×12−1=23 and C gives 2×3−1=5; total=28.",
+          "29 subtracts once, although each letter has its own subtraction.",
+          "27 subtracts 3 rather than 2 from the doubled position sum.",
+          "30 doubles the sum of positions but makes no subtraction."
+        ],
+        "rationale": "A. Correct: L gives 2×12−1=23 and C gives 2×3−1=5; total=28.\n\nB. Incorrect: 29 subtracts once, although each letter has its own subtraction.\n\nC. Incorrect: 27 subtracts 3 rather than 2 from the doubled position sum.\n\nD. Incorrect: 30 doubles the sum of positions but makes no subtraction."
+      },
+      "hi": {
+        "text": "हर अक्षर के अंग्रेजी वर्णमाला स्थान को 2 से गुणा करके 1 घटाया जाता है। L और C का कुल कोड कितना है?",
+        "options": [
+          "28",
+          "29",
+          "27",
+          "30"
+        ],
+        "optionRationales": [
+          "L से 2×12−1=23 और C से 2×3−1=5; कुल=28।",
+          "29 में केवल एक बार घटाया है, जबकि हर अक्षर के लिए घटाना है।",
+          "27 में दुगुने योग से 2 की जगह 3 घटाया गया है।",
+          "30 में स्थानों के योग का दुगुना है, कुछ घटाया नहीं गया।"
+        ],
+        "rationale": "A. सही। L से 2×12−1=23 और C से 2×3−1=5; कुल=28।\n\nB. गलत। 29 में केवल एक बार घटाया है, जबकि हर अक्षर के लिए घटाना है।\n\nC. गलत। 27 में दुगुने योग से 2 की जगह 3 घटाया गया है।\n\nD. गलत। 30 में स्थानों के योग का दुगुना है, कुछ घटाया नहीं गया।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:r15",
+    "section": "reasoning",
+    "topic": "arrangement",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "P, Q, R and S sit in a row facing north. P is immediately to the left of Q. R is at the extreme right. S is not adjacent to R. Who is at the extreme left?",
+        "options": [
+          "Q",
+          "P",
+          "S",
+          "R"
+        ],
+        "optionRationales": [
+          "Q cannot be first because P must sit directly before Q.",
+          "If P were first, S would be third, next to R, violating the condition.",
+          "The only possible order is S,P,Q,R, placing S at the left end.",
+          "R is explicitly at the right end."
+        ],
+        "rationale": "A. Incorrect: Q cannot be first because P must sit directly before Q.\n\nB. Incorrect: If P were first, S would be third, next to R, violating the condition.\n\nC. Correct: The only possible order is S,P,Q,R, placing S at the left end.\n\nD. Incorrect: R is explicitly at the right end."
+      },
+      "hi": {
+        "text": "P, Q, R और S उत्तर की ओर मुँह करके एक पंक्ति में बैठे हैं। P, Q के ठीक बाईं ओर है। R सबसे दाईं ओर है। S, R के पास नहीं बैठा है। सबसे बाईं ओर कौन है?",
+        "options": [
+          "Q",
+          "P",
+          "S",
+          "R"
+        ],
+        "optionRationales": [
+          "Q पहले नहीं हो सकता क्योंकि P उसके ठीक पहले है।",
+          "P पहले होता तो S तीसरे स्थान पर R के पास होता, जो शर्त के विपरीत है।",
+          "एकमात्र संभव क्रम S,P,Q,R है, इसलिए S सबसे बाईं ओर है।",
+          "R स्पष्ट रूप से सबसे दाईं ओर है।"
+        ],
+        "rationale": "A. गलत। Q पहले नहीं हो सकता क्योंकि P उसके ठीक पहले है।\n\nB. गलत। P पहले होता तो S तीसरे स्थान पर R के पास होता, जो शर्त के विपरीत है।\n\nC. सही। एकमात्र संभव क्रम S,P,Q,R है, इसलिए S सबसे बाईं ओर है।\n\nD. गलत। R स्पष्ट रूप से सबसे दाईं ओर है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:r16",
+    "section": "reasoning",
+    "topic": "set-logic",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "In a group, 23 students study biology, 18 study chemistry, and 7 study both. How many study at least one of the two subjects?",
+        "options": [
+          "34",
+          "41",
+          "48",
+          "27"
+        ],
+        "optionRationales": [
+          "The union is 23+18−7=34.",
+          "41 counts students taking both subjects twice.",
+          "48 adds the intersection instead of subtracting it.",
+          "27 is the number taking exactly one subject, not at least one."
+        ],
+        "rationale": "A. Correct: The union is 23+18−7=34.\n\nB. Incorrect: 41 counts students taking both subjects twice.\n\nC. Incorrect: 48 adds the intersection instead of subtracting it.\n\nD. Incorrect: 27 is the number taking exactly one subject, not at least one."
+      },
+      "hi": {
+        "text": "एक समूह में 23 विद्यार्थी जीवविज्ञान, 18 रसायनविज्ञान और 7 दोनों विषय पढ़ते हैं। कम से कम एक विषय कितने विद्यार्थी पढ़ते हैं?",
+        "options": [
+          "34",
+          "41",
+          "48",
+          "27"
+        ],
+        "optionRationales": [
+          "दोनों समूहों का मिलाकर योग=23+18−7=34।",
+          "41 में दोनों विषय पढ़ने वाले दो बार गिने गए हैं।",
+          "48 में साझा संख्या घटाने के बजाय जोड़ दी है।",
+          "27 केवल एक विषय पढ़ने वालों की संख्या है, कम से कम एक की नहीं।"
+        ],
+        "rationale": "A. सही। दोनों समूहों का मिलाकर योग=23+18−7=34।\n\nB. गलत। 41 में दोनों विषय पढ़ने वाले दो बार गिने गए हैं।\n\nC. गलत। 48 में साझा संख्या घटाने के बजाय जोड़ दी है।\n\nD. गलत। 27 केवल एक विषय पढ़ने वालों की संख्या है, कम से कम एक की नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:r17",
+    "section": "reasoning",
+    "topic": "arrangement",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "Five labelled files A,B,C,D,E are placed in a row. A must be first or last. B must stand immediately before C. How many different arrangements satisfy both conditions?",
+        "options": [
+          "24",
+          "48",
+          "6",
+          "12"
+        ],
+        "optionRationales": [
+          "24 counts more possibilities than the three remaining units allow.",
+          "48 does not enforce the fixed adjacent order of B and C.",
+          "6 counts only one possible end for A.",
+          "Choose an end for A in 2 ways; arrange the BC block, D and E in 3!=6 ways. Total=12."
+        ],
+        "rationale": "A. Incorrect: 24 counts more possibilities than the three remaining units allow.\n\nB. Incorrect: 48 does not enforce the fixed adjacent order of B and C.\n\nC. Incorrect: 6 counts only one possible end for A.\n\nD. Correct: Choose an end for A in 2 ways; arrange the BC block, D and E in 3!=6 ways. Total=12."
+      },
+      "hi": {
+        "text": "पाँच अलग फाइलें A,B,C,D,E एक पंक्ति में रखी जाती हैं। A पहला या अंतिम होना चाहिए। B, C के ठीक पहले होना चाहिए। दोनों शर्तों को पूरी करने वाली कितनी व्यवस्थाएँ संभव हैं?",
+        "options": [
+          "24",
+          "48",
+          "6",
+          "12"
+        ],
+        "optionRationales": [
+          "24 बची हुई तीन इकाइयों की संभावनाओं से अधिक है।",
+          "48 में B और C का निश्चित साथ वाला क्रम लागू नहीं किया गया।",
+          "6 में A का केवल एक सिरा गिना गया है।",
+          "A का सिरा 2 तरीकों से चुनें; BC समूह, D और E को 3!=6 तरीकों से रखें। कुल=12।"
+        ],
+        "rationale": "A. गलत। 24 बची हुई तीन इकाइयों की संभावनाओं से अधिक है।\n\nB. गलत। 48 में B और C का निश्चित साथ वाला क्रम लागू नहीं किया गया।\n\nC. गलत। 6 में A का केवल एक सिरा गिना गया है।\n\nD. सही। A का सिरा 2 तरीकों से चुनें; BC समूह, D और E को 3!=6 तरीकों से रखें। कुल=12।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:r18",
+    "section": "reasoning",
+    "topic": "data-sufficiency-right-triangle",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "A triangle has positive integer side lengths. Is it right-angled? I: Two sides are 6 and 8 units long. II: Its perimeter is 24 units. Which information is sufficient to decide?",
+        "options": [
+          "I alone",
+          "II alone",
+          "Both together, neither alone",
+          "Even both are insufficient"
+        ],
+        "optionRationales": [
+          "With sides 6 and 8, the third side could be 10 (right-angled) or 9 (not right-angled). Statement I alone cannot decide.",
+          "A perimeter of 24 permits a 6-8-10 right triangle or an 8-8-8 non-right triangle. Statement II alone cannot decide.",
+          "Together the third side must be 24−6−8=10. Because 6²+8²=10², the triangle is right-angled. Neither statement alone settles it.",
+          "Both statements together fix all three side lengths and allow the Pythagorean test."
+        ],
+        "rationale": "A. Incorrect: With sides 6 and 8, the third side could be 10 (right-angled) or 9 (not right-angled). Statement I alone cannot decide.\n\nB. Incorrect: A perimeter of 24 permits a 6-8-10 right triangle or an 8-8-8 non-right triangle. Statement II alone cannot decide.\n\nC. Correct: Together the third side must be 24−6−8=10. Because 6²+8²=10², the triangle is right-angled. Neither statement alone settles it.\n\nD. Incorrect: Both statements together fix all three side lengths and allow the Pythagorean test."
+      },
+      "hi": {
+        "text": "एक त्रिभुज की भुजाओं की लंबाई धनात्मक पूर्ण संख्याओं में है। क्या यह समकोण त्रिभुज है? I: दो भुजाएँ 6 और 8 इकाई लंबी हैं। II: उसका परिमाप 24 इकाई है। कौन-सी जानकारी निर्णय के लिए पर्याप्त है?",
+        "options": [
+          "केवल I",
+          "केवल II",
+          "दोनों मिलकर, कोई अकेला नहीं",
+          "दोनों मिलकर भी पर्याप्त नहीं"
+        ],
+        "optionRationales": [
+          "6 और 8 के साथ तीसरी भुजा 10 (समकोण) या 9 (समकोण नहीं) हो सकती है। केवल I से निर्णय नहीं होता।",
+          "24 परिमाप वाला त्रिभुज 6-8-10 (समकोण) या 8-8-8 (समकोण नहीं) हो सकता है। केवल II पर्याप्त नहीं है।",
+          "दोनों मिलकर तीसरी भुजा 24−6−8=10 तय करते हैं। 6²+8²=10² होने से यह समकोण है। कोई कथन अकेले पर्याप्त नहीं है।",
+          "दोनों कथनों से तीनों भुजाएँ तय होती हैं, इसलिए पाइथागोरस नियम से निर्णय लिया जा सकता है।"
+        ],
+        "rationale": "A. गलत। 6 और 8 के साथ तीसरी भुजा 10 (समकोण) या 9 (समकोण नहीं) हो सकती है। केवल I से निर्णय नहीं होता।\n\nB. गलत। 24 परिमाप वाला त्रिभुज 6-8-10 (समकोण) या 8-8-8 (समकोण नहीं) हो सकता है। केवल II पर्याप्त नहीं है।\n\nC. सही। दोनों मिलकर तीसरी भुजा 24−6−8=10 तय करते हैं। 6²+8²=10² होने से यह समकोण है। कोई कथन अकेले पर्याप्त नहीं है।\n\nD. गलत। दोनों कथनों से तीनों भुजाएँ तय होती हैं, इसलिए पाइथागोरस नियम से निर्णय लिया जा सकता है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:r19",
+    "section": "reasoning",
+    "topic": "weighted-route-logic",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "A messenger must travel from A to E via C. Only these directed routes are available, with their travel times in minutes: A→B 2, A→C 5, B→C 2, B→D 4, C→D 1, D→E 3. What is the shortest total time for an allowed route that passes through C?",
+        "options": [
+          "9 min",
+          "8 min",
+          "7 min",
+          "6 min"
+        ],
+        "optionRationales": [
+          "A→C→D→E takes 5+1+3=9 minutes, but there is a quicker route via B.",
+          "Reach C from A via B in 2+2=4 minutes, then use C→D→E for 1+3=4 minutes; total=8.",
+          "The fastest permitted path still needs 2+2+1+3=8 minutes; 7 is not achievable.",
+          "Six minutes overlooks at least one segment needed to reach E through C."
+        ],
+        "rationale": "A. Incorrect: A→C→D→E takes 5+1+3=9 minutes, but there is a quicker route via B.\n\nB. Correct: Reach C from A via B in 2+2=4 minutes, then use C→D→E for 1+3=4 minutes; total=8.\n\nC. Incorrect: The fastest permitted path still needs 2+2+1+3=8 minutes; 7 is not achievable.\n\nD. Incorrect: Six minutes overlooks at least one segment needed to reach E through C."
+      },
+      "hi": {
+        "text": "एक संदेशवाहक को A से E तक C के रास्ते जाना है। केवल ये एकतरफा रास्ते उपलब्ध हैं और उनके समय मिनट में हैं: A→B 2, A→C 5, B→C 2, B→D 4, C→D 1, D→E 3। C से होकर जाने वाले मान्य रास्ते का न्यूनतम कुल समय कितना है?",
+        "options": [
+          "9 मिनट",
+          "8 मिनट",
+          "7 मिनट",
+          "6 मिनट"
+        ],
+        "optionRationales": [
+          "A→C→D→E में 5+1+3=9 मिनट लगते हैं, लेकिन B से होकर छोटा रास्ता है।",
+          "A से B होकर C तक 2+2=4 मिनट, फिर C→D→E में 1+3=4 मिनट। कुल=8।",
+          "सबसे तेज़ मान्य रास्ते में भी 2+2+1+3=8 मिनट चाहिए; 7 संभव नहीं।",
+          "6 मिनट में C होकर E पहुँचने के लिए जरूरी कम से कम एक भाग छूट जाता है।"
+        ],
+        "rationale": "A. गलत। A→C→D→E में 5+1+3=9 मिनट लगते हैं, लेकिन B से होकर छोटा रास्ता है।\n\nB. सही। A से B होकर C तक 2+2=4 मिनट, फिर C→D→E में 1+3=4 मिनट। कुल=8।\n\nC. गलत। सबसे तेज़ मान्य रास्ते में भी 2+2+1+3=8 मिनट चाहिए; 7 संभव नहीं।\n\nD. गलत। 6 मिनट में C होकर E पहुँचने के लिए जरूरी कम से कम एक भाग छूट जाता है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:r20",
+    "section": "reasoning",
+    "topic": "selection",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "A team of three is chosen from four registered nurses and three laboratory technicians. Exactly two nurses must be selected, and one particular nurse refuses to serve with one particular technician. How many valid teams are possible?",
+        "options": [
+          "12",
+          "18",
+          "15",
+          "9"
+        ],
+        "optionRationales": [
+          "12 removes six teams instead of the three containing the forbidden pair.",
+          "18 is the unrestricted count C(4,2)×3 and includes forbidden teams.",
+          "There are 6×3=18 unrestricted teams. Fix the forbidden pair and choose one of the other 3 nurses: 3 invalid teams. Valid=18−3=15.",
+          "9 removes too many valid combinations."
+        ],
+        "rationale": "A. Incorrect: 12 removes six teams instead of the three containing the forbidden pair.\n\nB. Incorrect: 18 is the unrestricted count C(4,2)×3 and includes forbidden teams.\n\nC. Correct: There are 6×3=18 unrestricted teams. Fix the forbidden pair and choose one of the other 3 nurses: 3 invalid teams. Valid=18−3=15.\n\nD. Incorrect: 9 removes too many valid combinations."
+      },
+      "hi": {
+        "text": "चार पंजीकृत नर्सों और तीन लैब तकनीशियनों में से तीन लोगों की टीम चुनी जाती है। ठीक दो नर्सें होनी चाहिए और एक खास नर्स एक खास तकनीशियन के साथ काम नहीं करेगी। कितनी मान्य टीमें संभव हैं?",
+        "options": [
+          "12",
+          "18",
+          "15",
+          "9"
+        ],
+        "optionRationales": [
+          "12 में तीन की जगह छह टीमें घटाई गई हैं।",
+          "18 बिना रोक की गिनती C(4,2)×3 है, जिसमें अमान्य टीमें भी हैं।",
+          "बिना रोक 6×3=18 टीमें हैं। निषिद्ध जोड़ा तय कर बाकी 3 नर्सों में से एक चुनें: 3 अमान्य टीमें। मान्य=18−3=15।",
+          "9 में बहुत अधिक मान्य संयोजन घटा दिए गए हैं।"
+        ],
+        "rationale": "A. गलत। 12 में तीन की जगह छह टीमें घटाई गई हैं।\n\nB. गलत। 18 बिना रोक की गिनती C(4,2)×3 है, जिसमें अमान्य टीमें भी हैं।\n\nC. सही। बिना रोक 6×3=18 टीमें हैं। निषिद्ध जोड़ा तय कर बाकी 3 नर्सों में से एक चुनें: 3 अमान्य टीमें। मान्य=18−3=15।\n\nD. गलत। 9 में बहुत अधिक मान्य संयोजन घटा दिए गए हैं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  }
+]

@@ -1,0 +1,1885 @@
+[
+  {
+    "question": {
+      "id": "CGL26-B17-P-009",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Emotional and social intelligence",
+      "difficulty": "medium",
+      "text": "Two team members disagree about how to divide a shared task. Which response best helps them reach a fair, workable decision?",
+      "options": [
+        "Assign all work to the quieter member.",
+        "Avoid discussing the disagreement.",
+        "Choose whoever speaks the loudest.",
+        "Ask each to explain their constraints, then agree on responsibilities together."
+      ],
+      "answer": 3,
+      "explanation": "Hearing both constraints and jointly defining responsibilities promotes fairness and a practical agreement.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "6b583847",
+      "localization_status": "verified",
+      "text": "दो टीम सदस्यों में साझा कार्य बाँटने के तरीके पर असहमति है। कौन-सी प्रतिक्रिया निष्पक्ष और व्यावहारिक निर्णय तक पहुँचने में सबसे मददगार होगी?",
+      "options": [
+        "शांत सदस्य को पूरा काम सौंप दें।",
+        "असहमति पर चर्चा न करें।",
+        "सबसे तेज बोलने वाले की बात मान लें।",
+        "दोनों की सीमाएँ समझें, फिर मिलकर जिम्मेदारियाँ तय करें।"
+      ],
+      "explanation": "दोनों की सीमाएँ सुनकर मिलकर जिम्मेदारियाँ तय करने से निष्पक्ष और व्यावहारिक समझौता बनता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B17-P-010",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Series",
+      "difficulty": "medium",
+      "text": "Find the missing term: 5, 9, 18, 34, 59, __.",
+      "options": [
+        "84",
+        "89",
+        "95",
+        "99"
+      ],
+      "answer": 2,
+      "explanation": "The increments are successive squares 4,9,16,25; the next is 36. Therefore 59+36=95.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "377ba982",
+      "localization_status": "verified",
+      "text": "रिक्त पद ज्ञात कीजिए: 5, 9, 18, 34, 59, __।",
+      "options": [
+        "84",
+        "89",
+        "95",
+        "99"
+      ],
+      "explanation": "अंतर क्रमशः 4,9,16,25 हैं, जो क्रमागत वर्ग हैं। अगला अंतर 36 है, इसलिए 59+36=95।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B17-P-011",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Drawing inferences",
+      "difficulty": "medium",
+      "text": "Every applicant in a list has exactly one status: accepted, waitlisted or rejected. Of 80 applicants, 26 were accepted and 19 waitlisted. Which statement must be true?",
+      "options": [
+        "Exactly 45 were rejected.",
+        "More were accepted than rejected.",
+        "At least 40 were accepted.",
+        "Exactly 35 applicants were rejected."
+      ],
+      "answer": 3,
+      "explanation": "The categories are exhaustive and mutually exclusive, so rejected = 80−26−19=35.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "969a60a3",
+      "localization_status": "verified",
+      "text": "एक सूची में प्रत्येक आवेदक की ठीक एक स्थिति है: स्वीकृत, प्रतीक्षा सूची में या अस्वीकृत। 80 आवेदकों में 26 स्वीकृत और 19 प्रतीक्षा सूची में थे। कौन-सा कथन अनिवार्य रूप से सत्य है?",
+      "options": [
+        "ठीक 45 अस्वीकृत हुए।",
+        "अस्वीकृत से अधिक स्वीकृत हुए।",
+        "कम से कम 40 स्वीकृत हुए।",
+        "ठीक 35 आवेदक अस्वीकृत हुए।"
+      ],
+      "explanation": "श्रेणियाँ परस्पर अलग हैं और सभी आवेदकों को समेटती हैं। इसलिए अस्वीकृत = 80−26−19=35।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B17-P-012",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Numerical operations",
+      "difficulty": "medium",
+      "text": "If the symbols + and × are interchanged but normal operation precedence still applies after the interchange, what is the value of 7 + 4 × 2 − 3?",
+      "options": [
+        "50",
+        "27",
+        "21",
+        "15"
+      ],
+      "answer": 1,
+      "explanation": "Interchanging the two symbols gives 7 × 4 + 2 − 3 = 28 + 2 − 3 = 27.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "740a88f7",
+      "localization_status": "verified",
+      "text": "यदि + और × चिह्नों को परस्पर बदल दिया जाए लेकिन बदलने के बाद संक्रियाओं का सामान्य प्राथमिकता क्रम लागू रहे, तो 7 + 4 × 2 − 3 का मान क्या होगा?",
+      "options": [
+        "50",
+        "27",
+        "21",
+        "15"
+      ],
+      "explanation": "चिह्नों को बदलने पर 7 × 4 + 2 − 3 = 28 + 2 − 3 = 27।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B17-P-013",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Error detection",
+      "difficulty": "medium",
+      "text": "Identify the erroneous part: “Neither the manager / nor the assistants / was informed / about the change.”",
+      "options": [
+        "Neither the manager",
+        "nor the assistants",
+        "was informed",
+        "about the change"
+      ],
+      "answer": 2,
+      "explanation": "With neither … nor, the verb agrees with the nearer plural subject assistants; use were informed.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B17-P-014",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Tenses",
+      "difficulty": "medium",
+      "text": "Select the form that emphasises an ongoing action interrupted by another past event: “I ___ the inventory when the electricity failed.”",
+      "options": [
+        "have counted",
+        "was counting",
+        "had counted",
+        "will count"
+      ],
+      "answer": 1,
+      "explanation": "The past continuous describes an action in progress at the moment another past event occurred.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B17-P-015",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Voice",
+      "difficulty": "medium",
+      "text": "Choose the passive form of “The committee will have submitted the report by noon.”",
+      "options": [
+        "The report will have been submitted by the committee by noon.",
+        "The report will be submitting the committee by noon.",
+        "The report has been submitted by the committee by noon.",
+        "The report would have submitted by noon."
+      ],
+      "answer": 0,
+      "explanation": "Future perfect passive uses will have been + past participle.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B17-P-016",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Narration",
+      "difficulty": "medium",
+      "text": "In standard reported speech, Mina said to Raj, “Please close the window.” Choose the best report.",
+      "options": [
+        "Mina suggested Raj that he closed the window.",
+        "Mina told Raj that please close the window.",
+        "Mina asked Raj whether he closed the window.",
+        "Mina requested Raj to close the window."
+      ],
+      "answer": 3,
+      "explanation": "A polite request with an imperative is reported with requested + object + to-infinitive.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B17-P-017",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Homonyms",
+      "difficulty": "easy",
+      "text": "Choose the correct word: “The engineer checked whether the two pipes would ___ at the junction.”",
+      "options": [
+        "meat",
+        "meet",
+        "mete",
+        "met"
+      ],
+      "answer": 1,
+      "explanation": "Meet means come together at a point. Meat is food and mete means distribute or apportion.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B17-P-018",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence order",
+      "difficulty": "hard",
+      "text": "Arrange the sentences into a coherent paragraph. P: Finally, she compared the measurements with the original plan. Q: Kavya began by sketching a small garden. R: She then marked the proposed paths with string. S: After that, she measured the marked spaces.",
+      "options": [
+        "Q–S–P–R",
+        "R–Q–S–P",
+        "Q–R–S–P",
+        "Q–P–R–S"
+      ],
+      "answer": 2,
+      "explanation": "The sketch comes first, followed by marking, measuring, and finally comparison.",
+      "chapter": "Comprehension"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B17-P-019",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "difficulty": "medium",
+      "text": "Two identical resistors of resistance 12 Ω are connected in parallel to an ideal 6 V battery. What is the total current supplied by the battery?",
+      "options": [
+        "1 A",
+        "0.5 A",
+        "0.25 A",
+        "2 A"
+      ],
+      "answer": 0,
+      "explanation": "The parallel resistance is 6 Ω. Using I=V/R, total current is 6/6=1 A.",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "25f0e532",
+      "localization_status": "verified",
+      "text": "12 Ω के दो समान प्रतिरोधक एक आदर्श 6 V बैटरी से समानांतर जुड़े हैं। बैटरी द्वारा दी गई कुल धारा कितनी है?",
+      "options": [
+        "1 A",
+        "0.5 A",
+        "0.25 A",
+        "2 A"
+      ],
+      "explanation": "समानांतर तुल्य प्रतिरोध 6 Ω है। I=V/R से कुल धारा 6/6=1 A है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B17-P-020",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "difficulty": "medium",
+      "text": "Equal volumes of 0.1 mol/L HCl and 0.1 mol/L NaOH are mixed at room temperature. Which is the principal dissolved salt after complete neutralisation?",
+      "options": [
+        "NaCl",
+        "Na₂CO₃",
+        "Na₂SO₄",
+        "KCl"
+      ],
+      "answer": 0,
+      "explanation": "HCl reacts with NaOH in a 1:1 molar ratio to form NaCl and water. Equal volumes of equal concentrations provide equal moles.",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "48f1d623",
+      "localization_status": "verified",
+      "text": "कमरे के तापमान पर 0.1 mol/L HCl और 0.1 mol/L NaOH के समान आयतन मिलाए जाते हैं। पूर्ण उदासीनीकरण के बाद मुख्य घुला लवण कौन-सा है?",
+      "options": [
+        "NaCl",
+        "Na₂CO₃",
+        "Na₂SO₄",
+        "KCl"
+      ],
+      "explanation": "HCl और NaOH 1:1 मोल अनुपात में अभिक्रिया करके NaCl और जल बनाते हैं। समान सांद्रता और आयतन से समान मोल मिलते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B17-P-021",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "medium",
+      "text": "A compatible pollen grain germinates on the stigma of a flower. Which structure subsequently carries the male gametes toward an ovule?",
+      "options": [
+        "Sepal",
+        "Pollen tube",
+        "Anther wall",
+        "Petal"
+      ],
+      "answer": 1,
+      "explanation": "A compatible pollen grain germinates on the stigma and develops a pollen tube through which male gametes travel toward the ovule.",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c2592fdc",
+      "localization_status": "verified",
+      "text": "संगत परागकण फूल के वर्तिकाग्र पर अंकुरित होता है। इसके बाद कौन-सी संरचना नर युग्मकों को बीजांड की ओर ले जाती है?",
+      "options": [
+        "बाह्यदल",
+        "पराग नलिका",
+        "परागकोश की भित्ति",
+        "पंखुड़ी"
+      ],
+      "explanation": "संगत परागकण वर्तिकाग्र पर अंकुरित होकर पराग नलिका बनाता है, जिससे नर युग्मक बीजांड की ओर जाते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B17-P-022",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Economics",
+      "difficulty": "medium",
+      "text": "A household spends ₹600 each month on a fixed quantity of a good. Its price rises by 25%, while household income remains unchanged. How much extra expenditure is required to buy the same quantity?",
+      "options": [
+        "₹100",
+        "₹125",
+        "₹150",
+        "₹200"
+      ],
+      "answer": 2,
+      "explanation": "With the quantity fixed, expenditure rises in the same proportion as price: 25% of 600 = ₹150.",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "4d9e9e14",
+      "localization_status": "verified",
+      "text": "एक परिवार किसी वस्तु की निश्चित मात्रा पर हर महीने ₹600 खर्च करता है। कीमत 25% बढ़ जाती है जबकि परिवार की आय अपरिवर्तित है। उसी मात्रा को खरीदने के लिए कितना अतिरिक्त व्यय चाहिए?",
+      "options": [
+        "₹100",
+        "₹125",
+        "₹150",
+        "₹200"
+      ],
+      "explanation": "मात्रा निश्चित हो तो व्यय कीमत के समान अनुपात में बढ़ता है: 600 का 25% = ₹150।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B17-P-023",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Environment",
+      "difficulty": "medium",
+      "text": "Which change is most likely to reduce soil erosion on a sloping field during heavy rainfall?",
+      "options": [
+        "Ploughing directly downhill",
+        "Removing all vegetation",
+        "Covering the soil with smooth impermeable sheets that channel runoff downhill",
+        "Maintaining vegetative strips along the contour"
+      ],
+      "answer": 3,
+      "explanation": "Vegetation along contours slows surface runoff and roots help bind soil, reducing removal of topsoil.",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "77e9d117",
+      "localization_status": "verified",
+      "text": "भारी वर्षा के दौरान ढलान वाले खेत में मृदा अपरदन घटाने के लिए कौन-सा बदलाव सबसे प्रभावी होने की संभावना है?",
+      "options": [
+        "सीधे ढलान की ओर जुताई",
+        "सभी वनस्पतियाँ हटाना",
+        "मिट्टी पर चिकनी अभेद्य चादर बिछाना जो बहाव नीचे भेजे",
+        "समोच्च रेखाओं के साथ वनस्पति की पट्टियाँ बनाए रखना"
+      ],
+      "explanation": "समोच्च रेखाओं के साथ वनस्पति सतही बहाव धीमा करती है और जड़ें मिट्टी बाँधती हैं, जिससे ऊपरी मिट्टी का क्षरण घटता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B17-P-024",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Science",
+      "difficulty": "medium",
+      "text": "A food sample turns blue-black when iodine solution is added. Which substance does this standard test indicate?",
+      "options": [
+        "Protein",
+        "Glucose",
+        "Starch",
+        "Fat"
+      ],
+      "answer": 2,
+      "explanation": "Iodine forms a blue-black complex with starch, particularly its amylose component.",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "fef20ccd",
+      "localization_status": "verified",
+      "text": "किसी खाद्य नमूने में आयोडीन विलयन डालने पर वह नीला-काला हो जाता है। यह मानक परीक्षण किस पदार्थ की उपस्थिति बताता है?",
+      "options": [
+        "प्रोटीन",
+        "ग्लूकोज",
+        "स्टार्च",
+        "वसा"
+      ],
+      "explanation": "आयोडीन स्टार्च, विशेषकर उसके एमाइलोज घटक, के साथ नीला-काला संकुल बनाता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-001",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Simple interest",
+      "difficulty": "medium",
+      "text": "A loan of ₹12,500 attracts simple interest at 8% per annum. After how many months will the interest equal ₹750?",
+      "options": [
+        "6 months",
+        "8 months",
+        "9 months",
+        "12 months"
+      ],
+      "answer": 2,
+      "explanation": "Annual interest is ₹1,000. ₹750 is three quarters of the annual interest, which corresponds to 9 months.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "55d38855",
+      "localization_status": "verified",
+      "text": "₹12,500 के ऋण पर 8% वार्षिक साधारण ब्याज लगता है। कितने महीनों में ब्याज ₹750 हो जाएगा?",
+      "options": [
+        "6 महीने",
+        "8 महीने",
+        "9 महीने",
+        "12 महीने"
+      ],
+      "explanation": "वार्षिक ब्याज ₹1,000 है। ₹750 वार्षिक ब्याज का तीन-चौथाई भाग है, अर्थात 9 महीने।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-002",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Number system",
+      "difficulty": "medium",
+      "text": "What is the smallest positive integer by which 252 must be multiplied to obtain a perfect square?",
+      "options": [
+        "7",
+        "3",
+        "14",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "252 = 2² × 3² × 7. Only the exponent of 7 is odd, so multiplying by 7 gives 42².",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "cdbc8ebe",
+      "localization_status": "verified",
+      "text": "252 को किस सबसे छोटी धनात्मक पूर्णांक संख्या से गुणा करने पर पूर्ण वर्ग प्राप्त होगा?",
+      "options": [
+        "7",
+        "3",
+        "14",
+        "21"
+      ],
+      "explanation": "252 = 2² × 3² × 7। केवल 7 की घात विषम है, इसलिए 7 से गुणा करने पर 42² मिलता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-003",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Algebra",
+      "difficulty": "medium",
+      "text": "If 2x + 3y = 19 and x − y = 2, find x² − y².",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "answer": 2,
+      "explanation": "Using x = y + 2 gives 5y + 4 = 19, so y = 3 and x = 5. Their squared difference is 25 − 9 = 16.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "2fab5e1e",
+      "localization_status": "verified",
+      "text": "यदि 2x + 3y = 19 और x − y = 2 है, तो x² − y² का मान ज्ञात कीजिए।",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "explanation": "x = y + 2 रखने से 5y + 4 = 19, अतः y = 3 और x = 5। वर्गों का अंतर 25 − 9 = 16 है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-004",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and work",
+      "difficulty": "hard",
+      "text": "A can complete a job in 10 days and B in 15 days. They work on alternate days, with A starting, and each stops immediately when the job is finished. How many days are needed?",
+      "options": [
+        "11 days",
+        "12 days",
+        "12.5 days",
+        "13 days"
+      ],
+      "answer": 1,
+      "explanation": "In two days they complete 1/10 + 1/15 = 1/6 of the job. Six such cycles complete it in 12 days.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "2fbcc857",
+      "localization_status": "verified",
+      "text": "A एक कार्य 10 दिनों में और B 15 दिनों में पूरा कर सकता है। A से शुरुआत करके दोनों एक-एक दिन बारी-बारी काम करते हैं और कार्य पूरा होते ही रुक जाते हैं। कितने दिन लगेंगे?",
+      "options": [
+        "11 दिन",
+        "12 दिन",
+        "12.5 दिन",
+        "13 दिन"
+      ],
+      "explanation": "दो दिनों में 1/10 + 1/15 = 1/6 कार्य होता है। ऐसे छह चक्रों में 12 दिन लगते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-005",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Geometry",
+      "difficulty": "hard",
+      "text": "Two circles with the same centre have radii 5 cm and 13 cm. A chord of the larger circle is tangent to the smaller circle. Find the chord length.",
+      "options": [
+        "12 cm",
+        "18 cm",
+        "26 cm",
+        "24 cm"
+      ],
+      "answer": 3,
+      "explanation": "The perpendicular distance from the centre to the chord is 5 cm. The half-chord is √(13²−5²)=12 cm, so the full chord measures 24 cm.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "97e9b55a",
+      "localization_status": "verified",
+      "text": "दो संकेंद्रीय वृत्तों की त्रिज्याएँ 5 cm और 13 cm हैं। बड़े वृत्त की एक जीवा छोटे वृत्त को स्पर्श करती है। जीवा की लंबाई ज्ञात कीजिए।",
+      "options": [
+        "12 cm",
+        "18 cm",
+        "26 cm",
+        "24 cm"
+      ],
+      "explanation": "केंद्र से जीवा की लंबवत दूरी 5 cm है। आधी जीवा √(13²−5²)=12 cm है, इसलिए पूरी जीवा 24 cm है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-006",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mensuration",
+      "difficulty": "medium",
+      "text": "Find the perimeter of a 90° circular sector of radius 14 cm, using π = 22/7.",
+      "options": [
+        "50 cm",
+        "44 cm",
+        "36 cm",
+        "22 cm"
+      ],
+      "answer": 0,
+      "explanation": "The arc is one quarter of the circumference, or 22 cm. Add the two radii: 22+14+14=50 cm.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b2d1d482",
+      "localization_status": "verified",
+      "text": "π = 22/7 लेकर 14 cm त्रिज्या वाले वृत्त के 90° त्रिज्यखंड का परिमाप ज्ञात कीजिए।",
+      "options": [
+        "50 cm",
+        "44 cm",
+        "36 cm",
+        "22 cm"
+      ],
+      "explanation": "चाप परिधि का एक-चौथाई है, अर्थात 22 cm। दोनों त्रिज्याएँ जोड़ें: 22+14+14=50 cm।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-007",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Trigonometry",
+      "difficulty": "medium",
+      "text": "For an acute angle θ, tan θ = 3/4. Find (sin θ + cos θ)/(sin θ − cos θ).",
+      "options": [
+        "7",
+        "−1/7",
+        "−7",
+        "1/7"
+      ],
+      "answer": 2,
+      "explanation": "Divide numerator and denominator by cos θ. The value is (3/4+1)/(3/4−1) = −7.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "8327e666",
+      "localization_status": "verified",
+      "text": "न्यून कोण θ के लिए tan θ = 3/4 है। (sin θ + cos θ)/(sin θ − cos θ) का मान ज्ञात कीजिए।",
+      "options": [
+        "7",
+        "−1/7",
+        "−7",
+        "1/7"
+      ],
+      "explanation": "अंश और हर को cos θ से भाग देने पर (3/4+1)/(3/4−1) = −7 मिलता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-008",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Data interpretation",
+      "difficulty": "medium",
+      "text": "A report shows output of 150, 180 and 270 units in plants X, Y and Z, respectively. Of each plant's output, 80%, 90% and 70%, respectively, passed inspection. What percentage of the combined output passed inspection?",
+      "options": [
+        "76.5%",
+        "78.5%",
+        "79.5%",
+        "81%"
+      ],
+      "answer": 1,
+      "explanation": "Passed units = 120+162+189=471; total = 600. Hence 471/600×100=78.5%.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "9d0afb93",
+      "localization_status": "verified",
+      "text": "एक रिपोर्ट में संयंत्र X, Y और Z का उत्पादन क्रमशः 150, 180 और 270 इकाइयाँ है। प्रत्येक के उत्पादन का क्रमशः 80%, 90% और 70% निरीक्षण में सफल रहा। संयुक्त उत्पादन का कितना प्रतिशत सफल रहा?",
+      "options": [
+        "76.5%",
+        "78.5%",
+        "79.5%",
+        "81%"
+      ],
+      "explanation": "सफल इकाइयाँ 120+162+189=471 हैं; कुल 600 हैं। अतः 471/600×100=78.5%।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-009",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Series",
+      "difficulty": "medium",
+      "text": "Find the missing number in 6, 11, 21, 41, 81, __, where each term is obtained from the previous one by the same operation.",
+      "options": [
+        "151",
+        "160",
+        "162",
+        "161"
+      ],
+      "answer": 3,
+      "explanation": "Each term is twice the previous term minus 1: 81×2−1=161.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "7b52b7d8",
+      "localization_status": "verified",
+      "text": "6, 11, 21, 41, 81, __ में लुप्त संख्या ज्ञात कीजिए, जहाँ हर पद पिछले पद पर समान क्रिया करने से मिलता है।",
+      "options": [
+        "151",
+        "160",
+        "162",
+        "161"
+      ],
+      "explanation": "हर पद पिछले पद का दोगुना करके 1 घटाने से मिलता है: 81×2−1=161।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-010",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Coding-decoding",
+      "difficulty": "medium",
+      "text": "In a code, the first two letters of a four-letter word exchange positions, and the remaining two letters are shifted one place forward in the alphabet (Z becomes A). What is the code for DUST?",
+      "options": [
+        "UDTU",
+        "UDUT",
+        "DVTU",
+        "UETT"
+      ],
+      "answer": 0,
+      "explanation": "D and U exchange positions; S becomes T and T becomes U. The result is UDTU.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "cc91e354",
+      "localization_status": "verified",
+      "text": "एक कूट में चार अक्षरों वाले अंग्रेजी शब्द के पहले दो अक्षर आपस में स्थान बदलते हैं और शेष दो अक्षर वर्णमाला में एक स्थान आगे जाते हैं (Z की जगह A आता है)। DUST का कूट क्या है?",
+      "options": [
+        "UDTU",
+        "UDUT",
+        "DVTU",
+        "UETT"
+      ],
+      "explanation": "D और U स्थान बदलते हैं; S का T और T का U होता है। परिणाम UDTU है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-011",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Analogy",
+      "difficulty": "medium",
+      "text": "Epilogue : ending :: prologue : ?",
+      "options": [
+        "Glossary",
+        "Index",
+        "Beginning",
+        "Appendix"
+      ],
+      "answer": 2,
+      "explanation": "An epilogue follows the main narrative at the end; a prologue introduces it at the beginning.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "e94eed8f",
+      "localization_status": "verified",
+      "text": "उपसंहार : अंत :: प्राक्कथन : ?",
+      "options": [
+        "शब्दावली",
+        "अनुक्रमणिका",
+        "आरंभ",
+        "परिशिष्ट"
+      ],
+      "explanation": "उपसंहार मुख्य कथा के बाद अंत में आता है, जबकि प्राक्कथन आरंभ में कथा की भूमिका प्रस्तुत करता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-012",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Direction",
+      "difficulty": "medium",
+      "text": "A robot starts facing south, moves 7 m forward, turns left and moves 4 m, then turns left and moves 10 m. In which direction is it from its starting point?",
+      "options": [
+        "South-east",
+        "North-east",
+        "North-west",
+        "South-west"
+      ],
+      "answer": 1,
+      "explanation": "It moves south 7, east 4 and north 10, giving a net movement of 3 m north and 4 m east.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c8f0fb81",
+      "localization_status": "verified",
+      "text": "एक रोबोट दक्षिण की ओर मुँह करके 7 m आगे चलता है, बाएँ मुड़कर 4 m और फिर बाएँ मुड़कर 10 m चलता है। वह प्रारंभ बिंदु से किस दिशा में है?",
+      "options": [
+        "दक्षिण-पूर्व",
+        "उत्तर-पूर्व",
+        "उत्तर-पश्चिम",
+        "दक्षिण-पश्चिम"
+      ],
+      "explanation": "वह 7 m दक्षिण, 4 m पूर्व और 10 m उत्तर चला। कुल विस्थापन 3 m उत्तर और 4 m पूर्व है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-013",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Figural classification",
+      "difficulty": "medium",
+      "text": "Which shape cannot have a line of symmetry if it is described exactly as follows?",
+      "options": [
+        "A circle",
+        "A square",
+        "An equilateral triangle",
+        "A scalene triangle"
+      ],
+      "answer": 3,
+      "explanation": "A scalene triangle has three different side lengths, so reflection across any line cannot map it onto itself. The other shapes have one or more symmetry lines.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b6a99b36",
+      "localization_status": "verified",
+      "text": "ठीक दिए गए वर्णन के अनुसार किस आकृति की कोई सममिति रेखा नहीं हो सकती?",
+      "options": [
+        "वृत्त",
+        "वर्ग",
+        "समबाहु त्रिभुज",
+        "विषमबाहु त्रिभुज"
+      ],
+      "explanation": "विषमबाहु त्रिभुज की तीनों भुजाएँ अलग लंबाई की हैं। किसी रेखा में प्रतिबिंब उसकी मूल आकृति से नहीं मिलता। अन्य आकृतियों में सममिति रेखाएँ हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-014",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Venn diagrams",
+      "difficulty": "medium",
+      "text": "In a class of 50 students, 29 play chess, 24 play carrom, and 7 play neither. How many play both games?",
+      "options": [
+        "10",
+        "17",
+        "12",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "At least one game is played by 43 students. Inclusion-exclusion gives 29+24−43=10 playing both.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "17ea3cb9",
+      "localization_status": "verified",
+      "text": "50 विद्यार्थियों की कक्षा में 29 शतरंज, 24 कैरम खेलते हैं और 7 कोई भी खेल नहीं खेलते। कितने विद्यार्थी दोनों खेल खेलते हैं?",
+      "options": [
+        "10",
+        "17",
+        "12",
+        "3"
+      ],
+      "explanation": "कम से कम एक खेल खेलने वाले 43 हैं। समावेशन-बहिष्करण से दोनों खेलने वाले 29+24−43=10 हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-015",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Spatial orientation",
+      "difficulty": "medium",
+      "text": "A cube has opposite faces labelled A–D, B–E and C–F. If face A is on top, which face cannot share an edge with the top face?",
+      "options": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 2,
+      "explanation": "Opposite faces of a cube never share an edge. The face opposite A is D.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "88031d6e",
+      "localization_status": "verified",
+      "text": "एक घन के सम्मुख फलक A–D, B–E और C–F अंकित हैं। यदि A वाला फलक ऊपर है, तो कौन-सा फलक ऊपर वाले फलक के साथ कोई किनारा साझा नहीं कर सकता?",
+      "options": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "explanation": "घन के सम्मुख फलकों का कोई साझा किनारा नहीं होता। A का सम्मुख फलक D है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-016",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Critical reasoning",
+      "difficulty": "medium",
+      "text": "A survey asks only people who have already purchased an online course whether they like that course. Most answer yes. Which conclusion is justified without further evidence?",
+      "options": [
+        "Most of all students prefer the course.",
+        "Most of the surveyed purchasers say they like it.",
+        "No non-purchaser would like it.",
+        "The course improves everyone's score."
+      ],
+      "answer": 1,
+      "explanation": "The sample includes purchasers only. Their reported preferences cannot establish everyone's opinion or cause a score improvement.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "aa591c02",
+      "localization_status": "verified",
+      "text": "एक सर्वेक्षण केवल उन लोगों से पूछता है जिन्होंने ऑनलाइन पाठ्यक्रम खरीदा है कि क्या उन्हें वह पसंद है। अधिकांश हाँ कहते हैं। अतिरिक्त प्रमाण के बिना कौन-सा निष्कर्ष उचित है?",
+      "options": [
+        "सभी विद्यार्थियों में अधिकांश पाठ्यक्रम पसंद करते हैं।",
+        "सर्वेक्षण में शामिल खरीदारों में अधिकांश कहते हैं कि उन्हें यह पसंद है।",
+        "कोई गैर-खरीदार इसे पसंद नहीं करेगा।",
+        "पाठ्यक्रम सबके अंक बढ़ाता है।"
+      ],
+      "explanation": "नमूने में केवल खरीदार हैं। उनके उत्तरों से सभी लोगों की पसंद या अंकों में सुधार का कारण सिद्ध नहीं होता।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-017",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "difficulty": "medium",
+      "text": "Two identical functioning bulbs are connected in parallel across an ideal constant-voltage battery. If one branch becomes an open circuit, how does the current through the other bulb change?",
+      "options": [
+        "It doubles.",
+        "It becomes zero.",
+        "It becomes half.",
+        "It stays the same."
+      ],
+      "answer": 3,
+      "explanation": "Both parallel branches have the full battery voltage. Opening one branch leaves the voltage and resistance of the other bulb unchanged, so its current remains the same.",
+      "source": "https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=16",
+      "sourceReviewed": "2026-12-30",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "9ba57be1",
+      "localization_status": "verified",
+      "text": "दो समान, कार्यरत बल्ब आदर्श स्थिर वोल्टेज बैटरी के सिरों पर समानांतर जुड़े हैं। यदि एक शाखा का परिपथ खुल जाए, तो दूसरे बल्ब की धारा में क्या परिवर्तन होगा?",
+      "options": [
+        "दोगुनी हो जाएगी।",
+        "शून्य हो जाएगी।",
+        "आधी हो जाएगी।",
+        "समान रहेगी।"
+      ],
+      "explanation": "दोनों समानांतर शाखाओं पर बैटरी का पूरा वोल्टेज होता है। एक शाखा खुलने से दूसरे बल्ब का वोल्टेज और प्रतिरोध नहीं बदलते, इसलिए उसकी धारा समान रहती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-018",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "difficulty": "medium",
+      "text": "What change is expected when red litmus paper is dipped into an aqueous solution of sodium carbonate?",
+      "options": [
+        "It turns blue.",
+        "It remains red because the solution is neutral.",
+        "It turns yellow.",
+        "It becomes black due to metal formation."
+      ],
+      "answer": 0,
+      "explanation": "An aqueous sodium carbonate solution is alkaline, which changes red litmus to blue.",
+      "source": "https://www.ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classX/science/jelm102.pdf#page=33",
+      "sourceReviewed": "2026-12-30",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "8f51ef66",
+      "localization_status": "verified",
+      "text": "सोडियम कार्बोनेट के जलीय विलयन में लाल लिटमस पत्र डुबाने पर क्या परिवर्तन होगा?",
+      "options": [
+        "वह नीला हो जाता है।",
+        "विलयन उदासीन होने से वह लाल रहता है।",
+        "वह पीला हो जाता है।",
+        "धातु बनने के कारण वह काला हो जाता है।"
+      ],
+      "explanation": "सोडियम कार्बोनेट का जलीय विलयन क्षारीय होता है, जिससे लाल लिटमस नीला हो जाता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-019",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "medium",
+      "text": "A well-watered plant loses water vapour from its aerial parts. What is this process called?",
+      "options": [
+        "Respiration",
+        "Germination",
+        "Transpiration",
+        "Fertilisation"
+      ],
+      "answer": 2,
+      "explanation": "Transpiration is the loss of water vapour from above-ground plant parts, mainly through stomata.",
+      "source": "https://ncert.nic.in/textbook/pdf/jesc105.pdf#page=17",
+      "sourceReviewed": "2026-12-30",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "a75f138f",
+      "localization_status": "verified",
+      "text": "पर्याप्त पानी वाले पौधे के वायवीय भागों से जलवाष्प निकलती है। यह प्रक्रिया क्या कहलाती है?",
+      "options": [
+        "श्वसन",
+        "अंकुरण",
+        "वाष्पोत्सर्जन",
+        "निषेचन"
+      ],
+      "explanation": "पौधे के जमीन से ऊपर के भागों से मुख्यतः रंध्रों के माध्यम से जलवाष्प निकलने की प्रक्रिया वाष्पोत्सर्जन है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-020",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Polity",
+      "difficulty": "medium",
+      "text": "Under the Indian Constitution, Article 108's joint-sitting procedure for an unresolved Bill between the two Houses does not apply to which type of Bill?",
+      "options": [
+        "An ordinary Bill concerning education",
+        "A Money Bill",
+        "An ordinary Bill concerning transport",
+        "An ordinary Bill concerning trade"
+      ],
+      "answer": 1,
+      "explanation": "Article 108(1) explicitly excludes Money Bills from that joint-sitting provision.",
+      "source": "https://www.legislative.gov.in/static/uploads/2025/08/7af1daa22d65f9d04c00ae9b9aa5a799.pdf#page=142",
+      "sourceReviewed": "2026-12-30",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "4c5286a7",
+      "localization_status": "verified",
+      "text": "भारतीय संविधान के अनुच्छेद 108 में दोनों सदनों के बीच विधेयक पर गतिरोध हेतु संयुक्त बैठक का प्रावधान किस प्रकार के विधेयक पर लागू नहीं होता?",
+      "options": [
+        "शिक्षा से संबंधित साधारण विधेयक",
+        "धन विधेयक",
+        "परिवहन से संबंधित साधारण विधेयक",
+        "व्यापार से संबंधित साधारण विधेयक"
+      ],
+      "explanation": "अनुच्छेद 108(1) के संयुक्त बैठक प्रावधान से धन विधेयक को स्पष्ट रूप से बाहर रखा गया है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-021",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Geography",
+      "difficulty": "medium",
+      "text": "Rain falling on opposite slopes of a ridge drains into two separate river systems. What is the ridge separating their drainage areas called?",
+      "options": [
+        "River mouth",
+        "Floodplain",
+        "Meander",
+        "Water divide"
+      ],
+      "answer": 3,
+      "explanation": "A water divide is elevated terrain that separates adjacent drainage basins, directing runoff toward different river systems.",
+      "source": "https://ncert.nic.in/textbook/pdf/kugy103.pdf#page=3",
+      "sourceReviewed": "2026-12-30",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b9b951bd",
+      "localization_status": "verified",
+      "text": "एक पर्वत कटक की विपरीत ढालों पर गिरने वाली वर्षा दो अलग नदी तंत्रों में बहती है। उनके अपवाह क्षेत्रों को अलग करने वाले कटक को क्या कहते हैं?",
+      "options": [
+        "नदी का मुहाना",
+        "बाढ़ का मैदान",
+        "विसर्प",
+        "जल विभाजक"
+      ],
+      "explanation": "जल विभाजक ऊँचा भूभाग है जो पड़ोसी अपवाह द्रोणियों को अलग करता है और पानी को अलग नदी तंत्रों की ओर भेजता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-022",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Economics",
+      "difficulty": "medium",
+      "text": "An economy's gross domestic product at market prices is ₹800 crore and depreciation of fixed capital is ₹60 crore. What is its net domestic product at market prices?",
+      "options": [
+        "₹740 crore",
+        "₹860 crore",
+        "₹800 crore",
+        "₹60 crore"
+      ],
+      "answer": 0,
+      "explanation": "NDP at market prices equals GDP at market prices minus depreciation, giving 800−60=₹740 crore.",
+      "source": "https://ncert.nic.in/dess/pdf/Teaching_Economics_in_India.pdf#page=198",
+      "sourceReviewed": "2026-12-30",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "5234fe48",
+      "localization_status": "verified",
+      "text": "एक अर्थव्यवस्था का बाजार मूल्य पर सकल घरेलू उत्पाद ₹800 करोड़ और स्थिर पूंजी का मूल्यह्रास ₹60 करोड़ है। बाजार मूल्य पर इसका शुद्ध घरेलू उत्पाद कितना है?",
+      "options": [
+        "₹740 करोड़",
+        "₹860 करोड़",
+        "₹800 करोड़",
+        "₹60 करोड़"
+      ],
+      "explanation": "बाजार मूल्य पर NDP = बाजार मूल्य पर GDP − मूल्यह्रास = 800−60=₹740 करोड़।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-023",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Environment",
+      "difficulty": "medium",
+      "text": "In a pond, several feeding paths connect producers, insects, fish and birds, with some species feeding on more than one prey. What term describes these interconnected paths?",
+      "options": [
+        "Ecological pyramid",
+        "Single linear food chain",
+        "Food web",
+        "Mineral cycle"
+      ],
+      "answer": 2,
+      "explanation": "Multiple interlinked food chains form a food web, representing the different feeding relationships in an ecosystem.",
+      "source": "https://www.ncert.nic.in/textbook/pdf/jesc113.pdf#page=4",
+      "sourceReviewed": "2026-12-30",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ab6fb4c6",
+      "localization_status": "verified",
+      "text": "एक तालाब में उत्पादकों, कीटों, मछलियों और पक्षियों के बीच खाने के अनेक मार्ग जुड़े हैं। कुछ प्रजातियाँ एक से अधिक शिकारों को खाती हैं। इन परस्पर जुड़े मार्गों को क्या कहते हैं?",
+      "options": [
+        "पारिस्थितिक पिरामिड",
+        "एक रैखिक खाद्य श्रृंखला",
+        "खाद्य जाल",
+        "खनिज चक्र"
+      ],
+      "explanation": "परस्पर जुड़ी कई खाद्य श्रृंखलाएँ खाद्य जाल बनाती हैं, जो पारितंत्र के विभिन्न पोषण संबंध दर्शाता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-024",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Art and culture",
+      "difficulty": "easy",
+      "text": "Which of the following Indian instruments produces musical notes primarily by plucking strings?",
+      "options": [
+        "Tabla",
+        "Sarod",
+        "Shehnai",
+        "Mridangam"
+      ],
+      "answer": 1,
+      "explanation": "The sarod is played by plucking strings; the tabla and mridangam are percussion instruments, and the shehnai is a wind instrument.",
+      "source": "https://artsandculture.google.com/asset/sarod/TgGFOrp1c2HOag?hl=en",
+      "sourceReviewed": "2026-12-30",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "62d99b06",
+      "localization_status": "verified",
+      "text": "निम्नलिखित में से किस भारतीय वाद्य में मुख्यतः तारों को झंकृत करके स्वर उत्पन्न किए जाते हैं?",
+      "options": [
+        "तबला",
+        "सरोद",
+        "शहनाई",
+        "मृदंगम"
+      ],
+      "explanation": "सरोद तारों को झंकृत करके बजाया जाता है। तबला और मृदंगम ताल वाद्य हैं तथा शहनाई सुषिर वाद्य है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-025",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Subject–verb agreement",
+      "difficulty": "medium",
+      "text": "Choose the correct verb: “The colour of the walls and the design of the floor ___ carefully coordinated.”",
+      "options": [
+        "is",
+        "was",
+        "has been",
+        "are"
+      ],
+      "answer": 3,
+      "explanation": "Two distinct subjects joined by and take a plural verb. Are completes the passive construction.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-026",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Prepositions",
+      "difficulty": "medium",
+      "text": "Choose the correct preposition: “The scientist was entrusted ___ the task of checking the results.”",
+      "options": [
+        "with",
+        "to",
+        "by",
+        "for"
+      ],
+      "answer": 0,
+      "explanation": "The usual construction is entrust someone with a task.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-027",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Antonyms",
+      "difficulty": "medium",
+      "text": "Choose the antonym of “ambiguous” in “The instructions contained an ambiguous phrase.”",
+      "options": [
+        "Unclear",
+        "Vague",
+        "Unambiguous",
+        "Misleading"
+      ],
+      "answer": 2,
+      "explanation": "Ambiguous means open to multiple interpretations; unambiguous means clear and not open to competing interpretations.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-028",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Synonyms",
+      "difficulty": "medium",
+      "text": "Choose the closest meaning of “impeccable” in “Her record of accuracy was impeccable.”",
+      "options": [
+        "Ordinary",
+        "Flawless",
+        "Incomplete",
+        "Unpredictable"
+      ],
+      "answer": 1,
+      "explanation": "Impeccable means faultless or of exceptionally high standard.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-029",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Voice",
+      "difficulty": "medium",
+      "text": "Change to passive voice: “Who opened the gate?”",
+      "options": [
+        "Who did the gate open?",
+        "By whom is the gate opened?",
+        "By whom was the gate opening?",
+        "By whom was the gate opened?"
+      ],
+      "answer": 3,
+      "explanation": "A simple past interrogative with who as subject becomes by whom + was/were + passive subject + past participle.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-030",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Spelling",
+      "difficulty": "easy",
+      "text": "Which spelling is correct?",
+      "options": [
+        "Accommodation",
+        "Accomodation",
+        "Acommodation",
+        "Accommadation"
+      ],
+      "answer": 0,
+      "explanation": "Accommodation has two c's and two m's.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [
+      {
+        "id": "ssc:chsl-t1-m02-e03",
+        "pr": null
+      }
+    ],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-031",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Idioms",
+      "difficulty": "medium",
+      "text": "What does “a dark horse” mean in “The relatively unknown candidate turned out to be a dark horse in the competition”?",
+      "options": [
+        "A person who refuses to compete.",
+        "A person known for losing every contest.",
+        "A little-known competitor who unexpectedly performs well.",
+        "A competitor who openly announces every strategy."
+      ],
+      "answer": 2,
+      "explanation": "A dark horse is a little-known contender whose abilities or success come as a surprise.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B18-P-032",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence order",
+      "difficulty": "medium",
+      "text": "Arrange the sentences into a coherent sequence. P: The repair team then replaced the damaged pipe. Q: Water began leaking from the ceiling. R: After the repair, the ceiling was left to dry. S: An inspection traced the leak to a damaged pipe.",
+      "options": [
+        "Q-P-S-R",
+        "Q-S-P-R",
+        "S-R-Q-P",
+        "P-Q-R-S"
+      ],
+      "answer": 1,
+      "explanation": "The leak is noticed first (Q), the source is identified (S), the repair follows (P), and the drying takes place afterwards (R).",
+      "chapter": "Comprehension"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

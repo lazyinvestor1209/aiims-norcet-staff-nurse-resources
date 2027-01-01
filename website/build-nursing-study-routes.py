@@ -16,6 +16,23 @@ ORIGIN = "https://www.justmockai.com"
 MAX_NATIVE_ROUTES = 4096
 ROUTE = re.compile(r"/nursing/[a-z0-9-]+/study/[a-z0-9-]+/[a-z0-9-]+-[0-9a-f]{16}/")
 MANIFEST = "native-nursing-study-routes.json"
+# Exact public active bank aliases; neither filename parsing nor a newer
+# source automatically changes which bank owns the readable route.
+SHORT_MOCK_ROUTES = {
+    "Chapters/Anatomy-and-Physiology/Mock-Tests/Anatomy-and-Physiology-Mock-01-120-v2.md": "/nursing/anatomy-and-physiology/mock-tests/mock-01/",
+    "Chapters/Anatomy-and-Physiology/Mock-Tests/Anatomy-and-Physiology-Mock-02-120-v2.md": "/nursing/anatomy-and-physiology/mock-tests/mock-02/",
+    "Chapters/Anatomy-and-Physiology/Mock-Tests/Anatomy-and-Physiology-Mock-03-120-v2.md": "/nursing/anatomy-and-physiology/mock-tests/mock-03/",
+    "Chapters/Anatomy-and-Physiology/Mock-Tests/Anatomy-and-Physiology-Mock-04-120-v2.md": "/nursing/anatomy-and-physiology/mock-tests/mock-04/",
+    "Chapters/Anatomy-and-Physiology/Mock-Tests/Anatomy-and-Physiology-Mock-05-120-v2.md": "/nursing/anatomy-and-physiology/mock-tests/mock-05/"
+}
+
+
+def preferred_path(source):
+    return SHORT_MOCK_ROUTES.get(source) or native_path(source)
+
+
+def exact_native_binding(route, source):
+    return native_path(source) == route or SHORT_MOCK_ROUTES.get(source) == route
 
 
 def valid_source(path):
@@ -86,11 +103,27 @@ def plan_routes(site, catalog, held=()):
             if source.is_symlink() or not source.is_file():
                 raise ValueError("Unpublished or unsafe native source")
         result[route] = path
+    # Only exact already-published active chapter mock records receive a
+    # short alias. Archived v1 banks retain their original identity/routes.
+    selected = set(SHORT_MOCK_ROUTES) & sources
+    if selected:
+        metrics = json.loads((site/"study-metrics.json").read_text(encoding="utf-8"))
+        records = [r for c in metrics["chapters"] if c["id"] == "Anatomy-and-Physiology" for r in c["records"]]
+        active = {r["path"] for r in records if r["category"] == "mock" and r["slots"] == 120
+                  and (meta := metrics["resources"].get(r["path"], {})).get("type") == "Mock test"
+                  and not meta.get("historical") and not meta.get("draft")}
+        for source in sorted(selected):
+            route = SHORT_MOCK_ROUTES[source]
+            if source not in active or route in result:
+                raise ValueError("Short mock route is not an exact active bank or collides")
+            result[route] = source
+    if len(result) > MAX_NATIVE_ROUTES:
+        raise ValueError("Native route budget exceeded")
     return result
 
 
 def route_target(site, route):
-    if not ROUTE.fullmatch(route):
+    if not ROUTE.fullmatch(route) and route not in SHORT_MOCK_ROUTES.values():
         raise ValueError("Invalid native reader destination")
     out = site.joinpath(*PurePosixPath(route.strip("/")).parts)/"index.html"
     if any(path.is_symlink() for path in (out, *out.parents) if path.is_relative_to(site)):
@@ -99,7 +132,7 @@ def route_target(site, route):
 
 
 def render_shell(shell, route, source, canonical):
-    if native_path(source) != route or not canonical.startswith(ORIGIN+"/"):
+    if not exact_native_binding(route, source) or not canonical.startswith(ORIGIN+"/"):
         raise ValueError("Unbound native reader source")
     if shell.count("<head>") != 1 or "<base " in shell or '<meta name="nursing-native-source"' in shell or 'rel="canonical"' in shell:
         raise ValueError("Unexpected shared Nursing shell")
@@ -131,7 +164,7 @@ def build(site, held_path):
         # Archived/evidence files stay noindex; only substantive,
         # existing canonical chapter guides or the directory receive authority.
         target = site/"nursing"/chapter/"index.html"
-        canonical = ORIGIN+"/nursing/"+chapter+"/" if target.is_file() else ORIGIN+"/study-directory"
+        canonical = ORIGIN+"/nursing/"+chapter+"/" if target.is_file() else ORIGIN+"/nursing/"
         path = route_target(site, route)
         if path.exists() and f'<meta name="nursing-native-source" content="{html.escape(source, quote=True)}">' not in path.read_text(encoding="utf-8"):
             raise ValueError("Refusing to overwrite non-native public page")
@@ -144,7 +177,7 @@ def build(site, held_path):
         if previous.get("schema") != 1 or not isinstance(previous.get("routes"), dict):
             raise ValueError("Invalid previous native route manifest")
         for route, source in previous["routes"].items():
-            if native_path(source)!=route:
+            if not exact_native_binding(route, source):
                 raise ValueError("Unexpected previous native path identity")
             if route in routes:
                 continue

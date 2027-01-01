@@ -1,0 +1,2037 @@
+[
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-1-1",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Arithmetic",
+      "topic": "Number system",
+      "text": "What is the units digit of 37 × 49 × 52?",
+      "options": [
+        "6",
+        "2",
+        "4",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "Multiply the last digits. 7 × 9 × 2 = 126.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "3a914e31",
+      "localization_status": "verified",
+      "text": "37 × 49 × 52 का इकाई अंक क्या है?",
+      "options": [
+        "6",
+        "2",
+        "4",
+        "8"
+      ],
+      "explanation": "अंतिम अंकों का गुणनफल लें। 7 × 9 × 2 = 126।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-1-2",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Arithmetic",
+      "topic": "Ratio",
+      "text": "A box has red and blue pens in the ratio 5:8. After 9 red pens are added, the ratio becomes 1:1. How many pens were there initially?",
+      "options": [
+        "52",
+        "39",
+        "48",
+        "26"
+      ],
+      "answer": 1,
+      "explanation": "Three parts equal 9, so the original 13 parts equal 39.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "73d48cf7",
+      "localization_status": "verified",
+      "text": "एक डिब्बे में लाल और नीले पेन का अनुपात 5:8 है। 9 लाल पेन जोड़ने पर अनुपात 1:1 हो जाता है। प्रारंभ में कितने पेन थे?",
+      "options": [
+        "52",
+        "39",
+        "48",
+        "26"
+      ],
+      "explanation": "तीन भाग 9 के बराबर हैं, इसलिए मूल 13 भाग 39 के बराबर हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-1-3",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Arithmetic",
+      "topic": "Time and work",
+      "text": "P and Q can paint a wall in 12 and 18 hours respectively. They alternate one-hour shifts starting with Q. How long does the job take?",
+      "options": [
+        "14 h 24 min",
+        "14 h 40 min",
+        "14 h 30 min",
+        "15 h"
+      ],
+      "answer": 2,
+      "explanation": "Seven pairs finish 35/36. Q takes half an hour for the last 1/36.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "eeb9c4e5",
+      "localization_status": "verified",
+      "text": "P और Q एक दीवार को क्रमशः 12 और 18 घंटे में रंग सकते हैं। वे Q से शुरू करके बारी-बारी एक-एक घंटे काम करते हैं। पूरा कार्य कितने समय में होगा?",
+      "options": [
+        "14 घंटे 24 मिनट",
+        "14 घंटे 40 मिनट",
+        "14 घंटे 30 मिनट",
+        "15 घंटे"
+      ],
+      "explanation": "सात जोड़े की पारियों में 35/36 कार्य पूरा होता है। शेष 1/36 कार्य के लिए Q आधा घंटा लेता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-2-1",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Arithmetic",
+      "topic": "Average",
+      "text": "A team scores 24, 31 and 35 runs in three overs. What is the mean per over?",
+      "options": [
+        "29",
+        "32",
+        "30",
+        "31"
+      ],
+      "answer": 2,
+      "explanation": "Divide the total of 90 by 3.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "e4c4b937",
+      "localization_status": "verified",
+      "text": "एक टीम तीन ओवरों में 24, 31 और 35 रन बनाती है। प्रति ओवर औसत कितने रन हैं?",
+      "options": [
+        "29",
+        "32",
+        "30",
+        "31"
+      ],
+      "explanation": "कुल 90 रनों को 3 से भाग दें।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-2-2",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Arithmetic",
+      "topic": "Profit and loss",
+      "text": "An item is marked 40% above cost. What discount on the tag leaves a 12% profit?",
+      "options": [
+        "20%",
+        "28%",
+        "25%",
+        "18%"
+      ],
+      "answer": 0,
+      "explanation": "On cost 100, the reduction is 28 on 140, or 20%.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "d77120d6",
+      "localization_status": "verified",
+      "text": "एक वस्तु का अंकित मूल्य लागत मूल्य से 40% अधिक है। अंकित मूल्य पर कितने प्रतिशत छूट देने से 12% लाभ होगा?",
+      "options": [
+        "20%",
+        "28%",
+        "25%",
+        "18%"
+      ],
+      "explanation": "लागत 100 मानने पर अंकित मूल्य 140 और बिक्री मूल्य 112 होगा। 140 पर 28 की छूट 20% है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-2-3",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Arithmetic",
+      "topic": "Time and distance",
+      "text": "Two cyclists leave opposite ends of a road together. After meeting they take 4 and 9 hours respectively to finish. The faster rides at 18 km/h. Find the road length.",
+      "options": [
+        "216 km",
+        "180 km",
+        "195 km",
+        "150 km"
+      ],
+      "answer": 1,
+      "explanation": "Meeting time is √(4 × 9) = 6 hours. The faster cyclist rides for 6 + 4 hours.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "2886e124",
+      "localization_status": "verified",
+      "text": "दो साइकिल चालक सड़क के विपरीत सिरों से एक साथ चलते हैं। मिलने के बाद उन्हें अपने गंतव्य तक पहुँचने में क्रमशः 4 और 9 घंटे लगते हैं। तेज चालक 18 km/h की चाल से चलता है। सड़क की लंबाई ज्ञात कीजिए।",
+      "options": [
+        "216 km",
+        "180 km",
+        "195 km",
+        "150 km"
+      ],
+      "explanation": "मिलने तक का समय √(4 × 9) = 6 घंटे है। तेज चालक 6 + 4 घंटे चलता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-3-1",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Arithmetic",
+      "topic": "Percentages",
+      "text": "A 250-page file contains 35 pages of tables. What percentage of the pages contain tables?",
+      "options": [
+        "12%",
+        "17.5%",
+        "15%",
+        "14%"
+      ],
+      "answer": 3,
+      "explanation": "35 × 100 / 250 = 14.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "e8d2b436",
+      "localization_status": "verified",
+      "text": "250 पृष्ठों की फाइल में 35 पृष्ठों पर तालिकाएँ हैं। कितने प्रतिशत पृष्ठों पर तालिकाएँ हैं?",
+      "options": [
+        "12%",
+        "17.5%",
+        "15%",
+        "14%"
+      ],
+      "explanation": "35 × 100 / 250 = 14।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-3-2",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Arithmetic",
+      "topic": "Simple interest",
+      "text": "A sum grows to ₹7,680 in 4 years and ₹8,520 in 6 years at simple interest. Find the rate per year.",
+      "options": [
+        "6%",
+        "5%",
+        "7%",
+        "8%"
+      ],
+      "answer": 2,
+      "explanation": "Yearly interest is 420. Principal is 7680 − 1680 = 6000, so the rate is 7%.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "8a6b39ff",
+      "localization_status": "verified",
+      "text": "साधारण ब्याज पर कोई धनराशि 4 वर्षों में ₹7,680 और 6 वर्षों में ₹8,520 हो जाती है। वार्षिक ब्याज दर ज्ञात कीजिए।",
+      "options": [
+        "6%",
+        "5%",
+        "7%",
+        "8%"
+      ],
+      "explanation": "वार्षिक ब्याज ₹420 है। मूलधन 7680 − 1680 = ₹6000 है, इसलिए दर 7% है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-3-3",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Arithmetic",
+      "topic": "Number system",
+      "text": "Find the least positive integer divisible by 18 that leaves remainder 5 when divided by both 7 and 11.",
+      "options": [
+        "468",
+        "544",
+        "1314",
+        "82"
+      ],
+      "answer": 2,
+      "explanation": "Write 77k + 5. Modulo 18 this requires 5(k+1) divisible by 18, so k = 17.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "38a71e6b",
+      "localization_status": "verified",
+      "text": "वह सबसे छोटी धनात्मक पूर्णांक संख्या ज्ञात कीजिए जो 18 से विभाज्य है और जिसे 7 तथा 11 दोनों से अलग-अलग भाग देने पर शेष 5 मिलता है।",
+      "options": [
+        "468",
+        "544",
+        "1314",
+        "82"
+      ],
+      "explanation": "संख्या 77k + 5 लिखें। 18 के मापांक में 5(k + 1) का 18 से विभाज्य होना जरूरी है, इसलिए k = 17।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-4-1",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Arithmetic",
+      "topic": "Ratio",
+      "text": "Split ₹770 between A and B in the ratio 4:7. What does B receive?",
+      "options": [
+        "₹440",
+        "₹490",
+        "₹280",
+        "₹550"
+      ],
+      "answer": 1,
+      "explanation": "Each part is ₹70 and B receives seven.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "73ada43a",
+      "localization_status": "verified",
+      "text": "₹770 को A और B के बीच 4:7 के अनुपात में बाँटिए। B को कितनी राशि मिलेगी?",
+      "options": [
+        "₹440",
+        "₹490",
+        "₹280",
+        "₹550"
+      ],
+      "explanation": "प्रत्येक भाग ₹70 है और B को सात भाग मिलते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-4-2",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Arithmetic",
+      "topic": "Time and work",
+      "text": "Four identical pumps drain 3/5 of a tank in 9 minutes. How many such pumps drain the rest in 4 minutes?",
+      "options": [
+        "6",
+        "8",
+        "5",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "36 pump-minutes drain three fifths. Two fifths need 24 pump-minutes.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "d7972ff3",
+      "localization_status": "verified",
+      "text": "चार समान पंप 9 मिनट में एक टंकी का 3/5 भाग खाली करते हैं। ऐसे कितने पंप शेष भाग को 4 मिनट में खाली करेंगे?",
+      "options": [
+        "6",
+        "8",
+        "5",
+        "9"
+      ],
+      "explanation": "36 पंप-मिनट में तीन-पाँचवाँ भाग खाली होता है। दो-पाँचवाँ भाग खाली करने के लिए 24 पंप-मिनट चाहिए।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-4-3",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Arithmetic",
+      "topic": "Profit and loss",
+      "text": "A trader sells two lamps at the same price, gaining 25% on one and losing 20% on the other. What is the overall result?",
+      "options": [
+        "100/41% loss",
+        "5% loss",
+        "No gain or loss",
+        "2.5% gain"
+      ],
+      "answer": 0,
+      "explanation": "For ₹100 each the costs are ₹80 and ₹125. Loss is 5/205 × 100%.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "5e02ed8c",
+      "localization_status": "verified",
+      "text": "एक व्यापारी दो लैंप एक ही बिक्री मूल्य पर बेचता है। एक पर 25% लाभ और दूसरे पर 20% हानि होती है। कुल परिणाम क्या है?",
+      "options": [
+        "100/41% हानि",
+        "5% हानि",
+        "न लाभ न हानि",
+        "2.5% लाभ"
+      ],
+      "explanation": "दोनों का बिक्री मूल्य ₹100 प्रत्येक मानें; लागत क्रमशः ₹80 और ₹125 है। हानि 5/205 × 100% है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-1-1",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Algebra",
+      "text": "If 3x − 7 = 2x + 9, find x.",
+      "options": [
+        "2",
+        "−16",
+        "8",
+        "16"
+      ],
+      "answer": 3,
+      "explanation": "Subtract 2x and add 7 to both sides.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "aa6f95a5",
+      "localization_status": "verified",
+      "text": "यदि 3x − 7 = 2x + 9 है, तो x ज्ञात कीजिए।",
+      "options": [
+        "2",
+        "−16",
+        "8",
+        "16"
+      ],
+      "explanation": "समीकरण के दोनों पक्षों से 2x घटाएँ और 7 जोड़ें।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-1-2",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Geometry",
+      "text": "Two tangents from P meet a circle with centre O at A and B. If ∠APB is 74°, find ∠AOB.",
+      "options": [
+        "106°",
+        "116°",
+        "53°",
+        "148°"
+      ],
+      "answer": 0,
+      "explanation": "Two right angles at contact leave 180° for P and O together.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "a6c6fee6",
+      "localization_status": "verified",
+      "text": "बिंदु P से खींची गई दो स्पर्श रेखाएँ केंद्र O वाले वृत्त को A और B पर स्पर्श करती हैं। यदि ∠APB = 74° है, तो ∠AOB ज्ञात कीजिए।",
+      "options": [
+        "106°",
+        "116°",
+        "53°",
+        "148°"
+      ],
+      "explanation": "स्पर्श बिंदुओं पर दो समकोण होने से P और O के कोणों का योग 180° है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-1-3",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Mensuration",
+      "text": "A cylinder of radius 6 cm holds water 14 cm deep. A solid sphere of radius 3 cm is submerged fully. Find the new depth if nothing spills.",
+      "options": [
+        "15 cm",
+        "14.5 cm",
+        "16 cm",
+        "17 cm"
+      ],
+      "answer": 0,
+      "explanation": "The sphere displaces 36π cm³ over a base of 36π cm², raising the level 1 cm.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "87319703",
+      "localization_status": "verified",
+      "text": "6 cm त्रिज्या वाले बेलनाकार बर्तन में 14 cm गहराई तक पानी है। उसमें 3 cm त्रिज्या का ठोस गोला पूरी तरह डुबोया जाता है। यदि पानी नहीं छलकता, तो नई गहराई ज्ञात कीजिए।",
+      "options": [
+        "15 cm",
+        "14.5 cm",
+        "16 cm",
+        "17 cm"
+      ],
+      "explanation": "गोला 36π cm³ जल विस्थापित करता है। आधार का क्षेत्रफल 36π cm² है, इसलिए जलस्तर 1 cm बढ़ेगा।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-2-1",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Trigonometry",
+      "text": "For an acute angle θ with opposite side 8 and hypotenuse 17, find sin θ.",
+      "options": [
+        "17/8",
+        "8/17",
+        "8/15",
+        "15/17"
+      ],
+      "answer": 1,
+      "explanation": "Sine equals opposite divided by hypotenuse.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "86454d0c",
+      "localization_status": "verified",
+      "text": "न्यून कोण θ की सम्मुख भुजा 8 और कर्ण 17 है। sin θ ज्ञात कीजिए।",
+      "options": [
+        "17/8",
+        "8/17",
+        "8/15",
+        "15/17"
+      ],
+      "explanation": "ज्या = सम्मुख भुजा / कर्ण।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-2-2",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Data interpretation",
+      "text": "A shop sold 80, 120 and 150 units in April, May and June. What was the percentage increase from May to June?",
+      "options": [
+        "50%",
+        "25%",
+        "20%",
+        "30%"
+      ],
+      "answer": 1,
+      "explanation": "The increase of 30 is measured against 120.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "d3903157",
+      "localization_status": "verified",
+      "text": "एक दुकान ने अप्रैल, मई और जून में क्रमशः 80, 120 और 150 इकाइयाँ बेचीं। मई से जून तक प्रतिशत वृद्धि कितनी थी?",
+      "options": [
+        "50%",
+        "25%",
+        "20%",
+        "30%"
+      ],
+      "explanation": "30 की वृद्धि की गणना 120 के सापेक्ष करें।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-2-3",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Algebra",
+      "text": "For nonzero x, x − 1/x = 3. Find x⁴ + 1/x⁴.",
+      "options": [
+        "119",
+        "121",
+        "79",
+        "117"
+      ],
+      "answer": 0,
+      "explanation": "Squaring gives x² + 1/x² = 11. Square again and subtract 2.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "5dc25f11",
+      "localization_status": "verified",
+      "text": "अशून्य x के लिए x − 1/x = 3 है। x⁴ + 1/x⁴ ज्ञात कीजिए।",
+      "options": [
+        "119",
+        "121",
+        "79",
+        "117"
+      ],
+      "explanation": "वर्ग करने पर x² + 1/x² = 11 है। फिर वर्ग करके 2 घटाएँ।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-3-1",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Geometry",
+      "text": "What is the exterior angle at each vertex of a regular 15-sided polygon?",
+      "options": [
+        "36°",
+        "156°",
+        "12°",
+        "24°"
+      ],
+      "answer": 3,
+      "explanation": "The exterior angles total 360°.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "aba86cdc",
+      "localization_status": "verified",
+      "text": "एक सम 15-भुज बहुभुज के प्रत्येक शीर्ष का बाह्य कोण कितना है?",
+      "options": [
+        "36°",
+        "156°",
+        "12°",
+        "24°"
+      ],
+      "explanation": "बाह्य कोणों का कुल योग 360° है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-3-2",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Mensuration",
+      "text": "A cube has total surface area 294 cm². What is the sum of its edge lengths?",
+      "options": [
+        "84 cm",
+        "56 cm",
+        "49 cm",
+        "98 cm"
+      ],
+      "answer": 0,
+      "explanation": "Each face is 49 cm², so each of twelve edges is 7 cm.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "e563d396",
+      "localization_status": "verified",
+      "text": "एक घन का कुल पृष्ठीय क्षेत्रफल 294 cm² है। उसके सभी किनारों की लंबाइयों का योग कितना है?",
+      "options": [
+        "84 cm",
+        "56 cm",
+        "49 cm",
+        "98 cm"
+      ],
+      "explanation": "प्रत्येक फलक का क्षेत्रफल 49 cm² है, अतः बारह में से प्रत्येक किनारा 7 cm है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-3-3",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Trigonometry",
+      "text": "From two points on the same side of a tower and in line with its foot, 40 m apart on level ground, the angles of elevation are 60° and 30°. Find the height.",
+      "options": [
+        "20√3 m",
+        "60 m",
+        "20 m",
+        "40√3 m"
+      ],
+      "answer": 0,
+      "explanation": "If the nearer distance is x, the farther distance is 3x. Thus x = 20 and height = x√3.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "caf9245a",
+      "localization_status": "verified",
+      "text": "एक मीनार के एक ही ओर, समतल जमीन पर उसके आधार की सीध में 40 m दूर स्थित दो बिंदुओं से शीर्ष के उन्नयन कोण 60° और 30° हैं। मीनार की ऊँचाई ज्ञात कीजिए।",
+      "options": [
+        "20√3 m",
+        "60 m",
+        "20 m",
+        "40√3 m"
+      ],
+      "explanation": "निकट बिंदु की दूरी x और दूर वाले की दूरी 3x है। इसलिए x = 20 और ऊँचाई = x√3।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-4-1",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Data interpretation",
+      "text": "A library issued 45 history, 65 science and 90 fiction titles. What share was fiction?",
+      "options": [
+        "40%",
+        "55%",
+        "50%",
+        "45%"
+      ],
+      "answer": 3,
+      "explanation": "Fiction accounts for 90 out of 200.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c1a2a83e",
+      "localization_status": "verified",
+      "text": "एक पुस्तकालय ने इतिहास की 45, विज्ञान की 65 और कथा-साहित्य की 90 पुस्तकें जारी कीं। कथा-साहित्य का हिस्सा कितने प्रतिशत था?",
+      "options": [
+        "40%",
+        "55%",
+        "50%",
+        "45%"
+      ],
+      "explanation": "कुल 200 पुस्तकों में 90 कथा-साहित्य की थीं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-4-2",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Algebra",
+      "text": "If a + b = 13 and a² + b² = 97, find ab.",
+      "options": [
+        "72",
+        "36",
+        "48",
+        "24"
+      ],
+      "answer": 1,
+      "explanation": "Twice the product is 169 − 97.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "e0b22c53",
+      "localization_status": "verified",
+      "text": "यदि a + b = 13 और a² + b² = 97, तो ab ज्ञात कीजिए।",
+      "options": [
+        "72",
+        "36",
+        "48",
+        "24"
+      ],
+      "explanation": "गुणनफल का दोगुना 169 − 97 है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-4-3",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Geometry",
+      "text": "In triangle ABC, DE is parallel to BC with D on AB and E on AC. AD:DB = 3:2. The area of DBCE is 80 cm². Find the area of ADE.",
+      "options": [
+        "30 cm²",
+        "72 cm²",
+        "48 cm²",
+        "45 cm²"
+      ],
+      "answer": 3,
+      "explanation": "Similar triangles have areas in ratio 9:25. The remaining 16 parts equal 80, so 9 parts equal 45.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "26ec9a35",
+      "localization_status": "verified",
+      "text": "त्रिभुज ABC में DE, BC के समानांतर है। D, AB पर और E, AC पर है। AD:DB = 3:2 है। DBCE का क्षेत्रफल 80 cm² है। ADE का क्षेत्रफल ज्ञात कीजिए।",
+      "options": [
+        "30 cm²",
+        "72 cm²",
+        "48 cm²",
+        "45 cm²"
+      ],
+      "explanation": "समरूप त्रिभुजों के क्षेत्रफल का अनुपात 9:25 है। शेष 16 भाग 80 हैं, अतः 9 भाग 45 हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-5-1",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Algebra",
+      "text": "For nonzero x, simplify (x³ × x⁴) ÷ x².",
+      "options": [
+        "x⁹",
+        "x⁵",
+        "x⁴",
+        "x⁶"
+      ],
+      "answer": 1,
+      "explanation": "Add the powers when multiplying and subtract the power when dividing: 3 + 4 − 2 = 5.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "7bdf2afd",
+      "localization_status": "verified",
+      "text": "शून्येतर x के लिए (x³ × x⁴) ÷ x² को सरल कीजिए।",
+      "options": [
+        "x⁹",
+        "x⁵",
+        "x⁴",
+        "x⁶"
+      ],
+      "explanation": "गुणा में घातें जोड़ते हैं और भाग में घटाते हैं: 3 + 4 − 2 = 5।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-5-2",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Geometry",
+      "text": "Opposite angles of a cyclic quadrilateral measure (3x + 10)° and (2x + 20)°. Find the larger of these two angles.",
+      "options": [
+        "90°",
+        "110°",
+        "80°",
+        "100°"
+      ],
+      "answer": 3,
+      "explanation": "Opposite angles of a cyclic quadrilateral sum to 180°. Thus 5x + 30 = 180, x = 30, and the angles are 100° and 80°.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "dcf5029c",
+      "localization_status": "verified",
+      "text": "एक चक्रीय चतुर्भुज के सम्मुख कोण (3x + 10)° और (2x + 20)° हैं। इन दोनों में बड़ा कोण ज्ञात कीजिए।",
+      "options": [
+        "90°",
+        "110°",
+        "80°",
+        "100°"
+      ],
+      "explanation": "चक्रीय चतुर्भुज के सम्मुख कोणों का योग 180° होता है। अतः 5x + 30 = 180, x = 30 तथा कोण 100° और 80° हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-5-3",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Trigonometry",
+      "text": "For an acute angle θ, tan θ + cot θ = 4. Find sec² θ + cosec² θ.",
+      "options": [
+        "16",
+        "14",
+        "18",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "Squaring gives tan² θ + cot² θ + 2 = 16 because tan θ cot θ = 1. Adding the identities sec² θ = 1 + tan² θ and cosec² θ = 1 + cot² θ gives the same expression.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "e65b3682",
+      "localization_status": "verified",
+      "text": "न्यून कोण θ के लिए tan θ + cot θ = 4 है। sec² θ + cosec² θ का मान ज्ञात कीजिए।",
+      "options": [
+        "16",
+        "14",
+        "18",
+        "8"
+      ],
+      "explanation": "वर्ग करने पर tan² θ + cot² θ + 2 = 16 मिलता है, क्योंकि tan θ cot θ = 1। sec² θ = 1 + tan² θ और cosec² θ = 1 + cot² θ जोड़ने पर यही व्यंजक प्राप्त होता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-5-4",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Mensuration",
+      "text": "Find the arc length of a circle of radius 15 cm when the arc subtends 60° at the centre.",
+      "options": [
+        "15π cm",
+        "10π cm",
+        "5π cm",
+        "2.5π cm"
+      ],
+      "answer": 2,
+      "explanation": "The arc is 60/360 = 1/6 of the circumference 30π cm, giving 5π cm.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "48a9982c",
+      "localization_status": "verified",
+      "text": "15 cm त्रिज्या वाले वृत्त के केंद्र पर 60° का कोण बनाने वाले चाप की लंबाई ज्ञात कीजिए।",
+      "options": [
+        "15π cm",
+        "10π cm",
+        "5π cm",
+        "2.5π cm"
+      ],
+      "explanation": "चाप की लंबाई परिधि 30π cm का 60/360 = 1/6 भाग है, अर्थात 5π cm।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-5-5",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Data interpretation",
+      "text": "In a score table, 24 students in group A have mean score 18 and 16 students in group B have mean score 23. What is the combined mean?",
+      "options": [
+        "20.5",
+        "19.5",
+        "21",
+        "20"
+      ],
+      "answer": 3,
+      "explanation": "The combined total is 24 × 18 + 16 × 23 = 800. Divide by all 40 students to get 20.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "729cddf8",
+      "localization_status": "verified",
+      "text": "एक अंक तालिका में समूह A के 24 विद्यार्थियों के औसत अंक 18 और समूह B के 16 विद्यार्थियों के औसत अंक 23 हैं। संयुक्त औसत कितना है?",
+      "options": [
+        "20.5",
+        "19.5",
+        "21",
+        "20"
+      ],
+      "explanation": "कुल अंक 24 × 18 + 16 × 23 = 800 हैं। इन्हें कुल 40 विद्यार्थियों से भाग देने पर 20 मिलता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-5-6",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Geometry",
+      "text": "A right triangle has perpendicular sides 9 cm and 12 cm. What is the radius of its inscribed circle?",
+      "options": [
+        "3 cm",
+        "4 cm",
+        "6 cm",
+        "4.5 cm"
+      ],
+      "answer": 0,
+      "explanation": "The hypotenuse is 15 cm. For a right triangle the inradius is (leg + leg − hypotenuse)/2 = (9 + 12 − 15)/2 = 3 cm.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c573fd33",
+      "localization_status": "verified",
+      "text": "एक समकोण त्रिभुज की परस्पर लंबवत भुजाएँ 9 cm और 12 cm हैं। उसके अंतःवृत्त की त्रिज्या कितनी है?",
+      "options": [
+        "3 cm",
+        "4 cm",
+        "6 cm",
+        "4.5 cm"
+      ],
+      "explanation": "कर्ण 15 cm है। समकोण त्रिभुज की अंतःत्रिज्या (लंब + आधार − कर्ण)/2 = (9 + 12 − 15)/2 = 3 cm है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-5-7",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Trigonometry",
+      "text": "Evaluate cos 0° + sin 90°.",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "√2"
+      ],
+      "answer": 2,
+      "explanation": "Each term equals 1, so their sum is 2.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "f33c0cd1",
+      "localization_status": "verified",
+      "text": "cos 0° + sin 90° का मान ज्ञात कीजिए।",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "√2"
+      ],
+      "explanation": "दोनों पदों का मान 1 है, अतः योग 2 है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-5-8",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Algebra",
+      "text": "Find the remainder when 2x³ − x + 5 is divided by x + 2.",
+      "options": [
+        "9",
+        "−9",
+        "−13",
+        "19"
+      ],
+      "answer": 1,
+      "explanation": "By the remainder theorem, evaluate the polynomial at x = −2: −16 + 2 + 5 = −9.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "2c594ede",
+      "localization_status": "verified",
+      "text": "2x³ − x + 5 को x + 2 से भाग देने पर शेषफल कितना होगा?",
+      "options": [
+        "9",
+        "−9",
+        "−13",
+        "19"
+      ],
+      "explanation": "शेषफल प्रमेय के अनुसार x = −2 रखने पर −16 + 2 + 5 = −9 मिलता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-5-9",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Mensuration",
+      "text": "A solid consists of a cylinder of radius 3 cm and height 7 cm with a cone of the same radius and vertical height 4 cm fixed on top. What is the total exposed surface area including the flat bottom?",
+      "options": [
+        "66π cm²",
+        "75π cm²",
+        "57π cm²",
+        "63π cm²"
+      ],
+      "answer": 0,
+      "explanation": "The cone has slant height 5 cm. The exposed surfaces are cylinder curved area 42π, cone curved area 15π and cylinder base 9π. The joined circular faces are not exposed. Total 66π.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "3c0206a3",
+      "localization_status": "verified",
+      "text": "एक ठोस आकृति में 3 cm त्रिज्या और 7 cm ऊँचाई वाले बेलन के ऊपर समान त्रिज्या और 4 cm लंबवत ऊँचाई वाला शंकु जुड़ा है। नीचे के समतल आधार सहित कुल खुला पृष्ठीय क्षेत्रफल कितना है?",
+      "options": [
+        "66π cm²",
+        "75π cm²",
+        "57π cm²",
+        "63π cm²"
+      ],
+      "explanation": "शंकु की तिर्यक ऊँचाई 5 cm है। बेलन का वक्र पृष्ठ 42π, शंकु का वक्र पृष्ठ 15π तथा बेलन का आधार 9π है। जुड़े हुए वृत्ताकार पृष्ठ खुले नहीं हैं। कुल 66π cm² है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-6-1",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Algebra",
+      "text": "Which expression equals (2a−b)² for all real a and b?",
+      "options": [
+        "2a²−4ab+b²",
+        "4a²−4ab+b²",
+        "4a²+4ab+b²",
+        "4a²−b²"
+      ],
+      "answer": 1,
+      "explanation": "Apply (u−v)²=u²−2uv+v² with u=2a and v=b.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-6-2",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Algebra",
+      "text": "For x≠−3, simplify (x²−9)/(x+3).",
+      "options": [
+        "x+3",
+        "x−9",
+        "x−3",
+        "x²−3"
+      ],
+      "answer": 2,
+      "explanation": "Factor the numerator as (x−3)(x+3), then cancel the nonzero factor x+3.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-6-3",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Algebra",
+      "text": "For positive x and y, x²+y²=58 and xy=21. Find (x+y)/(x−y) if x>y.",
+      "options": [
+        "4/5",
+        "7/4",
+        "5/2",
+        "2/5"
+      ],
+      "answer": 2,
+      "explanation": "The square of the sum is 58+42=100 and the square of the difference is 58−42=16. Since both are positive, the ratio is 10/4=5/2.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-6-4",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Geometry",
+      "text": "Two interior angles of a triangle measure 37° and 68°. Find the third interior angle.",
+      "options": [
+        "75°",
+        "85°",
+        "65°",
+        "105°"
+      ],
+      "answer": 0,
+      "explanation": "The three interior angles total 180°, so the missing angle is 180−37−68=75°.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-6-5",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Geometry",
+      "text": "The equal sides of an isosceles triangle measure 13 cm each and its base measures 10 cm. What is its area?",
+      "options": [
+        "50 cm²",
+        "120 cm²",
+        "65 cm²",
+        "60 cm²"
+      ],
+      "answer": 3,
+      "explanation": "The altitude bisects the base. Its height is √(13²−5²)=12 cm, giving area 10×12/2=60 cm².",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-6-6",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Geometry",
+      "text": "In a right triangle, the altitude from the right angle cuts the hypotenuse into segments of lengths 4 cm and 9 cm. What is the altitude length?",
+      "options": [
+        "12 cm",
+        "6.5 cm",
+        "6 cm",
+        "√13 cm"
+      ],
+      "answer": 2,
+      "explanation": "By similarity, the altitude squared equals the product of the two segments: h²=4×9=36.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-6-7",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Mensuration",
+      "text": "A rectangular hall is 18 m long and 12 m wide. How many square metres of carpet cover the floor completely?",
+      "options": [
+        "240 m²",
+        "216 m²",
+        "108 m²",
+        "60 m²"
+      ],
+      "answer": 1,
+      "explanation": "Floor area is length times width, 18×12=216 m².",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-6-8",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Mensuration",
+      "text": "A trapezium has parallel sides of lengths 14 cm and 22 cm. Its area is 162 cm². What is its perpendicular height?",
+      "options": [
+        "12 cm",
+        "6 cm",
+        "9 cm",
+        "18 cm"
+      ],
+      "answer": 2,
+      "explanation": "Area=(14+22)×h/2=18h. Thus h=162/18=9 cm.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-6-9",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Mensuration",
+      "text": "A cylindrical road roller of radius 35 cm and length 1 m makes 20 complete revolutions without slipping. What total area of road does it cover, assuming no overlaps?",
+      "options": [
+        "14π m²",
+        "20π m²",
+        "7π m²",
+        "28π m²"
+      ],
+      "answer": 0,
+      "explanation": "One revolution advances one circumference, 2π×0.35=0.7π m. Multiply by width 1 m and by 20 revolutions.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-6-10",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Trigonometry",
+      "text": "Evaluate tan 45° divided by sin 30°.",
+      "options": [
+        "1",
+        "√3",
+        "2",
+        "1/2"
+      ],
+      "answer": 2,
+      "explanation": "tan 45°=1 and sin 30°=1/2, giving 2.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-6-11",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Trigonometry",
+      "text": "For an acute angle θ, cot θ=7/24. What is cos θ?",
+      "options": [
+        "24/7",
+        "24/25",
+        "7/25",
+        "7/24"
+      ],
+      "answer": 2,
+      "explanation": "Take adjacent side 7 and opposite side 24. The hypotenuse is 25, so cos θ=7/25.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-6-12",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Trigonometry",
+      "text": "From the top of a 30 m lighthouse, the angles of depression of two boats lying on opposite sides along a straight horizontal line through its foot are 30° and 45°. Find their separation.",
+      "options": [
+        "60√3 m",
+        "30(√3+1) m",
+        "30(√3−1) m",
+        "30/√3 m"
+      ],
+      "answer": 1,
+      "explanation": "The horizontal distances to the foot are 30/tan30°=30√3 and 30/tan45°=30. Add them because the boats are on opposite sides.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-6-13",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Data interpretation",
+      "text": "A canteen sold 48 vegetarian, 36 rice and 16 snack meals on Monday. How many meals were sold altogether?",
+      "options": [
+        "116",
+        "100",
+        "96",
+        "84"
+      ],
+      "answer": 1,
+      "explanation": "Add the three categories: 48+36+16=100.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-6-14",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Data interpretation",
+      "text": "A branch recorded 240 applications, of which 180 were approved. Another branch recorded 360 applications, of which 240 were approved. What was the combined approval percentage?",
+      "options": [
+        "66⅔%",
+        "75%",
+        "70%",
+        "72%"
+      ],
+      "answer": 2,
+      "explanation": "Combined approvals are 420, and applications total 600. The rate is 420/600×100=70%.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-6-15",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Advanced mathematics",
+      "topic": "Data interpretation",
+      "text": "Three factories made 400, 500 and 600 units respectively. Their rejection rates were 5%, 4% and 3%. After excluding rejected units, what fraction of the combined output was accepted?",
+      "options": [
+        "29/30",
+        "24/25",
+        "19/20",
+        "721/750"
+      ],
+      "answer": 3,
+      "explanation": "Rejected units are 20+20+18=58. Accepted units are 1,442 out of 1,500, simplifying to 721/750.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-1-1",
+      "subject": "Reasoning",
+      "chapter": "Verbal reasoning",
+      "topic": "Direction",
+      "text": "At sunrise Meera faces east. She turns left twice and then right. Which way is she facing?",
+      "options": [
+        "East",
+        "North",
+        "South",
+        "West"
+      ],
+      "answer": 1,
+      "explanation": "Follow east to north, west and then north.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "4cd84b27",
+      "localization_status": "verified",
+      "text": "सूर्योदय के समय मीरा पूर्व की ओर मुँह करके खड़ी है। वह दो बार बाईं ओर और फिर एक बार दाईं ओर मुड़ती है। अब उसका मुँह किस दिशा में है?",
+      "options": [
+        "पूर्व",
+        "उत्तर",
+        "दक्षिण",
+        "पश्चिम"
+      ],
+      "explanation": "पूर्व से उत्तर, फिर पश्चिम और फिर उत्तर की ओर मुड़ती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-1-2",
+      "subject": "Reasoning",
+      "chapter": "Verbal reasoning",
+      "topic": "Word building",
+      "text": "Which word can be made from the letters of RELOCATION without reusing a letter position?",
+      "options": [
+        "LOCAL",
+        "CARTONER",
+        "CORAL",
+        "RATIOONN"
+      ],
+      "answer": 2,
+      "explanation": "CORAL uses one of each available letter. The others need an extra R, L or N.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "777736a2",
+      "localization_status": "verified",
+      "text": "RELOCATION के अक्षरों से कौन-सा शब्द बनाया जा सकता है, यदि किसी अक्षर के एक स्थान का दोबारा उपयोग न किया जाए?",
+      "options": [
+        "LOCAL",
+        "CARTONER",
+        "CORAL",
+        "RATIOONN"
+      ],
+      "explanation": "CORAL में हर आवश्यक अक्षर उपलब्ध है। अन्य विकल्पों के लिए अतिरिक्त R, L या N चाहिए।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

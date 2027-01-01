@@ -1,0 +1,808 @@
+{
+  "status": "unreviewed-draft-not-published",
+  "section": "english",
+  "examProfile": "cgl-2026-tier1",
+  "questions": [
+    {
+      "id": "ssc:cgl-t1-m13-e01",
+      "chapterId": "english-grammar",
+      "topicId": "subject-verb-agreement",
+      "objective": "Apply agreement to original SSC mock 13 English item 1",
+      "difficulty": "easy",
+      "text": "Which sentence has correct subject–verb agreement?",
+      "options": [
+        "The timetable of the buses are posted.",
+        "The timetable of the buses is posted.",
+        "The timetable of the buses have posted.",
+        "The timetable of the buses were posted."
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Incorrect: The subject is singular 'timetable'; plural 'are' incorrectly agrees with buses.",
+        "Correct: The singular subject 'timetable' requires 'is', irrespective of the intervening plural noun 'buses'.",
+        "Incorrect: 'Have posted' turns the subject into the doer of posting and lacks the required construction.",
+        "Incorrect: 'Were' is plural, but the head subject timetable is singular."
+      ],
+      "rationale": "The singular subject 'timetable' requires 'is', irrespective of the intervening plural noun 'buses'.\n\nA. Incorrect: The subject is singular 'timetable'; plural 'are' incorrectly agrees with buses.\n\nB. Correct: The singular subject 'timetable' requires 'is', irrespective of the intervening plural noun 'buses'.\n\nC. Incorrect: 'Have posted' turns the subject into the doer of posting and lacks the required construction.\n\nD. Incorrect: 'Were' is plural, but the head subject timetable is singular.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Unreviewed original SSC CGL 2026 mock candidate; not PYQ. SSC official notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e02",
+      "chapterId": "english-grammar",
+      "topicId": "prepositions",
+      "objective": "Apply preposition to original SSC mock 13 English item 2",
+      "difficulty": "easy",
+      "text": "Fill the blank: The accountant is proficient ___ auditing.",
+      "options": [
+        "in",
+        "on",
+        "for",
+        "beside"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Correct: The standard collocation for a field of competence is 'proficient in'.",
+        "Incorrect: 'On auditing' does not form the standard proficiency collocation used here.",
+        "Incorrect: 'For auditing' expresses purpose rather than expertise in a subject.",
+        "Incorrect: 'proficient beside auditing' does not express competence in the activity; 'beside' indicates spatial proximity."
+      ],
+      "rationale": "The standard collocation for a field of competence is 'proficient in'.\n\nA. Correct: The standard collocation for a field of competence is 'proficient in'.\n\nB. Incorrect: 'On auditing' does not form the standard proficiency collocation used here.\n\nC. Incorrect: 'For auditing' expresses purpose rather than expertise in a subject.\n\nD. Incorrect: 'proficient beside auditing' does not express competence in the activity; 'beside' indicates spatial proximity.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Unreviewed original SSC CGL 2026 mock candidate; not PYQ. SSC official notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e03",
+      "chapterId": "english-vocabulary",
+      "topicId": "synonyms",
+      "objective": "Apply synonym to original SSC mock 13 English item 3",
+      "difficulty": "easy",
+      "text": "Select the closest synonym of meticulous.",
+      "options": [
+        "Hasty",
+        "Thorough",
+        "Careless",
+        "Vague"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Incorrect: Hasty means done too quickly and does not imply care.",
+        "Correct: Meticulous means showing great attention to detail; thorough best conveys this.",
+        "Incorrect: Careless is the opposite of meticulous.",
+        "Incorrect: Vague means imprecise or unclear rather than detailed."
+      ],
+      "rationale": "Meticulous means showing great attention to detail; thorough best conveys this.\n\nA. Incorrect: Hasty means done too quickly and does not imply care.\n\nB. Correct: Meticulous means showing great attention to detail; thorough best conveys this.\n\nC. Incorrect: Careless is the opposite of meticulous.\n\nD. Incorrect: Vague means imprecise or unclear rather than detailed.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Unreviewed original SSC CGL 2026 mock candidate; not PYQ. SSC official notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e04",
+      "chapterId": "english-vocabulary",
+      "topicId": "antonyms",
+      "objective": "Select the opposite of transient in an original disruption context",
+      "difficulty": "easy",
+      "text": "Choose the antonym of 'transient' as used in 'transient disruption'.",
+      "options": [
+        "Permanent",
+        "Brief",
+        "Fleeting",
+        "Temporary"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Correct: Transient describes something short-lived; permanent means lasting or enduring.",
+        "Incorrect: Brief is close in meaning to transient.",
+        "Incorrect: Fleeting also means short-lived.",
+        "Incorrect: Temporary is a synonym rather than an antonym."
+      ],
+      "rationale": "Transient describes something short-lived; permanent means lasting or enduring.\n\nA. Correct: Transient describes something short-lived; permanent means lasting or enduring.\n\nB. Incorrect: Brief is close in meaning to transient.\n\nC. Incorrect: Fleeting also means short-lived.\n\nD. Incorrect: Temporary is a synonym rather than an antonym.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Unreviewed original SSC CGL 2026 mock candidate; not PYQ. SSC official notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e05",
+      "chapterId": "english-vocabulary",
+      "topicId": "spelling",
+      "objective": "Recognise the spelling of entrepreneur from a contextual definition",
+      "difficulty": "easy",
+      "text": "Which option correctly spells the word meaning a person who starts and runs a business, taking financial risk?",
+      "options": [
+        "Entreprenuer",
+        "Entrepreneur",
+        "Entreprenur",
+        "Entreprenueur"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Incorrect: The 'e' and 'u' in the final portion are wrongly ordered.",
+        "Correct: The correct English spelling is entrepreneur (e-n-t-r-e-p-r-e-n-e-u-r).",
+        "Incorrect: An 'e' is missing from the final '-neur' portion.",
+        "Incorrect: Adds an extra 'u' before the last syllable."
+      ],
+      "rationale": "The correct English spelling is entrepreneur (e-n-t-r-e-p-r-e-n-e-u-r).\n\nA. Incorrect: The 'e' and 'u' in the final portion are wrongly ordered.\n\nB. Correct: The correct English spelling is entrepreneur (e-n-t-r-e-p-r-e-n-e-u-r).\n\nC. Incorrect: An 'e' is missing from the final '-neur' portion.\n\nD. Incorrect: Adds an extra 'u' before the last syllable.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Unreviewed original SSC CGL 2026 mock candidate; not PYQ. SSC official notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e06",
+      "chapterId": "english-grammar",
+      "topicId": "articles",
+      "objective": "Apply article to original SSC mock 13 English item 6",
+      "difficulty": "easy",
+      "text": "Choose the article: He applied for ___ MBA course.",
+      "options": [
+        "an",
+        "a",
+        "the",
+        "no article"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Correct: MBA begins with vowel sound /em/, so use 'an'.",
+        "Incorrect: 'A MBA' violates pronunciation-based article selection because M sounds like 'em'.",
+        "Incorrect: 'The MBA' would specify an already-known course, not the indefinite introduction.",
+        "Incorrect: Omitting the article leaves an ungrammatical indefinite singular count noun in this sentence."
+      ],
+      "rationale": "MBA begins with vowel sound /em/, so use 'an'.\n\nA. Correct: MBA begins with vowel sound /em/, so use 'an'.\n\nB. Incorrect: 'A MBA' violates pronunciation-based article selection because M sounds like 'em'.\n\nC. Incorrect: 'The MBA' would specify an already-known course, not the indefinite introduction.\n\nD. Incorrect: Omitting the article leaves an ungrammatical indefinite singular count noun in this sentence.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Unreviewed original SSC CGL 2026 mock candidate; not PYQ. SSC official notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e07",
+      "chapterId": "english-grammar",
+      "topicId": "voice",
+      "objective": "Apply active-voice to original SSC mock 13 English item 7",
+      "difficulty": "easy",
+      "text": "Change to active voice: 'The report was signed by the officer.'",
+      "options": [
+        "The report signed the officer.",
+        "The officer signed the report.",
+        "The officer signs the report.",
+        "The officer had signed the report."
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Incorrect: The records did not sign the officer; this reverses the agent.",
+        "Correct: Simple past passive changes to simple past active with officer as subject.",
+        "Incorrect: 'Signs' is present tense, while the original is simple past.",
+        "Incorrect: 'Had signed' changes the source simple past to past perfect."
+      ],
+      "rationale": "Simple past passive changes to simple past active with officer as subject.\n\nA. Incorrect: The records did not sign the officer; this reverses the agent.\n\nB. Correct: Simple past passive changes to simple past active with officer as subject.\n\nC. Incorrect: 'Signs' is present tense, while the original is simple past.\n\nD. Incorrect: 'Had signed' changes the source simple past to past perfect.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Unreviewed original SSC CGL 2026 mock candidate; not PYQ. SSC official notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e08",
+      "chapterId": "english-grammar",
+      "topicId": "tenses",
+      "objective": "Apply past-perfect to original SSC mock 13 English item 8",
+      "difficulty": "easy",
+      "text": "By the time the ferry arrived, we ___ the fare.",
+      "options": [
+        "have paid",
+        "will pay",
+        "had paid",
+        "pay"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Incorrect: 'Have paid' is present perfect and conflicts with this completed past reference.",
+        "Incorrect: 'Will pay' places payment in the future instead of before arrival.",
+        "Correct: Past perfect indicates payment completed before the past arrival.",
+        "Incorrect: Simple present 'pay' does not show the earlier completed past action."
+      ],
+      "rationale": "Past perfect indicates payment completed before the past arrival.\n\nA. Incorrect: 'Have paid' is present perfect and conflicts with this completed past reference.\n\nB. Incorrect: 'Will pay' places payment in the future instead of before arrival.\n\nC. Correct: Past perfect indicates payment completed before the past arrival.\n\nD. Incorrect: Simple present 'pay' does not show the earlier completed past action.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Unreviewed original SSC CGL 2026 mock candidate; not PYQ. SSC official notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e09",
+      "chapterId": "english-vocabulary",
+      "topicId": "idioms",
+      "objective": "Apply idiom to original SSC mock 13 English item 9",
+      "difficulty": "easy",
+      "text": "What does 'break the ice' mean in a first meeting?",
+      "options": [
+        "End the meeting",
+        "Cause a dispute",
+        "Ignore all participants",
+        "Ease initial awkwardness"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "Incorrect: Ending a meeting is not an idiom for easing social tension.",
+        "Incorrect: Causing a dispute is the opposite of social ease.",
+        "Incorrect: Ignoring participants does not mean breaking the ice.",
+        "Correct: The idiom means helping people feel more comfortable initially."
+      ],
+      "rationale": "The idiom means helping people feel more comfortable initially.\n\nA. Incorrect: Ending a meeting is not an idiom for easing social tension.\n\nB. Incorrect: Causing a dispute is the opposite of social ease.\n\nC. Incorrect: Ignoring participants does not mean breaking the ice.\n\nD. Correct: The idiom means helping people feel more comfortable initially.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Unreviewed original SSC CGL 2026 mock candidate; not PYQ. SSC official notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e10",
+      "chapterId": "english-grammar",
+      "topicId": "comparatives",
+      "objective": "Apply comparative to original SSC mock 13 English item 10",
+      "difficulty": "medium",
+      "text": "Choose the correct comparison within one group.",
+      "options": [
+        "This machine is faster than any other machine in the lab.",
+        "This machine is faster than any machine in the lab.",
+        "This machine is most faster than other machines.",
+        "This machine is fastly than any other machine."
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Correct: 'Any other' properly excludes the compared member of the same group.",
+        "Incorrect: 'Any machine' can include the same machine being compared, yielding a self-comparison.",
+        "Incorrect: 'Most faster' incorrectly combines superlative and comparative forms.",
+        "Incorrect: 'Fastly' is not the correct comparative adjective/adverb form."
+      ],
+      "rationale": "'Any other' properly excludes the compared member of the same group.\n\nA. Correct: 'Any other' properly excludes the compared member of the same group.\n\nB. Incorrect: 'Any machine' can include the same machine being compared, yielding a self-comparison.\n\nC. Incorrect: 'Most faster' incorrectly combines superlative and comparative forms.\n\nD. Incorrect: 'Fastly' is not the correct comparative adjective/adverb form.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Unreviewed original SSC CGL 2026 mock candidate; not PYQ. SSC official notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e11",
+      "chapterId": "english-grammar",
+      "topicId": "conditionals",
+      "objective": "Apply conditional to original SSC mock 13 English item 11",
+      "difficulty": "medium",
+      "text": "If she had checked the address, she ___ the mistake.",
+      "options": [
+        "will avoid",
+        "would have avoided",
+        "avoids",
+        "would avoid"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Incorrect: 'Will avoid' describes future action, not an unreal completed past possibility.",
+        "Correct: The third conditional expresses an unreal past outcome using would have + participle.",
+        "Incorrect: 'Avoids' is simple present, not the third conditional result.",
+        "Incorrect: 'Would avoid' is used with hypothetical present contexts, not the completed past condition."
+      ],
+      "rationale": "The third conditional expresses an unreal past outcome using would have + participle.\n\nA. Incorrect: 'Will avoid' describes future action, not an unreal completed past possibility.\n\nB. Correct: The third conditional expresses an unreal past outcome using would have + participle.\n\nC. Incorrect: 'Avoids' is simple present, not the third conditional result.\n\nD. Incorrect: 'Would avoid' is used with hypothetical present contexts, not the completed past condition.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Unreviewed original SSC CGL 2026 mock candidate; not PYQ. SSC official notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e12",
+      "chapterId": "english-vocabulary",
+      "topicId": "one-word-substitution",
+      "objective": "Apply one-word to original SSC mock 13 English item 12",
+      "difficulty": "easy",
+      "text": "A scholar of ancient inscriptions is called a(n) ___.",
+      "options": [
+        "ornithologist",
+        "cartographer",
+        "epigraphist",
+        "geologist"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Incorrect: Ornithologists study birds, not ancient inscriptions.",
+        "Incorrect: Cartographers create maps.",
+        "Correct: An epigraphist studies written inscriptions; other professions study birds, maps or Earth.",
+        "Incorrect: Geologists study Earth materials and processes."
+      ],
+      "rationale": "An epigraphist studies written inscriptions; other professions study birds, maps or Earth.\n\nA. Incorrect: Ornithologists study birds, not ancient inscriptions.\n\nB. Incorrect: Cartographers create maps.\n\nC. Correct: An epigraphist studies written inscriptions; other professions study birds, maps or Earth.\n\nD. Incorrect: Geologists study Earth materials and processes.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Unreviewed original SSC CGL 2026 mock candidate; not PYQ. SSC official notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e13",
+      "chapterId": "english-comprehension",
+      "topicId": "sentence-order",
+      "objective": "Sequence explicitly constrained packaging actions: prepare, insert, seal, then address the parcel",
+      "difficulty": "medium",
+      "text": "A dispatch checklist specifies that the recipient's address must be written only after the parcel is sealed. Arrange these steps: P seal the parcel; Q write the address; R put the item in the box; S prepare the item.",
+      "options": [
+        "P-R-S-Q",
+        "S-P-R-Q",
+        "Q-P-R-S",
+        "S-R-P-Q"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "Incorrect: P-R-S-Q violates the stated preparation/insertion/sealing sequence or the condition that the address is written after sealing.",
+        "Incorrect: S-P-R-Q violates the stated preparation/insertion/sealing sequence or the condition that the address is written after sealing.",
+        "Incorrect: Q-P-R-S violates the stated preparation/insertion/sealing sequence or the condition that the address is written after sealing.",
+        "Correct: The item must be prepared (S), placed in the box (R), sealed (P), and only then addressed (Q), as instructed."
+      ],
+      "rationale": "The instruction explicitly places addressing after sealing. First prepare the item (S), insert it (R), seal the parcel (P), and finally address it (Q).\n\nA. Incorrect: P-R-S-Q violates the stated preparation/insertion/sealing sequence or the condition that the address is written after sealing.\n\nB. Incorrect: S-P-R-Q violates the stated preparation/insertion/sealing sequence or the condition that the address is written after sealing.\n\nC. Incorrect: Q-P-R-S violates the stated preparation/insertion/sealing sequence or the condition that the address is written after sealing.\n\nD. Correct: The item must be prepared (S), placed in the box (R), sealed (P), and only then addressed (Q), as instructed.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Unreviewed original SSC CGL 2026 mock candidate; not PYQ. SSC official notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e14",
+      "chapterId": "english-grammar",
+      "topicId": "conjunctions",
+      "objective": "Apply conjunction to original SSC mock 13 English item 14",
+      "difficulty": "medium",
+      "text": "Select the correctly constructed sentence using 'neither ... nor' with plural agreement.",
+      "options": [
+        "Neither the manager nor the clerks were present.",
+        "Neither the manager or the clerks were present.",
+        "Neither the manager nor the clerks was present.",
+        "Neither the manager and the clerks were present."
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Correct: 'Neither...nor' is paired correctly, and plural nearby subject 'clerks' takes 'were'.",
+        "Incorrect: 'Neither ... or' is not the standard correlative pair.",
+        "Incorrect: 'Was' does not agree with the nearer plural noun clerks.",
+        "Incorrect: 'Neither ... and' is not the correct correlative construction."
+      ],
+      "rationale": "'Neither...nor' is paired correctly, and plural nearby subject 'clerks' takes 'were'.\n\nA. Correct: 'Neither...nor' is paired correctly, and plural nearby subject 'clerks' takes 'were'.\n\nB. Incorrect: 'Neither ... or' is not the standard correlative pair.\n\nC. Incorrect: 'Was' does not agree with the nearer plural noun clerks.\n\nD. Incorrect: 'Neither ... and' is not the correct correlative construction.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Unreviewed original SSC CGL 2026 mock candidate; not PYQ. SSC official notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e15",
+      "chapterId": "english-comprehension",
+      "topicId": "cloze-test",
+      "objective": "Apply cloze to original SSC mock 13 English item 15",
+      "difficulty": "easy",
+      "text": "Receipts were kept so that expenses could be ___.",
+      "options": [
+        "concealed",
+        "verified",
+        "ignored",
+        "invented"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Incorrect: Concealed would mean hidden rather than checked against evidence.",
+        "Correct: Stored receipts allow checking or verifying the recorded expenses.",
+        "Incorrect: Ignored contradicts the purpose of preserving audit receipts.",
+        "Incorrect: Invented would mean fabricated expenses, unrelated to verification."
+      ],
+      "rationale": "Stored receipts allow checking or verifying the recorded expenses.\n\nA. Incorrect: Concealed would mean hidden rather than checked against evidence.\n\nB. Correct: Stored receipts allow checking or verifying the recorded expenses.\n\nC. Incorrect: Ignored contradicts the purpose of preserving audit receipts.\n\nD. Incorrect: Invented would mean fabricated expenses, unrelated to verification.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Unreviewed original SSC CGL 2026 mock candidate; not PYQ. SSC official notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e16",
+      "chapterId": "english-grammar",
+      "topicId": "reported-speech",
+      "objective": "Apply reported-speech to original SSC mock 13 English item 16",
+      "difficulty": "medium",
+      "text": "Convert: The guide said to us, 'Please stay together.'",
+      "options": [
+        "The guide said us stay together.",
+        "The guide requested us stay together.",
+        "The guide requested us to stay together.",
+        "The guide said us to staying together."
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Incorrect: 'Said us stay' is incorrect reporting syntax.",
+        "Incorrect: 'Requested us stay' omits the needed 'to' before the infinitive.",
+        "Correct: A polite imperative is reported with requested + object + to-infinitive.",
+        "Incorrect: 'Said us to staying' combines an invalid verb construction and participle."
+      ],
+      "rationale": "A polite imperative is reported with requested + object + to-infinitive.\n\nA. Incorrect: 'Said us stay' is incorrect reporting syntax.\n\nB. Incorrect: 'Requested us stay' omits the needed 'to' before the infinitive.\n\nC. Correct: A polite imperative is reported with requested + object + to-infinitive.\n\nD. Incorrect: 'Said us to staying' combines an invalid verb construction and participle.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Unreviewed original SSC CGL 2026 mock candidate; not PYQ. SSC official notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e17",
+      "chapterId": "english-grammar",
+      "topicId": "sentence-improvement",
+      "objective": "Apply parallelism to original SSC mock 13 English item 17",
+      "difficulty": "medium",
+      "text": "Which listing is grammatically parallel?",
+      "options": [
+        "The class teaches planning, to draft and editing.",
+        "The class teaches to plan, drafting and edit.",
+        "The class teaches planning, drafting and to edit.",
+        "The class teaches planning, drafting and editing."
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "Incorrect: 'To draft' is an infinitive amid gerunds.",
+        "Incorrect: 'To plan' and 'edit' do not parallel the gerund drafting.",
+        "Incorrect: 'To edit' breaks the list of parallel -ing forms.",
+        "Correct: A list of three activities should use parallel gerunds."
+      ],
+      "rationale": "A list of three activities should use parallel gerunds.\n\nA. Incorrect: 'To draft' is an infinitive amid gerunds.\n\nB. Incorrect: 'To plan' and 'edit' do not parallel the gerund drafting.\n\nC. Incorrect: 'To edit' breaks the list of parallel -ing forms.\n\nD. Correct: A list of three activities should use parallel gerunds.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Unreviewed original SSC CGL 2026 mock candidate; not PYQ. SSC official notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e18",
+      "chapterId": "english-vocabulary",
+      "topicId": "synonyms",
+      "objective": "Apply vocabulary to original SSC mock 13 English item 18",
+      "difficulty": "easy",
+      "text": "What does concise mean in 'a concise explanation'?",
+      "options": [
+        "Brief and clear",
+        "Inaccurate",
+        "Unnecessarily long",
+        "Ambiguous"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Correct: Concise writing conveys meaning in relatively few words.",
+        "Incorrect: Inaccurate means factually wrong, not concise.",
+        "Incorrect: Unnecessarily long is the opposite of concise.",
+        "Incorrect: Ambiguous means unclear or open to interpretation."
+      ],
+      "rationale": "Concise writing conveys meaning in relatively few words.\n\nA. Correct: Concise writing conveys meaning in relatively few words.\n\nB. Incorrect: Inaccurate means factually wrong, not concise.\n\nC. Incorrect: Unnecessarily long is the opposite of concise.\n\nD. Incorrect: Ambiguous means unclear or open to interpretation.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Unreviewed original SSC CGL 2026 mock candidate; not PYQ. SSC official notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e19",
+      "chapterId": "english-grammar",
+      "topicId": "subject-verb-agreement",
+      "objective": "Apply agreement-each to original SSC mock 13 English item 19",
+      "difficulty": "easy",
+      "text": "Select the correct present-perfect sentence beginning with 'Each of the students'.",
+      "options": [
+        "Each of the students have arrived.",
+        "Each of the students has arrived.",
+        "Each of the students are arrived.",
+        "Each of the students were arrived."
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Incorrect: 'Have' incorrectly agrees with students rather than singular each.",
+        "Correct: Each is singular and takes 'has' in present perfect.",
+        "Incorrect: 'Are arrived' is not the standard present-perfect form.",
+        "Incorrect: 'Were arrived' does not express the required singular subject plus present perfect."
+      ],
+      "rationale": "Each is singular and takes 'has' in present perfect.\n\nA. Incorrect: 'Have' incorrectly agrees with students rather than singular each.\n\nB. Correct: Each is singular and takes 'has' in present perfect.\n\nC. Incorrect: 'Are arrived' is not the standard present-perfect form.\n\nD. Incorrect: 'Were arrived' does not express the required singular subject plus present perfect.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Unreviewed original SSC CGL 2026 mock candidate; not PYQ. SSC official notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e20",
+      "chapterId": "english-grammar",
+      "topicId": "conjunctions",
+      "objective": "Apply connector to original SSC mock 13 English item 20",
+      "difficulty": "medium",
+      "text": "The task was demanding; ___, the volunteers completed it on time.",
+      "options": [
+        "because",
+        "similarly",
+        "nevertheless",
+        "for instance"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Incorrect: 'Because' introduces cause and lacks the intended contrast after the semicolon.",
+        "Incorrect: 'Similarly' signals likeness, not contrast between difficulty and outcome.",
+        "Correct: 'Nevertheless' introduces the contrast between difficulty and success.",
+        "Incorrect: 'For instance' introduces an example rather than contrast."
+      ],
+      "rationale": "'Nevertheless' introduces the contrast between difficulty and success.\n\nA. Incorrect: 'Because' introduces cause and lacks the intended contrast after the semicolon.\n\nB. Incorrect: 'Similarly' signals likeness, not contrast between difficulty and outcome.\n\nC. Correct: 'Nevertheless' introduces the contrast between difficulty and success.\n\nD. Incorrect: 'For instance' introduces an example rather than contrast.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Unreviewed original SSC CGL 2026 mock candidate; not PYQ. SSC official notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e21",
+      "chapterId": "english-comprehension",
+      "topicId": "reading-comprehension",
+      "objective": "Apply reading to original SSC mock 13 English item 21",
+      "difficulty": "easy",
+      "text": "Notice: 'The garden is closed on Mondays; it opens at 9 a.m. on other weekdays.' When is it closed?",
+      "options": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Monday"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "Incorrect: Tuesday is specifically included among the other weekdays on which the garden opens.",
+        "Incorrect: Wednesday is not the named closure day.",
+        "Incorrect: Thursday is another weekday on which the garden opens.",
+        "Correct: The notice explicitly identifies Monday as its closure day."
+      ],
+      "rationale": "The notice explicitly identifies Monday as its closure day.\n\nA. Incorrect: Tuesday is specifically included among the other weekdays on which the garden opens.\n\nB. Incorrect: Wednesday is not the named closure day.\n\nC. Incorrect: Thursday is another weekday on which the garden opens.\n\nD. Correct: The notice explicitly identifies Monday as its closure day.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Unreviewed original SSC CGL 2026 mock candidate; not PYQ. SSC official notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e22",
+      "chapterId": "english-grammar",
+      "topicId": "quantifiers",
+      "objective": "Apply countability to original SSC mock 13 English item 22",
+      "difficulty": "easy",
+      "text": "Select the correct comparison for a countable number of passengers.",
+      "options": [
+        "Fewer passengers boarded today than yesterday.",
+        "Less passengers boarded today than yesterday.",
+        "Little passengers boarded today than yesterday.",
+        "Fewest passengers boarded today than yesterday."
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Correct: Fewer is the comparative quantifier for countable passengers.",
+        "Incorrect: Less is ordinarily used for uncountable amounts rather than countable passengers.",
+        "Incorrect: Little is not the comparative determiner for a countable plural noun.",
+        "Incorrect: Fewest is a superlative and does not fit the two-day comparison marked by 'than'."
+      ],
+      "rationale": "Fewer is the comparative quantifier for countable passengers.\n\nA. Correct: Fewer is the comparative quantifier for countable passengers.\n\nB. Incorrect: Less is ordinarily used for uncountable amounts rather than countable passengers.\n\nC. Incorrect: Little is not the comparative determiner for a countable plural noun.\n\nD. Incorrect: Fewest is a superlative and does not fit the two-day comparison marked by 'than'.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Unreviewed original SSC CGL 2026 mock candidate; not PYQ. SSC official notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e23",
+      "chapterId": "english-comprehension",
+      "topicId": "interpretation",
+      "objective": "Apply equivalence to original SSC mock 13 English item 23",
+      "difficulty": "easy",
+      "text": "Which means the same as 'Only Ira had the key'?",
+      "options": [
+        "Everybody except Ira had the key.",
+        "No one other than Ira had the key.",
+        "At least two people had the key.",
+        "Ira did not have the key."
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Incorrect: Everyone except Ira having the key contradicts 'only Ira'.",
+        "Correct: Only Ira means Ira possessed the key and nobody else did.",
+        "Incorrect: Two key-holders contradict 'only Ira'.",
+        "Incorrect: This explicitly denies Ira's possession, opposite to the original."
+      ],
+      "rationale": "Only Ira means Ira possessed the key and nobody else did.\n\nA. Incorrect: Everyone except Ira having the key contradicts 'only Ira'.\n\nB. Correct: Only Ira means Ira possessed the key and nobody else did.\n\nC. Incorrect: Two key-holders contradict 'only Ira'.\n\nD. Incorrect: This explicitly denies Ira's possession, opposite to the original.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Unreviewed original SSC CGL 2026 mock candidate; not PYQ. SSC official notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e24",
+      "chapterId": "english-grammar",
+      "topicId": "modal-verbs",
+      "objective": "Apply modal-deduction to original SSC mock 13 English item 24",
+      "difficulty": "medium",
+      "text": "The envelope has a signed receipt. Someone ___ it earlier.",
+      "options": [
+        "must receive",
+        "will have receiving",
+        "must have received",
+        "can receives"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Incorrect: 'Must receive' conveys an obligation, not a deduction about a past act.",
+        "Incorrect: 'Will have receiving' is not a grammatical modal-perfect construction.",
+        "Correct: Must have + past participle expresses an inference about a completed past act.",
+        "Incorrect: 'Can receives' incorrectly adds -s after the modal can."
+      ],
+      "rationale": "Must have + past participle expresses an inference about a completed past act.\n\nA. Incorrect: 'Must receive' conveys an obligation, not a deduction about a past act.\n\nB. Incorrect: 'Will have receiving' is not a grammatical modal-perfect construction.\n\nC. Correct: Must have + past participle expresses an inference about a completed past act.\n\nD. Incorrect: 'Can receives' incorrectly adds -s after the modal can.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Unreviewed original SSC CGL 2026 mock candidate; not PYQ. SSC official notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-e25",
+      "chapterId": "english-grammar",
+      "topicId": "adverbs",
+      "objective": "Apply inversion to original SSC mock 13 English item 25",
+      "difficulty": "medium",
+      "text": "After placing the negative-frequency adverb 'rarely' at the beginning, which sentence uses the required auxiliary–subject inversion correctly?",
+      "options": [
+        "Rarely they have witnessed such progress.",
+        "Rarely has they witnessed such progress.",
+        "Rarely they witnessed have such progress.",
+        "Rarely have they witnessed such progress."
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "Incorrect: Without inversion, fronted 'rarely they have' is ungrammatical in this structure.",
+        "Incorrect: 'Has' disagrees with subject they.",
+        "Incorrect: 'They witnessed have' places the auxiliary in the wrong position.",
+        "Correct: Fronted 'rarely' requires auxiliary–subject inversion; they takes have."
+      ],
+      "rationale": "Fronted 'rarely' requires auxiliary–subject inversion; they takes have.\n\nA. Incorrect: Without inversion, fronted 'rarely they have' is ungrammatical in this structure.\n\nB. Incorrect: 'Has' disagrees with subject they.\n\nC. Incorrect: 'They witnessed have' places the auxiliary in the wrong position.\n\nD. Correct: Fronted 'rarely' requires auxiliary–subject inversion; they takes have.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Unreviewed original SSC CGL 2026 mock candidate; not PYQ. SSC official notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    }
+  ],
+  "qualityNote": "Independent linguistic and distractor-specific rationale review required before release."
+}

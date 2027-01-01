@@ -1,0 +1,962 @@
+[
+  {
+    "id": "dsssb:70-26:m001:q01",
+    "section": "quant",
+    "topic": "number-system-divisibility",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "A four-digit code has the form 63x2, where x is a single digit. Which value of x makes this number divisible by 9?",
+        "options": [
+          "6",
+          "5",
+          "7",
+          "8"
+        ],
+        "optionRationales": [
+          "The digit sum would be 6+3+6+2=17, not a multiple of 9.",
+          "The digit sum would be 16.",
+          "Divisibility by 9 requires a digit sum divisible by 9. The fixed sum is 11; 11+7=18.",
+          "The digit sum would be 19."
+        ],
+        "rationale": "A. Incorrect: The digit sum would be 6+3+6+2=17, not a multiple of 9.\n\nB. Incorrect: The digit sum would be 16.\n\nC. Correct: Divisibility by 9 requires a digit sum divisible by 9. The fixed sum is 11; 11+7=18.\n\nD. Incorrect: The digit sum would be 19."
+      },
+      "hi": {
+        "text": "चार अंकों का कोड 63x2 के रूप में है, जहाँ x एक अंक है। x का कौन-सा मान इस संख्या को 9 से विभाज्य बनाता है?",
+        "options": [
+          "6",
+          "5",
+          "7",
+          "8"
+        ],
+        "optionRationales": [
+          "अंकों का योग 6+3+6+2=17 होगा, जो 9 का गुणज नहीं।",
+          "अंकों का योग 16 होगा।",
+          "9 से विभाज्यता के लिए अंकों का योग 9 का गुणज होना चाहिए। तय योग 11 है; 11+7=18।",
+          "अंकों का योग 19 होगा।"
+        ],
+        "rationale": "A. गलत। अंकों का योग 6+3+6+2=17 होगा, जो 9 का गुणज नहीं।\n\nB. गलत। अंकों का योग 16 होगा।\n\nC. सही। 9 से विभाज्यता के लिए अंकों का योग 9 का गुणज होना चाहिए। तय योग 11 है; 11+7=18।\n\nD. गलत। अंकों का योग 19 होगा।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:q02",
+    "section": "quant",
+    "topic": "fraction",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "A container is 7/10 full. What fraction of its capacity is empty?",
+        "options": [
+          "7/3",
+          "3/10",
+          "7/10",
+          "1/10"
+        ],
+        "optionRationales": [
+          "An empty fraction cannot exceed 1.",
+          "Empty fraction=1−7/10=3/10.",
+          "7/10 is the filled fraction.",
+          "The difference between 10 and 7 is 3, not 1."
+        ],
+        "rationale": "A. Incorrect: An empty fraction cannot exceed 1.\n\nB. Correct: Empty fraction=1−7/10=3/10.\n\nC. Incorrect: 7/10 is the filled fraction.\n\nD. Incorrect: The difference between 10 and 7 is 3, not 1."
+      },
+      "hi": {
+        "text": "एक पात्र 7/10 भरा है। उसकी क्षमता का कितना भाग खाली है?",
+        "options": [
+          "7/3",
+          "3/10",
+          "7/10",
+          "1/10"
+        ],
+        "optionRationales": [
+          "खाली भाग 1 से अधिक नहीं हो सकता।",
+          "खाली भाग=1−7/10=3/10।",
+          "7/10 भरा हुआ भाग है।",
+          "10 और 7 का अंतर 3 है, 1 नहीं।"
+        ],
+        "rationale": "A. गलत। खाली भाग 1 से अधिक नहीं हो सकता।\n\nB. सही। खाली भाग=1−7/10=3/10।\n\nC. गलत। 7/10 भरा हुआ भाग है।\n\nD. गलत। 10 और 7 का अंतर 3 है, 1 नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:q03",
+    "section": "quant",
+    "topic": "average",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "Five readings are 18, 22, 20, 16 and 24. What is their arithmetic mean?",
+        "options": [
+          "18",
+          "20",
+          "100",
+          "22"
+        ],
+        "optionRationales": [
+          "18 is one reading, not the average.",
+          "Sum=18+22+20+16+24=100. Divide by 5 to obtain 20.",
+          "100 is the sum, not the mean.",
+          "22 is one reading; the sum divided by 5 is 20."
+        ],
+        "rationale": "A. Incorrect: 18 is one reading, not the average.\n\nB. Correct: Sum=18+22+20+16+24=100. Divide by 5 to obtain 20.\n\nC. Incorrect: 100 is the sum, not the mean.\n\nD. Incorrect: 22 is one reading; the sum divided by 5 is 20."
+      },
+      "hi": {
+        "text": "पाँच माप 18, 22, 20, 16 और 24 हैं। इनका अंकगणितीय औसत कितना है?",
+        "options": [
+          "18",
+          "20",
+          "100",
+          "22"
+        ],
+        "optionRationales": [
+          "18 एक माप है, औसत नहीं।",
+          "योग=18+22+20+16+24=100। 5 से भाग देने पर 20 मिलता है।",
+          "100 योग है, औसत नहीं।",
+          "22 एक माप है; कुल योग को 5 से भाग देने पर 20 मिलता है।"
+        ],
+        "rationale": "A. गलत। 18 एक माप है, औसत नहीं।\n\nB. सही। योग=18+22+20+16+24=100। 5 से भाग देने पर 20 मिलता है।\n\nC. गलत। 100 योग है, औसत नहीं।\n\nD. गलत। 22 एक माप है; कुल योग को 5 से भाग देने पर 20 मिलता है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:q04",
+    "section": "quant",
+    "topic": "ratio",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "A ribbon 45 m long is cut into two pieces in the ratio 4:5. What is the shorter length?",
+        "options": [
+          "9 m",
+          "18 m",
+          "20 m",
+          "25 m"
+        ],
+        "optionRationales": [
+          "9 is the sum of the ratio units, not their physical length.",
+          "18 does not satisfy the two-part ratio with a total of 45.",
+          "One ratio unit=45/(4+5)=5 m. Shorter part=4×5=20 m.",
+          "25 m is the longer part (5 ratio units)."
+        ],
+        "rationale": "A. Incorrect: 9 is the sum of the ratio units, not their physical length.\n\nB. Incorrect: 18 does not satisfy the two-part ratio with a total of 45.\n\nC. Correct: One ratio unit=45/(4+5)=5 m. Shorter part=4×5=20 m.\n\nD. Incorrect: 25 m is the longer part (5 ratio units)."
+      },
+      "hi": {
+        "text": "45 मीटर लंबी रिबन को 4:5 के अनुपात में दो भागों में काटा जाता है। छोटा भाग कितना लंबा है?",
+        "options": [
+          "9 मीटर",
+          "18 मीटर",
+          "20 मीटर",
+          "25 मीटर"
+        ],
+        "optionRationales": [
+          "9 अनुपात इकाइयों का योग है, वास्तविक लंबाई नहीं।",
+          "45 के कुल में 18 वाला भाग 4:5 के अनुपात में नहीं है।",
+          "एक अनुपात इकाई=45/(4+5)=5 मीटर। छोटा भाग=4×5=20 मीटर।",
+          "25 मीटर लंबा भाग है (5 अनुपात इकाइयाँ)।"
+        ],
+        "rationale": "A. गलत। 9 अनुपात इकाइयों का योग है, वास्तविक लंबाई नहीं।\n\nB. गलत। 45 के कुल में 18 वाला भाग 4:5 के अनुपात में नहीं है।\n\nC. सही। एक अनुपात इकाई=45/(4+5)=5 मीटर। छोटा भाग=4×5=20 मीटर।\n\nD. गलत। 25 मीटर लंबा भाग है (5 अनुपात इकाइयाँ)।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:q05",
+    "section": "quant",
+    "topic": "clock-time-across-midnight",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "A recording starts at 23:48 and lasts 37 minutes without interruption. At what 24-hour clock time does it finish?",
+        "options": [
+          "00:15",
+          "23:25",
+          "00:37",
+          "00:25"
+        ],
+        "optionRationales": [
+          "00:15 is only 27 minutes after the start.",
+          "23:25 is earlier than the start on the same day.",
+          "00:37 incorrectly adds the entire duration after midnight.",
+          "From 23:48 to 00:00 is 12 minutes. The remaining 25 minutes end at 00:25 next day."
+        ],
+        "rationale": "A. Incorrect: 00:15 is only 27 minutes after the start.\n\nB. Incorrect: 23:25 is earlier than the start on the same day.\n\nC. Incorrect: 00:37 incorrectly adds the entire duration after midnight.\n\nD. Correct: From 23:48 to 00:00 is 12 minutes. The remaining 25 minutes end at 00:25 next day."
+      },
+      "hi": {
+        "text": "एक रिकॉर्डिंग 23:48 पर शुरू होती है और बिना रुके 37 मिनट चलती है। 24 घंटे वाली घड़ी में यह किस समय खत्म होगी?",
+        "options": [
+          "00:15",
+          "23:25",
+          "00:37",
+          "00:25"
+        ],
+        "optionRationales": [
+          "00:15 शुरू होने के केवल 27 मिनट बाद है।",
+          "23:25 उसी दिन शुरू होने के समय से पहले है।",
+          "00:37 में पूरे 37 मिनट आधी रात के बाद गलत तरीके से जोड़े हैं।",
+          "23:48 से 00:00 तक 12 मिनट हैं। बाकी 25 मिनट अगले दिन 00:25 पर पूरे होंगे।"
+        ],
+        "rationale": "A. गलत। 00:15 शुरू होने के केवल 27 मिनट बाद है।\n\nB. गलत। 23:25 उसी दिन शुरू होने के समय से पहले है।\n\nC. गलत। 00:37 में पूरे 37 मिनट आधी रात के बाद गलत तरीके से जोड़े हैं।\n\nD. सही। 23:48 से 00:00 तक 12 मिनट हैं। बाकी 25 मिनट अगले दिन 00:25 पर पूरे होंगे।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:q06",
+    "section": "quant",
+    "topic": "simple-interest-withdrawn-versus-account-balance",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "₹5,000 earns simple interest at 4% per year. At the end of the first year, all interest earned is withdrawn, leaving the original principal in the account. After the second year's interest is credited, no further withdrawal is made. What is the account balance then?",
+        "options": [
+          "₹5,200",
+          "₹5,400",
+          "₹5,408",
+          "₹200"
+        ],
+        "optionRationales": [
+          "Each year earns ₹5,000×4/100=₹200. The first year's interest was withdrawn, so only the second year's ₹200 remains with the ₹5,000 principal.",
+          "This adds both years' interest even though the first was withdrawn.",
+          "This incorrectly capitalizes the first year's interest before calculating compound interest, contrary to the stated simple-interest arrangement.",
+          "₹200 is the second year's interest only, not the balance including principal."
+        ],
+        "rationale": "A. Correct: Each year earns ₹5,000×4/100=₹200. The first year's interest was withdrawn, so only the second year's ₹200 remains with the ₹5,000 principal.\n\nB. Incorrect: This adds both years' interest even though the first was withdrawn.\n\nC. Incorrect: This incorrectly capitalizes the first year's interest before calculating compound interest, contrary to the stated simple-interest arrangement.\n\nD. Incorrect: ₹200 is the second year's interest only, not the balance including principal."
+      },
+      "hi": {
+        "text": "₹5,000 पर 4% वार्षिक साधारण ब्याज मिलता है। पहले वर्ष के अंत में पूरा ब्याज निकाल लिया जाता है और मूलधन खाते में रहता है। दूसरे वर्ष का ब्याज जुड़ने के बाद कोई और निकासी नहीं होती। तब खाते में कितनी राशि होगी?",
+        "options": [
+          "₹5,200",
+          "₹5,400",
+          "₹5,408",
+          "₹200"
+        ],
+        "optionRationales": [
+          "हर वर्ष ब्याज ₹5,000×4/100=₹200 है। पहले वर्ष का ब्याज निकाल लिया गया था, इसलिए मूलधन ₹5,000 के साथ केवल दूसरे वर्ष का ₹200 बचा है।",
+          "यह दोनों वर्षों का ब्याज जोड़ता है, जबकि पहले वर्ष का ब्याज निकाला जा चुका है।",
+          "यह पहले वर्ष के ब्याज को मूलधन में जोड़कर चक्रवृद्धि ब्याज लगाता है, जबकि सवाल में साधारण ब्याज है।",
+          "₹200 केवल दूसरे वर्ष का ब्याज है, मूलधन सहित खाते की राशि नहीं।"
+        ],
+        "rationale": "A. सही। हर वर्ष ब्याज ₹5,000×4/100=₹200 है। पहले वर्ष का ब्याज निकाल लिया गया था, इसलिए मूलधन ₹5,000 के साथ केवल दूसरे वर्ष का ₹200 बचा है।\n\nB. गलत। यह दोनों वर्षों का ब्याज जोड़ता है, जबकि पहले वर्ष का ब्याज निकाला जा चुका है।\n\nC. गलत। यह पहले वर्ष के ब्याज को मूलधन में जोड़कर चक्रवृद्धि ब्याज लगाता है, जबकि सवाल में साधारण ब्याज है।\n\nD. गलत। ₹200 केवल दूसरे वर्ष का ब्याज है, मूलधन सहित खाते की राशि नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:q07",
+    "section": "quant",
+    "topic": "order-of-operations",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "Evaluate 18−3×(8−5)+12÷4.",
+        "options": [
+          "12",
+          "48",
+          "30",
+          "6"
+        ],
+        "optionRationales": [
+          "Brackets give 3, then 3×3=9 and 12÷4=3. The result is 18−9+3=12.",
+          "48 does not result from carrying out the brackets and multiplication before subtraction.",
+          "30 ignores the minus sign on the multiplication term.",
+          "6 would subtract both 9 and 3, although the final term is added."
+        ],
+        "rationale": "A. Correct: Brackets give 3, then 3×3=9 and 12÷4=3. The result is 18−9+3=12.\n\nB. Incorrect: 48 does not result from carrying out the brackets and multiplication before subtraction.\n\nC. Incorrect: 30 ignores the minus sign on the multiplication term.\n\nD. Incorrect: 6 would subtract both 9 and 3, although the final term is added."
+      },
+      "hi": {
+        "text": "18−3×(8−5)+12÷4 का मान निकालिए।",
+        "options": [
+          "12",
+          "48",
+          "30",
+          "6"
+        ],
+        "optionRationales": [
+          "कोष्ठक से 3, फिर 3×3=9 और 12÷4=3। परिणाम 18−9+3=12।",
+          "48 कोष्ठक और गुणा पहले करने पर नहीं आता।",
+          "30 में गुणा वाले पद के ऋण चिह्न को नहीं लिया गया।",
+          "6 में 9 और 3 दोनों घटाए गए हैं, जबकि अंतिम पद जोड़ना है।"
+        ],
+        "rationale": "A. सही। कोष्ठक से 3, फिर 3×3=9 और 12÷4=3। परिणाम 18−9+3=12।\n\nB. गलत। 48 कोष्ठक और गुणा पहले करने पर नहीं आता।\n\nC. गलत। 30 में गुणा वाले पद के ऋण चिह्न को नहीं लिया गया।\n\nD. गलत। 6 में 9 और 3 दोनों घटाए गए हैं, जबकि अंतिम पद जोड़ना है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:q08",
+    "section": "quant",
+    "topic": "profit-loss",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "A calculator costs ₹480 and is sold for ₹540. What is the profit in rupees?",
+        "options": [
+          "₹54",
+          "₹1,020",
+          "₹12",
+          "₹60"
+        ],
+        "optionRationales": [
+          "₹54 is not the difference between selling and cost prices.",
+          "₹1,020 adds the two prices instead of finding their difference.",
+          "₹12 would understate the gain; the question asks rupees, not a percentage.",
+          "Profit=selling price−cost price=540−480=₹60."
+        ],
+        "rationale": "A. Incorrect: ₹54 is not the difference between selling and cost prices.\n\nB. Incorrect: ₹1,020 adds the two prices instead of finding their difference.\n\nC. Incorrect: ₹12 would understate the gain; the question asks rupees, not a percentage.\n\nD. Correct: Profit=selling price−cost price=540−480=₹60."
+      },
+      "hi": {
+        "text": "एक कैलकुलेटर ₹480 में खरीदा और ₹540 में बेचा जाता है। लाभ कितने रुपये है?",
+        "options": [
+          "₹54",
+          "₹1,020",
+          "₹12",
+          "₹60"
+        ],
+        "optionRationales": [
+          "₹54 बिक्री और खरीद मूल्य का अंतर नहीं है।",
+          "₹1,020 में दोनों कीमतें जोड़ दी हैं, अंतर नहीं निकाला।",
+          "₹12 लाभ से कम है; सवाल रुपये में है, प्रतिशत में नहीं।",
+          "लाभ=बिक्री मूल्य−खरीद मूल्य=540−480=₹60।"
+        ],
+        "rationale": "A. गलत। ₹54 बिक्री और खरीद मूल्य का अंतर नहीं है।\n\nB. गलत। ₹1,020 में दोनों कीमतें जोड़ दी हैं, अंतर नहीं निकाला।\n\nC. गलत। ₹12 लाभ से कम है; सवाल रुपये में है, प्रतिशत में नहीं।\n\nD. सही। लाभ=बिक्री मूल्य−खरीद मूल्य=540−480=₹60।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:q09",
+    "section": "quant",
+    "topic": "successive-percent",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "A clinic's stationery cost rises from ₹2,000 by 10%, then falls by 10% of the increased amount. What is the final cost?",
+        "options": [
+          "₹2,020",
+          "₹1,980",
+          "₹2,200",
+          "₹2,000"
+        ],
+        "optionRationales": [
+          "₹2,020 would incorrectly produce a net rise; the final factor is 0.99.",
+          "After rise=2,000×1.10=2,200; after fall=2,200×0.90=₹1,980.",
+          "₹2,200 is the amount before the decrease.",
+          "Equal percentage changes on different bases do not cancel."
+        ],
+        "rationale": "A. Incorrect: ₹2,020 would incorrectly produce a net rise; the final factor is 0.99.\n\nB. Correct: After rise=2,000×1.10=2,200; after fall=2,200×0.90=₹1,980.\n\nC. Incorrect: ₹2,200 is the amount before the decrease.\n\nD. Incorrect: Equal percentage changes on different bases do not cancel."
+      },
+      "hi": {
+        "text": "एक क्लिनिक का स्टेशनरी खर्च ₹2,000 से 10% बढ़ता है, फिर बढ़ी राशि पर 10% घटता है। अंतिम खर्च कितना है?",
+        "options": [
+          "₹2,020",
+          "₹1,980",
+          "₹2,200",
+          "₹2,000"
+        ],
+        "optionRationales": [
+          "₹2,020 में गलत कुल वृद्धि है; अंतिम गुणक 0.99 है।",
+          "बढ़ने के बाद=2,000×1.10=2,200; घटने के बाद=2,200×0.90=₹1,980।",
+          "₹2,200 घटने से पहले की राशि है।",
+          "अलग आधारों पर बराबर प्रतिशत परिवर्तन एक-दूसरे को नहीं काटते।"
+        ],
+        "rationale": "A. गलत। ₹2,020 में गलत कुल वृद्धि है; अंतिम गुणक 0.99 है।\n\nB. सही। बढ़ने के बाद=2,000×1.10=2,200; घटने के बाद=2,200×0.90=₹1,980।\n\nC. गलत। ₹2,200 घटने से पहले की राशि है।\n\nD. गलत। अलग आधारों पर बराबर प्रतिशत परिवर्तन एक-दूसरे को नहीं काटते।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:q10",
+    "section": "quant",
+    "topic": "time-and-work",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "A printer completes 180 pages in 12 minutes at a constant rate. Another identical printer starts at the same moment. How many minutes do both together need for 450 pages?",
+        "options": [
+          "12",
+          "15",
+          "25",
+          "30"
+        ],
+        "optionRationales": [
+          "Together they print 360 pages in 12 minutes, not 450.",
+          "Each printer prints 180/12=15 pages/min. Combined rate=30; time=450/30=15 min.",
+          "25 minutes would produce 750 pages at the combined rate.",
+          "30 minutes is the time for a single printer."
+        ],
+        "rationale": "A. Incorrect: Together they print 360 pages in 12 minutes, not 450.\n\nB. Correct: Each printer prints 180/12=15 pages/min. Combined rate=30; time=450/30=15 min.\n\nC. Incorrect: 25 minutes would produce 750 pages at the combined rate.\n\nD. Incorrect: 30 minutes is the time for a single printer."
+      },
+      "hi": {
+        "text": "एक प्रिंटर समान दर पर 12 मिनट में 180 पन्ने छापता है। उसी समय दूसरा वैसा ही प्रिंटर शुरू होता है। दोनों मिलकर 450 पन्ने कितने मिनट में छापेंगे?",
+        "options": [
+          "12",
+          "15",
+          "25",
+          "30"
+        ],
+        "optionRationales": [
+          "दोनों 12 मिनट में 360 पन्ने छापते हैं, 450 नहीं।",
+          "हर प्रिंटर 180/12=15 पन्ने/मिनट छापता है। कुल दर=30; समय=450/30=15 मिनट।",
+          "25 मिनट में संयुक्त दर से 750 पन्ने छपेंगे।",
+          "30 मिनट एक प्रिंटर का समय है।"
+        ],
+        "rationale": "A. गलत। दोनों 12 मिनट में 360 पन्ने छापते हैं, 450 नहीं।\n\nB. सही। हर प्रिंटर 180/12=15 पन्ने/मिनट छापता है। कुल दर=30; समय=450/30=15 मिनट।\n\nC. गलत। 25 मिनट में संयुक्त दर से 750 पन्ने छपेंगे।\n\nD. गलत। 30 मिनट एक प्रिंटर का समय है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:q11",
+    "section": "quant",
+    "topic": "area-unit-scaling",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "A square outline is enlarged in a drawing so that each side becomes 150% of its original length. The original area was 80 cm². How much larger is the new area?",
+        "options": [
+          "40 cm²",
+          "80 cm²",
+          "100 cm²",
+          "180 cm²"
+        ],
+        "optionRationales": [
+          "40 is a 50% area rise, but both dimensions increase.",
+          "80 is the original area itself, not the increase.",
+          "Area factor=1.5×1.5=2.25. New area=180 cm²; increase=180−80=100 cm².",
+          "180 cm² is the new area, not the amount added."
+        ],
+        "rationale": "A. Incorrect: 40 is a 50% area rise, but both dimensions increase.\n\nB. Incorrect: 80 is the original area itself, not the increase.\n\nC. Correct: Area factor=1.5×1.5=2.25. New area=180 cm²; increase=180−80=100 cm².\n\nD. Incorrect: 180 cm² is the new area, not the amount added."
+      },
+      "hi": {
+        "text": "एक चित्र में वर्ग की हर भुजा की लंबाई मूल लंबाई की 150% कर दी जाती है। मूल क्षेत्रफल 80 सेमी² था। नए क्षेत्रफल में कितनी बढ़ोतरी होगी?",
+        "options": [
+          "40 सेमी²",
+          "80 सेमी²",
+          "100 सेमी²",
+          "180 सेमी²"
+        ],
+        "optionRationales": [
+          "40 में केवल 50% क्षेत्रफल बढ़ाया है, जबकि दोनों आयाम बढ़ते हैं।",
+          "80 मूल क्षेत्रफल है, बढ़ोतरी नहीं।",
+          "क्षेत्रफल का गुणक=1.5×1.5=2.25। नया क्षेत्रफल=180 सेमी²; बढ़ोतरी=180−80=100 सेमी²।",
+          "180 सेमी² नया क्षेत्रफल है, उसमें हुई बढ़ोतरी नहीं।"
+        ],
+        "rationale": "A. गलत। 40 में केवल 50% क्षेत्रफल बढ़ाया है, जबकि दोनों आयाम बढ़ते हैं।\n\nB. गलत। 80 मूल क्षेत्रफल है, बढ़ोतरी नहीं।\n\nC. सही। क्षेत्रफल का गुणक=1.5×1.5=2.25। नया क्षेत्रफल=180 सेमी²; बढ़ोतरी=180−80=100 सेमी²।\n\nD. गलत। 180 सेमी² नया क्षेत्रफल है, उसमें हुई बढ़ोतरी नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:q12",
+    "section": "quant",
+    "topic": "interpret-cumulative-meter",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "A meter displays cumulative water use of 120 L at 08:00, 165 L at 10:00, and 209 L at 14:00. Which statement correctly compares average use per hour in the first and second intervals?",
+        "options": [
+          "Both are equal",
+          "The second is 0.5 L/h faster",
+          "The first is 11.5 L/h faster",
+          "The first is 1 L/h faster"
+        ],
+        "optionRationales": [
+          "Equal rates would require equal consumption per hour, not similar total volumes.",
+          "The second interval lasts twice as long and its rate is lower.",
+          "First rate=(165−120)/2=22.5 L/h; second=(209−165)/4=11 L/h. Difference=11.5 L/h.",
+          "1 L is the difference between the interval totals 45 and 44, not their hourly rates."
+        ],
+        "rationale": "A. Incorrect: Equal rates would require equal consumption per hour, not similar total volumes.\n\nB. Incorrect: The second interval lasts twice as long and its rate is lower.\n\nC. Correct: First rate=(165−120)/2=22.5 L/h; second=(209−165)/4=11 L/h. Difference=11.5 L/h.\n\nD. Incorrect: 1 L is the difference between the interval totals 45 and 44, not their hourly rates."
+      },
+      "hi": {
+        "text": "एक मीटर कुल पानी की खपत 08:00 पर 120 लीटर, 10:00 पर 165 लीटर और 14:00 पर 209 लीटर दिखाता है। पहले और दूसरे समय अंतराल की प्रति घंटे औसत खपत की सही तुलना कौन-सी है?",
+        "options": [
+          "दोनों बराबर हैं",
+          "दूसरे में 0.5 लीटर/घंटा अधिक है",
+          "पहले में 11.5 लीटर/घंटा अधिक है",
+          "पहले में 1 लीटर/घंटा अधिक है"
+        ],
+        "optionRationales": [
+          "बराबर दर के लिए प्रति घंटे खपत बराबर होनी चाहिए, सिर्फ लगभग बराबर कुल खपत नहीं।",
+          "दूसरा अंतराल दोगुना लंबा है और उसकी प्रति घंटे खपत कम है।",
+          "पहली दर=(165−120)/2=22.5 लीटर/घंटा; दूसरी=(209−165)/4=11 लीटर/घंटा। अंतर=11.5 लीटर/घंटा।",
+          "1 लीटर, 45 और 44 की कुल खपत का अंतर है, प्रति घंटे की दर का नहीं।"
+        ],
+        "rationale": "A. गलत। बराबर दर के लिए प्रति घंटे खपत बराबर होनी चाहिए, सिर्फ लगभग बराबर कुल खपत नहीं।\n\nB. गलत। दूसरा अंतराल दोगुना लंबा है और उसकी प्रति घंटे खपत कम है।\n\nC. सही। पहली दर=(165−120)/2=22.5 लीटर/घंटा; दूसरी=(209−165)/4=11 लीटर/घंटा। अंतर=11.5 लीटर/घंटा।\n\nD. गलत। 1 लीटर, 45 और 44 की कुल खपत का अंतर है, प्रति घंटे की दर का नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:q13",
+    "section": "quant",
+    "topic": "algebra",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "If 4x−7=2x+19, what is the value of x?",
+        "options": [
+          "12",
+          "26",
+          "6",
+          "13"
+        ],
+        "optionRationales": [
+          "x=12 gives 41 on the left and 43 on the right.",
+          "26 is the value of 2x, not x.",
+          "x=6 gives 17 on the left and 31 on the right.",
+          "Move 2x left and −7 right: 2x=26, so x=13."
+        ],
+        "rationale": "A. Incorrect: x=12 gives 41 on the left and 43 on the right.\n\nB. Incorrect: 26 is the value of 2x, not x.\n\nC. Incorrect: x=6 gives 17 on the left and 31 on the right.\n\nD. Correct: Move 2x left and −7 right: 2x=26, so x=13."
+      },
+      "hi": {
+        "text": "यदि 4x−7=2x+19 है, तो x का मान क्या है?",
+        "options": [
+          "12",
+          "26",
+          "6",
+          "13"
+        ],
+        "optionRationales": [
+          "x=12 रखने पर बायाँ पक्ष 41 और दायाँ 43 है।",
+          "26, 2x का मान है, x का नहीं।",
+          "x=6 रखने पर बायाँ पक्ष 17 और दायाँ 31 है।",
+          "2x बाएँ और −7 दाएँ करें: 2x=26, इसलिए x=13।"
+        ],
+        "rationale": "A. गलत। x=12 रखने पर बायाँ पक्ष 41 और दायाँ 43 है।\n\nB. गलत। 26, 2x का मान है, x का नहीं।\n\nC. गलत। x=6 रखने पर बायाँ पक्ष 17 और दायाँ 31 है।\n\nD. सही। 2x बाएँ और −7 दाएँ करें: 2x=26, इसलिए x=13।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:q14",
+    "section": "quant",
+    "topic": "compound-interest",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "A sum of ₹4,000 is invested at 5% annual compound interest for two years. Interest is compounded once each year. What is the total interest?",
+        "options": [
+          "₹400",
+          "₹4,410",
+          "₹410",
+          "₹420"
+        ],
+        "optionRationales": [
+          "₹400 is simple interest; the second year also earns interest on year one's interest.",
+          "₹4,410 is the final amount, not the interest alone.",
+          "Amount=4,000×1.05²=4,410; interest=4,410−4,000=₹410.",
+          "₹420 is more than the actual compound interest at this rate."
+        ],
+        "rationale": "A. Incorrect: ₹400 is simple interest; the second year also earns interest on year one's interest.\n\nB. Incorrect: ₹4,410 is the final amount, not the interest alone.\n\nC. Correct: Amount=4,000×1.05²=4,410; interest=4,410−4,000=₹410.\n\nD. Incorrect: ₹420 is more than the actual compound interest at this rate."
+      },
+      "hi": {
+        "text": "₹4,000 को 5% वार्षिक चक्रवृद्धि ब्याज पर दो वर्ष के लिए लगाया जाता है। ब्याज वर्ष में एक बार जुड़ता है। कुल ब्याज कितना है?",
+        "options": [
+          "₹400",
+          "₹4,410",
+          "₹410",
+          "₹420"
+        ],
+        "optionRationales": [
+          "₹400 साधारण ब्याज है; दूसरे वर्ष पहले वर्ष के ब्याज पर भी ब्याज मिलता है।",
+          "₹4,410 अंतिम राशि है, केवल ब्याज नहीं।",
+          "राशि=4,000×1.05²=4,410; ब्याज=4,410−4,000=₹410।",
+          "₹420 इस दर पर वास्तविक चक्रवृद्धि ब्याज से ज्यादा है।"
+        ],
+        "rationale": "A. गलत। ₹400 साधारण ब्याज है; दूसरे वर्ष पहले वर्ष के ब्याज पर भी ब्याज मिलता है।\n\nB. गलत। ₹4,410 अंतिम राशि है, केवल ब्याज नहीं।\n\nC. सही। राशि=4,000×1.05²=4,410; ब्याज=4,410−4,000=₹410।\n\nD. गलत। ₹420 इस दर पर वास्तविक चक्रवृद्धि ब्याज से ज्यादा है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:q15",
+    "section": "quant",
+    "topic": "statistics",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "The median of the ordered list 5, 9, 12, x, 18, 23 is 13.5. Find x.",
+        "options": [
+          "14",
+          "15",
+          "27",
+          "13.5"
+        ],
+        "optionRationales": [
+          "If x=14, median=(12+14)/2=13.",
+          "With six values, median=(third+fourth)/2=(12+x)/2. Thus x=27−12=15.",
+          "27 is twice the median and also violates the ordering.",
+          "13.5 is the average of the two central values, not the unknown itself."
+        ],
+        "rationale": "A. Incorrect: If x=14, median=(12+14)/2=13.\n\nB. Correct: With six values, median=(third+fourth)/2=(12+x)/2. Thus x=27−12=15.\n\nC. Incorrect: 27 is twice the median and also violates the ordering.\n\nD. Incorrect: 13.5 is the average of the two central values, not the unknown itself."
+      },
+      "hi": {
+        "text": "बढ़ते क्रम में 5, 9, 12, x, 18, 23 की माध्यिका 13.5 है। x ज्ञात कीजिए।",
+        "options": [
+          "14",
+          "15",
+          "27",
+          "13.5"
+        ],
+        "optionRationales": [
+          "x=14 पर माध्यिका=(12+14)/2=13 होगी।",
+          "छह मानों में माध्यिका=(तीसरा+चौथा)/2=(12+x)/2। इसलिए x=27−12=15।",
+          "27 माध्यिका का दुगुना है और दिए क्रम के विपरीत भी।",
+          "13.5 बीच के दो मानों का औसत है, अज्ञात मान नहीं।"
+        ],
+        "rationale": "A. गलत। x=14 पर माध्यिका=(12+14)/2=13 होगी।\n\nB. सही। छह मानों में माध्यिका=(तीसरा+चौथा)/2=(12+x)/2। इसलिए x=27−12=15।\n\nC. गलत। 27 माध्यिका का दुगुना है और दिए क्रम के विपरीत भी।\n\nD. गलत। 13.5 बीच के दो मानों का औसत है, अज्ञात मान नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:q16",
+    "section": "quant",
+    "topic": "coordinate-grid-distance",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "On a square grid, each horizontal or vertical grid interval represents 2 m. One endpoint of a straight cable is at (1,2) and the other at (7,10). What is its length?",
+        "options": [
+          "14 m",
+          "28 m",
+          "10 m",
+          "20 m"
+        ],
+        "optionRationales": [
+          "14 uses the sum of coordinate differences, not the straight distance or scale.",
+          "28 m is the distance along horizontal and vertical grid segments, not the straight cable.",
+          "10 is the straight distance in grid units; each unit represents 2 m.",
+          "Coordinate differences are 6 and 8; the straight distance is √(6²+8²)=10 grid units, or 20 m."
+        ],
+        "rationale": "A. Incorrect: 14 uses the sum of coordinate differences, not the straight distance or scale.\n\nB. Incorrect: 28 m is the distance along horizontal and vertical grid segments, not the straight cable.\n\nC. Incorrect: 10 is the straight distance in grid units; each unit represents 2 m.\n\nD. Correct: Coordinate differences are 6 and 8; the straight distance is √(6²+8²)=10 grid units, or 20 m."
+      },
+      "hi": {
+        "text": "एक वर्गाकार ग्रिड में हर क्षैतिज या ऊर्ध्वाधर खाने की दूरी 2 मीटर है। एक सीधी केबल का एक सिरा (1,2) और दूसरा (7,10) पर है। केबल की लंबाई कितनी है?",
+        "options": [
+          "14 मीटर",
+          "28 मीटर",
+          "10 मीटर",
+          "20 मीटर"
+        ],
+        "optionRationales": [
+          "14 में निर्देशांकों के अंतर जोड़े हैं; यह सीधी दूरी नहीं है और पैमाना भी नहीं लगाया।",
+          "28 मीटर ग्रिड की आड़ी और खड़ी रेखाओं के रास्ते की दूरी है, सीधी केबल की नहीं।",
+          "10 ग्रिड की इकाइयों में सीधी दूरी है; हर इकाई 2 मीटर की है।",
+          "निर्देशांकों का अंतर 6 और 8 है। सीधी दूरी √(6²+8²)=10 ग्रिड इकाई, यानी 20 मीटर।"
+        ],
+        "rationale": "A. गलत। 14 में निर्देशांकों के अंतर जोड़े हैं; यह सीधी दूरी नहीं है और पैमाना भी नहीं लगाया।\n\nB. गलत। 28 मीटर ग्रिड की आड़ी और खड़ी रेखाओं के रास्ते की दूरी है, सीधी केबल की नहीं।\n\nC. गलत। 10 ग्रिड की इकाइयों में सीधी दूरी है; हर इकाई 2 मीटर की है।\n\nD. सही। निर्देशांकों का अंतर 6 और 8 है। सीधी दूरी √(6²+8²)=10 ग्रिड इकाई, यानी 20 मीटर।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:q17",
+    "section": "quant",
+    "topic": "mixture",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "A container holds 24 L of a mixture containing 25% juice. 8 litres of the uniform mixture are removed and replaced with 8 L of pure juice. What is the new juice concentration by volume?",
+        "options": [
+          "50%",
+          "33⅓%",
+          "58⅓%",
+          "25%"
+        ],
+        "optionRationales": [
+          "Initially 6 L juice. Removing 8 L removes 2 L juice; 4 L stays. Add 8 L pure juice: 12 L out of 24=50%.",
+          "33⅓% counts only the added 8 L and overlooks the juice remaining.",
+          "58⅓% adds 8 to 6 without subtracting the removed 2.",
+          "The composition changes even though total volume stays constant."
+        ],
+        "rationale": "A. Correct: Initially 6 L juice. Removing 8 L removes 2 L juice; 4 L stays. Add 8 L pure juice: 12 L out of 24=50%.\n\nB. Incorrect: 33⅓% counts only the added 8 L and overlooks the juice remaining.\n\nC. Incorrect: 58⅓% adds 8 to 6 without subtracting the removed 2.\n\nD. Incorrect: The composition changes even though total volume stays constant."
+      },
+      "hi": {
+        "text": "एक पात्र में 24 लीटर मिश्रण है जिसमें 25% रस है। अच्छी तरह मिले हुए मिश्रण में से 8 लीटर निकालकर उसकी जगह 8 लीटर शुद्ध रस डालते हैं। मात्रा के आधार पर रस की नई सांद्रता कितनी है?",
+        "options": [
+          "50%",
+          "33⅓%",
+          "58⅓%",
+          "25%"
+        ],
+        "optionRationales": [
+          "शुरू में 6 लीटर रस है। 8 लीटर निकालने पर 2 लीटर रस निकलता है; 4 लीटर बचता है। 8 लीटर शुद्ध रस डालें: 24 में 12=50%।",
+          "33⅓% में केवल डाले गए 8 लीटर गिने हैं, बचा हुआ रस नहीं।",
+          "58⅓% में 6 में 8 जोड़ दिया, निकले 2 लीटर नहीं घटाए।",
+          "कुल मात्रा वही है लेकिन मिश्रण की संरचना बदलती है।"
+        ],
+        "rationale": "A. सही। शुरू में 6 लीटर रस है। 8 लीटर निकालने पर 2 लीटर रस निकलता है; 4 लीटर बचता है। 8 लीटर शुद्ध रस डालें: 24 में 12=50%।\n\nB. गलत। 33⅓% में केवल डाले गए 8 लीटर गिने हैं, बचा हुआ रस नहीं।\n\nC. गलत। 58⅓% में 6 में 8 जोड़ दिया, निकले 2 लीटर नहीं घटाए।\n\nD. गलत। कुल मात्रा वही है लेकिन मिश्रण की संरचना बदलती है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:q18",
+    "section": "quant",
+    "topic": "last-two-digits-symmetric-cubes",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "What are the last two digits of 19³ + 21³?",
+        "options": [
+          "00",
+          "40",
+          "80",
+          "20"
+        ],
+        "optionRationales": [
+          "The last two digits of 19³ and 21³ are 59 and 61; their sum ends in 20, not 00.",
+          "Computing the cube sum gives 16,120; it does not end in 40.",
+          "The sum of the cubes is 16,120, not a number ending in 80.",
+          "Use (20−1)³+(20+1)³=2×20³+6×20=16,120. Equivalently add 6,859 and 9,261. The last two digits are 20."
+        ],
+        "rationale": "A. Incorrect: The last two digits of 19³ and 21³ are 59 and 61; their sum ends in 20, not 00.\n\nB. Incorrect: Computing the cube sum gives 16,120; it does not end in 40.\n\nC. Incorrect: The sum of the cubes is 16,120, not a number ending in 80.\n\nD. Correct: Use (20−1)³+(20+1)³=2×20³+6×20=16,120. Equivalently add 6,859 and 9,261. The last two digits are 20."
+      },
+      "hi": {
+        "text": "19³ + 21³ के अंतिम दो अंक क्या हैं?",
+        "options": [
+          "00",
+          "40",
+          "80",
+          "20"
+        ],
+        "optionRationales": [
+          "19³ और 21³ के अंतिम दो अंक 59 और 61 हैं। उनका योग 120 है, इसलिए अंतिम दो अंक 20 हैं, 00 नहीं।",
+          "दोनों घनों का योग 16,120 है, जिसके अंत में 40 नहीं है।",
+          "दोनों घनों का योग 16,120 है, जिसके अंत में 80 नहीं है।",
+          "(20−1)³+(20+1)³=2×20³+6×20=16,120। या 6,859 और 9,261 जोड़ें। अंतिम दो अंक 20 हैं।"
+        ],
+        "rationale": "A. गलत। 19³ और 21³ के अंतिम दो अंक 59 और 61 हैं। उनका योग 120 है, इसलिए अंतिम दो अंक 20 हैं, 00 नहीं।\n\nB. गलत। दोनों घनों का योग 16,120 है, जिसके अंत में 40 नहीं है।\n\nC. गलत। दोनों घनों का योग 16,120 है, जिसके अंत में 80 नहीं है।\n\nD. सही। (20−1)³+(20+1)³=2×20³+6×20=16,120। या 6,859 और 9,261 जोड़ें। अंतिम दो अंक 20 हैं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:q19",
+    "section": "quant",
+    "topic": "coin-count-three-denominations",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "A cash drawer contains 32 coins, all worth ₹2, ₹5 or ₹10 each. Their total value is ₹154. The number of ₹2 coins is twice the number of ₹10 coins. How many ₹5 coins are there?",
+        "options": [
+          "14",
+          "6",
+          "12",
+          "18"
+        ],
+        "optionRationales": [
+          "Let the ₹10 count be x. Then the ₹2 count is 2x and ₹5 count is 32−3x. Total value is 10x+4x+5(32−3x)=160−x=154, so x=6; the ₹5 count is 14.",
+          "6 is the count of ₹10 coins, not the ₹5 coins.",
+          "12 is the count of ₹2 coins, not the ₹5 coins.",
+          "18 would imply 32−18=14 coins divided into a 2:1 count ratio; this cannot give whole-number counts."
+        ],
+        "rationale": "A. Correct: Let the ₹10 count be x. Then the ₹2 count is 2x and ₹5 count is 32−3x. Total value is 10x+4x+5(32−3x)=160−x=154, so x=6; the ₹5 count is 14.\n\nB. Incorrect: 6 is the count of ₹10 coins, not the ₹5 coins.\n\nC. Incorrect: 12 is the count of ₹2 coins, not the ₹5 coins.\n\nD. Incorrect: 18 would imply 32−18=14 coins divided into a 2:1 count ratio; this cannot give whole-number counts."
+      },
+      "hi": {
+        "text": "एक नकद पेटी में कुल 32 सिक्के हैं, जिनमें हर सिक्का ₹2, ₹5 या ₹10 का है। कुल मूल्य ₹154 है। ₹2 के सिक्कों की संख्या ₹10 के सिक्कों से दोगुनी है। ₹5 के कितने सिक्के हैं?",
+        "options": [
+          "14",
+          "6",
+          "12",
+          "18"
+        ],
+        "optionRationales": [
+          "₹10 के सिक्के x मानें। ₹2 के 2x और ₹5 के 32−3x होंगे। कुल मूल्य 10x+4x+5(32−3x)=160−x=154 है। x=6, इसलिए ₹5 के सिक्के 14 हैं।",
+          "6 ₹10 के सिक्कों की संख्या है, ₹5 की नहीं।",
+          "12 ₹2 के सिक्कों की संख्या है, ₹5 की नहीं।",
+          "18 होने पर बचे 14 सिक्के 2:1 के अनुपात में बाँटने होंगे, जो पूर्ण संख्याओं में संभव नहीं है।"
+        ],
+        "rationale": "A. सही। ₹10 के सिक्के x मानें। ₹2 के 2x और ₹5 के 32−3x होंगे। कुल मूल्य 10x+4x+5(32−3x)=160−x=154 है। x=6, इसलिए ₹5 के सिक्के 14 हैं।\n\nB. गलत। 6 ₹10 के सिक्कों की संख्या है, ₹5 की नहीं।\n\nC. गलत। 12 ₹2 के सिक्कों की संख्या है, ₹5 की नहीं।\n\nD. गलत। 18 होने पर बचे 14 सिक्के 2:1 के अनुपात में बाँटने होंगे, जो पूर्ण संख्याओं में संभव नहीं है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:q20",
+    "section": "quant",
+    "topic": "rounding-bounds",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "Two positive integer counts are reported as 840 and 570 after rounding each to the nearest 10 (a number ending in 5 rounds up). What is the greatest possible difference between the actual counts?",
+        "options": [
+          "279",
+          "270",
+          "280",
+          "261"
+        ],
+        "optionRationales": [
+          "A count rounding to 840 lies from 835 to 844; one rounding to 570 lies from 565 to 574. Maximum difference=844−565=279.",
+          "270 is the difference between the rounded values, not the largest possible actual difference.",
+          "280 would require 845 or 564, which round to 850 or 560, not the reported values.",
+          "261 is the minimum possible difference, 835−574."
+        ],
+        "rationale": "A. Correct: A count rounding to 840 lies from 835 to 844; one rounding to 570 lies from 565 to 574. Maximum difference=844−565=279.\n\nB. Incorrect: 270 is the difference between the rounded values, not the largest possible actual difference.\n\nC. Incorrect: 280 would require 845 or 564, which round to 850 or 560, not the reported values.\n\nD. Incorrect: 261 is the minimum possible difference, 835−574."
+      },
+      "hi": {
+        "text": "दो धनात्मक पूर्णांक संख्याओं को निकटतम 10 पर गोल करने के बाद 840 और 570 बताया गया है (5 पर समाप्त अंक ऊपर गोल होता है)। वास्तविक संख्याओं के बीच अधिकतम संभव अंतर कितना है?",
+        "options": [
+          "279",
+          "270",
+          "280",
+          "261"
+        ],
+        "optionRationales": [
+          "840 पर गोल होने वाली संख्या 835 से 844 तक और 570 पर गोल होने वाली संख्या 565 से 574 तक है। अधिकतम अंतर=844−565=279।",
+          "270 गोल की गई संख्याओं का अंतर है, वास्तविक अधिकतम अंतर नहीं।",
+          "280 के लिए 845 या 564 चाहिए, जो 850 या 560 पर गोल होते हैं, बताई संख्याओं पर नहीं।",
+          "261 न्यूनतम संभव अंतर है, 835−574।"
+        ],
+        "rationale": "A. सही। 840 पर गोल होने वाली संख्या 835 से 844 तक और 570 पर गोल होने वाली संख्या 565 से 574 तक है। अधिकतम अंतर=844−565=279।\n\nB. गलत। 270 गोल की गई संख्याओं का अंतर है, वास्तविक अधिकतम अंतर नहीं।\n\nC. गलत। 280 के लिए 845 या 564 चाहिए, जो 850 या 560 पर गोल होते हैं, बताई संख्याओं पर नहीं।\n\nD. गलत। 261 न्यूनतम संभव अंतर है, 835−574।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-mathematical-reasoning",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  }
+]

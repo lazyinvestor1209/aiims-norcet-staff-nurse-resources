@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "status": "provenance-register-only",
+  "verifiedRepublishableQuestionCount": 0,
+  "questions": [],
+  "sources": [
+    {
+      "exam": "SSC CGL",
+      "cycle": 2026,
+      "stage": "Tier I",
+      "kind": "official tentative-answer-key and candidate-response-sheet notice",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_04112026.pdf",
+      "lawfulReuse": "Not verified; notice expressly states candidate-saved question papers are personal-use-only.",
+      "access": "No sign-in, no candidate response sheets retrieved, no questions reproduced.",
+      "status": "hold-no-question-publication"
+    }
+  ],
+  "policy": "Only enter questions in this separate JSON area when lawfully reusable item-level source, exam/cycle/date/shift where known, official answer, source permission and editorial review are verified. Do not count notices as questions."
+}

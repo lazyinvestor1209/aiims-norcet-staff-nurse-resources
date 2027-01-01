@@ -1,0 +1,260 @@
+{
+  "schema": 1,
+  "state": "held-only-no-admission",
+  "base": "12111ddb879476b3c8f62f53264e8614954a43b9",
+  "release": {
+    "productionQuestionsAdded": 0,
+    "scoredCatalogChanged": false,
+    "held": true
+  },
+  "reason": "Preserve original open PR histories and exact draft bytes, repair shared calendar browser regression, restore Railway duplicate gate after its offline test dependency #1089 merged, and move SSC planning metadata outside validated scored sources.",
+  "records": [
+    {
+      "pr": 1088,
+      "head": "a44988aac6959b0acc2edfac074b3e0fc0ce9fbc",
+      "paths": [
+        {
+          "source": "content/ssc/SSC-ONLY-EXPANSION-2027.json",
+          "destination": "Drafts/Exam-Research/SSC/SSC-ONLY-EXPANSION-2027.json",
+          "sourceBlob": "b68ce1674e2fda50c48abb40348bc44ddd2a471e",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        }
+      ]
+    },
+    {
+      "pr": 1090,
+      "head": "8878a3e17ab0b08eec072cc9e4637625e3ed0fb7",
+      "paths": [
+        {
+          "source": ".github/workflows/railway-dedup-gate.yml",
+          "destination": ".github/workflows/railway-dedup-gate.yml",
+          "sourceBlob": "994b4d298ae97a1a7f81dbfb9368274c1332379b",
+          "resolution": "Workflow reconciled with #1089, pinned existing checkout and deferred all-ref scan until there are actual changed question files."
+        }
+      ]
+    },
+    {
+      "pr": 1091,
+      "head": "5d102ef9fcdbef9fc4e0f12e64f8eaa5626e9608",
+      "paths": [
+        {
+          "source": "deployment/railway/dup-scan.py",
+          "destination": "Drafts/Exam-Intake/Railway/held-pr1091/dup-scan.py",
+          "sourceBlob": "0a5aea2c3d0c006f250ad116591271af1fa55ef0",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        },
+        {
+          "source": "evidence/railway/2027-01-01/rrb-level1-cbt-m04-quant.json",
+          "destination": "Drafts/Exam-Intake/Railway/held-pr1091/rrb-level1-cbt-m04-quant.json",
+          "sourceBlob": "a6603404977ac46c8bd0a56bdf674da84bafe311",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        }
+      ]
+    },
+    {
+      "pr": 1092,
+      "head": "ffbe9c21292e6df144b893f31cc5359c3ee2b1da",
+      "paths": [
+        {
+          "source": "Drafts/Exam-Intake/NORCET/norcet-mains-claude-mock-01/section-01.json",
+          "destination": "Drafts/Exam-Intake/NORCET/norcet-mains-claude-mock-01/section-01.json",
+          "sourceBlob": "ed4ae0b156c2cd6c0ab0514c68666284d8af7dbe",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        },
+        {
+          "source": "Drafts/Exam-Intake/NORCET/norcet-mains-claude-mock-01/section-02.json",
+          "destination": "Drafts/Exam-Intake/NORCET/norcet-mains-claude-mock-01/section-02.json",
+          "sourceBlob": "8c28eefc3d12935172fa9b729eef64b98b28a62e",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        },
+        {
+          "source": "Drafts/Exam-Intake/NORCET/norcet-prelims-mock-01/paper.json",
+          "destination": "Drafts/Exam-Intake/NORCET/norcet-prelims-mock-01/paper.json",
+          "sourceBlob": "7b42c3deeb1555c1ec5645737fb7c95cb7c6b3eb",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        },
+        {
+          "source": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-02/general-awareness.json",
+          "destination": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-02/general-awareness.json",
+          "sourceBlob": "d127b8a5476991e9023da8417f5a4393ee24086b",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        },
+        {
+          "source": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-02/manifest.json",
+          "destination": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-02/manifest.json",
+          "sourceBlob": "b40ac6f37dd1f17c94f6bbbb2fbf1313be61c327",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        },
+        {
+          "source": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-02/quant.json",
+          "destination": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-02/quant.json",
+          "sourceBlob": "ba74ec034befb4b345e8f8817ec7a551f377c61e",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        },
+        {
+          "source": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-02/reasoning.json",
+          "destination": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-02/reasoning.json",
+          "sourceBlob": "74b9a3e1a476dbbf39d1ced1408ef2d86df16fa2",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        },
+        {
+          "source": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-02/science.json",
+          "destination": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-02/science.json",
+          "sourceBlob": "99f8358c4214507b6ff86e9436ef739d34272d01",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        }
+      ]
+    },
+    {
+      "pr": 1093,
+      "head": "361c5655f16a564589fd3db611abf70e3025833e",
+      "paths": [
+        {
+          "source": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-03/general-awareness.json",
+          "destination": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-03/general-awareness.json",
+          "sourceBlob": "eecd8f88e3e9ddf3e30e9b85b6e07c70cbd149db",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        },
+        {
+          "source": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-03/manifest.json",
+          "destination": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-03/manifest.json",
+          "sourceBlob": "60a248eef04a25b438ff294ac37623317ec53f06",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        },
+        {
+          "source": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-03/quant.json",
+          "destination": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-03/quant.json",
+          "sourceBlob": "60a1eb8aa49b5aa5efe24804e646928fe927032d",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        }
+      ]
+    },
+    {
+      "pr": 1094,
+      "head": "db01405f76c0fd59fc0a369d7794f0cb6d306823",
+      "paths": [
+        {
+          "source": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-05/general-awareness.json",
+          "destination": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-05/general-awareness.json",
+          "sourceBlob": "4a7de56a27a1e3e62a4ce34468067570137d4933",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        },
+        {
+          "source": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-05/manifest.json",
+          "destination": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-05/manifest.json",
+          "sourceBlob": "880b659b3a930654da4749814916fe0165d86b36",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        },
+        {
+          "source": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-05/reasoning.json",
+          "destination": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-05/reasoning.json",
+          "sourceBlob": "c9c7440bbad9645a157c021e41cdf4f7a4a26483",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        },
+        {
+          "source": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-05/replacements.json",
+          "destination": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-05/replacements.json",
+          "sourceBlob": "d4b92450f7dfabf85eff4beffe71f2f4d347e382",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        },
+        {
+          "source": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-05/science.json",
+          "destination": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-05/science.json",
+          "sourceBlob": "0478e55cbea81d667d0353202fb7df5b801f9849",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        }
+      ]
+    },
+    {
+      "pr": 1095,
+      "head": "40055f736b0b00e225efd6690b31695b7440f8cf",
+      "paths": [
+        {
+          "source": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-06/general-awareness.json",
+          "destination": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-06/general-awareness.json",
+          "sourceBlob": "d086f83a4ab1421657dc8cb4687aae46f26b3ea1",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        },
+        {
+          "source": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-06/manifest.json",
+          "destination": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-06/manifest.json",
+          "sourceBlob": "8a711b1b74ba646fd91dbaeb66ef64a54d379bf2",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        },
+        {
+          "source": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-06/quant.json",
+          "destination": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-06/quant.json",
+          "sourceBlob": "38b89c9e2d9d9a831f01688d8d9045994c326217",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        },
+        {
+          "source": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-06/reasoning.json",
+          "destination": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-06/reasoning.json",
+          "sourceBlob": "c04edaa209dfd6a26ba2a94b4a8280d309fcd906",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        },
+        {
+          "source": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-06/science.json",
+          "destination": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-06/science.json",
+          "sourceBlob": "cd1f404d0dbf8e294b3d886b6f530a1a2a9abe45",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        }
+      ]
+    },
+    {
+      "pr": 1096,
+      "head": "0450d04f2858d2a3adc644b6920307508a0b1ef2",
+      "paths": [
+        {
+          "source": "Drafts/Exam-Intake/NORCET/norcet-mains-026-partial/section-01-q021-040.json",
+          "destination": "Drafts/Exam-Intake/NORCET/norcet-mains-026-partial/section-01-q021-040.json",
+          "sourceBlob": "8089f1f8b52920d1f9e8f36d463b07b4ba407ed3",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        },
+        {
+          "source": "Drafts/Exam-Intake/NORCET/norcet-mains-026-partial/section-01.json",
+          "destination": "Drafts/Exam-Intake/NORCET/norcet-mains-026-partial/section-01.json",
+          "sourceBlob": "28b0a2306999dcaba9b136b2705c4cefca249a7a",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        },
+        {
+          "source": "Drafts/Exam-Intake/NORCET/norcet-mains-026-partial/section-02-q041-060.json",
+          "destination": "Drafts/Exam-Intake/NORCET/norcet-mains-026-partial/section-02-q041-060.json",
+          "sourceBlob": "b397d1b9ef3e55806844e703ab5c45eec62d6d0c",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        }
+      ]
+    },
+    {
+      "pr": 1097,
+      "head": "e927e2412c55aba9b4091ef45d5153e0c4fad268",
+      "paths": [
+        {
+          "source": "Drafts/Exam-Intake/NORCET/norcet-prelims-001-partial/section-01.json",
+          "destination": "Drafts/Exam-Intake/NORCET/norcet-prelims-001-partial/section-01.json",
+          "sourceBlob": "b10cc626ea10bdd838ed8fe670a0bd280477f186",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        },
+        {
+          "source": "Drafts/Exam-Intake/NORCET/norcet-prelims-001-partial/section-02.json",
+          "destination": "Drafts/Exam-Intake/NORCET/norcet-prelims-001-partial/section-02.json",
+          "sourceBlob": "ef3b953046d8ffde4d96bf4b23c1c647b834c5f7",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        },
+        {
+          "source": "Drafts/Exam-Intake/NORCET/norcet-prelims-001-partial/section-03.json",
+          "destination": "Drafts/Exam-Intake/NORCET/norcet-prelims-001-partial/section-03.json",
+          "sourceBlob": "c3170fa589a5ffeaf6d97b70b1d80198b38a001d",
+          "resolution": "Unchanged blob; no admission or execution of held candidates."
+        }
+      ]
+    }
+  ],
+  "requiredBeforeRelease": [
+    "Review complete exam-specific format and individual content",
+    "Verify global semantic uniqueness including draft and historical questions",
+    "Review every answer and rationale and sources; complete permitted Hindi localizations",
+    "Calibrate six-level difficulty and validate exact source-index/manifest and catalog",
+    "Pass applicable exact-head CI and verify production"
+  ]
+}

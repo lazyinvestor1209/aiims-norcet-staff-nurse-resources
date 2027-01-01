@@ -1,0 +1,1706 @@
+[
+  {
+    "question": {
+      "id": "CGL26-B10-P-023",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Coding-decoding",
+      "difficulty": "medium",
+      "text": "In a substitution code, 'blue round' is 'mi ta', 'blue small' is 'ta ko' and 'round large' is 'mi zu'. What represents 'small'?",
+      "options": [
+        "zu",
+        "ko",
+        "ta",
+        "mi"
+      ],
+      "answer": 1,
+      "explanation": "The repeated word blue is ta, and round is mi. The remaining code for small is ko.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "e16eff05",
+      "localization_status": "verified",
+      "text": "एक प्रतिस्थापन कूट में 'blue round' (नीला गोल) का कूट 'mi ta', 'blue small' (नीला छोटा) का 'ta ko' और 'round large' (गोल बड़ा) का 'mi zu' है। 'small' (छोटा) का कूट क्या है?",
+      "options": [
+        "zu",
+        "ko",
+        "ta",
+        "mi"
+      ],
+      "explanation": "दोहराया गया शब्द blue, ta है और round, mi है। small का बचा हुआ कूट ko है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-024",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Coding-decoding",
+      "difficulty": "hard",
+      "text": "A number code replaces a three-digit number abc with the two-digit result (a+b)(b+c), where each bracket is a single digit. Thus 314 is 45. What number has code 67 among the choices?",
+      "options": [
+        "153",
+        "243",
+        "342",
+        "253"
+      ],
+      "answer": 1,
+      "explanation": "For 243 the sums are 2+4=6 and 4+3=7. Each other option fails at least one sum.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "304799f3",
+      "localization_status": "verified",
+      "text": "एक संख्या कूट तीन अंकों वाली संख्या abc के स्थान पर दो अंकों का परिणाम (a+b)(b+c) लिखता है, जहाँ प्रत्येक कोष्ठक का मान एक अंक है। जैसे 314 का कूट 45 है। विकल्पों में किस संख्या का कूट 67 है?",
+      "options": [
+        "153",
+        "243",
+        "342",
+        "253"
+      ],
+      "explanation": "243 के लिए योग 2+4=6 और 4+3=7 हैं। अन्य प्रत्येक विकल्प में कम से कम एक योग गलत है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-025",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Blood relations",
+      "difficulty": "easy",
+      "text": "Dev's daughter Ritu is married to Aman. What is Dev's relation to Aman?",
+      "options": [
+        "Father-in-law",
+        "Brother-in-law",
+        "Son-in-law",
+        "Paternal uncle"
+      ],
+      "answer": 0,
+      "explanation": "Dev is the father of Aman's spouse.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-026",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Blood relations",
+      "difficulty": "medium",
+      "text": "Vikram is the father of Neha's mother. How is Vikram related to Neha?",
+      "options": [
+        "Maternal grandfather",
+        "Father-in-law",
+        "Paternal grandfather",
+        "Maternal uncle"
+      ],
+      "answer": 0,
+      "explanation": "Vikram is Neha's mother's father.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-027",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Blood relations",
+      "difficulty": "medium",
+      "text": "Riya is married to Karan. Karan's only brother is Nikhil. What is Nikhil's relationship to Riya?",
+      "options": [
+        "Son-in-law",
+        "Nephew",
+        "Father-in-law",
+        "Brother-in-law"
+      ],
+      "answer": 3,
+      "explanation": "Nikhil is the brother of Riya's spouse.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-028",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Blood relations",
+      "difficulty": "hard",
+      "text": "A is the mother of B; B and C are sisters. D is the son of C. E is B's daughter. How is D related to E?",
+      "options": [
+        "Brother",
+        "Nephew",
+        "Maternal first cousin",
+        "Paternal uncle"
+      ],
+      "answer": 2,
+      "explanation": "D and E are children of two sisters, so they are first cousins through their mothers.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-029",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Syllogism",
+      "difficulty": "easy",
+      "text": "All notebooks are stationery. No stationery is edible. Which conclusion follows?",
+      "options": [
+        "Some notebooks are edible.",
+        "No notebook is edible.",
+        "No notebooks are stationery.",
+        "All edible things are notebooks."
+      ],
+      "answer": 1,
+      "explanation": "Every notebook belongs to a category that has no edible members.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-030",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Syllogism",
+      "difficulty": "medium",
+      "text": "Some lamps are antiques. All antiques are valuable objects. Which conclusion necessarily holds?",
+      "options": [
+        "Some lamps are valuable objects.",
+        "All valuable objects are antiques.",
+        "No lamp is valuable.",
+        "All lamps are valuable objects."
+      ],
+      "answer": 0,
+      "explanation": "The lamps that are antiques must also be valuable objects.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-031",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Syllogism",
+      "difficulty": "medium",
+      "text": "No violin is a drum. Some instruments are violins. Which statement follows?",
+      "options": [
+        "No instrument is a drum.",
+        "Some violins are drums.",
+        "All drums are violins.",
+        "Some instruments are not drums."
+      ],
+      "answer": 3,
+      "explanation": "The explicitly existing violin instruments cannot be drums.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-032",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Syllogism",
+      "difficulty": "hard",
+      "text": "All T are U. Some U are V. No V is W. Which statement is guaranteed?",
+      "options": [
+        "Some U are not W.",
+        "All U are V.",
+        "No T is W.",
+        "Some T are V."
+      ],
+      "answer": 0,
+      "explanation": "The U that are V cannot be W. No other relation involving T follows necessarily.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-033",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Venn diagrams",
+      "difficulty": "easy",
+      "text": "Of 50 learners, 28 study Hindi, 22 study English and 10 study both. How many study exactly one of the two languages?",
+      "options": [
+        "12",
+        "30",
+        "40",
+        "20"
+      ],
+      "answer": 1,
+      "explanation": "Exactly one = (28 − 10) + (22 − 10) = 30.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-034",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Venn diagrams",
+      "difficulty": "medium",
+      "text": "Of 80 visitors, 34 visited the museum, 46 visited the park and 18 visited both. How many visited only the museum?",
+      "options": [
+        "18",
+        "28",
+        "34",
+        "16"
+      ],
+      "answer": 3,
+      "explanation": "Museum only = 34 − 18 = 16.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-035",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Venn diagrams",
+      "difficulty": "medium",
+      "text": "In a survey of 100 people, 45 drink tea, 40 drink coffee and 15 drink both. How many drink neither?",
+      "options": [
+        "30",
+        "25",
+        "15",
+        "70"
+      ],
+      "answer": 0,
+      "explanation": "The union contains 45 + 40 − 15 = 70 people. The other 30 drink neither.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-036",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Venn diagrams",
+      "difficulty": "hard",
+      "text": "In three clubs A, B and C, pairwise intersections have 15, 12 and 9 members respectively, including the 5 members in all three. How many belong to exactly two clubs?",
+      "options": [
+        "36",
+        "31",
+        "21",
+        "26"
+      ],
+      "answer": 2,
+      "explanation": "Subtract the triple intersection from every pair: 15 + 12 + 9 − 3×5 = 21.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-037",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Order and ranking",
+      "difficulty": "easy",
+      "text": "There are 37 students in a row. Anu is 13th from the left. What is her position from the right?",
+      "options": [
+        "26th",
+        "24th",
+        "25th",
+        "23rd"
+      ],
+      "answer": 2,
+      "explanation": "Right rank = 37 − 13 + 1 = 25.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-038",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Order and ranking",
+      "difficulty": "medium",
+      "text": "Ravi scored more than Mina but less than Dev. Sara scored less than Mina; Amar scored more than Dev. Who scored third highest?",
+      "options": [
+        "Mina",
+        "Ravi",
+        "Sara",
+        "Dev"
+      ],
+      "answer": 1,
+      "explanation": "The descending order is Amar, Dev, Ravi, Mina, Sara.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-039",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Order and ranking",
+      "difficulty": "medium",
+      "text": "P is 8th from the front and Q is 17th from the front of a queue. How many people stand strictly between them?",
+      "options": [
+        "7",
+        "8",
+        "10",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "There are 17 − 8 − 1 = 8 intermediate positions.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-040",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Order and ranking",
+      "difficulty": "hard",
+      "text": "In a queue of 40 people, A is 11th from the front and B is 14th from the back. When five people strictly between A and B leave, what is B's new rank from the front?",
+      "options": [
+        "27th",
+        "22nd",
+        "21st",
+        "26th"
+      ],
+      "answer": 1,
+      "explanation": "B was at position 40 − 14 + 1 = 27; five departures ahead make B 22nd.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-041",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Numerical operations",
+      "difficulty": "easy",
+      "text": "If a ⊕ b means a + twice b, what is 6 ⊕ 4?",
+      "options": [
+        "16",
+        "10",
+        "20",
+        "14"
+      ],
+      "answer": 3,
+      "explanation": "Replace the symbol with its definition: 6 + 2×4 = 14.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-042",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Numerical operations",
+      "difficulty": "medium",
+      "text": "In a symbol code, @ means subtract and % means divide. Evaluate 40 @ 24 % 6 according to standard precedence.",
+      "options": [
+        "36",
+        "16",
+        "4",
+        "26"
+      ],
+      "answer": 0,
+      "explanation": "The expression becomes 40 − 24 ÷ 6 = 40 − 4 = 36.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-043",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Numerical operations",
+      "difficulty": "medium",
+      "text": "Define a ◇ b as (a² + b²) ÷ 2. What is 3 ◇ 7?",
+      "options": [
+        "21",
+        "25",
+        "58",
+        "29"
+      ],
+      "answer": 3,
+      "explanation": "The average of the two squares is (9 + 49)/2 = 29.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-044",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Numerical operations",
+      "difficulty": "hard",
+      "text": "Define a # b as a + 3b. If (x # 2) # 4 = 30, find x.",
+      "options": [
+        "10",
+        "18",
+        "24",
+        "12"
+      ],
+      "answer": 3,
+      "explanation": "x # 2 = x + 6, then (x + 6) # 4 = x + 18. Hence x = 12.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-045",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Word building",
+      "difficulty": "easy",
+      "text": "How many times can the word CAT be made from the letters of CATCHATCAT without reusing any letter position?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
+      "answer": 1,
+      "explanation": "There are three Cs, three As and three Ts, enough for three copies of CAT.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-046",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Word building",
+      "difficulty": "medium",
+      "text": "Which of these words cannot be made from the letters of REASSESSMENT, respecting their frequencies?",
+      "options": [
+        "STREAM",
+        "SENSE",
+        "MASS",
+        "MASTERED"
+      ],
+      "answer": 3,
+      "explanation": "MASTERED needs D, which is absent from REASSESSMENT. The others can be formed.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-047",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Word building",
+      "difficulty": "medium",
+      "text": "In the word EDUCATION, reverse just the consonants, keeping vowels in their original positions. Which string results?",
+      "options": [
+        "NOITACUDE",
+        "ENTUACIOD",
+        "ENUTACIOD",
+        "ETUNACIOD"
+      ],
+      "answer": 2,
+      "explanation": "The consonants D,C,T,N become N,T,C,D in their original slots, yielding E N U T A C I O D.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-048",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Word building",
+      "difficulty": "hard",
+      "text": "Arrange the letters of STREAM alphabetically, then take the 2nd, 5th and 6th letters, in that order. What string results?",
+      "options": [
+        "EST",
+        "EMT",
+        "ART",
+        "ERT"
+      ],
+      "answer": 0,
+      "explanation": "Alphabetic order is A, E, M, R, S, T. Positions 2, 5 and 6 give EST.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-049",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Indexing",
+      "difficulty": "easy",
+      "text": "In a 3×3 grid, row 1 is ABC, row 2 is DEF, and row 3 is GHI. Which letter is at row 3 column 2?",
+      "options": [
+        "G",
+        "E",
+        "I",
+        "H"
+      ],
+      "answer": 3,
+      "explanation": "The second letter of GHI is H.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "7d4411e3",
+      "localization_status": "verified",
+      "text": "3×3 ग्रिड में पंक्ति 1 ABC, पंक्ति 2 DEF और पंक्ति 3 GHI है। पंक्ति 3 स्तंभ 2 पर कौन-सा अक्षर है?",
+      "options": [
+        "G",
+        "E",
+        "I",
+        "H"
+      ],
+      "explanation": "GHI का दूसरा अक्षर H है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-050",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Indexing",
+      "difficulty": "medium",
+      "text": "A grid has rows 1: PQR, 2: STU, 3: VWX. Coordinates are row then column. Which string is read by (2,3), (1,2), (3,1)?",
+      "options": [
+        "UQV",
+        "UQW",
+        "TQV",
+        "VRU"
+      ],
+      "answer": 0,
+      "explanation": "Row 2 column 3 is U, row 1 column 2 is Q, and row 3 column 1 is V.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "51c03707",
+      "localization_status": "verified",
+      "text": "ग्रिड की पंक्तियाँ 1: PQR, 2: STU और 3: VWX हैं। निर्देशांक पंक्ति फिर स्तंभ बताते हैं। (2,3), (1,2), (3,1) से कौन-सा अक्षर समूह पढ़ा जाता है?",
+      "options": [
+        "UQV",
+        "UQW",
+        "TQV",
+        "VRU"
+      ],
+      "explanation": "पंक्ति 2 स्तंभ 3 पर U, पंक्ति 1 स्तंभ 2 पर Q और पंक्ति 3 स्तंभ 1 पर V है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-051",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Indexing",
+      "difficulty": "medium",
+      "text": "A catalogue assigns code 21 to row 2 column 1. Its rows are 1: HJK, 2: LMN, 3: PQR. Which code represents Q?",
+      "options": [
+        "33",
+        "31",
+        "23",
+        "32"
+      ],
+      "answer": 3,
+      "explanation": "Q occurs in row 3, column 2.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "daa3d859",
+      "localization_status": "verified",
+      "text": "एक सूची में पंक्ति 2 स्तंभ 1 को कूट 21 मिलता है। पंक्तियाँ 1: HJK, 2: LMN, 3: PQR हैं। Q का कूट कौन-सा है?",
+      "options": [
+        "33",
+        "31",
+        "23",
+        "32"
+      ],
+      "explanation": "Q पंक्ति 3 स्तंभ 2 में है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-052",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Indexing",
+      "difficulty": "hard",
+      "text": "The rows of a 4×4 grid are ABCD, EFGH, IJKL, MNOP. Read the main diagonal from top-left to bottom-right, then reverse the result. What string is obtained?",
+      "options": [
+        "MJGD",
+        "PKFA",
+        "AFKP",
+        "PLGA"
+      ],
+      "answer": 1,
+      "explanation": "The diagonal cells are A, F, K, P. Reversing gives P, K, F, A.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "9c985d48",
+      "localization_status": "verified",
+      "text": "4×4 ग्रिड की पंक्तियाँ ABCD, EFGH, IJKL, MNOP हैं। मुख्य विकर्ण को ऊपर-बाएँ से नीचे-दाएँ पढ़कर क्रम उलटें। कौन-सा अक्षर समूह मिलेगा?",
+      "options": [
+        "MJGD",
+        "PKFA",
+        "AFKP",
+        "PLGA"
+      ],
+      "explanation": "विकर्ण के सेल A, F, K, P हैं। उलटने पर P, K, F, A मिलता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-053",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Figure series",
+      "difficulty": "easy",
+      "text": "A dot sequence shows ●, ●●, ●●●●, ●●●●●●●. If each increment grows by one dot, how many dots come next?",
+      "options": [
+        "14",
+        "12",
+        "10",
+        "11"
+      ],
+      "answer": 3,
+      "explanation": "The increments are 1, 2, 3 and then 4, so 7 + 4 = 11.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "7756f586",
+      "localization_status": "verified",
+      "text": "बिंदु श्रेणी ●, ●●, ●●●●, ●●●●●●● है। यदि प्रत्येक वृद्धि पिछली वृद्धि से एक बिंदु अधिक है, तो अगले समूह में कितने बिंदु होंगे?",
+      "options": [
+        "14",
+        "12",
+        "10",
+        "11"
+      ],
+      "explanation": "वृद्धियाँ 1, 2, 3 और फिर 4 हैं, इसलिए 7 + 4 = 11।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-054",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Figure series",
+      "difficulty": "medium",
+      "text": "A square has a dot at successive corners: top-left, bottom-left, bottom-right, top-right. If this rotation continues, where is the fifth dot?",
+      "options": [
+        "Bottom-left",
+        "Centre",
+        "Top-left",
+        "Bottom-right"
+      ],
+      "answer": 2,
+      "explanation": "The dot moves anticlockwise around the square, returning to top-left after four moves.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "68b0cf68",
+      "localization_status": "verified",
+      "text": "वर्ग के लगातार कोनों पर बिंदु है: ऊपर-बाएँ, नीचे-बाएँ, नीचे-दाएँ, ऊपर-दाएँ। घूर्णन जारी रहे, तो पाँचवाँ बिंदु कहाँ होगा?",
+      "options": [
+        "नीचे-बाएँ",
+        "केंद्र",
+        "ऊपर-बाएँ",
+        "नीचे-दाएँ"
+      ],
+      "explanation": "बिंदु वामावर्त चार चालों के बाद ऊपर-बाएँ लौटता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-055",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Figure series",
+      "difficulty": "medium",
+      "text": "Each frame contains a shape followed by a direction: triangle ↑, square →, pentagon ↓, hexagon ←. Both patterns continue. What is next?",
+      "options": [
+        "Octagon ←",
+        "Heptagon ↑",
+        "Heptagon →",
+        "Hexagon ↑"
+      ],
+      "answer": 1,
+      "explanation": "Sides increase by one while the arrow rotates 90° clockwise. Seven sides and ↑ come next.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "eb318274",
+      "localization_status": "verified",
+      "text": "हर फ्रेम में आकृति और दिशा है: त्रिभुज ↑, वर्ग →, पंचभुज ↓, षट्भुज ←। दोनों पैटर्न जारी रहें, तो अगला क्या होगा?",
+      "options": [
+        "अष्टभुज ←",
+        "सप्तभुज ↑",
+        "सप्तभुज →",
+        "षट्भुज ↑"
+      ],
+      "explanation": "भुजाएँ एक बढ़ती हैं और तीर 90° दक्षिणावर्त घूमता है। अगला सात भुजाएँ और ↑ है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-056",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Figure series",
+      "difficulty": "hard",
+      "text": "A two-row panel has top and bottom dot counts (1,5), (2,4), (3,3), (4,2). Each step transfers one dot upward. Which panel follows?",
+      "options": [
+        "Top 2, bottom 4",
+        "Top 4, bottom 3",
+        "Top 6, bottom 0",
+        "Top 5, bottom 1"
+      ],
+      "answer": 3,
+      "explanation": "One dot moves from bottom to top at each step, keeping six dots overall.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "20bbca7f",
+      "localization_status": "verified",
+      "text": "दो-पंक्ति पैनल में ऊपर और नीचे बिंदुओं की संख्याएँ (1,5), (2,4), (3,3), (4,2) हैं। हर चरण में एक बिंदु ऊपर जाता है। अगला पैनल कौन-सा है?",
+      "options": [
+        "ऊपर 2, नीचे 4",
+        "ऊपर 4, नीचे 3",
+        "ऊपर 6, नीचे 0",
+        "ऊपर 5, नीचे 1"
+      ],
+      "explanation": "हर चरण में एक बिंदु नीचे से ऊपर जाता है और कुल छह बिंदु रहते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-057",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Mirror images",
+      "difficulty": "easy",
+      "text": "A vertical mirror is placed on the right of an upward-pointing arrow (↑). Which direction does the mirror arrow point?",
+      "options": [
+        "Up",
+        "Down",
+        "Left",
+        "Right"
+      ],
+      "answer": 0,
+      "explanation": "A vertical mirror reverses left and right but does not reverse up and down.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "e29ebb44",
+      "localization_status": "verified",
+      "text": "ऊपर की ओर संकेत करते तीर (↑) के दाईं ओर ऊर्ध्वाधर दर्पण रखा है। प्रतिबिंबित तीर किस दिशा में है?",
+      "options": [
+        "ऊपर",
+        "नीचे",
+        "बाएँ",
+        "दाएँ"
+      ],
+      "explanation": "ऊर्ध्वाधर परावर्तन बाएँ-दाएँ उलटता है, ऊपर-नीचे नहीं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-058",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Mirror images",
+      "difficulty": "medium",
+      "text": "A 2×2 panel has top row AB and bottom row CD. A vertical mirror is placed beside its right edge. What is the reflected arrangement of the labelled cells?",
+      "options": [
+        "Top CD, bottom AB",
+        "Top BA, bottom DC",
+        "Top DC, bottom BA",
+        "Top AB, bottom CD"
+      ],
+      "answer": 1,
+      "explanation": "The reflection reverses each row's cell positions but leaves the row order unchanged.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "8c6189f5",
+      "localization_status": "verified",
+      "text": "2×2 पैनल की ऊपरी पंक्ति AB और निचली CD है। उसके दाएँ किनारे पर ऊर्ध्वाधर दर्पण है। लेबल वाले सेल का प्रतिबिंबित क्रम क्या होगा?",
+      "options": [
+        "ऊपर CD, नीचे AB",
+        "ऊपर BA, नीचे DC",
+        "ऊपर DC, नीचे BA",
+        "ऊपर AB, नीचे CD"
+      ],
+      "explanation": "परावर्तन हर पंक्ति में सेल का क्रम उलटता है लेकिन पंक्तियों का क्रम नहीं बदलता।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-059",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Mirror images",
+      "difficulty": "medium",
+      "text": "An arrow pointing north-east is reflected in a horizontal mirror along the bottom edge of the page, with north at the top. What is its new direction?",
+      "options": [
+        "North-west",
+        "North-east",
+        "South-east",
+        "South-west"
+      ],
+      "answer": 2,
+      "explanation": "Horizontal reflection reverses the north–south component and preserves east.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "2f662d7e",
+      "localization_status": "verified",
+      "text": "उत्तर-पूर्व इंगित करने वाले तीर का कागज के निचले किनारे पर क्षैतिज दर्पण में प्रतिबिंब लिया जाता है; उत्तर ऊपर है। उसकी नई दिशा क्या होगी?",
+      "options": [
+        "उत्तर-पश्चिम",
+        "उत्तर-पूर्व",
+        "दक्षिण-पूर्व",
+        "दक्षिण-पश्चिम"
+      ],
+      "explanation": "क्षैतिज परावर्तन उत्तर-दक्षिण घटक उलटता है और पूर्व घटक बनाए रखता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-060",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Mirror images",
+      "difficulty": "hard",
+      "text": "A dot is at row 2, column 1 of a 4×4 square grid. The grid is first reflected left to right and then top to bottom. Where does the dot end up?",
+      "options": [
+        "Row 2, column 4",
+        "Row 3, column 4",
+        "Row 4, column 3",
+        "Row 3, column 1"
+      ],
+      "answer": 1,
+      "explanation": "The first reflection maps column 1 to 4; the second maps row 2 to 3.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "6fdda659",
+      "localization_status": "verified",
+      "text": "4×4 वर्गाकार ग्रिड में बिंदु दूसरी पंक्ति, पहले स्तंभ में है। ग्रिड का पहले बाएँ-दाएँ और फिर ऊपर-नीचे परावर्तन किया जाता है। बिंदु कहाँ पहुँचेगा?",
+      "options": [
+        "पंक्ति 2, स्तंभ 4",
+        "पंक्ति 3, स्तंभ 4",
+        "पंक्ति 4, स्तंभ 3",
+        "पंक्ति 3, स्तंभ 1"
+      ],
+      "explanation": "पहला परावर्तन स्तंभ 1 को 4 तथा दूसरा पंक्ति 2 को 3 में बदलता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-061",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Paper folding",
+      "difficulty": "easy",
+      "text": "A square sheet has a vertical centre crease. Mark X is 2 cm left of the crease; mark Y is 5 cm right of it. Fold left onto right. How far apart are the two marks on the folded sheet?",
+      "options": [
+        "7 cm",
+        "2 cm",
+        "3 cm",
+        "5 cm"
+      ],
+      "answer": 2,
+      "explanation": "X moves to 2 cm right of the crease. Y stays 5 cm right, leaving 3 cm between them.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-062",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Paper folding",
+      "difficulty": "medium",
+      "text": "A square sheet is folded along its horizontal middle line. A hole is punched exactly on the crease, representing a single point. How many distinct hole centres appear when opened?",
+      "options": [
+        "0",
+        "1",
+        "4",
+        "2"
+      ],
+      "answer": 1,
+      "explanation": "A point on the fold line maps to itself, creating one distinct centre.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-063",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Paper folding",
+      "difficulty": "medium",
+      "text": "A 4×4 grid drawn on a sheet is folded so columns 1 and 2 lie over columns 4 and 3 respectively. A punch passes through the centre of row 2 column 3 of the folded sheet. Which cells have holes after opening?",
+      "options": [
+        "Row 3 columns 2 and 3",
+        "Row 2 columns 2 and 3",
+        "Row 2 columns 1 and 3",
+        "Row 2 columns 3 and 4"
+      ],
+      "answer": 1,
+      "explanation": "Column 2 maps to column 3 under the vertical fold; both holes remain in row 2.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-064",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Paper folding",
+      "difficulty": "hard",
+      "text": "A rectangular sheet is folded twice along perpendicular centre lines. A tiny circular hole is punched exactly 1 cm from the vertical crease and 3 cm from the horizontal crease, away from edges. What are the side lengths of the rectangle joining the four hole centres after unfolding?",
+      "options": [
+        "1 cm and 3 cm",
+        "3 cm and 6 cm",
+        "2 cm and 6 cm",
+        "2 cm and 3 cm"
+      ],
+      "answer": 2,
+      "explanation": "Reflection doubles each distance from its crease: 2×1 and 2×3.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-065",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Spatial orientation",
+      "difficulty": "easy",
+      "text": "A cube is resting on its blue face. The opposite face is yellow. Which face is on top?",
+      "options": [
+        "Either blue or yellow",
+        "Blue",
+        "Yellow",
+        "Cannot be inferred"
+      ],
+      "answer": 2,
+      "explanation": "Opposite cube faces lie parallel; if blue is underneath, yellow is on top.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-066",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Spatial orientation",
+      "difficulty": "medium",
+      "text": "On a cube, opposite face pairs are A–D, B–E and C–F. If A is on top and B faces the viewer, which face is at the back?",
+      "options": [
+        "C",
+        "E",
+        "D",
+        "F"
+      ],
+      "answer": 1,
+      "explanation": "The opposite of front face B is E, regardless of the cube's other orientation.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-067",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Spatial orientation",
+      "difficulty": "medium",
+      "text": "A triangle points right. Rotate the entire triangle 270° clockwise on the page. In which direction does it point?",
+      "options": [
+        "Up",
+        "Right",
+        "Left",
+        "Down"
+      ],
+      "answer": 0,
+      "explanation": "From right, clockwise turns give down, left, then up.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-068",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Spatial orientation",
+      "difficulty": "hard",
+      "text": "A robot faces north. It makes a 135° clockwise turn followed by a 90° anticlockwise turn. Which direction does it now face?",
+      "options": [
+        "South-east",
+        "South-west",
+        "North-east",
+        "North-west"
+      ],
+      "answer": 2,
+      "explanation": "The net turn is 45° clockwise from north, which is north-east.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-069",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Embedded figures",
+      "difficulty": "easy",
+      "text": "A square is divided into four equal squares by one vertical and one horizontal centre line. Including the outer boundary, how many squares are visible?",
+      "options": [
+        "9",
+        "5",
+        "4",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "There are four small squares and one large square.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-070",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Embedded figures",
+      "difficulty": "medium",
+      "text": "A 1×4 strip of equal square cells has all grid edges drawn. How many rectangles of any width, including squares, are present?",
+      "options": [
+        "16",
+        "4",
+        "10",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "There are five vertical boundary lines; choosing any two gives 5×4/2 = 10 rectangles.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-071",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Embedded figures",
+      "difficulty": "medium",
+      "text": "A triangle has a single straight segment drawn from its apex to the midpoint of its opposite side. With no other lines, how many triangles are visible?",
+      "options": [
+        "1",
+        "4",
+        "2",
+        "3"
+      ],
+      "answer": 3,
+      "explanation": "The line makes two smaller triangles, plus the original triangle.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B10-P-072",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Embedded figures",
+      "difficulty": "hard",
+      "text": "A rectangle has both its diagonals drawn, intersecting at the centre. Counting all triangles outlined by these six segments (four sides and two diagonals), how many triangles are visible?",
+      "options": [
+        "8",
+        "4",
+        "6",
+        "10"
+      ],
+      "answer": 0,
+      "explanation": "Four triangles meet at the centre, and four larger triangles use a diagonal and two outer edges.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

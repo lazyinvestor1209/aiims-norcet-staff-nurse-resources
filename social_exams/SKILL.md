@@ -3,7 +3,20 @@
 Target the existing immutable Exams Instagram account only. Its legacy profile is **@sarkaripe.exams**, and the approved rename is **@justmockai.exams**; the new username is accepted only for the same pinned numeric Graph ID. Offline previews intentionally retain the old handle; live posts use the exact username verified by Meta before rendering, and recheck it before reserve and intent. Do not modify Nursing automation, templates, credentials,
 state or website. Preserve source IDs and existing confirmed ledger entries.
 
-## Owner-approved daily schedule (IST)
+## Latest owner-approved common schedule (date-bound schedule-only bridge)
+
+Exactly three Reels and one carousel, four posts daily per account, at identical IST times:
+
+| IST | Format | UTC |
+| --- | --- | --- |
+| 06:00 | Reviewed MCQ Reel | 00:30 |
+| 10:00 | Original six-slide concept carousel (+ promo) | 04:30 |
+| 16:00 | Reviewed MCQ Reel | 10:30 |
+| 20:00 | Reviewed concept Reel | 14:30 |
+
+The date-effective schedule-only epoch is 2027-01-01 IST; move it forward as a whole day if the exact native gates, CI and coordinated backup are not ready before the first 06:00 slot. No 07/13/14/18/22 slots on new-profile dates. Historical 31-Dec and earlier dates keep their original nominal formats, owner recovery routes/keys, state history and approved waivers. Existing verified legacy renderers produce both MCQ Reels and the 20:00 concept Reel; 10:00 stays a static six-slide teaching carousel. This bridge deliberately makes no new voice calls, provider changes, Meta disclosure changes, or publication retry. All existing account-ID, locked owner, write-ahead reservation/intent and deduplication gates remain mandatory. If the independent Worker still has old source pins, it must fail closed; ChatGPT's separately coordinated backup may use only exact new nominal slots after verified release. The separately held narrated rollout retains the owner's permanent requirements: the same stock Gemini Flash-Lite TTS Kore Indian female voice, English question/options followed by clear simple Hindi explanations, 15-second solving countdown with quiet original tick only during countdown, second challenge answer never revealed, reviewed accurate content, one natural relevant CTA. It requires actual separate free project isolation, Pacific daily quota proof, durable reservations and a supported explicit Meta AI-audio disclosure field plus caption before activation. No paid fallback, voice substitution, or silent downgrade after that activation. The static carousel may use soft original or rights-cleared music only through a verified supported mechanism; never invent API fields or replace it with video.
+
+## Historical 31-Dec schedule (IST)
 The date-bound six-slot plan is effective **31 December 2026 IST or later, only after
 coordinated verified release**. If the release misses this cutover, revise the
 effective date in the schedule, event gates and all fallback registries together
@@ -52,8 +65,40 @@ remain unchanged; no retroactive 20:00 or 22:00 slot.
 - Fixed navy, ivory, amber and mint answer panel. Use the official website favicon and JustMockAI wordmark (navy #163B66 JustMock and violet #6D28D9 AI), with white contrast plaque on dark header.
   SSC CGL · CHSL · MTS labels; CGL PAST-EXAM TOPIC and ORIGINAL PRACTICE describe
   evidence truthfully (not authenticated PYQs). 1080×1350 carousel, 1080×1920 Reel.
-- All answers use natural, detailed plain English, simple calculations, reasons and
-  why distractors do not fit where supported, without unsupported new facts.
+- Concept-first detail is mandatory in 10:00 concept/formula carousels: a useful
+  definition, an explicit method, at least two checked examples (three for the
+  existing formula variant), a common mistake, then the free-practice CTA.
+  14:00 MCQ carousels retain two source-specific explained answers and one
+  unanswered engagement question. Before selection and after any AI rewrite,
+  check the unmarked answer against both earlier questions, all options,
+  calculations, explanations, checked distractor definitions, topic/quick
+  revision notes and vetted Hindi glosses. If unsafe, choose another reviewed
+  challenge or fail before reservation; never redact a correct explanation. Teach reasoning, not one-line answer
+  restatements; no padding or invented distractor facts. Keep six slides.
+- SSC CGL 2026 notice section 13.8.1 (official source page 25) permits English
+  and Hindi except English Comprehension; use the same subject gate for SSC
+  practice carousels and Reels. English language stems/options remain English.
+  For Quant, Reasoning and General Awareness, use simple daily-use conversational
+  Hindi in separate readable topic/explanation panels, plus bilingual questions
+  only for exact reviewed translation templates or checked bilingual facts.
+  If a translation is not verified, keep the source question English; never
+  claim every post or every exam is fully bilingual. Captions identify the
+  relevant official SSC syllabus or official topic reference (title/link),
+  unless the URL would disclose an unmarked answer; retain a safe source
+  title in that case. Keep exact values, units,
+  answer order and original IDs unchanged. Hindi helps the learner understand
+  the actual rule; avoid difficult formal terms and machine-sounding copy.
+- Hindi glyphs use the vendored Noto Sans Devanagari font from Google Fonts
+  (d50d12f162efc7bde4ce60f64b03949c56c9f317, exact blob
+  163f04bddc5a96fc523e4080466cac5c588f6594), SIL OFL 1.1. Validate font
+  identity, require local RAQM shaping, and fit actual ink bounds. No
+  font download during render, no tiny text or clipping. Keep original
+  readable typography, 1080x1350 and 1080x1920, existing colors and branding.
+  Readable short bilingual question panels can share a slide; separate
+  longer concept material rather than crowding. No answer clue or tip for
+  the unanswered challenge in either language. Preserve existing timing,
+  publish permissions, schedule and state. Official source:
+  https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=25
 - Use Gemini-first via dedicated `EXAMS_GEMINI_API_KEY`; generate source-bound wording
   and explanations, independent review of the exact options/key/topic/difficulty, and
   source numeric and duplicate validation. Gemini also drafts the concept worked example;
@@ -97,7 +142,7 @@ ledger state manually before enabling more posts. Reverify credential access aft
   and final result with units when applicable. These immutable steps are drawn into
   the actual answer card, quiz Reel and concept worked example; Gemini may rewrite
   prose but cannot alter the calculation. No invented shortcuts or hidden calculation.
-- Randomize among important syllabus/past-pattern topics while retaining one subject
+- Prioritize important repeatedly tested syllabus/past-pattern topics using the existing reviewed evidence and editorial weights, not invented search volumes or copied PYQs. Randomize among those topics while retaining one subject
   per slot and all four per day. Gemini drafts and independently reviews the selected
   evidence-bound content; never ask it to select unverified facts.
 - Occasionally the 10:00 concept carousel uses a quantitative formula-only lesson: definition, valid use case, exact worked examples from the selected reviewed
@@ -109,3 +154,11 @@ ledger state manually before enabling more posts. Reverify credential access aft
   question and all options large, strongly contrasting and within mobile-safe zones.
 - Do not change publishing schedule, credentials, owner gates, ledgers, question
   identities, recovery controls, duplicate prevention, approved JustMockAI brand colours or audio source.
+
+For timely, source-verified in-scope news only, a separately reviewed selector may replace the planned MCQ Reel at one nominal slot (never add a post): Nursing only staff nurse/NORCET/state nursing; Exams only SSC/RRB/Banking and eligible related exams. Do not claim viral/trending status without evidence. No live news override until reviewed; current schedule remains unchanged.
+
+## Owner-approved permanent social creative policy — 1 January 2027 (editorial only)
+
+Use [`VISUAL_TEACHING_POLICY.md`](../social_voice/VISUAL_TEACHING_POLICY.md) as the canonical permanent content, narration, 3D/visual teaching, CTA and genuine website-demo rule for SSC/RRB and eligible Exams social content. The owner selected the real Moon Phases reference voice on 1 January 2027: Gemini `gemini-3.8-flash-lite-tts` / `Kore`, one natural Indian female stock voice consistently across MCQ, theory/concept, eligible news and website-demo Reels on both accounts. Keep the exact approved energetic but conversational style, curiosity hook in the first 1–3 seconds, clear Indian English questions/options and simple spoken Hindi explanations with correct English exam terms. Use verified original visual learning, including source-appropriate 3D where meaningful, a focused 50–60-second theory target, truthful varied one-CTA endings and occasional account-relevant website promotion. Preserve exact source facts, Q2's unanswered challenge and full countdown, existing approved branding, measured speech-safe original sound, and accurate currently verified website/contest deadlines. Never claim fake results, artificial urgency or a working comment-to-DM mechanism before it is independently verified and separately authorized.
+
+This updates creative/editorial policy, not live publishing implementation. It supersedes conflicting earlier creative language only. It does not itself change account/owner gates, ledgers, recovery behavior, permissions, website or question-bank language, provider keys, spending or publication authorization. The separately reviewed date-bound three-Reel/one-carousel schedule-only bridge may use the currently proven original renderer after its exact operational gate. Narration, automatic site-demo/CTA selection and new 3D integration remain held until independently verified. No new post, paid service, API call, DM or creative runtime switch is authorized by this document.

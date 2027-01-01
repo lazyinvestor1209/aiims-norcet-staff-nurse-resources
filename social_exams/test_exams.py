@@ -7,7 +7,7 @@ from pathlib import Path
 
 # Load shared dependencies exactly as production entrypoint does.
 import publish as p
-from bank import bank,choose,CRONS,SLOTS,NEW_SLOTS,SCHEDULE_CUTOVER,slots_for,format_for,subject_for
+from bank import bank,choose,CRONS,SLOTS,NEW_SLOTS,THREE_REEL_SLOTS,SCHEDULE_CUTOVER,THREE_REELS_CUTOVER,slots_for,format_for,subject_for
 from priority import TOPICS,eligible
 from reels import timed_plan,concept_plan,QUESTION_SECONDS,ANSWER_SECONDS,CHALLENGE_SECONDS,PROMO_SECONDS
 from ai import prepare,CHECKS
@@ -121,11 +121,20 @@ class ExamsTests(unittest.TestCase):
             os.environ["GITHUB_RUN_ATTEMPT"]="2"
             with self.assertRaises(RuntimeError): p.authorize(now)
         with self.assertRaises(RuntimeError):p.slot_for(now-dt.timedelta(minutes=1),"30 0 * * *")
-        self.assertEqual(set(CRONS.values()),set(NEW_SLOTS))
+        self.assertEqual(set(CRONS.values()),set(NEW_SLOTS)|set(THREE_REEL_SLOTS))
         for hour in (20,22):
             cron=next(k for k,v in CRONS.items() if v==hour)
             with self.assertRaises(RuntimeError):p.slot_for(dt.datetime(2026,12,30,hour,tzinfo=p.TZ),cron)
             self.assertEqual(p.slot_for(dt.datetime(2026,12,31,hour,tzinfo=p.TZ),cron),(f"2026-12-31-{hour:02d}00",hour))
+    def test_latest_four_slots_and_old_cron_rejected(self):
+        for cron,hour in CRONS.items():
+            now=dt.datetime.combine(THREE_REELS_CUTOVER,dt.time(hour,5),tzinfo=p.TZ)
+            if hour in THREE_REEL_SLOTS:
+                self.assertEqual(p.slot_for(now,cron),(f"{THREE_REELS_CUTOVER.isoformat()}-{hour:02d}00",hour))
+            else:
+                with self.assertRaises(RuntimeError):p.slot_for(now,cron)
+        self.assertEqual(format_for(20,THREE_REELS_CUTOVER),"concept_reel")
+        self.assertEqual(format_for(20,SCHEDULE_CUTOVER),"mcq_reel")
     def test_ledger_independent_and_ambiguous_intent_blocks(self):
         self.assertNotEqual(p.STATE_BRANCH,"sarkaripe-social-publisher-state")
         self.assertTrue(p.MEDIA_PREFIX.startswith("refs/heads/sarkaripe-exams-"))
@@ -218,11 +227,11 @@ class ExamsTests(unittest.TestCase):
             self.assertEqual(len(seen),4)
         self.assertEqual(set(subjects.values()),{2})
     def test_6_slide_sequence_challenge_unanswered(self):
-        with patch("render.question",side_effect=lambda q,n,s:(q.id,n,s)),patch("render.answer",side_effect=lambda q,n,s:(q.id,n,s)),patch("render.promo",return_value="promo"):
+        with patch("render.question",side_effect=lambda q,n,s:(q.id,n,s)),patch("render.answer",side_effect=lambda q,n,s,bonus=None:(q.id,n,s)),patch("render.promo",return_value="promo"):
             a,b,c=self.questions
             self.assertEqual(mcq_carousel(self.questions),[(a.id,1,1),(a.id,1,2),(b.id,2,3),(b.id,2,4),(c.id,3,5),"promo"])
     def test_reel_timelines_and_challenge(self):
-        with patch("reels.question_frame",side_effect=lambda q,remaining=None,challenge=False:(q.id,remaining,challenge)),patch("reels.answer_frame",side_effect=lambda q:("answer",q.id)),patch("reels.promo_frame",return_value="promo"):
+        with patch("reels.question_frame",side_effect=lambda q,remaining=None,challenge=False:(q.id,remaining,challenge)),patch("reels.answer_frame",side_effect=lambda q,bonus=None:("answer",q.id)),patch("reels.promo_frame",return_value="promo"):
             qs=choose(18,DAY,set())
             plan=timed_plan(qs)
             self.assertEqual(plan.seconds,53)

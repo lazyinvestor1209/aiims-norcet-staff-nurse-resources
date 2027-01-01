@@ -4,6 +4,11 @@
     "signature": "7f9b5f51-160",
     "successor": "Mock-Tests/NORCET-Mains-Test-Series-001-160-v2.md"
   },
+  "Mock-Tests/NORCET-Mains-Test-Series-002-160.md": {
+    "digest": "1aa732e57bb51d29565c373e85002352360841ebd866377289de05d6e767d680",
+    "signature": "1e17df50-160",
+    "successor": "Mock-Tests/NORCET-Mains-Test-Series-002-160-v2.md"
+  },
   "Mock-Tests/NORCET-Mains-Test-Series-004-160.md": {
     "digest": "e80bbb81952c897f7db99e71d15aa66c791b403cc6fb98e29be73931afdd12c7",
     "signature": "1cfd8ec-160",

@@ -19,3 +19,28 @@ now=2250;visible=false;clock.pause();now=5000;clock.resume();assert.equal(clock.
 const saved=clock.snapshot();assert.deepEqual(saved,{q1:1000,q2:500});clock=createActiveQuestionClock({now:()=>now,visible:()=>visible});clock.restore(saved);now=8000;assert.equal(clock.elapsed('q1'),1000);clock.enter('q1');now=8250;assert.equal(clock.leave(),1250);
 assert.equal(clock.elapsed('unknown'),null);
 console.log('Immutable per-question timing, unknown legacy, active intervals, pause/resume, and deadline-capped attempt duration passed.');
+const {timeWasteSummary,createQuestionVisitTracker}=require('./result-share.js');
+const paceRows=[
+ {number:1,outcome:'correct',durationMs:75000,budgetMs:36000},
+ {number:2,outcome:'incorrect',durationMs:120000,budgetMs:36000},
+ {number:3,outcome:'unanswered',durationMs:60000,budgetMs:36000},
+ {number:4,outcome:'correct',durationMs:36000,budgetMs:36000},
+ {number:5,outcome:'unanswered',durationMs:undefined,budgetMs:36000},
+ {number:6,outcome:'correct',durationMs:36500,budgetMs:36000}
+];
+const pace=timeWasteSummary(paceRows,true);
+assert.deepEqual(pace.flagged.map(r=>r.number),[2,1,3]);
+assert.equal(pace.excessMs,147000);assert.equal(pace.known,5);assert.equal(pace.unknown,1);assert.equal(pace.partial,true);
+assert.deepEqual(timeWasteSummary([]).flagged,[]);
+const t={questionMs:{}},tracker=createQuestionVisitTracker();
+tracker.enter(t,'q1',0,1000);tracker.checkpoint(t,500);tracker.checkpoint(t,500);tracker.leave(t,700);
+tracker.enter(t,'q2',900,1000);tracker.checkpoint(t,1500);assert.deepEqual(t.questionMs,{q1:700,q2:100});
+tracker.enter(t,'q1',1600,3000);tracker.leave(t,2000);assert.equal(t.questionMs.q1,1100);
+tracker.checkpoint(t,3000);assert.equal(t.questionMs.q1,1100);
+console.log('Time-wasted questions: rank, excess time, outcomes, legacy timing and visit deadline handling passed.');
+const {mountTimeWaste}=require('./result-share.js');
+const fakeDoc={createElement(tag){return {tag,children:[],textContent:'',setAttribute(){},append(...children){this.children.push(...children)}}}};
+const parent={ownerDocument:fakeDoc,children:[],append(...children){this.children.push(...children)}};
+const panel=mountTimeWaste(parent,paceRows,true),list=panel.children.find(n=>n.tag==='ol');
+assert.equal(list.children.length,3);assert.equal(list.children[0].children[0].textContent,'Question 2 · Incorrect');
+assert.match(mountTimeWaste(parent,[]).children[1].textContent,/not recorded/);

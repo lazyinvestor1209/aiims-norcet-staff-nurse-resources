@@ -2,9 +2,10 @@
 // GovPrep learner-state transfer. All access is explicit and browser-local; no network or auth/session data.
 const StudyBackup=(()=>{
  const SCHEMA='govprep-study-backup',VERSION=2,MAX_BYTES=20*1024*1024,MAX_ENTRIES=100000;
- const FIXED=new Set(['nursing-theme','sarkaripe-theme-preset-v1','sarkaripe-exam-v1','sarkaripe-exam:ssc:practice:v1','sarkaripe-exam:ssc:attempts:v1','nursing-reading-size','nursing-studio-rail','nursing-last','nursing-marks-v1','nursing-recent-v1','nursing-routine-v1','nursing-completion-v1','nursing-video-done-v1','nursing-video-recent-v1','nursing-daily-challenge-v1','nursing-local-weekly-mock-v1']);
+ const FIXED=new Set(['nursing-theme','sarkaripe-theme-preset-v1','sarkaripe-exam-v1','sarkaripe-exam:ssc:practice:v1','sarkaripe-exam:ssc:attempts:v1','sarkaripe-exam:ssc:preferred-language:v1','justmockai-exam:railway:attempts:v1','nursing-reading-size','nursing-studio-rail','nursing-last','nursing-marks-v1','nursing-recent-v1','nursing-routine-v1','nursing-completion-v1','nursing-video-done-v1','nursing-video-recent-v1','nursing-daily-challenge-v1','nursing-local-weekly-mock-v1']);
  const ATTEMPT='nursing-attempt-v1:',HISTORY='nursing-test-history-v1:',TIMING='nursing-question-timing-v1:',MASTER='nursing-master-series-v1:';
- const NDAY='nursing-study-streak-day-v1:',SDAY='sarkaripe-exam:ssc:study-day-v1:',ANSWER='nursing-study-answer-v1:',SPRACTICE='sarkaripe-exam:ssc:practice:v1',SATTEMPT='sarkaripe-exam:ssc:attempts:v1';
+ const NDAY='nursing-study-streak-day-v1:',SDAY='sarkaripe-exam:ssc:study-day-v1:',ANSWER='nursing-study-answer-v1:',SPRACTICE='sarkaripe-exam:ssc:practice:v1',SATTEMPT='sarkaripe-exam:ssc:attempts:v1',RATTEMPT='justmockai-exam:railway:attempts:v1',RDAY='justmockai-exam:railway:study-day-v1:';
+ const RAIL=typeof module==='object'&&module.exports?require('./railway-catalog.js'):globalThis.JustMockAIRailwayData;
  const SSC=typeof module==='object'&&module.exports?require('./ssc-catalog.js'):globalThis.SarkariPeSSCData;
  const byteSize=s=>new TextEncoder().encode(s).length;
  const validOrigin=s=>{try{const u=new URL(s);return ['https:','http:'].includes(u.protocol)&&u.origin===s}catch{return false}};
@@ -12,20 +13,22 @@ const StudyBackup=(()=>{
  const object=x=>x!==null&&typeof x==='object'&&!Array.isArray(x);
  const own=(x,k)=>Object.hasOwn(x,k);
  const safePath=p=>typeof p==='string'&&p.length<=512&&/^(Chapters|Mock-Tests)\//.test(p)&&!/[?#%\\\u0000-\u001f]/.test(p)&&!p.split('/').some((x,i,a)=>x==='.'||x==='..'||(!x&&i!==a.length-1));
+ const jsonMasterId=p=>typeof p==='string'?(/^Mock-Tests\/(norcet-mains-(?:00[1-9]|0[1-9]\d|100|new-year-2027-special))-v1\.json$/.exec(p)?.[1]||null):null;
+ const masterPathFromKey=k=>k.replace(/^nursing-master-series-v1:(?:flex:)?(?:active|history):/,'');
  const text=(s,max=2048)=>typeof s==='string'&&s.length>0&&s.length<=max&&!/[\u0000-\u001f]/.test(s);
  const vid=s=>typeof s==='string'&&/^[A-Za-z0-9_-]{11}$/.test(s);
  const date=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&s.slice(0,4)>='1000'&&Number.isFinite(Date.parse(s+'T00:00:00Z'))&&new Date(s+'T00:00:00Z').toISOString().slice(0,10)===s;
  function category(k){
   if(typeof k!=='string'||k.length>8192)return null;
   if(FIXED.has(k))return 'fixed';
-  if(k.startsWith(NDAY)&&date(k.slice(NDAY.length))||k.startsWith(SDAY)&&date(k.slice(SDAY.length)))return 'day';
+  if(k.startsWith(NDAY)&&date(k.slice(NDAY.length))||k.startsWith(SDAY)&&date(k.slice(SDAY.length))||k.startsWith(RDAY)&&date(k.slice(RDAY.length)))return 'day';
   if(k.startsWith(ANSWER))return 'answer';
   if(k.startsWith(ATTEMPT)&&safePath(k.slice(ATTEMPT.length))&&k.endsWith('.md'))return 'attempt';
   if(k.startsWith(HISTORY))return 'history';
   if(k.startsWith(TIMING))return 'timing';
   for(const p of [MASTER,MASTER+'flex:'])for(const type of ['active','history']){
    const prefix=p+type+':',path=k.slice(prefix.length);
-   if(k.startsWith(prefix)&&safePath(path)&&/^Mock-Tests\/[^/]+\.md$/.test(path))return 'master-'+type;
+   if(k.startsWith(prefix)&&safePath(path)&&(/^Mock-Tests\/[^/]+\.md$/.test(path)||jsonMasterId(path)))return 'master-'+type;
   }
   return null;
  }
@@ -53,19 +56,29 @@ const StudyBackup=(()=>{
  // no signature or answer snapshot and the existing reader treats them as
  // historical summaries, never a resumable or per-question result.
  const legacyMaster=(x,k)=>fields(x,'id mode finishedAt outcome timing subjects')&&text(x.id)&&masterMode(x,k)&&nonneg(x.finishedAt)&&x.finishedAt>0&&legacyScore(x.outcome)&&optional(x,'timing',masterTiming)&&optional(x,'subjects',v=>records(v,subject));
+ const typedMaster=(row,k)=>{const paper=jsonMasterId(masterPathFromKey(k));if(!paper)return true;
+  const allowed=new Set(Array.from({length:160},(_,i)=>paper+'-q'+String(i+1).padStart(3,'0')));
+  const mapOk=m=>!m||Object.keys(m).every(id=>allowed.has(id));
+  return /^[a-f0-9]{64}-160$/.test(row.signature||'')&&mapOk(row.answers)&&mapOk(row.marked)&&mapOk(row.answerActivity)&&mapOk(row.timing?.questionMs)&&(!own(row,'current')||row.current<160)&&(!row.outcome||row.outcome.total===160)
+ };
  const distinct=(x,key)=>new Set(x.map(key)).size===x.length;
  const safeId=s=>typeof s==='string'&&/^[a-z0-9][a-z0-9-]{0,95}$/.test(s);
  const sscQuestionId=s=>typeof s==='string'&&/^ssc:[a-z0-9][a-z0-9-]{0,95}$/.test(s);
  const knownTheme=['system','sky','mint','sand','midnight','forest','ember'];
  const sscPracticeRow=r=>object(r)&&sscQuestionId(r.id)&&date(r.day)&&Number.isInteger(r.answer)&&r.answer>=0&&r.answer<4&&typeof r.correct==='boolean'&&(!own(r,'chapterId')||safeId(r.chapterId))&&(!own(r,'topicId')||safeId(r.topicId))&&Object.keys(r).every(k=>['id','day','answer','correct','chapterId','topicId'].includes(k));
  function sscAttemptRow(r){
-  if(!SSC||!object(r)||!Object.keys(r).every(k=>['schema','family','id','profileId','mockId','mockTitle','title','mockVersion','mode','profileSnapshot','startedAt','revision','updatedAt','elapsedMs','activeSince','activeBaseMs','pausedAt','lastIndex','questionOrder','answers','marked','answerDays','lastAnswerDay','completedAt','result'].includes(k)))return false;
+  if(!SSC||!object(r)||!Object.keys(r).every(k=>['schema','family','id','profileId','mockId','mockTitle','title','mockVersion','mode','displayLanguage','profileSnapshot','startedAt','revision','updatedAt','elapsedMs','activeSince','activeBaseMs','pausedAt','lastIndex','questionOrder','answers','marked','answerDays','lastAnswerDay','completedAt','result'].includes(k)))return false;
   if(!optional(r,'profileSnapshot',p=>p===null||fields(p,'id notice subjects counts mins mark penalty qualifying questions minutes subjectPenalties timedWindows')&&(!Object.hasOwn(p,'timedWindows')||Array.isArray(p.timedWindows)&&p.timedWindows.every(w=>fields(w,'id label subjects minutes')))))return false;
-  if(!records(r.questionOrder,q=>fields(q,'id text options answer rationale source chapterId topicId difficulty optionRationales')&&optional(q,'source',s=>fields(s,'kind reference'))&&optional(q,'difficulty',v=>['easy','medium','difficult'].includes(v))))return false;
+  if(!records(r.questionOrder,q=>fields(q,'id text options answer rationale source chapterId topicId difficulty optionRationales localization')&&optional(q,'localization',x=>fields(x,'hi')&&fields(x.hi,'reviewed sourceSignature text options answer optionRationales rationale'))&&optional(q,'source',s=>fields(s,'kind reference'))&&optional(q,'difficulty',v=>['easy','medium','difficult'].includes(v))))return false;
   if(!optional(r,'result',v=>v===null||fields(v,'score right wrong blank elapsedMs sections qualifying')&&['sections','qualifying'].every(k=>records(v[k],row=>fields(row,'subject qualifying right wrong blank score')))))return false;
   if(!['mockTitle','title'].every(k=>optional(r,k,v=>text(v,8192))))return false;
   const storage={getItem:key=>key===SATTEMPT?JSON.stringify([r]):null};
   return SSC.historyStatus(storage).valid===1;
+ }
+ function railwayAttemptRow(r){
+  if(!RAIL||!RAIL.validAttempt(r)||!fields(r,'schema family id profileId mockId mockTitle title mockVersion mode language profileSnapshot startedAt revision updatedAt elapsedMs activeSince activeBaseMs pausedAt lastIndex questionOrder answers marked answerDays lastAnswerDay completedAt result'))return false;
+  if(!['title','mockTitle'].every(k=>text(r[k],8192)))return false;
+  return records(r.questionOrder,q=>fields(q,'id chapterId topicId objective difficulty text options optionRationales rationale answer reviewed source examProfiles purpose mockId section translations')&&fields(q.source,'kind reference')&&fields(q.translations,'hi')&&fields(q.translations.hi,'text options optionRationales rationale'));
  }
  const dayRecords=x=>object(x)&&Object.entries(x).every(([d,rows])=>date(d)&&object(rows)&&Object.entries(rows).every(([p,ids])=>safePath(p)&&records(ids,id=>text(id))));
  const masterMode=(row,k)=>k.startsWith(MASTER+'flex:')?row.mode==='flexible':row.mode===undefined||row.mode==='strict';
@@ -74,16 +87,18 @@ const StudyBackup=(()=>{
  function parse(k,v){const kind=category(k);if(!kind||typeof v!=='string'||byteSize(v)>MAX_BYTES)throw Error('Invalid or unsupported study record.');
   if(kind==='day'){if(v!=='1')throw Error('Invalid study day.');return v}
   if(k==='sarkaripe-theme-preset-v1'){if(!knownTheme.includes(v))throw Error('Invalid theme preset.');return v}
-  if(k==='sarkaripe-exam-v1'){if(!['all','nursing','ssc'].includes(v))throw Error('Invalid exam preference.');return v}
+  if(k==='sarkaripe-exam-v1'){if(!['all','nursing','ssc','railway'].includes(v))throw Error('Invalid exam preference.');return v}
+  if(k==='sarkaripe-exam:ssc:preferred-language:v1'){if(!['en','hi','bilingual_en_hi'].includes(v))throw Error('Invalid SSC language preference.');return v}
   if(k==='nursing-theme'){if(!['light','dark'].includes(v))throw Error('Invalid theme.');return v}
   if(k==='nursing-reading-size'){if(!['normal','large','extra'].includes(v))throw Error('Invalid reading size.');return v}
   if(k==='nursing-studio-rail'){if(!['0','1'].includes(v))throw Error('Invalid navigation setting.');return v}
   if(k==='nursing-last'){if(!safePath(v))throw Error('Invalid recent path.');return v}
   let x;try{x=JSON.parse(v)}catch{throw Error('A study record could not be read.')}clean(x);
   let valid=false;
-  if(kind==='answer')valid=object(x)&&date(x.day)&&safePath(x.path)&&x.path.endsWith('.md')&&Number.isFinite(x.at)&&x.at>=0&&typeof x.fingerprint==='string'&&/^[0-9a-f]+-\d+$/.test(x.fingerprint)&&text(x.attemptId,8192)&&(!own(x,'outcome')||['correct','incorrect'].includes(x.outcome))&&Object.keys(x).every(p=>['day','path','at','fingerprint','attemptId','outcome'].includes(p))&&k===ANSWER+JSON.stringify([x.day,x.path,x.fingerprint]);
+  if(kind==='answer')valid=object(x)&&date(x.day)&&safePath(x.path)&&(x.path.endsWith('.md')||jsonMasterId(x.path))&&Number.isFinite(x.at)&&x.at>=0&&typeof x.fingerprint==='string'&&/^[0-9a-f]+-\d+$/.test(x.fingerprint)&&text(x.attemptId,8192)&&(!own(x,'outcome')||['correct','incorrect'].includes(x.outcome))&&Object.keys(x).every(p=>['day','path','at','fingerprint','attemptId','outcome'].includes(p))&&k===ANSWER+JSON.stringify([x.day,x.path,x.fingerprint]);
   else if(k===SPRACTICE)valid=records(x,sscPracticeRow)&&distinct(x,r=>JSON.stringify([r.day,r.id]));
   else if(k===SATTEMPT)valid=records(x,sscAttemptRow)&&distinct(x,r=>r.id);
+  else if(k===RATTEMPT)valid=records(x,railwayAttemptRow)&&distinct(x,r=>r.id);
   else if(k==='nursing-marks-v1')valid=records(x,row=>fields(row,'path stem')&&safePath(row.path)&&typeof row.stem==='string'&&row.stem.length>0&&row.stem.length<=65536&&!row.stem.includes('\u0000'));
   else if(k==='nursing-recent-v1')valid=records(x,row=>fields(row,'path')&&safePath(row.path));
   else if(k==='nursing-video-done-v1')valid=records(x,vid);
@@ -95,14 +110,14 @@ const StudyBackup=(()=>{
   else if(kind==='attempt')valid=chapterAttempt(x);
   else if(kind==='history')valid=fields(x,'path id mode kind completedAt correct wrong skipped score total answered percentage accuracy penalty elapsedMs')&&optional(x,'kind',v=>['Mock test','PYQ practice','MCQ practice'].includes(v))&&optional(x,'answered',integer)&&Number.isFinite(x.percentage)&&optional(x,'accuracy',v=>v===null||Number.isFinite(v))&&optional(x,'penalty',v=>[0,1/3].includes(v))&&optional(x,'elapsedMs',nonneg)&&(x.completedAt===null||nonneg(x.completedAt))&&safePath(x.path)&&/^Chapters\/[^/]+\/.+\.md$/i.test(x.path)&&text(x.id)&&k===HISTORY+encodeURIComponent(x.path)+':'+x.id&&['timed','learning'].includes(x.mode)&&Number.isFinite(x.score)&&Number.isInteger(x.total)&&x.total>0&&[x.correct,x.wrong,x.skipped].every(n=>Number.isInteger(n)&&n>=0)&&x.correct+x.wrong+x.skipped===x.total;
   else if(kind==='timing')valid=fields(x,'path fingerprint attemptId mode outcome durationMs completedAt questionNumber')&&optional(x,'questionNumber',v=>integer(v)&&v>0&&v<=10000)&&safePath(x.path)&&text(x.fingerprint,256)&&text(x.attemptId,200)&&k===TIMING+encodeURIComponent(x.path)+':'+encodeURIComponent(x.fingerprint)+':'+encodeURIComponent(x.attemptId)&&['timed','learning','quick','review','remaining','mistakes','saved','weak','pyq','master','master-prelims','master-mains'].includes(x.mode)&&['correct','incorrect','skipped'].includes(x.outcome)&&(x.durationMs===null||nonneg(x.durationMs))&&(x.completedAt===null||nonneg(x.completedAt));
-  else if(kind==='master-active')valid=masterCore(x,k);
-  else if(kind==='master-history')valid=records(x,row=>legacyMaster(row,k)||masterCore(row,k,true)&&nonneg(row.finishedAt)&&row.finishedAt>0&&score(row.outcome))&&distinct(x,row=>row.id);
+  else if(kind==='master-active')valid=masterCore(x,k)&&typedMaster(x,k);
+  else if(kind==='master-history')valid=records(x,row=>typedMaster(row,k)&&(!jsonMasterId(masterPathFromKey(k))&&legacyMaster(row,k)||masterCore(row,k,true)&&nonneg(row.finishedAt)&&row.finishedAt>0&&score(row.outcome)))&&distinct(x,row=>row.id);
   if(!valid)throw Error('A study record has an unsupported format: '+k.split(':')[0]);return x;
  }
  function snapshot(store,origin,now=new Date()){const entries=[],ignored=[];for(let i=0;i<store.length;i++){const key=store.key(i);if(typeof key!=='string'||!category(key))continue;const value=store.getItem(key);if(value===null)continue;try{parse(key,value)}catch{
   // A damaged row in a large aggregate must not prevent transferring other
   // valid, uniquely identified records. Leave the original store untouched.
-  if(key===SATTEMPT||key===SPRACTICE||category(key)==='master-history'){
+  if(key===SATTEMPT||key===RATTEMPT||key===SPRACTICE||category(key)==='master-history'){
    let rows=null;try{rows=JSON.parse(value)}catch{}
    if(Array.isArray(rows)&&rows.length<=MAX_ENTRIES){
     const identity=row=>key===SPRACTICE?JSON.stringify([row?.day,row?.id]):row?.id;
@@ -128,7 +143,7 @@ const StudyBackup=(()=>{
   else if(k==='nursing-video-done-v1')value=arr(stored,incoming,r=>r);
   else if(k==='nursing-video-recent-v1')value=arr(stored,incoming,r=>r.id);
   else if(k==='nursing-completion-v1')value=map(stored,incoming,select);
-  else if(category(k)==='master-history'||k===SATTEMPT)value=arr(stored,incoming,r=>r.id);
+  else if(category(k)==='master-history'||k===SATTEMPT||k===RATTEMPT)value=arr(stored,incoming,r=>r.id);
   else if(k===SPRACTICE)value=arr(stored,incoming,r=>JSON.stringify([r.day,r.id]));
   else if(k==='nursing-routine-v1'){
    value={...stored,days:map(stored.days,incoming.days,(a,b)=>map(a,b,(x,y)=>arr(x,y,id=>id))),outcomes:map(stored.outcomes||{},incoming.outcomes||{},(a,b)=>map(a,b,(x,y)=>map(x,y,select))),banks:map(stored.banks,incoming.banks,(a,b)=>{

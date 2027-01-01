@@ -20,19 +20,81 @@
   return {modeLabel:'Timed chapter practice',questions,minutes,correctMarks:1,penalty,flexible:true,rules:['All questions in this bank are available. Navigate freely, skip questions and change answers before you submit.','Choose one answer per question. You may clear it or bookmark a question for later revision.','Saving and exiting keeps your attempt, but the timer continues.','Submit manually or let the timer end; the test then shows your score, answers and explanations.'],disclaimer:'This is a timed practice bank with your selected duration and marking settings, not an official exam simulation.'};
  }
  function node(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n}
+ // Whole-mock difficulty is a separate editorial rating, never inferred
+ // from the existing question-level labels, paper number or learner score.
+ const MOCK_LEVELS=Object.freeze({L1:'Very Easy',L2:'Easy',L3:'Moderate',L4:'Hard',L5:'Very Hard',L6:'Expert'});
+ function mockDifficultyLevel(meta){
+  return meta&&typeof meta==='object'&&!Array.isArray(meta)&&Object.keys(meta).sort().join('|')==='confidence|level|reviewed'&&meta.reviewed===true&&Object.hasOwn(MOCK_LEVELS,meta.level)&&['medium','high'].includes(meta.confidence)?meta.level:'pending';
+ }
+ function mockDifficultyLabel(level){return Object.hasOwn(MOCK_LEVELS,level)?level+' '+MOCK_LEVELS[level]:'Difficulty review pending'}
+ function mockDifficultyBadge(meta){
+  const level=mockDifficultyLevel(meta),badge=node('span',undefined,'mock-difficulty-badge');
+  badge.dataset.mockDifficulty=level;
+  badge.title=level==='pending'?'Whole-mock difficulty has not been reviewed yet.':'Reviewed whole-mock editorial level, calibrated to this exam; not an official difficulty rating.';
+  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+  svg.setAttribute('viewBox','0 0 16 16');svg.setAttribute('aria-hidden','true');svg.setAttribute('focusable','false');svg.setAttribute('class','mock-difficulty-bars');
+  const filled=level==='pending'?0:Number(level.slice(1));
+  for(let i=0;i<6;i++){
+   const bar=document.createElementNS('http://www.w3.org/2000/svg','rect'),height=3+i*2;
+   bar.setAttribute('x',String(.6+i*2.5));bar.setAttribute('y',String(15-height));bar.setAttribute('width','1.8');bar.setAttribute('height',String(height));bar.setAttribute('rx','.45');bar.setAttribute('class',i<filled?'mock-difficulty-bar mock-difficulty-filled':'mock-difficulty-bar');svg.append(bar);
+  }
+  badge.append(svg,node('span',mockDifficultyLabel(level)));return badge;
+ }
+ // A source version or simulation profile mismatch must never inherit a
+ // current editorial level when reviewing a previously saved result.
+ function mockDifficultyForMasterResult(record,row,old=false){
+  return !old&&record&&row&&typeof record.signature==='string'&&/^[a-f0-9]+-\d+$/.test(record.signature)&&record.signature===row.signature&&mockDifficultyLevel(record.mockDifficulty)!=='pending'?record.mockDifficulty:null;
+ }
+ function mockDifficultyForSSCResult(data,m,profile,attempt){
+  if(!m||!data||!Array.isArray(data.questions)||!profile||!attempt||attempt.mockId!==m.id||attempt.mockVersion!==m.version||attempt.profileId!==m.profileId||profile.id!==m.profileId||!attempt.profileSnapshot||JSON.stringify(attempt.profileSnapshot)!==JSON.stringify(profile)||!Array.isArray(m.questionIds)||!Array.isArray(attempt.questionOrder)||m.questionIds.length!==attempt.questionOrder.length||mockDifficultyLevel(m.mockDifficulty)==='pending')return null;
+  const current=new Map(data.questions.map(q=>[q.id,q]));
+  const exact=attempt.questionOrder.every((old,i)=>{const q=current.get(m.questionIds[i]);return q&&q.id===old.id&&q.text===old.text&&q.answer===old.answer&&q.rationale===old.rationale&&q.difficulty===old.difficulty&&q.chapterId===old.chapterId&&q.topicId===old.topicId&&JSON.stringify(q.options)===JSON.stringify(old.options)&&JSON.stringify(q.source)===JSON.stringify(old.source)});
+  return exact?m.mockDifficulty:null;
+ }
+ function mockDifficultyMatches(record,level){return level==='all'||mockDifficultyLevel(record?.mockDifficulty)===level}
+ function mockDifficultyFilter(records,onChange){
+  const controls=node('div',undefined,'mock-difficulty-controls'),label=node('label','Mock difficulty','mock-difficulty-filter'),select=node('select');
+  // Name the native control explicitly: option text must not become its label.
+  select.setAttribute('aria-label','Mock difficulty');
+  const status=node('span',undefined,'mock-difficulty-count');status.setAttribute('role','status');
+  const levels=['all',...Object.keys(MOCK_LEVELS),'pending'];
+  for(const level of levels){const count=records.filter(r=>mockDifficultyMatches(r,level)).length,option=node('option',(level==='all'?'All difficulties':mockDifficultyLabel(level))+' ('+count+')');option.value=level;select.append(option)}
+  label.append(select);controls.append(label,status);
+  const report=()=>{const count=records.filter(r=>mockDifficultyMatches(r,select.value||'all')).length;status.textContent=count+' of '+records.length+' mock tests'};
+  select.value='all';report();select.addEventListener('change',()=>{const selected=levels.includes(select.value)?select.value:'all';onChange(selected);report()});
+  return controls;
+ }
  // Shared paper card frame; exam-specific engines supply real metadata, status,
  // controls, and historical results without exposing their score/timer logic.
- function seriesCard({title,meta='',state='',running=false,headingTag='h3',className='',actionsClass=''}={}){
+ function seriesCard({title,meta='',state='',running=false,headingTag='h3',className='',actionsClass='',mockDifficulty=undefined}={}){
   const card=node('article',undefined,(className+' exam-series-card').trim());
   const head=node('div',undefined,'card-heading exam-series-card-heading');
   head.append(node(headingTag,title,'exam-series-card-title'));
-  if(state)head.append(node('span',state,'card-state exam-series-card-state'+(running?' running':'')));
+  if(mockDifficulty!==undefined){const aside=node('div',undefined,'exam-series-card-info');card.dataset.mockDifficulty=mockDifficultyLevel(mockDifficulty);if(state)aside.append(node('span',state,'card-state exam-series-card-state'+(running?' running':'')));aside.append(mockDifficultyBadge(mockDifficulty));head.append(aside)}
+  else if(state)head.append(node('span',state,'card-state exam-series-card-state'+(running?' running':'')));
   card.append(head);if(meta)card.append(node('p',meta,'card-meta exam-series-card-meta'));
   const actions=node('div',undefined,(actionsClass+' exam-series-card-actions').trim());
   return {card,actions};
  }
  // Shared, informational catalog-only status. No rank, percentile, backend,
  // interaction, account or estimate is provided by this announcement.
+ // Display only: no source, attempt or route identity is rewritten.
+ function nursingMockTitle(record){
+  if(record?.profile==='norcet-mains-practice'&&record?.paperId==='norcet-mains-new-year-2027-special')return 'NORCET 12 Mains · New Year 2027 Special Mock';
+  const number=record?.number,stage=record?.profile==='norcet-mains-practice'?'Mains':record?.profile==='norcet-prelims-practice'?'Prelims':null;
+  if(!stage||!Number.isSafeInteger(number)||number<1||number>100)return 'Nursing full mock';
+  const title='NORCET 12 · 2027 '+stage+' Full Mock '+String(number).padStart(2,'0');
+  return record.archived===true?title+' · Earlier version':title;
+ }
+ function sscMockTitle(profile,id){
+  const special={'cgl-2026-tier1-mock-14':['cgl-2026-tier1','SSC CGL Tier I'],'chsl-2026-tier1-mock-08':['chsl-2026-tier1','SSC CHSL Tier I'],'mts-2025-cbe-new-year-2027':['mts-2025-cbe','SSC MTS CBE'],'cpo-2026-paper1-new-year-2027':['cpo-2026-paper1','SSC CPO Paper I']}[id];
+  if(special&&special[0]===profile)return special[1]+' · New Year 2027 Special Mock';
+  const match=/^((cgl|chsl|mts|cpo)-\d{4}-(tier1|cbe|paper1))-mock-(\d{2,3})$/.exec(typeof id==='string'?id:'');
+  const known={cgl:['tier1','Tier I'],chsl:['tier1','Tier I'],mts:['cbe','CBE'],cpo:['paper1','Paper I']};
+  const stage=match&&known[match[2]];
+  if(!stage||profile!==match[1]||stage[0]!==match[3]||Number(match[4])<1)return 'SSC saved full mock';
+  return 'SSC '+match[2].toUpperCase()+' · 2027 '+stage[1]+' Mock '+String(Number(match[4])).padStart(2,'0');
+ }
  function rankNotice(){
   const note=node('aside',undefined,'exam-rank-notice');note.setAttribute('aria-label','All India Rank availability');
   note.append(node('strong','All India Rank · Coming soon','exam-rank-label'),node('p','National ranks and leaderboards are not available yet.','exam-rank-copy'));
@@ -63,6 +125,30 @@
   return true;
  }
  function seriesGrid(className=''){return node('div',undefined,(className+' exam-series-grid').trim())}
+ // Catalog-only presentation helpers. Reuse native controls and engine-owned
+ // elements; no attempt, calendar, filter or route state is duplicated.
+ function seriesToolIcon(kind){
+  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('fill','none');svg.setAttribute('stroke','currentColor');svg.setAttribute('stroke-width','1.7');svg.setAttribute('stroke-linecap','round');svg.setAttribute('stroke-linejoin','round');svg.setAttribute('aria-hidden','true');svg.setAttribute('focusable','false');svg.setAttribute('class','series-tool-icon');
+  const paths={rules:['M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z','M9 8h6M9 12h6M9 16h4'],chapter:['M4 6h6a2 2 0 0 1 2 2v12a4 4 0 0 0-3-1H4z','M20 6h-6a2 2 0 0 0-2 2v12a4 4 0 0 1 3-1h5z','M7 10h2M15 10h2'],practice:['M5 5h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z','m7 12 3 3 6-6']};
+  for(const d of paths[kind]||paths.rules){const p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',d);svg.append(p)}return svg;
+ }
+ function seriesTools(rules,studyNav){
+  const dock=node('section',undefined,'series-study-tools');dock.setAttribute('aria-label','Study tools');
+  const header=node('div',undefined,'series-tools-heading');header.append(node('h3','Study tools'),node('span','Keep practising','series-tools-subtitle'));dock.append(header);
+  studyNav.classList.add('series-tools-links');
+  for(const item of studyNav.children){const kind=item.classList.contains('series-tool-practice')?'practice':'chapter';const icon=node('span',undefined,'series-tool-art');icon.append(seriesToolIcon(kind));item.prepend(icon)}
+  rules.classList.add('series-tools-rules');const summary=rules.querySelector('summary');if(summary){const icon=node('span',undefined,'series-tool-art');icon.append(seriesToolIcon('rules'));summary.prepend(icon)}
+  dock.append(studyNav,rules);return dock;
+ }
+ function seriesSectionNav(buckets){
+  const nav=node('nav',undefined,'series-jump-nav');nav.setAttribute('aria-label','Jump to mock test sections');
+  const update=()=>{for(const button of nav.children){const part=buckets[button.dataset.phase];button.hidden=part.region.hidden;button.querySelector('.series-jump-count').textContent=part.count.textContent}};
+  for(const [phase,label] of [['live','Live'],['upcoming','Upcoming'],['past','Past']]){
+   const part=buckets[phase],button=node('button',undefined,'series-jump-button');button.type='button';button.dataset.phase=phase;button.append(node('span',label),node('span',part.count.textContent,'series-jump-count'));
+   button.addEventListener('click',()=>{if(part.region.hidden)return;const heading=part.region.querySelector('h2');if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true})}part.region.scrollIntoView({block:'start',behavior:'auto'})});nav.append(button);
+  }
+  update();return {nav,update};
+ }
  function paletteDisclosure(label,className=''){const details=node('details',undefined,(className+' exam-simulator-palette-disclosure').trim());details.open=true;details.append(node('summary',label));return details}
  // Decorate the existing engine-owned nodes; no moving or serializing learner
  // state. The caller retains its original DOM IDs, ordering and event handlers.
@@ -76,7 +162,9 @@
   const trigger=document.activeElement,dialog=node('dialog',undefined,'exam-instructions'),panel=node('div',undefined,'exam-instructions-panel');
   dialog.setAttribute('aria-labelledby','exam-instructions-title');dialog.setAttribute('aria-describedby','exam-instructions-summary');
   let started=false,page=1,chosen=config.initialMode||'default',current=config.modeOptions?.[chosen]||config;
-  const heading=(title,subtitle)=>{const head=node('header',undefined,'exam-instructions-head');head.append(node('span','Step '+page+' of 2','exam-instructions-badge'));const h=node('h2',title,'exam-instructions-title');h.id='exam-instructions-title';h.tabIndex=-1;const desc=node('p',subtitle,'exam-instructions-paper');desc.id='exam-instructions-summary';head.append(h,desc);panel.append(head);return h};
+  const languages=JSON.stringify(config.languageOptions)===JSON.stringify(['en','hi','bilingual_en_hi'])?config.languageOptions:null;
+  let selectedLanguage=languages?(languages.includes(config.preferredLanguage)?config.preferredLanguage:''):'en';
+  const heading=(title,subtitle)=>{const head=node('header',undefined,'exam-instructions-head');head.append(node('span','Step '+page+' of 2','exam-instructions-badge'));const h=node('h2',title,'exam-instructions-title');h.id='exam-instructions-title';h.tabIndex=-1;const desc=node('p',subtitle,'exam-instructions-paper');desc.id='exam-instructions-summary';head.append(h,desc);if(config.mockDifficulty!==undefined)head.append(mockDifficultyBadge(config.mockDifficulty));panel.append(head);return h};
   const button=(label,callback,cls)=>{const b=node('button',label,cls);b.type='button';b.addEventListener('click',callback);return b};
   function render(){
    panel.replaceChildren();current=config.modeOptions?.[chosen]||config;
@@ -95,6 +183,11 @@
    }else{
     h=heading(config.title||'Timed test',current.stage||current.modeLabel);
     if(config.modeOptions){const modes=node('fieldset',undefined,'exam-instructions-modes');modes.append(node('legend','Test mode'));for(const [key,mode] of Object.entries(config.modeOptions)){const label=node('label'),input=node('input');input.type='radio';input.name='exam-instructions-mode';input.value=key;input.checked=key===chosen;input.addEventListener('change',()=>{chosen=key;render();panel.querySelector('input[name=exam-instructions-mode]:checked')?.focus()});label.append(input,node('span',mode.modeLabel));modes.append(label)}panel.append(modes)}
+    let languageSelect;
+    if(languages){const wrap=node('div',undefined,'exam-instructions-language'),label=node('label','Test language'),select=node('select');select.id='exam-instructions-language';label.htmlFor=select.id;select.required=true;
+     for(const [value,display] of [['','Choose a language'],['en','English'],['hi','Hindi (हिन्दी)'],['bilingual_en_hi','English + Hindi']]){const option=node('option',display);option.value=value;option.disabled=value==='';select.append(option)}
+     select.value=selectedLanguage;languageSelect=select;wrap.append(label,select,node('small','English Language questions always stay in English. You can change the display of translated questions during the test.','muted'));panel.append(wrap);
+    }
     const facts=node('dl',undefined,'exam-instructions-facts');
     const fact=(label,value)=>{const cell=node('div');cell.append(node('dt',label),node('dd',value));facts.append(cell)};
     fact('Questions',String(current.questions));fact('Time limit',current.minutes+' min');fact('Maximum marks',current.maximumMarksLabel||String(current.questions*current.correctMarks));fact('Correct answer','+'+marks(current.correctMarks));fact('Incorrect answer',current.penaltyLabel||(current.penalty>0?'−'+marks(current.penalty):'0'));fact('Unanswered','0');
@@ -107,7 +200,8 @@
     if(saved)panel.append(node('p',saved,'exam-instructions-saved'));
     panel.append(node('p',current.disclaimer,'exam-instructions-disclaimer'));
     const controls=node('div',undefined,'exam-instructions-actions'),label=node('label',undefined,'exam-instructions-ack'),check=node('input'),ack=node('span','I have read and understood the instructions.');check.type='checkbox';label.append(check,ack);controls.append(label);
-    const actionRow=node('div',undefined,'exam-instructions-buttons'),start=button('I am ready to begin',()=>{if(started||!check.checked)return;started=true;start.disabled=true;dialog.close();config.onStart(chosen)},'exam-instructions-start');start.disabled=true;check.addEventListener('change',()=>{start.disabled=!check.checked});
+    const actionRow=node('div',undefined,'exam-instructions-buttons'),ready=()=>check.checked&&(!languages||languages.includes(selectedLanguage)),start=button('I am ready to begin',()=>{if(started||!ready())return;started=true;start.disabled=true;dialog.close();config.onStart(chosen,selectedLanguage)},'exam-instructions-start');
+    const refreshStart=()=>{start.disabled=!ready()};refreshStart();check.addEventListener('change',refreshStart);languageSelect?.addEventListener('change',()=>{selectedLanguage=languageSelect.value;refreshStart()});
     actionRow.append(button('Previous',()=>{page=1;render()}),button('Cancel',()=>dialog.close()),start);controls.append(actionRow);panel.append(controls);
    }
    panel.scrollTop=0;dialog.scrollTop=0;h.focus({preventScroll:true});
@@ -242,5 +336,5 @@
  document.addEventListener('fullscreenchange',syncControls);
  document.addEventListener('visibilitychange',()=>{if(document.hidden)stopCamera()});
  window.addEventListener('pagehide',event=>{if(actionDialog?.dialog.open)dismissAction(actionDialog.owner);if(event?.persisted){stopCamera();exitFullscreen()}else endSession()});
- window.SarkariPeExamInstructions=Object.freeze({open,confirmAction,completedAction,dismissAction,masterRules,chapterRules,guest,beginSession,endSession,focusControls,stopCamera,seriesCard,seriesGrid,linkCard,rankNotice,paletteDisclosure,decorateSimulator,SSC_CGL_TIER1});
+ window.SarkariPeExamInstructions=Object.freeze({open,confirmAction,completedAction,dismissAction,masterRules,chapterRules,guest,beginSession,endSession,focusControls,stopCamera,seriesCard,seriesGrid,seriesTools,seriesSectionNav,linkCard,nursingMockTitle,sscMockTitle,rankNotice,paletteDisclosure,decorateSimulator,mockDifficultyLevel,mockDifficultyBadge,mockDifficultyForMasterResult,mockDifficultyForSSCResult,mockDifficultyMatches,mockDifficultyFilter,SSC_CGL_TIER1});
 })();
