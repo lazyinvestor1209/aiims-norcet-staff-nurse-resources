@@ -527,6 +527,20 @@
       ],
       "trigger": "owner_recovery",
       "verified_at": "2027-01-01T00:48:07.379251+00:00"
+    },
+    "2027-01-01-manual-exams-approved-moon": {
+      "ai_disclosure_requested": true,
+      "approved_asset_sha256": "03a02049aa76fe81dba1b0d048cdb1c6e6a4b83a7ebe071227ff756577fc8e28",
+      "asset_commit": "42849e92559604de2afd92c49bcdaf5584c3a668",
+      "kind": "concept_reel",
+      "nominal_slot": false,
+      "owner_comment_id": 8285100768,
+      "permalink_verified": false,
+      "source": "https://science.nasa.gov/moon/moon-phases/",
+      "status": "reserved",
+      "trigger": "owner_approved_prerendered",
+      "voice": "Kore",
+      "workflow_run": "53163300876"
     }
   },
   "used_ids": [
