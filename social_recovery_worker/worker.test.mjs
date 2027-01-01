@@ -4,11 +4,11 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import worker,{RecoveryCoordinator,runRecovery,scanAccount} from "./worker.mjs";
 import {GitHub,approvalKey,approvedPriorKey,LEGACY_APPROVAL_KEYS,MIDDLE_APPROVAL_KEYS} from "./github.mjs";
-import {dueSlots,catchupSlots,slotFromKey,isDue,CUTOVER,SCHEDULE_CUTOVER_DAY,THREE_REELS_CUTOVER_DAY,routeHours,OWNER_WAIVERS,ownerWaiver,HELPER_SHA,ROUTES,REPO,REPO_ID,OWNER,OWNER_ID,ASSET_IDS} from "./registry.mjs";
+import {dueSlots,catchupSlots,slotFromKey,isDue,CUTOVER,SCHEDULE_CUTOVER_DAY,THREE_REELS_CUTOVER_DAY,routeHours,OWNER_WAIVERS,ownerWaiver,qualityHeld,QUALITY_HOLD,HELPER_SHA,ROUTES,REPO,REPO_ID,OWNER,OWNER_ID,ASSET_IDS} from "./registry.mjs";
 import {slotStatus} from "./ledger.mjs";
 
 const BASE="https://api.github.com/repos/"+REPO;
-const DAY="2031-05-02";
+const DAY="2027-01-01";
 const at=(hour,minute=10)=>Date.parse(DAY+"T"+String(hour).padStart(2,"0")+":00:00Z")+(minute-330)*60_000;
 const main="a".repeat(40),state="b".repeat(40);
 const media=(kind="p")=>({status:"published",media_id:"12345",permalink_verified:true,permalink:"https://www.instagram.com/"+kind+"/Example/"});
@@ -143,6 +143,38 @@ test("all eight account/format combinations are audit-only by default",async()=>
     assert.equal(out.status,"audit-would-recover",s.recoveryKey);
     assert.equal(ctx.posts.length,0);assert.equal(await storage.get("claim"),undefined);
   }
+});
+test("Jan2 quality hold parks all old Reel routes and still checks/carousel routes",async()=>{
+ const t=Date.parse("2027-01-02T20:30:00+05:30");
+ for(const route of ROUTES)for(const h of route.hours){
+  const slot=due(route.id,h,"2027-01-02"),ctx=fake(slot),storage=new MemoryStorage();
+  const isReel=route.kind==="reel"||(route.kind==="mixed"&&h!==10);
+  assert.equal(qualityHeld(slot,t),isReel);
+  if(isReel){
+   assert.equal((await run(slot,ctx,{storage,clock:()=>t})).status,"legacy-reel-quality-hold");
+   assert.equal(ctx.posts.length,0);assert.equal(await storage.get("claim"),undefined);
+   ctx.ledger.slots[slot.nominalKey]=publishEntry(route,slot);
+   assert.equal((await run(slot,ctx,{storage,clock:()=>t})).status,"already-published");
+  }
+  else{
+   assert.equal((await run(slot,ctx,{armed:false,storage,clock:()=>t})).status,"audit-would-recover");
+   assert.equal(ctx.posts.length,0);
+  }
+ }
+ const oldest=due("exams",6,"2027-01-01"),ctx=fake(oldest);
+ assert.equal(qualityHeld(oldest,QUALITY_HOLD-1),false);
+ assert.equal(qualityHeld(oldest,QUALITY_HOLD),true);
+ assert.equal((await run(oldest,ctx,{clock:()=>t})).status,"legacy-reel-quality-hold");
+ assert.equal(ctx.posts.length,0);
+ const first=due("exams",6,"2027-01-02"),carousel=due("exams",10,"2027-01-02"),store=new MemoryStorage(),seen=[];
+ const scanContext=fake(first);
+ await store.put("cursor",first.nominal);
+ const runSlot=async slot=>{seen.push(slot.hour);return {route:slot.route.id,slot:slot.nominalKey,status:qualityHeld(slot,t)?"legacy-reel-quality-hold":"audit-would-recover"}};
+ let out=await scanAccount({account:"exams",github:new GitHub("test-only-owner-token",scanContext.fetch),storage:store,clock:()=>t,runSlot});
+ assert.equal(out.status,"legacy-reel-quality-hold");assert.equal(out.pending,true);
+ out=await scanAccount({account:"exams",github:new GitHub("test-only-owner-token",scanContext.fetch),storage:store,clock:()=>t,runSlot});
+ assert.equal(out.slot,carousel.nominalKey);assert.deepEqual(seen,[6,10]);
+ assert.ok((await store.get("pending")).some(row=>row.key===first.recoveryKey&&row.reason==="legacy-reel-quality-hold"));
 });
 test("real Cron uses per-account scanners, preserved oldest-slot cursor and no public route",async()=>{
   const originalFetch=globalThis.fetch,originalNow=Date.now;
@@ -399,7 +431,7 @@ test("catch-up cursor crosses midnight without expiration, bounded and chronolog
   const rows=catchupSlots("nursing",CUTOVER,nextDay);
   assert.deepEqual(rows.slice(0,6).map(s=>s.hour),[6,7,13,18,20,22]);
   assert.ok(rows.some(s=>s.day==="2026-12-31"));
-  assert.equal(catchupSlots("exams",CUTOVER,at(18),32).length,32);
+  assert.equal(catchupSlots("exams",CUTOVER,Date.parse("2031-05-02T18:30:00+05:30"),32).length,32);
   const s=due("exams",10),ctx=fake(s),storage=new MemoryStorage();
   await storage.put("cursor",s.nominal);
   ctx.ledger.slots[s.nominalKey]=publishEntry(s.route,s);
