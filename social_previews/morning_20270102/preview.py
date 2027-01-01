@@ -81,23 +81,31 @@ def proof_for(account,keys,proofs=None,enabled=None,now=None):
         raise PreviewError("MORNING_PROVIDER_RESET_BOUNDARY_HELD")
     if type(proofs) is not dict or set(proofs)!={"nursing","exams"}:
         raise PreviewError("MORNING_DISTINCT_FREE_PROJECTS_MISSING")
+    if account not in ("nursing","exams") or type(keys) is not dict or set(keys)!={account}:
+        raise PreviewError("MORNING_ACCOUNT_SECRET_ISOLATION_REQUIRED")
     projects=[]
     for a in ("nursing","exams"):
-        proof=proofs[a];key=keys.get(a)
-        if (not isinstance(key,str) or len(key)<20 or key.strip()!=key or any(c.isspace() for c in key)
-            or type(proof) is not dict or set(proof)!={"project_sha256","hint_hash","nominal_day","provider_day","free","model","remaining","owner_evidence"}
+        proof=proofs[a]
+        if (type(proof) is not dict or set(proof)!={"project_sha256","hint_hash","nominal_day","provider_day","free","model","remaining","owner_evidence"}
             or proof["free"] is not True or proof["model"]!=MODEL or proof["nominal_day"]!=DAY.isoformat()
             or proof["provider_day"]!=PROVIDER_DAY.isoformat()
             or type(proof["remaining"]) is not int or not 1<=proof["remaining"]<=10
             or not isinstance(proof["project_sha256"],str) or not re.fullmatch(r"[0-9a-f]{64}",proof["project_sha256"])
             or not isinstance(proof["owner_evidence"],str) or not proof["owner_evidence"]
-            or proof["hint_hash"]!=sha256(key[-4:].encode()).hexdigest()):
+            or not isinstance(proof["hint_hash"],str) or not re.fullmatch(r"[0-9a-f]{64}",proof["hint_hash"])):
             raise PreviewError("MORNING_FREE_PROJECT_BINDING_UNVERIFIED")
         if a=="nursing" and proof["hint_hash"]!=N_KEY_HINT_PIN:
             raise PreviewError("MORNING_NURSING_PROJECT_BINDING_CHANGED")
         projects.append(proof["project_sha256"])
-    if projects[0]==projects[1] or keys["nursing"]==keys["exams"] or proofs["nursing"]["hint_hash"]==proofs["exams"]["hint_hash"]:
+    if projects[0]==projects[1] or proofs["nursing"]["hint_hash"]==proofs["exams"]["hint_hash"]:
         raise PreviewError("MORNING_DISTINCT_FREE_PROJECTS_REQUIRED")
+    key=keys[account]
+    if (not isinstance(key,str) or len(key)<20 or key.strip()!=key or any(c.isspace() for c in key)
+        or proofs[account]["hint_hash"]!=sha256(key[-4:].encode()).hexdigest()):
+        raise PreviewError("MORNING_FREE_PROJECT_BINDING_UNVERIFIED")
+    # The sibling proof is nonsecret and independently reviewed; its actual
+    # key is verified only by its own job. Distinct hint hashes prohibit the
+    # same key in both successful jobs without exposing either sibling secret.
     # Masked suffix correlation is not cryptographic project identity. An
     # independent owner-reviewed exact project mapping is required in proof.
     return proofs[account]["project_sha256"]
@@ -152,13 +160,16 @@ def existing_slot(account):
     if any(k in data["slots"] or k in attempts for k in (slot,slot+"00",slot+"30")):
         raise PreviewError("MORNING_NOMINAL_SLOT_ALREADY_OCCUPIED")
 
-def env_keys():
-    return {"nursing":os.environ.get("MORNING_NURSING_KEY",""),"exams":os.environ.get("MORNING_EXAMS_KEY","")}
+def env_keys(account):
+    names={"nursing":"MORNING_NURSING_KEY","exams":"MORNING_EXAMS_KEY"}
+    if account not in names or any(name in os.environ for a,name in names.items() if a!=account):
+        raise PreviewError("MORNING_ACCOUNT_SECRET_ISOLATION_REQUIRED")
+    return {account:os.environ.get(names[account],"")}
 
 def live_auth(account):
     now=dt.datetime.now(dt.timezone.utc)
     event=authorize(now,os.environ,json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text()))
-    project=proof_for(account,env_keys(),now=now)
+    project=proof_for(account,env_keys(account),now=now)
     head=current_main()
     existing_slot(account)
     return event,project,head
@@ -302,7 +313,7 @@ def main():
         if live_auth(args.account)!=auth:raise PreviewError("MORNING_AUTH_CHANGED_DURING_PREFLIGHT")
         from social_voice.narration import SpeechPhase,VoiceClient
         phase=SpeechPhase(m["transcript"],stills,"en_hi" if args.account=="nursing" else "hi",weights=WORDS[args.account])
-        client=VoiceClient(env_keys()[args.account],free_tier_confirmed=True,call_limit=1,reserve_calls=lambda n:reserve(n,args.account,auth))
+        client=VoiceClient(env_keys(args.account)[args.account],free_tier_confirmed=True,call_limit=1,reserve_calls=lambda n:reserve(n,args.account,auth))
         raw,=client.generate_many((phase,))
         out=ROOT/f"{args.account}-morning-review-artifact"
         receipt=compose(args.account,m,frame,raw,out)
