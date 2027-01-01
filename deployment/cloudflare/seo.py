@@ -15,14 +15,14 @@ ORIGIN = "https://www.justmockai.com"
 SHARE = ORIGIN + "/seo-share.png?v=3-justmockai-violet"
 FAVICON = ORIGIN + "/favicon.png"
 HUBS = {
-    "/exams?exam=all": ("exams.html", "Free SSC & NORCET Mock Tests | JustMockAI",
-        "Prepare for SSC, NORCET and Staff Nurse with JustMockAI. Find free chapter-wise practice, mock tests, answer explanations and independent study resources."),
+    "/exams?exam=all": ("exams.html", "Free SSC, NORCET & Railway Mock Tests | JustMockAI",
+        "Free SSC, NORCET, Staff Nurse and Railway Group D preparation. Explore exam-pattern mock tests, detailed answer explanations and independent study tools."),
     "/?exam=nursing": ("index.html", "Free NORCET & Staff Nurse Mock Tests | JustMockAI",
         "Free AIIMS NORCET and Staff Nurse mock tests, nursing MCQs, chapter-wise revision, previous-year practice and answer explanations on JustMockAI."),
 }
 DESCRIPTIONS = {
     "/disclaimer": "Read JustMockAI's independent exam preparation disclaimer, limitations of practice material, official exam verification guidance and correction process.",
-    "/about": "Learn about JustMockAI, an independent study platform offering free SSC, NORCET and Staff Nurse preparation, practice questions and revision tools.",
+    "/about": "Learn about JustMockAI, an independent study platform offering free SSC, NORCET, Staff Nurse and Railway Group D mock tests and revision tools.",
     "/editorial": "Read how JustMockAI labels original and previous-year practice, checks educational sources, handles clinical information and welcomes corrections.",
     "/privacy": "Understand how JustMockAI stores study progress on your device, handles contact requests, uses hosting services and describes your privacy choices.",
     "/terms": "Read JustMockAI's terms for free educational practice, responsible use of study resources, independent exam preparation and browser-stored progress.",
