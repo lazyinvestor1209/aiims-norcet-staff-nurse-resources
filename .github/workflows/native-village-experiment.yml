@@ -34,12 +34,18 @@ jobs:
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
-          curl --fail --show-error --silent --location --retry 2 --max-time 300 -o blender.tar.xz https://download.blender.org/release/Blender4.5/blender-4.5.3-linux-x64.tar.xz
-          echo '975c58fcb244273838534bba771e64ad87739216b0f9b39a888531a49a72d845  blender.tar.xz' | sha256sum -c -
-          tar -xf blender.tar.xz
-          echo "$RUNNER_TEMP/blender-4.5.3-linux-x64" >> "$GITHUB_PATH"
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends libgl1 libxi6 libxrender1 libxxf86vm1 time
+          # Direct official binary endpoint returned 403 on the previous runner.
+          if curl --fail --show-error --silent --location --max-time 150 -o blender.tar.xz https://mirror.blender.org/release/Blender4.5/blender-4.5.3-linux-x64.tar.xz; then
+            echo '975c58fcb244273838534bba771e64ad87739216b0f9b39a888531a49a72d845  blender.tar.xz' | sha256sum -c -
+            tar -xf blender.tar.xz
+            echo "$RUNNER_TEMP/blender-4.5.3-linux-x64" >> "$GITHUB_PATH"
+            echo 'RENDER_BACKEND=official-oidn' >> "$GITHUB_ENV"
+          else
+            sudo apt-get install -y --no-install-recommends blender
+            echo 'RENDER_BACKEND=ubuntu-blender' >> "$GITHUB_ENV"
+          fi
       - name: Render 40 genuine native frames
         working-directory: video_experiments/village
         env:
@@ -52,7 +58,7 @@ jobs:
           export FRAME_DIR="$RUNNER_TEMP/frames"
           mkdir -p "$FRAME_DIR"
           RECEIPT="$FRAME_DIR/runner-${FIRST_FRAME}.txt"
-          { date -u; nproc; lscpu; free -m; blender --version; } > "$RECEIPT"
+          { echo "backend=$RENDER_BACKEND"; date -u; nproc; lscpu; free -m; blender --version; } > "$RECEIPT"
           BUILD_ONLY=1 ENGINE=CYCLES blender -b -t 4 --python-exit-code 1 --python village.py
           /usr/bin/time -v -a -o "$RECEIPT" blender -b village.blend -t 4 --python-exit-code 1 --python native_render.py
           test "$(find "$FRAME_DIR" -name 'sharp_*.png' | wc -l)" -eq 40
@@ -99,6 +105,8 @@ jobs:
             cp "$src/runner-$part.txt" "$FRAME_DIR/../"
           done
           VERIFY_ONLY=1 /usr/bin/python3 verify.py
+          test "$(grep -h '^backend=' "$FRAME_DIR"/../runner-*.txt | sort -u | wc -l)" -eq 1
+          export RENDER_BACKEND="$(grep -h '^backend=' "$FRAME_DIR"/../runner-*.txt | sort -u | cut -d= -f2)"
           /usr/bin/python3 foley.py
           bash encode_native.sh
           /usr/bin/python3 verify.py

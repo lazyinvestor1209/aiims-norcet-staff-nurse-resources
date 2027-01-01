@@ -3,7 +3,10 @@ from mathutils import Vector
 s=bpy.context.scene;c=s.camera
 out=os.environ['FRAME_DIR'];os.makedirs(out,exist_ok=True)
 first=int(os.environ['FIRST_FRAME']);last=int(os.environ['LAST_FRAME']);assert 0<=first<=last<120
-s.render.engine='CYCLES';s.cycles.device='CPU';s.cycles.samples=24;s.cycles.use_adaptive_sampling=False;s.cycles.use_denoising=True;s.cycles.denoiser='OPENIMAGEDENOISE';s.cycles.denoising_input_passes='RGB_ALBEDO_NORMAL';s.cycles.max_bounces=3;s.cycles.diffuse_bounces=2;s.cycles.glossy_bounces=2
+s.render.engine='CYCLES';s.cycles.device='CPU';s.cycles.samples=24;s.cycles.use_adaptive_sampling=False;s.cycles.use_denoising=(os.environ['RENDER_BACKEND']=='official-oidn')
+if s.cycles.use_denoising:
+ s.cycles.denoiser='OPENIMAGEDENOISE';s.cycles.denoising_input_passes='RGB_ALBEDO_NORMAL'
+s.cycles.max_bounces=3;s.cycles.diffuse_bounces=2;s.cycles.glossy_bounces=2
 s.cycles.use_animated_seed=False
 s.render.use_persistent_data=True;s.render.threads_mode='FIXED';s.render.threads=min(4,os.cpu_count() or 1);s.render.resolution_x=1280;s.render.resolution_y=720;s.render.resolution_percentage=100
 s.render.image_settings.color_mode='RGB';s.render.image_settings.file_format='PNG';s.render.image_settings.compression=12
