@@ -1195,3 +1195,112 @@ html.studio-react{
 @media(min-width:1050px){
  .studio-react #metrics .history-months{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;grid-auto-flow:row;gap:.45rem}
 }
+
+/* Shared study-surface geometry: existing semantic components and theme tokens.
+   Keep long titles/translated text wrap-capable, and do not clip page overflow. */
+:root{
+ --ds-study-gap:12px;
+ --ds-study-inset:14px;
+ --ds-study-radius:var(--panel-radius,14px);
+ --ds-study-shadow:0 2px 9px color-mix(in srgb,var(--ink) 5%,transparent);
+ --ds-study-touch:44px;
+}
+html.studio-react :is(#progress-page,#exam-main) :is(.progress-focus-card,.progress-chapter-card),
+html.studio-react #reader #content:has(>.folder-summary) .tracked-resource-card:has(>.file-card){
+ box-sizing:border-box;min-width:0;max-width:100%;
+ border-radius:var(--ds-study-radius);box-shadow:var(--ds-study-shadow);
+}
+html.studio-react :is(#progress-page,#exam-main) .progress-dashboard-cards{
+ gap:var(--ds-study-gap);align-items:stretch;grid-auto-rows:1fr;
+}
+html.studio-react :is(#progress-page,#exam-main) .progress-focus-card{
+ padding:var(--ds-study-inset);gap:8px;min-height:132px;
+}
+html.studio-react :is(#progress-page,#exam-main) .progress-focus-copy h2{
+ font-size:16px;line-height:1.35;overflow-wrap:anywhere;
+}
+html.studio-react :is(#progress-page,#exam-main) .progress-focus-copy strong{
+ font-size:18px;line-height:1.35;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;
+}
+html.studio-react :is(#progress-page,#exam-main) .progress-focus-copy small{
+ font-size:13px;line-height:1.45;overflow-wrap:anywhere;
+}
+html.studio-react :is(#progress-page,#exam-main) .progress-focus-card .completion-meter{height:7px;margin:0}
+html.studio-react :is(#progress-page,#exam-main) .progress-focus-card .progress-focus-cta{
+ align-self:flex-start;margin-top:auto;font-size:13px;line-height:1.45;
+}
+html.studio-react :is(#progress-page,#exam-main) .progress-focus-shortcuts{gap:4px 8px}
+html.studio-react :is(#progress-page,#exam-main) .progress-focus-shortcuts>a{
+ min-width:var(--ds-study-touch);min-height:var(--ds-study-touch);max-width:100%;
+ white-space:normal;overflow-wrap:anywhere;text-align:start;
+}
+html.studio-react #reader :is(.reader-head,#reader-title,.reader-layout,.reader-main,.reading-location,.toolbar,.breadcrumbs,.breadcrumbs li,#sections,.file-card,.file-card strong,.quiz-config){
+ min-width:0;max-width:100%;overflow-wrap:anywhere;
+}
+html.studio-react #reader .breadcrumbs{white-space:normal;flex-wrap:wrap}
+html.studio-react #reader #content:has(>.folder-summary) .tracked-resource-card:has(>.file-card){
+ padding:10px 12px;gap:5px 9px;
+}
+@media(max-width:600px){
+ :root{--ds-study-gap:8px;--ds-study-inset:12px}
+ html.studio-react #progress-page .progress-heading:has(.progress-dashboard-back:not([hidden])){
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) var(--ds-study-touch);
+  gap:5px 8px;align-items:center;
+ }
+ html.studio-react #progress-page .progress-heading:has(.progress-dashboard-back:not([hidden]))>div{
+  grid-column:1/-1;grid-row:1;min-width:0;
+ }
+ html.studio-react #progress-page .progress-heading:has(.progress-dashboard-back:not([hidden]))>.progress-dashboard-back{
+  grid-column:1;grid-row:2;white-space:normal;min-height:var(--ds-study-touch);
+ }
+ html.studio-react #progress-page .progress-heading:has(.progress-dashboard-back:not([hidden]))>a:not(.progress-dashboard-back){
+  grid-column:2;grid-row:2;white-space:normal;justify-self:end;
+ }
+ html.studio-react #progress-page .progress-heading:has(.progress-dashboard-back:not([hidden]))>#progress-filter-toggle{grid-column:3;grid-row:2}
+ html.studio-react :is(#progress-page,#exam-main) .progress-dashboard-cards{grid-template-columns:minmax(0,1fr);grid-auto-rows:auto;margin-block:8px}
+ html.studio-react :is(#progress-page,#exam-main) .progress-focus-card{padding:12px;min-height:120px}
+ html.studio-react :is(#progress-page,#exam-main) .progress-focus-copy{gap:5px}
+ html.studio-react :is(#progress-page,#exam-main) .progress-focus-shortcuts>a{flex:1 1 130px;justify-content:center;text-align:center}
+ html.studio-react #reader .toolbar{gap:4px 8px}
+ html.studio-react #reader #content:has(>.folder-summary) .tracked-resource-card:has(>.file-card){
+  grid-template-columns:minmax(0,1fr) auto;gap:5px 8px;padding:10px;
+ }
+ html.studio-react #reader #content:has(>.folder-summary) .tracked-resource-card>.file-card{
+  grid-column:1/-1;grid-row:1;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 8px;
+  min-height:var(--ds-study-touch);width:100%;
+ }
+ html.studio-react #reader #content:has(>.folder-summary) .file-card>.file-icon{grid-column:1;grid-row:1 / span 3;align-self:start}
+ html.studio-react #reader #content:has(>.folder-summary) .file-card>:not(.file-icon){grid-column:2;min-width:0;justify-self:start}
+ html.studio-react #reader #content:has(>.folder-summary) .tracked-resource-card .tracked-resource-status>.completion-control{
+  grid-column:2;grid-row:2;justify-content:end;min-width:var(--ds-study-touch);
+ }
+ html.studio-react #reader #content:has(>.folder-summary) .tracked-resource-card .tracked-resource-status>.study-tag{
+  grid-column:1;grid-row:2;justify-self:start;max-width:100%;overflow-wrap:anywhere;
+ }
+ html.studio-react #reader #content:has(>.folder-summary) .tracked-resource-card .tracked-resource-status>.tracked-resource-line{
+  grid-column:1/-1;grid-row:3;justify-content:space-between;gap:3px 8px;line-height:1.4;text-align:start;
+ }
+ html.studio-react #reader #content:has(>.folder-summary) .tracked-resource-card .tracked-resource-status>.completion-meter{
+  grid-column:1/-1;grid-row:4;height:5px;
+ }
+ html.studio-react #reader .quiz-panel[data-view=setup] .quiz-config{display:grid;grid-template-columns:minmax(0,1fr);gap:6px}
+ html.studio-react #reader .quiz-panel[data-view=setup] .quiz-config label{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+ html.studio-react #reader .quiz-panel[data-view=setup] .quiz-config label:not(:has(input[type=checkbox])){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:6px 8px}
+ html.studio-react #reader .quiz-panel[data-view=setup] .quiz-config :is(select,input:not([type=checkbox])){
+  width:100%;max-width:100%;min-width:0;min-height:var(--ds-study-touch);font-size:16px;
+ }
+ html.studio-react #reader .quiz-panel[data-view=setup] .practice-start-actions{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px;
+ }
+ html.studio-react #reader .quiz-panel[data-view=setup] .practice-start-actions>button{
+  width:100%;min-width:0;min-height:var(--ds-study-touch);white-space:normal;overflow-wrap:anywhere;
+ }
+ html.studio-react #reader .quiz-panel[data-view=setup] .practice-start-actions>button:first-child{grid-column:1/-1}
+}
+@media(max-width:350px){
+ html.studio-react #reader .quiz-panel[data-view=setup] :is(.quiz-config,.practice-start-actions){grid-template-columns:minmax(0,1fr)}
+}
+@media(forced-colors:active){
+ html.studio-react :is(#progress-page,#exam-main) :is(.progress-focus-card,.progress-chapter-card),
+ html.studio-react #reader #content:has(>.folder-summary) .tracked-resource-card:has(>.file-card){box-shadow:none}
+}
