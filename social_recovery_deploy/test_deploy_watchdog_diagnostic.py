@@ -15,7 +15,7 @@ DID="8098b422-9139-4daa-b21a-939b8195ef3d"
 MODS=[{"name":"worker.mjs","content_type":d.MIME,"content_base64":base64.b64encode(b"export default {};").decode()}]
 class API:
     def __init__(self):
-        self.calls=[]; self.latest=d.OLD_VERSION; self.active=d.OLD_VERSION; self.bad_config=False; self.bad_code=False
+        self.calls=[]; self.latest=d.OLD_VERSION; self.active=d.OLD_VERSION; self.bad_config=False; self.bad_code=False; self.bad_migration=False; self.bad_reconcile=False; self.bad_tag=False; self.changed_worker=False
         self.env={"GH_RECOVERY_TOKEN":{"type":"secret_text"},"RECOVERY_COORDINATOR":{"type":"durable_object_namespace","class_name":"RecoveryCoordinator","namespace_id":"ns"}}
         self.old={"id":d.OLD_VERSION,"env":self.env,"bindings":[dict(v,name=k) for k,v in self.env.items()],
             "exports":{"RecoveryCoordinator":{"type":"durable-object","storage":"sqlite","state":"created"}},
@@ -23,7 +23,7 @@ class API:
         self.new=None
     def call(self,m,p,b=None):
         self.calls.append((m,p,copy.deepcopy(b)))
-        if p==d.WORKER_PATH:return {"name":d.WORKER,"id":"0"*32,"subdomain":{"enabled":False,"previews_enabled":False},"references":{"domains":[]}}
+        if p==d.WORKER_PATH:return {"name":d.WORKER,"id":"0"*32,"subdomain":{"enabled":False,"previews_enabled":False},"references":{"domains":[]},"observability":{"enabled":not (self.changed_worker and self.active==NEW)},"updated_on":"later" if self.active==NEW else "earlier","deployed_on":"later" if self.active==NEW else "earlier"}
         if p==d.SCRIPT_PATH+"/schedules":return {"schedules":[{"cron":"*/5 * * * *"}]}
         if p==d.SCRIPT_PATH+"/deployments" and m=="GET":return {"deployments":[{"versions":[{"version_id":self.active,"percentage":100}]}]}
         if p==d.WORKER_PATH+"/versions/latest":return copy.deepcopy(self.old if self.latest==d.OLD_VERSION else self.new)
@@ -32,13 +32,18 @@ class API:
             self.new=copy.deepcopy(self.old)
             self.new.update(id=NEW,main_module=b["main_module"],modules=copy.deepcopy(b["modules"]))
             self.latest=NEW
+            self.new.pop("migration_tag") # documented omission until deploy
+            if self.bad_migration:self.new["migrations"]={"new_tag":"v2","deleted_classes":["RecoveryCoordinator"]}
+            if self.bad_reconcile:self.new["exports_reconciliation"]={"deleted":["RecoveryCoordinator"]}
+            if self.bad_tag:self.new["migration_tag"]="v2"
             if self.bad_config:self.new["env"]["RECOVERY_COORDINATOR"]["namespace_id"]="other"
             if self.bad_code:self.new["modules"][0]["content_base64"]="bad"
             return {"id":NEW}
+        if p.endswith(d.OLD_VERSION+"?include=modules"):return copy.deepcopy(self.old)
         if p.endswith(NEW+"?include=modules"):return copy.deepcopy(self.new)
         if p==d.SCRIPT_PATH+"/deployments" and m=="POST":
             assert b=={"strategy":"percentage","versions":[{"version_id":NEW,"percentage":100}]}
-            self.active=NEW; return {"id":DID,"strategy":"percentage","versions":[{"version_id":NEW,"percentage":100}]}
+            self.active=NEW; self.new["migration_tag"]="v1"; return {"id":DID,"strategy":"percentage","versions":[{"version_id":NEW,"percentage":100}]}
         raise AssertionError("unexpected request")
     def writes(self):
         return [m for m,_,_ in self.calls if m!="GET"]
@@ -60,6 +65,16 @@ class Tests(unittest.TestCase):
             with self.assertRaises(d.Hold):d.deploy(api,MODS)
             self.assertEqual(api.writes(),["PATCH"])
             self.assertEqual(api.active,d.OLD_VERSION)
+    def test_candidate_migration_and_reconciliation_block_before_post(self):
+        for kind in ("bad_migration","bad_reconcile","bad_tag"):
+            api=API();setattr(api,kind,True)
+            with self.assertRaises(d.Hold):d.deploy(api,MODS)
+            self.assertEqual(api.writes(),["PATCH"])
+            self.assertEqual(api.active,d.OLD_VERSION)
+    def test_full_worker_config_must_stay_equal_after_deploy(self):
+        api=API();api.changed_worker=True
+        with self.assertRaises(d.Hold):d.deploy(api,MODS)
+        self.assertEqual(api.writes(),["PATCH","POST"])
     def test_no_secret_and_armed_fail_before_write(self):
         for mode in ("plain","armed"):
             api=API()
