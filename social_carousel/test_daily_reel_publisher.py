@@ -274,6 +274,9 @@ class StateStub:
 
 class DailyPublisherTests(unittest.TestCase):
     def setUp(self):
+        # Historical silent fixture; narration has a dedicated offline integration suite.
+        voice_patcher=patch("nursing_voice.voice_required",return_value=False)
+        voice_patcher.start();self.addCleanup(voice_patcher.stop)
         self.state=StateStub();self.old=copy.deepcopy(self.state.data["slots"])
         self.q=next(x for x in load_facts(p.ROOT) if x.id=="fact:neuro-cns")
         from daily_reel_preview import distinct_second

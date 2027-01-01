@@ -4,7 +4,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import worker,{RecoveryCoordinator,runRecovery,scanAccount} from "./worker.mjs";
 import {GitHub,approvalKey,approvedPriorKey,LEGACY_APPROVAL_KEYS,MIDDLE_APPROVAL_KEYS} from "./github.mjs";
-import {dueSlots,catchupSlots,slotFromKey,isDue,CUTOVER,SCHEDULE_CUTOVER_DAY,THREE_REELS_CUTOVER_DAY,routeHours,OWNER_WAIVERS,ownerWaiver,HELPER_SHA,ROUTES,REPO,REPO_ID,OWNER,OWNER_ID,ASSET_IDS} from "./registry.mjs";
+import {dueSlots,catchupSlots,slotFromKey,isDue,CUTOVER,SCHEDULE_CUTOVER_DAY,THREE_REELS_CUTOVER_DAY,VOICE_RELEASE_DAY,voiceRequired,routeHours,OWNER_WAIVERS,ownerWaiver,HELPER_SHA,ROUTES,REPO,REPO_ID,OWNER,OWNER_ID,ASSET_IDS} from "./registry.mjs";
 import {slotStatus} from "./ledger.mjs";
 
 const BASE="https://api.github.com/repos/"+REPO;
@@ -36,7 +36,8 @@ class MemoryStorage {
 }
 function fake(slot) {
   const ctx={slot,posts:[],reads:[],comments:[],runs:{},vars:{IG_USER_ID:ASSET_IDS.nursing,IG_PUBLISH_ENABLED:"true",
-    IG_REEL_PUBLISH_ENABLED:"true",EXAMS_IG_USER_ID:ASSET_IDS.exams,EXAMS_IG_PUBLISH_ENABLED:"true",EXAMS_IG_TOKEN_SOURCE:"dedicated"},
+    IG_REEL_PUBLISH_ENABLED:"true",IG_VOICE_FREE_TIER_VERIFIED:"true",IG_VOICE_PROJECT_ISOLATED:"true",IG_API_VERSION:"v27.0",
+    EXAMS_VOICE_ENABLED:"true",EXAMS_VOICE_FREE_TIER_VERIFIED:"true",EXAMS_VOICE_PROJECT_ISOLATED:"true",EXAMS_IG_API_VERSION:"v27.0",EXAMS_IG_USER_ID:ASSET_IDS.exams,EXAMS_IG_PUBLISH_ENABLED:"true",EXAMS_IG_TOKEN_SOURCE:"dedicated"},
     ledger:ledgerFor(slot.route.account),repo:{id:REPO_ID,full_name:REPO,owner:person,default_branch:"main",archived:false,fork:false,disabled:false},
     owner:person,mainCount:0,issueLocked:true,drift:false,pinMismatch:false,failPost:false,failReadback:false,
     jobs:{total_count:1,jobs:[{name:"publish",status:"completed",conclusion:"skipped"}]},commentStamp:null,commentTruncated:false,workflowReads:0};
@@ -83,8 +84,8 @@ function fake(slot) {
       assert.ok(route);assert.equal(u.searchParams.get("ref"),main);
       return json({type:"file",path:name,sha:ctx.pinMismatch?"e".repeat(40):name===route.gate?route.gateSha:route.workflowSha});
     }
-    if(tail==="/actions/variables")return json({total_count:Object.keys(ctx.vars).length,
-      variables:Object.entries(ctx.vars).map(([name,value])=>({name,value}))});
+    if(tail==="/actions/variables"){if(ctx.revokeVoiceAfterFirst&&ctx.reads.filter(p=>p.endsWith("/actions/variables")).length>1)ctx.vars.EXAMS_VOICE_ENABLED="false";return json({total_count:Object.keys(ctx.vars).length,
+      variables:Object.entries(ctx.vars).map(([name,value])=>({name,value}))});}
     if(tail==="/actions/runs"){
       assert.equal(u.searchParams.get("created"),null,"active runs must be independent of creation age");
       const source=ctx.runsAfterClaim&&ctx.mainCount>=3?{...ctx.runs,...ctx.runsAfterClaim}:ctx.runs;
@@ -266,7 +267,7 @@ test("skipped primary publish job or terminal failed primary with clean ledger a
     const ns=due(id,h),nc=fake(ns);nc.runs[ns.route.id]=[workflowRun(nc,ns.route,"completed","success")];
     assert.equal((await run(ns,nc)).status,"recovery-comment-confirmed");
     assert.equal(nc.posts.length,1);assert.ok(nc.reads.length+nc.posts.length<=48);
-    assert.equal(nc.reads.filter(p=>p.includes("/contents/")&&!p.endsWith("ledger.json")&&!p.endsWith("publisher.py") ).length,7,"workflow/gate, helper and identity/schedule-path pins read once across two account routes");
+    assert.equal(nc.reads.filter(p=>p.includes("/contents/")&&!p.endsWith("ledger.json")&&!p.endsWith("publisher.py") ).length,8,"workflow/gate, helper and identity/schedule/voice reservation pins read once across two account routes");
   }
 });
 test("previous recovery or edited owner comment prevents another comment",async()=>{
@@ -595,10 +596,34 @@ test("durable voice reservation blocks nominal and alias recovery without blocki
   ctx.ledger.voice_attempts={[k]:{...e,calls:2}};
   assert.equal(slotStatus(ctx.ledger,s),"ledger-invalid");
   ctx.ledger.voice_attempts=null;assert.equal(slotStatus(ctx.ledger,s),"ledger-invalid");
-  ctx.ledger.voice_attempts={"unrelated":e};
+  ctx.ledger.voice_attempts={[s.route.account==="exams"?"2031-05-01-0600":"reel-2031-05-01-06"]:e};
   assert.equal(slotStatus(ctx.ledger,s),"missing");
   ctx.ledger.voice_attempts={[k]:e};
   ctx.ledger.slots[k]=publishEntry(s.route,s);
   assert.equal(slotStatus(ctx.ledger,s),"already-published");
  }
 });
+
+test("missing voice configuration parks current or historical Reel without GET-budget increase; carousel unaffected",async()=>{
+ const after=Date.parse(VOICE_RELEASE_DAY+"T06:10:00+05:30");
+ for(const [route,hour,day,keys] of [
+   ["nursing-reel",6,DAY,["IG_VOICE_FREE_TIER_VERIFIED","IG_VOICE_PROJECT_ISOLATED","IG_API_VERSION"]],
+   ["exams",6,DAY,["EXAMS_VOICE_ENABLED","EXAMS_VOICE_FREE_TIER_VERIFIED","EXAMS_VOICE_PROJECT_ISOLATED","EXAMS_IG_API_VERSION"]],
+   ["nursing-reel",22,"2026-12-31",["IG_VOICE_FREE_TIER_VERIFIED"]],
+   ["exams",18,"2026-12-30",["EXAMS_VOICE_ENABLED"]]]) {
+   const slot=due(route,hour,day),time=Math.max(after,slot.nominal+10*60000);
+   for(const k of keys){
+     const ctx=fake(slot);ctx.vars[k]=k.endsWith("API_VERSION")?"v25.0":"false";
+     const result=await run(slot,ctx,{clock:()=>time});
+     assert.equal(result.status,"voice-config-pending");assert.equal(ctx.posts.length,0);
+   }
+ }
+ const carousel=due("exams",10),ctx=fake(carousel);delete ctx.vars.EXAMS_VOICE_ENABLED;
+ assert.equal((await run(carousel,ctx)).status,"recovery-comment-confirmed");
+ const nursing=due("nursing-carousel",10),nc=fake(nursing);delete nc.vars.IG_VOICE_FREE_TIER_VERIFIED;
+ assert.equal((await run(nursing,nc)).status,"recovery-comment-confirmed");
+});
+
+test("recheck rejects revoked voice permission after initial snapshot",async()=>{const slot=due("exams",6),ctx=fake(slot);ctx.revokeVoiceAfterFirst=true;assert.equal((await run(slot,ctx,{clock:()=>Date.parse(VOICE_RELEASE_DAY+"T06:10:00+05:30")})).status,"voice-config-pending");assert.equal(ctx.posts.length,0)});
+
+test("schedule bridge does not activate narration; separate release covers old Reel slots only",()=>{const s=due("exams",6),old=due("nursing-reel",22,"2026-12-31"),carousel=due("exams",10);const before=Date.parse("2031-05-02T06:10:00+05:30"),after=Date.parse(VOICE_RELEASE_DAY+"T06:10:00+05:30");assert.equal(voiceRequired(s,before),false);assert.equal(voiceRequired(s,after),true);assert.equal(voiceRequired(old,after),true);assert.equal(voiceRequired(carousel,after),false)});

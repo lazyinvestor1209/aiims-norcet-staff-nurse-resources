@@ -135,6 +135,46 @@ class ExamsTests(unittest.TestCase):
                 with self.assertRaises(RuntimeError):p.slot_for(now,cron)
         self.assertEqual(format_for(20,THREE_REELS_CUTOVER),"concept_reel")
         self.assertEqual(format_for(20,SCHEDULE_CUTOVER),"mcq_reel")
+    def test_delayed_native_cron_never_becomes_current_slot(self):
+        import io
+        from contextlib import redirect_stdout
+        env={"GITHUB_REPOSITORY":p.REPOSITORY,"GITHUB_REPOSITORY_ID":p.REPOSITORY_ID,
+            "GITHUB_REF":"refs/heads/main","GITHUB_EVENT_NAME":"schedule","GITHUB_RUN_ATTEMPT":"1",
+            "EXAMS_IG_PUBLISH_ENABLED":"true","EXAMS_IG_TOKEN_SOURCE":"dedicated"}
+        # Exact nominal cron/running-hour pairs from the December 31 incident.
+        for cron,nominal,observed,minute in (("30 4 * * *",10,18,7),("30 8 * * *",14,22,10)):
+            with self.subTest(cron=cron),patch.dict(os.environ,{**env,"EXAMS_IG_CRON":cron},clear=True):
+                now=dt.datetime(2026,12,31,observed,minute,tzinfo=p.TZ)
+                output=io.StringIO()
+                with redirect_stdout(output),self.assertRaisesRegex(RuntimeError,"Outside the scheduled delivery window."):
+                    p.authorize(now)
+                self.assertIn(f"EXAMS_SCHEDULE_WINDOW_MISSED: nominal {nominal:02d}:00 IST event is late",output.getvalue())
+                self.assertNotIn(f"nominal {observed:02d}:00",output.getvalue())
+                start=dt.datetime(2026,12,31,nominal,tzinfo=p.TZ)
+                self.assertEqual(p.authorize(start+dt.timedelta(minutes=90)),(f"2026-12-31-{nominal:02d}00",nominal))
+                with redirect_stdout(io.StringIO()),self.assertRaises(RuntimeError):
+                    p.authorize(start+dt.timedelta(minutes=90,seconds=1))
+                # Live entry point must stop before even checking configured
+                # identity, Git state, ledger, account, or media.
+                with patch.object(p,"authorize",side_effect=lambda _:p.slot_for(now,cron)),patch.object(p,"configured_exams_user_id") as configured,patch.object(p,"current_main") as git,patch.object(p,"State") as state,patch.object(p,"meta") as meta:
+                    with redirect_stdout(io.StringIO()),self.assertRaises(RuntimeError):
+                        p.live()
+                    for call in (configured,git,state,meta):call.assert_not_called()
+
+    def test_schedule_diagnostics_do_not_echo_unrecognized_input(self):
+        import io
+        from contextlib import redirect_stdout
+        now=dt.datetime(2026,12,31,6,tzinfo=p.TZ)
+        output=io.StringIO()
+        with redirect_stdout(output),self.assertRaises(RuntimeError):
+            p.slot_for(now,"untrusted-test-input")
+        self.assertIn("EXAMS_SCHEDULE_UNKNOWN_CRON",output.getvalue())
+        self.assertNotIn("untrusted-test-input",output.getvalue())
+        output=io.StringIO()
+        with redirect_stdout(output),self.assertRaises(RuntimeError):
+            p.slot_for(dt.datetime(2026,12,30,20,tzinfo=p.TZ),"30 14 * * *")
+        self.assertIn("EXAMS_SCHEDULE_SLOT_NOT_APPROVED: nominal 20:00 IST",output.getvalue())
+
     def test_ledger_independent_and_ambiguous_intent_blocks(self):
         self.assertNotEqual(p.STATE_BRANCH,"sarkaripe-social-publisher-state")
         self.assertTrue(p.MEDIA_PREFIX.startswith("refs/heads/sarkaripe-exams-"))
@@ -285,7 +325,7 @@ class ExamsTests(unittest.TestCase):
                 self.assertEqual(state.data["used_stems"],[q.fingerprint for q in qs])
                 fake.publish.assert_not_called()
         state.save.side_effect=save
-        with patch.dict(os.environ,{"EXAMS_IG_USER_ID":"17841476010893269"}),patch.object(p,"authorize",return_value=("2026-12-28-1800",18)),patch.object(p,"current_main"),patch.object(p,"State",return_value=state),patch.object(p,"meta",return_value=fake),patch.object(p,"build",return_value=(qs,"plan","caption","gemini")),patch.object(p,"encode",return_value={"reel.mp4":"digest","cover.jpg":"digest"}),patch.object(p,"TemporaryReelMedia",return_value=host),patch.object(p,"validate_public_reel"),patch.object(p,"build_reel",return_value="111"),patch.object(p,"verified_reel_permalink",return_value="https://www.instagram.com/reel/abc/"):
+        with patch("bank.THREE_REELS_CUTOVER",dt.date(2099,1,1)),patch.dict(os.environ,{"EXAMS_IG_USER_ID":"17841476010893269"}),patch.object(p,"authorize",return_value=("2026-12-28-1800",18)),patch.object(p,"current_main"),patch.object(p,"State",return_value=state),patch.object(p,"meta",return_value=fake),patch.object(p,"build",return_value=(qs,"plan","caption","gemini")),patch.object(p,"encode",return_value={"reel.mp4":"digest","cover.jpg":"digest"}),patch.object(p,"TemporaryReelMedia",return_value=host),patch.object(p,"validate_public_reel"),patch.object(p,"build_reel",return_value="111"),patch.object(p,"verified_reel_permalink",return_value="https://www.instagram.com/reel/abc/"):
             p.live()
         self.assertEqual(fake.verify.call_count,3);self.assertEqual(fake.verify_quota.call_count,3)
         fake.publish.assert_called_once_with("17841476010893269","111")
