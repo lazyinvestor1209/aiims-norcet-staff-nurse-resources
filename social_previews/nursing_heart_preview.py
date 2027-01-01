@@ -33,9 +33,11 @@ PRIOR_COMMAND = "approved-heart-preview-2027-01-01 free-tts1 verified-free-eithe
 DAY = dt.date(2027, 1, 1)
 TZ = ZoneInfo("Asia/Kolkata")
 RESERVATION_REF = "refs/heads/sarkaripe-nursing-oneoff-voice-reservation/heart-20270101"
-# Held until the owner confirms the newly created Free-tier key row and that
-# GEMINI_API_KEY was privately updated. Only that new masked suffix may be bound.
-PROJECT_BINDINGS = {}
+# Bind only the newly owner-disclosed masked Free-tier key row. The exact
+# retry owner command separately asserts the private repository secret update.
+PROJECT_BINDINGS = {
+    "bfad98f7c3b820e7c553eb39ad07be84bcd676dec9f26f14f329f39001b780da": "owner-new-free-project",
+}
 TRANSCRIPT_PIN = "181d41be20ccfa1bf934ff95145b094a87c7a6c8755d015565e47f19988261c4"
 SOURCE = "https://www.nhlbi.nih.gov/health/heart/blood-flow"
 WORDS = (33, 25, 22, 22, 28)
