@@ -1,0 +1,86 @@
+import json, os, shutil, subprocess, sys, tempfile, unittest
+import dedup_gate as g
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+
+def q(text, opts=('1', '2', '3', '4')):
+    return {'text': text, 'options': list(opts)}
+
+
+class Normalise(unittest.TestCase):
+    def test_hindi_vowel_signs_kept(self):
+        self.assertNotEqual(g.norm('कम'), g.norm('काम'))
+        self.assertEqual(g.norm('किताब।'), 'किताब')
+
+    def test_operators_kept(self):
+        self.assertNotEqual(g.norm('37+64'), g.norm('37-64'))
+        self.assertNotEqual(g.mask('Evaluate 3+4'), g.mask('Evaluate 3×4'))
+
+    def test_number_swap_and_punctuation(self):
+        self.assertEqual(g.mask('Find HCF of 18 and 54.'), g.mask('Find HCF of 24 and 72'))
+        self.assertEqual(g.norm('A well-known fact?'), g.norm('a well known fact'))
+
+    def test_language_maps(self):
+        rows = list(g.from_json({'question': {'en': 'One?', 'hi': 'एक?'}, 'options': {'en': ['a', 'b'], 'hi': ['क', 'ख']}}))
+        self.assertEqual(rows, [('One?', ['a', 'b']), ('एक?', ['क', 'ख'])])
+
+
+class EndToEnd(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, self.tmp)
+        self.origin, self.repo = os.path.join(self.tmp, 'o'), os.path.join(self.tmp, 'r')
+        self.git(self.tmp, 'init', '-q', '-b', 'main', 'o')
+        self.write(self.origin, 'bank.json', [q('Which gas do plants absorb?')])
+        self.commit(self.origin)
+        self.git(self.origin, 'checkout', '-q', '-b', 'draft')
+        self.write(self.origin, 'draft.json', [q('Which metal is liquid at room temperature?')])
+        self.commit(self.origin)
+        self.git(self.origin, 'checkout', '-q', 'main')
+        self.git(self.tmp, 'clone', '-q', 'o', 'r')
+
+    def git(self, cwd, *a):
+        subprocess.run(['git', '-c', 'user.name=t', '-c', 'user.email=t@t', *a], cwd=cwd, check=True, capture_output=True)
+
+    def commit(self, cwd):
+        self.git(cwd, 'add', '-A')
+        self.git(cwd, 'commit', '-qm', 'x')
+
+    def write(self, root, name, data):
+        with open(os.path.join(root, name), 'w', encoding='utf8') as fh:
+            json.dump(data, fh)
+
+    def gate(self, rows, name='new.json', extra=()):
+        self.write(self.repo, name, rows)
+        return subprocess.run([sys.executable, os.path.join(HERE, 'dedup_gate.py'), name, *extra], cwd=self.repo, capture_output=True).returncode
+
+    def test_edited_file_is_skipped_only_on_own_refs(self):
+        rows = [q('Which gas do plants absorb?')]
+        self.assertEqual(self.gate(rows, 'bank.json'), 1)
+        self.assertEqual(self.gate(rows, 'bank.json', ('--own-ref', 'origin/main', '--own-ref', 'origin/draft')), 0)
+
+    def test_unique_passes(self):
+        self.assertEqual(self.gate([q('What is the SI unit of force?')]), 0)
+
+    def test_duplicate_on_main_and_draft_branch_fail(self):
+        self.assertEqual(self.gate([q('Which gas do plants absorb')]), 1)
+        self.assertEqual(self.gate([q('Which metal is liquid at room temperature?')]), 1)
+
+    def test_within_batch_fails(self):
+        self.assertEqual(self.gate([q('Find 5 plus 2'), q('Find 9 plus 7')]), 1)
+
+    def test_unfetched_branch_fails_closed(self):
+        self.git(self.origin, 'branch', 'later')
+        self.assertEqual(self.gate([q('What is the SI unit of force?')]), 2)
+
+    def test_unreadable_json_fails_closed(self):
+        with open(os.path.join(self.origin, 'broken.json'), 'w') as fh:
+            fh.write('{')
+        self.commit(self.origin)
+        self.git(self.repo, 'fetch', '-q', 'origin')
+        self.assertEqual(self.gate([q('What is the SI unit of force?')]), 2)
+
+
+if __name__ == '__main__':
+    unittest.main()
