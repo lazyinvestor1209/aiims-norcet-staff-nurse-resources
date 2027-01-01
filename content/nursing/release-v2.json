@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "kind": "nursing-json-first-release",
+  "state": "enabled-after-reviewed-runtime-build",
+  "manifestSha256": "5a8a0dc1e616dc94683bd38bb25673a53ef42470574f924e4131c167229e40e1",
+  "enabledBankIds": [
+    "nursing:anatomy-physiology:body-organization-homeostasis:v1",
+    "nursing:endocrine:medullary-anaplastic-thyroid:v1",
+    "nursing:anatomy-physiology:cell-biology-membrane-transport:v1"
+  ],
+  "legacyFallback": "exact-reviewed-source-digest"
+}

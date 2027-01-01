@@ -46,7 +46,7 @@ async function loadStructuredBank(p,md){
 // cannot be enabled by query parameters, storage, or any remote input.
 // Static source pins also allow an exact rollback if the generated bootstrap
 // itself is missing or stale during a rolling deployment.
-const canonicalPracticePins=Object.freeze({"Chapters/Anatomy-and-Physiology/MCQs/01-Body-Organization-and-Homeostasis-20-MCQs.md":{"sourceSha256":"a3735fa4e77bc5318dd419a1bc1aa866b748e48de65856d8f6cf90d7c5a93559","signature":"f02b9f47-20","slots":20},"Chapters/Endocrine-System/MCQs/12D-Medullary-and-Anaplastic-Thyroid-Cancer-20-MCQs.md":{"sourceSha256":"a8f7fc60d4d2256a8f4a8e88996209420c52ac4cf14af56d790e47abee8c1ee9","signature":"5c142aee-20","slots":20}});
+const canonicalPracticePins=Object.freeze({"Chapters/Anatomy-and-Physiology/MCQs/01-Body-Organization-and-Homeostasis-20-MCQs.md":{"sourceSha256":"a3735fa4e77bc5318dd419a1bc1aa866b748e48de65856d8f6cf90d7c5a93559","signature":"f02b9f47-20","slots":20},"Chapters/Endocrine-System/MCQs/12D-Medullary-and-Anaplastic-Thyroid-Cancer-20-MCQs.md":{"sourceSha256":"a8f7fc60d4d2256a8f4a8e88996209420c52ac4cf14af56d790e47abee8c1ee9","signature":"5c142aee-20","slots":20},"Chapters/Anatomy-and-Physiology/MCQs/02-Cell-Biology-and-Membrane-Transport-20-MCQs.md":{"sourceSha256":"0faba2a8c6d32fd6b586f3762823d868f7a3be0b0fa1e54bb26a5872194e1592","signature":"3437ec23-20","slots":20}});
 async function readPracticeDocument(p,metrics){
  const pin=Object.hasOwn(canonicalPracticePins,p)?canonicalPracticePins[p]:null;
  if(!pin)return {md:await read(p)};

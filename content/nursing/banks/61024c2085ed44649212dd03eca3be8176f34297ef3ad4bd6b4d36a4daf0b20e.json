@@ -1,0 +1,374 @@
+{
+  "schema": 1,
+  "kind": "nursing-canonical-practice-bank",
+  "state": "candidate-not-active",
+  "bankId": "nursing:anatomy-physiology:cell-biology-membrane-transport:v1",
+  "exam": "nursing",
+  "chapterId": "Anatomy-and-Physiology",
+  "purpose": "practice",
+  "locale": "und",
+  "presentation": {
+    "title": "Cell biology and membrane transport — 20 NORCET-style MCQs",
+    "defaultTimerMinutes": 20
+  },
+  "source": {
+    "kind": "legacy-markdown",
+    "commit": "778af9d226a92f75b217cf72137d1d9548edcb57",
+    "path": "Chapters/Anatomy-and-Physiology/MCQs/02-Cell-Biology-and-Membrane-Transport-20-MCQs.md",
+    "blob": "1492aa7d0ac0645f221086aef616fda2f6d0bfd1",
+    "sourceSha256": "0faba2a8c6d32fd6b586f3762823d868f7a3be0b0fa1e54bb26a5872194e1592",
+    "review": "inherit-existing-publication-only"
+  },
+  "legacy": {
+    "path": "Chapters/Anatomy-and-Physiology/MCQs/02-Cell-Biology-and-Membrane-Transport-20-MCQs.md",
+    "slots": 20,
+    "total": 20,
+    "rejected": [],
+    "signature": "3437ec23-20",
+    "sourceFingerprint": "7f899245-16331",
+    "practiceKeys": [
+      "644db776-130",
+      "9e98cdc3-250",
+      "736061d-146",
+      "bc0c1a98-160",
+      "b56cbe80-280",
+      "5a465a9c-242",
+      "90b5b4ee-221",
+      "f9ae944b-202",
+      "addee886-278",
+      "4e86617d-286",
+      "c3a8dd44-144",
+      "f6e1288e-173",
+      "1892da25-281",
+      "ace6f339-132",
+      "175d46ce-147",
+      "1be0b592-145",
+      "d1db7f9c-194",
+      "1ec2309a-213",
+      "4771f8b4-158",
+      "6a219d0a-265"
+    ]
+  },
+  "questions": [
+    {
+      "id": "nursing:anatomy-physiology:cell-biology-membrane-transport:v1:1-0",
+      "legacyId": "1-0",
+      "stem": "A cell with high ATP demand contains abundant which organelle?",
+      "extra": "**Difficulty:** Medium | **Priority:** Medium",
+      "options": [
+        "Mitochondria",
+        "Lysosomes",
+        "Golgi apparatus",
+        "Centrioles"
+      ],
+      "key": "A",
+      "explanation": "**Correct: A. Mitochondria**\n\nMitochondria oxygen ki presence mein nutrients se ATP energy banane ka major kaam karti hain. Isliye active muscle cells mein ye zyada hoti hain.\n\n**Baaki options kyun sahi nahi hain?** Lysosomes waste digest karte hain. Golgi proteins modify aur pack karta hai. Centrioles cell division mein help karte hain.",
+      "optionRationales": null,
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:anatomy-physiology:cell-biology-membrane-transport:v1:2-1",
+      "legacyId": "2-1",
+      "stem": "A pancreatic secretory cell produces large quantities of protein enzymes. Which structure directly synthesizes these proteins?",
+      "extra": "**Difficulty:** Medium | **Priority:** Medium",
+      "options": [
+        "Smooth endoplasmic reticulum alone",
+        "Lysosomal membrane",
+        "Centrioles",
+        "Ribosomes on rough endoplasmic reticulum"
+      ],
+      "key": "D",
+      "explanation": "**Correct: D. Ribosomes on rough endoplasmic reticulum**\n\nRibosomes amino acids ko jodkar protein banate hain. Secreted proteins ke ribosomes rough ER par attached hote hain.\n\n**Baaki options kyun sahi nahi hain?** Smooth ER lipid synthesis aur detoxification mein role rakhta hai. Lysosomes breakdown karte hain. Centrioles division mein help karte hain.",
+      "optionRationales": null,
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:anatomy-physiology:cell-biology-membrane-transport:v1:3-2",
+      "legacyId": "3-2",
+      "stem": "Which organelle modifies and sorts proteins for secretion in vesicles?",
+      "extra": "**Difficulty:** Medium | **Priority:** Medium",
+      "options": [
+        "Mitochondrial matrix",
+        "Centrosome",
+        "Golgi apparatus",
+        "Nucleolus"
+      ],
+      "key": "C",
+      "explanation": "**Correct: C. Golgi apparatus**\n\nGolgi apparatus rough ER se aane wale proteins ko modify, sort aur pack karta hai. Phir vesicles unhe correct destination tak le jaate hain.\n\n**Baaki options kyun sahi nahi hain?** Nucleolus ribosomal components banata hai. Mitochondrial matrix energy pathways mein role rakhti hai. Centrosome microtubules organize karta hai.",
+      "optionRationales": null,
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:anatomy-physiology:cell-biology-membrane-transport:v1:4-3",
+      "legacyId": "4-3",
+      "stem": "An organelle contains enzymes that break down damaged cellular components. Which organelle is described?",
+      "extra": "**Difficulty:** Medium | **Priority:** Medium",
+      "options": [
+        "Centriole",
+        "Lysosome",
+        "Ribosome",
+        "Nucleolus"
+      ],
+      "key": "B",
+      "explanation": "**Correct: B. Lysosome**\n\nLysosome ke enzymes damaged cell parts aur kuch unwanted substances ko digest karte hain. Is process se cell recycling kar sakta hai.\n\n**Baaki options kyun sahi nahi hain?** Ribosome protein banata hai. Nucleolus ribosome assembly mein help karta hai. Centriole cell division se related hai.",
+      "optionRationales": null,
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:anatomy-physiology:cell-biology-membrane-transport:v1:5-4",
+      "legacyId": "5-4",
+      "stem": "A red blood cell is placed in a markedly hypotonic solution. What is the expected change?",
+      "extra": "**Difficulty:** Difficult | **Priority:** High",
+      "options": [
+        "The membrane becomes completely impermeable to water",
+        "Water enters the cell and it may swell or lyse",
+        "Water leaves the cell and it shrinks",
+        "The cell immediately begins mitosis"
+      ],
+      "key": "B",
+      "explanation": "**Correct: B. Water enters the cell and it may swell or lyse**\n\nHypotonic fluid mein cell ke bahar effective solute concentration kam hoti hai. Water osmosis se cell ke andar jaata hai aur cell swell ya burst ho sakta hai.\n\n**Baaki options kyun sahi nahi hain?** Shrinking hypertonic fluid mein hoti hai. Mature RBC mitosis nahi karti. Water permeability present rehti hai.",
+      "optionRationales": null,
+      "difficulty": "difficult"
+    },
+    {
+      "id": "nursing:anatomy-physiology:cell-biology-membrane-transport:v1:6-5",
+      "legacyId": "6-5",
+      "stem": "A red blood cell is exposed to a hypertonic saline solution. What is the expected effect?",
+      "extra": "**Difficulty:** Difficult | **Priority:** High",
+      "options": [
+        "Water leaves the cell and it shrinks",
+        "Water enters until the cell bursts",
+        "The cell synthesizes a new nucleus",
+        "The cell becomes a platelet"
+      ],
+      "key": "A",
+      "explanation": "**Correct: A. Water leaves the cell and it shrinks**\n\nHypertonic fluid cell ke bahar water ko attract karta hai. Water RBC se bahar nikalta hai, jis wajah se cell shrink hoti hai.\n\n**Baaki options kyun sahi nahi hain?** Swelling hypotonic solution mein hoti hai. Mature RBC nucleus nahi banati. Platelet ek different cell fragment hai.",
+      "optionRationales": null,
+      "difficulty": "difficult"
+    },
+    {
+      "id": "nursing:anatomy-physiology:cell-biology-membrane-transport:v1:7-6",
+      "legacyId": "7-6",
+      "stem": "Oxygen moves across the alveolar-capillary membrane down its partial pressure gradient. Which transport process is involved?",
+      "extra": "**Difficulty:** Medium | **Priority:** Medium",
+      "options": [
+        "Primary active transport",
+        "Endocytosis",
+        "Sodium-potassium pumping",
+        "Simple diffusion"
+      ],
+      "key": "D",
+      "explanation": "**Correct: D. Simple diffusion**\n\nOxygen lipid membrane cross kar sakti hai aur higher partial pressure se lower partial pressure ki taraf move karti hai. Is process ko ATP ki direct zaroorat nahi hoti.\n\n**Baaki options kyun sahi nahi hain?** Active transport energy use karta hai. Endocytosis vesicle formation hai. Sodium-potassium pump ions transport karta hai.",
+      "optionRationales": null,
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:anatomy-physiology:cell-biology-membrane-transport:v1:8-7",
+      "legacyId": "8-7",
+      "stem": "Glucose enters a skeletal muscle cell through GLUT4 down its concentration gradient. What type of transport is this?",
+      "extra": "**Difficulty:** Difficult | **Priority:** High",
+      "options": [
+        "Phagocytosis",
+        "Osmosis",
+        "Facilitated diffusion",
+        "Primary active transport"
+      ],
+      "key": "C",
+      "explanation": "**Correct: C. Facilitated diffusion**\n\nGLUT4 ek carrier protein hai jo glucose ko concentration gradient ke saath membrane cross karne mein help karta hai. Is transport mein direct ATP use nahi hota.\n\n**Baaki options kyun sahi nahi hain?** Primary active transport ATP use karta hai. Phagocytosis large particles engulf karti hai. Osmosis water movement hai.",
+      "optionRationales": null,
+      "difficulty": "difficult"
+    },
+    {
+      "id": "nursing:anatomy-physiology:cell-biology-membrane-transport:v1:9-8",
+      "legacyId": "9-8",
+      "stem": "Which ion movement occurs per ATP hydrolyzed by the sodium-potassium pump?",
+      "extra": "**Difficulty:** Difficult | **Priority:** High",
+      "options": [
+        "Three potassium ions out and two sodium ions in",
+        "Equal movement of both ions into the cell",
+        "Three sodium ions out and two potassium ions in",
+        "Two sodium ions out and three potassium ions in"
+      ],
+      "key": "C",
+      "explanation": "**Correct: C. Three sodium ions out and two potassium ions in**\n\nNa-K pump ATP ki energy se 3 sodium bahar aur 2 potassium andar bhejta hai. Isse gradients aur cell volume maintain hote hain.\n\n**Baaki options kyun sahi nahi hain?** Do sodium bahar wala ratio galat hai. Potassium mainly andar pump hota hai. Dono ions ek direction mein nahi jaate.",
+      "optionRationales": null,
+      "difficulty": "difficult"
+    },
+    {
+      "id": "nursing:anatomy-physiology:cell-biology-membrane-transport:v1:10-9",
+      "legacyId": "10-9",
+      "stem": "Intestinal glucose absorption through a sodium-glucose cotransporter depends on which mechanism?",
+      "extra": "**Difficulty:** Difficult | **Priority:** High",
+      "options": [
+        "Osmosis of glucose",
+        "Secondary active transport driven by a sodium gradient",
+        "Simple diffusion of glucose through lipid only",
+        "Primary ATP hydrolysis by the cotransporter itself"
+      ],
+      "key": "B",
+      "explanation": "**Correct: B. Secondary active transport driven by a sodium gradient**\n\nNa-K pump sodium gradient banata hai. Sodium us gradient ke saath move karke glucose ko bhi andar la sakta hai. Isliye glucose transport indirectly energy par depend karta hai.\n\n**Baaki options kyun sahi nahi hain?** Glucose lipid se freely diffuse nahi karta. Cotransporter direct ATP hydrolyze nahi karta. Osmosis water ka process hai.",
+      "optionRationales": null,
+      "difficulty": "difficult"
+    },
+    {
+      "id": "nursing:anatomy-physiology:cell-biology-membrane-transport:v1:11-10",
+      "legacyId": "11-10",
+      "stem": "A neutrophil engulfs a bacterium in a vesicle. Which process is occurring?",
+      "extra": "**Difficulty:** Medium | **Priority:** Medium",
+      "options": [
+        "Phagocytosis",
+        "Exocytosis",
+        "Simple diffusion",
+        "Filtration"
+      ],
+      "key": "A",
+      "explanation": "**Correct: A. Phagocytosis**\n\nPhagocytosis mein cell large particle ko membrane se gher kar andar leti hai. Neutrophils is tarah bacteria ko remove karne mein help karti hain.\n\n**Baaki options kyun sahi nahi hain?** Exocytosis material bahar release karti hai. Diffusion vesicle use nahi karti. Filtration pressure-driven movement hai.",
+      "optionRationales": null,
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:anatomy-physiology:cell-biology-membrane-transport:v1:12-11",
+      "legacyId": "12-11",
+      "stem": "A neuron releases neurotransmitter from synaptic vesicles into the synaptic cleft. Which mechanism is involved?",
+      "extra": "**Difficulty:** Medium | **Priority:** Medium",
+      "options": [
+        "Pinocytosis",
+        "Osmosis",
+        "Phagocytosis",
+        "Exocytosis"
+      ],
+      "key": "D",
+      "explanation": "**Correct: D. Exocytosis**\n\nSynaptic vesicle membrane se fuse hokar neurotransmitter bahar chhodti hai. Isko exocytosis kehte hain.\n\n**Baaki options kyun sahi nahi hain?** Pinocytosis fluid andar leti hai. Osmosis water movement hai. Phagocytosis large particles andar leti hai.",
+      "optionRationales": null,
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:anatomy-physiology:cell-biology-membrane-transport:v1:13-12",
+      "legacyId": "13-12",
+      "stem": "A cell exposed to a toxin loses ATP production. Which membrane process is directly impaired first among these options?",
+      "extra": "**Difficulty:** Difficult | **Priority:** High",
+      "options": [
+        "Oxygen diffusion down its gradient",
+        "Passive water movement through aquaporins",
+        "Simple diffusion of carbon dioxide",
+        "Sodium-potassium ATPase activity"
+      ],
+      "key": "D",
+      "explanation": "**Correct: D. Sodium-potassium ATPase activity**\n\nNa-K ATPase ko kaam karne ke liye ATP chahiye. ATP kam hone par ion gradients aur cell volume disturb ho sakte hain.\n\n**Baaki options kyun sahi nahi hain?** Oxygen aur CO2 diffusion direct ATP use nahi karti. Aquaporins se water passive move kar sakta hai.",
+      "optionRationales": null,
+      "difficulty": "difficult"
+    },
+    {
+      "id": "nursing:anatomy-physiology:cell-biology-membrane-transport:v1:14-13",
+      "legacyId": "14-13",
+      "stem": "Which phase of the cell cycle is responsible for DNA replication before mitosis?",
+      "extra": "**Difficulty:** Medium | **Priority:** Medium",
+      "options": [
+        "G2 phase",
+        "M phase",
+        "S phase",
+        "G1 phase"
+      ],
+      "key": "C",
+      "explanation": "**Correct: C. S phase**\n\nS phase mein cell apne DNA ki copy banati hai. Isse division ke baad daughter cells ko genetic material milta hai.\n\n**Baaki options kyun sahi nahi hain?** G1 growth phase hai. G2 division ki preparation hai. M phase actual division se related hai.",
+      "optionRationales": null,
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:anatomy-physiology:cell-biology-membrane-transport:v1:15-14",
+      "legacyId": "15-14",
+      "stem": "During which stage of mitosis do sister chromatids separate and move toward opposite poles?",
+      "extra": "**Difficulty:** Medium | **Priority:** Medium",
+      "options": [
+        "Telophase",
+        "Anaphase",
+        "Prophase",
+        "Metaphase"
+      ],
+      "key": "B",
+      "explanation": "**Correct: B. Anaphase**\n\nAnaphase mein sister chromatids separate hokar opposite poles ki taraf move karti hain. Isse dono daughter cells ko correct chromosome set milta hai.\n\n**Baaki options kyun sahi nahi hain?** Prophase mein chromosomes condense hote hain. Metaphase mein center par align hote hain. Telophase mein nuclei reform hote hain.",
+      "optionRationales": null,
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:anatomy-physiology:cell-biology-membrane-transport:v1:16-15",
+      "legacyId": "16-15",
+      "stem": "Which process produces human gametes with a haploid chromosome set?",
+      "extra": "**Difficulty:** Difficult | **Priority:** High",
+      "options": [
+        "Meiosis",
+        "Mitosis of somatic cells",
+        "Binary fission",
+        "Endocytosis"
+      ],
+      "key": "A",
+      "explanation": "**Correct: A. Meiosis**\n\nMeiosis chromosome number half karti hai. Human sperm ya ovum mein 23 chromosomes hote hain. Fertilization se diploid number restore hota hai.\n\n**Baaki options kyun sahi nahi hain?** Somatic mitosis number maintain karti hai. Binary fission bacteria mein common hai. Endocytosis material uptake hai.",
+      "optionRationales": null,
+      "difficulty": "difficult"
+    },
+    {
+      "id": "nursing:anatomy-physiology:cell-biology-membrane-transport:v1:17-16",
+      "legacyId": "17-16",
+      "stem": "A damaged cell undergoes controlled programmed death with minimal surrounding inflammation. Which process is described?",
+      "extra": "**Difficulty:** Medium | **Priority:** Medium",
+      "options": [
+        "Apoptosis",
+        "Necrosis in every case",
+        "Hypertrophy",
+        "Hyperplasia"
+      ],
+      "key": "A",
+      "explanation": "**Correct: A. Apoptosis**\n\nApoptosis ek controlled cell-death process hai jisme cell organized way se break hoti hai. Surrounding inflammation usually kam hoti hai.\n\n**Baaki options kyun sahi nahi hain?** Necrosis injury-related uncontrolled death ho sakti hai. Hypertrophy cell size badhna hai. Hyperplasia cell count badhna hai.",
+      "optionRationales": null,
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:anatomy-physiology:cell-biology-membrane-transport:v1:18-17",
+      "legacyId": "18-17",
+      "stem": "A mature skeletal muscle increases in size after resistance training without a major increase in fiber number. Which adaptation is primarily involved?",
+      "extra": "**Difficulty:** Difficult | **Priority:** High",
+      "options": [
+        "Hyperplasia",
+        "Metaplasia",
+        "Dysplasia",
+        "Hypertrophy"
+      ],
+      "key": "D",
+      "explanation": "**Correct: D. Hypertrophy**\n\nHypertrophy mein existing cells ka size badhta hai. Training se muscle fibers zyada contractile proteins bana sakti hain.\n\n**Baaki options kyun sahi nahi hain?** Hyperplasia cell number increase hai. Metaplasia ek mature cell type ki replacement hai. Dysplasia abnormal growth pattern hai.",
+      "optionRationales": null,
+      "difficulty": "difficult"
+    },
+    {
+      "id": "nursing:anatomy-physiology:cell-biology-membrane-transport:v1:19-18",
+      "legacyId": "19-18",
+      "stem": "Which organelle contains most nuclear genetic information in a typical nucleated human cell?",
+      "extra": "**Difficulty:** Medium | **Priority:** Medium",
+      "options": [
+        "Lysosome",
+        "Rough ER lumen",
+        "Nucleus",
+        "Golgi apparatus"
+      ],
+      "key": "C",
+      "explanation": "**Correct: C. Nucleus**\n\nNucleus ke andar chromosomes hote hain jo DNA carry karte hain. DNA cell function aur inherited information ka major source hai.\n\n**Baaki options kyun sahi nahi hain?** Golgi proteins process karta hai. Lysosome substances digest karta hai. Rough ER proteins synthesis aur transport mein help karta hai.",
+      "optionRationales": null,
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:anatomy-physiology:cell-biology-membrane-transport:v1:20-19",
+      "legacyId": "20-19",
+      "stem": "A cell membrane is described as selectively permeable. What does this mean?",
+      "extra": "**Difficulty:** Difficult | **Priority:** High",
+      "options": [
+        "Only large proteins can diffuse freely",
+        "It permits some substances to cross more readily than others",
+        "All substances cross at identical rates",
+        "No water can cross the membrane"
+      ],
+      "key": "B",
+      "explanation": "**Correct: B. It permits some substances to cross more readily than others**\n\nMembrane lipid layer aur transport proteins ke through substances ka movement regulate karti hai. Small nonpolar molecules aur ions ka transport alag hota hai.\n\n**Baaki options kyun sahi nahi hain?** Sab substances equal rate se nahi jaate. Water channels se cross kar sakta hai. Large proteins freely diffuse nahi karte.",
+      "optionRationales": null,
+      "difficulty": "difficult"
+    }
+  ]
+}
