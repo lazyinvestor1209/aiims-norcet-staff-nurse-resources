@@ -42,9 +42,12 @@ class FakeClient:
 
 class VoiceBudgetTests(unittest.TestCase):
     def test_cutover_uses_actual_ist_day_instead_of_nominal_date(self):
-        with patch("schedule_profile.THREE_REELS_CUTOVER",dt.date(2027,1,1),create=True):
+        with patch("schedule_profile.THREE_REELS_CUTOVER",dt.date(2027,1,1),create=True), patch.object(v,"VOICE_RELEASE_DATE",dt.date(2027,1,1)):
             self.assertFalse(v.voice_required(dt.datetime(2026,12,31,18,29,tzinfo=UTC)))
             self.assertTrue(v.voice_required(dt.datetime(2026,12,31,18,30,tzinfo=UTC)))
+    def test_voice_stays_disabled_without_separate_release(self):
+        self.assertFalse(v.voice_required(dt.datetime(2027,1,5,12,tzinfo=UTC)))
+
     def test_requires_explicit_evidence_and_supported_disclosure(self):
         meta=SimpleNamespace(base=v.META_AI_BASE)
         proof={"IG_VOICE_FREE_TIER_VERIFIED":"true","IG_VOICE_PROJECT_ISOLATED":"true"}
