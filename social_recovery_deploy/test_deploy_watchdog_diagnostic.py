@@ -15,7 +15,7 @@ DID="8098b422-9139-4daa-b21a-939b8195ef3d"
 MODS=[{"name":"worker.mjs","content_type":d.MIME,"content_base64":base64.b64encode(b"export default {};").decode()}]
 class API:
     def __init__(self):
-        self.calls=[]; self.latest=d.OLD_VERSION; self.active=d.OLD_VERSION; self.bad_config=False; self.bad_code=False; self.bad_migration=False; self.bad_reconcile=False; self.bad_tag=False; self.changed_worker=False
+        self.calls=[]; self.latest=d.OLD_VERSION; self.active=d.OLD_VERSION; self.bad_config=False; self.bad_code=False; self.bad_migration=False; self.bad_reconcile=False; self.bad_tag=False; self.changed_worker=False; self.post_migration=False
         self.env={"GH_RECOVERY_TOKEN":{"type":"secret_text"},"RECOVERY_COORDINATOR":{"type":"durable_object_namespace","class_name":"RecoveryCoordinator","namespace_id":"ns"}}
         self.old={"id":d.OLD_VERSION,"env":self.env,"bindings":[dict(v,name=k) for k,v in self.env.items()],
             "exports":{"RecoveryCoordinator":{"type":"durable-object","storage":"sqlite","state":"created"}},
@@ -43,7 +43,9 @@ class API:
         if p.endswith(NEW+"?include=modules"):return copy.deepcopy(self.new)
         if p==d.SCRIPT_PATH+"/deployments" and m=="POST":
             assert b=={"strategy":"percentage","versions":[{"version_id":NEW,"percentage":100}]}
-            self.active=NEW; self.new["migration_tag"]="v1"; return {"id":DID,"strategy":"percentage","versions":[{"version_id":NEW,"percentage":100}]}
+            self.active=NEW; self.new["migration_tag"]="v1"
+            if self.post_migration:self.new["exports_reconciliation"]={"updated":["RecoveryCoordinator"]}
+            return {"id":DID,"strategy":"percentage","versions":[{"version_id":NEW,"percentage":100}]}
         raise AssertionError("unexpected request")
     def writes(self):
         return [m for m,_,_ in self.calls if m!="GET"]
@@ -73,6 +75,10 @@ class Tests(unittest.TestCase):
             self.assertEqual(api.active,d.OLD_VERSION)
     def test_full_worker_config_must_stay_equal_after_deploy(self):
         api=API();api.changed_worker=True
+        with self.assertRaises(d.Hold):d.deploy(api,MODS)
+        self.assertEqual(api.writes(),["PATCH","POST"])
+    def test_post_reconciliation_must_remain_empty(self):
+        api=API();api.post_migration=True
         with self.assertRaises(d.Hold):d.deploy(api,MODS)
         self.assertEqual(api.writes(),["PATCH","POST"])
     def test_no_secret_and_armed_fail_before_write(self):
