@@ -1,0 +1,101 @@
+import base64
+import copy
+import json
+import os
+from pathlib import Path
+import unittest
+from unittest import mock
+import importlib.util
+spec=importlib.util.spec_from_file_location("deploy_watchdog_diagnostic",Path(__file__).with_name("deploy_watchdog_diagnostic.py"))
+d=importlib.util.module_from_spec(spec)
+spec.loader.exec_module(d)
+
+NEW="f143f86f-71cc-47a8-9b33-ab88e645ed43"
+DID="8098b422-9139-4daa-b21a-939b8195ef3d"
+MODS=[{"name":"worker.mjs","content_type":d.MIME,"content_base64":base64.b64encode(b"export default {};").decode()}]
+class API:
+    def __init__(self):
+        self.calls=[]; self.latest=d.OLD_VERSION; self.active=d.OLD_VERSION; self.bad_config=False; self.bad_code=False
+        self.env={"GH_RECOVERY_TOKEN":{"type":"secret_text"},"RECOVERY_COORDINATOR":{"type":"durable_object_namespace","class_name":"RecoveryCoordinator","namespace_id":"ns"}}
+        self.old={"id":d.OLD_VERSION,"env":self.env,"bindings":[dict(v,name=k) for k,v in self.env.items()],
+            "exports":{"RecoveryCoordinator":{"type":"durable-object","storage":"sqlite","state":"created"}},
+            "compatibility_date":"2026-01-01","migration_tag":"v1"}
+        self.new=None
+    def call(self,m,p,b=None):
+        self.calls.append((m,p,copy.deepcopy(b)))
+        if p==d.WORKER_PATH:return {"name":d.WORKER,"id":"0"*32,"subdomain":{"enabled":False,"previews_enabled":False},"references":{"domains":[]}}
+        if p==d.SCRIPT_PATH+"/schedules":return {"schedules":[{"cron":"*/5 * * * *"}]}
+        if p==d.SCRIPT_PATH+"/deployments" and m=="GET":return {"deployments":[{"versions":[{"version_id":self.active,"percentage":100}]}]}
+        if p==d.WORKER_PATH+"/versions/latest":return copy.deepcopy(self.old if self.latest==d.OLD_VERSION else self.new)
+        if p.endswith("?deploy=false") and m=="PATCH":
+            assert set(b)=={"main_module","modules"}
+            self.new=copy.deepcopy(self.old)
+            self.new.update(id=NEW,main_module=b["main_module"],modules=b["modules"])
+            self.latest=NEW
+            if self.bad_config:self.new["env"]["RECOVERY_COORDINATOR"]["namespace_id"]="other"
+            if self.bad_code:self.new["modules"][0]["content_base64"]="bad"
+            return {"id":NEW}
+        if p.endswith(NEW+"?include=modules"):return copy.deepcopy(self.new)
+        if p==d.SCRIPT_PATH+"/deployments" and m=="POST":
+            assert b=={"strategy":"percentage","versions":[{"version_id":NEW,"percentage":100}]}
+            self.active=NEW; return {"id":DID}
+        raise AssertionError("unexpected request")
+    def writes(self):
+        return [m for m,_,_ in self.calls if m!="GET"]
+
+class Tests(unittest.TestCase):
+    def test_exact_deploy_with_config_and_content_readback(self):
+        api=API();self.assertEqual(d.deploy(api,MODS),NEW)
+        self.assertEqual(api.writes(),["PATCH","POST"])
+        self.assertEqual(api.active,NEW)
+    def test_wrong_active_or_latest_stops_before_write(self):
+        for kind in ("active","latest"):
+            api=API();setattr(api,kind,NEW)
+            if kind=="latest":api.new={"id":NEW}
+            with self.assertRaises(d.Hold):d.deploy(api,MODS)
+            self.assertEqual(api.writes(),[])
+    def test_bad_inherited_config_or_module_stops_before_deploy(self):
+        for kind in ("bad_config","bad_code"):
+            api=API();setattr(api,kind,True)
+            with self.assertRaises(d.Hold):d.deploy(api,MODS)
+            self.assertEqual(api.writes(),["PATCH"])
+            self.assertEqual(api.active,d.OLD_VERSION)
+    def test_no_secret_and_armed_fail_before_write(self):
+        for mode in ("plain","armed"):
+            api=API()
+            if mode=="plain":api.old["env"]["GH_RECOVERY_TOKEN"]={"type":"plain_text"}
+            else:api.old["env"]["RECOVERY_ARMED"]={"type":"plain_text","text":"true"}
+            with self.assertRaises(d.Hold):d.deploy(api,MODS)
+            self.assertEqual(api.writes(),[])
+    def test_untrusted_context_fails(self):
+        good={"GITHUB_EVENT_NAME":"workflow_dispatch","GITHUB_REPOSITORY":d.REPO,
+              "GITHUB_REPOSITORY_ID":d.REPO_ID,"GITHUB_REF":"refs/heads/main","GITHUB_ACTOR":d.OWNER,
+              "GITHUB_ACTOR_ID":d.OWNER_ID,"GITHUB_TRIGGERING_ACTOR":d.OWNER,"GITHUB_RUN_ATTEMPT":"1",
+              "GITHUB_WORKFLOW_REF":d.REPO+"/.github/workflows/deploy-watchdog-diagnostic-once.yml@refs/heads/main"}
+        d.gate(good)
+        for k in good:
+            with self.assertRaises(d.Hold):d.gate({**good,k:"wrong"})
+    def test_endpoint_allowlist_rejects_all_other_writes(self):
+        api=d.Cloudflare("fixtureTokenValueOnly12345",opener=mock.Mock())
+        for m,p in (("PUT",d.SCRIPT_PATH+"/secrets"),("PATCH",d.WORKER_PATH+"/versions/latest?deploy=true"),("POST",d.SCRIPT_PATH+"/schedules"),("GET","/workers/other")):
+            with self.assertRaises(d.Hold):api.call(m,p)
+        api.opener.open.assert_not_called()
+    def test_no_retry_if_upload_or_deploy_uncertain(self):
+        for fail in ("PATCH","POST"):
+            api=API();original=api.call
+            def call(m,p,b=None):
+                r=original(m,p,b)
+                if m==fail:raise d.Hold("uncertain")
+                return r
+            api.call=call
+            with self.assertRaises(d.Hold):d.deploy(api,MODS)
+            self.assertEqual(api.writes().count(fail),1)
+    def test_source_exact_pin(self):
+        root=os.environ.get("DIAGNOSTIC_SOURCE_DIR")
+        self.assertIsNotNone(root)
+        actual=d.source_modules(Path(root))
+        self.assertEqual(len(actual),6)
+        self.assertEqual({m["name"] for m in actual},set(d.PINS)-{"wrangler.toml"})
+
+if __name__=="__main__":
+    unittest.main()
