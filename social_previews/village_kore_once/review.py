@@ -28,7 +28,11 @@ RESERVATION="refs/heads/preview-voice-reservations/village-horror-ghanti-60s-v1"
 # Only a subsequent owner-reviewed exact-head commit may populate these proof records.
 LIVE_ENABLED=False
 FREE_PROOF=None
-VISUAL_PROOF=None
+VISUAL_PROOF={"source_head":"16d10f2756780f332183fbaf3378d246d8a2eef5","video_sha256":"01d1008cdd5e337527996f50f9841fa17fb2f75632ef45f2cf9a4bc573095a05","qa_receipt_sha256":"afb40cd78751084d18458b5880dcca7f99a1901d67da03b9a4b8509c7b95bea2","duration":60,"width":1280,"height":720,"fps":24,"frames":1440,"reviewed":True}
+FOLEY_PLAN_SHA256="2bc1313e16b21a08443f5fb0d59e3e5e7255b6aafc7c6cb8de10d61f30ddae45"
+FOLEY_WAV_SHA256="027c89879c35e17d8f701c7aba02af6f1a085797aac6c27795e3c39af0dc5712"
+BELL_CUES=(1,15,24.6,39,41.25,56.1)
+FOOTPRINT_CUES=(24.6,39,41.25,43,56.1)
 RECIPIENT_CERT_SHA256="7ec7880228f8b3f05d35d85d601fa90b148d31387e4f00926204a0611c8ae168"
 ROOT=Path(__file__).resolve().parents[2] if "__file__" in globals() else Path.cwd()
 CERT=ROOT/"social_previews/village_kore_once/recipient-cert.pem"
@@ -68,10 +72,11 @@ def auth(now,env,payload,*,enabled=LIVE_ENABLED,free=FREE_PROOF,visual=VISUAL_PR
     head=env.get("GITHUB_SHA","")
     if not re.fullmatch(r"[0-9a-f]{40}",head) or type(payload.get("inputs")) is not dict or payload["inputs"]!={"reviewed_head":head,"approval":"village-ghanti-60s-kore-review"}:
         raise Held("VILLAGE_EXACT_HEAD_APPROVAL_REQUIRED")
-    if (type(free) is not dict or set(free)!={"project_name","project_sha256","masked_key_hint_hash","free","no_billing","model","remaining","provider_day","confirmed_utc","owner_evidence"}
+    if (type(free) is not dict or set(free)!={"project_name","project_sha256","masked_key_hint_hash","dedicated_key_binding_confirmed","one_call_no_retry","free","no_billing","model","remaining","provider_day","confirmed_utc","owner_evidence"}
         or free["project_name"]!="youtube 3d video token" or free["free"] is not True or free["no_billing"] is not True
-        or free["model"]!=MODEL or type(free["remaining"]) is not int or not 1<=free["remaining"]<=10
-        or not digest(free["project_sha256"]) or not digest(free["masked_key_hint_hash"])
+        or free["model"]!=MODEL or free["dedicated_key_binding_confirmed"] is not True or free["one_call_no_retry"] is not True
+        or (free["remaining"] is not None and (type(free["remaining"]) is not int or not 1<=free["remaining"]<=10))
+        or not digest(free["project_sha256"]) or (free["masked_key_hint_hash"] is not None and not digest(free["masked_key_hint_hash"]))
         or not isinstance(free["owner_evidence"],str) or not free["owner_evidence"]):
         raise Held("VILLAGE_FREE_PROJECT_EVIDENCE_REQUIRED")
     try:confirmed=dt.datetime.fromisoformat(free["confirmed_utc"].replace("Z","+00:00"))
@@ -80,11 +85,13 @@ def auth(now,env,payload,*,enabled=LIVE_ENABLED,free=FREE_PROOF,visual=VISUAL_PR
     reset=dt.datetime.combine(provider_day+dt.timedelta(days=1),dt.time(),tzinfo=PACIFIC).astimezone(dt.timezone.utc)
     if confirmed.tzinfo is None or not dt.timedelta(0)<=now-confirmed<=dt.timedelta(minutes=30) or free["provider_day"]!=provider_day.isoformat() or reset-now<=dt.timedelta(minutes=5):
         raise Held("VILLAGE_QUOTA_DAY_OR_PROOF_STALE")
-    if not isinstance(key,str) or len(key)<20 or any(c.isspace() for c in key) or sha(key[-4:].encode())!=free["masked_key_hint_hash"]:
+    if not isinstance(key,str) or len(key)<20 or any(c.isspace() for c in key) or (free["masked_key_hint_hash"] is not None and sha(key[-4:].encode())!=free["masked_key_hint_hash"]):
         raise Held("VILLAGE_DEDICATED_KEY_PROOF_MISMATCH")
-    # The masked suffix is not cryptographic project identity. Owner must
-    # independently verify dedicated secret -> eligible project/no billing.
-    if (type(visual) is not dict or set(visual)!={"source_head","video_sha256","qa_receipt_sha256","duration","width","height","fps","frames","reviewed"}
+    # Optional masked suffix correlation is not cryptographic project identity.
+    # Owner must verify dedicated secret -> actual identified free project, no billing.
+    # ONLY this single non-replay pilot accepts unknown remaining quota; a 429
+    # permanently holds the reservation and must never trigger a retry.
+    if (visual!=VISUAL_PROOF or type(visual) is not dict or set(visual)!={"source_head","video_sha256","qa_receipt_sha256","duration","width","height","fps","frames","reviewed"}
         or visual["source_head"]!=SOURCE_HEAD or visual["duration"]!=60 or (visual["width"],visual["height"])!=(1280,720)
         or visual["fps"]!=24 or visual["frames"]!=1440 or visual["reviewed"] is not True
         or not digest(visual["video_sha256"]) or not digest(visual["qa_receipt_sha256"])):
@@ -172,7 +179,8 @@ def inspect_wav(raw):
         return {"seconds":n/rate,"sample_rate":rate,"channels":ch,"estimated_median_voiced_pitch_hz":round(statistics.median(pitches),2),
                 "pitch_samples":len(pitches),"speech_content_and_voice_identity":"unverified; human listen and transcript check mandatory",
                 "timing":"no guessed word/shot alignment; manually listen and mark utterance boundaries, adjust/edit only after approval",
-                "target_scene_cuts_seconds":CUTS,"needs_final_60s_mix_review":True}
+                "target_scene_cuts_seconds":CUTS,"bell_events_seconds":BELL_CUES,"footprint_reveals_seconds":FOOTPRINT_CUES,
+                "foley_plan_sha256":FOLEY_PLAN_SHA256,"foley_wav_sha256":FOLEY_WAV_SHA256,"needs_final_60s_mix_review":True}
     except Exception:raise Held("VILLAGE_PCM_DURATION_OR_PITCH_HELD") from None
 
 def encrypt(wav,receipt,cert,out):

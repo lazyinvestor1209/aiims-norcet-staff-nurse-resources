@@ -22,8 +22,8 @@ class TestVillageReview(unittest.TestCase):
   now=dt.datetime(2027,1,2,0,0,tzinfo=dt.timezone.utc);head="a"*40;key="synthetic-test-key-not-real-Z001"
   e={"GITHUB_REPOSITORY":r.REPO,"GITHUB_REPOSITORY_ID":r.REPO_ID,"GITHUB_REF":"refs/heads/main","GITHUB_WORKFLOW_REF":r.WORKFLOW,"GITHUB_EVENT_NAME":"workflow_dispatch","GITHUB_RUN_ATTEMPT":"1","GITHUB_ACTOR_ID":r.OWNER_ID,"GITHUB_RUN_ID":"123","GITHUB_SHA":head}
   p={"sender":{"id":int(r.OWNER_ID)},"inputs":{"reviewed_head":head,"approval":"village-ghanti-60s-kore-review"}}
-  f={"project_name":"youtube 3d video token","project_sha256":"a"*64,"masked_key_hint_hash":r.sha(key[-4:].encode()),"free":True,"no_billing":True,"model":r.MODEL,"remaining":1,"provider_day":"2027-01-01","confirmed_utc":now.isoformat(),"owner_evidence":"synthetic"}
-  v={"source_head":r.SOURCE_HEAD,"video_sha256":"b"*64,"qa_receipt_sha256":"c"*64,"duration":60,"width":1280,"height":720,"fps":24,"frames":1440,"reviewed":True}
+  f={"project_name":"youtube 3d video token","project_sha256":"a"*64,"masked_key_hint_hash":r.sha(key[-4:].encode()),"dedicated_key_binding_confirmed":True,"one_call_no_retry":True,"free":True,"no_billing":True,"model":r.MODEL,"remaining":1,"provider_day":"2027-01-01","confirmed_utc":now.isoformat(),"owner_evidence":"synthetic"}
+  v=dict(r.VISUAL_PROOF)
   c=b"-----BEGIN CERTIFICATE----- fixture"
   kw={"enabled":True,"free":f,"visual":v,"cert_pin":r.sha(c),"cert_bytes":c,"key":key}
   self.assertEqual(r.auth(now,e,p,**kw)["head"],head)
@@ -32,7 +32,13 @@ class TestVillageReview(unittest.TestCase):
   with self.assertRaises(r.Held):r.auth(now,e,p,**kw)
   e["GITHUB_RUN_ATTEMPT"]="1";f["remaining"]=0
   with self.assertRaises(r.Held):r.auth(now,e,p,**kw)
-  f["remaining"]=1;f["no_billing"]=False
+  f["remaining"]=None;f["masked_key_hint_hash"]=None
+  self.assertEqual(r.auth(now,e,p,**kw)["head"],head)
+  f["one_call_no_retry"]=False
+  with self.assertRaises(r.Held):r.auth(now,e,p,**kw)
+  f["one_call_no_retry"]=True;v["video_sha256"]="b"*64
+  with self.assertRaises(r.Held):r.auth(now,e,p,**kw)
+  v.update(r.VISUAL_PROOF);f["remaining"]=1;f["no_billing"]=False
   with self.assertRaises(r.Held):r.auth(now,e,p,**kw)
  def test_one_request_and_reservation(self):
   j={"status":"completed","steps":[{"type":"model_output","content":[{"type":"audio","data":base64.b64encode(self.wav).decode()}]}]}
