@@ -14,7 +14,7 @@ def fixture():
     stamp="2027-01-01T16:00:00Z"
     payload={"action":"created","repository":{"id":p.REPOSITORY_ID,"full_name":p.REPOSITORY,
          "default_branch":"main","owner":owner},"issue":{"number":p.ISSUE,"locked":True,"state":"open"},
-         "sender":owner,"comment":{"id":123,"user":owner,"author_association":"OWNER","body":p.COMMAND,
+         "sender":owner,"comment":{"id":p.PRIOR_COMMENT+1,"user":owner,"author_association":"OWNER","body":p.COMMAND,
             "created_at":stamp,"updated_at":stamp}}
     env={"GITHUB_EVENT_NAME":"issue_comment","GITHUB_REF":"refs/heads/main",
          "GITHUB_REPOSITORY":p.REPOSITORY,"GITHUB_REPOSITORY_ID":str(p.REPOSITORY_ID),
@@ -25,8 +25,8 @@ def fixture():
 class Gate(unittest.TestCase):
     def test_exact_owner_and_date(self):
         payload,now,env=fixture()
-        self.assertEqual(p.validate_event(payload,now,env),(123,"99","2027-01-01T16:00:00Z"))
-        for bad in ("reel","approved-heart-preview-2027-01-01",p.COMMAND+" retry"):
+        self.assertEqual(p.validate_event(payload,now,env),(p.PRIOR_COMMENT+1,"99","2027-01-01T16:00:00Z"))
+        for bad in ("reel","approved-heart-preview-2027-01-01",p.COMMAND+" retry",p.PRIOR_COMMAND):
             with self.assertRaises(p.PreviewError):
                 p.validate_event({**payload,"comment":{**payload["comment"],"body":bad}},now,env)
         with self.assertRaises(p.PreviewError):p.validate_event(payload,now+dt.timedelta(days=1),env)
@@ -41,12 +41,34 @@ class Gate(unittest.TestCase):
         with patch.object(p,"PROJECT_BINDINGS",{hashlib.sha256(b"TEST").hexdigest():"test-only"}):
             self.assertEqual(p.match_project("synthetic-not-real-key-TEST"),"test-only")
         with self.assertRaises(p.PreviewError):p.match_project("synthetic-not-real-key-XXXX")
+    def test_prior_failure_identity_and_zero_artifacts(self):
+        prev={"id":p.PRIOR_RUN,"head_sha":p.PRIOR_HEAD,"event":"issue_comment","run_attempt":1,
+              "status":"completed","conclusion":"failure","workflow_id":476880830,
+              "display_title":f"Owner heart review command {p.PRIOR_COMMENT}","repository":{"id":p.REPOSITORY_ID}}
+        job={"id":p.PRIOR_JOB,"run_id":p.PRIOR_RUN,"head_sha":p.PRIOR_HEAD,"run_attempt":1,
+             "name":"preview","status":"completed","conclusion":"failure",
+             "steps":[{"number":4,"conclusion":"success"},{"number":5,"conclusion":"failure",
+             "name":"Owner authorized ONE Free Kore TTS and source-specific review render"},{"number":6,"conclusion":"success"}]}
+        old={"id":p.PRIOR_COMMENT,"body":p.PRIOR_COMMAND,
+             "issue_url":f"https://api.github.com/repos/{p.REPOSITORY}/issues/{p.ISSUE}",
+             "created_at":"2027-01-01T16:00:00Z","updated_at":"2027-01-01T16:00:00Z",
+             "user":{"id":p.OWNER_ID},"author_association":"OWNER"}
+        endpoints={f"/actions/runs/{p.PRIOR_RUN}":prev,f"/actions/jobs/{p.PRIOR_JOB}":job,
+                   f"/issues/comments/{p.PRIOR_COMMENT}":old,
+                   f"/actions/runs/{p.PRIOR_RUN}/artifacts":{"total_count":0,"artifacts":[]}}
+        def read(path,token):return endpoints[path]
+        p.validate_prior_failure(read,"synthetic")
+        for obj,k,new in ((prev,"run_attempt",2),(job,"head_sha","wrong"),(old,"body","reel"),
+                          (endpoints[f"/actions/runs/{p.PRIOR_RUN}/artifacts"],"total_count",1)):
+            original=obj[k];obj[k]=new
+            with self.assertRaisesRegex(p.PreviewError,"PRIOR_FAILURE"):p.validate_prior_failure(read,"synthetic")
+            obj[k]=original
     def test_reservation_preflight_rejects_occupied(self):
-        event=(123,"99","2027-01-01T16:00:00Z")
+        event=(p.PRIOR_COMMENT+1,"99","2027-01-01T16:00:00Z")
         with patch.object(p,"authorize",return_value=event),patch.object(p,"current_main",return_value="a"*40),patch.object(p,"git",return_value="existing"):
             with self.assertRaisesRegex(p.PreviewError,"OCCUPIED"):p.reserve_one(1,event,"default")
     def test_reservation_exact_create_only_and_no_retry(self):
-        event=(123,"99","2027-01-01T16:00:00Z");calls=[]
+        event=(p.PRIOR_COMMENT+1,"99","2027-01-01T16:00:00Z");calls=[]
         def fake(*args,stdin=None):
             calls.append(args)
             if args[0]=="ls-remote":

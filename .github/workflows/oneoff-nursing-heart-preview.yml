@@ -25,12 +25,13 @@ jobs:
       - name: Exact no-provider gate, full Hindi render smoke and decoded QA
         run: /usr/bin/python3 -m unittest social_previews.test_nursing_heart_preview -v
   owner-gate:
-    if: github.event_name == 'issue_comment' && github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && github.ref == 'refs/heads/main' && github.event.issue.number == 820 && github.event.issue.locked && !github.event.issue.pull_request && github.event.issue.state == 'open' && github.event.sender.id == 360935507 && github.event.comment.user.id == 360935507 && github.event.comment.author_association == 'OWNER' && github.event.comment.body == 'approved-heart-preview-2027-01-01 free-tts1 verified-free-either'
+    if: github.event_name == 'issue_comment' && github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && github.ref == 'refs/heads/main' && github.event.issue.number == 820 && github.event.issue.locked && !github.event.issue.pull_request && github.event.issue.state == 'open' && github.event.sender.id == 360935507 && github.event.comment.user.id == 360935507 && github.event.comment.author_association == 'OWNER' && github.event.comment.body == 'approved-heart-preview-2027-01-01 free-tts1 retry1-new-key'
     runs-on: ubuntu-24.04
     timeout-minutes: 2
     permissions:
       contents: read
       issues: read
+      actions: read
     outputs:
       authorized: ${{ steps.gate.outputs.authorized }}
     steps:
@@ -53,6 +54,7 @@ jobs:
     permissions:
       contents: write
       issues: read
+      actions: read
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:

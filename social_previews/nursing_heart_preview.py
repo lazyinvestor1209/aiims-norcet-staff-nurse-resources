@@ -24,17 +24,19 @@ OWNER_ID = 360935507
 OWNER = "lazyinvestor1209"
 ISSUE = 820
 WORKFLOW = "oneoff-nursing-heart-preview.yml"
-COMMAND = "approved-heart-preview-2027-01-01 free-tts1 verified-free-either"
+COMMAND = "approved-heart-preview-2027-01-01 free-tts1 retry1-new-key"
+PRIOR_COMMENT = 8285451986
+PRIOR_RUN = 53165280847
+PRIOR_JOB = 164634853954
+PRIOR_HEAD = "6f17bee5310d4897bc4bb52be0105758ed26bb30"
+PRIOR_COMMAND = "approved-heart-preview-2027-01-01 free-tts1 verified-free-either"
 DAY = dt.date(2027, 1, 1)
 TZ = ZoneInfo("Asia/Kolkata")
 RESERVATION_REF = "refs/heads/sarkaripe-nursing-oneoff-voice-reservation/heart-20270101"
-# SHA-256 of masked four-character suffixes in the two OWNER-supplied Free
-# dashboard screenshots; this is a binding check, not a proof of quota by itself.
-# The explicit owner command asserts approval of exactly one free request now.
+# Bind only the newly owner-disclosed masked Free-tier key row. The exact
+# retry owner command separately asserts the private repository secret update.
 PROJECT_BINDINGS = {
-    "a648898fcaa8ea51db9a26a3e5069731f85dddef49896a3e380548a9482773c8": "shyatinag",
-    "b7cd1f2dc62ef7a37c6096a19154f81b4860af1d31a0a995846b7152deedde80": "shyatinag",
-    "2d3740d8ff7f9b3e48502b6cea1af4cf303693b2844590ca04e776f809fff01c": "default",
+    "bfad98f7c3b820e7c553eb39ad07be84bcd676dec9f26f14f329f39001b780da": "owner-new-free-project",
 }
 TRANSCRIPT_PIN = "181d41be20ccfa1bf934ff95145b094a87c7a6c8755d015565e47f19988261c4"
 SOURCE = "https://www.nhlbi.nih.gov/health/heart/blood-flow"
@@ -81,7 +83,7 @@ def validate_event(payload, now, env, *, initial=True):
         or sender.get("id") != OWNER_ID or user.get("id") != OWNER_ID
         or sender.get("login") != OWNER or user.get("login") != OWNER
         or comment.get("author_association") != "OWNER" or comment.get("body") != COMMAND
-        or type(comment.get("id")) is not int or comment["id"] <= 0):
+        or type(comment.get("id")) is not int or comment["id"] <= PRIOR_COMMENT):
         raise PreviewError("HEART_OWNER_COMMAND_REJECTED")
     stamp = comment.get("created_at")
     if not isinstance(stamp, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z", stamp) or comment.get("updated_at") != stamp:
@@ -101,6 +103,40 @@ def validate_live(event, comment, issue):
         or "pull_request" in issue):
         raise PreviewError("HEART_LIVE_AUTH_CHANGED")
 
+def validate_prior_failure(read, token):
+    """Validate immutable prior run identity and exact pre-provider failure evidence.
+    Original logs independently reviewed: HEART_NURSING_PROJECT_NOT_VERIFIED
+    before preflight/reservation/VoiceClient. Re-check the same run/job/comment
+    and zero artifacts; never treat an arbitrary failed run as retry permission.
+    """
+    root=f"https://api.github.com/repos/{REPOSITORY}"
+    prev=read(f"/actions/runs/{PRIOR_RUN}",token)
+    job=read(f"/actions/jobs/{PRIOR_JOB}",token)
+    comment=read(f"/issues/comments/{PRIOR_COMMENT}",token)
+    artifacts=read(f"/actions/runs/{PRIOR_RUN}/artifacts",token)
+    steps={s.get("number"):s for s in job.get("steps",[])}
+    if (prev.get("id")!=PRIOR_RUN or prev.get("head_sha")!=PRIOR_HEAD
+        or prev.get("event")!="issue_comment" or prev.get("run_attempt")!=1
+        or prev.get("status")!="completed" or prev.get("conclusion")!="failure"
+        or prev.get("workflow_id")!=476880830
+        or prev.get("display_title")!=f"Owner heart review command {PRIOR_COMMENT}"
+        or obj(prev.get("repository")).get("id")!=REPOSITORY_ID
+        or job.get("id")!=PRIOR_JOB or job.get("run_id")!=PRIOR_RUN
+        or job.get("head_sha")!=PRIOR_HEAD or job.get("run_attempt")!=1
+        or job.get("name")!="preview" or job.get("status")!="completed"
+        or job.get("conclusion")!="failure"
+        or steps.get(4,{}).get("conclusion")!="success"
+        or steps.get(5,{}).get("name")!="Owner authorized ONE Free Kore TTS and source-specific review render"
+        or steps.get(5,{}).get("conclusion")!="failure"
+        or steps.get(6,{}).get("conclusion")!="success"
+        or comment.get("id")!=PRIOR_COMMENT or comment.get("body")!=PRIOR_COMMAND
+        or comment.get("issue_url")!=root+f"/issues/{ISSUE}"
+        or comment.get("created_at")!=comment.get("updated_at")
+        or obj(comment.get("user")).get("id")!=OWNER_ID
+        or comment.get("author_association")!="OWNER"
+        or artifacts.get("total_count")!=0 or artifacts.get("artifacts")!=[]):
+        raise PreviewError("HEART_PRIOR_FAILURE_EVIDENCE_CHANGED")
+
 def authorize(*, initial=True):
     sys.path.insert(0, str(ROOT/"social_carousel"))
     from manual_publish_event import _read_manual_json
@@ -111,6 +147,7 @@ def authorize(*, initial=True):
                            dt.datetime.now(TZ), os.environ, initial=initial)
     validate_live(event, _read_manual_json(f"/issues/comments/{event[0]}", token),
                   _read_manual_json(f"/issues/{ISSUE}", token))
+    validate_prior_failure(_read_manual_json,token)
     return event
 
 def match_project(key):
@@ -146,7 +183,7 @@ def reserve_one(count, event, project):
     receipt = {"schema":1,"status":"reserved-do-not-replay","account":"nursing",
                "project":project,"model":"gemini-3.8-flash-lite-tts","voice":"Kore",
                "calls":1,"owner_comment_id":event[0],"run_id":event[1],"source_head":main,
-               "transcript_sha256":TRANSCRIPT_PIN,"created_utc":dt.datetime.now(dt.timezone.utc).isoformat()}
+               "transcript_sha256":TRANSCRIPT_PIN,"prior_zero_request_run":PRIOR_RUN,"created_utc":dt.datetime.now(dt.timezone.utc).isoformat()}
     blob = git("hash-object","-w","--stdin",stdin=(json.dumps(receipt,sort_keys=True)+"\n").encode())
     tree = git("mktree",stdin=f"100644 blob {blob}\treceipt.json\n".encode())
     commit = git("-c","user.name=JustMockAI preview gate","-c","user.email=actions@users.noreply.github.com",
