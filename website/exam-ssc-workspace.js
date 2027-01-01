@@ -274,8 +274,8 @@
   const progressChapter=progressParams?.get('chapter')||'';
   const progressChapterIds=c=>row.catalog.schema===2?c.practiceIds||[]:dataAPI.practiceQuestions(row.catalog).filter(q=>q.chapterId===c.id).map(q=>q.id);
   function sscProgressDashboard(){
-   const host=n('section','','ssc-focus-progress'),make=root.JustMockAIProgressCard;
-   if(typeof make!=='function')return empty('Study progress is temporarily unavailable.');
+   const host=n('section','','ssc-focus-progress'),make=root.JustMockAIProgressCard,makeChapter=root.JustMockAIProgressChapterCard;
+   if(typeof make!=='function'||typeof makeChapter!=='function')return empty('Study progress is temporarily unavailable.');
    if(!ready||!dataAPI)return empty('Chapter inventory temporarily unavailable.');
    const chapters=row.catalog?.chapters||[],current=chapters.find(c=>c.id===progressChapter);
    if(progressChapter&&!current)return empty('This chapter is unavailable.');
@@ -294,9 +294,9 @@
     const filter=n('input','','progress-chapter-search');filter.type='search';filter.placeholder='Search chapters';filter.setAttribute('aria-label','Search progress chapters');
     const grid=n('section','','progress-focus-chapters progress-chapter-directory');grid.setAttribute('aria-label','Progress by chapter');
     const status=n('p','','muted');status.setAttribute('role','status');host.append(filter,status,grid);
-    for(const c of chapters){const stats=chapterStats(c);if(!stats.total)continue;const a=link('',focusHref('',c.id),'progress-chapter-card progress-chapter-entry'),meter=n('progress','','completion-meter'),counts=n('div','','progress-chapter-counts');a.dataset.progressChapter=c.id;
-     for(const [key,label,value] of [['mcq','Practice MCQs',number(stats.total)],['pyq','PYQ practice','—'],['mock','Chapter mocks','—']]){const cell=n('span','','progress-chapter-count');cell.dataset.progressCount=key;cell.append(n('strong',value),n('small',label));counts.append(cell)}
-     meter.max=100;meter.value=Math.round(stats.done*100/stats.total);meter.setAttribute('aria-label',c.name+' completion');a.append(n('strong',c.name),counts,n('small',number(stats.done)+' / '+number(stats.total)+' checked'),meter,n('span','View chapter →','progress-focus-cta'));grid.append(a);}
+    for(const c of chapters){const stats=chapterStats(c);if(!stats.total)continue;
+     const {card}=makeChapter(n,{id:c.id,name:c.name,href:focusHref('',c.id),counts:{mcq:number(stats.total),pyq:null,mock:null},statusText:number(stats.done)+' / '+number(stats.total)+' checked',percent:Math.round(stats.done*100/stats.total)});grid.append(card)}
+
     function filterChapters(){const term=filter.value.trim().toLowerCase();let visible=0;for(const c of grid.children){c.hidden=!c.querySelector('strong').textContent.toLowerCase().includes(term);if(!c.hidden)visible++}status.textContent=number(visible)+' chapters shown';}
     filter.addEventListener('input',filterChapters);filterChapters();
    }

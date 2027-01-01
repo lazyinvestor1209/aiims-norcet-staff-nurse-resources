@@ -93,6 +93,20 @@ function completionLabel(p){
 }
 function createStudyProgressCard(make,title,kind,href){const a=make(href?'a':'article',undefined,'progress-focus-card'),info=make('div',undefined,'progress-focus-copy'),count=make('strong'),meter=make('progress',undefined,'completion-meter'),detail=make('small'),cta=make('span','Open →','progress-focus-cta');if(href)a.href=href;else a.dataset.unavailable='true';a.dataset.progressFocus=kind;meter.max=100;meter.value=0;meter.setAttribute('aria-label',title+' completion');info.append(make('h2',title),count,meter,detail);a.append(info,cta);return {card:a,count,meter,detail,cta}}
 if(typeof window!=='undefined')window.JustMockAIProgressCard=createStudyProgressCard;
+ // Shared chapter-directory presentation only. Callers own inventory, filtering,
+ // status wording, completion calculation, route selection and refresh timing.
+ function createStudyProgressChapterCard(make,{id,name,href,counts,countDescription='',statusText='',percent=0}){
+  const card=make('a',undefined,'progress-chapter-card progress-chapter-entry'),title=make('strong',name),detail=make('div',undefined,'progress-chapter-counts'),status=make('small',statusText),meter=make('progress',undefined,'completion-meter');
+  card.href=href;card.dataset.progressChapter=id;
+  for(const [key,label] of [['mcq','Practice MCQs'],['pyq','PYQ practice'],['mock','Chapter mocks']]){
+   const cell=make('span',undefined,'progress-chapter-count');cell.dataset.progressCount=key;cell.append(make('strong',counts[key]==null?'—':String(counts[key])),make('small',label));detail.append(cell);
+  }
+  if(countDescription)detail.title=countDescription;
+  meter.max=100;meter.value=percent;meter.setAttribute('aria-label',name+' completion');
+  card.append(title,detail,status,meter,make('span','View chapter →','progress-focus-cta'));
+  return {card,status,meter,detail};
+ }
+ if(typeof window!=='undefined')window.JustMockAIProgressChapterCard=createStudyProgressChapterCard;
 function completionMeter(percent,label){const meter=node('progress',undefined,'completion-meter');meter.max=100;meter.value=percent;meter.setAttribute('aria-label',label);return meter}
 function completionControl(r,initialSnapshot){
  const wrap=node('div',undefined,'completion-control'),label=node('label',undefined,'completion-check'),input=node('input');input.type='checkbox';input.setAttribute('aria-label','Mark '+r.title+' done');
@@ -560,11 +574,8 @@ async function showProgress(){
    if((search||show)&&!matched.length)continue;
    const count=type=>rows.filter(r=>studyFolderKind(r.kind)===type).reduce((sum,r)=>sum+Math.max(0,Math.min(Number(r.slots)||0,Number(r.scoreable)||0)),0);
    const mockCount=chapterInventory?rows.filter(r=>eligibleChapterMocks.has(r.path)).length:null;
-   const card=node('a',undefined,'progress-chapter-card progress-chapter-entry');card.href=focusHref('',c.id);card.dataset.progressChapter=c.id;
-   const title=node('strong',c.name),detail=node('div',undefined,'progress-chapter-counts'),status=node('small'),meter=completionMeter(0,c.name+' completion');
-   for(const [key,label,value] of [['mcq','Practice MCQs',count('mcq')],['pyq','PYQ practice',count('pyq')],['mock','Chapter mocks',mockCount]]){const cell=node('span',undefined,'progress-chapter-count');cell.dataset.progressCount=key;cell.append(node('strong',value===null?'—':value.toLocaleString('en-IN')),node('small',label));detail.append(cell)}
-   detail.title='Question counts are answerable slots; chapter mocks count eligible published banks.';
-   card.append(title,detail,status,meter,node('span','View chapter →','progress-focus-cta'));grid.append(card);
+   const {card,status,meter}=createStudyProgressChapterCard(node,{id:c.id,name:c.name,href:focusHref('',c.id),counts:{mcq:count('mcq').toLocaleString('en-IN'),pyq:count('pyq').toLocaleString('en-IN'),mock:mockCount===null?null:mockCount.toLocaleString('en-IN')},countDescription:'Question counts are answerable slots; chapter mocks count eligible published banks.'});
+   grid.append(card);
    liveProgressRefresh(({marks,routine})=>{const cs=completionSummary(rows,marks,routine),a=aggregateProgress(rows,marks,routine);status.textContent=cs.done+' / '+cs.total+' study resources complete · '+a.percent+'%';meter.value=a.percent},card,snapshot);
   }
   list.append(grid);if(!grid.children.length)list.append(node('p','No matching chapters.','empty-state'));else list.append(node('p','Question counts are answerable slots. Chapter mock counts are published chapter banks.','muted progress-chapter-count-note'));
@@ -688,4 +699,4 @@ const snapshot=readProgressSnapshot(),{marks,routine}=snapshot,scoped=scope(focu
  controls.forEach(control=>control.disabled=false);
  }finally{if(load===progressPageLoad)list.setAttribute('aria-busy','false')}
 }
-if(typeof module!=='undefined')module.exports={invalidateTheoryScopeEntries,invalidateProgressScopeEntries,scopedProgressRecordsFor,progressCategoryScope,refreshProgressEntries,normalizeVideoStatus,pendingVideoHref,filterStudyVideos,videoCompletionMetrics,resourceInScope,scopedInventoryRecords,uniqueVideoCount,scopedVideoCounts,videoCountText,sectionResourceText,parseVideoRecent,parseVideoDone,validVideoId,videoProvider,verifiedVideoProvider,videoProviderBadge,videoCreatorLabel,videoDuration,noteVideoId,noteVideoTarget,videoRank,compareStudyVideos,recommendedStudyVideos,chapterStudyPriority,priorityNames,completionRecords,completionState,completionSummary,clearScope,countSlots,mockSummary,mockCountText,inventoryLabelParts,progressTagInfo,resourceProgressPercent,aggregateProgress,theoryRecords,theoryCountText};
+if(typeof module!=='undefined')module.exports={createStudyProgressChapterCard,invalidateTheoryScopeEntries,invalidateProgressScopeEntries,scopedProgressRecordsFor,progressCategoryScope,refreshProgressEntries,normalizeVideoStatus,pendingVideoHref,filterStudyVideos,videoCompletionMetrics,resourceInScope,scopedInventoryRecords,uniqueVideoCount,scopedVideoCounts,videoCountText,sectionResourceText,parseVideoRecent,parseVideoDone,validVideoId,videoProvider,verifiedVideoProvider,videoProviderBadge,videoCreatorLabel,videoDuration,noteVideoId,noteVideoTarget,videoRank,compareStudyVideos,recommendedStudyVideos,chapterStudyPriority,priorityNames,completionRecords,completionState,completionSummary,clearScope,countSlots,mockSummary,mockCountText,inventoryLabelParts,progressTagInfo,resourceProgressPercent,aggregateProgress,theoryRecords,theoryCountText};
