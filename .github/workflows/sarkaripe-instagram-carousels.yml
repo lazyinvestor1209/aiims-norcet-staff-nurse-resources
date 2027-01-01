@@ -1,7 +1,7 @@
 name: SarkariPe Nursing Instagram carousels
 run-name: ${{ github.event_name == 'issue_comment' && format('Owner comment {0}', github.event.comment.id) || github.workflow }}
 
-# Date-effective 07:00 concept and 13:00 reviewed MCQ Asia/Kolkata; historical recovery preserved.
+# From 2027-01-01 IST: 10:00 concept only; historical 07:00/13:00 formats preserved.
 # Scheduled execution only occurs after this file is merged to the default branch.
 on:
   # The verified bootstrap is complete. Workflow edits run preview only.
@@ -10,8 +10,7 @@ on:
     paths:
       - '.github/workflows/sarkaripe-instagram-carousels.yml'
   schedule:
-    - cron: '30 1 * * *'
-    - cron: '30 7 * * *'
+    - cron: '30 4 * * *'
   issue_comment:
     types: [created]
   workflow_dispatch:
@@ -27,8 +26,8 @@ on:
       slot:
         description: 'IST slot for dry-run preview (no Instagram write)'
         type: choice
-        default: '7'
-        options: ['7', '13']
+        default: '10'
+        options: ['10']
   pull_request:
     paths:
       - 'social_carousel/**'
@@ -55,9 +54,9 @@ jobs:
           /usr/bin/python3 social_carousel/verify_education_schedule.py
       - name: Render one non-publishing preview
         env:
-          PREVIEW_SLOT: ${{ inputs.slot || '7' }}
+          PREVIEW_SLOT: ${{ inputs.slot || '10' }}
         run: |
-          preview_day=$(/usr/bin/python3 -c 'import datetime as d; from zoneinfo import ZoneInfo; print(max(d.date(2026,12,31),d.datetime.now(ZoneInfo("Asia/Kolkata")).date()).isoformat())')
+          preview_day=$(/usr/bin/python3 -c 'import datetime as d; from zoneinfo import ZoneInfo; print(max(d.date(2027,1,1),d.datetime.now(ZoneInfo("Asia/Kolkata")).date()).isoformat())')
           /usr/bin/python3 social_carousel/publisher.py --dry-run --date "$preview_day" --slot "$PREVIEW_SLOT"
       - uses: actions/upload-artifact@v4
         with:

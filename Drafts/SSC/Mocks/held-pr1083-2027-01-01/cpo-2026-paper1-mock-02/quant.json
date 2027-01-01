@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cpo-2026-p1-m02-q01",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 32% of a monthly library grant of ₹1,200 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹444",
+      "₹384",
+      "₹816",
+      "₹324"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This value adds an extra 5% of the grant, which is not part of the 32% allocation.\n\nB. Correct. 32% of 1200 = (32/100) × 1200 = ₹384.\n\nC. Incorrect. ₹816 is the remaining grant (68%), not the science journal allocation.\n\nD. Incorrect. This corresponds to a different percentage share than the stated 32%.",
+    "optionRationales": [
+      "This value adds an extra 5% of the grant, which is not part of the 32% allocation.",
+      "32% of 1200 = (32/100) × 1200 = ₹384.",
+      "₹816 is the remaining grant (68%), not the science journal allocation.",
+      "This corresponds to a different percentage share than the stated 32%."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-02"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m02-q02",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 12% of a monthly library grant of ₹1,600 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹192",
+      "₹112",
+      "₹1,408",
+      "₹272"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 12% of 1600 = (12/100) × 1600 = ₹192.\n\nB. Incorrect. This corresponds to a different percentage share than the stated 12%.\n\nC. Incorrect. ₹1,408 is the remaining grant (88%), not the science journal allocation.\n\nD. Incorrect. This value adds an extra 5% of the grant, which is not part of the 12% allocation.",
+    "optionRationales": [
+      "12% of 1600 = (12/100) × 1600 = ₹192.",
+      "This corresponds to a different percentage share than the stated 12%.",
+      "₹1,408 is the remaining grant (88%), not the science journal allocation.",
+      "This value adds an extra 5% of the grant, which is not part of the 12% allocation."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-02"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m02-q03",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 18% of a monthly library grant of ₹500 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹90",
+      "₹65",
+      "₹410",
+      "₹115"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 18% of 500 = (18/100) × 500 = ₹90.\n\nB. Incorrect. This corresponds to a different percentage share than the stated 18%.\n\nC. Incorrect. ₹410 is the remaining grant (82%), not the science journal allocation.\n\nD. Incorrect. This value adds an extra 5% of the grant, which is not part of the 18% allocation.",
+    "optionRationales": [
+      "18% of 500 = (18/100) × 500 = ₹90.",
+      "This corresponds to a different percentage share than the stated 18%.",
+      "₹410 is the remaining grant (82%), not the science journal allocation.",
+      "This value adds an extra 5% of the grant, which is not part of the 18% allocation."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-02"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m02-q04",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 18% of a monthly library grant of ₹1,200 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹984",
+      "₹216",
+      "₹276",
+      "₹156"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. ₹984 is the remaining grant (82%), not the science journal allocation.\n\nB. Correct. 18% of 1200 = (18/100) × 1200 = ₹216.\n\nC. Incorrect. This value adds an extra 5% of the grant, which is not part of the 18% allocation.\n\nD. Incorrect. This corresponds to a different percentage share than the stated 18%.",
+    "optionRationales": [
+      "₹984 is the remaining grant (82%), not the science journal allocation.",
+      "18% of 1200 = (18/100) × 1200 = ₹216.",
+      "This value adds an extra 5% of the grant, which is not part of the 18% allocation.",
+      "This corresponds to a different percentage share than the stated 18%."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-02"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m02-q05",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 35% of a monthly library grant of ₹1,600 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹480",
+      "₹560",
+      "₹640",
+      "₹1,040"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This corresponds to a different percentage share than the stated 35%.\n\nB. Correct. 35% of 1600 = (35/100) × 1600 = ₹560.\n\nC. Incorrect. This value adds an extra 5% of the grant, which is not part of the 35% allocation.\n\nD. Incorrect. ₹1,040 is the remaining grant (65%), not the science journal allocation.",
+    "optionRationales": [
+      "This corresponds to a different percentage share than the stated 35%.",
+      "35% of 1600 = (35/100) × 1600 = ₹560.",
+      "This value adds an extra 5% of the grant, which is not part of the 35% allocation.",
+      "₹1,040 is the remaining grant (65%), not the science journal allocation."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-02"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m02-q06",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 35% of a monthly library grant of ₹800 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹520",
+      "₹320",
+      "₹240",
+      "₹280"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. ₹520 is the remaining grant (65%), not the science journal allocation.\n\nB. Incorrect. This value adds an extra 5% of the grant, which is not part of the 35% allocation.\n\nC. Incorrect. This corresponds to a different percentage share than the stated 35%.\n\nD. Correct. 35% of 800 = (35/100) × 800 = ₹280.",
+    "optionRationales": [
+      "₹520 is the remaining grant (65%), not the science journal allocation.",
+      "This value adds an extra 5% of the grant, which is not part of the 35% allocation.",
+      "This corresponds to a different percentage share than the stated 35%.",
+      "35% of 800 = (35/100) × 800 = ₹280."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-02"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m02-q07",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 35% of a monthly library grant of ₹500 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹150",
+      "₹200",
+      "₹175",
+      "₹325"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This corresponds to a different percentage share than the stated 35%.\n\nB. Incorrect. This value adds an extra 5% of the grant, which is not part of the 35% allocation.\n\nC. Correct. 35% of 500 = (35/100) × 500 = ₹175.\n\nD. Incorrect. ₹325 is the remaining grant (65%), not the science journal allocation.",
+    "optionRationales": [
+      "This corresponds to a different percentage share than the stated 35%.",
+      "This value adds an extra 5% of the grant, which is not part of the 35% allocation.",
+      "35% of 500 = (35/100) × 500 = ₹175.",
+      "₹325 is the remaining grant (65%), not the science journal allocation."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-02"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m02-q08",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 65% of a monthly library grant of ₹500 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹300",
+      "₹325",
+      "₹175",
+      "₹350"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This corresponds to a different percentage share than the stated 65%.\n\nB. Correct. 65% of 500 = (65/100) × 500 = ₹325.\n\nC. Incorrect. ₹175 is the remaining grant (35%), not the science journal allocation.\n\nD. Incorrect. This value adds an extra 5% of the grant, which is not part of the 65% allocation.",
+    "optionRationales": [
+      "This corresponds to a different percentage share than the stated 65%.",
+      "65% of 500 = (65/100) × 500 = ₹325.",
+      "₹175 is the remaining grant (35%), not the science journal allocation.",
+      "This value adds an extra 5% of the grant, which is not part of the 65% allocation."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-02"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m02-q09",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 32% of a monthly library grant of ₹800 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹296",
+      "₹256",
+      "₹544",
+      "₹216"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This value adds an extra 5% of the grant, which is not part of the 32% allocation.\n\nB. Correct. 32% of 800 = (32/100) × 800 = ₹256.\n\nC. Incorrect. ₹544 is the remaining grant (68%), not the science journal allocation.\n\nD. Incorrect. This corresponds to a different percentage share than the stated 32%.",
+    "optionRationales": [
+      "This value adds an extra 5% of the grant, which is not part of the 32% allocation.",
+      "32% of 800 = (32/100) × 800 = ₹256.",
+      "₹544 is the remaining grant (68%), not the science journal allocation.",
+      "This corresponds to a different percentage share than the stated 32%."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-02"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m02-q10",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 65% of a monthly library grant of ₹2,000 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹1,200",
+      "₹1,400",
+      "₹700",
+      "₹1,300"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This corresponds to a different percentage share than the stated 65%.\n\nB. Incorrect. This value adds an extra 5% of the grant, which is not part of the 65% allocation.\n\nC. Incorrect. ₹700 is the remaining grant (35%), not the science journal allocation.\n\nD. Correct. 65% of 2000 = (65/100) × 2000 = ₹1,300.",
+    "optionRationales": [
+      "This corresponds to a different percentage share than the stated 65%.",
+      "This value adds an extra 5% of the grant, which is not part of the 65% allocation.",
+      "₹700 is the remaining grant (35%), not the science journal allocation.",
+      "65% of 2000 = (65/100) × 2000 = ₹1,300."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-02"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m02-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "pipes-cisterns",
+    "objective": "Calculate net filling time with one inlet and one outlet pipe open",
+    "difficulty": "medium",
+    "text": "An inlet pipe can fill an empty tank in 12 hours, while a drain pipe can empty the full tank in 36 hours. If both pipes are opened together, how many hours will it take to fill the tank?",
+    "options": [
+      "24 hours",
+      "22 hours",
+      "9 hours",
+      "18 hours"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Subtracting the individual times directly does not combine hourly flow rates.\n\nB. Incorrect. The net hourly rate is 1/12 - 1/36 = 1/18, so filling takes exactly 18 hours.\n\nC. Incorrect. This adds both rates as if both pipes were filling the tank.\n\nD. Correct. Net fill rate per hour = 1/12 - 1/36 = (36-12)/(12×36) = 1/18. Thus the tank fills in 18 hours.",
+    "optionRationales": [
+      "Subtracting the individual times directly does not combine hourly flow rates.",
+      "The net hourly rate is 1/12 - 1/36 = 1/18, so filling takes exactly 18 hours.",
+      "This adds both rates as if both pipes were filling the tank.",
+      "Net fill rate per hour = 1/12 - 1/36 = (36-12)/(12×36) = 1/18. Thus the tank fills in 18 hours."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-02"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m02-q12",
+    "chapterId": "quant-arithmetic",
+    "topicId": "pipes-cisterns",
+    "objective": "Calculate net filling time with one inlet and one outlet pipe open",
+    "difficulty": "medium",
+    "text": "An inlet pipe can fill an empty tank in 10 hours, while a drain pipe can empty the full tank in 15 hours. If both pipes are opened together, how many hours will it take to fill the tank?",
+    "options": [
+      "5 hours",
+      "34 hours",
+      "30 hours",
+      "6 hours"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Subtracting the individual times directly does not combine hourly flow rates.\n\nB. Incorrect. The net hourly rate is 1/10 - 1/15 = 1/30, so filling takes exactly 30 hours.\n\nC. Correct. Net fill rate per hour = 1/10 - 1/15 = (15-10)/(10×15) = 1/30. Thus the tank fills in 30 hours.\n\nD. Incorrect. This adds both rates as if both pipes were filling the tank.",
+    "optionRationales": [
+      "Subtracting the individual times directly does not combine hourly flow rates.",
+      "The net hourly rate is 1/10 - 1/15 = 1/30, so filling takes exactly 30 hours.",
+      "Net fill rate per hour = 1/10 - 1/15 = (15-10)/(10×15) = 1/30. Thus the tank fills in 30 hours.",
+      "This adds both rates as if both pipes were filling the tank."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-02"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m02-q13",
+    "chapterId": "quant-arithmetic",
+    "topicId": "pipes-cisterns",
+    "objective": "Calculate net filling time with one inlet and one outlet pipe open",
+    "difficulty": "medium",
+    "text": "An inlet pipe can fill an empty tank in 18 hours, while a drain pipe can empty the full tank in 36 hours. If both pipes are opened together, how many hours will it take to fill the tank?",
+    "options": [
+      "12 hours",
+      "18 hours",
+      "40 hours",
+      "36 hours"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This adds both rates as if both pipes were filling the tank.\n\nB. Incorrect. Subtracting the individual times directly does not combine hourly flow rates.\n\nC. Incorrect. The net hourly rate is 1/18 - 1/36 = 1/36, so filling takes exactly 36 hours.\n\nD. Correct. Net fill rate per hour = 1/18 - 1/36 = (36-18)/(18×36) = 1/36. Thus the tank fills in 36 hours.",
+    "optionRationales": [
+      "This adds both rates as if both pipes were filling the tank.",
+      "Subtracting the individual times directly does not combine hourly flow rates.",
+      "The net hourly rate is 1/18 - 1/36 = 1/36, so filling takes exactly 36 hours.",
+      "Net fill rate per hour = 1/18 - 1/36 = (36-18)/(18×36) = 1/36. Thus the tank fills in 36 hours."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-02"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m02-q14",
+    "chapterId": "quant-arithmetic",
+    "topicId": "pipes-cisterns",
+    "objective": "Calculate net filling time with one inlet and one outlet pipe open",
+    "difficulty": "medium",
+    "text": "An inlet pipe can fill an empty tank in 12 hours, while a drain pipe can empty the full tank in 30 hours. If both pipes are opened together, how many hours will it take to fill the tank?",
+    "options": [
+      "8 hours",
+      "20 hours",
+      "18 hours",
+      "24 hours"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This adds both rates as if both pipes were filling the tank.\n\nB. Correct. Net fill rate per hour = 1/12 - 1/30 = (30-12)/(12×30) = 1/20. Thus the tank fills in 20 hours.\n\nC. Incorrect. Subtracting the individual times directly does not combine hourly flow rates.\n\nD. Incorrect. The net hourly rate is 1/12 - 1/30 = 1/20, so filling takes exactly 20 hours.",
+    "optionRationales": [
+      "This adds both rates as if both pipes were filling the tank.",
+      "Net fill rate per hour = 1/12 - 1/30 = (30-12)/(12×30) = 1/20. Thus the tank fills in 20 hours.",
+      "Subtracting the individual times directly does not combine hourly flow rates.",
+      "The net hourly rate is 1/12 - 1/30 = 1/20, so filling takes exactly 20 hours."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-02"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m02-q15",
+    "chapterId": "quant-arithmetic",
+    "topicId": "pipes-cisterns",
+    "objective": "Calculate net filling time with one inlet and one outlet pipe open",
+    "difficulty": "medium",
+    "text": "An inlet pipe can fill an empty tank in 20 hours, while a drain pipe can empty the full tank in 36 hours. If both pipes are opened together, how many hours will it take to fill the tank?",
+    "options": [
+      "12 hours",
+      "49 hours",
+      "16 hours",
+      "45 hours"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This adds both rates as if both pipes were filling the tank.\n\nB. Incorrect. The net hourly rate is 1/20 - 1/36 = 1/45, so filling takes exactly 45 hours.\n\nC. Incorrect. Subtracting the individual times directly does not combine hourly flow rates.\n\nD. Correct. Net fill rate per hour = 1/20 - 1/36 = (36-20)/(20×36) = 1/45. Thus the tank fills in 45 hours.",
+    "optionRationales": [
+      "This adds both rates as if both pipes were filling the tank.",
+      "The net hourly rate is 1/20 - 1/36 = 1/45, so filling takes exactly 45 hours.",
+      "Subtracting the individual times directly does not combine hourly flow rates.",
+      "Net fill rate per hour = 1/20 - 1/36 = (36-20)/(20×36) = 1/45. Thus the tank fills in 45 hours."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-02"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m02-q16",
+    "chapterId": "quant-arithmetic",
+    "topicId": "pipes-cisterns",
+    "objective": "Calculate net filling time with one inlet and one outlet pipe open",
+    "difficulty": "medium",
+    "text": "An inlet pipe can fill an empty tank in 12 hours, while a drain pipe can empty the full tank in 60 hours. If both pipes are opened together, how many hours will it take to fill the tank?",
+    "options": [
+      "19 hours",
+      "48 hours",
+      "10 hours",
+      "15 hours"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The net hourly rate is 1/12 - 1/60 = 1/15, so filling takes exactly 15 hours.\n\nB. Incorrect. Subtracting the individual times directly does not combine hourly flow rates.\n\nC. Incorrect. This adds both rates as if both pipes were filling the tank.\n\nD. Correct. Net fill rate per hour = 1/12 - 1/60 = (60-12)/(12×60) = 1/15. Thus the tank fills in 15 hours.",
+    "optionRationales": [
+      "The net hourly rate is 1/12 - 1/60 = 1/15, so filling takes exactly 15 hours.",
+      "Subtracting the individual times directly does not combine hourly flow rates.",
+      "This adds both rates as if both pipes were filling the tank.",
+      "Net fill rate per hour = 1/12 - 1/60 = (60-12)/(12×60) = 1/15. Thus the tank fills in 15 hours."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-02"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m02-q17",
+    "chapterId": "quant-arithmetic",
+    "topicId": "pipes-cisterns",
+    "objective": "Calculate net filling time with one inlet and one outlet pipe open",
+    "difficulty": "medium",
+    "text": "An inlet pipe can fill an empty tank in 20 hours, while a drain pipe can empty the full tank in 24 hours. If both pipes are opened together, how many hours will it take to fill the tank?",
+    "options": [
+      "124 hours",
+      "120 hours",
+      "4 hours",
+      "10 hours"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The net hourly rate is 1/20 - 1/24 = 1/120, so filling takes exactly 120 hours.\n\nB. Correct. Net fill rate per hour = 1/20 - 1/24 = (24-20)/(20×24) = 1/120. Thus the tank fills in 120 hours.\n\nC. Incorrect. Subtracting the individual times directly does not combine hourly flow rates.\n\nD. Incorrect. This adds both rates as if both pipes were filling the tank.",
+    "optionRationales": [
+      "The net hourly rate is 1/20 - 1/24 = 1/120, so filling takes exactly 120 hours.",
+      "Net fill rate per hour = 1/20 - 1/24 = (24-20)/(20×24) = 1/120. Thus the tank fills in 120 hours.",
+      "Subtracting the individual times directly does not combine hourly flow rates.",
+      "This adds both rates as if both pipes were filling the tank."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-02"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m02-q18",
+    "chapterId": "quant-arithmetic",
+    "topicId": "pipes-cisterns",
+    "objective": "Calculate net filling time with one inlet and one outlet pipe open",
+    "difficulty": "medium",
+    "text": "An inlet pipe can fill an empty tank in 10 hours, while a drain pipe can empty the full tank in 20 hours. If both pipes are opened together, how many hours will it take to fill the tank?",
+    "options": [
+      "20 hours",
+      "6 hours",
+      "10 hours",
+      "24 hours"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Net fill rate per hour = 1/10 - 1/20 = (20-10)/(10×20) = 1/20. Thus the tank fills in 20 hours.\n\nB. Incorrect. This adds both rates as if both pipes were filling the tank.\n\nC. Incorrect. Subtracting the individual times directly does not combine hourly flow rates.\n\nD. Incorrect. The net hourly rate is 1/10 - 1/20 = 1/20, so filling takes exactly 20 hours.",
+    "optionRationales": [
+      "Net fill rate per hour = 1/10 - 1/20 = (20-10)/(10×20) = 1/20. Thus the tank fills in 20 hours.",
+      "This adds both rates as if both pipes were filling the tank.",
+      "Subtracting the individual times directly does not combine hourly flow rates.",
+      "The net hourly rate is 1/10 - 1/20 = 1/20, so filling takes exactly 20 hours."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-02"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m02-q19",
+    "chapterId": "quant-arithmetic",
+    "topicId": "pipes-cisterns",
+    "objective": "Calculate net filling time with one inlet and one outlet pipe open",
+    "difficulty": "medium",
+    "text": "An inlet pipe can fill an empty tank in 15 hours, while a drain pipe can empty the full tank in 30 hours. If both pipes are opened together, how many hours will it take to fill the tank?",
+    "options": [
+      "15 hours",
+      "34 hours",
+      "10 hours",
+      "30 hours"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Subtracting the individual times directly does not combine hourly flow rates.\n\nB. Incorrect. The net hourly rate is 1/15 - 1/30 = 1/30, so filling takes exactly 30 hours.\n\nC. Incorrect. This adds both rates as if both pipes were filling the tank.\n\nD. Correct. Net fill rate per hour = 1/15 - 1/30 = (30-15)/(15×30) = 1/30. Thus the tank fills in 30 hours.",
+    "optionRationales": [
+      "Subtracting the individual times directly does not combine hourly flow rates.",
+      "The net hourly rate is 1/15 - 1/30 = 1/30, so filling takes exactly 30 hours.",
+      "This adds both rates as if both pipes were filling the tank.",
+      "Net fill rate per hour = 1/15 - 1/30 = (30-15)/(15×30) = 1/30. Thus the tank fills in 30 hours."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-02"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m02-q20",
+    "chapterId": "quant-arithmetic",
+    "topicId": "pipes-cisterns",
+    "objective": "Calculate net filling time with one inlet and one outlet pipe open",
+    "difficulty": "medium",
+    "text": "An inlet pipe can fill an empty tank in 20 hours, while a drain pipe can empty the full tank in 40 hours. If both pipes are opened together, how many hours will it take to fill the tank?",
+    "options": [
+      "20 hours",
+      "44 hours",
+      "40 hours",
+      "13 hours"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Subtracting the individual times directly does not combine hourly flow rates.\n\nB. Incorrect. The net hourly rate is 1/20 - 1/40 = 1/40, so filling takes exactly 40 hours.\n\nC. Correct. Net fill rate per hour = 1/20 - 1/40 = (40-20)/(20×40) = 1/40. Thus the tank fills in 40 hours.\n\nD. Incorrect. This adds both rates as if both pipes were filling the tank.",
+    "optionRationales": [
+      "Subtracting the individual times directly does not combine hourly flow rates.",
+      "The net hourly rate is 1/20 - 1/40 = 1/40, so filling takes exactly 40 hours.",
+      "Net fill rate per hour = 1/20 - 1/40 = (40-20)/(20×40) = 1/40. Thus the tank fills in 40 hours.",
+      "This adds both rates as if both pipes were filling the tank."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-02"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m02-q21",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Calculate the 3-year difference between annual compound interest and simple interest",
+    "difficulty": "difficult",
+    "text": "Find the difference between compound interest (compounded annually) and simple interest on ₹24,000 at 20% per annum for 3 years.",
+    "options": [
+      "₹960",
+      "₹2,880",
+      "₹3,072",
+      "₹7,872"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. ₹960 is only the 2-year CI-SI difference, not 3 years.\n\nB. Incorrect. This omits the third-year interest-on-interest term P(R/100)³.\n\nC. Correct. For 3 years, CI - SI = P(R/100)²(3 + R/100) = ₹960 × (3 + 0.2) = ₹3,072.\n\nD. Incorrect. This adds an extra year of simple interest beyond the CI-SI gap.",
+    "optionRationales": [
+      "₹960 is only the 2-year CI-SI difference, not 3 years.",
+      "This omits the third-year interest-on-interest term P(R/100)³.",
+      "For 3 years, CI - SI = P(R/100)²(3 + R/100) = ₹960 × (3 + 0.2) = ₹3,072.",
+      "This adds an extra year of simple interest beyond the CI-SI gap."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-02"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m02-q22",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Calculate the 3-year difference between annual compound interest and simple interest",
+    "difficulty": "difficult",
+    "text": "Find the difference between compound interest (compounded annually) and simple interest on ₹20,000 at 20% per annum for 3 years.",
+    "options": [
+      "₹2,400",
+      "₹800",
+      "₹6,560",
+      "₹2,560"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This omits the third-year interest-on-interest term P(R/100)³.\n\nB. Incorrect. ₹800 is only the 2-year CI-SI difference, not 3 years.\n\nC. Incorrect. This adds an extra year of simple interest beyond the CI-SI gap.\n\nD. Correct. For 3 years, CI - SI = P(R/100)²(3 + R/100) = ₹800 × (3 + 0.2) = ₹2,560.",
+    "optionRationales": [
+      "This omits the third-year interest-on-interest term P(R/100)³.",
+      "₹800 is only the 2-year CI-SI difference, not 3 years.",
+      "This adds an extra year of simple interest beyond the CI-SI gap.",
+      "For 3 years, CI - SI = P(R/100)²(3 + R/100) = ₹800 × (3 + 0.2) = ₹2,560."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-02"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m02-q23",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Calculate the 3-year difference between annual compound interest and simple interest",
+    "difficulty": "difficult",
+    "text": "Find the difference between compound interest (compounded annually) and simple interest on ₹6,000 at 10% per annum for 3 years.",
+    "options": [
+      "₹186",
+      "₹180",
+      "₹786",
+      "₹60"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. For 3 years, CI - SI = P(R/100)²(3 + R/100) = ₹60 × (3 + 0.1) = ₹186.\n\nB. Incorrect. This omits the third-year interest-on-interest term P(R/100)³.\n\nC. Incorrect. This adds an extra year of simple interest beyond the CI-SI gap.\n\nD. Incorrect. ₹60 is only the 2-year CI-SI difference, not 3 years.",
+    "optionRationales": [
+      "For 3 years, CI - SI = P(R/100)²(3 + R/100) = ₹60 × (3 + 0.1) = ₹186.",
+      "This omits the third-year interest-on-interest term P(R/100)³.",
+      "This adds an extra year of simple interest beyond the CI-SI gap.",
+      "₹60 is only the 2-year CI-SI difference, not 3 years."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-02"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m02-q24",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Calculate the 3-year difference between annual compound interest and simple interest",
+    "difficulty": "difficult",
+    "text": "Find the difference between compound interest (compounded annually) and simple interest on ₹24,000 at 5% per annum for 3 years.",
+    "options": [
+      "₹183",
+      "₹180",
+      "₹1,383",
+      "₹60"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. For 3 years, CI - SI = P(R/100)²(3 + R/100) = ₹60 × (3 + 0.05) = ₹183.\n\nB. Incorrect. This omits the third-year interest-on-interest term P(R/100)³.\n\nC. Incorrect. This adds an extra year of simple interest beyond the CI-SI gap.\n\nD. Incorrect. ₹60 is only the 2-year CI-SI difference, not 3 years.",
+    "optionRationales": [
+      "For 3 years, CI - SI = P(R/100)²(3 + R/100) = ₹60 × (3 + 0.05) = ₹183.",
+      "This omits the third-year interest-on-interest term P(R/100)³.",
+      "This adds an extra year of simple interest beyond the CI-SI gap.",
+      "₹60 is only the 2-year CI-SI difference, not 3 years."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-02"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m02-q25",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Find remaining days to complete a task after one worker leaves",
+    "difficulty": "difficult",
+    "text": "A can finish a project in 24 days and B can finish it in 36 days. They work together for 4 days, after which A leaves. How many more days will B take to finish the remaining work?",
+    "options": [
+      "30 days",
+      "25 days",
+      "27 days",
+      "26 days"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 30 days is the total duration from the start, not the remaining days after A leaves.\n\nB. Incorrect. At B's rate of 1/36 per day, this duration does not finish the remaining work.\n\nC. Incorrect. After 4 days together, only 52/72 of the work remains, which B completes in 26 days.\n\nD. Correct. Take total work = 72 units. A does 3/day and B does 2/day. In 4 days together they complete 20 units, leaving 52 units. B finishes it in 52/2 = 26 more days.",
+    "optionRationales": [
+      "30 days is the total duration from the start, not the remaining days after A leaves.",
+      "At B's rate of 1/36 per day, this duration does not finish the remaining work.",
+      "After 4 days together, only 52/72 of the work remains, which B completes in 26 days.",
+      "Take total work = 72 units. A does 3/day and B does 2/day. In 4 days together they complete 20 units, leaving 52 units. B finishes it in 52/2 = 26 more days."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-02"
+  }
+]

@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m08-g01",
+    "chapterId": "ga-static",
+    "topicId": "sports",
+    "objective": "Identify Uttarakhand as host of the 38th National Games in 2025",
+    "difficulty": "easy",
+    "text": "The 38th National Games of India were held from 28 January to 14 February 2025. Which State hosted that edition?",
+    "options": [
+      "Goa",
+      "Gujarat",
+      "Uttarakhand",
+      "Meghalaya"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Goa was not the host of the specified 38th edition.\n\nB. Incorrect. Gujarat did not host the January–February 2025 edition.\n\nC. Correct. The official closing release confirms venues across Uttarakhand for this edition.\n\nD. Incorrect. Meghalaya was announced as the subsequent host rather than the host of the 38th edition.",
+    "optionRationales": [
+      "Goa was not the host of the specified 38th edition.",
+      "Gujarat did not host the January–February 2025 edition.",
+      "The official closing release confirms venues across Uttarakhand for this edition.",
+      "Meghalaya was announced as the subsequent host rather than the host of the 38th edition."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice §13.10.4 general awareness p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. PIB 14 February 2025 closing release https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2103368&lang=1&reg=46. Author factual check; independent exact content and source review passed; publication pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-g02",
+    "chapterId": "ga-science",
+    "topicId": "space-research",
+    "objective": "Identify NASA as ISRO partner for the Earth-observing NISAR mission launched in July 2025",
+    "difficulty": "easy",
+    "text": "Which foreign space agency jointly developed the NISAR Earth-observation satellite with ISRO, launched on 30 July 2025?",
+    "options": [
+      "NASA",
+      "ESA",
+      "JAXA",
+      "Roscosmos"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. NISAR combines NASA and ISRO radar instruments to observe changes on Earth.\n\nB. Incorrect. The European Space Agency is a separate organisation and not the named NISAR mission partner.\n\nC. Incorrect. Japan's space agency was not the named joint partner for NISAR.\n\nD. Incorrect. Russia's space agency was not the joint developer identified for NISAR.",
+    "optionRationales": [
+      "NISAR combines NASA and ISRO radar instruments to observe changes on Earth.",
+      "The European Space Agency is a separate organisation and not the named NISAR mission partner.",
+      "Japan's space agency was not the named joint partner for NISAR.",
+      "Russia's space agency was not the joint developer identified for NISAR."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice §13.10.4 general awareness p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. ISRO NISAR anniversary, 4 August 2026 https://www.isro.gov.in/one_successful_year_of_NISAR.html. Author factual check; independent exact content and source review passed; publication pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-g03",
+    "chapterId": "ga-static",
+    "topicId": "sports",
+    "objective": "Identify Italy as host of the 2026 Olympic Winter Games Milano Cortina",
+    "difficulty": "easy",
+    "text": "Which country hosted the Milano Cortina Olympic Winter Games from 6 to 22 February 2026?",
+    "options": [
+      "France",
+      "Switzerland",
+      "Austria",
+      "Italy"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. France was not the host of the specified Milano Cortina edition.\n\nB. Incorrect. Switzerland is a winter-sports nation, but not the named host of Milano Cortina 2026.\n\nC. Incorrect. Austria has hosted Winter Games before, but did not host this edition.\n\nD. Correct. Milano Cortina 2026 took place in Italy, as confirmed by the post-Games sustainability report.",
+    "optionRationales": [
+      "France was not the host of the specified Milano Cortina edition.",
+      "Switzerland is a winter-sports nation, but not the named host of Milano Cortina 2026.",
+      "Austria has hosted Winter Games before, but did not host this edition.",
+      "Milano Cortina 2026 took place in Italy, as confirmed by the post-Games sustainability report."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Milano Cortina 2026 Sustainability Report post-Games p15 https://gstatic.olympics.com/s3/mc2026/documents/Documents/Section%204%20%28Manifestazione%20di%20Interesse%29/Sustainability_Report_Post-Games.pdf#page=15. Author factual check; independent exact content and source review passed; publication pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-g04",
+    "chapterId": "ga-history",
+    "topicId": "modern-india",
+    "objective": "Identify Bahadur Shah Zafar as the symbolic leader proclaimed at Delhi in 1857",
+    "difficulty": "easy",
+    "text": "In May 1857, rebel sepoys arriving in Delhi proclaimed which elderly Mughal emperor as their leader?",
+    "options": [
+      "Akbar",
+      "Bahadur Shah Zafar",
+      "Shah Jahan",
+      "Aurangzeb"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Akbar ruled centuries before the 1857 uprising.\n\nB. Correct. The sepoys proclaimed Bahadur Shah Zafar, also called Bahadur Shah II, as their leader in Delhi.\n\nC. Incorrect. Shah Jahan was a seventeenth-century emperor and not alive in 1857.\n\nD. Incorrect. Aurangzeb died long before the uprising.",
+    "optionRationales": [
+      "Akbar ruled centuries before the 1857 uprising.",
+      "The sepoys proclaimed Bahadur Shah Zafar, also called Bahadur Shah II, as their leader in Delhi.",
+      "Shah Jahan was a seventeenth-century emperor and not alive in 1857.",
+      "Aurangzeb died long before the uprising."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice §13.10.4 general awareness p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NCERT Exploring Society India and Beyond Grade 8 Part 1 PDF p28 https://www.ncert.nic.in/textbook/pdf/hees104.pdf#page=28. Author factual check; independent exact content and source review passed; publication pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-g05",
+    "chapterId": "ga-geography",
+    "topicId": "coastal-landforms",
+    "objective": "Recognise the Mumbai to Goa coastal region as Konkan in school geography",
+    "difficulty": "easy",
+    "text": "In the conventional NCERT division of India's coastal plains, what is the northern western-coast section between Mumbai and Goa called?",
+    "options": [
+      "Northern Circar",
+      "Konkan",
+      "Coromandel",
+      "Malabar"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The Northern Circar is on the eastern side of India by the Bay of Bengal.\n\nB. Correct. NCERT describes Mumbai to Goa as the Konkan section of the western coastal plain.\n\nC. Incorrect. The Coromandel coast is the southern eastern coastal region.\n\nD. Incorrect. The Malabar coast is the southern portion of the western coastal plain rather than this northern stretch.",
+    "optionRationales": [
+      "The Northern Circar is on the eastern side of India by the Bay of Bengal.",
+      "NCERT describes Mumbai to Goa as the Konkan section of the western coastal plain.",
+      "The Coromandel coast is the southern eastern coastal region.",
+      "The Malabar coast is the southern portion of the western coastal plain rather than this northern stretch."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice §13.10.4 general awareness p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NCERT Contemporary India I physical features PDF p7 https://www.ncert.nic.in/textbook/pdf/iess102.pdf#page=7. Author factual check; independent exact content and source review passed; publication pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-g06",
+    "chapterId": "ga-science",
+    "topicId": "biomolecules",
+    "objective": "Identify niacin deficiency as the nutritional cause of pellagra",
+    "difficulty": "easy",
+    "text": "Pellagra is associated with severe deficiency of which vitamin?",
+    "options": [
+      "Vitamin B12",
+      "Vitamin C",
+      "Vitamin D",
+      "Vitamin B3 (niacin)"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Vitamin B12 deficiency may lead to anaemia or neurological disease but is not the classic cause of pellagra.\n\nB. Incorrect. Vitamin C deficiency is associated with scurvy, not pellagra.\n\nC. Incorrect. Vitamin D deficiency may impair bone mineralisation but is not the cause of pellagra.\n\nD. Correct. Severe niacin deficiency can lead to pellagra, which commonly affects the skin, digestive system and nervous system.",
+    "optionRationales": [
+      "Vitamin B12 deficiency may lead to anaemia or neurological disease but is not the classic cause of pellagra.",
+      "Vitamin C deficiency is associated with scurvy, not pellagra.",
+      "Vitamin D deficiency may impair bone mineralisation but is not the cause of pellagra.",
+      "Severe niacin deficiency can lead to pellagra, which commonly affects the skin, digestive system and nervous system."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NIH Office of Dietary Supplements niacin fact sheet https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/. Author factual check; independent exact content and source review passed; publication pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-g07",
+    "chapterId": "ga-geography",
+    "topicId": "mineral-regions",
+    "objective": "Identify bauxite as the principal source material for industrial aluminium production",
+    "difficulty": "easy",
+    "text": "An industrial region supplies ore to an alumina refinery and then an aluminium smelter. Which ore is the usual starting material?",
+    "options": [
+      "Bauxite",
+      "Hematite",
+      "Galena",
+      "Cassiterite"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Bauxite is processed to alumina, which is then used to obtain aluminium.\n\nB. Incorrect. Hematite is an iron ore and not the usual raw material for aluminium.\n\nC. Incorrect. Galena is chiefly lead sulfide, an ore of lead.\n\nD. Incorrect. Cassiterite is chiefly tin oxide, an ore of tin.",
+    "optionRationales": [
+      "Bauxite is processed to alumina, which is then used to obtain aluminium.",
+      "Hematite is an iron ore and not the usual raw material for aluminium.",
+      "Galena is chiefly lead sulfide, an ore of lead.",
+      "Cassiterite is chiefly tin oxide, an ore of tin."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice §13.10.4 general awareness p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NCERT Contemporary India II manufacturing industries PDF p7 https://www.ncert.nic.in/textbook/pdf/jess106.pdf#page=7. Author factual check; independent exact content and source review passed; publication pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-g08",
+    "chapterId": "ga-polity",
+    "topicId": "fundamental-rights",
+    "objective": "Apply Article27 protection against taxes specifically appropriated to promote a particular religion",
+    "difficulty": "easy",
+    "text": "Which constitutional Article protects a person against being compelled to pay a tax whose proceeds are specifically set aside for promoting a particular religion?",
+    "options": [
+      "Article 18",
+      "Article 21A",
+      "Article 27",
+      "Article 24"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Article 18 deals with abolition of titles.\n\nB. Incorrect. Article 21A concerns free and compulsory education for children in its age range.\n\nC. Correct. Article 27 expressly covers taxes earmarked for promoting or maintaining a particular religion or denomination.\n\nD. Incorrect. Article 24 restricts child employment in specified hazardous settings.",
+    "optionRationales": [
+      "Article 18 deals with abolition of titles.",
+      "Article 21A concerns free and compulsory education for children in its age range.",
+      "Article 27 expressly covers taxes earmarked for promoting or maintaining a particular religion or denomination.",
+      "Article 24 restricts child employment in specified hazardous settings."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice §13.10.4 general awareness p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Legislative Department Constitution Article27 PDF p90 https://www.legislative.gov.in/static/uploads/2025/08/cb1b190ea633a1746368ed1fac35fb30.pdf#page=90. Author factual check; independent exact content and source review passed; publication pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-g09",
+    "chapterId": "ga-static",
+    "topicId": "international-organisations",
+    "objective": "Recognise the stated theme of India's 2026 BRICS presidency",
+    "difficulty": "easy",
+    "text": "Which phrase was the announced theme of India's BRICS presidency in 2026?",
+    "options": [
+      "One Earth, One Family, One Future",
+      "Building for Resilience, Innovation, Cooperation and Sustainability",
+      "Growth through Isolation and Competition",
+      "Building for Resource Isolation and Carbon Supremacy"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. That phrase was India's 2023 G20 presidency theme, not the specified BRICS theme.\n\nB. Correct. PIB identified this exact thematic framework for India's 2026 chairship.\n\nC. Incorrect. This is not the announced BRICS presidency theme.\n\nD. Incorrect. The words differ from the official resilience, innovation, cooperation and sustainability theme.",
+    "optionRationales": [
+      "That phrase was India's 2023 G20 presidency theme, not the specified BRICS theme.",
+      "PIB identified this exact thematic framework for India's 2026 chairship.",
+      "This is not the announced BRICS presidency theme.",
+      "The words differ from the official resilience, innovation, cooperation and sustainability theme."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice §13.10.4 general awareness p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. PIB 2026 BRICS youth meetings official theme https://www.pib.gov.in/PressReleasePage.aspx?PRID=2300675&lang=1&reg=3. Author factual check; independent exact content and source review passed; publication pending. G20 2023 theme distractor: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1926726&lang=2&reg=48."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-g10",
+    "chapterId": "ga-geography",
+    "topicId": "indian-rivers",
+    "objective": "Recognise Luni as a major river in India's western desert region",
+    "difficulty": "easy",
+    "text": "Which river is described by NCERT as the only large river of the Indian desert region to the west of the Aravalli Hills?",
+    "options": [
+      "Brahmaputra",
+      "Kaveri",
+      "Luni",
+      "Mahanadi"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The Brahmaputra flows across northeastern India and Bangladesh.\n\nB. Incorrect. The Kaveri is a peninsular southern river rather than the desert river.\n\nC. Correct. The Luni is the large river of this arid western-desert region.\n\nD. Incorrect. The Mahanadi drains toward the eastern coast, not through this desert.",
+    "optionRationales": [
+      "The Brahmaputra flows across northeastern India and Bangladesh.",
+      "The Kaveri is a peninsular southern river rather than the desert river.",
+      "The Luni is the large river of this arid western-desert region.",
+      "The Mahanadi drains toward the eastern coast, not through this desert."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice §13.10.4 general awareness p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NCERT Contemporary India I physical features PDF p7 https://www.ncert.nic.in/textbook/pdf/iess102.pdf#page=7. Author factual check; independent exact content and source review passed; publication pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-g11",
+    "chapterId": "ga-history",
+    "topicId": "ancient-inscriptions",
+    "objective": "Interpret Uttaramerur inscriptions as evidence of Chola village assembly selection and qualifications",
+    "difficulty": "medium",
+    "text": "A historian studies the tenth-century Uttaramerur inscriptions to learn about the qualifications, duties and selection of members of a local administrative body. Which institution does that evidence describe?",
+    "options": [
+      "Company Board of Control",
+      "Delhi Sultanate iqta",
+      "Imperial Mughal mansab",
+      "Village sabha"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This body belongs to much later British administration.\n\nB. Incorrect. An iqta was a revenue assignment in a different political setting, not the village administrative body described.\n\nC. Incorrect. Mansab refers to rank in Mughal administration, not the Chola village institution.\n\nD. Correct. The inscriptions give details of membership, selection and administration of the Chola-period local sabha.",
+    "optionRationales": [
+      "This body belongs to much later British administration.",
+      "An iqta was a revenue assignment in a different political setting, not the village administrative body described.",
+      "Mansab refers to rank in Mughal administration, not the Chola village institution.",
+      "The inscriptions give details of membership, selection and administration of the Chola-period local sabha."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice §13.10.4 general awareness p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NCERT Exploring Society India and Beyond Grade 7 Part 1 PDF p13 printed p197 https://ncert.nic.in/textbook/pdf/gees109.pdf#page=13. Author factual check; independent exact content and source review passed; publication pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-g12",
+    "chapterId": "ga-history",
+    "topicId": "national-movement",
+    "objective": "Distinguish the Ahmedabad textile labour agitation from peasant revenue protests",
+    "difficulty": "medium",
+    "text": "In early twentieth-century Ahmedabad, an organised agitation concerned the pay of workers in a major local industry. Which issue best identifies that labour dispute?",
+    "options": [
+      "Textile mill workers seeking higher wages",
+      "Peasants refusing indigo cultivation",
+      "Salt makers opposing the colonial salt tax",
+      "Landholders demanding abolition of all village taxes"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The dispute involved textile workers demanding a wage increase rather than a dispute over rent or land revenue.\n\nB. Incorrect. This is an agrarian grievance associated with Champaran rather than mill wages.\n\nC. Incorrect. The salt campaign was a different movement and issue.\n\nD. Incorrect. The stated strike concerned workers' wages, not landholders' tax liabilities.",
+    "optionRationales": [
+      "The dispute involved textile workers demanding a wage increase rather than a dispute over rent or land revenue.",
+      "This is an agrarian grievance associated with Champaran rather than mill wages.",
+      "The salt campaign was a different movement and issue.",
+      "The stated strike concerned workers' wages, not landholders' tax liabilities."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice §13.10.4 general awareness p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NCERT Social Change and Development in India Industrial Society PDF p12 printed p120 https://ncert.nic.in/textbook/pdf/lesy208.pdf#page=12. Author factual check; independent exact content and source review passed; publication pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-g13",
+    "chapterId": "ga-polity",
+    "topicId": "fundamental-rights",
+    "objective": "Apply Article29(2) to citizen admission denied solely on language in a State-aided educational institution",
+    "difficulty": "medium",
+    "text": "A citizen meets the academic admission requirements of a State-aided educational institution, but is refused admission solely because of the citizen's language. Which provision directly addresses that reason for refusal?",
+    "options": [
+      "Article 27",
+      "Article 29(2)",
+      "Article 50",
+      "Article 148"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. It concerns taxes specifically appropriated for promoting religion, not admission.\n\nB. Correct. It prohibits denying a citizen admission to a State-maintained or State-aided institution only on specified grounds including language.\n\nC. Incorrect. It directs separation of the judiciary from the executive in public services.\n\nD. Incorrect. It establishes the Comptroller and Auditor-General of India and related safeguards.",
+    "optionRationales": [
+      "It concerns taxes specifically appropriated for promoting religion, not admission.",
+      "It prohibits denying a citizen admission to a State-maintained or State-aided institution only on specified grounds including language.",
+      "It directs separation of the judiciary from the executive in public services.",
+      "It establishes the Comptroller and Auditor-General of India and related safeguards."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice §13.10.4 general awareness p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Legislative Department Constitution Article29(2) PDF p90 https://www.legislative.gov.in/static/uploads/2025/08/cb1b190ea633a1746368ed1fac35fb30.pdf#page=90. Author factual check; independent exact content and source review passed; publication pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-g14",
+    "chapterId": "ga-polity",
+    "topicId": "supreme-court-jurisdiction",
+    "objective": "Identify Article136(2) express exception concerning Armed Forces courts and tribunals",
+    "difficulty": "medium",
+    "text": "Article 136(1) gives the Supreme Court discretionary special-leave appellate power. Which category is expressly excluded by clause (2) from that provision?",
+    "options": [
+      "Ordinary civil court orders",
+      "General High Court judgments",
+      "Decisions of courts or tribunals constituted by or under laws relating to the Armed Forces",
+      "All civil disputes involving property"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The general special-leave provision can cover judgments and orders of ordinary courts; this is not its named exception.\n\nB. Incorrect. High Court judgments do not fall within the express category merely because of the High Court's status.\n\nC. Correct. Clause (2) explicitly excludes decisions of a court or tribunal constituted by or under laws relating to the Armed Forces from clause (1).\n\nD. Incorrect. Article 136 does not carve out all property disputes as a category.",
+    "optionRationales": [
+      "The general special-leave provision can cover judgments and orders of ordinary courts; this is not its named exception.",
+      "High Court judgments do not fall within the express category merely because of the High Court's status.",
+      "Clause (2) explicitly excludes decisions of a court or tribunal constituted by or under laws relating to the Armed Forces from clause (1).",
+      "Article 136 does not carve out all property disputes as a category."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Legislative Department Constitution Article136 clauses1–2 PDF p94 https://www.legislative.gov.in/static/uploads/2025/07/ca7ce5c746fa7480804bbdeb6cb704f0.pdf#page=94. Author factual check; independent exact content and source review passed; publication pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-g15",
+    "chapterId": "ga-science",
+    "topicId": "plant-reproduction",
+    "objective": "Recognise potato eyes as stem buds capable of vegetative propagation",
+    "difficulty": "medium",
+    "text": "A gardener wants to grow potato plants from pieces of a tuber rather than from seeds. Which feature must the chosen tuber pieces normally retain to develop new shoots?",
+    "options": [
+      "At least one viable eye (bud)",
+      "A fully developed flower",
+      "A grain of pollen on the surface",
+      "A mature seed inside the tuber"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. A potato eye is a bud at a stem node. A viable eye can grow a shoot during vegetative propagation.\n\nB. Incorrect. This method uses a vegetative tuber, not a flower.\n\nC. Incorrect. Pollen is involved in sexual reproduction, not the required bud on a tuber piece.\n\nD. Incorrect. The tuber is a food-storing stem structure, not a seed casing.",
+    "optionRationales": [
+      "A potato eye is a bud at a stem node. A viable eye can grow a shoot during vegetative propagation.",
+      "This method uses a vegetative tuber, not a flower.",
+      "Pollen is involved in sexual reproduction, not the required bud on a tuber piece.",
+      "The tuber is a food-storing stem structure, not a seed casing."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NCERT Class X science laboratory manual vegetative propagation PDF p33 https://ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classX/science/jelm103.pdf#page=33. Author factual check; independent exact content and source review passed; publication pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-g16",
+    "chapterId": "ga-economy",
+    "topicId": "money-banking",
+    "objective": "Distinguish government-recognised legal tender from privately issued vouchers",
+    "difficulty": "medium",
+    "text": "A trader offers a privately printed voucher valid only at the trader's own outlet. Which term instead refers to money recognised under law for discharging payment obligations, subject to applicable statutory conditions?",
+    "options": [
+      "Private voucher",
+      "Barter commodity",
+      "Loyalty reward points",
+      "Legal tender"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. A private voucher is redeemable according to its issuer's conditions. It is not generally recognised by law as legal tender.\n\nB. Incorrect. Barter refers to exchange of goods or services without such currency.\n\nC. Incorrect. Loyalty points are benefits under a particular scheme and are not statutory currency.\n\nD. Correct. Legal tender is currency recognised under law as valid payment for obligations, within the rules and limits that apply.",
+    "optionRationales": [
+      "A private voucher is redeemable according to its issuer's conditions. It is not generally recognised by law as legal tender.",
+      "Barter refers to exchange of goods or services without such currency.",
+      "Loyalty points are benefits under a particular scheme and are not statutory currency.",
+      "Legal tender is currency recognised under law as valid payment for obligations, within the rules and limits that apply."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NCERT Macroeconomics Glossary PDF p4 printed p103 https://ncert.nic.in/textbook/pdf/leec1gl.pdf#page=4. RBI Indian currency FAQ p1 https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/INDIANCURRENCY15042025.pdf#page=1. Author factual check; independent exact content and source review passed; publication pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-g17",
+    "chapterId": "ga-science",
+    "topicId": "physics-optics",
+    "objective": "Recognise correction of simple hypermetropia using a converging spectacle lens",
+    "difficulty": "medium",
+    "text": "In a simplified optical model of an eye with hypermetropia, light from a near object would come to a focus behind the retina. Which type of spectacle lens can shift the focus forward?",
+    "options": [
+      "Concave lens",
+      "Convex lens",
+      "Plane clear glass",
+      "Ordinary plane mirror"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. A concave lens diverges light and is conventionally used for simple myopia, not this defect.\n\nB. Correct. A suitable convex lens converges incoming rays so the eye can focus near-object light on the retina.\n\nC. Incorrect. A parallel-sided plane glass sheet is not the required converging lens.\n\nD. Incorrect. A mirror reflects rays instead of transmitting and converging them into the eye.",
+    "optionRationales": [
+      "A concave lens diverges light and is conventionally used for simple myopia, not this defect.",
+      "A suitable convex lens converges incoming rays so the eye can focus near-object light on the retina.",
+      "A parallel-sided plane glass sheet is not the required converging lens.",
+      "A mirror reflects rays instead of transmitting and converging them into the eye."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice §13.10.4 general awareness p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NCERT Understanding Science through Activities PDF p58 https://www.ncert.nic.in/pdf/publication/otherpublications/HUSTAG2.pdf#page=58. Author factual check; independent exact content and source review passed; publication pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-g18",
+    "chapterId": "ga-geography",
+    "topicId": "peninsular-plateau",
+    "objective": "Locate Central Highlands of Peninsular Plateau north of Narmada and associate Malwa",
+    "difficulty": "medium",
+    "text": "A physiographic map labels a plateau region covering a major part of Malwa, north of the Narmada. Which broad Peninsular Plateau division is being described?",
+    "options": [
+      "Deccan Plateau south of the Narmada",
+      "Eastern Coastal Plain",
+      "Northern Himalayan ranges",
+      "Central Highlands"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The Deccan Plateau lies on the southern side of the Narmada in this conventional division.\n\nB. Incorrect. The Eastern Coastal Plain is a coastal lowland, not the described plateau north of the Narmada.\n\nC. Incorrect. The Himalayan ranges are outside the Peninsular Plateau division.\n\nD. Correct. NCERT identifies the northern portion of the Peninsular Plateau covering much of Malwa as the Central Highlands.",
+    "optionRationales": [
+      "The Deccan Plateau lies on the southern side of the Narmada in this conventional division.",
+      "The Eastern Coastal Plain is a coastal lowland, not the described plateau north of the Narmada.",
+      "The Himalayan ranges are outside the Peninsular Plateau division.",
+      "NCERT identifies the northern portion of the Peninsular Plateau covering much of Malwa as the Central Highlands."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NCERT Contemporary India I PDF p6 https://www.ncert.nic.in/textbook/pdf/iess102.pdf#page=6. Author factual check; independent exact content and source review passed; publication pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-g19",
+    "chapterId": "ga-culture",
+    "topicId": "classical-music",
+    "objective": "Identify shehnai as a traditional wind instrument associated with Bismillah Khan",
+    "difficulty": "medium",
+    "text": "A museum exhibit displays the instrument of Ustad Bismillah Khan, played by blowing air and changing pitch with finger holes. Which instrument is it?",
+    "options": [
+      "Tabla",
+      "Santoor",
+      "Shehnai",
+      "Sarangi"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Tabla is a percussion instrument played by striking its drum heads.\n\nB. Incorrect. Santoor is a string instrument sounded by striking its strings with small mallets.\n\nC. Correct. Bismillah Khan is particularly associated with the shehnai, a wind instrument.\n\nD. Incorrect. Sarangi is a string instrument usually played with a bow.",
+    "optionRationales": [
+      "Tabla is a percussion instrument played by striking its drum heads.",
+      "Santoor is a string instrument sounded by striking its strings with small mallets.",
+      "Bismillah Khan is particularly associated with the shehnai, a wind instrument.",
+      "Sarangi is a string instrument usually played with a bow."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice §13.10.4 general awareness p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. IGNCA Parliament Sangeet Deergha section classical instruments and Shehnai https://sansadkikala.ignca.gov.in/details/sangeet-deergha/en?goto=5. Author factual check; independent exact content and source review passed; publication pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-g20",
+    "chapterId": "ga-geography",
+    "topicId": "atmospheric-processes",
+    "objective": "Choose a hygrometer for comparing relative atmospheric moisture under equal temperatures",
+    "difficulty": "medium",
+    "text": "Two places have the same air temperature but students suspect one has markedly higher relative humidity. Which instrument directly measures the weather element needed to check this?",
+    "options": [
+      "Hygrometer",
+      "Barometer",
+      "Rain gauge",
+      "Anemometer"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. A hygrometer measures humidity, including relative humidity when designed to do so. It directly addresses the comparison.\n\nB. Incorrect. A barometer measures atmospheric pressure rather than humidity.\n\nC. Incorrect. A rain gauge measures accumulated precipitation, not the amount of moisture in the air relative to saturation.\n\nD. Incorrect. An anemometer measures wind speed, not relative humidity.",
+    "optionRationales": [
+      "A hygrometer measures humidity, including relative humidity when designed to do so. It directly addresses the comparison.",
+      "A barometer measures atmospheric pressure rather than humidity.",
+      "A rain gauge measures accumulated precipitation, not the amount of moisture in the air relative to saturation.",
+      "An anemometer measures wind speed, not relative humidity."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NCERT Exploring Society India and Beyond Grade7 PDF pp12,16 https://ncert.nic.in/textbook/pdf/gees102.pdf#page=12. Author factual check; independent exact content and source review passed; publication pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-g21",
+    "chapterId": "ga-polity",
+    "topicId": "parliamentary-procedure",
+    "objective": "Distinguish Article118 consultation and fallback chair at a joint parliamentary sitting",
+    "difficulty": "difficult",
+    "text": "Both Houses of Parliament meet in a valid joint sitting. The Lok Sabha Speaker is unavailable. Under Article 118(3)–(4), which statement correctly identifies how the presiding person is determined?",
+    "options": [
+      "The President must personally preside",
+      "By procedural rules made by the President after consulting the Rajya Sabha Chairman and Lok Sabha Speaker",
+      "Any Cabinet minister automatically presides",
+      "A state Governor chosen by the Rajya Sabha presides"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The President makes the relevant rules after consultation, but Article 118 does not prescribe personal chairing by the President.\n\nB. Correct. Article 118(4) refers the Speaker's absence to rules under clause (3). Those rules are made by the President after consultation with both named presiding officers.\n\nC. Incorrect. No Cabinet minister is automatically assigned the chair by these clauses.\n\nD. Incorrect. The clauses do not grant a State Governor this parliamentary role.",
+    "optionRationales": [
+      "The President makes the relevant rules after consultation, but Article 118 does not prescribe personal chairing by the President.",
+      "Article 118(4) refers the Speaker's absence to rules under clause (3). Those rules are made by the President after consultation with both named presiding officers.",
+      "No Cabinet minister is automatically assigned the chair by these clauses.",
+      "The clauses do not grant a State Governor this parliamentary role."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice §13.10.4 general awareness p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Legislative Department Constitution Article118 clauses3–4 PDF p199 https://www.legislative.gov.in/static/uploads/2025/06/95ef5bab4aa514de71c71e5118b3b517.pdf#page=199. Author factual check; independent exact content and source review passed; publication pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-g22",
+    "chapterId": "ga-economy",
+    "topicId": "national-income",
+    "objective": "Derive current-year production from opening and closing inventories and sales excluding inventory valuation changes",
+    "difficulty": "difficult",
+    "text": "A producer's opening stock of finished goods is ₹8 lakh and closing stock is ₹5 lakh. Sales during the year are ₹43 lakh. Assuming unchanged prices and no losses or purchases of finished goods, what is the value of the year's production?",
+    "options": [
+      "₹46 lakh",
+      "₹43 lakh",
+      "₹40 lakh",
+      "₹48 lakh"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Adding ₹3 lakh assumes stock increased, whereas closing stock is lower than opening stock.\n\nB. Incorrect. This treats sales and production as equal despite stock falling by ₹3 lakh.\n\nC. Correct. Change in inventories = closing − opening = 5 − 8 = −₹3 lakh. Production = sales + inventory change = 43 − 3 = ₹40 lakh.\n\nD. Incorrect. Adding closing stock to sales ignores that ₹8 lakh of opening stock was already present.",
+    "optionRationales": [
+      "Adding ₹3 lakh assumes stock increased, whereas closing stock is lower than opening stock.",
+      "This treats sales and production as equal despite stock falling by ₹3 lakh.",
+      "Change in inventories = closing − opening = 5 − 8 = −₹3 lakh. Production = sales + inventory change = 43 − 3 = ₹40 lakh.",
+      "Adding closing stock to sales ignores that ₹8 lakh of opening stock was already present."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice §13.10.4 general awareness p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NCERT National Income Accounting PDF p10 inventory identity https://ncert.nic.in/textbook/pdf/leec102.pdf#page=10. Author factual check; independent exact content and source review passed; publication pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-g23",
+    "chapterId": "ga-science",
+    "topicId": "physics-sound",
+    "objective": "Derive wave frequency using oscillation duration then wavelength from speed",
+    "difficulty": "difficult",
+    "text": "In an ideal uniform air medium, a sensor records 48 complete oscillations of a sound wave in 0.12 s. If the wave travels at 336 m/s in that medium, what is its wavelength?",
+    "options": [
+      "40.32 m",
+      "7 m",
+      "1.19 m",
+      "0.84 m"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Multiplying 336 by 0.12 gives distance traveled across all 48 oscillations, not one wavelength.\n\nB. Incorrect. 336 ÷ 48 treats the count of oscillations as the frequency and ignores the time interval.\n\nC. Incorrect. 400 ÷ 336 reverses the wavelength formula and produces inverse-length units.\n\nD. Correct. Frequency = oscillations ÷ time = 48 ÷ 0.12 = 400 Hz. Wavelength = speed ÷ frequency = 336 ÷ 400 = 0.84 m.",
+    "optionRationales": [
+      "Multiplying 336 by 0.12 gives distance traveled across all 48 oscillations, not one wavelength.",
+      "336 ÷ 48 treats the count of oscillations as the frequency and ignores the time interval.",
+      "400 ÷ 336 reverses the wavelength formula and produces inverse-length units.",
+      "Frequency = oscillations ÷ time = 48 ÷ 0.12 = 400 Hz. Wavelength = speed ÷ frequency = 336 ÷ 400 = 0.84 m."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice §13.10.4 general awareness p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NCERT Exploration Grade9 sound PDF pp11, 13–14 https://www.ncert.nic.in/textbook/pdf/iesc110.pdf#page=14. Author factual check; independent exact content and source review passed; publication pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-g24",
+    "chapterId": "ga-science",
+    "topicId": "physics-measurement",
+    "objective": "Convert temperature changes across Fahrenheit and Celsius scales and compare signed changes",
+    "difficulty": "difficult",
+    "text": "A laboratory's temperature rises from 59°F to 86°F. A second room warms from 18°C to 30°C. Which room has the greater temperature rise, and by how much on the Celsius scale?",
+    "options": [
+      "Second room by 3°C",
+      "First room by 3°C",
+      "First room by 15°C",
+      "Both rise by 12°C"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The first room rises by 15°C, greater than the second room's 12°C, not smaller.\n\nB. Correct. The Fahrenheit rise is 86 − 59 = 27°F. For a temperature difference multiply by 5/9: 27 × 5/9 = 15°C. Second room rises 30 − 18 = 12°C. First room rises 15 − 12 = 3°C more.\n\nC. Incorrect. 15°C is the first room's rise, not the excess rise over the second room.\n\nD. Incorrect. The second rises by 12°C, but the first rises by 15°C.",
+    "optionRationales": [
+      "The first room rises by 15°C, greater than the second room's 12°C, not smaller.",
+      "The Fahrenheit rise is 86 − 59 = 27°F. For a temperature difference multiply by 5/9: 27 × 5/9 = 15°C. Second room rises 30 − 18 = 12°C. First room rises 15 − 12 = 3°C more.",
+      "15°C is the first room's rise, not the excess rise over the second room.",
+      "The second rises by 12°C, but the first rises by 15°C."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NCERT Chemistry Part I Basic Concepts temperature conversion PDF p10 https://ncert.nic.in/textbook/pdf/kech101.pdf#page=10. Author factual check; independent exact content and source review passed; publication pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-g25",
+    "chapterId": "ga-economy",
+    "topicId": "international-trade",
+    "objective": "Separate goods trade balance from services surplus in computing goods-only deficit change",
+    "difficulty": "difficult",
+    "text": "In Year 1 a country's goods exports and imports are ₹220 crore and ₹270 crore; its net services receipts are ₹35 crore. In Year 2 goods exports and imports are ₹245 crore and ₹280 crore; its net services receipts are ₹10 crore. By how much did the goods-only trade deficit change?",
+    "options": [
+      "It narrowed by ₹15 crore",
+      "It widened by ₹10 crore",
+      "It widened by ₹15 crore",
+      "It narrowed by ₹25 crore"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Year 1 goods deficit = 270 − 220 = ₹50 crore. Year 2 goods deficit = 280 − 245 = ₹35 crore. It narrowed by 50 − 35 = ₹15 crore. Net services receipts are excluded from goods-only balance.\n\nB. Incorrect. This comes from mixing goods and services balances: combined deficit changes from ₹15 crore to ₹25 crore, but the question asks goods only.\n\nC. Incorrect. The goods deficit fell from 50 to 35, so the direction is narrowing, not widening.\n\nD. Incorrect. ₹25 crore equals the decrease in net services receipts, not the goods deficit change.",
+    "optionRationales": [
+      "Year 1 goods deficit = 270 − 220 = ₹50 crore. Year 2 goods deficit = 280 − 245 = ₹35 crore. It narrowed by 50 − 35 = ₹15 crore. Net services receipts are excluded from goods-only balance.",
+      "This comes from mixing goods and services balances: combined deficit changes from ₹15 crore to ₹25 crore, but the question asks goods only.",
+      "The goods deficit fell from 50 to 35, so the direction is narrowing, not widening.",
+      "₹25 crore equals the decrease in net services receipts, not the goods deficit change."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice §13.10.4 general awareness p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NCERT Open Economy Macroeconomics goods BOT definition PDF p3 https://ncert.nic.in/textbook/pdf/leec106.pdf#page=3. Author factual check; independent exact content and source review passed; publication pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  }
+]

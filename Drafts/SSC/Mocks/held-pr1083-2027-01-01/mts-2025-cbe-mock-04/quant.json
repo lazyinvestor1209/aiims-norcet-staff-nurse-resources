@@ -1,0 +1,642 @@
+[
+  {
+    "id": "ssc:mts-2025-m04-q01",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 15% of a monthly library grant of ₹1,200 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹120",
+      "₹240",
+      "₹1,020",
+      "₹180"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This corresponds to a different percentage share than the stated 15%.\n\nB. Incorrect. This value adds an extra 5% of the grant, which is not part of the 15% allocation.\n\nC. Incorrect. ₹1,020 is the remaining grant (85%), not the science journal allocation.\n\nD. Correct. 15% of 1200 = (15/100) × 1200 = ₹180.",
+    "optionRationales": [
+      "This corresponds to a different percentage share than the stated 15%.",
+      "This value adds an extra 5% of the grant, which is not part of the 15% allocation.",
+      "₹1,020 is the remaining grant (85%), not the science journal allocation.",
+      "15% of 1200 = (15/100) × 1200 = ₹180."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-q02",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 22% of a monthly library grant of ₹500 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹110",
+      "₹85",
+      "₹390",
+      "₹135"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 22% of 500 = (22/100) × 500 = ₹110.\n\nB. Incorrect. This corresponds to a different percentage share than the stated 22%.\n\nC. Incorrect. ₹390 is the remaining grant (78%), not the science journal allocation.\n\nD. Incorrect. This value adds an extra 5% of the grant, which is not part of the 22% allocation.",
+    "optionRationales": [
+      "22% of 500 = (22/100) × 500 = ₹110.",
+      "This corresponds to a different percentage share than the stated 22%.",
+      "₹390 is the remaining grant (78%), not the science journal allocation.",
+      "This value adds an extra 5% of the grant, which is not part of the 22% allocation."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-q03",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Compute simple interest using SI = PRT/100",
+    "difficulty": "easy",
+    "text": "Find the simple interest earned on a principal of ₹3,200 at 7% per annum for 2 years.",
+    "options": [
+      "₹224",
+      "₹3,648",
+      "₹672",
+      "₹448"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. ₹224 is only one year of simple interest rather than 2 years.\n\nB. Incorrect. ₹3,648 is the total amount (principal plus interest), not the simple interest alone.\n\nC. Incorrect. This counts an extra year of interest (3 years instead of 2).\n\nD. Correct. Simple interest = (P × R × T) / 100 = (3200 × 7 × 2) / 100 = ₹448.",
+    "optionRationales": [
+      "₹224 is only one year of simple interest rather than 2 years.",
+      "₹3,648 is the total amount (principal plus interest), not the simple interest alone.",
+      "This counts an extra year of interest (3 years instead of 2).",
+      "Simple interest = (P × R × T) / 100 = (3200 × 7 × 2) / 100 = ₹448."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-q04",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Compute simple interest using SI = PRT/100",
+    "difficulty": "easy",
+    "text": "Find the simple interest earned on a principal of ₹3,200 at 5% per annum for 3 years.",
+    "options": [
+      "₹160",
+      "₹480",
+      "₹640",
+      "₹3,680"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. ₹160 is only one year of simple interest rather than 3 years.\n\nB. Correct. Simple interest = (P × R × T) / 100 = (3200 × 5 × 3) / 100 = ₹480.\n\nC. Incorrect. This counts an extra year of interest (4 years instead of 3).\n\nD. Incorrect. ₹3,680 is the total amount (principal plus interest), not the simple interest alone.",
+    "optionRationales": [
+      "₹160 is only one year of simple interest rather than 3 years.",
+      "Simple interest = (P × R × T) / 100 = (3200 × 5 × 3) / 100 = ₹480.",
+      "This counts an extra year of interest (4 years instead of 3).",
+      "₹3,680 is the total amount (principal plus interest), not the simple interest alone."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-q05",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Compute simple interest using SI = PRT/100",
+    "difficulty": "easy",
+    "text": "Find the simple interest earned on a principal of ₹4,800 at 9% per annum for 5 years.",
+    "options": [
+      "₹2,160",
+      "₹432",
+      "₹2,592",
+      "₹6,960"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Simple interest = (P × R × T) / 100 = (4800 × 9 × 5) / 100 = ₹2,160.\n\nB. Incorrect. ₹432 is only one year of simple interest rather than 5 years.\n\nC. Incorrect. This counts an extra year of interest (6 years instead of 5).\n\nD. Incorrect. ₹6,960 is the total amount (principal plus interest), not the simple interest alone.",
+    "optionRationales": [
+      "Simple interest = (P × R × T) / 100 = (4800 × 9 × 5) / 100 = ₹2,160.",
+      "₹432 is only one year of simple interest rather than 5 years.",
+      "This counts an extra year of interest (6 years instead of 5).",
+      "₹6,960 is the total amount (principal plus interest), not the simple interest alone."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-q06",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Compute simple interest using SI = PRT/100",
+    "difficulty": "easy",
+    "text": "Find the simple interest earned on a principal of ₹4,000 at 6% per annum for 5 years.",
+    "options": [
+      "₹1,200",
+      "₹240",
+      "₹5,200",
+      "₹1,440"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Simple interest = (P × R × T) / 100 = (4000 × 6 × 5) / 100 = ₹1,200.\n\nB. Incorrect. ₹240 is only one year of simple interest rather than 5 years.\n\nC. Incorrect. ₹5,200 is the total amount (principal plus interest), not the simple interest alone.\n\nD. Incorrect. This counts an extra year of interest (6 years instead of 5).",
+    "optionRationales": [
+      "Simple interest = (P × R × T) / 100 = (4000 × 6 × 5) / 100 = ₹1,200.",
+      "₹240 is only one year of simple interest rather than 5 years.",
+      "₹5,200 is the total amount (principal plus interest), not the simple interest alone.",
+      "This counts an extra year of interest (6 years instead of 5)."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-q07",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Compute simple interest using SI = PRT/100",
+    "difficulty": "easy",
+    "text": "Find the simple interest earned on a principal of ₹12,000 at 5% per annum for 4 years.",
+    "options": [
+      "₹600",
+      "₹14,400",
+      "₹3,000",
+      "₹2,400"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. ₹600 is only one year of simple interest rather than 4 years.\n\nB. Incorrect. ₹14,400 is the total amount (principal plus interest), not the simple interest alone.\n\nC. Incorrect. This counts an extra year of interest (5 years instead of 4).\n\nD. Correct. Simple interest = (P × R × T) / 100 = (12000 × 5 × 4) / 100 = ₹2,400.",
+    "optionRationales": [
+      "₹600 is only one year of simple interest rather than 4 years.",
+      "₹14,400 is the total amount (principal plus interest), not the simple interest alone.",
+      "This counts an extra year of interest (5 years instead of 4).",
+      "Simple interest = (P × R × T) / 100 = (12000 × 5 × 4) / 100 = ₹2,400."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-q08",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Compute simple interest using SI = PRT/100",
+    "difficulty": "easy",
+    "text": "Find the simple interest earned on a principal of ₹2,500 at 8% per annum for 5 years.",
+    "options": [
+      "₹3,500",
+      "₹1,000",
+      "₹200",
+      "₹1,200"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. ₹3,500 is the total amount (principal plus interest), not the simple interest alone.\n\nB. Correct. Simple interest = (P × R × T) / 100 = (2500 × 8 × 5) / 100 = ₹1,000.\n\nC. Incorrect. ₹200 is only one year of simple interest rather than 5 years.\n\nD. Incorrect. This counts an extra year of interest (6 years instead of 5).",
+    "optionRationales": [
+      "₹3,500 is the total amount (principal plus interest), not the simple interest alone.",
+      "Simple interest = (P × R × T) / 100 = (2500 × 8 × 5) / 100 = ₹1,000.",
+      "₹200 is only one year of simple interest rather than 5 years.",
+      "This counts an extra year of interest (6 years instead of 5)."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-q09",
+    "chapterId": "quant-arithmetic",
+    "topicId": "mixture-alligation",
+    "objective": "Find the mixing ratio of two concentrations using alligation",
+    "difficulty": "medium",
+    "text": "In what ratio must a 25% acid solution be mixed with a 60% acid solution to obtain a 46% acid solution?",
+    "options": [
+      "3:3",
+      "3:2",
+      "2:3",
+      "1:1"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Mixing in the ratio 3:3 shifts the concentration away from 46%.\n\nB. Incorrect. This reverses the required alligation ratio (60-46):(46-25) = 2:3.\n\nC. Correct. By alligation, the ratio of the 25% to 60% solution is (60 - 46) : (46 - 25) = 14 : 21 = 2:3.\n\nD. Incorrect. Equal quantities would give the midpoint 42.5%, not 46%.",
+    "optionRationales": [
+      "Mixing in the ratio 3:3 shifts the concentration away from 46%.",
+      "This reverses the required alligation ratio (60-46):(46-25) = 2:3.",
+      "By alligation, the ratio of the 25% to 60% solution is (60 - 46) : (46 - 25) = 14 : 21 = 2:3.",
+      "Equal quantities would give the midpoint 42.5%, not 46%."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-q10",
+    "chapterId": "quant-arithmetic",
+    "topicId": "mixture-alligation",
+    "objective": "Find the mixing ratio of two concentrations using alligation",
+    "difficulty": "medium",
+    "text": "In what ratio must a 35% acid solution be mixed with a 65% acid solution to obtain a 55% acid solution?",
+    "options": [
+      "1:1",
+      "1:2",
+      "2:1",
+      "2:2"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Equal quantities would give the midpoint 50%, not 55%.\n\nB. Correct. By alligation, the ratio of the 35% to 65% solution is (65 - 55) : (55 - 35) = 10 : 20 = 1:2.\n\nC. Incorrect. This reverses the required alligation ratio (65-55):(55-35) = 1:2.\n\nD. Incorrect. Mixing in the ratio 2:2 shifts the concentration away from 55%.",
+    "optionRationales": [
+      "Equal quantities would give the midpoint 50%, not 55%.",
+      "By alligation, the ratio of the 35% to 65% solution is (65 - 55) : (55 - 35) = 10 : 20 = 1:2.",
+      "This reverses the required alligation ratio (65-55):(55-35) = 1:2.",
+      "Mixing in the ratio 2:2 shifts the concentration away from 55%."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "mixture-alligation",
+    "objective": "Find the mixing ratio of two concentrations using alligation",
+    "difficulty": "medium",
+    "text": "In what ratio must a 20% acid solution be mixed with a 50% acid solution to obtain a 40% acid solution?",
+    "options": [
+      "1:2",
+      "2:2",
+      "2:1",
+      "1:1"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. By alligation, the ratio of the 20% to 50% solution is (50 - 40) : (40 - 20) = 10 : 20 = 1:2.\n\nB. Incorrect. Mixing in the ratio 2:2 shifts the concentration away from 40%.\n\nC. Incorrect. This reverses the required alligation ratio (50-40):(40-20) = 1:2.\n\nD. Incorrect. Equal quantities would give the midpoint 35%, not 40%.",
+    "optionRationales": [
+      "By alligation, the ratio of the 20% to 50% solution is (50 - 40) : (40 - 20) = 10 : 20 = 1:2.",
+      "Mixing in the ratio 2:2 shifts the concentration away from 40%.",
+      "This reverses the required alligation ratio (50-40):(40-20) = 1:2.",
+      "Equal quantities would give the midpoint 35%, not 40%."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-q12",
+    "chapterId": "quant-arithmetic",
+    "topicId": "mixture-alligation",
+    "objective": "Find the mixing ratio of two concentrations using alligation",
+    "difficulty": "medium",
+    "text": "In what ratio must a 25% acid solution be mixed with a 65% acid solution to obtain a 57% acid solution?",
+    "options": [
+      "1:4",
+      "2:4",
+      "4:1",
+      "1:1"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. By alligation, the ratio of the 25% to 65% solution is (65 - 57) : (57 - 25) = 8 : 32 = 1:4.\n\nB. Incorrect. Mixing in the ratio 2:4 shifts the concentration away from 57%.\n\nC. Incorrect. This reverses the required alligation ratio (65-57):(57-25) = 1:4.\n\nD. Incorrect. Equal quantities would give the midpoint 45%, not 57%.",
+    "optionRationales": [
+      "By alligation, the ratio of the 25% to 65% solution is (65 - 57) : (57 - 25) = 8 : 32 = 1:4.",
+      "Mixing in the ratio 2:4 shifts the concentration away from 57%.",
+      "This reverses the required alligation ratio (65-57):(57-25) = 1:4.",
+      "Equal quantities would give the midpoint 45%, not 57%."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-q13",
+    "chapterId": "quant-algebra",
+    "topicId": "algebraic-identities",
+    "objective": "Evaluate x² + 1/x² from x + 1/x using the square identity",
+    "difficulty": "medium",
+    "text": "If x + 1/x = 12, what is the value of x² + 1/x²?",
+    "options": [
+      "142",
+      "140",
+      "144",
+      "146"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Squaring both sides gives x² + 2 + 1/x² = 12² = 144. Subtracting 2 yields x² + 1/x² = 142.\n\nB. Incorrect. This subtracts 4 instead of 2; x² + 1/x² = 12² - 2 = 142.\n\nC. Incorrect. This forgets to subtract the cross term 2(x)(1/x) = 2 after squaring both sides.\n\nD. Incorrect. Squaring (x + 1/x) adds +2 on the left side, so you must subtract 2, not add 2.",
+    "optionRationales": [
+      "Squaring both sides gives x² + 2 + 1/x² = 12² = 144. Subtracting 2 yields x² + 1/x² = 142.",
+      "This subtracts 4 instead of 2; x² + 1/x² = 12² - 2 = 142.",
+      "This forgets to subtract the cross term 2(x)(1/x) = 2 after squaring both sides.",
+      "Squaring (x + 1/x) adds +2 on the left side, so you must subtract 2, not add 2."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-q14",
+    "chapterId": "quant-algebra",
+    "topicId": "algebraic-identities",
+    "objective": "Evaluate x² + 1/x² from x + 1/x using the square identity",
+    "difficulty": "medium",
+    "text": "If x + 1/x = 10, what is the value of x² + 1/x²?",
+    "options": [
+      "100",
+      "102",
+      "96",
+      "98"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This forgets to subtract the cross term 2(x)(1/x) = 2 after squaring both sides.\n\nB. Incorrect. Squaring (x + 1/x) adds +2 on the left side, so you must subtract 2, not add 2.\n\nC. Incorrect. This subtracts 4 instead of 2; x² + 1/x² = 10² - 2 = 98.\n\nD. Correct. Squaring both sides gives x² + 2 + 1/x² = 10² = 100. Subtracting 2 yields x² + 1/x² = 98.",
+    "optionRationales": [
+      "This forgets to subtract the cross term 2(x)(1/x) = 2 after squaring both sides.",
+      "Squaring (x + 1/x) adds +2 on the left side, so you must subtract 2, not add 2.",
+      "This subtracts 4 instead of 2; x² + 1/x² = 10² - 2 = 98.",
+      "Squaring both sides gives x² + 2 + 1/x² = 10² = 100. Subtracting 2 yields x² + 1/x² = 98."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-q15",
+    "chapterId": "quant-algebra",
+    "topicId": "algebraic-identities",
+    "objective": "Evaluate x² + 1/x² from x + 1/x using the square identity",
+    "difficulty": "medium",
+    "text": "If x + 1/x = 5, what is the value of x² + 1/x²?",
+    "options": [
+      "25",
+      "27",
+      "23",
+      "21"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This forgets to subtract the cross term 2(x)(1/x) = 2 after squaring both sides.\n\nB. Incorrect. Squaring (x + 1/x) adds +2 on the left side, so you must subtract 2, not add 2.\n\nC. Correct. Squaring both sides gives x² + 2 + 1/x² = 5² = 25. Subtracting 2 yields x² + 1/x² = 23.\n\nD. Incorrect. This subtracts 4 instead of 2; x² + 1/x² = 5² - 2 = 23.",
+    "optionRationales": [
+      "This forgets to subtract the cross term 2(x)(1/x) = 2 after squaring both sides.",
+      "Squaring (x + 1/x) adds +2 on the left side, so you must subtract 2, not add 2.",
+      "Squaring both sides gives x² + 2 + 1/x² = 5² = 25. Subtracting 2 yields x² + 1/x² = 23.",
+      "This subtracts 4 instead of 2; x² + 1/x² = 5² - 2 = 23."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-q16",
+    "chapterId": "quant-algebra",
+    "topicId": "algebraic-identities",
+    "objective": "Evaluate x² + 1/x² from x + 1/x using the square identity",
+    "difficulty": "medium",
+    "text": "If x + 1/x = 13, what is the value of x² + 1/x²?",
+    "options": [
+      "171",
+      "167",
+      "165",
+      "169"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Squaring (x + 1/x) adds +2 on the left side, so you must subtract 2, not add 2.\n\nB. Correct. Squaring both sides gives x² + 2 + 1/x² = 13² = 169. Subtracting 2 yields x² + 1/x² = 167.\n\nC. Incorrect. This subtracts 4 instead of 2; x² + 1/x² = 13² - 2 = 167.\n\nD. Incorrect. This forgets to subtract the cross term 2(x)(1/x) = 2 after squaring both sides.",
+    "optionRationales": [
+      "Squaring (x + 1/x) adds +2 on the left side, so you must subtract 2, not add 2.",
+      "Squaring both sides gives x² + 2 + 1/x² = 13² = 169. Subtracting 2 yields x² + 1/x² = 167.",
+      "This subtracts 4 instead of 2; x² + 1/x² = 13² - 2 = 167.",
+      "This forgets to subtract the cross term 2(x)(1/x) = 2 after squaring both sides."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-q17",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Find remaining days to complete a task after one worker leaves",
+    "difficulty": "difficult",
+    "text": "A can finish a project in 15 days and B can finish it in 20 days. They work together for 3 days, after which A leaves. How many more days will B take to finish the remaining work?",
+    "options": [
+      "14 days",
+      "13 days",
+      "16 days",
+      "12 days"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. After 3 days together, only 39/60 of the work remains, which B completes in 13 days.\n\nB. Correct. Take total work = 60 units. A does 4/day and B does 3/day. In 3 days together they complete 21 units, leaving 39 units. B finishes it in 39/3 = 13 more days.\n\nC. Incorrect. 16 days is the total duration from the start, not the remaining days after A leaves.\n\nD. Incorrect. At B's rate of 1/20 per day, this duration does not finish the remaining work.",
+    "optionRationales": [
+      "After 3 days together, only 39/60 of the work remains, which B completes in 13 days.",
+      "Take total work = 60 units. A does 4/day and B does 3/day. In 3 days together they complete 21 units, leaving 39 units. B finishes it in 39/3 = 13 more days.",
+      "16 days is the total duration from the start, not the remaining days after A leaves.",
+      "At B's rate of 1/20 per day, this duration does not finish the remaining work."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-q18",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Find remaining days to complete a task after one worker leaves",
+    "difficulty": "difficult",
+    "text": "A can finish a project in 12 days and B can finish it in 36 days. They work together for 5 days, after which A leaves. How many more days will B take to finish the remaining work?",
+    "options": [
+      "17 days",
+      "21 days",
+      "16 days",
+      "15 days"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. After 5 days together, only 16/36 of the work remains, which B completes in 16 days.\n\nB. Incorrect. 21 days is the total duration from the start, not the remaining days after A leaves.\n\nC. Correct. Take total work = 36 units. A does 3/day and B does 1/day. In 5 days together they complete 20 units, leaving 16 units. B finishes it in 16/1 = 16 more days.\n\nD. Incorrect. At B's rate of 1/36 per day, this duration does not finish the remaining work.",
+    "optionRationales": [
+      "After 5 days together, only 16/36 of the work remains, which B completes in 16 days.",
+      "21 days is the total duration from the start, not the remaining days after A leaves.",
+      "Take total work = 36 units. A does 3/day and B does 1/day. In 5 days together they complete 20 units, leaving 16 units. B finishes it in 16/1 = 16 more days.",
+      "At B's rate of 1/36 per day, this duration does not finish the remaining work."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-q19",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Find remaining days to complete a task after one worker leaves",
+    "difficulty": "difficult",
+    "text": "A can finish a project in 16 days and B can finish it in 20 days. They work together for 4 days, after which A leaves. How many more days will B take to finish the remaining work?",
+    "options": [
+      "12 days",
+      "15 days",
+      "10 days",
+      "11 days"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. After 4 days together, only 44/80 of the work remains, which B completes in 11 days.\n\nB. Incorrect. 15 days is the total duration from the start, not the remaining days after A leaves.\n\nC. Incorrect. At B's rate of 1/20 per day, this duration does not finish the remaining work.\n\nD. Correct. Take total work = 80 units. A does 5/day and B does 4/day. In 4 days together they complete 36 units, leaving 44 units. B finishes it in 44/4 = 11 more days.",
+    "optionRationales": [
+      "After 4 days together, only 44/80 of the work remains, which B completes in 11 days.",
+      "15 days is the total duration from the start, not the remaining days after A leaves.",
+      "At B's rate of 1/20 per day, this duration does not finish the remaining work.",
+      "Take total work = 80 units. A does 5/day and B does 4/day. In 4 days together they complete 36 units, leaving 44 units. B finishes it in 44/4 = 11 more days."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  },
+  {
+    "id": "ssc:mts-2025-m04-q20",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Find remaining days to complete a task after one worker leaves",
+    "difficulty": "difficult",
+    "text": "A can finish a project in 20 days and B can finish it in 40 days. They work together for 3 days, after which A leaves. How many more days will B take to finish the remaining work?",
+    "options": [
+      "34 days",
+      "31 days",
+      "30 days",
+      "32 days"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 34 days is the total duration from the start, not the remaining days after A leaves.\n\nB. Correct. Take total work = 40 units. A does 2/day and B does 1/day. In 3 days together they complete 9 units, leaving 31 units. B finishes it in 31/1 = 31 more days.\n\nC. Incorrect. At B's rate of 1/40 per day, this duration does not finish the remaining work.\n\nD. Incorrect. After 3 days together, only 31/40 of the work remains, which B completes in 31 days.",
+    "optionRationales": [
+      "34 days is the total duration from the start, not the remaining days after A leaves.",
+      "Take total work = 40 units. A does 2/day and B does 1/day. In 3 days together they complete 9 units, leaving 31 units. B finishes it in 31/1 = 31 more days.",
+      "At B's rate of 1/40 per day, this duration does not finish the remaining work.",
+      "After 3 days together, only 31/40 of the work remains, which B completes in 31 days."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-04"
+  }
+]

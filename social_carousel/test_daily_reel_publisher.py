@@ -12,7 +12,7 @@ from publisher import fresh_state,remember_questions
 from question_bank import load_bank
 from fact_bank import load_facts
 from daily_reel_event import (validate,Trigger,REPOSITORY,REPO_ID,OWNER_ID,OWNER_LOGIN,
-                              ISSUE,WORKFLOW_REF,CRONS,LEGACY_CRONS,FIRST_DAY,TZ)
+                              ISSUE,WORKFLOW_REF,CRONS,LEGACY_CRONS,THREE_REEL_CRONS,FIRST_DAY,TZ)
 import daily_reel_publisher as p
 
 DAY=dt.date(2026,12,29)
@@ -46,7 +46,7 @@ class DailyGateTests(unittest.TestCase):
         with self.assertRaises(ValueError):validate({"schedule":"45 14 * * *"},NOW,ENV)
         with self.assertRaises(ValueError):validate({"schedule":"30 14 * * *","repository":{**repository(),"fork":True}},NOW,ENV)
     def test_date_effective_slots_and_no_wrong_day_route(self):
-        for day,crons in ((DAY,LEGACY_CRONS),(dt.date(2026,12,31),CRONS)):
+        for day,crons in ((DAY,LEGACY_CRONS),(dt.date(2026,12,31),CRONS),(dt.date(2027,1,1),THREE_REEL_CRONS)):
             for cron,hour in crons.items():
                 now=dt.datetime.combine(day,dt.time(hour,5),tzinfo=TZ)
                 trigger=validate({"schedule":cron},now,ENV)
@@ -68,6 +68,22 @@ class DailyGateTests(unittest.TestCase):
                 self.assertEqual(validate(data,after,RECOVER_ENV).slot,f"reel-{day.isoformat()}-{hour:02d}")
             else:
                 with self.assertRaises(ValueError):validate(data,after,RECOVER_ENV)
+    def test_three_reel_epoch_exact_types_and_delayed_recovery(self):
+        from schedule_profile import THREE_REELS_CUTOVER,reel_kind
+        old=THREE_REELS_CUTOVER-dt.timedelta(days=1)
+        for day,hour,kind in ((old,18,"clinical_mcq_reel"),(old,20,"mcq_reel"),(old,22,"concept_reel"),
+                              (THREE_REELS_CUTOVER,6,"mcq_reel"),(THREE_REELS_CUTOVER,16,"clinical_mcq_reel"),(THREE_REELS_CUTOVER,20,"concept_reel")):
+            self.assertEqual(reel_kind(day,hour),kind)
+            stamp=dt.datetime.combine(day,dt.time(hour,5),tzinfo=TZ)
+            cron=f"30 {(hour-6)%24} * * *"
+            data=recovery();data["comment"].update(body=f"reel-recover {day.isoformat()} {hour:02d}",created_at=stamp.isoformat(),updated_at=stamp.isoformat())
+            self.assertEqual(validate({"schedule":cron},stamp,ENV).slot,f"reel-{day.isoformat()}-{hour:02d}")
+            self.assertEqual(validate(data,stamp+dt.timedelta(days=2),RECOVER_ENV).slot,f"reel-{day.isoformat()}-{hour:02d}")
+        for day,hour in ((old,16),(THREE_REELS_CUTOVER,18),(THREE_REELS_CUTOVER,22)):
+            stamp=dt.datetime.combine(day,dt.time(hour,5),tzinfo=TZ)
+            data=recovery();data["comment"].update(body=f"reel-recover {day.isoformat()} {hour:02d}",created_at=stamp.isoformat(),updated_at=stamp.isoformat())
+            with self.assertRaises(ValueError):validate({"schedule":f"30 {(hour-6)%24} * * *"},stamp,ENV)
+            with self.assertRaises(ValueError):validate(data,stamp+dt.timedelta(days=2),RECOVER_ENV)
     def test_wrong_runner_context_rejected(self):
         for key,val in (("GITHUB_EVENT_NAME","workflow_dispatch"),("GITHUB_EVENT_NAME","push"),
                         ("GITHUB_EVENT_NAME","pull_request"),("GITHUB_REF","refs/heads/other"),

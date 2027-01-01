@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "rubric": "weighted-five-factor-v1",
+  "sourceCommit": "f33124e8c7cc6ce6b15281f7e867ac16685cbded",
+  "reviews": [
+    {
+      "family": "railway",
+      "sourceId": "rrb-level1-cen09-2025-cbt-mock-01",
+      "sourcePath": "content/railway/mocks/rrb-level1-cen09-2025-cbt-mock-01/manifest.json",
+      "sourceDigest": "b9f7689c09bdefe91c97d0bffefbae0e52d46efd42cd3f806c7ebf046b3b592f",
+      "sourceFiles": [
+        {
+          "path": "content/railway/mocks/rrb-level1-cen09-2025-cbt-mock-01/manifest.json",
+          "sha256": "b9f7689c09bdefe91c97d0bffefbae0e52d46efd42cd3f806c7ebf046b3b592f"
+        },
+        {
+          "path": "content/railway/mocks/rrb-level1-cen09-2025-cbt-mock-01/science.json",
+          "sha256": "9127f321c56d1c9e3d2e14fc66cd007d30aff779fce01bcd73f1209bbccaca77"
+        },
+        {
+          "path": "content/railway/mocks/rrb-level1-cen09-2025-cbt-mock-01/quant.json",
+          "sha256": "39ed03d95ca8d07b9b04ebd19ec80347f67a93bb00bdebef5d8a6f671c357496"
+        },
+        {
+          "path": "content/railway/mocks/rrb-level1-cen09-2025-cbt-mock-01/reasoning.json",
+          "sha256": "7fd10dd40fe68110980845d79da9f29b3d173819328aa6613858d3ce10a97ef9"
+        },
+        {
+          "path": "content/railway/mocks/rrb-level1-cen09-2025-cbt-mock-01/general-awareness.json",
+          "sha256": "a11c910c3f0f2937ad4086b70446962ae33da45527646812e320f53396baf6c7"
+        },
+        {
+          "path": "content/railway/profile.json",
+          "sha256": "04c699c08ca0d29895a0d1caaf861b20bc0723753221f7af7ecddbb1bde4db41"
+        }
+      ],
+      "level": "L2",
+      "confidence": "medium",
+      "dimensions": {
+        "conceptualComplexity": 2,
+        "itemDifficulty": 2,
+        "timeDemand": 3,
+        "multiStepReasoning": 2,
+        "distractorComplexity": 2
+      },
+      "weightedScore": 2.2,
+      "evidence": {
+        "items": 100,
+        "itemMix": {
+          "easy": 45,
+          "medium": 45,
+          "difficult": 10
+        },
+        "pattern": "Earlier RRB CEN 09/2025 Level 1 CBT: 100 questions, 90 minutes, one window, +1/-1/3/0.",
+        "reviewNotes": [
+          "Independent whole-paper review covered all 100 stems and 400 English/Hindi choices. No measured candidate performance; editorial level relative to Level 1 CBT.",
+          "45 easy, 45 medium and 10 difficult items. Many direct factual and one-step reasoning questions favor a foundation paper rather than forcing a higher label.",
+          "S08 resistivity compares dimensions; S25 simplified nephron model computes concentration change; both replace overlapping SSC learning objectives.",
+          "Q15 reflection symmetry is a direct geometry distinction; Q21 ticket receipts is a short two-category arithmetic calculation; Q22 tank phases and Q24 inclusion-exclusion require more steps.",
+          "R22 tests compatible task-choice constraints rather than an existing syllogism; R28–R30 require toggles, permutations and successive percentages.",
+          "90 minutes for 100 items yields 54 seconds per question, moderately demanding even with one overall window. Independently verified 45/45/10 and exact answer balance unchanged."
+        ]
+      }
+    }
+  ]
+}

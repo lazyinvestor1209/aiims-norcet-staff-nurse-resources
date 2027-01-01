@@ -1,0 +1,1291 @@
+{
+  "schema": 1,
+  "kind": "nursing-json-master-section",
+  "paperId": "norcet-mains-new-year-2027-special",
+  "version": 1,
+  "section": 3,
+  "minutes": 45,
+  "state": "reviewed-release",
+  "questions": [
+    {
+      "id": "norcet-mains-new-year-2027-special-q081",
+      "chapter": "Community-Health-Nursing",
+      "topic": "SSBSK Well Baby session complements scheduled contacts",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A worker suggests cancelling scheduled home contacts for families whose young children attend the monthly village health, sanitation and nutrition day Well-Baby Session. Under India's SSBSK 2026 framework, which clarification is correct?",
+      "options": {
+        "A": "Replace all scheduled home visits for every attending child",
+        "B": "Replace facility follow-up only for at-risk children",
+        "C": "Keep prescribed home and facility visits as well; the session adds a contact point",
+        "D": "Use the session only for children who have already been referred"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Home visits remain part of the programme pathway.",
+        "B": "At-risk children may need more rather than fewer contacts.",
+        "C": "The session adds community assessment and reinforces follow-up rather than replacing scheduled contacts.",
+        "D": "Well-Baby sessions are for all eligible children in the catchment area."
+      },
+      "references": [
+        {
+          "sourceId": "s3-81",
+          "url": "https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf#page=64",
+          "title": "NHM SSBSK Operational Guidelines",
+          "date": "2026",
+          "scope": "Well-Baby Sessions additional contact",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q082",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Child-friendly fixed-dose tuberculosis formulations",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A child with drug-susceptible TB receives a clinician-selected fixed-dose combination in a dispersible tablet instead of several separate tablets. Which advantage of this formulation is described by WHO?",
+      "options": {
+        "B": "It simplifies administration and reduces selective omission of individual medicines",
+        "A": "It guarantees that the child will never develop an adverse reaction",
+        "C": "It means no treatment follow-up is required",
+        "D": "It permits any household member to choose a different medicine combination"
+      },
+      "answer": "B",
+      "rationales": {
+        "B": "WHO explains that child-friendly fixed-dose combinations simplify treatment and reduce the risk of selective non-adherence to individual medicines.",
+        "A": "A formulation does not eliminate adverse effects.",
+        "C": "Follow-up and adherence support remain important.",
+        "D": "A regimen is selected by the clinical team and cannot be improvised by caregivers."
+      },
+      "references": [
+        {
+          "sourceId": "who-tb-child-formulation",
+          "url": "https://tbksp.who.int/en/node/2145",
+          "title": "WHO TB Knowledge Sharing: drug-susceptible TB formulations for children and adolescents",
+          "date": "undated",
+          "scope": "Advantages of child-friendly fixed-dose combination formulations",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q083",
+      "chapter": "Perioperative-Nursing",
+      "topic": "Postoperative analgesic route proportional to patient ability",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "Two adults have identical moderate-to-severe immediate postoperative pain. One is tolerating oral medicines and drinks; the other cannot take anything orally. Their care teams follow NICE NG180 and no drug-specific contraindication is known. Which plan aligns with that approach?",
+      "options": {
+        "A": "Consider a long-acting oral opioid for both regardless of oral intake",
+        "B": "Use intravenous analgesia for both solely because they are postoperative",
+        "C": "Treat the first immediately but defer analgesia for the second",
+        "D": "Oral immediate-release opioid for first; PCA or continuous epidural for second if appropriate"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Long-acting oral treatment is not the advised immediate strategy; one cannot take oral drugs.",
+        "B": "Parenteral therapy is not required solely due to recent surgery.",
+        "C": "Analgesia should be planned using a feasible route rather than withheld.",
+        "D": "The guideline uses oral immediate-release opioids when appropriate and considers PCA or epidural for those unable to take oral opioids."
+      },
+      "references": [
+        {
+          "sourceId": "s3-83",
+          "url": "https://www.nice.org.uk/guidance/ng180/resources/perioperative-care-in-adults-pdf-66142014963397#page=13",
+          "title": "NICE NG180 Perioperative care in adults",
+          "date": "2020",
+          "scope": "Immediate postoperative opioid route",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q084",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Intravenous glucose maximum volume for severe paediatric hypoglycaemia",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A 20-kg child with type 1 diabetes has severe hypoglycaemia in hospital and rapid IV access is available. NICE NG18 permits up to 500 mg/kg using 10% IV glucose. Under the stated ceiling, what is the maximum volume?",
+      "options": {
+        "A": "10 mL",
+        "B": "50 mL",
+        "C": "100 mL",
+        "D": "200 mL"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Ten millilitres contains 1,000 mg, one tenth of the stated maximum.",
+        "B": "Fifty millilitres contains 5,000 mg, half the stated maximum.",
+        "C": "10% glucose contains 100 mg/mL. The ceiling is 500 mg/kg×20 kg=10,000 mg, which equals 100 mL.",
+        "D": "Two hundred millilitres provides 20,000 mg and exceeds the stated ceiling."
+      },
+      "references": [
+        {
+          "sourceId": "s3-84",
+          "url": "https://www.nice.org.uk/guidance/ng18/resources/diabetes-type-1-and-type-2-in-children-and-young-people-diagnosis-and-management-pdf-1837278149317#page=28",
+          "title": "NICE NG18 Diabetes in children and young people",
+          "date": "2015, updated 2023",
+          "scope": "Maximum dose with 10% IV glucose",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q085",
+      "chapter": "Endocrine-System",
+      "topic": "Ongoing symptoms in treated primary hypothyroidism",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult with primary hypothyroidism remains symptomatic after starting prescribed levothyroxine. The clinician plans further laboratory review. Under NICE NG145, which tests may be considered rather than measuring TSH alone?",
+      "options": {
+        "A": "Free thyroxine (FT4) and TSH",
+        "B": "Serum troponin and TSH only",
+        "C": "Only cortisol, without reviewing thyroid function",
+        "D": "No further assessment even when symptoms persist"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Persistent symptoms can justify FT4 measurement in addition to TSH.",
+        "B": "Troponin is not the recommended supplementary thyroid test.",
+        "C": "Cortisol does not replace indicated thyroid assessment.",
+        "D": "Persistent symptoms warrant appropriate reassessment."
+      },
+      "references": [
+        {
+          "sourceId": "s3-85",
+          "url": "https://www.nice.org.uk/guidance/ng145/resources/thyroid-disease-ssessment-and-management-pdf-66141781496773#page=13",
+          "title": "NICE NG145 Thyroid disease",
+          "date": "2019, updated 2023",
+          "scope": "1.4.4",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q086",
+      "chapter": "Respiratory-System",
+      "topic": "Nebulizer reservoir water sterility",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A respiratory treatment trolley is being restocked in a hospital without a known waterborne outbreak. A nurse finds a container labeled distilled but explicitly non-sterile water for a nebulizing equipment reservoir. Which infection-control action is appropriate under CDC healthcare Legionella guidance?",
+      "options": {
+        "A": "Use sterile water for filling and cleaning the reservoir as indicated, not merely distilled non-sterile water",
+        "B": "Use distilled water without regard to sterility because no outbreak has been declared",
+        "C": "Use water from the nearest patient-room sink",
+        "D": "Add approved medication to the non-sterile water to make it sterile"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "For respiratory equipment intended for nebulization, CDC specifies sterile water even without an outbreak; distillation alone does not establish sterility.",
+        "B": "Absence of an outbreak does not waive the requirement.",
+        "C": "Sink water may carry waterborne organisms and is not the specified sterile supply.",
+        "D": "Adding medicine does not establish sterility."
+      },
+      "references": [
+        {
+          "sourceId": "s3-86",
+          "url": "https://www.cdc.gov/investigate-legionella/php/healthcare-resources/control-measures.html",
+          "title": "CDC Implementing control measures in healthcare facilities",
+          "date": "2026",
+          "scope": "Sterile water in respiratory-equipment reservoirs",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q087",
+      "chapter": "Hepatobiliary-and-Pancreatic-System",
+      "topic": "Acute pancreatitis dietary restriction rationale",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient with acute pancreatitis is improving, has no vomiting and the team finds no reason to restrict food. A routine nil-by-mouth instruction remains from admission. Which action follows NICE NG104?",
+      "options": {
+        "A": "Keep all patients with pancreatitis fasting until discharge",
+        "B": "Allow oral food only after a fixed seven-day fasting period",
+        "C": "Clarify the outdated restriction and arrange suitable feeding as agreed",
+        "D": "Start parenteral nutrition solely because pancreatitis was diagnosed"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Pancreatitis does not require blanket fasting.",
+        "B": "A fixed seven-day period is not the recommended rule.",
+        "C": "Food should not be withheld routinely when there is no clinical reason; the team should set an appropriate plan.",
+        "D": "Parenteral nutrition is reserved for circumstances where appropriate enteral feeding fails or is contraindicated."
+      },
+      "references": [
+        {
+          "sourceId": "s3-87",
+          "url": "https://www.nice.org.uk/guidance/ng104/evidence/full-guideline-pdf-6535536157#page=17",
+          "title": "NICE NG104 Pancreatitis",
+          "date": "2018",
+          "scope": "Nutrition support for acute pancreatitis",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q088",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "topic": "Thrombophilia testing after transiently provoked clot",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult's recent DVT followed major surgery with a documented transient risk factor. The clinician has confirmed this was a provoked event under NICE NG158. A routine inherited thrombophilia panel is suggested without a new indication. Which response is appropriate?",
+      "options": {
+        "A": "Request the panel for every provoked clot without review",
+        "B": "Stop anticoagulation solely to obtain the panel immediately",
+        "C": "Extend anticoagulant therapy indefinitely only to enable repeated testing",
+        "D": "Clarify the request because testing is not recommended solely after a provoked clot"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Routine panels in this setting are not the specified pathway.",
+        "B": "Interrupting treatment without a clinical plan could be unsafe and is not justified by this test.",
+        "C": "Treatment duration depends on clot and bleeding risk, not convenience of testing.",
+        "D": "The guideline advises against thrombophilia testing just because someone has had provoked VTE."
+      },
+      "references": [
+        {
+          "sourceId": "s3-88",
+          "url": "https://www.nice.org.uk/guidance/ng158/resources/venous-thromboembolic-diseases-diagnosis-management-and-thrombophilia-testing-pdf-66141847001797#page=28",
+          "title": "NICE NG158 Venous thromboembolic diseases",
+          "date": "2020, updated 2023",
+          "scope": "Recommendation 1.9.2",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q089",
+      "chapter": "Endocrine-System",
+      "topic": "Paediatric subclinical hyperthyroidism review",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A clinically well 15-year-old has confirmed subclinical hyperthyroidism. The team is considering follow-up in the NICE NG145 framework. Which principle applies to children and young people?",
+      "options": {
+        "A": "Specialist advice is considered only after age 18",
+        "B": "Consider seeking specialist advice for all children and young people with this condition",
+        "C": "No follow-up is needed while free thyroid hormones are in range",
+        "D": "Apply the adult TSH pattern without considering age-specific guidance"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "The age-specific recommendation explicitly covers children and young people.",
+        "B": "NICE specifically recommends considering specialist advice for all young patients with subclinical hyperthyroidism.",
+        "C": "Subclinical findings can still warrant assessment.",
+        "D": "The adult approach has distinct criteria and should not be automatically applied to children."
+      },
+      "references": [
+        {
+          "sourceId": "s3-89",
+          "url": "https://www.nice.org.uk/guidance/ng145/resources/thyroid-disease-ssessment-and-management-pdf-66141781496773#page=25",
+          "title": "NICE NG145 Thyroid disease",
+          "date": "2019, updated 2023",
+          "scope": "Recommendation 1.8.2",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q090",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "topic": "Reserve oxygen planning for mechanically ventilated transfer",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A simulated adult critical-care transfer lasts 25 minutes between care areas: for 15 minutes the prescribed system consumes 4 L/min for ventilation, and for 10 minutes it consumes 6 L/min. The training ventilator itself uses 1 L/min throughout. A cylinder contains 340 L usable oxygen. The Royal Cornwall transfer-policy exercise sets the total supply target at twice the predicted journey demand. Which assessment is correct for these fictional values?",
+      "options": {
+        "A": "290 L target; 50 L above target",
+        "B": "240 L target; 100 L above target",
+        "C": "145 L target; 195 L above target",
+        "D": "350 L target; 10 L below target"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Demand is 15×(4+1)+10×(6+1)=145 L. The total target is 290 L; the available cylinder contains 50 L more. Actual transfers require the clinical team to validate oxygen equipment, projected consumption, delays, reserve and the complete transfer plan; arithmetic alone is not transfer clearance.",
+        "B": "This omits the extra 1 L/min for ventilator operation.",
+        "C": "This is estimated journey demand, not the specified twice-demand total target.",
+        "D": "This applies the higher flow to the entire journey instead of using both specified interval demands."
+      },
+      "references": [
+        {
+          "sourceId": "rcht-transfer-oxygen",
+          "url": "https://doclibrary-rcht.cornwall.nhs.uk/DocumentsLibrary/RoyalCornwallHospitalsTrust/Clinical/CorporateClinical/SafeTransferOfPatientsBetweenCareAreasOrHospitalsPolicy.pdf#page=34",
+          "title": "Royal Cornwall Hospitals NHS Trust Safe Transfer of Patients Between Care Areas or Hospitals Policy V5.1",
+          "date": "2025",
+          "scope": "Appendix 6: cylinder contents / flow; reserve of twice predicted journey requirement and additional ventilator gas use; scenario values synthetic",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q091",
+      "chapter": "Neurological-System",
+      "topic": "Integrated multiple sclerosis diagnosis",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult with a focal neurological episode has MRI changes suggestive of multiple sclerosis, but clinical and laboratory information is incomplete. Under NICE NG220, what diagnostic approach is appropriate?",
+      "options": {
+        "A": "Use MRI findings alone without further specialist assessment",
+        "B": "Use fatigue alone without completing neurological assessment",
+        "C": "Exclude the diagnosis solely because some results are pending",
+        "D": "Integrate clinical, MRI and lab findings using current McDonald criteria"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Imaging findings need interpretation with clinical evidence.",
+        "B": "Fatigue is nonspecific and cannot establish the diagnosis.",
+        "C": "Incomplete assessment requires further specialist review.",
+        "D": "This combines the evidence required for specialist diagnosis."
+      },
+      "references": [
+        {
+          "sourceId": "s3-91",
+          "url": "https://www.nice.org.uk/guidance/ng220/resources/multiple-sclerosis-in-adults-management-pdf-66143828948677#page=7",
+          "title": "NICE NG220 Multiple sclerosis in adults",
+          "date": "2022, updated 2026",
+          "scope": "1.1.6",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q092",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "topic": "Avoid pethidine in painful sickle cell episode",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is admitted with acute painful sickle cell disease. Which pain-management action should the nurse specifically query under NICE CG143?",
+      "options": {
+        "A": "Use an age-appropriate pain scale",
+        "B": "Reassess pain after analgesia",
+        "C": "Administer a prescribed strong opioid for severe pain when appropriate",
+        "D": "Offer pethidine to treat the painful episode"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Assessment identifies pain severity and helps monitor response.",
+        "B": "Reassessment helps to guide appropriate pain management.",
+        "C": "Such agents may be indicated following assessment.",
+        "D": "NICE specifically advises against pethidine in acute painful sickle cell episodes."
+      },
+      "references": [
+        {
+          "sourceId": "s3-92",
+          "url": "https://www.nice.org.uk/guidance/cg143/evidence/full-guideline-pdf-186634333#page=79",
+          "title": "NICE CG143 Sickle cell disease: managing acute painful episodes in hospital",
+          "date": "2012",
+          "scope": "1.1.11",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q093",
+      "chapter": "Musculoskeletal-System",
+      "topic": "MRI after CT when spinal cord signs persist",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult has neurological abnormalities after trauma that could arise from spinal cord injury. CT does not show an explanation, and the clinical team follows NICE NG41. Which additional imaging should the nurse anticipate facilitating?",
+      "options": {
+        "A": "MRI after CT despite the lack of an explanatory CT finding",
+        "B": "No further assessment because a CT result is always definitive for spinal cord injury",
+        "C": "Only repeat a limb radiograph unrelated to the deficit",
+        "D": "Delay neurological review until outpatient physiotherapy"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "MRI can evaluate cord and soft tissue abnormalities even when no explanatory abnormality appears on CT.",
+        "B": "CT is not sufficient to rule out every potential cord injury.",
+        "C": "A limb radiograph does not address suspected cord involvement.",
+        "D": "Persistent neurological signs require appropriate acute assessment."
+      },
+      "references": [
+        {
+          "sourceId": "s3-93",
+          "url": "https://www.nice.org.uk/guidance/ng41/chapter/Recommendations",
+          "title": "NICE NG41 Spinal injury",
+          "date": "2016",
+          "scope": "MRI following CT for spinal cord-related neurological abnormality",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q094",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
+      "topic": "Unscheduled bleeding after systemic HRT time windows",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "Under NICE NG23 updated in 2026, three people with a uterus report light unscheduled vaginal bleeding. P started systemic HRT eight weeks ago; Q has used it for a year but changed dose two months ago; R's unchanged systemic HRT began nine months ago. No additional alarm features are reported. Which lies beyond the specified common side-effect time window and needs prompt medical help on that basis?",
+      "options": {
+        "A": "R only",
+        "B": "P and Q only",
+        "C": "Q only",
+        "D": "None, because bleeding is expected indefinitely with systemic HRT"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Bleeding may be common within the first six months of systemic HRT or within three months of dose/preparation change. R is beyond both. P and Q still need appropriate discussion and assessment.",
+        "B": "P and Q are within the specified windows; R's later bleeding needs prompt review.",
+        "C": "Q is within three months after the dose change.",
+        "D": "Unscheduled bleeding beyond the defined windows should not be dismissed."
+      },
+      "references": [
+        {
+          "sourceId": "s3-94",
+          "url": "https://www.nice.org.uk/guidance/ng23/resources/menopause-diagnosis-and-management-pdf-%201837330217413#page=46",
+          "title": "NICE NG23 Menopause",
+          "date": "2015, amended 2026",
+          "scope": "Recommendation 1.8.4",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q095",
+      "chapter": "Eye-and-ENT-Nursing",
+      "topic": "Glaucoma SLT initial pathway exception",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult has newly diagnosed nonadvanced chronic open-angle glaucoma associated with pigment dispersion syndrome. The ophthalmology team follows NICE NG81. Which point is relevant when reviewing a proposed automatic initial 360-degree selective laser trabeculoplasty (SLT) offer?",
+      "options": {
+        "A": "Make the initial SLT offer mandatory despite pigment dispersion",
+        "B": "The recommended initial SLT offer excludes pigment dispersion cases",
+        "C": "Dispense with intraocular pressure follow-up in pigment dispersion",
+        "D": "Exclude topical therapy in all patients with pigment dispersion"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "It is specifically excluded from the routine offer pathway.",
+        "B": "The default initial 360-degree SLT recommendation excludes this associated syndrome; treatment needs individual ophthalmology assessment.",
+        "C": "Pressure and clinical follow-up remain important.",
+        "D": "The diagnosis does not itself rule out all topical options."
+      },
+      "references": [
+        {
+          "sourceId": "s3-95",
+          "url": "https://www.nice.org.uk/guidance/ng81/resources/visual-summary-management-options-for-people-with-chronic-open-angle-glaucoma-pdf-10949840461#page=1",
+          "title": "NICE NG81 Chronic open-angle glaucoma management",
+          "date": "2022",
+          "scope": "Initial SLT offer and pigment dispersion exception",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q096",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
+      "topic": "Oxybutynin formulation risk in frail older women",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A frail 83-year-old woman with urinary urgency and previous episodes of sudden confusion is prescribed immediate-release oxybutynin. Under NICE NG123, which issue should the nurse raise with the prescriber before administration?",
+      "options": {
+        "A": "Immediate-release oxybutynin is preferred in all older women",
+        "B": "Only the dose time needs review, because confusion does not affect drug selection",
+        "C": "Switch to twice the immediate-release dose to reduce visits",
+        "D": "This formulation is not advised for older women at increased risk of rapid physical or mental deterioration"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Age-related vulnerability and medication effects need to be considered.",
+        "B": "Risk of mental deterioration is relevant to the drug choice.",
+        "C": "Higher dose may increase adverse effects and is not justified.",
+        "D": "NICE specifically advises against immediate-release oxybutynin in the described higher-risk older women."
+      },
+      "references": [
+        {
+          "sourceId": "s3-96",
+          "url": "https://www.nice.org.uk/guidance/ng123/resources/urinary-incontinence-and-pelvic-organ-prolapse-in-women-management-pdf-66141657205189#page=24",
+          "title": "NICE NG123 Urinary incontinence and pelvic organ prolapse",
+          "date": "2019",
+          "scope": "Recommendation 1.4.29",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q097",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
+      "topic": "Unregulated menopause preparations",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A woman considering an unregulated plant preparation for menopause-associated symptoms believes all natural products have identical purity and safety. Which counselling is appropriate under NICE NG23?",
+      "options": {
+        "A": "Quality and safety vary; discuss potential interactions with the team",
+        "B": "Assume natural products are safe without checking constituent ingredients",
+        "C": "Omit herbal supplements when reporting medicines to the clinician",
+        "D": "Assume all preparations of a given herb have equivalent purity"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Natural origin does not guarantee purity or safety.",
+        "B": "They can have adverse effects and interactions.",
+        "C": "The team needs to know about potentially interacting products.",
+        "D": "Formulations can vary in content and quality."
+      },
+      "references": [
+        {
+          "sourceId": "s3-97",
+          "url": "https://www.nice.org.uk/guidance/ng23/resources/menopause-diagnosis-and-management-pdf-%201837330217413#page=13",
+          "title": "NICE NG23 Menopause: identification and management",
+          "date": "2015, updated 2024",
+          "scope": "1.4.6–1.4.7",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q098",
+      "chapter": "Perioperative-Nursing",
+      "topic": "Comparing preoperative ECG recommendations across surgery and ASA grades",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "The nurse is reviewing three adult elective surgical referrals using NICE NG45. Patient P is ASA 1, aged 69, undergoing major joint replacement; no ECG is available from the last year. Patient Q is ASA 3, undergoing minor skin lesion excision, with an ECG result from the last 6 months. Patient R is ASA 3, undergoing intermediate surgery. No extra individualized test indication has been identified. Which interpretation of the ECG table is correct?",
+      "options": {
+        "A": "Consider ECG for P; no routine repeat ECG is indicated for Q by that table; offer ECG for R",
+        "B": "Offer ECG routinely for all three because any elective surgery requires ECG",
+        "C": "Do not routinely offer ECG for P or R; consider a repeat ECG for Q solely because he is ASA 3",
+        "D": "Offer ECG for P and Q as mandatory and omit ECG for R because surgery is intermediate"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Major surgery in ASA 1 people over 65 without an ECG in the prior 12 months merits consideration; minor surgery in ASA 3/4 has a conditional rule if no ECG from past 12 months; intermediate ASA 3/4 merits an ECG offer. These tables guide test planning, not an independent nursing order.",
+        "B": "The table distinguishes surgery and ASA grade rather than recommending every ECG routinely.",
+        "C": "The age, prior ECG and grade-specific conditions are reversed here.",
+        "D": "The table specifies consideration, not mandatory testing in P, and an offer in R."
+      },
+      "references": [
+        {
+          "sourceId": "ng45-ecg-grade",
+          "url": "https://www.nice.org.uk/guidance/ng45/resources/routine-preoperative-tests-for-elective-surgery-pdf-1837454508997#page=11",
+          "title": "NICE NG45 Routine preoperative tests for elective surgery",
+          "date": "2016",
+          "scope": "Tables 1–3 pp11–14; ECG by procedure and ASA grade",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q099",
+      "chapter": "Perioperative-Nursing",
+      "topic": "Surgical hand decontamination across an operating list",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An operating team uses NICE NG125 for surgical hand decontamination. F is preparing for the first operation on the list, S for a subsequent operation with visibly clean hands, and T for a subsequent operation with visibly soiled hands. Which distinction should the circulating nurse expect under the cited guideline?",
+      "options": {
+        "A": "F, S and T may all use alcohol hand rub alone regardless of soiling",
+        "B": "F uses aqueous antiseptic solution; S may use alcohol rub or antiseptic solution; T uses antiseptic solution",
+        "C": "F and T may use alcohol rub alone; S requires aqueous antiseptic solution",
+        "D": "F uses ordinary water only; S and T need no hand decontamination if gloves are sterile"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "The cited method differs for the first operation and when hands are soiled.",
+        "B": "NICE specifies aqueous antiseptic surgical washing before the first procedure, including nail cleaning and visibly clean hands. For subsequent operations it permits either alcohol hand rub or antiseptic surgical solution, but soiled hands require washing again with antiseptic surgical solution. Follow the facility's approved procedure and product instructions.",
+        "C": "This reverses the conditions for alcohol hand rub under the cited guidance.",
+        "D": "Sterile gloves do not replace appropriate hand decontamination."
+      },
+      "references": [
+        {
+          "sourceId": "ng125-surgical-hand",
+          "url": "https://www.nice.org.uk/guidance/ng125/resources/surgical-site-infections-prevention-and-treatment-pdf-66141660564421#page=9",
+          "title": "NICE NG125 Surgical site infections: prevention and treatment",
+          "date": "2019, updated 2020",
+          "scope": "Recommendations 1.3.1 and 1.3.2: first/subsequent operation and visibly soiled hands",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q100",
+      "chapter": "Perioperative-Nursing",
+      "topic": "Skin closure option after caesarean birth",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An operating-room nurse is reviewing skin closure options with the maternity team following caesarean birth. Under NICE NG125, which alternative to staples may be considered to reduce superficial wound separation?",
+      "options": {
+        "A": "An uncovered incision without closure",
+        "B": "Unsecured gauze as the only closure",
+        "C": "Skin sutures",
+        "D": "Removal of all wound edges"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Leaving a planned incision open is not the specified closure option.",
+        "B": "Gauze does not provide surgical closure.",
+        "C": "The guideline considers sutures rather than staples for this outcome.",
+        "D": "Removing wound edges is not the suggested routine option."
+      },
+      "references": [
+        {
+          "sourceId": "s3-100",
+          "url": "https://www.nice.org.uk/guidance/ng125/resources/surgical-site-infectionsprevention-and-treatment-pdf-66141660564421#page=12",
+          "title": "NICE NG125 Surgical site infections",
+          "date": "2019, updated 2020",
+          "scope": "Recommendation 1.3.21",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q101",
+      "chapter": "Immunology-Allergy-and-Rheumatology",
+      "topic": "Distinguishing histories of allergy before vaccination",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A clinic uses CDC general vaccine best practices. Patient P reports a dermatologist-confirmed delayed contact reaction to neomycin, never anaphylaxis. Patient Q reports anaphylaxis after gelatin ingestion, and the planned vaccine contains gelatin. Patient R reports prior severe latex anaphylaxis and the available syringe packaging contains natural rubber latex. Which triage plan correctly distinguishes all three?",
+      "options": {
+        "A": "P: contraindicated; Q: routine vaccination; R: routine latex-containing package",
+        "B": "P: not contraindicated solely by contact reaction; Q: allergist review; R: avoid latex if possible and assess alternatives",
+        "C": "P: routine vaccination; Q and R: proceed without allergy assessment",
+        "D": "P: precaution for contact reaction; Q: challenge with gelatin vaccine; R: routine package"
+      },
+      "answer": "B",
+      "rationales": {
+        "B": "The CDC distinguishes delayed neomycin dermatitis from immediate severe allergy; previous gelatin anaphylaxis warrants allergy evaluation, and severe latex anaphylaxis requires avoiding natural-rubber packaging when feasible. Follow product-specific and local clinical guidance.",
+        "A": "This reverses which histories require clinical precautions.",
+        "C": "Immediate severe allergy is not equivalent to delayed local contact dermatitis.",
+        "D": "This proposes challenging a documented gelatin anaphylaxis and ignores severe latex anaphylaxis; both require appropriate expert clinical precautions, not routine testing by vaccination."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-allergy-triage",
+          "url": "https://www.cdc.gov/vaccines/hcp/imz-best-practices/preventing-managing-adverse-reactions.html",
+          "title": "CDC Preventing and Managing Adverse Reactions",
+          "date": "2026",
+          "scope": "Gelatin, neomycin and latex histories",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q102",
+      "chapter": "Infection-Control-and-Microbiology",
+      "topic": "Antiseptic selection in neonatal vascular access",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An NICU is reviewing PIVC insertion policy for a 32-week newborn. The supply list includes a chlorhexidine skin preparation with concentration above 2%. What is the relevant WHO 2024 caution?",
+      "options": {
+        "A": "Avoid preparations above 2% in neonates, particularly those below 36 weeks gestation, because of chemical dermatitis risk",
+        "B": "Use the highest available concentration exclusively to maximize skin protection",
+        "C": "Do not perform skin disinfection for preterm babies",
+        "D": "Dilute the preparation at the bedside without approved pharmacy or manufacturer instructions"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "WHO specifically cautions against chlorhexidine concentrations above 2% in neonates, particularly below 36 weeks, because of dermatitis risk.",
+        "B": "Increasing concentration may cause skin injury in this group.",
+        "C": "Appropriate skin disinfection remains necessary.",
+        "D": "Improvised dilution is not a substitute for an approved suitable product and protocol."
+      },
+      "references": [
+        {
+          "sourceId": "s3-102",
+          "url": "https://iris.who.int/bitstream/handle/10665/376722/9789240093829-eng.pdf#page=42",
+          "title": "WHO Peripheral catheter infection prevention guideline",
+          "date": "2024",
+          "scope": "Section 3.2.2 neonatal chlorhexidine caution",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q103",
+      "chapter": "Infection-Control-and-Microbiology",
+      "topic": "Visible site inspection independent of catheter dressing type",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A unit reviews peripheral IV dressing selection. A suitable dressing is sterile and remains securely attached. Which feature is important regardless of choosing occlusive or non-occlusive dressing under WHO 2024 guidance?",
+      "options": {
+        "A": "It hides the insertion site until catheter removal",
+        "B": "It automatically replaces assessment for infection",
+        "C": "It is selected only to match the patient's clothing",
+        "D": "It allows direct daily inspection of the insertion site"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Concealing the site obstructs clinical review.",
+        "B": "A dressing cannot substitute for inspection.",
+        "C": "Selection is guided by clinical requirements rather than appearance.",
+        "D": "WHO emphasises daily inspection of the insertion site for signs of possible infection with either dressing type."
+      },
+      "references": [
+        {
+          "sourceId": "s3-103",
+          "url": "https://iris.who.int/bitstream/handle/10665/376722/9789240093829-eng.pdf#page=66",
+          "title": "WHO Intravascular catheter infection prevention Part I",
+          "date": "2024",
+          "scope": "Section 3.2.10",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q104",
+      "chapter": "Pharmacology",
+      "topic": "Recognising a spontaneous pharmacovigilance report",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A nurse voluntarily sends a suspected medicine reaction report to the regional pharmacovigilance centre from ordinary clinical practice; no study or organised data-collection programme prompted the report. What reporting category does this illustrate?",
+      "options": {
+        "D": "Spontaneous reporting",
+        "A": "A randomised medicine trial",
+        "B": "A compulsory patient census",
+        "C": "An experimental dose-escalation study"
+      },
+      "answer": "D",
+      "rationales": {
+        "D": "A spontaneous report arises from a patient or healthcare professional's unsolicited notification of suspected medicine reactions outside organised study-based collection.",
+        "A": "No random allocation to treatment occurred.",
+        "B": "A census collects population data rather than a suspected drug reaction report.",
+        "C": "No experimental dose escalation occurred."
+      },
+      "references": [
+        {
+          "sourceId": "pvpi-spontaneous",
+          "url": "https://www.ipc.gov.in/PvPI/toolkit.html",
+          "title": "Indian Pharmacopoeia Commission: Pharmacovigilance toolkit",
+          "date": "undated",
+          "scope": "Definition of spontaneous adverse reaction reporting",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q105",
+      "chapter": "Nursing-Foundations",
+      "topic": "Single-lumen PICC selection when adequate",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient needs a peripherally inserted central catheter for a prescribed therapy that requires only one lumen. No additional indication is identified. What does WHO 2024 suggest for catheter selection?",
+      "options": {
+        "A": "Always choose the greatest available number of lumens",
+        "B": "Prefer a single lumen when it meets the clinical needs",
+        "C": "Choose multiple lumens solely to reserve them for hypothetical future use",
+        "D": "Base the number of lumens on the colour of the dressings"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Unnecessary additional lumens are not preferred.",
+        "B": "The guidance suggests single-lumen PICCs unless a specific reason warrants more lumens.",
+        "C": "A hypothetical need is not a specific current indication.",
+        "D": "Dressing colour does not determine vascular access requirements."
+      },
+      "references": [
+        {
+          "sourceId": "s3-105",
+          "url": "https://iris.who.int/bitstream/handle/10665/376722/9789240093829-eng.pdf#page=22",
+          "title": "WHO Intravascular catheter infection prevention Part I",
+          "date": "2024",
+          "scope": "Catheter selection recommendation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q106",
+      "chapter": "Pharmacology",
+      "topic": "Lithium interaction with self-selected NSAIDs",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A person taking prescribed lithium plans to purchase ibuprofen from a pharmacy for recurrent knee pain. Which counselling point should the psychiatric nurse emphasise?",
+      "options": {
+        "A": "Ibuprofen has no clinically relevant interaction with lithium",
+        "B": "Check with the treating team before using over-the-counter NSAIDs because of lithium interaction risk",
+        "C": "Taking both medicines at different times removes all interaction risk",
+        "D": "Increase the lithium dose to compensate for ibuprofen"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "There is an important interaction risk.",
+        "B": "NSAIDs can increase lithium exposure; the person should not self-select this combination.",
+        "C": "Separating administration times does not eliminate the renal mechanism of the interaction.",
+        "D": "Unsupervised dose increases may be dangerous."
+      },
+      "references": [
+        {
+          "sourceId": "s3-106",
+          "url": "https://www.nice.org.uk/guidance/cg185/resources/bipolar-disorder-pdf-250400467141#page=15",
+          "title": "NICE CG185 Bipolar disorder patient guidance",
+          "date": "2014, updated 2026",
+          "scope": "Taking lithium safely",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q107",
+      "chapter": "Mental-Health-Nursing",
+      "topic": "Smaller absolute antidepressant reductions from previous dose",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A prescriber and patient plan antidepressant withdrawal using proportional reductions, subject to symptoms and review. From 40 mg they agree two 50% reductions followed by two smaller 25% reductions from each preceding dose. Ignoring formulation rounding in this arithmetic example, what are the four planned doses?",
+      "options": {
+        "A": "20 mg, 10 mg, 0 mg, 0 mg",
+        "B": "20 mg, 10 mg, 7.5 mg, 5.625 mg",
+        "C": "20 mg, 10 mg, 5 mg, 2.5 mg",
+        "D": "30 mg, 20 mg, 15 mg, 10 mg"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Subtracting 25% of the original 40 mg at a later step does not follow the agreed preceding-dose method.",
+        "B": "The first two steps halve the preceding dose; the later steps retain 75% of 10 and then 7.5. Actual formulations and tolerability guide the clinical plan.",
+        "C": "The third and fourth steps incorrectly continue 50% reductions.",
+        "D": "These fixed reductions do not follow the agreed first two proportional steps."
+      },
+      "references": [
+        {
+          "sourceId": "s3-107",
+          "url": "https://www.nice.org.uk/guidance/ng222/resources/depression-in-adults-treatment-and-management-pdf-66143832307909#page=20",
+          "title": "NICE NG222 Depression in adults",
+          "date": "2022",
+          "scope": "Recommendation 1.4.16 proportional dose reduction",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q108",
+      "chapter": "Mental-Health-Nursing",
+      "topic": "Baseline ECG before antipsychotic in admitted patient",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A person is admitted to hospital with a first episode of psychosis. The team plans antipsychotic treatment and has no known personal cardiovascular disease history. Which baseline check should be offered under NICE CG178 on the basis of inpatient admission?",
+      "options": {
+        "A": "Routine echocardiogram in every inpatient",
+        "B": "Treadmill stress test before any assessment",
+        "C": "Electrocardiogram",
+        "D": "Coronary angiography before prescribing"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Routine echocardiography is not the stated requirement.",
+        "B": "A stress test is not the baseline screening method in this recommendation.",
+        "C": "Inpatient admission itself is one of the specified indications for offering baseline ECG before antipsychotic treatment.",
+        "D": "Invasive coronary angiography is not routinely required for this reason."
+      },
+      "references": [
+        {
+          "sourceId": "s3-108",
+          "url": "https://www.nice.org.uk/guidance/cg178/chapter/Recommendations",
+          "title": "NICE CG178 Psychosis and schizophrenia",
+          "date": "2014",
+          "scope": "Recommendation 1.3.6.2",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q109",
+      "chapter": "Mental-Health-Nursing",
+      "topic": "Monitor withdrawal and depressive recurrence together",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is undergoing an agreed gradual reduction of prescribed antidepressant treatment. At nurse follow-up, the patient reports both dizziness and worsening low mood. What should the planned assessment address?",
+      "options": {
+        "A": "Assume all symptoms represent relapse without considering withdrawal",
+        "B": "Assume withdrawal accounts for all mood changes and skip depression review",
+        "C": "Record dizziness only and ignore functional or mood change",
+        "D": "Review possible withdrawal symptoms and possible recurrence of depression, and involve the prescriber"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Withdrawal is a separate possibility and assessment should not presume a cause.",
+        "B": "Depression may recur and should remain part of monitoring.",
+        "C": "Mood and daily function are relevant safety and treatment outcomes.",
+        "D": "Both withdrawal and return of depressive symptoms need assessment during dose reduction."
+      },
+      "references": [
+        {
+          "sourceId": "s3-109",
+          "url": "https://www.nice.org.uk/guidance/ng222/resources/depression-in-adults-treatment-and-management-pdf-66143832307909#page=20",
+          "title": "NICE NG222 Depression in adults",
+          "date": "2022",
+          "scope": "Recommendation 1.4.17",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q110",
+      "chapter": "Infection-Control-and-Microbiology",
+      "topic": "Separating medical cooling from consumption ice",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A ward needs to keep a sealed medical solution cold according to its storage instructions. Staff suggest using ice from the open ice bin reserved for patient drinks. What does CDC environmental infection-control guidance advise?",
+      "options": {
+        "A": "Store medical solutions in the open bin reserved for drinking ice",
+        "B": "Use drinking ice directly even when container contamination is suspected",
+        "C": "Use designated medical cooling equipment; keep consumption ice separate",
+        "D": "Apply frozen storage to all medical solutions regardless of instructions"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Shared drinking ice is not the specified medical cooling method.",
+        "B": "Contaminated cooling material creates additional infection risk.",
+        "C": "CDC advises against storing pharmaceuticals or medical solutions on ice designed for consumption; use sterile ice or purpose-made cooling equipment as appropriate and follow storage instructions.",
+        "D": "Medicines have individual storage requirements, and freezing can damage many products."
+      },
+      "references": [
+        {
+          "sourceId": "s3-110",
+          "url": "https://www.cdc.gov/infection-control/hcp/environmental-control/recommendations.html",
+          "title": "CDC Environmental infection control: Recommendations",
+          "date": "2003, current web 2024",
+          "scope": "Water/ice recommendations for cooling pharmaceuticals and medical solutions",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q111",
+      "chapter": "Gastrointestinal-System",
+      "topic": "Interpreting paired symptoms and hydrogen breath changes after a lactose challenge",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "Three adult diagnostic records are reviewed after standardized lactose breath testing. Patient P has rising breath hydrogen and worsening abdominal symptoms. Patient Q has rising breath hydrogen without symptoms. Patient R reports discomfort but has no rise in measured hydrogen. Which interpretation best distinguishes the records using the NIDDK explanation of the test?",
+      "options": {
+        "A": "P and Q: confirmed symptomatic intolerance; R: confirmed milk allergy",
+        "B": "P: intolerance supported; Q: malabsorption without symptoms; R: symptoms alone inconclusive",
+        "C": "P: symptoms exclude the diagnosis; Q: intolerance confirmed; R: normal despite symptoms",
+        "D": "P, Q and R: equivalent diagnostic findings because each drank lactose"
+      },
+      "answer": "B",
+      "rationales": {
+        "B": "The test evaluates lactose digestion using breath hydrogen and simultaneously assesses symptoms; a rise together with worsening symptoms supports a clinical diagnosis. Discordant results require interpretation by the clinician.",
+        "A": "A hydrogen rise without symptoms does not prove symptomatic intolerance, and R's discomfort does not prove allergy.",
+        "C": "Symptoms do not exclude P's diagnosis; Q's asymptomatic gas rise does not prove intolerance and R's symptom-only result requires clinical interpretation.",
+        "D": "The option treats all results as equivalent despite different observed breath hydrogen and symptom patterns."
+      },
+      "references": [
+        {
+          "sourceId": "niddk-lactose-breath",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/diagnosis",
+          "title": "NIDDK Diagnosis of Lactose Intolerance",
+          "date": "2018-02",
+          "scope": "Interpretation of hydrogen breath testing and symptoms",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q112",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "topic": "Eye assessment following trauma in sickle cell trait",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A young adult with confirmed sickle cell trait sustains a blunt eye injury while playing sport. The eye looks mildly bruised and the patient asks if the trait is relevant. Which response by the nurse is safest?",
+      "options": {
+        "C": "Explain the trait to the treating team and arrange prompt specialist eye assessment",
+        "A": "Reassure him that sickle cell trait rules out complications from eye injury",
+        "B": "Wait until vision is completely lost before referral",
+        "D": "Advise that his blood condition matters only for inherited disorders in children"
+      },
+      "answer": "C",
+      "rationales": {
+        "C": "CDC notes that eye injury in people with sickle cell trait may be followed by bleeding and increased intraocular pressure, so prompt examination is important.",
+        "A": "Trait does not eliminate that risk.",
+        "B": "Waiting for profound visual loss can delay needed care.",
+        "D": "Trait has implications beyond inheritance in some clinical circumstances."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-sct-eye",
+          "url": "https://www.cdc.gov/sickle-cell/sickle-cell-trait/",
+          "title": "CDC What Is Sickle Cell Trait?",
+          "date": "2024",
+          "scope": "Eye injury complications and prompt assessment",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q113",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Hypernatraemia during intravenous fluid therapy",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "Two children develop hypernatraemia during IV fluid therapy. Reviewing serial sodium values (mmol/L) at 0, 8 and 24 hours: X = 166, 159, 154; Y = 165, 159, 152. Under NICE NG29, which interpretation of the full first-day trend and next nursing response is appropriate?",
+      "options": {
+        "A": "Both exceed the daily limit; escalate both solely on this calculation",
+        "B": "Y exceeds the limit and requires prompt review; X meets the stated daily limit but still needs monitoring",
+        "C": "Neither exceeds the limit because all individual measured intervals are below it",
+        "D": "Only X exceeds the limit because its initial fall in eight hours is greater"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "X falls by exactly 12 mmol/L in 24 hours, which does not exceed the stated limit.",
+        "B": "X falls by 12 and Y by 13 mmol/L over 24 hours. Y exceeds the recommended maximum; promptly escalate for clinical review. X's daily total alone does not establish safe correction; clinical and electrolyte monitoring continue.",
+        "C": "A 24-hour cumulative change must also be evaluated, not just isolated interval changes.",
+        "D": "The first eight-hour change does not determine the full 24-hour comparison."
+      },
+      "references": [
+        {
+          "sourceId": "ng29-sodium-limit",
+          "url": "https://www.nice.org.uk/guidance/ng29/resources/intravenous-fluid-therapy-in-children-and-young-people-in-hospital-pdf-1837340295109#page=18",
+          "title": "NICE NG29 Intravenous fluid therapy in children and young people in hospital",
+          "date": "2015, updated 2020",
+          "scope": "Recommendations 1.6.2–1.6.3; original synthetic serial trend",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q114",
+      "chapter": "Community-Health-Nursing",
+      "topic": "Cooling correct vaccine diluent before use",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A vaccine cold-chain room lacks space for all manufacturer-provided diluent until the day before an outreach session. According to the Indian immunization handbook, how should the diluent be prepared before issue and reconstitution?",
+      "options": {
+        "A": "Freeze the diluent to speed cooling",
+        "B": "Reconstitute while the diluent is much warmer than the vaccine",
+        "C": "Keep the correct diluent at +2 to +8 °C in the ILR for at least 24 hours before use or issue",
+        "D": "Substitute an unrelated manufacturer's diluent"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Freezing is not required and can damage the container.",
+        "B": "Temperature mismatch is avoided through appropriate preparation.",
+        "C": "This prepares the matched diluent at the recommended temperature before reconstitution.",
+        "D": "Use the designated diluent for the vaccine."
+      },
+      "references": [
+        {
+          "sourceId": "s3-114",
+          "url": "https://www.nhm.gov.in/New_Updates_2018/NHM_Components/Immunization/Guildelines_for_immunization/Immunization_Handbook_for_Medical_Officers%202017.pdf#page=124",
+          "title": "NHM Immunization Handbook for Medical Officers",
+          "date": "2017",
+          "scope": "Cold chain guidance, p.124",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q115",
+      "chapter": "Renal-and-Urinary-System",
+      "topic": "Contrast imaging in CKD medication review",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "Two adults with stable CKD are scheduled for nonurgent iodine-contrast imaging. Both take an ACE inhibitor and have no additional contraindications. The current eGFR results are 28 and 34 mL/min/1.73 m². Under NICE NG148, which case meets the specific eGFR criterion to consider a temporary ACE inhibitor interruption with the prescriber?",
+      "options": {
+        "A": "Both patients because CKD alone meets that specific criterion",
+        "B": "The patient with eGFR 34 only",
+        "C": "Neither patient because eGFR is not part of the criterion",
+        "D": "The patient with eGFR 28 only"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "CKD alone is not the exact threshold named in this recommendation.",
+        "B": "An eGFR of 34 is above the specified threshold.",
+        "C": "The guideline explicitly uses eGFR below 30 for this consideration.",
+        "D": "The named criterion is CKD with eGFR below 30; 28 meets it and 34 does not. The actual medication decision is individual and prescriber-led."
+      },
+      "references": [
+        {
+          "sourceId": "s3-115",
+          "url": "https://www.nice.org.uk/guidance/ng148/resources/acute-kidney-injury-prevention-detection-and-management-pdf-66141786535621#page=12",
+          "title": "NICE NG148 Acute kidney injury",
+          "date": "2019, updated 2024",
+          "scope": "Recommendation 1.2.9",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q116",
+      "chapter": "Child-Health-Nursing",
+      "topic": "CGM backup education",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A teenager with type 2 diabetes using continuous glucose monitoring asks if all finger-prick glucose checks can now be abandoned. Which teaching point is appropriate under NICE NG18?",
+      "options": {
+        "A": "Dispose of the glucose meter as soon as the sensor is fitted",
+        "B": "Use a urine glucose strip whenever a sensor reading appears wrong",
+        "C": "Keep capillary glucose testing available for checking accuracy and device failure",
+        "D": "Schedule a sensor replacement instead of checking suspected abnormal readings"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "The glucose meter provides an important backup.",
+        "B": "Urine glucose is not a suitable real-time confirmation of a sensor reading.",
+        "C": "Capillary measurements remain useful to confirm device accuracy or when CGM is unavailable.",
+        "D": "Sensor replacement does not provide immediate confirmation of blood glucose."
+      },
+      "references": [
+        {
+          "sourceId": "s3-116",
+          "url": "https://www.nice.org.uk/guidance/ng18/resources/diabetes-type-1-and-type-2-in-children-and-young-people-diagnosis-and-management-pdf-1837278149317#page=51",
+          "title": "NICE NG18 Diabetes in children and young people",
+          "date": "2015, updated 2023",
+          "scope": "Recommendation 1.3.44",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q117",
+      "chapter": "Cardiovascular-System",
+      "topic": "MUGA scan as a ventricular ejection fraction investigation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient being evaluated for ventricular pumping function sees 'MUGA scan' listed on the cardiology investigation plan. Which parameter can this test help measure?",
+      "options": {
+        "D": "Left ventricular ejection fraction",
+        "A": "Forced expiratory volume in one second",
+        "B": "Glomerular filtration rate",
+        "C": "Peripheral nerve conduction velocity"
+      },
+      "answer": "D",
+      "rationales": {
+        "D": "A multigated acquisition scan is one method of measuring ventricular ejection fraction.",
+        "A": "Forced expiratory volume is a pulmonary function measure.",
+        "B": "Glomerular filtration concerns renal function.",
+        "C": "Nerve conduction studies evaluate peripheral nerve function."
+      },
+      "references": [
+        {
+          "sourceId": "aha-ef-tests",
+          "url": "https://www.heart.org/en/health-topics/heart-failure/diagnosing-heart-failure/ejection-fraction-heart-failure-measurement",
+          "title": "American Heart Association: Ejection Fraction Heart Failure Measurement",
+          "date": "2025-05-30",
+          "scope": "Tests for measuring ejection fraction include MUGA",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q118",
+      "chapter": "Perioperative-Nursing",
+      "topic": "Postoperative shower advice",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient with an uncomplicated closed surgical incision is receiving routine discharge advice, with no procedure-specific restrictions. At what time does NICE NG125 generally advise that showering is safe?",
+      "options": {
+        "A": "After 48 hours",
+        "B": "Only after all sutures have been removed",
+        "C": "After the first postoperative hour",
+        "D": "Only after six weeks"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "The general guideline permits showering 48 hours after surgery; individual surgical instructions may differ.",
+        "B": "Suture removal is not a universal prerequisite.",
+        "C": "One hour is earlier than the general recommendation.",
+        "D": "Six weeks is unnecessarily restrictive for routine incision care."
+      },
+      "references": [
+        {
+          "sourceId": "s3-118",
+          "url": "https://www.nice.org.uk/guidance/ng125/resources/surgical-site-infectionsprevention-and-treatment-pdf-66141660564421#page=13",
+          "title": "NICE NG125 Surgical site infections",
+          "date": "2019, updated 2020",
+          "scope": "Recommendation 1.4.3",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q119",
+      "chapter": "Child-Health-Nursing",
+      "topic": "CGM adherence support",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "Review of a teenager with type 2 diabetes shows CGM use on only 60% of the recorded time. The teenager reports embarrassment about the device at school. Which follow-up approach fits NICE guidance?",
+      "options": {
+        "A": "Discuss device problems and provide suitable education and emotional support",
+        "B": "Automatically discharge the teenager from diabetes follow-up",
+        "C": "Increase insulin dose solely because sensor wear is below target",
+        "D": "Replace the teenager's device without discussing their concern"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Below 70% device use prompts discussion of barriers and support, including psychological and educational needs.",
+        "B": "Removing follow-up fails to address the identified difficulty.",
+        "C": "Wear time alone does not determine insulin requirements.",
+        "D": "A replacement may be unnecessary if the difficulty is social rather than technical."
+      },
+      "references": [
+        {
+          "sourceId": "s3-119",
+          "url": "https://www.nice.org.uk/guidance/ng18/resources/diabetes-type-1-and-type-2-in-children-and-young-people-diagnosis-and-management-pdf-1837278149317#page=51",
+          "title": "NICE NG18 Diabetes in children and young people",
+          "date": "2015, updated 2023",
+          "scope": "Recommendation 1.3.46",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-new-year-2027-special-q120",
+      "chapter": "Nursing-Management-and-Education",
+      "topic": "Choosing the reference line for a run chart",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A nurse manager is preparing a run chart to review repeated ward waiting-time measurements after a service change. Which statistic is conventionally drawn as the central reference line in the NHS run-chart method?",
+      "options": {
+        "C": "The median of the observations",
+        "A": "The largest observation only",
+        "B": "The sum of all observations",
+        "D": "The total number of patient beds"
+      },
+      "answer": "C",
+      "rationales": {
+        "C": "The median is the middle value used as a centreline to help interpret data variation over time.",
+        "A": "The maximum represents one extreme rather than central position.",
+        "B": "The sum increases with the number of measurements and is not a centreline.",
+        "D": "Bed numbers are not the measured waiting-time statistic."
+      },
+      "references": [
+        {
+          "sourceId": "nhs-run-chart",
+          "url": "https://www.england.nhs.uk/long-read/how-to-align-capacity-with-demand-in-general-practice/",
+          "title": "NHS England How to align capacity with demand",
+          "date": "2024",
+          "scope": "Run chart median as centreline",
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}
