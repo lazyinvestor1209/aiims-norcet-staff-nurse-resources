@@ -124,6 +124,54 @@
   {
    "candidateId": "norcet-mains-026-q040",
    "existingDecision": "PEP without waiting"
+  },
+  {
+   "candidateId": "norcet-mains-026-q042",
+   "existingDecision": "lipid emulsion as the rescue preparation"
+  },
+  {
+   "candidateId": "norcet-mains-026-q048",
+   "existingDecision": "resuscitative delivery in maternal arrest"
+  },
+  {
+   "candidateId": "norcet-mains-026-q050",
+   "existingDecision": "tranexamic acid antifibrinolytic action"
+  },
+  {
+   "candidateId": "norcet-mains-026-q051",
+   "existingDecision": "recognising TUR syndrome"
+  },
+  {
+   "candidateId": "norcet-mains-026-q053",
+   "existingDecision": "low sodium in TUR syndrome"
+  },
+  {
+   "candidateId": "norcet-mains-026-q057",
+   "existingDecision": "prazosin as an alpha blocker"
+  },
+  {
+   "candidateId": "norcet-mains-026-q064",
+   "existingDecision": "urgent response to button battery ingestion"
+  },
+  {
+   "candidateId": "norcet-mains-026-q065",
+   "existingDecision": "immediate battery removal"
+  },
+  {
+   "candidateId": "norcet-mains-026-q070",
+   "existingDecision": "safe mercury thermometer clean-up"
+  },
+  {
+   "candidateId": "norcet-mains-026-q075",
+   "existingDecision": "soap and water decontamination"
+  },
+  {
+   "candidateId": "norcet-mains-026-q076",
+   "existingDecision": "managing pesticide-contaminated clothing"
+  },
+  {
+   "candidateId": "norcet-mains-026-q082",
+   "existingDecision": "adult compression rate"
   }
  ],
  "retained": [
@@ -135,6 +183,37 @@
   "norcet-mains-026-q024",
   "norcet-mains-026-q027",
   "norcet-mains-026-q037",
-  "norcet-mains-026-q038"
+  "norcet-mains-026-q038",
+  "norcet-mains-026-q041",
+  "norcet-mains-026-q043",
+  "norcet-mains-026-q044",
+  "norcet-mains-026-q045",
+  "norcet-mains-026-q046",
+  "norcet-mains-026-q047",
+  "norcet-mains-026-q049",
+  "norcet-mains-026-q052",
+  "norcet-mains-026-q054",
+  "norcet-mains-026-q055",
+  "norcet-mains-026-q056",
+  "norcet-mains-026-q058",
+  "norcet-mains-026-q059",
+  "norcet-mains-026-q060",
+  "norcet-mains-026-q061",
+  "norcet-mains-026-q062",
+  "norcet-mains-026-q063",
+  "norcet-mains-026-q066",
+  "norcet-mains-026-q067",
+  "norcet-mains-026-q068",
+  "norcet-mains-026-q069",
+  "norcet-mains-026-q071",
+  "norcet-mains-026-q072",
+  "norcet-mains-026-q073",
+  "norcet-mains-026-q074",
+  "norcet-mains-026-q077",
+  "norcet-mains-026-q078",
+  "norcet-mains-026-q079",
+  "norcet-mains-026-q080",
+  "norcet-mains-026-q081",
+  "norcet-mains-026-q083"
  ]
 }

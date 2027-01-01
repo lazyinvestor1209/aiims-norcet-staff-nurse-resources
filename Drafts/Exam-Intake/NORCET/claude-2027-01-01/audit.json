@@ -12,9 +12,9 @@
   "recommendation": "do not admit"
  },
  "newCandidates": {
-  "written": 40,
-  "rejectedOnManualReview": 31,
-  "retained": 9
+  "written": 83,
+  "rejectedOnManualReview": 43,
+  "retained": 40
  },
  "notCovered": [
   "questions held in JS, TS, Python or SQL source",
