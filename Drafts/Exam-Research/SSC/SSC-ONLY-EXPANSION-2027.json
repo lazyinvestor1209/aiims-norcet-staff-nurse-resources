@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "project": "JustMockAI",
+  "scope": "ssc-only",
+  "preparedAt": "2027-01-01",
+  "status": "planning-review-only",
+  "rules": {
+    "onlySSC": true,
+    "onlyFullLengthMocks": true,
+    "jsonOnlyQuestionStorage": true,
+    "noUnreviewedPublication": true,
+    "retainExistingDifficultyUI": true,
+    "retainExistingLanguageGate": true,
+    "retainExistingCI": true,
+    "noUnauthorisedLogin": true,
+    "concurrentPRPreservation": true
+  },
+  "target": {
+    "additionalFullLengthMocks": 100,
+    "exams": [
+      {
+        "exam": "SSC MTS",
+        "count": 25
+      },
+      {
+        "exam": "SSC GD Constable",
+        "count": 25
+      },
+      {
+        "exam": "SSC CGL",
+        "count": 20
+      },
+      {
+        "exam": "SSC CHSL",
+        "count": 15
+      },
+      {
+        "exam": "Delhi Police Constable",
+        "count": 8
+      },
+      {
+        "exam": "SSC CPO",
+        "count": 4
+      },
+      {
+        "exam": "SSC Selection Post",
+        "count": 3
+      }
+    ]
+  },
+  "immediateBatch": {
+    "count": 10,
+    "exams": [
+      {
+        "exam": "SSC MTS",
+        "count": 3
+      },
+      {
+        "exam": "SSC GD Constable",
+        "count": 3
+      },
+      {
+        "exam": "SSC CGL Tier I",
+        "count": 2
+      },
+      {
+        "exam": "SSC CHSL Tier I",
+        "count": 2
+      }
+    ]
+  },
+  "officialReferences": [
+    {
+      "exam": "SSC MTS",
+      "notificationYear": 2025,
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+    },
+    {
+      "exam": "SSC GD Constable",
+      "notificationYear": 2026,
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+    },
+    {
+      "exam": "SSC CGL",
+      "notificationYear": 2026,
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf"
+    },
+    {
+      "exam": "SSC CHSL",
+      "notificationYear": 2026,
+      "url": "https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf"
+    }
+  ],
+  "repositoryInspection": {
+    "defaultBranch": "main",
+    "source": "content/ssc/mocks",
+    "catalog": "website/ssc-catalog.js",
+    "releaseGuide": "deployment/ssc/README.md",
+    "existingProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1",
+      "mts-2025-cbe",
+      "cpo-2026-paper1"
+    ],
+    "missingProfile": "ssc-gd-constable",
+    "knownBlocker": "PR #1084 documents rejected duplicate objectives in previously submitted SSC papers; do not republish held drafts or weaken uniqueness gate."
+  },
+  "qualityGates": [
+    "independently reviewed official pattern and source",
+    "originality and semantic uniqueness across all historical, draft and concurrent PR content",
+    "full question count and verified individual answers, explanations and Hindi translations where eligible",
+    "actual-content difficulty calibration",
+    "JSON and catalogue validation",
+    "CI, production and mobile/browser smoke before publication"
+  ],
+  "implementationStatus": {
+    "newMocksCreated": 0,
+    "newQuestionsCreated": 0,
+    "hindiTranslationsCreated": 0,
+    "siteCatalogChanged": false,
+    "CI": "not-run",
+    "production": "not-changed",
+    "nextAction": "Resolve existing held duplicate-content issues, add tested SSC GD exam profile without modifying other exam families, then author the first genuinely original SSC full-length mock in isolated draft files."
+  }
+}

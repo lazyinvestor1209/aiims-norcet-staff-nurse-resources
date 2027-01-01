@@ -1,0 +1,14 @@
+{
+ "id": "rrb-level1-cen09-2025-cbt-mock-03",
+ "status": "draft-unreviewed",
+ "questions": 100,
+ "minutes": 90,
+ "sections": [
+  {"id": "science", "count": 25, "ref": "d99d23401d416936553ceda7ee712121be98998f", "path": "evidence/railway/2026-12-30/rrb-level1-cbt-mock03-science.json"},
+  {"id": "quant", "count": 25, "ref": "cd3e3086a610714dc0229ed1e9ed7dada554c001", "path": "evidence/railway/2026-12-30/rrb-level1-cbt-m03-quant.json"},
+  {"id": "reasoning", "count": 30, "ref": "0a3f7f9ab1074b1a5c3065d3e8549f27d96d1cf9", "path": "evidence/railway/2026-12-30/rrb-level1-cbt-mock03-reasoning.json"},
+  {"id": "general-awareness", "count": 20, "path": "general-awareness.json"}
+ ],
+ "notes": "quant.json in this folder is not part of Mock 03; Mock 05 uses it",
+ "pending": ["Hindi translations for general-awareness", "per-option rationales", "difficulty labels and topic IDs", "source references", "independent review", "copy referenced sections into this folder"]
+}

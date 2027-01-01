@@ -1,0 +1,14 @@
+{
+ "id": "rrb-level1-cen09-2025-cbt-mock-05",
+ "status": "draft-unreviewed",
+ "questions": 100,
+ "minutes": 90,
+ "sections": [
+  {"id": "science", "count": 25, "path": "science.json"},
+  {"id": "quant", "count": 25, "ref": "36e8960238b9651c131df96b8f292085680320db", "path": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-03/quant.json"},
+  {"id": "reasoning", "count": 30, "path": "reasoning.json"},
+  {"id": "general-awareness", "count": 20, "path": "general-awareness.json"}
+ ],
+ "replacements": "replacements.json: each entry supersedes the question with the same id",
+ "pending": ["merge replacements into section files", "move quant into this folder with m05 ids", "Hindi translations", "per-option rationales", "difficulty labels and topic IDs", "source references", "independent review"]
+}

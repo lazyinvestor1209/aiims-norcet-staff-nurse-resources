@@ -1,0 +1,29 @@
+name: Railway duplicate gate
+on:
+  pull_request:
+    paths:
+      - 'content/railway/mocks/**'
+      - 'deployment/railway/*dedup*'
+      - '.github/workflows/railway-dedup-gate.yml'
+permissions:
+  contents: read
+jobs:
+  dedup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Test the gate
+        run: python3 -m unittest discover -s deployment/railway -p 'test_dedup*.py'
+      - name: Check added and edited Railway question files
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          BASE_REF: ${{ github.event.pull_request.base.ref }}
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          git fetch --depth=1 origin "$BASE_SHA"
+          mapfile -t files < <(git diff --name-only --diff-filter=AMR "$BASE_SHA" HEAD -- ':(glob)content/railway/mocks/**/*.json' ':(exclude,glob)content/railway/mocks/**/manifest.json')
+          if [ "${#files[@]}" -eq 0 ]; then echo "No question files changed"; exit 0; fi
+          git fetch --depth=1 origin '+refs/heads/*:refs/remotes/origin/*' '+refs/pull/*/head:refs/remotes/pr/*'
+          python3 deployment/railway/dedup_gate.py "${files[@]}" --own-ref "origin/$HEAD_REF" --own-ref "pr/$PR" --own-ref "origin/$BASE_REF"
