@@ -1013,11 +1013,12 @@
       "cutaway_source": "https://schule.zdf.de/video/anatomie-des-herzens-creative-commons-clip-100",
       "generation_receipt_sha256": "9a608ade2f18825325176ee97614b6546621926a1fffd48570248fbe12e55361",
       "github_run_id": "53175053287",
+      "media_id": "18125004236046488",
       "nominal_slot": false,
       "owner_comment_id": 8287034881,
       "permalink_verified": false,
       "source": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
-      "status": "publishing",
+      "status": "published",
       "transcript_sha256": "181d41be20ccfa1bf934ff95145b094a87c7a6c8755d015565e47f19988261c4",
       "trigger": "owner_approved_prerendered",
       "voice": "Kore"
