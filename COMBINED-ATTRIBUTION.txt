@@ -1,0 +1,32 @@
+Educational animation: JustMockAI Nursing, 2027-01-01. Original licensed reference geometry, not patient-specific data or a clinical simulation.
+
+Source: HuBMAP Human Reference Atlas (HRA) CCF 3D Reference Object Library, v1.2, Visible Human Male (NLM).
+Library: https://humanatlas.io/3d-reference-library
+License: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
+Primary source license: https://github.com/hubmapconsortium/ccf-3d-reference-object-library/blob/main/LICENSE
+NIH 3D organ expert review description: https://3d.nih.gov/collections/hra
+Recommended release citation: Kristen Browne, Heidi Schlehlein, Bruce W. Herr II, Ellen Quardokus, Andreas Bueckle, Katy Börner. 2022. HuBMAP CCF 3D Reference Object Library.
+Heart: Kristen Browne, 2022, 3D Reference Organ for Heart, Male v1.2, internal reviewer Shin Lin; DOI https://doi.org/10.48539/HBM373.VSTV.568; https://apps.humanatlas.io/kg-explorer/ref-organ/heart-male/v1.2
+Heart NIH3D: https://3d.nih.gov/entries/3DPX-021000?version=1
+Lung NIH3D: https://3d.nih.gov/entries/3DPX-021008
+Blood vasculature NIH3D: https://3d.nih.gov/entries/3DPX-020997
+Release GLBs: https://github.com/hubmapconsortium/ccf-releases/tree/main/v1.2/models
+Heart file VH_M_Heart.glb, SHA256 b1237e7e765178e9357fd2ea7ccf19d55d0bf9ca55e187886635febe28244c70
+Lung file VH_M_Lung.glb, SHA256 e64351b72b0bc5289a4dc32ba2b402b9c974f9ec0b1972bf06b436864f917913
+Vessels file VH_M_Blood_Vasculature.glb, SHA256 a31ebed6d527b1cff31942e3e50d7c074c30b574337f68c4b89e9c88e4309d0d
+Modification: selected identifiable reference meshes, retained relative coordinate frame, uniformly scaled, chose camera poses, lighting, and illustrative red/blue route colors, omitted unrelated structures for clarity, added labels and educational narration. No biological flow simulation, clinical diagnosis, or patient imagery is asserted. Reference organ files are not a claim of endorsement.
+Physiology script source: https://www.nhlbi.nih.gov/health/heart/blood-flow
+
+Additional beating-cutaway reference:
+Title: Anatomie des Herzens (2021-11-22), 3sat/nano/Bluemoon Media/Volker Wasmut,Patrick Zeilhofer/Tobias Adams/Jochen Schmidt.
+Producer's official source: https://schule.zdf.de/video/anatomie-des-herzens-creative-commons-clip-100
+Full Creative Commons attribution license 4.0: https://creativecommons.org/licenses/by/4.0/legalcode.de
+Exact file source and rights metadata: https://commons.wikimedia.org/wiki/File:Anatomie_des_Herzens.webm
+Original file: 1920×1080 45.576s, 50,178,383 bytes, published SHA1 eef91ac00cc16ea3357e8244b626e405d6ecf3b8 (matched exact byte digest).
+Modification: only source visual frames 27.5–33.5 seconds used, cropped from 1920×1080 to x535/y0/w850/h1080 and downsampled to a native 640×812 reference panel; small final crop to 640×795, looped, muted fully, classroom RA/RV/LA/LV labels added. The complete reference heart contraction-and-relaxation illustration is a supporting inset only; our separately rendered HRA geometry and original directional teaching schematic constitute the explanatory context. Original audio is not present or used. No endorsement is implied. The source CC BY icon is retained on the inset and full author credit is visible on the video.
+ZDF reuse guidance: https://www.zdf.de/unternehmen/dein-zdf/programm/public-value/terra-x-auf-social-media-102.html
+
+Original teaching flow diagram source checks:
+https://www.nhlbi.nih.gov/health/heart/blood-flow
+https://www.nhlbi.nih.gov/health/heart/heart-beats
+Route: Body → vena cava → right atrium → tricuspid valve → right ventricle → pulmonary valve → pulmonary artery → lungs → pulmonary veins → left atrium → mitral valve → left ventricle → aortic valve → aorta → Body. Blue and red are illustrative oxygen-status colors, not actual blood colors. A distinct, slowed directional trace is not a simultaneous-circuit timing model. Normal heart contractions happen in a coordinated cycle; the inset is independent of our teaching arrows and not medically synchronized. No claim of CFD, patient-derived flow simulation, or diagnostics.
