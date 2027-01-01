@@ -27,6 +27,44 @@ class NativeStudyRoutes(unittest.TestCase):
         for bad in ("Chapters/../Evidence/", "Chapters/A//B.md", "Chapters/A/%2e", "Mock-Tests/B.md"):
             with self.assertRaises(ValueError): mod.native_path(bad)
 
+    def test_short_mock_pilot_preserves_hash_and_source(self):
+        sources = sorted(mod.SHORT_MOCK_ROUTES)
+        result = subprocess.check_output(["node","-e",
+            "const r=require(process.argv[1]);console.log(JSON.stringify(JSON.parse(process.argv[2]).map(r.preferredPath)))",
+            str(HERE/"study-routes.js"), json.dumps(sources)],text=True)
+        self.assertEqual(json.loads(result), [mod.preferred_path(source) for source in sources])
+        self.assertEqual(len(set(json.loads(result))),5)
+        with tempfile.TemporaryDirectory() as tmp:
+            site=Path(tmp)
+            source=sources[0]; old=source.replace("-v2.md",".md")
+            for item in (source,old):
+                target=site/"source-cache"/item
+                target.parent.mkdir(parents=True,exist_ok=True)
+                target.write_text("synthetic")
+            catalog={"directories":{"Chapters/Anatomy-and-Physiology/Mock-Tests":[{"type":"file","path":item} for item in (source,old)]}}
+            metrics={"chapters":[{"id":"Anatomy-and-Physiology","records":[{"path":source,"category":"mock","slots":120}]}],
+                     "resources":{source:{"type":"Mock test"}}}
+            (site/"study-metrics.json").write_text(json.dumps(metrics))
+            routes=mod.plan_routes(site,catalog)
+            self.assertEqual(routes[mod.native_path(source)],source)
+            self.assertEqual(routes[mod.preferred_path(source)],source)
+            self.assertEqual(routes[mod.native_path(old)],old)
+            self.assertEqual(mod.preferred_path(old),mod.native_path(old))
+            self.assertFalse(mod.exact_native_binding(mod.preferred_path(source),old))
+            self.assertFalse(mod.exact_native_binding(mod.preferred_path(source),sources[1]))
+            shell='<html><head><script src="study-routes.js"></script><script>SarkariPeStudyRoutes.nativeSourceFromDocument(new URL(location.href),document)</script></head><body></body></html>'
+            for route in (mod.native_path(source),mod.preferred_path(source)):
+                rendered=mod.render_shell(shell,route,source,mod.ORIGIN+"/nursing/anatomy-and-physiology/")
+                self.assertIn('<meta name="nursing-native-source" content="'+source+'">',rendered)
+                self.assertIn('<meta name="robots" content="noindex, follow">',rendered)
+                self.assertIn('<base href="'+ "../"*len(route.strip("/").split("/")) +'">',rendered)
+            metrics["resources"][source]["historical"]=True
+            (site/"study-metrics.json").write_text(json.dumps(metrics))
+            with self.assertRaisesRegex(ValueError,"not an exact active bank"):
+                mod.plan_routes(site,catalog)
+            with self.assertRaisesRegex(ValueError,"Held source"):
+                mod.plan_routes(site,catalog,{source})
+
     def test_exact_catalog_inventory_and_held_paths(self):
         with tempfile.TemporaryDirectory() as tmp:
             site=Path(tmp)

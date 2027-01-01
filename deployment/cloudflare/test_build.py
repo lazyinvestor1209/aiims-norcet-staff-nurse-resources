@@ -656,6 +656,37 @@ class SscLandingTest(unittest.TestCase):
             self.assertIn("Session I: no negative marking; Session II: −1 incorrect", mock_html)
             self.assertNotIn("−None incorrect", mock_html)
             self.assertNotIn("−null incorrect", mock_html)
+            # Exact source-backed comparison on the existing public hub only.
+            profiles=builder.reviewed_mock_profiles()
+            groups={}
+            for mock in mocks: groups.setdefault(mock["seriesId"],[]).append(mock)
+            self.assertEqual(mock_html.count('class="ssc-series-comparison"'),1)
+            self.assertEqual(mock_html.count('class="ssc-comparison-row"'),len(groups))
+            self.assertNotIn('class="ssc-series-comparison"',home_html)
+            for pid,group in groups.items():
+                profile=profiles[pid]
+                row=re.search(r'<li class="ssc-comparison-row" data-ssc-series-profile="'+re.escape(pid)+r'">(.*?)</li>',mock_html,re.S).group(1)
+                self.assertIn(f'href="./ssc/mock-tests/{pid}/"',row)
+                self.assertIn(f'{len(group)} published {"mock" if len(group)==1 else "mocks"}',row)
+                self.assertIn(f'{profile["questions"]} questions · {profile["minutes"]} minutes',row)
+                self.assertIn(f'href="{profile["notice"]}" rel="noopener noreferrer"',row)
+                private=first[f"ssc/mock-tests/{pid}/index.html"].decode()
+                self.assertIn('<meta name="robots" content="noindex, follow">',private)
+                self.assertIn('<link rel="canonical" href="https://www.justmockai.com/ssc/mock-tests/">',private)
+                self.assertNotIn('class="ssc-series-comparison"',private)
+            self.assertIn("Session I: 40 questions / 45 min",mock_html)
+            self.assertIn("Session II: 50 questions / 45 min",mock_html)
+            self.assertIn("no negative marking · qualifying subjects",mock_html)
+            self.assertIn("−1 wrong",mock_html)
+            self.assertIn("not a guarantee of the official 2027 pattern",mock_html)
+            self.assertIn("Merit practice uses Session II (up to 150 marks)",mock_html)
+            self.assertIn("counts include scheduled papers",mock_html)
+            self.assertEqual(sum(map(len,groups.values())),len(mocks))
+            if not any(pid.startswith("gd-") for pid in groups):
+                self.assertNotIn('data-ssc-series-profile="gd-',mock_html)
+            wrong={pid:[dict(group[0],minutes=group[0]["minutes"]+1)] for pid,group in list(groups.items())[:1]}
+            with self.assertRaisesRegex(ValueError,"not bound to the published pattern"):
+                builder.compare_mock_series(wrong,profiles)
             # Decoration checks the exact production URLs without requiring
             # copies of the other site's public pages in this isolated fixture.
             namespace = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
