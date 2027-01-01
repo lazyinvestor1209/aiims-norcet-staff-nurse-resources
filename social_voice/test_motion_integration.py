@@ -94,5 +94,38 @@ class MotionIntegrationTests(unittest.TestCase):
             self.assertFalse(out.exists())
 
 
+
+    def test_mandatory_mcq_motion_rejects_absence_and_wrong_source(self):
+        from social_voice.motion_admissions import require_answer_motion
+        a, phase=fixture("moon-phases")
+        with self.assertRaisesRegex(MotionError,"VISUAL_MCQ_ADMISSION_REQUIRED"):
+            require_answer_motion(phase,account=a.account,source_id=a.source_id,evidence=(a.source,))
+        with patch("social_voice.motion_admissions.PRODUCTION_ADMISSIONS",{(a.account,a.source_id):a}):
+            with self.assertRaisesRegex(MotionError,"VISUAL_MCQ_ADMISSION_REQUIRED"):
+                require_answer_motion(phase,account=a.account,source_id=a.source_id,evidence=("https://wrong.invalid/",))
+
+    @unittest.skipUnless(shutil.which("ffmpeg") and shutil.which("ffprobe"), "local ffmpeg required")
+    def test_mcq_motion_is_first_answer_only_and_keeps_both_timers(self):
+        from social_voice.motion_admissions import require_answer_motion
+        a, phase=fixture("moon-phases")
+        base=phase.visual_frames[0]
+        question=voice.SpeechPhase("Today's question. Select the correct answer.",(base,),"en")
+        challenge=voice.SpeechPhase("Your next question. Which option is correct?",(base,),"en")
+        timer=voice.CountdownPhase((base,)*15)
+        client=FakeClient(12)
+        with tempfile.TemporaryDirectory() as td, patch("social_voice.motion_admissions.PRODUCTION_ADMISSIONS",{(a.account,a.source_id):a}):
+            answer=require_answer_motion(phase,account=a.account,source_id=a.source_id,evidence=(a.source,))
+            out=Path(td)/"out.mp4"
+            with self.assertRaisesRegex(voice.VoiceError,"VOICE_MOTION_PHASE_INVALID"):
+                voice.assemble_reel((answer,timer,question,challenge,timer),out,client,resolution=RESOLUTION)
+            self.assertEqual(client.attempted,0)
+            result=voice.assemble_reel((question,timer,answer,challenge,timer),out,client,resolution=RESOLUTION)
+            self.assertEqual(client.attempted,3)
+            self.assertEqual(result.phase_seconds[1],15)
+            self.assertEqual(result.phase_seconds[4],15)
+            self.assertEqual(result.motion_receipt.source_id,a.source_id)
+            self.assertEqual(sum(result.motion_receipt.frame_counts),round(result.phase_seconds[2]*30))
+            self.assertEqual(result.video_sha256,sha256(out.read_bytes()).hexdigest())
+
 if __name__ == "__main__":
     unittest.main()

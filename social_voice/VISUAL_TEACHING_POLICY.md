@@ -72,3 +72,20 @@ The user praised the completed private Moon Phases pilot: an actual source-revie
 ## Temporary quality hold — effective 2 January 2027 (actual IST date)
 
 The owner rejected old-format silent Reels. While the approved Kore/3D production renderer remains held, nominal scheduled and recovery Reels on both accounts are temporarily blocked before any publishing provider request or state reservation, including late attempts against historical nominal dates. Preserve existing ledger records and historical slot identity. Keep the ordinary 10:00 swipeable carousel eligible; offline previews and previously authorized owner-only manual command semantics are not changed. Do not schedule an old Reel as a substitute. Remove this hold only as part of the independently reviewed, source-pinned shared production release, with approved actual Kore voice, real motion output where required, distinct free-tier quota, supported AI disclosure, exact CI and coordinated recovery. This is not a permanent pause, extra post or historical rescheduling.
+
+## Prospective editorial program (owner request, 1 January 2027)
+
+Both existing accounts, IST, exactly three Reels and one carousel per day. **New 19:00 replaces 20:00 only at a coordinated future epoch**; never reinterpret earlier nominal dates or retry already published content.
+
+| Time | Nursing | Exams |
+|---|---|---|
+| 06:00 | Important original clinical scenario/daily question; relatable high-interest hook | Important original SSC/RRB daily question/short challenge |
+| 10:00 | Swipeable detailed concept revision carousel | Swipeable detailed concept/formula carousel |
+| 16:00 | High-interest career, clinical contrast/story, or verified fresh nursing news; reviewed concept if no news | High-interest exam career, geography/science, useful story, or verified fresh SSC/RRB/related news; reviewed concept if no news |
+| 19:00 | Source-reviewed 3D MCQ with exact question, options and protected timer | Source-reviewed 3D MCQ with exact question, options and protected timer |
+
+Keep the user-selected Kore voice, real exam language and plain Hindi explanation. Relevant official updates 1–2 days old may substitute for an existing slot, not add posts; no duplicate or stale news and no rumors. Maintain one or two engaging high-interest formats daily rather than repetitive low-value MCQs, while preserving strong exam-centric question quality. A career or news selector requires separate production admission, not merely a topic label.
+
+**Reference quality vocabulary** (scene-selective, never a guarantee of realism): PBR materials, fractal terrain, procedural foliage, volumetric clouds, god rays, procedural city, planar reflections, particle simulation, HDR bloom, motion blur. The reference used Three.js + Claude. Use materials and physically plausible lighting only where meaningful; terrain, foliage/clouds/city/reflections only for appropriate geography or real-world context, particles for accurate educational mechanisms, restrained bloom/blur away from text. Clinical diagrams prioritize medically accurate scale, geometry, labels, direction, clean lighting and phone readability over effects; no simulated detail that misrepresents anatomy or findings. These are quality vocabulary, not mandatory dependencies or an instruction to copy the reference. Use original scenes, verify actual decoded frames, avoid excessive visual noise or manufactured virality.
+
+The prospective implementation is **held** in its separate integration draft: shared `social_program.CUTOVER=None` until approved source-specific 3D MCQ admissions, reviewed concept/career/news inventory, real Kore audio quality, free-project quota and Meta disclosure are proven and the scheduler/recovery source pins and cron change to 19:00 are coordinated. At that epoch, a missing narration or required reviewed motion prohibits publication, never substitutes old slides.

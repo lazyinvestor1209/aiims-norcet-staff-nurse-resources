@@ -472,4 +472,24 @@ class DailyPublisherTests(unittest.TestCase):
         self.assertNotIn("failed_before_publish",[x["slots"][TRIGGER.slot]["status"] for x in self.state.saved])
         self.meta.publish.assert_not_called()
 
+class HeldProgramTests(unittest.TestCase):
+    def test_future_19_route_preserves_old_slots(self):
+        from schedule_profile import program,reel_hours,reel_kind,nominal_aliases
+        day=dt.date(2027,1,5)
+        self.assertIsNone(program.CUTOVER)
+        self.assertEqual(reel_hours(day),(6,16,20))
+        with patch.object(program,"CUTOVER",day):
+            self.assertEqual(reel_hours(day),(6,16,19))
+            self.assertEqual([reel_kind(day,h) for h in (6,16,19)],["clinical_mcq_reel","concept_reel","mcq_reel"])
+            # Actual interim hold remains mandatory even if schedule is edited.
+            with self.assertRaisesRegex(ValueError,"NURSING_NOMINAL_REEL_HELD"):
+                validate({"schedule":"30 13 * * *"},dt.datetime.combine(day,dt.time(19,5),tzinfo=TZ),ENV)
+            # Exercise prospective route only in a test-only mock of the later coordinated hold retirement.
+            with patch("daily_reel_event.LEGACY_NOMINAL_REELS_HELD_FROM",dt.date.max):
+                self.assertEqual(validate({"schedule":"30 13 * * *"},dt.datetime.combine(day,dt.time(19,5),tzinfo=TZ),ENV).slot,"reel-2027-01-05-19")
+            self.assertEqual(nominal_aliases("reel-2027-01-05-19"),("reel-2027-01-05-19","2027-01-05-19"))
+            self.assertEqual(reel_hours(day-dt.timedelta(days=1)),(6,16,20))
+            with self.assertRaisesRegex(ValueError,"Unexpected daily Reel cron"):
+                validate({"schedule":"30 14 * * *"},dt.datetime.combine(day,dt.time(20,5),tzinfo=TZ),ENV)
+
 if __name__=="__main__":unittest.main()
