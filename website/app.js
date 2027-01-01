@@ -557,5 +557,25 @@ mountProgressFilterIcon();
 mountMetricsFilterIcon();
 mountMobileReader();
 mountPageWelcome();
+// Cloudflare emits one static heading. Promote the active workspace heading
+// whenever a personal or study panel opens, preserving accessible semantics.
+function syncWorkspacePageHeading(){
+ const headings=[...document.querySelectorAll('[data-workspace-page-heading]')];
+ const active=headings.find(h=>!h.closest('[hidden]'));
+ if(!active)return;
+ for(const heading of headings){
+  const tag=heading===active?'H1':'H2';
+  if(heading.tagName===tag)continue;
+  const replacement=document.createElement(tag.toLowerCase());
+  for(const attr of heading.attributes)replacement.setAttribute(attr.name,attr.value);
+  replacement.append(...heading.childNodes);heading.replaceWith(replacement);
+ }
+}
+const headingObserver=new MutationObserver(syncWorkspacePageHeading);
+for(const heading of document.querySelectorAll('[data-workspace-page-heading]')){
+ const panel=heading.closest('section[id]');
+ if(panel)headingObserver.observe(panel,{attributes:true,attributeFilter:['hidden']});
+}
+syncWorkspacePageHeading();
 const releaseWorkspaceStartup=window.SarkariPeExams?.beginStartupWork?.();
 (window.SarkariPeStudyRoutes.nativeNamespace(location.pathname)?reader(path):params.get('progress')==='1'?showProgress():params.get('metrics')==='1'?showMetrics():path?openStudyRoute(path):savedPage||resumePage?showPersonalPage():home()).catch(e=>{console.error('Study page load failed:',e);const target=params.get('progress')==='1'?$('progress-status'):params.get('metrics')==='1'?$('metrics-status'):path?$('status'):libraryPage?$('count'):savedPage?$('saved-page-content'):resumePage?$('resume-page-content'):$('daily-study');target.textContent='This study page could not load. Your saved progress is safe.';target.classList.add('load-error');const actions=node('div',undefined,'load-recovery'),retry=node('button','Try again'),library=node('a','Back to Library');retry.type='button';retry.onclick=()=>location.reload();library.href='./nursing/';actions.append(retry,library);target.after(actions)}).finally(()=>{if(!studyNavigationReplacing)releaseWorkspaceStartup?.()});

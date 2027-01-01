@@ -12,6 +12,7 @@ from public_presentation import audit_public
 from public_index_policy import validate_public_index_policy
 from trust import apply_trust_footers
 from library_alias import apply_library_alias
+from crawler_links import repair_crawler_pages
 
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
@@ -131,6 +132,11 @@ def main():
             raise RuntimeError("Invalid packaged PNG favicon")
         if not (stage / "favicon.ico").read_bytes().startswith(bytes.fromhex("00000100")):
             raise RuntimeError("Invalid packaged ICO favicon")
+        repair_crawler_pages(stage)
+        if (stage / "_redirects").is_file():
+            count += 1
+        if count > MAX_FILES:
+            raise RuntimeError("Cloudflare free-plan limit exceeded after SEO redirects")
         add_seo_metadata(stage)
         validate_public_index_policy(stage)
         audit_public(stage)

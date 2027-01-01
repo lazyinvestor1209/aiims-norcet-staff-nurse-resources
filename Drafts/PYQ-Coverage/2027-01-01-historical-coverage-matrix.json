@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "kind": "historical-pyq-coverage-matrix",
+  "generatedOn": "2027-01-01",
+  "repository": "lazyinvestor1209/aiims-norcet-staff-nurse-resources",
+  "baseCommit": "43934a4e35c03bf833fde3c3f9b9dc62d887229c",
+  "site": "https://www.justmockai.com/",
+  "rules": [
+    "A row is an official notice or an in-repository inventory fact, not a reconstructed shift.",
+    "Missing exam date or shift means the public notice did not list one, not that a shift was invented.",
+    "collectedQuestionCount and verifiedQuestionCount count only questions stored as PYQs. Zero means none were copied.",
+    "Original mock papers stay outside this paper list.",
+    "content/ssc/previous-year-questions/ stays reserved until a strict catalog admits a verified PYQ schema."
+  ],
+  "repositoryInventory": {
+    "publishedOriginalSscFullMocks": 27,
+    "publishedOriginalSscMockQuestionSlots": 2660,
+    "publishedOriginalRailwayFullMocks": 1,
+    "publishedOriginalRailwayMockQuestions": 100,
+    "englishJsonItemsLabeledOriginal": 4855,
+    "hindiLocaleOverlaysSharingExistingIds": 930,
+    "jsonItemsLabeledOfficialPyq": 0,
+    "nursingPreviousYearMarkdownFiles": 920,
+    "nursingPreviousYearMarkdownChapters": 36,
+    "nursingMarkdownNote": "Historical reported or adapted study files. Index totals are pending reconciliation and are not official verified question counts, so they are not summed here."
+  },
+  "papers": [
+    {
+      "examination": "SSC CGL",
+      "year": 2025,
+      "stage": "Tier I",
+      "date": "12.09.2025 to 26.09.2025 and 14.10.2025",
+      "shift": "not listed in the retrieved notice",
+      "expectedQuestionCount": "not stated in the retrieved notice",
+      "collectedQuestionCount": 0,
+      "verifiedQuestionCount": 0,
+      "missingQuestions": "entire paper",
+      "publicationStatus": "unpublished",
+      "sourceUrl": "https://ssc.gov.in/api/attachment/downloaded?fileName=Writeup_AnswerKey_Tier-I_CGLE_25.pdf&location=NoticeBoards",
+      "sourceType": "official-notice",
+      "verificationStatus": "notice-verified-questions-not-retrieved",
+      "reuse": "personal-use-only"
+    },
+    {
+      "examination": "SSC JE",
+      "year": 2025,
+      "stage": "Paper I",
+      "date": "03.12.2025 to 06.12.2025 and 13.12.2025",
+      "shift": "not listed in the retrieved notice excerpt",
+      "expectedQuestionCount": "not stated in the retrieved notice excerpt",
+      "collectedQuestionCount": 0,
+      "verifiedQuestionCount": 0,
+      "missingQuestions": "entire paper",
+      "publicationStatus": "unpublished",
+      "sourceUrl": "https://ssc.gov.in/api/attachment/downloaded?fileName=je2025_19122025.pdf&location=NoticeBoards",
+      "sourceType": "official-notice",
+      "verificationStatus": "excerpt-verified-pdf-refetch-503-questions-not-retrieved",
+      "reuse": "personal-use-only"
+    },
+    {
+      "examination": "SSC CHSL",
+      "year": 2025,
+      "stage": "Tier II",
+      "date": "not stated in the retrieved notice excerpt",
+      "shift": "not listed in the retrieved notice excerpt",
+      "expectedQuestionCount": "not stated in the retrieved notice excerpt",
+      "collectedQuestionCount": 0,
+      "verifiedQuestionCount": 0,
+      "missingQuestions": "entire paper",
+      "publicationStatus": "unpublished",
+      "sourceUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/answer_key_17112026.pdf",
+      "sourceType": "official-notice",
+      "verificationStatus": "excerpt-verified-questions-not-retrieved",
+      "reuse": "personal-use-only",
+      "loginWindow": "17.11.2026 (23:00 hrs) to 16.12.2026 (23:00 hrs)"
+    },
+    {
+      "examination": "SSC CGL",
+      "year": 2026,
+      "stage": "Tier I",
+      "date": "not re-read on 2027-01-01",
+      "shift": "not re-read on 2027-01-01",
+      "expectedQuestionCount": "not re-read on 2027-01-01",
+      "collectedQuestionCount": 0,
+      "verifiedQuestionCount": 0,
+      "missingQuestions": "entire paper",
+      "publicationStatus": "unpublished",
+      "sourceUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_04112026.pdf",
+      "sourceType": "official-notice",
+      "verificationStatus": "previously-registered-refetch-503",
+      "reuse": "personal-use-only"
+    }
+  ],
+  "familyHolds": [
+    {
+      "family": "SSC",
+      "examinations": [
+        "SSC CGL Tier I",
+        "SSC CGL Tier II",
+        "SSC CHSL Tier I",
+        "SSC CHSL Tier II",
+        "SSC MTS and Havaldar",
+        "SSC GD Constable",
+        "SSC CPO",
+        "SSC Selection Post",
+        "SSC Stenographer",
+        "SSC JE",
+        "SSC JHT"
+      ],
+      "publicationStatus": "unpublished",
+      "reason": "Recent official notices that were opened put question papers behind candidate login and limit saved papers to personal use. No other public licence for republication was found in this batch. Shift-level backfill stays blocked until a reusable official source exists."
+    },
+    {
+      "family": "Railway RRB",
+      "examinations": [
+        "RRB Group D / Level 1",
+        "RRB NTPC Graduate",
+        "RRB NTPC Undergraduate",
+        "RRB ALP",
+        "RRB Technician",
+        "RRB JE",
+        "RRB RPF Constable",
+        "RRB RPF SI",
+        "RRB Paramedical",
+        "RRB Ministerial and Isolated Categories"
+      ],
+      "stages": [
+        "CBT 1",
+        "CBT 2 where applicable"
+      ],
+      "publicationStatus": "unpublished",
+      "indexedNoticeExamples": [
+        {
+          "noticeDate": "18-03-2026",
+          "cen": "CEN 01/2025",
+          "board": "RRB Bhubaneswar",
+          "url": "https://www.rrbbbs.gov.in/notice.php?pg=7",
+          "subject": "Notice for viewing and downloading questions and responses with option to raise objections"
+        },
+        {
+          "noticeDate": "18-03-2026",
+          "cen": "CEN 02/2025",
+          "board": "RRB Bhubaneswar",
+          "url": "https://www.rrbbbs.gov.in/notice.php?pg=7",
+          "subject": "Notice for viewing and downloading questions and responses with option to raise objections"
+        },
+        {
+          "noticeDate": "04-03-2026",
+          "cen": "CEN 05/2025",
+          "board": "RRB Bhubaneswar",
+          "url": "https://www.rrbbbs.gov.in/notice.php?pg=7",
+          "subject": "Notice for viewing and downloading questions and responses with option to raise objections"
+        },
+        {
+          "noticeDate": "05-01-2025",
+          "cen": "CEN 02/2024 Technician Grade III",
+          "board": "RRB Bhubaneswar",
+          "url": "https://www.rrbbbs.gov.in/notice.php?pg=27",
+          "subject": "Notice on viewing of CBT question papers, responses and keys"
+        }
+      ],
+      "reason": "Public board notices point candidates to a login to view their own questions and responses. This batch did not sign in and did not copy question text. No public republication grant was found."
+    },
+    {
+      "family": "AIIMS NORCET",
+      "examinations": [
+        "NORCET preliminary",
+        "NORCET mains",
+        "Earlier AIIMS Nursing Officer recruitment, classified separately"
+      ],
+      "publicationStatus": "unpublished",
+      "reason": "This batch did not retrieve an official public NORCET question paper or final answer key that permits republication. Third-party PDFs describe themselves as memory-based. They were not copied and are not labelled official PYQs. Cycle-by-cycle shift rows are omitted until an official reusable source exists."
+    }
+  ]
+}

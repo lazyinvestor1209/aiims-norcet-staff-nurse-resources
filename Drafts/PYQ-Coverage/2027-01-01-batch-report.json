@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "batch": "2027-01-01-pyq-coverage-hold",
+  "totalQuestionsDiscovered": 0,
+  "totalLegallyReusableQuestions": 0,
+  "totalVerifiedQuestions": 0,
+  "totalUniqueQuestionsAdded": 0,
+  "duplicateQuestionsDetected": 0,
+  "duplicateScan": "No incoming question text, so there was nothing to compare. Existing English JSON items labeled original: 4855. Hindi locale files are overlays of those IDs, not a second bank.",
+  "completePapersAvailable": 0,
+  "partialPapersAvailable": 0,
+  "missingYearsAndShifts": "Shift-level inventories for SSC, RRB and NORCET are not published for reuse. They are not filled with guessed dates.",
+  "sourceVerificationFailures": [
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_04112026.pdf returned HTTP 503 on recheck",
+    "https://ssc.gov.in/api/attachment/downloaded?fileName=je2025_19122025.pdf&location=NoticeBoards returned HTTP 503 on full PDF refetch after the official excerpt was read"
+  ],
+  "pendingEditorialReviews": "Every priority paper remains unpublished. No Hindi translation batch was started because no reusable item exists.",
+  "openPullRequestsReviewed": "The open PR list does not contain an official PYQ paper import. Concurrent drafts were left untouched.",
+  "websiteIntegration": "No catalog, sitemap, route or source-index change. The live site already says SSC previous-year practice is not separately published.",
+  "nextBatch": "Admit a paper only after a public licence or official permission allows item-level republication, with the final key, date and shift. Until then keep original mocks and this hold register separate."
+}

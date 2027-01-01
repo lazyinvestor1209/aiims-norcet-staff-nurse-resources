@@ -128,8 +128,18 @@ try:
                 page.goto(base+"about.html",wait_until="load")
                 about=page.locator(".policy-article").inner_text()
                 assert about.index("Our SSC workspace") < about.index("Our Nursing workspace")
+                assert "Our Railway workspace offers published RRB Group D" in about
+                assert "Railway recruitment preparation, beginning with RRB Group D, is being prepared" not in about
                 page.goto(base+"exams.html?exam=all",wait_until="domcontentloaded")
                 expect(page.locator(".exam-chooser-grid .exam-family-count")).to_have_count(3,timeout=30000)
+                guide=page.locator("#all-exam-preparation-guide")
+                expect(guide).to_be_visible(timeout=30000)
+                assert guide.locator("a[href$='/mock-tests/']").count()==0
+                for heading in ("SSC preparation", "NORCET and Staff Nurse preparation", "Railway Group D preparation", "Review your results"):
+                    expect(guide.get_by_role("heading", name=heading, exact=True)).to_be_visible()
+                expect(guide.get_by_role("link", name="editorial policy", exact=True)).to_be_visible()
+                expect(page.get_by_role("link",name="My Progress").first).to_be_visible()
+                assert guide.evaluate("e=>{const b=e.getBoundingClientRect();return b.left>=0&&b.right<=innerWidth+1}"), (page.url,width)
                 assert page.locator(".exam-chooser-grid .exam-family-count").evaluate_all("nodes=>nodes.map(n=>n.dataset.family)")==["ssc","railway","nursing"]
                 expect(page.locator(".exam-family-count[data-family=railway]")).to_have_text("100 questions")
                 for url,selector in [("about.html",".policy-brand"),("study-directory.html",".policy-brand"),("nursing/index.html",".brand"),("ssc/index.html",".brand"),("nursing/nursing-foundations/index.html",".brand"),("contact.html",".policy-brand"),("disclaimer.html",".policy-brand"),("study-backup.html",".utility-brand"),("weekly-competition.html",".utility-brand")]:

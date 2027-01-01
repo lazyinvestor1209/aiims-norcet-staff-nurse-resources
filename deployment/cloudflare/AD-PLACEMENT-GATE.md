@@ -1,6 +1,6 @@
 # Future advertising release gate
 
-SarkariPe has no advertising integration enabled in this candidate. Do not
+JustMockAI has no advertising integration enabled in this candidate. Do not
 render empty ad placeholders, imitation ads, fake download buttons or ads
 until actual publisher approval and an approved release are in place.
 
@@ -29,3 +29,10 @@ Official references:
 https://support.google.com/adsense/answer/2660562
 https://support.google.com/adsense/answer/13554116
 https://support.google.com/adsense/answer/7299563
+
+## Site verification and review handoff
+
+- The real publisher ID is pending. Do not publish a placeholder ads.txt or an unverified account tag. Copy the exact ownership verification method and publisher entry from the owner's AdSense Sites screen for justmockai.com.
+- If using ads.txt, publish the verified publisher entry at the domain root, confirm both the apex and canonical www host serve plain text, and keep it out of the educational sitemap. A noindex header for the text file is not a prohibition on crawling.
+- Verification is separate from ad serving. Keep advertising requests disabled until the owner completes the approved review and required consent settings. Audit live canonical pages with genuine browser visits, not synthetic ad traffic.
+- Keep My Progress, metrics, saved and resume directly available to students, and preserve browser-local data and their noindex policy.
