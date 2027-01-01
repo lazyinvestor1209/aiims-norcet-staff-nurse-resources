@@ -224,3 +224,83 @@ html[data-theme="dark"] .mock-difficulty-badge[data-mock-difficulty="L6"]{--mock
 
 /* Complete, reviewed SSC mocks only. */
 .exam-instructions-language{display:grid;gap:6px;margin:0 0 12px}.exam-instructions-language label{font-weight:650}.exam-instructions-language select{width:100%;min-height:44px;padding:9px 12px;border:1px solid var(--line);border-radius:var(--ds-radius,10px);background:var(--paper);color:var(--ink);font:inherit}.exam-instructions-language select:focus-visible,.ssc-question-language select:focus-visible{outline:2px solid var(--exam-violet-action,#6355bb);outline-offset:2px}
+
+/* Timed workspace refinement shared by all full-paper engines. Existing markup,
+   clock state, answer controls, routes, palette disclosure and dialogs unchanged.
+   Only layout and touch geometry; no fixed bottom overlay over an answer. */
+html.studio-react .exam-simulator-shell :is(.exam-simulator-header,.exam-simulator-question,.exam-simulator-palette){
+ box-sizing:border-box;max-width:100%;border-radius:var(--ds-study-radius,var(--panel-radius,14px));
+ padding:var(--ds-study-inset,14px);box-shadow:var(--ds-study-shadow,none);
+}
+html.studio-react .exam-simulator-shell :is(.exam-simulator-header,.exam-simulator-question,.exam-simulator-palette) > *{min-width:0;max-width:100%;overflow-wrap:anywhere}
+html.studio-react .exam-simulator-shell .exam-simulator-question :is(.choice,.quiz-option){
+ min-width:0;min-height:52px;max-width:100%;line-height:1.5;
+}
+html.studio-react .exam-simulator-shell .exam-simulator-question :is(.choice,.quiz-option)>:not(input){min-width:0;overflow-wrap:anywhere}
+html.studio-react .exam-simulator-shell .exam-simulator-palette :is(.palette,.ssc-mock-palette){
+ min-width:0;max-width:100%;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:4px;
+}
+html.studio-react .exam-simulator-shell .exam-simulator-palette :is(.palette,.ssc-mock-palette)>button{min-width:44px;min-height:44px}
+html.studio-react .exam-simulator-shell .exam-simulator-palette-disclosure>summary{
+ min-height:44px;display:list-item;padding:9px 4px;line-height:1.4;
+}
+html.studio-react :is(.ssc-mock-landing-heading,.ssc-mock-landing-facts){min-width:0;overflow-wrap:anywhere}
+html.studio-react .ssc-mock-landing-facts>span{min-width:0;max-width:100%;white-space:normal}
+html.studio-react #reader #practice[data-view=practice]:not([data-learning=true])>.quiz-controls>select{min-height:44px}
+/* Native learning radios must remain directly hittable inside the full label. */
+html.studio-react #reader #practice[data-view=practice][data-learning=true] .quiz-option>input[type=radio]{position:relative;z-index:1;pointer-events:auto;flex:none;width:20px;height:20px;margin:2px 0 0;cursor:pointer}
+/* Timed chapters already hide the shell header (see above); the old 125px
+   sticky offset is therefore wrong. Keep the timer sticky at the active shell
+   edge; true focus mode retains its separate static timer rule. */
+html.studio-react #reader #practice[data-view=practice]:not([data-learning=true])>.timed-status{top:var(--header-offset,0px)}
+@media(max-width:600px){
+ html.studio-react .exam-simulator-shell :is(.exam-simulator-header,.exam-simulator-question,.exam-simulator-palette){
+  padding:10px;box-shadow:none;
+ }
+ html.studio-react .exam-simulator-shell .exam-simulator-header{
+  gap:6px 8px;align-items:center;
+ }
+ html.studio-react .exam-simulator-shell .exam-header.exam-simulator-header{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ html.studio-react .exam-simulator-shell .exam-header .clock-group{flex-wrap:nowrap;gap:6px}
+ html.studio-react .exam-simulator-shell .exam-header .clock-group .clock-caption{white-space:normal}
+ html.studio-react .exam-simulator-shell .exam-header .total-countdown{min-width:0}
+ html.studio-react .exam-simulator-shell .exam-header .save-leave{min-width:0;justify-items:stretch;gap:4px}
+ html.studio-react .exam-simulator-shell .exam-header .save-leave button{min-height:44px;white-space:normal;overflow-wrap:anywhere}
+ html.studio-react .exam-simulator-shell .exam-header .save-leave small{max-width:none;text-align:start;overflow-wrap:anywhere}
+ html.studio-react .exam-simulator-shell .exam-header .exam-focus-controls{grid-column:1/-1;display:flex;gap:6px}
+ html.studio-react .exam-simulator-shell .exam-header .exam-focus-controls button{flex:1 1 0%}
+ html.studio-react .exam-simulator-shell .ssc-mock-header-copy{flex:1 1 100%}
+ html.studio-react .exam-simulator-shell .ssc-mock-clocks{flex:1 1 100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,112px),1fr));gap:6px}
+ html.studio-react .exam-simulator-shell .ssc-mock-clock>span{white-space:normal;line-height:1.3}
+ html.studio-react .exam-simulator-shell .ssc-mock-clock>strong{min-width:0;white-space:nowrap}
+ html.studio-react .exam-simulator-shell .exam-simulator-question :is(.ssc-mock-stem,h3){font-size:16px;line-height:1.5}
+ html.studio-react .exam-simulator-shell .exam-simulator-question :is(.choice,.quiz-option){align-items:flex-start;padding:9px 10px;gap:8px}
+ html.studio-react .exam-simulator-shell .exam-simulator-question .quiz-option>.ssc-option-text{flex:1 1 0%}
+ html.studio-react .exam-simulator-shell .exam-simulator-question :is(.ssc-practice-actions,.ssc-practice-navigation,.buttons),
+ html.studio-react .exam-simulator-shell .exam-simulator-palette :is(.ssc-mock-controls,.buttons){
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;align-items:stretch;
+ }
+ html.studio-react .exam-simulator-shell :is(.exam-simulator-question,.exam-simulator-palette) :is(.ssc-practice-actions,.ssc-practice-navigation,.ssc-mock-controls,.buttons)>:is(button,a){
+  min-width:0;min-height:44px;width:100%;margin:0;white-space:normal;overflow-wrap:anywhere;line-height:1.35;
+ }
+ html.studio-react .exam-simulator-shell .exam-simulator-palette :is(.ssc-mock-controls,.buttons)>:last-child:nth-child(odd){grid-column:1/-1}
+ html.studio-react .exam-simulator-shell .exam-simulator-palette :is(.palette,.ssc-mock-palette){max-height:min(31vh,200px);overflow-y:auto;overscroll-behavior:contain;padding:3px}
+ html.studio-react .ssc-mock-landing-facts{display:flex;flex-wrap:wrap;gap:6px}
+ html.studio-react .ssc-mock-landing-facts>span{flex:1 1 calc(50% - 3px);padding:7px 8px;line-height:1.4}
+ html.studio-react .ssc-mock-reader> .ssc-practice-actions{align-items:stretch;gap:6px}
+ html.studio-react .ssc-mock-reader> .ssc-practice-actions>:is(label,button,a){min-width:0;max-width:100%}
+ dialog.exam-action-dialog,dialog.submit-dialog{box-sizing:border-box;max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);margin:auto;overflow-y:auto}
+ dialog.exam-action-dialog .exam-action-buttons, dialog.submit-dialog .result-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+ dialog.exam-action-dialog .exam-action-buttons>button,dialog.submit-dialog .result-actions>button{min-height:44px;min-width:0;max-width:100%;width:100%;white-space:normal;overflow-wrap:anywhere}
+ /* The chapter-bank timer is a separate engine, not altered into a full exam. */
+ html.studio-react #reader #practice[data-view=practice]:not([data-learning=true]) .practice-body{min-width:0;max-width:100%}
+ html.studio-react #reader #practice[data-view=practice]:not([data-learning=true]) .practice-body :is(.question-meta,.question-stem,fieldset,.question-map){min-width:0;max-width:100%;overflow-wrap:anywhere}
+ html.studio-react #reader #practice[data-view=practice]:not([data-learning=true]) .practice-body .quiz-option{min-height:52px;padding:9px 10px;line-height:1.5;align-items:flex-start}
+ html.studio-react #reader #practice[data-view=practice]:not([data-learning=true]) .practice-body .question-palette{max-height:min(31vh,200px)}
+ html.studio-react #reader #practice[data-view=practice]:not([data-learning=true])>.quiz-controls{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;
+ }
+ html.studio-react #reader #practice[data-view=practice]:not([data-learning=true])>.quiz-controls>:is(select,button){
+  width:100%;min-width:0;min-height:44px;white-space:normal;overflow-wrap:anywhere;
+ }
+}
