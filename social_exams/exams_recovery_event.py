@@ -15,6 +15,12 @@ ISSUE=886
 HOURS=(6,10,14,18)
 FIRST_DAY=dt.date(2026,12,28)
 TZ=ZoneInfo("Asia/Kolkata")
+# Temporary owner-requested quality hold, not a schedule or ledger migration.
+LEGACY_NOMINAL_REELS_HELD_FROM=dt.date(2027,1,2)
+
+def require_nominal_slot_open(now,day,hour):
+    if now.astimezone(TZ).date()>=LEGACY_NOMINAL_REELS_HELD_FROM and slots_for(day)[hour]!="carousel":
+        raise ValueError("EXAMS_NOMINAL_REEL_HELD: approved narrated renderer is not released.")
 EXTRA_DAY=dt.date(2026,12,29)
 EXTRA_START=dt.datetime.combine(EXTRA_DAY,dt.time(7,25),tzinfo=TZ)
 EXTRA_END=dt.datetime.combine(EXTRA_DAY,dt.time(9,30),tzinfo=TZ)
@@ -61,6 +67,7 @@ def validate(payload,now,environ,initial=True):
     start=dt.datetime.combine(day,dt.time(hour),tzinfo=TZ)
     if day<FIRST_DAY or hour not in slots_for(day) or not start<=stamp<=local:
         raise ValueError("Exams recovery slot predates plan, is future, or comment predates slot.")
+    require_nominal_slot_open(local,day,hour)
     return ("recover",f"{day.isoformat()}-{hour:02d}00",hour)
 
 def event_mode(now,environ=None,initial=True,*,check_live=False):

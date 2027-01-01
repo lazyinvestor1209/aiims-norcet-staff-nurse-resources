@@ -1,4 +1,4 @@
-import {ACCOUNTS,CUTOVER,ROUTES,catchupSlots,slotFromKey,isDue,ownerWaiver} from "./registry.mjs";
+import {ACCOUNTS,CUTOVER,ROUTES,catchupSlots,slotFromKey,isDue,ownerWaiver,qualityHeld} from "./registry.mjs";
 import {GitHub,Closed,approvalKey} from "./github.mjs";
 import {slotStatus} from "./ledger.mjs";
 
@@ -84,6 +84,7 @@ export async function runRecovery({slot,github,storage,clock=Date.now,armed=fals
   // A backoff can be parked only after clean live ledger, active-run and
   // exact prior-comment checks; never equate a confirmed POST with failure.
   const first=await snapshot(github,slot,clock,null,prior);
+  if(qualityHeld(slot,clock()))return result(slot,"legacy-reel-quality-hold");
   if(!armed)return result(slot,"audit-would-recover");
   if(!nextAttempt(prior,slot,clock()))return result(slot,"retry-backoff");
   // Independent pre-claim immutable refs and exact ledger re-read; the
@@ -106,6 +107,7 @@ export async function runRecovery({slot,github,storage,clock=Date.now,armed=fals
   if(main!==second.main||state!==second.state)throw new Closed("state-changed");
   if(proof&&proof.workflowId!==ids[slot.route.id])throw new Closed("retry-workflow-id-mismatch");
   if(!isDue(slot,clock()))throw new Closed("not-yet-due");
+  if(qualityHeld(slot,clock()))throw new Closed("legacy-reel-quality-hold");
   // The request counter is stable after all awaited GETs. A budget failure
   // here is demonstrably pre-POST; only the subsequent actual request path
   // can create an ambiguous durable sending claim.
@@ -118,6 +120,9 @@ export async function runRecovery({slot,github,storage,clock=Date.now,armed=fals
   return result(slot,"recovery-comment-confirmed",{commentId});
  }catch(error){
   const code=stopped(error);
+  // This exact code is emitted by the synchronous pre-POST hold guard only.
+  // If the actual date crossed in postRecovery, no external write occurred.
+  if(code==="legacy-reel-quality-hold")postAttempted=false;
   if(attempt){try{
    await storage.put("claim",{key:slot.recoveryKey,status:postAttempted?"uncertain":"stopped-before-post",
     reason:code,attempt,commentId:prior?.commentId??null,commentIds:previousIds(prior),approvedMain:prior?.approvedMain??null,contractVersion:prior?.contractVersion??null,approvalKey:prior?.approvalKey??null,at:new Date(clock()).toISOString()});
@@ -131,7 +136,7 @@ export async function runRecovery({slot,github,storage,clock=Date.now,armed=fals
 // Known no-publication blockers are parked so later independent work can
 // proceed; actual publication uncertainty or active work is an account hold.
 const PARKABLE=Object.freeze({"voice-attempt-pending":1440,"slot-known-preintent-failure":1440,"paired-parent-missing":15,
- "retry-backoff":30,"owner-recovery-already-requested":60,"comment-history-incomplete":1440,"owner-comment-edited":1440});
+ "retry-backoff":30,"owner-recovery-already-requested":60,"comment-history-incomplete":1440,"owner-comment-edited":1440,"legacy-reel-quality-hold":1440});
 async function scanAccount({account,github,storage,runSlot,clock=Date.now,armed=false}){
  if(!ACCOUNTS.includes(account))throw new Closed("account-invalid");
  const now=clock(),cursor=await storage.get("cursor")??CUTOVER,pending=await storage.get("pending")??[];

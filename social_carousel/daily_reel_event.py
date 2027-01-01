@@ -20,6 +20,13 @@ THREE_REEL_CRONS={"30 0 * * *":6,"30 10 * * *":16,"30 14 * * *":20}
 HOURS=tuple(sorted(set(THREE_REEL_CRONS.values())|set(CRONS.values())|set(LEGACY_CRONS.values())))
 FIRST_DAY=dt.date(2026,12,28)
 TZ=ZoneInfo("Asia/Kolkata")
+# Owner rejected the silent legacy renderer. Temporary guard; remove only with
+# an independently verified narrated production release on both accounts.
+LEGACY_NOMINAL_REELS_HELD_FROM=dt.date(2027,1,2)
+
+def require_nominal_reel_open(local):
+    if local.astimezone(TZ).date()>=LEGACY_NOMINAL_REELS_HELD_FROM:
+        raise ValueError("NURSING_NOMINAL_REEL_HELD: approved narrated renderer is not released.")
 WINDOW_SECONDS={6:45*60,7:45*60,16:90*60,18:90*60,20:90*60,22:90*60}
 
 @dataclass(frozen=True)
@@ -72,6 +79,7 @@ def validate(payload,now,environ,*,initial=True):
             raise ValueError("Unexpected daily Reel cron or repository.")
         if not 0<=(local-dt.datetime.combine(day,dt.time(hour),tzinfo=TZ)).total_seconds()<=delivery_minutes(day,hour)*60:
             raise ValueError("Daily Reel outside the current nominal delivery window.")
+        require_nominal_reel_open(local)
         return Trigger(day,hour,"schedule",None,run_id)
     repo=payload.get("repository",{});issue=payload.get("issue",{})
     comment=payload.get("comment",{});sender=payload.get("sender",{});user=comment.get("user",{})
@@ -98,6 +106,7 @@ def validate(payload,now,environ,*,initial=True):
     except (TypeError,ValueError):
         raise ValueError("Daily Reel recovery timestamp rejected.") from None
     if day<FIRST_DAY or hour not in reel_hours(day) or not start<=timestamp<=now: raise ValueError("Daily Reel recovery slot predates plan, is future, or comment predates slot.")
+    require_nominal_reel_open(local)
     return Trigger(day,hour,"recover",comment["id"],run_id)
 
 def event_trigger(now,environ=None,*,initial=True,check_live=False):

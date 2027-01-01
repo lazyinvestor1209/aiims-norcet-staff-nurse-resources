@@ -35,7 +35,9 @@ class ExamsRecoveryTests(unittest.TestCase):
             self.assertEqual(r.validate(payload,new,env),("recover",*p.slot_for(new,cron)))
         old=at(10,10)
         payload,env=fixture("exams-recover 2026-12-29 10",old)
-        self.assertEqual(r.validate(payload,old+dt.timedelta(days=4),env),("recover","2026-12-29-1000",10))
+        self.assertEqual(r.validate(payload,old+dt.timedelta(days=3),env),("recover","2026-12-29-1000",10))
+        with self.assertRaisesRegex(ValueError,"EXAMS_NOMINAL_REEL_HELD"):
+            r.validate(payload,old+dt.timedelta(days=4),env)
 
     def test_latest_16_20_slots_and_historical_14_18_22(self):
         after=dt.datetime(2027,1,2,23,0,tzinfo=r.TZ)
@@ -44,7 +46,13 @@ class ExamsRecoveryTests(unittest.TestCase):
                 stamp=dt.datetime.combine(day,dt.time(hour,5),tzinfo=r.TZ)
                 payload,env=fixture(f"exams-recover {day.isoformat()} {hour:02d}",stamp)
                 if hour in ({6,10,14,18,20,22} if day==dt.date(2026,12,31) else {6,10,16,20}):
-                    self.assertEqual(r.validate(payload,after,env),("recover",f"{day.isoformat()}-{hour:02d}00",hour))
+                    before=dt.datetime(2027,1,1,23,59,tzinfo=r.TZ)
+                    self.assertEqual(r.validate(payload,before,env),("recover",f"{day.isoformat()}-{hour:02d}00",hour))
+                    if p.slots_for(day)[hour]=="carousel":
+                        self.assertEqual(r.validate(payload,after,env),("recover",f"{day.isoformat()}-{hour:02d}00",hour))
+                    else:
+                        with self.assertRaisesRegex(ValueError,"EXAMS_NOMINAL_REEL_HELD"):
+                            r.validate(payload,after,env)
                     cron=next(k for k,v in p.CRONS.items() if v==hour)
                     self.assertEqual(p.slot_for(stamp,cron),(f"{day.isoformat()}-{hour:02d}00",hour))
                 else:
@@ -64,11 +72,20 @@ class ExamsRecoveryTests(unittest.TestCase):
             payload,env=fixture(body,created)
             with self.subTest(body=body,now=now),self.assertRaises(ValueError):r.validate(payload,now,env)
         payload,env=fixture("exams-recover 2026-12-29 10",at(10,1))
-        for now in (at(10,25),at(12),at(10)+dt.timedelta(days=5)):
+        for now in (at(10,25),at(12),at(10)+dt.timedelta(days=3)):
             self.assertEqual(r.validate(payload,now,env),("recover","2026-12-29-1000",10))
         payload,env=fixture("exams-recover 2026-12-28 10",at(10))
         self.assertEqual(r.validate(payload,at(10),env,initial=False),("recover","2026-12-28-1000",10))
 
+    def test_future_recovery_carousel_remains_available_and_reels_hold(self):
+        for hour in (6,10,16,20):
+            stamp=dt.datetime(2027,1,2,hour,5,tzinfo=r.TZ)
+            payload,env=fixture(f"exams-recover 2027-01-02 {hour:02d}",stamp)
+            if hour==10:
+                self.assertEqual(r.validate(payload,stamp,env),("recover","2027-01-02-1000",10))
+            else:
+                with self.assertRaisesRegex(ValueError,"EXAMS_NOMINAL_REEL_HELD"):
+                    r.validate(payload,stamp,env)
     def test_fixed_one_time_extra(self):
         payload,env=fixture("exams-publish-now 2026-12-29",at(7,25))
         self.assertEqual(r.validate(payload,at(7,26),env),("extra","2026-12-29-extra",6))
