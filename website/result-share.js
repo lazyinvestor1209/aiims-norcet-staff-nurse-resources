@@ -84,6 +84,42 @@
   if(typeof view.MutationObserver==='function'){observer=new view.MutationObserver(()=>{if(!card.isConnected)cleanup()});observer.observe(doc.body,{childList:true,subtree:true})}
   return card;
  }
- const api=Object.freeze({normalize,summary,render,mount,durationText});
+ // Shared completed-test pace analysis. Excess time is an estimate, not a judgement of effort.
+ function timeWasteSummary(rows,partial=false){
+  const all=Array.isArray(rows)?rows:[],known=all.filter(r=>r&&count(r.number)&&r.number>0&&['correct','incorrect','unanswered'].includes(r.outcome)&&finite(r.budgetMs)&&r.budgetMs>0&&finite(r.durationMs)&&r.durationMs>=0);
+  const flagged=known.filter(r=>r.durationMs-r.budgetMs>=1000).map(r=>({...r,excessMs:r.durationMs-r.budgetMs})).sort((a,b)=>b.excessMs-a.excessMs||a.number-b.number);
+  return {flagged,known:known.length,unknown:all.length-known.length,partial:Boolean(partial),excessMs:flagged.reduce((n,r)=>n+r.excessMs,0)};
+ }
+ function mountTimeWaste(parent,rows,partial=false){
+  if(!parent)return null;
+  const d=timeWasteSummary(rows,partial),doc=parent.ownerDocument,make=(tag,text,cls)=>{const n=doc.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n};
+  const card=make('section',undefined,'time-waste-card');card.setAttribute('aria-label','Time-wasted questions');card.append(make('h3','Time-wasted questions'));
+  if(!d.known){card.append(make('p','Question timing was not recorded for this attempt.','muted'));parent.append(card);return card}
+  card.append(make('p',d.flagged.length+' over-budget question'+(d.flagged.length===1?'':'s')+' · '+durationText(d.excessMs)+' above target pace','time-waste-total'));
+  card.append(make('p','Estimated extra time above the average question budget for this test or timed section. A correct answer can still take longer than target. Only recorded visits are included.','muted'));
+  if(d.partial)card.append(make('p','Timing is partial. Earlier visits may not have been recorded.','muted'));
+  if(!d.flagged.length)card.append(make('p','No recorded question exceeded its target by at least one second.'));
+  else{const list=make('ol',undefined,'time-waste-list');for(const r of d.flagged){const item=make('li',undefined,'time-waste-row');item.append(make('strong','Question '+r.number+' · '+({correct:'Correct',incorrect:'Incorrect',unanswered:'Unanswered'}[r.outcome])),make('span','Time: '+durationText(r.durationMs)+' · Target: '+durationText(r.budgetMs)),make('strong','+'+durationText(r.excessMs)+' extra','time-waste-extra'));list.append(item)}card.append(list)}
+  parent.append(card);return card;
+ }
+ // The current visit stays in memory; only accumulated time persists. Cap at its section deadline.
+ function createQuestionVisitTracker(){
+  let visit=null;
+  function checkpoint(timing,elapsed){
+   if(!visit||!timing||!finite(elapsed))return;
+   const end=Math.max(visit.since,Math.min(elapsed,visit.deadline)),delta=end-visit.since;
+   if(delta>0)timing.questionMs[visit.id]=(timing.questionMs[visit.id]||0)+delta;
+   visit.since=end;if(end>=visit.deadline)visit=null;
+  }
+  function enter(timing,id,elapsed,deadline){
+   checkpoint(timing,elapsed);visit=null;
+   if(!timing||typeof id!=='string'||!finite(elapsed)||!finite(deadline)||deadline<=elapsed)return;
+   if(!Object.hasOwn(timing.questionMs,id))Object.defineProperty(timing.questionMs,id,{value:0,writable:true,enumerable:true,configurable:true});
+   visit={id,since:elapsed,deadline};
+  }
+  function leave(timing,elapsed){checkpoint(timing,elapsed);visit=null}
+  return {checkpoint,enter,leave,current:()=>visit?.id??null};
+ }
+ const api=Object.freeze({normalize,summary,render,mount,durationText,timeWasteSummary,mountTimeWaste,createQuestionVisitTracker});
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.JustMockAIResultShare=api;
 })(typeof window==='undefined'?globalThis:window);
