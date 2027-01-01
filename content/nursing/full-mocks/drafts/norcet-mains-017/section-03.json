@@ -1,0 +1,1291 @@
+{
+  "schema": 1,
+  "kind": "nursing-json-master-section",
+  "paperId": "norcet-mains-017",
+  "version": 1,
+  "section": 3,
+  "minutes": 45,
+  "state": "draft-pending-review",
+  "questions": [
+    {
+      "id": "norcet-mains-017-q081",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 134 mEq/L, Cl⁻ 98 mEq/L, and HCO₃⁻ 14 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "36 mEq/L",
+        "B": "18 mEq/L",
+        "C": "22 mEq/L",
+        "D": "26 mEq/L"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "This omits bicarbonate (HCO₃⁻ = 14 mEq/L) from the anion gap formula.",
+        "B": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 22 mEq/L.",
+        "C": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 134 - (98 + 14) = 22 mEq/L, which is elevated (high anion gap).",
+        "D": "Subtracting Cl⁻ + HCO₃⁻ (112) from Na⁺ (134) yields 22 mEq/L, not 26 mEq/L."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q082",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 140 mEq/L, Cl⁻ 104 mEq/L, and HCO₃⁻ 18 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "14 mEq/L",
+        "B": "22 mEq/L",
+        "C": "18 mEq/L",
+        "D": "36 mEq/L"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 18 mEq/L.",
+        "B": "Subtracting Cl⁻ + HCO₃⁻ (122) from Na⁺ (140) yields 18 mEq/L, not 22 mEq/L.",
+        "C": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 140 - (104 + 18) = 18 mEq/L, which is elevated (high anion gap).",
+        "D": "This omits bicarbonate (HCO₃⁻ = 18 mEq/L) from the anion gap formula."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q083",
+      "chapter": "Cardiovascular-System",
+      "topic": "Mean arterial pressure calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient in the high-dependency unit has a blood pressure reading of 168/102 mmHg. What is the calculated Mean Arterial Pressure (MAP)?",
+      "options": {
+        "A": "135 mmHg",
+        "B": "124 mmHg",
+        "C": "130 mmHg",
+        "D": "66 mmHg"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Taking the simple average (168+102)/2 ignores that diastole lasts roughly twice as long as systole.",
+        "B": "MAP = (SBP + 2 × DBP) ÷ 3 = (168 + 2 × 102) ÷ 3 = 372 ÷ 3 = 124 mmHg.",
+        "C": "Using MAP = (SBP + 2×DBP)/3 gives 124 mmHg, not 130 mmHg.",
+        "D": "66 mmHg is the pulse pressure, not the Mean Arterial Pressure."
+      },
+      "references": [
+        {
+          "sourceId": "s2-58",
+          "url": "https://www.nice.org.uk/guidance/ng158/resources/venous-thromboembolic-diseases-diagnosis-management-and-thrombophilia-testing-pdf-66141847001797#page=7",
+          "title": "NICE NG158 Venous thromboembolic diseases",
+          "date": "2020, updated 2023",
+          "scope": "Likely DVT delayed ultrasound pathway",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q084",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
+      "topic": "Ectopic pregnancy warning",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the medical ward (Case 1), a woman with 7 weeks of amenorrhoea presents with unilateral pelvic pain, vaginal spotting, and shoulder-tip pain. What should the nurse suspect?",
+      "options": {
+        "A": "Uncomplicated urinary tract infection",
+        "B": "Simple dysmenorrhoea",
+        "C": "Ruptured ectopic pregnancy with intraperitoneal bleeding",
+        "D": "Normal Braxton Hicks contractions"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "'Uncomplicated urinary tract infection' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "'Simple dysmenorrhoea' is incorrect based on standard clinical guidelines.",
+        "C": "Shoulder-tip pain reflects diaphragmatic irritation from haemoperitoneum.",
+        "D": "'Normal Braxton Hicks contractions' does not address the primary clinical mechanism or priority required here."
+      },
+      "references": [
+        {
+          "sourceId": "who-hpv-monitoring",
+          "url": "https://www.who.int/docs/default-source/ncds/ncd-surveillance/cxca/idccp-toolkit-section-3-patient-and-programme-monitoring.pdf#page=18",
+          "title": "WHO Patient and programme monitoring for cervical cancer prevention",
+          "date": "2018",
+          "scope": "Data requirements accompanying self-collected HPV specimens",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q085",
+      "chapter": "Nursing-Management-and-Education",
+      "topic": "SBAR communication",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the medical ward (Case 1), in the SBAR clinical handover tool, what does the letter 'R' represent?",
+      "options": {
+        "A": "Recommendation",
+        "B": "Reimbursement",
+        "C": "Restriction",
+        "D": "Registration"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "SBAR stands for Situation, Background, Assessment, and Recommendation.",
+        "B": "'Reimbursement' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "C": "'Restriction' is incorrect based on standard clinical guidelines.",
+        "D": "'Registration' does not address the primary clinical mechanism or priority required here."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-training-process",
+          "url": "https://www.cdc.gov/training-development/php/about/evaluate-training-building-an-evaluation-plan.html",
+          "title": "CDC Evaluate Training: Building an Evaluation Plan",
+          "date": "2026-05-21",
+          "scope": "Process evaluation versus outcome evaluation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q086",
+      "chapter": "Cardiovascular-System",
+      "topic": "Mean arterial pressure calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient in the high-dependency unit has a blood pressure reading of 180/90 mmHg. What is the calculated Mean Arterial Pressure (MAP)?",
+      "options": {
+        "A": "120 mmHg",
+        "B": "126 mmHg",
+        "C": "90 mmHg",
+        "D": "135 mmHg"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "MAP = (SBP + 2 × DBP) ÷ 3 = (180 + 2 × 90) ÷ 3 = 360 ÷ 3 = 120 mmHg.",
+        "B": "Using MAP = (SBP + 2×DBP)/3 gives 120 mmHg, not 126 mmHg.",
+        "C": "90 mmHg is the pulse pressure, not the Mean Arterial Pressure.",
+        "D": "Taking the simple average (180+90)/2 ignores that diastole lasts roughly twice as long as systole."
+      },
+      "references": [
+        {
+          "sourceId": "s2-58",
+          "url": "https://www.nice.org.uk/guidance/ng158/resources/venous-thromboembolic-diseases-diagnosis-management-and-thrombophilia-testing-pdf-66141847001797#page=7",
+          "title": "NICE NG158 Venous thromboembolic diseases",
+          "date": "2020, updated 2023",
+          "scope": "Likely DVT delayed ultrasound pathway",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q087",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 125 mg of ceftazidime. The vial/suspension on hand supplies 50 mg per 5 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "6.25 mL",
+        "B": "25 mL",
+        "C": "12.5 mL",
+        "D": "17.5 mL"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Administering 6.25 mL would deliver only half the ordered dose (62.5 mg).",
+        "B": "Administering 25 mL would deliver twice the prescribed dose (250 mg), risking toxicity.",
+        "C": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (125 ÷ 50) × 5 = 12.5 mL.",
+        "D": "This adds an extra 5 mL (50 mg) above the prescribed dose."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q088",
+      "chapter": "Cardiovascular-System",
+      "topic": "Mean arterial pressure calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient in the high-dependency unit has a blood pressure reading of 120/96 mmHg. What is the calculated Mean Arterial Pressure (MAP)?",
+      "options": {
+        "A": "24 mmHg",
+        "B": "108 mmHg",
+        "C": "104 mmHg",
+        "D": "110 mmHg"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "24 mmHg is the pulse pressure, not the Mean Arterial Pressure.",
+        "B": "Taking the simple average (120+96)/2 ignores that diastole lasts roughly twice as long as systole.",
+        "C": "MAP = (SBP + 2 × DBP) ÷ 3 = (120 + 2 × 96) ÷ 3 = 312 ÷ 3 = 104 mmHg.",
+        "D": "Using MAP = (SBP + 2×DBP)/3 gives 104 mmHg, not 110 mmHg."
+      },
+      "references": [
+        {
+          "sourceId": "s2-58",
+          "url": "https://www.nice.org.uk/guidance/ng158/resources/venous-thromboembolic-diseases-diagnosis-management-and-thrombophilia-testing-pdf-66141847001797#page=7",
+          "title": "NICE NG158 Venous thromboembolic diseases",
+          "date": "2020, updated 2023",
+          "scope": "Likely DVT delayed ultrasound pathway",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q089",
+      "chapter": "Cardiovascular-System",
+      "topic": "Mean arterial pressure calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient in the high-dependency unit has a blood pressure reading of 132/57 mmHg. What is the calculated Mean Arterial Pressure (MAP)?",
+      "options": {
+        "A": "75 mmHg",
+        "B": "94 mmHg",
+        "C": "88 mmHg",
+        "D": "82 mmHg"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "75 mmHg is the pulse pressure, not the Mean Arterial Pressure.",
+        "B": "Taking the simple average (132+57)/2 ignores that diastole lasts roughly twice as long as systole.",
+        "C": "Using MAP = (SBP + 2×DBP)/3 gives 82 mmHg, not 88 mmHg.",
+        "D": "MAP = (SBP + 2 × DBP) ÷ 3 = (132 + 2 × 57) ÷ 3 = 246 ÷ 3 = 82 mmHg."
+      },
+      "references": [
+        {
+          "sourceId": "s2-58",
+          "url": "https://www.nice.org.uk/guidance/ng158/resources/venous-thromboembolic-diseases-diagnosis-management-and-thrombophilia-testing-pdf-66141847001797#page=7",
+          "title": "NICE NG158 Venous thromboembolic diseases",
+          "date": "2020, updated 2023",
+          "scope": "Likely DVT delayed ultrasound pathway",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q090",
+      "chapter": "Hepatobiliary-and-Pancreatic-System",
+      "topic": "Lactulose in hepatic encephalopathy",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the medical ward (Case 1), why is lactulose prescribed to a patient with cirrhosis and hepatic encephalopathy?",
+      "options": {
+        "A": "To directly replace missing clotting factors",
+        "B": "To trap ammonia in the gut lumen and promote excretion in stool",
+        "C": "To increase dietary protein absorption",
+        "D": "To reduce biliary stone size"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "'To directly replace missing clotting factors' does not address the primary clinical mechanism or priority required here.",
+        "B": "Acidifying colonic contents converts NH₃ to non-absorbable NH₄⁺, lowering serum ammonia levels.",
+        "C": "'To increase dietary protein absorption' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "'To reduce biliary stone size' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "s2-51",
+          "url": "https://www.nice.org.uk/guidance/ng104/resources/pancreatitis-pdf-66141537952453#page=11",
+          "title": "NICE NG104 Pancreatitis full guideline",
+          "date": "2018",
+          "scope": "Etiological assessment of chronic pancreatitis",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q091",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 800 mg of furosemide. The vial/suspension on hand supplies 200 mg per 1 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "2 mL",
+        "B": "4 mL",
+        "C": "5 mL",
+        "D": "8 mL"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Administering 2 mL would deliver only half the ordered dose (400 mg).",
+        "B": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (800 ÷ 200) × 1 = 4 mL.",
+        "C": "This adds an extra 1 mL (200 mg) above the prescribed dose.",
+        "D": "Administering 8 mL would deliver twice the prescribed dose (1600 mg), risking toxicity."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q092",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 1250 mg of heparin. The vial/suspension on hand supplies 500 mg per 2 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "10 mL",
+        "B": "5 mL",
+        "C": "2.5 mL",
+        "D": "7 mL"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Administering 10 mL would deliver twice the prescribed dose (2500 mg), risking toxicity.",
+        "B": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (1250 ÷ 500) × 2 = 5 mL.",
+        "C": "Administering 2.5 mL would deliver only half the ordered dose (625 mg).",
+        "D": "This adds an extra 2 mL (500 mg) above the prescribed dose."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q093",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 750 mg of paracetamol. The vial/suspension on hand supplies 500 mg per 5 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "3.75 mL",
+        "B": "12.5 mL",
+        "C": "15 mL",
+        "D": "7.5 mL"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Administering 3.75 mL would deliver only half the ordered dose (375 mg).",
+        "B": "This adds an extra 5 mL (500 mg) above the prescribed dose.",
+        "C": "Administering 15 mL would deliver twice the prescribed dose (1500 mg), risking toxicity.",
+        "D": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (750 ÷ 500) × 5 = 7.5 mL."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q094",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Holliday-Segar maintenance fluid calculation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A 14 kg child is kept nil by mouth before surgery. Using the Holliday–Segar method (100/50/20 mL/kg/day), what is the total 24-hour maintenance IV fluid requirement?",
+      "options": {
+        "A": "1400 mL/day",
+        "B": "50 mL/day",
+        "C": "1200 mL/day",
+        "D": "700 mL/day"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Multiplying the entire weight by 100 mL/kg overestimates maintenance fluids for children above 10 kg.",
+        "B": "50 is the hourly maintenance rate in mL/h, not the 24-hour total volume.",
+        "C": "For a 14 kg child: first 10 kg = 1000 mL, next 4 kg × 50 mL = 1200 mL/day (50 mL/h).",
+        "D": "This underestimates the first 10 kg requirement (which is 100 mL/kg/day)."
+      },
+      "references": [
+        {
+          "sourceId": "icu-physicochemical-sig-study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC270679/",
+          "title": "Conventional or physicochemical approach in intensive care unit patients with metabolic acidosis",
+          "date": "2003",
+          "scope": "Methods: measured apparent strong ion difference, effective strong ion difference and positive strong ion gap; original synthetic two-record calculations",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q095",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 138 mEq/L, Cl⁻ 106 mEq/L, and HCO₃⁻ 12 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "24 mEq/L",
+        "B": "20 mEq/L",
+        "C": "32 mEq/L",
+        "D": "16 mEq/L"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Subtracting Cl⁻ + HCO₃⁻ (118) from Na⁺ (138) yields 20 mEq/L, not 24 mEq/L.",
+        "B": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 138 - (106 + 12) = 20 mEq/L, which is elevated (high anion gap).",
+        "C": "This omits bicarbonate (HCO₃⁻ = 12 mEq/L) from the anion gap formula.",
+        "D": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 20 mEq/L."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q096",
+      "chapter": "Mental-Health-Nursing",
+      "topic": "Therapeutic communication",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the medical ward (Case 1), a depressed patient says, 'I feel completely useless.' Which nursing response uses therapeutic communication?",
+      "options": {
+        "A": "'Why would you say something silly?'",
+        "B": "'Stop thinking that way and cheer up.'",
+        "C": "'Others have much worse problems than you.'",
+        "D": "'It sounds like you are feeling overwhelmed right now; tell me more about it.'"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "''Why would you say something silly?'' is incorrect based on standard clinical guidelines.",
+        "B": "''Stop thinking that way and cheer up.'' does not address the primary clinical mechanism or priority required here.",
+        "C": "''Others have much worse problems than you.'' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "Reflecting feelings and inviting elaboration validates the patient without dismissing their distress."
+      },
+      "references": [
+        {
+          "sourceId": "deescalate",
+          "url": "https://www.nice.org.uk/guidance/ng10/resources/violence-and-aggression-shorttermmanagement-in-mental-health-health-and-community-settings-1837264712389#page=31",
+          "title": "NICE NG10 Violence and aggression",
+          "date": "2015",
+          "scope": "1.3.12–1.3.15 de-escalation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q097",
+      "chapter": "Renal-and-Urinary-System",
+      "topic": "AKI prerenal marker",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the medical ward (Case 1), which clinical finding most strongly suggests prerenal acute kidney injury rather than intrinsic tubular damage?",
+      "options": {
+        "A": "Elevated blood glucose only",
+        "B": "Isolated wrist pain",
+        "C": "Fixed dilated pupils",
+        "D": "Rapid improvement in urine output after cautious fluid resuscitation in hypotension"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "'Elevated blood glucose only' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "'Isolated wrist pain' is incorrect based on standard clinical guidelines.",
+        "C": "'Fixed dilated pupils' does not address the primary clinical mechanism or priority required here.",
+        "D": "Prerenal AKI results from reduced renal perfusion and responds quickly when perfusion is restored."
+      },
+      "references": [
+        {
+          "sourceId": "cauti",
+          "url": "https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html",
+          "title": "CDC Guideline for Prevention of CAUTI, summary",
+          "date": "2009 guideline; CDC summary updated Nov 23 2026",
+          "scope": "III catheter maintenance and collection",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q098",
+      "chapter": "Cardiovascular-System",
+      "topic": "Mean arterial pressure calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient in the high-dependency unit has a blood pressure reading of 102/81 mmHg. What is the calculated Mean Arterial Pressure (MAP)?",
+      "options": {
+        "A": "94 mmHg",
+        "B": "21 mmHg",
+        "C": "91 mmHg",
+        "D": "88 mmHg"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Using MAP = (SBP + 2×DBP)/3 gives 88 mmHg, not 94 mmHg.",
+        "B": "21 mmHg is the pulse pressure, not the Mean Arterial Pressure.",
+        "C": "Taking the simple average (102+81)/2 ignores that diastole lasts roughly twice as long as systole.",
+        "D": "MAP = (SBP + 2 × DBP) ÷ 3 = (102 + 2 × 81) ÷ 3 = 264 ÷ 3 = 88 mmHg."
+      },
+      "references": [
+        {
+          "sourceId": "s2-58",
+          "url": "https://www.nice.org.uk/guidance/ng158/resources/venous-thromboembolic-diseases-diagnosis-management-and-thrombophilia-testing-pdf-66141847001797#page=7",
+          "title": "NICE NG158 Venous thromboembolic diseases",
+          "date": "2020, updated 2023",
+          "scope": "Likely DVT delayed ultrasound pathway",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q099",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 146 mEq/L, Cl⁻ 102 mEq/L, and HCO₃⁻ 12 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "32 mEq/L",
+        "B": "44 mEq/L",
+        "C": "28 mEq/L",
+        "D": "36 mEq/L"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 146 - (102 + 12) = 32 mEq/L, which is elevated (high anion gap).",
+        "B": "This omits bicarbonate (HCO₃⁻ = 12 mEq/L) from the anion gap formula.",
+        "C": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 32 mEq/L.",
+        "D": "Subtracting Cl⁻ + HCO₃⁻ (114) from Na⁺ (146) yields 32 mEq/L, not 36 mEq/L."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q100",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric weight-based medication dosing",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A child weighing 8 kg is prescribed a medication at 10 mg/kg/day divided into two equal doses every 12 hours. How many milligrams should the nurse administer per dose?",
+      "options": {
+        "A": "50 mg",
+        "B": "40 mg",
+        "C": "20 mg",
+        "D": "80 mg"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Adding 10 mg exceeds the safe weight-based single dose for a 8 kg child.",
+        "B": "Total daily dose = 8 kg × 10 mg/kg/day = 80 mg/day. Divided into 2 equal doses = 40 mg per dose.",
+        "C": "This does not equal half of the calculated daily dose (80 mg ÷ 2 = 40 mg).",
+        "D": "80 mg is the full 24-hour total daily dose, not the single 12-hourly divided dose."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q101",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Holliday-Segar maintenance fluid calculation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A 29 kg child is kept nil by mouth before surgery. Using the Holliday–Segar method (100/50/20 mL/kg/day), what is the total 24-hour maintenance IV fluid requirement?",
+      "options": {
+        "A": "70 mL/day",
+        "B": "1680 mL/day",
+        "C": "2900 mL/day",
+        "D": "1450 mL/day"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "70 is the hourly maintenance rate in mL/h, not the 24-hour total volume.",
+        "B": "For a 29 kg child: first 10 kg = 1000 mL, next 10 kg × 50 mL, remaining 9 kg × 20 mL = 1680 mL/day (70 mL/h).",
+        "C": "Multiplying the entire weight by 100 mL/kg overestimates maintenance fluids for children above 10 kg.",
+        "D": "This underestimates the first 10 kg requirement (which is 100 mL/kg/day)."
+      },
+      "references": [
+        {
+          "sourceId": "icu-physicochemical-sig-study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC270679/",
+          "title": "Conventional or physicochemical approach in intensive care unit patients with metabolic acidosis",
+          "date": "2003",
+          "scope": "Methods: measured apparent strong ion difference, effective strong ion difference and positive strong ion gap; original synthetic two-record calculations",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q102",
+      "chapter": "Cardiovascular-System",
+      "topic": "Mean arterial pressure calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient in the high-dependency unit has a blood pressure reading of 132/87 mmHg. What is the calculated Mean Arterial Pressure (MAP)?",
+      "options": {
+        "A": "108 mmHg",
+        "B": "109 mmHg",
+        "C": "45 mmHg",
+        "D": "102 mmHg"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Using MAP = (SBP + 2×DBP)/3 gives 102 mmHg, not 108 mmHg.",
+        "B": "Taking the simple average (132+87)/2 ignores that diastole lasts roughly twice as long as systole.",
+        "C": "45 mmHg is the pulse pressure, not the Mean Arterial Pressure.",
+        "D": "MAP = (SBP + 2 × DBP) ÷ 3 = (132 + 2 × 87) ÷ 3 = 306 ÷ 3 = 102 mmHg."
+      },
+      "references": [
+        {
+          "sourceId": "s2-58",
+          "url": "https://www.nice.org.uk/guidance/ng158/resources/venous-thromboembolic-diseases-diagnosis-management-and-thrombophilia-testing-pdf-66141847001797#page=7",
+          "title": "NICE NG158 Venous thromboembolic diseases",
+          "date": "2020, updated 2023",
+          "scope": "Likely DVT delayed ultrasound pathway",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q103",
+      "chapter": "Cardiovascular-System",
+      "topic": "Mean arterial pressure calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient in the high-dependency unit has a blood pressure reading of 162/75 mmHg. What is the calculated Mean Arterial Pressure (MAP)?",
+      "options": {
+        "A": "118 mmHg",
+        "B": "87 mmHg",
+        "C": "104 mmHg",
+        "D": "110 mmHg"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Taking the simple average (162+75)/2 ignores that diastole lasts roughly twice as long as systole.",
+        "B": "87 mmHg is the pulse pressure, not the Mean Arterial Pressure.",
+        "C": "MAP = (SBP + 2 × DBP) ÷ 3 = (162 + 2 × 75) ÷ 3 = 312 ÷ 3 = 104 mmHg.",
+        "D": "Using MAP = (SBP + 2×DBP)/3 gives 104 mmHg, not 110 mmHg."
+      },
+      "references": [
+        {
+          "sourceId": "s2-58",
+          "url": "https://www.nice.org.uk/guidance/ng158/resources/venous-thromboembolic-diseases-diagnosis-management-and-thrombophilia-testing-pdf-66141847001797#page=7",
+          "title": "NICE NG158 Venous thromboembolic diseases",
+          "date": "2020, updated 2023",
+          "scope": "Likely DVT delayed ultrasound pathway",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q104",
+      "chapter": "Cardiovascular-System",
+      "topic": "Mean arterial pressure calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient in the high-dependency unit has a blood pressure reading of 132/81 mmHg. What is the calculated Mean Arterial Pressure (MAP)?",
+      "options": {
+        "A": "104 mmHg",
+        "B": "51 mmHg",
+        "C": "106 mmHg",
+        "D": "98 mmHg"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Using MAP = (SBP + 2×DBP)/3 gives 98 mmHg, not 104 mmHg.",
+        "B": "51 mmHg is the pulse pressure, not the Mean Arterial Pressure.",
+        "C": "Taking the simple average (132+81)/2 ignores that diastole lasts roughly twice as long as systole.",
+        "D": "MAP = (SBP + 2 × DBP) ÷ 3 = (132 + 2 × 81) ÷ 3 = 294 ÷ 3 = 98 mmHg."
+      },
+      "references": [
+        {
+          "sourceId": "s2-58",
+          "url": "https://www.nice.org.uk/guidance/ng158/resources/venous-thromboembolic-diseases-diagnosis-management-and-thrombophilia-testing-pdf-66141847001797#page=7",
+          "title": "NICE NG158 Venous thromboembolic diseases",
+          "date": "2020, updated 2023",
+          "scope": "Likely DVT delayed ultrasound pathway",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q105",
+      "chapter": "Integumentary-System-and-Burns",
+      "topic": "Parkland burn fluid resuscitation calculation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A 80 kg adult sustains deep partial-thickness thermal burns covering 60% TBSA. Using the Parkland formula (4 mL × kg × %TBSA), what hourly Lactated Ringer's infusion rate is required during the first 8 hours from the time of burn?",
+      "options": {
+        "A": "1200 mL/h",
+        "B": "2400 mL/h",
+        "C": "9600 mL/h",
+        "D": "800 mL/h"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "24-hour total = 4 × 80 × 60 = 19200 mL. Half is given in the first 8 hours (9600 mL ÷ 8 = 1200 mL/h).",
+        "B": "This administers the entire 24-hour fluid volume in the first 8 hours, causing severe fluid overload.",
+        "C": "9600 mL is the total volume for the first 8 hours, not the hourly rate.",
+        "D": "This divides the 24-hour total evenly by 24 hours instead of giving half during the first 8 hours."
+      },
+      "references": [
+        {
+          "sourceId": "s2-42",
+          "url": "https://www.nice.org.uk/guidance/ng12/resources/suspected-cancer-recognition-and-referral-pdf-1837268071621#page=29",
+          "title": "NICE NG12 Suspected cancer",
+          "date": "2015, updated 2026",
+          "scope": "Recommendation 1.7.1 weighted checklist",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q106",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric weight-based medication dosing",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A child weighing 10 kg is prescribed a medication at 5 mg/kg/day divided into two equal doses every 12 hours. How many milligrams should the nurse administer per dose?",
+      "options": {
+        "A": "25 mg",
+        "B": "50 mg",
+        "C": "35 mg",
+        "D": "12 mg"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Total daily dose = 10 kg × 5 mg/kg/day = 50 mg/day. Divided into 2 equal doses = 25 mg per dose.",
+        "B": "50 mg is the full 24-hour total daily dose, not the single 12-hourly divided dose.",
+        "C": "Adding 10 mg exceeds the safe weight-based single dose for a 10 kg child.",
+        "D": "This does not equal half of the calculated daily dose (50 mg ÷ 2 = 25 mg)."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q107",
+      "chapter": "Cardiovascular-System",
+      "topic": "Mean arterial pressure calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient in the high-dependency unit has a blood pressure reading of 144/87 mmHg. What is the calculated Mean Arterial Pressure (MAP)?",
+      "options": {
+        "A": "112 mmHg",
+        "B": "115 mmHg",
+        "C": "106 mmHg",
+        "D": "57 mmHg"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Using MAP = (SBP + 2×DBP)/3 gives 106 mmHg, not 112 mmHg.",
+        "B": "Taking the simple average (144+87)/2 ignores that diastole lasts roughly twice as long as systole.",
+        "C": "MAP = (SBP + 2 × DBP) ÷ 3 = (144 + 2 × 87) ÷ 3 = 318 ÷ 3 = 106 mmHg.",
+        "D": "57 mmHg is the pulse pressure, not the Mean Arterial Pressure."
+      },
+      "references": [
+        {
+          "sourceId": "s2-58",
+          "url": "https://www.nice.org.uk/guidance/ng158/resources/venous-thromboembolic-diseases-diagnosis-management-and-thrombophilia-testing-pdf-66141847001797#page=7",
+          "title": "NICE NG158 Venous thromboembolic diseases",
+          "date": "2020, updated 2023",
+          "scope": "Likely DVT delayed ultrasound pathway",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q108",
+      "chapter": "Musculoskeletal-System",
+      "topic": "Compartment syndrome 5 Ps",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the medical ward (Case 1), after a closed tibial fracture cast application, a patient develops severe pain out of proportion to injury that worsens with passive stretch. What should the nurse suspect?",
+      "options": {
+        "A": "Normal healing soreness",
+        "B": "Early osteoarthritis",
+        "C": "Acute compartment syndrome",
+        "D": "Mild superficial abrasion"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "'Normal healing soreness' does not address the primary clinical mechanism or priority required here.",
+        "B": "'Early osteoarthritis' is incorrect based on standard clinical guidelines.",
+        "C": "Pain with passive stretch is the hallmark early warning sign of rising intracompartmental pressure.",
+        "D": "'Mild superficial abrasion' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "s1-16",
+          "url": "https://www.nice.org.uk/guidance/ng38/resources/fractures-noncomplex-assessment-and-management-pdf-1837399081669#page=10",
+          "title": "NICE NG38 Fractures (non-complex) assessment and management",
+          "date": "2016, updated 2022",
+          "scope": "Recommendation 1.4.8",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q109",
+      "chapter": "Professional-Ethics-Law-and-Informatics",
+      "topic": "Beneficence principle",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the medical ward (Case 1), which bioethical principle obligates the nurse to act in the patient's best clinical interest to promote well-being?",
+      "options": {
+        "A": "Veracity",
+        "B": "Autonomy",
+        "C": "Justice",
+        "D": "Beneficence"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "'Veracity' is incorrect based on standard clinical guidelines.",
+        "B": "'Autonomy' does not address the primary clinical mechanism or priority required here.",
+        "C": "'Justice' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "Beneficence means doing good and actively supporting patient welfare."
+      },
+      "references": [
+        {
+          "sourceId": "replacement033",
+          "url": "https://iris.who.int/bitstream/handle/10665/376539/9789240093249-eng.pdf?sequence=1#page=8",
+          "title": "WHO Patient Safety Rights Charter",
+          "date": "2024-04-16",
+          "scope": "Right to seek a second opinion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q110",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 300 mg of ondansetron. The vial/suspension on hand supplies 200 mg per 1 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "0.75 mL",
+        "B": "1.5 mL",
+        "C": "2.5 mL",
+        "D": "3 mL"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Administering 0.75 mL would deliver only half the ordered dose (150 mg).",
+        "B": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (300 ÷ 200) × 1 = 1.5 mL.",
+        "C": "This adds an extra 1 mL (200 mg) above the prescribed dose.",
+        "D": "Administering 3 mL would deliver twice the prescribed dose (600 mg), risking toxicity."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q111",
+      "chapter": "Cardiovascular-System",
+      "topic": "Mean arterial pressure calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient in the high-dependency unit has a blood pressure reading of 120/72 mmHg. What is the calculated Mean Arterial Pressure (MAP)?",
+      "options": {
+        "A": "48 mmHg",
+        "B": "94 mmHg",
+        "C": "96 mmHg",
+        "D": "88 mmHg"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "48 mmHg is the pulse pressure, not the Mean Arterial Pressure.",
+        "B": "Using MAP = (SBP + 2×DBP)/3 gives 88 mmHg, not 94 mmHg.",
+        "C": "Taking the simple average (120+72)/2 ignores that diastole lasts roughly twice as long as systole.",
+        "D": "MAP = (SBP + 2 × DBP) ÷ 3 = (120 + 2 × 72) ÷ 3 = 264 ÷ 3 = 88 mmHg."
+      },
+      "references": [
+        {
+          "sourceId": "s2-58",
+          "url": "https://www.nice.org.uk/guidance/ng158/resources/venous-thromboembolic-diseases-diagnosis-management-and-thrombophilia-testing-pdf-66141847001797#page=7",
+          "title": "NICE NG158 Venous thromboembolic diseases",
+          "date": "2020, updated 2023",
+          "scope": "Likely DVT delayed ultrasound pathway",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q112",
+      "chapter": "Psychology-and-Sociology",
+      "topic": "Maslow's lowest priority",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the medical ward (Case 1), according to Maslow's hierarchy of needs, which patient concern must the nurse address FIRST?",
+      "options": {
+        "A": "Airway obstruction and severe hypoxaemia",
+        "B": "Need for social club membership",
+        "C": "Low self-esteem about hair loss",
+        "D": "Desire for career counselling"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Physiological survival needs (airway, breathing, circulation) always precede higher-level needs.",
+        "B": "'Need for social club membership' is incorrect based on standard clinical guidelines.",
+        "C": "'Low self-esteem about hair loss' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "'Desire for career counselling' does not address the primary clinical mechanism or priority required here."
+      },
+      "references": [
+        {
+          "sourceId": "s2-45",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/determinants-of-health",
+          "title": "WHO Determinants of health",
+          "date": "2024",
+          "scope": "Employment, environment and health services",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q113",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 125 mg of piperacillin. The vial/suspension on hand supplies 250 mg per 1 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "0.5 mL",
+        "B": "0.25 mL",
+        "C": "1.5 mL",
+        "D": "1 mL"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (125 ÷ 250) × 1 = 0.5 mL.",
+        "B": "Administering 0.25 mL would deliver only half the ordered dose (62.5 mg).",
+        "C": "This adds an extra 1 mL (250 mg) above the prescribed dose.",
+        "D": "Administering 1 mL would deliver twice the prescribed dose (250 mg), risking toxicity."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q114",
+      "chapter": "Community-Health-Nursing",
+      "topic": "Cold chain temperature",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the medical ward (Case 1), at what temperature range are most routine national immunisation vaccines stored inside an Ice-Lined Refrigerator (ILR)?",
+      "options": {
+        "A": "Room temperature (22°C)",
+        "B": "−25°C to −15°C",
+        "C": "+2°C to +8°C",
+        "D": "+10°C to +18°C"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "'Room temperature (22°C)' is incorrect based on standard clinical guidelines.",
+        "B": "'−25°C to −15°C' does not address the primary clinical mechanism or priority required here.",
+        "C": "Standard cold-chain guidelines maintain routine vaccines strictly between +2°C and +8°C.",
+        "D": "'+10°C to +18°C' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "ncdc-vad-lab",
+          "url": "https://ncdc.mohfw.gov.in/includes/About/CentresAndDivision/CMEVM.php",
+          "title": "NCDC Centre for Medical Entomology and Vector Management",
+          "date": "undated",
+          "scope": "Virus Antigen Detection Laboratory mosquito-vector molecular testing targets",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q115",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric weight-based medication dosing",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A child weighing 20 kg is prescribed a medication at 25 mg/kg/day divided into two equal doses every 12 hours. How many milligrams should the nurse administer per dose?",
+      "options": {
+        "A": "260 mg",
+        "B": "500 mg",
+        "C": "125 mg",
+        "D": "250 mg"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Adding 10 mg exceeds the safe weight-based single dose for a 20 kg child.",
+        "B": "500 mg is the full 24-hour total daily dose, not the single 12-hourly divided dose.",
+        "C": "This does not equal half of the calculated daily dose (500 mg ÷ 2 = 250 mg).",
+        "D": "Total daily dose = 20 kg × 25 mg/kg/day = 500 mg/day. Divided into 2 equal doses = 250 mg per dose."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q116",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric ORS priority",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the medical ward (Case 1), what is the cornerstone first-line therapy for a child with acute watery diarrhoea and mild-to-moderate dehydration?",
+      "options": {
+        "A": "Immediate broad-spectrum IV antibiotics",
+        "B": "Low-osmolarity oral rehydration solution (ORS)",
+        "C": "Loperamide anti-motility syrup",
+        "D": "Plain water restriction"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "'Immediate broad-spectrum IV antibiotics' does not address the primary clinical mechanism or priority required here.",
+        "B": "Low-osmolarity ORS safely replaces water and electrolytes while supporting glucose-coupled sodium absorption.",
+        "C": "'Loperamide anti-motility syrup' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "'Plain water restriction' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q117",
+      "chapter": "Cardiovascular-System",
+      "topic": "Mean arterial pressure calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient in the high-dependency unit has a blood pressure reading of 120/93 mmHg. What is the calculated Mean Arterial Pressure (MAP)?",
+      "options": {
+        "A": "106 mmHg",
+        "B": "27 mmHg",
+        "C": "102 mmHg",
+        "D": "108 mmHg"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Taking the simple average (120+93)/2 ignores that diastole lasts roughly twice as long as systole.",
+        "B": "27 mmHg is the pulse pressure, not the Mean Arterial Pressure.",
+        "C": "MAP = (SBP + 2 × DBP) ÷ 3 = (120 + 2 × 93) ÷ 3 = 306 ÷ 3 = 102 mmHg.",
+        "D": "Using MAP = (SBP + 2×DBP)/3 gives 102 mmHg, not 108 mmHg."
+      },
+      "references": [
+        {
+          "sourceId": "s2-58",
+          "url": "https://www.nice.org.uk/guidance/ng158/resources/venous-thromboembolic-diseases-diagnosis-management-and-thrombophilia-testing-pdf-66141847001797#page=7",
+          "title": "NICE NG158 Venous thromboembolic diseases",
+          "date": "2020, updated 2023",
+          "scope": "Likely DVT delayed ultrasound pathway",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q118",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 144 mEq/L, Cl⁻ 102 mEq/L, and HCO₃⁻ 10 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "32 mEq/L",
+        "B": "28 mEq/L",
+        "C": "36 mEq/L",
+        "D": "42 mEq/L"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 144 - (102 + 10) = 32 mEq/L, which is elevated (high anion gap).",
+        "B": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 32 mEq/L.",
+        "C": "Subtracting Cl⁻ + HCO₃⁻ (112) from Na⁺ (144) yields 32 mEq/L, not 36 mEq/L.",
+        "D": "This omits bicarbonate (HCO₃⁻ = 10 mEq/L) from the anion gap formula."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q119",
+      "chapter": "Cardiovascular-System",
+      "topic": "Mean arterial pressure calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient in the high-dependency unit has a blood pressure reading of 90/69 mmHg. What is the calculated Mean Arterial Pressure (MAP)?",
+      "options": {
+        "A": "82 mmHg",
+        "B": "79 mmHg",
+        "C": "21 mmHg",
+        "D": "76 mmHg"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Using MAP = (SBP + 2×DBP)/3 gives 76 mmHg, not 82 mmHg.",
+        "B": "Taking the simple average (90+69)/2 ignores that diastole lasts roughly twice as long as systole.",
+        "C": "21 mmHg is the pulse pressure, not the Mean Arterial Pressure.",
+        "D": "MAP = (SBP + 2 × DBP) ÷ 3 = (90 + 2 × 69) ÷ 3 = 228 ÷ 3 = 76 mmHg."
+      },
+      "references": [
+        {
+          "sourceId": "s2-58",
+          "url": "https://www.nice.org.uk/guidance/ng158/resources/venous-thromboembolic-diseases-diagnosis-management-and-thrombophilia-testing-pdf-66141847001797#page=7",
+          "title": "NICE NG158 Venous thromboembolic diseases",
+          "date": "2020, updated 2023",
+          "scope": "Likely DVT delayed ultrasound pathway",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-017-q120",
+      "chapter": "Cardiovascular-System",
+      "topic": "Mean arterial pressure calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult patient in the high-dependency unit has a blood pressure reading of 156/84 mmHg. What is the calculated Mean Arterial Pressure (MAP)?",
+      "options": {
+        "A": "120 mmHg",
+        "B": "114 mmHg",
+        "C": "72 mmHg",
+        "D": "108 mmHg"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Taking the simple average (156+84)/2 ignores that diastole lasts roughly twice as long as systole.",
+        "B": "Using MAP = (SBP + 2×DBP)/3 gives 108 mmHg, not 114 mmHg.",
+        "C": "72 mmHg is the pulse pressure, not the Mean Arterial Pressure.",
+        "D": "MAP = (SBP + 2 × DBP) ÷ 3 = (156 + 2 × 84) ÷ 3 = 324 ÷ 3 = 108 mmHg."
+      },
+      "references": [
+        {
+          "sourceId": "s2-58",
+          "url": "https://www.nice.org.uk/guidance/ng158/resources/venous-thromboembolic-diseases-diagnosis-management-and-thrombophilia-testing-pdf-66141847001797#page=7",
+          "title": "NICE NG158 Venous thromboembolic diseases",
+          "date": "2020, updated 2023",
+          "scope": "Likely DVT delayed ultrasound pathway",
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

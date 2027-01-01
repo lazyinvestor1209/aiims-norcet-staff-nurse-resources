@@ -1,0 +1,642 @@
+[
+  {
+    "id": "ssc:mts-2025-m05-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "classification",
+    "objective": "Identify the number that violates the n² + k pattern",
+    "difficulty": "easy",
+    "text": "Find the odd number out from the following group: 29, 40, 53, 70.",
+    "options": [
+      "53",
+      "70",
+      "29",
+      "40"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 53 follows the rule 7² + 4.\n\nB. Correct. The first three numbers follow n² + 4 (5²+4=29, 6²+4=40, 7²+4=53), whereas 70 equals 8² + 6.\n\nC. Incorrect. 29 follows the rule 5² + 4.\n\nD. Incorrect. 40 follows the rule 6² + 4.",
+    "optionRationales": [
+      "53 follows the rule 7² + 4.",
+      "The first three numbers follow n² + 4 (5²+4=29, 6²+4=40, 7²+4=53), whereas 70 equals 8² + 6.",
+      "29 follows the rule 5² + 4.",
+      "40 follows the rule 6² + 4."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-05"
+  },
+  {
+    "id": "ssc:mts-2025-m05-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "classification",
+    "objective": "Identify the number that violates the n² + k pattern",
+    "difficulty": "easy",
+    "text": "Find the odd number out from the following group: 198, 227, 258, 293.",
+    "options": [
+      "198",
+      "258",
+      "293",
+      "227"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 198 follows the rule 14² + 2.\n\nB. Incorrect. 258 follows the rule 16² + 2.\n\nC. Correct. The first three numbers follow n² + 2 (14²+2=198, 15²+2=227, 16²+2=258), whereas 293 equals 17² + 4.\n\nD. Incorrect. 227 follows the rule 15² + 2.",
+    "optionRationales": [
+      "198 follows the rule 14² + 2.",
+      "258 follows the rule 16² + 2.",
+      "The first three numbers follow n² + 2 (14²+2=198, 15²+2=227, 16²+2=258), whereas 293 equals 17² + 4.",
+      "227 follows the rule 15² + 2."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-05"
+  },
+  {
+    "id": "ssc:mts-2025-m05-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "classification",
+    "objective": "Identify the number that violates the n² + k pattern",
+    "difficulty": "easy",
+    "text": "Find the odd number out from the following group: 227, 258, 291, 328.",
+    "options": [
+      "291",
+      "258",
+      "328",
+      "227"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 291 follows the rule 17² + 2.\n\nB. Incorrect. 258 follows the rule 16² + 2.\n\nC. Correct. The first three numbers follow n² + 2 (15²+2=227, 16²+2=258, 17²+2=291), whereas 328 equals 18² + 4.\n\nD. Incorrect. 227 follows the rule 15² + 2.",
+    "optionRationales": [
+      "291 follows the rule 17² + 2.",
+      "258 follows the rule 16² + 2.",
+      "The first three numbers follow n² + 2 (15²+2=227, 16²+2=258, 17²+2=291), whereas 328 equals 18² + 4.",
+      "227 follows the rule 15² + 2."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-05"
+  },
+  {
+    "id": "ssc:mts-2025-m05-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "classification",
+    "objective": "Identify the number that violates the n² + k pattern",
+    "difficulty": "easy",
+    "text": "Find the odd number out from the following group: 101, 122, 145, 172.",
+    "options": [
+      "172",
+      "101",
+      "122",
+      "145"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The first three numbers follow n² + 1 (10²+1=101, 11²+1=122, 12²+1=145), whereas 172 equals 13² + 3.\n\nB. Incorrect. 101 follows the rule 10² + 1.\n\nC. Incorrect. 122 follows the rule 11² + 1.\n\nD. Incorrect. 145 follows the rule 12² + 1.",
+    "optionRationales": [
+      "The first three numbers follow n² + 1 (10²+1=101, 11²+1=122, 12²+1=145), whereas 172 equals 13² + 3.",
+      "101 follows the rule 10² + 1.",
+      "122 follows the rule 11² + 1.",
+      "145 follows the rule 12² + 1."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-05"
+  },
+  {
+    "id": "ssc:mts-2025-m05-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "classification",
+    "objective": "Identify the number that violates the n² + k pattern",
+    "difficulty": "easy",
+    "text": "Find the odd number out from the following group: 26, 37, 50, 67.",
+    "options": [
+      "37",
+      "26",
+      "67",
+      "50"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 37 follows the rule 6² + 1.\n\nB. Incorrect. 26 follows the rule 5² + 1.\n\nC. Correct. The first three numbers follow n² + 1 (5²+1=26, 6²+1=37, 7²+1=50), whereas 67 equals 8² + 3.\n\nD. Incorrect. 50 follows the rule 7² + 1.",
+    "optionRationales": [
+      "37 follows the rule 6² + 1.",
+      "26 follows the rule 5² + 1.",
+      "The first three numbers follow n² + 1 (5²+1=26, 6²+1=37, 7²+1=50), whereas 67 equals 8² + 3.",
+      "50 follows the rule 7² + 1."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-05"
+  },
+  {
+    "id": "ssc:mts-2025-m05-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "order-ranking",
+    "objective": "Calculate position from the opposite end of a linear row",
+    "difficulty": "easy",
+    "text": "In a row of 49 cadets facing north, Meera ranks 26th from the left end. What is her rank from the right end?",
+    "options": [
+      "26th",
+      "25th",
+      "24th",
+      "23th"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. That is her rank from the left end, not from the right end.\n\nB. Incorrect. This double-counts Meera; rank from right = total - rank from left + 1.\n\nC. Correct. Rank from right = Total - Rank from left + 1 = 49 - 26 + 1 = 24th.\n\nD. Incorrect. This forgets to add 1 after subtracting 26 from 49, omitting Meera herself.",
+    "optionRationales": [
+      "That is her rank from the left end, not from the right end.",
+      "This double-counts Meera; rank from right = total - rank from left + 1.",
+      "Rank from right = Total - Rank from left + 1 = 49 - 26 + 1 = 24th.",
+      "This forgets to add 1 after subtracting 26 from 49, omitting Meera herself."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-05"
+  },
+  {
+    "id": "ssc:mts-2025-m05-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "order-ranking",
+    "objective": "Calculate position from the opposite end of a linear row",
+    "difficulty": "easy",
+    "text": "In a row of 45 cadets facing north, Meera ranks 13th from the left end. What is her rank from the right end?",
+    "options": [
+      "34th",
+      "13th",
+      "32th",
+      "33th"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This double-counts Meera; rank from right = total - rank from left + 1.\n\nB. Incorrect. That is her rank from the left end, not from the right end.\n\nC. Incorrect. This forgets to add 1 after subtracting 13 from 45, omitting Meera herself.\n\nD. Correct. Rank from right = Total - Rank from left + 1 = 45 - 13 + 1 = 33th.",
+    "optionRationales": [
+      "This double-counts Meera; rank from right = total - rank from left + 1.",
+      "That is her rank from the left end, not from the right end.",
+      "This forgets to add 1 after subtracting 13 from 45, omitting Meera herself.",
+      "Rank from right = Total - Rank from left + 1 = 45 - 13 + 1 = 33th."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-05"
+  },
+  {
+    "id": "ssc:mts-2025-m05-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "order-ranking",
+    "objective": "Calculate position from the opposite end of a linear row",
+    "difficulty": "easy",
+    "text": "In a row of 48 cadets facing north, Meera ranks 39th from the left end. What is her rank from the right end?",
+    "options": [
+      "11th",
+      "9th",
+      "10th",
+      "39th"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This double-counts Meera; rank from right = total - rank from left + 1.\n\nB. Incorrect. This forgets to add 1 after subtracting 39 from 48, omitting Meera herself.\n\nC. Correct. Rank from right = Total - Rank from left + 1 = 48 - 39 + 1 = 10th.\n\nD. Incorrect. That is her rank from the left end, not from the right end.",
+    "optionRationales": [
+      "This double-counts Meera; rank from right = total - rank from left + 1.",
+      "This forgets to add 1 after subtracting 39 from 48, omitting Meera herself.",
+      "Rank from right = Total - Rank from left + 1 = 48 - 39 + 1 = 10th.",
+      "That is her rank from the left end, not from the right end."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-05"
+  },
+  {
+    "id": "ssc:mts-2025-m05-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "clocks",
+    "objective": "Compute the smaller angle between clock hands using |30H - 5.5M|",
+    "difficulty": "medium",
+    "text": "What is the smaller angle between the hour hand and the minute hand of a clock at 8:20?",
+    "options": [
+      "130°",
+      "145°",
+      "120°",
+      "115°"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Angle = |30(8) - 5.5(20)| = |240 - 110| = 130°. Taking the smaller angle gives 130°.\n\nB. Incorrect. Using |30H - 5.5M| gives 130°, not 145°.\n\nC. Incorrect. This ignores the forward movement of the hour hand during the 20 minutes past 8:00.\n\nD. Incorrect. This subtracts an extra 15° from the true angle of 130°.",
+    "optionRationales": [
+      "Angle = |30(8) - 5.5(20)| = |240 - 110| = 130°. Taking the smaller angle gives 130°.",
+      "Using |30H - 5.5M| gives 130°, not 145°.",
+      "This ignores the forward movement of the hour hand during the 20 minutes past 8:00.",
+      "This subtracts an extra 15° from the true angle of 130°."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-05"
+  },
+  {
+    "id": "ssc:mts-2025-m05-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "clocks",
+    "objective": "Compute the smaller angle between clock hands using |30H - 5.5M|",
+    "difficulty": "medium",
+    "text": "What is the smaller angle between the hour hand and the minute hand of a clock at 2:12?",
+    "options": [
+      "12°",
+      "6°",
+      "9°",
+      "21°"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This ignores the forward movement of the hour hand during the 12 minutes past 2:00.\n\nB. Correct. Angle = |30(2) - 5.5(12)| = |60 - 66| = 6°. Taking the smaller angle gives 6°.\n\nC. Incorrect. This subtracts an extra 15° from the true angle of 6°.\n\nD. Incorrect. Using |30H - 5.5M| gives 6°, not 21°.",
+    "optionRationales": [
+      "This ignores the forward movement of the hour hand during the 12 minutes past 2:00.",
+      "Angle = |30(2) - 5.5(12)| = |60 - 66| = 6°. Taking the smaller angle gives 6°.",
+      "This subtracts an extra 15° from the true angle of 6°.",
+      "Using |30H - 5.5M| gives 6°, not 21°."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-05"
+  },
+  {
+    "id": "ssc:mts-2025-m05-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "clocks",
+    "objective": "Compute the smaller angle between clock hands using |30H - 5.5M|",
+    "difficulty": "medium",
+    "text": "What is the smaller angle between the hour hand and the minute hand of a clock at 5:20?",
+    "options": [
+      "25°",
+      "40°",
+      "55°",
+      "30°"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This subtracts an extra 15° from the true angle of 40°.\n\nB. Correct. Angle = |30(5) - 5.5(20)| = |150 - 110| = 40°. Taking the smaller angle gives 40°.\n\nC. Incorrect. Using |30H - 5.5M| gives 40°, not 55°.\n\nD. Incorrect. This ignores the forward movement of the hour hand during the 20 minutes past 5:00.",
+    "optionRationales": [
+      "This subtracts an extra 15° from the true angle of 40°.",
+      "Angle = |30(5) - 5.5(20)| = |150 - 110| = 40°. Taking the smaller angle gives 40°.",
+      "Using |30H - 5.5M| gives 40°, not 55°.",
+      "This ignores the forward movement of the hour hand during the 20 minutes past 5:00."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-05"
+  },
+  {
+    "id": "ssc:mts-2025-m05-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "clocks",
+    "objective": "Compute the smaller angle between clock hands using |30H - 5.5M|",
+    "difficulty": "medium",
+    "text": "What is the smaller angle between the hour hand and the minute hand of a clock at 10:25?",
+    "options": [
+      "162.5°",
+      "150°",
+      "147.5°",
+      "177.5°"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Angle = |30(10) - 5.5(25)| = |300 - 137.5| = 162.5°. Taking the smaller angle gives 162.5°.\n\nB. Incorrect. This ignores the forward movement of the hour hand during the 25 minutes past 10:00.\n\nC. Incorrect. This subtracts an extra 15° from the true angle of 162.5°.\n\nD. Incorrect. Using |30H - 5.5M| gives 162.5°, not 177.5°.",
+    "optionRationales": [
+      "Angle = |30(10) - 5.5(25)| = |300 - 137.5| = 162.5°. Taking the smaller angle gives 162.5°.",
+      "This ignores the forward movement of the hour hand during the 25 minutes past 10:00.",
+      "This subtracts an extra 15° from the true angle of 162.5°.",
+      "Using |30H - 5.5M| gives 162.5°, not 177.5°."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-05"
+  },
+  {
+    "id": "ssc:mts-2025-m05-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "clocks",
+    "objective": "Compute the smaller angle between clock hands using |30H - 5.5M|",
+    "difficulty": "medium",
+    "text": "What is the smaller angle between the hour hand and the minute hand of a clock at 8:55?",
+    "options": [
+      "90°",
+      "62.5°",
+      "47.5°",
+      "77.5°"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This ignores the forward movement of the hour hand during the 55 minutes past 8:00.\n\nB. Correct. Angle = |30(8) - 5.5(55)| = |240 - 302.5| = 62.5°. Taking the smaller angle gives 62.5°.\n\nC. Incorrect. This subtracts an extra 15° from the true angle of 62.5°.\n\nD. Incorrect. Using |30H - 5.5M| gives 62.5°, not 77.5°.",
+    "optionRationales": [
+      "This ignores the forward movement of the hour hand during the 55 minutes past 8:00.",
+      "Angle = |30(8) - 5.5(55)| = |240 - 302.5| = 62.5°. Taking the smaller angle gives 62.5°.",
+      "This subtracts an extra 15° from the true angle of 62.5°.",
+      "Using |30H - 5.5M| gives 62.5°, not 77.5°."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-05"
+  },
+  {
+    "id": "ssc:mts-2025-m05-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "clocks",
+    "objective": "Compute the smaller angle between clock hands using |30H - 5.5M|",
+    "difficulty": "medium",
+    "text": "What is the smaller angle between the hour hand and the minute hand of a clock at 6:20?",
+    "options": [
+      "70°",
+      "60°",
+      "85°",
+      "55°"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Angle = |30(6) - 5.5(20)| = |180 - 110| = 70°. Taking the smaller angle gives 70°.\n\nB. Incorrect. This ignores the forward movement of the hour hand during the 20 minutes past 6:00.\n\nC. Incorrect. Using |30H - 5.5M| gives 70°, not 85°.\n\nD. Incorrect. This subtracts an extra 15° from the true angle of 70°.",
+    "optionRationales": [
+      "Angle = |30(6) - 5.5(20)| = |180 - 110| = 70°. Taking the smaller angle gives 70°.",
+      "This ignores the forward movement of the hour hand during the 20 minutes past 6:00.",
+      "Using |30H - 5.5M| gives 70°, not 85°.",
+      "This subtracts an extra 15° from the true angle of 70°."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-05"
+  },
+  {
+    "id": "ssc:mts-2025-m05-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "clocks",
+    "objective": "Compute the smaller angle between clock hands using |30H - 5.5M|",
+    "difficulty": "medium",
+    "text": "What is the smaller angle between the hour hand and the minute hand of a clock at 5:40?",
+    "options": [
+      "70°",
+      "90°",
+      "55°",
+      "85°"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Angle = |30(5) - 5.5(40)| = |150 - 220| = 70°. Taking the smaller angle gives 70°.\n\nB. Incorrect. This ignores the forward movement of the hour hand during the 40 minutes past 5:00.\n\nC. Incorrect. This subtracts an extra 15° from the true angle of 70°.\n\nD. Incorrect. Using |30H - 5.5M| gives 70°, not 85°.",
+    "optionRationales": [
+      "Angle = |30(5) - 5.5(40)| = |150 - 220| = 70°. Taking the smaller angle gives 70°.",
+      "This ignores the forward movement of the hour hand during the 40 minutes past 5:00.",
+      "This subtracts an extra 15° from the true angle of 70°.",
+      "Using |30H - 5.5M| gives 70°, not 85°."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-05"
+  },
+  {
+    "id": "ssc:mts-2025-m05-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "clocks",
+    "objective": "Compute the smaller angle between clock hands using |30H - 5.5M|",
+    "difficulty": "medium",
+    "text": "What is the smaller angle between the hour hand and the minute hand of a clock at 5:24?",
+    "options": [
+      "18°",
+      "33°",
+      "6°",
+      "3°"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Angle = |30(5) - 5.5(24)| = |150 - 132| = 18°. Taking the smaller angle gives 18°.\n\nB. Incorrect. Using |30H - 5.5M| gives 18°, not 33°.\n\nC. Incorrect. This ignores the forward movement of the hour hand during the 24 minutes past 5:00.\n\nD. Incorrect. This subtracts an extra 15° from the true angle of 18°.",
+    "optionRationales": [
+      "Angle = |30(5) - 5.5(24)| = |150 - 132| = 18°. Taking the smaller angle gives 18°.",
+      "Using |30H - 5.5M| gives 18°, not 33°.",
+      "This ignores the forward movement of the hour hand during the 24 minutes past 5:00.",
+      "This subtracts an extra 15° from the true angle of 18°."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-05"
+  },
+  {
+    "id": "ssc:mts-2025-m05-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Identify a quadratic or cubic pattern to predict the next term",
+    "difficulty": "difficult",
+    "text": "Find the next number in the following series: 121, 211, 337, 505, 721, ?",
+    "options": [
+      "991",
+      "987",
+      "937",
+      "995"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The terms follow the pattern n³ - n + 1. Continuing to the next integer gives 991.\n\nB. Incorrect. This falls short of the term generated by n³ - n + 1.\n\nC. Incorrect. This reuses the earlier gap instead of continuing the higher-order pattern (n³ - n + 1).\n\nD. Incorrect. This overshoots the term generated by n³ - n + 1.",
+    "optionRationales": [
+      "The terms follow the pattern n³ - n + 1. Continuing to the next integer gives 991.",
+      "This falls short of the term generated by n³ - n + 1.",
+      "This reuses the earlier gap instead of continuing the higher-order pattern (n³ - n + 1).",
+      "This overshoots the term generated by n³ - n + 1."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-05"
+  },
+  {
+    "id": "ssc:mts-2025-m05-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Identify a quadratic or cubic pattern to predict the next term",
+    "difficulty": "difficult",
+    "text": "Find the next number in the following series: 29, 39, 51, 65, 81, ?",
+    "options": [
+      "97",
+      "95",
+      "99",
+      "103"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This reuses the earlier gap instead of continuing the higher-order pattern (n² + n + 9).\n\nB. Incorrect. This falls short of the term generated by n² + n + 9.\n\nC. Correct. The terms follow the pattern n² + n + 9. Continuing to the next integer gives 99.\n\nD. Incorrect. This overshoots the term generated by n² + n + 9.",
+    "optionRationales": [
+      "This reuses the earlier gap instead of continuing the higher-order pattern (n² + n + 9).",
+      "This falls short of the term generated by n² + n + 9.",
+      "The terms follow the pattern n² + n + 9. Continuing to the next integer gives 99.",
+      "This overshoots the term generated by n² + n + 9."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-05"
+  },
+  {
+    "id": "ssc:mts-2025-m05-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Identify a quadratic or cubic pattern to predict the next term",
+    "difficulty": "difficult",
+    "text": "Find the next number in the following series: 210, 336, 504, 720, 990, ?",
+    "options": [
+      "1260",
+      "1320",
+      "1324",
+      "1316"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This reuses the earlier gap instead of continuing the higher-order pattern (n³ - n).\n\nB. Correct. The terms follow the pattern n³ - n. Continuing to the next integer gives 1320.\n\nC. Incorrect. This overshoots the term generated by n³ - n.\n\nD. Incorrect. This falls short of the term generated by n³ - n.",
+    "optionRationales": [
+      "This reuses the earlier gap instead of continuing the higher-order pattern (n³ - n).",
+      "The terms follow the pattern n³ - n. Continuing to the next integer gives 1320.",
+      "This overshoots the term generated by n³ - n.",
+      "This falls short of the term generated by n³ - n."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-05"
+  },
+  {
+    "id": "ssc:mts-2025-m05-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Identify a quadratic or cubic pattern to predict the next term",
+    "difficulty": "difficult",
+    "text": "Find the next number in the following series: 56, 72, 90, 110, 132, ?",
+    "options": [
+      "154",
+      "156",
+      "160",
+      "152"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This reuses the earlier gap instead of continuing the higher-order pattern (n² + n + 0).\n\nB. Correct. The terms follow the pattern n² + n + 0. Continuing to the next integer gives 156.\n\nC. Incorrect. This overshoots the term generated by n² + n + 0.\n\nD. Incorrect. This falls short of the term generated by n² + n + 0.",
+    "optionRationales": [
+      "This reuses the earlier gap instead of continuing the higher-order pattern (n² + n + 0).",
+      "The terms follow the pattern n² + n + 0. Continuing to the next integer gives 156.",
+      "This overshoots the term generated by n² + n + 0.",
+      "This falls short of the term generated by n² + n + 0."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 Notice §14.6.1, p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Author-verified scenario and solution; automated verification passed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-05"
+  }
+]
