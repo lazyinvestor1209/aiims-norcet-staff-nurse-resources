@@ -1,6 +1,10 @@
 """Date-effective Nursing nominal format routing; manual commands remain independent."""
 import datetime as dt
 import re
+import sys
+from pathlib import Path as _ProgramPath
+sys.path.insert(0,str(_ProgramPath(__file__).resolve().parents[1]))
+import social_program as program
 
 # Owner-approved next daily profile; deploy before the first nominal slot.
 # A later release must move this date through a reviewed migration.
@@ -19,11 +23,13 @@ def carousel_hours(day):
     return LEGACY_CAROUSEL_HOURS if day<SCHEDULE_CUTOVER else CAROUSEL_HOURS
 
 def reel_hours(day):
+    if program.active(day): return program.REEL_HOURS
     if day>=THREE_REELS_CUTOVER: return THREE_REEL_HOURS
     return LEGACY_REEL_HOURS if day<SCHEDULE_CUTOVER else REEL_HOURS
 
 def reel_kind(day,hour):
     if hour not in reel_hours(day): raise ValueError("Unknown nominal nursing Reel hour.")
+    if program.active(day): return program.NURSING_REELS[hour]
     if hour==(20 if day>=THREE_REELS_CUTOVER else 22): return "concept_reel"
     if day>=SCHEDULE_CUTOVER and hour==(16 if day>=THREE_REELS_CUTOVER else 18): return "clinical_mcq_reel"
     return "mcq_reel"

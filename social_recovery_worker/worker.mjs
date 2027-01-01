@@ -30,11 +30,11 @@ async function snapshot(github,slot,clock,prior=null,retry=null){
  if(prior&&(main!==prior.main||state!==prior.state))throw new Closed("state-changed");
  const ledger=await github.ledger(slot.route.branch,state),status=slotStatus(ledger,slot);
  if(status!=="missing")throw new Closed(status);
- const [,,ids]=await Promise.all([github.variables(slot.route),github.issue(slot.route.issue),
+ const [,,ids]=await Promise.all([github.variables(slot,clock()),github.issue(slot.route.issue),
    github.assertNoPrimary(slot,main,clock(),prior?.ids??null)]);
  const proof=await github.comments(slot,retry,prior?.proof??null);
  if(proof&&(proof.workflowId!==ids[slot.route.id]||proof.head!==retry?.approvedMain))throw new Closed("retry-workflow-id-mismatch");
- return {main,state,ids,proof};
+ return {main,state,ids,proof,ledger};
 }
 async function claim(storage,slot,clock,prior){
  const attempt=await storage.transaction(async txn=>{
@@ -87,13 +87,15 @@ export async function runRecovery({slot,github,storage,clock=Date.now,armed=fals
   if(qualityHeld(slot,clock()))return result(slot,"legacy-reel-quality-hold");
   if(!armed)return result(slot,"audit-would-recover");
   if(!nextAttempt(prior,slot,clock()))return result(slot,"retry-backoff");
-  // Independent pre-claim immutable refs and exact ledger re-read; the
-  // full mutable owner/active/workflow/issue/comment gates are repeated
-  // immediately after the durable claim, within the 48-request budget.
+  // Independent pre-claim ref reads prove the ledger's immutable commit
+  // SHA has not moved. Revalidate the exact already-fetched object: another
+  // contents GET by the identical SHA would return the identical committed
+  // bytes and consumes the request needed to pin the shared program.
+  // All mutable owner/active/workflow/issue/comment gates and refs are
+  // repeated after the durable claim, within the hard 48-request budget.
   const [mainBefore,stateBefore]=await Promise.all([github.ref("main"),github.ref(slot.route.branch)]);
   if(first.main!==mainBefore||first.state!==stateBefore)throw new Closed("state-changed");
-  const secondLedger=await github.ledger(slot.route.branch,stateBefore);
-  const secondStatus=slotStatus(secondLedger,slot);
+  const secondStatus=slotStatus(first.ledger,slot);
   if(secondStatus!=="missing")throw new Closed(secondStatus);
   const second=first;
   attempt=await claim(storage,slot,clock,prior);
@@ -102,7 +104,7 @@ export async function runRecovery({slot,github,storage,clock=Date.now,armed=fals
   // have no ledger reservation/intent, no active sibling and exact comments.
   await github.identity();
   const [main,state,,,proof,ids]=await Promise.all([github.ref("main"),github.ref(slot.route.branch),
-   github.variables(slot.route),github.issue(slot.route.issue),github.comments(slot,prior,second.proof),
+   github.variables(slot,clock()),github.issue(slot.route.issue),github.comments(slot,prior,second.proof),
    github.assertNoPrimary(slot,second.main,clock(),second.ids)]);
   if(main!==second.main||state!==second.state)throw new Closed("state-changed");
   if(proof&&proof.workflowId!==ids[slot.route.id])throw new Closed("retry-workflow-id-mismatch");
@@ -121,7 +123,7 @@ export async function runRecovery({slot,github,storage,clock=Date.now,armed=fals
  }catch(error){
   const code=stopped(error);
   // This exact code is emitted by the synchronous pre-POST hold guard only.
-  // If the actual date crossed in postRecovery, no external write occurred.
+  // If actual date crossed in postRecovery, no external write occurred.
   if(code==="legacy-reel-quality-hold")postAttempted=false;
   if(attempt){try{
    await storage.put("claim",{key:slot.recoveryKey,status:postAttempted?"uncertain":"stopped-before-post",
@@ -135,7 +137,7 @@ export async function runRecovery({slot,github,storage,clock=Date.now,armed=fals
 // is NEVER an expiry or a completed slot: only verified media removes it.
 // Known no-publication blockers are parked so later independent work can
 // proceed; actual publication uncertainty or active work is an account hold.
-const PARKABLE=Object.freeze({"voice-attempt-pending":1440,"slot-known-preintent-failure":1440,"paired-parent-missing":15,
+const PARKABLE=Object.freeze({"voice-attempt-pending":1440,"voice-config-pending":60,"slot-known-preintent-failure":1440,"paired-parent-missing":15,
  "retry-backoff":30,"owner-recovery-already-requested":60,"comment-history-incomplete":1440,"owner-comment-edited":1440,"legacy-reel-quality-hold":1440});
 async function scanAccount({account,github,storage,runSlot,clock=Date.now,armed=false}){
  if(!ACCOUNTS.includes(account))throw new Closed("account-invalid");

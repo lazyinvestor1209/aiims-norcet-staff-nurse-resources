@@ -1,0 +1,44 @@
+name: SSC prospective voice integration offline CI
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'social_exams/voice_reels.py'
+      - 'social_exams/test_voice_reels.py'
+      - 'social_exams/publish.py'
+      - 'social_voice/**'
+      - '.github/workflows/ssc-voice-offline-ci.yml'
+permissions:
+  contents: read
+concurrency:
+  group: ssc-voice-offline-pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  ssc-voice-offline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Checkout exact legacy carousel baseline (read-only)
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: 434230d4277d8a181a9c167e6aa4306d8276393a
+          path: .legacy-carousel-baseline
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /social_exams/
+            /social_carousel/
+            /social_voice/
+            /content/ssc/source-index.json
+            /website/favicon.svg
+      - name: Install offline renderer dependencies
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter fonts-noto-core inkscape ffmpeg
+      - name: Verify source-bound SSC narration and normal regression
+        run: |
+          /usr/bin/python3 -m unittest discover -s social_exams -p 'test_voice_reels.py' -v
+          /usr/bin/python3 -m unittest discover -s social_exams -p 'test_exams.py' -v
+      - name: Compare exact scheduled and manual carousel lane against baseline
+        run: /usr/bin/python3 social_exams/check_carousel_parity.py .legacy-carousel-baseline

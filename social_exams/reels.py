@@ -18,6 +18,7 @@ from render import (NAVY, IVORY, AMBER, AMBER_DARK, MINT, GREEN, WHITE, LINE, MU
 from carousel_lessons import LESSONS,hindi_fit,translated_question,hindi_answer,answer_detail,source_reference
 from branding import NAME, DOMAIN, current_handle, paste_logo, wordmark, wordmark_width, WORDMARK_NAVY
 from priority import eligible
+from quality import accepted
 from bank import quiz_pair_distinct
 
 W,H=1080,1920
@@ -72,7 +73,7 @@ def base(q=None, section=""):
     if q:
         if not eligible(q):raise ValueError("Unsupported historical topic.")
         t.rr(d,(64,302,458,352),14,AMBER)
-        t.tx(d,(80,315),"CGL PAST-EXAM TOPIC",23,NAVY,True)
+        t.tx(d,(80,315),"SSC SYLLABUS TOPIC" if accepted(q) else "CGL PAST-EXAM TOPIC",23,NAVY,True)
         t.tx(d,(944,318),("SPACED REVISION" if q.revision_of else "ORIGINAL PRACTICE"),22,MUTED,True,"rt")
         fit(d,64,374,q.topic.upper(),870,84,(30,27,24),NAVY,True,1.15)
         t.tx(d,(944,435),q.difficulty,23,GREEN,True,"rt")
@@ -182,10 +183,15 @@ def timed_plan(qs):
 def concept_plan(qs):
     if len(qs)!=1:raise ValueError("Expected one reviewed concept example.")
     q=qs[0];intro,rule=RULES[q.topic];lesson=LESSONS[q.topic]
-    frames=[concept_frame(q,"TODAY’S CONCEPT",q.topic,intro,hindi_text=lesson.hindi_short or None),
-            concept_frame(q,"EASY METHOD","The rule to remember",rule,hindi_text=lesson.hindi or None),
+    upgraded=accepted(q) and bool(q.evidence)
+    if upgraded:
+        # Teach the actual tested relationship, not generic study advice.
+        intro=q.tip
+        rule=q.explanation
+    frames=[concept_frame(q,"TODAY’S CONCEPT",q.topic,intro,hindi_text=(q.hindi_explanation or None) if upgraded else lesson.hindi_short or None),
+            concept_frame(q,"EASY METHOD","The rule to remember",rule,hindi_text=None if upgraded else lesson.hindi or None),
             concept_frame(q,"WORKED EXAMPLE",q.stem,q.explanation,f"Answer: {q.correct}",worked=True),
-            concept_frame(q,"COMMON MISTAKE","Before the exam",lesson.mistake,hindi_text=lesson.hindi_short or None),
+            concept_frame(q,"QUICK REVISION" if upgraded else "COMMON MISTAKE","Before the exam",q.tip if upgraded else lesson.mistake,hindi_text=(q.hindi_explanation or None) if upgraded else lesson.hindi_short or None),
             promo_frame("Comment one rule about "+q.topic.lower()+".")]
     return Plan("concept_reel",frames,[11,12,17,12,4])
 
@@ -257,7 +263,7 @@ def reel_caption(qs,kind):
     provenance="Spaced revision" if any(q.revision_of for q in qs) else "Original practice"
     lesson=LESSONS[qs[0].topic];bonus=qs[1] if kind=="mcq_reel" and len(qs)>1 else None
     notes=revealed_answer_notes(qs[:1],bonus)
-    additional=lesson.mistake+("\nआसान हिंदी: "+lesson.hindi if lesson.hindi else "")
+    additional=(qs[0].tip+("\nआसान हिंदी: "+qs[0].hindi_explanation if qs[0].hindi_explanation else "")) if accepted(qs[0]) else lesson.mistake+("\nआसान हिंदी: "+lesson.hindi if lesson.hindi else "")
     if does_not_disclose(additional,bonus):notes+="\n\n"+additional
     citation=source_reference(qs[0]);citation=citation if does_not_disclose(citation,bonus) else "Topic reference: official SSC syllabus."
-    return f"SSC CGL-style {qs[0].topic} | {provenance} on a past-exam topic\n\n{what}\n\n{notes}\n\n{citation}\n\nFollow {current_handle()} for daily practice. Visit {DOMAIN} for the {NAME} study workspace. Try free SSC chapter practice and mock tests.\n\n#SSC #SSCCGL #SSCCHSL #JustMockAI #ExamPreparation"
+    return f"SSC CGL-style {qs[0].topic} | {provenance} on an SSC syllabus topic\n\n{what}\n\n{notes}\n\n{citation}\n\nFollow {current_handle()} for daily practice. Visit {DOMAIN} for the {NAME} study workspace. Try free SSC chapter practice and mock tests.\n\n#SSC #SSCCGL #SSCCHSL #JustMockAI #ExamPreparation"

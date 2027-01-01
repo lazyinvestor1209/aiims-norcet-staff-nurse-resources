@@ -67,6 +67,9 @@ Official reference: [Cron Triggers](https://developers.cloudflare.com/workers/co
 
 A valid immutable `voice_attempts[slot]` reservation (including nominal aliases) is pending reconciliation, not publication proof. The watchdog parks it and does not post a recovery comment; malformed reservation data blocks recovery. Existing verified publication still wins; unrelated valid reservations do not block different slots.
 
+After approved actual IST voice cutover, every Reel recovery (including pre-cutover nominal dates) requires exact account free-project/isolation and Meta v27 configuration using the existing bounded repository variables read at each recheck. Missing or revoked settings park the slot as `voice-config-pending` without an issue comment; static carousels are unaffected. The SSC publisher checks the actual-date voice mode again immediately before every reserve, create-container and publish transition; pre-cutover silent work crossing midnight cannot publish.
+
+The staged Worker holds `VOICE_RELEASE_DAY = "9999-12-31"` to match both publishers’ `VOICE_RELEASE_DATE = dt.date.max`. The Jan 1 schedule remains immutable. All three release constants and reviewed contract pins must be updated together in a future verified release; no Worker deployment or voice activation is authorized by this change.
 
 ## Temporary legacy Reel quality hold (actual IST date 2027-01-02)
 
