@@ -68,7 +68,7 @@ function fake(slot) {
       ctx.mainCount++;
       return json({ref:"refs/heads/main",object:{type:"commit",sha:ctx.drift&&ctx.mainCount>=3?"d".repeat(40):main}});
     }
-    if(tail==="/git/ref/heads/"+slot.route.branch)return json({ref:"refs/heads/"+slot.route.branch,object:{type:"commit",sha:state}});
+    if(tail==="/git/ref/heads/"+slot.route.branch){ctx.stateCount=(ctx.stateCount??0)+1;return json({ref:"refs/heads/"+slot.route.branch,object:{type:"commit",sha:ctx.stateDriftPreClaim&&ctx.stateCount>=2?"e".repeat(40):state}})};
     if(tail==="/contents/ledger.json") {
       assert.equal(u.searchParams.get("ref"),state);return json(ctx.ledger);
     }
@@ -277,6 +277,13 @@ test("previous recovery or edited owner comment prevents another comment",async(
     const ctx=fake(s);ctx.comments.push({id:1,body,user:person,author_association:"OWNER",created_at:stamp,updated_at:updated});
     assert.equal((await run(s,ctx)).status,wanted);assert.equal(ctx.posts.length,0);
   }
+});
+test("changed immutable state branch before claim blocks all further publication work",async()=>{
+ const s=due("exams",10),ctx=fake(s),storage=new MemoryStorage();ctx.stateDriftPreClaim=true;
+ const result=await run(s,ctx,{storage});
+ assert.equal(result.status,"state-changed");
+ assert.equal(await storage.get("claim"),undefined);
+ assert.equal(ctx.posts.length,0);
 });
 test("final exact ref change after durable claim blocks POST",async()=>{
   const s=due("exams",10),ctx=fake(s),storage=new MemoryStorage();ctx.drift=true;

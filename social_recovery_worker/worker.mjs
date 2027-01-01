@@ -34,7 +34,7 @@ async function snapshot(github,slot,clock,prior=null,retry=null){
    github.assertNoPrimary(slot,main,clock(),prior?.ids??null)]);
  const proof=await github.comments(slot,retry,prior?.proof??null);
  if(proof&&(proof.workflowId!==ids[slot.route.id]||proof.head!==retry?.approvedMain))throw new Closed("retry-workflow-id-mismatch");
- return {main,state,ids,proof};
+ return {main,state,ids,proof,ledger};
 }
 async function claim(storage,slot,clock,prior){
  const attempt=await storage.transaction(async txn=>{
@@ -86,13 +86,15 @@ export async function runRecovery({slot,github,storage,clock=Date.now,armed=fals
   const first=await snapshot(github,slot,clock,null,prior);
   if(!armed)return result(slot,"audit-would-recover");
   if(!nextAttempt(prior,slot,clock()))return result(slot,"retry-backoff");
-  // Independent pre-claim immutable refs and exact ledger re-read; the
-  // full mutable owner/active/workflow/issue/comment gates are repeated
-  // immediately after the durable claim, within the 48-request budget.
+  // Independent pre-claim ref reads prove the ledger's immutable commit
+  // SHA has not moved. Revalidate the exact already-fetched object: another
+  // contents GET by the identical SHA would return the identical committed
+  // bytes and consumes the request needed to pin the shared program.
+  // All mutable owner/active/workflow/issue/comment gates and refs are
+  // repeated after the durable claim, within the hard 48-request budget.
   const [mainBefore,stateBefore]=await Promise.all([github.ref("main"),github.ref(slot.route.branch)]);
   if(first.main!==mainBefore||first.state!==stateBefore)throw new Closed("state-changed");
-  const secondLedger=await github.ledger(slot.route.branch,stateBefore);
-  const secondStatus=slotStatus(secondLedger,slot);
+  const secondStatus=slotStatus(first.ledger,slot);
   if(secondStatus!=="missing")throw new Closed(secondStatus);
   const second=first;
   attempt=await claim(storage,slot,clock,prior);
