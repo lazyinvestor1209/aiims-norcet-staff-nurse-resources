@@ -1,0 +1,642 @@
+[
+  {
+    "id": "ssc:mts-2025-ny2027-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Extend alternating doubling and adding pattern",
+    "difficulty": "medium",
+    "text": "Find next: 6, 13, 26, 33, 66, ?",
+    "options": [
+      "70",
+      "73",
+      "79",
+      "132"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "70 does not match the derived 73. Alternate +7 and ×2, so 66+7=73.",
+      "Alternate +7 and ×2, so 66+7=73.",
+      "79 does not match the derived 73. Alternate +7 and ×2, so 66+7=73.",
+      "132 does not match the derived 73. Alternate +7 and ×2, so 66+7=73."
+    ],
+    "rationale": "A. Incorrect. 70 does not match the derived 73. Alternate +7 and ×2, so 66+7=73.\n\nB. Correct. Alternate +7 and ×2, so 66+7=73.\n\nC. Incorrect. 79 does not match the derived 73. Alternate +7 and ×2, so 66+7=73.\n\nD. Incorrect. 132 does not match the derived 73. Alternate +7 and ×2, so 66+7=73.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "letter-series",
+    "objective": "Extend alternating increasing letter jumps",
+    "difficulty": "medium",
+    "text": "Find next: B, E, G, J, L, ?",
+    "options": [
+      "P",
+      "N",
+      "O",
+      "M"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "P does not match the derived O. Letter jumps alternate +3,+2, so L+3=O.",
+      "N does not match the derived O. Letter jumps alternate +3,+2, so L+3=O.",
+      "Letter jumps alternate +3,+2, so L+3=O.",
+      "M does not match the derived O. Letter jumps alternate +3,+2, so L+3=O."
+    ],
+    "rationale": "A. Incorrect. P does not match the derived O. Letter jumps alternate +3,+2, so L+3=O.\n\nB. Incorrect. N does not match the derived O. Letter jumps alternate +3,+2, so L+3=O.\n\nC. Correct. Letter jumps alternate +3,+2, so L+3=O.\n\nD. Incorrect. M does not match the derived O. Letter jumps alternate +3,+2, so L+3=O.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Apply alternating adjacent-pair reversal encoding",
+    "difficulty": "easy",
+    "text": "In a code GARDEN becomes AGDRNE by exchanging every adjacent pair. Encode MARKET.",
+    "options": [
+      "AMKRTE",
+      "TEKRAM",
+      "AMRKET",
+      "MAKRTE"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "MA→AM, RK→KR, ET→TE.",
+      "TEKRAM does not match the derived AMKRTE. MA→AM, RK→KR, ET→TE.",
+      "AMRKET does not match the derived AMKRTE. MA→AM, RK→KR, ET→TE.",
+      "MAKRTE does not match the derived AMKRTE. MA→AM, RK→KR, ET→TE."
+    ],
+    "rationale": "A. Correct. MA→AM, RK→KR, ET→TE.\n\nB. Incorrect. TEKRAM does not match the derived AMKRTE. MA→AM, RK→KR, ET→TE.\n\nC. Incorrect. AMRKET does not match the derived AMKRTE. MA→AM, RK→KR, ET→TE.\n\nD. Incorrect. MAKRTE does not match the derived AMKRTE. MA→AM, RK→KR, ET→TE.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "spatial-orientation",
+    "objective": "Find final displacement after consecutive right-angle path",
+    "difficulty": "easy",
+    "text": "A walker goes 5 km north, 3 km east, 5 km south, then 2 km west. Where is the endpoint relative to start?",
+    "options": [
+      "2 km east",
+      "1 km east",
+      "1 km west",
+      "3 km west"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "2 km east does not match the derived 1 km east. North/south cancel, east 3−2=1.",
+      "North/south cancel, east 3−2=1.",
+      "1 km west does not match the derived 1 km east. North/south cancel, east 3−2=1.",
+      "3 km west does not match the derived 1 km east. North/south cancel, east 3−2=1."
+    ],
+    "rationale": "A. Incorrect. 2 km east does not match the derived 1 km east. North/south cancel, east 3−2=1.\n\nB. Correct. North/south cancel, east 3−2=1.\n\nC. Incorrect. 1 km west does not match the derived 1 km east. North/south cancel, east 3−2=1.\n\nD. Incorrect. 3 km west does not match the derived 1 km east. North/south cancel, east 3−2=1.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "blood-relations",
+    "objective": "Infer cousin relationship and sibling's child relative to parent",
+    "difficulty": "medium",
+    "text": "Ritu's mother's brother has a son Arun. Arun's daughter is called P. How is P related to Arun's father?",
+    "options": [
+      "Daughter",
+      "Granddaughter",
+      "Niece",
+      "Sister"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Daughter does not match the derived Granddaughter. Arun's father is P's paternal grandfather; P is his granddaughter.",
+      "Arun's father is P's paternal grandfather; P is his granddaughter.",
+      "Niece does not match the derived Granddaughter. Arun's father is P's paternal grandfather; P is his granddaughter.",
+      "Sister does not match the derived Granddaughter. Arun's father is P's paternal grandfather; P is his granddaughter."
+    ],
+    "rationale": "A. Incorrect. Daughter does not match the derived Granddaughter. Arun's father is P's paternal grandfather; P is his granddaughter.\n\nB. Correct. Arun's father is P's paternal grandfather; P is his granddaughter.\n\nC. Incorrect. Niece does not match the derived Granddaughter. Arun's father is P's paternal grandfather; P is his granddaughter.\n\nD. Incorrect. Sister does not match the derived Granddaughter. Arun's father is P's paternal grandfather; P is his granddaughter.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Solve six-person single-row placement with exclusion",
+    "difficulty": "difficult",
+    "text": "Six people A, B, C, D, E and F stand in a row facing north. A is second from left, F is immediately right of A, E is at the right end, B is immediately left of E, and C is not at the left end. Who is fourth from left?",
+    "options": [
+      "A",
+      "F",
+      "D",
+      "C"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "A is inconsistent with the calculation or rule: Positions 2=A, 3=F, 6=E and 5=B. C cannot be at position 1, so C=4 and D=1.",
+      "F is inconsistent with the calculation or rule: Positions 2=A, 3=F, 6=E and 5=B. C cannot be at position 1, so C=4 and D=1.",
+      "D is inconsistent with the calculation or rule: Positions 2=A, 3=F, 6=E and 5=B. C cannot be at position 1, so C=4 and D=1.",
+      "Positions 2=A, 3=F, 6=E and 5=B. C cannot be at position 1, so C=4 and D=1."
+    ],
+    "rationale": "A. Incorrect. A is inconsistent with the calculation or rule: Positions 2=A, 3=F, 6=E and 5=B. C cannot be at position 1, so C=4 and D=1.\n\nB. Incorrect. F is inconsistent with the calculation or rule: Positions 2=A, 3=F, 6=E and 5=B. C cannot be at position 1, so C=4 and D=1.\n\nC. Incorrect. D is inconsistent with the calculation or rule: Positions 2=A, 3=F, 6=E and 5=B. C cannot be at position 1, so C=4 and D=1.\n\nD. Correct. Positions 2=A, 3=F, 6=E and 5=B. C cannot be at position 1, so C=4 and D=1.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "symbolic-operations",
+    "objective": "Evaluate swapped arithmetic symbol operators with precedence and grouping",
+    "difficulty": "medium",
+    "text": "If P means ×, Q means − and R means ÷, evaluate (24 Q 8) R 4 P 3.",
+    "options": [
+      "12",
+      "4",
+      "16",
+      "18"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "(24−8)÷4×3=16÷4×3=12.",
+      "4 does not match the derived 12. (24−8)÷4×3=16÷4×3=12.",
+      "16 does not match the derived 12. (24−8)÷4×3=16÷4×3=12.",
+      "18 does not match the derived 12. (24−8)÷4×3=16÷4×3=12."
+    ],
+    "rationale": "A. Correct. (24−8)÷4×3=16÷4×3=12.\n\nB. Incorrect. 4 does not match the derived 12. (24−8)÷4×3=16÷4×3=12.\n\nC. Incorrect. 16 does not match the derived 12. (24−8)÷4×3=16÷4×3=12.\n\nD. Incorrect. 18 does not match the derived 12. (24−8)÷4×3=16÷4×3=12.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "objective": "Identify word impossible under letter multiplicity constraint",
+    "difficulty": "easy",
+    "text": "Which word cannot be formed with letters of CELEBRATE (each letter at most its available count)?",
+    "options": [
+      "CLEAR",
+      "BEAT",
+      "TABLET",
+      "LATER"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "CLEAR does not match the derived TABLET. TABLET requires two T's but CELEBRATE has only one.",
+      "BEAT does not match the derived TABLET. TABLET requires two T's but CELEBRATE has only one.",
+      "TABLET requires two T's but CELEBRATE has only one.",
+      "LATER does not match the derived TABLET. TABLET requires two T's but CELEBRATE has only one."
+    ],
+    "rationale": "A. Incorrect. CLEAR does not match the derived TABLET. TABLET requires two T's but CELEBRATE has only one.\n\nB. Incorrect. BEAT does not match the derived TABLET. TABLET requires two T's but CELEBRATE has only one.\n\nC. Correct. TABLET requires two T's but CELEBRATE has only one.\n\nD. Incorrect. LATER does not match the derived TABLET. TABLET requires two T's but CELEBRATE has only one.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-classification",
+    "objective": "Identify the sole listed integer not divisible by seven",
+    "difficulty": "easy",
+    "text": "Which of 63, 84, 98 and 108 is not divisible by 7?",
+    "options": [
+      "63",
+      "84",
+      "98",
+      "108"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "63=7×9, so it is divisible by 7.",
+      "84=7×12, so it is divisible by 7.",
+      "98=7×14, so it is divisible by 7.",
+      "63,84,98 are multiples of 7; 108 is not."
+    ],
+    "rationale": "A. Incorrect. 63=7×9, so it is divisible by 7.\n\nB. Incorrect. 84=7×12, so it is divisible by 7.\n\nC. Incorrect. 98=7×14, so it is divisible by 7.\n\nD. Correct. 63,84,98 are multiples of 7; 108 is not.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Move backward across two weeks with remainder and date transition",
+    "difficulty": "medium",
+    "text": "If 22 April is Thursday, what weekday was 5 April same year?",
+    "options": [
+      "Monday",
+      "Wednesday",
+      "Friday",
+      "Tuesday"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "17 days earlier =2 weeks+3 days; Thursday−3=Monday.",
+      "Wednesday does not match the derived Monday. 17 days earlier =2 weeks+3 days; Thursday−3=Monday.",
+      "Friday does not match the derived Monday. 17 days earlier =2 weeks+3 days; Thursday−3=Monday.",
+      "Tuesday does not match the derived Monday. 17 days earlier =2 weeks+3 days; Thursday−3=Monday."
+    ],
+    "rationale": "A. Correct. 17 days earlier =2 weeks+3 days; Thursday−3=Monday.\n\nB. Incorrect. Wednesday does not match the derived Monday. 17 days earlier =2 weeks+3 days; Thursday−3=Monday.\n\nC. Incorrect. Friday does not match the derived Monday. 17 days earlier =2 weeks+3 days; Thursday−3=Monday.\n\nD. Incorrect. Tuesday does not match the derived Monday. 17 days earlier =2 weeks+3 days; Thursday−3=Monday.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-analogy",
+    "objective": "Apply square minus one relation to analogy",
+    "difficulty": "easy",
+    "text": "The same rule maps 5 to 24, and 7 to 48, by squaring the input then subtracting one. To what does it map 8?",
+    "options": [
+      "64",
+      "56",
+      "63",
+      "72"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "64 does not match the derived 63. 5²−1=24; 8²−1=63.",
+      "56 does not match the derived 63. 5²−1=24; 8²−1=63.",
+      "5²−1=24; 8²−1=63.",
+      "72 does not match the derived 63. 5²−1=24; 8²−1=63."
+    ],
+    "rationale": "A. Incorrect. 64 does not match the derived 63. 5²−1=24; 8²−1=63.\n\nB. Incorrect. 56 does not match the derived 63. 5²−1=24; 8²−1=63.\n\nC. Correct. 5²−1=24; 8²−1=63.\n\nD. Incorrect. 72 does not match the derived 63. 5²−1=24; 8²−1=63.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "syllogism",
+    "objective": "Test subset and disjointness chain",
+    "difficulty": "medium",
+    "text": "All violins are instruments. No instrument is a fruit. Which conclusion is necessary?",
+    "options": [
+      "No violin is a fruit",
+      "All instruments are violins",
+      "Some fruits are violins",
+      "All fruits are instruments"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Violins are within instruments; instruments exclude fruits, so violins and fruits are disjoint.",
+      "All instruments are violins does not match the derived No violin is a fruit. Violins are within instruments; instruments exclude fruits, so violins and fruits are disjoint.",
+      "Some fruits are violins does not match the derived No violin is a fruit. Violins are within instruments; instruments exclude fruits, so violins and fruits are disjoint.",
+      "All fruits are instruments does not match the derived No violin is a fruit. Violins are within instruments; instruments exclude fruits, so violins and fruits are disjoint."
+    ],
+    "rationale": "A. Correct. Violins are within instruments; instruments exclude fruits, so violins and fruits are disjoint.\n\nB. Incorrect. All instruments are violins does not match the derived No violin is a fruit. Violins are within instruments; instruments exclude fruits, so violins and fruits are disjoint.\n\nC. Incorrect. Some fruits are violins does not match the derived No violin is a fruit. Violins are within instruments; instruments exclude fruits, so violins and fruits are disjoint.\n\nD. Incorrect. All fruits are instruments does not match the derived No violin is a fruit. Violins are within instruments; instruments exclude fruits, so violins and fruits are disjoint.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Choose minimum packet sizes with fixed exact count and no splitting",
+    "difficulty": "difficult",
+    "text": "A shop sells sealed packets of 6 and 9 candles. To buy exactly 30 candles with the fewest packets, how many packets are needed?",
+    "options": [
+      "5",
+      "6",
+      "3",
+      "4"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "5 does not match the derived 4. Three packets can contain at most27; four can be 9+9+6+6=30.",
+      "6 does not match the derived 4. Three packets can contain at most27; four can be 9+9+6+6=30.",
+      "3 does not match the derived 4. Three packets can contain at most27; four can be 9+9+6+6=30.",
+      "Three packets can contain at most27; four can be 9+9+6+6=30."
+    ],
+    "rationale": "A. Incorrect. 5 does not match the derived 4. Three packets can contain at most27; four can be 9+9+6+6=30.\n\nB. Incorrect. 6 does not match the derived 4. Three packets can contain at most27; four can be 9+9+6+6=30.\n\nC. Incorrect. 3 does not match the derived 4. Three packets can contain at most27; four can be 9+9+6+6=30.\n\nD. Correct. Three packets can contain at most27; four can be 9+9+6+6=30.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "venn",
+    "objective": "Solve three-set inclusion-exclusion with all-three overlap",
+    "difficulty": "difficult",
+    "text": "Of 50 candidates, 24 know Hindi, 22 know English and 17 know Punjabi. Exactly 10 know Hindi and English, 7 Hindi and Punjabi, 5 English and Punjabi; these pair counts include 3 who know all three. How many know none?",
+    "options": [
+      "5",
+      "7",
+      "9",
+      "6"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "5 is inconsistent with the calculation or rule: Use inclusion-exclusion: union =24+22+17−10−7−5+3=44. None =50−44=6.",
+      "7 is inconsistent with the calculation or rule: Use inclusion-exclusion: union =24+22+17−10−7−5+3=44. None =50−44=6.",
+      "9 is inconsistent with the calculation or rule: Use inclusion-exclusion: union =24+22+17−10−7−5+3=44. None =50−44=6.",
+      "Use inclusion-exclusion: union =24+22+17−10−7−5+3=44. None =50−44=6."
+    ],
+    "rationale": "A. Incorrect. 5 is inconsistent with the calculation or rule: Use inclusion-exclusion: union =24+22+17−10−7−5+3=44. None =50−44=6.\n\nB. Incorrect. 7 is inconsistent with the calculation or rule: Use inclusion-exclusion: union =24+22+17−10−7−5+3=44. None =50−44=6.\n\nC. Incorrect. 9 is inconsistent with the calculation or rule: Use inclusion-exclusion: union =24+22+17−10−7−5+3=44. None =50−44=6.\n\nD. Correct. Use inclusion-exclusion: union =24+22+17−10−7−5+3=44. None =50−44=6.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Apply two-stage shift depending on alternating letter positions",
+    "difficulty": "medium",
+    "text": "For each odd-position letter move two alphabet places back, and for each even-position letter move one ahead. Encode LOCK.",
+    "options": [
+      "MQDL",
+      "JPAL",
+      "JPAI",
+      "JMAI"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "MQDL does not match the derived JPAL. L→J, O→P, C→A, K→L gives JPAL.",
+      "L→J, O→P, C→A, K→L gives JPAL.",
+      "JPAI does not match the derived JPAL. L→J, O→P, C→A, K→L gives JPAL.",
+      "JMAI does not match the derived JPAL. L→J, O→P, C→A, K→L gives JPAL."
+    ],
+    "rationale": "A. Incorrect. MQDL does not match the derived JPAL. L→J, O→P, C→A, K→L gives JPAL.\n\nB. Correct. L→J, O→P, C→A, K→L gives JPAL.\n\nC. Incorrect. JPAI does not match the derived JPAL. L→J, O→P, C→A, K→L gives JPAL.\n\nD. Incorrect. JMAI does not match the derived JPAL. L→J, O→P, C→A, K→L gives JPAL.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "classification",
+    "objective": "Distinguish tool from units of measurement",
+    "difficulty": "easy",
+    "text": "Choose the odd one: metre, litre, kilogram, compass.",
+    "options": [
+      "Litre",
+      "Metre",
+      "Compass",
+      "Kilogram"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Litre does not match the derived Compass. Compass is an instrument; others are measurement units.",
+      "Metre does not match the derived Compass. Compass is an instrument; others are measurement units.",
+      "Compass is an instrument; others are measurement units.",
+      "Kilogram does not match the derived Compass. Compass is an instrument; others are measurement units."
+    ],
+    "rationale": "A. Incorrect. Litre does not match the derived Compass. Compass is an instrument; others are measurement units.\n\nB. Incorrect. Metre does not match the derived Compass. Compass is an instrument; others are measurement units.\n\nC. Correct. Compass is an instrument; others are measurement units.\n\nD. Incorrect. Kilogram does not match the derived Compass. Compass is an instrument; others are measurement units.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "statement-inference",
+    "objective": "Infer disallowed checkout from combined conditional requirements",
+    "difficulty": "medium",
+    "text": "Library loans require both membership and a clear dues account. R has membership but dues status is unknown. Which statement follows?",
+    "options": [
+      "R must be eligible",
+      "Eligibility cannot yet be concluded",
+      "R cannot ever borrow",
+      "R definitely owes money"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "R must be eligible does not match the derived Eligibility cannot yet be concluded. Membership is necessary but not sufficient; unknown dues status prevents a conclusion.",
+      "Membership is necessary but not sufficient; unknown dues status prevents a conclusion.",
+      "R cannot ever borrow does not match the derived Eligibility cannot yet be concluded. Membership is necessary but not sufficient; unknown dues status prevents a conclusion.",
+      "R definitely owes money does not match the derived Eligibility cannot yet be concluded. Membership is necessary but not sufficient; unknown dues status prevents a conclusion."
+    ],
+    "rationale": "A. Incorrect. R must be eligible does not match the derived Eligibility cannot yet be concluded. Membership is necessary but not sufficient; unknown dues status prevents a conclusion.\n\nB. Correct. Membership is necessary but not sufficient; unknown dues status prevents a conclusion.\n\nC. Incorrect. R cannot ever borrow does not match the derived Eligibility cannot yet be concluded. Membership is necessary but not sufficient; unknown dues status prevents a conclusion.\n\nD. Incorrect. R definitely owes money does not match the derived Eligibility cannot yet be concluded. Membership is necessary but not sufficient; unknown dues status prevents a conclusion.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Complete increasing successive odd increments",
+    "difficulty": "easy",
+    "text": "Find the missing term: 14, 19, 26, 35, ?, 59.",
+    "options": [
+      "46",
+      "44",
+      "45",
+      "48"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Differences 5,7,9,11,13; 35+11=46.",
+      "44 does not match the derived 46. Differences 5,7,9,11,13; 35+11=46.",
+      "45 does not match the derived 46. Differences 5,7,9,11,13; 35+11=46.",
+      "48 does not match the derived 46. Differences 5,7,9,11,13; 35+11=46."
+    ],
+    "rationale": "A. Correct. Differences 5,7,9,11,13; 35+11=46.\n\nB. Incorrect. 44 does not match the derived 46. Differences 5,7,9,11,13; 35+11=46.\n\nC. Incorrect. 45 does not match the derived 46. Differences 5,7,9,11,13; 35+11=46.\n\nD. Incorrect. 48 does not match the derived 46. Differences 5,7,9,11,13; 35+11=46.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Reverse two-stage modulo digit cipher",
+    "difficulty": "difficult",
+    "text": "A machine encodes each digit by adding 3 modulo 10, then reverses the entire four-digit code. What input produced code 7042?",
+    "options": [
+      "9163",
+      "9147",
+      "9174",
+      "1497"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "9163 is inconsistent with the calculation or rule: Reverse 7042 to get 2407, then subtract 3 modulo 10 digit by digit: 2→9, 4→1, 0→7, 7→4. Input 9174.",
+      "9147 is inconsistent with the calculation or rule: Reverse 7042 to get 2407, then subtract 3 modulo 10 digit by digit: 2→9, 4→1, 0→7, 7→4. Input 9174.",
+      "Reverse 7042 to get 2407, then subtract 3 modulo 10 digit by digit: 2→9, 4→1, 0→7, 7→4. Input 9174.",
+      "1497 is inconsistent with the calculation or rule: Reverse 7042 to get 2407, then subtract 3 modulo 10 digit by digit: 2→9, 4→1, 0→7, 7→4. Input 9174."
+    ],
+    "rationale": "A. Incorrect. 9163 is inconsistent with the calculation or rule: Reverse 7042 to get 2407, then subtract 3 modulo 10 digit by digit: 2→9, 4→1, 0→7, 7→4. Input 9174.\n\nB. Incorrect. 9147 is inconsistent with the calculation or rule: Reverse 7042 to get 2407, then subtract 3 modulo 10 digit by digit: 2→9, 4→1, 0→7, 7→4. Input 9174.\n\nC. Correct. Reverse 7042 to get 2407, then subtract 3 modulo 10 digit by digit: 2→9, 4→1, 0→7, 7→4. Input 9174.\n\nD. Incorrect. 1497 is inconsistent with the calculation or rule: Reverse 7042 to get 2407, then subtract 3 modulo 10 digit by digit: 2→9, 4→1, 0→7, 7→4. Input 9174.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "arithmetical-reasoning",
+    "objective": "Infer starting stock from two transactions and final count",
+    "difficulty": "easy",
+    "text": "A stall sold 16 notebooks, received 28 more, and ended with 53. How many were there at the start?",
+    "options": [
+      "65",
+      "37",
+      "25",
+      "41"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "65 does not match the derived 41. Start−16+28=53; start=53−12=41.",
+      "37 does not match the derived 41. Start−16+28=53; start=53−12=41.",
+      "25 does not match the derived 41. Start−16+28=53; start=53−12=41.",
+      "Start−16+28=53; start=53−12=41."
+    ],
+    "rationale": "A. Incorrect. 65 does not match the derived 41. Start−16+28=53; start=53−12=41.\n\nB. Incorrect. 37 does not match the derived 41. Start−16+28=53; start=53−12=41.\n\nC. Incorrect. 25 does not match the derived 41. Start−16+28=53; start=53−12=41.\n\nD. Correct. Start−16+28=53; start=53−12=41.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  }
+]

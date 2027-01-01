@@ -1,0 +1,1291 @@
+{
+  "schema": 1,
+  "kind": "nursing-json-master-section",
+  "paperId": "norcet-mains-025",
+  "version": 1,
+  "section": 1,
+  "minutes": 45,
+  "state": "draft-pending-review",
+  "questions": [
+    {
+      "id": "norcet-mains-025-q001",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Naegele's rule estimated due date",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A pregnant woman with regular 28-day cycles reports her last menstrual period (LMP) began on 16 July 2026. Using Naegele's rule (LMP + 280 days / 40 weeks), what is her estimated date of delivery (EDD)?",
+      "options": {
+        "A": "12 May 2027",
+        "B": "23 March 2027",
+        "C": "15 April 2027",
+        "D": "22 April 2027"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "This extends beyond 40 weeks to nearly 43 weeks of gestation.",
+        "B": "This underestimates the full 40-week (280-day) gestational length.",
+        "C": "Adding only 273 days (39 weeks) omits the standard +7 days in Naegele's rule.",
+        "D": "Adding 280 days (40 weeks) to the LMP of 16 July 2026 yields an estimated delivery date of 22 April 2027."
+      },
+      "references": [
+        {
+          "sourceId": "ng25-information",
+          "url": "https://www.nice.org.uk/guidance/ng25/resources/preterm-labour-and-birth-pdf-1837333576645#page=6",
+          "title": "NICE NG25 Preterm labour and birth",
+          "date": "2022",
+          "scope": "Recommendation 1.1.1 information provided early",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q002",
+      "chapter": "Pharmacology",
+      "topic": "Oral tablet dosage calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 25 mg of oral amlodipine once daily. The pharmacy supplies 5 mg scored tablets. How many tablets should the nurse administer per dose?",
+      "options": {
+        "A": "6 tablets",
+        "B": "10 tablets",
+        "C": "4 tablets",
+        "D": "5 tablets"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "This adds an extra 5 mg tablet above the prescribed 25 mg dose.",
+        "B": "Giving 10 tablets delivers double the ordered dose (50 mg).",
+        "C": "This underdoses the patient relative to the prescribed 25 mg dose.",
+        "D": "Tablets needed = Ordered dose ÷ Tablet strength = 25 ÷ 5 = 5 tablets."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q003",
+      "chapter": "Pharmacology",
+      "topic": "Oral tablet dosage calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 80 mg of oral pantoprazole once daily. The pharmacy supplies 40 mg scored tablets. How many tablets should the nurse administer per dose?",
+      "options": {
+        "A": "3 tablets",
+        "B": "4 tablets",
+        "C": "2 tablets",
+        "D": "1 tablets"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "This adds an extra 40 mg tablet above the prescribed 80 mg dose.",
+        "B": "Giving 4 tablets delivers double the ordered dose (160 mg).",
+        "C": "Tablets needed = Ordered dose ÷ Tablet strength = 80 ÷ 40 = 2 tablets.",
+        "D": "This underdoses the patient relative to the prescribed 80 mg dose."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q004",
+      "chapter": "Pharmacology",
+      "topic": "Oral tablet dosage calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 75 mg of oral levothyroxine once daily. The pharmacy supplies 50 mg scored tablets. How many tablets should the nurse administer per dose?",
+      "options": {
+        "A": "2.5 tablets",
+        "B": "3 tablets",
+        "C": "0.5 tablets",
+        "D": "1.5 tablets"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "This adds an extra 50 mg tablet above the prescribed 75 mg dose.",
+        "B": "Giving 3 tablets delivers double the ordered dose (150 mg).",
+        "C": "This underdoses the patient relative to the prescribed 75 mg dose.",
+        "D": "Tablets needed = Ordered dose ÷ Tablet strength = 75 ÷ 50 = 1.5 tablets."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q005",
+      "chapter": "Perioperative-Nursing",
+      "topic": "Estimated adult blood volume calculation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "For perioperative transfusion planning, estimate the approximate total blood volume of a 95 kg adult using the standard clinical estimate of 70 mL/kg.",
+      "options": {
+        "A": "7150 mL",
+        "B": "4750 mL",
+        "C": "9500 mL",
+        "D": "6650 mL"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Using 70 mL/kg × 95 kg gives 6650 mL, not 7150 mL.",
+        "B": "50 mL/kg underestimates adult blood volume; standard estimate is ~70 mL/kg (6650 mL).",
+        "C": "100 mL/kg is closer to preterm infant blood volume, not an adult.",
+        "D": "Estimated adult blood volume = 95 kg × 70 mL/kg = 6650 mL."
+      },
+      "references": [
+        {
+          "sourceId": "ng180-function",
+          "url": "https://www.nice.org.uk/guidance/ng180/resources/perioperative-care-in-adults-pdf-66142014963397#page=13",
+          "title": "NICE NG180 Perioperative care in adults",
+          "date": "2020",
+          "scope": "1.6.10 pain relief supporting functional recovery",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q006",
+      "chapter": "Immunology-Allergy-and-Rheumatology",
+      "topic": "Rheumatoid arthritis hallmark",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the community health centre (Case 9), which symptom pattern classically distinguishes rheumatoid arthritis from osteoarthritis?",
+      "options": {
+        "A": "Symmetric small-joint swelling with prolonged morning stiffness (>1 hour)",
+        "B": "Pain relieved instantly by heavy lifting",
+        "C": "Unilateral weight-bearing knee pain worse at evening",
+        "D": "Isolated heel spur pain only"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "RA is a systemic autoimmune synovitis presenting with symmetric joint involvement and prolonged morning stiffness.",
+        "B": "'Pain relieved instantly by heavy lifting' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "C": "'Unilateral weight-bearing knee pain worse at evening' does not address the primary clinical mechanism or priority required here.",
+        "D": "'Isolated heel spur pain only' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "s2-48",
+          "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations",
+          "title": "NICE NG100 Rheumatoid arthritis in adults",
+          "date": "2018, updated 2020",
+          "scope": "Recommendations 1.8.3–1.8.4",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q007",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Naegele's rule estimated due date",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A pregnant woman with regular 28-day cycles reports her last menstrual period (LMP) began on 18 June 2026. Using Naegele's rule (LMP + 280 days / 40 weeks), what is her estimated date of delivery (EDD)?",
+      "options": {
+        "A": "23 February 2027",
+        "B": "14 April 2027",
+        "C": "18 March 2027",
+        "D": "25 March 2027"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "This underestimates the full 40-week (280-day) gestational length.",
+        "B": "This extends beyond 40 weeks to nearly 43 weeks of gestation.",
+        "C": "Adding only 273 days (39 weeks) omits the standard +7 days in Naegele's rule.",
+        "D": "Adding 280 days (40 weeks) to the LMP of 18 June 2026 yields an estimated delivery date of 25 March 2027."
+      },
+      "references": [
+        {
+          "sourceId": "ng25-information",
+          "url": "https://www.nice.org.uk/guidance/ng25/resources/preterm-labour-and-birth-pdf-1837333576645#page=6",
+          "title": "NICE NG25 Preterm labour and birth",
+          "date": "2022",
+          "scope": "Recommendation 1.1.1 information provided early",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q008",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Albumin-corrected serum calcium calculation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A malnourished patient has a measured serum total calcium of 8.4 mg/dL and a serum albumin of 3.5 g/dL (normal albumin 4.0 g/dL). What is the albumin-corrected serum calcium?",
+      "options": {
+        "A": "8.4 mg/dL",
+        "B": "8.9 mg/dL",
+        "C": "8.8 mg/dL",
+        "D": "8.0 mg/dL"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "This reports the uncorrected total calcium and ignores the hypoalbuminaemia adjustment.",
+        "B": "This adds 1.0 mg/dL per g/dL albumin drop instead of the standard 0.8 factor.",
+        "C": "Corrected Ca = 8.4 + 0.8 × (4.0 − 3.5) = 8.4 + 0.4 = 8.8 mg/dL.",
+        "D": "Hypoalbuminaemia requires adding—not subtracting—0.8 × (4.0 − albumin)."
+      },
+      "references": [
+        {
+          "sourceId": "icu-physicochemical-sig-study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC270679/",
+          "title": "Conventional or physicochemical approach in intensive care unit patients with metabolic acidosis",
+          "date": "2003",
+          "scope": "Methods: measured apparent strong ion difference, effective strong ion difference and positive strong ion gap; original synthetic two-record calculations",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q009",
+      "chapter": "Perioperative-Nursing",
+      "topic": "Estimated adult blood volume calculation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "For perioperative transfusion planning, estimate the approximate total blood volume of a 75 kg adult using the standard clinical estimate of 70 mL/kg.",
+      "options": {
+        "A": "3750 mL",
+        "B": "7500 mL",
+        "C": "5750 mL",
+        "D": "5250 mL"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "50 mL/kg underestimates adult blood volume; standard estimate is ~70 mL/kg (5250 mL).",
+        "B": "100 mL/kg is closer to preterm infant blood volume, not an adult.",
+        "C": "Using 70 mL/kg × 75 kg gives 5250 mL, not 5750 mL.",
+        "D": "Estimated adult blood volume = 75 kg × 70 mL/kg = 5250 mL."
+      },
+      "references": [
+        {
+          "sourceId": "ng180-function",
+          "url": "https://www.nice.org.uk/guidance/ng180/resources/perioperative-care-in-adults-pdf-66142014963397#page=13",
+          "title": "NICE NG180 Perioperative care in adults",
+          "date": "2020",
+          "scope": "1.6.10 pain relief supporting functional recovery",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q010",
+      "chapter": "Endocrine-System",
+      "topic": "Corrected serum sodium in hyperglycaemia",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient with diabetic ketoacidosis has a measured serum sodium of 128 mEq/L and blood glucose of 500 mg/dL. Using Katz's correction factor (1.6 mEq/L per 100 mg/dL above 100 mg/dL), what is the corrected serum sodium?",
+      "options": {
+        "A": "121.6 mEq/L",
+        "B": "132.0 mEq/L",
+        "C": "128.0 mEq/L",
+        "D": "134.4 mEq/L"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Hyperglycaemia draws water into serum, so the correction must be added, not subtracted.",
+        "B": "This uses a 1.0 factor instead of Katz's standard 1.6 factor.",
+        "C": "This reports the uncorrected serum sodium without adjusting for dilutional hyperglycaemia.",
+        "D": "Corrected Na⁺ = 128 + 1.6 × ((500 − 100) ÷ 100) = 128 + 6.4 = 134.4 mEq/L."
+      },
+      "references": [
+        {
+          "sourceId": "foot",
+          "url": "https://www.nice.org.uk/guidance/ng19/resources/visual-summary-pdf-6954030109#page=1",
+          "title": "NICE NG19 Diabetic foot infection visual summary",
+          "date": "2024-09-19",
+          "scope": "Urgent referral when limb- or life-threatening",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q011",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric liquid medication calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A 24 kg child is prescribed amoxicillin at 20 mg/kg as a single dose. The oral suspension supplies 200 mg per 5 mL. How many mL should the nurse give?",
+      "options": {
+        "A": "24 mL",
+        "B": "12 mL",
+        "C": "6 mL",
+        "D": "480 mL"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Giving 24 mL doubles the safe weight-based dose for a 24 kg child.",
+        "B": "Required dose = 24 × 20 = 480 mg. Volume = (480 ÷ 200) × 5 = 12 mL.",
+        "C": "Giving 6 mL delivers only half of the prescribed dose.",
+        "D": "480 is the dose in milligrams, not the volume in millilitres."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q012",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Hypokalaemia ECG sign",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the community health centre (Case 9), which ECG feature typically suggests clinically significant hypokalaemia?",
+      "options": {
+        "A": "Regular narrow tachycardia",
+        "B": "Elevated J-point in V1",
+        "C": "Flattened T waves with prominent U waves",
+        "D": "Widened peaked T waves"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "'Regular narrow tachycardia' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "'Elevated J-point in V1' is incorrect based on standard clinical guidelines.",
+        "C": "Low potassium delays repolarisation, flattening T waves and making U waves visible.",
+        "D": "'Widened peaked T waves' does not address the primary clinical mechanism or priority required here."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q013",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Naegele's rule estimated due date",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A pregnant woman with regular 28-day cycles reports her last menstrual period (LMP) began on 13 August 2026. Using Naegele's rule (LMP + 280 days / 40 weeks), what is her estimated date of delivery (EDD)?",
+      "options": {
+        "A": "13 May 2027",
+        "B": "20 May 2027",
+        "C": "20 April 2027",
+        "D": "09 June 2027"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Adding only 273 days (39 weeks) omits the standard +7 days in Naegele's rule.",
+        "B": "Adding 280 days (40 weeks) to the LMP of 13 August 2026 yields an estimated delivery date of 20 May 2027.",
+        "C": "This underestimates the full 40-week (280-day) gestational length.",
+        "D": "This extends beyond 40 weeks to nearly 43 weeks of gestation."
+      },
+      "references": [
+        {
+          "sourceId": "ng25-information",
+          "url": "https://www.nice.org.uk/guidance/ng25/resources/preterm-labour-and-birth-pdf-1837333576645#page=6",
+          "title": "NICE NG25 Preterm labour and birth",
+          "date": "2022",
+          "scope": "Recommendation 1.1.1 information provided early",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q014",
+      "chapter": "Nervous-System",
+      "topic": "Autonomic dysreflexia trigger",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the community health centre (Case 9), a patient with a T4 spinal cord injury suddenly develops a pounding headache, flushing above the lesion, and BP 210/118 mmHg. What is the FIRST bedside action?",
+      "options": {
+        "A": "Lay the patient flat in Trendelenburg position",
+        "B": "Sit the patient upright and check for a kinked urinary catheter or full bladder",
+        "C": "Turn off all lights and leave the room",
+        "D": "Give a rapid IV bolus of dextrose"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "'Lay the patient flat in Trendelenburg position' does not address the primary clinical mechanism or priority required here.",
+        "B": "Sitting upright lowers cerebral blood pressure immediately while identifying the noxious stimulus (often bladder distension).",
+        "C": "'Turn off all lights and leave the room' is incorrect based on standard clinical guidelines.",
+        "D": "'Give a rapid IV bolus of dextrose' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "stroke",
+          "url": "https://www.nice.org.uk/guidance/ng236/resources/stroke-rehabilitation-in-adults-pdf-66143899492549#page=23",
+          "title": "NICE NG236 Stroke rehabilitation in adults",
+          "date": "2023",
+          "scope": "1.11 swallowing",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q015",
+      "chapter": "Pharmacology",
+      "topic": "Oral tablet dosage calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 15 mg of oral prednisolone once daily. The pharmacy supplies 5 mg scored tablets. How many tablets should the nurse administer per dose?",
+      "options": {
+        "A": "6 tablets",
+        "B": "3 tablets",
+        "C": "4 tablets",
+        "D": "2 tablets"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Giving 6 tablets delivers double the ordered dose (30 mg).",
+        "B": "Tablets needed = Ordered dose ÷ Tablet strength = 15 ÷ 5 = 3 tablets.",
+        "C": "This adds an extra 5 mg tablet above the prescribed 15 mg dose.",
+        "D": "This underdoses the patient relative to the prescribed 15 mg dose."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q016",
+      "chapter": "Endocrine-System",
+      "topic": "Corrected serum sodium in hyperglycaemia",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient with diabetic ketoacidosis has a measured serum sodium of 124 mEq/L and blood glucose of 700 mg/dL. Using Katz's correction factor (1.6 mEq/L per 100 mg/dL above 100 mg/dL), what is the corrected serum sodium?",
+      "options": {
+        "A": "124.0 mEq/L",
+        "B": "114.4 mEq/L",
+        "C": "133.6 mEq/L",
+        "D": "130.0 mEq/L"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "This reports the uncorrected serum sodium without adjusting for dilutional hyperglycaemia.",
+        "B": "Hyperglycaemia draws water into serum, so the correction must be added, not subtracted.",
+        "C": "Corrected Na⁺ = 124 + 1.6 × ((700 − 100) ÷ 100) = 124 + 9.6 = 133.6 mEq/L.",
+        "D": "This uses a 1.0 factor instead of Katz's standard 1.6 factor."
+      },
+      "references": [
+        {
+          "sourceId": "foot",
+          "url": "https://www.nice.org.uk/guidance/ng19/resources/visual-summary-pdf-6954030109#page=1",
+          "title": "NICE NG19 Diabetic foot infection visual summary",
+          "date": "2024-09-19",
+          "scope": "Urgent referral when limb- or life-threatening",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q017",
+      "chapter": "Pharmacology",
+      "topic": "Oral tablet dosage calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 175 mg of oral levothyroxine once daily. The pharmacy supplies 50 mg scored tablets. How many tablets should the nurse administer per dose?",
+      "options": {
+        "A": "2.5 tablets",
+        "B": "4.5 tablets",
+        "C": "3.5 tablets",
+        "D": "7 tablets"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "This underdoses the patient relative to the prescribed 175 mg dose.",
+        "B": "This adds an extra 50 mg tablet above the prescribed 175 mg dose.",
+        "C": "Tablets needed = Ordered dose ÷ Tablet strength = 175 ÷ 50 = 3.5 tablets.",
+        "D": "Giving 7 tablets delivers double the ordered dose (350 mg)."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q018",
+      "chapter": "Pharmacology",
+      "topic": "Oral tablet dosage calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 17.5 mg of oral amlodipine once daily. The pharmacy supplies 5 mg scored tablets. How many tablets should the nurse administer per dose?",
+      "options": {
+        "A": "4.5 tablets",
+        "B": "2.5 tablets",
+        "C": "7 tablets",
+        "D": "3.5 tablets"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "This adds an extra 5 mg tablet above the prescribed 17.5 mg dose.",
+        "B": "This underdoses the patient relative to the prescribed 17.5 mg dose.",
+        "C": "Giving 7 tablets delivers double the ordered dose (35 mg).",
+        "D": "Tablets needed = Ordered dose ÷ Tablet strength = 17.5 ÷ 5 = 3.5 tablets."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q019",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Naegele's rule estimated due date",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A pregnant woman with regular 28-day cycles reports her last menstrual period (LMP) began on 10 February 2026. Using Naegele's rule (LMP + 280 days / 40 weeks), what is her estimated date of delivery (EDD)?",
+      "options": {
+        "A": "10 November 2026",
+        "B": "17 November 2026",
+        "C": "18 October 2026",
+        "D": "07 December 2026"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Adding only 273 days (39 weeks) omits the standard +7 days in Naegele's rule.",
+        "B": "Adding 280 days (40 weeks) to the LMP of 10 February 2026 yields an estimated delivery date of 17 November 2026.",
+        "C": "This underestimates the full 40-week (280-day) gestational length.",
+        "D": "This extends beyond 40 weeks to nearly 43 weeks of gestation."
+      },
+      "references": [
+        {
+          "sourceId": "ng25-information",
+          "url": "https://www.nice.org.uk/guidance/ng25/resources/preterm-labour-and-birth-pdf-1837333576645#page=6",
+          "title": "NICE NG25 Preterm labour and birth",
+          "date": "2022",
+          "scope": "Recommendation 1.1.1 information provided early",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q020",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Naegele's rule estimated due date",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A pregnant woman with regular 28-day cycles reports her last menstrual period (LMP) began on 05 August 2026. Using Naegele's rule (LMP + 280 days / 40 weeks), what is her estimated date of delivery (EDD)?",
+      "options": {
+        "A": "01 June 2027",
+        "B": "12 April 2027",
+        "C": "05 May 2027",
+        "D": "12 May 2027"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "This extends beyond 40 weeks to nearly 43 weeks of gestation.",
+        "B": "This underestimates the full 40-week (280-day) gestational length.",
+        "C": "Adding only 273 days (39 weeks) omits the standard +7 days in Naegele's rule.",
+        "D": "Adding 280 days (40 weeks) to the LMP of 05 August 2026 yields an estimated delivery date of 12 May 2027."
+      },
+      "references": [
+        {
+          "sourceId": "ng25-information",
+          "url": "https://www.nice.org.uk/guidance/ng25/resources/preterm-labour-and-birth-pdf-1837333576645#page=6",
+          "title": "NICE NG25 Preterm labour and birth",
+          "date": "2022",
+          "scope": "Recommendation 1.1.1 information provided early",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q021",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric liquid medication calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A 28 kg child is prescribed ibuprofen at 10 mg/kg as a single dose. The oral suspension supplies 100 mg per 5 mL. How many mL should the nurse give?",
+      "options": {
+        "A": "14 mL",
+        "B": "7 mL",
+        "C": "280 mL",
+        "D": "28 mL"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Required dose = 28 × 10 = 280 mg. Volume = (280 ÷ 100) × 5 = 14 mL.",
+        "B": "Giving 7 mL delivers only half of the prescribed dose.",
+        "C": "280 is the dose in milligrams, not the volume in millilitres.",
+        "D": "Giving 28 mL doubles the safe weight-based dose for a 28 kg child."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q022",
+      "chapter": "Pharmacology",
+      "topic": "Oral tablet dosage calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 20 mg of oral amlodipine once daily. The pharmacy supplies 5 mg scored tablets. How many tablets should the nurse administer per dose?",
+      "options": {
+        "A": "3 tablets",
+        "B": "8 tablets",
+        "C": "4 tablets",
+        "D": "5 tablets"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "This underdoses the patient relative to the prescribed 20 mg dose.",
+        "B": "Giving 8 tablets delivers double the ordered dose (40 mg).",
+        "C": "Tablets needed = Ordered dose ÷ Tablet strength = 20 ÷ 5 = 4 tablets.",
+        "D": "This adds an extra 5 mg tablet above the prescribed 20 mg dose."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q023",
+      "chapter": "Pharmacology",
+      "topic": "Oral tablet dosage calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 8 mg of oral warfarin once daily. The pharmacy supplies 2 mg scored tablets. How many tablets should the nurse administer per dose?",
+      "options": {
+        "A": "3 tablets",
+        "B": "4 tablets",
+        "C": "8 tablets",
+        "D": "5 tablets"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This underdoses the patient relative to the prescribed 8 mg dose.",
+        "B": "Tablets needed = Ordered dose ÷ Tablet strength = 8 ÷ 2 = 4 tablets.",
+        "C": "Giving 8 tablets delivers double the ordered dose (16 mg).",
+        "D": "This adds an extra 2 mg tablet above the prescribed 8 mg dose."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q024",
+      "chapter": "Pharmacology",
+      "topic": "Oral tablet dosage calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 12.5 mg of oral prednisolone once daily. The pharmacy supplies 5 mg scored tablets. How many tablets should the nurse administer per dose?",
+      "options": {
+        "A": "2.5 tablets",
+        "B": "3.5 tablets",
+        "C": "1.5 tablets",
+        "D": "5 tablets"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Tablets needed = Ordered dose ÷ Tablet strength = 12.5 ÷ 5 = 2.5 tablets.",
+        "B": "This adds an extra 5 mg tablet above the prescribed 12.5 mg dose.",
+        "C": "This underdoses the patient relative to the prescribed 12.5 mg dose.",
+        "D": "Giving 5 tablets delivers double the ordered dose (25 mg)."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q025",
+      "chapter": "Professional-Ethics-Law-and-Informatics",
+      "topic": "Beneficence principle",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the community health centre (Case 9), which bioethical principle obligates the nurse to act in the patient's best clinical interest to promote well-being?",
+      "options": {
+        "A": "Autonomy",
+        "B": "Beneficence",
+        "C": "Justice",
+        "D": "Veracity"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "'Autonomy' does not address the primary clinical mechanism or priority required here.",
+        "B": "Beneficence means doing good and actively supporting patient welfare.",
+        "C": "'Justice' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "'Veracity' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "replacement033",
+          "url": "https://iris.who.int/bitstream/handle/10665/376539/9789240093249-eng.pdf?sequence=1#page=8",
+          "title": "WHO Patient Safety Rights Charter",
+          "date": "2024-04-16",
+          "scope": "Right to seek a second opinion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q026",
+      "chapter": "Pharmacology",
+      "topic": "Oral tablet dosage calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 5 mg of oral warfarin once daily. The pharmacy supplies 2 mg scored tablets. How many tablets should the nurse administer per dose?",
+      "options": {
+        "A": "1.5 tablets",
+        "B": "2.5 tablets",
+        "C": "3.5 tablets",
+        "D": "5 tablets"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This underdoses the patient relative to the prescribed 5 mg dose.",
+        "B": "Tablets needed = Ordered dose ÷ Tablet strength = 5 ÷ 2 = 2.5 tablets.",
+        "C": "This adds an extra 2 mg tablet above the prescribed 5 mg dose.",
+        "D": "Giving 5 tablets delivers double the ordered dose (10 mg)."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q027",
+      "chapter": "Pharmacology",
+      "topic": "Oral tablet dosage calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 80 mg of oral furosemide once daily. The pharmacy supplies 40 mg scored tablets. How many tablets should the nurse administer per dose?",
+      "options": {
+        "A": "4 tablets",
+        "B": "1 tablets",
+        "C": "3 tablets",
+        "D": "2 tablets"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Giving 4 tablets delivers double the ordered dose (160 mg).",
+        "B": "This underdoses the patient relative to the prescribed 80 mg dose.",
+        "C": "This adds an extra 40 mg tablet above the prescribed 80 mg dose.",
+        "D": "Tablets needed = Ordered dose ÷ Tablet strength = 80 ÷ 40 = 2 tablets."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q028",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "topic": "Blood transfusion reaction",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the community health centre (Case 9), ten minutes after starting packed red blood cells, a patient develops chills, fever, and low back pain. What is the nurse's FIRST action?",
+      "options": {
+        "A": "Stop the transfusion immediately and keep the IV line open with normal saline",
+        "B": "Continue while checking temperature in 1 hour",
+        "C": "Flush the blood tubing with dextrose",
+        "D": "Slow the drip rate by half"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Stopping the blood product immediately limits further exposure during a suspected haemolytic reaction.",
+        "B": "'Continue while checking temperature in 1 hour' is incorrect based on standard clinical guidelines.",
+        "C": "'Flush the blood tubing with dextrose' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "'Slow the drip rate by half' does not address the primary clinical mechanism or priority required here."
+      },
+      "references": [
+        {
+          "sourceId": "replacement038",
+          "url": "https://www.nice.org.uk/guidance/ng24/evidence/full-guideline-pdf-2177160733#page=20",
+          "title": "NICE NG24 Blood transfusion",
+          "date": "2015 full guideline",
+          "scope": "Platelet administration: critical-site exception to single-dose consideration",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q029",
+      "chapter": "Pharmacology",
+      "topic": "Oral tablet dosage calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 100 mg of oral metoprolol once daily. The pharmacy supplies 25 mg scored tablets. How many tablets should the nurse administer per dose?",
+      "options": {
+        "A": "4 tablets",
+        "B": "8 tablets",
+        "C": "3 tablets",
+        "D": "5 tablets"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Tablets needed = Ordered dose ÷ Tablet strength = 100 ÷ 25 = 4 tablets.",
+        "B": "Giving 8 tablets delivers double the ordered dose (200 mg).",
+        "C": "This underdoses the patient relative to the prescribed 100 mg dose.",
+        "D": "This adds an extra 25 mg tablet above the prescribed 100 mg dose."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q030",
+      "chapter": "Pharmacology",
+      "topic": "Oral tablet dosage calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 112.5 mg of oral metoprolol once daily. The pharmacy supplies 25 mg scored tablets. How many tablets should the nurse administer per dose?",
+      "options": {
+        "A": "3.5 tablets",
+        "B": "4.5 tablets",
+        "C": "5.5 tablets",
+        "D": "9 tablets"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This underdoses the patient relative to the prescribed 112.5 mg dose.",
+        "B": "Tablets needed = Ordered dose ÷ Tablet strength = 112.5 ÷ 25 = 4.5 tablets.",
+        "C": "This adds an extra 25 mg tablet above the prescribed 112.5 mg dose.",
+        "D": "Giving 9 tablets delivers double the ordered dose (225 mg)."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q031",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Naegele's rule estimated due date",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A pregnant woman with regular 28-day cycles reports her last menstrual period (LMP) began on 24 July 2026. Using Naegele's rule (LMP + 280 days / 40 weeks), what is her estimated date of delivery (EDD)?",
+      "options": {
+        "A": "20 May 2027",
+        "B": "23 April 2027",
+        "C": "30 April 2027",
+        "D": "31 March 2027"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "This extends beyond 40 weeks to nearly 43 weeks of gestation.",
+        "B": "Adding only 273 days (39 weeks) omits the standard +7 days in Naegele's rule.",
+        "C": "Adding 280 days (40 weeks) to the LMP of 24 July 2026 yields an estimated delivery date of 30 April 2027.",
+        "D": "This underestimates the full 40-week (280-day) gestational length."
+      },
+      "references": [
+        {
+          "sourceId": "ng25-information",
+          "url": "https://www.nice.org.uk/guidance/ng25/resources/preterm-labour-and-birth-pdf-1837333576645#page=6",
+          "title": "NICE NG25 Preterm labour and birth",
+          "date": "2022",
+          "scope": "Recommendation 1.1.1 information provided early",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q032",
+      "chapter": "Musculoskeletal-System",
+      "topic": "Compartment syndrome 5 Ps",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the community health centre (Case 9), after a closed tibial fracture cast application, a patient develops severe pain out of proportion to injury that worsens with passive stretch. What should the nurse suspect?",
+      "options": {
+        "A": "Mild superficial abrasion",
+        "B": "Early osteoarthritis",
+        "C": "Normal healing soreness",
+        "D": "Acute compartment syndrome"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "'Mild superficial abrasion' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "'Early osteoarthritis' is incorrect based on standard clinical guidelines.",
+        "C": "'Normal healing soreness' does not address the primary clinical mechanism or priority required here.",
+        "D": "Pain with passive stretch is the hallmark early warning sign of rising intracompartmental pressure."
+      },
+      "references": [
+        {
+          "sourceId": "s1-16",
+          "url": "https://www.nice.org.uk/guidance/ng38/resources/fractures-noncomplex-assessment-and-management-pdf-1837399081669#page=10",
+          "title": "NICE NG38 Fractures (non-complex) assessment and management",
+          "date": "2016, updated 2022",
+          "scope": "Recommendation 1.4.8",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q033",
+      "chapter": "Pharmacology",
+      "topic": "Oral tablet dosage calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 4 mg of oral warfarin once daily. The pharmacy supplies 2 mg scored tablets. How many tablets should the nurse administer per dose?",
+      "options": {
+        "A": "2 tablets",
+        "B": "4 tablets",
+        "C": "3 tablets",
+        "D": "1 tablets"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Tablets needed = Ordered dose ÷ Tablet strength = 4 ÷ 2 = 2 tablets.",
+        "B": "Giving 4 tablets delivers double the ordered dose (8 mg).",
+        "C": "This adds an extra 2 mg tablet above the prescribed 4 mg dose.",
+        "D": "This underdoses the patient relative to the prescribed 4 mg dose."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q034",
+      "chapter": "Pharmacology",
+      "topic": "Oral tablet dosage calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 125 mg of oral levothyroxine once daily. The pharmacy supplies 50 mg scored tablets. How many tablets should the nurse administer per dose?",
+      "options": {
+        "A": "1.5 tablets",
+        "B": "3.5 tablets",
+        "C": "5 tablets",
+        "D": "2.5 tablets"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "This underdoses the patient relative to the prescribed 125 mg dose.",
+        "B": "This adds an extra 50 mg tablet above the prescribed 125 mg dose.",
+        "C": "Giving 5 tablets delivers double the ordered dose (250 mg).",
+        "D": "Tablets needed = Ordered dose ÷ Tablet strength = 125 ÷ 50 = 2.5 tablets."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q035",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Isotonic fluid example",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the community health centre (Case 9), which intravenous solution is classified as an isotonic crystalloid?",
+      "options": {
+        "A": "0.9% sodium chloride (normal saline)",
+        "B": "0.45% sodium chloride",
+        "C": "3% sodium chloride",
+        "D": "10% dextrose in water"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "0.9% NaCl closely matches plasma osmolality (~308 mOsm/L) and stays mainly in the extracellular compartment.",
+        "B": "'0.45% sodium chloride' does not address the primary clinical mechanism or priority required here.",
+        "C": "'3% sodium chloride' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "'10% dextrose in water' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "icu-physicochemical-sig-study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC270679/",
+          "title": "Conventional or physicochemical approach in intensive care unit patients with metabolic acidosis",
+          "date": "2003",
+          "scope": "Methods: measured apparent strong ion difference, effective strong ion difference and positive strong ion gap; original synthetic two-record calculations",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q036",
+      "chapter": "Neonatal-Nursing",
+      "topic": "Neonatal hypothermia prevention",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the community health centre (Case 9), immediately after delivery, what simple evidence-based practice helps prevent heat loss in a stable newborn?",
+      "options": {
+        "A": "Thoroughly dry the infant and place skin-to-skin on the mother's chest",
+        "B": "Place under a high-speed ceiling fan",
+        "C": "Bathe immediately in cool water",
+        "D": "Leave uncovered on a cold steel scale"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Drying prevents evaporation and skin-to-skin contact provides continuous conductive warmth.",
+        "B": "'Place under a high-speed ceiling fan' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "C": "'Bathe immediately in cool water' does not address the primary clinical mechanism or priority required here.",
+        "D": "'Leave uncovered on a cold steel scale' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "fBNC",
+          "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=25",
+          "title": "India Facility Based Newborn Care Operational Guidelines",
+          "date": "2025",
+          "scope": "Admission / care at different levels",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q037",
+      "chapter": "Endocrine-System",
+      "topic": "Corrected serum sodium in hyperglycaemia",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient with diabetic ketoacidosis has a measured serum sodium of 126 mEq/L and blood glucose of 700 mg/dL. Using Katz's correction factor (1.6 mEq/L per 100 mg/dL above 100 mg/dL), what is the corrected serum sodium?",
+      "options": {
+        "A": "135.6 mEq/L",
+        "B": "116.4 mEq/L",
+        "C": "132.0 mEq/L",
+        "D": "126.0 mEq/L"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Corrected Na⁺ = 126 + 1.6 × ((700 − 100) ÷ 100) = 126 + 9.6 = 135.6 mEq/L.",
+        "B": "Hyperglycaemia draws water into serum, so the correction must be added, not subtracted.",
+        "C": "This uses a 1.0 factor instead of Katz's standard 1.6 factor.",
+        "D": "This reports the uncorrected serum sodium without adjusting for dilutional hyperglycaemia."
+      },
+      "references": [
+        {
+          "sourceId": "foot",
+          "url": "https://www.nice.org.uk/guidance/ng19/resources/visual-summary-pdf-6954030109#page=1",
+          "title": "NICE NG19 Diabetic foot infection visual summary",
+          "date": "2024-09-19",
+          "scope": "Urgent referral when limb- or life-threatening",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q038",
+      "chapter": "Perioperative-Nursing",
+      "topic": "Estimated adult blood volume calculation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "For perioperative transfusion planning, estimate the approximate total blood volume of a 80 kg adult using the standard clinical estimate of 70 mL/kg.",
+      "options": {
+        "A": "4000 mL",
+        "B": "8000 mL",
+        "C": "6100 mL",
+        "D": "5600 mL"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "50 mL/kg underestimates adult blood volume; standard estimate is ~70 mL/kg (5600 mL).",
+        "B": "100 mL/kg is closer to preterm infant blood volume, not an adult.",
+        "C": "Using 70 mL/kg × 80 kg gives 5600 mL, not 6100 mL.",
+        "D": "Estimated adult blood volume = 80 kg × 70 mL/kg = 5600 mL."
+      },
+      "references": [
+        {
+          "sourceId": "ng180-function",
+          "url": "https://www.nice.org.uk/guidance/ng180/resources/perioperative-care-in-adults-pdf-66142014963397#page=13",
+          "title": "NICE NG180 Perioperative care in adults",
+          "date": "2020",
+          "scope": "1.6.10 pain relief supporting functional recovery",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q039",
+      "chapter": "Pharmacology",
+      "topic": "Oral tablet dosage calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A physician prescribes 22.5 mg of oral prednisolone once daily. The pharmacy supplies 5 mg scored tablets. How many tablets should the nurse administer per dose?",
+      "options": {
+        "A": "5.5 tablets",
+        "B": "9 tablets",
+        "C": "4.5 tablets",
+        "D": "3.5 tablets"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "This adds an extra 5 mg tablet above the prescribed 22.5 mg dose.",
+        "B": "Giving 9 tablets delivers double the ordered dose (45 mg).",
+        "C": "Tablets needed = Ordered dose ÷ Tablet strength = 22.5 ÷ 5 = 4.5 tablets.",
+        "D": "This underdoses the patient relative to the prescribed 22.5 mg dose."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-025-q040",
+      "chapter": "Endocrine-System",
+      "topic": "Corrected serum sodium in hyperglycaemia",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient with diabetic ketoacidosis has a measured serum sodium of 126 mEq/L and blood glucose of 300 mg/dL. Using Katz's correction factor (1.6 mEq/L per 100 mg/dL above 100 mg/dL), what is the corrected serum sodium?",
+      "options": {
+        "A": "129.2 mEq/L",
+        "B": "122.8 mEq/L",
+        "C": "126.0 mEq/L",
+        "D": "128.0 mEq/L"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Corrected Na⁺ = 126 + 1.6 × ((300 − 100) ÷ 100) = 126 + 3.2 = 129.2 mEq/L.",
+        "B": "Hyperglycaemia draws water into serum, so the correction must be added, not subtracted.",
+        "C": "This reports the uncorrected serum sodium without adjusting for dilutional hyperglycaemia.",
+        "D": "This uses a 1.0 factor instead of Katz's standard 1.6 factor."
+      },
+      "references": [
+        {
+          "sourceId": "foot",
+          "url": "https://www.nice.org.uk/guidance/ng19/resources/visual-summary-pdf-6954030109#page=1",
+          "title": "NICE NG19 Diabetic foot infection visual summary",
+          "date": "2024-09-19",
+          "scope": "Urgent referral when limb- or life-threatening",
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

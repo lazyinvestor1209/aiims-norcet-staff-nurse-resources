@@ -129,8 +129,9 @@ try:
                 about=page.locator(".policy-article").inner_text()
                 assert about.index("Our SSC workspace") < about.index("Our Nursing workspace")
                 page.goto(base+"exams.html?exam=all",wait_until="domcontentloaded")
-                expect(page.locator(".exam-chooser-grid .exam-family-count")).to_have_count(2,timeout=30000)
-                assert page.locator(".exam-chooser-grid .exam-family-count").evaluate_all("nodes=>nodes.map(n=>n.dataset.family)")==["ssc","nursing"]
+                expect(page.locator(".exam-chooser-grid .exam-family-count")).to_have_count(3,timeout=30000)
+                assert page.locator(".exam-chooser-grid .exam-family-count").evaluate_all("nodes=>nodes.map(n=>n.dataset.family)")==["ssc","railway","nursing"]
+                expect(page.locator(".exam-family-count[data-family=railway]")).to_have_text("100 questions")
                 for url,selector in [("about.html",".policy-brand"),("study-directory.html",".policy-brand"),("nursing/index.html",".brand"),("ssc/index.html",".brand"),("nursing/nursing-foundations/index.html",".brand"),("contact.html",".policy-brand"),("disclaimer.html",".policy-brand"),("study-backup.html",".utility-brand"),("weekly-competition.html",".utility-brand")]:
                     page.goto(base+url,wait_until="load")
                     check_brand(page,selector)

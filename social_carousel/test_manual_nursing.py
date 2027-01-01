@@ -68,7 +68,7 @@ class ManualNursing(unittest.TestCase):
 
     def test_real_gate_routes_both_reels(self):
         env=context("sarkaripe-instagram-daily-reels.yml")
-        for cmd,h in (("quiz",20),("reel",22)):
+        for cmd,h in (("quiz",6),("reel",20)):
             trigger=validate(event(cmd),NOW,env)
             self.assertEqual("manual",trigger.mode)
             self.assertEqual(h,trigger.hour)
@@ -142,6 +142,10 @@ class ManualNursing(unittest.TestCase):
         self.assertEqual({"30 1 * * *":7,"30 14 * * *":20,"30 16 * * *":22},OLD_REELS)
         self.assertEqual({"30 1 * * *":7,"30 7 * * *":13},CRONS)
         self.assertEqual({"30 0 * * *":6,"30 12 * * *":18,"30 14 * * *":20,"30 16 * * *":22},REELS)
+        from publisher import THREE_REEL_CRONS
+        from daily_reel_event import THREE_REEL_CRONS as CURRENT_REELS
+        self.assertEqual({"30 4 * * *":10},THREE_REEL_CRONS)
+        self.assertEqual({"30 0 * * *":6,"30 10 * * *":16,"30 14 * * *":20},CURRENT_REELS)
         for name in ("sarkaripe-instagram-carousels.yml","sarkaripe-instagram-daily-reels.yml"):
             workflow=(ROOT/".github/workflows"/name).read_text()
             self.assertIn("group: sarkaripe-instagram-publisher",workflow)

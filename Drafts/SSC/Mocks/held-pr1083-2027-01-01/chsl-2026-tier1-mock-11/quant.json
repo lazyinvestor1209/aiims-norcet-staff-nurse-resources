@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m11-q01",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Divide a given sum among three shares in a specified ratio",
+    "difficulty": "easy",
+    "text": "A sum of ₹3,500 is divided among P, Q, and R in the ratio 2:3:5. What is Q's share?",
+    "options": [
+      "₹1,750",
+      "₹1,050",
+      "₹1,400",
+      "₹700"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. ₹1,750 is R's share (5 parts), not Q's share.\n\nB. Correct. The sum has 2+3+5 = 10 equal parts. One part equals 3500/10 = ₹350, so Q's share (3 parts) is ₹1,050.\n\nC. Incorrect. ₹1,400 overestimates Q's share by 1 part (₹350).\n\nD. Incorrect. ₹700 is P's share (2 parts), not Q's share.",
+    "optionRationales": [
+      "₹1,750 is R's share (5 parts), not Q's share.",
+      "The sum has 2+3+5 = 10 equal parts. One part equals 3500/10 = ₹350, so Q's share (3 parts) is ₹1,050.",
+      "₹1,400 overestimates Q's share by 1 part (₹350).",
+      "₹700 is P's share (2 parts), not Q's share."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-q02",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 22% of a monthly library grant of ₹800 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹216",
+      "₹624",
+      "₹176",
+      "₹136"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This value adds an extra 5% of the grant, which is not part of the 22% allocation.\n\nB. Incorrect. ₹624 is the remaining grant (78%), not the science journal allocation.\n\nC. Correct. 22% of 800 = (22/100) × 800 = ₹176.\n\nD. Incorrect. This corresponds to a different percentage share than the stated 22%.",
+    "optionRationales": [
+      "This value adds an extra 5% of the grant, which is not part of the 22% allocation.",
+      "₹624 is the remaining grant (78%), not the science journal allocation.",
+      "22% of 800 = (22/100) × 800 = ₹176.",
+      "This corresponds to a different percentage share than the stated 22%."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-q03",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 24% of a monthly library grant of ₹1,600 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹384",
+      "₹464",
+      "₹1,216",
+      "₹304"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 24% of 1600 = (24/100) × 1600 = ₹384.\n\nB. Incorrect. This value adds an extra 5% of the grant, which is not part of the 24% allocation.\n\nC. Incorrect. ₹1,216 is the remaining grant (76%), not the science journal allocation.\n\nD. Incorrect. This corresponds to a different percentage share than the stated 24%.",
+    "optionRationales": [
+      "24% of 1600 = (24/100) × 1600 = ₹384.",
+      "This value adds an extra 5% of the grant, which is not part of the 24% allocation.",
+      "₹1,216 is the remaining grant (76%), not the science journal allocation.",
+      "This corresponds to a different percentage share than the stated 24%."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-q04",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 24% of a monthly library grant of ₹500 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹95",
+      "₹120",
+      "₹145",
+      "₹380"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This corresponds to a different percentage share than the stated 24%.\n\nB. Correct. 24% of 500 = (24/100) × 500 = ₹120.\n\nC. Incorrect. This value adds an extra 5% of the grant, which is not part of the 24% allocation.\n\nD. Incorrect. ₹380 is the remaining grant (76%), not the science journal allocation.",
+    "optionRationales": [
+      "This corresponds to a different percentage share than the stated 24%.",
+      "24% of 500 = (24/100) × 500 = ₹120.",
+      "This value adds an extra 5% of the grant, which is not part of the 24% allocation.",
+      "₹380 is the remaining grant (76%), not the science journal allocation."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-q05",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 45% of a monthly library grant of ₹1,400 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹630",
+      "₹770",
+      "₹700",
+      "₹560"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 45% of 1400 = (45/100) × 1400 = ₹630.\n\nB. Incorrect. ₹770 is the remaining grant (55%), not the science journal allocation.\n\nC. Incorrect. This value adds an extra 5% of the grant, which is not part of the 45% allocation.\n\nD. Incorrect. This corresponds to a different percentage share than the stated 45%.",
+    "optionRationales": [
+      "45% of 1400 = (45/100) × 1400 = ₹630.",
+      "₹770 is the remaining grant (55%), not the science journal allocation.",
+      "This value adds an extra 5% of the grant, which is not part of the 45% allocation.",
+      "This corresponds to a different percentage share than the stated 45%."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-q06",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 65% of a monthly library grant of ₹900 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹540",
+      "₹585",
+      "₹315",
+      "₹630"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This corresponds to a different percentage share than the stated 65%.\n\nB. Correct. 65% of 900 = (65/100) × 900 = ₹585.\n\nC. Incorrect. ₹315 is the remaining grant (35%), not the science journal allocation.\n\nD. Incorrect. This value adds an extra 5% of the grant, which is not part of the 65% allocation.",
+    "optionRationales": [
+      "This corresponds to a different percentage share than the stated 65%.",
+      "65% of 900 = (65/100) × 900 = ₹585.",
+      "₹315 is the remaining grant (35%), not the science journal allocation.",
+      "This value adds an extra 5% of the grant, which is not part of the 65% allocation."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-q07",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 32% of a monthly library grant of ₹400 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹128",
+      "₹148",
+      "₹108",
+      "₹272"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 32% of 400 = (32/100) × 400 = ₹128.\n\nB. Incorrect. This value adds an extra 5% of the grant, which is not part of the 32% allocation.\n\nC. Incorrect. This corresponds to a different percentage share than the stated 32%.\n\nD. Incorrect. ₹272 is the remaining grant (68%), not the science journal allocation.",
+    "optionRationales": [
+      "32% of 400 = (32/100) × 400 = ₹128.",
+      "This value adds an extra 5% of the grant, which is not part of the 32% allocation.",
+      "This corresponds to a different percentage share than the stated 32%.",
+      "₹272 is the remaining grant (68%), not the science journal allocation."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-q08",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 22% of a monthly library grant of ₹900 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹243",
+      "₹198",
+      "₹702",
+      "₹153"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This value adds an extra 5% of the grant, which is not part of the 22% allocation.\n\nB. Correct. 22% of 900 = (22/100) × 900 = ₹198.\n\nC. Incorrect. ₹702 is the remaining grant (78%), not the science journal allocation.\n\nD. Incorrect. This corresponds to a different percentage share than the stated 22%.",
+    "optionRationales": [
+      "This value adds an extra 5% of the grant, which is not part of the 22% allocation.",
+      "22% of 900 = (22/100) × 900 = ₹198.",
+      "₹702 is the remaining grant (78%), not the science journal allocation.",
+      "This corresponds to a different percentage share than the stated 22%."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-q09",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 22% of a monthly library grant of ₹750 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹585",
+      "₹202",
+      "₹165",
+      "₹128"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. ₹585 is the remaining grant (78%), not the science journal allocation.\n\nB. Incorrect. This value adds an extra 5% of the grant, which is not part of the 22% allocation.\n\nC. Correct. 22% of 750 = (22/100) × 750 = ₹165.\n\nD. Incorrect. This corresponds to a different percentage share than the stated 22%.",
+    "optionRationales": [
+      "₹585 is the remaining grant (78%), not the science journal allocation.",
+      "This value adds an extra 5% of the grant, which is not part of the 22% allocation.",
+      "22% of 750 = (22/100) × 750 = ₹165.",
+      "This corresponds to a different percentage share than the stated 22%."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-q10",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 45% of a monthly library grant of ₹1,200 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹540",
+      "₹480",
+      "₹660",
+      "₹600"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 45% of 1200 = (45/100) × 1200 = ₹540.\n\nB. Incorrect. This corresponds to a different percentage share than the stated 45%.\n\nC. Incorrect. ₹660 is the remaining grant (55%), not the science journal allocation.\n\nD. Incorrect. This value adds an extra 5% of the grant, which is not part of the 45% allocation.",
+    "optionRationales": [
+      "45% of 1200 = (45/100) × 1200 = ₹540.",
+      "This corresponds to a different percentage share than the stated 45%.",
+      "₹660 is the remaining grant (55%), not the science journal allocation.",
+      "This value adds an extra 5% of the grant, which is not part of the 45% allocation."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Find the 2-year difference between annual compound interest and simple interest",
+    "difficulty": "medium",
+    "text": "What is the difference between compound interest (compounded annually) and simple interest on ₹5,000 at 6% per annum for 2 years?",
+    "options": [
+      "₹36",
+      "₹18",
+      "₹300",
+      "₹33"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This doubles the required difference; for 2 years, CI - SI = P(R/100)², not 2P(R/100)².\n\nB. Correct. For 2 years at annual compounding, CI - SI = P × (R/100)² = 5000 × (6/100)² = ₹18.\n\nC. Incorrect. ₹300 is one year of simple interest, not the CI-SI difference.\n\nD. Incorrect. This does not match the interest-on-interest earned during the second year.",
+    "optionRationales": [
+      "This doubles the required difference; for 2 years, CI - SI = P(R/100)², not 2P(R/100)².",
+      "For 2 years at annual compounding, CI - SI = P × (R/100)² = 5000 × (6/100)² = ₹18.",
+      "₹300 is one year of simple interest, not the CI-SI difference.",
+      "This does not match the interest-on-interest earned during the second year."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-q12",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Calculate combined time to complete work from individual durations",
+    "difficulty": "medium",
+    "text": "A alone can finish a repair job in 10 days and B alone can finish it in 15 days. In how many days can they complete the job working together?",
+    "options": [
+      "6 days",
+      "8 days",
+      "12 days",
+      "5 days"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Daily combined rate = 1/10 + 1/15 = (10+15)/(10×15) = 1/6. So together they finish in 6 days.\n\nB. Incorrect. At combined rate 1/10 + 1/15 = 1/6, the work finishes sooner than 8 days.\n\nC. Incorrect. This takes the simple average of 10 and 15 days instead of adding their daily work rates.\n\nD. Incorrect. Subtracting the two durations does not give the combined completion time.",
+    "optionRationales": [
+      "Daily combined rate = 1/10 + 1/15 = (10+15)/(10×15) = 1/6. So together they finish in 6 days.",
+      "At combined rate 1/10 + 1/15 = 1/6, the work finishes sooner than 8 days.",
+      "This takes the simple average of 10 and 15 days instead of adding their daily work rates.",
+      "Subtracting the two durations does not give the combined completion time."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-q13",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Calculate combined time to complete work from individual durations",
+    "difficulty": "medium",
+    "text": "A alone can finish a repair job in 15 days and B alone can finish it in 30 days. In how many days can they complete the job working together?",
+    "options": [
+      "10 days",
+      "15 days",
+      "22 days",
+      "12 days"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Daily combined rate = 1/15 + 1/30 = (15+30)/(15×30) = 1/10. So together they finish in 10 days.\n\nB. Incorrect. Subtracting the two durations does not give the combined completion time.\n\nC. Incorrect. This takes the simple average of 15 and 30 days instead of adding their daily work rates.\n\nD. Incorrect. At combined rate 1/15 + 1/30 = 1/10, the work finishes sooner than 12 days.",
+    "optionRationales": [
+      "Daily combined rate = 1/15 + 1/30 = (15+30)/(15×30) = 1/10. So together they finish in 10 days.",
+      "Subtracting the two durations does not give the combined completion time.",
+      "This takes the simple average of 15 and 30 days instead of adding their daily work rates.",
+      "At combined rate 1/15 + 1/30 = 1/10, the work finishes sooner than 12 days."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-q14",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Calculate combined time to complete work from individual durations",
+    "difficulty": "medium",
+    "text": "A alone can finish a repair job in 30 days and B alone can finish it in 45 days. In how many days can they complete the job working together?",
+    "options": [
+      "18 days",
+      "15 days",
+      "37 days",
+      "20 days"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Daily combined rate = 1/30 + 1/45 = (30+45)/(30×45) = 1/18. So together they finish in 18 days.\n\nB. Incorrect. Subtracting the two durations does not give the combined completion time.\n\nC. Incorrect. This takes the simple average of 30 and 45 days instead of adding their daily work rates.\n\nD. Incorrect. At combined rate 1/30 + 1/45 = 1/18, the work finishes sooner than 20 days.",
+    "optionRationales": [
+      "Daily combined rate = 1/30 + 1/45 = (30+45)/(30×45) = 1/18. So together they finish in 18 days.",
+      "Subtracting the two durations does not give the combined completion time.",
+      "This takes the simple average of 30 and 45 days instead of adding their daily work rates.",
+      "At combined rate 1/30 + 1/45 = 1/18, the work finishes sooner than 20 days."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-q15",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Calculate combined time to complete work from individual durations",
+    "difficulty": "medium",
+    "text": "A alone can finish a repair job in 10 days and B alone can finish it in 40 days. In how many days can they complete the job working together?",
+    "options": [
+      "25 days",
+      "10 days",
+      "8 days",
+      "30 days"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This takes the simple average of 10 and 40 days instead of adding their daily work rates.\n\nB. Incorrect. At combined rate 1/10 + 1/40 = 1/8, the work finishes sooner than 10 days.\n\nC. Correct. Daily combined rate = 1/10 + 1/40 = (10+40)/(10×40) = 1/8. So together they finish in 8 days.\n\nD. Incorrect. Subtracting the two durations does not give the combined completion time.",
+    "optionRationales": [
+      "This takes the simple average of 10 and 40 days instead of adding their daily work rates.",
+      "At combined rate 1/10 + 1/40 = 1/8, the work finishes sooner than 10 days.",
+      "Daily combined rate = 1/10 + 1/40 = (10+40)/(10×40) = 1/8. So together they finish in 8 days.",
+      "Subtracting the two durations does not give the combined completion time."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-q16",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Calculate combined time to complete work from individual durations",
+    "difficulty": "medium",
+    "text": "A alone can finish a repair job in 12 days and B alone can finish it in 24 days. In how many days can they complete the job working together?",
+    "options": [
+      "8 days",
+      "12 days",
+      "10 days",
+      "18 days"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Daily combined rate = 1/12 + 1/24 = (12+24)/(12×24) = 1/8. So together they finish in 8 days.\n\nB. Incorrect. Subtracting the two durations does not give the combined completion time.\n\nC. Incorrect. At combined rate 1/12 + 1/24 = 1/8, the work finishes sooner than 10 days.\n\nD. Incorrect. This takes the simple average of 12 and 24 days instead of adding their daily work rates.",
+    "optionRationales": [
+      "Daily combined rate = 1/12 + 1/24 = (12+24)/(12×24) = 1/8. So together they finish in 8 days.",
+      "Subtracting the two durations does not give the combined completion time.",
+      "At combined rate 1/12 + 1/24 = 1/8, the work finishes sooner than 10 days.",
+      "This takes the simple average of 12 and 24 days instead of adding their daily work rates."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-q17",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Calculate combined time to complete work from individual durations",
+    "difficulty": "medium",
+    "text": "A alone can finish a repair job in 18 days and B alone can finish it in 36 days. In how many days can they complete the job working together?",
+    "options": [
+      "14 days",
+      "18 days",
+      "27 days",
+      "12 days"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. At combined rate 1/18 + 1/36 = 1/12, the work finishes sooner than 14 days.\n\nB. Incorrect. Subtracting the two durations does not give the combined completion time.\n\nC. Incorrect. This takes the simple average of 18 and 36 days instead of adding their daily work rates.\n\nD. Correct. Daily combined rate = 1/18 + 1/36 = (18+36)/(18×36) = 1/12. So together they finish in 12 days.",
+    "optionRationales": [
+      "At combined rate 1/18 + 1/36 = 1/12, the work finishes sooner than 14 days.",
+      "Subtracting the two durations does not give the combined completion time.",
+      "This takes the simple average of 18 and 36 days instead of adding their daily work rates.",
+      "Daily combined rate = 1/18 + 1/36 = (18+36)/(18×36) = 1/12. So together they finish in 12 days."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-q18",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Calculate combined time to complete work from individual durations",
+    "difficulty": "medium",
+    "text": "A alone can finish a repair job in 24 days and B alone can finish it in 40 days. In how many days can they complete the job working together?",
+    "options": [
+      "16 days",
+      "17 days",
+      "15 days",
+      "32 days"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Subtracting the two durations does not give the combined completion time.\n\nB. Incorrect. At combined rate 1/24 + 1/40 = 1/15, the work finishes sooner than 17 days.\n\nC. Correct. Daily combined rate = 1/24 + 1/40 = (24+40)/(24×40) = 1/15. So together they finish in 15 days.\n\nD. Incorrect. This takes the simple average of 24 and 40 days instead of adding their daily work rates.",
+    "optionRationales": [
+      "Subtracting the two durations does not give the combined completion time.",
+      "At combined rate 1/24 + 1/40 = 1/15, the work finishes sooner than 17 days.",
+      "Daily combined rate = 1/24 + 1/40 = (24+40)/(24×40) = 1/15. So together they finish in 15 days.",
+      "This takes the simple average of 24 and 40 days instead of adding their daily work rates."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-q19",
+    "chapterId": "quant-arithmetic",
+    "topicId": "pipes-cisterns",
+    "objective": "Calculate net filling time with one inlet and one outlet pipe open",
+    "difficulty": "medium",
+    "text": "An inlet pipe can fill an empty tank in 18 hours, while a drain pipe can empty the full tank in 24 hours. If both pipes are opened together, how many hours will it take to fill the tank?",
+    "options": [
+      "10 hours",
+      "76 hours",
+      "72 hours",
+      "6 hours"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This adds both rates as if both pipes were filling the tank.\n\nB. Incorrect. The net hourly rate is 1/18 - 1/24 = 1/72, so filling takes exactly 72 hours.\n\nC. Correct. Net fill rate per hour = 1/18 - 1/24 = (24-18)/(18×24) = 1/72. Thus the tank fills in 72 hours.\n\nD. Incorrect. Subtracting the individual times directly does not combine hourly flow rates.",
+    "optionRationales": [
+      "This adds both rates as if both pipes were filling the tank.",
+      "The net hourly rate is 1/18 - 1/24 = 1/72, so filling takes exactly 72 hours.",
+      "Net fill rate per hour = 1/18 - 1/24 = (24-18)/(18×24) = 1/72. Thus the tank fills in 72 hours.",
+      "Subtracting the individual times directly does not combine hourly flow rates."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-q20",
+    "chapterId": "quant-arithmetic",
+    "topicId": "pipes-cisterns",
+    "objective": "Calculate net filling time with one inlet and one outlet pipe open",
+    "difficulty": "medium",
+    "text": "An inlet pipe can fill an empty tank in 20 hours, while a drain pipe can empty the full tank in 60 hours. If both pipes are opened together, how many hours will it take to fill the tank?",
+    "options": [
+      "34 hours",
+      "15 hours",
+      "40 hours",
+      "30 hours"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The net hourly rate is 1/20 - 1/60 = 1/30, so filling takes exactly 30 hours.\n\nB. Incorrect. This adds both rates as if both pipes were filling the tank.\n\nC. Incorrect. Subtracting the individual times directly does not combine hourly flow rates.\n\nD. Correct. Net fill rate per hour = 1/20 - 1/60 = (60-20)/(20×60) = 1/30. Thus the tank fills in 30 hours.",
+    "optionRationales": [
+      "The net hourly rate is 1/20 - 1/60 = 1/30, so filling takes exactly 30 hours.",
+      "This adds both rates as if both pipes were filling the tank.",
+      "Subtracting the individual times directly does not combine hourly flow rates.",
+      "Net fill rate per hour = 1/20 - 1/60 = (60-20)/(20×60) = 1/30. Thus the tank fills in 30 hours."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-q21",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Calculate the 3-year difference between annual compound interest and simple interest",
+    "difficulty": "difficult",
+    "text": "Find the difference between compound interest (compounded annually) and simple interest on ₹12,000 at 10% per annum for 3 years.",
+    "options": [
+      "₹372",
+      "₹120",
+      "₹360",
+      "₹1,572"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. For 3 years, CI - SI = P(R/100)²(3 + R/100) = ₹120 × (3 + 0.1) = ₹372.\n\nB. Incorrect. ₹120 is only the 2-year CI-SI difference, not 3 years.\n\nC. Incorrect. This omits the third-year interest-on-interest term P(R/100)³.\n\nD. Incorrect. This adds an extra year of simple interest beyond the CI-SI gap.",
+    "optionRationales": [
+      "For 3 years, CI - SI = P(R/100)²(3 + R/100) = ₹120 × (3 + 0.1) = ₹372.",
+      "₹120 is only the 2-year CI-SI difference, not 3 years.",
+      "This omits the third-year interest-on-interest term P(R/100)³.",
+      "This adds an extra year of simple interest beyond the CI-SI gap."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-q22",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Calculate the 3-year difference between annual compound interest and simple interest",
+    "difficulty": "difficult",
+    "text": "Find the difference between compound interest (compounded annually) and simple interest on ₹8,000 at 20% per annum for 3 years.",
+    "options": [
+      "₹1,024",
+      "₹2,624",
+      "₹320",
+      "₹960"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. For 3 years, CI - SI = P(R/100)²(3 + R/100) = ₹320 × (3 + 0.2) = ₹1,024.\n\nB. Incorrect. This adds an extra year of simple interest beyond the CI-SI gap.\n\nC. Incorrect. ₹320 is only the 2-year CI-SI difference, not 3 years.\n\nD. Incorrect. This omits the third-year interest-on-interest term P(R/100)³.",
+    "optionRationales": [
+      "For 3 years, CI - SI = P(R/100)²(3 + R/100) = ₹320 × (3 + 0.2) = ₹1,024.",
+      "This adds an extra year of simple interest beyond the CI-SI gap.",
+      "₹320 is only the 2-year CI-SI difference, not 3 years.",
+      "This omits the third-year interest-on-interest term P(R/100)³."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-q23",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Calculate the 3-year difference between annual compound interest and simple interest",
+    "difficulty": "difficult",
+    "text": "Find the difference between compound interest (compounded annually) and simple interest on ₹6,000 at 20% per annum for 3 years.",
+    "options": [
+      "₹1,968",
+      "₹768",
+      "₹240",
+      "₹720"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This adds an extra year of simple interest beyond the CI-SI gap.\n\nB. Correct. For 3 years, CI - SI = P(R/100)²(3 + R/100) = ₹240 × (3 + 0.2) = ₹768.\n\nC. Incorrect. ₹240 is only the 2-year CI-SI difference, not 3 years.\n\nD. Incorrect. This omits the third-year interest-on-interest term P(R/100)³.",
+    "optionRationales": [
+      "This adds an extra year of simple interest beyond the CI-SI gap.",
+      "For 3 years, CI - SI = P(R/100)²(3 + R/100) = ₹240 × (3 + 0.2) = ₹768.",
+      "₹240 is only the 2-year CI-SI difference, not 3 years.",
+      "This omits the third-year interest-on-interest term P(R/100)³."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-q24",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Calculate the 3-year difference between annual compound interest and simple interest",
+    "difficulty": "difficult",
+    "text": "Find the difference between compound interest (compounded annually) and simple interest on ₹16,000 at 20% per annum for 3 years.",
+    "options": [
+      "₹5,248",
+      "₹1,920",
+      "₹640",
+      "₹2,048"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This adds an extra year of simple interest beyond the CI-SI gap.\n\nB. Incorrect. This omits the third-year interest-on-interest term P(R/100)³.\n\nC. Incorrect. ₹640 is only the 2-year CI-SI difference, not 3 years.\n\nD. Correct. For 3 years, CI - SI = P(R/100)²(3 + R/100) = ₹640 × (3 + 0.2) = ₹2,048.",
+    "optionRationales": [
+      "This adds an extra year of simple interest beyond the CI-SI gap.",
+      "This omits the third-year interest-on-interest term P(R/100)³.",
+      "₹640 is only the 2-year CI-SI difference, not 3 years.",
+      "For 3 years, CI - SI = P(R/100)²(3 + R/100) = ₹640 × (3 + 0.2) = ₹2,048."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:chsl-t1-m11-q25",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Calculate the 3-year difference between annual compound interest and simple interest",
+    "difficulty": "difficult",
+    "text": "Find the difference between compound interest (compounded annually) and simple interest on ₹20,000 at 10% per annum for 3 years.",
+    "options": [
+      "₹200",
+      "₹2,620",
+      "₹620",
+      "₹600"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. ₹200 is only the 2-year CI-SI difference, not 3 years.\n\nB. Incorrect. This adds an extra year of simple interest beyond the CI-SI gap.\n\nC. Correct. For 3 years, CI - SI = P(R/100)²(3 + R/100) = ₹200 × (3 + 0.1) = ₹620.\n\nD. Incorrect. This omits the third-year interest-on-interest term P(R/100)³.",
+    "optionRationales": [
+      "₹200 is only the 2-year CI-SI difference, not 3 years.",
+      "This adds an extra year of simple interest beyond the CI-SI gap.",
+      "For 3 years, CI - SI = P(R/100)²(3 + R/100) = ₹200 × (3 + 0.1) = ₹620.",
+      "This omits the third-year interest-on-interest term P(R/100)³."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, p22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-11"
+  }
+]

@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m14-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "letter-series",
+    "objective": "Continue a sequence of letter triplets with a fixed centre and opposing outer moves",
+    "difficulty": "easy",
+    "text": "Complete the pattern: DMP, FMO, HMN, JMM, ___.",
+    "options": [
+      "LMM",
+      "KML",
+      "LML",
+      "LMK"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The final letter must move back from M to L.\n\nB. Incorrect. K moves only one ahead of J.\n\nC. Correct. The first letter moves +2, the middle stays M, and the last moves −1: P,O,N,M,L.\n\nD. Incorrect. K moves back two steps from M rather than one.",
+    "optionRationales": [
+      "The final letter must move back from M to L.",
+      "K moves only one ahead of J.",
+      "The first letter moves +2, the middle stays M, and the last moves −1: P,O,N,M,L.",
+      "K moves back two steps from M rather than one."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "data-sufficiency",
+    "objective": "Determine whether conditions separately or jointly fix a two-digit integer",
+    "difficulty": "medium",
+    "text": "What is the two-digit number N? Statement I: Its digits add to 10. Statement II: Its tens digit exceeds its units digit by 2. Which statement suffices?",
+    "options": [
+      "I alone",
+      "Both together, neither alone",
+      "II alone",
+      "Either alone"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 19,28,37 and others satisfy I.\n\nB. Correct. The equations t+u=10 and t−u=2 give t=6,u=4. Each single condition has multiple solutions.\n\nC. Incorrect. 31,42,53 and others satisfy II.\n\nD. Incorrect. Neither condition alone gives a unique number.",
+    "optionRationales": [
+      "19,28,37 and others satisfy I.",
+      "The equations t+u=10 and t−u=2 give t=6,u=4. Each single condition has multiple solutions.",
+      "31,42,53 and others satisfy II.",
+      "Neither condition alone gives a unique number."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Continue a sequence of alternating positive increments with two fixed sizes",
+    "difficulty": "easy",
+    "text": "Find the next number: 12, 16, 23, 27, 34, 38, ___.",
+    "options": [
+      "49",
+      "42",
+      "46",
+      "45"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 49 uses +11.\n\nB. Incorrect. 42 uses +4 for a second consecutive step.\n\nC. Incorrect. 46 uses +8.\n\nD. Correct. The differences alternate +4 and +7. After 38, add 7 to get 45.",
+    "optionRationales": [
+      "49 uses +11.",
+      "42 uses +4 for a second consecutive step.",
+      "46 uses +8.",
+      "The differences alternate +4 and +7. After 38, add 7 to get 45."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-r21",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Allocate exact coin payments while minimising ten-rupee coins in a designated packet",
+    "difficulty": "difficult",
+    "text": "You have four ₹20 coins and six ₹10 coins. Three packets cost ₹40, ₹50 and ₹50 and must each be paid exactly, with no change. What is the minimum possible number of ₹10 coins used for the ₹40 packet?",
+    "options": [
+      "0",
+      "2",
+      "6",
+      "4"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Give two ₹20 coins for ₹40. Each ₹50 packet can receive one ₹20 and three ₹10 coins, using the remaining two ₹20 and six ₹10 coins. Zero is feasible and minimal.\n\nB. Incorrect. Two ₹10 coins can be used for ₹40 but zero is possible.\n\nC. Incorrect. Six ₹10 coins exceed ₹40.\n\nD. Incorrect. Four ₹10 coins is possible only if the remaining payments can be allocated, and is not minimal.",
+    "optionRationales": [
+      "Give two ₹20 coins for ₹40. Each ₹50 packet can receive one ₹20 and three ₹10 coins, using the remaining two ₹20 and six ₹10 coins. Zero is feasible and minimal.",
+      "Two ₹10 coins can be used for ₹40 but zero is possible.",
+      "Six ₹10 coins exceed ₹40.",
+      "Four ₹10 coins is possible only if the remaining payments can be allocated, and is not minimal."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-analogy",
+    "objective": "Apply a two-operation rule with a constant adjustment to an input pair",
+    "difficulty": "medium",
+    "text": "Find the missing number: 6 : 41 :: 9 : 86, using the same rule of squaring and adding a constant. What corresponds to 12?",
+    "options": [
+      "149",
+      "144",
+      "154",
+      "139"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 6²+5=41 and 9²+5=86. Thus 12²+5=149.\n\nB. Incorrect. 144 omits the constant.\n\nC. Incorrect. 154 adds 10 instead of 5.\n\nD. Incorrect. 139 subtracts 5.",
+    "optionRationales": [
+      "6²+5=41 and 9²+5=86. Thus 12²+5=149.",
+      "144 omits the constant.",
+      "154 adds 10 instead of 5.",
+      "139 subtracts 5."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Identify an internally positioned item under combined adjacency and ordering clues",
+    "difficulty": "medium",
+    "text": "Five cartons P, Q, R, S, T are placed in a row. P is immediately right of S, Q is immediately left of T, and R is between P and Q. S is at the left end. Which carton is third?",
+    "options": [
+      "T",
+      "R",
+      "P",
+      "Q"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. T is fifth.\n\nB. Correct. S must be first, P second, then R between P and Q, and the Q,T adjacent pair occupies fourth and fifth. R is third.\n\nC. Incorrect. P is second.\n\nD. Incorrect. Q is fourth.",
+    "optionRationales": [
+      "T is fifth.",
+      "S must be first, P second, then R between P and Q, and the Q,T adjacent pair occupies fourth and fifth. R is third.",
+      "P is second.",
+      "Q is fourth."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Find a weekday under a specified non-leap-year transition",
+    "difficulty": "medium",
+    "text": "If 27 February in a non-leap year is Friday, what weekday is 3 March of that year?",
+    "options": [
+      "Tuesday",
+      "Sunday",
+      "Wednesday",
+      "Monday"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 28 February is Saturday, then 1 March Sunday, 2 March Monday, and 3 March Tuesday.\n\nB. Incorrect. Sunday is 1 March.\n\nC. Incorrect. Wednesday would be 4 March.\n\nD. Incorrect. Monday is 2 March.",
+    "optionRationales": [
+      "28 February is Saturday, then 1 March Sunday, 2 March Monday, and 3 March Tuesday.",
+      "Sunday is 1 March.",
+      "Wednesday would be 4 March.",
+      "Monday is 2 March."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-classification",
+    "objective": "Find a number failing a combined parity and digit-sum pattern",
+    "difficulty": "medium",
+    "text": "Three numbers are odd and have a digit sum of 12. Which one does not meet both conditions?",
+    "options": [
+      "129",
+      "345",
+      "561",
+      "462"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 129 is odd and 1+2+9=12.\n\nB. Incorrect. 345 is odd and 3+4+5=12.\n\nC. Incorrect. 561 is odd and 5+6+1=12.\n\nD. Correct. 462 has digit sum 12 but is even, so it fails the combined condition.",
+    "optionRationales": [
+      "129 is odd and 1+2+9=12.",
+      "345 is odd and 3+4+5=12.",
+      "561 is odd and 5+6+1=12.",
+      "462 has digit sum 12 but is even, so it fails the combined condition."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Decode a word whose letters are individually shifted backward one position",
+    "difficulty": "easy",
+    "text": "In a code, MINT becomes LHMS and GLOW becomes FKNV. What is the code for BRIM?",
+    "options": [
+      "ARHL",
+      "CSJN",
+      "AQIM",
+      "AQHL"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. R must become Q.\n\nB. Incorrect. This shifts all letters forward.\n\nC. Incorrect. The third letter I should become H and M should become L.\n\nD. Correct. Each letter goes back one position: B→A, R→Q, I→H, M→L.",
+    "optionRationales": [
+      "R must become Q.",
+      "This shifts all letters forward.",
+      "The third letter I should become H and M should become L.",
+      "Each letter goes back one position: B→A, R→Q, I→H, M→L."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "analogy",
+    "objective": "Compare a technical index to the resource it helps locate",
+    "difficulty": "medium",
+    "text": "A book index helps readers locate a subject within a book. Which tool performs the most similar role for locating a library item?",
+    "options": [
+      "Reading lamp",
+      "Library membership card",
+      "Library catalogue",
+      "Book jacket"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. A lamp provides light.\n\nB. Incorrect. A membership card identifies a borrower.\n\nC. Correct. A catalogue helps locate items in a library collection, parallel to an index locating material in a book.\n\nD. Incorrect. A jacket protects or describes a book rather than locating it in a collection.",
+    "optionRationales": [
+      "A lamp provides light.",
+      "A membership card identifies a borrower.",
+      "A catalogue helps locate items in a library collection, parallel to an index locating material in a book.",
+      "A jacket protects or describes a book rather than locating it in a collection."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "clock-reasoning",
+    "objective": "Derive displayed time from unequal movement of clock hands",
+    "difficulty": "medium",
+    "text": "A clock shows exactly 2:00. After how many minutes has the hour hand moved 18°?",
+    "options": [
+      "24 minutes",
+      "18 minutes",
+      "30 minutes",
+      "36 minutes"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 24 minutes gives 12°.\n\nB. Incorrect. 18 assumes one degree per minute.\n\nC. Incorrect. 30 minutes gives 15°.\n\nD. Correct. The hour hand travels 30° in 60 minutes, or 0.5° per minute. Moving 18° requires 36 minutes.",
+    "optionRationales": [
+      "24 minutes gives 12°.",
+      "18 assumes one degree per minute.",
+      "30 minutes gives 15°.",
+      "The hour hand travels 30° in 60 minutes, or 0.5° per minute. Moving 18° requires 36 minutes."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "objective": "Reject a candidate requiring more copies of a letter than supplied",
+    "difficulty": "easy",
+    "text": "Which word cannot be made using the letters in \"TRANSPARENT\", using each letter no more often than it appears?",
+    "options": [
+      "TREAT",
+      "RESTATE",
+      "STRAP",
+      "PARENT"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. TREAT uses two Ts and one E, all available.\n\nB. Correct. RESTATE requires two Es, but TRANSPARENT contains only one E.\n\nC. Incorrect. STRAP uses available letters.\n\nD. Incorrect. PARENT uses each required letter no more than its available count.",
+    "optionRationales": [
+      "TREAT uses two Ts and one E, all available.",
+      "RESTATE requires two Es, but TRANSPARENT contains only one E.",
+      "STRAP uses available letters.",
+      "PARENT uses each required letter no more than its available count."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "statement-inference",
+    "objective": "Distinguish a necessary condition from its converse",
+    "difficulty": "medium",
+    "text": "A notice says, \"Only vehicles carrying a valid pass may enter the depot.\" A van has entered the depot in accordance with the notice. Which conclusion must follow?",
+    "options": [
+      "The van was the only vehicle carrying a valid pass.",
+      "Vehicles without passes can enter if they are vans.",
+      "All vehicles carrying valid passes entered.",
+      "The van carried a valid pass."
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The notice gives no count of passes.\n\nB. Incorrect. No exception for vans is stated.\n\nC. Incorrect. A necessary condition is not a guarantee of entry.\n\nD. Correct. Entry requires a valid pass, so lawful entry implies possession of a pass.",
+    "optionRationales": [
+      "The notice gives no count of passes.",
+      "No exception for vans is stated.",
+      "A necessary condition is not a guarantee of entry.",
+      "Entry requires a valid pass, so lawful entry implies possession of a pass."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-r23",
+    "chapterId": "reasoning-logical",
+    "topicId": "syllogism",
+    "objective": "Derive the one necessary relationship from inclusion and exclusion with an existence premise",
+    "difficulty": "medium",
+    "text": "Statements: All lanterns are lamps. No lamps are candles. Some lanterns are rechargeable. Which conclusion necessarily follows?",
+    "options": [
+      "Some candles are lanterns.",
+      "No rechargeable things are lamps.",
+      "Some rechargeable things are not candles.",
+      "All rechargeable things are lanterns."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Lanterns are lamps and no lamps are candles.\n\nB. Incorrect. Rechargeable lanterns are lamps, contradicting this option.\n\nC. Correct. A rechargeable lantern is a lamp and hence not a candle. At least one such thing exists.\n\nD. Incorrect. The statements say only some lanterns are rechargeable, not the reverse inclusion.",
+    "optionRationales": [
+      "Lanterns are lamps and no lamps are candles.",
+      "Rechargeable lanterns are lamps, contradicting this option.",
+      "A rechargeable lantern is a lamp and hence not a candle. At least one such thing exists.",
+      "The statements say only some lanterns are rechargeable, not the reverse inclusion."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Determine opposing marked faces of a cube given three adjacent visible faces at each of two orientations",
+    "difficulty": "difficult",
+    "text": "A cube has faces labelled A, B, C, D, E and F. In one view, A is on top, B in front and C on the right. In a second view, A remains on top, D is in front and E on the right. All labels are different. Which face is opposite B?",
+    "options": [
+      "C",
+      "E",
+      "D",
+      "A"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. C is adjacent to B in the first view.\n\nB. Incorrect. E is opposite C, not B.\n\nC. Correct. The four side faces around fixed top A are B,C,D,E. Because the second front/right pair is disjoint from the first, the cube was rotated 180° about its vertical axis; D is opposite B.\n\nD. Incorrect. A is adjacent to B.",
+    "optionRationales": [
+      "C is adjacent to B in the first view.",
+      "E is opposite C, not B.",
+      "The four side faces around fixed top A are B,C,D,E. Because the second front/right pair is disjoint from the first, the cube was rotated 180° about its vertical axis; D is opposite B.",
+      "A is adjacent to B."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "spatial-orientation",
+    "objective": "Find the direction to an object when facing changes are described relative to current orientation",
+    "difficulty": "easy",
+    "text": "A guide faces south. She turns 90° anticlockwise and points straight ahead. Which direction does she point?",
+    "options": [
+      "East",
+      "West",
+      "North",
+      "South"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Facing south, an anticlockwise quarter-turn is toward east.\n\nB. Incorrect. West would be a clockwise turn from south.\n\nC. Incorrect. North requires a half-turn.\n\nD. Incorrect. South would mean no turn.",
+    "optionRationales": [
+      "Facing south, an anticlockwise quarter-turn is toward east.",
+      "West would be a clockwise turn from south.",
+      "North requires a half-turn.",
+      "South would mean no turn."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "address-matching",
+    "objective": "Spot a letter and number substitution in a record code",
+    "difficulty": "easy",
+    "text": "The original record code is L7Q-48B-M2. Which option is an exact match?",
+    "options": [
+      "L7Q-84B-M2",
+      "L7Q-48D-M2",
+      "L7Q-48B-M2",
+      "L7O-48B-M2"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 84 reverses 48.\n\nB. Incorrect. D replaces B.\n\nC. Correct. Every character and separator matches the original.\n\nD. Incorrect. O replaces Q.",
+    "optionRationales": [
+      "84 reverses 48.",
+      "D replaces B.",
+      "Every character and separator matches the original.",
+      "O replaces Q."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "symbolic-operations",
+    "objective": "Decode comparisons written using nonstandard relation symbols",
+    "difficulty": "easy",
+    "text": "In a code, M △ N means M is less than N and M □ N means M equals N. Which statement is true for the numbers 14 and 9?",
+    "options": [
+      "9 □ 14",
+      "9 △ 14",
+      "14 □ 9",
+      "14 △ 9"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The numbers are not equal.\n\nB. Correct. 9 is less than 14, matching the meaning assigned to △.\n\nC. Incorrect. Reversing unequal numbers does not make them equal.\n\nD. Incorrect. 14 is greater than 9.",
+    "optionRationales": [
+      "The numbers are not equal.",
+      "9 is less than 14, matching the meaning assigned to △.",
+      "Reversing unequal numbers does not make them equal.",
+      "14 is greater than 9."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "classification",
+    "objective": "Distinguish measurement and observation instruments from a fastening tool",
+    "difficulty": "easy",
+    "text": "Three are instruments principally used to observe or measure. Which is not?",
+    "options": [
+      "Thermometer",
+      "Stapler",
+      "Telescope",
+      "Barometer"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. A thermometer measures temperature.\n\nB. Correct. A stapler fastens papers; it does not principally measure or observe.\n\nC. Incorrect. A telescope observes distant objects.\n\nD. Incorrect. A barometer measures air pressure.",
+    "optionRationales": [
+      "A thermometer measures temperature.",
+      "A stapler fastens papers; it does not principally measure or observe.",
+      "A telescope observes distant objects.",
+      "A barometer measures air pressure."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-r24",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Recover a word from a cyclic position-shift code with length-dependent transformation",
+    "difficulty": "difficult",
+    "text": "A five-letter code moves the first two letters to the end without changing their order, then replaces each letter by its opposite in the alphabet (A↔Z, B↔Y and so on). If the code is ZMGKO, what was the original word?",
+    "options": [
+      "PLANE",
+      "POINT",
+      "PLATE",
+      "PLANT"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. PLANE rotates to ANEPL, not ANTPL.\n\nB. Incorrect. POINT rotates to INTPO, which differs.\n\nC. Incorrect. PLATE would rotate to ATEPL, not ANTPL.\n\nD. Correct. Reflecting ZMGKO gives ANTPL. Moving the last two letters PL back to the front gives PLANT.",
+    "optionRationales": [
+      "PLANE rotates to ANEPL, not ANTPL.",
+      "POINT rotates to INTPO, which differs.",
+      "PLATE would rotate to ATEPL, not ANTPL.",
+      "Reflecting ZMGKO gives ANTPL. Moving the last two letters PL back to the front gives PLANT."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "venn",
+    "objective": "Determine neither-category count from group totals where overlap is given as a proportion",
+    "difficulty": "medium",
+    "text": "Out of 80 employees, 48 know Excel and 36 know SQL. Exactly one-quarter of the Excel users also know SQL. How many know neither?",
+    "options": [
+      "20",
+      "12",
+      "8",
+      "4"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 20 is not obtained by subtracting the union from 80.\n\nB. Incorrect. 12 is the intersection.\n\nC. Correct. Intersection=48/4=12. Union=48+36−12=72. Neither=80−72=8.\n\nD. Incorrect. 4 is the excess of double-counted totals over 80, not neither.",
+    "optionRationales": [
+      "20 is not obtained by subtracting the union from 80.",
+      "12 is the intersection.",
+      "Intersection=48/4=12. Union=48+36−12=72. Neither=80−72=8.",
+      "4 is the excess of double-counted totals over 80, not neither."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "semantic-analogy",
+    "objective": "Match an information-management profession with the collection it manages",
+    "difficulty": "easy",
+    "text": "Curator is related to museum collection in the same way as archivist is related to which of the following?",
+    "options": [
+      "Historical records",
+      "Building foundations",
+      "Weather reports",
+      "Blood samples"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. An archivist manages records, as a curator manages a museum collection.\n\nB. Incorrect. A civil engineer examines foundations.\n\nC. Incorrect. A meteorologist deals with weather reports.\n\nD. Incorrect. A laboratory professional handles blood samples.",
+    "optionRationales": [
+      "An archivist manages records, as a curator manages a museum collection.",
+      "A civil engineer examines foundations.",
+      "A meteorologist deals with weather reports.",
+      "A laboratory professional handles blood samples."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-r22",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Count restricted three-digit selections with a specific adjacency prohibition",
+    "difficulty": "difficult",
+    "text": "Using distinct digits from 1, 2, 3, 4 and 5, how many three-digit numbers have first digit 1 or 2 and do not contain both 4 and 5 next to one another?",
+    "options": [
+      "22",
+      "20",
+      "16",
+      "24"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 22 removes only two forbidden suffixes.\n\nB. Correct. There are 2×4×3=24 choices before exclusions. For either first digit, the suffix 45 or 54 is forbidden, removing 4. Result=20.\n\nC. Incorrect. 16 subtracts eight instead of four.\n\nD. Incorrect. 24 includes four forbidden numbers.",
+    "optionRationales": [
+      "22 removes only two forbidden suffixes.",
+      "There are 2×4×3=24 choices before exclusions. For either first digit, the suffix 45 or 54 is forbidden, removing 4. Result=20.",
+      "16 subtracts eight instead of four.",
+      "24 includes four forbidden numbers."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-r25",
+    "chapterId": "reasoning-logical",
+    "topicId": "decision-making",
+    "objective": "Select a qualifying combination with exact budget and minimum category counts",
+    "difficulty": "difficult",
+    "text": "A store must buy exactly three distinct items costing A=₹180, B=₹220, C=₹240, D=₹260 and E=₹300. It must include at least one of A or B and exactly one of D or E. Which selection uses exactly ₹760?",
+    "options": [
+      "B, C, E",
+      "A, C, E",
+      "B, C, D",
+      "A, B, D"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. B+C+E=220+240+300=760, and B and E meet the category restrictions.\n\nB. Incorrect. A+C+E costs ₹720.\n\nC. Incorrect. B+C+D costs ₹720.\n\nD. Incorrect. A+B+D costs ₹660.",
+    "optionRationales": [
+      "B+C+E=220+240+300=760, and B and E meet the category restrictions.",
+      "A+C+E costs ₹720.",
+      "B+C+D costs ₹720.",
+      "A+B+D costs ₹660."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  },
+  {
+    "id": "ssc:cgl-t1-m14-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "blood-relations",
+    "objective": "Identify relationship from a spouse and the spouses sibling",
+    "difficulty": "easy",
+    "text": "Vikram is married to Nisha. Nisha has a brother named Raj. How is Raj related to Vikram?",
+    "options": [
+      "Brother-in-law",
+      "Son-in-law",
+      "Father-in-law",
+      "Nephew"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Raj is Vikram’s spouse’s brother, hence brother-in-law.\n\nB. Incorrect. A son-in-law is the spouse of a child.\n\nC. Incorrect. A father-in-law is a spouse’s father.\n\nD. Incorrect. A nephew is the child of a sibling or sibling-in-law.",
+    "optionRationales": [
+      "Raj is Vikram’s spouse’s brother, hence brother-in-law.",
+      "A son-in-law is the spouse of a child.",
+      "A father-in-law is a spouse’s father.",
+      "A nephew is the child of a sibling or sibling-in-law."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock candidate; not a PYQ; independent content review pending. Official syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-14"
+  }
+]

@@ -94,7 +94,7 @@ def schema_for(key, title, url, description, heading):
     website = {"@type": "WebSite", "@id": ORIGIN + "/#website",
                "name": "JustMockAI", "alternateName": "Just Mock AI", "url": ORIGIN + "/",
                "publisher": {"@id": org["@id"]}}
-    page = {"@type": "CollectionPage" if key in HUBS or key.startswith(("/nursing/", "/norcet/", "/ssc/")) else "WebPage",
+    page = {"@type": "CollectionPage" if key in HUBS or key.startswith(("/nursing/", "/norcet/", "/ssc/", "/railway/")) else "WebPage",
             "@id": url + "#webpage", "url": url, "name": title,
             "description": description, "inLanguage": "en",
             "isPartOf": {"@id": website["@id"]}, "publisher": {"@id": org["@id"]}}
@@ -124,6 +124,14 @@ def schema_for(key, title, url, description, heading):
                       ]}
         page["breadcrumb"] = {"@id": breadcrumb["@id"]}
         graph.append(breadcrumb)
+    if key == "/railway/mock-tests/":
+        breadcrumb = {"@type": "BreadcrumbList", "@id": url + "#breadcrumb",
+                      "itemListElement": [
+                          {"@type": "ListItem", "position": 1, "name": "Railway preparation", "item": ORIGIN + "/railway/"},
+                          {"@type": "ListItem", "position": 2, "name": heading, "item": url},
+                      ]}
+        page["breadcrumb"] = {"@id": breadcrumb["@id"]}
+        graph.append(breadcrumb)
     return {"@context": "https://schema.org", "@graph": graph}
 
 
@@ -146,7 +154,7 @@ def add_seo_metadata(site):
         description = (HUBS[key][2] if key in HUBS else
                        head.meta.get("description") if key == "/nursing/" else
                        chapter_description(head.h1) if key.startswith("/nursing/") else
-                       head.meta.get("description") if key.startswith("/ssc/") or key=="/norcet/mock-tests/" else DESCRIPTIONS[key])
+                       head.meta.get("description") if key.startswith(("/ssc/", "/railway/")) or key=="/norcet/mock-tests/" else DESCRIPTIONS[key])
         if not title or not isinstance(description, str) or not 130 <= len(description) <= 160 or title in seen_titles or description in seen_descriptions:
             raise ValueError("Missing or duplicate public metadata: " + url)
         seen_titles.add(title)

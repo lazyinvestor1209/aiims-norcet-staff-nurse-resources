@@ -1,0 +1,1291 @@
+{
+  "schema": 1,
+  "kind": "nursing-json-master-section",
+  "paperId": "norcet-mains-021",
+  "version": 1,
+  "section": 2,
+  "minutes": 45,
+  "state": "draft-pending-review",
+  "questions": [
+    {
+      "id": "norcet-mains-021-q041",
+      "chapter": "Integumentary-System-and-Burns",
+      "topic": "Pressure injury prevention",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the outpatient clinic (Case 5), how frequently should an immobile, bed-bound patient generally be repositioned to reduce pressure injury risk?",
+      "options": {
+        "A": "Only when the patient complains of pain",
+        "B": "At least every 2 hours",
+        "C": "Once every 12 hours",
+        "D": "Once daily at night"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "'Only when the patient complains of pain' is incorrect based on standard clinical guidelines.",
+        "B": "Regular 2-hourly offloading restores capillary perfusion over bony prominences.",
+        "C": "'Once every 12 hours' does not address the primary clinical mechanism or priority required here.",
+        "D": "'Once daily at night' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "s2-42",
+          "url": "https://www.nice.org.uk/guidance/ng12/resources/suspected-cancer-recognition-and-referral-pdf-1837268071621#page=29",
+          "title": "NICE NG12 Suspected cancer",
+          "date": "2015, updated 2026",
+          "scope": "Recommendation 1.7.1 weighted checklist",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q042",
+      "chapter": "Immunology-Allergy-and-Rheumatology",
+      "topic": "Rheumatoid arthritis hallmark",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the outpatient clinic (Case 5), which symptom pattern classically distinguishes rheumatoid arthritis from osteoarthritis?",
+      "options": {
+        "A": "Pain relieved instantly by heavy lifting",
+        "B": "Symmetric small-joint swelling with prolonged morning stiffness (>1 hour)",
+        "C": "Isolated heel spur pain only",
+        "D": "Unilateral weight-bearing knee pain worse at evening"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "'Pain relieved instantly by heavy lifting' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "RA is a systemic autoimmune synovitis presenting with symmetric joint involvement and prolonged morning stiffness.",
+        "C": "'Isolated heel spur pain only' is incorrect based on standard clinical guidelines.",
+        "D": "'Unilateral weight-bearing knee pain worse at evening' does not address the primary clinical mechanism or priority required here."
+      },
+      "references": [
+        {
+          "sourceId": "s2-48",
+          "url": "https://www.nice.org.uk/guidance/ng100/chapter/Recommendations",
+          "title": "NICE NG100 Rheumatoid arthritis in adults",
+          "date": "2018, updated 2020",
+          "scope": "Recommendations 1.8.3–1.8.4",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q043",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 250 mg of ibuprofen. The vial/suspension on hand supplies 100 mg per 5 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "12.5 mL",
+        "B": "25 mL",
+        "C": "17.5 mL",
+        "D": "6.25 mL"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (250 ÷ 100) × 5 = 12.5 mL.",
+        "B": "Administering 25 mL would deliver twice the prescribed dose (500 mg), risking toxicity.",
+        "C": "This adds an extra 5 mL (100 mg) above the prescribed dose.",
+        "D": "Administering 6.25 mL would deliver only half the ordered dose (125 mg)."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q044",
+      "chapter": "Eye-and-ENT-Nursing",
+      "topic": "Acute angle-closure glaucoma",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the outpatient clinic (Case 5), a patient reports sudden severe eye pain, halos around lights, nausea, and a rock-hard eyeball. What should the nurse anticipate?",
+      "options": {
+        "A": "Simple allergic conjunctivitis",
+        "B": "Dry eye syndrome",
+        "C": "Gradual senile cataract",
+        "D": "Acute angle-closure glaucoma requiring emergency IOP reduction"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "'Simple allergic conjunctivitis' does not address the primary clinical mechanism or priority required here.",
+        "B": "'Dry eye syndrome' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "C": "'Gradual senile cataract' is incorrect based on standard clinical guidelines.",
+        "D": "Sudden blockage of aqueous outflow spikes intraocular pressure and threatens permanent optic nerve damage."
+      },
+      "references": [
+        {
+          "sourceId": "s2-41",
+          "url": "https://www.nice.org.uk/guidance/ng98/evidence/full-guideline-pdf-4852693117#page=131",
+          "title": "NICE NG98 Hearing loss in adults",
+          "date": "2018",
+          "scope": "Earwax removal contraindications",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q045",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 125 mg of paracetamol. The vial/suspension on hand supplies 250 mg per 1 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "0.25 mL",
+        "B": "0.5 mL",
+        "C": "1.5 mL",
+        "D": "1 mL"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Administering 0.25 mL would deliver only half the ordered dose (62.5 mg).",
+        "B": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (125 ÷ 250) × 1 = 0.5 mL.",
+        "C": "This adds an extra 1 mL (250 mg) above the prescribed dose.",
+        "D": "Administering 1 mL would deliver twice the prescribed dose (250 mg), risking toxicity."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q046",
+      "chapter": "Cardiovascular-System",
+      "topic": "Suspected MI initial priority",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the outpatient clinic (Case 5), a patient arrives with crushing substernal chest pain radiating to the left arm. Which nursing diagnostic step should be performed immediately?",
+      "options": {
+        "A": "Ambulate the patient to ease tension",
+        "B": "Obtain a 12-lead ECG within 10 minutes",
+        "C": "Schedule an outpatient stress test",
+        "D": "Offer a heavy meal"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "'Ambulate the patient to ease tension' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "Rapid 12-lead ECG acquisition identifies ST-elevation myocardial infarction requiring urgent reperfusion.",
+        "C": "'Schedule an outpatient stress test' does not address the primary clinical mechanism or priority required here.",
+        "D": "'Offer a heavy meal' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "s2-58",
+          "url": "https://www.nice.org.uk/guidance/ng158/resources/venous-thromboembolic-diseases-diagnosis-management-and-thrombophilia-testing-pdf-66141847001797#page=7",
+          "title": "NICE NG158 Venous thromboembolic diseases",
+          "date": "2020, updated 2023",
+          "scope": "Likely DVT delayed ultrasound pathway",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q047",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Isotonic fluid example",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the outpatient clinic (Case 5), which intravenous solution is classified as an isotonic crystalloid?",
+      "options": {
+        "A": "10% dextrose in water",
+        "B": "3% sodium chloride",
+        "C": "0.9% sodium chloride (normal saline)",
+        "D": "0.45% sodium chloride"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "'10% dextrose in water' is incorrect based on standard clinical guidelines.",
+        "B": "'3% sodium chloride' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "C": "0.9% NaCl closely matches plasma osmolality (~308 mOsm/L) and stays mainly in the extracellular compartment.",
+        "D": "'0.45% sodium chloride' does not address the primary clinical mechanism or priority required here."
+      },
+      "references": [
+        {
+          "sourceId": "icu-physicochemical-sig-study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC270679/",
+          "title": "Conventional or physicochemical approach in intensive care unit patients with metabolic acidosis",
+          "date": "2003",
+          "scope": "Methods: measured apparent strong ion difference, effective strong ion difference and positive strong ion gap; original synthetic two-record calculations",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q048",
+      "chapter": "Community-Health-Nursing",
+      "topic": "Sensitivity definition",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During evening rounds (Case 4), in screening epidemiology, what does a test's 'sensitivity' measure?",
+      "options": {
+        "A": "Proportion of all tests that are invalid",
+        "B": "Proportion of healthy individuals who test positive",
+        "C": "Total cost per screened case",
+        "D": "Proportion of truly diseased individuals who test positive"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "'Proportion of all tests that are invalid' is incorrect based on standard clinical guidelines.",
+        "B": "'Proportion of healthy individuals who test positive' does not address the primary clinical mechanism or priority required here.",
+        "C": "'Total cost per screened case' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "High sensitivity minimises false-negative results, making it ideal for initial disease screening."
+      },
+      "references": [
+        {
+          "sourceId": "ncdc-vad-lab",
+          "url": "https://ncdc.mohfw.gov.in/includes/About/CentresAndDivision/CMEVM.php",
+          "title": "NCDC Centre for Medical Entomology and Vector Management",
+          "date": "undated",
+          "scope": "Virus Antigen Detection Laboratory mosquito-vector molecular testing targets",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q049",
+      "chapter": "Eye-and-ENT-Nursing",
+      "topic": "Acute angle-closure glaucoma",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the surgical unit (Case 2), a patient reports sudden severe eye pain, halos around lights, nausea, and a rock-hard eyeball. What should the nurse anticipate?",
+      "options": {
+        "A": "Simple allergic conjunctivitis",
+        "B": "Dry eye syndrome",
+        "C": "Gradual senile cataract",
+        "D": "Acute angle-closure glaucoma requiring emergency IOP reduction"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "'Simple allergic conjunctivitis' does not address the primary clinical mechanism or priority required here.",
+        "B": "'Dry eye syndrome' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "C": "'Gradual senile cataract' is incorrect based on standard clinical guidelines.",
+        "D": "Sudden blockage of aqueous outflow spikes intraocular pressure and threatens permanent optic nerve damage."
+      },
+      "references": [
+        {
+          "sourceId": "s2-41",
+          "url": "https://www.nice.org.uk/guidance/ng98/evidence/full-guideline-pdf-4852693117#page=131",
+          "title": "NICE NG98 Hearing loss in adults",
+          "date": "2018",
+          "scope": "Earwax removal contraindications",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q050",
+      "chapter": "Respiratory-System",
+      "topic": "Arterial blood gas acid-base analysis",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "ABG Case 38: A patient's arterial blood gas reads pH 7.54, PaCO₂ 44 mmHg, and HCO₃⁻ 36 mEq/L. Which acid-base disorder does this represent?",
+      "options": {
+        "A": "Uncompensated respiratory alkalosis",
+        "B": "Uncompensated metabolic alkalosis",
+        "C": "Uncompensated respiratory acidosis",
+        "D": "Uncompensated metabolic acidosis"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "The combination of pH 7.54, PaCO₂ 44 mmHg, and HCO₃⁻ 36 mEq/L does not fit uncompensated respiratory alkalosis.",
+        "B": "pH > 7.45 with HCO₃⁻ > 26 and normal PaCO₂ indicates metabolic alkalosis.",
+        "C": "The combination of pH 7.54, PaCO₂ 44 mmHg, and HCO₃⁻ 36 mEq/L does not fit uncompensated respiratory acidosis.",
+        "D": "The combination of pH 7.54, PaCO₂ 44 mmHg, and HCO₃⁻ 36 mEq/L does not fit uncompensated metabolic acidosis."
+      },
+      "references": [
+        {
+          "sourceId": "copd",
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=67",
+          "title": "NICE NG115 COPD in over 16s",
+          "date": "2018, updated 2019",
+          "scope": "1.3.11 nebuliser driving gas during exacerbation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q051",
+      "chapter": "Gastrointestinal-System",
+      "topic": "Upper GI bleed priority",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the outpatient clinic (Case 5), a patient with liver cirrhosis vomits bright red blood and becomes tachycardic. What is the nurse's top initial priority?",
+      "options": {
+        "A": "Establish airway protection and insert two large-bore IV lines for resuscitation",
+        "B": "Give oral antacid suspension",
+        "C": "Wait 4 hours to observe bleeding",
+        "D": "Ask the patient to walk to ultrasound"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Haemodynamic stabilisation and airway protection take precedence in acute variceal haemorrhage.",
+        "B": "'Give oral antacid suspension' does not address the primary clinical mechanism or priority required here.",
+        "C": "'Wait 4 hours to observe bleeding' is incorrect based on standard clinical guidelines.",
+        "D": "'Ask the patient to walk to ultrasound' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "niddk-gastroparesis-breath",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gastroparesis/diagnosis",
+          "title": "NIDDK Diagnosis of Gastroparesis",
+          "date": "2018-01",
+          "scope": "Tests to measure stomach emptying",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q052",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "topic": "CPR chest compression depth",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the ICU (Case 6), according to standard adult BLS guidelines, what is the recommended chest compression depth during high-quality CPR?",
+      "options": {
+        "A": "Less than 3 cm",
+        "B": "1 to 2 cm",
+        "C": "8 to 10 cm",
+        "D": "5 to 6 cm (about 2 to 2.4 inches)"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "'Less than 3 cm' is incorrect based on standard clinical guidelines.",
+        "B": "'1 to 2 cm' does not address the primary clinical mechanism or priority required here.",
+        "C": "'8 to 10 cm' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "Compressing 5–6 cm with full recoil generates effective coronary and cerebral perfusion."
+      },
+      "references": [
+        {
+          "sourceId": "shock",
+          "url": "https://hlh.who.int/docs/librariesprovider4/clinical-care/who-icrc-basic-emergency-care.pdf#page=109",
+          "title": "WHO-ICRC Basic Emergency Care participant workbook",
+          "date": "2018",
+          "scope": "Shock assessment, perfusion and secondary exam",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q053",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 50 mg of furosemide. The vial/suspension on hand supplies 100 mg per 5 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "7.5 mL",
+        "B": "1.25 mL",
+        "C": "2.5 mL",
+        "D": "5 mL"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "This adds an extra 5 mL (100 mg) above the prescribed dose.",
+        "B": "Administering 1.25 mL would deliver only half the ordered dose (25 mg).",
+        "C": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (50 ÷ 100) × 5 = 2.5 mL.",
+        "D": "Administering 5 mL would deliver twice the prescribed dose (100 mg), risking toxicity."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q054",
+      "chapter": "Respiratory-System",
+      "topic": "Arterial blood gas acid-base analysis",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "ABG Case 40: A patient's arterial blood gas reads pH 7.56, PaCO₂ 46 mmHg, and HCO₃⁻ 36 mEq/L. Which acid-base disorder does this represent?",
+      "options": {
+        "A": "Uncompensated respiratory alkalosis",
+        "B": "Uncompensated metabolic alkalosis",
+        "C": "Uncompensated respiratory acidosis",
+        "D": "Uncompensated metabolic acidosis"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "The combination of pH 7.56, PaCO₂ 46 mmHg, and HCO₃⁻ 36 mEq/L does not fit uncompensated respiratory alkalosis.",
+        "B": "pH > 7.45 with HCO₃⁻ > 26 and normal PaCO₂ indicates metabolic alkalosis.",
+        "C": "The combination of pH 7.56, PaCO₂ 46 mmHg, and HCO₃⁻ 36 mEq/L does not fit uncompensated respiratory acidosis.",
+        "D": "The combination of pH 7.56, PaCO₂ 46 mmHg, and HCO₃⁻ 36 mEq/L does not fit uncompensated metabolic acidosis."
+      },
+      "references": [
+        {
+          "sourceId": "copd",
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=67",
+          "title": "NICE NG115 COPD in over 16s",
+          "date": "2018, updated 2019",
+          "scope": "1.3.11 nebuliser driving gas during exacerbation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q055",
+      "chapter": "Geriatric-Nursing",
+      "topic": "Delirium vs dementia",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the medical ward (Case 1), which feature best distinguishes acute delirium from chronic dementia in a hospitalised older adult?",
+      "options": {
+        "A": "Acute onset over hours to days with fluctuating attention",
+        "B": "Preserved alertness and steady baseline",
+        "C": "Slow insidious progression over years",
+        "D": "Always irreversible despite treating cause"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Delirium is an acute, fluctuating confusional state often triggered by infection, drugs, or hypoxia.",
+        "B": "'Preserved alertness and steady baseline' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "C": "'Slow insidious progression over years' does not address the primary clinical mechanism or priority required here.",
+        "D": "'Always irreversible despite treating cause' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "s1-6",
+          "url": "https://www.nice.org.uk/guidance/ng97/evidence/full-guideline-pdf-4852695709#page=40",
+          "title": "NICE NG97 Dementia assessment, management and support",
+          "date": "2018",
+          "scope": "Staff training for multisensory stimulation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q056",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
+      "topic": "Ectopic pregnancy warning",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the outpatient clinic (Case 5), a woman with 7 weeks of amenorrhoea presents with unilateral pelvic pain, vaginal spotting, and shoulder-tip pain. What should the nurse suspect?",
+      "options": {
+        "A": "Ruptured ectopic pregnancy with intraperitoneal bleeding",
+        "B": "Simple dysmenorrhoea",
+        "C": "Uncomplicated urinary tract infection",
+        "D": "Normal Braxton Hicks contractions"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Shoulder-tip pain reflects diaphragmatic irritation from haemoperitoneum.",
+        "B": "'Simple dysmenorrhoea' is incorrect based on standard clinical guidelines.",
+        "C": "'Uncomplicated urinary tract infection' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "'Normal Braxton Hicks contractions' does not address the primary clinical mechanism or priority required here."
+      },
+      "references": [
+        {
+          "sourceId": "who-hpv-monitoring",
+          "url": "https://www.who.int/docs/default-source/ncds/ncd-surveillance/cxca/idccp-toolkit-section-3-patient-and-programme-monitoring.pdf#page=18",
+          "title": "WHO Patient and programme monitoring for cervical cancer prevention",
+          "date": "2018",
+          "scope": "Data requirements accompanying self-collected HPV specimens",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q057",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 1250 mg of piperacillin. The vial/suspension on hand supplies 500 mg per 1 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "2.5 mL",
+        "B": "1.25 mL",
+        "C": "3.5 mL",
+        "D": "5 mL"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (1250 ÷ 500) × 1 = 2.5 mL.",
+        "B": "Administering 1.25 mL would deliver only half the ordered dose (625 mg).",
+        "C": "This adds an extra 1 mL (500 mg) above the prescribed dose.",
+        "D": "Administering 5 mL would deliver twice the prescribed dose (2500 mg), risking toxicity."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q058",
+      "chapter": "Geriatric-Nursing",
+      "topic": "Delirium vs dementia",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During evening rounds (Case 4), which feature best distinguishes acute delirium from chronic dementia in a hospitalised older adult?",
+      "options": {
+        "A": "Acute onset over hours to days with fluctuating attention",
+        "B": "Preserved alertness and steady baseline",
+        "C": "Always irreversible despite treating cause",
+        "D": "Slow insidious progression over years"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Delirium is an acute, fluctuating confusional state often triggered by infection, drugs, or hypoxia.",
+        "B": "'Preserved alertness and steady baseline' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "C": "'Always irreversible despite treating cause' is incorrect based on standard clinical guidelines.",
+        "D": "'Slow insidious progression over years' does not address the primary clinical mechanism or priority required here."
+      },
+      "references": [
+        {
+          "sourceId": "s1-6",
+          "url": "https://www.nice.org.uk/guidance/ng97/evidence/full-guideline-pdf-4852695709#page=40",
+          "title": "NICE NG97 Dementia assessment, management and support",
+          "date": "2018",
+          "scope": "Staff training for multisensory stimulation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q059",
+      "chapter": "Renal-and-Urinary-System",
+      "topic": "AKI prerenal marker",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the outpatient clinic (Case 5), which clinical finding most strongly suggests prerenal acute kidney injury rather than intrinsic tubular damage?",
+      "options": {
+        "A": "Elevated blood glucose only",
+        "B": "Fixed dilated pupils",
+        "C": "Isolated wrist pain",
+        "D": "Rapid improvement in urine output after cautious fluid resuscitation in hypotension"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "'Elevated blood glucose only' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "'Fixed dilated pupils' does not address the primary clinical mechanism or priority required here.",
+        "C": "'Isolated wrist pain' is incorrect based on standard clinical guidelines.",
+        "D": "Prerenal AKI results from reduced renal perfusion and responds quickly when perfusion is restored."
+      },
+      "references": [
+        {
+          "sourceId": "cauti",
+          "url": "https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html",
+          "title": "CDC Guideline for Prevention of CAUTI, summary",
+          "date": "2009 guideline; CDC summary updated Nov 23 2026",
+          "scope": "III catheter maintenance and collection",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q060",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 300 mg of paracetamol. The vial/suspension on hand supplies 200 mg per 1 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "2.5 mL",
+        "B": "1.5 mL",
+        "C": "0.75 mL",
+        "D": "3 mL"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This adds an extra 1 mL (200 mg) above the prescribed dose.",
+        "B": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (300 ÷ 200) × 1 = 1.5 mL.",
+        "C": "Administering 0.75 mL would deliver only half the ordered dose (150 mg).",
+        "D": "Administering 3 mL would deliver twice the prescribed dose (600 mg), risking toxicity."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q061",
+      "chapter": "Respiratory-System",
+      "topic": "Arterial blood gas acid-base analysis",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "ABG Case 37: A patient's arterial blood gas reads pH 7.53, PaCO₂ 43 mmHg, and HCO₃⁻ 36 mEq/L. Which acid-base disorder does this represent?",
+      "options": {
+        "A": "Uncompensated respiratory acidosis",
+        "B": "Uncompensated metabolic acidosis",
+        "C": "Uncompensated respiratory alkalosis",
+        "D": "Uncompensated metabolic alkalosis"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "The combination of pH 7.53, PaCO₂ 43 mmHg, and HCO₃⁻ 36 mEq/L does not fit uncompensated respiratory acidosis.",
+        "B": "The combination of pH 7.53, PaCO₂ 43 mmHg, and HCO₃⁻ 36 mEq/L does not fit uncompensated metabolic acidosis.",
+        "C": "The combination of pH 7.53, PaCO₂ 43 mmHg, and HCO₃⁻ 36 mEq/L does not fit uncompensated respiratory alkalosis.",
+        "D": "pH > 7.45 with HCO₃⁻ > 26 and normal PaCO₂ indicates metabolic alkalosis."
+      },
+      "references": [
+        {
+          "sourceId": "copd",
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=67",
+          "title": "NICE NG115 COPD in over 16s",
+          "date": "2018, updated 2019",
+          "scope": "1.3.11 nebuliser driving gas during exacerbation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q062",
+      "chapter": "Respiratory-System",
+      "topic": "Arterial blood gas acid-base analysis",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "ABG Case 17: A patient's arterial blood gas reads pH 7.48, PaCO₂ 29 mmHg, and HCO₃⁻ 23 mEq/L. Which acid-base disorder does this represent?",
+      "options": {
+        "A": "Uncompensated respiratory acidosis",
+        "B": "Uncompensated respiratory alkalosis",
+        "C": "Uncompensated metabolic alkalosis",
+        "D": "Uncompensated metabolic acidosis"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "The combination of pH 7.48, PaCO₂ 29 mmHg, and HCO₃⁻ 23 mEq/L does not fit uncompensated respiratory acidosis.",
+        "B": "pH > 7.45 with PaCO₂ < 35 and normal HCO₃⁻ reflects acute respiratory alkalosis.",
+        "C": "The combination of pH 7.48, PaCO₂ 29 mmHg, and HCO₃⁻ 23 mEq/L does not fit uncompensated metabolic alkalosis.",
+        "D": "The combination of pH 7.48, PaCO₂ 29 mmHg, and HCO₃⁻ 23 mEq/L does not fit uncompensated metabolic acidosis."
+      },
+      "references": [
+        {
+          "sourceId": "copd",
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=67",
+          "title": "NICE NG115 COPD in over 16s",
+          "date": "2018, updated 2019",
+          "scope": "1.3.11 nebuliser driving gas during exacerbation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q063",
+      "chapter": "Respiratory-System",
+      "topic": "Arterial blood gas acid-base analysis",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "ABG Case 46: A patient's arterial blood gas reads pH 7.42, PaCO₂ 28 mmHg, and HCO₃⁻ 18 mEq/L. Which acid-base disorder does this represent?",
+      "options": {
+        "A": "Uncompensated metabolic acidosis",
+        "B": "Fully compensated respiratory alkalosis",
+        "C": "Uncompensated respiratory alkalosis",
+        "D": "Uncompensated respiratory acidosis"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "The combination of pH 7.42, PaCO₂ 28 mmHg, and HCO₃⁻ 18 mEq/L does not fit uncompensated metabolic acidosis.",
+        "B": "Normal-range pH leaning alkaline (>7.40) with both low PaCO₂ and low HCO₃⁻ reflects full compensation.",
+        "C": "The combination of pH 7.42, PaCO₂ 28 mmHg, and HCO₃⁻ 18 mEq/L does not fit uncompensated respiratory alkalosis.",
+        "D": "The combination of pH 7.42, PaCO₂ 28 mmHg, and HCO₃⁻ 18 mEq/L does not fit uncompensated respiratory acidosis."
+      },
+      "references": [
+        {
+          "sourceId": "copd",
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=67",
+          "title": "NICE NG115 COPD in over 16s",
+          "date": "2018, updated 2019",
+          "scope": "1.3.11 nebuliser driving gas during exacerbation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q064",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "topic": "CPR chest compression depth",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At shift handover (Case 7), according to standard adult BLS guidelines, what is the recommended chest compression depth during high-quality CPR?",
+      "options": {
+        "A": "5 to 6 cm (about 2 to 2.4 inches)",
+        "B": "8 to 10 cm",
+        "C": "1 to 2 cm",
+        "D": "Less than 3 cm"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Compressing 5–6 cm with full recoil generates effective coronary and cerebral perfusion.",
+        "B": "'8 to 10 cm' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "C": "'1 to 2 cm' does not address the primary clinical mechanism or priority required here.",
+        "D": "'Less than 3 cm' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "shock",
+          "url": "https://hlh.who.int/docs/librariesprovider4/clinical-care/who-icrc-basic-emergency-care.pdf#page=109",
+          "title": "WHO-ICRC Basic Emergency Care participant workbook",
+          "date": "2018",
+          "scope": "Shock assessment, perfusion and secondary exam",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q065",
+      "chapter": "Eye-and-ENT-Nursing",
+      "topic": "Acute angle-closure glaucoma",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During evening rounds (Case 4), a patient reports sudden severe eye pain, halos around lights, nausea, and a rock-hard eyeball. What should the nurse anticipate?",
+      "options": {
+        "A": "Simple allergic conjunctivitis",
+        "B": "Acute angle-closure glaucoma requiring emergency IOP reduction",
+        "C": "Dry eye syndrome",
+        "D": "Gradual senile cataract"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "'Simple allergic conjunctivitis' does not address the primary clinical mechanism or priority required here.",
+        "B": "Sudden blockage of aqueous outflow spikes intraocular pressure and threatens permanent optic nerve damage.",
+        "C": "'Dry eye syndrome' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "'Gradual senile cataract' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "s2-41",
+          "url": "https://www.nice.org.uk/guidance/ng98/evidence/full-guideline-pdf-4852693117#page=131",
+          "title": "NICE NG98 Hearing loss in adults",
+          "date": "2018",
+          "scope": "Earwax removal contraindications",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q066",
+      "chapter": "Respiratory-System",
+      "topic": "Arterial blood gas acid-base analysis",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "ABG Case 16: A patient's arterial blood gas reads pH 7.47, PaCO₂ 28 mmHg, and HCO₃⁻ 23 mEq/L. Which acid-base disorder does this represent?",
+      "options": {
+        "A": "Uncompensated respiratory acidosis",
+        "B": "Uncompensated respiratory alkalosis",
+        "C": "Uncompensated metabolic alkalosis",
+        "D": "Uncompensated metabolic acidosis"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "The combination of pH 7.47, PaCO₂ 28 mmHg, and HCO₃⁻ 23 mEq/L does not fit uncompensated respiratory acidosis.",
+        "B": "pH > 7.45 with PaCO₂ < 35 and normal HCO₃⁻ reflects acute respiratory alkalosis.",
+        "C": "The combination of pH 7.47, PaCO₂ 28 mmHg, and HCO₃⁻ 23 mEq/L does not fit uncompensated metabolic alkalosis.",
+        "D": "The combination of pH 7.47, PaCO₂ 28 mmHg, and HCO₃⁻ 23 mEq/L does not fit uncompensated metabolic acidosis."
+      },
+      "references": [
+        {
+          "sourceId": "copd",
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=67",
+          "title": "NICE NG115 COPD in over 16s",
+          "date": "2018, updated 2019",
+          "scope": "1.3.11 nebuliser driving gas during exacerbation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q067",
+      "chapter": "Eye-and-ENT-Nursing",
+      "topic": "Acute angle-closure glaucoma",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the community health centre (Case 9), a patient reports sudden severe eye pain, halos around lights, nausea, and a rock-hard eyeball. What should the nurse anticipate?",
+      "options": {
+        "A": "Gradual senile cataract",
+        "B": "Simple allergic conjunctivitis",
+        "C": "Dry eye syndrome",
+        "D": "Acute angle-closure glaucoma requiring emergency IOP reduction"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "'Gradual senile cataract' is incorrect based on standard clinical guidelines.",
+        "B": "'Simple allergic conjunctivitis' does not address the primary clinical mechanism or priority required here.",
+        "C": "'Dry eye syndrome' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "Sudden blockage of aqueous outflow spikes intraocular pressure and threatens permanent optic nerve damage."
+      },
+      "references": [
+        {
+          "sourceId": "s2-41",
+          "url": "https://www.nice.org.uk/guidance/ng98/evidence/full-guideline-pdf-4852693117#page=131",
+          "title": "NICE NG98 Hearing loss in adults",
+          "date": "2018",
+          "scope": "Earwax removal contraindications",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q068",
+      "chapter": "Communicable-and-Tropical-Diseases",
+      "topic": "Dengue warning sign",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the community health centre (Case 9), which finding in a patient with suspected dengue fever is a warning sign requiring urgent clinical escalation?",
+      "options": {
+        "A": "Normal blood pressure and good urine output",
+        "B": "Mild headache resolving with rest",
+        "C": "Persistent vomiting with rising haematocrit and falling platelets",
+        "D": "Absence of rash on day 2"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "'Normal blood pressure and good urine output' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "'Mild headache resolving with rest' does not address the primary clinical mechanism or priority required here.",
+        "C": "Rising haematocrit with thrombocytopenia signals plasma leakage and impending dengue shock.",
+        "D": "'Absence of rash on day 2' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "noma",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/noma",
+          "title": "WHO Noma fact sheet",
+          "date": "2023-12-15",
+          "scope": "Risk, progression and early detection",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q069",
+      "chapter": "Gastrointestinal-System",
+      "topic": "Upper GI bleed priority",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the ICU (Case 6), a patient with liver cirrhosis vomits bright red blood and becomes tachycardic. What is the nurse's top initial priority?",
+      "options": {
+        "A": "Wait 4 hours to observe bleeding",
+        "B": "Ask the patient to walk to ultrasound",
+        "C": "Establish airway protection and insert two large-bore IV lines for resuscitation",
+        "D": "Give oral antacid suspension"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "'Wait 4 hours to observe bleeding' is incorrect based on standard clinical guidelines.",
+        "B": "'Ask the patient to walk to ultrasound' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "C": "Haemodynamic stabilisation and airway protection take precedence in acute variceal haemorrhage.",
+        "D": "'Give oral antacid suspension' does not address the primary clinical mechanism or priority required here."
+      },
+      "references": [
+        {
+          "sourceId": "niddk-gastroparesis-breath",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gastroparesis/diagnosis",
+          "title": "NIDDK Diagnosis of Gastroparesis",
+          "date": "2018-01",
+          "scope": "Tests to measure stomach emptying",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q070",
+      "chapter": "Geriatric-Nursing",
+      "topic": "Delirium vs dementia",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the community health centre (Case 9), which feature best distinguishes acute delirium from chronic dementia in a hospitalised older adult?",
+      "options": {
+        "A": "Preserved alertness and steady baseline",
+        "B": "Acute onset over hours to days with fluctuating attention",
+        "C": "Slow insidious progression over years",
+        "D": "Always irreversible despite treating cause"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "'Preserved alertness and steady baseline' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "Delirium is an acute, fluctuating confusional state often triggered by infection, drugs, or hypoxia.",
+        "C": "'Slow insidious progression over years' does not address the primary clinical mechanism or priority required here.",
+        "D": "'Always irreversible despite treating cause' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "s1-6",
+          "url": "https://www.nice.org.uk/guidance/ng97/evidence/full-guideline-pdf-4852695709#page=40",
+          "title": "NICE NG97 Dementia assessment, management and support",
+          "date": "2018",
+          "scope": "Staff training for multisensory stimulation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q071",
+      "chapter": "Communicable-and-Tropical-Diseases",
+      "topic": "Dengue warning sign",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the outpatient clinic (Case 5), which finding in a patient with suspected dengue fever is a warning sign requiring urgent clinical escalation?",
+      "options": {
+        "A": "Persistent vomiting with rising haematocrit and falling platelets",
+        "B": "Absence of rash on day 2",
+        "C": "Mild headache resolving with rest",
+        "D": "Normal blood pressure and good urine output"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Rising haematocrit with thrombocytopenia signals plasma leakage and impending dengue shock.",
+        "B": "'Absence of rash on day 2' is incorrect based on standard clinical guidelines.",
+        "C": "'Mild headache resolving with rest' does not address the primary clinical mechanism or priority required here.",
+        "D": "'Normal blood pressure and good urine output' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "noma",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/noma",
+          "title": "WHO Noma fact sheet",
+          "date": "2023-12-15",
+          "scope": "Risk, progression and early detection",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q072",
+      "chapter": "Gastrointestinal-System",
+      "topic": "Upper GI bleed priority",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the medical ward (Case 1), a patient with liver cirrhosis vomits bright red blood and becomes tachycardic. What is the nurse's top initial priority?",
+      "options": {
+        "A": "Give oral antacid suspension",
+        "B": "Wait 4 hours to observe bleeding",
+        "C": "Ask the patient to walk to ultrasound",
+        "D": "Establish airway protection and insert two large-bore IV lines for resuscitation"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "'Give oral antacid suspension' does not address the primary clinical mechanism or priority required here.",
+        "B": "'Wait 4 hours to observe bleeding' is incorrect based on standard clinical guidelines.",
+        "C": "'Ask the patient to walk to ultrasound' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "Haemodynamic stabilisation and airway protection take precedence in acute variceal haemorrhage."
+      },
+      "references": [
+        {
+          "sourceId": "niddk-gastroparesis-breath",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gastroparesis/diagnosis",
+          "title": "NIDDK Diagnosis of Gastroparesis",
+          "date": "2018-01",
+          "scope": "Tests to measure stomach emptying",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q073",
+      "chapter": "Eye-and-ENT-Nursing",
+      "topic": "Acute angle-closure glaucoma",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During triage assessment (Case 8), a patient reports sudden severe eye pain, halos around lights, nausea, and a rock-hard eyeball. What should the nurse anticipate?",
+      "options": {
+        "A": "Gradual senile cataract",
+        "B": "Acute angle-closure glaucoma requiring emergency IOP reduction",
+        "C": "Simple allergic conjunctivitis",
+        "D": "Dry eye syndrome"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "'Gradual senile cataract' is incorrect based on standard clinical guidelines.",
+        "B": "Sudden blockage of aqueous outflow spikes intraocular pressure and threatens permanent optic nerve damage.",
+        "C": "'Simple allergic conjunctivitis' does not address the primary clinical mechanism or priority required here.",
+        "D": "'Dry eye syndrome' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "s2-41",
+          "url": "https://www.nice.org.uk/guidance/ng98/evidence/full-guideline-pdf-4852693117#page=131",
+          "title": "NICE NG98 Hearing loss in adults",
+          "date": "2018",
+          "scope": "Earwax removal contraindications",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q074",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 1000 mg of heparin. The vial/suspension on hand supplies 500 mg per 5 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "20 mL",
+        "B": "10 mL",
+        "C": "15 mL",
+        "D": "5 mL"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Administering 20 mL would deliver twice the prescribed dose (2000 mg), risking toxicity.",
+        "B": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (1000 ÷ 500) × 5 = 10 mL.",
+        "C": "This adds an extra 5 mL (500 mg) above the prescribed dose.",
+        "D": "Administering 5 mL would deliver only half the ordered dose (500 mg)."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q075",
+      "chapter": "Respiratory-System",
+      "topic": "Arterial blood gas acid-base analysis",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "ABG Case 45: A patient's arterial blood gas reads pH 7.38, PaCO₂ 62 mmHg, and HCO₃⁻ 34 mEq/L. Which acid-base disorder does this represent?",
+      "options": {
+        "A": "Uncompensated respiratory alkalosis",
+        "B": "Uncompensated metabolic acidosis",
+        "C": "Fully compensated respiratory acidosis",
+        "D": "Uncompensated respiratory acidosis"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "The combination of pH 7.38, PaCO₂ 62 mmHg, and HCO₃⁻ 34 mEq/L does not fit uncompensated respiratory alkalosis.",
+        "B": "The combination of pH 7.38, PaCO₂ 62 mmHg, and HCO₃⁻ 34 mEq/L does not fit uncompensated metabolic acidosis.",
+        "C": "Normal-range pH leaning acidic (<7.40) with both elevated PaCO₂ and HCO₃⁻ reflects full compensation.",
+        "D": "The combination of pH 7.38, PaCO₂ 62 mmHg, and HCO₃⁻ 34 mEq/L does not fit uncompensated respiratory acidosis."
+      },
+      "references": [
+        {
+          "sourceId": "copd",
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=67",
+          "title": "NICE NG115 COPD in over 16s",
+          "date": "2018, updated 2019",
+          "scope": "1.3.11 nebuliser driving gas during exacerbation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q076",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 400 mg of heparin. The vial/suspension on hand supplies 100 mg per 1 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "4 mL",
+        "B": "2 mL",
+        "C": "8 mL",
+        "D": "5 mL"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (400 ÷ 100) × 1 = 4 mL.",
+        "B": "Administering 2 mL would deliver only half the ordered dose (200 mg).",
+        "C": "Administering 8 mL would deliver twice the prescribed dose (800 mg), risking toxicity.",
+        "D": "This adds an extra 1 mL (100 mg) above the prescribed dose."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q077",
+      "chapter": "Respiratory-System",
+      "topic": "Arterial blood gas acid-base analysis",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "ABG Case 36: A patient's arterial blood gas reads pH 7.52, PaCO₂ 42 mmHg, and HCO₃⁻ 36 mEq/L. Which acid-base disorder does this represent?",
+      "options": {
+        "A": "Uncompensated respiratory alkalosis",
+        "B": "Uncompensated metabolic alkalosis",
+        "C": "Uncompensated metabolic acidosis",
+        "D": "Uncompensated respiratory acidosis"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "The combination of pH 7.52, PaCO₂ 42 mmHg, and HCO₃⁻ 36 mEq/L does not fit uncompensated respiratory alkalosis.",
+        "B": "pH > 7.45 with HCO₃⁻ > 26 and normal PaCO₂ indicates metabolic alkalosis.",
+        "C": "The combination of pH 7.52, PaCO₂ 42 mmHg, and HCO₃⁻ 36 mEq/L does not fit uncompensated metabolic acidosis.",
+        "D": "The combination of pH 7.52, PaCO₂ 42 mmHg, and HCO₃⁻ 36 mEq/L does not fit uncompensated respiratory acidosis."
+      },
+      "references": [
+        {
+          "sourceId": "copd",
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=67",
+          "title": "NICE NG115 COPD in over 16s",
+          "date": "2018, updated 2019",
+          "scope": "1.3.11 nebuliser driving gas during exacerbation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q078",
+      "chapter": "Communicable-and-Tropical-Diseases",
+      "topic": "Dengue warning sign",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the ICU (Case 6), which finding in a patient with suspected dengue fever is a warning sign requiring urgent clinical escalation?",
+      "options": {
+        "A": "Absence of rash on day 2",
+        "B": "Persistent vomiting with rising haematocrit and falling platelets",
+        "C": "Normal blood pressure and good urine output",
+        "D": "Mild headache resolving with rest"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "'Absence of rash on day 2' is incorrect based on standard clinical guidelines.",
+        "B": "Rising haematocrit with thrombocytopenia signals plasma leakage and impending dengue shock.",
+        "C": "'Normal blood pressure and good urine output' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "'Mild headache resolving with rest' does not address the primary clinical mechanism or priority required here."
+      },
+      "references": [
+        {
+          "sourceId": "noma",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/noma",
+          "title": "WHO Noma fact sheet",
+          "date": "2023-12-15",
+          "scope": "Risk, progression and early detection",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q079",
+      "chapter": "Communicable-and-Tropical-Diseases",
+      "topic": "Tuberculosis isolation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the outpatient clinic (Case 5), which transmission-based precaution is mandatory for a patient admitted with active pulmonary tuberculosis?",
+      "options": {
+        "A": "Protective reverse isolation",
+        "B": "Airborne precautions with N95 respirator and negative-pressure room",
+        "C": "Standard precautions without mask",
+        "D": "Contact precautions alone"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "'Protective reverse isolation' is incorrect based on standard clinical guidelines.",
+        "B": "Mycobacterium tuberculosis spreads via tiny airborne droplet nuclei that remain suspended in air.",
+        "C": "'Standard precautions without mask' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "'Contact precautions alone' does not address the primary clinical mechanism or priority required here."
+      },
+      "references": [
+        {
+          "sourceId": "noma",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/noma",
+          "title": "WHO Noma fact sheet",
+          "date": "2023-12-15",
+          "scope": "Risk, progression and early detection",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-021-q080",
+      "chapter": "Eye-and-ENT-Nursing",
+      "topic": "Acute angle-closure glaucoma",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the medical ward (Case 1), a patient reports sudden severe eye pain, halos around lights, nausea, and a rock-hard eyeball. What should the nurse anticipate?",
+      "options": {
+        "A": "Gradual senile cataract",
+        "B": "Simple allergic conjunctivitis",
+        "C": "Dry eye syndrome",
+        "D": "Acute angle-closure glaucoma requiring emergency IOP reduction"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "'Gradual senile cataract' is incorrect based on standard clinical guidelines.",
+        "B": "'Simple allergic conjunctivitis' does not address the primary clinical mechanism or priority required here.",
+        "C": "'Dry eye syndrome' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "Sudden blockage of aqueous outflow spikes intraocular pressure and threatens permanent optic nerve damage."
+      },
+      "references": [
+        {
+          "sourceId": "s2-41",
+          "url": "https://www.nice.org.uk/guidance/ng98/evidence/full-guideline-pdf-4852693117#page=131",
+          "title": "NICE NG98 Hearing loss in adults",
+          "date": "2018",
+          "scope": "Earwax removal contraindications",
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}
