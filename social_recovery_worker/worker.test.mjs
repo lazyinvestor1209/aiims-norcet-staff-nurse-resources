@@ -267,7 +267,9 @@ test("skipped primary publish job or terminal failed primary with clean ledger a
     const ns=due(id,h),nc=fake(ns);nc.runs[ns.route.id]=[workflowRun(nc,ns.route,"completed","success")];
     assert.equal((await run(ns,nc)).status,"recovery-comment-confirmed");
     assert.equal(nc.posts.length,1);assert.ok(nc.reads.length+nc.posts.length<=48);
-    assert.equal(nc.reads.filter(p=>p.includes("/contents/")&&!p.endsWith("ledger.json")&&!p.endsWith("publisher.py") ).length,8,"workflow/gate, helper and identity/schedule/voice reservation pins read once across two account routes");
+    assert.equal(nc.reads.filter(p=>p.includes("/contents/")&&!p.endsWith("ledger.json")&&!p.endsWith("publisher.py") ).length,9,"workflow/gate, helper, shared program and identity/schedule/voice reservation pins read once across two account routes");
+    assert.equal(nc.reads.filter(p=>p.endsWith("/contents/social_program.py")).length,1);
+    assert.equal(nc.reads.filter(p=>p.endsWith("/contents/ledger.json")).length,1,"immutable exact-SHA ledger reused only after fresh refs");
   }
 });
 test("previous recovery or edited owner comment prevents another comment",async()=>{
