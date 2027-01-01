@@ -30,7 +30,7 @@ class API:
         if p.endswith("?deploy=false") and m=="PATCH":
             assert set(b)=={"main_module","modules"}
             self.new=copy.deepcopy(self.old)
-            self.new.update(id=NEW,main_module=b["main_module"],modules=b["modules"])
+            self.new.update(id=NEW,main_module=b["main_module"],modules=copy.deepcopy(b["modules"]))
             self.latest=NEW
             if self.bad_config:self.new["env"]["RECOVERY_COORDINATOR"]["namespace_id"]="other"
             if self.bad_code:self.new["modules"][0]["content_base64"]="bad"
@@ -38,7 +38,7 @@ class API:
         if p.endswith(NEW+"?include=modules"):return copy.deepcopy(self.new)
         if p==d.SCRIPT_PATH+"/deployments" and m=="POST":
             assert b=={"strategy":"percentage","versions":[{"version_id":NEW,"percentage":100}]}
-            self.active=NEW; return {"id":DID}
+            self.active=NEW; return {"id":DID,"strategy":"percentage","versions":[{"version_id":NEW,"percentage":100}]}
         raise AssertionError("unexpected request")
     def writes(self):
         return [m for m,_,_ in self.calls if m!="GET"]
