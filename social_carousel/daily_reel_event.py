@@ -63,6 +63,10 @@ def validate(payload,now,environ,*,initial=True):
         if manual_candidate("nursing",payload):
             manual=validate_manual("nursing",payload,now,environ,initial=initial)
             if manual.kind!="reel": raise ValueError("Not a manual Reel command.")
+            # Generic owner commands are not separate exact reviewed one-offs.
+            # Actual day controls the hold, even across midnight after approval.
+            if local.date()>=LEGACY_NOMINAL_REELS_HELD_FROM:
+                raise ValueError("NURSING_GENERIC_MANUAL_REEL_HELD: approved narrated renderer is not released.")
             manual_day=manual.created_at.astimezone(TZ).date()
             quiz_hour=6 if manual_day>=THREE_REELS_CUTOVER else 20
             concept_hour=16 if program.active(manual_day) else (20 if manual_day>=THREE_REELS_CUTOVER else 22)

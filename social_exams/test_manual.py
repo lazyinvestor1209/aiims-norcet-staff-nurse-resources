@@ -121,9 +121,26 @@ class ManualExamsTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError,"expected"):p.live(manual=True)
             meta.assert_called_once()
 
+    def test_generic_manual_reels_held_before_live_verification_provider_or_state(self):
+        before=dt.datetime(2027,1,1,23,59,tzinfo=p.TZ)
+        after=before+dt.timedelta(minutes=2)
+        for command in ("quiz","reel","mcq","concept","visual"):
+            e=event(command)
+            with patch.object(p,"main_context"),patch.dict(os.environ,{"EXAMS_IG_PUBLISH_ENABLED":"true","EXAMS_IG_TOKEN_SOURCE":"dedicated"},clear=True),patch.object(p,"manual_event",return_value=e),patch.object(p,"verify_live_manual") as verify,patch.object(p,"meta") as meta,patch.object(p,"State") as state:
+                self.assertEqual(p.authorize_manual(before),e)
+                verify.reset_mock()
+                if command in ("quiz","reel"):
+                    with self.assertRaisesRegex(ValueError,"EXAMS_GENERIC_MANUAL_REEL_HELD"):p.authorize_manual(after,initial=False)
+                    verify.assert_not_called()
+                    with self.assertRaisesRegex(ValueError,"EXAMS_GENERIC_MANUAL_REEL_HELD"):
+                        p.authorize_manual(after)
+                else:
+                    self.assertEqual(p.authorize_manual(after),e)
+                    verify.assert_called_once_with(e)
+                meta.assert_not_called();state.assert_not_called()
     def test_manual_disabled_or_wrong_mode_before_meta(self):
         with patch.object(p,"main_context"),patch.object(p,"manual_event",return_value=None) as gate:
-            with patch.dict(os.environ,{},clear=True),self.assertRaises(RuntimeError):p.authorize_manual(dt.datetime.now(p.TZ))
+            with patch.dict(os.environ,{},clear=True),self.assertRaises(RuntimeError):p.authorize_manual(dt.datetime(2027,1,1,12,0,tzinfo=p.TZ))
             gate.assert_not_called()
             with patch.dict(os.environ,{"EXAMS_IG_PUBLISH_ENABLED":"true","EXAMS_IG_TOKEN_SOURCE":"dedicated"},clear=True),self.assertRaises(RuntimeError):p.authorize_manual(dt.datetime.now(p.TZ))
 

@@ -17,7 +17,7 @@ from urllib import request,error,parse
 from zoneinfo import ZoneInfo
 from publisher import Meta, NoRedirect, run_git, validate_public_images, write_media, DEFAULT_API_VERSION
 from bank import program, CRONS, SLOTS, NEW_SLOTS, THREE_REEL_SLOTS, SCHEDULE_CUTOVER, THREE_REELS_CUTOVER, slots_for, format_for, choose, history_dates
-from exams_recovery_event import event_mode, require_nominal_slot_open
+from exams_recovery_event import event_mode, require_nominal_slot_open, require_generic_manual_open
 from priority import TOPICS
 from reels import timed_plan, concept_plan, encode, reel_caption, MCQ_SECONDS, CONCEPT_SECONDS
 from ai import prepare
@@ -150,6 +150,7 @@ def authorize_manual(now,initial=False):
         raise RuntimeError("Exams publishing disabled or dedicated token not selected.")
     event=manual_event("exams",now,initial=initial)
     if event is None:raise RuntimeError("Not an Exams manual command.")
+    require_generic_manual_open(now,event.command)
     verify_live_manual(event)
     return event
 

@@ -95,6 +95,21 @@ class DailyGateTests(unittest.TestCase):
             data=recovery();data["comment"].update(body=f"reel-recover 2027-01-02 {hour:02d}",created_at=stamp.isoformat(),updated_at=stamp.isoformat())
             with self.assertRaisesRegex(ValueError,"NURSING_NOMINAL_REEL_HELD"):
                 validate(data,stamp,RECOVER_ENV)
+    def test_generic_manual_reels_held_on_actual_jan2_including_late_comment(self):
+        env={**RECOVER_ENV,"GITHUB_ACTOR_ID":str(OWNER_ID)}
+        for command in ("quiz","reel"):
+            before=dt.datetime(2027,1,1,23,59,tzinfo=TZ)
+            data=recovery();data["issue"]["number"]=800
+            stamp=(before-dt.timedelta(minutes=1)).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            data["comment"].update(body=command,created_at=stamp,updated_at=stamp)
+            self.assertEqual(validate(data,before,env).mode,"manual")
+            after=before+dt.timedelta(minutes=2)
+            with self.assertRaisesRegex(ValueError,"NURSING_GENERIC_MANUAL_REEL_HELD"):
+                validate(data,after,env,initial=False)
+            fresh=after.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            data["comment"].update(created_at=fresh,updated_at=fresh)
+            with self.assertRaisesRegex(ValueError,"NURSING_GENERIC_MANUAL_REEL_HELD"):
+                validate(data,after,env)
     def test_wrong_runner_context_rejected(self):
         for key,val in (("GITHUB_EVENT_NAME","workflow_dispatch"),("GITHUB_EVENT_NAME","push"),
                         ("GITHUB_EVENT_NAME","pull_request"),("GITHUB_REF","refs/heads/other"),
