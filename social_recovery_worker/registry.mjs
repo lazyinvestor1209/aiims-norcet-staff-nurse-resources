@@ -11,6 +11,8 @@ export const CUTOVER = Date.parse(CUTOVER_DAY+"T00:00:00+05:30");
 // The old nominal schedule stays authoritative through 30 December, including catch-up.
 export const SCHEDULE_CUTOVER_DAY = "2026-12-31";
 export const THREE_REELS_CUTOVER_DAY = "2027-01-01";
+// Match both held publisher VOICE_RELEASE_DATE constants.
+export const VOICE_RELEASE_DAY = "9999-12-31";
 // Temporary quality hold applies to actual IST day, never rewrites slot keys.
 export const QUALITY_HOLD_DAY="2027-01-02";
 export const QUALITY_HOLD=Date.parse(QUALITY_HOLD_DAY+"T00:00:00+05:30");
@@ -30,16 +32,23 @@ export const ROUTES = Object.freeze([
     "carousel", [6,13,18], [7,13], [10], "sarkaripe-instagram-carousels.yml", "805a02be1de2ae81efdad40277215912fa5e7e69",
     "social_carousel/recovery_event.py", "9766cdc595d6df05359acd52243162776fd08dea"),
   make("nursing-reel", "nursing", 820, "reel-recover", "sarkaripe-social-publisher-state",
-    "reel", [7,20,22], [6,18,20,22], [6,16,20], "sarkaripe-instagram-daily-reels.yml", "ca01cd44849c069a45f0ac0b8dead453cb85712c",
-    "social_carousel/daily_reel_event.py", "48843f1e5ec83f3594c8955f5935327c740abfba"),
+    "reel", [7,20,22], [6,18,20,22], [6,16,20], "sarkaripe-instagram-daily-reels.yml", "5372392e93b73e96f8ac59796ee6145351621c6b",
+    "social_carousel/daily_reel_event.py", "e2ee1191c3a2acb5cafed023558284e531eab4f5"),
   make("exams", "exams", 886, "exams-recover", "sarkaripe-exams-publisher-state",
-    "mixed", [6,10,14,18], [6,10,14,18,20,22], [6,10,16,20], "sarkaripe-exams-instagram.yml", "e3b1adcbca003633b5247bf4af2f5161a7a211e7",
-    "social_exams/exams_recovery_event.py", "bbd99f418025aae8160920e5de69cc6a8e593619"),
+    "mixed", [6,10,14,18], [6,10,14,18,20,22], [6,10,16,20], "sarkaripe-exams-instagram.yml", "8292940dea6058556451fe6a6f62565e1dff12cd",
+    "social_exams/exams_recovery_event.py", "d58ceb40a98e3813a39f2a13f1d91360ddb44f81"),
 ]);
 const SHA = /^[a-f0-9]{40}$/;
 const OFFSET=330*60_000,DAY_MS=86_400_000;
 export const ACCOUNTS=Object.freeze(["nursing","exams"]);
 export const routeHours=(route,day)=>day<SCHEDULE_CUTOVER_DAY?route.legacyHours:day<THREE_REELS_CUTOVER_DAY?route.middleHours:route.hours;
+export function voiceRequired(slot,now){
+  if(!Number.isFinite(now))throw new Error("voice-clock-invalid");
+  const actualDay=new Date(now+OFFSET).toISOString().slice(0,10);
+  if(actualDay<THREE_REELS_CUTOVER_DAY||actualDay<VOICE_RELEASE_DAY)return false;
+  if(slot.route.account==="nursing")return slot.route.kind==="reel";
+  return (slot.day<SCHEDULE_CUTOVER_DAY?[10,18]:slot.day<THREE_REELS_CUTOVER_DAY?[6,18,20,22]:[6,16,20]).includes(slot.hour);
+}
 export const requiresPairedParent=(day,hour)=>day<SCHEDULE_CUTOVER_DAY&&hour===7;
 function slotFor(route,day,hour){
   const hh=String(hour).padStart(2,"0");

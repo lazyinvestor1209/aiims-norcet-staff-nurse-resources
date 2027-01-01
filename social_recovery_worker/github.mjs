@@ -1,5 +1,5 @@
 import {CONTRACTS,contractPaths,contractDigest} from "./contract.mjs";
-import {REPO, REPO_ID, OWNER, OWNER_ID, ROUTES, isSha, ASSET_IDS, HELPER_SHA, SCHEDULE_CUTOVER_DAY, THREE_REELS_CUTOVER_DAY,QUALITY_HOLD_DAY,qualityHeld} from "./registry.mjs";
+import {REPO, REPO_ID, OWNER, OWNER_ID, ROUTES, isSha, ASSET_IDS, HELPER_SHA, SCHEDULE_CUTOVER_DAY, THREE_REELS_CUTOVER_DAY, voiceRequired, QUALITY_HOLD_DAY, qualityHeld} from "./registry.mjs";
 const API="https://api.github.com";
 const MAX_JSON=5*1024*1024;
 const object=x=>x && typeof x==="object" && !Array.isArray(x);
@@ -24,7 +24,16 @@ export const PRE_QUALITY_HOLD_APPROVAL_KEYS=Object.freeze({
  "nursing-reel":"ca01cd44849c069a45f0ac0b8dead453cb85712c:d4e4663c817e84deb4b3d5ab00c21fd5a203fc57:3bca4a1c5655bd4aa0e86257f4f7789ac46c34f6:852599c1f24904e1b6018edc472f93d7b3e60bd05921d8b1b31d666766c0e125:b713ba946f1a719154e88ff25ce78565bb14827c83ff1462fc27745d70adc029:01e8ad04f8d6e25681ba5990985b88874b363db38fc6a9ff6539bae9261f0799:a24e7a09ef3764b99286c6ca831013cb13170a79645e029c47e72c8f03d5f905",
  "exams":"e3b1adcbca003633b5247bf4af2f5161a7a211e7:753a1d9a4b4746426cd2af939a234bbb055bc57a:3bca4a1c5655bd4aa0e86257f4f7789ac46c34f6:7245826b234e13f68fb9077ad7c740736ddbde5eadf13cbd57f33af85c88b459:38df308e5c0cbcb8bcaab0f5603ee01d541bbf46dfda6b7721186db201b6337a:05a0504b7dac16aafe88156d3354ccd5fce444dcc1631feec42d57712d422f0e"
 });
-export const approvedPriorKey=(slot,key)=>key===approvalKey(slot.route)||(slot.day<QUALITY_HOLD_DAY&&key===PRE_QUALITY_HOLD_APPROVAL_KEYS[slot.route.id])||(slot.day<THREE_REELS_CUTOVER_DAY&&key===MIDDLE_APPROVAL_KEYS[slot.route.id])||(slot.day<SCHEDULE_CUTOVER_DAY&&key===LEGACY_APPROVAL_KEYS[slot.route.id]);
+// Exact current-main quality-hold contract: legitimate existing carousel
+// retry proof remains recognizable after this code-only held integration.
+// The current source pins, exact original run/claim and actual quality hold
+// still apply; this is not authorization to dispatch a held Reel.
+export const QUALITY_HOLD_APPROVAL_KEYS=Object.freeze({
+  "nursing-carousel": "805a02be1de2ae81efdad40277215912fa5e7e69:9766cdc595d6df05359acd52243162776fd08dea:3bca4a1c5655bd4aa0e86257f4f7789ac46c34f6:852599c1f24904e1b6018edc472f93d7b3e60bd05921d8b1b31d666766c0e125:b713ba946f1a719154e88ff25ce78565bb14827c83ff1462fc27745d70adc029:01e8ad04f8d6e25681ba5990985b88874b363db38fc6a9ff6539bae9261f0799:a24e7a09ef3764b99286c6ca831013cb13170a79645e029c47e72c8f03d5f905",
+  "nursing-reel": "ca01cd44849c069a45f0ac0b8dead453cb85712c:48843f1e5ec83f3594c8955f5935327c740abfba:3bca4a1c5655bd4aa0e86257f4f7789ac46c34f6:852599c1f24904e1b6018edc472f93d7b3e60bd05921d8b1b31d666766c0e125:b713ba946f1a719154e88ff25ce78565bb14827c83ff1462fc27745d70adc029:01e8ad04f8d6e25681ba5990985b88874b363db38fc6a9ff6539bae9261f0799:a24e7a09ef3764b99286c6ca831013cb13170a79645e029c47e72c8f03d5f905",
+  "exams": "e3b1adcbca003633b5247bf4af2f5161a7a211e7:bbd99f418025aae8160920e5de69cc6a8e593619:3bca4a1c5655bd4aa0e86257f4f7789ac46c34f6:f275112f3dbe64d5509430a34457b90e6792bd767beb2f9695d8a2b97c96e013:38df308e5c0cbcb8bcaab0f5603ee01d541bbf46dfda6b7721186db201b6337a:05a0504b7dac16aafe88156d3354ccd5fce444dcc1631feec42d57712d422f0e"
+});
+export const approvedPriorKey=(slot,key)=>key===approvalKey(slot.route)||key===QUALITY_HOLD_APPROVAL_KEYS[slot.route.id]||(slot.day<QUALITY_HOLD_DAY&&key===PRE_QUALITY_HOLD_APPROVAL_KEYS[slot.route.id])||(slot.day<THREE_REELS_CUTOVER_DAY&&key===MIDDLE_APPROVAL_KEYS[slot.route.id])||(slot.day<SCHEDULE_CUTOVER_DAY&&key===LEGACY_APPROVAL_KEYS[slot.route.id]);
 export class Closed extends Error {
   constructor(code) { super(code); this.code=code; }
 }
@@ -115,7 +124,8 @@ export class GitHub {
       fail("workflow-inactive-or-mismatched");
     return workflow.id;
   }
-  async variables(route) {
+  async variables(slot,now) {
+    const route=slot.route;
     const {value,next}=await this.request(repoPath+"/actions/variables?per_page=100");
     if(next||!object(value)||!Array.isArray(value.variables)||value.total_count!==value.variables.length||
        value.variables.some(v=>!object(v)||typeof v.name!=="string"||typeof v.value!=="string")||
@@ -129,6 +139,11 @@ export class GitHub {
       if(!["","true"].includes(vars.get("IG_PUBLISH_ENABLED")??"")||
          (route.kind==="reel"&&!["","true"].includes(vars.get("IG_REEL_PUBLISH_ENABLED")??""))||
          vars.get("IG_USER_ID")!==ASSET_IDS.nursing) fail("publisher-paused-or-unconfigured");
+    }
+    if(voiceRequired(slot,now)){
+      const ready=route.account==="nursing"?vars.get("IG_VOICE_FREE_TIER_VERIFIED")==="true"&&vars.get("IG_VOICE_PROJECT_ISOLATED")==="true"&&vars.get("IG_API_VERSION")==="v27.0":
+        vars.get("EXAMS_VOICE_ENABLED")==="true"&&vars.get("EXAMS_VOICE_FREE_TIER_VERIFIED")==="true"&&vars.get("EXAMS_VOICE_PROJECT_ISOLATED")==="true"&&(vars.get("EXAMS_IG_API_VERSION")||vars.get("IG_API_VERSION"))==="v27.0";
+      if(!ready)fail("voice-config-pending");
     }
   }
   async ledger(branch,head) {

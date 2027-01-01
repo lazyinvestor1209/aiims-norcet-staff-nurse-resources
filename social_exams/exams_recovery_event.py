@@ -59,7 +59,7 @@ def validate(payload,now,environ,initial=True):
         if not 0<=elapsed<=(10 if initial else 30)*60 or not EXTRA_START<=stamp<=local<=EXTRA_END:
             raise ValueError("One-off Exams command outside approved window.")
         return ("extra",EXTRA_DAY.isoformat()+"-extra",6)
-    match=re.fullmatch(r"exams-recover ([0-9]{4}-[0-9]{2}-[0-9]{2}) (06|10|14|16|18|20|22)",body) if isinstance(body,str) else None
+    match=re.fullmatch(r"exams-recover ([0-9]{4}-[0-9]{2}-[0-9]{2}) (06|10|14|16|18|19|20|22)",body) if isinstance(body,str) else None
     if match is None:
         raise ValueError("Exams owner command rejected.")
     try: day=dt.date.fromisoformat(match.group(1)); hour=int(match.group(2))
