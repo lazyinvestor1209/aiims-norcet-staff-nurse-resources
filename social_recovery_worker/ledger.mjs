@@ -45,7 +45,17 @@ export function slotStatus(ledger,slot) {
   // A verified publication takes precedence; no retry/comment may follow an unresolved attempt.
   const voice=Object.hasOwn(ledger,"voice_attempts")?ledger.voice_attempts:{};
   for(const key of keys)if(verified(key,ledger.slots[key],account))return "already-published";
-  if(!obj(voice)||Object.values(voice).some(e=>!reservation(e)))return "ledger-invalid";
+  if(!obj(voice))return "ledger-invalid";
+  const totals={};
+  for(const [key,e] of Object.entries(voice)){
+    const m=(account==="nursing"?/^(?:reel-)?(\d{4}-\d\d-\d\d)-(?:\d\d|manual-nursing-[1-9]\d*)$/:/^(\d{4}-\d\d-\d\d)-(?:\d{4}|manual-exams-[1-9]\d*|extra)$/).exec(key);
+    if(!m||!isoDay(m[1])||!reservation(e))return "ledger-invalid";
+    const parts=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date(e.reserved_at));
+    const ymd=["year","month","day"].map(t=>parts.find(p=>p.type===t)?.value).join("-");
+    if(ymd!==e.provider_day)return "ledger-invalid";
+    totals[e.provider_day]=(totals[e.provider_day]??0)+e.calls;
+    if(totals[e.provider_day]>7)return "ledger-invalid";
+  }
   const voiceKeys=account==="nursing"?[...keys,...keys.map(k=>k.startsWith("reel-")?k.slice(5):"reel-"+k)]:keys;
   if(voiceKeys.some(k=>Object.hasOwn(voice,k)))return "voice-attempt-pending";
   // Nominal cross-kind aliases cannot authorize a duplicate. Only the scheduled kind can prove completion.
