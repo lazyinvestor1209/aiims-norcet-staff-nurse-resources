@@ -20,6 +20,23 @@ from html import unescape
 
 
 class PackagingTest(unittest.TestCase):
+    def test_public_credential_audit_blocks_without_logging_value(self):
+        from contextlib import redirect_stdout
+        from io import StringIO
+        from public_presentation import audit_public
+        with tempfile.TemporaryDirectory() as temp:
+            site = Path(temp)
+            (site / "index.html").write_text("<h1>Safe public page</h1>")
+            log = StringIO()
+            with redirect_stdout(log):
+                self.assertEqual(audit_public(site), 0)
+            synthetic = "gh" + "p_" + "x" * 36
+            (site / "sample.js").write_text(synthetic)
+            with redirect_stdout(log), self.assertRaises(RuntimeError):
+                audit_public(site)
+            self.assertNotIn(synthetic, log.getvalue())
+
+
     def test_public_snapshot_and_missing_source(self):
         with tempfile.TemporaryDirectory() as temp:
             site = Path(temp) / "website"
@@ -615,6 +632,9 @@ class SscLandingTest(unittest.TestCase):
                 self.assertIn(guides[chapter]['mistake'], unescape(html))
                 self.assertIn('Available practice topics', html)
                 self.assertIn('Reviewed references:', html)
+                self.assertEqual(html.count('href="https://ssc.gov.in/home/answer-key"'), 1)
+                self.assertIn('may be time-limited', html)
+                self.assertNotIn('pyq=1', html)
                 for qid in guides[chapter]["sampleIds"]:
                     q = by_id[qid]
                     self.assertEqual(q["chapterId"], chapter)

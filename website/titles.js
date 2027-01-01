@@ -23,7 +23,9 @@ const historicalBankVersions=Object.freeze({
  "Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-04-120.md":"Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-04-120-v2.md",
  "Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-05-120.md":"Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-05-120-v2.md",
  "Chapters/Endocrine-System/Mock-Tests/Endocrine-System-Mock-01-120.md":"Chapters/Endocrine-System/Mock-Tests/Endocrine-System-Mock-01-120-v2.md",
- "Chapters/Psychology-and-Sociology/Mock-Tests/Psychology-and-Sociology-Mock-01-120-Questions.md":"Chapters/Psychology-and-Sociology/Mock-Tests/Psychology-and-Sociology-Mock-01-120-Questions-v2.md"
+ "Chapters/Psychology-and-Sociology/Mock-Tests/Psychology-and-Sociology-Mock-01-120-Questions.md":"Chapters/Psychology-and-Sociology/Mock-Tests/Psychology-and-Sociology-Mock-01-120-Questions-v2.md",
+ "Chapters/Respiratory-System/MCQs/Day-01-Final-Mock-15.md":"Chapters/Respiratory-System/MCQs/Day-01-Final-Mock-15-v2.md",
+ "Chapters/Respiratory-System/MCQs/Day-03-Final-Mock-30.md":"Chapters/Respiratory-System/MCQs/Day-03-Final-Mock-30-v2.md"
 });
 // Explicit preserved-objective count for each history-safe successor. Zero means wholly original replacement.
 const historicalBankExpectedOverlap=Object.freeze({
@@ -48,7 +50,9 @@ const historicalBankExpectedOverlap=Object.freeze({
  "Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-04-120.md":0,
  "Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-05-120.md":0,
  "Chapters/Endocrine-System/Mock-Tests/Endocrine-System-Mock-01-120.md":0,
- "Chapters/Psychology-and-Sociology/Mock-Tests/Psychology-and-Sociology-Mock-01-120-Questions.md":120
+ "Chapters/Psychology-and-Sociology/Mock-Tests/Psychology-and-Sociology-Mock-01-120-Questions.md":120,
+ "Chapters/Respiratory-System/MCQs/Day-01-Final-Mock-15.md":12,
+ "Chapters/Respiratory-System/MCQs/Day-03-Final-Mock-30.md":29
 });
 function successorBankPath(p){return Object.hasOwn(historicalBankVersions,p)?historicalBankVersions[p]:null}
 function previousBankPath(p){return Object.keys(historicalBankVersions).find(k=>historicalBankVersions[k]===p)||null}

@@ -432,6 +432,8 @@ def build(site, guides_path=None):
                 f'<h2>Available practice topics</h2><ul>{topic_rows}</ul></div>'
                 f'<h2>How to revise {e(name)}</h2><p>{e(guide["revision"])}</p><h2>Common mistake to avoid</h2><p>{e(guide["mistake"])}</p>'
                 f'<p><strong>Reviewed references:</strong> {source_links}. The practice questions are original, not official previous-year papers.</p>'
+                f'<p>Previous-year paper access: {link("https://ssc.gov.in/home/answer-key", "SSC public answer-key announcements")}. '
+                'Access to official papers or response sheets may be time-limited. JustMockAI does not host exact official previous-year questions here or collect candidate login details.</p>'
                 f'<p>{link("../../mock-tests/", "SSC mock tests")} · {link("../../", "All SSC chapters")}</p>'
                 + (f'<h2>Related chapters</h2><ul>{nearby_links}</ul>' if nearby else ''))
         title, description = metadata(name, guide)
