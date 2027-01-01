@@ -858,7 +858,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original RRB Level 1 practice, not PYQ. DFCCIL official https://events.dfccil.com/about; no full-operational claim. CEN 09/2025 §14.1 p28; publication pending. Official syllabus: https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=28."
+      "reference": "Original RRB Level 1 practice, not PYQ. DFCCIL official https://events.dfccil.com/about; no full-operational claim. CEN 09/2025 §14.1 p28; publication pending. Official syllabus: https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=28. DFCCIL corporate plan p8 corroborates endpoints https://dfccil.com/images/uploads/img/Corporate-plan_-2020-2024_DP63.pdf#page=8."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -973,45 +973,45 @@
     "chapterId": "ga-economy",
     "topicId": "public-finance",
     "section": "general-awareness",
-    "objective": "Calculate fiscal deficit using expenditure components and excluding debt capital receipts",
+    "objective": "Identify asset-creation grants as the additional component of effective capital expenditure",
     "difficulty": "medium",
-    "text": "A hypothetical government reports revenue expenditure of ₹840 crore, capital expenditure of ₹260 crore, revenue receipts of ₹760 crore and non-debt capital receipts of ₹40 crore. Of its revenue expenditure, ₹45 crore is interest payments. What is its fiscal deficit?",
+    "text": "The Union Budget reports both capital expenditure and effective capital expenditure. Which additional category accounts for the difference between these two measures?",
     "options": [
-      "₹255 crore",
-      "₹80 crore",
-      "₹340 crore",
-      "₹300 crore"
+      "Interest payments on earlier borrowing",
+      "Salaries and pensions",
+      "Recovery of loans given earlier",
+      "Grants-in-aid for creation of capital assets"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. ₹255 crore = 300 − 45. That subtracts interest payments from the fiscal deficit and gives the primary deficit, not the fiscal deficit.\n\nB. Incorrect. ₹80 crore = ₹840 − ₹760; this is the revenue deficit alone. Fiscal deficit also accounts for capital expenditure and non-debt capital receipts.\n\nC. Incorrect. ₹340 crore = (₹840 + ₹260) − ₹760. This omits ₹40 crore of non-debt capital receipts, so it overstates the fiscal deficit.\n\nD. Correct. Fiscal deficit = total expenditure − total non-debt receipts. Expenditure = 840 + 260 = ₹1,100 crore. Non-debt receipts = 760 + 40 = ₹800 crore. Therefore deficit = 1,100 − 800 = ₹300 crore. Interest is already part of revenue expenditure and is not separately added or subtracted.",
+    "rationale": "A. Incorrect. Interest on earlier borrowing is not included in the additional asset-creation component.\n\nB. Incorrect. Salaries and pensions are routine revenue expenditure, not the additional asset-creation grant category.\n\nC. Incorrect. Loan recovery is a receipt, not expenditure.\n\nD. Correct. Effective capital expenditure adds grants provided for creating capital assets to direct capital expenditure.",
     "optionRationales": [
-      "₹255 crore = 300 − 45. That subtracts interest payments from the fiscal deficit and gives the primary deficit, not the fiscal deficit.",
-      "₹80 crore = ₹840 − ₹760; this is the revenue deficit alone. Fiscal deficit also accounts for capital expenditure and non-debt capital receipts.",
-      "₹340 crore = (₹840 + ₹260) − ₹760. This omits ₹40 crore of non-debt capital receipts, so it overstates the fiscal deficit.",
-      "Fiscal deficit = total expenditure − total non-debt receipts. Expenditure = 840 + 260 = ₹1,100 crore. Non-debt receipts = 760 + 40 = ₹800 crore. Therefore deficit = 1,100 − 800 = ₹300 crore. Interest is already part of revenue expenditure and is not separately added or subtracted."
+      "Interest on earlier borrowing is not included in the additional asset-creation component.",
+      "Salaries and pensions are routine revenue expenditure, not the additional asset-creation grant category.",
+      "Loan recovery is a receipt, not expenditure.",
+      "Effective capital expenditure adds grants provided for creating capital assets to direct capital expenditure."
     ],
     "translations": {
       "hi": {
-        "text": "एक काल्पनिक सरकार का राजस्व व्यय ₹840 करोड़, पूंजीगत व्यय ₹260 करोड़, राजस्व प्राप्तियाँ ₹760 करोड़ और गैर-ऋण पूंजीगत प्राप्तियाँ ₹40 करोड़ हैं। उसके राजस्व व्यय में ₹45 करोड़ ब्याज भुगतान है। राजकोषीय घाटा कितना है?",
+        "text": "केंद्रीय बजट में पूंजीगत व्यय और प्रभावी पूंजीगत व्यय दोनों बताए जाते हैं। इन दोनों मापों के अंतर में कौन-सी अतिरिक्त श्रेणी शामिल होती है?",
         "options": [
-          "₹255 करोड़",
-          "₹80 करोड़",
-          "₹340 करोड़",
-          "₹300 करोड़"
+          "पहले लिए गए ऋण पर ब्याज भुगतान",
+          "वेतन और पेंशन",
+          "पहले दिए गए ऋण की वसूली",
+          "पूंजीगत परिसंपत्तियों के निर्माण के लिए सहायता अनुदान"
         ],
         "optionRationales": [
-          "₹255 करोड़ = 300 − 45। राजकोषीय घाटे से ब्याज भुगतान घटाने पर प्राथमिक घाटा मिलता है, राजकोषीय घाटा नहीं।",
-          "₹80 करोड़ = ₹840 − ₹760। यह केवल राजस्व घाटा है। राजकोषीय घाटे में पूंजीगत व्यय और गैर-ऋण पूंजीगत प्राप्तियाँ भी शामिल होती हैं।",
-          "₹340 करोड़ = (₹840 + ₹260) − ₹760। इसमें ₹40 करोड़ की गैर-ऋण पूंजीगत प्राप्तियाँ नहीं घटाई गईं, इसलिए राजकोषीय घाटा अधिक दिखेगा।",
-          "राजकोषीय घाटा = कुल व्यय − कुल गैर-ऋण प्राप्तियाँ। कुल व्यय = 840 + 260 = ₹1,100 करोड़। गैर-ऋण प्राप्तियाँ = 760 + 40 = ₹800 करोड़। अतः घाटा = 1,100 − 800 = ₹300 करोड़। ब्याज राजस्व व्यय में पहले से शामिल है; उसे अलग से नहीं जोड़ना या घटाना है।"
+          "पहले लिए गए ऋण का ब्याज परिसंपत्ति निर्माण के अतिरिक्त हिस्से में नहीं आता।",
+          "वेतन और पेंशन सामान्य राजस्व व्यय हैं, परिसंपत्ति निर्माण के लिए अतिरिक्त अनुदान नहीं।",
+          "ऋण की वसूली प्राप्ति है, व्यय नहीं।",
+          "प्रभावी पूंजीगत व्यय में प्रत्यक्ष पूंजीगत व्यय के साथ पूंजीगत परिसंपत्तियों के निर्माण के लिए दिए गए सहायता अनुदान जोड़े जाते हैं।"
         ],
-        "rationale": "A. गलत। ₹255 करोड़ = 300 − 45। राजकोषीय घाटे से ब्याज भुगतान घटाने पर प्राथमिक घाटा मिलता है, राजकोषीय घाटा नहीं।\n\nB. गलत। ₹80 करोड़ = ₹840 − ₹760। यह केवल राजस्व घाटा है। राजकोषीय घाटे में पूंजीगत व्यय और गैर-ऋण पूंजीगत प्राप्तियाँ भी शामिल होती हैं।\n\nC. गलत। ₹340 करोड़ = (₹840 + ₹260) − ₹760। इसमें ₹40 करोड़ की गैर-ऋण पूंजीगत प्राप्तियाँ नहीं घटाई गईं, इसलिए राजकोषीय घाटा अधिक दिखेगा।\n\nD. सही। राजकोषीय घाटा = कुल व्यय − कुल गैर-ऋण प्राप्तियाँ। कुल व्यय = 840 + 260 = ₹1,100 करोड़। गैर-ऋण प्राप्तियाँ = 760 + 40 = ₹800 करोड़। अतः घाटा = 1,100 − 800 = ₹300 करोड़। ब्याज राजस्व व्यय में पहले से शामिल है; उसे अलग से नहीं जोड़ना या घटाना है।"
+        "rationale": "A. गलत। पहले लिए गए ऋण का ब्याज परिसंपत्ति निर्माण के अतिरिक्त हिस्से में नहीं आता।\n\nB. गलत। वेतन और पेंशन सामान्य राजस्व व्यय हैं, परिसंपत्ति निर्माण के लिए अतिरिक्त अनुदान नहीं।\n\nC. गलत। ऋण की वसूली प्राप्ति है, व्यय नहीं।\n\nD. सही। प्रभावी पूंजीगत व्यय में प्रत्यक्ष पूंजीगत व्यय के साथ पूंजीगत परिसंपत्तियों के निर्माण के लिए दिए गए सहायता अनुदान जोड़े जाते हैं।"
       }
     },
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original bilingual RRB Level 1 CBT practice, not an actual PYQ. Official CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. Ministry of Finance Union Budget at a Glance definition, p1 https://www.indiabudget.gov.in/budget2025-26/doc/Budget_at_Glance/bag1.pdf#page=1 ; Economic Survey fiscal deficit decomposition p90 https://www.indiabudget.gov.in/economicsurvey/doc/echapter.pdf#page=90 . Author source/solution and Hindi meaning check; independent bilingual content review passed; aggregate revised candidate, held for current-corpus and release review."
+      "reference": "Original RRB Level 1 practice, not PYQ. Official Budget at a Glance 2025-26 p1 https://www.indiabudget.gov.in/budget2025-26/doc/Budget_at_Glance/bag1.pdf#page=1 and Economic Survey 2025-26 p18 https://indiabudget.gov.in/economicsurvey/doc/eschapter/echap02.pdf#page=18. CEN 09/2025 §14.1 p28; publication pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"

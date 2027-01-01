@@ -31,7 +31,7 @@
       "difficult": 7
     }
   },
-  "oldIndependentReview": "Section peers solved all 100 keys and reviewed both languages and 800 option rationales at original evidence commit; 16 newly authored replacement rows deliberately have reviewed:false pending independent exact final review.",
+  "oldIndependentReview": "All 100 original rows independently checked sectionwise; final 17 replacement rows separately peer-reviewed, but reviewed:false intentionally retained until all-ref official gate and admission authorized. 83 unchanged or clarity-corrected original reviewed rows.",
   "replacements": {
     "s03": "Old-xylem waste",
     "s06": "Root pressure under low transpiration",
@@ -41,14 +41,15 @@
     "s21": "Reverberation reduction",
     "q23": "Ramp derived trig expression",
     "r07": "Nested negative syllogism",
-    "r10": "Range of feasible intersection, replacing previously identified duplicate fixed-count formula; prior corpus has min-only example, investigate exact objective distinction in independent final review",
+    "r10": "Data sufficiency via common additive term in two strict inequalities, replacing overlap-range (which shared minimum-only objective)",
     "r14": "Two-axis fold and unpierced cells",
     "r26": "Immediate adjacency scheduling",
     "g04": "Nilgiri traction",
     "g08": "Kolleru flood balancing",
     "g12": "National Soil Resources Atlas scale",
     "g17": "Western DFC endpoint pair",
-    "g18": "CATCH 2.0 clinical domain, no answer cue"
+    "g18": "CATCH 2.0 clinical domain, no answer cue",
+    "g20": "Effective capital expenditure includes grants-in-aid for capital asset creation, replacing duplicated fiscal-deficit calculation found in all-ref Hindi corpus."
   },
   "corrections": [
     "q15 explicit minimum",
@@ -93,14 +94,14 @@
   },
   "runtimeCheck": "Existing Railway catalog validator rejected held rows as designed. A temporary in-memory structure-only copy with reviewed flags set for testing (not source) passed validation and bilingual strict attempt with 1 correct,1 wrong,98 blank: scoreThirds=2; no persistent admission.",
   "releaseBlockers": [
-    "Independent exact-text content and Hindi review of replacement rows and corrected source citations",
-    "All-reference and current-corpus semantic decision evidence, including concurrent held full papers and own-lineage treatment",
-    "No public catalog registration; root approval and exact current CI/release gates required"
+    "Unmodified official all-ref gate is red for same logical historical self/paired locale; root review provenance-aware test-only proposal must not weaken distinct-question checks.",
+    "Fresh current exact-head all-ref snapshot and semantic review as concurrent refs advance.",
+    "No public catalog registration, independent final CI and root approval required."
   ],
   "candidateBlobs": [
     {
       "f": "science.json",
-      "sha": "ce5cca9f51a9c2cf1fb5334deed06bb92af489db"
+      "sha": "db069991a8cfdff99beec68e52b7b599044baee0"
     },
     {
       "f": "quant.json",
@@ -108,11 +109,11 @@
     },
     {
       "f": "reasoning.json",
-      "sha": "11f43dbe28e4b61739e43af5cd0028eb63641c7e"
+      "sha": "3c7f9ca969fe592b71caaa03c544512ccd290394"
     },
     {
       "f": "general-awareness.json",
-      "sha": "f0cca275118a78a77928801f1c55e4aed2c2c997"
+      "sha": "eec62d7f0628e4aa642e70a3019011bb77bfb71e"
     },
     {
       "f": "manifest.json",
@@ -123,5 +124,56 @@
       "sha": "1a7d050c189c74c2b74d1ea00d3d4b71e9a808f3"
     }
   ],
-  "independentReviewProgress": "Science and GA replacement author's readback factual and language QA passed on d25db64c7; independent exact review still required. This follow-up only fixes S09 Hindi grammar and retains held flags."
+  "independentReviewProgress": "Independent S/GA (11 items, 88 option rationales) peer PASS on a6a89b38. Q/R (5 initial items, 40 rationales) peer PASS on d25db64c7; R10 data sufficiency replacement separately independently solved and bilingual rationale PASS. G20 effective capex replacement independently verified against official Budget at a Glance 2025-26 p1/p3 and Economic Survey 2025-26 p18 and all 8 rationale cells. All 17 held flags retained. Added corroboration for S03 and G17 official source facts.",
+  "allReferenceDiagnostics": {
+    "snapshotRefCount": 2553,
+    "uniqueHeadCount": 1428,
+    "refSnapshotSha256": "317b068e28dbb3c120f4ea15ca5157762ebcecfe248dc03a51dd2032dd311b8e",
+    "officialGate": {
+      "exactCandidateHead": "a6a89b38d0c95f89c87c8d39e3c8821494d46dfe",
+      "exitCode": 1,
+      "fileVersions": 8329,
+      "existingStems": 94270,
+      "candidateLocales": 200,
+      "unreadableJson": 0,
+      "hits": 165,
+      "firstHitsSamePriorM02Evidence": 164,
+      "pairedG12LocalesSameOptionHit": 1,
+      "reportSha256": "d05cbaff4a6d632845be00629f1a7442648e5b18a23f7d34b0cd982ae8c7b170",
+      "status": "RED; not a release pass"
+    },
+    "supplementaryAllMatch": {
+      "fileVersions": 8333,
+      "rows": 157160,
+      "unreadable": 0,
+      "allMatchRecords": 1341,
+      "allSameLogicalM02IdAndKnownLineagePath": true,
+      "unrelatedOrUnresolved": 0,
+      "internalDifferentLogicalId": 0,
+      "reportSha256": "2031e4c87cd7a0cc0e490e3746435b8b9727ea36585eaab1382ff64cae1a954f",
+      "status": "diagnostic only; same paper lineage preserved"
+    },
+    "historicalComparator": {
+      "distinctRows": 108205,
+      "uniqueStems": 59369,
+      "exactMaskedOptionHitsAllItemsBeforeFinalG20": 0,
+      "newR10Nearest": {
+        "en": 0.367,
+        "hi": 0.328,
+        "verdict": "different ordinal weight or equal-group calculations"
+      },
+      "g20ReplacedAfterSemanticHit": "Drafts/SSC/GovPrep-Import-2026-12-30/fixed-mock/005.json repeated fiscal deficit objective. New effective capex source and calculation-free classification distinct.",
+      "newG20TargetedRows": 251,
+      "newG20ExactHits": {
+        "en": 0,
+        "hi": 0
+      },
+      "newG20Nearest": {
+        "en": 0.2521,
+        "hi": 0.2639,
+        "verdict": "different objectives"
+      },
+      "status": "Snapshot scope only; fresh exact-head all-ref and independent release decision required."
+    }
+  }
 }

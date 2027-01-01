@@ -461,23 +461,23 @@
   {
     "id": "rrb:level1-cbt-m02-r10",
     "chapterId": "reasoning-logical",
-    "topicId": "venn-diagram",
-    "objective": "Infer maximum and minimum intersection from two group totals and universe size",
+    "topicId": "data-sufficiency",
+    "objective": "Determine whether two inequalities with a shared additive term are jointly sufficient",
     "difficulty": "medium",
-    "text": "Among 48 application forms, 28 include a photograph and 25 include a signature. No other information is given. What are the smallest and largest possible numbers of forms that include both?",
+    "text": "Three boxes P, Q and R have positive weights in kilograms. Is P heavier than R? I. P and Q together weigh more than 40 kg. II. Q and R together weigh less than 40 kg. Which statement or combination is sufficient?",
     "options": [
-      "0 and 25",
-      "5 and 25",
-      "5 and 28",
-      "14 and 28"
+      "I alone",
+      "I and II together but neither alone",
+      "II alone",
+      "Neither alone nor together"
     ],
     "optionRationales": [
-      "An overlap of zero would require 28+25=53 different forms, more than 48.",
-      "At least 28+25−48=5 must overlap. At most all 25 signed forms can also have photographs; both limits are achievable.",
-      "The overlap cannot exceed 25, the smaller group.",
-      "There is no evidence for a minimum of 14; 28 exceeds the smaller group."
+      "I gives P+Q>40 but R can be heavier or lighter than P.",
+      "Together P+Q>40>Q+R, so subtract Q to obtain P>R. Each statement alone leaves the other weight unknown.",
+      "II gives Q+R<40 but P can be heavier or lighter than R.",
+      "Taking both inequalities together establishes P>R."
     ],
-    "rationale": "A. Incorrect. An overlap of zero would require 28+25=53 different forms, more than 48.\n\nB. Correct. At least 28+25−48=5 must overlap. At most all 25 signed forms can also have photographs; both limits are achievable.\n\nC. Incorrect. The overlap cannot exceed 25, the smaller group.\n\nD. Incorrect. There is no evidence for a minimum of 14; 28 exceeds the smaller group.",
+    "rationale": "A. Incorrect. I gives P+Q>40 but R can be heavier or lighter than P.\n\nB. Correct. Together P+Q>40>Q+R, so subtract Q to obtain P>R. Each statement alone leaves the other weight unknown.\n\nC. Incorrect. II gives Q+R<40 but P can be heavier or lighter than R.\n\nD. Incorrect. Taking both inequalities together establishes P>R.",
     "answer": 1,
     "reviewed": false,
     "source": {
@@ -492,20 +492,20 @@
     "section": "reasoning",
     "translations": {
       "hi": {
-        "text": "48 आवेदन फॉर्म में 28 में फोटो और 25 में हस्ताक्षर हैं। और कोई जानकारी नहीं है। दोनों वाले फॉर्म की न्यूनतम और अधिकतम संभव संख्या क्या है?",
+        "text": "तीन डिब्बों P, Q और R का वजन धनात्मक है और किलोग्राम में है। क्या P का वजन R से अधिक है? I. P और Q का कुल वजन 40 किलोग्राम से अधिक है। II. Q और R का कुल वजन 40 किलोग्राम से कम है। कौन-सा कथन या कथनों का संयोजन पर्याप्त है?",
         "options": [
-          "0 और 25",
-          "5 और 25",
-          "5 और 28",
-          "14 और 28"
+          "केवल I",
+          "I और II दोनों साथ में, पर कोई अकेला नहीं",
+          "केवल II",
+          "न अकेले और न दोनों साथ में"
         ],
         "optionRationales": [
-          "दोनों में एक भी समान न हो तो 28+25=53 अलग फॉर्म चाहिए, जबकि कुल 48 हैं।",
-          "कम से कम 28+25−48=5 फॉर्म दोनों में होंगे। अधिकतम सभी 25 हस्ताक्षर वाले फॉर्म में फोटो भी हो सकती है; दोनों सीमाएँ संभव हैं।",
-          "दोनों की संख्या छोटे समूह 25 से अधिक नहीं हो सकती।",
-          "14 न्यूनतम होने का आधार नहीं है; 28 छोटे समूह से अधिक है।"
+          "I से P+Q>40 पता चलता है, लेकिन R का वजन P से अधिक भी हो सकता है और कम भी।",
+          "दोनों से P+Q>40>Q+R मिलता है। Q घटाने पर P>R। कोई एक कथन अकेले दूसरे वजन की जानकारी नहीं देता।",
+          "II से Q+R<40 पता चलता है, लेकिन P का वजन R से अधिक भी हो सकता है और कम भी।",
+          "दोनों असमानताओं से P>R निश्चित है।"
         ],
-        "rationale": "A. गलत। दोनों में एक भी समान न हो तो 28+25=53 अलग फॉर्म चाहिए, जबकि कुल 48 हैं।\n\nB. सही। कम से कम 28+25−48=5 फॉर्म दोनों में होंगे। अधिकतम सभी 25 हस्ताक्षर वाले फॉर्म में फोटो भी हो सकती है; दोनों सीमाएँ संभव हैं।\n\nC. गलत। दोनों की संख्या छोटे समूह 25 से अधिक नहीं हो सकती।\n\nD. गलत। 14 न्यूनतम होने का आधार नहीं है; 28 छोटे समूह से अधिक है।"
+        "rationale": "A. गलत। I से P+Q>40 पता चलता है, लेकिन R का वजन P से अधिक भी हो सकता है और कम भी।\n\nB. सही। दोनों से P+Q>40>Q+R मिलता है। Q घटाने पर P>R। कोई एक कथन अकेले दूसरे वजन की जानकारी नहीं देता।\n\nC. गलत। II से Q+R<40 पता चलता है, लेकिन P का वजन R से अधिक भी हो सकता है और कम भी।\n\nD. गलत। दोनों असमानताओं से P>R निश्चित है।"
       }
     }
   },
