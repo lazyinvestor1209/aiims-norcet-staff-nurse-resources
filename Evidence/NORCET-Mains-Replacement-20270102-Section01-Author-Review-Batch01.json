@@ -7,10 +7,10 @@
   "section": 1,
   "plannedSectionSize": 40,
   "plannedFullPaperSize": 160,
-  "authoredCandidates": 8,
+  "authoredCandidates": 6,
   "publishedScoredQuestionCount": 0,
   "language": "en",
-  "sourceReview": "Exact source pages/sections read and original question logic plus four distinct rationales prepared; independent clinical and coaching review pending. No clinical procedure/dose instructions.",
+  "sourceReview": "Exact sources reviewed; independent review identified two semantic collisions and five wording/safety revisions. Two items removed; revised exact head requires independent recheck. No procedural or medication dose instruction.",
   "comparison": {
     "snapshot": "5226d792691b57c14a58ff180bd25a32548862fd",
     "coverage": {
@@ -43,6 +43,14 @@
       {
         "objectiveId": "S1-39",
         "reason": "Professional-Ethics-Law-and-Informatics-Topic-Wise-Starter existing request for test results with unclear authorization tests same disclosure decision."
+      },
+      {
+        "objectiveId": "S1-04",
+        "reason": "Exact targeted search identified same leg muscle contraction/venous return mechanism in Anatomy-and-Physiology/MCQs/30-Integrated-Physiology-Metabolism-and-Exercise-20-MCQs.md Q2; repeated Anatomy-and-Physiology Mock01 Q23."
+      },
+      {
+        "objectiveId": "S1-40",
+        "reason": "Independent review identified same discharge skill remediation and return demonstration decision in Nursing-Foundations/MCQs/18-Admission-Transfer-and-Discharge-20-MCQs.md Q6, despite different device and verbal-recall cue."
       }
     ],
     "independentReviewRequired": true
@@ -54,21 +62,21 @@
       "topic": "Ambiguous dose representation in electronic display",
       "stem": "During medication reconciliation in a ward, the nurse sees an insulin prescription displayed with the letter U directly after the dose. On the small screen the final character resembles a digit. The patient is stable and the medication has not been prepared. Which action best removes the ambiguity before administration?",
       "options": {
-        "A": "Ask the prescriber to confirm and enter the dose with the word units written in full.",
-        "B": "Ask a second nurse to agree which digit the display resembles.",
-        "C": "Use the patient's previous dose without checking the current prescription.",
-        "D": "Convert the displayed figure to a volume without first clarifying the ordered dose."
+        "A": "Confirm the intended amount with the prescriber and obtain a corrected order using the word units.",
+        "B": "Enlarge the display and have a second nurse independently read the same entry.",
+        "C": "Compare the current entry with the previous medication-administration record and use the previous amount.",
+        "D": "Check the available insulin concentration and resolve the ambiguity by calculating the corresponding volume."
       },
       "answer": "A",
       "rationales": {
-        "A": "An explicit unit designation and verified order prevent a character from being interpreted as part of the number.",
-        "B": "Two people may make the same reading error; agreement is not confirmation of the intended dose.",
-        "C": "A previous order cannot establish the amount intended in a new ambiguous order.",
-        "D": "A volume calculation requires an unambiguous prescribed quantity and known product concentration."
+        "A": "A corrected, explicit order confirms the amount intended and removes an error-prone unit abbreviation before preparation.",
+        "B": "Larger display text and another reader may help resolve a visibility problem, but neither confirms what the prescriber intended or corrects the abbreviation.",
+        "C": "Previous administrations can help identify discrepancies, but they cannot establish the dose intended in this order.",
+        "D": "Product concentration is needed for an appropriate volume calculation where relevant; it cannot resolve uncertainty about the prescribed amount."
       },
       "source": {
         "url": "https://www.ismp.org/system/files/resources/2021-02/Error%20Prone%20Abbreviations%202021_0.pdf#page=1",
-        "sourceScope": "ISMP 2021 error-prone abbreviations, U/u table: risk of numeric or volume misinterpretation; spell out units. No dose or preparation directions."
+        "sourceScope": "ISMP 2021 error-prone abbreviations, U/u table: risk of numeric or volume misinterpretation; spell out units. No dose or preparation directions. ISMP adult subcutaneous insulin guideline p15 confirms electronic display misinterpretation: https://www.ismp.org/sites/default/files/attachments/2018-09/ISMP138D-Insulin%20Guideline-090718.pdf#page=15. The updated 2024 list p7 also recommends spacing dose and unit: https://www.ismp.org/system/files/resources/2024-04/ISMP_ErrorProneAbbreviation_List.pdf#page=7."
       },
       "scenario": true,
       "origin": "original-practice",
@@ -106,70 +114,8 @@
             "similarity": 0.122
           }
         ],
-        "authorDistinction": "Nearest comparator is an inappropriate suppository after surgery, clopidogrel interaction or unsubmitted order; this tests unsafe typography of units, not indication, arithmetic, formulation concentration or drug interaction.",
-        "status": "preliminary author comparison only; independent semantic audit required"
-      }
-    },
-    {
-      "objectiveId": "S1-04",
-      "chapter": "Anatomy-and-Physiology",
-      "topic": "Mechanism of venous flow during calf muscle contraction",
-      "stem": "A nurse demonstrates ankle movements to a patient who is permitted to exercise in bed. During the demonstration a student asks how repeated calf contractions can help move blood in leg veins even though there is no local heart-like pump. Which explanation is most accurate?",
-      "options": {
-        "A": "The contractions lower venous pressure throughout the calf and draw arterial blood directly into the veins.",
-        "B": "Veins compress during muscle contraction, and their one-way valves help direct blood centrally.",
-        "C": "The calf muscles temporarily open connections that bypass all superficial and deep vessels.",
-        "D": "The exercise causes venous valves to actively contract and propel blood without muscle pressure."
-      },
-      "answer": "B",
-      "rationales": {
-        "A": "External muscle compression locally increases pressure rather than lowering it throughout the calf.",
-        "B": "Calf muscles compress nearby venous segments while valves limit reverse movement; this favors return toward the heart.",
-        "C": "Normal venous return uses connected vascular pathways; bypassing all leg vessels is not the mechanism.",
-        "D": "Valves respond passively to pressure differences and are not independent muscular pumps."
-      },
-      "source": {
-        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance",
-        "sourceScope": "Section 20.2 skeletal muscle pump and venous valves. Original application, no exercise prescription."
-      },
-      "scenario": true,
-      "origin": "original-practice",
-      "language": "en",
-      "difficulty": "unclassified-review-pending",
-      "releaseState": "held",
-      "duplicateScreen": {
-        "nearestCurrentCorpusMatches": [
-          {
-            "similarity": 0.253,
-            "path": "Chapters/Cardiovascular-System/Mock-Tests/Cardiovascular-System-Mock-02-120-v2.md"
-          },
-          {
-            "similarity": 0.251,
-            "path": "Chapters/Hematology-and-Blood-Disorders/MCQs/20-Anticoagulation-and-Safe-Nursing-Management-32-MCQs.md"
-          },
-          {
-            "similarity": 0.251,
-            "path": "Chapters/Hematology-and-Blood-Disorders/MCQs/11-Leukemia-Overview-and-Nursing-Priorities-30-MCQs.md"
-          },
-          {
-            "similarity": 0.241,
-            "path": "Chapters/Geriatric-Nursing/MCQs/01-Normal-Aging-20-MCQs.md"
-          }
-        ],
-        "nearestHeld1083Matches": [
-          {
-            "id": "norcet-mains-019-q160",
-            "topic": "APGAR newborn assessment scoring",
-            "similarity": 0.102
-          },
-          {
-            "id": "norcet-mains-018-q038",
-            "topic": "APGAR newborn assessment scoring",
-            "similarity": 0.099
-          }
-        ],
-        "authorDistinction": "Nearest candidates relate to aneurysm follow-up, DVT treatment and aging; this tests mechanical calf pressure and passive valve direction, not therapy or cardiac valve anatomy.",
-        "status": "preliminary author comparison only; independent semantic audit required"
+        "authorDistinction": "Nearest comparator is an inappropriate suppository after surgery, clopidogrel interaction or unsubmitted order; this tests unsafe typography of units, not indication, arithmetic, formulation concentration or drug interaction. Targeted corpus searches for insulin typography/abbreviation/letter/zero/misreading found one related concept note (Endocrine-System/Concepts/06-Pancreas-Diabetes-Insulin-Drugs.md) but no equivalent parsed question; pen-display concentration question tests a different error.",
+        "status": "preliminary author and prior-version independent comparison; amended exact head and full-bank semantic audit pending"
       }
     },
     {
@@ -178,17 +124,17 @@
       "topic": "Unilateral breath sounds are not etiologically diagnostic",
       "stem": "After a blunt chest injury a patient is breathless, with marked reduction of air entry on one side. The team has not completed the examination. A student states that the finding alone proves only air in the pleural cavity. What should the supervising nurse clarify?",
       "options": {
-        "A": "The finding establishes a normal response to chest wall discomfort.",
-        "B": "The finding is specific for fluid in the pleural cavity and excludes air.",
-        "C": "The finding indicates both lungs must have identical ventilation.",
-        "D": "Reduced air entry has several possible causes, including pleural air or blood; urgent assessment must establish the cause."
+        "A": "Reduced air entry favors bruising of lung tissue and makes pleural injury less likely.",
+        "B": "Reduced air entry after trauma distinguishes pleural air from pleural blood without percussion.",
+        "C": "Chest wall pain can reduce inspiratory effort, so reassessment can wait until pain relief.",
+        "D": "Several causes are possible; urgent assessment and stabilization should proceed before definitive diagnosis."
       },
       "answer": "D",
       "rationales": {
-        "A": "A marked unilateral reduction after injury is abnormal and calls for immediate assessment.",
-        "B": "Blood may reduce breath sounds, but this does not exclude pneumothorax.",
-        "C": "Unequal air entry does not support identical ventilation.",
-        "D": "Air, blood or another process can impair air movement; the isolated finding cannot establish an exclusive cause."
+        "A": "Pulmonary injury may reduce air entry, but that sign alone does not make an associated pleural injury less likely.",
+        "B": "Both pleural air and blood can reduce breath sounds. Other findings and urgent assessment are needed to distinguish them.",
+        "C": "Pain can limit breathing, but abnormal unilateral air entry in a breathless injured patient requires prompt assessment rather than waiting.",
+        "D": "Possible causes include pleural air or blood, as well as other impaired airflow processes. Address immediate breathing and circulation threats during assessment without delaying stabilization for a definitive diagnosis."
       },
       "source": {
         "url": "https://hlh.who.int/docs/librariesprovider4/clinical-care/who-icrc-basic-emergency-care.pdf#page=92",
@@ -231,7 +177,7 @@
           }
         ],
         "authorDistinction": "Existing traumatic pneumothorax questions have additional hyperresonance or hemodynamic instability; this item asks why an isolated unilateral sign cannot establish the cause, not diagnosis/treatment of tension pneumothorax.",
-        "status": "preliminary author comparison only; independent semantic audit required"
+        "status": "preliminary author and prior-version independent comparison; amended exact head and full-bank semantic audit pending"
       }
     },
     {
@@ -240,21 +186,21 @@
       "topic": "Previous pregnancy-associated PE and CHC patch eligibility",
       "stem": "A woman seeking contraception has a documented pulmonary embolism during a previous pregnancy. She is no longer receiving anticoagulation. She believes a combined hormonal contraceptive patch avoids the risk category assigned to combined oral pills. Under the U.S. MEC 2024 Appendix D, what should the nurse explain?",
       "options": {
-        "A": "A patch is unrestricted because it does not pass through the digestive tract.",
-        "B": "The previous embolism is relevant only while anticoagulation continues.",
-        "C": "The combined patch falls in category 4 for this higher-recurrence-risk history; discuss alternative methods with the clinician.",
-        "D": "A patch has category 2 solely because the embolism occurred during pregnancy."
+        "A": "Category 1, because transdermal administration avoids gastrointestinal absorption.",
+        "B": "Category 3, because a previous embolism carries a uniform risk if anticoagulation has ended.",
+        "C": "Category 4, because prior pregnancy-associated embolism indicates higher recurrence risk.",
+        "D": "Category 2, because the prior embolism was associated with pregnancy rather than current disease."
       },
       "answer": "C",
       "rationales": {
-        "A": "The combined patch delivers estrogen and is covered by the CHC eligibility table; route does not remove this classification.",
-        "B": "The guideline specifically addresses prior thrombosis in people no longer using anticoagulation.",
-        "C": "Appendix D assigns category 4 to CHCs in this situation; method choice must be individualized with safe alternatives.",
-        "D": "Pregnancy-associated thrombosis is among higher-risk histories, not the lower-risk category suggested."
+        "A": "The combined patch is included in the CHC classification and does not become unrestricted simply because it is transdermal.",
+        "B": "Category 3 is the classification for lower-risk prior thrombosis not receiving anticoagulation; pregnancy-associated PE belongs to the higher-risk group.",
+        "C": "The cited table assigns category 4 to higher-risk prior DVT/PE without anticoagulation, including pregnancy-associated episodes. The category signifies unacceptable health risk for the method. Discuss eligible alternatives with the clinician.",
+        "D": "A previous pregnancy-associated event is explicitly a higher-risk history rather than a category 2 exception in this context."
       },
       "source": {
         "url": "https://www.cdc.gov/contraception/hcp/usmec/combined-hormonal-contraceptives.html",
-        "sourceScope": "CDC U.S. MEC 2024 Appendix D, Table D1 history of DVT/PE not receiving anticoagulants, pregnancy-associated event; scope includes combined transdermal patch."
+        "sourceScope": "CDC U.S. MEC 2024 Appendix D, Table D1 history of DVT/PE not receiving anticoagulants, pregnancy-associated event; scope includes combined transdermal patch. U.S. MEC category definitions: https://www.cdc.gov/mmwr/volumes/73/rr/rr7304a1.htm, category 4 unacceptable health risk."
       },
       "scenario": true,
       "origin": "original-practice",
@@ -293,7 +239,7 @@
           }
         ],
         "authorDistinction": "Closest recall-linked item assesses prior pregnancy hypertension, not previous pregnancy-associated PE; other CHC items concern malabsorption, cholestasis, thrombophilia/APS or route naming. Here pregnancy-associated prior PE off anticoagulation and combined patch classification is the specific decision.",
-        "status": "preliminary author comparison only; independent semantic audit required"
+        "status": "preliminary author and prior-version independent comparison; amended exact head and full-bank semantic audit pending"
       }
     },
     {
@@ -302,21 +248,21 @@
       "topic": "Calm-child stridor overrides absence of fast breathing",
       "stem": "At an IMNCI clinic a 3-year-old with cough has audible stridor while sitting quietly. Respiratory rate is below the age-specific fast breathing threshold. Under the Indian 2023 IMNCI medical officer chart, which interpretation is appropriate?",
       "options": {
-        "A": "The classification is mild cough because respiratory rate is not fast.",
-        "B": "Stridor in a calm child requires urgent referral classification even though fast breathing is absent.",
-        "C": "Stridor can be ignored unless it occurs only when the child cries.",
-        "D": "The respiratory risk can be judged solely by counting breaths."
+        "A": "No pneumonia: cough or cold, because the measured respiratory rate is below the threshold.",
+        "B": "Severe pneumonia or very severe disease: urgent hospital referral is indicated.",
+        "C": "Pneumonia: manage as a nonsevere case because fast breathing is absent.",
+        "D": "Defer classification for a later visit to repeat respiratory rate after the cough improves."
       },
       "answer": "B",
       "rationales": {
-        "A": "Fast breathing is only one sign and its absence does not cancel an urgent criterion.",
-        "B": "The named chart identifies calm-child stridor as a severe sign independent of fast breathing.",
-        "C": "The chart distinguishes stridor during calm observation as a serious sign; crying is not required.",
-        "D": "Assessment includes other respiratory and general danger signs, not just the rate."
+        "A": "The absence of fast breathing does not override the severe sign of stridor while calm.",
+        "B": "The stated medical-officer chart places calm-child stridor in the severe pneumonia or very severe disease classification, requiring urgent hospital referral.",
+        "C": "The nonsevere pneumonia category requires absence of severe signs such as calm-child stridor.",
+        "D": "Waiting for a subsequent visit is inappropriate when a severe respiratory sign is already present."
       },
       "source": {
         "url": "https://www.nhm.gov.in/images/pdf/programmes/child-health/guidelines/IMNCI-Module-2023-For-Medical-Officers/IMNCI-Chart-booklet-Medical-Officer-2023.pdf#page=18",
-        "sourceScope": "Indian 2023 IMNCI chart, cough/difficult breathing children 2 months to 5 years: any danger sign, stridor in calm child or SpO2 <90% require urgent hospital referral. No dose or referral timing speculation."
+        "sourceScope": "Indian 2023 IMNCI chart, cough/difficult breathing children 2 months to 5 years: any danger sign, stridor in calm child or SpO2 <90% require urgent hospital referral. No dose or referral timing speculation. Official 2023 IMNCI Participant Module for Medical Officers p77 explicitly confirms classification and urgent hospital referral: https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/IMNCI-Module-2023-For-Medical-Officers/IMNCI-Participants-Module-Medical-Officer-2023.pdf#page=77."
       },
       "scenario": true,
       "origin": "original-practice",
@@ -355,7 +301,7 @@
           }
         ],
         "authorDistinction": "Closest 2023 IMNCI items count calm respiration, persistent cough, historical convulsion or lower chest indrawing. This tests severe calm-child stridor despite a low rate, not age threshold calculation.",
-        "status": "preliminary author comparison only; independent semantic audit required"
+        "status": "preliminary author and prior-version independent comparison; amended exact head and full-bank semantic audit pending"
       }
     },
     {
@@ -364,17 +310,17 @@
       "topic": "Quality-assured negative malaria test and alternative fever assessment",
       "stem": "A stable adult at a clinic has fever after possible mosquito exposure. Quality-assured malaria testing is immediately available and the clinician considers malaria unlikely after a negative result. Under WHO malaria diagnostic guidance, what should the nurse support next?",
       "options": {
-        "A": "Start antimalarial treatment in every febrile patient regardless of the available test result.",
-        "B": "Discharge without any alternative clinical assessment solely because malaria testing was negative.",
-        "C": "Continue assessment for other causes of fever rather than treating the negative result as confirmation of malaria.",
-        "D": "Record malaria as confirmed on exposure history alone for surveillance purposes."
+        "A": "Begin empiric antimalarial treatment based on possible vector exposure while deferring other assessment.",
+        "B": "Arrange serial malaria microscopy before investigating any nonmalarial cause.",
+        "C": "Support assessment for alternative causes of fever, with reassessment if concern persists.",
+        "D": "Classify the case as confirmed malaria in surveillance records because the exposure occurred."
       },
       "answer": "C",
       "rationales": {
-        "A": "WHO supports parasitological confirmation where diagnostic testing is readily available; the stated case lacks a positive result.",
-        "B": "Excluding malaria does not identify the cause of an ongoing fever.",
-        "C": "With a negative quality-assured test the assessment should consider other fever causes; persistent concern or deterioration warrants reevaluation.",
-        "D": "Exposure risk supports testing but cannot establish laboratory-confirmed disease."
+        "A": "Where quality-assured testing is available and negative, the stated low-suspicion stable case does not support empiric antimalarial treatment based on exposure alone.",
+        "B": "Repeat testing may be appropriate if suspicion remains high, but a negative result in this low-suspicion case does not establish the cause of ongoing fever; alternative assessment should not be deferred.",
+        "C": "WHO advises assessing negative-tested patients for other causes of fever. If concern persists or the patient deteriorates, renewed clinical assessment is needed.",
+        "D": "Vector exposure raises the possibility of malaria but does not establish confirmed infection for surveillance."
       },
       "source": {
         "url": "https://www.who.int/teams/global-malaria-programme/case-management/diagnosis",
@@ -417,30 +363,30 @@
           }
         ],
         "authorDistinction": "Existing malaria negative-smear items retain high suspicion and ask repeat testing; stated case is stable with low suspicion and immediately available quality-assured test, asking alternative fever assessment rather than testing repetition.",
-        "status": "preliminary author comparison only; independent semantic audit required"
+        "status": "preliminary author and prior-version independent comparison; amended exact head and full-bank semantic audit pending"
       }
     },
     {
       "objectiveId": "S1-36",
       "chapter": "Psychology-and-Sociology",
       "topic": "Assess practical caregiver conflict while respecting capable adult's goals",
-      "stem": "An alert adult newly diagnosed with a chronic illness wants to keep attending work and manage treatment independently. One relative insists on taking over every care task, while another says nobody can help because of work shifts. The patient asks the nurse to help them discuss practical arrangements. What is the best initial approach?",
+      "stem": "An adult assessed as having decision-making capacity is newly diagnosed with a chronic illness and wants to keep attending work while managing treatment independently. One relative wants to take over most care tasks; another has limited availability because of shifts. The patient asks the nurse to help the family agree on practical arrangements. What is the best initial approach?",
       "options": {
-        "A": "Offer an identical care plan regardless of the schedules, as family differences are not relevant.",
-        "B": "Ask the relatives to decide the plan themselves since they are disagreeing.",
-        "C": "Remove the family from further discussions even if the patient requests their involvement.",
-        "D": "With the patient's permission, clarify the person's preferred responsibilities and assess what support the relatives can realistically offer."
+        "A": "Assign a primary family caregiver by considering which relative has the most availability.",
+        "B": "Explain the standard home-care routine first and ask the family to fit their schedules around it.",
+        "C": "Complete an independent self-care plan with the patient before considering whether family participation is feasible.",
+        "D": "Clarify the patient's preferred responsibilities and, with permission, assess the support relatives can realistically offer."
       },
       "answer": "D",
       "rationales": {
-        "A": "A predetermined plan can overlook specific barriers and the patient's desired independence.",
-        "B": "The person remains capable of participating in decisions; family disagreements do not transfer that role.",
-        "C": "The patient's permission and preference for involvement should guide family participation rather than automatic exclusion.",
-        "D": "Clarifying patient goals and realistic support makes the care plan feasible without overriding the patient's choices."
+        "A": "Availability matters, but assigning a caregiver before clarifying the patient's preference and considering the caregiver's willingness may not meet the person's goals.",
+        "B": "Teaching may be useful, but a standardized plan does not first address the disagreement or actual constraints.",
+        "C": "Independent care is a valid preference, but the patient has invited family discussion; the support assessment can be part of joint planning.",
+        "D": "Working from the capable patient's goals while checking family resources and limitations supports a practical, respectful and feasible plan."
       },
       "source": {
-        "url": "https://openstax.org/books/fundamentals-nursing/pages/37-2-family-framework",
-        "sourceScope": "OpenStax family framework: patient-centered partner, preferences and voluntary family involvement; additional https://openstax.org/books/fundamentals-nursing/pages/37-4-the-nurses-role-in-caring-for-the-family-unit for resource assessment."
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/37-4-the-nurses-role-in-caring-for-the-family-unit",
+        "sourceScope": "OpenStax §37.4 primary source for patient/family needs, resources, partnership and privacy; §37.2 supplementary patient-centered partner and preferences https://openstax.org/books/fundamentals-nursing/pages/37-2-family-framework."
       },
       "scenario": true,
       "origin": "original-practice",
@@ -479,85 +425,37 @@
           }
         ],
         "authorDistinction": "Closest recorded family-participation item concerns authorized versus unrelated participation. This asks negotiating a feasible support arrangement with capable adult and willing family, not authorization alone.",
-        "status": "preliminary author comparison only; independent semantic audit required"
-      }
-    },
-    {
-      "objectiveId": "S1-40",
-      "chapter": "Nursing-Management-and-Education",
-      "topic": "Correct verbal recall but incorrect practical performance",
-      "stem": "A patient preparing for discharge correctly explains when a clinician-prescribed inhaler should be used. During supervised device practice, however, the patient cannot carry out the technique taught for that specific device. Which action best addresses this discrepancy?",
-      "options": {
-        "A": "Review the technique with demonstration, ask the patient to practise and verify correct performance before documenting the skill as learned.",
-        "B": "Record the teaching as successful because the schedule was recalled correctly.",
-        "C": "Ask the patient to repeat the schedule several times without reviewing the device technique.",
-        "D": "Replace all practical teaching with a leaflet despite the observed difficulty."
-      },
-      "answer": "A",
-      "rationales": {
-        "A": "Targeted teaching and observed repeat performance address the actual skill gap; further support may be needed if the error persists.",
-        "B": "Remembering when to use a device cannot demonstrate competence in operating it.",
-        "C": "Repetition of a correctly recalled schedule does not address the separate psychomotor problem.",
-        "D": "Written material can reinforce teaching but does not establish the patient's ability to use the device."
-      },
-      "source": {
-        "url": "https://www.ahrq.gov/sites/default/files/wysiwyg/sdm/share-approach/share-teachback-guide.pdf#page=2",
-        "sourceScope": "AHRQ guide p2 recommends showing how to use inhaler or other skill; https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html demonstrates combined verbal and performance verification. No specific device technique asserted."
-      },
-      "scenario": true,
-      "origin": "original-practice",
-      "language": "en",
-      "difficulty": "unclassified-review-pending",
-      "releaseState": "held",
-      "duplicateScreen": {
-        "nearestCurrentCorpusMatches": [
-          {
-            "similarity": 0.289,
-            "path": "Chapters/Child-Health-Nursing/Mock-Tests/Child-Health-Nursing-Mock-Test-03-120-Original-MCQs.md"
-          },
-          {
-            "similarity": 0.273,
-            "path": "Chapters/Mental-Health-Nursing/MCQs/02A-Psychiatric-History-Taking-30-MCQs.md"
-          },
-          {
-            "similarity": 0.252,
-            "path": "Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-05-120.md"
-          },
-          {
-            "similarity": 0.252,
-            "path": "Chapters/Nursing-Foundations/MCQs/18-Admission-Transfer-and-Discharge-20-MCQs.md"
-          }
-        ],
-        "nearestHeld1083Matches": [
-          {
-            "id": "norcet-mains-016-q061",
-            "topic": "Randomised controlled trial",
-            "similarity": 0.12
-          },
-          {
-            "id": "norcet-mains-016-q094",
-            "topic": "WHO surgical time-out",
-            "similarity": 0.114
-          }
-        ],
-        "authorDistinction": "Existing skill evaluation includes dressing-change return demonstration; this item has a known disagreement between accurate verbal recall and failed inhaler performance and asks remediation, practice and reassessment rather than generic evaluation method.",
-        "status": "preliminary author comparison only; independent semantic audit required"
+        "status": "preliminary author and prior-version independent comparison; amended exact head and full-bank semantic audit pending"
       }
     }
   ],
   "structuralAuthorChecks": {
-    "eight": true,
-    "ids": true,
+    "count": 6,
+    "uniqueObjectives": 6,
     "keys": true,
     "allSource": true,
     "answerCounts": {
-      "A": 2,
-      "B": 2,
+      "A": 1,
       "D": 2,
-      "C": 2
+      "C": 2,
+      "B": 1
     },
     "allOptionsUnique": true,
     "allRationalesUnique": true,
     "held": true
+  },
+  "independentReview": {
+    "priorHead": "2a7bfa7bc2a2a41f86c0ad9adf7904ffa5e4de0e",
+    "status": "peer-reviewed prior draft, exact amended content pending recheck",
+    "changes": [
+      "S1-04 removed after targeted concept search",
+      "S1-40 removed by peer semantic review",
+      "S1-03 targeted safety typography search, additional source and stronger distractors",
+      "S1-10 urgent stabilization wording",
+      "S1-27 category 4 meaning and balanced class distractors",
+      "S1-30 exact severe classification, corroborating participant guide",
+      "S1-34 negative test is not exclusion, reassessment if needed",
+      "S1-36 decision-making capacity explicit, exact family care reference"
+    ]
   }
 }
