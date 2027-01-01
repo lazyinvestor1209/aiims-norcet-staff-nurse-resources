@@ -57,11 +57,15 @@ def reserve_voice_attempt(data,slot,run,now,calls):
     validate_voice_attempts({"voice_attempts":candidate})
     data["voice_attempts"]=candidate
 
+# A schedule change cannot enable narration. Prospective voice activation needs
+# a separate reviewed commit after per-project quota/disclosure verification.
+VOICE_RELEASE_DATE=dt.date.max
+
 def voice_required(now=None):
     from bank import THREE_REELS_CUTOVER
     instant=now if now is not None else dt.datetime.now(dt.timezone.utc)
     if instant.tzinfo is None:raise RuntimeError("Voice clock must be timezone-aware.")
-    return instant.astimezone(ZoneInfo("Asia/Kolkata")).date()>=THREE_REELS_CUTOVER
+    return instant.astimezone(ZoneInfo("Asia/Kolkata")).date()>=max(THREE_REELS_CUTOVER,VOICE_RELEASE_DATE)
 
 def require_voice_epoch(kind,narrated,now=None):
     # A Reel may not switch media mode during an attempt. On crossing the
