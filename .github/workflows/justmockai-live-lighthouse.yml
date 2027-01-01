@@ -1,0 +1,48 @@
+name: JustMockAI live public Lighthouse audit
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'deployment/cloudflare/audit_live_lighthouse.py'
+      - '.github/workflows/justmockai-live-lighthouse.yml'
+permissions:
+  contents: read
+concurrency:
+  group: justmockai-live-lighthouse-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  lighthouse:
+    name: Sitemap audit (${{ matrix.device }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        device: [mobile, desktop]
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Install pinned Lighthouse lab runner
+        run: |
+          npm install --prefix "$RUNNER_TEMP/justmock-lighthouse" --no-audit --no-fund lighthouse@13.9.1
+          "$RUNNER_TEMP/justmock-lighthouse/node_modules/.bin/lighthouse" --version
+          google-chrome --version
+      - name: Check every live sitemap page plus root and progress
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+        run: |
+          python3 deployment/cloudflare/audit_live_lighthouse.py \
+            --device "${{ matrix.device }}" \
+            --lighthouse "$RUNNER_TEMP/justmock-lighthouse/node_modules/.bin/lighthouse" \
+            --output "$RUNNER_TEMP/justmock-lighthouse-report"
+      - name: Preserve per-URL results, including failures
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: justmockai-lighthouse-${{ matrix.device }}
+          path: ${{ runner.temp }}/justmock-lighthouse-report/
+          if-no-files-found: warn
+          retention-days: 7
