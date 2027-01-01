@@ -6,6 +6,7 @@ import os
 import re
 from pathlib import Path
 from zoneinfo import ZoneInfo
+from schedule_profile import SCHEDULE_CUTOVER,THREE_REELS_CUTOVER,reel_hours,delivery_minutes
 
 REPOSITORY="lazyinvestor1209/aiims-norcet-staff-nurse-resources"
 REPO_ID=1471139370
@@ -13,11 +14,13 @@ OWNER_ID=360935507
 OWNER_LOGIN="lazyinvestor1209"
 ISSUE=820
 WORKFLOW_REF=REPOSITORY+"/.github/workflows/sarkaripe-instagram-daily-reels.yml@refs/heads/main"
-CRONS={"30 1 * * *":7,"30 14 * * *":20,"30 16 * * *":22}
-HOURS=tuple(CRONS.values())
+LEGACY_CRONS={"30 1 * * *":7,"30 14 * * *":20,"30 16 * * *":22}
+CRONS={"30 0 * * *":6,"30 12 * * *":18,"30 14 * * *":20,"30 16 * * *":22}
+THREE_REEL_CRONS={"30 0 * * *":6,"30 10 * * *":16,"30 14 * * *":20}
+HOURS=tuple(sorted(set(THREE_REEL_CRONS.values())|set(CRONS.values())|set(LEGACY_CRONS.values())))
 FIRST_DAY=dt.date(2026,12,28)
 TZ=ZoneInfo("Asia/Kolkata")
-WINDOW_SECONDS={7:45*60,20:90*60,22:90*60}
+WINDOW_SECONDS={6:45*60,7:45*60,16:90*60,18:90*60,20:90*60,22:90*60}
 
 @dataclass(frozen=True)
 class Trigger:
@@ -53,17 +56,21 @@ def validate(payload,now,environ,*,initial=True):
         if manual_candidate("nursing",payload):
             manual=validate_manual("nursing",payload,now,environ,initial=initial)
             if manual.kind!="reel": raise ValueError("Not a manual Reel command.")
-            return Trigger(manual.created_at.astimezone(TZ).date(),20 if manual.command=="quiz" else 22,
+            manual_day=manual.created_at.astimezone(TZ).date()
+            quiz_hour=6 if manual_day>=THREE_REELS_CUTOVER else 20
+            concept_hour=20 if manual_day>=THREE_REELS_CUTOVER else 22
+            return Trigger(manual_day,quiz_hour if manual.command=="quiz" else concept_hour,
                            "manual",manual.comment_id,manual.run_id,manual.key,manual.command)
     if day<FIRST_DAY: raise ValueError("Daily Reel before plan cutover.")
     if event=="schedule":
         # GitHub scheduled workflows have no webhook-specific payload contract;
         # the trusted runner repository/owner IDs above are mandatory. Check the
         # repository payload too when present and require the exact cron.
-        hour=CRONS.get(payload.get("schedule"))
+        crons=THREE_REEL_CRONS if day>=THREE_REELS_CUTOVER else (LEGACY_CRONS if day<SCHEDULE_CUTOVER else CRONS)
+        hour=crons.get(payload.get("schedule"))
         if hour is None or ("repository" in payload and not repo_ok(payload["repository"])):
             raise ValueError("Unexpected daily Reel cron or repository.")
-        if not 0<=(local-dt.datetime.combine(day,dt.time(hour),tzinfo=TZ)).total_seconds()<=WINDOW_SECONDS[hour]:
+        if not 0<=(local-dt.datetime.combine(day,dt.time(hour),tzinfo=TZ)).total_seconds()<=delivery_minutes(day,hour)*60:
             raise ValueError("Daily Reel outside the current nominal delivery window.")
         return Trigger(day,hour,"schedule",None,run_id)
     repo=payload.get("repository",{});issue=payload.get("issue",{})
@@ -77,11 +84,11 @@ def validate(payload,now,environ,*,initial=True):
             or comment["id"]<=0):
         raise ValueError("Daily Reel recovery owner authorization rejected.")
     body=comment.get("body")
-    match=re.fullmatch(r"reel-recover ([0-9]{4}-[0-9]{2}-[0-9]{2}) (07|20|22)",body) if isinstance(body,str) else None
-    if not match or match[1]!=day.isoformat(): raise ValueError("Daily Reel recovery command rejected.")
-    hour=int(match[2])
-    if not 0<=(local-dt.datetime.combine(day,dt.time(hour),tzinfo=TZ)).total_seconds()<=WINDOW_SECONDS[hour]:
-        raise ValueError("Daily Reel outside the current nominal delivery window.")
+    match=re.fullmatch(r"reel-recover ([0-9]{4}-[0-9]{2}-[0-9]{2}) (06|07|16|18|20|22)",body) if isinstance(body,str) else None
+    if not match: raise ValueError("Daily Reel recovery command rejected.")
+    try: day=dt.date.fromisoformat(match[1]);hour=int(match[2])
+    except ValueError:raise ValueError("Daily Reel recovery date rejected.") from None
+    start=dt.datetime.combine(day,dt.time(hour),tzinfo=TZ)
     created=comment.get("created_at")
     if not isinstance(created,str) or comment.get("updated_at")!=created:
         raise ValueError("Recovery comment must be newly created and unchanged.")
@@ -90,17 +97,22 @@ def validate(payload,now,environ,*,initial=True):
         age=(now-timestamp).total_seconds()
     except (TypeError,ValueError):
         raise ValueError("Daily Reel recovery timestamp rejected.") from None
-    if not 0<=age<=600: raise ValueError("Daily Reel recovery comment expired.")
+    if day<FIRST_DAY or hour not in reel_hours(day) or not start<=timestamp<=now: raise ValueError("Daily Reel recovery slot predates plan, is future, or comment predates slot.")
     return Trigger(day,hour,"recover",comment["id"],run_id)
 
-def event_trigger(now,environ=None,*,initial=True):
+def event_trigger(now,environ=None,*,initial=True,check_live=False):
     env=os.environ if environ is None else environ
     with Path(env["GITHUB_EVENT_PATH"]).open(encoding="utf-8") as f:
-        return validate(json.load(f),now,env,initial=initial)
+        payload=json.load(f)
+    trigger=validate(payload,now,env,initial=initial)
+    if check_live and trigger.mode=="recover":
+        from manual_publish_event import verify_live_recovery
+        verify_live_recovery(payload,ISSUE,env)
+    return trigger
 
 if __name__=="__main__":
     now=dt.datetime.now(TZ)
-    trigger=event_trigger(now)
+    trigger=event_trigger(now,check_live=True)
     if trigger.mode=="manual":
         from manual_publish_event import manual_event,verify_live_manual
         verify_live_manual(manual_event("nursing",now))

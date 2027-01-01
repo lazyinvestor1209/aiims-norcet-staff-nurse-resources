@@ -38,8 +38,8 @@ function studyDocumentPath(resource){
  if(/\.md$/i.test(p)||p.endsWith('/'))return p;
  return parts.at(-1).includes('.')?null:p+'/';
 }
-function sourceLink(target){return typeof target==='string'&&target.startsWith('Chapters/')?'./?doc='+encodeURIComponent(target):'./?library=1'}
-function getCatalog(){if(!getCatalog.promise)getCatalog.promise=fetch('./site-catalog.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Catalog unavailable');return r.json()}).catch(()=>null);return getCatalog.promise}
+function sourceLink(target){return typeof target==='string'&&target.startsWith('Chapters/')?window.SarkariPeStudyRoutes.nativeHref(target):'./?library=1'}
+function getCatalog(){if(!getCatalog.promise)getCatalog.promise=fetch('./site-catalog.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Catalog unavailable');return r.json()}).then(catalog=>{const paths=new Set(['Chapters/']);for(const [dir,entries] of Object.entries(catalog.directories||{})){if(dir.startsWith('Chapters/'))paths.add(dir.replace(/\/$/,'')+'/');for(const e of entries){if(e.type==='dir')paths.add(e.path.replace(/\/$/,'')+'/');else if(e.type==='file')paths.add(e.path)}}window.SarkariPeStudyRoutes.registerSourcePaths(paths);return catalog}).catch(()=>null);return getCatalog.promise}
 function ownRepositoryUrl(url){
  try{const u=new URL(url);return ['github.com','raw.githubusercontent.com'].includes(u.hostname)&&MEDIA_REPO_ALIASES.some(repo=>u.pathname.toLowerCase().startsWith('/'+repo.toLowerCase()+'/'))}catch{return false}
 }

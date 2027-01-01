@@ -15,7 +15,8 @@
   Object.freeze({id:'mint',label:'Mint',scheme:'light'}),
   Object.freeze({id:'sand',label:'Warm sand',scheme:'light'}),
   Object.freeze({id:'midnight',label:'Midnight',scheme:'dark'}),
-  Object.freeze({id:'forest',label:'Forest dark',scheme:'dark'})
+  Object.freeze({id:'forest',label:'Forest dark',scheme:'dark'}),
+  Object.freeze({id:'ember',label:'Ember Dark',scheme:'dark'})
  ]);
  const valid=value=>OPTIONS.some(o=>o.id===value);
  const migrate=value=>value==='dark'?'midnight':value==='light'?'sky':'system';

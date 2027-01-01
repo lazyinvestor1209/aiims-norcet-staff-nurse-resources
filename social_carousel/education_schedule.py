@@ -90,7 +90,7 @@ def _revision(lesson):
     if len(examples)!=5 or len(lesson["cards"])!=5: raise ValueError("Revision requires five cards.")
     for page,((title,nodes,explain,tip),example) in enumerate(zip(lesson["cards"],examples),1):
         im=theme.bg(); d=ImageDraw.Draw(im); theme.header(im,d,lesson["subject"])
-        theme.exam_label(d,"DETAILED REVISION")
+        theme.exam_label(d,lesson["topic"])
         theme.tx(d,(1016,207),f"KEY POINT {page:02}",22,theme.MUTED,True,'rt')
         _fitted(d,64,274,title,(53,49,45,41),952,142,theme.INK,True)
         theme.rr(d,(64,432,1016,690),26,theme.WHITE,theme.BORDER,2)
@@ -106,13 +106,16 @@ def _revision(lesson):
     return slides
 
 def _revision_caption(lesson):
-    return (f"🩺 Evening nursing revision | {lesson['topic']}\n\n"
-            "Five key concepts with practical nursing examples and short memory cues. "
-            f"Comment one key point about {lesson['topic']} that you will remember. Save the full lesson for revision.\n\n"
-            f"Educational source: {lesson['source_name']}\n{lesson['source']}\n\n"
-            f"Free nursing practice: {nursing.URL} (link in bio). Follow {nursing.handle()}.\n"
-            "Telegram: https://t.me/sarkaripenursing\n"
-            "#NORCET #StaffNurse #NursingRevision " + nursing.HASHTAG)
+    from nursing_copy import with_teaching_points
+    lead=(f"🩺 Evening nursing revision | {lesson['topic']}\n\n"
+           "Five key concepts with practical nursing examples and short memory cues. "
+           f"Comment one key point about {lesson['topic']} that you will remember.")
+    tail=(f"Educational source: {lesson['source_name']}\n{lesson['source']}\n\n"
+          f"Save this for your next revision; follow {nursing.handle()} for free daily nursing practice.\n"
+          f"Free nursing practice: {nursing.URL} (link in bio).\n"
+          "Telegram: https://t.me/sarkaripenursing\n"
+          "#NORCET #StaffNurse #NursingRevision " + nursing.HASHTAG)
+    return with_teaching_points(lead,lesson,tail)
 
 # The visual concepts are separate original lessons, not recycled questions.
 VISUAL_LESSONS=(
@@ -192,7 +195,7 @@ def _visual(lesson):
     if len(lesson["cards"])!=5: raise ValueError("Visual lesson requires five cards.")
     for page,(title,focus,explain,tip) in enumerate(lesson["cards"],1):
         im=theme.bg();d=ImageDraw.Draw(im);theme.header(im,d,lesson["subject"])
-        theme.exam_label(d,"VISUAL CONCEPT")
+        theme.exam_label(d,lesson["topic"])
         theme.tx(d,(1016,207),f"LOOK {page:02}",22,theme.MUTED,True,'rt')
         _fitted(d,64,274,title,(53,49,45,41),952,142,theme.INK,True)
         _visual_diagram(d,lesson["diagram"],focus)
@@ -204,14 +207,17 @@ def _visual(lesson):
     return slides
 
 def _visual_caption(lesson):
+    from nursing_copy import with_teaching_points
     links="\n".join([lesson["source"]]+([lesson["extra_source"]] if lesson.get("extra_source") else []))
-    return (f"🩺 Nursing visual concept | {lesson['topic']}\n\n"
-            "Five illustrated teaching cards with simple labels and memory cues. "
-            f"Comment which detail about {lesson['topic']} helps you remember the concept. Original educational schematics, not exam images or diagnostic illustrations.\n\n"
-            f"Educational source: {lesson['source_name']}\n{links}\n\n"
-            f"Free nursing practice: {nursing.URL} (link in bio). Follow {nursing.handle()}.\n"
-            "Telegram: https://t.me/sarkaripenursing\n"
-            "#NORCET #StaffNurse #NursingConcepts " + nursing.HASHTAG)
+    lead=(f"🩺 Nursing visual concept | {lesson['topic']}\n\n"
+          "Five illustrated teaching cards with simple labels and memory cues. "
+          f"Comment which detail about {lesson['topic']} helps you remember the concept. Original educational schematics, not exam images or diagnostic illustrations.")
+    tail=(f"Educational source: {lesson['source_name']}\n{links}\n\n"
+          f"Save this for your next revision; follow {nursing.handle()} for free daily nursing practice.\n"
+          f"Free nursing practice: {nursing.URL} (link in bio).\n"
+          "Telegram: https://t.me/sarkaripenursing\n"
+          "#NORCET #StaffNurse #NursingConcepts " + nursing.HASHTAG)
+    return with_teaching_points(lead,lesson,tail)
 
 def _eligible_pair(q,ledger,bank,near_duplicate,historical_stems,allow_slot=None):
     from verified_pyq import ROWS
@@ -263,8 +269,9 @@ def prepare_education(bank,ledger,h,day,promo,near_duplicate,historical_stems,ro
         remaining=[l for l in (*LESSONS,*MORNING_LESSONS) if l["id"] not in used]
         if not remaining: raise RuntimeError("No unused reviewed standalone concept.")
         lesson=remaining[0]; _reserve_low("STANDALONE_CONCEPT",len(remaining)-1)
+        caption_lesson=lesson  # Caption retains exact source-reviewed wording even when slides use a reviewed Gemini rewrite.
         lesson,slides,origin=render_or_fallback(lesson,"concept",render_lesson,gemini=gemini,required=require_gemini)
-        cap=lesson_caption(lesson)
+        cap=lesson_caption(caption_lesson)
         metadata={"content_mode":"concept","concept_id":lesson["id"]}
     elif h==6:
         pairs,facts=_pair_facts(root)
@@ -277,8 +284,9 @@ def prepare_education(bank,ledger,h,day,promo,near_duplicate,historical_stems,ro
             raise RuntimeError("No unused verified morning concept and Easy paired question.")
         lesson,q=eligible[0]
         _reserve_low("PAIRED_CONCEPT",len({l["id"] for l,_ in eligible})-1)
+        caption_lesson=lesson  # Caption retains exact source-reviewed wording even when slides use a reviewed Gemini rewrite.
         lesson,slides,origin=render_or_fallback(lesson,"concept",render_lesson,gemini=gemini,required=require_gemini)
-        cap=lesson_caption(lesson).replace(
+        cap=lesson_caption(caption_lesson).replace(
             "No quiz today in this lesson.", "Study the concept now, then try the related morning practice Reel.",1)
         metadata={"content_mode":"concept","concept_id":lesson["id"],"paired_question_id":q.id,
                   "paired_stem_hash":q.stem_hash,"paired_stem_text":normalized_stem(q.stem),
@@ -287,16 +295,18 @@ def prepare_education(bank,ledger,h,day,promo,near_duplicate,historical_stems,ro
         remaining=[l for l in VISUAL_LESSONS if l["id"] not in used]
         if not remaining: raise RuntimeError("No unused reviewed visual concept.")
         lesson=remaining[0]; _reserve_low("VISUAL_CONCEPT",len(remaining)-1)
+        caption_lesson=lesson  # Caption retains exact source-reviewed wording even when slides use a reviewed Gemini rewrite.
         lesson,slides,origin=render_or_fallback(lesson,"image_concept",_visual,gemini=gemini,required=require_gemini)
-        cap=_visual_caption(lesson)
+        cap=_visual_caption(caption_lesson)
         metadata={"content_mode":"image_concept","concept_id":lesson["id"],
                   "image_concept_id":lesson["id"],"diagram":lesson["diagram"]}
     elif h==18:
         remaining=[l for l in LESSONS if l["id"] in REVISION_EXAMPLES and l["id"] not in used]
         if not remaining: raise RuntimeError("No unused reviewed evening revision lesson.")
         lesson=remaining[0]; _reserve_low("REVISION",len(remaining)-1)
+        caption_lesson=lesson  # Caption retains exact source-reviewed wording even when slides use a reviewed Gemini rewrite.
         lesson,slides,origin=render_or_fallback(lesson,"revision",_revision,gemini=gemini,required=require_gemini,examples=REVISION_EXAMPLES[lesson["id"]])
-        cap=_revision_caption(lesson)
+        cap=_revision_caption(caption_lesson)
         metadata={"content_mode":"revision","concept_id":lesson["id"],"revision_id":lesson["id"]}
     else:
         raise ValueError("Unknown education carousel hour.")

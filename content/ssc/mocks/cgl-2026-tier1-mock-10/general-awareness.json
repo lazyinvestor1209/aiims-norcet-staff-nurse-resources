@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m10-g01",
+    "chapterId": "ga-history",
+    "topicId": "delhi-sultanate",
+    "objective": "Identify the ruler who initiated the foundation of Qutb Minar",
+    "difficulty": "easy",
+    "text": "A historian distinguishes the foundation of the Qutb Minar in Delhi from later additions. Which ruler laid its foundation in 1199 CE?",
+    "options": [
+      "Iltutmish",
+      "Qutbuddin Aibak",
+      "Alauddin Khalji",
+      "Firoz Shah Tughlaq"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Iltutmish added to the monument after its foundation; he did not initiate it in 1199.\n\nB. Correct. Aibak began the monument in 1199; later rulers contributed to its completion and repair.\n\nC. Incorrect. Alauddin Khalji commissioned the Alai Darwaza and began another minar, not the original Qutb foundation.\n\nD. Incorrect. Firoz Shah Tughlaq belongs to a later period and was not the ruler who laid the initial foundation.",
+    "optionRationales": [
+      "Iltutmish added to the monument after its foundation; he did not initiate it in 1199.",
+      "Aibak began the monument in 1199; later rulers contributed to its completion and repair.",
+      "Alauddin Khalji commissioned the Alai Darwaza and began another minar, not the original Qutb foundation.",
+      "Firoz Shah Tughlaq belongs to a later period and was not the ruler who laid the initial foundation."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. UNESCO World Heritage Committee general information, identification of Qutbuddin Aibak's foundation, PDF p16: https://whc.unesco.org/archive/2024/whc24-46com-inf1-en.pdf#page=16 Author factual/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-g02",
+    "chapterId": "ga-history",
+    "topicId": "modern-india",
+    "objective": "Associate Mangal Pandey with the 1857 Barrackpore incident",
+    "difficulty": "easy",
+    "text": "Which sepoy is associated with the incident at Barrackpore preceding the wider uprising of 1857?",
+    "options": [
+      "Tantia Tope",
+      "Kunwar Singh",
+      "Bahadur Shah Zafar",
+      "Mangal Pandey"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Tantia Tope was a significant military leader of the uprising, not the sepoy linked to the Barrackpore incident.\n\nB. Incorrect. Kunwar Singh led resistance in Bihar; he was not the Barrackpore sepoy.\n\nC. Incorrect. Bahadur Shah Zafar was the Mughal emperor associated with the rebels at Delhi, not a sepoy at Barrackpore.\n\nD. Correct. Mangal Pandey was a sepoy associated with the attack on officers at Barrackpore before the wider revolt.",
+    "optionRationales": [
+      "Tantia Tope was a significant military leader of the uprising, not the sepoy linked to the Barrackpore incident.",
+      "Kunwar Singh led resistance in Bihar; he was not the Barrackpore sepoy.",
+      "Bahadur Shah Zafar was the Mughal emperor associated with the rebels at Delhi, not a sepoy at Barrackpore.",
+      "Mangal Pandey was a sepoy associated with the attack on officers at Barrackpore before the wider revolt."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Grade 8 Exploring Society India and Beyond, colonial era discussion PDF p27: https://www.ncert.nic.in/textbook/pdf/hees104.pdf#page=27 Author factual/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-g03",
+    "chapterId": "ga-polity",
+    "topicId": "directive-principles",
+    "objective": "Recognise Article 47 as public health and nutrition directive",
+    "difficulty": "easy",
+    "text": "Which Directive Principle specifically concerns improving nutrition, living standards and public health?",
+    "options": [
+      "Article 47",
+      "Article 40",
+      "Article 44",
+      "Article 50"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Article 47 directs the State to raise nutrition and living standards and improve public health.\n\nB. Incorrect. Article 40 concerns organising village panchayats, not public health and nutrition as its specific subject.\n\nC. Incorrect. Article 44 concerns a uniform civil code for citizens.\n\nD. Incorrect. Article 50 directs separation of the judiciary from the executive in State public services.",
+    "optionRationales": [
+      "Article 47 directs the State to raise nutrition and living standards and improve public health.",
+      "Article 40 concerns organising village panchayats, not public health and nutrition as its specific subject.",
+      "Article 44 concerns a uniform civil code for citizens.",
+      "Article 50 directs separation of the judiciary from the executive in State public services."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department Constitution, Part IV Article 47, official contents p11 and exact article: https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf#page=11 Author factual/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-g04",
+    "chapterId": "ga-science",
+    "topicId": "atomic-structure",
+    "objective": "Identify atomic number by counting nuclear protons",
+    "difficulty": "easy",
+    "text": "What determines the atomic number of an element?",
+    "options": [
+      "Number of neutrons in its nucleus",
+      "Sum of protons and neutrons",
+      "Number of protons in its nucleus",
+      "Number of electron shells"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Neutron counts can differ between isotopes of one element, so they do not determine its atomic number.\n\nB. Incorrect. The sum of protons and neutrons gives the mass number, not the atomic number.\n\nC. Correct. Atomic number identifies the element by its number of protons. Even an ion has the same proton count as its neutral atom.\n\nD. Incorrect. Electron shell count describes electronic arrangement; it is not the nuclear proton count.",
+    "optionRationales": [
+      "Neutron counts can differ between isotopes of one element, so they do not determine its atomic number.",
+      "The sum of protons and neutrons gives the mass number, not the atomic number.",
+      "Atomic number identifies the element by its number of protons. Even an ion has the same proton count as its neutral atom.",
+      "Electron shell count describes electronic arrangement; it is not the nuclear proton count."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Journey Inside the Atom, §8.5 Atomic Number PDF p10: https://ncert.nic.in/textbook/pdf/iesc108.pdf#page=10 Author factual/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-g05",
+    "chapterId": "ga-science",
+    "topicId": "physics-measurement",
+    "objective": "Identify joule as named SI unit of energy",
+    "difficulty": "easy",
+    "text": "A physics experiment records the energy transferred to an object. Which named SI unit should be used?",
+    "options": [
+      "Joule",
+      "Watt",
+      "Newton",
+      "Pascal"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. A joule is the named SI unit of energy or work; one joule equals one newton metre of work.\n\nB. Incorrect. Watt measures power, or energy transferred per unit time.\n\nC. Incorrect. Newton measures force; force alone is not energy.\n\nD. Incorrect. Pascal measures pressure, or force per unit area.",
+    "optionRationales": [
+      "A joule is the named SI unit of energy or work; one joule equals one newton metre of work.",
+      "Watt measures power, or energy transferred per unit time.",
+      "Newton measures force; force alone is not energy.",
+      "Pascal measures pressure, or force per unit area."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NIST SP 330 §2 Table 4, named SI derived units: https://www.nist.gov/pml/special-publication-330/sp-330-section-2 Author factual/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-g06",
+    "chapterId": "ga-geography",
+    "topicId": "indian-rivers",
+    "objective": "Identify Krishna River source near Mahabaleshwar",
+    "difficulty": "easy",
+    "text": "Which location is closest to the recognised source of the Krishna River?",
+    "options": [
+      "Amarakantak in Madhya Pradesh",
+      "Mahabaleshwar in Maharashtra",
+      "Gangotri in Uttarakhand",
+      "Talakaveri in Karnataka"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Amarakantak is associated with the Narmada and Son river sources, not the Krishna.\n\nB. Correct. The Krishna rises in the Western Ghats near Mahabaleshwar in Maharashtra and flows generally eastwards.\n\nC. Incorrect. Gangotri is associated with the Bhagirathi headwaters in the Himalaya.\n\nD. Incorrect. Talakaveri is the source of the Kaveri, a separate peninsular river.",
+    "optionRationales": [
+      "Amarakantak is associated with the Narmada and Son river sources, not the Krishna.",
+      "The Krishna rises in the Western Ghats near Mahabaleshwar in Maharashtra and flows generally eastwards.",
+      "Gangotri is associated with the Bhagirathi headwaters in the Himalaya.",
+      "Talakaveri is the source of the Kaveri, a separate peninsular river."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Central Water Commission, Integrated Hydrological Data 2015, §2.6.3 Krishna source PDF p33: https://cwc.gov.in/sites/default/files/IHD2015_final.pdf#page=33 Supplementary official Krishna River Management Board https://www.krmb.gov.in/krmb/aboutUs. Author factual/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-g07",
+    "chapterId": "ga-culture",
+    "topicId": "festivals",
+    "objective": "Associate Pongal harvest observance with Tamil Nadu",
+    "difficulty": "easy",
+    "text": "A cultural programme highlights the traditional Pongal harvest celebration in its principal home state. Which state is this?",
+    "options": [
+      "Punjab",
+      "Assam",
+      "Rajasthan",
+      "Tamil Nadu"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Punjab is strongly associated with Lohri and Baisakhi rather than being the principal home of Pongal.\n\nB. Incorrect. Assam has Bihu harvest traditions; Pongal is chiefly associated with Tamil Nadu.\n\nC. Incorrect. Rajasthan has its own regional festivals, but Pongal is not principally associated with Rajasthan.\n\nD. Correct. Pongal is a prominent harvest festival in Tamil Nadu, associated with thanksgiving for the harvest.",
+    "optionRationales": [
+      "Punjab is strongly associated with Lohri and Baisakhi rather than being the principal home of Pongal.",
+      "Assam has Bihu harvest traditions; Pongal is chiefly associated with Tamil Nadu.",
+      "Rajasthan has its own regional festivals, but Pongal is not principally associated with Rajasthan.",
+      "Pongal is a prominent harvest festival in Tamil Nadu, associated with thanksgiving for the harvest."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Ministry of Tourism Incredible India, Tamil Nadu description of harvest festival: https://www.incredibleindia.gov.in/en/tamil-nadu Author factual/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-g08",
+    "chapterId": "ga-static",
+    "topicId": "international-observances",
+    "objective": "Identify 21 March as International Day of Forests",
+    "difficulty": "easy",
+    "text": "Which date is observed annually as the United Nations International Day of Forests?",
+    "options": [
+      "5 June",
+      "22 March",
+      "21 March",
+      "7 April"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 5 June is World Environment Day, a related but different observance.\n\nB. Incorrect. 22 March is World Water Day, not the forest observance.\n\nC. Correct. UN General Assembly resolution 67/200 designated 21 March as International Day of Forests.\n\nD. Incorrect. 7 April is World Health Day, which focuses on health.",
+    "optionRationales": [
+      "5 June is World Environment Day, a related but different observance.",
+      "22 March is World Water Day, not the forest observance.",
+      "UN General Assembly resolution 67/200 designated 21 March as International Day of Forests.",
+      "7 April is World Health Day, which focuses on health."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. United Nations resolution A/RES/67/200 mandate registry: https://mandates.un.org/mandate/A/RES/67/200?subject=International+Days Author factual/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-g09",
+    "chapterId": "ga-neighbours",
+    "topicId": "national-capitals",
+    "objective": "Recognise Islamabad as Pakistan's national capital",
+    "difficulty": "easy",
+    "text": "Which city serves as the national capital of Pakistan?",
+    "options": [
+      "Karachi",
+      "Islamabad",
+      "Lahore",
+      "Peshawar"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Karachi was previously Pakistan's capital and remains a large commercial city; it is not the current capital.\n\nB. Correct. Islamabad is the national capital and lies in the Islamabad Capital Territory.\n\nC. Incorrect. Lahore is the capital of Pakistan's Punjab province, not the national capital.\n\nD. Incorrect. Peshawar is a provincial capital in north-west Pakistan, not the national capital.",
+    "optionRationales": [
+      "Karachi was previously Pakistan's capital and remains a large commercial city; it is not the current capital.",
+      "Islamabad is the national capital and lies in the Islamabad Capital Territory.",
+      "Lahore is the capital of Pakistan's Punjab province, not the national capital.",
+      "Peshawar is a provincial capital in north-west Pakistan, not the national capital."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Pakistan Ministry of Foreign Affairs, major cities and tourism, Islamabad: https://mofa.gov.pk/major-cities Author factual/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-g10",
+    "chapterId": "ga-economy",
+    "topicId": "money-banking",
+    "objective": "Identify money's store-of-value function",
+    "difficulty": "easy",
+    "text": "A worker keeps part of today's earnings as cash to spend next month. Which function of money is being illustrated most directly?",
+    "options": [
+      "Unit of account",
+      "Medium of exchange at the moment of saving",
+      "Physical production of goods",
+      "Store of value"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Unit of account means expressing and comparing prices in a common monetary unit.\n\nB. Incorrect. A medium of exchange is used in actual purchases or sales. The focus here is retaining money before the future purchase.\n\nC. Incorrect. Holding money does not directly manufacture physical goods; it is a financial function.\n\nD. Correct. Saving cash carries purchasing power into the future, although inflation may change its real purchasing power. This is the store-of-value function.",
+    "optionRationales": [
+      "Unit of account means expressing and comparing prices in a common monetary unit.",
+      "A medium of exchange is used in actual purchases or sales. The focus here is retaining money before the future purchase.",
+      "Holding money does not directly manufacture physical goods; it is a financial function.",
+      "Saving cash carries purchasing power into the future, although inflation may change its real purchasing power. This is the store-of-value function."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. International Monetary Fund, Money: At the Center of Transactions, functions of money: https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Money Author factual/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-g11",
+    "chapterId": "ga-culture",
+    "topicId": "architecture",
+    "objective": "Recognise char-bagh garden layout in early Mughal funerary architecture",
+    "difficulty": "medium",
+    "text": "Which description best captures the char-bagh design associated with Humayun's Tomb in Delhi?",
+    "options": [
+      "A garden divided into four main parts by intersecting paths or water channels",
+      "A circular amphitheatre surrounding a central stage",
+      "A single long covered market street",
+      "A concentric series of defensive stone walls"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The char-bagh principle organises a garden into four principal quadrants, often defined by crossing paths and water channels; it is a major feature of the tomb's garden setting.\n\nB. Incorrect. An amphitheatre layout serves a different architectural purpose and does not describe the four-part garden.\n\nC. Incorrect. A linear market layout lacks the four-quadrant division central to a char-bagh.\n\nD. Incorrect. Defensive concentric walls describe fortification, not the structured garden design.",
+    "optionRationales": [
+      "The char-bagh principle organises a garden into four principal quadrants, often defined by crossing paths and water channels; it is a major feature of the tomb's garden setting.",
+      "An amphitheatre layout serves a different architectural purpose and does not describe the four-part garden.",
+      "A linear market layout lacks the four-quadrant division central to a char-bagh.",
+      "Defensive concentric walls describe fortification, not the structured garden design."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. UNESCO World Heritage Centre, Humayun's Tomb, description of char-bagh garden and water system: https://whc.unesco.org/en/list/232 Author factual/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-g12",
+    "chapterId": "ga-history",
+    "topicId": "colonial-constitutional-reforms",
+    "objective": "Distinguish partial opening of Indian trade under Charter Act 1813 from full Company trading termination",
+    "difficulty": "medium",
+    "text": "Which broad change followed the Charter Act of 1813 regarding the East India Company's monopoly of trade with India?",
+    "options": [
+      "It granted every Indian merchant exclusive control of British trade",
+      "It partially ended the monopoly and opened Indian trade to private British traders, subject to remaining exceptions",
+      "It ended all Company administration in India immediately",
+      "It introduced universal adult franchise in British India"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The measure did not create an exclusive trade right for Indian merchants.\n\nB. Correct. The 1813 Act reduced the Company's exclusive commercial rights in India and opened trade to private British traders, while some exceptions remained.\n\nC. Incorrect. Company administration continued after 1813; the transfer of Company rule to the Crown followed later.\n\nD. Incorrect. Universal adult franchise was not established by this commercial and constitutional measure.",
+    "optionRationales": [
+      "The measure did not create an exclusive trade right for Indian merchants.",
+      "The 1813 Act reduced the Company's exclusive commercial rights in India and opened trade to private British traders, while some exceptions remained.",
+      "Company administration continued after 1813; the transfer of Company rule to the Crown followed later.",
+      "Universal adult franchise was not established by this commercial and constitutional measure."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. IGNOU eGyanKosh Theme 2, partial end of Company's India monopoly in 1813, PDF p17: https://egyankosh.ac.in/bitstream/123456789/103046/3/Theme-2.pdf#page=17 Supplementary IGNOU Block 6 PDF p9 https://egyankosh.ac.in/bitstream/123456789/62949/1/Block-6.pdf#page=9. Author factual/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-g13",
+    "chapterId": "ga-polity",
+    "topicId": "government-budget-procedure",
+    "objective": "Identify both Houses as recipients of Article 112 annual financial statement",
+    "difficulty": "medium",
+    "text": "Under Article 112(1), before which parliamentary body must the President cause the Union's estimated annual receipts and expenditure to be laid?",
+    "options": [
+      "Lok Sabha alone",
+      "Rajya Sabha alone",
+      "Both Houses of Parliament",
+      "A joint sitting only after a disagreement"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Lok Sabha has special voting responsibilities for grants, but the statement itself goes before both Houses.\n\nB. Incorrect. Rajya Sabha also receives the statement; it is not the sole recipient.\n\nC. Correct. Article 112(1) requires the annual financial statement to be laid before both parliamentary Houses.\n\nD. Incorrect. The statement is an annual requirement and does not depend on a joint sitting or a disagreement.",
+    "optionRationales": [
+      "Lok Sabha has special voting responsibilities for grants, but the statement itself goes before both Houses.",
+      "Rajya Sabha also receives the statement; it is not the sole recipient.",
+      "Article 112(1) requires the annual financial statement to be laid before both parliamentary Houses.",
+      "The statement is an annual requirement and does not depend on a joint sitting or a disagreement."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department Constitution Article 112(1), official PDF p131: https://www.legislative.gov.in/static/uploads/2025/08/c78ce4e13be9942f8011d79b6044b875.pdf#page=131 Author factual/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-g14",
+    "chapterId": "ga-polity",
+    "topicId": "state-executive",
+    "objective": "Apply Chief Minister duty under Article 167(c) to submit minister's individual decision",
+    "difficulty": "medium",
+    "text": "A State minister takes a decision on a matter that the Council of Ministers has not considered. Under Article 167(c), if the Governor requires it, who must submit that matter for consideration of the Council?",
+    "options": [
+      "Speaker of the Legislative Assembly",
+      "State Advocate-General",
+      "Chief Justice of the High Court",
+      "Chief Minister"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The Speaker conducts Assembly proceedings; this constitutional duty is not assigned to the Speaker.\n\nB. Incorrect. The Advocate-General provides legal advice to the State, not the duty of submitting an individual minister's decision to the Council.\n\nC. Incorrect. The Chief Justice leads the judicial institution and is not responsible for this executive coordination.\n\nD. Correct. Article 167(c) assigns this duty to the Chief Minister when required by the Governor.",
+    "optionRationales": [
+      "The Speaker conducts Assembly proceedings; this constitutional duty is not assigned to the Speaker.",
+      "The Advocate-General provides legal advice to the State, not the duty of submitting an individual minister's decision to the Council.",
+      "The Chief Justice leads the judicial institution and is not responsible for this executive coordination.",
+      "Article 167(c) assigns this duty to the Chief Minister when required by the Governor."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department Constitution Article 167(c), PDF p106: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=106 Author factual/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-g15",
+    "chapterId": "ga-economy",
+    "topicId": "demand",
+    "objective": "Calculate positive cross-price elasticity from initial-base changes",
+    "difficulty": "medium",
+    "text": "At unchanged other conditions, the price of product Y rises from ₹80 to ₹100, while demand for product X rises from 200 to 260 units. Using initial values as the base, what is the cross-price elasticity of demand for X with respect to Y?",
+    "options": [
+      "−1.2; the goods are complements",
+      "1.2; the positive sign is consistent with substitutes",
+      "0.83; the goods are substitutes",
+      "30; demand rises by 30 units"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The changes are both positive, so their ratio is positive, not negative. A negative ratio would suggest complements.\n\nB. Correct. Price changes by 20 ÷ 80 × 100 = 25%; demand changes by 60 ÷ 200 × 100 = 30%. Cross-price elasticity = 30 ÷ 25 = 1.2. A positive value is consistent with substitutes.\n\nC. Incorrect. 0.83 is approximately 25 ÷ 30, which reverses the required numerator and denominator.\n\nD. Incorrect. Demand rises by 60 units, not 30 units. The 30 is a percentage change and must be divided by the 25% price change.",
+    "optionRationales": [
+      "The changes are both positive, so their ratio is positive, not negative. A negative ratio would suggest complements.",
+      "Price changes by 20 ÷ 80 × 100 = 25%; demand changes by 60 ÷ 200 × 100 = 30%. Cross-price elasticity = 30 ÷ 25 = 1.2. A positive value is consistent with substitutes.",
+      "0.83 is approximately 25 ÷ 30, which reverses the required numerator and denominator.",
+      "Demand rises by 60 units, not 30 units. The 30 is a percentage change and must be divided by the 25% price change."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. OpenStax Principles of Economics 3e §5.4 cross-price elasticity and substitute goods: https://openstax.org/books/principles-economics-3e/pages/5-4-elasticity-in-areas-other-than-price Author factual/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-g16",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-metal-properties",
+    "objective": "Explain storage of sodium under kerosene as protection from air moisture",
+    "difficulty": "medium",
+    "text": "In a school textbook description of reactive metals, why is sodium kept under kerosene rather than exposed openly to air?",
+    "options": [
+      "Kerosene limits contact with oxygen and moisture",
+      "Kerosene increases sodium's melting point permanently",
+      "Kerosene converts sodium into an unreactive alloy",
+      "Kerosene makes sodium a non-metal"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Sodium reacts readily with oxygen and water. A protective liquid layer limits their contact with the metal; this is handled only under professional conditions.\n\nB. Incorrect. A protective storage layer does not permanently alter the metal's intrinsic melting point.\n\nC. Incorrect. Kerosene is not alloying sodium with another metal; it acts as a protective medium.\n\nD. Incorrect. Storage conditions do not change sodium from a metal into a non-metal.",
+    "optionRationales": [
+      "Sodium reacts readily with oxygen and water. A protective liquid layer limits their contact with the metal; this is handled only under professional conditions.",
+      "A protective storage layer does not permanently alter the metal's intrinsic melting point.",
+      "Kerosene is not alloying sodium with another metal; it acts as a protective medium.",
+      "Storage conditions do not change sodium from a metal into a non-metal."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Curiosity Grade 7, sodium storage explanation, PDF p12: https://www.ncert.nic.in/textbook/pdf/gecu104.pdf#page=12 Author factual/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-g17",
+    "chapterId": "ga-science",
+    "topicId": "chemical-reactions",
+    "objective": "Compare hydrogen and oxygen gas amounts in balanced water electrolysis reaction",
+    "difficulty": "medium",
+    "text": "The balanced equation for water decomposition is 2H₂O → 2H₂ + O₂. Under equal gas temperature and pressure and complete collection, what volume of hydrogen corresponds to 18 mL of oxygen?",
+    "options": [
+      "18 mL",
+      "9 mL",
+      "54 mL",
+      "36 mL"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Equal volumes would require a 1:1 coefficient ratio, not the 2:1 ratio shown.\n\nB. Incorrect. 9 mL reverses the given hydrogen-to-oxygen ratio.\n\nC. Incorrect. 54 mL is the combined hydrogen and oxygen volume, not hydrogen alone.\n\nD. Correct. The equation gives hydrogen to oxygen in a 2:1 mole ratio. At the same temperature and pressure volume is proportional to moles, so 18 × 2 = 36 mL.",
+    "optionRationales": [
+      "Equal volumes would require a 1:1 coefficient ratio, not the 2:1 ratio shown.",
+      "9 mL reverses the given hydrogen-to-oxygen ratio.",
+      "54 mL is the combined hydrogen and oxygen volume, not hydrogen alone.",
+      "The equation gives hydrogen to oxygen in a 2:1 mole ratio. At the same temperature and pressure volume is proportional to moles, so 18 × 2 = 36 mL."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. OpenStax Chemistry 2e §18.5 balanced electrolysis equation and relative gas volumes: https://openstax.org/books/chemistry-2e/pages/18-5-occurrence-preparation-and-compounds-of-hydrogen Author factual/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-g18",
+    "chapterId": "ga-geography",
+    "topicId": "fluvial-landforms",
+    "objective": "Infer delta deposition from decrease in channel velocity entering standing water",
+    "difficulty": "medium",
+    "text": "A sediment-laden river reaches a quiet coastal basin. Its current weakens and deposits more sediment than waves remove. Which feature is most likely to build outward over time?",
+    "options": [
+      "Glacial cirque",
+      "River-cut waterfall",
+      "Delta",
+      "Sand dune formed solely by wind"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. A cirque is a bowl-like hollow eroded by a glacier, not a river-mouth deposit.\n\nB. Incorrect. A waterfall is associated with a steep drop in a river channel; it is not built by sediment accumulation at a quiet mouth.\n\nC. Correct. When the river slows at its mouth, deposited sediment can accumulate faster than coastal erosion removes it, creating a delta.\n\nD. Incorrect. Wind deposits sand in dunes, but the stated process is river sediment deposition into a basin.",
+    "optionRationales": [
+      "A cirque is a bowl-like hollow eroded by a glacier, not a river-mouth deposit.",
+      "A waterfall is associated with a steep drop in a river channel; it is not built by sediment accumulation at a quiet mouth.",
+      "When the river slows at its mouth, deposited sediment can accumulate faster than coastal erosion removes it, creating a delta.",
+      "Wind deposits sand in dunes, but the stated process is river sediment deposition into a basin."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. USGS Arctic delta processes, deposit versus erosion mechanism PDF p4: https://pubs.usgs.gov/of/1995/0843-b/report.pdf#page=4 Supplementary USGS PDF p16 https://pubs.usgs.gov/ha/730f/report.pdf#page=16 and Rivers and Deltas https://pubs.usgs.gov/of/2003/of03-337/rivers-deltas.html. Author factual/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-g19",
+    "chapterId": "ga-static",
+    "topicId": "sports",
+    "objective": "Recognise Olympic rings' general symbolism without assigning individual colours to continents",
+    "difficulty": "medium",
+    "text": "Which statement most accurately describes the meaning of the five Olympic rings?",
+    "options": [
+      "They represent the union of five continents through the Olympic Movement, without assigning one fixed continent to each colour",
+      "Each ring colour exclusively represents one named continent",
+      "They represent five events in the earliest modern Games",
+      "They stand for five Olympic host cities"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The rings symbolise the joining of five continents and athletes through the Olympic Movement. The individual colours are not designated for particular continents.\n\nB. Incorrect. The colour-to-continent assignment is a common misconception; the symbol represents their union.\n\nC. Incorrect. The five rings do not count particular sporting events.\n\nD. Incorrect. The rings do not identify a fixed group of host cities.",
+    "optionRationales": [
+      "The rings symbolise the joining of five continents and athletes through the Olympic Movement. The individual colours are not designated for particular continents.",
+      "The colour-to-continent assignment is a common misconception; the symbol represents their union.",
+      "The five rings do not count particular sporting events.",
+      "The rings do not identify a fixed group of host cities."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. IOC Olympic Museum educational guide, colour misconception and union PDF p15: https://stillmed.olympics.com/media/Document%20Library/Museum/Visit/TOM-Schools/Teaching-Resources/All-different-All-Winners/All-different-All-Winners-EN.pdf#page=15 Author factual/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-g20",
+    "chapterId": "ga-culture",
+    "topicId": "temple-architecture",
+    "objective": "Distinguish Nagara curvilinear tower from other architectural features",
+    "difficulty": "medium",
+    "text": "In conventional descriptions of North Indian Nagara temple architecture, which feature commonly rises above the principal shrine?",
+    "options": [
+      "Deep underground stepwell",
+      "Curving shikhara",
+      "Free-standing stupa harmika",
+      "Pyramid-like gopuram only at the outer gateway"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. A stepwell is a water structure and not the characteristic shrine tower.\n\nB. Correct. The Nagara style commonly features a curving shikhara tower over the shrine.\n\nC. Incorrect. A harmika is associated with Buddhist stupa architecture rather than the Nagara shrine tower.\n\nD. Incorrect. A gopuram is a gateway tower prominent in many South Indian temple complexes; it is not the usual description of the Nagara shrine's curving tower.",
+    "optionRationales": [
+      "A stepwell is a water structure and not the characteristic shrine tower.",
+      "The Nagara style commonly features a curving shikhara tower over the shrine.",
+      "A harmika is associated with Buddhist stupa architecture rather than the Nagara shrine tower.",
+      "A gopuram is a gateway tower prominent in many South Indian temple complexes; it is not the usual description of the Nagara shrine's curving tower."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. CCRT World Cultural Heritage Sites–India, Nagara curved shikhara comparison PDF p45: https://ccrtindia.gov.in/wp-content/uploads/2020/09/Pub_WCHS4.pdf#page=45 Author factual/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-g21",
+    "chapterId": "ga-polity",
+    "topicId": "legislative-procedure",
+    "objective": "Apply mandatory reservation provision of Article 200 protecting High Court constitutional role",
+    "difficulty": "difficult",
+    "text": "According to the second proviso to Article 200, a State Bill would, in the Governor's opinion, reduce the High Court's powers so severely that it endangers the constitutional role of the Court. What does that proviso specifically require?",
+    "options": [
+      "Assent to it immediately because the legislature passed it",
+      "Refer it directly to the Chief Justice of India for binding approval",
+      "Reserve the Bill for the consideration of the President instead of assenting to it",
+      "Treat it as automatically enacted after 14 days"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The special proviso forbids assent in this specific situation despite legislative passage.\n\nB. Incorrect. The provision requires reservation for the President; it does not establish a direct approval procedure through the Chief Justice.\n\nC. Correct. The second proviso expressly requires the Governor not to assent to such a Bill, but to reserve it for the President's consideration. The condition is based on the specified danger to the High Court's constitutional role.\n\nD. Incorrect. The proviso does not create a 14-day automatic enactment rule.",
+    "optionRationales": [
+      "The special proviso forbids assent in this specific situation despite legislative passage.",
+      "The provision requires reservation for the President; it does not establish a direct approval procedure through the Chief Justice.",
+      "The second proviso expressly requires the Governor not to assent to such a Bill, but to reserve it for the President's consideration. The condition is based on the specified danger to the High Court's constitutional role.",
+      "The proviso does not create a 14-day automatic enactment rule."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department Constitution Article 200 second proviso PDF p242: https://www.legislative.gov.in/static/uploads/2025/08/cb1b190ea633a1746368ed1fac35fb30.pdf#page=242 Supplementary official version Article 200 https://www.legislative.gov.in/static/uploads/2025/08/7af1daa22d65f9d04c00ae9b9aa5a799.pdf#page=222. Author factual/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-g22",
+    "chapterId": "ga-economy",
+    "topicId": "banking",
+    "objective": "Calculate bank net worth after asset write-down and deposit withdrawal",
+    "difficulty": "difficult",
+    "text": "A simplified bank balance sheet initially has assets of ₹980 lakh and liabilities of ₹920 lakh. Loan assets are then written down by ₹35 lakh. Depositors withdraw ₹20 lakh, reducing both cash assets and deposit liabilities by that amount. With no other change, what is the bank's resulting net worth?",
+    "options": [
+      "₹5 lakh",
+      "₹45 lakh",
+      "₹60 lakh",
+      "₹25 lakh"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 5 lakh incorrectly subtracts the 20 lakh withdrawal from net worth again even though liabilities fall by the same amount.\n\nB. Incorrect. 45 lakh would incorrectly offset the write-down with the withdrawal; the withdrawal has no net-worth effect.\n\nC. Incorrect. 60 lakh is the original net worth and ignores the loss in loan-asset value.\n\nD. Correct. Initial net worth = 980 − 920 = 60 lakh. The write-down reduces assets and net worth by 35 lakh. Withdrawal reduces assets and liabilities equally: assets = 980 − 35 − 20 = 925, liabilities = 920 − 20 = 900. Net worth = 25 lakh.",
+    "optionRationales": [
+      "5 lakh incorrectly subtracts the 20 lakh withdrawal from net worth again even though liabilities fall by the same amount.",
+      "45 lakh would incorrectly offset the write-down with the withdrawal; the withdrawal has no net-worth effect.",
+      "60 lakh is the original net worth and ignores the loss in loan-asset value.",
+      "Initial net worth = 980 − 920 = 60 lakh. The write-down reduces assets and net worth by 35 lakh. Withdrawal reduces assets and liabilities equally: assets = 980 − 35 − 20 = 925, liabilities = 920 − 20 = 900. Net worth = 25 lakh."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. OpenStax Principles of Economics 3e §27.3, bank assets, liabilities and net worth: https://openstax.org/books/principles-economics-3e/pages/27-3-the-role-of-banks Author factual/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-g23",
+    "chapterId": "ga-science",
+    "topicId": "physics-buoyancy",
+    "objective": "Infer object volume and density from apparent weight under full liquid immersion",
+    "difficulty": "difficult",
+    "text": "A solid object of mass 2.4 kg is suspended motionless in air and then fully immersed in water without touching the container. Its spring balance reads 16 N in water. Neglect air upthrust; use g = 10 m/s² and water density = 1,000 kg/m³. What is the object's density?",
+    "options": [
+      "1,500 kg/m³",
+      "3,000 kg/m³",
+      "800 kg/m³",
+      "2,400 kg/m³"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 1,500 results if 16 N is used incorrectly as the upthrust, producing twice the actual displaced volume.\n\nB. Correct. Actual weight = 2.4 × 10 = 24 N. Upthrust = 24 − 16 = 8 N. Archimedes: 8 = 1,000 × 10 × V, so V = 0.0008 m³. Density = 2.4 ÷ 0.0008 = 3,000 kg/m³.\n\nC. Incorrect. The displaced volume is 0.0008 m³, which equals 800 cm³. This is a volume, not a density. Divide the mass by the volume in cubic metres to obtain 3,000 kg/m³.\n\nD. Incorrect. 2,400 would assume a volume of 0.001 m³ without deriving it from the measured difference in weights.",
+    "optionRationales": [
+      "1,500 results if 16 N is used incorrectly as the upthrust, producing twice the actual displaced volume.",
+      "Actual weight = 2.4 × 10 = 24 N. Upthrust = 24 − 16 = 8 N. Archimedes: 8 = 1,000 × 10 × V, so V = 0.0008 m³. Density = 2.4 ÷ 0.0008 = 3,000 kg/m³.",
+      "The displaced volume is 0.0008 m³, which equals 800 cm³. This is a volume, not a density. Divide the mass by the volume in cubic metres to obtain 3,000 kg/m³.",
+      "2,400 would assume a volume of 0.001 m³ without deriving it from the measured difference in weights."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Grade IX Gravitation, Archimedes principle and spring-balance demonstration, PDF pp10–11: https://www.ncert.nic.in/textbook/pdf/iesc109.pdf#page=10 Supplementary NCERT science laboratory manual PDF p23 https://www.ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classIX/science/ielm104.pdf#page=23. Author factual/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-g24",
+    "chapterId": "ga-science",
+    "topicId": "physics-optics",
+    "objective": "Compute total light travel time through two media using refractive indices",
+    "difficulty": "difficult",
+    "text": "A light pulse travels through 0.30 m of material with refractive index 1.5, then 0.20 m of material with refractive index 2.0. Ignore interface effects and use c = 3.0 × 10⁸ m/s. What is the total travel time?",
+    "options": [
+      "2.83 ns approximately",
+      "1.67 ns approximately",
+      "5.00 ns",
+      "0.89 ns approximately"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Use v = c/n, hence t = distance/v = distance × n/c. First time = 0.30 × 1.5 ÷ 3.0×10⁸ = 1.50 ns. Second time = 0.20 × 2.0 ÷ 3.0×10⁸ = 1.33 ns. Total = 2.83 ns approximately.\n\nB. Incorrect. 1.67 ns is the time for the entire 0.50 m in vacuum, ignoring the slower speed in both materials.\n\nC. Incorrect. 5.00 ns overstates the delay; using each actual distance and refractive index separately yields 2.83 ns.\n\nD. Incorrect. A time of 0.89 ns is shorter than the vacuum time of 1.67 ns. Both stated refractive indices exceed 1, so light travels more slowly than in vacuum; the total cannot be shorter.",
+    "optionRationales": [
+      "Use v = c/n, hence t = distance/v = distance × n/c. First time = 0.30 × 1.5 ÷ 3.0×10⁸ = 1.50 ns. Second time = 0.20 × 2.0 ÷ 3.0×10⁸ = 1.33 ns. Total = 2.83 ns approximately.",
+      "1.67 ns is the time for the entire 0.50 m in vacuum, ignoring the slower speed in both materials.",
+      "5.00 ns overstates the delay; using each actual distance and refractive index separately yields 2.83 ns.",
+      "A time of 0.89 ns is shorter than the vacuum time of 1.67 ns. Both stated refractive indices exceed 1, so light travels more slowly than in vacuum; the total cannot be shorter."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. OpenStax University Physics Vol 3 §1.1 equation n=c/v, speed in matter: https://openstax.org/books/university-physics-volume-3/pages/1-1-the-propagation-of-light Author factual/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-g25",
+    "chapterId": "ga-geography",
+    "topicId": "drainage-basins",
+    "objective": "Calculate basin runoff volume from unequal rain depths, areas and runoff fractions",
+    "difficulty": "difficult",
+    "text": "A catchment contains two zones. Zone A has area 3 km² and receives 20 mm rainfall, 40% becoming direct runoff. Zone B has area 2 km² and receives 35 mm rainfall, 60% becoming direct runoff. Ignoring other contributions, what total runoff volume reaches the outlet?",
+    "options": [
+      "130,000 m³",
+      "65,000 m³",
+      "66,000 m³",
+      "55,000 m³"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 130,000 m³ is total rain volume (60,000 + 70,000), wrongly assuming all rain runs off.\n\nB. Incorrect. 65,000 m³ applies a simple 50% fraction to total rainfall, ignoring that the zones have different fractions and rain amounts.\n\nC. Correct. Use runoff volume = area × rainfall depth × runoff fraction. A: 3,000,000 × 0.020 × 0.40 = 24,000 m³. B: 2,000,000 × 0.035 × 0.60 = 42,000 m³. Total = 66,000 m³.\n\nD. Incorrect. If A contributes 24,000 m³, a total of 55,000 m³ would require B to contribute 31,000 m³. But B contributes 2,000,000 × 0.035 × 0.60 = 42,000 m³, not 31,000 m³.",
+    "optionRationales": [
+      "130,000 m³ is total rain volume (60,000 + 70,000), wrongly assuming all rain runs off.",
+      "65,000 m³ applies a simple 50% fraction to total rainfall, ignoring that the zones have different fractions and rain amounts.",
+      "Use runoff volume = area × rainfall depth × runoff fraction. A: 3,000,000 × 0.020 × 0.40 = 24,000 m³. B: 2,000,000 × 0.035 × 0.60 = 42,000 m³. Total = 66,000 m³.",
+      "If A contributes 24,000 m³, a total of 55,000 m³ would require B to contribute 31,000 m³. But B contributes 2,000,000 × 0.035 × 0.60 = 42,000 m³, not 31,000 m³."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. USGS techniques report, runoff depth as evenly distributed total basin-water volume, PDF p56: https://wise.er.usgs.gov/dp/pdfs/TR2B.pdf#page=56; original hypothetical runoff fractions supplied. Supplementary USGS report PDF p6 https://pubs.usgs.gov/wri/1988/4094/report.pdf#page=6. Author factual/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  }
+]

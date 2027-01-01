@@ -3,10 +3,12 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import {createHash} from "node:crypto";
-import {ROUTES} from "./registry.mjs";
+import {ROUTES,HELPER_SHA,THREE_REELS_CUTOVER_DAY,dueSlots,slotFromKey,REPO_ID} from "./registry.mjs";
+import {MIDDLE_APPROVAL_KEYS} from "./github.mjs";
 const file=path=>readFileSync(new URL("../"+path,import.meta.url));
 const blob=bytes=>createHash("sha1").update(Buffer.from("blob "+bytes.length+"\0")).update(bytes).digest("hex");
 test("registry pins the exact existing workflow and event gate blobs, with schedule parity",()=>{
+  assert.equal(blob(file("social_carousel/manual_publish_event.py")),HELPER_SHA);
   for(const r of ROUTES){
     const workflow=file(".github/workflows/"+r.workflow),gate=file(r.gate);
     assert.equal(blob(workflow),r.workflowSha,r.id+" workflow drift");
@@ -30,7 +32,7 @@ test("Worker configuration has one Cron, no public hostname, free SQLite object"
 });
 
 test("versioned publisher recovery contracts match exact reviewed ledger/key/write-ahead logic",async()=>{
-  assert.equal(CONTRACT_VERSION,2);
+  assert.equal(CONTRACT_VERSION,3);
   for(const [path,contract] of Object.entries(CONTRACTS)){
     const source=file(path).toString("utf8");
     assert.equal(await contractDigest(path,source),contract.digest,path+" recovery contract drift");
@@ -53,4 +55,19 @@ test("identity contract pins immutable IDs, approved old/new aliases and direct 
     catch { mismatch=true; }
     assert.ok(mismatch,path+" unsafe identity drift must fail closed");
   }
+});
+
+// The release/social-recovery-watchdog branch currently pins the exact 31-Dec
+// contract. For every route both its old workflow and gate SHA differ from
+// the new actual blob; the existing worker's pin() rejects that drift before POST.
+test("old deployed watchdog is fail-closed on date-bound bridge source drift",()=>{
+  for(const r of ROUTES){const [oldWorkflow,oldGate]=MIDDLE_APPROVAL_KEYS[r.id].split(":");
+    assert.notEqual(oldWorkflow,blob(file(".github/workflows/"+r.workflow)),r.id+" old workflow pin");
+    assert.notEqual(oldGate,blob(file(r.gate)),r.id+" old event gate pin");
+  }
+  const first=dueSlots(Date.parse(THREE_REELS_CUTOVER_DAY+"T06:10:00+05:30")).filter(s=>s.day===THREE_REELS_CUTOVER_DAY);
+  assert.deepEqual(first.map(s=>[s.route.id,s.hour,s.nominalKey]),[["nursing-reel",6,"reel-"+THREE_REELS_CUTOVER_DAY+"-06"],["exams",6,THREE_REELS_CUTOVER_DAY+"-0600"]]);
+  assert.equal(slotFromKey(REPO_ID+":nursing-carousel:"+THREE_REELS_CUTOVER_DAY+"-07"),null);
+  assert.ok(slotFromKey(REPO_ID+":nursing-carousel:2026-12-31-07"));
+  assert.ok(slotFromKey(REPO_ID+":exams:2026-12-31-2200"));
 });

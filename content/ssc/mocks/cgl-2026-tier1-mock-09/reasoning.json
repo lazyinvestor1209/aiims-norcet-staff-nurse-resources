@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m09-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "analogy",
+    "objective": "Relate a location to the structure that provides entry to it",
+    "difficulty": "easy",
+    "text": "A room is entered through a doorway. A fenced field is ordinarily entered through which matching structure?",
+    "options": [
+      "Roof",
+      "Wall",
+      "Floor",
+      "Gate"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "A roof covers a structure and is not its usual entrance.",
+      "A wall encloses a space rather than providing its entrance.",
+      "A floor provides a supporting surface, not entry.",
+      "A gate provides entry through a fence just as a doorway provides entry into a room."
+    ],
+    "rationale": "A. Incorrect. A roof covers a structure and is not its usual entrance.\n\nB. Incorrect. A wall encloses a space rather than providing its entrance.\n\nC. Incorrect. A floor provides a supporting surface, not entry.\n\nD. Correct. A gate provides entry through a fence just as a doorway provides entry into a room.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-classification",
+    "objective": "Identify a three-digit code with each digit exactly one greater than the preceding digit",
+    "difficulty": "easy",
+    "text": "Which three-digit code has each digit one greater than the preceding digit?",
+    "options": [
+      "456",
+      "457",
+      "465",
+      "446"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "5 is one more than 4, and 6 is one more than 5.",
+      "The second step is from 5 to 7, an increase of two.",
+      "The final step goes from 6 to 5, a decrease.",
+      "The first two digits are equal rather than increasing."
+    ],
+    "rationale": "A. Correct. 5 is one more than 4, and 6 is one more than 5.\n\nB. Incorrect. The second step is from 5 to 7, an increase of two.\n\nC. Incorrect. The final step goes from 6 to 5, a decrease.\n\nD. Incorrect. The first two digits are equal rather than increasing.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "letter-series",
+    "objective": "Continue overlapping three-letter consecutive alphabet groups with previous final letter becoming next initial letter",
+    "difficulty": "easy",
+    "text": "Complete ABC, CDE, EFG, GHI, __.",
+    "options": [
+      "JKL",
+      "HIJ",
+      "IJK",
+      "IKM"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This skips I, which must be shared with the previous group.",
+      "This starts at H rather than the final letter I.",
+      "The last letter of each group starts the next: ABC ends C; CDE ends E; EFG ends G; GHI ends I. The next three consecutive letters are IJK.",
+      "This starts at I but skips letters within the group."
+    ],
+    "rationale": "A. Incorrect. This skips I, which must be shared with the previous group.\n\nB. Incorrect. This starts at H rather than the final letter I.\n\nC. Correct. The last letter of each group starts the next: ABC ends C; CDE ends E; EFG ends G; GHI ends I. The next three consecutive letters are IJK.\n\nD. Incorrect. This starts at I but skips letters within the group.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "objective": "Find a word containing no vowel other than a specified letter with its vowel repeated",
+    "difficulty": "easy",
+    "text": "Which word contains the vowel E exactly twice and contains none of A, I, O or U?",
+    "options": [
+      "Green",
+      "Greeted",
+      "Great",
+      "Grain"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Green contains two Es and no other vowel (A,E,I,O,U definition).",
+      "Greeted has three Es, not two.",
+      "Great contains A and one E.",
+      "Grain contains A and I, but no E."
+    ],
+    "rationale": "A. Correct. Green contains two Es and no other vowel (A,E,I,O,U definition).\n\nB. Incorrect. Greeted has three Es, not two.\n\nC. Incorrect. Great contains A and one E.\n\nD. Incorrect. Grain contains A and I, but no E.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "blood-relations",
+    "objective": "Identify a person's biological child from the explicitly stated mother-child relationship",
+    "difficulty": "easy",
+    "text": "Meena is Rahul's biological mother. What is Rahul to Meena?",
+    "options": [
+      "Her biological child",
+      "Her biological sibling",
+      "Her parent",
+      "Her spouse"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A person whose biological mother is Meena is her biological child.",
+      "The stated mother-child relationship does not establish that Rahul and Meena share a parent.",
+      "This reverses the stated relationship.",
+      "A spouse relationship is created through marriage, not biological birth."
+    ],
+    "rationale": "A. Correct. A person whose biological mother is Meena is her biological child.\n\nB. Incorrect. The stated mother-child relationship does not establish that Rahul and Meena share a parent.\n\nC. Incorrect. This reverses the stated relationship.\n\nD. Incorrect. A spouse relationship is created through marriage, not biological birth.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Calculate the number of elapsed days between two dates in the same month, excluding the initial date",
+    "difficulty": "easy",
+    "text": "A package was dispatched on 5 June and received on 12 June. How many days elapsed between the dates?",
+    "options": [
+      "8",
+      "6",
+      "17",
+      "7"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This counts both endpoint dates rather than elapsed time.",
+      "This excludes both endpoints and counts only intervening dates.",
+      "This adds the day numbers rather than subtracting.",
+      "Subtract the dispatch date from receipt date: 12−5=7 elapsed days."
+    ],
+    "rationale": "A. Incorrect. This counts both endpoint dates rather than elapsed time.\n\nB. Incorrect. This excludes both endpoints and counts only intervening dates.\n\nC. Incorrect. This adds the day numbers rather than subtracting.\n\nD. Correct. Subtract the dispatch date from receipt date: 12−5=7 elapsed days.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "spatial-orientation",
+    "objective": "Identify lower-left corner from explicitly indexed grid rows and columns",
+    "difficulty": "easy",
+    "text": "In a square grid, rows and columns are numbered 1–4 from top to bottom and left to right. Which labelled cell is the lower-left corner?",
+    "options": [
+      "Row 4, column 1",
+      "Row 1, column 4",
+      "Row 4, column 4",
+      "Row 1, column 1"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The bottom row is row 4 and the leftmost column is column 1.",
+      "This is the upper-right corner.",
+      "This is the lower-right corner.",
+      "This is the upper-left corner."
+    ],
+    "rationale": "A. Correct. The bottom row is row 4 and the leftmost column is column 1.\n\nB. Incorrect. This is the upper-right corner.\n\nC. Incorrect. This is the lower-right corner.\n\nD. Incorrect. This is the upper-left corner.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Encode a word by repeating every vowel exactly twice while keeping consonants unchanged",
+    "difficulty": "easy",
+    "text": "In a code, every vowel (A,E,I,O,U) is written twice and every consonant once, with the original order preserved. How is CAT coded?",
+    "options": [
+      "CCAT",
+      "CAAT",
+      "CATT",
+      "ACTA"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This doubles C, a consonant, instead of A.",
+      "C and T remain as single letters. A is doubled, producing CAAT.",
+      "This doubles T, another consonant.",
+      "This changes letter order and does not double A in place."
+    ],
+    "rationale": "A. Incorrect. This doubles C, a consonant, instead of A.\n\nB. Correct. C and T remain as single letters. A is doubled, producing CAAT.\n\nC. Incorrect. This doubles T, another consonant.\n\nD. Incorrect. This changes letter order and does not double A in place.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "classification",
+    "objective": "Identify a pair of words with equal length but different first letters",
+    "difficulty": "easy",
+    "text": "Which pair has the same number of letters but begins with different letters?",
+    "options": [
+      "DOG, DRAW",
+      "TABLE, TIGER",
+      "SUN, MOON",
+      "PLANT, STONE"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "They start with D and their lengths differ.",
+      "Both have five letters but start with T.",
+      "Their first letters differ but lengths are three and four.",
+      "Both contain five letters; their first letters P and S differ."
+    ],
+    "rationale": "A. Incorrect. They start with D and their lengths differ.\n\nB. Incorrect. Both have five letters but start with T.\n\nC. Incorrect. Their first letters differ but lengths are three and four.\n\nD. Correct. Both contain five letters; their first letters P and S differ.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "visual-discrimination",
+    "objective": "Identify a pattern with a mark in every corner and no mark in its center",
+    "difficulty": "easy",
+    "text": "A 3×3 arrangement uses X for a marked cell and O for a blank cell. Which option has all four corners marked and every other cell blank?",
+    "options": [
+      "X X X / O O O / X X X",
+      "O X O / X O X / O X O",
+      "X O X / O O O / X O X",
+      "X O X / O X O / X O X"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The top and bottom middle cells are also marked.",
+      "The corner cells are blank.",
+      "The four corner cells are X and all five remaining cells O.",
+      "The centre is also marked, contrary to the rule."
+    ],
+    "rationale": "A. Incorrect. The top and bottom middle cells are also marked.\n\nB. Incorrect. The corner cells are blank.\n\nC. Correct. The four corner cells are X and all five remaining cells O.\n\nD. Incorrect. The centre is also marked, contrary to the rule.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Continue a sequence generated by adding the changing decimal digit sum of the previous term",
+    "difficulty": "medium",
+    "text": "Complete 19, 29, 40, 44, 52, __ using the rule that the sum of the digits of each term is added to that term to obtain the next.",
+    "options": [
+      "54",
+      "57",
+      "59",
+      "60"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This adds only the final digit 2 of 52.",
+      "This adds only the first digit 5 of 52.",
+      "19+1+9=29; 29+2+9=40; 40+4+0=44; 44+4+4=52; 52+5+2=59.",
+      "This adds 8 rather than the digit sum 7."
+    ],
+    "rationale": "A. Incorrect. This adds only the final digit 2 of 52.\n\nB. Incorrect. This adds only the first digit 5 of 52.\n\nC. Correct. 19+1+9=29; 29+2+9=40; 40+4+0=44; 44+4+4=52; 52+5+2=59.\n\nD. Incorrect. This adds 8 rather than the digit sum 7.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Recover an original label from a code reversing separate fixed size ranges but retaining their order",
+    "difficulty": "medium",
+    "text": "A code reverses letters in positions 1–3 and reverses letters in positions 4–6 separately. The coded label is TACPEN. What was the original label?",
+    "options": [
+      "CATNEP",
+      "CATPEN",
+      "NEPCAT",
+      "TACNEP"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Reverse TAC to CAT and PEN to NEP. Concatenate CATNEP in the same block order.",
+      "This reverses only the first group, leaving the second coded.",
+      "This swaps the order of the two restored groups.",
+      "This reverses the second block only."
+    ],
+    "rationale": "A. Correct. Reverse TAC to CAT and PEN to NEP. Concatenate CATNEP in the same block order.\n\nB. Incorrect. This reverses only the first group, leaving the second coded.\n\nC. Incorrect. This swaps the order of the two restored groups.\n\nD. Incorrect. This reverses the second block only.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "statement-inference",
+    "objective": "Distinguish what is guaranteed by a necessary condition shared by two otherwise distinct categories",
+    "difficulty": "medium",
+    "text": "Every premium package has a tracking number. Every express package also has a tracking number. Package V has no tracking number. What must follow?",
+    "options": [
+      "It must be premium but not express",
+      "It is neither premium nor express",
+      "It must be express but not premium",
+      "It is both premium and express"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Premium packages require tracking, which V lacks.",
+      "Both categories require a tracking number, so a package without one cannot belong to either category.",
+      "Express packages also require tracking.",
+      "Either category would require the missing tracking number."
+    ],
+    "rationale": "A. Incorrect. Premium packages require tracking, which V lacks.\n\nB. Correct. Both categories require a tracking number, so a package without one cannot belong to either category.\n\nC. Incorrect. Express packages also require tracking.\n\nD. Incorrect. Either category would require the missing tracking number.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Find a consecutive block of three vacant positions on a fixed occupancy line",
+    "difficulty": "medium",
+    "text": "Hooks numbered 1–9 form a row. Hooks 2,5,9 are occupied. A new panel needs three consecutive vacant hooks. Which three can be used?",
+    "options": [
+      "1,2,3",
+      "6,7,8",
+      "3,4,5",
+      "7,8,9"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Hook 2 is occupied.",
+      "All three are vacant. The vacancy runs are 1, then 3–4, then 6–8; only the last has length three.",
+      "Hook 5 is occupied.",
+      "Hook 9 is occupied."
+    ],
+    "rationale": "A. Incorrect. Hook 2 is occupied.\n\nB. Correct. All three are vacant. The vacancy runs are 1, then 3–4, then 6–8; only the last has length three.\n\nC. Incorrect. Hook 5 is occupied.\n\nD. Incorrect. Hook 9 is occupied.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Infer the shape of an unfolded carton from the number and arrangement of its congruent faces",
+    "difficulty": "medium",
+    "text": "A flat net consists of four congruent equilateral triangles, with three triangles attached to the three sides of a central triangle. Fold along the central triangle's three edges until the attached triangles meet. Which solid is formed?",
+    "options": [
+      "Cube",
+      "Triangular prism",
+      "Tetrahedron",
+      "Square pyramid"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "A cube has six square faces.",
+      "A triangular prism has two triangular and three rectangular faces, not four triangular faces.",
+      "The central triangle is one face; the three attached triangles meet to form three more faces. Four triangular faces form a tetrahedron.",
+      "A square pyramid has a square base and four triangular faces."
+    ],
+    "rationale": "A. Incorrect. A cube has six square faces.\n\nB. Incorrect. A triangular prism has two triangular and three rectangular faces, not four triangular faces.\n\nC. Correct. The central triangle is one face; the three attached triangles meet to form three more faces. Four triangular faces form a tetrahedron.\n\nD. Incorrect. A square pyramid has a square base and four triangular faces.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "arithmetical-reasoning",
+    "objective": "Recover count of incorrect answers from total answered and points awarded only for correct answers",
+    "difficulty": "medium",
+    "text": "A pupil answered six statements as true or false. Each correct answer earns 2 points and each incorrect answer earns no points. The pupil received 8 points. How many answers were incorrect?",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Four is the count of correct answers, not incorrect.",
+      "Three incorrect would leave three correct and only six points.",
+      "Eight points at two per correct answer means 8÷2=4 correct. Six total minus four correct gives two incorrect.",
+      "One incorrect would imply five correct and ten points."
+    ],
+    "rationale": "A. Incorrect. Four is the count of correct answers, not incorrect.\n\nB. Incorrect. Three incorrect would leave three correct and only six points.\n\nC. Correct. Eight points at two per correct answer means 8÷2=4 correct. Six total minus four correct gives two incorrect.\n\nD. Incorrect. One incorrect would imply five correct and ten points.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "inference",
+    "objective": "Identify an additional strict weight comparison that contradicts a partial order by introducing a cycle",
+    "difficulty": "medium",
+    "text": "Five objects have different weights. A is lighter than B, B is lighter than C, and D is heavier than C. E has no known comparison with the others. Which additional statement cannot be true with all these facts?",
+    "options": [
+      "E is lighter than A",
+      "C is lighter than E",
+      "B is lighter than D",
+      "D is lighter than A"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "E may be the lightest object without contradicting the given chain.",
+      "E could be placed between C and D or above D; the given facts impose no order on E.",
+      "A<B<C<D already implies B<D; this statement is consistent.",
+      "The given chain is A<B<C<D. If D were lighter than A, it would produce A<B<C<D<A, an impossible strict ordering cycle."
+    ],
+    "rationale": "A. Incorrect. E may be the lightest object without contradicting the given chain.\n\nB. Incorrect. E could be placed between C and D or above D; the given facts impose no order on E.\n\nC. Incorrect. A<B<C<D already implies B<D; this statement is consistent.\n\nD. Correct. The given chain is A<B<C<D. If D were lighter than A, it would produce A<B<C<D<A, an impossible strict ordering cycle.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "decision-making",
+    "objective": "Apply a rule selecting the lowest identified-number qualifying candidate when the highest score is explicitly irrelevant",
+    "difficulty": "medium",
+    "text": "A fund gives an available place to the first qualifying applicant in application-number order, not to the highest scorer. To qualify, the score must be at least 60 and all paperwork complete. Which of the listed applicants receives the place?",
+    "options": [
+      "Application 4, score 62, paperwork complete",
+      "Application 2, score 59, paperwork complete",
+      "Application 3, score 75, paperwork incomplete",
+      "Application 7, score 95, paperwork complete"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Application 2 fails the score threshold and application 3 lacks paperwork. Application 4 is the earliest qualifying candidate.",
+      "The score is below the minimum.",
+      "The paperwork is incomplete, so not eligible.",
+      "This candidate qualifies but has a later application number; highest score is not the rule."
+    ],
+    "rationale": "A. Correct. Application 2 fails the score threshold and application 3 lacks paperwork. Application 4 is the earliest qualifying candidate.\n\nB. Incorrect. The score is below the minimum.\n\nC. Incorrect. The paperwork is incomplete, so not eligible.\n\nD. Incorrect. This candidate qualifies but has a later application number; highest score is not the rule.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "venn",
+    "objective": "Determine which category count is impossible if one group's size exceeds its superset count",
+    "difficulty": "medium",
+    "text": "Every volunteer trained in first aid is a member of the service club. Which pair of counts is impossible under that statement?",
+    "options": [
+      "First-aid trained 10, service club members 12",
+      "First-aid trained 12, service club members 12",
+      "First-aid trained 0, service club members 12",
+      "First-aid trained 18, service club members 12"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "A subset of 10 can fit within 12.",
+      "The subset can equal its whole superset.",
+      "An empty subset is possible.",
+      "A subset cannot have more members than its superset, so 18 trained people cannot all be among 12 club members."
+    ],
+    "rationale": "A. Incorrect. A subset of 10 can fit within 12.\n\nB. Incorrect. The subset can equal its whole superset.\n\nC. Incorrect. An empty subset is possible.\n\nD. Correct. A subset cannot have more members than its superset, so 18 trained people cannot all be among 12 club members.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Identify the face to the right after a cube is rotated twice around a vertical axis from a known orientation",
+    "difficulty": "medium",
+    "text": "A cube has top T, bottom B, front F, back K, left L, and right R. It is turned a quarter-turn clockwise about its vertical axis as viewed from above, twice. Which face is now on its right?",
+    "options": [
+      "R",
+      "L",
+      "F",
+      "T"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "R is now on the left after the half-turn.",
+      "Two quarter-turns give a half-turn about the vertical axis. Left and right exchange, as do front and back, so L is on the right.",
+      "Front changes to back, not right.",
+      "The vertical-axis turn keeps the top face on top."
+    ],
+    "rationale": "A. Incorrect. R is now on the left after the half-turn.\n\nB. Correct. Two quarter-turns give a half-turn about the vertical axis. Left and right exchange, as do front and back, so L is on the right.\n\nC. Incorrect. Front changes to back, not right.\n\nD. Incorrect. The vertical-axis turn keeps the top face on top.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-r21",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Count permutations of four distinct numbers whose outer and inner position pairs have equal sums",
+    "difficulty": "difficult",
+    "text": "Arrange the numbers 1,2,3,4 in a row, each exactly once. The sum of the first and last positions must equal the sum of the two middle positions. How many arrangements meet this rule?",
+    "options": [
+      "4",
+      "12",
+      "8",
+      "24"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This omits one of the binary choices for pair placement or ordering.",
+      "Only two possible outer pairs have sum 5, not three.",
+      "Total sum=10, so each pair must sum to 5. The pairs are {1,4} and {2,3}. Choose the outer pair in 2 ways, order it in 2 ways, and order the inner pair in 2 ways: 2×2×2=8.",
+      "This counts all permutations and ignores the equal-sum rule."
+    ],
+    "rationale": "A. Incorrect. This omits one of the binary choices for pair placement or ordering.\n\nB. Incorrect. Only two possible outer pairs have sum 5, not three.\n\nC. Correct. Total sum=10, so each pair must sum to 5. The pairs are {1,4} and {2,3}. Choose the outer pair in 2 ways, order it in 2 ways, and order the inner pair in 2 ways: 2×2×2=8.\n\nD. Incorrect. This counts all permutations and ignores the equal-sum rule.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-r22",
+    "chapterId": "reasoning-logical",
+    "topicId": "data-sufficiency",
+    "objective": "Find which statement determines whether two equal-size unknown sets have the same members when their overlap is known",
+    "difficulty": "difficult",
+    "text": "Sets P and Q each contain exactly four different symbols. Are P and Q identical as sets? I: They share exactly four symbols. II: The symbol X belongs to both. Which statements considered separately are sufficient to answer yes or no?",
+    "options": [
+      "I only",
+      "II only",
+      "Either statement alone",
+      "Neither statement"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "If two four-member sets share four members, every member of each is shared; the sets are identical. II only gives one shared member, allowing equal or unequal sets.",
+      "Having one known common member does not establish equality of four-member sets.",
+      "II alone is insufficient.",
+      "I alone proves equality."
+    ],
+    "rationale": "A. Correct. If two four-member sets share four members, every member of each is shared; the sets are identical. II only gives one shared member, allowing equal or unequal sets.\n\nB. Incorrect. Having one known common member does not establish equality of four-member sets.\n\nC. Incorrect. II alone is insufficient.\n\nD. Incorrect. I alone proves equality.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-r23",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Find the number of distinct three-step command strings that cause net displacement zero but never enter the negative side",
+    "difficulty": "difficult",
+    "text": "A token starts at position 0 on a number line. In each of three commands it moves +1, -1 or stays at the same position. It must never visit a negative position and must finish at 0. How many command strings are possible?",
+    "options": [
+      "3",
+      "6",
+      "7",
+      "4"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This counts the three moving strings but omits stay/stay/stay.",
+      "This includes orders with -1 before +1, which visit a negative position.",
+      "It counts all six orders of +1,-1,stay plus all stays, including three forbidden negative paths.",
+      "Either all three commands are stay, or there is one +1 and one -1 with one stay. To remain nonnegative, +1 must precede -1. The stay can be before, between, or after them, giving three more strings; total four."
+    ],
+    "rationale": "A. Incorrect. This counts the three moving strings but omits stay/stay/stay.\n\nB. Incorrect. This includes orders with -1 before +1, which visit a negative position.\n\nC. Incorrect. It counts all six orders of +1,-1,stay plus all stays, including three forbidden negative paths.\n\nD. Correct. Either all three commands are stay, or there is one +1 and one -1 with one stay. To remain nonnegative, +1 must precede -1. The stay can be before, between, or after them, giving three more strings; total four.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-r24",
+    "chapterId": "reasoning-logical",
+    "topicId": "inference",
+    "objective": "Prove the minimum number of lamps on needed to cover adjacent-pair constraints when endpoint lamps are off",
+    "difficulty": "difficult",
+    "text": "Eight lamps A,B,C,D,E,F,G,H are either on or off. For each adjacent pair AB,BC,CD,DE,EF,FG,GH, at least one lamp must be on. A and H are off. What is the minimum possible number of lamps on?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "5"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "B and G are forced but leave CD and EF uncovered.",
+      "Because A and H are off, B and G must be on. Neither covers the disjoint pairs CD and EF; each of those pairs needs at least one additional lamp, so at least four lamps in total are needed. B,D,F,G on covers every adjacent pair, proving that four is achievable.",
+      "Only one extra lamp cannot cover both disjoint pairs CD and EF.",
+      "Four lamps (B,D,F,G) already satisfy every pair, so five is not minimal."
+    ],
+    "rationale": "A. Incorrect. B and G are forced but leave CD and EF uncovered.\n\nB. Correct. Because A and H are off, B and G must be on. Neither covers the disjoint pairs CD and EF; each of those pairs needs at least one additional lamp, so at least four lamps in total are needed. B,D,F,G on covers every adjacent pair, proving that four is achievable.\n\nC. Incorrect. Only one extra lamp cannot cover both disjoint pairs CD and EF.\n\nD. Incorrect. Four lamps (B,D,F,G) already satisfy every pair, so five is not minimal.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-r25",
+    "chapterId": "reasoning-logical",
+    "topicId": "arithmetical-reasoning",
+    "objective": "Find maximum possible count above a per-item threshold under a fixed total and minimum per-item allocation",
+    "difficulty": "difficult",
+    "text": "A group gets 44 points in total across five activities. Each activity earned at least 5 points. An activity is called high if it earned at least 12 points. What is the greatest possible number of high activities?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Two high activities are achievable, as 12,12,10,5,5 shows.",
+      "Three high activities require at least 3×12+2×5=46 points, exceeding 44. Two are achievable, for example scores 12,12,10,5,5 total44. Hence maximum 2.",
+      "This requires at least 46 points.",
+      "Four high activities require at least 4×12+5=53 points."
+    ],
+    "rationale": "A. Incorrect. Two high activities are achievable, as 12,12,10,5,5 shows.\n\nB. Correct. Three high activities require at least 3×12+2×5=46 points, exceeding 44. Two are achievable, for example scores 12,12,10,5,5 total44. Hence maximum 2.\n\nC. Incorrect. This requires at least 46 points.\n\nD. Incorrect. Four high activities require at least 4×12+5=53 points.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  }
+]

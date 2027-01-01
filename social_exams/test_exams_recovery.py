@@ -24,6 +24,31 @@ class ExamsRecoveryTests(unittest.TestCase):
             cron=next(k for k,v in p.CRONS.items() if v==hour)
             self.assertEqual((mode,slot,h),("recover",*p.slot_for(now,cron)))
 
+    def test_cutover_recovery_rejects_unapproved_historical_evening_slots(self):
+        for hour in (20,22):
+            old=at(hour,10)+dt.timedelta(days=1)
+            payload,env=fixture(f"exams-recover 2026-12-30 {hour:02d}",old)
+            with self.assertRaises(ValueError):r.validate(payload,old,env)
+            new=old+dt.timedelta(days=1)
+            payload,env=fixture(f"exams-recover 2026-12-31 {hour:02d}",new)
+            cron=next(k for k,v in p.CRONS.items() if v==hour)
+            self.assertEqual(r.validate(payload,new,env),("recover",*p.slot_for(new,cron)))
+        old=at(10,10)
+        payload,env=fixture("exams-recover 2026-12-29 10",old)
+        self.assertEqual(r.validate(payload,old+dt.timedelta(days=4),env),("recover","2026-12-29-1000",10))
+
+    def test_latest_16_20_slots_and_historical_14_18_22(self):
+        after=dt.datetime(2027,1,2,23,0,tzinfo=r.TZ)
+        for day in (dt.date(2026,12,31),dt.date(2027,1,1)):
+            for hour in (6,10,14,16,18,20,22):
+                stamp=dt.datetime.combine(day,dt.time(hour,5),tzinfo=r.TZ)
+                payload,env=fixture(f"exams-recover {day.isoformat()} {hour:02d}",stamp)
+                if hour in ({6,10,14,18,20,22} if day==dt.date(2026,12,31) else {6,10,16,20}):
+                    self.assertEqual(r.validate(payload,after,env),("recover",f"{day.isoformat()}-{hour:02d}00",hour))
+                    cron=next(k for k,v in p.CRONS.items() if v==hour)
+                    self.assertEqual(p.slot_for(stamp,cron),(f"{day.isoformat()}-{hour:02d}00",hour))
+                else:
+                    with self.assertRaises(ValueError):r.validate(payload,after,env)
     def test_owner_only_new_locked_issue_context(self):
         payload,env=fixture("exams-recover 2026-12-29 10",at(10,5))
         for path,value in [(("issue","number"),800),(("issue","locked"),False),(("issue","state"),"closed"),(("issue","pull_request"),{}),(("sender","id"),123),(("sender","login"),"other"),(("comment","user","id"),123),(("comment","author_association"),"MEMBER"),(("comment","updated_at"),"2026-12-29T00:00:00Z"),(("repository","id"),123),(("repository","default_branch"),"dev"),(("action",),"edited")]:
@@ -34,13 +59,15 @@ class ExamsRecoveryTests(unittest.TestCase):
         for key,value in [("GITHUB_RUN_ATTEMPT","2"),("GITHUB_REF","refs/heads/other"),("GITHUB_EVENT_NAME","workflow_dispatch"),("GITHUB_REPOSITORY_ID","999")]:
             with self.subTest(key=key),self.assertRaises(ValueError):r.validate(payload,at(10,10),dict(env,**{key:value}))
 
-    def test_freshness_and_window(self):
-        for body,created,now in [("exams-recover 2026-12-29 10",at(9,59),at(10,0)),("exams-recover 2026-12-29 10",at(10,1),at(10,12)),("exams-recover 2026-12-29 10",at(11,25),at(11,31)),("exams-recover 2026-12-29 06",at(7,31),at(7,31)),("exams-recover 2026-12-29 13",at(13),at(13)),("exams-recover 2026-12-28 10",at(10),at(10)),("exams-recover 2026-12-29 10\n",at(10),at(10))]:
+    def test_delayed_recovery_and_nominal_key(self):
+        for body,created,now in [("exams-recover 2026-12-29 10",at(9,59),at(10,0)),("exams-recover 2026-12-29 13",at(13),at(13)),("exams-recover 2026-12-27 10",at(10),at(10)),("exams-recover 2026-12-29 10\n",at(10),at(10)),("exams-recover 2026-12-30 10",at(10),at(10)+dt.timedelta(days=1))]:
             payload,env=fixture(body,created)
             with self.subTest(body=body,now=now),self.assertRaises(ValueError):r.validate(payload,now,env)
         payload,env=fixture("exams-recover 2026-12-29 10",at(10,1))
-        self.assertEqual(r.validate(payload,at(10,25),env,initial=False)[0],"recover")
-        with self.assertRaises(ValueError):r.validate(payload,at(10,32),env,initial=False)
+        for now in (at(10,25),at(12),at(10)+dt.timedelta(days=5)):
+            self.assertEqual(r.validate(payload,now,env),("recover","2026-12-29-1000",10))
+        payload,env=fixture("exams-recover 2026-12-28 10",at(10))
+        self.assertEqual(r.validate(payload,at(10),env,initial=False),("recover","2026-12-28-1000",10))
 
     def test_fixed_one_time_extra(self):
         payload,env=fixture("exams-publish-now 2026-12-29",at(7,25))
@@ -68,6 +95,6 @@ class ExamsRecoveryTests(unittest.TestCase):
             with patch.dict(os.environ,{"EXAMS_IG_PUBLISH_ENABLED":"true","EXAMS_IG_TOKEN_SOURCE":"shared"},clear=True),self.assertRaises(RuntimeError):p.authorize_owner(at(8))
             event.assert_not_called()
             with patch.dict(os.environ,{"EXAMS_IG_PUBLISH_ENABLED":"true","EXAMS_IG_TOKEN_SOURCE":"dedicated"},clear=True):self.assertEqual(p.authorize_owner(at(8)),("2026-12-29-extra",6))
-            event.assert_called_once_with(at(8),initial=False)
+            event.assert_called_once_with(at(8),initial=False,check_live=True)
 
 if __name__=="__main__":unittest.main()

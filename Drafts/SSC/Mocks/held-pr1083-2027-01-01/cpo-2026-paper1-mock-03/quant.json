@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cpo-2026-p1-m03-q01",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 28% of a monthly library grant of ₹750 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹210",
+      "₹173",
+      "₹247",
+      "₹540"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 28% of 750 = (28/100) × 750 = ₹210.\n\nB. Incorrect. This corresponds to a different percentage share than the stated 28%.\n\nC. Incorrect. This value adds an extra 5% of the grant, which is not part of the 28% allocation.\n\nD. Incorrect. ₹540 is the remaining grant (72%), not the science journal allocation.",
+    "optionRationales": [
+      "28% of 750 = (28/100) × 750 = ₹210.",
+      "This corresponds to a different percentage share than the stated 28%.",
+      "This value adds an extra 5% of the grant, which is not part of the 28% allocation.",
+      "₹540 is the remaining grant (72%), not the science journal allocation."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-q02",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 65% of a monthly library grant of ₹600 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹360",
+      "₹210",
+      "₹390",
+      "₹420"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This corresponds to a different percentage share than the stated 65%.\n\nB. Incorrect. ₹210 is the remaining grant (35%), not the science journal allocation.\n\nC. Correct. 65% of 600 = (65/100) × 600 = ₹390.\n\nD. Incorrect. This value adds an extra 5% of the grant, which is not part of the 65% allocation.",
+    "optionRationales": [
+      "This corresponds to a different percentage share than the stated 65%.",
+      "₹210 is the remaining grant (35%), not the science journal allocation.",
+      "65% of 600 = (65/100) × 600 = ₹390.",
+      "This value adds an extra 5% of the grant, which is not part of the 65% allocation."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-q03",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 35% of a monthly library grant of ₹1,200 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹780",
+      "₹360",
+      "₹420",
+      "₹480"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. ₹780 is the remaining grant (65%), not the science journal allocation.\n\nB. Incorrect. This corresponds to a different percentage share than the stated 35%.\n\nC. Correct. 35% of 1200 = (35/100) × 1200 = ₹420.\n\nD. Incorrect. This value adds an extra 5% of the grant, which is not part of the 35% allocation.",
+    "optionRationales": [
+      "₹780 is the remaining grant (65%), not the science journal allocation.",
+      "This corresponds to a different percentage share than the stated 35%.",
+      "35% of 1200 = (35/100) × 1200 = ₹420.",
+      "This value adds an extra 5% of the grant, which is not part of the 35% allocation."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-q04",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 32% of a monthly library grant of ₹900 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹333",
+      "₹243",
+      "₹288",
+      "₹612"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This value adds an extra 5% of the grant, which is not part of the 32% allocation.\n\nB. Incorrect. This corresponds to a different percentage share than the stated 32%.\n\nC. Correct. 32% of 900 = (32/100) × 900 = ₹288.\n\nD. Incorrect. ₹612 is the remaining grant (68%), not the science journal allocation.",
+    "optionRationales": [
+      "This value adds an extra 5% of the grant, which is not part of the 32% allocation.",
+      "This corresponds to a different percentage share than the stated 32%.",
+      "32% of 900 = (32/100) × 900 = ₹288.",
+      "₹612 is the remaining grant (68%), not the science journal allocation."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-q05",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 32% of a monthly library grant of ₹750 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹203",
+      "₹277",
+      "₹510",
+      "₹240"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This corresponds to a different percentage share than the stated 32%.\n\nB. Incorrect. This value adds an extra 5% of the grant, which is not part of the 32% allocation.\n\nC. Incorrect. ₹510 is the remaining grant (68%), not the science journal allocation.\n\nD. Correct. 32% of 750 = (32/100) × 750 = ₹240.",
+    "optionRationales": [
+      "This corresponds to a different percentage share than the stated 32%.",
+      "This value adds an extra 5% of the grant, which is not part of the 32% allocation.",
+      "₹510 is the remaining grant (68%), not the science journal allocation.",
+      "32% of 750 = (32/100) × 750 = ₹240."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-q06",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 28% of a monthly library grant of ₹1,400 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹392",
+      "₹322",
+      "₹1,008",
+      "₹462"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 28% of 1400 = (28/100) × 1400 = ₹392.\n\nB. Incorrect. This corresponds to a different percentage share than the stated 28%.\n\nC. Incorrect. ₹1,008 is the remaining grant (72%), not the science journal allocation.\n\nD. Incorrect. This value adds an extra 5% of the grant, which is not part of the 28% allocation.",
+    "optionRationales": [
+      "28% of 1400 = (28/100) × 1400 = ₹392.",
+      "This corresponds to a different percentage share than the stated 28%.",
+      "₹1,008 is the remaining grant (72%), not the science journal allocation.",
+      "This value adds an extra 5% of the grant, which is not part of the 28% allocation."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-q07",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 45% of a monthly library grant of ₹500 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹250",
+      "₹225",
+      "₹200",
+      "₹275"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This value adds an extra 5% of the grant, which is not part of the 45% allocation.\n\nB. Correct. 45% of 500 = (45/100) × 500 = ₹225.\n\nC. Incorrect. This corresponds to a different percentage share than the stated 45%.\n\nD. Incorrect. ₹275 is the remaining grant (55%), not the science journal allocation.",
+    "optionRationales": [
+      "This value adds an extra 5% of the grant, which is not part of the 45% allocation.",
+      "45% of 500 = (45/100) × 500 = ₹225.",
+      "This corresponds to a different percentage share than the stated 45%.",
+      "₹275 is the remaining grant (55%), not the science journal allocation."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-q08",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 35% of a monthly library grant of ₹400 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹120",
+      "₹260",
+      "₹160",
+      "₹140"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This corresponds to a different percentage share than the stated 35%.\n\nB. Incorrect. ₹260 is the remaining grant (65%), not the science journal allocation.\n\nC. Incorrect. This value adds an extra 5% of the grant, which is not part of the 35% allocation.\n\nD. Correct. 35% of 400 = (35/100) × 400 = ₹140.",
+    "optionRationales": [
+      "This corresponds to a different percentage share than the stated 35%.",
+      "₹260 is the remaining grant (65%), not the science journal allocation.",
+      "This value adds an extra 5% of the grant, which is not part of the 35% allocation.",
+      "35% of 400 = (35/100) × 400 = ₹140."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-q09",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 55% of a monthly library grant of ₹2,000 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹1,200",
+      "₹1,100",
+      "₹900",
+      "₹1,000"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This value adds an extra 5% of the grant, which is not part of the 55% allocation.\n\nB. Correct. 55% of 2000 = (55/100) × 2000 = ₹1,100.\n\nC. Incorrect. ₹900 is the remaining grant (45%), not the science journal allocation.\n\nD. Incorrect. This corresponds to a different percentage share than the stated 55%.",
+    "optionRationales": [
+      "This value adds an extra 5% of the grant, which is not part of the 55% allocation.",
+      "55% of 2000 = (55/100) × 2000 = ₹1,100.",
+      "₹900 is the remaining grant (45%), not the science journal allocation.",
+      "This corresponds to a different percentage share than the stated 55%."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-q10",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate a direct percentage allocation of a given total",
+    "difficulty": "easy",
+    "text": "If 55% of a monthly library grant of ₹1,600 is reserved for science journals, how much money is allocated to science journals?",
+    "options": [
+      "₹800",
+      "₹720",
+      "₹880",
+      "₹960"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This corresponds to a different percentage share than the stated 55%.\n\nB. Incorrect. ₹720 is the remaining grant (45%), not the science journal allocation.\n\nC. Correct. 55% of 1600 = (55/100) × 1600 = ₹880.\n\nD. Incorrect. This value adds an extra 5% of the grant, which is not part of the 55% allocation.",
+    "optionRationales": [
+      "This corresponds to a different percentage share than the stated 55%.",
+      "₹720 is the remaining grant (45%), not the science journal allocation.",
+      "55% of 1600 = (55/100) × 1600 = ₹880.",
+      "This value adds an extra 5% of the grant, which is not part of the 55% allocation."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "pipes-cisterns",
+    "objective": "Calculate net filling time with one inlet and one outlet pipe open",
+    "difficulty": "medium",
+    "text": "An inlet pipe can fill an empty tank in 12 hours, while a drain pipe can empty the full tank in 15 hours. If both pipes are opened together, how many hours will it take to fill the tank?",
+    "options": [
+      "60 hours",
+      "6 hours",
+      "3 hours",
+      "64 hours"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Net fill rate per hour = 1/12 - 1/15 = (15-12)/(12×15) = 1/60. Thus the tank fills in 60 hours.\n\nB. Incorrect. This adds both rates as if both pipes were filling the tank.\n\nC. Incorrect. Subtracting the individual times directly does not combine hourly flow rates.\n\nD. Incorrect. The net hourly rate is 1/12 - 1/15 = 1/60, so filling takes exactly 60 hours.",
+    "optionRationales": [
+      "Net fill rate per hour = 1/12 - 1/15 = (15-12)/(12×15) = 1/60. Thus the tank fills in 60 hours.",
+      "This adds both rates as if both pipes were filling the tank.",
+      "Subtracting the individual times directly does not combine hourly flow rates.",
+      "The net hourly rate is 1/12 - 1/15 = 1/60, so filling takes exactly 60 hours."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-q12",
+    "chapterId": "quant-arithmetic",
+    "topicId": "pipes-cisterns",
+    "objective": "Calculate net filling time with one inlet and one outlet pipe open",
+    "difficulty": "medium",
+    "text": "An inlet pipe can fill an empty tank in 18 hours, while a drain pipe can empty the full tank in 20 hours. If both pipes are opened together, how many hours will it take to fill the tank?",
+    "options": [
+      "2 hours",
+      "180 hours",
+      "184 hours",
+      "9 hours"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Subtracting the individual times directly does not combine hourly flow rates.\n\nB. Correct. Net fill rate per hour = 1/18 - 1/20 = (20-18)/(18×20) = 1/180. Thus the tank fills in 180 hours.\n\nC. Incorrect. The net hourly rate is 1/18 - 1/20 = 1/180, so filling takes exactly 180 hours.\n\nD. Incorrect. This adds both rates as if both pipes were filling the tank.",
+    "optionRationales": [
+      "Subtracting the individual times directly does not combine hourly flow rates.",
+      "Net fill rate per hour = 1/18 - 1/20 = (20-18)/(18×20) = 1/180. Thus the tank fills in 180 hours.",
+      "The net hourly rate is 1/18 - 1/20 = 1/180, so filling takes exactly 180 hours.",
+      "This adds both rates as if both pipes were filling the tank."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-q13",
+    "chapterId": "quant-arithmetic",
+    "topicId": "pipes-cisterns",
+    "objective": "Calculate net filling time with one inlet and one outlet pipe open",
+    "difficulty": "medium",
+    "text": "An inlet pipe can fill an empty tank in 15 hours, while a drain pipe can empty the full tank in 20 hours. If both pipes are opened together, how many hours will it take to fill the tank?",
+    "options": [
+      "5 hours",
+      "60 hours",
+      "8 hours",
+      "64 hours"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Subtracting the individual times directly does not combine hourly flow rates.\n\nB. Correct. Net fill rate per hour = 1/15 - 1/20 = (20-15)/(15×20) = 1/60. Thus the tank fills in 60 hours.\n\nC. Incorrect. This adds both rates as if both pipes were filling the tank.\n\nD. Incorrect. The net hourly rate is 1/15 - 1/20 = 1/60, so filling takes exactly 60 hours.",
+    "optionRationales": [
+      "Subtracting the individual times directly does not combine hourly flow rates.",
+      "Net fill rate per hour = 1/15 - 1/20 = (20-15)/(15×20) = 1/60. Thus the tank fills in 60 hours.",
+      "This adds both rates as if both pipes were filling the tank.",
+      "The net hourly rate is 1/15 - 1/20 = 1/60, so filling takes exactly 60 hours."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-q14",
+    "chapterId": "quant-arithmetic",
+    "topicId": "pipes-cisterns",
+    "objective": "Calculate net filling time with one inlet and one outlet pipe open",
+    "difficulty": "medium",
+    "text": "An inlet pipe can fill an empty tank in 15 hours, while a drain pipe can empty the full tank in 60 hours. If both pipes are opened together, how many hours will it take to fill the tank?",
+    "options": [
+      "20 hours",
+      "24 hours",
+      "45 hours",
+      "12 hours"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Net fill rate per hour = 1/15 - 1/60 = (60-15)/(15×60) = 1/20. Thus the tank fills in 20 hours.\n\nB. Incorrect. The net hourly rate is 1/15 - 1/60 = 1/20, so filling takes exactly 20 hours.\n\nC. Incorrect. Subtracting the individual times directly does not combine hourly flow rates.\n\nD. Incorrect. This adds both rates as if both pipes were filling the tank.",
+    "optionRationales": [
+      "Net fill rate per hour = 1/15 - 1/60 = (60-15)/(15×60) = 1/20. Thus the tank fills in 20 hours.",
+      "The net hourly rate is 1/15 - 1/60 = 1/20, so filling takes exactly 20 hours.",
+      "Subtracting the individual times directly does not combine hourly flow rates.",
+      "This adds both rates as if both pipes were filling the tank."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-q15",
+    "chapterId": "quant-arithmetic",
+    "topicId": "mixture-alligation",
+    "objective": "Find the mixing ratio of two concentrations using alligation",
+    "difficulty": "medium",
+    "text": "In what ratio must a 35% acid solution be mixed with a 50% acid solution to obtain a 45% acid solution?",
+    "options": [
+      "1:2",
+      "2:1",
+      "2:2",
+      "1:1"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. By alligation, the ratio of the 35% to 50% solution is (50 - 45) : (45 - 35) = 5 : 10 = 1:2.\n\nB. Incorrect. This reverses the required alligation ratio (50-45):(45-35) = 1:2.\n\nC. Incorrect. Mixing in the ratio 2:2 shifts the concentration away from 45%.\n\nD. Incorrect. Equal quantities would give the midpoint 42.5%, not 45%.",
+    "optionRationales": [
+      "By alligation, the ratio of the 35% to 50% solution is (50 - 45) : (45 - 35) = 5 : 10 = 1:2.",
+      "This reverses the required alligation ratio (50-45):(45-35) = 1:2.",
+      "Mixing in the ratio 2:2 shifts the concentration away from 45%.",
+      "Equal quantities would give the midpoint 42.5%, not 45%."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-q16",
+    "chapterId": "quant-arithmetic",
+    "topicId": "mixture-alligation",
+    "objective": "Find the mixing ratio of two concentrations using alligation",
+    "difficulty": "medium",
+    "text": "In what ratio must a 40% acid solution be mixed with a 55% acid solution to obtain a 46% acid solution?",
+    "options": [
+      "1:1",
+      "2:3",
+      "3:2",
+      "4:2"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Equal quantities would give the midpoint 47.5%, not 46%.\n\nB. Incorrect. This reverses the required alligation ratio (55-46):(46-40) = 3:2.\n\nC. Correct. By alligation, the ratio of the 40% to 55% solution is (55 - 46) : (46 - 40) = 9 : 6 = 3:2.\n\nD. Incorrect. Mixing in the ratio 4:2 shifts the concentration away from 46%.",
+    "optionRationales": [
+      "Equal quantities would give the midpoint 47.5%, not 46%.",
+      "This reverses the required alligation ratio (55-46):(46-40) = 3:2.",
+      "By alligation, the ratio of the 40% to 55% solution is (55 - 46) : (46 - 40) = 9 : 6 = 3:2.",
+      "Mixing in the ratio 4:2 shifts the concentration away from 46%."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-q17",
+    "chapterId": "quant-arithmetic",
+    "topicId": "mixture-alligation",
+    "objective": "Find the mixing ratio of two concentrations using alligation",
+    "difficulty": "medium",
+    "text": "In what ratio must a 30% acid solution be mixed with a 60% acid solution to obtain a 50% acid solution?",
+    "options": [
+      "2:2",
+      "2:1",
+      "1:1",
+      "1:2"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Mixing in the ratio 2:2 shifts the concentration away from 50%.\n\nB. Incorrect. This reverses the required alligation ratio (60-50):(50-30) = 1:2.\n\nC. Incorrect. Equal quantities would give the midpoint 45%, not 50%.\n\nD. Correct. By alligation, the ratio of the 30% to 60% solution is (60 - 50) : (50 - 30) = 10 : 20 = 1:2.",
+    "optionRationales": [
+      "Mixing in the ratio 2:2 shifts the concentration away from 50%.",
+      "This reverses the required alligation ratio (60-50):(50-30) = 1:2.",
+      "Equal quantities would give the midpoint 45%, not 50%.",
+      "By alligation, the ratio of the 30% to 60% solution is (60 - 50) : (50 - 30) = 10 : 20 = 1:2."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-q18",
+    "chapterId": "quant-arithmetic",
+    "topicId": "mixture-alligation",
+    "objective": "Find the mixing ratio of two concentrations using alligation",
+    "difficulty": "medium",
+    "text": "In what ratio must a 30% acid solution be mixed with a 50% acid solution to obtain a 42% acid solution?",
+    "options": [
+      "3:3",
+      "3:2",
+      "2:3",
+      "1:1"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Mixing in the ratio 3:3 shifts the concentration away from 42%.\n\nB. Incorrect. This reverses the required alligation ratio (50-42):(42-30) = 2:3.\n\nC. Correct. By alligation, the ratio of the 30% to 50% solution is (50 - 42) : (42 - 30) = 8 : 12 = 2:3.\n\nD. Incorrect. Equal quantities would give the midpoint 40%, not 42%.",
+    "optionRationales": [
+      "Mixing in the ratio 3:3 shifts the concentration away from 42%.",
+      "This reverses the required alligation ratio (50-42):(42-30) = 2:3.",
+      "By alligation, the ratio of the 30% to 50% solution is (50 - 42) : (42 - 30) = 8 : 12 = 2:3.",
+      "Equal quantities would give the midpoint 40%, not 42%."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-q19",
+    "chapterId": "quant-arithmetic",
+    "topicId": "mixture-alligation",
+    "objective": "Find the mixing ratio of two concentrations using alligation",
+    "difficulty": "medium",
+    "text": "In what ratio must a 25% acid solution be mixed with a 50% acid solution to obtain a 45% acid solution?",
+    "options": [
+      "1:4",
+      "2:4",
+      "1:1",
+      "4:1"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. By alligation, the ratio of the 25% to 50% solution is (50 - 45) : (45 - 25) = 5 : 20 = 1:4.\n\nB. Incorrect. Mixing in the ratio 2:4 shifts the concentration away from 45%.\n\nC. Incorrect. Equal quantities would give the midpoint 37.5%, not 45%.\n\nD. Incorrect. This reverses the required alligation ratio (50-45):(45-25) = 1:4.",
+    "optionRationales": [
+      "By alligation, the ratio of the 25% to 50% solution is (50 - 45) : (45 - 25) = 5 : 20 = 1:4.",
+      "Mixing in the ratio 2:4 shifts the concentration away from 45%.",
+      "Equal quantities would give the midpoint 37.5%, not 45%.",
+      "This reverses the required alligation ratio (50-45):(45-25) = 1:4."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-q20",
+    "chapterId": "quant-arithmetic",
+    "topicId": "mixture-alligation",
+    "objective": "Find the mixing ratio of two concentrations using alligation",
+    "difficulty": "medium",
+    "text": "In what ratio must a 20% acid solution be mixed with a 55% acid solution to obtain a 41% acid solution?",
+    "options": [
+      "1:1",
+      "2:3",
+      "3:2",
+      "3:3"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Equal quantities would give the midpoint 37.5%, not 41%.\n\nB. Correct. By alligation, the ratio of the 20% to 55% solution is (55 - 41) : (41 - 20) = 14 : 21 = 2:3.\n\nC. Incorrect. This reverses the required alligation ratio (55-41):(41-20) = 2:3.\n\nD. Incorrect. Mixing in the ratio 3:3 shifts the concentration away from 41%.",
+    "optionRationales": [
+      "Equal quantities would give the midpoint 37.5%, not 41%.",
+      "By alligation, the ratio of the 20% to 55% solution is (55 - 41) : (41 - 20) = 14 : 21 = 2:3.",
+      "This reverses the required alligation ratio (55-41):(41-20) = 2:3.",
+      "Mixing in the ratio 3:3 shifts the concentration away from 41%."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-q21",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Find remaining days to complete a task after one worker leaves",
+    "difficulty": "difficult",
+    "text": "A can finish a project in 12 days and B can finish it in 36 days. They work together for 4 days, after which A leaves. How many more days will B take to finish the remaining work?",
+    "options": [
+      "20 days",
+      "24 days",
+      "21 days",
+      "19 days"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Take total work = 36 units. A does 3/day and B does 1/day. In 4 days together they complete 16 units, leaving 20 units. B finishes it in 20/1 = 20 more days.\n\nB. Incorrect. 24 days is the total duration from the start, not the remaining days after A leaves.\n\nC. Incorrect. After 4 days together, only 20/36 of the work remains, which B completes in 20 days.\n\nD. Incorrect. At B's rate of 1/36 per day, this duration does not finish the remaining work.",
+    "optionRationales": [
+      "Take total work = 36 units. A does 3/day and B does 1/day. In 4 days together they complete 16 units, leaving 20 units. B finishes it in 20/1 = 20 more days.",
+      "24 days is the total duration from the start, not the remaining days after A leaves.",
+      "After 4 days together, only 20/36 of the work remains, which B completes in 20 days.",
+      "At B's rate of 1/36 per day, this duration does not finish the remaining work."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-q22",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Find remaining days to complete a task after one worker leaves",
+    "difficulty": "difficult",
+    "text": "A can finish a project in 12 days and B can finish it in 30 days. They work together for 6 days, after which A leaves. How many more days will B take to finish the remaining work?",
+    "options": [
+      "15 days",
+      "10 days",
+      "9 days",
+      "8 days"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 15 days is the total duration from the start, not the remaining days after A leaves.\n\nB. Incorrect. After 6 days together, only 18/60 of the work remains, which B completes in 9 days.\n\nC. Correct. Take total work = 60 units. A does 5/day and B does 2/day. In 6 days together they complete 42 units, leaving 18 units. B finishes it in 18/2 = 9 more days.\n\nD. Incorrect. At B's rate of 1/30 per day, this duration does not finish the remaining work.",
+    "optionRationales": [
+      "15 days is the total duration from the start, not the remaining days after A leaves.",
+      "After 6 days together, only 18/60 of the work remains, which B completes in 9 days.",
+      "Take total work = 60 units. A does 5/day and B does 2/day. In 6 days together they complete 42 units, leaving 18 units. B finishes it in 18/2 = 9 more days.",
+      "At B's rate of 1/30 per day, this duration does not finish the remaining work."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-q23",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Find remaining days to complete a task after one worker leaves",
+    "difficulty": "difficult",
+    "text": "A can finish a project in 15 days and B can finish it in 20 days. They work together for 6 days, after which A leaves. How many more days will B take to finish the remaining work?",
+    "options": [
+      "6 days",
+      "7 days",
+      "5 days",
+      "12 days"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Take total work = 60 units. A does 4/day and B does 3/day. In 6 days together they complete 42 units, leaving 18 units. B finishes it in 18/3 = 6 more days.\n\nB. Incorrect. After 6 days together, only 18/60 of the work remains, which B completes in 6 days.\n\nC. Incorrect. At B's rate of 1/20 per day, this duration does not finish the remaining work.\n\nD. Incorrect. 12 days is the total duration from the start, not the remaining days after A leaves.",
+    "optionRationales": [
+      "Take total work = 60 units. A does 4/day and B does 3/day. In 6 days together they complete 42 units, leaving 18 units. B finishes it in 18/3 = 6 more days.",
+      "After 6 days together, only 18/60 of the work remains, which B completes in 6 days.",
+      "At B's rate of 1/20 per day, this duration does not finish the remaining work.",
+      "12 days is the total duration from the start, not the remaining days after A leaves."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-q24",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Find remaining days to complete a task after one worker leaves",
+    "difficulty": "difficult",
+    "text": "A can finish a project in 18 days and B can finish it in 36 days. They work together for 4 days, after which A leaves. How many more days will B take to finish the remaining work?",
+    "options": [
+      "28 days",
+      "24 days",
+      "25 days",
+      "23 days"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 28 days is the total duration from the start, not the remaining days after A leaves.\n\nB. Correct. Take total work = 36 units. A does 2/day and B does 1/day. In 4 days together they complete 12 units, leaving 24 units. B finishes it in 24/1 = 24 more days.\n\nC. Incorrect. After 4 days together, only 24/36 of the work remains, which B completes in 24 days.\n\nD. Incorrect. At B's rate of 1/36 per day, this duration does not finish the remaining work.",
+    "optionRationales": [
+      "28 days is the total duration from the start, not the remaining days after A leaves.",
+      "Take total work = 36 units. A does 2/day and B does 1/day. In 4 days together they complete 12 units, leaving 24 units. B finishes it in 24/1 = 24 more days.",
+      "After 4 days together, only 24/36 of the work remains, which B completes in 24 days.",
+      "At B's rate of 1/36 per day, this duration does not finish the remaining work."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m03-q25",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Find remaining days to complete a task after one worker leaves",
+    "difficulty": "difficult",
+    "text": "A can finish a project in 20 days and B can finish it in 36 days. They work together for 5 days, after which A leaves. How many more days will B take to finish the remaining work?",
+    "options": [
+      "27 days",
+      "22 days",
+      "21 days",
+      "23 days"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 27 days is the total duration from the start, not the remaining days after A leaves.\n\nB. Correct. Take total work = 180 units. A does 9/day and B does 5/day. In 5 days together they complete 70 units, leaving 110 units. B finishes it in 110/5 = 22 more days.\n\nC. Incorrect. At B's rate of 1/36 per day, this duration does not finish the remaining work.\n\nD. Incorrect. After 5 days together, only 110/180 of the work remains, which B completes in 22 days.",
+    "optionRationales": [
+      "27 days is the total duration from the start, not the remaining days after A leaves.",
+      "Take total work = 180 units. A does 9/day and B does 5/day. In 5 days together they complete 70 units, leaving 110 units. B finishes it in 110/5 = 22 more days.",
+      "At B's rate of 1/36 per day, this duration does not finish the remaining work.",
+      "After 5 days together, only 110/180 of the work remains, which B completes in 22 days."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Official SSC CAPF/Delhi Police SI 2026 Notice §12.9.1.3, p18: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18. Author-verified numerical solution; automated calculation and duplicate verification passed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-03"
+  }
+]

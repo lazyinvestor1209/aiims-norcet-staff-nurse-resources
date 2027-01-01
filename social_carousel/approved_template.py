@@ -193,18 +193,18 @@ def answer(page,num,exam,letter,title,explain,tip,subject,difficulty=None):
     rr(d,(64,278,1016,490),26,AQUA)
     d.ellipse((96,328,176,408),fill=CHECK)
     icon(d,116,348,'check',41,WHITE,7)
-    tx(d,(205,310),f'CORRECT ANSWER  {letter}',25,CHECK,True)
+    tx(d,(205,310),f'1  CORRECT ANSWER  {letter}',25,CHECK,True)
     title_size=next((z for z in (50,45,40,36,32) if len(wrap(d,title,z,770,True))*z*1.12<=120),None)
     assert title_size, ('answer too long',title)
     end=para(d,205,357,title,title_size,770,NAVY,True,1.12)
     assert end<=478
-    tx(d,(64,550),'IN SIMPLE WORDS',25,'#BFE6FF',True)
+    tx(d,(64,550),'2  WHY THIS IS RIGHT',25,'#BFE6FF',True)
     exp_size=next((z for z in (44,40,37,34,32) if len(wrap(d,explain,z,940))*z*1.31<=285),None)
     assert exp_size, ('explanation too long',explain)
     ey=para(d,64,607,explain,exp_size,940,WHITE,False,1.31)
     assert ey<=892,(ey,explain)
     rr(d,(64,914,1016,1127),23,'#245C89','#5489B2',2)
-    tx(d,(91,942),'REMEMBER THIS',24,'#B9F4DF',True)
+    tx(d,(91,942),'3  REMEMBER THIS',24,'#B9F4DF',True)
     tip_size=next((z for z in (37,34,30,28) if len(wrap(d,tip,z,893,True))*z*1.26<=125),None)
     assert tip_size, ('tip too long',tip)
     para(d,91,989,tip,tip_size,893,WHITE,True,1.26)
@@ -230,11 +230,17 @@ def promo(page=6,stats=None):
     tx(d,(220,226),'Make every day count.',43,WHITE,True)
     tx(d,(220,283),'Free nursing exam preparation',30,'#D1EDFF')
     if stats and stats.get('question_metric')=='unique_scoreable':
-        tx(d,(101,358),stats['questions'],72,WHITE,True)
-        tx(d,(103,440),'unique practice and mock questions',27,'#D1EDFF',True)
+        if stats.get('mock_metric')=='active_mock_sets' and isinstance(stats.get('mock_sets'),int):
+            tx(d,(101,354),stats['questions'],62,WHITE,True)
+            tx(d,(103,432),'unique questions',25,'#D1EDFF',True)
+            tx(d,(623,354),'100+' if stats['mock_sets']>=100 else str(stats['mock_sets']),62,WHITE,True)
+            tx(d,(625,432),'FREE MOCK TESTS',25,'#D1EDFF',True)
+        else:
+            tx(d,(101,358),stats['questions'],72,WHITE,True)
+            tx(d,(103,440),'unique practice and mock questions',27,'#D1EDFF',True)
     else:
         tx(d,(101,371),'Practice MCQs + mock tests',48,WHITE,True)
-    cards=[('book','Free chapter and NORCET mocks'),('calendar','Daily study streaks'),('chart','Track your learning progress')]
+    cards=[('book','Free full and chapter/topic mocks'),('calendar','Daily study streaks'),('chart','Accuracy and daily/weekly history')]
     for i,(ico,label) in enumerate(cards):
         y=516+i*91
         rr(d,(64,y,1016,y+76),20,WHITE,BORDER,2)
@@ -242,7 +248,7 @@ def promo(page=6,stats=None):
         tx(d,(145,y+21),label,31,INK,True)
     rr(d,(64,807,1016,909),22,BRAND)
     tx(d,(91,827),'Start practising for FREE',36,WHITE,True)
-    tx(d,(91,875),'Link in bio',23,'#E1F0FF')
+    tx(d,(91,875),'Save for your next revision • Link in bio',23,'#E1F0FF')
     icon(d,953,838,'arrow',38,WHITE,4)
     icon(d,69,1001,'globe',34,BRAND,3);tx(d,(119,1002),nursing.DOMAIN,29,BRAND,True)
     icon(d,69,1056,'instagram',34,BRAND,3);tx(d,(119,1057),nursing.handle(),28,BRAND,True)

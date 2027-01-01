@@ -4,7 +4,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from asset_fingerprints import ALLOWED, AssetTags, ENTRIES, fingerprint_assets, verify_movable
+from asset_fingerprints import ALLOWED, AssetTags, ENTRIES, fingerprint_assets, verify_movable, native_ssc_entries
 
 class AssetTests(unittest.TestCase):
     def fixture(self, root, payload=b"body { color: blue }"):
@@ -53,6 +53,85 @@ class AssetTests(unittest.TestCase):
             self.assertEqual((root/"study-metrics.json").read_text(),'{"fresh":true}')
             self.assertEqual(fingerprint_assets(root,allowed),inventory)
             self.assertEqual((root/"media.js").read_text(),"import('./vendor/demo.mjs')")
+
+    def test_exact_named_ssc_special_cache_routes_only(self):
+        import json
+        with TemporaryDirectory() as temp:
+            root=Path(temp)
+            mocks=[{"id":"mts-2025-cbe-new-year-2027","profileId":"mts-2025-cbe","seriesId":"mts-2025-cbe"},{"id":"cpo-2026-paper1-new-year-2027","profileId":"cpo-2026-paper1","seriesId":"cpo-2026-paper1"}]
+            catalog={"schema":1,"exam":"ssc","chapters":[],"mocks":mocks}
+            source=root/"ssc-catalog.json";source.write_text(json.dumps(catalog))
+            paths=["ssc/index.html","ssc/mock-tests/index.html","ssc/mock-tests/saved/index.html"]
+            for row in mocks:
+                paths.extend(["ssc/mock-tests/"+row["profileId"]+"/index.html","ssc/mock-tests/"+row["id"]+"/index.html","ssc/mock-tests/"+row["id"]+"/result/index.html"])
+            for entry in paths:
+                target=root/entry;target.parent.mkdir(parents=True,exist_ok=True)
+                base="../"*(len(Path(entry).parts)-1)
+                robots='<meta name="robots" content="noindex, follow">' if entry.startswith("ssc/mock-tests/") and entry!="ssc/mock-tests/index.html" else ""
+                target.write_text(f'<html><head><base href="{base}">{robots}</head></html>')
+            self.assertEqual(set(native_ssc_entries(root)),set(paths))
+            for wrong in [{"id":"mts-2025-cbe-new-year-2028"}, {"profileId":"cpo-2026-paper1","seriesId":"cpo-2026-paper1"}, {"id":"mts-2025-cbe-arbitrary"}]:
+                catalog["mocks"][0]={**mocks[0],**wrong};source.write_text(json.dumps(catalog))
+                with self.assertRaisesRegex(ValueError,"Invalid SSC private mock identity"):
+                    native_ssc_entries(root)
+                catalog["mocks"][0]={"id":"mts-2025-cbe-new-year-2027","profileId":"mts-2025-cbe","seriesId":"mts-2025-cbe"}
+            source.write_text(json.dumps(catalog))
+            bad=root/"ssc/mock-tests/mts-2025-cbe-new-year-2027/result/index.html"
+            bad.write_text(bad.read_text().replace('<meta name="robots" content="noindex, follow">',''))
+            with self.assertRaisesRegex(ValueError,"private mock route must remain noindex"):
+                native_ssc_entries(root)
+
+    def test_native_ssc_shell_reuses_exact_content_addressed_assets(self):
+        with TemporaryDirectory() as temp:
+            root=self.fixture(temp)
+            (root/"ssc-catalog.json").write_text('{"schema":1,"exam":"ssc","chapters":[{"id":"quant-geometry"}],"mocks":[{"id":"cgl-2026-tier1-mock-01","profileId":"cgl-2026-tier1","seriesId":"cgl-2026-tier1"}]}')
+            (root/"public-study.css").write_text("article { color: inherit }")
+            shell=(root/"exams.html").read_text()
+            entries=("ssc/index.html","ssc/mock-tests/index.html","ssc/mock-tests/saved/index.html","ssc/mock-tests/cgl-2026-tier1/index.html","ssc/mock-tests/cgl-2026-tier1-mock-01/index.html","ssc/mock-tests/cgl-2026-tier1-mock-01/result/index.html","ssc/chapters/quant-geometry/index.html")
+            for entry in entries:
+                dest=root/entry
+                dest.parent.mkdir(parents=True,exist_ok=True)
+                base="../"*(len(Path(entry).parts)-1)
+                robots='<meta name="robots" content="noindex, follow">' if entry.startswith('ssc/mock-tests/') and entry!='ssc/mock-tests/index.html' else ''
+                dest.write_text(shell.replace("<head>",f'<head><base href="{base}">').replace("</head>",robots+'<link rel="stylesheet" href="./public-study.css?v=2"></head>'))
+            (root/"study-metrics.json").write_text('{"masterSeries":{"records":[{"profile":"norcet-mains-practice","number":4}]}}')
+            norcet_entries=("norcet/mock-tests/index.html","norcet/mock-tests/mock-004/index.html","norcet/mock-tests/mock-004/result/index.html")
+            master=(root/"master-series.html").read_text()
+            for entry in norcet_entries:
+                dest=root/entry;dest.parent.mkdir(parents=True,exist_ok=True)
+                robots='<meta name="robots" content="noindex, follow">' if entry!='norcet/mock-tests/index.html' else ''
+                dest.write_text(master.replace("<head>",'<head><base href="'+"../"*(len(Path(entry).parts)-1)+'">').replace("</head>",robots+'<link rel="stylesheet" href="./public-study.css?v=2"></head>'))
+            native_route="/nursing/example/study/mcqs/bank-0123456789abcdef/"
+            reader_entry=native_route.lstrip("/")+"index.html"
+            reader=root/reader_entry;reader.parent.mkdir(parents=True)
+            reader.write_text((root/"index.html").read_text().replace("<head>",'<head><base href="../../../../../"><meta name="nursing-native-source" content="Chapters/Example/MCQs/Bank.md"><meta name="robots" content="noindex, follow">'))
+            (root/"native-nursing-study-routes.json").write_text('{"schema":1,"routes":{"'+native_route+'":"Chapters/Example/MCQs/Bank.md"}}')
+            result=fingerprint_assets(root,frozenset({"a.css","a.js"}))
+            self.assertEqual(len(result),3)
+            shared=[v for _,_,v in AssetTags((root/"exams.html").read_text()).refs[:2]]
+            for entry in entries:
+                parsed=AssetTags((root/entry).read_text())
+                self.assertEqual([v for _,_,v in parsed.refs[:2]],shared)
+                self.assertTrue(parsed.refs[-1][2].startswith("./_static/"))
+            for entry in norcet_entries:
+                parsed=AssetTags((root/entry).read_text())
+                self.assertEqual([v for _,_,v in parsed.refs[:2]],shared)
+                self.assertTrue(parsed.refs[-1][2].startswith("./_static/"))
+            rendered_reader=AssetTags(reader.read_text())
+            self.assertEqual(rendered_reader.bases,["../../../../../"])
+            self.assertEqual([value for _,_,value in rendered_reader.refs[:2]],shared)
+            self.assertIn('name="nursing-native-source"',reader.read_text())
+            self.assertIn('content="noindex, follow"',reader.read_text())
+            self.assertEqual(fingerprint_assets(root,frozenset({"a.css","a.js"})),result)
+            unowned=reader.parent.parent/"unowned-0123456789abcdef"/"index.html"
+            unowned.parent.mkdir();unowned.write_text(reader.read_text())
+            with self.assertRaisesRegex(ValueError,"Unexpected Nursing reader cache entries"):
+                fingerprint_assets(root,frozenset({"a.css","a.js"}))
+            unowned.unlink()
+            broken=root/entries[-1]
+            broken.write_text(broken.read_text().replace('<base href="../../../">','<base href="../">'))
+            with self.assertRaisesRegex(ValueError,"Unexpected SSC cache entry base"):
+                fingerprint_assets(root,frozenset({"a.css","a.js"}))
 
     def test_changed_release_has_different_url(self):
         with TemporaryDirectory() as a, TemporaryDirectory() as b:

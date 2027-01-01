@@ -31,7 +31,12 @@ class ManualExamsTests(unittest.TestCase):
                         self.assertTrue(all(im.size==(1080,1350) for im in media))
                     else:
                         self.assertEqual(media.kind,m.KINDS[command])
-                        self.assertIn(media.seconds,(56,51))
+                        self.assertIn(media.seconds,(56,53))
+                        if command=="quiz":
+                            self.assertEqual(media.durations,[1]*15+[15]+[1]*15+[8])
+                            self.assertNotEqual(questions[0].topic,questions[1].topic)
+                            self.assertNotIn(questions[1].explanation,caption)
+                            self.assertIn("Save this for your next revision",caption)
                         self.assertTrue(all(im.size==(1080,1920) for im in media.frames))
                     self.assertIn("@sarkaripe.exams",caption)
                     self.assertIn("www.justmockai.com",caption)
@@ -136,6 +141,6 @@ class ManualExamsTests(unittest.TestCase):
         self.assertIn("social_exams/publish.py manual",workflow)
         self.assertIn("MANUAL_READ_TOKEN:",workflow)
         self.assertIn("issues: read",workflow)
-        for cron in p.CRONS:self.assertIn("cron: '"+cron+"'",workflow)
+        # Native crons cover exactly the date-effective future schedule; the historical\n        # cron map remains available to validate delayed recovery by nominal date.\n        import re\n        actual=re.findall(r"^\s*- cron: '([^']+)'\s*$",workflow,re.M)\n        expected=[cron for cron,hour in p.CRONS.items() if hour in p.THREE_REEL_SLOTS]\n        self.assertEqual(actual,expected)
 
 if __name__=="__main__":unittest.main()

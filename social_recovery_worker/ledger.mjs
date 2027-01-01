@@ -1,3 +1,4 @@
+import {ROUTES,routeHours,requiresPairedParent} from "./registry.mjs";
 // Mirror the existing publisher's explicit legacy exceptions and bootstrap.
 const LEGACY = Object.freeze({
   "2026-12-28-06":["18137035277488796","https://www.instagram.com/p/DheOYyilVXD/"],
@@ -18,13 +19,20 @@ export function verified(slot,e,account) {
 function knownFailure(key,e,account) {
   if (e.status!=="failed_before_publish" || e.failure_stage!=="before_publish_intent" ||
       !noIntent(e) || (e.permalink_verified??false)!==false) return false;
-  if (account==="nursing") return /^reel-(?:\d{4}-\d\d-\d\d)-(?:07|20|22|manual-nursing-[1-9]\d*)$/.test(key);
+  if (account==="nursing") {
+    if(/^reel-\d{4}-\d\d-\d\d-manual-nursing-[1-9]\d*$/.test(key))return true;
+    const match=/^reel-(\d{4}-\d\d-\d\d)-(\d\d)$/.exec(key);
+    const day=match?.[1],stamp=Date.parse((day??"")+"T00:00:00Z");
+    return !!match&&Number.isFinite(stamp)&&new Date(stamp).toISOString().slice(0,10)===day&&routeHours(ROUTES.find(r=>r.id==="nursing-reel"),match[1]).includes(Number(match[2]));
+  }
   const id=e.comment_id;
   return Number.isSafeInteger(id) && id>0 &&
     new RegExp("^\\d{4}-\\d\\d-\\d\\d-manual-exams-"+id+"$").test(key) &&
     e.trigger==="owner_manual" && e.publishing_source==="owner_manual" &&
     Object.hasOwn(EXAM_KINDS,e.content_type) && e.kind===EXAM_KINDS[e.content_type] && digits(e.workflow_run);
 }
+const isoDay=x=>typeof x==="string"&&/^\d{4}-\d\d-\d\d$/.test(x)&&Number.isFinite(Date.parse(x+"T00:00:00Z"))&&new Date(x+"T00:00:00Z").toISOString().slice(0,10)===x;
+const reservation=e=>obj(e)&&Object.keys(e).length===7&&e.model==="gemini-3.8-flash-lite-tts"&&e.voice==="Kore"&&[1,3].includes(e.calls)&&isoDay(e.provider_day)&&typeof e.reserved_at==="string"&&/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d+)?(?:Z|\+00:00)$/.test(e.reserved_at)&&Number.isFinite(Date.parse(e.reserved_at))&&digits(e.workflow_run)&&e.status==="reserved";
 export function slotStatus(ledger,slot) {
   const {account}=slot.route;
   if (!obj(ledger) || ledger.version!==1 || !obj(ledger.slots) ||
@@ -33,8 +41,20 @@ export function slotStatus(ledger,slot) {
   const keys=[slot.nominalKey];
   if (account==="exams") keys.push(slot.nominalKey.slice(0,-2)+"30");
   if (account==="nursing" && slot.nominalKey==="2026-12-28-11") keys.push("2026-12-28-10");
+  // A durable TTS reservation is potential expenditure, never publish proof.
+  // A verified publication takes precedence; no retry/comment may follow an unresolved attempt.
+  const voice=Object.hasOwn(ledger,"voice_attempts")?ledger.voice_attempts:{};
+  for(const key of keys)if(verified(key,ledger.slots[key],account))return "already-published";
+  if(!obj(voice)||Object.values(voice).some(e=>!reservation(e)))return "ledger-invalid";
+  const voiceKeys=account==="nursing"?[...keys,...keys.map(k=>k.startsWith("reel-")?k.slice(5):"reel-"+k)]:keys;
+  if(voiceKeys.some(k=>Object.hasOwn(voice,k)))return "voice-attempt-pending";
+  // Nominal cross-kind aliases cannot authorize a duplicate. Only the scheduled kind can prove completion.
+  if(account==="nursing"){
+    const other=slot.nominalKey.startsWith("reel-")?slot.nominalKey.slice(5):"reel-"+slot.nominalKey;
+    if(Object.hasOwn(ledger.slots,other))return "slot-occupied";
+  }
   for (const key of keys) if(Object.hasOwn(ledger.slots,key))
-    return verified(key,ledger.slots[key],account)?"already-published":"slot-occupied";
+    return verified(key,ledger.slots[key],account)?"already-published":knownFailure(key,ledger.slots[key],account)?"slot-known-preintent-failure":"slot-occupied";
   for (const [key,entry] of Object.entries(ledger.slots)) {
     if (!obj(entry) || (!verified(key,entry,account) && !knownFailure(key,entry,account)))
       return "unresolved-ledger";
@@ -45,7 +65,7 @@ export function slotStatus(ledger,slot) {
     if (slot.route.kind==="reel") {
       const test=ledger.slots["reel-test-2026-12-28"];
       if (!verified("reel-test-2026-12-28",test,account) || test.content_mode!=="reel_test") return "bootstrap-missing";
-      if (slot.hour===7) {
+      if (requiresPairedParent(slot.day,slot.hour)) {
         const parent=ledger.slots[slot.day+"-06"];
         if (!verified(slot.day+"-06",parent,account) || parent.permalink_verified!==true ||
             parent.content_mode!=="concept" || !parent.concept_id || !parent.paired_question_id ||

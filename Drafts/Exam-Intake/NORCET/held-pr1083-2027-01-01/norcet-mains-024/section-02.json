@@ -1,0 +1,1291 @@
+{
+  "schema": 1,
+  "kind": "nursing-json-master-section",
+  "paperId": "norcet-mains-024",
+  "version": 1,
+  "section": 2,
+  "minutes": 45,
+  "state": "draft-pending-review",
+  "questions": [
+    {
+      "id": "norcet-mains-024-q041",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric liquid medication calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A 22 kg child is prescribed azithromycin at 10 mg/kg as a single dose. The oral suspension supplies 50 mg per 5 mL. How many mL should the nurse give?",
+      "options": {
+        "A": "220 mL",
+        "B": "11 mL",
+        "C": "44 mL",
+        "D": "22 mL"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "220 is the dose in milligrams, not the volume in millilitres.",
+        "B": "Giving 11 mL delivers only half of the prescribed dose.",
+        "C": "Giving 44 mL doubles the safe weight-based dose for a 22 kg child.",
+        "D": "Required dose = 22 × 10 = 220 mg. Volume = (220 ÷ 50) × 5 = 22 mL."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q042",
+      "chapter": "Respiratory-System",
+      "topic": "Oxygen cylinder duration calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An E-size oxygen cylinder (tank factor 0.28) shows a gauge pressure of 2200 psi. With a safe residual pressure of 200 psi and oxygen delivered at 2 L/min, how many minutes of oxygen remain?",
+      "options": {
+        "A": "280 min",
+        "B": "308 min",
+        "C": "300 min",
+        "D": "260 min"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Duration = (2200 − 200) × 0.28 ÷ 2 = 2000 × 0.28 ÷ 2 = 280 min.",
+        "B": "This omits subtracting the 200 psi safe residual pressure.",
+        "C": "Using ((Gauge − 200) × 0.28) ÷ Flow gives 280 min, not 300 min.",
+        "D": "This underestimates the remaining oxygen supply of 280 min."
+      },
+      "references": [
+        {
+          "sourceId": "copd",
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=67",
+          "title": "NICE NG115 COPD in over 16s",
+          "date": "2018, updated 2019",
+          "scope": "1.3.11 nebuliser driving gas during exacerbation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q043",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric liquid medication calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A 6 kg child is prescribed paracetamol at 15 mg/kg as a single dose. The oral suspension supplies 250 mg per 5 mL. How many mL should the nurse give?",
+      "options": {
+        "A": "90 mL",
+        "B": "3.6 mL",
+        "C": "1.8 mL",
+        "D": "0.9 mL"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "90 is the dose in milligrams, not the volume in millilitres.",
+        "B": "Giving 3.6 mL doubles the safe weight-based dose for a 6 kg child.",
+        "C": "Required dose = 6 × 15 = 90 mg. Volume = (90 ÷ 250) × 5 = 1.8 mL.",
+        "D": "Giving 0.9 mL delivers only half of the prescribed dose."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q044",
+      "chapter": "Eye-and-ENT-Nursing",
+      "topic": "Ear drop instillation adult",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During triage assessment (Case 8), how should the nurse pull the auricle (pinna) when instilling ear drops into an adult patient?",
+      "options": {
+        "A": "Straight downward only",
+        "B": "Downward and backward",
+        "C": "Upward and backward",
+        "D": "Forward toward the cheek"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "'Straight downward only' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "'Downward and backward' does not address the primary clinical mechanism or priority required here.",
+        "C": "Pulling upward and backward straightens the adult external auditory canal.",
+        "D": "'Forward toward the cheek' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "s2-41",
+          "url": "https://www.nice.org.uk/guidance/ng98/evidence/full-guideline-pdf-4852693117#page=131",
+          "title": "NICE NG98 Hearing loss in adults",
+          "date": "2018",
+          "scope": "Earwax removal contraindications",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q045",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric liquid medication calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A 15 kg child is prescribed amoxicillin at 20 mg/kg as a single dose. The oral suspension supplies 200 mg per 5 mL. How many mL should the nurse give?",
+      "options": {
+        "A": "3.8 mL",
+        "B": "7.5 mL",
+        "C": "15 mL",
+        "D": "300 mL"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Giving 3.8 mL delivers only half of the prescribed dose.",
+        "B": "Required dose = 15 × 20 = 300 mg. Volume = (300 ÷ 200) × 5 = 7.5 mL.",
+        "C": "Giving 15 mL doubles the safe weight-based dose for a 15 kg child.",
+        "D": "300 is the dose in milligrams, not the volume in millilitres."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q046",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric liquid medication calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A 16 kg child is prescribed paracetamol at 15 mg/kg as a single dose. The oral suspension supplies 120 mg per 5 mL. How many mL should the nurse give?",
+      "options": {
+        "A": "240 mL",
+        "B": "20 mL",
+        "C": "10 mL",
+        "D": "5 mL"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "240 is the dose in milligrams, not the volume in millilitres.",
+        "B": "Giving 20 mL doubles the safe weight-based dose for a 16 kg child.",
+        "C": "Required dose = 16 × 15 = 240 mg. Volume = (240 ÷ 120) × 5 = 10 mL.",
+        "D": "Giving 5 mL delivers only half of the prescribed dose."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q047",
+      "chapter": "Nursing-Research-and-Statistics",
+      "topic": "Randomised controlled trial",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During triage assessment (Case 8), why is random assignment used when allocating participants in a randomised controlled trial (RCT)?",
+      "options": {
+        "A": "To balance known and unknown confounding variables across study groups",
+        "B": "To eliminate the need for informed consent",
+        "C": "To guarantee statistically significant p-values",
+        "D": "To ensure older patients always receive the new drug"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Randomisation minimises selection bias and equalises baseline characteristics between groups.",
+        "B": "'To eliminate the need for informed consent' is incorrect based on standard clinical guidelines.",
+        "C": "'To guarantee statistically significant p-values' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "'To ensure older patients always receive the new drug' does not address the primary clinical mechanism or priority required here."
+      },
+      "references": [
+        {
+          "sourceId": "replacement011",
+          "url": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+          "title": "CDC Field Epidemiology Manual",
+          "date": "2024 web edition",
+          "scope": "Stratified analysis and confounding",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q048",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Naegele's rule estimated due date",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A pregnant woman with regular 28-day cycles reports her last menstrual period (LMP) began on 13 May 2026. Using Naegele's rule (LMP + 280 days / 40 weeks), what is her estimated date of delivery (EDD)?",
+      "options": {
+        "A": "09 March 2027",
+        "B": "17 February 2027",
+        "C": "10 February 2027",
+        "D": "18 January 2027"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This extends beyond 40 weeks to nearly 43 weeks of gestation.",
+        "B": "Adding 280 days (40 weeks) to the LMP of 13 May 2026 yields an estimated delivery date of 17 February 2027.",
+        "C": "Adding only 273 days (39 weeks) omits the standard +7 days in Naegele's rule.",
+        "D": "This underestimates the full 40-week (280-day) gestational length."
+      },
+      "references": [
+        {
+          "sourceId": "ng25-information",
+          "url": "https://www.nice.org.uk/guidance/ng25/resources/preterm-labour-and-birth-pdf-1837333576645#page=6",
+          "title": "NICE NG25 Preterm labour and birth",
+          "date": "2022",
+          "scope": "Recommendation 1.1.1 information provided early",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q049",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Albumin-corrected serum calcium calculation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A malnourished patient has a measured serum total calcium of 7.8 mg/dL and a serum albumin of 2.0 g/dL (normal albumin 4.0 g/dL). What is the albumin-corrected serum calcium?",
+      "options": {
+        "A": "9.4 mg/dL",
+        "B": "9.8 mg/dL",
+        "C": "6.2 mg/dL",
+        "D": "7.8 mg/dL"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Corrected Ca = 7.8 + 0.8 × (4.0 − 2.0) = 7.8 + 1.6 = 9.4 mg/dL.",
+        "B": "This adds 1.0 mg/dL per g/dL albumin drop instead of the standard 0.8 factor.",
+        "C": "Hypoalbuminaemia requires adding—not subtracting—0.8 × (4.0 − albumin).",
+        "D": "This reports the uncorrected total calcium and ignores the hypoalbuminaemia adjustment."
+      },
+      "references": [
+        {
+          "sourceId": "icu-physicochemical-sig-study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC270679/",
+          "title": "Conventional or physicochemical approach in intensive care unit patients with metabolic acidosis",
+          "date": "2003",
+          "scope": "Methods: measured apparent strong ion difference, effective strong ion difference and positive strong ion gap; original synthetic two-record calculations",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q050",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Albumin-corrected serum calcium calculation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A malnourished patient has a measured serum total calcium of 8.0 mg/dL and a serum albumin of 3.0 g/dL (normal albumin 4.0 g/dL). What is the albumin-corrected serum calcium?",
+      "options": {
+        "A": "7.2 mg/dL",
+        "B": "8.8 mg/dL",
+        "C": "9.0 mg/dL",
+        "D": "8.0 mg/dL"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Hypoalbuminaemia requires adding—not subtracting—0.8 × (4.0 − albumin).",
+        "B": "Corrected Ca = 8.0 + 0.8 × (4.0 − 3.0) = 8.0 + 0.8 = 8.8 mg/dL.",
+        "C": "This adds 1.0 mg/dL per g/dL albumin drop instead of the standard 0.8 factor.",
+        "D": "This reports the uncorrected total calcium and ignores the hypoalbuminaemia adjustment."
+      },
+      "references": [
+        {
+          "sourceId": "icu-physicochemical-sig-study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC270679/",
+          "title": "Conventional or physicochemical approach in intensive care unit patients with metabolic acidosis",
+          "date": "2003",
+          "scope": "Methods: measured apparent strong ion difference, effective strong ion difference and positive strong ion gap; original synthetic two-record calculations",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q051",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric liquid medication calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A 18 kg child is prescribed amoxicillin at 20 mg/kg as a single dose. The oral suspension supplies 200 mg per 5 mL. How many mL should the nurse give?",
+      "options": {
+        "A": "9 mL",
+        "B": "18 mL",
+        "C": "4.5 mL",
+        "D": "360 mL"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Required dose = 18 × 20 = 360 mg. Volume = (360 ÷ 200) × 5 = 9 mL.",
+        "B": "Giving 18 mL doubles the safe weight-based dose for a 18 kg child.",
+        "C": "Giving 4.5 mL delivers only half of the prescribed dose.",
+        "D": "360 is the dose in milligrams, not the volume in millilitres."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q052",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Naegele's rule estimated due date",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A pregnant woman with regular 28-day cycles reports her last menstrual period (LMP) began on 05 May 2026. Using Naegele's rule (LMP + 280 days / 40 weeks), what is her estimated date of delivery (EDD)?",
+      "options": {
+        "A": "10 January 2027",
+        "B": "02 February 2027",
+        "C": "09 February 2027",
+        "D": "01 March 2027"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "This underestimates the full 40-week (280-day) gestational length.",
+        "B": "Adding only 273 days (39 weeks) omits the standard +7 days in Naegele's rule.",
+        "C": "Adding 280 days (40 weeks) to the LMP of 05 May 2026 yields an estimated delivery date of 09 February 2027.",
+        "D": "This extends beyond 40 weeks to nearly 43 weeks of gestation."
+      },
+      "references": [
+        {
+          "sourceId": "ng25-information",
+          "url": "https://www.nice.org.uk/guidance/ng25/resources/preterm-labour-and-birth-pdf-1837333576645#page=6",
+          "title": "NICE NG25 Preterm labour and birth",
+          "date": "2022",
+          "scope": "Recommendation 1.1.1 information provided early",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q053",
+      "chapter": "Respiratory-System",
+      "topic": "Oxygen cylinder duration calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An E-size oxygen cylinder (tank factor 0.28) shows a gauge pressure of 800 psi. With a safe residual pressure of 200 psi and oxygen delivered at 2 L/min, how many minutes of oxygen remain?",
+      "options": {
+        "A": "104 min",
+        "B": "64 min",
+        "C": "84 min",
+        "D": "112 min"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Using ((Gauge − 200) × 0.28) ÷ Flow gives 84 min, not 104 min.",
+        "B": "This underestimates the remaining oxygen supply of 84 min.",
+        "C": "Duration = (800 − 200) × 0.28 ÷ 2 = 600 × 0.28 ÷ 2 = 84 min.",
+        "D": "This omits subtracting the 200 psi safe residual pressure."
+      },
+      "references": [
+        {
+          "sourceId": "copd",
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=67",
+          "title": "NICE NG115 COPD in over 16s",
+          "date": "2018, updated 2019",
+          "scope": "1.3.11 nebuliser driving gas during exacerbation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q054",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric liquid medication calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A 20 kg child is prescribed ibuprofen at 10 mg/kg as a single dose. The oral suspension supplies 100 mg per 5 mL. How many mL should the nurse give?",
+      "options": {
+        "A": "10 mL",
+        "B": "20 mL",
+        "C": "5 mL",
+        "D": "200 mL"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Required dose = 20 × 10 = 200 mg. Volume = (200 ÷ 100) × 5 = 10 mL.",
+        "B": "Giving 20 mL doubles the safe weight-based dose for a 20 kg child.",
+        "C": "Giving 5 mL delivers only half of the prescribed dose.",
+        "D": "200 is the dose in milligrams, not the volume in millilitres."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q055",
+      "chapter": "Gastrointestinal-System",
+      "topic": "NG tube placement check",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During triage assessment (Case 8), what is the most reliable bedside indicator (alongside X-ray confirmation) for initial nasogastric tube feeding placement?",
+      "options": {
+        "A": "Asking the patient if it feels cold",
+        "B": "Radiographic (chest/abdominal X-ray) confirmation",
+        "C": "Auscultating a single air whoosh alone",
+        "D": "Measuring tube length only"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "'Asking the patient if it feels cold' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "X-ray confirmation is the gold standard before first use of a newly placed NG tube.",
+        "C": "'Auscultating a single air whoosh alone' does not address the primary clinical mechanism or priority required here.",
+        "D": "'Measuring tube length only' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "niddk-gastroparesis-breath",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gastroparesis/diagnosis",
+          "title": "NIDDK Diagnosis of Gastroparesis",
+          "date": "2018-01",
+          "scope": "Tests to measure stomach emptying",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q056",
+      "chapter": "Oncology-and-Palliative-Care",
+      "topic": "Neutropenic fever emergency",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During triage assessment (Case 8), a chemotherapy patient with an absolute neutrophil count of 300/µL develops an oral temperature of 38.4°C. What is the priority nursing action?",
+      "options": {
+        "A": "Delay evaluation until morning rounds",
+        "B": "Offer an over-the-counter antipyretic and send home",
+        "C": "Notify the physician urgently for blood cultures and prompt empiric IV antibiotics",
+        "D": "Place the patient in a shared ward with coughing visitors"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "'Delay evaluation until morning rounds' is incorrect based on standard clinical guidelines.",
+        "B": "'Offer an over-the-counter antipyretic and send home' does not address the primary clinical mechanism or priority required here.",
+        "C": "Febrile neutropenia is an oncologic emergency due to high risk of rapid sepsis.",
+        "D": "'Place the patient in a shared ward with coughing visitors' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "s2-52",
+          "url": "https://www.nice.org.uk/guidance/ng31/evidence/full-guideline-2240610301#page=158",
+          "title": "NICE NG31 Care of dying adults",
+          "date": "2015",
+          "scope": "Clinically assisted hydration review",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q057",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "topic": "Anaphylaxis first-line drug",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During triage assessment (Case 8), what is the immediate first-line drug and route for a patient developing acute anaphylaxis with stridor and hypotension?",
+      "options": {
+        "A": "Intramuscular epinephrine (adrenaline) in the mid-outer thigh",
+        "B": "Slow oral corticosteroid tablet",
+        "C": "Subcutaneous insulin",
+        "D": "Oral antihistamine syrup"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "IM epinephrine rapidly reverses bronchospasm, upper airway oedema, and distributive shock.",
+        "B": "'Slow oral corticosteroid tablet' is incorrect based on standard clinical guidelines.",
+        "C": "'Subcutaneous insulin' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "'Oral antihistamine syrup' does not address the primary clinical mechanism or priority required here."
+      },
+      "references": [
+        {
+          "sourceId": "shock",
+          "url": "https://hlh.who.int/docs/librariesprovider4/clinical-care/who-icrc-basic-emergency-care.pdf#page=109",
+          "title": "WHO-ICRC Basic Emergency Care participant workbook",
+          "date": "2018",
+          "scope": "Shock assessment, perfusion and secondary exam",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q058",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Naegele's rule estimated due date",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A pregnant woman with regular 28-day cycles reports her last menstrual period (LMP) began on 23 April 2026. Using Naegele's rule (LMP + 280 days / 40 weeks), what is her estimated date of delivery (EDD)?",
+      "options": {
+        "A": "17 February 2027",
+        "B": "21 January 2027",
+        "C": "29 December 2026",
+        "D": "28 January 2027"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "This extends beyond 40 weeks to nearly 43 weeks of gestation.",
+        "B": "Adding only 273 days (39 weeks) omits the standard +7 days in Naegele's rule.",
+        "C": "This underestimates the full 40-week (280-day) gestational length.",
+        "D": "Adding 280 days (40 weeks) to the LMP of 23 April 2026 yields an estimated delivery date of 28 January 2027."
+      },
+      "references": [
+        {
+          "sourceId": "ng25-information",
+          "url": "https://www.nice.org.uk/guidance/ng25/resources/preterm-labour-and-birth-pdf-1837333576645#page=6",
+          "title": "NICE NG25 Preterm labour and birth",
+          "date": "2022",
+          "scope": "Recommendation 1.1.1 information provided early",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q059",
+      "chapter": "Respiratory-System",
+      "topic": "Oxygen cylinder duration calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An E-size oxygen cylinder (tank factor 0.28) shows a gauge pressure of 2200 psi. With a safe residual pressure of 200 psi and oxygen delivered at 8 L/min, how many minutes of oxygen remain?",
+      "options": {
+        "A": "90 min",
+        "B": "50 min",
+        "C": "70 min",
+        "D": "77 min"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Using ((Gauge − 200) × 0.28) ÷ Flow gives 70 min, not 90 min.",
+        "B": "This underestimates the remaining oxygen supply of 70 min.",
+        "C": "Duration = (2200 − 200) × 0.28 ÷ 8 = 2000 × 0.28 ÷ 8 = 70 min.",
+        "D": "This omits subtracting the 200 psi safe residual pressure."
+      },
+      "references": [
+        {
+          "sourceId": "copd",
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=67",
+          "title": "NICE NG115 COPD in over 16s",
+          "date": "2018, updated 2019",
+          "scope": "1.3.11 nebuliser driving gas during exacerbation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q060",
+      "chapter": "Psychology-and-Sociology",
+      "topic": "Maslow's lowest priority",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During triage assessment (Case 8), according to Maslow's hierarchy of needs, which patient concern must the nurse address FIRST?",
+      "options": {
+        "A": "Need for social club membership",
+        "B": "Airway obstruction and severe hypoxaemia",
+        "C": "Desire for career counselling",
+        "D": "Low self-esteem about hair loss"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "'Need for social club membership' is incorrect based on standard clinical guidelines.",
+        "B": "Physiological survival needs (airway, breathing, circulation) always precede higher-level needs.",
+        "C": "'Desire for career counselling' does not address the primary clinical mechanism or priority required here.",
+        "D": "'Low self-esteem about hair loss' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "s2-45",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/determinants-of-health",
+          "title": "WHO Determinants of health",
+          "date": "2024",
+          "scope": "Employment, environment and health services",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q061",
+      "chapter": "Respiratory-System",
+      "topic": "Oxygen cylinder duration calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An E-size oxygen cylinder (tank factor 0.28) shows a gauge pressure of 800 psi. With a safe residual pressure of 200 psi and oxygen delivered at 4 L/min, how many minutes of oxygen remain?",
+      "options": {
+        "A": "56 min",
+        "B": "42 min",
+        "C": "62 min",
+        "D": "22 min"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This omits subtracting the 200 psi safe residual pressure.",
+        "B": "Duration = (800 − 200) × 0.28 ÷ 4 = 600 × 0.28 ÷ 4 = 42 min.",
+        "C": "Using ((Gauge − 200) × 0.28) ÷ Flow gives 42 min, not 62 min.",
+        "D": "This underestimates the remaining oxygen supply of 42 min."
+      },
+      "references": [
+        {
+          "sourceId": "copd",
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=67",
+          "title": "NICE NG115 COPD in over 16s",
+          "date": "2018, updated 2019",
+          "scope": "1.3.11 nebuliser driving gas during exacerbation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q062",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Naegele's rule estimated due date",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A pregnant woman with regular 28-day cycles reports her last menstrual period (LMP) began on 18 March 2026. Using Naegele's rule (LMP + 280 days / 40 weeks), what is her estimated date of delivery (EDD)?",
+      "options": {
+        "A": "16 December 2026",
+        "B": "23 December 2026",
+        "C": "12 January 2027",
+        "D": "23 November 2026"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Adding only 273 days (39 weeks) omits the standard +7 days in Naegele's rule.",
+        "B": "Adding 280 days (40 weeks) to the LMP of 18 March 2026 yields an estimated delivery date of 23 December 2026.",
+        "C": "This extends beyond 40 weeks to nearly 43 weeks of gestation.",
+        "D": "This underestimates the full 40-week (280-day) gestational length."
+      },
+      "references": [
+        {
+          "sourceId": "ng25-information",
+          "url": "https://www.nice.org.uk/guidance/ng25/resources/preterm-labour-and-birth-pdf-1837333576645#page=6",
+          "title": "NICE NG25 Preterm labour and birth",
+          "date": "2022",
+          "scope": "Recommendation 1.1.1 information provided early",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q063",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric liquid medication calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A 12 kg child is prescribed azithromycin at 10 mg/kg as a single dose. The oral suspension supplies 50 mg per 5 mL. How many mL should the nurse give?",
+      "options": {
+        "A": "120 mL",
+        "B": "6 mL",
+        "C": "24 mL",
+        "D": "12 mL"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "120 is the dose in milligrams, not the volume in millilitres.",
+        "B": "Giving 6 mL delivers only half of the prescribed dose.",
+        "C": "Giving 24 mL doubles the safe weight-based dose for a 12 kg child.",
+        "D": "Required dose = 12 × 10 = 120 mg. Volume = (120 ÷ 50) × 5 = 12 mL."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q064",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric liquid medication calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A 16 kg child is prescribed ibuprofen at 10 mg/kg as a single dose. The oral suspension supplies 100 mg per 5 mL. How many mL should the nurse give?",
+      "options": {
+        "A": "4 mL",
+        "B": "16 mL",
+        "C": "160 mL",
+        "D": "8 mL"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Giving 4 mL delivers only half of the prescribed dose.",
+        "B": "Giving 16 mL doubles the safe weight-based dose for a 16 kg child.",
+        "C": "160 is the dose in milligrams, not the volume in millilitres.",
+        "D": "Required dose = 16 × 10 = 160 mg. Volume = (160 ÷ 100) × 5 = 8 mL."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q065",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric liquid medication calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A 16 kg child is prescribed paracetamol at 15 mg/kg as a single dose. The oral suspension supplies 250 mg per 5 mL. How many mL should the nurse give?",
+      "options": {
+        "A": "240 mL",
+        "B": "4.8 mL",
+        "C": "2.4 mL",
+        "D": "9.6 mL"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "240 is the dose in milligrams, not the volume in millilitres.",
+        "B": "Required dose = 16 × 15 = 240 mg. Volume = (240 ÷ 250) × 5 = 4.8 mL.",
+        "C": "Giving 2.4 mL delivers only half of the prescribed dose.",
+        "D": "Giving 9.6 mL doubles the safe weight-based dose for a 16 kg child."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q066",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Albumin-corrected serum calcium calculation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A malnourished patient has a measured serum total calcium of 7.8 mg/dL and a serum albumin of 3.0 g/dL (normal albumin 4.0 g/dL). What is the albumin-corrected serum calcium?",
+      "options": {
+        "A": "8.6 mg/dL",
+        "B": "7.0 mg/dL",
+        "C": "7.8 mg/dL",
+        "D": "8.8 mg/dL"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Corrected Ca = 7.8 + 0.8 × (4.0 − 3.0) = 7.8 + 0.8 = 8.6 mg/dL.",
+        "B": "Hypoalbuminaemia requires adding—not subtracting—0.8 × (4.0 − albumin).",
+        "C": "This reports the uncorrected total calcium and ignores the hypoalbuminaemia adjustment.",
+        "D": "This adds 1.0 mg/dL per g/dL albumin drop instead of the standard 0.8 factor."
+      },
+      "references": [
+        {
+          "sourceId": "icu-physicochemical-sig-study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC270679/",
+          "title": "Conventional or physicochemical approach in intensive care unit patients with metabolic acidosis",
+          "date": "2003",
+          "scope": "Methods: measured apparent strong ion difference, effective strong ion difference and positive strong ion gap; original synthetic two-record calculations",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q067",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Albumin-corrected serum calcium calculation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A malnourished patient has a measured serum total calcium of 8.0 mg/dL and a serum albumin of 2.0 g/dL (normal albumin 4.0 g/dL). What is the albumin-corrected serum calcium?",
+      "options": {
+        "A": "9.6 mg/dL",
+        "B": "8.0 mg/dL",
+        "C": "10.0 mg/dL",
+        "D": "6.4 mg/dL"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Corrected Ca = 8.0 + 0.8 × (4.0 − 2.0) = 8.0 + 1.6 = 9.6 mg/dL.",
+        "B": "This reports the uncorrected total calcium and ignores the hypoalbuminaemia adjustment.",
+        "C": "This adds 1.0 mg/dL per g/dL albumin drop instead of the standard 0.8 factor.",
+        "D": "Hypoalbuminaemia requires adding—not subtracting—0.8 × (4.0 − albumin)."
+      },
+      "references": [
+        {
+          "sourceId": "icu-physicochemical-sig-study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC270679/",
+          "title": "Conventional or physicochemical approach in intensive care unit patients with metabolic acidosis",
+          "date": "2003",
+          "scope": "Methods: measured apparent strong ion difference, effective strong ion difference and positive strong ion gap; original synthetic two-record calculations",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q068",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric liquid medication calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A 16 kg child is prescribed amoxicillin at 20 mg/kg as a single dose. The oral suspension supplies 200 mg per 5 mL. How many mL should the nurse give?",
+      "options": {
+        "A": "320 mL",
+        "B": "4 mL",
+        "C": "16 mL",
+        "D": "8 mL"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "320 is the dose in milligrams, not the volume in millilitres.",
+        "B": "Giving 4 mL delivers only half of the prescribed dose.",
+        "C": "Giving 16 mL doubles the safe weight-based dose for a 16 kg child.",
+        "D": "Required dose = 16 × 20 = 320 mg. Volume = (320 ÷ 200) × 5 = 8 mL."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q069",
+      "chapter": "Neurological-System",
+      "topic": "FAST stroke warning",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During triage assessment (Case 8), which sudden symptom cluster signals an acute stroke requiring immediate emergency activation?",
+      "options": {
+        "A": "Low-grade evening ankle swelling",
+        "B": "Gradual knee stiffness over 6 months",
+        "C": "Mild bilateral itchy eyes",
+        "D": "Facial droop, unilateral arm weakness, and slurred speech"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "'Low-grade evening ankle swelling' is incorrect based on standard clinical guidelines.",
+        "B": "'Gradual knee stiffness over 6 months' does not address the primary clinical mechanism or priority required here.",
+        "C": "'Mild bilateral itchy eyes' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "Sudden focal neurological deficits indicate possible acute cerebral ischaemia or haemorrhage."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q070",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric liquid medication calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A 18 kg child is prescribed azithromycin at 10 mg/kg as a single dose. The oral suspension supplies 50 mg per 5 mL. How many mL should the nurse give?",
+      "options": {
+        "A": "180 mL",
+        "B": "9 mL",
+        "C": "18 mL",
+        "D": "36 mL"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "180 is the dose in milligrams, not the volume in millilitres.",
+        "B": "Giving 9 mL delivers only half of the prescribed dose.",
+        "C": "Required dose = 18 × 10 = 180 mg. Volume = (180 ÷ 50) × 5 = 18 mL.",
+        "D": "Giving 36 mL doubles the safe weight-based dose for a 18 kg child."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q071",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric liquid medication calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A 12 kg child is prescribed paracetamol at 15 mg/kg as a single dose. The oral suspension supplies 120 mg per 5 mL. How many mL should the nurse give?",
+      "options": {
+        "A": "7.5 mL",
+        "B": "180 mL",
+        "C": "15 mL",
+        "D": "3.8 mL"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Required dose = 12 × 15 = 180 mg. Volume = (180 ÷ 120) × 5 = 7.5 mL.",
+        "B": "180 is the dose in milligrams, not the volume in millilitres.",
+        "C": "Giving 15 mL doubles the safe weight-based dose for a 12 kg child.",
+        "D": "Giving 3.8 mL delivers only half of the prescribed dose."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q072",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Albumin-corrected serum calcium calculation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A malnourished patient has a measured serum total calcium of 8.4 mg/dL and a serum albumin of 1.5 g/dL (normal albumin 4.0 g/dL). What is the albumin-corrected serum calcium?",
+      "options": {
+        "A": "10.4 mg/dL",
+        "B": "6.4 mg/dL",
+        "C": "8.4 mg/dL",
+        "D": "10.9 mg/dL"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Corrected Ca = 8.4 + 0.8 × (4.0 − 1.5) = 8.4 + 2.0 = 10.4 mg/dL.",
+        "B": "Hypoalbuminaemia requires adding—not subtracting—0.8 × (4.0 − albumin).",
+        "C": "This reports the uncorrected total calcium and ignores the hypoalbuminaemia adjustment.",
+        "D": "This adds 1.0 mg/dL per g/dL albumin drop instead of the standard 0.8 factor."
+      },
+      "references": [
+        {
+          "sourceId": "icu-physicochemical-sig-study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC270679/",
+          "title": "Conventional or physicochemical approach in intensive care unit patients with metabolic acidosis",
+          "date": "2003",
+          "scope": "Methods: measured apparent strong ion difference, effective strong ion difference and positive strong ion gap; original synthetic two-record calculations",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q073",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Albumin-corrected serum calcium calculation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A malnourished patient has a measured serum total calcium of 8.2 mg/dL and a serum albumin of 2.5 g/dL (normal albumin 4.0 g/dL). What is the albumin-corrected serum calcium?",
+      "options": {
+        "A": "9.7 mg/dL",
+        "B": "9.4 mg/dL",
+        "C": "8.2 mg/dL",
+        "D": "7.0 mg/dL"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This adds 1.0 mg/dL per g/dL albumin drop instead of the standard 0.8 factor.",
+        "B": "Corrected Ca = 8.2 + 0.8 × (4.0 − 2.5) = 8.2 + 1.2 = 9.4 mg/dL.",
+        "C": "This reports the uncorrected total calcium and ignores the hypoalbuminaemia adjustment.",
+        "D": "Hypoalbuminaemia requires adding—not subtracting—0.8 × (4.0 − albumin)."
+      },
+      "references": [
+        {
+          "sourceId": "icu-physicochemical-sig-study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC270679/",
+          "title": "Conventional or physicochemical approach in intensive care unit patients with metabolic acidosis",
+          "date": "2003",
+          "scope": "Methods: measured apparent strong ion difference, effective strong ion difference and positive strong ion gap; original synthetic two-record calculations",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q074",
+      "chapter": "Respiratory-System",
+      "topic": "Oxygen cylinder duration calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An E-size oxygen cylinder (tank factor 0.28) shows a gauge pressure of 800 psi. With a safe residual pressure of 200 psi and oxygen delivered at 8 L/min, how many minutes of oxygen remain?",
+      "options": {
+        "A": "21 min",
+        "B": "5 min",
+        "C": "28 min",
+        "D": "41 min"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Duration = (800 − 200) × 0.28 ÷ 8 = 600 × 0.28 ÷ 8 = 21 min.",
+        "B": "This underestimates the remaining oxygen supply of 21 min.",
+        "C": "This omits subtracting the 200 psi safe residual pressure.",
+        "D": "Using ((Gauge − 200) × 0.28) ÷ Flow gives 21 min, not 41 min."
+      },
+      "references": [
+        {
+          "sourceId": "copd",
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=67",
+          "title": "NICE NG115 COPD in over 16s",
+          "date": "2018, updated 2019",
+          "scope": "1.3.11 nebuliser driving gas during exacerbation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q075",
+      "chapter": "Respiratory-System",
+      "topic": "Oxygen cylinder duration calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An E-size oxygen cylinder (tank factor 0.28) shows a gauge pressure of 1200 psi. With a safe residual pressure of 200 psi and oxygen delivered at 8 L/min, how many minutes of oxygen remain?",
+      "options": {
+        "A": "15 min",
+        "B": "35 min",
+        "C": "55 min",
+        "D": "42 min"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This underestimates the remaining oxygen supply of 35 min.",
+        "B": "Duration = (1200 − 200) × 0.28 ÷ 8 = 1000 × 0.28 ÷ 8 = 35 min.",
+        "C": "Using ((Gauge − 200) × 0.28) ÷ Flow gives 35 min, not 55 min.",
+        "D": "This omits subtracting the 200 psi safe residual pressure."
+      },
+      "references": [
+        {
+          "sourceId": "copd",
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=67",
+          "title": "NICE NG115 COPD in over 16s",
+          "date": "2018, updated 2019",
+          "scope": "1.3.11 nebuliser driving gas during exacerbation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q076",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Albumin-corrected serum calcium calculation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A malnourished patient has a measured serum total calcium of 7.8 mg/dL and a serum albumin of 1.5 g/dL (normal albumin 4.0 g/dL). What is the albumin-corrected serum calcium?",
+      "options": {
+        "A": "9.8 mg/dL",
+        "B": "10.3 mg/dL",
+        "C": "5.8 mg/dL",
+        "D": "7.8 mg/dL"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Corrected Ca = 7.8 + 0.8 × (4.0 − 1.5) = 7.8 + 2.0 = 9.8 mg/dL.",
+        "B": "This adds 1.0 mg/dL per g/dL albumin drop instead of the standard 0.8 factor.",
+        "C": "Hypoalbuminaemia requires adding—not subtracting—0.8 × (4.0 − albumin).",
+        "D": "This reports the uncorrected total calcium and ignores the hypoalbuminaemia adjustment."
+      },
+      "references": [
+        {
+          "sourceId": "icu-physicochemical-sig-study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC270679/",
+          "title": "Conventional or physicochemical approach in intensive care unit patients with metabolic acidosis",
+          "date": "2003",
+          "scope": "Methods: measured apparent strong ion difference, effective strong ion difference and positive strong ion gap; original synthetic two-record calculations",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q077",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Pediatric liquid medication calculation",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A 24 kg child is prescribed ibuprofen at 10 mg/kg as a single dose. The oral suspension supplies 100 mg per 5 mL. How many mL should the nurse give?",
+      "options": {
+        "A": "240 mL",
+        "B": "24 mL",
+        "C": "6 mL",
+        "D": "12 mL"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "240 is the dose in milligrams, not the volume in millilitres.",
+        "B": "Giving 24 mL doubles the safe weight-based dose for a 24 kg child.",
+        "C": "Giving 6 mL delivers only half of the prescribed dose.",
+        "D": "Required dose = 24 × 10 = 240 mg. Volume = (240 ÷ 100) × 5 = 12 mL."
+      },
+      "references": [
+        {
+          "sourceId": "s2-46",
+          "url": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=9",
+          "title": "NICE NG240 Bacterial meningitis",
+          "date": "2024",
+          "scope": "Age-dependent signs and clinical suspicion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q078",
+      "chapter": "Perioperative-Nursing",
+      "topic": "WHO surgical time-out",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During triage assessment (Case 8), when does the 'Time-Out' phase of the WHO Surgical Safety Checklist take place?",
+      "options": {
+        "A": "Just before the surgical skin incision",
+        "B": "During outpatient suture removal",
+        "C": "Two days before admission",
+        "D": "After the patient wakes up in recovery"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "The pre-incision time-out confirms patient identity, correct site, procedure, and key safety steps.",
+        "B": "'During outpatient suture removal' is incorrect based on standard clinical guidelines.",
+        "C": "'Two days before admission' does not address the primary clinical mechanism or priority required here.",
+        "D": "'After the patient wakes up in recovery' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "ng180-function",
+          "url": "https://www.nice.org.uk/guidance/ng180/resources/perioperative-care-in-adults-pdf-66142014963397#page=13",
+          "title": "NICE NG180 Perioperative care in adults",
+          "date": "2020",
+          "scope": "1.6.10 pain relief supporting functional recovery",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q079",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Isotonic fluid example",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During triage assessment (Case 8), which intravenous solution is classified as an isotonic crystalloid?",
+      "options": {
+        "A": "0.9% sodium chloride (normal saline)",
+        "B": "3% sodium chloride",
+        "C": "10% dextrose in water",
+        "D": "0.45% sodium chloride"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "0.9% NaCl closely matches plasma osmolality (~308 mOsm/L) and stays mainly in the extracellular compartment.",
+        "B": "'3% sodium chloride' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "C": "'10% dextrose in water' is incorrect based on standard clinical guidelines.",
+        "D": "'0.45% sodium chloride' does not address the primary clinical mechanism or priority required here."
+      },
+      "references": [
+        {
+          "sourceId": "icu-physicochemical-sig-study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC270679/",
+          "title": "Conventional or physicochemical approach in intensive care unit patients with metabolic acidosis",
+          "date": "2003",
+          "scope": "Methods: measured apparent strong ion difference, effective strong ion difference and positive strong ion gap; original synthetic two-record calculations",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-024-q080",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Naegele's rule estimated due date",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A pregnant woman with regular 28-day cycles reports her last menstrual period (LMP) began on 30 March 2026. Using Naegele's rule (LMP + 280 days / 40 weeks), what is her estimated date of delivery (EDD)?",
+      "options": {
+        "A": "28 December 2026",
+        "B": "04 January 2027",
+        "C": "24 January 2027",
+        "D": "05 December 2026"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Adding only 273 days (39 weeks) omits the standard +7 days in Naegele's rule.",
+        "B": "Adding 280 days (40 weeks) to the LMP of 30 March 2026 yields an estimated delivery date of 04 January 2027.",
+        "C": "This extends beyond 40 weeks to nearly 43 weeks of gestation.",
+        "D": "This underestimates the full 40-week (280-day) gestational length."
+      },
+      "references": [
+        {
+          "sourceId": "ng25-information",
+          "url": "https://www.nice.org.uk/guidance/ng25/resources/preterm-labour-and-birth-pdf-1837333576645#page=6",
+          "title": "NICE NG25 Preterm labour and birth",
+          "date": "2022",
+          "scope": "Recommendation 1.1.1 information provided early",
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

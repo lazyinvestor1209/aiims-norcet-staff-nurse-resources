@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m11-e01",
+    "chapterId": "english-vocabulary",
+    "topicId": "phrasal-verbs",
+    "objective": "Interpret turn up as arrive or appear unexpectedly at a meeting",
+    "difficulty": "easy",
+    "text": "Several unregistered guests turned up at the meeting. What does turned up mean?",
+    "options": [
+      "Left",
+      "Registered formally",
+      "Raised a volume setting",
+      "Arrived"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Left means departed, the opposite of arriving.",
+      "They were explicitly unregistered, and turn up does not mean register.",
+      "Turn up can mean increase volume with an appropriate object, but guests arriving is the intended meaning here.",
+      "In the context of guests at a meeting, turned up means arrived or appeared."
+    ],
+    "rationale": "A. Incorrect. Left means departed, the opposite of arriving.\n\nB. Incorrect. They were explicitly unregistered, and turn up does not mean register.\n\nC. Incorrect. Turn up can mean increase volume with an appropriate object, but guests arriving is the intended meaning here.\n\nD. Correct. In the context of guests at a meeting, turned up means arrived or appeared.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-e02",
+    "chapterId": "english-vocabulary",
+    "topicId": "confusable-words",
+    "objective": "Distinguish disinterested meaning impartial from uninterested meaning lacking interest",
+    "difficulty": "medium",
+    "text": "The parties chose a disinterested mediator, one with no stake in the outcome. What does disinterested mean in this context?",
+    "options": [
+      "Impartial",
+      "Bored",
+      "Financially indebted",
+      "Unqualified"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A disinterested mediator has no personal interest in the result and can remain impartial.",
+      "Bored is uninterested in the sense of lacking engagement; the stated absence of a stake indicates impartiality instead.",
+      "Financial debt is not indicated by disinterested.",
+      "No professional qualification problem is stated."
+    ],
+    "rationale": "A. Correct. A disinterested mediator has no personal interest in the result and can remain impartial.\n\nB. Incorrect. Bored is uninterested in the sense of lacking engagement; the stated absence of a stake indicates impartiality instead.\n\nC. Incorrect. Financial debt is not indicated by disinterested.\n\nD. Incorrect. No professional qualification problem is stated.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-e03",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Recognise stagnant as the opposite of flowing in water context",
+    "difficulty": "easy",
+    "text": "Choose the opposite of flowing when describing the movement of water in a ditch.",
+    "options": [
+      "Rapid",
+      "Stagnant",
+      "Continuous",
+      "Swift"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Rapid means fast-moving and does not describe lack of motion.",
+      "Stagnant water is not moving, the opposite of flowing water.",
+      "Continuous implies movement without interruption in this context.",
+      "Swift means moving quickly, not remaining still."
+    ],
+    "rationale": "A. Incorrect. Rapid means fast-moving and does not describe lack of motion.\n\nB. Correct. Stagnant water is not moving, the opposite of flowing water.\n\nC. Incorrect. Continuous implies movement without interruption in this context.\n\nD. Incorrect. Swift means moving quickly, not remaining still.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-e04",
+    "chapterId": "english-comprehension",
+    "topicId": "sentence-order",
+    "objective": "Sequence a short original account using two contradictory expectations and the subsequent explanation",
+    "difficulty": "medium",
+    "text": "Arrange the sentences. P: The organisers expected few people at their outdoor lecture because heavy rain was forecast. Q: To their surprise, almost every seat was occupied. R: The entrance survey explained this unexpected turnout. S: Most visitors had seen the announcement that the lecture had moved indoors.",
+    "options": [
+      "QSPR",
+      "RPSQ",
+      "PQRS",
+      "PSQR"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Q begins with surprise without establishing the expectation; S arrives before the survey.",
+      "R refers to an unexpected turnout before that turnout has been introduced.",
+      "P establishes the low-turnout expectation, Q contradicts it, R introduces an explanation, and S provides that explanation.",
+      "S gives the explanation before the surprising turnout and before the survey introducing it."
+    ],
+    "rationale": "A. Incorrect. Q begins with surprise without establishing the expectation; S arrives before the survey.\n\nB. Incorrect. R refers to an unexpected turnout before that turnout has been introduced.\n\nC. Correct. P establishes the low-turnout expectation, Q contradicts it, R introduces an explanation, and S provides that explanation.\n\nD. Incorrect. S gives the explanation before the surprising turnout and before the survey introducing it.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-e05",
+    "chapterId": "english-grammar",
+    "topicId": "articles",
+    "objective": "Use the definite article before same to express identity of a shared route",
+    "difficulty": "easy",
+    "text": "Choose the correct article: Both buses follow ___ same route through town.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The expression a same route is not standard when identifying an identical route shared by both buses.",
+      "An is an indefinite article before a vowel sound and does not fit the fixed expression the same.",
+      "The definite article forms the expression the same route, identifying one identical route that both buses follow.",
+      "Omitting the article here leaves follow same route, which is not standard English in this context."
+    ],
+    "rationale": "A. Incorrect. The expression a same route is not standard when identifying an identical route shared by both buses.\n\nB. Incorrect. An is an indefinite article before a vowel sound and does not fit the fixed expression the same.\n\nC. Correct. The definite article forms the expression the same route, identifying one identical route that both buses follow.\n\nD. Incorrect. Omitting the article here leaves follow same route, which is not standard English in this context.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-e06",
+    "chapterId": "english-grammar",
+    "topicId": "relative-clauses",
+    "objective": "Recognise restrictive participle clause with past participle limiting which documents qualify",
+    "difficulty": "difficult",
+    "text": "Select the sentence that restricts eligibility to forms that were received before noon, using a reduced relative clause.",
+    "options": [
+      "Forms, received before noon, will be processed today.",
+      "Forms receiving before noon will be processed today.",
+      "Forms will be processed today, having received before noon.",
+      "Forms received before noon will be processed today."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Commas mark the clause as supplementary, not restricting which forms qualify.",
+      "Receiving makes the forms the active receivers, changing the intended meaning.",
+      "Having received is an active perfect participle with forms as subject, not a restrictive passive modifier.",
+      "Received before noon is a restrictive past-participle clause equivalent to that were received before noon. Only those forms qualify."
+    ],
+    "rationale": "A. Incorrect. Commas mark the clause as supplementary, not restricting which forms qualify.\n\nB. Incorrect. Receiving makes the forms the active receivers, changing the intended meaning.\n\nC. Incorrect. Having received is an active perfect participle with forms as subject, not a restrictive passive modifier.\n\nD. Correct. Received before noon is a restrictive past-participle clause equivalent to that were received before noon. Only those forms qualify.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-e07",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Interpret let the cat out of the bag as accidentally reveal a secret",
+    "difficulty": "medium",
+    "text": "Mira let the cat out of the bag when she mentioned the surprise award before the ceremony. What did she do?",
+    "options": [
+      "Caught a stray animal",
+      "Revealed a secret",
+      "Delayed the ceremony",
+      "Changed the prize"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The sentence concerns disclosure, not a literal animal.",
+      "The idiom means revealing a secret that was intended to remain unknown; her early mention did so.",
+      "Her statement disclosed the award; no delay is described.",
+      "The award was mentioned, not replaced."
+    ],
+    "rationale": "A. Incorrect. The sentence concerns disclosure, not a literal animal.\n\nB. Correct. The idiom means revealing a secret that was intended to remain unknown; her early mention did so.\n\nC. Incorrect. Her statement disclosed the award; no delay is described.\n\nD. Incorrect. The award was mentioned, not replaced.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-e08",
+    "chapterId": "english-grammar",
+    "topicId": "noun-plurals",
+    "objective": "Recognise the irregular plural deer unchanged when counting animals",
+    "difficulty": "easy",
+    "text": "Three ___ crossed the forest track just before dawn.",
+    "options": [
+      "deer",
+      "deers",
+      "deeres",
+      "deerses"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Deer has the same standard singular and plural form; three deer is correct.",
+      "Deers is not the ordinary standard plural for counting these animals.",
+      "Deeres is a misspelling.",
+      "Deerses is not a standard noun form."
+    ],
+    "rationale": "A. Correct. Deer has the same standard singular and plural form; three deer is correct.\n\nB. Incorrect. Deers is not the ordinary standard plural for counting these animals.\n\nC. Incorrect. Deeres is a misspelling.\n\nD. Incorrect. Deerses is not a standard noun form.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-e09",
+    "chapterId": "english-comprehension",
+    "topicId": "interpretation",
+    "objective": "Identify missing causal mechanism when same reported outcome can result from two interventions",
+    "difficulty": "difficult",
+    "text": "Read: 'At one branch, switching to longer opening hours reduced queues. At another, hiring a second clerk produced a similar reduction. The report recommends longer opening hours for both.' What information is most important before accepting the recommendation?",
+    "options": [
+      "Whether the two branches display identical logo colours.",
+      "Whether one branch recently painted its front door.",
+      "Whether the report was printed or emailed.",
+      "Whether the second branch's queues are caused by limited opening hours rather than insufficient service capacity."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Logo colour does not establish whether queue length depends on hours or staffing.",
+      "Painting the door is unrelated to the reason queues arise.",
+      "The report's format does not establish the causal mechanism of either queue reduction.",
+      "The interventions may address different causes. If the second branch's problem is staffing rather than operating hours, extending hours may not be the right remedy."
+    ],
+    "rationale": "A. Incorrect. Logo colour does not establish whether queue length depends on hours or staffing.\n\nB. Incorrect. Painting the door is unrelated to the reason queues arise.\n\nC. Incorrect. The report's format does not establish the causal mechanism of either queue reduction.\n\nD. Correct. The interventions may address different causes. If the second branch's problem is staffing rather than operating hours, extending hours may not be the right remedy.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-e10",
+    "chapterId": "english-grammar",
+    "topicId": "verb-patterns",
+    "objective": "Use object plus bare infinitive after see to report whole witnessed action",
+    "difficulty": "medium",
+    "text": "I saw the courier ___ the parcel on the counter and walk away. Complete the sentence with a form that presents the whole action.",
+    "options": [
+      "place",
+      "to place",
+      "placed",
+      "places"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "See plus object plus bare infinitive describes a whole observed action; place also parallels walk.",
+      "To place is not the normal complement after saw the courier in this pattern.",
+      "Placed is a past-tense form and does not fit as the complement of saw here.",
+      "Places is a finite present form and cannot directly follow saw the courier in this construction."
+    ],
+    "rationale": "A. Correct. See plus object plus bare infinitive describes a whole observed action; place also parallels walk.\n\nB. Incorrect. To place is not the normal complement after saw the courier in this pattern.\n\nC. Incorrect. Placed is a past-tense form and does not fit as the complement of saw here.\n\nD. Incorrect. Places is a finite present form and cannot directly follow saw the courier in this construction.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-e11",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify cordial as warm and friendly in a greeting",
+    "difficulty": "easy",
+    "text": "The receptionist gave the visitors a cordial welcome. What does cordial mean here?",
+    "options": [
+      "Silent and distant",
+      "Warm and friendly",
+      "Carefully timed",
+      "Strictly official"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Silent and distant suggests little personal warmth, the opposite of cordial.",
+      "Cordial describes a friendly, sincere manner of welcoming someone.",
+      "Carefully timed concerns when an event happens, not how friendly it is.",
+      "Strictly official describes formality, not warmth."
+    ],
+    "rationale": "A. Incorrect. Silent and distant suggests little personal warmth, the opposite of cordial.\n\nB. Correct. Cordial describes a friendly, sincere manner of welcoming someone.\n\nC. Incorrect. Carefully timed concerns when an event happens, not how friendly it is.\n\nD. Incorrect. Strictly official describes formality, not warmth.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-e12",
+    "chapterId": "english-grammar",
+    "topicId": "conjunctions",
+    "objective": "Use rather than before parallel bare infinitives after would",
+    "difficulty": "medium",
+    "text": "The team would revise the proposal rather ___ abandon it. Choose the missing conjunction.",
+    "options": [
+      "that",
+      "then",
+      "than",
+      "as"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "That introduces a clause, not the fixed comparison rather than.",
+      "Then expresses time or sequence and is not part of this construction.",
+      "Rather than connects the preferred action revise to the alternative abandon; both follow would in parallel.",
+      "As does not form the fixed alternative expression rather than."
+    ],
+    "rationale": "A. Incorrect. That introduces a clause, not the fixed comparison rather than.\n\nB. Incorrect. Then expresses time or sequence and is not part of this construction.\n\nC. Correct. Rather than connects the preferred action revise to the alternative abandon; both follow would in parallel.\n\nD. Incorrect. As does not form the fixed alternative expression rather than.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-e13",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Identify geologist as scientist studying rocks and the physical Earth",
+    "difficulty": "easy",
+    "text": "Who scientifically studies rocks and the Earth's physical structure?",
+    "options": [
+      "Zoologist",
+      "Meteorologist",
+      "Geologist",
+      "Psychologist"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "A zoologist studies animals.",
+      "A meteorologist studies weather and the atmosphere.",
+      "A geologist studies rocks, the structure of Earth, and related processes.",
+      "A psychologist studies mind and behaviour."
+    ],
+    "rationale": "A. Incorrect. A zoologist studies animals.\n\nB. Incorrect. A meteorologist studies weather and the atmosphere.\n\nC. Correct. A geologist studies rocks, the structure of Earth, and related processes.\n\nD. Incorrect. A psychologist studies mind and behaviour.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-e14",
+    "chapterId": "english-grammar",
+    "topicId": "sentence-improvement",
+    "objective": "Repair faulty parallelism after between comparing two actions expressed as gerunds",
+    "difficulty": "difficult",
+    "text": "Choose the grammatically parallel revision of 'There is a difference between checking a report and to approve it.'",
+    "options": [
+      "There is a difference between to check a report and approving it.",
+      "There is a difference between checked a report and approving it.",
+      "There is a difference between checking a report and approve it.",
+      "There is a difference between checking a report and approving it."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The first to-infinitive is unsuitable after between and does not match approving.",
+      "Checked is a finite/past form here, not the required noun-like gerund.",
+      "Approve is a bare verb and does not match checking as the second coordinated item.",
+      "Between coordinates two noun-like gerunds, checking and approving, with parallel structure."
+    ],
+    "rationale": "A. Incorrect. The first to-infinitive is unsuitable after between and does not match approving.\n\nB. Incorrect. Checked is a finite/past form here, not the required noun-like gerund.\n\nC. Incorrect. Approve is a bare verb and does not match checking as the second coordinated item.\n\nD. Correct. Between coordinates two noun-like gerunds, checking and approving, with parallel structure.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-e15",
+    "chapterId": "english-grammar",
+    "topicId": "voice",
+    "objective": "Use passive infinitive to present an explicitly requested action on the object of want",
+    "difficulty": "medium",
+    "text": "Select the sentence that expresses the same request as 'The manager wants someone to seal the envelope before dispatch' while making the envelope the receiver of the infinitive action.",
+    "options": [
+      "The manager wants the envelope to be sealed before dispatch.",
+      "The manager wants the envelope to seal someone before dispatch.",
+      "The manager wants the envelope was sealed before dispatch.",
+      "The manager wants the envelope to have seal before dispatch."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "To be sealed is the passive infinitive: the envelope receives the action wanted by the manager.",
+      "This makes the envelope perform the action and changes the intended meaning.",
+      "Was sealed is a finite past-tense clause and does not fit directly after wants the envelope.",
+      "To have seal is not a grammatical perfect or passive infinitive."
+    ],
+    "rationale": "A. Correct. To be sealed is the passive infinitive: the envelope receives the action wanted by the manager.\n\nB. Incorrect. This makes the envelope perform the action and changes the intended meaning.\n\nC. Incorrect. Was sealed is a finite past-tense clause and does not fit directly after wants the envelope.\n\nD. Incorrect. To have seal is not a grammatical perfect or passive infinitive.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-e16",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Recognise the standard spelling of indispensable with able ending",
+    "difficulty": "easy",
+    "text": "Select the correctly spelled word meaning absolutely necessary.",
+    "options": [
+      "indispensible",
+      "indispensable",
+      "indespensable",
+      "indispenseable"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Indispensible incorrectly ends in -ible.",
+      "Indispensable has the spelling indispensable, ending in -able.",
+      "Indespensable changes the first i after d to e.",
+      "Indispenseable keeps an extra e before -able; that is not the standard spelling."
+    ],
+    "rationale": "A. Incorrect. Indispensible incorrectly ends in -ible.\n\nB. Correct. Indispensable has the spelling indispensable, ending in -able.\n\nC. Incorrect. Indespensable changes the first i after d to e.\n\nD. Incorrect. Indispenseable keeps an extra e before -able; that is not the standard spelling.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-e17",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Infer intended scheduling distinction between quiet visitor hour and ordinary admission hours",
+    "difficulty": "medium",
+    "text": "Read: 'The museum opens at nine as usual. On Saturdays the first hour is reserved for visitors who need a quiet environment. All other visitors may enter from ten.' What follows from this notice?",
+    "options": [
+      "The museum stays closed until ten on Saturdays.",
+      "Only Saturday visitors may enter the museum.",
+      "Quiet-hour visitors can enter only after ten.",
+      "Ordinary admission starts at ten on Saturdays."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The museum explicitly opens at nine, so it is not closed until ten.",
+      "The notice changes admission during one Saturday hour, not the days visitors may attend.",
+      "Quiet-hour visitors are the group admitted before ten.",
+      "The first hour from nine to ten is reserved; all other visitors may enter from ten."
+    ],
+    "rationale": "A. Incorrect. The museum explicitly opens at nine, so it is not closed until ten.\n\nB. Incorrect. The notice changes admission during one Saturday hour, not the days visitors may attend.\n\nC. Incorrect. Quiet-hour visitors are the group admitted before ten.\n\nD. Correct. The first hour from nine to ten is reserved; all other visitors may enter from ten.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-e18",
+    "chapterId": "english-grammar",
+    "topicId": "reported-speech",
+    "objective": "Report an explicit admission using admitted plus gerund",
+    "difficulty": "medium",
+    "text": "The clerk said, 'Yes, I entered the wrong account number.' Choose a report using the reporting verb admitted.",
+    "options": [
+      "The clerk admitted entering the wrong account number.",
+      "The clerk admitted to enter the wrong account number.",
+      "The clerk admitted the customer entering the wrong account number.",
+      "The clerk admitted that the wrong account number would be entered."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Admitted entering accurately reports that the clerk acknowledged a past action.",
+      "Admit takes a gerund directly or to plus a gerund, not the to-infinitive to enter.",
+      "This incorrectly changes the actor to the customer.",
+      "Would be entered describes a future event viewed from the past, not the action already acknowledged."
+    ],
+    "rationale": "A. Correct. Admitted entering accurately reports that the clerk acknowledged a past action.\n\nB. Incorrect. Admit takes a gerund directly or to plus a gerund, not the to-infinitive to enter.\n\nC. Incorrect. This incorrectly changes the actor to the customer.\n\nD. Incorrect. Would be entered describes a future event viewed from the past, not the action already acknowledged.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-e19",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify obdurate as stubbornly refusing to change despite persuasion",
+    "difficulty": "difficult",
+    "text": "Despite repeated explanations of the evidence, the official remained obdurate. Choose the closest meaning.",
+    "options": [
+      "Readily persuaded",
+      "Deeply confused",
+      "Stubbornly unyielding",
+      "Unusually charitable"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Readily persuaded describes the opposite of an unyielding attitude.",
+      "Confusion is a lack of understanding, not necessarily deliberate resistance.",
+      "Obdurate describes refusing to change one's position despite arguments or persuasion.",
+      "Charitable describes generosity or kindness, which the context does not establish."
+    ],
+    "rationale": "A. Incorrect. Readily persuaded describes the opposite of an unyielding attitude.\n\nB. Incorrect. Confusion is a lack of understanding, not necessarily deliberate resistance.\n\nC. Correct. Obdurate describes refusing to change one's position despite arguments or persuasion.\n\nD. Incorrect. Charitable describes generosity or kindness, which the context does not establish.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-e20",
+    "chapterId": "english-vocabulary",
+    "topicId": "homophones",
+    "objective": "Distinguish flour as powdered grain from flower as plant bloom",
+    "difficulty": "easy",
+    "text": "The recipe calls for two cups of ___ to make the dough.",
+    "options": [
+      "flower",
+      "flour",
+      "flourish",
+      "floury"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Flower is the blooming part of a plant, though it sounds like flour.",
+      "Flour is powdered grain used for making dough.",
+      "Flourish means thrive or a decorative gesture; it is not the ingredient.",
+      "Floury is an adjective meaning resembling or covered with flour."
+    ],
+    "rationale": "A. Incorrect. Flower is the blooming part of a plant, though it sounds like flour.\n\nB. Correct. Flour is powdered grain used for making dough.\n\nC. Incorrect. Flourish means thrive or a decorative gesture; it is not the ingredient.\n\nD. Incorrect. Floury is an adjective meaning resembling or covered with flour.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-e21",
+    "chapterId": "english-grammar",
+    "topicId": "subject-verb-agreement",
+    "objective": "Use singular verb with the expression more than one preceding a singular count noun",
+    "difficulty": "medium",
+    "text": "More than one applicant ___ requested a receipt for the payment. Choose standard subject-verb agreement.",
+    "options": [
+      "have",
+      "are",
+      "were",
+      "has"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Have is plural and does not match the conventional singular agreement.",
+      "Are requested would be passive and plural; the applicant is the person requesting.",
+      "Were requested changes both the grammatical relationship and number.",
+      "More than one followed by a singular noun conventionally takes a singular verb. Has requested fits."
+    ],
+    "rationale": "A. Incorrect. Have is plural and does not match the conventional singular agreement.\n\nB. Incorrect. Are requested would be passive and plural; the applicant is the person requesting.\n\nC. Incorrect. Were requested changes both the grammatical relationship and number.\n\nD. Correct. More than one followed by a singular noun conventionally takes a singular verb. Has requested fits.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-e22",
+    "chapterId": "english-grammar",
+    "topicId": "modal-verbs",
+    "objective": "Interpret would have to as necessity within a hypothetical future scenario rather than certainty or past duty",
+    "difficulty": "difficult",
+    "text": "In 'If the indoor hall became unavailable, the organisers would have to find another venue', what is conveyed by would have to?",
+    "options": [
+      "Finding another venue would be necessary in that hypothetical situation.",
+      "Finding another venue has already been completed.",
+      "The organisers must find another venue regardless of whether the hall stays available.",
+      "Finding another venue would merely be allowed, with no necessity."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Would have to expresses necessity conditional on the hall becoming unavailable.",
+      "The sentence makes no claim that the search already occurred.",
+      "Necessity depends on the stated if-condition, not on every possible outcome.",
+      "Have to expresses obligation or necessity, not permission."
+    ],
+    "rationale": "A. Correct. Would have to expresses necessity conditional on the hall becoming unavailable.\n\nB. Incorrect. The sentence makes no claim that the search already occurred.\n\nC. Incorrect. Necessity depends on the stated if-condition, not on every possible outcome.\n\nD. Incorrect. Have to expresses obligation or necessity, not permission.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-e23",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Choose the transitive verb hold for a shelf's storage function in an original multi-blank passage",
+    "difficulty": "easy",
+    "text": "Cloze passage: The town converted a disused railway building into a study centre. It installed shelves to (1) ___ reference books and set out tables near the windows. To reduce noise, the staff placed a notice requesting (2) ___ conversations. (3) ___ the building is small, its flexible layout serves several groups each day. Select the word for blank (1).",
+    "options": [
+      "drink",
+      "hold",
+      "sail",
+      "interrupt"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Drink applies to consuming liquid, not storing books on shelves.",
+      "Shelves hold books, describing their storage function.",
+      "Sail describes travelling on water, unrelated to shelves.",
+      "Interrupt means break the flow of an activity; shelves do not interrupt books."
+    ],
+    "rationale": "A. Incorrect. Drink applies to consuming liquid, not storing books on shelves.\n\nB. Correct. Shelves hold books, describing their storage function.\n\nC. Incorrect. Sail describes travelling on water, unrelated to shelves.\n\nD. Incorrect. Interrupt means break the flow of an activity; shelves do not interrupt books.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-e24",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Choose quiet as a noise-reducing description in an original multi-blank passage",
+    "difficulty": "easy",
+    "text": "Cloze passage: The town converted a disused railway building into a study centre. It installed shelves to (1) ___ reference books and set out tables near the windows. To reduce noise, the staff placed a notice requesting (2) ___ conversations. (3) ___ the building is small, its flexible layout serves several groups each day. Select the word for blank (2).",
+    "options": [
+      "noisy",
+      "metallic",
+      "quiet",
+      "broken"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Noisy conversations would increase the problem the staff wants to reduce.",
+      "Metallic concerns a material or sound quality, not a reasonable request for conversations.",
+      "Quiet conversations reduce noise, the stated purpose of the notice.",
+      "Broken conversations suggests interruptions, not specifically lower noise."
+    ],
+    "rationale": "A. Incorrect. Noisy conversations would increase the problem the staff wants to reduce.\n\nB. Incorrect. Metallic concerns a material or sound quality, not a reasonable request for conversations.\n\nC. Correct. Quiet conversations reduce noise, the stated purpose of the notice.\n\nD. Incorrect. Broken conversations suggests interruptions, not specifically lower noise.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-e25",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Choose although as a concession linking small building size to successful use in an original multi-blank passage",
+    "difficulty": "medium",
+    "text": "Cloze passage: The town converted a disused railway building into a study centre. It installed shelves to (1) ___ reference books and set out tables near the windows. To reduce noise, the staff placed a notice requesting (2) ___ conversations. (3) ___ the building is small, its flexible layout serves several groups each day. Select the word for blank (3).",
+    "options": [
+      "Because of",
+      "Despite",
+      "Until",
+      "Although"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Because of must be followed by a noun phrase or equivalent; the building is small is a complete clause.",
+      "Despite takes a noun phrase or an -ing construction, not this finite clause without further wording.",
+      "Until introduces a time limit. Small size is not presented as a temporary endpoint.",
+      "Although introduces a complete concessive clause, contrasting the building's small size with its ability to serve many groups."
+    ],
+    "rationale": "A. Incorrect. Because of must be followed by a noun phrase or equivalent; the building is small is a complete clause.\n\nB. Incorrect. Despite takes a noun phrase or an -ing construction, not this finite clause without further wording.\n\nC. Incorrect. Until introduces a time limit. Small size is not presented as a temporary endpoint.\n\nD. Correct. Although introduces a complete concessive clause, contrasting the building's small size with its ability to serve many groups.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  }
+]

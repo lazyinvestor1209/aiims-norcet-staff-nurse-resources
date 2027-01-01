@@ -280,6 +280,14 @@
         {
           "id": "mauryan-administration",
           "name": "Mauryan Administration"
+        },
+        {
+          "id": "mauryan-empire",
+          "name": "Mauryan Empire"
+        },
+        {
+          "id": "european-arrival",
+          "name": "European Arrival"
         }
       ]
     },
@@ -701,6 +709,14 @@
         {
           "id": "chemistry-stoichiometry",
           "name": "Stoichiometry"
+        },
+        {
+          "id": "chemistry-materials",
+          "name": "Chemistry Materials"
+        },
+        {
+          "id": "evolution",
+          "name": "Evolution"
         }
       ]
     },
@@ -787,6 +803,14 @@
         {
           "id": "international-observances",
           "name": "International Observances"
+        },
+        {
+          "id": "literary-awards",
+          "name": "Literary Awards"
+        },
+        {
+          "id": "awards",
+          "name": "Awards"
         }
       ]
     },
@@ -898,6 +922,10 @@
         {
           "id": "map-scale",
           "name": "Map Scale and Area"
+        },
+        {
+          "id": "earthquakes",
+          "name": "Earthquakes"
         }
       ]
     },
@@ -981,6 +1009,14 @@
         {
           "id": "intangible-heritage",
           "name": "Intangible Cultural Heritage"
+        },
+        {
+          "id": "bhakti-traditions",
+          "name": "Bhakti Traditions"
+        },
+        {
+          "id": "traditional-instruments",
+          "name": "Traditional Instruments"
         }
       ]
     },
@@ -1182,6 +1218,14 @@
         {
           "id": "circle-tangency",
           "name": "Circle Tangency"
+        },
+        {
+          "id": "parallelogram-angles",
+          "name": "Parallelogram Angles"
+        },
+        {
+          "id": "circle-secants",
+          "name": "Circle Secants"
         }
       ]
     },
@@ -1896,6 +1940,246 @@
       "path": "mocks/chsl-2026-tier1-mock-04/general-awareness.json",
       "count": 25,
       "sha256": "6e7f27be1c68124d23bb870c750c310359f401fd155c8407bde39feeb56c6824"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-03/quant.json",
+      "count": 20,
+      "sha256": "a9c5935119060562ff1147e82b004ce1fe761203c7bc27e94918c0a07920151a"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-03/reasoning.json",
+      "count": 20,
+      "sha256": "8b7b858cb418549d5367cafaeef50f7a7c683b58a04e25f8a89148875648c6ae"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-03/general-awareness.json",
+      "count": 25,
+      "sha256": "8cd1866b56a597bdc92072562ec20d76038a55223173b32c099a6bcb99268607"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-03/english.json",
+      "count": 25,
+      "sha256": "0e4f377e99f16d6760e2d77bb0e197b0c86a0929adcddd432c7775b10c57fdb9"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-09/reasoning.json",
+      "count": 25,
+      "sha256": "383001614e16135f95b7a2b8094219992d5e9162bebfe9a452b205ef876d01f6"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-09/general-awareness.json",
+      "count": 25,
+      "sha256": "8bcf4ba1e88073ac3be53e5d6f123e275735e940ebb1d7d744eb861da003f6a2"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-09/quant.json",
+      "count": 25,
+      "sha256": "8f2ea0803326a7ea508fa1b97d528ffc5f2f00f2f2f06df074ed1fb777f6e1dc"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-09/english.json",
+      "count": 25,
+      "sha256": "501730d392988eef5320475195e730d1fd8c0f943f54c18ede89825ed07a0906"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-05/english.json",
+      "count": 25,
+      "sha256": "beb613dcd584cbf1bad8583cc08b4f5603c18da6f7469165a9b5cecbc7cfb48c"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-05/reasoning.json",
+      "count": 25,
+      "sha256": "48f8f65d03f1228bc9d8d09f6da4e638b067eb5f16ca8a5d39754c2b4c1c2dc0"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-05/quant.json",
+      "count": 25,
+      "sha256": "9e31c1a84bcd7016afee8f0e7c1bf663b7c2274403cda944b6dcd095973b7fb9"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-05/general-awareness.json",
+      "count": 25,
+      "sha256": "343b1c6d91806d6968f682eb448ba08fab047fdc29be1519f7fc05b37ec5e236"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-10/reasoning.json",
+      "count": 25,
+      "sha256": "ce28fd024e3e6c875ba3fc7f7db2a03bd408da5d9847cab8f4e80ae62494ab6c"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-10/general-awareness.json",
+      "count": 25,
+      "sha256": "f27cec09c2aa8bf27cc7716e202f17b63f6d553785aba24cab17b7bee482787f"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-10/quant.json",
+      "count": 25,
+      "sha256": "109bfe67002d7bd276a92985d8a55832b5a4e174a3f12f2915a57b71ad8d5189"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-10/english.json",
+      "count": 25,
+      "sha256": "0016feba5e2a81928218bb3c6472c91968e5590df9f8e8c1853e6aa09280ccbf"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-06/english.json",
+      "count": 25,
+      "sha256": "86d01697e05f906cebe67f422cb728e84f3324aa9ddd85c5326ca5853afd0712"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-06/reasoning.json",
+      "count": 25,
+      "sha256": "1d095673f808cfc2dcffc104bcc846f0c3bfcb79f2ff7a67588abff39468c95d"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-06/quant.json",
+      "count": 25,
+      "sha256": "ed64253c5749d96a5387300b6b2cee64595d0170e84dfed6e2a4a693f9a7c006"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-06/general-awareness.json",
+      "count": 25,
+      "sha256": "cf537e592cb3655c63385a1a047a75428da0bd5b1127f5c038806dad701a97fb"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-11/reasoning.json",
+      "count": 25,
+      "sha256": "764d7ad64f25b8c88f7fd85a7d19f45c89c24025e7e77d5bd0d1e5697e2bdb4b"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-11/general-awareness.json",
+      "count": 25,
+      "sha256": "2a85babd821f0314c1bfaa7ee1e23224e5c5883df1fbb7dbbea7a80b0d8414c1"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-11/quant.json",
+      "count": 25,
+      "sha256": "12269aaee5e7bd48388cc8b7df6294a0e27531b2119fe0489d944068c2900ec7"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-11/english.json",
+      "count": 25,
+      "sha256": "3deb3e99338d219d20431e44d6d10fca1accd4ab810d4dbb376ca273ede26a76"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-07/english.json",
+      "count": 25,
+      "sha256": "ddfb70d99fc0fbf06ed807150d50ef3b282d855f1ce4bb4baae3b7ec78c590aa"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-07/reasoning.json",
+      "count": 25,
+      "sha256": "5977c7b85299f2aafa24c5d3f37de4a73b817512d55aff9e6fbb0e645aaec37c"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-07/quant.json",
+      "count": 25,
+      "sha256": "676498f5a36a0d21ecb8befcfa714f550eacd2e98773a3912095a35da00554c3"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-07/general-awareness.json",
+      "count": 25,
+      "sha256": "cb9d5729a810c62db70ad082fbfd26d53f4607595e4be9f8b72c21842073ee21"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-12/reasoning.json",
+      "count": 25,
+      "sha256": "cfa5a6f32e88230220c6d0d19afa909d1364eecef1856683797824b96ffa4bbf"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-12/general-awareness.json",
+      "count": 25,
+      "sha256": "269c009f8d305c6553da6d632fd46b2b1e13eca041dd19d24f1d84d3b164a642"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-12/quant.json",
+      "count": 25,
+      "sha256": "ae4b7c351bd351a6dc32fb2f129f3136e10429bca00b06f5aa3ef626489fa109"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-12/english.json",
+      "count": 25,
+      "sha256": "1041be114d5fb83f99f9682e22a17f693e972f27fab4d844b28819a1606c4ea9"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-14/reasoning.json",
+      "count": 25,
+      "sha256": "3df1a402a9b7103aad2b0e5482071071533be17f6a355aaefa242d06c54000a3"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-14/general-awareness.json",
+      "count": 25,
+      "sha256": "0bc89263f64bb849fc20fb398580bc7f0fde95b84b3913d32716fa7ddad75683"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-14/quant.json",
+      "count": 25,
+      "sha256": "d78b0e929d2f0b637ae66dc63469b6b89a5b2e26b6144d26f53608ca5218cbaf"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-14/english.json",
+      "count": 25,
+      "sha256": "12b01dcf02cd959d2c1f06f25768a60a3e632f25f1983f756907267c4ff1a025"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-08/reasoning.json",
+      "count": 25,
+      "sha256": "83b0a3d3da695eb420992566352a836ab7568292e5d90aeabce712a55e588cb0"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-08/general-awareness.json",
+      "count": 25,
+      "sha256": "78bd4abc16f2cd009ed8dfe77599e359dca5410b7d1e1c0bbf5b9ad93531976e"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-08/quant.json",
+      "count": 25,
+      "sha256": "4887d41be63c0d1826510fe05a2c71f16e7837cfd21f5393f20d4d7d3f45fe52"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-08/english.json",
+      "count": 25,
+      "sha256": "a6d82d26a53711d0e77a9a3d9a28b070c5a4361320f5b82cd9ffe99298d7bc88"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-new-year-2027/quant.json",
+      "count": 20,
+      "sha256": "d37a9f565da708a48f7aeaf6d792e840759885c34102eeb35d62a7e343b74f0f"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-new-year-2027/reasoning.json",
+      "count": 20,
+      "sha256": "726f6e889b30cfffb2f95242d3f8e3da1e39e86542b8cec39c9323f5b62b81b6"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-new-year-2027/general-awareness.json",
+      "count": 25,
+      "sha256": "eb9076da721a78d1832e0a1fce28fd1eb0d7cd110b12343418014a306e265684"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-new-year-2027/english.json",
+      "count": 25,
+      "sha256": "a3f80df84d9d7ab0889b0c0f31906103985969680e3be1f54418ff9bac64a027"
+    },
+    {
+      "path": "mocks/cpo-2026-paper1-new-year-2027/reasoning.json",
+      "count": 25,
+      "sha256": "ddf7b2e6b6d03a6db4c3bd461c9e225211ef68edad95698d9261b9f8350a8982"
+    },
+    {
+      "path": "mocks/cpo-2026-paper1-new-year-2027/general-awareness.json",
+      "count": 25,
+      "sha256": "97c0b2686d469a4f4ed2244c4ec522e6347b92c4fdfb0d1f64ffc154f1953ac7"
+    },
+    {
+      "path": "mocks/cpo-2026-paper1-new-year-2027/quant.json",
+      "count": 25,
+      "sha256": "ebef70eb00734fe945fc650524b9f9cfa11b0b8a9bdc572513c719927f0c83f9"
+    },
+    {
+      "path": "mocks/cpo-2026-paper1-new-year-2027/english.json",
+      "count": 25,
+      "sha256": "575dbc4cb16b96e85c6390a0998dd59ad84ab52d8c72f254e849f9363b4d49d1"
     }
   ],
   "mockManifests": [
@@ -1973,12 +2257,158 @@
       "path": "mocks/chsl-2026-tier1-mock-04/manifest.json",
       "count": 1,
       "sha256": "dd8a61b26d109fc22e7bec3feda96f19a2b60cf7c4a1eb1359284b06f7723a63"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-03/manifest.json",
+      "count": 1,
+      "sha256": "1bc3e975eec50949de8ca61f030c9685f795fc8d2ce081ee3aa6cf3382990027"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-09/manifest.json",
+      "count": 1,
+      "sha256": "33b24a43a68dc4c1b6707be88ce05d854a07afb7b72fed14cecc522e66064dea"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-05/manifest.json",
+      "count": 1,
+      "sha256": "7d77c6baa6cc7e58ad3127f441533d41ae6b36bf6f71d73a2bd2200860153b33"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-10/manifest.json",
+      "count": 1,
+      "sha256": "4ab3f4e793094e83c5a3a4492fb5b395be59d54d448def61e17eb45ff9017e27"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-06/manifest.json",
+      "count": 1,
+      "sha256": "ccc98ff4e2439f64d8737dccf2c2f97b46de898977907bfebf995c525d1a3615"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-11/manifest.json",
+      "count": 1,
+      "sha256": "44ad1f1d6d790eb74a51cff88eb3889057fb27a3f6187c6d2427e1a8fc92a5e6"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-07/manifest.json",
+      "count": 1,
+      "sha256": "791dbd01808784ed618f4b9984df7022245254b1011cf372daa758cc2dfbf153"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-12/manifest.json",
+      "count": 1,
+      "sha256": "a85ab39997d2a5dc5efcf050da7716d2c9f6b2fe91d7549d796a977f9700aa32"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-14/manifest.json",
+      "count": 1,
+      "sha256": "d71518df1adbe13373da93fd544a948df921a699296d83f2549c12bbcc059041"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-08/manifest.json",
+      "count": 1,
+      "sha256": "c0cc05497a8b1229a86bbdd707a16f528158f048aa69a77131a71a2c988a2650"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-new-year-2027/manifest.json",
+      "count": 1,
+      "sha256": "f4b31825b4c86725b44cdde8387cd261ed3fc3a5b3b758db17c477aad801d9d2"
+    },
+    {
+      "path": "mocks/cpo-2026-paper1-new-year-2027/manifest.json",
+      "count": 1,
+      "sha256": "6ce0c6d002537ef290576497f654ec4afd868c3e772ffed5b0c303918da02007"
     }
   ],
   "expectedCounts": {
-    "questionCount": 1720,
+    "questionCount": 2900,
     "practiceQuestionCount": 240,
-    "mockQuestionCount": 1480,
-    "mockCount": 15
-  }
+    "mockQuestionCount": 2660,
+    "mockCount": 27
+  },
+  "localizationBatches": [
+    {
+      "path": "mocks/cgl-2026-tier1-mock-14/locales/hi/reasoning.json",
+      "count": 25,
+      "sha256": "771c1b456df28e633a808e8519d7e29c82fb2c28b3f8770440554baa42ec7a6f",
+      "sourcePath": "mocks/cgl-2026-tier1-mock-14/reasoning.json",
+      "sourceSha256": "3df1a402a9b7103aad2b0e5482071071533be17f6a355aaefa242d06c54000a3"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-14/locales/hi/general-awareness.json",
+      "count": 25,
+      "sha256": "4037fba126119412009bbcba34ddecf9cab71301714f5a821e5f0daf2188302e",
+      "sourcePath": "mocks/cgl-2026-tier1-mock-14/general-awareness.json",
+      "sourceSha256": "0bc89263f64bb849fc20fb398580bc7f0fde95b84b3913d32716fa7ddad75683"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-14/locales/hi/quant.json",
+      "count": 25,
+      "sha256": "18b9449dc7d219333dbf57e7e4d6225da980e6b51a2f787efb0eaad36aea144a",
+      "sourcePath": "mocks/cgl-2026-tier1-mock-14/quant.json",
+      "sourceSha256": "d78b0e929d2f0b637ae66dc63469b6b89a5b2e26b6144d26f53608ca5218cbaf"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-08/locales/hi/reasoning.json",
+      "count": 25,
+      "sha256": "ba2eaa7b4ac2382ce9878a3fe0e5bc4c47798d46bb56bacf6508fdccdfcf3333",
+      "sourcePath": "mocks/chsl-2026-tier1-mock-08/reasoning.json",
+      "sourceSha256": "83b0a3d3da695eb420992566352a836ab7568292e5d90aeabce712a55e588cb0"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-08/locales/hi/general-awareness.json",
+      "count": 25,
+      "sha256": "f47821f00da8e7e7d03c8a5358795198e6f6646452bab4b3642b63832e2b7be9",
+      "sourcePath": "mocks/chsl-2026-tier1-mock-08/general-awareness.json",
+      "sourceSha256": "78bd4abc16f2cd009ed8dfe77599e359dca5410b7d1e1c0bbf5b9ad93531976e"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-08/locales/hi/quant.json",
+      "count": 25,
+      "sha256": "d1c4d6276c7e73ccbc1686d71f10b05051b3d817e0678057c85eca6133421148",
+      "sourcePath": "mocks/chsl-2026-tier1-mock-08/quant.json",
+      "sourceSha256": "4887d41be63c0d1826510fe05a2c71f16e7837cfd21f5393f20d4d7d3f45fe52"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-new-year-2027/locales/hi/quant.json",
+      "count": 20,
+      "sha256": "bbed520307443e0562430236944aa3d577ca8adcc4c8f56c85727a65df1bf9ef",
+      "sourcePath": "mocks/mts-2025-cbe-new-year-2027/quant.json",
+      "sourceSha256": "d37a9f565da708a48f7aeaf6d792e840759885c34102eeb35d62a7e343b74f0f"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-new-year-2027/locales/hi/reasoning.json",
+      "count": 20,
+      "sha256": "78c1a5aa5a25ebbe20420f68506f81f9af2143b5dabe1cd90da0a62339be9dc1",
+      "sourcePath": "mocks/mts-2025-cbe-new-year-2027/reasoning.json",
+      "sourceSha256": "726f6e889b30cfffb2f95242d3f8e3da1e39e86542b8cec39c9323f5b62b81b6"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-new-year-2027/locales/hi/general-awareness.json",
+      "count": 25,
+      "sha256": "1da8e47dffdc5ca9aa6ac30d12930e784fed7f8380bc14c87f0dcd3fa2ec8708",
+      "sourcePath": "mocks/mts-2025-cbe-new-year-2027/general-awareness.json",
+      "sourceSha256": "eb9076da721a78d1832e0a1fce28fd1eb0d7cd110b12343418014a306e265684"
+    },
+    {
+      "path": "mocks/cpo-2026-paper1-new-year-2027/locales/hi/reasoning.json",
+      "count": 25,
+      "sha256": "ce56aa5f066203fe94c74bdffdd0daf2fe7ce4d288c7e50cc0bd78f1d7effaef",
+      "sourcePath": "mocks/cpo-2026-paper1-new-year-2027/reasoning.json",
+      "sourceSha256": "ddf7b2e6b6d03a6db4c3bd461c9e225211ef68edad95698d9261b9f8350a8982"
+    },
+    {
+      "path": "mocks/cpo-2026-paper1-new-year-2027/locales/hi/general-awareness.json",
+      "count": 25,
+      "sha256": "72f8dddd66991cf32e57595e9ce088e5341dbfb0b4ab69f01e4553ec0c16e728",
+      "sourcePath": "mocks/cpo-2026-paper1-new-year-2027/general-awareness.json",
+      "sourceSha256": "97c0b2686d469a4f4ed2244c4ec522e6347b92c4fdfb0d1f64ffc154f1953ac7"
+    },
+    {
+      "path": "mocks/cpo-2026-paper1-new-year-2027/locales/hi/quant.json",
+      "count": 25,
+      "sha256": "e8821a6c274e46eafe933df20c05ae0294c26cd1f061a3a1e8eb45eeabf713e4",
+      "sourcePath": "mocks/cpo-2026-paper1-new-year-2027/quant.json",
+      "sourceSha256": "ebef70eb00734fe945fc650524b9f9cfa11b0b8a9bdc572513c719927f0c83f9"
+    }
+  ]
 }

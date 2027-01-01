@@ -8,7 +8,8 @@ const WeeklyChallenge=(()=>{
   const start=Date.UTC(shifted.getUTCFullYear(),shifted.getUTCMonth(),shifted.getUTCDate()-((day+6)%7))-IST;
   return {start,end:start+WEEK,id:new Date(start+IST).toISOString().slice(0,10)};
  }
- function releasedPapers(metrics){return (Array.isArray(metrics?.masterSeries?.records)?metrics.masterSeries.records:[]).filter(r=>r?.profile==='norcet-mains-practice'&&typeof r.path==='string'&&/^Mock-Tests\/[^/]+\.md$/.test(r.path)&&r.slots===160&&r.scoreable===160&&typeof r.signature==='string').sort((a,b)=>a.path.localeCompare(b.path))}
+ function typedPaper(r){const m=/^Mock-Tests\/norcet-mains-(\d{3})-v1\.json$/.exec(r.path||'');return r.format==='nursing-json-v1'&&r.archived!==true&&m&&Number(m[1])>=1&&Number(m[1])<=100&&r.number===Number(m[1])&&/^[a-f0-9]{64}$/.test(r.payloadDigest||'')&&r.signature===r.payloadDigest+'-160'&&Number.isSafeInteger(r.payloadBytes)&&r.payloadBytes>0&&r.payloadBytes<=2_000_000&&(!Object.hasOwn(r,'questionKeys')||Array.isArray(r.questionKeys)&&r.questionKeys.length===160&&new Set(r.questionKeys).size===160&&r.questionKeys.every(k=>typeof k==='string'&&/^[a-f0-9]+-\d+$/.test(k)))}
+ function releasedPapers(metrics){return (Array.isArray(metrics?.masterSeries?.records)?metrics.masterSeries.records:[]).filter(r=>r?.profile==='norcet-mains-practice'&&typeof r.path==='string'&&(/^Mock-Tests\/[^/]+\.md$/.test(r.path)||typedPaper(r))&&r.slots===160&&r.scoreable===160&&typeof r.signature==='string').sort((a,b)=>a.path.localeCompare(b.path))}
  function choose(metrics,window,previous){
   const papers=releasedPapers(metrics);if(!papers.length)return null;
   const match=previous?.week===window.id&&papers.find(r=>r.path===previous.path&&r.signature===previous.signature);
@@ -19,7 +20,7 @@ const WeeklyChallenge=(()=>{
  function attempts(store,paper,window){
   if(!paper)return [];
   try{const data=JSON.parse(store.getItem('nursing-master-series-v1:history:'+paper.path)||'[]');
-   return (Array.isArray(data)?data:[]).filter(r=>r?.signature===paper.signature&&Number.isFinite(r.finishedAt)&&r.finishedAt>=window.start&&r.finishedAt<window.end&&Number.isFinite(r.outcome?.score)).sort((a,b)=>b.outcome.score-a.outcome.score||a.finishedAt-b.finishedAt)
+   return (Array.isArray(data)?data:[]).filter(r=>r?.signature===paper.signature&&Number.isFinite(r.finishedAt)&&r.finishedAt>=window.start&&r.finishedAt<window.end&&Number.isFinite(r.outcome?.score)&&(!typedPaper(paper)||r.outcome.total===160)).sort((a,b)=>b.outcome.score-a.outcome.score||a.finishedAt-b.finishedAt)
   }catch{return []}
  }
  return {weekWindow,releasedPapers,choose,readChoice,remember,attempts};
@@ -40,9 +41,9 @@ function mountWeeklyChallenge(){
   card.append(node('h3',paper.title||'NORCET Mains practice mock'),node('p','160 questions · 180 minutes · Four timed sections · Negative marking','muted'));
   if(rows.length){const best=rows[0];card.append(node('strong','Best this week: '+best.outcome.score.toFixed(2)+' / 160'),node('p',rows.length+' completed attempt'+(rows.length===1?'':'s')+' on this paper','muted'))}
   else card.append(node('p','No completed attempts this week.','muted'));
-  const link=node('a','Open full-syllabus mock series →','panel-text-link');link.href='./master-series.html?paper='+encodeURIComponent(paper.path);card.append(link);card.append(node('p','Personal results stay on this browser. Shared national leaderboard and percentile are not available yet.','muted'));
+  const link=node('a','Open full-syllabus mock series →','panel-text-link');link.href=window.SarkariPeExams?.masterPublicHref(paper)||'./norcet/mock-tests/';card.append(link);card.append(node('p','Personal results stay on this browser. Shared national leaderboard and percentile are not available yet.','muted'));
  }
- render();Promise.resolve(getHomeMetrics()).then(v=>{metrics=v||{};render()}).catch(()=>{metrics={};render()});
+ render();Promise.resolve(getHomeDisplayMetrics()).then(v=>{metrics=v||{};render()}).catch(()=>{metrics={};render()});
  document.addEventListener('study-history-change',render);window.addEventListener('focus',render);window.addEventListener('storage',render);
 }
 if(typeof module!=='undefined')module.exports=WeeklyChallenge;

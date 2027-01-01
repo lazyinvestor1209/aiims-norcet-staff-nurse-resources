@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:mts-2025-ny2027-e01",
+    "chapterId": "english-grammar",
+    "topicId": "subject-verb-agreement",
+    "objective": "Check formal subject–verb agreement across two coordinated clauses",
+    "difficulty": "difficult",
+    "text": "Choose the sentence with correct agreement in both clauses.",
+    "options": [
+      "Neither of the two boxes contains the files, and the list is missing.",
+      "Neither of the two boxes contain the files, and the list are missing.",
+      "Neither of the two boxes contain the files, and the list is missing.",
+      "Neither of the two boxes contains the files, and the list are missing."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Both singular subjects take singular verbs: neither of the boxes contains, and the list is.",
+      "Both verbs are wrong: formal neither needs contains, and singular list needs is.",
+      "List is right, but formal neither must take contains.",
+      "Contains is right, but list must take is, not are."
+    ],
+    "rationale": "A. Correct. Both singular subjects take singular verbs: neither of the boxes contains, and the list is.\n\nB. Incorrect. Both verbs are wrong: formal neither needs contains, and singular list needs is.\n\nC. Incorrect. List is right, but formal neither must take contains.\n\nD. Incorrect. Contains is right, but list must take is, not are.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-e02",
+    "chapterId": "english-grammar",
+    "topicId": "articles",
+    "objective": "Identify indefinite article before consonant sound spelled vowel",
+    "difficulty": "easy",
+    "text": "Choose the correct indefinite article: She works at ___ university near the station.",
+    "options": [
+      "the one",
+      "an",
+      "no",
+      "a"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "'the one' does not satisfy the specific condition. In a first, nonspecific mention, 'a' precedes the consonant /y/ sound of university.",
+      "'an' does not satisfy the specific condition. In a first, nonspecific mention, 'a' precedes the consonant /y/ sound of university.",
+      "'no' does not satisfy the specific condition. In a first, nonspecific mention, 'a' precedes the consonant /y/ sound of university.",
+      "In a first, nonspecific mention, 'a' precedes the consonant /y/ sound of university."
+    ],
+    "rationale": "A. Incorrect. 'the one' does not satisfy the specific condition. In a first, nonspecific mention, 'a' precedes the consonant /y/ sound of university.\n\nB. Incorrect. 'an' does not satisfy the specific condition. In a first, nonspecific mention, 'a' precedes the consonant /y/ sound of university.\n\nC. Incorrect. 'no' does not satisfy the specific condition. In a first, nonspecific mention, 'a' precedes the consonant /y/ sound of university.\n\nD. Correct. In a first, nonspecific mention, 'a' precedes the consonant /y/ sound of university.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-e03",
+    "chapterId": "english-grammar",
+    "topicId": "prepositions",
+    "objective": "Use conventional preposition for object leaning against surface",
+    "difficulty": "easy",
+    "text": "He left the ladder leaning ___ the wall.",
+    "options": [
+      "from",
+      "across",
+      "during",
+      "against"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "'from' does not satisfy the specific condition. 'Against' indicates contact and support by the wall.",
+      "'across' does not satisfy the specific condition. 'Against' indicates contact and support by the wall.",
+      "'during' does not satisfy the specific condition. 'Against' indicates contact and support by the wall.",
+      "'Against' indicates contact and support by the wall."
+    ],
+    "rationale": "A. Incorrect. 'from' does not satisfy the specific condition. 'Against' indicates contact and support by the wall.\n\nB. Incorrect. 'across' does not satisfy the specific condition. 'Against' indicates contact and support by the wall.\n\nC. Incorrect. 'during' does not satisfy the specific condition. 'Against' indicates contact and support by the wall.\n\nD. Correct. 'Against' indicates contact and support by the wall.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-e04",
+    "chapterId": "english-grammar",
+    "topicId": "tenses",
+    "objective": "Choose past perfect for event completed before earlier past event",
+    "difficulty": "medium",
+    "text": "By the time the train arrived, the shop ___ already ___.",
+    "options": [
+      "had; closed",
+      "has; closed",
+      "will; close",
+      "was; close"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The closing preceded the arrival in the past; past perfect 'had closed' expresses that sequence.",
+      "'has; closed' does not satisfy the specific condition. The closing preceded the arrival in the past; past perfect 'had closed' expresses that sequence.",
+      "'will; close' does not satisfy the specific condition. The closing preceded the arrival in the past; past perfect 'had closed' expresses that sequence.",
+      "'was; close' does not satisfy the specific condition. The closing preceded the arrival in the past; past perfect 'had closed' expresses that sequence."
+    ],
+    "rationale": "A. Correct. The closing preceded the arrival in the past; past perfect 'had closed' expresses that sequence.\n\nB. Incorrect. 'has; closed' does not satisfy the specific condition. The closing preceded the arrival in the past; past perfect 'had closed' expresses that sequence.\n\nC. Incorrect. 'will; close' does not satisfy the specific condition. The closing preceded the arrival in the past; past perfect 'had closed' expresses that sequence.\n\nD. Incorrect. 'was; close' does not satisfy the specific condition. The closing preceded the arrival in the past; past perfect 'had closed' expresses that sequence.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-e05",
+    "chapterId": "english-grammar",
+    "topicId": "quantifiers",
+    "objective": "Identify quantifier for countable plural with affirmative some",
+    "difficulty": "easy",
+    "text": "There are ___ clean cups for the guests; we need no more.",
+    "options": [
+      "a little",
+      "much",
+      "less",
+      "enough"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "'a little' does not satisfy the specific condition. 'Enough' fits countable plural cups and means adequate quantity.",
+      "'much' does not satisfy the specific condition. 'Enough' fits countable plural cups and means adequate quantity.",
+      "'less' does not satisfy the specific condition. 'Enough' fits countable plural cups and means adequate quantity.",
+      "'Enough' fits countable plural cups and means adequate quantity."
+    ],
+    "rationale": "A. Incorrect. 'a little' does not satisfy the specific condition. 'Enough' fits countable plural cups and means adequate quantity.\n\nB. Incorrect. 'much' does not satisfy the specific condition. 'Enough' fits countable plural cups and means adequate quantity.\n\nC. Incorrect. 'less' does not satisfy the specific condition. 'Enough' fits countable plural cups and means adequate quantity.\n\nD. Correct. 'Enough' fits countable plural cups and means adequate quantity.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-e06",
+    "chapterId": "english-grammar",
+    "topicId": "pronouns",
+    "objective": "Edit redundant reflexive versus reciprocal pronoun in coordinated purpose clause",
+    "difficulty": "difficult",
+    "text": "Choose the most concise correction: 'The two cousins helped each other themselves so that both could finish their work.'",
+    "options": [
+      "The two cousins helped themselves each other so both finish their work.",
+      "The two cousins helped each other so that both could finish their work.",
+      "The two cousins helped each others so both could finish their work.",
+      "The two cousins helped them each other so both could finish their work."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Themselves each other combines incompatible reflexive and reciprocal constructions.",
+      "Each other conveys mutual help without redundant themselves; all other tense and meaning remain.",
+      "Each others is not the conventional reciprocal pronoun.",
+      "Them and each other cannot both act as the same object here."
+    ],
+    "rationale": "A. Incorrect. Themselves each other combines incompatible reflexive and reciprocal constructions.\n\nB. Correct. Each other conveys mutual help without redundant themselves; all other tense and meaning remain.\n\nC. Incorrect. Each others is not the conventional reciprocal pronoun.\n\nD. Incorrect. Them and each other cannot both act as the same object here.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-e07",
+    "chapterId": "english-grammar",
+    "topicId": "conjunctions",
+    "objective": "Edit redundant concessive conjunction and proper infinitive complement",
+    "difficulty": "difficult",
+    "text": "Choose the sentence that keeps the contrast and uses parallel verb forms.",
+    "options": [
+      "Although the road was narrow, the driver slowed down and managed passing.",
+      "Although the road was narrow, but the driver slowed down and managed to pass.",
+      "Despite the road was narrow, the driver slowed down and managed to pass.",
+      "Although the road was narrow, the driver slowed down and managed to pass."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Manage normally takes a to-infinitive, not passing in this intended meaning.",
+      "Although and but redundantly introduce the same clause contrast.",
+      "Despite takes a noun phrase or gerund, or despite the fact that, not a finite clause alone.",
+      "Although introduces a contrast; slowed and managed are parallel past verbs, and manage takes to pass."
+    ],
+    "rationale": "A. Incorrect. Manage normally takes a to-infinitive, not passing in this intended meaning.\n\nB. Incorrect. Although and but redundantly introduce the same clause contrast.\n\nC. Incorrect. Despite takes a noun phrase or gerund, or despite the fact that, not a finite clause alone.\n\nD. Correct. Although introduces a contrast; slowed and managed are parallel past verbs, and manage takes to pass.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-e08",
+    "chapterId": "english-grammar",
+    "topicId": "comparatives",
+    "objective": "Select correct comparative with than",
+    "difficulty": "easy",
+    "text": "This suitcase is ___ than the blue one.",
+    "options": [
+      "heavier",
+      "heaviest",
+      "more heavyer",
+      "heavy"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The adjective heavy forms the comparative heavier; than signals comparison between two.",
+      "'heaviest' does not satisfy the specific condition. The adjective heavy forms the comparative heavier; than signals comparison between two.",
+      "'more heavyer' does not satisfy the specific condition. The adjective heavy forms the comparative heavier; than signals comparison between two.",
+      "'heavy' does not satisfy the specific condition. The adjective heavy forms the comparative heavier; than signals comparison between two."
+    ],
+    "rationale": "A. Correct. The adjective heavy forms the comparative heavier; than signals comparison between two.\n\nB. Incorrect. 'heaviest' does not satisfy the specific condition. The adjective heavy forms the comparative heavier; than signals comparison between two.\n\nC. Incorrect. 'more heavyer' does not satisfy the specific condition. The adjective heavy forms the comparative heavier; than signals comparison between two.\n\nD. Incorrect. 'heavy' does not satisfy the specific condition. The adjective heavy forms the comparative heavier; than signals comparison between two.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-e09",
+    "chapterId": "english-grammar",
+    "topicId": "verb-patterns",
+    "objective": "Choose gerund after avoid",
+    "difficulty": "medium",
+    "text": "Please avoid ___ the wet floor.",
+    "options": [
+      "touching",
+      "to touch",
+      "touched",
+      "touch"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Avoid takes the gerund (-ing), not a to-infinitive or bare infinitive.",
+      "'to touch' does not satisfy the specific condition. Avoid takes the gerund (-ing), not a to-infinitive or bare infinitive.",
+      "'touched' does not satisfy the specific condition. Avoid takes the gerund (-ing), not a to-infinitive or bare infinitive.",
+      "'touch' does not satisfy the specific condition. Avoid takes the gerund (-ing), not a to-infinitive or bare infinitive."
+    ],
+    "rationale": "A. Correct. Avoid takes the gerund (-ing), not a to-infinitive or bare infinitive.\n\nB. Incorrect. 'to touch' does not satisfy the specific condition. Avoid takes the gerund (-ing), not a to-infinitive or bare infinitive.\n\nC. Incorrect. 'touched' does not satisfy the specific condition. Avoid takes the gerund (-ing), not a to-infinitive or bare infinitive.\n\nD. Incorrect. 'touch' does not satisfy the specific condition. Avoid takes the gerund (-ing), not a to-infinitive or bare infinitive.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-e10",
+    "chapterId": "english-grammar",
+    "topicId": "modal-verbs",
+    "objective": "Select modal representing required obligation",
+    "difficulty": "easy",
+    "text": "Visitors ___ show their passes; the rule is compulsory.",
+    "options": [
+      "could",
+      "might",
+      "may",
+      "must"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "'could' does not satisfy the specific condition. Must expresses the obligation stated as compulsory.",
+      "'might' does not satisfy the specific condition. Must expresses the obligation stated as compulsory.",
+      "'may' does not satisfy the specific condition. Must expresses the obligation stated as compulsory.",
+      "Must expresses the obligation stated as compulsory."
+    ],
+    "rationale": "A. Incorrect. 'could' does not satisfy the specific condition. Must expresses the obligation stated as compulsory.\n\nB. Incorrect. 'might' does not satisfy the specific condition. Must expresses the obligation stated as compulsory.\n\nC. Incorrect. 'may' does not satisfy the specific condition. Must expresses the obligation stated as compulsory.\n\nD. Correct. Must expresses the obligation stated as compulsory.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-e11",
+    "chapterId": "english-grammar",
+    "topicId": "voice",
+    "objective": "Convert past active to passive preserving tense and subject",
+    "difficulty": "medium",
+    "text": "The staff cleaned the hall. Choose the correct passive form.",
+    "options": [
+      "The hall is cleaned by the staff.",
+      "The staff was cleaned by the hall.",
+      "The hall was cleaned by the staff.",
+      "The hall had cleaning the staff."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "'The hall is cleaned by the staff.' does not satisfy the specific condition. Object 'hall' becomes subject; past simple passive is was/were + past participle.",
+      "'The staff was cleaned by the hall.' does not satisfy the specific condition. Object 'hall' becomes subject; past simple passive is was/were + past participle.",
+      "Object 'hall' becomes subject; past simple passive is was/were + past participle.",
+      "'The hall had cleaning the staff.' does not satisfy the specific condition. Object 'hall' becomes subject; past simple passive is was/were + past participle."
+    ],
+    "rationale": "A. Incorrect. 'The hall is cleaned by the staff.' does not satisfy the specific condition. Object 'hall' becomes subject; past simple passive is was/were + past participle.\n\nB. Incorrect. 'The staff was cleaned by the hall.' does not satisfy the specific condition. Object 'hall' becomes subject; past simple passive is was/were + past participle.\n\nC. Correct. Object 'hall' becomes subject; past simple passive is was/were + past participle.\n\nD. Incorrect. 'The hall had cleaning the staff.' does not satisfy the specific condition. Object 'hall' becomes subject; past simple passive is was/were + past participle.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-e12",
+    "chapterId": "english-grammar",
+    "topicId": "reported-speech",
+    "objective": "Convert direct statement into reported past speech",
+    "difficulty": "medium",
+    "text": "Ravi said, 'I am tired.' Choose the standard indirect form.",
+    "options": [
+      "Ravi said that I am tired.",
+      "Ravi said that he was tired.",
+      "Ravi said that he will tired.",
+      "Ravi said that he had tired."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "'Ravi said that I am tired.' does not satisfy the specific condition. With past reporting verb 'said', standard backshift turns am→was and I refers to Ravi→he.",
+      "With past reporting verb 'said', standard backshift turns am→was and I refers to Ravi→he.",
+      "'Ravi said that he will tired.' does not satisfy the specific condition. With past reporting verb 'said', standard backshift turns am→was and I refers to Ravi→he.",
+      "'Ravi said that he had tired.' does not satisfy the specific condition. With past reporting verb 'said', standard backshift turns am→was and I refers to Ravi→he."
+    ],
+    "rationale": "A. Incorrect. 'Ravi said that I am tired.' does not satisfy the specific condition. With past reporting verb 'said', standard backshift turns am→was and I refers to Ravi→he.\n\nB. Correct. With past reporting verb 'said', standard backshift turns am→was and I refers to Ravi→he.\n\nC. Incorrect. 'Ravi said that he will tired.' does not satisfy the specific condition. With past reporting verb 'said', standard backshift turns am→was and I refers to Ravi→he.\n\nD. Incorrect. 'Ravi said that he had tired.' does not satisfy the specific condition. With past reporting verb 'said', standard backshift turns am→was and I refers to Ravi→he.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-e13",
+    "chapterId": "english-grammar",
+    "topicId": "relative-pronouns",
+    "objective": "Select relative pronoun for human subject",
+    "difficulty": "medium",
+    "text": "The woman ___ repairs our bicycles is very skilled.",
+    "options": [
+      "when",
+      "what",
+      "where",
+      "who"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "'when' does not satisfy the specific condition. Who refers to a person and is the subject of repairs.",
+      "'what' does not satisfy the specific condition. Who refers to a person and is the subject of repairs.",
+      "'where' does not satisfy the specific condition. Who refers to a person and is the subject of repairs.",
+      "Who refers to a person and is the subject of repairs."
+    ],
+    "rationale": "A. Incorrect. 'when' does not satisfy the specific condition. Who refers to a person and is the subject of repairs.\n\nB. Incorrect. 'what' does not satisfy the specific condition. Who refers to a person and is the subject of repairs.\n\nC. Incorrect. 'where' does not satisfy the specific condition. Who refers to a person and is the subject of repairs.\n\nD. Correct. Who refers to a person and is the subject of repairs.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-e14",
+    "chapterId": "english-grammar",
+    "topicId": "question-tags",
+    "objective": "Select negative tag following affirmative present simple",
+    "difficulty": "medium",
+    "text": "Your sister lives nearby, ___?",
+    "options": [
+      "didn't she",
+      "isn't she",
+      "does she",
+      "doesn't she"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "'didn't she' does not satisfy the specific condition. Positive simple present lives requires negative tag with does and pronoun she.",
+      "'isn't she' does not satisfy the specific condition. Positive simple present lives requires negative tag with does and pronoun she.",
+      "'does she' does not satisfy the specific condition. Positive simple present lives requires negative tag with does and pronoun she.",
+      "Positive simple present lives requires negative tag with does and pronoun she."
+    ],
+    "rationale": "A. Incorrect. 'didn't she' does not satisfy the specific condition. Positive simple present lives requires negative tag with does and pronoun she.\n\nB. Incorrect. 'isn't she' does not satisfy the specific condition. Positive simple present lives requires negative tag with does and pronoun she.\n\nC. Incorrect. 'does she' does not satisfy the specific condition. Positive simple present lives requires negative tag with does and pronoun she.\n\nD. Correct. Positive simple present lives requires negative tag with does and pronoun she.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-e15",
+    "chapterId": "english-grammar",
+    "topicId": "adjectives-and-adverbs",
+    "objective": "Choose adverb modifying action verb",
+    "difficulty": "medium",
+    "text": "The cook sliced the vegetables ___.",
+    "options": [
+      "careful",
+      "carefulness",
+      "carefully",
+      "carelier"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "'careful' does not satisfy the specific condition. The verb sliced requires the manner adverb carefully.",
+      "'carefulness' does not satisfy the specific condition. The verb sliced requires the manner adverb carefully.",
+      "The verb sliced requires the manner adverb carefully.",
+      "'carelier' does not satisfy the specific condition. The verb sliced requires the manner adverb carefully."
+    ],
+    "rationale": "A. Incorrect. 'careful' does not satisfy the specific condition. The verb sliced requires the manner adverb carefully.\n\nB. Incorrect. 'carefulness' does not satisfy the specific condition. The verb sliced requires the manner adverb carefully.\n\nC. Correct. The verb sliced requires the manner adverb carefully.\n\nD. Incorrect. 'carelier' does not satisfy the specific condition. The verb sliced requires the manner adverb carefully.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-e16",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify closest meaning of alleviate",
+    "difficulty": "medium",
+    "text": "Choose the closest meaning of 'alleviate'.",
+    "options": [
+      "ignore",
+      "reduce",
+      "repeat",
+      "increase"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "'ignore' does not satisfy the specific condition. Alleviate means make pain or a problem less severe.",
+      "Alleviate means make pain or a problem less severe.",
+      "'repeat' does not satisfy the specific condition. Alleviate means make pain or a problem less severe.",
+      "'increase' does not satisfy the specific condition. Alleviate means make pain or a problem less severe."
+    ],
+    "rationale": "A. Incorrect. 'ignore' does not satisfy the specific condition. Alleviate means make pain or a problem less severe.\n\nB. Correct. Alleviate means make pain or a problem less severe.\n\nC. Incorrect. 'repeat' does not satisfy the specific condition. Alleviate means make pain or a problem less severe.\n\nD. Incorrect. 'increase' does not satisfy the specific condition. Alleviate means make pain or a problem less severe.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-e17",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Identify opposite of reluctant",
+    "difficulty": "easy",
+    "text": "Choose the opposite of 'reluctant'.",
+    "options": [
+      "willing",
+      "hesitant",
+      "anxious",
+      "unready"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Reluctant means unwilling or hesitant, so willing is its opposite.",
+      "'hesitant' does not satisfy the specific condition. Reluctant means unwilling or hesitant, so willing is its opposite.",
+      "'anxious' does not satisfy the specific condition. Reluctant means unwilling or hesitant, so willing is its opposite.",
+      "'unready' does not satisfy the specific condition. Reluctant means unwilling or hesitant, so willing is its opposite."
+    ],
+    "rationale": "A. Correct. Reluctant means unwilling or hesitant, so willing is its opposite.\n\nB. Incorrect. 'hesitant' does not satisfy the specific condition. Reluctant means unwilling or hesitant, so willing is its opposite.\n\nC. Incorrect. 'anxious' does not satisfy the specific condition. Reluctant means unwilling or hesitant, so willing is its opposite.\n\nD. Incorrect. 'unready' does not satisfy the specific condition. Reluctant means unwilling or hesitant, so willing is its opposite.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-e18",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Correct spelling and agreement with intervening plural prepositional phrase",
+    "difficulty": "difficult",
+    "text": "Which revision corrects both spelling and subject-verb agreement in 'Routine maintenence of these machines prevent breakdowns'?",
+    "options": [
+      "Routine maintainance of these machines prevents breakdowns.",
+      "Routine maintenance of these machines prevents breakdowns.",
+      "Routine maintenence of these machines prevent breakdowns.",
+      "Routine maintenance of these machines prevent breakdowns."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Maintainance is a misspelling.",
+      "Maintenance is spelled correctly, and singular maintenance takes prevents despite plural machines.",
+      "Neither the spelling nor the singular-subject verb agreement is corrected.",
+      "Spelling is corrected but the verb prevent disagrees with singular maintenance."
+    ],
+    "rationale": "A. Incorrect. Maintainance is a misspelling.\n\nB. Correct. Maintenance is spelled correctly, and singular maintenance takes prevents despite plural machines.\n\nC. Incorrect. Neither the spelling nor the singular-subject verb agreement is corrected.\n\nD. Incorrect. Spelling is corrected but the verb prevent disagrees with singular maintenance.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-e19",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Interpret idiom break the ice at beginning of social meeting",
+    "difficulty": "easy",
+    "text": "The host told a light joke to break the ice at the meeting. What did the host intend?",
+    "options": [
+      "Stop anyone speaking",
+      "Make the room colder",
+      "Make people feel more comfortable",
+      "End the meeting abruptly"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "It aims to encourage conversation, rather than prevent it.",
+      "The expression is figurative, not literal cooling.",
+      "To break the ice means ease initial social tension and encourage friendly interaction.",
+      "Ending the meeting would not ease the start of conversation."
+    ],
+    "rationale": "A. Incorrect. It aims to encourage conversation, rather than prevent it.\n\nB. Incorrect. The expression is figurative, not literal cooling.\n\nC. Correct. To break the ice means ease initial social tension and encourage friendly interaction.\n\nD. Incorrect. Ending the meeting would not ease the start of conversation.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-e20",
+    "chapterId": "english-vocabulary",
+    "topicId": "phrasal-verbs",
+    "objective": "Interpret put off in scheduling context",
+    "difficulty": "easy",
+    "text": "They put off the meeting until Friday. 'Put off' means:",
+    "options": [
+      "attended",
+      "started",
+      "postponed",
+      "forgot"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "'attended' does not satisfy the specific condition. In this context put off means postpone to a later time.",
+      "'started' does not satisfy the specific condition. In this context put off means postpone to a later time.",
+      "In this context put off means postpone to a later time.",
+      "'forgot' does not satisfy the specific condition. In this context put off means postpone to a later time."
+    ],
+    "rationale": "A. Incorrect. 'attended' does not satisfy the specific condition. In this context put off means postpone to a later time.\n\nB. Incorrect. 'started' does not satisfy the specific condition. In this context put off means postpone to a later time.\n\nC. Correct. In this context put off means postpone to a later time.\n\nD. Incorrect. 'forgot' does not satisfy the specific condition. In this context put off means postpone to a later time.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-e21",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Identify word for voluntary giver",
+    "difficulty": "easy",
+    "text": "A person who gives money or help to a cause voluntarily is a:",
+    "options": [
+      "broker",
+      "donor",
+      "tenant",
+      "debtor"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "'broker' does not satisfy the specific condition. A donor voluntarily gives; a debtor owes, tenant rents, broker intermediates.",
+      "A donor voluntarily gives; a debtor owes, tenant rents, broker intermediates.",
+      "'tenant' does not satisfy the specific condition. A donor voluntarily gives; a debtor owes, tenant rents, broker intermediates.",
+      "'debtor' does not satisfy the specific condition. A donor voluntarily gives; a debtor owes, tenant rents, broker intermediates."
+    ],
+    "rationale": "A. Incorrect. 'broker' does not satisfy the specific condition. A donor voluntarily gives; a debtor owes, tenant rents, broker intermediates.\n\nB. Correct. A donor voluntarily gives; a debtor owes, tenant rents, broker intermediates.\n\nC. Incorrect. 'tenant' does not satisfy the specific condition. A donor voluntarily gives; a debtor owes, tenant rents, broker intermediates.\n\nD. Incorrect. 'debtor' does not satisfy the specific condition. A donor voluntarily gives; a debtor owes, tenant rents, broker intermediates.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-e22",
+    "chapterId": "english-vocabulary",
+    "topicId": "confusable-words",
+    "objective": "Distinguish principal head from principle rule",
+    "difficulty": "easy",
+    "text": "The ___ of the school addressed the students.",
+    "options": [
+      "principal",
+      "principally",
+      "principled",
+      "principle"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Principal means the head of a school; principle means a rule or belief.",
+      "'principally' does not satisfy the specific condition. Principal means the head of a school; principle means a rule or belief.",
+      "'principled' does not satisfy the specific condition. Principal means the head of a school; principle means a rule or belief.",
+      "'principle' does not satisfy the specific condition. Principal means the head of a school; principle means a rule or belief."
+    ],
+    "rationale": "A. Correct. Principal means the head of a school; principle means a rule or belief.\n\nB. Incorrect. 'principally' does not satisfy the specific condition. Principal means the head of a school; principle means a rule or belief.\n\nC. Incorrect. 'principled' does not satisfy the specific condition. Principal means the head of a school; principle means a rule or belief.\n\nD. Incorrect. 'principle' does not satisfy the specific condition. Principal means the head of a school; principle means a rule or belief.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-e23",
+    "chapterId": "english-comprehension",
+    "topicId": "word-reference",
+    "objective": "Infer temporal sequence and pronoun referent from short passage",
+    "difficulty": "difficult",
+    "text": "Read: 'Nina left a dry umbrella in the hallway. She returned to collect it after noticing dark clouds. By then, her brother had carried it outside.' Which conclusion is supported?",
+    "options": [
+      "Nina knew that her brother would collect the umbrella before leaving.",
+      "Nina intended to take the umbrella, but it was no longer in the hallway when she returned.",
+      "The umbrella was wet when Nina first left it.",
+      "Nina's brother left the umbrella in the hallway after returning."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The passage says nothing about Nina knowing her brother's plan beforehand.",
+      "Nina returned intending to collect the umbrella, but by that time her brother had already carried it outside.",
+      "The passage says the umbrella was dry, not wet.",
+      "The passage says the brother carried it outside, not that he brought it into the hallway."
+    ],
+    "rationale": "A. Incorrect. The passage says nothing about Nina knowing her brother's plan beforehand.\n\nB. Correct. Nina returned intending to collect the umbrella, but by that time her brother had already carried it outside.\n\nC. Incorrect. The passage says the umbrella was dry, not wet.\n\nD. Incorrect. The passage says the brother carried it outside, not that he brought it into the hallway.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-e24",
+    "chapterId": "english-comprehension",
+    "topicId": "interpretation",
+    "objective": "Infer reason from short original text",
+    "difficulty": "medium",
+    "text": "'The library extended its hours during examinations because many students needed a quiet place to revise.' Why were the hours extended?",
+    "options": [
+      "To sell books during exams.",
+      "To close the reading room early.",
+      "To give students more time to revise.",
+      "To reduce the number of students."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "'To sell books during exams.' does not satisfy the specific condition. The sentence expressly connects extended hours to students' need for a quiet revision place.",
+      "'To close the reading room early.' does not satisfy the specific condition. The sentence expressly connects extended hours to students' need for a quiet revision place.",
+      "The sentence expressly connects extended hours to students' need for a quiet revision place.",
+      "'To reduce the number of students.' does not satisfy the specific condition. The sentence expressly connects extended hours to students' need for a quiet revision place."
+    ],
+    "rationale": "A. Incorrect. 'To sell books during exams.' does not satisfy the specific condition. The sentence expressly connects extended hours to students' need for a quiet revision place.\n\nB. Incorrect. 'To close the reading room early.' does not satisfy the specific condition. The sentence expressly connects extended hours to students' need for a quiet revision place.\n\nC. Correct. The sentence expressly connects extended hours to students' need for a quiet revision place.\n\nD. Incorrect. 'To reduce the number of students.' does not satisfy the specific condition. The sentence expressly connects extended hours to students' need for a quiet revision place.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-e25",
+    "chapterId": "english-grammar",
+    "topicId": "punctuation",
+    "objective": "Identify correct singular possessive punctuation",
+    "difficulty": "medium",
+    "text": "Choose the correct phrase for a pen belonging to one child.",
+    "options": [
+      "the childs' pen",
+      "the child pen",
+      "the child's pen",
+      "the childs pen"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "'the childs' pen' does not satisfy the specific condition. For a singular noun child, add apostrophe+s to mark possession.",
+      "'the child pen' does not satisfy the specific condition. For a singular noun child, add apostrophe+s to mark possession.",
+      "For a singular noun child, add apostrophe+s to mark possession.",
+      "'the childs pen' does not satisfy the specific condition. For a singular noun child, add apostrophe+s to mark possession."
+    ],
+    "rationale": "A. Incorrect. 'the childs' pen' does not satisfy the specific condition. For a singular noun child, add apostrophe+s to mark possession.\n\nB. Incorrect. 'the child pen' does not satisfy the specific condition. For a singular noun child, add apostrophe+s to mark possession.\n\nC. Correct. For a singular noun child, add apostrophe+s to mark possession.\n\nD. Incorrect. 'the childs pen' does not satisfy the specific condition. For a singular noun child, add apostrophe+s to mark possession.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027"
+  }
+]

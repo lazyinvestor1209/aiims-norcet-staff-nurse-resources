@@ -109,9 +109,9 @@ def verify_native_theme_picker(page, selector, old_toggle):
         expect(menu).to_have_attribute("role","menu")
         expect(menu).to_have_attribute("id",picker.get_attribute("aria-controls"))
         items=menu.locator("[role=menuitemradio]")
-        expect(items).to_have_count(6)
-        ids=["system","sky","mint","sand","midnight","forest"]
-        labels=["System","Sky","Mint","Warm sand","Midnight","Forest dark"]
+        expect(items).to_have_count(7)
+        ids=["system","sky","mint","sand","midnight","forest","ember"]
+        labels=["System","Sky","Mint","Warm sand","Midnight","Forest dark","Ember Dark"]
         assert items.evaluate_all("els=>els.map(e=>e.dataset.themeOption)")==ids
         for label in labels:
             expect(menu.get_by_role("menuitemradio",name=label,exact=True)).to_have_count(1)
@@ -145,8 +145,8 @@ def verify_native_theme_picker(page, selector, old_toggle):
     expect(page.get_by_role("combobox",name="Theme",exact=True)).to_have_count(1)
     expect(page.locator(old_toggle)).to_have_count(0)
     assert picker.bounding_box()["height"]>=44
-    assert picker.locator("option").all_text_contents()==["System","Sky","Mint","Warm sand","Midnight","Forest dark"]
-    assert picker.locator("option").evaluate_all("els=>els.map(e=>e.value)")==["system","sky","mint","sand","midnight","forest"]
+    assert picker.locator("option").all_text_contents()==["System","Sky","Mint","Warm sand","Midnight","Forest dark","Ember Dark"]
+    assert picker.locator("option").evaluate_all("els=>els.map(e=>e.value)")==["system","sky","mint","sand","midnight","forest","ember"]
     return picker
 
 def theme_control(page, host):
@@ -178,7 +178,7 @@ def verify_picker_palette(page, picker, preset, scheme, bg, accent):
     expect(page.locator("html")).to_have_attribute("data-theme-preset",preset)
     expect(page.locator("html")).to_have_attribute("data-theme",scheme)
     actual=page.evaluate("""()=>{const s=getComputedStyle(document.documentElement);return [...['--bg','--accent','--theme-action','--ds-action','--ds-on-action','--ds-action-border'].map(v=>s.getPropertyValue(v).trim().toLowerCase()),s.colorScheme]}""")
-    action,on_action,border=("#1766b0","#ffffff","#1766b0") if preset=="sky" else (accent,{"mint":"#ffffff","sand":"#ffffff","midnight":"#15273d","forest":"#162e22"}[preset],accent)
+    action,on_action,border=("#1766b0","#ffffff","#1766b0") if preset=="sky" else (accent,{"mint":"#ffffff","sand":"#ffffff","midnight":"#15273d","forest":"#162e22","ember":"#29180f"}[preset],accent)
     assert actual==[bg,accent,action,action,on_action,border,scheme], (preset,actual)
     assert page.evaluate("localStorage.getItem('sarkaripe-theme-preset-v1')")==preset
     assert page.evaluate("localStorage.getItem('nursing-theme')")==scheme
@@ -300,7 +300,7 @@ def verify_compact_theory_card(page):
     notes=page.locator("#reader-theory-notes")
     expect(notes).not_to_have_attribute("open","")
     notes.locator(":scope > summary").click()
-    card=page.locator("#content .tracked-resource-card[data-resource-kind=theory]").filter(has=page.locator('a[href*="Day-01-Complete-Respiratory-Anatomy-Physiology.md"]'))
+    card=page.locator("#content .tracked-resource-card[data-resource-kind=theory]").filter(has=page.locator('a[href*="/day-01-complete-respiratory-anatomy-physiology-"]'))
     expect(card).to_have_count(1)
     expect(card.locator(".resource-question-count [data-role=theory-count]")).to_have_text("1 theory topic")
     expect(card.locator(".file-card [data-role=type][data-kind=theory]")).to_have_count(0)
@@ -334,16 +334,15 @@ def verify_compact_challenges(page):
         expect(page.locator("#master-series-nav > svg")).to_be_hidden()
         assert page.locator("#master-series-nav").evaluate("e=>getComputedStyle(e,'::before').maskImage!=='none'")
         expect(page.locator("#progress-link > svg")).to_be_visible()
-    telegram=page.locator("#home .home-community-links a[href='https://t.me/sarkaripenursing']")
+    expect(page.locator("#home .home-community-links")).to_have_count(0)
+    expect(page.locator("#home a[href='https://t.me/sarkaripenursing'], #home a[href='https://instagram.com/justmockai.nursing']")).to_have_count(0)
+    telegram=page.locator("footer a[href='https://t.me/sarkaripenursing']")
     expect(telegram).to_have_attribute("href","https://t.me/sarkaripenursing")
     expect(telegram).to_be_visible()
-    assert telegram.bounding_box()["height"]>=44
-    expect(page.locator("footer a[href='https://t.me/sarkaripenursing']")).to_be_visible()
-    instagram=page.locator("#home .home-community-links a[href='https://instagram.com/sarkaripe.nursing']")
+    instagram=page.locator("footer a[href='https://instagram.com/justmockai.nursing']")
+    expect(instagram).to_have_attribute("href","https://instagram.com/justmockai.nursing")
     expect(instagram).to_be_visible()
-    assert instagram.bounding_box()["height"]>=44
     expect(instagram.locator("svg")).to_have_attribute("aria-hidden","true")
-    expect(page.locator("footer a[href='https://instagram.com/sarkaripe.nursing']")).to_be_visible()
     expect(page.locator("footer .site-community-links a")).to_have_count(2)
     insights=page.locator("#chapter-insights-panel")
     weekly=page.locator("#weekly-challenge-panel")
@@ -411,6 +410,7 @@ def verify_compact_challenges(page):
 
 def verify_daily_palette(page):
     cards=page.locator("#daily-study .daily-action")
+    assert cards.evaluate_all("""els=>els.every(a=>{const u=new URL(a.href),source=SarkariPeStudyRoutes.sourceFromURL(u),kind=a.dataset.actionKind;if(kind==='revision'&&a.getAttribute('href')==='./?saved=1')return u.href===new URL('./?saved=1',document.baseURI).href&&u.search==='?saved=1'&&!u.hash&&source===null&&a.textContent.includes('No revision due today');return !u.pathname.includes('&')&&!!SarkariPeStudyRoutes.nativeRoute(u.pathname)&&u.searchParams.size===1&&!u.hash&&u.searchParams.get('session')===({continue:'remaining',quick:'quick',revision:'review',mistakes:'mistakes'})[kind]&&source?.startsWith('Chapters/')})""")
     verify_ambient_cards(page,"#daily-study .daily-action",cards.count())
     for theme in ("light","dark"):
         previous=capture_theme(page)
@@ -429,6 +429,15 @@ def verify_inventory_donut(page):
     assert donut.evaluate("""e=>{const r=e.getBoundingClientRect();const sum=[...document.querySelectorAll('.inventory-tile-count')].reduce((n,x)=>n+Number(x.textContent.replace(/,/g,'')),0);return Math.abs(r.width-r.height)<2&&Number(e.querySelector('.inventory-donut-center strong').textContent.replace(/,/g,''))===sum&&e.querySelector('.inventory-donut-center').scrollWidth<=e.querySelector('.inventory-donut-center').clientWidth+2&&(sum?getComputedStyle(e).backgroundImage.includes('conic-gradient'):e.dataset.empty==='true'&&getComputedStyle(e).backgroundImage==='none')}""")
     assert page.evaluate("""async()=>{const d=await getMetrics(),id=document.querySelector('#progress-chapter').value,rows=d.chapters.filter(c=>!id||c.id===id).flatMap(c=>c.records),seen=new Set(),expected=[];for(const kinds of [['mcq','imported','embedded'],['mock'],['pyq']]){const old=seen.size;for(const r of rows.filter(r=>kinds.includes(r.category)))for(const k of r.questionKeys)seen.add(k);expected.push(seen.size-old)}const displayed=[...document.querySelectorAll('.inventory-tile-count')].map(x=>Number(x.textContent.replace(/,/g,'')));const expectedUnscored=rows.reduce((n,r)=>n+Math.max(0,r.slots-r.scoreable),0);const note=document.querySelector('.inventory-unscored');return expected.join()===displayed.join()&&(expectedUnscored?note?.textContent.startsWith(expectedUnscored.toLocaleString('en-IN')+' '):!note)}""")
     assert page.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
+
+def expect_foundation_video_chooser(page, status):
+    # The deployed test may run at a GitHub Pages project mount as well as
+    # the custom domain root. Derive the exact expected origin and mount
+    # from SITE_URL, not from the page or the links under test.
+    expect(page.locator("#chapter-videos")).to_be_visible(timeout=30000)
+    expected_url=urljoin(base,"nursing/nursing-foundations/?"+urlencode({"videoStatus":status})+"#chapter-videos")
+    expect(page).to_have_url(expected_url,timeout=30000)
+
 
 def verify_video_folders(page):
     verify_inventory_donut(page)
@@ -543,9 +552,9 @@ def verify_video_folders(page):
         metric_status=tile.locator(".video-overall-status")
         expect(metric_status).to_have_attribute("data-video-total",str(page.evaluate("async()=>new Set((await getMetrics()).videoCatalog['Nursing-Foundations'].map(v=>v.id)).size")))
         metric_before=int(metric_status.get_attribute("data-video-completed"))
-        expect(tile.get_by_role("link",name="All videos")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=all&chapter=Nursing-Foundations")
+        expect(tile.get_by_role("link",name="All videos")).to_have_attribute("href","./nursing/nursing-foundations/#chapter-videos")
         if metric_before==0: expect(tile.locator("[data-pending-videos]")).to_be_hidden()
-        expect(tile.locator("[data-pending-videos]")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=pending&chapter=Nursing-Foundations")
+        expect(tile.locator("[data-pending-videos]")).to_have_attribute("href","./nursing/nursing-foundations/?videoStatus=pending#chapter-videos")
         chapter_panel=metrics_page.locator("#metrics-video-chapters")
         expect(chapter_panel).to_be_visible()
         assert chapter_panel.get_attribute("open") is None
@@ -555,7 +564,7 @@ def verify_video_folders(page):
         chapter_status=chapter_row.locator(".chapter-video-status")
         expect(chapter_status).to_have_attribute("data-video-total",metric_status.get_attribute("data-video-total"))
         expect(chapter_status).to_have_attribute("data-video-completed",str(metric_before))
-        expect(chapter_row.locator("[data-pending-videos]")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=pending&chapter=Nursing-Foundations")
+        expect(chapter_row.locator("[data-pending-videos]")).to_have_attribute("href","./nursing/nursing-foundations/?videoStatus=pending#chapter-videos")
         assert metrics_page.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
         done.click()
         expect(video_status).to_have_attribute("data-video-completed",str(completed_before+1))
@@ -572,8 +581,18 @@ def verify_video_folders(page):
         if kind=="theory":
             other=page.context.new_page()
             other.goto(page.url)
-            expect(other.locator("#progress-summary .progress-video-summary")).to_be_visible(timeout=30000)
+            # The scoped legacy Progress URL now resolves to its canonical chapter video chooser.
+            expect_foundation_video_chooser(other,"all")
+            theory_tile=other.locator('#chapter-videos a[data-video-kind="theory"]')
+            expect(theory_tile).to_be_visible(timeout=30000)
+            assert theory_tile.bounding_box()['height']>=44
+            assert other.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
+            theory_tile.click()
+            expect(other.locator("#reader-concept-videos")).to_be_visible(timeout=30000)
+            expect(other.locator(f'button[data-video-done="{vid}"]')).to_have_attribute("aria-pressed","true")
             assert other.evaluate("id=>loadVideoDone().has(id)",vid)
+            # Restore synthetic reader navigation bookkeeping only.
+            other.evaluate("before=>{for(const k of ['nursing-last','nursing-recent-v1']){if(Object.hasOwn(before,k))localStorage.setItem(k,before[k]);else localStorage.removeItem(k)}}",saved_before)
             other.close()
         done.click()
         expect(video_status).to_have_attribute("data-video-completed",str(completed_before))
@@ -598,24 +617,35 @@ def verify_video_folders(page):
             expect(tile.locator("[data-pending-videos]")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=pending")
             expect(chapter_panel.locator(".chapter-video-row")).to_have_count(metrics_page.evaluate("async()=> (await getMetrics()).chapters.length"))
             metrics_page.evaluate("()=>{const s=document.querySelector('#metrics-chapter');s.value='Nursing-Foundations';s.dispatchEvent(new Event('change'))}")
-            expect(tile.locator("[data-pending-videos]")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=pending&chapter=Nursing-Foundations")
+            expect(tile.locator("[data-pending-videos]")).to_have_attribute("href","./nursing/nursing-foundations/?videoStatus=pending#chapter-videos")
             expect(chapter_panel.locator(".chapter-video-row")).to_have_count(1)
             storage_before_link=metrics_page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
+            # When every video is pending the quick link is intentionally hidden; the chapter row still exposes the same pending filter.
             (tile.locator("[data-pending-videos]") if metric_before else chapter_row.locator("[data-pending-videos]")).click()
-            expect(metrics_page.locator("#progress-kind")).to_have_value("videos",timeout=30000)
-            expect(metrics_page.locator("#progress-chapter")).to_have_value("Nursing-Foundations")
-            expect(metrics_page.locator("#progress-filter")).to_have_value("pending")
+            expect_foundation_video_chooser(metrics_page,"pending")
+            study_base=urlsplit(urljoin(base,"nursing/nursing-foundations/study/"))
+            for link_kind, href in metrics_page.locator("#chapter-videos a[data-video-kind]").evaluate_all("els=>els.map(a=>[a.dataset.videoKind,a.href])"):
+                target=urlsplit(href)
+                assert (target.scheme,target.netloc)==(study_base.scheme,study_base.netloc)
+                assert target.path.startswith(study_base.path) and target.path!=study_base.path
+                assert target.query=="videoStatus=pending"
+                assert target.fragment==("reader-concept-videos" if link_kind=="theory" else "reader-practice-videos")
             expected_pending=metrics_page.evaluate("async()=>{const d=await getMetrics();return videoCompletionMetrics(d.videoCatalog['Nursing-Foundations'],loadVideoDone()).pending}")
-            expect(metrics_page.locator("#progress-status")).to_have_text(f"{expected_pending} linked videos")
-            assert metrics_page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")==storage_before_link
+            assert expected_pending>0
+            assert metrics_page.locator("#chapter-videos a[href]").count()>0
+            expected_kinds=metrics_page.evaluate("""async()=>{const d=await getMetrics(),v=d.videoCatalog['Nursing-Foundations'],done=loadVideoDone();return Object.fromEntries(['theory','mcq','pyq'].map(k=>[k,videoCompletionMetrics(v,done,k).pending]).filter(([,count])=>count>0))}""")
+            actual_kinds=metrics_page.locator("#chapter-videos [data-video-kind]").evaluate_all("els=>Object.fromEntries(els.map(a=>[a.dataset.videoKind,Number(a.querySelector('[data-video-total]').dataset.videoTotal)]))")
+            assert actual_kinds==expected_kinds
+            nav_keys={"nursing-last","nursing-recent-v1"}
+            assert {k:v for k,v in metrics_page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))").items() if k not in nav_keys}=={k:v for k,v in storage_before_link.items() if k not in nav_keys}
             metrics_page.goto(page.url.split("?")[0]+"?metrics=1&chapter=Nursing-Foundations")
             expect(chapter_panel).to_be_visible(timeout=30000)
             chapter_panel.locator(":scope > summary").click()
             chapter_row.locator("[data-pending-videos]").click()
-            expect(metrics_page.locator("#progress-filter")).to_have_value("pending",timeout=30000)
-            expect(metrics_page.locator("#progress-chapter")).to_have_value("Nursing-Foundations")
-            expect(metrics_page.locator("#progress-status")).to_have_text(f"{expected_pending} linked videos")
-            assert metrics_page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")==storage_before_link
+            expect_foundation_video_chooser(metrics_page,"pending")
+            assert {k:v for k,v in metrics_page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))").items() if k not in nav_keys}=={k:v for k,v in storage_before_link.items() if k not in nav_keys}
+            # Revert only synthetic navigation bookkeeping so the enclosing video-state test retains its original exact baseline.
+            metrics_page.evaluate("before=>{for(const k of ['nursing-last','nursing-recent-v1']){if(Object.hasOwn(before,k))localStorage.setItem(k,before[k]);else localStorage.removeItem(k)}}",storage_before_link)
         metrics_page.close()
         expect(done).to_have_attribute("aria-pressed","false")
         assert not page.evaluate("id=>JSON.parse(localStorage.getItem('nursing-video-done-v1')).includes(id)",vid)
@@ -652,14 +682,15 @@ def verify_video_folders(page):
     assert "kind=videos" in page.url and "videoStatus=pending" in page.url and "chapter=Nursing-Foundations" in page.url
     restored=page.context.new_page()
     restored.goto(page.url)
-    expect(restored.locator("#progress-status")).to_have_text(f"{total} linked videos",timeout=30000)
-    expect(restored.locator("#progress-chapter")).to_have_value("Nursing-Foundations")
-    expect(restored.locator("#progress-kind")).to_have_value("videos")
-    expect(restored.locator("#progress-filter")).to_have_value("pending")
+    expect_foundation_video_chooser(restored,"pending")
+    expected_kinds=restored.evaluate("""async()=>{const d=await getMetrics(),v=d.videoCatalog['Nursing-Foundations'],done=loadVideoDone();return Object.fromEntries(['theory','mcq','pyq'].map(k=>[k,videoCompletionMetrics(v,done,k).pending]).filter(([,count])=>count>0))}""")
+    actual_kinds=restored.locator("#chapter-videos [data-video-kind]").evaluate_all("els=>Object.fromEntries(els.map(a=>[a.dataset.videoKind,Number(a.querySelector('[data-video-total]').dataset.videoTotal)]))")
+    assert actual_kinds==expected_kinds
     restored.reload()
-    expect(restored.locator("#progress-filter")).to_have_value("pending",timeout=30000)
-    expect(restored.locator("#progress-status")).to_have_text(f"{total} linked videos")
-    expect(restored.locator(".progress-video-summary [data-pending-videos]")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=pending&chapter=Nursing-Foundations")
+    expect_foundation_video_chooser(restored,"pending")
+    nav_keys={"nursing-last","nursing-recent-v1"}
+    assert {k:v for k,v in restored.evaluate("()=>Object.fromEntries(Object.entries(localStorage))").items() if k not in nav_keys}=={k:v for k,v in saved_storage.items() if k not in nav_keys}
+    restored.evaluate("before=>{for(const k of ['nursing-last','nursing-recent-v1']){if(Object.hasOwn(before,k))localStorage.setItem(k,before[k]);else localStorage.removeItem(k)}}",saved_storage)
     restored.close()
     assert page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")==saved_storage
     page.locator("#progress-filter").select_option("")
@@ -751,7 +782,7 @@ def verify_publication_hold_notice(page, path):
     expect(page.locator("meta[name=robots]")).to_have_attribute("content",re.compile(r"\bnoindex\b"))
     back=notice.get_by_role("link",name="Open chapter practice MCQs",exact=True)
     expect(back).to_be_visible()
-    assert parse_qs(urlsplit(back.get_attribute("href")).query).get("doc")==["Chapters/"+path.split("/")[1]+"/MCQs/"], path
+    assert back.evaluate("(a)=>SarkariPeStudyRoutes.sourceFromURL(new URL(a.href))")=="Chapters/"+path.split("/")[1]+"/MCQs/", path
     return back
 
 
@@ -771,8 +802,11 @@ def verify_master_series(page, inventory):
         entry=exam.locator("#master-series-entry")
         expect(entry).to_be_visible(timeout=30000)
         entry.click()
-        card=exam.locator("[data-paper]").filter(has_text=rec["title"])
-        expect(card).to_be_visible(timeout=30000)
+        expected_title=f"NORCET 12 · 2027 Mains Full Mock {rec['number']:02d}"
+        card=exam.locator("#catalog .card[data-paper="+json.dumps(rec["path"])+"]")
+        expect(card).to_have_count(1,timeout=30000)
+        expect(card).to_be_visible()
+        expect(card.locator(".exam-series-card-title")).to_have_text(expected_title)
         nav=exam.locator(".master-topbar .studio-nav")
         expect(nav).to_be_visible()
         if exam.viewport_size["width"]>=701:
@@ -802,9 +836,8 @@ def verify_master_series(page, inventory):
             more.get_by_role("link",name="Saved").press("Escape")
             expect(more.locator(".nav-more-links")).to_be_hidden()
         weekly=exam.locator(".weekly-feature")
-        expect(weekly.get_by_role("heading",name="This week's mock")).to_be_visible()
-        expect(weekly.locator(".weekly-available")).to_have_text("Available now")
-        expect(weekly.locator(".card[data-paper]")).to_have_count(1)
+        expect(weekly.get_by_role("heading",name="Live mock tests")).to_be_visible()
+        assert weekly.locator(".practice-window[data-practice-phase=live]").count()<=1
         expect(exam.get_by_role("heading",name="Past mocks")).to_be_visible()
         assert exam.locator("#catalog .card[data-paper]").evaluate_all("els=>new Set(els.map(e=>e.dataset.paper)).size===els.length")
         start=card.get_by_role("button",name="Open Mock Test")
@@ -833,10 +866,10 @@ def verify_master_series(page, inventory):
         keys=exam.evaluate("""async p=>parseBank(await (await fetch('./source-cache/'+p)).text()).items.slice(0,2).map(q=>q.key)""",rec["path"])
         exam.locator("input[name=answer][value="+keys[0]+"]").check()
         exam.wait_for_timeout(200)
-        exam.get_by_role("button",name="Next",exact=True).click()
+        exam.get_by_role("button",name="Next Question",exact=True).click()
         wrong=next(k for k in "ABCD" if k!=keys[1])
         exam.locator("input[name=answer][value="+wrong+"]").check()
-        exam.get_by_role("button",name="Mark for review").click()
+        exam.get_by_role("button",name="Mark for Review",exact=True).click()
         key="nursing-master-series-v1:active:"+rec["path"]
         # At the final item, the real NORCET section remains open for its entire
         # allotted window; a clear live countdown and review action replace a dead Next.
@@ -845,10 +878,10 @@ def verify_master_series(page, inventory):
         expect(exam.locator("#section-end-note")).to_contain_text("Section 2 opens automatically in")
         expect(exam.locator("#section-end-count")).to_have_text("2 / 40 answered · 1 marked for review")
         expect(exam.locator("#section-end-clock")).to_be_visible()
-        expect(exam.get_by_role("button",name="Review section")).to_be_enabled()
-        expect(exam.get_by_role("button",name="Next",exact=True)).to_have_count(0)
+        expect(exam.get_by_role("button",name="Review Section",exact=True)).to_be_enabled()
+        expect(exam.get_by_role("button",name="Next Question",exact=True)).to_have_count(0)
         assert exam.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
-        exam.get_by_role("button",name="Review section").click()
+        exam.get_by_role("button",name="Review Section",exact=True).click()
         expect(exam.locator("#exam .question>p").first).to_have_text("Question 2 of 160")
         expect(exam.locator("#exam .exam-header strong")).to_have_text("Section 1 of 4")
         exam.locator("#exam .palette button").last.click()
@@ -860,10 +893,14 @@ def verify_master_series(page, inventory):
         expect(exam.locator("#master-question-heading")).to_be_focused()
         expect(exam.locator("#exam .question>p").first).to_have_text("Question 41 of 160")
         expect(exam.locator("#status")).to_contain_text("Section 2 is open. Earlier sections are locked.")
-        expect(exam.get_by_role("button",name="Previous",exact=True)).to_be_disabled()
+        expect(exam.get_by_role("button",name="Previous Question",exact=True)).to_be_disabled()
         assert exam.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
         exam.evaluate("""k=>{let a=JSON.parse(localStorage.getItem(k));a.lastSeen=a.start+180*60000+1000;localStorage.setItem(k,JSON.stringify(a))}""",key)
+        completion=exam.locator("dialog.exam-action-dialog[open]")
+        expect(completion.get_by_role("heading",name="Test Completed",exact=True)).to_be_visible(timeout=10000)
+        completion.get_by_role("button",name="OK",exact=True).click()
         expect(exam.locator("#results")).to_be_visible(timeout=10000)
+        expect(exam.locator("#results .result-title")).to_have_text(expected_title)
         expect(nav).to_be_visible()
         expect(exam.locator("#results")).to_contain_text("Score: 0.67 / 160")
         expect(exam.locator("#results")).to_contain_text("Exam duration: 3h 0m 0s")
@@ -1150,6 +1187,8 @@ with sync_playwright() as p:
         expect(personal.locator("#marks .saved-practice-link")).to_be_visible()
         expect(personal.locator("#marks .mark-row button")).to_be_visible()
         assert personal.locator("#marks .saved-practice-link").get_attribute("href").endswith("&session=saved")
+        assert personal.locator("#marks .saved-practice-link").evaluate("""a=>{const u=new URL(a.href);return u.searchParams.get('session')==='saved'&&u.searchParams.get('question')===document.querySelector('#marks .saved-stem').textContent&&SarkariPeStudyRoutes.sourceFromURL(u)==='Chapters/Cardiovascular-System/MCQs/Cardiovascular-Additional-Clinical-MCQs-56.md'&&!u.pathname.includes('&')}""")
+        assert personal.locator("#marks .saved-stem").evaluate("""a=>{const u=new URL(a.href);return u.searchParams.get('question')===a.textContent&&SarkariPeStudyRoutes.sourceFromURL(u)==='Chapters/Cardiovascular-System/MCQs/Cardiovascular-Additional-Clinical-MCQs-56.md'&&!u.pathname.includes('&')}""")
         assert personal.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
         personal.evaluate("localStorage.removeItem('nursing-marks-v1')")
         personal.evaluate("localStorage.setItem('nursing-last','Chapters/Respiratory-System/README.md')")
@@ -1158,7 +1197,7 @@ with sync_playwright() as p:
         expect(personal.locator("#home")).to_be_hidden()
         assert personal.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
         expect(personal.locator("#recent .recent-card").first).to_be_visible(timeout=30000)
-        assert "Respiratory-System" in personal.locator("#recent .recent-card").first.get_attribute("href")
+        assert personal.locator("#recent .recent-card").first.evaluate("a=>SarkariPeStudyRoutes.sourceFromURL(new URL(a.href)).startsWith(\'Chapters/Respiratory-System/\')")
         assert personal.locator("#recent").evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(\' \').length===1"), "Resume should keep a compact reading list"
         assert personal.locator("#recent .recent-card").first.evaluate("e=>e.getBoundingClientRect().height<=170 && e.scrollWidth<=e.clientWidth+2"), "Resume card should fit its compact row"
         personal.evaluate("localStorage.removeItem('nursing-last')")
@@ -1176,20 +1215,21 @@ with sync_playwright() as p:
                 ("mint","light","#eff7f3","#eaf6ef" if THEME_MENU_EXPECTED else "#f2f7f6","#196550","rgb(234, 246, 239)" if THEME_MENU_EXPECTED else "rgb(242, 247, 246)"),
                 ("sand","light","#f8f3e9","#f8f3e9","#825021","rgb(248, 243, 233)"),
                 ("midnight","dark","#111b2d","#111b2d","#a7ceff","rgb(17, 27, 45)"),
-                ("forest","dark","#14241e","#14241e","#a0e1bc","rgb(20, 36, 30)")):
+                ("forest","dark","#14241e","#14241e","#a0e1bc","rgb(20, 36, 30)"),
+                ("ember","dark","#151310","#151310","#ffaf75","rgb(21, 19, 16)")):
                 verify_picker_palette(page,picker,preset,scheme,bg,accent)
                 page.wait_for_function("(color)=>getComputedStyle(document.documentElement).backgroundColor===color",arg=root_color,timeout=3000)
                 assert page.evaluate("getComputedStyle(document.documentElement).getPropertyValue('--workspace-canvas').trim().toLowerCase()")==canvas
                 if THEME_MENU_EXPECTED:
-                    tokens={"sky":("#ffffff","#edf6ff","#dcecff"),"mint":("#f9fefa","#f0faf4","#e0f2e9"),"sand":("#fffcf6","#fff8ec","#f3e7d4"),"midnight":("#1b293d","#17243a","#2b4160"),"forest":("#1d3329","#1a3026","#304e3d")}
+                    tokens={"sky":("#ffffff","#edf6ff","#dcecff"),"mint":("#f9fefa","#f0faf4","#e0f2e9"),"sand":("#fffcf6","#fff8ec","#f3e7d4"),"midnight":("#1b293d","#17243a","#2b4160"),"forest":("#1d3329","#1a3026","#304e3d"),"ember":("#211e1b","#1c1916","#3f2a20")}
                     paper,nav,tint=tokens[preset]
                     assert page.evaluate("""()=>{const s=getComputedStyle(document.documentElement);return ['--paper','--theme-nav-surface','--accent-bg'].map(v=>s.getPropertyValue(v).trim().toLowerCase())}""")==[paper,nav,tint]
                     assert page.evaluate("""()=>{const resolve=value=>{const p=document.createElement('span');p.style.color=value;document.body.append(p);const r=getComputedStyle(p).color;p.remove();return r};const n=document.querySelector('.studio-nav'),a=n.querySelector('a[aria-current=page]'),card=document.querySelector('#home .performance-period'),button=document.querySelector('#home .hero-actions .cta');return getComputedStyle(n).backgroundColor===resolve('var(--theme-nav-surface)')&&getComputedStyle(a).backgroundColor===resolve('var(--accent-bg)')&&getComputedStyle(a).color===resolve('var(--accent)')&&getComputedStyle(a).borderTopColor===resolve('var(--ds-action-border)')&&getComputedStyle(card).backgroundColor===resolve('var(--paper)')&&getComputedStyle(button,'::before').backgroundColor===resolve('var(--theme-action)')}""")
             page.reload(wait_until="domcontentloaded")
             expect(page.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
             picker=verify_native_theme_picker(page,"#theme select","button#theme")
-            expect_theme_preference(page,"#theme","forest")
-            expect(page.locator("html")).to_have_attribute("data-theme-preset","forest")
+            expect_theme_preference(page,"#theme","ember")
+            expect(page.locator("html")).to_have_attribute("data-theme-preset","ember")
             page.emulate_media(color_scheme="light")
             select_theme(page,picker,"system")
             expect(page.locator("html")).to_have_attribute("data-theme-preset","daylight")
@@ -1205,7 +1245,7 @@ with sync_playwright() as p:
             assert page.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
         # Match the same responsive navigation contract as the pre-deploy browser gate.
         assert page.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == (["Home", "Library", "Mock series", "My Progress", "Metrics", "More"] if width <= 700 else ["Home", "Library", "Mock series", "My Progress", "Metrics", "Saved", "Resume"])
-        expect(page.locator(".hero-mock-series")).to_have_attribute("href","./master-series.html")
+        expect(page.locator(".hero-mock-series")).to_have_attribute("href","./norcet/mock-tests/")
         expect(page.locator(".hero-mock-series")).to_be_visible()
         assert page.locator(".hero-mock-series").bounding_box()["height"]>=44
         expect(page.locator("#home > a[href*=master-series]")).to_have_count(0)
@@ -1219,8 +1259,8 @@ with sync_playwright() as p:
         expect(page.locator(".studio-search-box input")).to_be_focused()
         assert page.locator(".studio-search-box button").bounding_box()["height"]>=44
         page.locator(".studio-search-box input").fill("respiratory")
-        expect(page.locator(".studio-search-results a[href='./?doc=Chapters%2FRespiratory-System%2FREADME.md']")).to_be_visible()
-        expect(page.locator(".studio-search-results a[href='./?doc=Chapters%2FRespiratory-System%2FMCQs%2F']")).to_be_visible()
+        expect(page.locator(".studio-search-results a[href='./nursing/respiratory-system/']")).to_be_visible()
+        expect(page.locator(".studio-search-results a[href*='/nursing/respiratory-system/study/folders/mcqs-']")).to_be_visible()
         page.keyboard.press("Escape")
         expect(page.locator(".studio-search-dialog")).to_be_hidden()
         expect(page.locator(".studio-find")).to_be_focused()
@@ -1298,16 +1338,17 @@ with sync_playwright() as p:
         expect(page.locator("#question-breakdown")).to_be_visible()
         expect(page.locator("#question-breakdown")).not_to_contain_text("practice slots")
         assert page.locator(".stats").bounding_box()["height"]<=(255 if width<600 else 110)
-        expect(page.locator("#library .library-toolbar h1")).to_have_text("Chapters")
+        expect(page.locator("#library .library-toolbar h1")).to_have_text("Nursing chapter library")
         expect(page.locator("#chapters .chapter").first).to_be_visible(timeout=30000)
         assert page.locator("#chapters .chapter-card, #chapters .chapter-links a").evaluate_all("els=>els.length>0&&els.every(e=>parseFloat(getComputedStyle(e).borderTopWidth)<=1)")
         expect(page.locator("#home")).to_be_hidden()
         expect(page.locator("#library-link")).to_have_attribute("aria-current","page")
-        assert "?library=1" in page.url
+        assert urlsplit(page.url).path.endswith("/nursing/")
         page.goto(base+"?build="+commit+"#library")
         expect(page.locator("#chapters .chapter").first).to_be_visible(timeout=30000)
         expect(page.locator("#home")).to_be_hidden()
         assert "library=1" in page.url and not page.url.endswith("#library")
+        expect(page.locator("#library .library-toolbar h1")).to_have_text("Chapters")
         library_min=overview_filter_target(page)
         expect(page.locator("#library .library-toolbar :is(#library-search-toggle,#library-panel-toggle)")).to_have_count(2)
         assert page.locator("#library .library-toolbar .panel-icon").evaluate_all("""(els,min)=>els.every(e=>{const floor=['library-search-toggle','library-panel-toggle'].includes(e.id)?min:44,r=e.getBoundingClientRect();return r.width>=floor&&r.height>=floor})""",library_min), "Library toolbar targets must follow the exact pointer/viewport policy"
@@ -1338,7 +1379,7 @@ with sync_playwright() as p:
         if respiratory.locator(".chapter-card-details").get_attribute("open") is None:
             respiratory.locator(".chapter-card-details > summary").click()
         expect(respiratory.locator(".chapter-card-progress")).to_be_visible()
-        library_ids=page.locator(".chapter-card .chapter").evaluate_all("els=>els.map(e=>new URL(e.href).searchParams.get('doc').split('/')[1])")
+        library_ids=page.locator(".chapter-card .chapter").evaluate_all("els=>els.map(e=>SarkariPeStudyRoutes.sourceFromURL(new URL(e.href)).split('/')[1])")
         assert len(library_ids)==len(set(library_ids)) and set(library_ids)=={c["id"] for c in expected["chapters"]}
         expect(page.locator("#chapter-total")).to_have_text(str(len(library_ids)))
         assert page.locator(".hero-copy").evaluate("e=>getComputedStyle(e).animationName")=="none"
@@ -1348,7 +1389,7 @@ with sync_playwright() as p:
         actual_hidden=set(page.evaluate("""async()=>Object.entries((await getMetrics()).resources).filter(([p,m])=>isLearnerHiddenDoc(p,m)).map(([p])=>p)"""))
         assert actual_hidden==hidden_paths, {"missing": sorted(hidden_paths-actual_hidden), "unexpected": sorted(actual_hidden-hidden_paths)}
         expect(page.locator("#theory-total")).to_have_text(str(len(theory_all)))
-        for c in page.locator(".chapter-card .primary-chapter-links a[data-study-section=Concepts]").evaluate_all("""els=>els.map(e=>({id:new URL(e.href).searchParams.get('doc').split('/')[1],text:e.querySelector('.study-tag[data-role=theory-count]')?.textContent,video:e.querySelector('.study-tag[data-kind=video-theory]')?.textContent}))"""):
+        for c in page.locator(".chapter-card .primary-chapter-links a[data-study-section=Concepts]").evaluate_all("""els=>els.map(e=>({id:SarkariPeStudyRoutes.sourceFromURL(new URL(e.href)).split('/')[1],text:e.querySelector('.study-tag[data-role=theory-count]')?.textContent,video:e.querySelector('.study-tag[data-kind=video-theory]')?.textContent}))"""):
             n=sum(p.startswith("Chapters/"+c["id"]+"/Concepts/") for p in theory_all)
             v=len({v["id"] for v in expected["videoCatalog"].get(c["id"],[]) if v["kind"]=="theory"})
             if not n and v:
@@ -1364,7 +1405,7 @@ with sync_playwright() as p:
         resp_mocks=actual_mocks(resp["records"],"/Mock-Tests/")
         expect(respiratory.locator(".primary-chapter-links a[data-study-section=Mock-Tests] .study-tag[data-kind=mock]")).to_have_text(f"{len(resp_mocks)} mock tests · {sum(f['slots'] for f in resp_mocks):,} questions")
         # Every direct Mock Tests tile counts only its folder; MCQ mini mocks remain separately labelled.
-        actual=page.locator(".chapter-card .primary-chapter-links a[data-study-section=Mock-Tests]").evaluate_all("""els=>els.map(e=>({id:new URL(e.href).searchParams.get('doc').split('/')[1],text:e.querySelector('.study-tag[data-kind=mock]')?.textContent||''}))""")
+        actual=page.locator(".chapter-card .primary-chapter-links a[data-study-section=Mock-Tests]").evaluate_all("""els=>els.map(e=>({id:SarkariPeStudyRoutes.sourceFromURL(new URL(e.href)).split('/')[1],text:e.querySelector('.study-tag[data-kind=mock]')?.textContent||''}))""")
         for item in actual:
             c=next(c for c in expected["chapters"] if c["id"]==item["id"])
             m=actual_mocks(c["records"],"/Mock-Tests/")
@@ -1430,7 +1471,7 @@ with sync_playwright() as p:
         expect(page.locator("#resume-page")).to_be_visible()
         expect(page.locator("#recent-panel .personal-preview-link")).to_have_count(0)
         expect(page.locator("#resume-page [data-pending-videos], #recent .resource-question-count")).to_have_count(0)
-        recent=page.locator("#recent .tracked-resource-card").filter(has=page.locator("a[href*='Day-01-Complete-Respiratory-Anatomy-Physiology.md']")).first
+        recent=page.locator("#recent .tracked-resource-card").filter(has=page.locator("a[href*='/day-01-complete-respiratory-anatomy-physiology-']")).first
         expect(recent.locator("input[type=checkbox]")).to_be_checked()
         recent.locator("input[type=checkbox]").uncheck()
         page.goto(base+"?build="+commit+"&exam=nursing")
@@ -1468,8 +1509,13 @@ with sync_playwright() as p:
         go({"doc":"Chapters/Respiratory-System/README.md"})
         ready()
         expect(page.locator("#resource-subtitle .resource-question-count")).to_have_count(0)
-        expect(page.locator(".chapter-destination-list a[data-study-section=MCQs] .resource-question-count")).to_contain_text("MCQs")
-        expect(page.locator(".chapter-destination-list")).to_be_visible()
+        primary=page.locator('nav.chapter-destination-list[aria-label="Study this chapter"]')
+        expect(primary).to_have_count(1)
+        expect(primary.locator("a[data-study-section=MCQs] .resource-question-count")).to_contain_text("MCQs")
+        expect(primary).to_be_visible()
+        videos=page.locator('#chapter-videos[aria-label="Chapter YouTube videos"] > .chapter-destination-list')
+        expect(videos).to_have_count(1)
+        expect(videos).to_be_visible()
         expect(page.locator("#reader-sections-panel")).to_be_hidden()
         expect(page.locator("#content h1:visible")).to_have_count(0)
         expect(page.locator(".chapter-topic-disclosure")).to_have_attribute("open","")
@@ -1605,7 +1651,7 @@ with sync_playwright() as p:
         expand_folders(page,"progress","theory")
         theory_cards=page.locator(".completion-category[data-kind=theory] .completion-resource")
         expect(theory_cards).to_have_count(len(theory))
-        actual_theory=theory_cards.locator("a").evaluate_all("els=>els.map(e=>new URL(e.href).searchParams.get('doc'))")
+        actual_theory=theory_cards.locator("a").evaluate_all("els=>els.map(e=>SarkariPeStudyRoutes.sourceFromURL(new URL(e.href)))")
         assert set(actual_theory)==set(theory)
         if theory:
             go({"doc":theory[0]})
@@ -1631,8 +1677,12 @@ with sync_playwright() as p:
 
         go({"doc":"Chapters/Nursing-Foundations/README.md"})
         ready()
-        primary=page.locator(".chapter-destination-list")
+        primary=page.locator('nav.chapter-destination-list[aria-label="Study this chapter"]')
+        expect(primary).to_have_count(1)
         expect(primary).to_be_visible()
+        videos=page.locator('#chapter-videos[aria-label="Chapter YouTube videos"] > .chapter-destination-list')
+        expect(videos).to_have_count(1)
+        expect(videos).to_be_visible()
         for folder in ("MCQs","Concepts","Mock-Tests","Previous-Year-Questions"):
             expect(primary.locator(f"[data-study-section='{folder}']")).to_be_visible()
         expect(page.locator("#reader-sections-panel")).to_be_hidden()
@@ -1672,7 +1722,7 @@ with sync_playwright() as p:
         go({"doc":mixed_prefix})
         ready()
         for name in mixed_names:
-            expect(page.locator(".file-card[href*='"+name+"']")).to_have_count(0)
+            expect(page.locator(".file-card[href='"+page.evaluate("p=>SarkariPeStudyRoutes.nativeHref(p)",mixed_prefix+name)+"']")).to_have_count(0)
         mixed_notes=page.locator("#reader-theory-notes")
         if mixed_notes.count():
             expect(mixed_notes).not_to_have_attribute("open","")
@@ -1686,7 +1736,7 @@ with sync_playwright() as p:
         expect(mcq.locator(".unified-mcq-resources")).not_to_have_attribute("open","")
         mcq.locator(".unified-mcq-resources > summary").click()
         for name in mixed_names:
-            expect(page.locator(".file-card[href*='"+name+"']")).to_be_visible()
+            expect(page.locator(".file-card[href='"+page.evaluate("p=>SarkariPeStudyRoutes.nativeHref(p)",mixed_prefix+name)+"']")).to_be_visible()
         go({"doc":mixed_prefix+mixed_names[0]})
         ready()
         expect(page.locator("#reader-kind")).to_have_text("MCQ practice · includes theory notes")
@@ -1715,7 +1765,7 @@ with sync_playwright() as p:
             expect(page.locator("#original-index")).not_to_have_attribute("open","")
             group=page.locator(".index-resource-group")
             group.locator(":scope > summary").click()
-            assert group.locator(".index-link-list a[href]").evaluate_all("(els,kind)=>els.every(a=>{const p=new URL(a.href).searchParams.get('doc');return p&&indexLinkKind(p,getResourceMeta(p))===kind})",kind), scoped_path
+            assert group.locator(".index-link-list a[href]").evaluate_all("(els,kind)=>els.every(a=>{const p=SarkariPeStudyRoutes.sourceFromURL(new URL(a.href));return p&&indexLinkKind(p,getResourceMeta(p))===kind})",kind), scoped_path
             fit()
             print("Published active section scope passed:",scoped_path,kind,flush=True)
         # This precise legacy external index is held, not an active study scope.
@@ -1724,15 +1774,15 @@ with sync_playwright() as p:
         back=verify_publication_hold_notice(page,held_index)
         back.click()
         ready()
-        assert page.evaluate("new URL(location.href).searchParams.get('doc')")=="Chapters/Respiratory-System/MCQs/"
+        assert page.evaluate("SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document)")=="Chapters/Respiratory-System/MCQs/"
         expect(page.locator("#unified-mcq")).to_be_visible()
-        expect(page.locator("a[href*=Medical-Surgical-Test-01-Imported-60]")).to_have_count(0)
+        expect(page.locator('a[href*="/medical-surgical-test-01-imported-60-"]')).to_have_count(0)
         fit()
         map_path="Chapters/Anatomy-and-Physiology/Concepts/Anatomy-and-Physiology-Topic-Coverage-Map.md"
         go({"doc":map_path})
         ready()
-        assert page.evaluate("new URL(location.href).searchParams.get(\'doc\')")=="Chapters/Anatomy-and-Physiology/Concepts/"
-        expect(page.locator(".file-card[href*=Topic-Coverage-Map]")).to_have_count(0)
+        assert page.evaluate("SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document)")=="Chapters/Anatomy-and-Physiology/Concepts/"
+        expect(page.locator(".file-card[href='"+page.evaluate("p=>SarkariPeStudyRoutes.nativeHref(p)",map_path)+"']")).to_have_count(0)
         expect(page.locator("#original-index")).to_have_count(0)
         expect(page.locator("#reader-concept-videos")).to_be_visible()
         videos=page.locator("#reader-concept-videos")
@@ -1744,10 +1794,10 @@ with sync_playwright() as p:
         fit()
         go({"doc":"Chapters/Child-Health-Nursing/Concepts/"})
         ready()
-        assert archive_fixture not in page.locator(".file-card[href]").evaluate_all("els=>els.map(a=>new URL(a.href).searchParams.get('doc'))")
+        assert archive_fixture not in page.locator(".file-card[href]").evaluate_all("els=>els.map(a=>SarkariPeStudyRoutes.sourceFromURL(new URL(a.href)))")
         go({"doc":archive_fixture})
         ready()
-        assert page.evaluate("p=>new URL(location.href).searchParams.get('doc')===p&&isArchivalEvidenceDoc(p)&&!isEditorialCoverageMap(p)", archive_fixture)
+        assert page.evaluate("p=>SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document)===p&&isArchivalEvidenceDoc(p)&&!isEditorialCoverageMap(p)", archive_fixture)
         expect(page.locator("#content h1").first).to_contain_text("evidence and curriculum checkpoint")
         expect(page.locator("#content")).to_contain_text("Publication gates")
         for evidence_path,phrase in (
@@ -1758,16 +1808,16 @@ with sync_playwright() as p:
             folder=evidence_path.rsplit("/",1)[0]+"/"
             go({"doc":folder})
             ready()
-            assert evidence_path not in page.locator(".file-card[href]").evaluate_all("els=>els.map(a=>new URL(a.href).searchParams.get('doc'))")
+            assert evidence_path not in page.locator(".file-card[href]").evaluate_all("els=>els.map(a=>SarkariPeStudyRoutes.sourceFromURL(new URL(a.href)))")
             assert page.evaluate("p=>{const m=getResourceMeta(p);return m.slots===0&&m.type==='Research and evidence notes'&&isArchivalEvidenceDoc(p,m)&&!isLearnerHiddenDoc(p,{...m,slots:1})&&!isLearnerHiddenDoc(p,{...m,type:'Theory'})}",evidence_path)
             go({"doc":evidence_path})
             ready()
-            assert page.evaluate("p=>new URL(location.href).searchParams.get('doc')===p",evidence_path)
+            assert page.evaluate("p=>SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document)===p",evidence_path)
             expect(page.locator("#content")).to_contain_text(phrase)
         go({"doc":"Chapters/Respiratory-System/Revision/"})
         ready()
         expect(page.locator(".file-card").first).to_be_visible()
-        assert page.locator(".file-card").evaluate_all("(els)=>els.every(a=>new URL(a.href).searchParams.get('doc').includes('/Revision/'))")
+        assert page.locator(".file-card").evaluate_all("(els)=>els.every(a=>SarkariPeStudyRoutes.sourceFromURL(new URL(a.href)).includes('/Revision/'))")
         fit()
         print(f"Section-specific index isolation passed at {width}x{height}.",flush=True)
         # Published unified PYQ folder and exact original legacy source route.
@@ -1810,7 +1860,7 @@ with sync_playwright() as p:
         expect(unified.locator('.unified-pyq-card[data-source-path$="03C-Respiration-Reported-Evidence.md"]')).to_have_count(0)
         expect(unified.locator('.unified-pyq-card:not([data-mode="interactive"])')).to_have_count(0)
         unified.locator(".unified-pyq-resources > summary").click()
-        expect(unified.locator('.unified-pyq-resources a[href*="03C-Respiration-Reported-Evidence.md"]')).to_be_visible()
+        expect(unified.locator('.unified-pyq-resources a[href*="/03c-respiration-reported-evidence-"]')).to_be_visible()
         fit()
         go({"doc":pyq_folder+"01-Nursing-Process-Reported-Evidence.md"})
         ready()
@@ -1844,7 +1894,7 @@ with sync_playwright() as p:
         expect(page.locator(".learn-feedback")).to_contain_text("Nice work")
         assert page.locator(".learn-feedback").evaluate("(e)=>getComputedStyle(e).animationName==='none'")
         expect(page.locator(".original-explanation")).to_be_visible()
-        assert page.locator(".explanation-body").text_content().strip()==page.evaluate("""async()=>{const q=parseBank(await read(new URLSearchParams(location.search).get('doc'))).items[0];const h=document.createElement('div');h.innerHTML=DOMPurify.sanitize(marked.parse(q.explanation,{gfm:true}),{ADD_TAGS:['details','summary'],FORBID_TAGS:['style','iframe','form'],FORBID_ATTR:['style','srcset']});return h.textContent.trim()}""")
+        assert page.locator(".explanation-body").text_content().strip()==page.evaluate("""async()=>{const q=parseBank(await read(SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document))).items[0];const h=document.createElement('div');h.innerHTML=DOMPurify.sanitize(marked.parse(q.explanation,{gfm:true}),{ADD_TAGS:['details','summary'],FORBID_TAGS:['style','iframe','form'],FORBID_ATTR:['style','srcset']});return h.textContent.trim()}""")
         fit()
         assert page.evaluate("routineCount(loadRoutine())")==1
         page.goto(base+"?build="+commit+"&exam=nursing")
@@ -1967,7 +2017,7 @@ with sync_playwright() as p:
         print("Immediate mistake review and removal after correct answer passed.",flush=True)
         # Real five-question practice: one correct, four wrong, then review the exact same set.
         page.get_by_role("button",name="Quick 5-question practice").click()
-        chosen=page.evaluate("""async()=>{const p=new URLSearchParams(location.search).get('doc'),b=parseBank(await read(p));return quickItems(loadRoutine(),p,b.items,'quick').map(q=>q.key)}""")
+        chosen=page.evaluate("""async()=>{const p=SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document),b=parseBank(await read(p));return quickItems(loadRoutine(),p,b.items,'quick').map(q=>q.key)}""")
         for i,key in enumerate(chosen):
             answer=key if i==0 else next(x for x in "ABCD" if x!=key)
             page.locator(f"input[name=learn-choice][value={answer}]").check()
@@ -2192,7 +2242,7 @@ with sync_playwright() as p:
         ready()
         expect(page.locator("#content")).not_to_contain_text("60 imported MCQs")
         expect(page.locator("#sections a[data-study-section=External-Practice-MCQs]")).to_have_count(0)
-        expect(page.locator("a[href*=Medical-Surgical-Test-01-Imported-60]")).to_have_count(0)
+        expect(page.locator('a[href*="/medical-surgical-test-01-imported-60-"]')).to_have_count(0)
         fit()
         # The old external catalog aliases, imported bank, external test and
         # unfinished companion must fail closed with a visible neutral notice.

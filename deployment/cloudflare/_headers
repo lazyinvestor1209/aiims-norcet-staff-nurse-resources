@@ -7,11 +7,19 @@
   X-Robots-Tag: noindex
 /source-cache/*
   Cache-Control: no-cache
+/nursing-canonical-cache/*
+  Cache-Control: no-cache
+/master-json-data/*
+  Cache-Control: no-cache
 /study-metrics.json
   Cache-Control: no-cache
 /study-home-metrics.json
   Cache-Control: no-cache
 /site-catalog.json
+  Cache-Control: no-cache
+/railway-manifest.json
+  Cache-Control: no-cache
+/railway-catalog.json
   Cache-Control: no-cache
 
 # These three exact verified public hosts serve the same site. Their public
@@ -45,7 +53,7 @@ https://www.justmockai.com/contact
 https://www.justmockai.com/disclaimer
   ! X-Robots-Tag
 
-https://www.justmockai.com/study-directory
+https://www.justmockai.com/nursing/
   ! X-Robots-Tag
 
 https://www.justmockai.com/norcet/mock-tests/
@@ -63,6 +71,13 @@ https://www.justmockai.com/ssc/
 https://www.justmockai.com/ssc/mock-tests/
   ! X-Robots-Tag
 
+# Railway only on the canonical www host; aliases, previews and nested routes retain noindex.
+https://www.justmockai.com/railway/
+  ! X-Robots-Tag
+
+https://www.justmockai.com/railway/mock-tests/
+  ! X-Robots-Tag
+
 https://www.justmockai.com/nursing/:chapter/
   ! X-Robots-Tag
 
@@ -70,6 +85,9 @@ https://www.justmockai.com/ssc/chapters/:chapter/
   ! X-Robots-Tag
 
 https://www.justmockai.com/source-cache/*
+  X-Robots-Tag: noindex
+
+https://www.justmockai.com/master-json-data/*
   X-Robots-Tag: noindex
 
 # https://justmockai.com
@@ -97,7 +115,7 @@ https://justmockai.com/contact
 https://justmockai.com/disclaimer
   ! X-Robots-Tag
 
-https://justmockai.com/study-directory
+https://justmockai.com/nursing/
   ! X-Robots-Tag
 
 https://justmockai.com/norcet/mock-tests/
@@ -122,6 +140,9 @@ https://justmockai.com/ssc/chapters/:chapter/
   ! X-Robots-Tag
 
 https://justmockai.com/source-cache/*
+  X-Robots-Tag: noindex
+
+https://justmockai.com/master-json-data/*
   X-Robots-Tag: noindex
 
 # https://sarkaripe.pages.dev
@@ -149,7 +170,7 @@ https://sarkaripe.pages.dev/contact
 https://sarkaripe.pages.dev/disclaimer
   ! X-Robots-Tag
 
-https://sarkaripe.pages.dev/study-directory
+https://sarkaripe.pages.dev/nursing/
   ! X-Robots-Tag
 
 https://sarkaripe.pages.dev/norcet/mock-tests/
@@ -174,6 +195,9 @@ https://sarkaripe.pages.dev/ssc/chapters/:chapter/
   ! X-Robots-Tag
 
 https://sarkaripe.pages.dev/source-cache/*
+  X-Robots-Tag: noindex
+
+https://sarkaripe.pages.dev/master-json-data/*
   X-Robots-Tag: noindex
 
 # Only final SHA-256-addressed JS and CSS in the generated namespace.

@@ -1,0 +1,1291 @@
+{
+  "schema": 1,
+  "kind": "nursing-json-master-section",
+  "paperId": "norcet-mains-019",
+  "version": 1,
+  "section": 1,
+  "minutes": 45,
+  "state": "draft-pending-review",
+  "questions": [
+    {
+      "id": "norcet-mains-019-q001",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 140 mEq/L, Cl⁻ 104 mEq/L, and HCO₃⁻ 10 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "26 mEq/L",
+        "B": "36 mEq/L",
+        "C": "22 mEq/L",
+        "D": "30 mEq/L"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 140 - (104 + 10) = 26 mEq/L, which is elevated (high anion gap).",
+        "B": "This omits bicarbonate (HCO₃⁻ = 10 mEq/L) from the anion gap formula.",
+        "C": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 26 mEq/L.",
+        "D": "Subtracting Cl⁻ + HCO₃⁻ (114) from Na⁺ (140) yields 26 mEq/L, not 30 mEq/L."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q002",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 1250 mg of ondansetron. The vial/suspension on hand supplies 500 mg per 2 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "10 mL",
+        "B": "2.5 mL",
+        "C": "7 mL",
+        "D": "5 mL"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Administering 10 mL would deliver twice the prescribed dose (2500 mg), risking toxicity.",
+        "B": "Administering 2.5 mL would deliver only half the ordered dose (625 mg).",
+        "C": "This adds an extra 2 mL (500 mg) above the prescribed dose.",
+        "D": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (1250 ÷ 500) × 2 = 5 mL."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q003",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates eye opening to pain, inappropriate words, and obeys commands. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "13/15",
+        "B": "10/15",
+        "C": "12/15",
+        "D": "11/15"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "This adds 2 extra points beyond E2+V3+M6 = 11/15.",
+        "B": "Summing the three verified subscales gives 11/15, not 10/15.",
+        "C": "GCS sum is E2 + V3 + M6 = 11/15, not 12/15.",
+        "D": "Eye (2) + Verbal (3) + Motor (6) = 11/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q004",
+      "chapter": "Neonatal-Nursing",
+      "topic": "APGAR newborn assessment scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At 1 minute after birth, a newborn shows: blue/pale all over, absent heart rate, weak grimace on stimulation, limp/flaccid muscle tone, and absent breathing. What is the newborn's APGAR score?",
+      "options": {
+        "A": "3/10",
+        "B": "1/10",
+        "C": "2/10",
+        "D": "0/10"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This over-scores two domains; the correct total is 1/10.",
+        "B": "Appearance 0 + Pulse 0 + Grimace 1 + Activity 0 + Respiration 0 = 1/10.",
+        "C": "Adding the five component scores (0+0+1+0+0) gives 1/10, not 2/10.",
+        "D": "Rechecking each domain yields 1/10 rather than 0/10."
+      },
+      "references": [
+        {
+          "sourceId": "fBNC",
+          "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=25",
+          "title": "India Facility Based Newborn Care Operational Guidelines",
+          "date": "2025",
+          "scope": "Admission / care at different levels",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q005",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates eye opening to voice, no verbal response, and obeys commands. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "10/15",
+        "B": "12/15",
+        "C": "11/15",
+        "D": "9/15"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Eye (3) + Verbal (1) + Motor (6) = 10/15.",
+        "B": "This adds 2 extra points beyond E3+V1+M6 = 10/15.",
+        "C": "GCS sum is E3 + V1 + M6 = 10/15, not 11/15.",
+        "D": "Summing the three verified subscales gives 10/15, not 9/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q006",
+      "chapter": "Neonatal-Nursing",
+      "topic": "APGAR newborn assessment scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At 1 minute after birth, a newborn shows: blue/pale all over, heart rate below 100/min, no response to stimulation, limp/flaccid muscle tone, and good, strong cry. What is the newborn's APGAR score?",
+      "options": {
+        "A": "4/10",
+        "B": "2/10",
+        "C": "3/10",
+        "D": "5/10"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Adding the five component scores (0+1+0+0+2) gives 3/10, not 4/10.",
+        "B": "Rechecking each domain yields 3/10 rather than 2/10.",
+        "C": "Appearance 0 + Pulse 1 + Grimace 0 + Activity 0 + Respiration 2 = 3/10.",
+        "D": "This over-scores two domains; the correct total is 3/10."
+      },
+      "references": [
+        {
+          "sourceId": "fBNC",
+          "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=25",
+          "title": "India Facility Based Newborn Care Operational Guidelines",
+          "date": "2025",
+          "scope": "Admission / care at different levels",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q007",
+      "chapter": "Neonatal-Nursing",
+      "topic": "APGAR newborn assessment scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At 1 minute after birth, a newborn shows: completely pink, absent heart rate, vigorous cry/cough on stimulation, limp/flaccid muscle tone, and absent breathing. What is the newborn's APGAR score?",
+      "options": {
+        "A": "5/10",
+        "B": "4/10",
+        "C": "3/10",
+        "D": "6/10"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Adding the five component scores (2+0+2+0+0) gives 4/10, not 5/10.",
+        "B": "Appearance 2 + Pulse 0 + Grimace 2 + Activity 0 + Respiration 0 = 4/10.",
+        "C": "Rechecking each domain yields 4/10 rather than 3/10.",
+        "D": "This over-scores two domains; the correct total is 4/10."
+      },
+      "references": [
+        {
+          "sourceId": "fBNC",
+          "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=25",
+          "title": "India Facility Based Newborn Care Operational Guidelines",
+          "date": "2025",
+          "scope": "Admission / care at different levels",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q008",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Isotonic fluid example",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the emergency department (Case 3), which intravenous solution is classified as an isotonic crystalloid?",
+      "options": {
+        "A": "3% sodium chloride",
+        "B": "0.45% sodium chloride",
+        "C": "10% dextrose in water",
+        "D": "0.9% sodium chloride (normal saline)"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "'3% sodium chloride' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "'0.45% sodium chloride' does not address the primary clinical mechanism or priority required here.",
+        "C": "'10% dextrose in water' is incorrect based on standard clinical guidelines.",
+        "D": "0.9% NaCl closely matches plasma osmolality (~308 mOsm/L) and stays mainly in the extracellular compartment."
+      },
+      "references": [
+        {
+          "sourceId": "icu-physicochemical-sig-study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC270679/",
+          "title": "Conventional or physicochemical approach in intensive care unit patients with metabolic acidosis",
+          "date": "2003",
+          "scope": "Methods: measured apparent strong ion difference, effective strong ion difference and positive strong ion gap; original synthetic two-record calculations",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q009",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates eye opening to pain, oriented conversation, and localises pain. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "13/15",
+        "B": "12/15",
+        "C": "11/15",
+        "D": "14/15"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "GCS sum is E2 + V5 + M5 = 12/15, not 13/15.",
+        "B": "Eye (2) + Verbal (5) + Motor (5) = 12/15.",
+        "C": "Summing the three verified subscales gives 12/15, not 11/15.",
+        "D": "This adds 2 extra points beyond E2+V5+M5 = 12/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q010",
+      "chapter": "Renal-and-Urinary-System",
+      "topic": "AKI prerenal marker",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the emergency department (Case 3), which clinical finding most strongly suggests prerenal acute kidney injury rather than intrinsic tubular damage?",
+      "options": {
+        "A": "Elevated blood glucose only",
+        "B": "Isolated wrist pain",
+        "C": "Fixed dilated pupils",
+        "D": "Rapid improvement in urine output after cautious fluid resuscitation in hypotension"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "'Elevated blood glucose only' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "'Isolated wrist pain' is incorrect based on standard clinical guidelines.",
+        "C": "'Fixed dilated pupils' does not address the primary clinical mechanism or priority required here.",
+        "D": "Prerenal AKI results from reduced renal perfusion and responds quickly when perfusion is restored."
+      },
+      "references": [
+        {
+          "sourceId": "cauti",
+          "url": "https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html",
+          "title": "CDC Guideline for Prevention of CAUTI, summary",
+          "date": "2009 guideline; CDC summary updated Nov 23 2026",
+          "scope": "III catheter maintenance and collection",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q011",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 136 mEq/L, Cl⁻ 106 mEq/L, and HCO₃⁻ 10 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "24 mEq/L",
+        "B": "16 mEq/L",
+        "C": "30 mEq/L",
+        "D": "20 mEq/L"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Subtracting Cl⁻ + HCO₃⁻ (116) from Na⁺ (136) yields 20 mEq/L, not 24 mEq/L.",
+        "B": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 20 mEq/L.",
+        "C": "This omits bicarbonate (HCO₃⁻ = 10 mEq/L) from the anion gap formula.",
+        "D": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 136 - (106 + 10) = 20 mEq/L, which is elevated (high anion gap)."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q012",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 144 mEq/L, Cl⁻ 106 mEq/L, and HCO₃⁻ 22 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "12 mEq/L",
+        "B": "20 mEq/L",
+        "C": "38 mEq/L",
+        "D": "16 mEq/L"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 16 mEq/L.",
+        "B": "Subtracting Cl⁻ + HCO₃⁻ (128) from Na⁺ (144) yields 16 mEq/L, not 20 mEq/L.",
+        "C": "This omits bicarbonate (HCO₃⁻ = 22 mEq/L) from the anion gap formula.",
+        "D": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 144 - (106 + 22) = 16 mEq/L, which is elevated (high anion gap)."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q013",
+      "chapter": "Communicable-and-Tropical-Diseases",
+      "topic": "Tuberculosis isolation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the emergency department (Case 3), which transmission-based precaution is mandatory for a patient admitted with active pulmonary tuberculosis?",
+      "options": {
+        "A": "Airborne precautions with N95 respirator and negative-pressure room",
+        "B": "Contact precautions alone",
+        "C": "Standard precautions without mask",
+        "D": "Protective reverse isolation"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Mycobacterium tuberculosis spreads via tiny airborne droplet nuclei that remain suspended in air.",
+        "B": "'Contact precautions alone' does not address the primary clinical mechanism or priority required here.",
+        "C": "'Standard precautions without mask' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "'Protective reverse isolation' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "noma",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/noma",
+          "title": "WHO Noma fact sheet",
+          "date": "2023-12-15",
+          "scope": "Risk, progression and early detection",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q014",
+      "chapter": "Hepatobiliary-and-Pancreatic-System",
+      "topic": "Lactulose in hepatic encephalopathy",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the emergency department (Case 3), why is lactulose prescribed to a patient with cirrhosis and hepatic encephalopathy?",
+      "options": {
+        "A": "To directly replace missing clotting factors",
+        "B": "To trap ammonia in the gut lumen and promote excretion in stool",
+        "C": "To increase dietary protein absorption",
+        "D": "To reduce biliary stone size"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "'To directly replace missing clotting factors' does not address the primary clinical mechanism or priority required here.",
+        "B": "Acidifying colonic contents converts NH₃ to non-absorbable NH₄⁺, lowering serum ammonia levels.",
+        "C": "'To increase dietary protein absorption' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "'To reduce biliary stone size' is incorrect based on standard clinical guidelines."
+      },
+      "references": [
+        {
+          "sourceId": "s2-51",
+          "url": "https://www.nice.org.uk/guidance/ng104/resources/pancreatitis-pdf-66141537952453#page=11",
+          "title": "NICE NG104 Pancreatitis full guideline",
+          "date": "2018",
+          "scope": "Etiological assessment of chronic pancreatitis",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q015",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 144 mEq/L, Cl⁻ 96 mEq/L, and HCO₃⁻ 16 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "32 mEq/L",
+        "B": "28 mEq/L",
+        "C": "36 mEq/L",
+        "D": "48 mEq/L"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 144 - (96 + 16) = 32 mEq/L, which is elevated (high anion gap).",
+        "B": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 32 mEq/L.",
+        "C": "Subtracting Cl⁻ + HCO₃⁻ (112) from Na⁺ (144) yields 32 mEq/L, not 36 mEq/L.",
+        "D": "This omits bicarbonate (HCO₃⁻ = 16 mEq/L) from the anion gap formula."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q016",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 250 mg of vancomycin. The vial/suspension on hand supplies 100 mg per 2 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "5 mL",
+        "B": "10 mL",
+        "C": "2.5 mL",
+        "D": "7 mL"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (250 ÷ 100) × 2 = 5 mL.",
+        "B": "Administering 10 mL would deliver twice the prescribed dose (500 mg), risking toxicity.",
+        "C": "Administering 2.5 mL would deliver only half the ordered dose (125 mg).",
+        "D": "This adds an extra 2 mL (100 mg) above the prescribed dose."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q017",
+      "chapter": "Neonatal-Nursing",
+      "topic": "APGAR newborn assessment scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At 1 minute after birth, a newborn shows: completely pink, heart rate below 100/min, vigorous cry/cough on stimulation, some flexion of extremities, and good, strong cry. What is the newborn's APGAR score?",
+      "options": {
+        "A": "7/10",
+        "B": "8/10",
+        "C": "9/10",
+        "D": "10/10"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Rechecking each domain yields 8/10 rather than 7/10.",
+        "B": "Appearance 2 + Pulse 1 + Grimace 2 + Activity 1 + Respiration 2 = 8/10.",
+        "C": "Adding the five component scores (2+1+2+1+2) gives 8/10, not 9/10.",
+        "D": "This over-scores two domains; the correct total is 8/10."
+      },
+      "references": [
+        {
+          "sourceId": "fBNC",
+          "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=25",
+          "title": "India Facility Based Newborn Care Operational Guidelines",
+          "date": "2025",
+          "scope": "Admission / care at different levels",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q018",
+      "chapter": "Nutrition-and-Dietetics",
+      "topic": "BMI calculation and interpretation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "An adult clinic patient weighs 64 kg and stands 160 cm (1.6 m) tall. What is the calculated Body Mass Index (BMI)?",
+      "options": {
+        "A": "29 kg/m²",
+        "B": "40 kg/m²",
+        "C": "21 kg/m²",
+        "D": "25 kg/m²"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Dividing weight (64 kg) by height squared (2.56 m²) gives 25 kg/m², not 29.",
+        "B": "This divides by height in metres instead of height squared (m²).",
+        "C": "Using BMI = weight(kg) / height(m)² gives 25 kg/m².",
+        "D": "BMI = 64 ÷ (1.6 × 1.6) = 25 kg/m² (WHO category: overweight)."
+      },
+      "references": [
+        {
+          "sourceId": "replacement009",
+          "url": "https://cdn.who.int/media/docs/default-source/nutritionlibrary/team-technical-expert-advisory-group-on-nutrition-monitoring/research-agenda/research-agenda-brief3-age-collection.pdf#page=1",
+          "title": "WHO/UNICEF Age collection for child anthropometry",
+          "date": "2023",
+          "scope": "Effect of age errors on nutrition indicators",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q019",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Naegele's rule estimated due date",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A pregnant woman with regular 28-day cycles reports her last menstrual period (LMP) began on 17 January 2026. Using Naegele's rule (LMP + 280 days / 40 weeks), what is her estimated date of delivery (EDD)?",
+      "options": {
+        "A": "24 September 2026",
+        "B": "17 October 2026",
+        "C": "13 November 2026",
+        "D": "24 October 2026"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "This underestimates the full 40-week (280-day) gestational length.",
+        "B": "Adding only 273 days (39 weeks) omits the standard +7 days in Naegele's rule.",
+        "C": "This extends beyond 40 weeks to nearly 43 weeks of gestation.",
+        "D": "Adding 280 days (40 weeks) to the LMP of 17 January 2026 yields an estimated delivery date of 24 October 2026."
+      },
+      "references": [
+        {
+          "sourceId": "ng25-information",
+          "url": "https://www.nice.org.uk/guidance/ng25/resources/preterm-labour-and-birth-pdf-1837333576645#page=6",
+          "title": "NICE NG25 Preterm labour and birth",
+          "date": "2022",
+          "scope": "Recommendation 1.1.1 information provided early",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q020",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates eye opening to voice, no verbal response, and decerebrate extension. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "8/15",
+        "B": "5/15",
+        "C": "6/15",
+        "D": "7/15"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "This adds 2 extra points beyond E3+V1+M2 = 6/15.",
+        "B": "Summing the three verified subscales gives 6/15, not 5/15.",
+        "C": "Eye (3) + Verbal (1) + Motor (2) = 6/15.",
+        "D": "GCS sum is E3 + V1 + M2 = 6/15, not 7/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q021",
+      "chapter": "Geriatric-Nursing",
+      "topic": "Fall prevention priority",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the emergency department (Case 3), which bedside measure directly reduces fall risk for a confused older adult admitted overnight?",
+      "options": {
+        "A": "Place slippers far from the bed",
+        "B": "Keep the bed in the lowest locked position with call bell within reach",
+        "C": "Dim the night-light completely",
+        "D": "Keep all four side rails locked up at all times"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "'Place slippers far from the bed' is incorrect based on standard clinical guidelines.",
+        "B": "A low bed and accessible call bell prevent injury while avoiding restraint-related climbing over full rails.",
+        "C": "'Dim the night-light completely' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "D": "'Keep all four side rails locked up at all times' does not address the primary clinical mechanism or priority required here."
+      },
+      "references": [
+        {
+          "sourceId": "s1-6",
+          "url": "https://www.nice.org.uk/guidance/ng97/evidence/full-guideline-pdf-4852695709#page=40",
+          "title": "NICE NG97 Dementia assessment, management and support",
+          "date": "2018",
+          "scope": "Staff training for multisensory stimulation",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q022",
+      "chapter": "Neonatal-Nursing",
+      "topic": "APGAR newborn assessment scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At 1 minute after birth, a newborn shows: completely pink, heart rate below 100/min, weak grimace on stimulation, some flexion of extremities, and slow, irregular cry. What is the newborn's APGAR score?",
+      "options": {
+        "A": "8/10",
+        "B": "7/10",
+        "C": "5/10",
+        "D": "6/10"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "This over-scores two domains; the correct total is 6/10.",
+        "B": "Adding the five component scores (2+1+1+1+1) gives 6/10, not 7/10.",
+        "C": "Rechecking each domain yields 6/10 rather than 5/10.",
+        "D": "Appearance 2 + Pulse 1 + Grimace 1 + Activity 1 + Respiration 1 = 6/10."
+      },
+      "references": [
+        {
+          "sourceId": "fBNC",
+          "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=25",
+          "title": "India Facility Based Newborn Care Operational Guidelines",
+          "date": "2025",
+          "scope": "Admission / care at different levels",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q023",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates spontaneous eye opening, inappropriate words, and no motor response. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "9/15",
+        "B": "10/15",
+        "C": "7/15",
+        "D": "8/15"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "GCS sum is E4 + V3 + M1 = 8/15, not 9/15.",
+        "B": "This adds 2 extra points beyond E4+V3+M1 = 8/15.",
+        "C": "Summing the three verified subscales gives 8/15, not 7/15.",
+        "D": "Eye (4) + Verbal (3) + Motor (1) = 8/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q024",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 50 mg of ibuprofen. The vial/suspension on hand supplies 100 mg per 5 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "2.5 mL",
+        "B": "7.5 mL",
+        "C": "5 mL",
+        "D": "1.25 mL"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (50 ÷ 100) × 5 = 2.5 mL.",
+        "B": "This adds an extra 5 mL (100 mg) above the prescribed dose.",
+        "C": "Administering 5 mL would deliver twice the prescribed dose (100 mg), risking toxicity.",
+        "D": "Administering 1.25 mL would deliver only half the ordered dose (25 mg)."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q025",
+      "chapter": "Professional-Ethics-Law-and-Informatics",
+      "topic": "Beneficence principle",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the emergency department (Case 3), which bioethical principle obligates the nurse to act in the patient's best clinical interest to promote well-being?",
+      "options": {
+        "A": "Beneficence",
+        "B": "Veracity",
+        "C": "Autonomy",
+        "D": "Justice"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Beneficence means doing good and actively supporting patient welfare.",
+        "B": "'Veracity' is incorrect based on standard clinical guidelines.",
+        "C": "'Autonomy' does not address the primary clinical mechanism or priority required here.",
+        "D": "'Justice' is inappropriate for this clinical presentation or violates safe nursing practice."
+      },
+      "references": [
+        {
+          "sourceId": "replacement033",
+          "url": "https://iris.who.int/bitstream/handle/10665/376539/9789240093249-eng.pdf?sequence=1#page=8",
+          "title": "WHO Patient Safety Rights Charter",
+          "date": "2024-04-16",
+          "scope": "Right to seek a second opinion",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q026",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 500 mg of vancomycin. The vial/suspension on hand supplies 250 mg per 5 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "20 mL",
+        "B": "5 mL",
+        "C": "15 mL",
+        "D": "10 mL"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Administering 20 mL would deliver twice the prescribed dose (1000 mg), risking toxicity.",
+        "B": "Administering 5 mL would deliver only half the ordered dose (250 mg).",
+        "C": "This adds an extra 5 mL (250 mg) above the prescribed dose.",
+        "D": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (500 ÷ 250) × 5 = 10 mL."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q027",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates eye opening to voice, oriented conversation, and withdrawal from pain. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "13/15",
+        "B": "14/15",
+        "C": "12/15",
+        "D": "11/15"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "GCS sum is E3 + V5 + M4 = 12/15, not 13/15.",
+        "B": "This adds 2 extra points beyond E3+V5+M4 = 12/15.",
+        "C": "Eye (3) + Verbal (5) + Motor (4) = 12/15.",
+        "D": "Summing the three verified subscales gives 12/15, not 11/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q028",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates no eye opening, confused conversation, and decorticate flexion. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "8/15",
+        "B": "9/15",
+        "C": "7/15",
+        "D": "10/15"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Eye (1) + Verbal (4) + Motor (3) = 8/15.",
+        "B": "GCS sum is E1 + V4 + M3 = 8/15, not 9/15.",
+        "C": "Summing the three verified subscales gives 8/15, not 7/15.",
+        "D": "This adds 2 extra points beyond E1+V4+M3 = 8/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q029",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates eye opening to voice, oriented conversation, and no motor response. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "9/15",
+        "B": "8/15",
+        "C": "11/15",
+        "D": "10/15"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Eye (3) + Verbal (5) + Motor (1) = 9/15.",
+        "B": "Summing the three verified subscales gives 9/15, not 8/15.",
+        "C": "This adds 2 extra points beyond E3+V5+M1 = 9/15.",
+        "D": "GCS sum is E3 + V5 + M1 = 9/15, not 10/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q030",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 400 mg of gentamicin. The vial/suspension on hand supplies 100 mg per 5 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "20 mL",
+        "B": "10 mL",
+        "C": "25 mL",
+        "D": "40 mL"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (400 ÷ 100) × 5 = 20 mL.",
+        "B": "Administering 10 mL would deliver only half the ordered dose (200 mg).",
+        "C": "This adds an extra 5 mL (100 mg) above the prescribed dose.",
+        "D": "Administering 40 mL would deliver twice the prescribed dose (800 mg), risking toxicity."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q031",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates spontaneous eye opening, incomprehensible sounds, and obeys commands. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "14/15",
+        "B": "13/15",
+        "C": "11/15",
+        "D": "12/15"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "This adds 2 extra points beyond E4+V2+M6 = 12/15.",
+        "B": "GCS sum is E4 + V2 + M6 = 12/15, not 13/15.",
+        "C": "Summing the three verified subscales gives 12/15, not 11/15.",
+        "D": "Eye (4) + Verbal (2) + Motor (6) = 12/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q032",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 142 mEq/L, Cl⁻ 94 mEq/L, and HCO₃⁻ 22 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "22 mEq/L",
+        "B": "30 mEq/L",
+        "C": "48 mEq/L",
+        "D": "26 mEq/L"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 26 mEq/L.",
+        "B": "Subtracting Cl⁻ + HCO₃⁻ (116) from Na⁺ (142) yields 26 mEq/L, not 30 mEq/L.",
+        "C": "This omits bicarbonate (HCO₃⁻ = 22 mEq/L) from the anion gap formula.",
+        "D": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 142 - (94 + 22) = 26 mEq/L, which is elevated (high anion gap)."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q033",
+      "chapter": "Neonatal-Nursing",
+      "topic": "APGAR newborn assessment scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "At 1 minute after birth, a newborn shows: pink body with blue extremities, absent heart rate, vigorous cry/cough on stimulation, limp/flaccid muscle tone, and slow, irregular cry. What is the newborn's APGAR score?",
+      "options": {
+        "A": "5/10",
+        "B": "4/10",
+        "C": "3/10",
+        "D": "6/10"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Adding the five component scores (1+0+2+0+1) gives 4/10, not 5/10.",
+        "B": "Appearance 1 + Pulse 0 + Grimace 2 + Activity 0 + Respiration 1 = 4/10.",
+        "C": "Rechecking each domain yields 4/10 rather than 3/10.",
+        "D": "This over-scores two domains; the correct total is 4/10."
+      },
+      "references": [
+        {
+          "sourceId": "fBNC",
+          "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=25",
+          "title": "India Facility Based Newborn Care Operational Guidelines",
+          "date": "2025",
+          "scope": "Admission / care at different levels",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q034",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 136 mEq/L, Cl⁻ 104 mEq/L, and HCO₃⁻ 12 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "16 mEq/L",
+        "B": "32 mEq/L",
+        "C": "24 mEq/L",
+        "D": "20 mEq/L"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 20 mEq/L.",
+        "B": "This omits bicarbonate (HCO₃⁻ = 12 mEq/L) from the anion gap formula.",
+        "C": "Subtracting Cl⁻ + HCO₃⁻ (116) from Na⁺ (136) yields 20 mEq/L, not 24 mEq/L.",
+        "D": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 136 - (104 + 12) = 20 mEq/L, which is elevated (high anion gap)."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q035",
+      "chapter": "Pharmacology",
+      "topic": "Medication dosage calculation",
+      "difficulty": "Easy",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient is prescribed 125 mg of piperacillin. The vial/suspension on hand supplies 50 mg per 5 mL. How many mL should the nurse draw up for one dose?",
+      "options": {
+        "A": "25 mL",
+        "B": "6.25 mL",
+        "C": "17.5 mL",
+        "D": "12.5 mL"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Administering 25 mL would deliver twice the prescribed dose (250 mg), risking toxicity.",
+        "B": "Administering 6.25 mL would deliver only half the ordered dose (62.5 mg).",
+        "C": "This adds an extra 5 mL (50 mg) above the prescribed dose.",
+        "D": "Volume to give = (Ordered ÷ On-hand strength) × Volume = (125 ÷ 50) × 5 = 12.5 mL."
+      },
+      "references": [
+        {
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q036",
+      "chapter": "Nursing-Research-and-Statistics",
+      "topic": "Randomised controlled trial",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "In the emergency department (Case 3), why is random assignment used when allocating participants in a randomised controlled trial (RCT)?",
+      "options": {
+        "A": "To guarantee statistically significant p-values",
+        "B": "To eliminate the need for informed consent",
+        "C": "To balance known and unknown confounding variables across study groups",
+        "D": "To ensure older patients always receive the new drug"
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "'To guarantee statistically significant p-values' is inappropriate for this clinical presentation or violates safe nursing practice.",
+        "B": "'To eliminate the need for informed consent' is incorrect based on standard clinical guidelines.",
+        "C": "Randomisation minimises selection bias and equalises baseline characteristics between groups.",
+        "D": "'To ensure older patients always receive the new drug' does not address the primary clinical mechanism or priority required here."
+      },
+      "references": [
+        {
+          "sourceId": "replacement011",
+          "url": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+          "title": "CDC Field Epidemiology Manual",
+          "date": "2024 web edition",
+          "scope": "Stratified analysis and confounding",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q037",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 138 mEq/L, Cl⁻ 106 mEq/L, and HCO₃⁻ 20 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "12 mEq/L",
+        "B": "16 mEq/L",
+        "C": "8 mEq/L",
+        "D": "32 mEq/L"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 138 - (106 + 20) = 12 mEq/L, which is within normal limits (8–12 mEq/L).",
+        "B": "Subtracting Cl⁻ + HCO₃⁻ (126) from Na⁺ (138) yields 12 mEq/L, not 16 mEq/L.",
+        "C": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 12 mEq/L.",
+        "D": "This omits bicarbonate (HCO₃⁻ = 20 mEq/L) from the anion gap formula."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q038",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates eye opening to voice, oriented conversation, and decorticate flexion. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "11/15",
+        "B": "10/15",
+        "C": "13/15",
+        "D": "12/15"
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Eye (3) + Verbal (5) + Motor (3) = 11/15.",
+        "B": "Summing the three verified subscales gives 11/15, not 10/15.",
+        "C": "This adds 2 extra points beyond E3+V5+M3 = 11/15.",
+        "D": "GCS sum is E3 + V5 + M3 = 11/15, not 12/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q039",
+      "chapter": "Neurological-System",
+      "topic": "Glasgow Coma Scale scoring",
+      "difficulty": "Medium",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "During a neurological check, a patient demonstrates spontaneous eye opening, inappropriate words, and decorticate flexion. What is the patient's Glasgow Coma Scale (GCS) score?",
+      "options": {
+        "A": "12/15",
+        "B": "9/15",
+        "C": "11/15",
+        "D": "10/15"
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "This adds 2 extra points beyond E4+V3+M3 = 10/15.",
+        "B": "Summing the three verified subscales gives 10/15, not 9/15.",
+        "C": "GCS sum is E4 + V3 + M3 = 10/15, not 11/15.",
+        "D": "Eye (4) + Verbal (3) + Motor (3) = 10/15."
+      },
+      "references": [
+        {
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
+          "title": "NICE NG217 Epilepsies",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "norcet-mains-019-q040",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Serum anion gap interpretation",
+      "difficulty": "Difficult",
+      "scenario": true,
+      "origin": "original-practice",
+      "stem": "A patient's serum electrolytes show Na⁺ 144 mEq/L, Cl⁻ 102 mEq/L, and HCO₃⁻ 14 mEq/L. What is the calculated serum anion gap?",
+      "options": {
+        "A": "24 mEq/L",
+        "B": "28 mEq/L",
+        "C": "42 mEq/L",
+        "D": "32 mEq/L"
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "This underestimates the unmeasured anions; Na⁺ - (Cl⁻ + HCO₃⁻) = 28 mEq/L.",
+        "B": "Anion gap = Na⁺ - (Cl⁻ + HCO₃⁻) = 144 - (102 + 14) = 28 mEq/L, which is elevated (high anion gap).",
+        "C": "This omits bicarbonate (HCO₃⁻ = 14 mEq/L) from the anion gap formula.",
+        "D": "Subtracting Cl⁻ + HCO₃⁻ (116) from Na⁺ (144) yields 28 mEq/L, not 32 mEq/L."
+      },
+      "references": [
+        {
+          "sourceId": "s4-138",
+          "url": "https://www.hsa.gov.sg/announcements/biotin-interference-with-thyroid-function-tests/",
+          "title": "Health Sciences Authority: Biotin interference with thyroid function tests",
+          "date": "2023-09-21",
+          "scope": "Mechanism of TSH sandwich and competitive T3/T4 immunoassay interference, Figure 1",
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

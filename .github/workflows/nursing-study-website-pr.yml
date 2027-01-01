@@ -15,6 +15,7 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
+          fetch-depth: 0 # Exact reviewed-source ancestry; shallow public provider fallback remains separately fail-closed.
       - name: Check exact deployed Nursing homepage brand contract
         run: |
           bash deployment/verify-published-homepage.sh website/index.html
@@ -28,19 +29,29 @@ jobs:
               exit 1
             fi
           done
+      - name: Verify reviewed Nursing composite source provenance
+        run: |
+          node deployment/nursing/verify-reuse-source-history.test.cjs
+          node deployment/nursing/verify-reuse-source-history.cjs
+          node website/master-mocks.test.cjs
+          node --test deployment/nursing/master-json-mocks.test.cjs
+          node --test website/new-year-special.test.cjs
+          node --test deployment/holiday-special/release-proof.test.cjs
+          node website/weekly-challenge.test.cjs
       - name: Generate and validate reviewed SSC catalog
         run: |
           node deployment/ssc/build-catalog.cjs
           node deployment/ssc/build-catalog.test.cjs
       - name: Check scripts and regression units
         run: |
-          for script in media titles study-ui build-metrics app progress routine quiz study-routes ssc-catalog ssc-reader ssc-source-v2; do
+          for script in media titles study-ui build-metrics app progress routine quiz study-routes ssc-catalog ssc-reader ssc-source-v2 railway-catalog railway-source railway-routes; do
             node --check "website/$script.js" 2>/dev/null || { test "$script" = build-metrics && node --check website/build-metrics.cjs; }
           done
-          for test in media titles progress routine quiz study-routes ssc-catalog ssc-source-v2 exam-focus study-backup; do
+          for test in media titles progress routine quiz study-routes ssc-catalog ssc-source-v2 ssc-language exam-focus study-backup study-streak railway-catalog railway-routes; do
             node "website/$test.test.cjs"
           done
           python -m py_compile website/browser-smoke.py
+          python website/test-native-study-routes.py
       - name: Verify locked Studio build matches committed bundle
         id: studio-build
         run: |
@@ -62,11 +73,44 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Build candidate catalog and metrics
         run: python website/build-site-data.py
+      - name: SSC reviewed bilingual native reader and backup fixture at desktop and mobile widths
+        run: python website/ssc-language-browser-smoke.py
+      - name: Verify held special calendar and routes in browser
+        run: python website/new-year-special-browser-smoke.py
+      - name: Verify actual admitted five-paper native source and prior Railway
+        run: python deployment/holiday-special/active-native-smoke.py
+      - name: Verify published mock practice schedule identities and 48-hour boundaries
+        run: node website/practice-schedule.test.cjs
+      - name: Verify structured Nursing bank pilot and private full shadow (pilot changes only)
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git rev-parse --verify "$BASE_SHA^{commit}" >/dev/null
+          if ! git diff --quiet "$BASE_SHA" HEAD -- deployment/nursing/structured-bank-pilot/ content/nursing/; then
+            node deployment/nursing/structured-bank-pilot/verify.cjs --verify-built
+            node deployment/nursing/structured-bank-pilot/shadow.cjs
+            node deployment/nursing/structured-bank-pilot/verify-canonical-cohort.cjs --verify-built
+            node deployment/nursing/structured-bank-pilot/verify-canonical-reader-preview.cjs
+          fi
       - name: JustMockAI branding across generated public pages and responsive themes
         run: python website/brand-smoke.py
       - name: SSC shared progress, series and button layout at desktop and phone widths
         run: python website/ssc-progress-polish-smoke.py
       - name: Study backup transfer across isolated browser origins
         run: python website/study-backup-smoke.py
+      - name: Bounded Nursing JSON-first native and legacy reader parity
+        run: python website/nursing-canonical-reader-smoke.py
+      - name: Typed JSON Mains synthetic isolated browser parity
+        run: python deployment/nursing/json-master-browser-smoke.py
       - name: Browser integration at desktop and mobile widths
+        env:
+          MOCK_SERIES_SCREENSHOTS: ${{ runner.temp }}/mock-series-preview
         run: python website/browser-smoke.py
+      - name: Retain isolated mock-series viewport screenshots
+        if: ${{ always() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: mock-series-viewport-previews
+          path: ${{ runner.temp }}/mock-series-preview/*.png
+          if-no-files-found: ignore
+          retention-days: 1

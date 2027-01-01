@@ -1,0 +1,287 @@
+{
+  "schema": 1,
+  "rubric": "weighted-five-factor-v1",
+  "sourceCommit": "7fdc93f6d7e8fee7726ee8cd9234d97ade7ff9ba",
+  "reviews": [
+    {
+      "family": "ssc",
+      "sourceId": "cgl-2026-tier1-mock-07",
+      "sourcePath": "content/ssc/mocks/cgl-2026-tier1-mock-07/manifest.json",
+      "sourceDigest": "c7ff652a29de82ae37df042fe6afa55d5db959a2a79c9ac812a69767f5b628db",
+      "sourceFiles": [
+        {
+          "path": "content/ssc/mocks/cgl-2026-tier1-mock-07/manifest.json",
+          "sha256": "c7ff652a29de82ae37df042fe6afa55d5db959a2a79c9ac812a69767f5b628db"
+        },
+        {
+          "path": "content/ssc/mocks/cgl-2026-tier1-mock-07/reasoning.json",
+          "sha256": "5bf6a8efcf332151dfc3444877bbfba30bf37a7187a1a2fee61c3ac73ae8a401"
+        },
+        {
+          "path": "content/ssc/mocks/cgl-2026-tier1-mock-07/general-awareness.json",
+          "sha256": "a184b104b1f769a85cc5df096a748b6fb9b0794c567c54d0ace0edef513e015a"
+        },
+        {
+          "path": "content/ssc/mocks/cgl-2026-tier1-mock-07/quant.json",
+          "sha256": "4621298612984ca99d303427ace4ed0779995a3d692d6657ca543b129d5392f9"
+        },
+        {
+          "path": "content/ssc/mocks/cgl-2026-tier1-mock-07/english.json",
+          "sha256": "7be4eb77572e831fc9fdf11a49e205ccc2620b14c216296353844c5540494fc5"
+        }
+      ],
+      "level": "L3",
+      "confidence": "medium",
+      "dimensions": {
+        "conceptualComplexity": 3,
+        "itemDifficulty": 3,
+        "timeDemand": 4,
+        "multiStepReasoning": 4,
+        "distractorComplexity": 3
+      },
+      "weightedScore": 3.35,
+      "evidence": {
+        "items": 100,
+        "itemMix": {
+          "easy": 40,
+          "medium": 40,
+          "difficult": 20
+        },
+        "pattern": "SSC 2026 Tier I: 100 items, four 25-question/15-minute sections; +2/-0.5/0.",
+        "reviewNotes": [
+          "Reviewed all 100 stems and four options in exact manifest sequence. Profile verified at exact website/ssc-catalog.js SHA256 d28bac2a38010d1c49f090b93db484aaa31641a2f4f75ee397c38cd98cb28367 and manifest; source files pinned in declared subject sequence.",
+          "Standard concepts in CGL reasoning, arithmetic, plane/solid geometry, polity, market equations, chemistry and English; advanced tasks embedded across sections.",
+          "Easy direct items coexist with challenging R21-R25, Q21-Q25 and G21-G25; R24 exterior staircase faces, G23 equilibrium and G25 limestone decomposition require application.",
+          "36 seconds per item, with calculations Q21/Q22/Q24/Q25 and G22-G25 competing for time, but other items quickly recognizable.",
+          "Multi-step applications R21/R22/R23/R24, Q13/Q17/Q21/Q22/Q24/Q25, G22/G23/G24/G25; contextual language E20/E24 requires inference.",
+          "Plausible discount, geometry, mean and numerical errors plus subtle clause/meaning alternatives E11/E22/E23, balanced by direct early choices.",
+          "Moderate near boundary relative to CGL Tier I; medium confidence, not a learner-outcome or fresh key audit."
+        ]
+      }
+    },
+    {
+      "family": "ssc",
+      "sourceId": "cgl-2026-tier1-mock-08",
+      "sourcePath": "content/ssc/mocks/cgl-2026-tier1-mock-08/manifest.json",
+      "sourceDigest": "58c8dea38424a758cd3d03b7ef687badf3c41907dce60e5158ff370d21b857dd",
+      "sourceFiles": [
+        {
+          "path": "content/ssc/mocks/cgl-2026-tier1-mock-08/manifest.json",
+          "sha256": "58c8dea38424a758cd3d03b7ef687badf3c41907dce60e5158ff370d21b857dd"
+        },
+        {
+          "path": "content/ssc/mocks/cgl-2026-tier1-mock-08/reasoning.json",
+          "sha256": "01147d43c42b5eea88cfeaa0a1c0de095e00e0c0ce57ee7a00a63f40c5acc6c8"
+        },
+        {
+          "path": "content/ssc/mocks/cgl-2026-tier1-mock-08/general-awareness.json",
+          "sha256": "bd14ceb35e7c94d838b4b62e88615f163d000142b917ae420f206dac415f45b8"
+        },
+        {
+          "path": "content/ssc/mocks/cgl-2026-tier1-mock-08/quant.json",
+          "sha256": "c9131d0450a8ec090c01aa196c812286c247ddd120d81e0ecf1f8f7ab195e807"
+        },
+        {
+          "path": "content/ssc/mocks/cgl-2026-tier1-mock-08/english.json",
+          "sha256": "42b8c6bfe4e6e177b7146de5f5c8f3753897798e39ea0c819dd905445c8a12ef"
+        }
+      ],
+      "level": "L4",
+      "confidence": "medium",
+      "dimensions": {
+        "conceptualComplexity": 3,
+        "itemDifficulty": 4,
+        "timeDemand": 4,
+        "multiStepReasoning": 4,
+        "distractorComplexity": 3
+      },
+      "weightedScore": 3.6,
+      "evidence": {
+        "items": 100,
+        "itemMix": {
+          "easy": 40,
+          "medium": 40,
+          "difficult": 20
+        },
+        "pattern": "SSC 2026 Tier I: 100 items, four 25-question/15-minute sections; +2/-0.5/0.",
+        "reviewNotes": [
+          "Reviewed all 100 stems and four options in exact manifest sequence. Profile verified at exact website/ssc-catalog.js SHA256 d28bac2a38010d1c49f090b93db484aaa31641a2f4f75ee397c38cd98cb28367 and manifest; source files pinned in declared subject sequence.",
+          "CGL syllabus concepts plus systematic counting and constrained transitions R21-R25, quadratic rates Q21/Q23, factorial factors Q25, monetary aggregates G22 and gas pressure G24.",
+          "Difficult tail includes direction-change path counts, reachable integer operations, Josephus elimination R22/R24/R25; quantitative and GA calculations are demanding relative to early recall.",
+          "Locked 15-minute sections give 36 seconds per item; R21/R22/R24/R25, Q21-Q25 and G22-G25 add sustained computation and planning.",
+          "Multi-step comparisons and conditional counts R15/R16/R22/R24/R25; geometry Q14/Q15/Q23, rate equations Q21, member change Q22, factorial Q25 and combined unit conversions G23/G25.",
+          "Similar computed or counting errors R21/R22/R24/R25 Q21-Q25 G22-G25 and language pairs E13/E17/E18/E22/E23; easy choices often obvious.",
+          "Hard near boundary relative to CGL Tier I; medium confidence, not a psychometric measure or independent answer-key audit."
+        ]
+      }
+    },
+    {
+      "family": "ssc",
+      "sourceId": "cgl-2026-tier1-mock-09",
+      "sourcePath": "content/ssc/mocks/cgl-2026-tier1-mock-09/manifest.json",
+      "sourceDigest": "33b24a43a68dc4c1b6707be88ce05d854a07afb7b72fed14cecc522e66064dea",
+      "sourceFiles": [
+        {
+          "path": "content/ssc/mocks/cgl-2026-tier1-mock-09/manifest.json",
+          "sha256": "33b24a43a68dc4c1b6707be88ce05d854a07afb7b72fed14cecc522e66064dea"
+        },
+        {
+          "path": "content/ssc/mocks/cgl-2026-tier1-mock-09/reasoning.json",
+          "sha256": "383001614e16135f95b7a2b8094219992d5e9162bebfe9a452b205ef876d01f6"
+        },
+        {
+          "path": "content/ssc/mocks/cgl-2026-tier1-mock-09/general-awareness.json",
+          "sha256": "8bcf4ba1e88073ac3be53e5d6f123e275735e940ebb1d7d744eb861da003f6a2"
+        },
+        {
+          "path": "content/ssc/mocks/cgl-2026-tier1-mock-09/quant.json",
+          "sha256": "8f2ea0803326a7ea508fa1b97d528ffc5f2f00f2f2f06df074ed1fb777f6e1dc"
+        },
+        {
+          "path": "content/ssc/mocks/cgl-2026-tier1-mock-09/english.json",
+          "sha256": "501730d392988eef5320475195e730d1fd8c0f943f54c18ede89825ed07a0906"
+        }
+      ],
+      "level": "L3",
+      "confidence": "medium",
+      "dimensions": {
+        "conceptualComplexity": 3,
+        "itemDifficulty": 3,
+        "timeDemand": 4,
+        "multiStepReasoning": 4,
+        "distractorComplexity": 3
+      },
+      "weightedScore": 3.35,
+      "evidence": {
+        "items": 100,
+        "itemMix": {
+          "easy": 40,
+          "medium": 40,
+          "difficult": 20
+        },
+        "pattern": "SSC 2026 Tier I: 100 items, four 25-question/15-minute sections; +2/-0.5/0.",
+        "reviewNotes": [
+          "Reviewed every stem and four options in exact manifest sequence. Profile verified at exact website/ssc-catalog.js SHA256 d28bac2a38010d1c49f090b93db484aaa31641a2f4f75ee397c38cd98cb28367 and manifest; source files pinned in declared subject sequence.",
+          "Standard CGL material includes logical constraints, number factors, trigonometry, coordinate geometry, constitutional articles, economics, chemistry and mechanics.",
+          "Reasoning has accessible early/mid items and shorter conditional tails R21-R25; math Q21-Q25 and GA G22-G25 are harder multi-step sections.",
+          "36 seconds per item in locked sections, with pyramid area, absolute value, population ratios, barter indices and momentum/discharge calculations among higher-time items.",
+          "Multi-step deductions R21/R23/R24/R25, application Q17/Q20-Q25, G22-G25; direct knowledge and familiar standard formula questions are still substantial.",
+          "Plausible close values/ratios Q18/Q21-Q25/G22-G25 and contextual grammar E19/E22/E23; simple early alternatives reduce overall challenge.",
+          "Moderate near boundary relative to CGL Tier I, medium confidence; no measured timing or fresh key audit."
+        ]
+      }
+    },
+    {
+      "family": "ssc",
+      "sourceId": "chsl-2026-tier1-mock-06",
+      "sourcePath": "content/ssc/mocks/chsl-2026-tier1-mock-06/manifest.json",
+      "sourceDigest": "ccc98ff4e2439f64d8737dccf2c2f97b46de898977907bfebf995c525d1a3615",
+      "sourceFiles": [
+        {
+          "path": "content/ssc/mocks/chsl-2026-tier1-mock-06/manifest.json",
+          "sha256": "ccc98ff4e2439f64d8737dccf2c2f97b46de898977907bfebf995c525d1a3615"
+        },
+        {
+          "path": "content/ssc/mocks/chsl-2026-tier1-mock-06/english.json",
+          "sha256": "86d01697e05f906cebe67f422cb728e84f3324aa9ddd85c5326ca5853afd0712"
+        },
+        {
+          "path": "content/ssc/mocks/chsl-2026-tier1-mock-06/reasoning.json",
+          "sha256": "1d095673f808cfc2dcffc104bcc846f0c3bfcb79f2ff7a67588abff39468c95d"
+        },
+        {
+          "path": "content/ssc/mocks/chsl-2026-tier1-mock-06/quant.json",
+          "sha256": "ed64253c5749d96a5387300b6b2cee64595d0170e84dfed6e2a4a693f9a7c006"
+        },
+        {
+          "path": "content/ssc/mocks/chsl-2026-tier1-mock-06/general-awareness.json",
+          "sha256": "cf537e592cb3655c63385a1a047a75428da0bd5b1127f5c038806dad701a97fb"
+        }
+      ],
+      "level": "L3",
+      "confidence": "medium",
+      "dimensions": {
+        "conceptualComplexity": 3,
+        "itemDifficulty": 3,
+        "timeDemand": 4,
+        "multiStepReasoning": 4,
+        "distractorComplexity": 3
+      },
+      "weightedScore": 3.35,
+      "evidence": {
+        "items": 100,
+        "itemMix": {
+          "easy": 40,
+          "medium": 40,
+          "difficult": 20
+        },
+        "pattern": "SSC 2026 Tier I: 100 items, four 25-question/15-minute sections; +2/-0.5/0.",
+        "reviewNotes": [
+          "Reviewed every stem and four options; manifest uses an intentional within-subject permutation, with exact 100 unique IDs mapped to 100 source rows, all four sections 25 valid subject items, and ordered manifest hash unchanged. Profile verified at exact website/ssc-catalog.js SHA256 d28bac2a38010d1c49f090b93db484aaa31641a2f4f75ee397c38cd98cb28367 and manifest; source files pinned in declared subject sequence.",
+          "Standard CHSL concepts include geometry, percentages, arithmetic, polity, language and applied reasoning; more challenging mixed items include R21/R22/R25 and Q21/Q23/Q24.",
+          "Actual manifest interleaves difficulty rather than arranging easy-to-hard, so score is independent from source item number and subjective label mix.",
+          "Locked 36 seconds/item; constrained cube stack R22, mixture Q21, octagon Q23, instalment Q24 and G23-G25 may consume more time than direct items.",
+          "Multiple constraints R21/R22/R24/R25 and multi-stage calculations Q12/Q13/Q21-Q25/G22-G25 are balanced by short standard items distributed throughout.",
+          "Numerical alternatives Q21-Q25/G22-G25, contextual vocabulary E16/E21/E22/E25 and grammar E23; direct distractors often easy to reject.",
+          "Moderate near boundary relative to CHSL Tier I, medium confidence; reviewed complete membership and actual manifest sequence, not empirical score or independent key review."
+        ]
+      }
+    },
+    {
+      "family": "ssc",
+      "sourceId": "mts-2025-cbe-mock-02",
+      "sourcePath": "content/ssc/mocks/mts-2025-cbe-mock-02/manifest.json",
+      "sourceDigest": "24a3bac9e0b4ef1325c6342312bae615a48f655bd183feb44be3f85337d6f6ea",
+      "sourceFiles": [
+        {
+          "path": "content/ssc/mocks/mts-2025-cbe-mock-02/manifest.json",
+          "sha256": "24a3bac9e0b4ef1325c6342312bae615a48f655bd183feb44be3f85337d6f6ea"
+        },
+        {
+          "path": "content/ssc/mocks/mts-2025-cbe-mock-02/quant.json",
+          "sha256": "d90ed447d5d95d811bdbf1cee1cc1046f55d48136039bf8204fd645443d667cc"
+        },
+        {
+          "path": "content/ssc/mocks/mts-2025-cbe-mock-02/reasoning.json",
+          "sha256": "ce56165bb11bcf48c20f92b22036be67ff299cbd40e36c33a66436c256f75d84"
+        },
+        {
+          "path": "content/ssc/mocks/mts-2025-cbe-mock-02/general-awareness.json",
+          "sha256": "c56bac55c8acbf02cd9691fd69602ac7b91f14ac31af41ef592cf5f98c71c6b7"
+        },
+        {
+          "path": "content/ssc/mocks/mts-2025-cbe-mock-02/english.json",
+          "sha256": "8dc77ebd55541215d7af2b6b9885535699c80715754cbdcc8661bd0873b4d019"
+        }
+      ],
+      "level": "L2",
+      "confidence": "medium",
+      "dimensions": {
+        "conceptualComplexity": 2,
+        "itemDifficulty": 2,
+        "timeDemand": 2,
+        "multiStepReasoning": 3,
+        "distractorComplexity": 3
+      },
+      "weightedScore": 2.25,
+      "evidence": {
+        "items": 90,
+        "itemMix": {
+          "easy": 36,
+          "medium": 36,
+          "difficult": 18
+        },
+        "pattern": "SSC MTS 2025 CBE: 90 items, 90 minutes; Session I 20 quant and 20 reasoning, 45 min, +3/0 qualifying; Session II 25 GA and 25 English, 45 min, +3/-1/0 merit.",
+        "reviewNotes": [
+          "Reviewed every stem and four choices across 90 unique items in exact manifest sequence. Profile verified at exact website/ssc-catalog.js SHA256 d28bac2a38010d1c49f090b93db484aaa31641a2f4f75ee397c38cd98cb28367 and manifest; source files pinned in declared subject sequence.",
+          "Concepts principally basic MTS arithmetic, common current/static facts, everyday logic and elementary English; selected deeper tasks include R17-R20, Q17-Q20 and G22/G25.",
+          "Short single-step items dominate E1-E20/G1-G20 and Q1-Q16, even with more involved later reasoning and applied arithmetic.",
+          "Session I 67.5 sec/item and Session II 54 sec/item allow reading and arithmetic; first session no wrong-answer penalty, second merit with −1.",
+          "Several multi-step schedule and ranking questions R12/R17-R20, elapsed speed Q17, sharing Q18, path area Q19 and reverse percentages Q20; many one-step tasks.",
+          "Some near miss values and grammatical alternatives, especially R12/R18-R20 Q17-Q20 G22/G25 E21/E22; many direct alternatives clear.",
+          "Easy relative to MTS CBE, not a comparison with another exam or quota assignment; medium confidence, no measured learner performance or fresh key audit."
+        ]
+      }
+    }
+  ]
+}

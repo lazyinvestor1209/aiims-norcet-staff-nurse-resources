@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m05-q01",
+    "chapterId": "quant-number-system",
+    "topicId": "whole-number-computation",
+    "objective": "Use the square pattern to find the sum of the first n positive odd integers",
+    "difficulty": "easy",
+    "text": "What is the sum of the first 13 positive odd integers?",
+    "options": [
+      "91",
+      "156",
+      "169",
+      "182"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 91 is the sum of the first 13 positive integers, 13×14/2. Those are consecutive integers, not consecutive odd integers.\n\nB. Incorrect. 156 is 13×12, which is not the number-of-terms squared. The average of 1 and 25 is 13, not 12.\n\nC. Correct. The positive odd integers begin 1, 3, 5 and continue to the 13th term, 2×13−1=25. For an arithmetic sequence, sum = number of terms × (first + last)/2 = 13×(1+25)/2 = 13×13 = 169. Shortcut: the first n positive odd integers always sum to n²; 13²=169.\n\nD. Incorrect. 182 is 13×14, which uses an average of 14 instead of (1+25)/2=13.",
+    "optionRationales": [
+      "91 is the sum of the first 13 positive integers, 13×14/2. Those are consecutive integers, not consecutive odd integers.",
+      "156 is 13×12, which is not the number-of-terms squared. The average of 1 and 25 is 13, not 12.",
+      "The positive odd integers begin 1, 3, 5 and continue to the 13th term, 2×13−1=25. For an arithmetic sequence, sum = number of terms × (first + last)/2 = 13×(1+25)/2 = 13×13 = 169. Shortcut: the first n positive odd integers always sum to n²; 13²=169.",
+      "182 is 13×14, which uses an average of 14 instead of (1+25)/2=13."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC 2026 CHSL notice §13.10.3 pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-q02",
+    "chapterId": "quant-number-system",
+    "topicId": "factors",
+    "objective": "Count distinct prime factors without counting repeated copies",
+    "difficulty": "easy",
+    "text": "How many distinct prime factors does 180 have?",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "3"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 5 counts the repeated factors 2,2,3,3,5. The question asks for distinct primes, not the number of individual prime copies.\n\nB. Incorrect. 6 overcounts the prime factors. The factorisation 2²×3²×5 has five prime copies counting repetitions and only three different primes.\n\nC. Incorrect. 4 is not the number of distinct primes in 2²×3²×5. Only 2, 3 and 5 appear.\n\nD. Correct. 180=18×10=(2×3²)×(2×5)=2²×3²×5. The distinct prime factors are 2, 3 and 5. Count each prime once, even when its exponent is greater than 1: there are 3.",
+    "optionRationales": [
+      "5 counts the repeated factors 2,2,3,3,5. The question asks for distinct primes, not the number of individual prime copies.",
+      "6 overcounts the prime factors. The factorisation 2²×3²×5 has five prime copies counting repetitions and only three different primes.",
+      "4 is not the number of distinct primes in 2²×3²×5. Only 2, 3 and 5 appear.",
+      "180=18×10=(2×3²)×(2×5)=2²×3²×5. The distinct prime factors are 2, 3 and 5. Count each prime once, even when its exponent is greater than 1: there are 3."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC 2026 CHSL notice §13.10.3 pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-q03",
+    "chapterId": "quant-number-system",
+    "topicId": "signed-numbers",
+    "objective": "Find the additive inverse of a signed rational number",
+    "difficulty": "easy",
+    "text": "Which number must be added to −7/11 to obtain zero?",
+    "options": [
+      "−11/7",
+      "11/7",
+      "7/11",
+      "−7/11"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. −11/7 is the reciprocal of −7/11, not its additive inverse. Their sum is not zero.\n\nB. Incorrect. 11/7 is the positive reciprocal of 7/11. It has a different magnitude from −7/11, so their sum is not zero.\n\nC. Correct. The additive inverse of a number is its opposite: a+(−a)=0. The opposite of −7/11 is +7/11. Adding gives (−7+7)/11=0.\n\nD. Incorrect. Adding −7/11 again gives −14/11, not zero. To cancel a negative number, add its positive opposite.",
+    "optionRationales": [
+      "−11/7 is the reciprocal of −7/11, not its additive inverse. Their sum is not zero.",
+      "11/7 is the positive reciprocal of 7/11. It has a different magnitude from −7/11, so their sum is not zero.",
+      "The additive inverse of a number is its opposite: a+(−a)=0. The opposite of −7/11 is +7/11. Adding gives (−7+7)/11=0.",
+      "Adding −7/11 again gives −14/11, not zero. To cancel a negative number, add its positive opposite."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC 2026 CHSL notice §13.10.3 pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-q04",
+    "chapterId": "quant-algebra",
+    "topicId": "monomials",
+    "objective": "Divide two monomials by dividing coefficients and subtracting exponents of matching nonzero variables",
+    "difficulty": "easy",
+    "text": "For nonzero x and y, simplify (24x⁵y⁴)/(8x²y).",
+    "options": [
+      "3x³y³",
+      "3x³y⁴",
+      "3x⁷y⁵",
+      "16x³y³"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Divide the coefficients: 24÷8=3. Divide the x powers by subtracting exponents: x⁵/x²=x³. Since y=y¹, y⁴/y¹=y³. The simplified result is 3x³y³.\n\nB. Incorrect. 3x³y⁴ forgets the y in the denominator. Dividing by y¹ lowers the y exponent from 4 to 3.\n\nC. Incorrect. 3x⁷y⁵ adds exponents, the rule for multiplication of like bases. Division requires subtracting exponents.\n\nD. Incorrect. 16x³y³ subtracts the coefficients (24−8). Their quotient is 3, not 16.",
+    "optionRationales": [
+      "Divide the coefficients: 24÷8=3. Divide the x powers by subtracting exponents: x⁵/x²=x³. Since y=y¹, y⁴/y¹=y³. The simplified result is 3x³y³.",
+      "3x³y⁴ forgets the y in the denominator. Dividing by y¹ lowers the y exponent from 4 to 3.",
+      "3x⁷y⁵ adds exponents, the rule for multiplication of like bases. Division requires subtracting exponents.",
+      "16x³y³ subtracts the coefficients (24−8). Their quotient is 3, not 16."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC 2026 CHSL notice §13.10.3 pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-q05",
+    "chapterId": "quant-algebra",
+    "topicId": "linear-graphs",
+    "objective": "Identify a straight-line equation by its constant negative change in y for a unit increase in x",
+    "difficulty": "easy",
+    "text": "Which straight-line equation describes a graph where y decreases by 3 every time x increases by 1?",
+    "options": [
+      "y=−3x+7",
+      "y=3x−7",
+      "y=−x−3",
+      "y=−3"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. In y=mx+c, m tells how much y changes for a unit increase in x. Here m=−3, so increasing x by 1 changes y by −3. For example, x=0 gives y=7, and x=1 gives y=4, a decrease of 3. The constant 7 sets the starting y-value, not the rate of change.\n\nB. Incorrect. The coefficient of x is +3, so y increases by 3 when x increases by 1. At x=0, y=−7; at x=1, y=−4, an increase of 3.\n\nC. Incorrect. The coefficient of x is −1. At x=0, y=−3; at x=1, y=−4. The decrease is 1, not 3.\n\nD. Incorrect. The equation y=−3 represents a horizontal line with constant y-coordinate. Changing x has no effect on y, so the change is zero.",
+    "optionRationales": [
+      "In y=mx+c, m tells how much y changes for a unit increase in x. Here m=−3, so increasing x by 1 changes y by −3. For example, x=0 gives y=7, and x=1 gives y=4, a decrease of 3. The constant 7 sets the starting y-value, not the rate of change.",
+      "The coefficient of x is +3, so y increases by 3 when x increases by 1. At x=0, y=−7; at x=1, y=−4, an increase of 3.",
+      "The coefficient of x is −1. At x=0, y=−3; at x=1, y=−4. The decrease is 1, not 3.",
+      "The equation y=−3 represents a horizontal line with constant y-coordinate. Changing x has no effect on y, so the change is zero."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC 2026 CHSL notice §13.10.3 pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-q06",
+    "chapterId": "quant-mensuration",
+    "topicId": "cuboids",
+    "objective": "Recover a cuboid's perpendicular height from its known volume and rectangular base area",
+    "difficulty": "easy",
+    "text": "A rectangular storage box has a base 14 cm long and 9 cm wide. Its internal volume is 1,008 cm³. What is its internal height?",
+    "options": [
+      "12 cm",
+      "8 cm",
+      "9 cm",
+      "16 cm"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 12 cm gives a volume of 126×12=1,512 cm³, larger than stated.\n\nB. Correct. The volume of a cuboid is length × width × height. Base area=14×9=126 cm². Height=volume/base area=1,008/126=8 cm. Check:126×8=1,008 cm³.\n\nC. Incorrect. 9 cm is the given width, not the height. A height of 9 would give 126×9=1,134 cm³.\n\nD. Incorrect. 16 cm doubles the required height. Its volume would be 126×16=2,016 cm³, twice the stated value.",
+    "optionRationales": [
+      "12 cm gives a volume of 126×12=1,512 cm³, larger than stated.",
+      "The volume of a cuboid is length × width × height. Base area=14×9=126 cm². Height=volume/base area=1,008/126=8 cm. Check:126×8=1,008 cm³.",
+      "9 cm is the given width, not the height. A height of 9 would give 126×9=1,134 cm³.",
+      "16 cm doubles the required height. Its volume would be 126×16=2,016 cm³, twice the stated value."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC 2026 CHSL notice §13.10.3 pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-q07",
+    "chapterId": "quant-trigonometry",
+    "topicId": "right-triangle-ratios",
+    "objective": "Calculate cosine directly using adjacent perpendicular leg divided by hypotenuse",
+    "difficulty": "easy",
+    "text": "In a right triangle, the hypotenuse is 25 cm and the perpendicular leg adjacent to acute angle θ is 7 cm. What is cos θ?",
+    "options": [
+      "7/24",
+      "24/25",
+      "7/25",
+      "25/7"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 7/24 is adjacent/opposite, which is cot θ. Cosine uses the hypotenuse, not the opposite leg.\n\nB. Incorrect. 24/25 is the sine of θ: the opposite leg is √(25²−7²)=√576=24, and sine is opposite/hypotenuse.\n\nC. Correct. Cosine of an acute angle in a right triangle equals adjacent leg/hypotenuse. Here the adjacent leg is 7 cm and the hypotenuse is 25 cm, so cos θ=7/25.\n\nD. Incorrect. 25/7 reverses the required ratio. It is sec θ, the reciprocal of cosine.",
+    "optionRationales": [
+      "7/24 is adjacent/opposite, which is cot θ. Cosine uses the hypotenuse, not the opposite leg.",
+      "24/25 is the sine of θ: the opposite leg is √(25²−7²)=√576=24, and sine is opposite/hypotenuse.",
+      "Cosine of an acute angle in a right triangle equals adjacent leg/hypotenuse. Here the adjacent leg is 7 cm and the hypotenuse is 25 cm, so cos θ=7/25.",
+      "25/7 reverses the required ratio. It is sec θ, the reciprocal of cosine."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC 2026 CHSL notice §13.10.3 pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-q08",
+    "chapterId": "quant-mensuration",
+    "topicId": "triangle-areas",
+    "objective": "Compare triangle areas from perpendicular heights when base lengths are equal",
+    "difficulty": "easy",
+    "text": "Two triangles have the same base length of 18 cm. Their perpendicular heights are 9 cm and 16 cm, respectively. What is the ratio of the first triangle's area to the second's area?",
+    "options": [
+      "1:1",
+      "9:16",
+      "81:256",
+      "16:9"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 1:1 would require equal areas. Equal bases alone do not give equal areas when the perpendicular heights differ.\n\nB. Correct. Area of a triangle=(1/2)×base×height. First area=(1/2)×18×9=81 cm². Second area=(1/2)×18×16=144 cm². Ratio=81:144=9:16. Shortcut: when bases are equal, areas are directly proportional to perpendicular heights.\n\nC. Incorrect. 81:256 squares the height ratio as if all linear dimensions of similar triangles changed proportionally. Here the base stays the same.\n\nD. Incorrect. 16:9 reverses the order. The question requires first area to second area, not second to first.",
+    "optionRationales": [
+      "1:1 would require equal areas. Equal bases alone do not give equal areas when the perpendicular heights differ.",
+      "Area of a triangle=(1/2)×base×height. First area=(1/2)×18×9=81 cm². Second area=(1/2)×18×16=144 cm². Ratio=81:144=9:16. Shortcut: when bases are equal, areas are directly proportional to perpendicular heights.",
+      "81:256 squares the height ratio as if all linear dimensions of similar triangles changed proportionally. Here the base stays the same.",
+      "16:9 reverses the order. The question requires first area to second area, not second to first."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC 2026 CHSL notice §13.10.3 pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-q09",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "pie-charts",
+    "objective": "Recover another category count directly from a known pie-sector count and the ratio of central angles",
+    "difficulty": "easy",
+    "text": "A pie chart shows book loans by type. The fiction sector is 80° and represents 120 loans. The reference-book sector is 110°. How many reference-book loans are represented?",
+    "options": [
+      "165",
+      "180",
+      "150",
+      "220"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Sector angle is proportional to category count. Let x be reference loans. x/120=110/80=11/8. Therefore x=120×11/8=15×11=165 loans. Each degree represents 120/80=1.5 loans; 110×1.5=165.\n\nB. Incorrect. 180 does not preserve the proportion. At 1.5 loans per degree, 180 loans would represent 120°, not 110°.\n\nC. Incorrect. 150 loans would represent 100°, because 150/1.5=100. The reference sector is 110°.\n\nD. Incorrect. 220 assumes two loans per degree. Fiction gives 120/80=1.5 loans per degree, not 2.",
+    "optionRationales": [
+      "Sector angle is proportional to category count. Let x be reference loans. x/120=110/80=11/8. Therefore x=120×11/8=15×11=165 loans. Each degree represents 120/80=1.5 loans; 110×1.5=165.",
+      "180 does not preserve the proportion. At 1.5 loans per degree, 180 loans would represent 120°, not 110°.",
+      "150 loans would represent 100°, because 150/1.5=100. The reference sector is 110°.",
+      "220 assumes two loans per degree. Fiction gives 120/80=1.5 loans per degree, not 2."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC 2026 CHSL notice §13.10.3 pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-q10",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Find a fourth proportional from three values by equating two ratios",
+    "difficulty": "easy",
+    "text": "If 6:11 = 24:x, what is x?",
+    "options": [
+      "36",
+      "66",
+      "39",
+      "44"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 36 gives 24:36=2:3, which is not 6:11. Both terms must use the same multiplier of 4.\n\nB. Incorrect. 66 multiplies 11 by 6 rather than by 24/6=4. It would produce the wrong ratio.\n\nC. Incorrect. 39 does not follow a common multiplier. 39/11 is not 24/6=4.\n\nD. Correct. Write the ratios as fractions: 6/11=24/x. Cross-multiply: 6x=11×24=264. Divide by 6: x=44. Shortcut: 6 is multiplied by 4 to reach 24, so 11 must also be multiplied by 4.",
+    "optionRationales": [
+      "36 gives 24:36=2:3, which is not 6:11. Both terms must use the same multiplier of 4.",
+      "66 multiplies 11 by 6 rather than by 24/6=4. It would produce the wrong ratio.",
+      "39 does not follow a common multiplier. 39/11 is not 24/6=4.",
+      "Write the ratios as fractions: 6/11=24/x. Cross-multiply: 6x=11×24=264. Divide by 6: x=44. Shortcut: 6 is multiplied by 4 to reach 24, so 11 must also be multiplied by 4."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC 2026 CHSL notice §13.10.3 pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "mixture-alligation",
+    "objective": "Find the volume to replace with pure concentrate when a homogeneous solution is raised to a target concentration",
+    "difficulty": "medium",
+    "text": "A tank contains 32 L of a homogeneous solution that is 25% concentrate by volume. Some solution is removed and replaced by the same volume of pure concentrate. Assume volumes add without change. How many litres must be replaced to make the solution 43.75% concentrate?",
+    "options": [
+      "12 L",
+      "6 L",
+      "14 L",
+      "8 L"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 12 L gives net gain 0.75×12=9 L. Final concentrate would be 17 L, or 53.125%, above target.\n\nB. Incorrect. 6 L treats the entire replaced volume as the net gain in concentrate. But 25% of the removed solution was already concentrate; replacing 6 gives a net gain of 4.5 L only.\n\nC. Incorrect. 14 L is the required final amount of concentrate, not the replacement volume. Replacing 14 adds a net 10.5 L and overshoots the target.\n\nD. Correct. Initial concentrate=32×25/100=8 L. Let x L be removed. Removing x L of 25% solution takes out 0.25x L of concentrate. Adding x L pure concentrate leaves 8−0.25x+x=8+0.75x L. Total volume remains 32 L. Target concentrate=32×43.75/100=14 L. Thus 8+0.75x=14, so 0.75x=6 and x=8 L.",
+    "optionRationales": [
+      "12 L gives net gain 0.75×12=9 L. Final concentrate would be 17 L, or 53.125%, above target.",
+      "6 L treats the entire replaced volume as the net gain in concentrate. But 25% of the removed solution was already concentrate; replacing 6 gives a net gain of 4.5 L only.",
+      "14 L is the required final amount of concentrate, not the replacement volume. Replacing 14 adds a net 10.5 L and overshoots the target.",
+      "Initial concentrate=32×25/100=8 L. Let x L be removed. Removing x L of 25% solution takes out 0.25x L of concentrate. Adding x L pure concentrate leaves 8−0.25x+x=8+0.75x L. Total volume remains 32 L. Target concentrate=32×43.75/100=14 L. Thus 8+0.75x=14, so 0.75x=6 and x=8 L."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC 2026 CHSL notice §13.10.3 pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-q12",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Compute simple interest for an exact number of days using an explicitly stated year basis",
+    "difficulty": "medium",
+    "text": "A lender charges 8% simple interest per year on ₹9,125. Calculate the interest for 182 days, using a 365-day year.",
+    "options": [
+      "₹730",
+      "₹365",
+      "₹364",
+      "₹182"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. ₹730 is the full year's interest, not the interest for 182 days.\n\nB. Incorrect. ₹365 is half the full-year interest, but 182 days is slightly less than half of 365 days. The exact daily calculation gives ₹364.\n\nC. Correct. Simple interest I=P×R×T/100, with T measured in years. T=182/365. The annual interest is 9,125×8/100=₹730. Daily interest=730/365=₹2. For 182 days, interest=2×182=₹364.\n\nD. Incorrect. ₹182 assumes ₹1 interest per day. The actual daily rate in rupees is ₹730/365=₹2, so the interest is twice the day count.",
+    "optionRationales": [
+      "₹730 is the full year's interest, not the interest for 182 days.",
+      "₹365 is half the full-year interest, but 182 days is slightly less than half of 365 days. The exact daily calculation gives ₹364.",
+      "Simple interest I=P×R×T/100, with T measured in years. T=182/365. The annual interest is 9,125×8/100=₹730. Daily interest=730/365=₹2. For 182 days, interest=2×182=₹364.",
+      "₹182 assumes ₹1 interest per day. The actual daily rate in rupees is ₹730/365=₹2, so the interest is twice the day count."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC 2026 CHSL notice §13.10.3 pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-q13",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Recover three proportional positive numbers from their known product using a common scale factor",
+    "difficulty": "medium",
+    "text": "Three positive numbers are in the ratio 2:3:5. Their product is 810. What is their sum?",
+    "options": [
+      "10",
+      "90",
+      "27",
+      "30"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 10 is 2+3+5, the sum of the ratio parts only. It omits the common scale factor k=3.\n\nB. Incorrect. 90 would follow from k=9 and the sum of ratio terms 10. But k³=729, so that scale cannot give the specified product.\n\nC. Incorrect. 27 is k³, not the requested sum. First take its cube root, k=3, then multiply all ratio parts by 3.\n\nD. Correct. Write the three numbers as 2k, 3k and 5k for a positive common multiplier k. Their product is 2k×3k×5k=30k³. Hence 30k³=810, so k³=27 and k=3. Numbers are 6,9,15. Sum=6+9+15=30.",
+    "optionRationales": [
+      "10 is 2+3+5, the sum of the ratio parts only. It omits the common scale factor k=3.",
+      "90 would follow from k=9 and the sum of ratio terms 10. But k³=729, so that scale cannot give the specified product.",
+      "27 is k³, not the requested sum. First take its cube root, k=3, then multiply all ratio parts by 3.",
+      "Write the three numbers as 2k, 3k and 5k for a positive common multiplier k. Their product is 2k×3k×5k=30k³. Hence 30k³=810, so k³=27 and k=3. Numbers are 6,9,15. Sum=6+9+15=30."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC 2026 CHSL notice §13.10.3 pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-q14",
+    "chapterId": "quant-mensuration",
+    "topicId": "quadrilaterals",
+    "objective": "Recover the length of a rhombus diagonal from its side and other diagonal using perpendicular bisection",
+    "difficulty": "medium",
+    "text": "Each side of a rhombus is 17 cm. One diagonal is 16 cm long. What is the length of the other diagonal?",
+    "options": [
+      "15 cm",
+      "34 cm",
+      "30 cm",
+      "18 cm"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 15 cm is the half-diagonal obtained from Pythagoras. The question asks for the complete diagonal, so double it.\n\nB. Incorrect. 34 cm is twice the side length, not the diagonal. Its half would be 17 cm and together with 8 cm would form a hypotenuse greater than 17.\n\nC. Correct. The diagonals of a rhombus bisect each other at right angles. Half of the known diagonal is 16/2=8 cm. Let half of the other diagonal be a. A side of 17 cm is the hypotenuse, so a²+8²=17². Therefore a²=289−64=225 and a=15 cm. The full other diagonal is 2×15=30 cm.\n\nD. Incorrect. 18 cm is not obtained by the perpendicular-bisector relation. It gives a half-diagonal of 9, so the side would be √(8²+9²)=√145 cm, not 17 cm.",
+    "optionRationales": [
+      "15 cm is the half-diagonal obtained from Pythagoras. The question asks for the complete diagonal, so double it.",
+      "34 cm is twice the side length, not the diagonal. Its half would be 17 cm and together with 8 cm would form a hypotenuse greater than 17.",
+      "The diagonals of a rhombus bisect each other at right angles. Half of the known diagonal is 16/2=8 cm. Let half of the other diagonal be a. A side of 17 cm is the hypotenuse, so a²+8²=17². Therefore a²=289−64=225 and a=15 cm. The full other diagonal is 2×15=30 cm.",
+      "18 cm is not obtained by the perpendicular-bisector relation. It gives a half-diagonal of 9, so the side would be √(8²+9²)=√145 cm, not 17 cm."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC 2026 CHSL notice §13.10.3 pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-q15",
+    "chapterId": "quant-algebra",
+    "topicId": "factorisation",
+    "objective": "Infer the sum of roots of a quadratic by comparing the coefficient of x after expanding its factored form",
+    "difficulty": "medium",
+    "text": "The two roots of 3x²−15x+18=0 are a and b. Without needing to find them separately, what is a+b?",
+    "options": [
+      "6",
+      "5",
+      "15",
+      "−5"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 6 is the product ab, equal to the constant term after making the coefficient of x² equal to 1. It is not the sum.\n\nB. Correct. Divide the equation by 3: x²−5x+6=0. With roots a and b, the monic polynomial is (x−a)(x−b)=x²−(a+b)x+ab. Compare the coefficients of x: −(a+b)=−5, so a+b=5. Shortcut: for Ax²+Bx+C=0, sum of roots=−B/A.\n\nC. Incorrect. 15 is the magnitude of the original x coefficient but ignores the leading coefficient 3. The sum is −(−15)/3=5.\n\nD. Incorrect. −5 is the coefficient of x in the monic polynomial. The sum of roots has the opposite sign, because the expanded coefficient is −(a+b).",
+    "optionRationales": [
+      "6 is the product ab, equal to the constant term after making the coefficient of x² equal to 1. It is not the sum.",
+      "Divide the equation by 3: x²−5x+6=0. With roots a and b, the monic polynomial is (x−a)(x−b)=x²−(a+b)x+ab. Compare the coefficients of x: −(a+b)=−5, so a+b=5. Shortcut: for Ax²+Bx+C=0, sum of roots=−B/A.",
+      "15 is the magnitude of the original x coefficient but ignores the leading coefficient 3. The sum is −(−15)/3=5.",
+      "−5 is the coefficient of x in the monic polynomial. The sum of roots has the opposite sign, because the expanded coefficient is −(a+b)."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC 2026 CHSL notice §13.10.3 pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-q16",
+    "chapterId": "quant-mensuration",
+    "topicId": "composite-surfaces",
+    "objective": "Recover a right cylinder radius from the difference between total and curved surface areas",
+    "difficulty": "medium",
+    "text": "For a closed right circular cylinder, the curved surface area is 528 cm² and total surface area is 836 cm². Using π=22/7, what is its radius?",
+    "options": [
+      "11 cm",
+      "7 cm",
+      "3.5 cm",
+      "14 cm"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 11 cm does not satisfy 2×(22/7)×r²=308; its square is 121, not 49.\n\nB. Correct. Total surface area=curved surface area+area of two circular ends. So 2πr²=836−528=308 cm². Substitute π=22/7: r²=308×7/(2×22)=49. Radius=√49=7 cm. The height is not needed.\n\nC. Incorrect. 3.5 cm is half the required radius. Because the area involves r², it would produce only one-quarter of the required end area.\n\nD. Incorrect. 14 cm is the diameter, twice the radius. Substituting it into 2πr² gives four times the required end area.",
+    "optionRationales": [
+      "11 cm does not satisfy 2×(22/7)×r²=308; its square is 121, not 49.",
+      "Total surface area=curved surface area+area of two circular ends. So 2πr²=836−528=308 cm². Substitute π=22/7: r²=308×7/(2×22)=49. Radius=√49=7 cm. The height is not needed.",
+      "3.5 cm is half the required radius. Because the area involves r², it would produce only one-quarter of the required end area.",
+      "14 cm is the diameter, twice the radius. Substituting it into 2πr² gives four times the required end area."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC 2026 CHSL notice §13.10.3 pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-q17",
+    "chapterId": "quant-trigonometry",
+    "topicId": "standard-identities",
+    "objective": "Recover secant plus tangent from secant minus tangent using their product identity",
+    "difficulty": "medium",
+    "text": "For an acute angle θ, sec θ−tan θ=1/5. What is sec θ+tan θ?",
+    "options": [
+      "4/5",
+      "25",
+      "1/5",
+      "5"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 4/5 results from subtracting 1/5 from 1, but the identity relates the two expressions by multiplication, not addition.\n\nB. Incorrect. 25 is 5 squared. The required sum is the factor 5 itself, because (1/5)×5=1.\n\nC. Incorrect. 1/5 is the given difference, not the sum. The factors must multiply to 1, so the sum is the reciprocal of the difference.\n\nD. Correct. The identity sec²θ−tan²θ=1 follows from sec²θ=1+tan²θ. Factor the left side: (sec θ−tan θ)(sec θ+tan θ)=1. Substitute the given difference: (1/5)(sec θ+tan θ)=1. Therefore sec θ+tan θ=5.",
+    "optionRationales": [
+      "4/5 results from subtracting 1/5 from 1, but the identity relates the two expressions by multiplication, not addition.",
+      "25 is 5 squared. The required sum is the factor 5 itself, because (1/5)×5=1.",
+      "1/5 is the given difference, not the sum. The factors must multiply to 1, so the sum is the reciprocal of the difference.",
+      "The identity sec²θ−tan²θ=1 follows from sec²θ=1+tan²θ. Factor the left side: (sec θ−tan θ)(sec θ+tan θ)=1. Substitute the given difference: (1/5)(sec θ+tan θ)=1. Therefore sec θ+tan θ=5."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC 2026 CHSL notice §13.10.3 pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-q18",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "bar-diagrams",
+    "objective": "Calculate an overall weighted discount from bar-chart quantities and separate listed unit prices and discount rates",
+    "difficulty": "medium",
+    "text": "A bar chart shows 30 units of item A and 40 units of item B sold. The listed unit prices are ₹200 for A and ₹100 for B. A is sold at a 10% discount and B at a 20% discount. What is the overall discount as a percentage of the combined listed value?",
+    "options": [
+      "16%",
+      "14%",
+      "15%",
+      "30%"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 16% would produce a total discount of ₹1,600. The actual discount is ₹600+₹800=₹1,400.\n\nB. Correct. Listed value of A=30×₹200=₹6,000; discount=10%×6,000=₹600. Listed value of B=40×₹100=₹4,000; discount=20%×4,000=₹800. Total listed value=₹10,000 and total discount=₹1,400. Overall discount rate=(1,400/10,000)×100=14%. Weight discounts by listed money value, not by item counts.\n\nC. Incorrect. 15% is the simple average of 10% and 20%, but the listed values of A and B differ. A has the larger listed value and lower discount, so the weighted rate is less than 15%.\n\nD. Incorrect. 30% adds the two separate discount rates. Each rate applies only to one item's listed value; combining the amounts gives 14%, not 30%.",
+    "optionRationales": [
+      "16% would produce a total discount of ₹1,600. The actual discount is ₹600+₹800=₹1,400.",
+      "Listed value of A=30×₹200=₹6,000; discount=10%×6,000=₹600. Listed value of B=40×₹100=₹4,000; discount=20%×4,000=₹800. Total listed value=₹10,000 and total discount=₹1,400. Overall discount rate=(1,400/10,000)×100=14%. Weight discounts by listed money value, not by item counts.",
+      "15% is the simple average of 10% and 20%, but the listed values of A and B differ. A has the larger listed value and lower discount, so the weighted rate is less than 15%.",
+      "30% adds the two separate discount rates. Each rate applies only to one item's listed value; combining the amounts gives 14%, not 30%."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC 2026 CHSL notice §13.10.3 pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-q19",
+    "chapterId": "quant-arithmetic",
+    "topicId": "partnership",
+    "objective": "Infer a delayed entrant's invested capital from equal partnership profit shares and capital-time weights",
+    "difficulty": "medium",
+    "text": "A invested ₹18,000 in a partnership for a full 12 months. B joined at the start of the fifth month and kept the same investment until year-end. They share year-end profit equally in proportion to capital multiplied by investment time. How much did B invest?",
+    "options": [
+      "₹18,000",
+      "₹27,000",
+      "₹54,000",
+      "₹12,000"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. ₹18,000 would give B only 18,000×8=144,000 rupee-months, less than A's contribution. Equal capital is not enough when investment times differ.\n\nB. Correct. B invested for months 5 through 12, which is 8 months. Equal profits mean equal capital-time products. A's product=18,000×12=216,000 rupee-months. If B invested x, then 8x=216,000. Therefore x=216,000/8=₹27,000.\n\nC. Incorrect. ₹54,000 would be necessary if B invested for only 4 months. Joining at the start of month five leaves eight months, not four.\n\nD. Incorrect. ₹12,000 multiplies A's amount by 8/12. B actually needs the inverse factor 12/8 because B invested for a shorter time.",
+    "optionRationales": [
+      "₹18,000 would give B only 18,000×8=144,000 rupee-months, less than A's contribution. Equal capital is not enough when investment times differ.",
+      "B invested for months 5 through 12, which is 8 months. Equal profits mean equal capital-time products. A's product=18,000×12=216,000 rupee-months. If B invested x, then 8x=216,000. Therefore x=216,000/8=₹27,000.",
+      "₹54,000 would be necessary if B invested for only 4 months. Joining at the start of month five leaves eight months, not four.",
+      "₹12,000 multiplies A's amount by 8/12. B actually needs the inverse factor 12/8 because B invested for a shorter time."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC 2026 CHSL notice §13.10.3 pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-q20",
+    "chapterId": "quant-number-system",
+    "topicId": "square-roots",
+    "objective": "Find the least positive integer multiplier that turns a given composite integer into a perfect square",
+    "difficulty": "medium",
+    "text": "What is the least positive integer by which 2,520 must be multiplied to obtain a perfect square?",
+    "options": [
+      "14",
+      "35",
+      "70",
+      "140"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 14=2×7 corrects the exponents of 2 and 7 but leaves the exponent of 5 at 1.\n\nB. Incorrect. 35=5×7 makes the exponents of 5 and 7 even, but the exponent of 2 stays 3 (odd), so the product is not a square.\n\nC. Correct. Prime factorise: 2,520=2³×3²×5×7. In a perfect square, every prime exponent must be even. Increase odd exponents of 2,5 and 7 by one. Multiply by 2×5×7=70. Then 2,520×70=176,400=420². This is least because only the missing prime copies were supplied.\n\nD. Incorrect. 140=2²×5×7 leaves the exponent of 2 as 3+2=5, still odd. It does not produce a perfect square.",
+    "optionRationales": [
+      "14=2×7 corrects the exponents of 2 and 7 but leaves the exponent of 5 at 1.",
+      "35=5×7 makes the exponents of 5 and 7 even, but the exponent of 2 stays 3 (odd), so the product is not a square.",
+      "Prime factorise: 2,520=2³×3²×5×7. In a perfect square, every prime exponent must be even. Increase odd exponents of 2,5 and 7 by one. Multiply by 2×5×7=70. Then 2,520×70=176,400=420². This is least because only the missing prime copies were supplied.",
+      "140=2²×5×7 leaves the exponent of 2 as 3+2=5, still odd. It does not produce a perfect square."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC 2026 CHSL notice §13.10.3 pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-q21",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Infer distinct per-worker production rates from two teams and apply them to a new team working at constant rates",
+    "difficulty": "difficult",
+    "text": "Two trained workers and three apprentices produce 70 identical parts in one day. Three trained workers and two apprentices produce 80 parts in one day. All trained workers have the same constant daily rate, and all apprentices have another constant daily rate. In how many days will four trained workers and five apprentices produce 520 parts?",
+    "options": [
+      "4 days",
+      "5 days",
+      "8 days",
+      "6 days"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Let a trained worker produce t parts/day and an apprentice produce p parts/day. Then 2t+3p=70 and 3t+2p=80. Double the first equation to get 4t+6p=140; triple the second to get 9t+6p=240. Subtract:5t=100, so t=20. Substitute into 2t+3p=70:40+3p=70, so p=10. New team rate=4×20+5×10=130 parts/day. Time=520/130=4 days.\n\nB. Incorrect. 5 days would produce 5×130=650 parts, beyond the required 520. It does not follow from the two team rates.\n\nC. Incorrect. 8 days would produce 1,040 parts, exactly double the target. The correct calculation uses all nine workers' contributions together.\n\nD. Incorrect. 6 days at the calculated rate would produce 780 parts. The actual new team's daily rate is 130, not 520/6.",
+    "optionRationales": [
+      "Let a trained worker produce t parts/day and an apprentice produce p parts/day. Then 2t+3p=70 and 3t+2p=80. Double the first equation to get 4t+6p=140; triple the second to get 9t+6p=240. Subtract:5t=100, so t=20. Substitute into 2t+3p=70:40+3p=70, so p=10. New team rate=4×20+5×10=130 parts/day. Time=520/130=4 days.",
+      "5 days would produce 5×130=650 parts, beyond the required 520. It does not follow from the two team rates.",
+      "8 days would produce 1,040 parts, exactly double the target. The correct calculation uses all nine workers' contributions together.",
+      "6 days at the calculated rate would produce 780 parts. The actual new team's daily rate is 130, not 520/6."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC 2026 CHSL notice §13.10.3 pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-q22",
+    "chapterId": "quant-number-system",
+    "topicId": "remainders",
+    "objective": "Count three-digit integers satisfying a divisibility condition and a distinct fixed remainder by finding their common progression",
+    "difficulty": "difficult",
+    "text": "How many three-digit positive integers are divisible by 3 and leave a remainder of 3 when divided by 7?",
+    "options": [
+      "42",
+      "128",
+      "43",
+      "44"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 42 is the number of gaps between the first and last valid numbers. Include both endpoints, so the number of terms is 42+1.\n\nB. Incorrect. 128 is the number of gaps if only the remainder-on-division-by-7 condition is considered; that condition alone permits 129 three-digit values. Divisibility by 3 reduces the progression to step 21, leaving 43 values.\n\nC. Correct. Any integer leaving remainder 3 on division by 7 has form n=7k+3. For n to be divisible by 3, 7k+3 must be divisible by 3. Since 7 leaves remainder 1 on division by 3, k must be a multiple of 3. Put k=3m; then n=21m+3. The first such three-digit value is m=5, n=108; the last is m=47, n=990. The values are spaced by 21. Count=(990−108)/21+1=42+1=43.\n\nD. Incorrect. 44 includes one more term outside the three-digit range. The preceding value is 87 and next is 1,011; neither is a three-digit integer.",
+    "optionRationales": [
+      "42 is the number of gaps between the first and last valid numbers. Include both endpoints, so the number of terms is 42+1.",
+      "128 is the number of gaps if only the remainder-on-division-by-7 condition is considered; that condition alone permits 129 three-digit values. Divisibility by 3 reduces the progression to step 21, leaving 43 values.",
+      "Any integer leaving remainder 3 on division by 7 has form n=7k+3. For n to be divisible by 3, 7k+3 must be divisible by 3. Since 7 leaves remainder 1 on division by 3, k must be a multiple of 3. Put k=3m; then n=21m+3. The first such three-digit value is m=5, n=108; the last is m=47, n=990. The values are spaced by 21. Count=(990−108)/21+1=42+1=43.",
+      "44 includes one more term outside the three-digit range. The preceding value is 87 and next is 1,011; neither is a three-digit integer."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC 2026 CHSL notice §13.10.3 pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-q23",
+    "chapterId": "quant-geometry",
+    "topicId": "similar-triangles",
+    "objective": "Derive all four triangle areas in a trapezium from its parallel base ratio and one triangle area at the diagonal intersection",
+    "difficulty": "difficult",
+    "text": "In trapezium ABCD, AB and CD are parallel, with AB=8 cm and CD=12 cm. Diagonals AC and BD intersect at O. The area of triangle AOB is 24 cm². What is the area of the trapezium?",
+    "options": [
+      "150 cm²",
+      "96 cm²",
+      "120 cm²",
+      "78 cm²"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Triangles AOB and COD are similar: their angle at O is vertically opposite, and matching angles at the parallel sides are equal. Their corresponding length ratio is AB:CD=8:12=2:3. Areas are in the squared ratio 4:9, so area COD=24×9/4=54. Also AO:OC=2:3. Triangles AOB and BOC have bases AO and OC on AC and the same perpendicular altitude from B. Thus area BOC=24×3/2=36. Similarly triangles AOB and AOD have bases BO and OD on BD with ratio 2:3 and the same altitude from A, so area AOD=36. Total trapezium area=24+54+36+36=150 cm².\n\nB. Incorrect. 96 cm² multiplies the area of triangle AOB by 4 as if all four triangle areas were equal. The unequal parallel sides prevent that.\n\nC. Incorrect. 120 cm² is not supported by the four separate areas. The opposite triangle has area 54, the two side triangles each have area 36, and the given triangle has area 24; their sum is 150.\n\nD. Incorrect. 78 cm² adds just the two opposite similar triangles, 24+54. The two side triangles must also be included.",
+    "optionRationales": [
+      "Triangles AOB and COD are similar: their angle at O is vertically opposite, and matching angles at the parallel sides are equal. Their corresponding length ratio is AB:CD=8:12=2:3. Areas are in the squared ratio 4:9, so area COD=24×9/4=54. Also AO:OC=2:3. Triangles AOB and BOC have bases AO and OC on AC and the same perpendicular altitude from B. Thus area BOC=24×3/2=36. Similarly triangles AOB and AOD have bases BO and OD on BD with ratio 2:3 and the same altitude from A, so area AOD=36. Total trapezium area=24+54+36+36=150 cm².",
+      "96 cm² multiplies the area of triangle AOB by 4 as if all four triangle areas were equal. The unequal parallel sides prevent that.",
+      "120 cm² is not supported by the four separate areas. The opposite triangle has area 54, the two side triangles each have area 36, and the given triangle has area 24; their sum is 150.",
+      "78 cm² adds just the two opposite similar triangles, 24+54. The two side triangles must also be included."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC 2026 CHSL notice §13.10.3 pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-q24",
+    "chapterId": "quant-mensuration",
+    "topicId": "cuboids",
+    "objective": "Find a cuboid's volume from the areas of three mutually adjacent rectangular faces",
+    "difficulty": "difficult",
+    "text": "Three mutually adjacent faces of a cuboid have areas 24 cm², 40 cm² and 60 cm². What is its volume?",
+    "options": [
+      "240 cm³",
+      "124 cm³",
+      "120 cm³",
+      "480 cm³"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Let the mutually perpendicular edge lengths be l,w,h. Assign lw=24, wh=40 and lh=60 (the order of the given face areas does not affect the product). Multiply all three: (lw)(wh)(lh)=l²w²h²=(lwh)²=24×40×60=57,600. Volume lwh is positive, so take the positive square root: √57,600=240 cm³. Check: l=6, w=4, h=10 gives faces 24,40,60 and volume 6×4×10=240.\n\nB. Incorrect. 124 is the sum of the three face areas in square centimetres. Adding areas does not give volume in cubic centimetres.\n\nC. Incorrect. 120 halves the correct volume. A cuboid is not a triangular prism with half of a corresponding rectangular base.\n\nD. Incorrect. 480 doubles the correct volume as though the opposite faces needed to be counted again. The dimensions are recovered from three adjacent faces; volume is lwh only once.",
+    "optionRationales": [
+      "Let the mutually perpendicular edge lengths be l,w,h. Assign lw=24, wh=40 and lh=60 (the order of the given face areas does not affect the product). Multiply all three: (lw)(wh)(lh)=l²w²h²=(lwh)²=24×40×60=57,600. Volume lwh is positive, so take the positive square root: √57,600=240 cm³. Check: l=6, w=4, h=10 gives faces 24,40,60 and volume 6×4×10=240.",
+      "124 is the sum of the three face areas in square centimetres. Adding areas does not give volume in cubic centimetres.",
+      "120 halves the correct volume. A cuboid is not a triangular prism with half of a corresponding rectangular base.",
+      "480 doubles the correct volume as though the opposite faces needed to be counted again. The dimensions are recovered from three adjacent faces; volume is lwh only once."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC 2026 CHSL notice §13.10.3 pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-q25",
+    "chapterId": "quant-trigonometry",
+    "topicId": "standard-identities",
+    "objective": "Find the least value of a trigonometric expression by applying the secant identity and completing a square",
+    "difficulty": "difficult",
+    "text": "For 0°<θ<90°, what is the minimum possible value of sec²θ−2tan θ?",
+    "options": [
+      "1",
+      "−1",
+      "2",
+      "0"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 1 is not the minimum: at θ=45°, sec²45°=2 and 2tan45°=2, giving 0.\n\nB. Incorrect. −1 is impossible because the expression is exactly the square (tan θ−1)². A real square cannot be negative.\n\nC. Incorrect. 2 is the value of sec²45° alone, before subtracting 2tan45°=2. The complete expression at that angle equals 0.\n\nD. Correct. Use the identity sec²θ=1+tan²θ. Substitute: sec²θ−2tan θ=1+tan²θ−2tan θ=(tan θ−1)². A real square is never negative and equals zero exactly when tan θ=1. Within the stated acute range, θ=45° has tan θ=1. Therefore the minimum is 0, attained at 45°.",
+    "optionRationales": [
+      "1 is not the minimum: at θ=45°, sec²45°=2 and 2tan45°=2, giving 0.",
+      "−1 is impossible because the expression is exactly the square (tan θ−1)². A real square cannot be negative.",
+      "2 is the value of sec²45° alone, before subtracting 2tan45°=2. The complete expression at that angle equals 0.",
+      "Use the identity sec²θ=1+tan²θ. Substitute: sec²θ−2tan θ=1+tan²θ−2tan θ=(tan θ−1)². A real square is never negative and equals zero exactly when tan θ=1. Within the stated acute range, θ=45° has tan θ=1. Therefore the minimum is 0, attained at 45°."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC 2026 CHSL notice §13.10.3 pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  }
+]

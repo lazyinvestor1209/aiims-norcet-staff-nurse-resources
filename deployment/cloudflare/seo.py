@@ -13,11 +13,12 @@ from xml.etree import ElementTree as ET
 
 ORIGIN = "https://www.justmockai.com"
 SHARE = ORIGIN + "/seo-share.png?v=3-justmockai-violet"
+FAVICON = ORIGIN + "/favicon.png"
 HUBS = {
-    "/exams?exam=all": ("exams.html", "JustMockAI Exams | Free Government Exam Practice",
+    "/exams?exam=all": ("exams.html", "Free SSC & NORCET Mock Tests | JustMockAI",
         "Prepare for SSC, NORCET and Staff Nurse with JustMockAI. Find free chapter-wise practice, mock tests, answer explanations and independent study resources."),
-    "/?exam=nursing": ("index.html", "JustMockAI Nursing | NORCET & Staff Nurse Practice",
-        "Prepare for NORCET and Staff Nurse exams with free chapter-wise nursing revision, MCQs, mock tests, previous-year practice and answer explanations."),
+    "/?exam=nursing": ("index.html", "Free NORCET & Staff Nurse Mock Tests | JustMockAI",
+        "Free AIIMS NORCET and Staff Nurse mock tests, nursing MCQs, chapter-wise revision, previous-year practice and answer explanations on JustMockAI."),
 }
 DESCRIPTIONS = {
     "/disclaimer": "Read JustMockAI's independent exam preparation disclaimer, limitations of practice material, official exam verification guidance and correction process.",
@@ -26,8 +27,7 @@ DESCRIPTIONS = {
     "/privacy": "Understand how JustMockAI stores study progress on your device, handles contact requests, uses hosting services and describes your privacy choices.",
     "/terms": "Read JustMockAI's terms for free educational practice, responsible use of study resources, independent exam preparation and browser-stored progress.",
     "/contact": "Contact JustMockAI for study resource feedback, question corrections or technical problems. Find the project's official support and community links.",
-    "/study-directory": "Browse JustMockAI's nursing chapter directory for NORCET and Staff Nurse preparation, including chapter study guides, revision topics and question banks.",
-    "/norcet/mock-tests/": "Practise free full-syllabus NORCET mock tests with timed sections, negative marking, answer explanations and saved results on independent JustMockAI.",
+    "/norcet/mock-tests/": "Prepare for NORCET Mains with free full mock tests, 160 questions in 180 minutes, locked sections, answer explanations and saved results. No sign-up.",
 }
 
 
@@ -90,21 +90,29 @@ def route_file(site, url):
 
 def schema_for(key, title, url, description, heading):
     org = {"@type": "Organization", "@id": ORIGIN + "/#organization",
-           "name": "JustMockAI", "url": ORIGIN + "/exams?exam=all"}
+           "name": "JustMockAI", "url": ORIGIN + "/", "logo": FAVICON}
     website = {"@type": "WebSite", "@id": ORIGIN + "/#website",
-               "name": "JustMockAI", "url": ORIGIN + "/exams?exam=all",
+               "name": "JustMockAI", "alternateName": "Just Mock AI", "url": ORIGIN + "/",
                "publisher": {"@id": org["@id"]}}
-    page = {"@type": "CollectionPage" if key in HUBS or key == "/study-directory" or key.startswith(("/nursing/", "/norcet/", "/ssc/")) else "WebPage",
+    page = {"@type": "CollectionPage" if key in HUBS or key.startswith(("/nursing/", "/norcet/", "/ssc/", "/railway/")) else "WebPage",
             "@id": url + "#webpage", "url": url, "name": title,
             "description": description, "inLanguage": "en",
             "isPartOf": {"@id": website["@id"]}, "publisher": {"@id": org["@id"]}}
     graph = [org, website, page]
-    if key.startswith("/nursing/"):
+    if key.startswith("/nursing/") and key != "/nursing/":
         breadcrumb = {"@type": "BreadcrumbList", "@id": url + "#breadcrumb",
                       "itemListElement": [
                           {"@type": "ListItem", "position": 1, "name": "Nursing", "item": ORIGIN + "/?exam=nursing"},
-                          {"@type": "ListItem", "position": 2, "name": "Chapter directory", "item": ORIGIN + "/study-directory"},
+                          {"@type": "ListItem", "position": 2, "name": "Chapter library", "item": ORIGIN + "/nursing/"},
                           {"@type": "ListItem", "position": 3, "name": heading, "item": url},
+                      ]}
+        page["breadcrumb"] = {"@id": breadcrumb["@id"]}
+        graph.append(breadcrumb)
+    if key == "/norcet/mock-tests/":
+        breadcrumb = {"@type": "BreadcrumbList", "@id": url + "#breadcrumb",
+                      "itemListElement": [
+                          {"@type": "ListItem", "position": 1, "name": "Nursing preparation", "item": ORIGIN + "/?exam=nursing"},
+                          {"@type": "ListItem", "position": 2, "name": "Free NORCET mock tests", "item": url},
                       ]}
         page["breadcrumb"] = {"@id": breadcrumb["@id"]}
         graph.append(breadcrumb)
@@ -112,6 +120,14 @@ def schema_for(key, title, url, description, heading):
         breadcrumb = {"@type": "BreadcrumbList", "@id": url + "#breadcrumb",
                       "itemListElement": [
                           {"@type": "ListItem", "position": 1, "name": "SSC preparation", "item": ORIGIN + "/ssc/"},
+                          {"@type": "ListItem", "position": 2, "name": heading, "item": url},
+                      ]}
+        page["breadcrumb"] = {"@id": breadcrumb["@id"]}
+        graph.append(breadcrumb)
+    if key == "/railway/mock-tests/":
+        breadcrumb = {"@type": "BreadcrumbList", "@id": url + "#breadcrumb",
+                      "itemListElement": [
+                          {"@type": "ListItem", "position": 1, "name": "Railway preparation", "item": ORIGIN + "/railway/"},
                           {"@type": "ListItem", "position": 2, "name": heading, "item": url},
                       ]}
         page["breadcrumb"] = {"@id": breadcrumb["@id"]}
@@ -136,8 +152,9 @@ def add_seo_metadata(site):
         head.feed(original)
         title = HUBS[key][1] if key in HUBS else head.title
         description = (HUBS[key][2] if key in HUBS else
+                       head.meta.get("description") if key == "/nursing/" else
                        chapter_description(head.h1) if key.startswith("/nursing/") else
-                       head.meta.get("description") if key.startswith("/ssc/") else DESCRIPTIONS[key])
+                       head.meta.get("description") if key.startswith(("/ssc/", "/railway/")) or key=="/norcet/mock-tests/" else DESCRIPTIONS[key])
         if not title or not isinstance(description, str) or not 130 <= len(description) <= 160 or title in seen_titles or description in seen_descriptions:
             raise ValueError("Missing or duplicate public metadata: " + url)
         seen_titles.add(title)
@@ -153,7 +170,10 @@ def add_seo_metadata(site):
             raise ValueError("Shared shell needs a route-specific canonical")
         if key not in HUBS and head.canonicals != [url]:
             raise ValueError("Native landing needs a static canonical")
-        tags = []
+        # Keep the existing SVG source for UI branding. All public HTML uses
+        # the same raster favicon even when its relative path differs.
+        original = re.sub(r'<link\b(?=[^>]*\brel=["\'](?:shortcut )?icon["\'])[^>]*>', "", original, flags=re.I)
+        tags = [f'<link rel="icon" type="image/png" sizes="64x64" href="{FAVICON}">']
         if key in HUBS:
             original = re.sub(r"<title>.*?</title>", lambda _: "<title>" + escape(title) + "</title>", original, count=1, flags=re.S)
         original, count = re.subn(r'<meta name="description" content="[^"]*">', lambda _: f'<meta name="description" content="{escape(description, quote=True)}">', original, count=1)

@@ -15,7 +15,8 @@
   for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}
   return (h>>>0).toString(16)+'-'+s.length;
  }
- function answerPath(path){return typeof path==='string'&&/^(?:Chapters\/[^/]+\/.+|Mock-Tests\/.+)\.md$/i.test(path)&&!/[?#%\\\u0000-\u001f]/.test(path)&&!path.split('/').some(x=>x==='..'||x==='.')}
+ function jsonMasterId(path){return typeof path==='string'?(/^Mock-Tests\/(norcet-mains-(?:00[1-9]|0[1-9]\d|100|new-year-2027-special))-v1\.json$/.exec(path)?.[1]||null):null}
+ function answerPath(path){return typeof path==='string'&&(jsonMasterId(path)||/^(?:Chapters\/[^/]+\/.+|Mock-Tests\/.+)\.md$/i.test(path))&&!/[?#%\\\u0000-\u001f]/.test(path)&&!path.split('/').some(x=>x==='..'||x==='.')}
  function validAnswerEvent(event){return event&&dayOrdinal(event.day)!==null&&Number.isFinite(event.at)&&event.at>=0}
  function captureAnswer(events,q,now=new Date()){
   if(!Object.hasOwn(events,q.id)){const day=localStudyDay(now);if(day)events[q.id]={day,at:now.getTime()}}
@@ -38,6 +39,7 @@
   return out;
  }
  function saveAnswerEvent(path,q,event,attemptId,{store,outcome}={}){
+  const paper=jsonMasterId(path);if(paper&&(!q||typeof q.id!=='string'||!q.id.startsWith(paper+'-q')||!/^(?:00[1-9]|0[1-9]\d|1[0-5]\d|160)$/.test(q.id.slice(paper.length+2))))return false;
   if(!answerPath(path)||!validAnswerEvent(event)||typeof attemptId!=='string'||!attemptId||!q||!Array.isArray(q.options)||!['A','B','C','D'].includes(q.key))return false;
   store=resolveStore(store);if(!store)return false;
   const fingerprint=answerFingerprint(q),key=ANSWER_PREFIX+JSON.stringify([event.day,path,fingerprint]);
@@ -64,12 +66,42 @@
  function mergeRecordedAnswers(routine={},store){
   const rows=readRecordedAnswers(store);if(!rows.length)return routine;
   const merged={...routine,days:{...routine.days},outcomes:{...routine.outcomes},streakDeferred:{...routine.streakDeferred}};
-  for(const row of rows){const {day,path,fingerprint,outcome}=row;
-   const dayRows=merged.days[day]={...merged.days[day]};dayRows[path]=[...new Set([...(Array.isArray(dayRows[path])?dayRows[path]:[]),fingerprint])];
-   if(outcome){const dayOut=merged.outcomes[day]={...merged.outcomes[day]},bank=dayOut[path]={...dayOut[path]};
-    if(path.startsWith('Mock-Tests/')||!bank[fingerprint]||bank[fingerprint]==='skipped')bank[fingerprint]=outcome}
-   if(Array.isArray(merged.streakDeferred[day]?.[path])){const deferred=merged.streakDeferred[day]={...merged.streakDeferred[day]};deferred[path]=deferred[path].filter(k=>k!==fingerprint)}
+  // Each invocation is a fresh storage snapshot. Clone touched days/banks once;
+  // preserve insertion order, all untouched fields and the original inputs.
+  const dayMaps=new Map(),outMaps=new Map(),deferredMaps=new Map();
+  function bucket(maps,target,day){
+   let state=maps.get(day);
+   if(!state){state={row:target[day]={...target[day]},banks:new Map()};maps.set(day,state)}
+   return state;
   }
+  for(const {day,path,fingerprint,outcome} of rows){
+   const d=bucket(dayMaps,merged.days,day);
+   let bank=d.banks.get(path);
+   if(!bank){
+    // Set retains every original value and its first-occurrence position,
+    // including unknown legacy entries. Only touched arrays are deduplicated.
+    const set=new Set(Array.isArray(d.row[path])?d.row[path]:[]);
+    bank={ids:[...set],set};d.row[path]=bank.ids;d.banks.set(path,bank);
+   }
+   if(!bank.set.has(fingerprint)){bank.set.add(fingerprint);bank.ids.push(fingerprint)}
+   if(outcome){
+    const out=bucket(outMaps,merged.outcomes,day);
+    let answers=out.banks.get(path);
+    if(!answers){answers=out.row[path]={...out.row[path]};out.banks.set(path,answers)}
+    // Keep the original chronological application and historical precedence:
+    // master rows overwrite, chapter rows fill missing/skipped outcomes only.
+    if(path.startsWith('Mock-Tests/')||!answers[fingerprint]||answers[fingerprint]==='skipped')answers[fingerprint]=outcome;
+   }
+   if(Array.isArray(merged.streakDeferred[day]?.[path])){
+    const defer=bucket(deferredMaps,merged.streakDeferred,day);
+    let remove=defer.banks.get(path);
+    if(!remove){remove=new Set();defer.banks.set(path,remove)}
+    remove.add(fingerprint);
+   }
+  }
+  // Filtering once is equivalent to sequential removals and leaves unrelated
+  // values/other day and bank fields untouched.
+  for(const {row,banks} of deferredMaps.values())for(const [path,remove] of banks)row[path]=row[path].filter(k=>!remove.has(k));
   return merged;
  }
 

@@ -1,0 +1,474 @@
+{
+  "schema": 1,
+  "kind": "nursing-canonical-practice-bank",
+  "state": "candidate-not-active",
+  "bankId": "nursing:endocrine:medullary-anaplastic-thyroid:v1",
+  "exam": "nursing",
+  "chapterId": "Endocrine-System",
+  "purpose": "practice",
+  "locale": "und",
+  "presentation": {
+    "title": "Medullary and anaplastic thyroid malignancies — 20 original clinical MCQs",
+    "defaultTimerMinutes": 20
+  },
+  "source": {
+    "kind": "legacy-markdown",
+    "commit": "630e9772a0a57de37492f210240b7fb1eecb477e",
+    "path": "Chapters/Endocrine-System/MCQs/12D-Medullary-and-Anaplastic-Thyroid-Cancer-20-MCQs.md",
+    "blob": "276db04fbb1c02da928db9b53446f3b3994e54a9",
+    "sourceSha256": "a8f7fc60d4d2256a8f4a8e88996209420c52ac4cf14af56d790e47abee8c1ee9",
+    "review": "inherit-existing-publication-only"
+  },
+  "legacy": {
+    "path": "Chapters/Endocrine-System/MCQs/12D-Medullary-and-Anaplastic-Thyroid-Cancer-20-MCQs.md",
+    "slots": 20,
+    "total": 20,
+    "rejected": [],
+    "signature": "5c142aee-20",
+    "sourceFingerprint": "f87d5759-33379",
+    "practiceKeys": [
+      "9aaba52-341",
+      "fb0e1018-409",
+      "2c80fec7-465",
+      "844fe6fa-360",
+      "2e2a5488-459",
+      "b4aedb35-479",
+      "36d1c69b-465",
+      "274ef003-560",
+      "b02fe21c-353",
+      "64cad335-480",
+      "534fa6f2-509",
+      "8b4723e1-562",
+      "1d7181a-459",
+      "b424eab5-540",
+      "ebfa496f-545",
+      "52bf1a9e-317",
+      "ef6de03f-460",
+      "59f914a3-533",
+      "58a1b386-574",
+      "c2f82fa7-236"
+    ]
+  },
+  "questions": [
+    {
+      "id": "nursing:endocrine:medullary-anaplastic-thyroid:v1:01-0",
+      "legacyId": "01-0",
+      "stem": "A thyroid tumor biopsy shows neuroendocrine morphology with positive calcitonin and chromogranin staining but negative thyroglobulin staining. Which tumor type does this pattern support?",
+      "extra": "**Difficulty:** Medium | **Priority:** 🟠 High yield | **Type:** Original practice",
+      "options": [
+        "Conventional papillary thyroid carcinoma",
+        "Benign follicular adenoma",
+        "Medullary thyroid carcinoma",
+        "Conventional follicular thyroid carcinoma"
+      ],
+      "key": "C",
+      "explanation": "**Correct answer: C. Medullary thyroid carcinoma**\n\n- **A — Incorrect:** Papillary carcinoma bhi follicular-derived malignancy hai. Calcitonin-positive neuroendocrine pattern medullary differentiation ko support karta hai.\n- **B — Incorrect:** Follicular adenoma benign follicular cell neoplasm hai. Given immunostaining pattern alag cellular differentiation suggest karta hai.\n- **C — Correct:** Calcitonin aur chromogranin ka neuroendocrine pattern parafollicular C-cell origin support karta hai. Medullary carcinoma mein thyroglobulin generally negative hota hai.\n- **D — Incorrect:** Follicular carcinoma follicular epithelium se arise karti hai aur often thyroglobulin express karti hai. Given neuroendocrine pattern uske liye typical nahi hai.\n\n**Exam clue:** Immunostaining helps distinguish C-cell from follicular-cell tumors.\n\n**Clinical reference:** [ATA medullary carcinoma overview](https://www.thyroid.org/thyroid-health-medullary/)\n\n**YouTube MCQ practice:** Individual coverage pending. See evidence register.",
+      "optionRationales": [
+        "Papillary carcinoma bhi follicular-derived malignancy hai. Calcitonin-positive neuroendocrine pattern medullary differentiation ko support karta hai.",
+        "Follicular adenoma benign follicular cell neoplasm hai. Given immunostaining pattern alag cellular differentiation suggest karta hai.",
+        "Calcitonin aur chromogranin ka neuroendocrine pattern parafollicular C-cell origin support karta hai. Medullary carcinoma mein thyroglobulin generally negative hota hai.",
+        "Follicular carcinoma follicular epithelium se arise karti hai aur often thyroglobulin express karti hai. Given neuroendocrine pattern uske liye typical nahi hai."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:endocrine:medullary-anaplastic-thyroid:v1:02-1",
+      "legacyId": "02-1",
+      "stem": "A newly diagnosed patient with medullary thyroid carcinoma has no known family history of endocrine malignancy. Which hereditary assessment should still be offered?",
+      "extra": "**Difficulty:** Medium | **Priority:** 🟠 High yield | **Type:** Original practice",
+      "options": [
+        "Genetic counseling and germline RET testing",
+        "No genetic assessment because a negative family history excludes inherited disease",
+        "Only germline BRCA1 testing as the standard MTC test",
+        "Testing only after metastatic disease develops"
+      ],
+      "key": "A",
+      "explanation": "**Correct answer: A. Genetic counseling and germline RET testing**\n\n- **A — Correct:** Apparently sporadic MTC mein bhi germline RET pathogenic variant possible hai. Counseling aur testing patient aur family ke liye important implications clarify kar sakti hain.\n- **B — Incorrect:** Family history incomplete ho sakti hai aur new germline variant possible hai. Negative history hereditary disease completely exclude nahi karti.\n- **C — Incorrect:** BRCA1 primarily other hereditary cancer contexts se associated hai. MTC ke liye relevant germline gene RET hai.\n- **D — Incorrect:** Genetic result initial management aur family screening affect kar sakta hai. Metastasis tak assessment defer nahi karna chahiye.\n\n**Exam clue:** Germline RET evaluation is relevant even in apparent sporadic MTC.\n\n**Clinical reference:** [NCI thyroid cancer PDQ](https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq)\n\n**YouTube MCQ practice:** Individual coverage pending. See evidence register.",
+      "optionRationales": [
+        "Apparently sporadic MTC mein bhi germline RET pathogenic variant possible hai. Counseling aur testing patient aur family ke liye important implications clarify kar sakti hain.",
+        "Family history incomplete ho sakti hai aur new germline variant possible hai. Negative history hereditary disease completely exclude nahi karti.",
+        "BRCA1 primarily other hereditary cancer contexts se associated hai. MTC ke liye relevant germline gene RET hai.",
+        "Genetic result initial management aur family screening affect kar sakta hai. Metastasis tak assessment defer nahi karna chahiye."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:endocrine:medullary-anaplastic-thyroid:v1:03-2",
+      "legacyId": "03-2",
+      "stem": "Tumor sequencing in a patient with apparently sporadic medullary thyroid carcinoma detects a RET alteration. Why is a separate germline test important?",
+      "extra": "**Difficulty:** Difficult | **Priority:** 🟠 High yield | **Type:** Original practice",
+      "options": [
+        "Every tumor RET mutation proves that all first-degree relatives are carriers",
+        "Tumor sequencing already establishes germline inheritance in every case",
+        "Germline testing measures only serum calcitonin",
+        "A tumor-only mutation can be acquired, whereas germline testing addresses inherited susceptibility"
+      ],
+      "key": "D",
+      "explanation": "**Correct answer: D. A tumor-only mutation can be acquired, whereas germline testing addresses inherited susceptibility**\n\n- **A — Incorrect:** Tumor-only finding relatives ka carrier status prove nahi karti. Appropriate germline result aur family testing needed ho sakti hai.\n- **B — Incorrect:** Tumor sample aur germline sample ka purpose different hai. Tumor finding automatically hereditary result nahi hai.\n- **C — Incorrect:** Germline testing DNA variants assess karti hai, serum hormone concentration nahi. Calcitonin alag biochemical marker hai.\n- **D — Correct:** Somatic RET alteration tumor cells tak limited ho sakta hai. Germline test inherited susceptibility distinguish karne mein help karta hai aur relatives ke counseling plan ko guide karta hai.\n\n**Exam clue:** Somatic and germline RET results have different implications.\n\n**Clinical reference:** [ATA medullary carcinoma overview](https://www.thyroid.org/thyroid-health-medullary/)\n\n**YouTube MCQ practice:** Individual coverage pending. See evidence register.",
+      "optionRationales": [
+        "Tumor-only finding relatives ka carrier status prove nahi karti. Appropriate germline result aur family testing needed ho sakti hai.",
+        "Tumor sample aur germline sample ka purpose different hai. Tumor finding automatically hereditary result nahi hai.",
+        "Germline testing DNA variants assess karti hai, serum hormone concentration nahi. Calcitonin alag biochemical marker hai.",
+        "Somatic RET alteration tumor cells tak limited ho sakta hai. Germline test inherited susceptibility distinguish karne mein help karta hai aur relatives ke counseling plan ko guide karta hai."
+      ],
+      "difficulty": "difficult"
+    },
+    {
+      "id": "nursing:endocrine:medullary-anaplastic-thyroid:v1:04-3",
+      "legacyId": "04-3",
+      "stem": "An adult carries a confirmed pathogenic germline RET variant associated with MEN2A. Besides thyroid surveillance, which endocrine complication warrants calcium and parathyroid hormone assessment?",
+      "extra": "**Difficulty:** Easy | **Priority:** 🟠 High yield | **Type:** Original practice",
+      "options": [
+        "Isolated growth hormone deficiency",
+        "Primary hyperparathyroidism",
+        "Central diabetes insipidus",
+        "Secondary adrenal insufficiency due to pituitary failure"
+      ],
+      "key": "B",
+      "explanation": "**Correct answer: B. Primary hyperparathyroidism**\n\n- **A — Incorrect:** GH deficiency pituitary axis disorder hai. Given genetic syndrome mein calcium-PTH evaluation parathyroid involvement assess karti hai.\n- **B — Correct:** MEN2A mein parathyroid hyperplasia ya primary hyperparathyroidism coexist kar sakta hai. Calcium aur PTH assessment associated gland disorder identify karne mein useful hai.\n- **C — Incorrect:** Central diabetes insipidus ADH deficiency se related hai aur MEN2A ka characteristic parathyroid complication nahi hai.\n- **D — Incorrect:** Pituitary-related adrenal insufficiency MEN2A ka typical association nahi hai. MEN2A mein adrenal medulla tumors relevant hote hain.\n\n**Exam clue:** MEN2A-associated parathyroid disease requires its own assessment.\n\n**Clinical reference:** [NCI thyroid cancer PDQ](https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq)\n\n**YouTube MCQ practice:** Individual coverage pending. See evidence register.",
+      "optionRationales": [
+        "GH deficiency pituitary axis disorder hai. Given genetic syndrome mein calcium-PTH evaluation parathyroid involvement assess karti hai.",
+        "MEN2A mein parathyroid hyperplasia ya primary hyperparathyroidism coexist kar sakta hai. Calcium aur PTH assessment associated gland disorder identify karne mein useful hai.",
+        "Central diabetes insipidus ADH deficiency se related hai aur MEN2A ka characteristic parathyroid complication nahi hai.",
+        "Pituitary-related adrenal insufficiency MEN2A ka typical association nahi hai. MEN2A mein adrenal medulla tumors relevant hote hain."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "nursing:endocrine:medullary-anaplastic-thyroid:v1:05-4",
+      "legacyId": "05-4",
+      "stem": "A patient with advanced medullary thyroid carcinoma has chronic watery diarrhea and flushing despite no recent infection. What mechanism should the nurse recognize as possible?",
+      "extra": "**Difficulty:** Medium | **Priority:** 🟠 High yield | **Type:** Original practice",
+      "options": [
+        "Tumor secretion of biologically active peptides can contribute to secretory symptoms",
+        "A low thyroglobulin result directly causes osmotic diarrhea",
+        "All diarrhea in this setting proves bacterial enteritis",
+        "The symptoms establish thyroid hormone overdose without testing"
+      ],
+      "key": "A",
+      "explanation": "**Correct answer: A. Tumor secretion of biologically active peptides can contribute to secretory symptoms**\n\n- **A — Correct:** MTC neuroendocrine peptides secrete kar sakta hai jo diarrhea aur flushing contribute karte hain. Infection, medicine effects aur other causes bhi clinical assessment mein consider karo.\n- **B — Incorrect:** Thyroglobulin thyroid tissue marker hai. Low concentration diarrhea ka direct mechanism nahi hai.\n- **C — Incorrect:** Infection possible hai but every episode bacterial nahi hoti. Tumor-related secretory mechanism relevant differential hai.\n- **D — Incorrect:** Thyroid hormone excess GI symptoms cause kar sakta hai, lekin given findings se overdose prove nahi hota. Medication aur laboratory context assess karo.\n\n**Exam clue:** Recognize tumor-associated secretory diarrhea.\n\n**Clinical reference:** [ATA medullary carcinoma overview](https://www.thyroid.org/thyroid-health-medullary/)\n\n**YouTube MCQ practice:** Individual coverage pending. See evidence register.",
+      "optionRationales": [
+        "MTC neuroendocrine peptides secrete kar sakta hai jo diarrhea aur flushing contribute karte hain. Infection, medicine effects aur other causes bhi clinical assessment mein consider karo.",
+        "Thyroglobulin thyroid tissue marker hai. Low concentration diarrhea ka direct mechanism nahi hai.",
+        "Infection possible hai but every episode bacterial nahi hoti. Tumor-related secretory mechanism relevant differential hai.",
+        "Thyroid hormone excess GI symptoms cause kar sakta hai, lekin given findings se overdose prove nahi hota. Medication aur laboratory context assess karo."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:endocrine:medullary-anaplastic-thyroid:v1:06-5",
+      "legacyId": "06-5",
+      "stem": "A patient with metastatic medullary thyroid carcinoma has persistent high-volume diarrhea. Which initial nursing care plan is most appropriate while disease-specific treatment is reviewed?",
+      "extra": "**Difficulty:** Medium | **Priority:** 🟠 High yield | **Type:** Original practice",
+      "options": [
+        "Use serial calcitonin values instead of fluid-balance observations",
+        "Treat the diarrhea only by increasing levothyroxine",
+        "Quantify stool losses, assess hydration and electrolytes, and coordinate prescribed symptom control",
+        "Restrict all oral fluids until the tumor marker falls"
+      ],
+      "key": "C",
+      "explanation": "**Correct answer: C. Quantify stool losses, assess hydration and electrolytes, and coordinate prescribed symptom control**\n\n- **A — Incorrect:** Calcitonin tumor activity assessment mein useful hai, lekin acute fluid losses ka direct substitute nahi hai.\n- **B — Incorrect:** Levothyroxine diarrhea control ka disease-specific treatment nahi hai. Excess dose symptoms worsen kar sakti hai.\n- **C — Correct:** High-volume losses dehydration aur electrolyte disturbances cause kar sakte hain. Accurate stool record, intake-output aur indicated labs supportive treatment guide karte hain.\n- **D — Incorrect:** Fluid restriction substantial GI losses mein volume depletion worsen kar sakti hai. Replacement plan clinical status ke according hota hai.\n\n**Exam clue:** Secretory symptoms need active supportive care alongside oncology review.\n\n**Clinical reference:** [2015 ATA medullary carcinoma guideline](https://journals.sagepub.com/doi/full/10.1089/thy.2014.0335)\n\n**YouTube MCQ practice:** Individual coverage pending. See evidence register.",
+      "optionRationales": [
+        "Calcitonin tumor activity assessment mein useful hai, lekin acute fluid losses ka direct substitute nahi hai.",
+        "Levothyroxine diarrhea control ka disease-specific treatment nahi hai. Excess dose symptoms worsen kar sakti hai.",
+        "High-volume losses dehydration aur electrolyte disturbances cause kar sakte hain. Accurate stool record, intake-output aur indicated labs supportive treatment guide karte hain.",
+        "Fluid restriction substantial GI losses mein volume depletion worsen kar sakti hai. Replacement plan clinical status ke according hota hai."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:endocrine:medullary-anaplastic-thyroid:v1:07-6",
+      "legacyId": "07-6",
+      "stem": "A patient has isolated medullary thyroid carcinoma completely removed by total thyroidectomy. Why is conventional radioactive iodine ablation generally not part of treatment?",
+      "extra": "**Difficulty:** Easy | **Priority:** 🟠 High yield | **Type:** Original practice",
+      "options": [
+        "Calcitonin secretion is eliminated only by iodine restriction",
+        "Medullary C cells do not concentrate iodine like thyroid follicular cells",
+        "Medullary cells take up iodine more efficiently than follicular cells",
+        "Radioactive iodine is contraindicated after all thyroid operations"
+      ],
+      "key": "B",
+      "explanation": "**Correct answer: B. Medullary C cells do not concentrate iodine like thyroid follicular cells**\n\n- **A — Incorrect:** Dietary iodine restriction MTC secretion ka definitive treatment nahi hai. Tumor management aur biomarkers separately guide hote hain.\n- **B — Correct:** MTC C-cell origin se hota hai aur typical follicular-cell iodine uptake absent hota hai. Isliye conventional RAI MTC ke liye effective disease-specific treatment nahi hai.\n- **C — Incorrect:** C cells follicular thyroid iodine-handling machinery jaisa uptake generally nahi dikhati hain. Mechanism opposite hai.\n- **D — Incorrect:** Selected differentiated thyroid carcinoma mein postoperative RAI indicated ho sakti hai. Histological type treatment choice affect karti hai.\n\n**Exam clue:** Radioiodine suitability depends on tumor cell origin.\n\n**Clinical reference:** [ATA medullary carcinoma overview](https://www.thyroid.org/thyroid-health-medullary/)\n\n**YouTube MCQ practice:** Individual coverage pending. See evidence register.",
+      "optionRationales": [
+        "Dietary iodine restriction MTC secretion ka definitive treatment nahi hai. Tumor management aur biomarkers separately guide hote hain.",
+        "MTC C-cell origin se hota hai aur typical follicular-cell iodine uptake absent hota hai. Isliye conventional RAI MTC ke liye effective disease-specific treatment nahi hai.",
+        "C cells follicular thyroid iodine-handling machinery jaisa uptake generally nahi dikhati hain. Mechanism opposite hai.",
+        "Selected differentiated thyroid carcinoma mein postoperative RAI indicated ho sakti hai. Histological type treatment choice affect karti hai."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "nursing:endocrine:medullary-anaplastic-thyroid:v1:08-7",
+      "legacyId": "08-7",
+      "stem": "After total thyroidectomy for isolated medullary carcinoma, a patient asks why the levothyroxine dose is intended to maintain normal thyroid function rather than markedly suppress TSH. What is the best explanation?",
+      "extra": "**Difficulty:** Medium | **Priority:** 🟠 High yield | **Type:** Original practice",
+      "options": [
+        "Medullary carcinoma requires a persistently high TSH to prevent metastasis",
+        "All thyroid cancer types require undetectable TSH indefinitely",
+        "Levothyroxine is unnecessary after removal of the entire thyroid",
+        "Medullary carcinoma is not a TSH-dependent follicular-cell tumor, so routine cancer-related TSH suppression is not indicated"
+      ],
+      "key": "D",
+      "explanation": "**Correct answer: D. Medullary carcinoma is not a TSH-dependent follicular-cell tumor, so routine cancer-related TSH suppression is not indicated**\n\n- **A — Incorrect:** Elevated TSH insufficient thyroid hormone exposure indicate kar sakta hai. MTC prevention ka target deliberately high TSH nahi hai.\n- **B — Incorrect:** Cancer histology aur treatment response TSH goals determine karte hain. Universal suppression unnecessary cardiac aur bone risks create kar sakti hai.\n- **C — Incorrect:** Total thyroidectomy ke baad hormone replacement generally necessary hoti hai. Normal TSH target ka meaning replacement discontinue karna nahi hai.\n- **D — Correct:** MTC C cells se originate karta hai, jo follicular-derived cancer ki tarah TSH-dependent nahi hain. Replacement aim euthyroidism maintain karna hai.\n\n**Exam clue:** MTC replacement target differs from selected follicular-derived cancers.\n\n**Clinical reference:** [ATA medullary carcinoma overview](https://www.thyroid.org/thyroid-health-medullary/)\n\n**YouTube MCQ practice:** Individual coverage pending. See evidence register.",
+      "optionRationales": [
+        "Elevated TSH insufficient thyroid hormone exposure indicate kar sakta hai. MTC prevention ka target deliberately high TSH nahi hai.",
+        "Cancer histology aur treatment response TSH goals determine karte hain. Universal suppression unnecessary cardiac aur bone risks create kar sakti hai.",
+        "Total thyroidectomy ke baad hormone replacement generally necessary hoti hai. Normal TSH target ka meaning replacement discontinue karna nahi hai.",
+        "MTC C cells se originate karta hai, jo follicular-derived cancer ki tarah TSH-dependent nahi hain. Replacement aim euthyroidism maintain karna hai."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:endocrine:medullary-anaplastic-thyroid:v1:09-8",
+      "legacyId": "09-8",
+      "stem": "Three months after surgery for medullary carcinoma, the clinician requests two biochemical tumor markers. Which pair is appropriate for disease-specific follow-up?",
+      "extra": "**Difficulty:** Easy | **Priority:** 🟠 High yield | **Type:** Original practice",
+      "options": [
+        "ACTH and cortisol",
+        "Calcitonin and carcinoembryonic antigen (CEA)",
+        "Thyroglobulin and anti-thyroglobulin antibodies alone",
+        "TSH and free T4 as the only cancer recurrence markers"
+      ],
+      "key": "B",
+      "explanation": "**Correct answer: B. Calcitonin and carcinoembryonic antigen (CEA)**\n\n- **A — Incorrect:** ACTH aur cortisol adrenal axis assess karte hain. MTC-specific follow-up ke liye calcitonin aur CEA relevant hain.\n- **B — Correct:** Calcitonin C-cell tumor secretion reflect karta hai aur CEA complementary marker hai. Postoperative trends response aur possible persistent disease assess karne mein useful hain.\n- **C — Incorrect:** Tg aur TgAb mainly differentiated follicular-derived thyroid carcinoma follow-up mein useful hain. MTC ke markers different hain.\n- **D — Incorrect:** TSH aur FT4 replacement adequacy assess karte hain. Yeh MTC recurrence ka disease-specific marker pair nahi hain.\n\n**Exam clue:** Match surveillance biomarkers to the histologic tumor type.\n\n**Clinical reference:** [2015 ATA medullary carcinoma guideline](https://journals.sagepub.com/doi/full/10.1089/thy.2014.0335)\n\n**YouTube MCQ practice:** Individual coverage pending. See evidence register.",
+      "optionRationales": [
+        "ACTH aur cortisol adrenal axis assess karte hain. MTC-specific follow-up ke liye calcitonin aur CEA relevant hain.",
+        "Calcitonin C-cell tumor secretion reflect karta hai aur CEA complementary marker hai. Postoperative trends response aur possible persistent disease assess karne mein useful hain.",
+        "Tg aur TgAb mainly differentiated follicular-derived thyroid carcinoma follow-up mein useful hain. MTC ke markers different hain.",
+        "TSH aur FT4 replacement adequacy assess karte hain. Yeh MTC recurrence ka disease-specific marker pair nahi hain."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "nursing:endocrine:medullary-anaplastic-thyroid:v1:10-9",
+      "legacyId": "10-9",
+      "stem": "During medullary thyroid carcinoma follow-up, the laboratory changes its calcitonin assay method. Why should the nurse record this change before comparing serial values?",
+      "extra": "**Difficulty:** Difficult | **Priority:** 🟠 High yield | **Type:** Original practice",
+      "options": [
+        "Every assay necessarily produces identical numerical values",
+        "A change of assay establishes tumor progression by itself",
+        "Calcitonin measurements no longer matter once a laboratory changes its method",
+        "Between-assay variability can affect apparent trends, so comparable assay results are preferable"
+      ],
+      "key": "D",
+      "explanation": "**Correct answer: D. Between-assay variability can affect apparent trends, so comparable assay results are preferable**\n\n- **A — Incorrect:** Different assays ke results exactly identical hona guaranteed nahi hai. Interpretation mein method context consider hota hai.\n- **B — Incorrect:** Assay change se apparent result shift ho sakta hai without true progression. Clinical evaluation and comparable trends needed hain.\n- **C — Incorrect:** Calcitonin ka disease-specific relevance continue rehta hai. Method change ko manage karke monitoring useful reh sakti hai.\n- **D — Correct:** Calcitonin assay platforms mein numerical variability possible hai. Same method ke serial results trend interpretation improve karte hain, aur lab change document karna important hai.\n\n**Exam clue:** Preserve assay comparability in marker surveillance.\n\n**Clinical reference:** [2015 ATA medullary carcinoma guideline](https://journals.sagepub.com/doi/full/10.1089/thy.2014.0335)\n\n**YouTube MCQ practice:** Individual coverage pending. See evidence register.",
+      "optionRationales": [
+        "Different assays ke results exactly identical hona guaranteed nahi hai. Interpretation mein method context consider hota hai.",
+        "Assay change se apparent result shift ho sakta hai without true progression. Clinical evaluation and comparable trends needed hain.",
+        "Calcitonin ka disease-specific relevance continue rehta hai. Method change ko manage karke monitoring useful reh sakti hai.",
+        "Calcitonin assay platforms mein numerical variability possible hai. Same method ke serial results trend interpretation improve karte hain, aur lab change document karna important hai."
+      ],
+      "difficulty": "difficult"
+    },
+    {
+      "id": "nursing:endocrine:medullary-anaplastic-thyroid:v1:11-10",
+      "legacyId": "11-10",
+      "stem": "A patient with persistent medullary thyroid carcinoma has serially increasing calcitonin and CEA concentrations. Why may the clinician calculate marker doubling times rather than interpret one concentration alone?",
+      "extra": "**Difficulty:** Difficult | **Priority:** 🟠 High yield | **Type:** Original practice",
+      "options": [
+        "The rate of change can provide prognostic information about disease progression",
+        "Doubling time measures thyroid hormone replacement adherence directly",
+        "A single marker value always determines the exact growth rate",
+        "Longer doubling time necessarily indicates more rapid progression"
+      ],
+      "key": "A",
+      "explanation": "**Correct answer: A. The rate of change can provide prognostic information about disease progression**\n\n- **A — Correct:** Marker kinetics disease behavior ke baare mein information deti hain. Serial comparable values se doubling time estimate karna specialist ko progression risk assess karne mein help karta hai.\n- **B — Incorrect:** Replacement adherence TSH aur clinical history se assess hoti hai. Tumor marker doubling time ka purpose different hai.\n- **C — Incorrect:** Growth rate calculate karne ke liye time-separated measurements needed hain. Ek value kinetics establish nahi karti.\n- **D — Incorrect:** Shorter doubling time generally more rapid rise indicate karta hai. Longer doubling time slower rise suggest kar sakta hai.\n\n**Exam clue:** Marker kinetics supplement structural and clinical assessment.\n\n**Clinical reference:** [2015 ATA medullary carcinoma guideline](https://journals.sagepub.com/doi/full/10.1089/thy.2014.0335)\n\n**YouTube MCQ practice:** Individual coverage pending. See evidence register.",
+      "optionRationales": [
+        "Marker kinetics disease behavior ke baare mein information deti hain. Serial comparable values se doubling time estimate karna specialist ko progression risk assess karne mein help karta hai.",
+        "Replacement adherence TSH aur clinical history se assess hoti hai. Tumor marker doubling time ka purpose different hai.",
+        "Growth rate calculate karne ke liye time-separated measurements needed hain. Ek value kinetics establish nahi karti.",
+        "Shorter doubling time generally more rapid rise indicate karta hai. Longer doubling time slower rise suggest kar sakta hai."
+      ],
+      "difficulty": "difficult"
+    },
+    {
+      "id": "nursing:endocrine:medullary-anaplastic-thyroid:v1:12-11",
+      "legacyId": "12-11",
+      "stem": "A patient with previously treated medullary carcinoma has detectable tumor markers but repeated imaging shows no structural disease and the patient is clinically stable. Which principle should guide the treatment discussion?",
+      "extra": "**Difficulty:** Difficult | **Priority:** 🟠 High yield | **Type:** Original practice",
+      "options": [
+        "Stop follow-up because imaging is negative",
+        "Repeat total thyroidectomy even though there is no localized target",
+        "Continue appropriate surveillance rather than start systemic treatment solely because the markers are detectable",
+        "Begin systemic therapy automatically for any detectable calcitonin regardless of disease burden"
+      ],
+      "key": "C",
+      "explanation": "**Correct answer: C. Continue appropriate surveillance rather than start systemic treatment solely because the markers are detectable**\n\n- **A — Incorrect:** Negative imaging reassuring ho sakti hai, but detectable markers ongoing follow-up justify kar sakte hain.\n- **B — Incorrect:** Repeat surgery requires an appropriate structural target aur surgical benefit assessment. Marker alone blind reoperation justify nahi karta.\n- **C — Correct:** Biochemical abnormality alone systemic therapy ka automatic indication nahi hai. Marker kinetics, imaging aur clinical progression assess karke appropriate surveillance ya intervention choose hoti hai.\n- **D — Incorrect:** Systemic medicines significant toxicity cause kar sakti hain. Structural progression, symptoms aur individualized benefit-risk important hain.\n\n**Exam clue:** Avoid treating a biochemical marker alone with unnecessary systemic therapy.\n\n**Clinical reference:** [2015 ATA medullary carcinoma guideline](https://journals.sagepub.com/doi/full/10.1089/thy.2014.0335)\n\n**YouTube MCQ practice:** Individual coverage pending. See evidence register.",
+      "optionRationales": [
+        "Negative imaging reassuring ho sakti hai, but detectable markers ongoing follow-up justify kar sakte hain.",
+        "Repeat surgery requires an appropriate structural target aur surgical benefit assessment. Marker alone blind reoperation justify nahi karta.",
+        "Biochemical abnormality alone systemic therapy ka automatic indication nahi hai. Marker kinetics, imaging aur clinical progression assess karke appropriate surveillance ya intervention choose hoti hai.",
+        "Systemic medicines significant toxicity cause kar sakti hain. Structural progression, symptoms aur individualized benefit-risk important hain."
+      ],
+      "difficulty": "difficult"
+    },
+    {
+      "id": "nursing:endocrine:medullary-anaplastic-thyroid:v1:13-12",
+      "legacyId": "13-12",
+      "stem": "A patient with advanced RET-mutated medullary thyroid carcinoma is being assessed for a selective RET inhibitor. Which feature is essential for the disease-specific rationale?",
+      "extra": "**Difficulty:** Difficult | **Priority:** 🟠 High yield | **Type:** Original practice",
+      "options": [
+        "A high TSH alone without evidence of a RET alteration",
+        "A positive TPO antibody as the sole molecular selection marker",
+        "A low serum sodium level as proof of RET inhibitor sensitivity",
+        "A relevant actionable RET alteration and a clinical indication for systemic treatment"
+      ],
+      "key": "D",
+      "explanation": "**Correct answer: D. A relevant actionable RET alteration and a clinical indication for systemic treatment**\n\n- **A — Incorrect:** TSH hormone replacement context se related hai. High TSH RET molecular target establish nahi karta.\n- **B — Incorrect:** TPO antibodies autoimmune thyroid disease ka marker hain. RET-directed oncology therapy select karne ke liye appropriate molecular testing required hai.\n- **C — Incorrect:** Serum sodium metabolic parameter hai. RET drug sensitivity ka validated sole marker nahi hai.\n- **D — Correct:** Selective RET inhibitors relevant RET signaling target karte hain. Molecular finding aur progressive or symptomatic disease ka clinical context treatment suitability guide karte hain.\n\n**Exam clue:** Targeted therapy requires both molecular and clinical eligibility.\n\n**Clinical reference:** [2026 ASCO systemic thyroid cancer guideline](https://ascopubs.org/doi/10.1200/JCO-26-00235)\n\n**YouTube MCQ practice:** Individual coverage pending. See evidence register.",
+      "optionRationales": [
+        "TSH hormone replacement context se related hai. High TSH RET molecular target establish nahi karta.",
+        "TPO antibodies autoimmune thyroid disease ka marker hain. RET-directed oncology therapy select karne ke liye appropriate molecular testing required hai.",
+        "Serum sodium metabolic parameter hai. RET drug sensitivity ka validated sole marker nahi hai.",
+        "Selective RET inhibitors relevant RET signaling target karte hain. Molecular finding aur progressive or symptomatic disease ka clinical context treatment suitability guide karte hain."
+      ],
+      "difficulty": "difficult"
+    },
+    {
+      "id": "nursing:endocrine:medullary-anaplastic-thyroid:v1:14-13",
+      "legacyId": "14-13",
+      "stem": "An older patient with rapidly enlarging thyroid mass and suspected anaplastic carcinoma is awaiting tissue confirmation. What distinguishes the coordination priority from that of an uncomplicated low-risk thyroid nodule?",
+      "extra": "**Difficulty:** Medium | **Priority:** 🟠 High yield | **Type:** Original practice",
+      "options": [
+        "Elective follow-up determined only by nodule diameter",
+        "Expedited specialist tissue diagnosis and concurrent airway and staging assessment because progression can be rapid",
+        "Routine reassessment after several months without evaluating new local symptoms",
+        "Observation until thyroid function becomes abnormal"
+      ],
+      "key": "B",
+      "explanation": "**Correct answer: B. Expedited specialist tissue diagnosis and concurrent airway and staging assessment because progression can be rapid**\n\n- **A — Incorrect:** Diameter useful finding hai but growth, invasion aur clinical status also matter karte hain.\n- **B — Correct:** Anaplastic carcinoma aggressively progress kar sakta hai. Early tissue confirmation aur parallel airway/staging assessment treatment options preserve karne mein important hain.\n- **C — Incorrect:** Several-month delay rapidly progressive disease mein unsafe ho sakti hai. Prompt specialist pathway needed hai.\n- **D — Incorrect:** Normal hormone tests aggressive structural malignancy exclude nahi karte. Thyroid function ka abnormal hona required nahi hai.\n\n**Exam clue:** Suspected anaplastic disease requires expedited coordinated assessment.\n\n**Clinical reference:** [2021 ATA anaplastic carcinoma guideline](https://journals.sagepub.com/doi/full/10.1089/thy.2020.0944)\n\n**YouTube MCQ practice:** Individual coverage pending. See evidence register.",
+      "optionRationales": [
+        "Diameter useful finding hai but growth, invasion aur clinical status also matter karte hain.",
+        "Anaplastic carcinoma aggressively progress kar sakta hai. Early tissue confirmation aur parallel airway/staging assessment treatment options preserve karne mein important hain.",
+        "Several-month delay rapidly progressive disease mein unsafe ho sakti hai. Prompt specialist pathway needed hai.",
+        "Normal hormone tests aggressive structural malignancy exclude nahi karte. Thyroid function ka abnormal hona required nahi hai."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:endocrine:medullary-anaplastic-thyroid:v1:15-14",
+      "legacyId": "15-14",
+      "stem": "A biopsy is suspicious for anaplastic thyroid carcinoma but expert pathology requires additional tissue for immunohistochemistry and molecular testing. Which nursing coordination is appropriate?",
+      "extra": "**Difficulty:** Difficult | **Priority:** 🟠 High yield | **Type:** Original practice",
+      "options": [
+        "Use serum TSH alone to differentiate all aggressive neck malignancies",
+        "Send the entire specimen for a single test without checking pathology requirements",
+        "Facilitate timely specialist-directed tissue acquisition and handling for both diagnostic and actionable molecular evaluation",
+        "Delay tissue acquisition until symptoms become severe"
+      ],
+      "key": "C",
+      "explanation": "**Correct answer: C. Facilitate timely specialist-directed tissue acquisition and handling for both diagnostic and actionable molecular evaluation**\n\n- **A — Incorrect:** TSH thyroid axis marker hai, histological diagnosis establish nahi karta. Tissue characterization required ho sakti hai.\n- **B — Incorrect:** Different diagnostic aur molecular tests ke specimen needs differ kar sakte hain. Lab se requirements clarify karna safer hai.\n- **C — Correct:** ATC aur other aggressive neck malignancies differentiate karne ke liye adequate tissue needed ho sakta hai. Pathology aur molecular lab instructions coordinate karke useful sample preserve karo.\n- **D — Incorrect:** Diagnostic delay rapidly progressive condition mein treatment decision affect kar sakta hai. Timely coordination important hai.\n\n**Exam clue:** Coordinate adequate tissue for diagnosis and molecular decision-making.\n\n**Clinical reference:** [2021 ATA anaplastic carcinoma guideline](https://journals.sagepub.com/doi/full/10.1089/thy.2020.0944)\n\n**YouTube MCQ practice:** Individual coverage pending. See evidence register.",
+      "optionRationales": [
+        "TSH thyroid axis marker hai, histological diagnosis establish nahi karta. Tissue characterization required ho sakti hai.",
+        "Different diagnostic aur molecular tests ke specimen needs differ kar sakte hain. Lab se requirements clarify karna safer hai.",
+        "ATC aur other aggressive neck malignancies differentiate karne ke liye adequate tissue needed ho sakta hai. Pathology aur molecular lab instructions coordinate karke useful sample preserve karo.",
+        "Diagnostic delay rapidly progressive condition mein treatment decision affect kar sakta hai. Timely coordination important hai."
+      ],
+      "difficulty": "difficult"
+    },
+    {
+      "id": "nursing:endocrine:medullary-anaplastic-thyroid:v1:16-15",
+      "legacyId": "16-15",
+      "stem": "An adult has newly confirmed anaplastic thyroid carcinoma. Which specific molecular result should be expedited because it may immediately influence treatment choice?",
+      "extra": "**Difficulty:** Medium | **Priority:** 🟠 High yield | **Type:** Original practice",
+      "options": [
+        "BRAF V600E mutation status",
+        "Blood group antigen status",
+        "HLA typing as a universal sole treatment marker",
+        "Germline CYP21A2 carrier status"
+      ],
+      "key": "A",
+      "explanation": "**Correct answer: A. BRAF V600E mutation status**\n\n- **A — Correct:** ATC mein BRAF V600E actionable mutation ho sakta hai. Rapid assessment selected BRAF-targeted therapy options identify karne mein help karti hai.\n- **B — Incorrect:** Blood group transfusion planning mein useful hai, tumor-targeted therapy selection ka marker nahi hai.\n- **C — Incorrect:** HLA typing selected clinical contexts mein useful ho sakti hai but ATC ke liye universal immediate molecular selection test nahi hai.\n- **D — Incorrect:** CYP21A2 inherited adrenal enzyme disorder se related hai. ATC treatment selection ka primary actionable result nahi hai.\n\n**Exam clue:** Expedite BRAF V600E testing in suspected or confirmed ATC.\n\n**Clinical reference:** [2021 ATA anaplastic carcinoma guideline](https://journals.sagepub.com/doi/full/10.1089/thy.2020.0944)\n\n**YouTube MCQ practice:** Individual coverage pending. See evidence register.",
+      "optionRationales": [
+        "ATC mein BRAF V600E actionable mutation ho sakta hai. Rapid assessment selected BRAF-targeted therapy options identify karne mein help karti hai.",
+        "Blood group transfusion planning mein useful hai, tumor-targeted therapy selection ka marker nahi hai.",
+        "HLA typing selected clinical contexts mein useful ho sakti hai but ATC ke liye universal immediate molecular selection test nahi hai.",
+        "CYP21A2 inherited adrenal enzyme disorder se related hai. ATC treatment selection ka primary actionable result nahi hai."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:endocrine:medullary-anaplastic-thyroid:v1:17-16",
+      "legacyId": "17-16",
+      "stem": "A patient with unresectable BRAF V600E-mutated anaplastic thyroid carcinoma is prescribed combined BRAF and MEK pathway inhibition. Which treatment rationale is accurate?",
+      "extra": "**Difficulty:** Difficult | **Priority:** 🟠 High yield | **Type:** Original practice",
+      "options": [
+        "Targeting the altered MAPK signaling pathway can achieve tumor response in suitable patients",
+        "The medicines replace thyroid hormone directly",
+        "The combination is selected solely because calcitonin is elevated",
+        "The regimen is a form of conventional radioactive iodine ablation"
+      ],
+      "key": "A",
+      "explanation": "**Correct answer: A. Targeting the altered MAPK signaling pathway can achieve tumor response in suitable patients**\n\n- **A — Correct:** BRAF mutation MAPK signaling drive kar sakti hai. BRAF aur MEK inhibition pathway ko target karke selected patients mein tumor response achieve kar sakti hai.\n- **B — Incorrect:** Targeted inhibitors hormone replacement medicines nahi hain. Thyroid replacement need separate evaluate hoti hai.\n- **C — Incorrect:** Calcitonin MTC marker hai. Given ATC targeted treatment BRAF molecular status se linked hai.\n- **D — Incorrect:** BRAF aur MEK inhibitors systemic targeted drugs hain, radionuclide ablation nahi hain.\n\n**Exam clue:** BRAF/MEK therapy targets an actionable signaling pathway.\n\n**Clinical reference:** [2026 ASCO systemic thyroid cancer guideline](https://ascopubs.org/doi/10.1200/JCO-26-00235)\n\n**YouTube MCQ practice:** Individual coverage pending. See evidence register.",
+      "optionRationales": [
+        "BRAF mutation MAPK signaling drive kar sakti hai. BRAF aur MEK inhibition pathway ko target karke selected patients mein tumor response achieve kar sakti hai.",
+        "Targeted inhibitors hormone replacement medicines nahi hain. Thyroid replacement need separate evaluate hoti hai.",
+        "Calcitonin MTC marker hai. Given ATC targeted treatment BRAF molecular status se linked hai.",
+        "BRAF aur MEK inhibitors systemic targeted drugs hain, radionuclide ablation nahi hain."
+      ],
+      "difficulty": "difficult"
+    },
+    {
+      "id": "nursing:endocrine:medullary-anaplastic-thyroid:v1:18-17",
+      "legacyId": "18-17",
+      "stem": "A patient with initially unresectable anaplastic carcinoma has substantial radiographic response to prescribed targeted therapy. Which next multidisciplinary assessment is reasonable?",
+      "extra": "**Difficulty:** Difficult | **Priority:** 🟠 High yield | **Type:** Original practice",
+      "options": [
+        "Stop all imaging immediately once symptoms improve",
+        "Perform surgery automatically without reviewing residual disease or operative risk",
+        "Reassess whether the tumor has become surgically resectable and whether surgery fits the patient's treatment goals",
+        "Rule out surgery permanently because the first imaging showed unresectable disease"
+      ],
+      "key": "C",
+      "explanation": "**Correct answer: C. Reassess whether the tumor has become surgically resectable and whether surgery fits the patient's treatment goals**\n\n- **A — Incorrect:** Symptoms improve hone ke bawajood anatomical response aur residual disease assess karna important hai.\n- **B — Incorrect:** Response alone automatic operation indication nahi hai. Surgical safety aur clinical benefit review required hai.\n- **C — Correct:** Response ke baad tumor anatomy aur surgical feasibility change ho sakti hai. Multidisciplinary team residual disease, operative risk aur patient goals reassess kar sakti hai.\n- **D — Incorrect:** Initial unresectability permanent hona guaranteed nahi hai. Effective therapy selected cases mein surgical options change kar sakti hai.\n\n**Exam clue:** Resectability can change after treatment response.\n\n**Clinical reference:** [2021 ATA anaplastic carcinoma guideline](https://journals.sagepub.com/doi/full/10.1089/thy.2020.0944)\n\n**YouTube MCQ practice:** Individual coverage pending. See evidence register.",
+      "optionRationales": [
+        "Symptoms improve hone ke bawajood anatomical response aur residual disease assess karna important hai.",
+        "Response alone automatic operation indication nahi hai. Surgical safety aur clinical benefit review required hai.",
+        "Response ke baad tumor anatomy aur surgical feasibility change ho sakti hai. Multidisciplinary team residual disease, operative risk aur patient goals reassess kar sakti hai.",
+        "Initial unresectability permanent hona guaranteed nahi hai. Effective therapy selected cases mein surgical options change kar sakti hai."
+      ],
+      "difficulty": "difficult"
+    },
+    {
+      "id": "nursing:endocrine:medullary-anaplastic-thyroid:v1:19-18",
+      "legacyId": "19-18",
+      "stem": "A patient with anaplastic thyroid carcinoma currently has a stable airway but is being considered for preventive tracheostomy solely because of the diagnosis. Which principle is appropriate?",
+      "extra": "**Difficulty:** Difficult | **Priority:** 🟠 High yield | **Type:** Original practice",
+      "options": [
+        "Every ATC patient must receive a tracheostomy immediately regardless of airway status",
+        "Tracheostomy removes the entire thyroid tumor and therefore cures ATC",
+        "Stable airway means airway reassessment is never required",
+        "Tracheostomy decisions should reflect actual or impending airway compromise, anatomy, expected benefits and patient goals rather than routine placement"
+      ],
+      "key": "D",
+      "explanation": "**Correct answer: D. Tracheostomy decisions should reflect actual or impending airway compromise, anatomy, expected benefits and patient goals rather than routine placement**\n\n- **A — Incorrect:** Universal immediate placement significant burden aur complications cause kar sakti hai. Individualized airway planning needed hai.\n- **B — Incorrect:** Tracheostomy airway access create karti hai, thyroid cancer removal ya cure nahi hai.\n- **C — Incorrect:** Rapid tumor progression airway status change kar sakti hai. Stable patient ko bhi appropriate monitoring aur escalation plan chahiye.\n- **D — Correct:** ATC mein airway risk important hai, but routine preventive tracheostomy har stable patient ke liye recommended nahi hai. Specialist current anatomy, obstruction risk aur goals assess karta hai.\n\n**Exam clue:** Airway intervention is individualized, not automatic from diagnosis alone.\n\n**Clinical reference:** [2021 ATA anaplastic carcinoma guideline](https://journals.sagepub.com/doi/full/10.1089/thy.2020.0944)\n\n**YouTube MCQ practice:** Individual coverage pending. See evidence register.",
+      "optionRationales": [
+        "Universal immediate placement significant burden aur complications cause kar sakti hai. Individualized airway planning needed hai.",
+        "Tracheostomy airway access create karti hai, thyroid cancer removal ya cure nahi hai.",
+        "Rapid tumor progression airway status change kar sakti hai. Stable patient ko bhi appropriate monitoring aur escalation plan chahiye.",
+        "ATC mein airway risk important hai, but routine preventive tracheostomy har stable patient ke liye recommended nahi hai. Specialist current anatomy, obstruction risk aur goals assess karta hai."
+      ],
+      "difficulty": "difficult"
+    },
+    {
+      "id": "nursing:endocrine:medullary-anaplastic-thyroid:v1:20-19",
+      "legacyId": "20-19",
+      "stem": "Under AJCC eighth-edition staging, an adult has anaplastic thyroid carcinoma confined to the thyroid, without regional nodal involvement or distant metastasis. Which stage applies?",
+      "extra": "**Difficulty:** Medium | **Priority:** 🟠 High yield | **Type:** Original practice",
+      "options": [
+        "Stage IVC",
+        "Stage IVA",
+        "Stage I",
+        "Stage IVB"
+      ],
+      "key": "B",
+      "explanation": "**Correct answer: B. Stage IVA**\n\n- **A — Incorrect:** Stage IVC distant metastatic disease ko represent karta hai. Is case mein M0 diya hai.\n- **B — Correct:** AJCC eighth edition mein anaplastic thyroid carcinoma ke sabhi cases stage IV category mein aate hain. Thyroid-confined, node-negative aur metastasis-negative disease stage IVA hai.\n- **C — Incorrect:** Stage I differentiated thyroid carcinoma ke selected cases mein ho sakta hai, lekin anaplastic histology mein AJCC eighth edition ka stage I nahi hota.\n- **D — Incorrect:** Stage IVB mein regional nodal involvement aur/or extrathyroidal extension ke patterns aate hain, distant metastasis ke bina. Is case mein dono absent hain.\n\n**Exam clue:** Anaplastic carcinoma: AJCC eighth edition stage IVA when confined, N0 M0.\n\n**Clinical reference:** [2021 ATA anaplastic thyroid cancer guideline](https://journals.sagepub.com/doi/full/10.1089/thy.2020.0944)\n\n**YouTube MCQ practice:** Individual item coverage pending. See evidence register.",
+      "optionRationales": [
+        "Stage IVC distant metastatic disease ko represent karta hai. Is case mein M0 diya hai.",
+        "AJCC eighth edition mein anaplastic thyroid carcinoma ke sabhi cases stage IV category mein aate hain. Thyroid-confined, node-negative aur metastasis-negative disease stage IVA hai.",
+        "Stage I differentiated thyroid carcinoma ke selected cases mein ho sakta hai, lekin anaplastic histology mein AJCC eighth edition ka stage I nahi hota.",
+        "Stage IVB mein regional nodal involvement aur/or extrathyroidal extension ke patterns aate hain, distant metastasis ke bina. Is case mein dono absent hain."
+      ],
+      "difficulty": "medium"
+    }
+  ]
+}

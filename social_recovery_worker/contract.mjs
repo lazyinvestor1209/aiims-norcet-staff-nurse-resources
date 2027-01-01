@@ -1,24 +1,24 @@
-// Reviewed recovery contract v2: exact selected ledger/auth/key functions and
+// Reviewed recovery contract v3: exact selected ledger/auth/key functions and
 // ordered write-ahead markers, NOT whole content generation or renderer files.
-export const CONTRACT_VERSION=2;
+export const CONTRACT_VERSION=3;
 export const CONTRACTS=Object.freeze({
   "social_carousel/publisher.py": {
     blocks:["slot_for","existing_slot","test_confirmed","fresh_state","State",
       "LEGACY_VERIFIED_CAROUSELS","unresolved_publication","authorized_carousel",
       "required_nursing_user_id","connected_meta","verify_nursing_account","Meta.verify"],
-    constants:['BRANCH="sarkaripe-social-publisher-state"','CRONS={"30 0 * * *":6,"30 7 * * *":13,"30 12 * * *":18}'],
+    constants:['BRANCH="sarkaripe-social-publisher-state"','CRONS={"30 1 * * *":7,"30 7 * * *":13}','LEGACY_CRONS={"30 0 * * *":6,"30 7 * * *":13,"30 12 * * *":18}','THREE_REEL_CRONS={"30 4 * * *":10}'],
     markers:['occupied=existing_slot(state.data,slot)','state.data["slots"][slot]=entry',
       'state.save("Reserve "+slot+" before sending media")','entry.update(status="publishing",creation_id=container,media_ref=hosted.ref)',
       'state.save("Record " + slot + " publish intent")','media_id=meta.publish(user,container)'],
-    digest:"f1dd0fb19d85393256c4a0993126a6ac77837acc60aef489414772e71f1aef4d"
+    digest:"852599c1f24904e1b6018edc472f93d7b3e60bd05921d8b1b31d666766c0e125"
   },
   "social_carousel/daily_reel_publisher.py": {
     blocks:["reel_bootstrap_confirmed","paired_parent","require_trigger","paused"],
     constants:['PRIOR_TEST="reel-test-2026-12-28"'],
-    markers:['existing=state.data["slots"].get(trigger.slot)','state.data["slots"][trigger.slot]=entry',
+    markers:['existing_key=existing_slot(state.data,trigger.slot)','existing=state.data["slots"].get(existing_key) if existing_key is not None else None','state.data["slots"][trigger.slot]=entry',
       'state.save("Reserve fresh daily Reel "+trigger.slot)','entry.update(status="publishing",creation_id=container)',
       'state.save("Record daily Reel publish intent "+trigger.slot)','media_id=meta.publish(user,container)'],
-    digest:"d6581645b44bf2352590d3b0484f1468264cbefbf5887e3d8c14c89466f1b1f2"
+    digest:"b713ba946f1a719154e88ff25ce78565bb14827c83ff1462fc27745d70adc029"
   },
   "social_exams/publish.py": {
     blocks:["slot_for","authorize","authorize_owner","fresh","known_manual_failure","validate_state","State",
@@ -27,22 +27,23 @@ export const CONTRACTS=Object.freeze({
     markers:['if slot in state.data["slots"] or (not manual and slot.endswith("00") and slot[:-2]+"30" in state.data["slots"]):',
       'state.data["slots"][slot]=entry','state.save("Reserve Exams slot "+slot)','entry.update(status="publishing",creation_id=container)',
       'state.save("Record Exams publish intent "+slot)','mid=api.publish(user,container)'],
-    digest:"93522b821dd8124879626844143e26a4b3bc671e2400ee0056dc61f87ded5e5d"
+    digest:"7245826b234e13f68fb9077ad7c740736ddbde5eadf13cbd57f33af85c88b459"
   },
   "social_carousel/nursing_brand.py": {
     blocks:["confirmed_username","bind_verified_username"],
     constants:['ACCOUNT_ID = "17841425951616122"','LEGACY_USERNAME = "sarkaripe.nursing"','NEW_USERNAME = "justmockai.nursing"','ALLOWED_USERNAMES = frozenset((LEGACY_USERNAME, NEW_USERNAME))'],
-    markers:[],digest:"916959782fe2ed4352e150189484ad23fa663eeb812c3e1ea170bfa4ea1eeb9c"
+    markers:[],digest:"01e8ad04f8d6e25681ba5990985b88874b363db38fc6a9ff6539bae9261f0799"
   },
   "social_exams/branding.py": {
     blocks:["permitted_username"],
     constants:['EXACT_EXAMS_ID="17841476010893269"','LEGACY_ACCOUNT="sarkaripe.exams"','RENAMED_ACCOUNT="justmockai.exams"'],
-    markers:[],digest:"7c41c821a0725fde8adb556d2a4262ed3ffedba575f0f5da660d35a79a13e660"
+    markers:[],digest:"05a0504b7dac16aafe88156d3354ccd5fce444dcc1631feec42d57712d422f0e"
   },
-  "social_exams/bank.py": {blocks:[],constants:['CRONS={"30 0 * * *":6,"30 4 * * *":10,"30 8 * * *":14,"30 12 * * *":18}'],markers:[],digest:"04d700289b4f25a2295d6b9d7be39cfb2b7cde295dc86e83b427e5645b3dbad3"}
+  "social_carousel/schedule_profile.py": {blocks:["carousel_hours","reel_hours","reel_kind","requires_pair","delivery_minutes","nominal_aliases"],constants:['SCHEDULE_CUTOVER=dt.date(2026,12,31)','LEGACY_CAROUSEL_HOURS=(6,13,18)','CAROUSEL_HOURS=(7,13)','LEGACY_REEL_HOURS=(7,20,22)','REEL_HOURS=(6,18,20,22)','THREE_REELS_CUTOVER=dt.date(2027,1,1)','THREE_REEL_CAROUSEL_HOURS=(10,)','THREE_REEL_HOURS=(6,16,20)'],markers:[],digest:"a24e7a09ef3764b99286c6ca831013cb13170a79645e029c47e72c8f03d5f905"},
+  "social_exams/bank.py": {blocks:["slots_for"],constants:['SCHEDULE_CUTOVER=Date(2026,12,31)','SLOTS={6:"carousel",10:"concept_reel",14:"carousel",18:"mcq_reel"}','NEW_SLOTS={6:"mcq_reel",10:"carousel",14:"carousel",18:"mcq_reel",20:"mcq_reel",22:"concept_reel"}','THREE_REELS_CUTOVER=Date(2027,1,1)','THREE_REEL_SLOTS={6:"mcq_reel",10:"carousel",16:"mcq_reel",20:"concept_reel"}','CRONS={"30 0 * * *":6,"30 4 * * *":10,"30 8 * * *":14,"30 10 * * *":16,"30 12 * * *":18,"30 14 * * *":20,"30 16 * * *":22}'],markers:[],digest:"38df308e5c0cbcb8bcaab0f5603ee01d541bbf46dfda6b7721186db201b6337a"}
 });
 export const contractPaths=account=>account==="nursing"?
-  ["social_carousel/publisher.py","social_carousel/daily_reel_publisher.py","social_carousel/nursing_brand.py"]:
+  ["social_carousel/publisher.py","social_carousel/daily_reel_publisher.py","social_carousel/nursing_brand.py","social_carousel/schedule_profile.py"]:
   ["social_exams/publish.py","social_exams/bank.py","social_exams/branding.py"];
 export function contractText(path,source){
   const contract=CONTRACTS[path];

@@ -161,8 +161,8 @@ const {noteVideoId,noteVideoTarget}=require('./progress.js');
 assert.equal(noteVideoId('https://youtu.be/kSAEfbEuA_8?t=23'),'kSAEfbEuA_8');
 assert.equal(noteVideoId('https://www.youtube.com/shorts/kSAEfbEuA_8'),'kSAEfbEuA_8');
 assert.equal(noteVideoId('https://youtube.com.evil.example/watch?v=kSAEfbEuA_8'),null);
-assert.equal(noteVideoTarget(shortRecall,'Nursing-Foundations'),'./?doc=Chapters%2FNursing-Foundations%2FPrevious-Year-Questions%2F#reader-video-kSAEfbEuA_8');
-assert.equal(noteVideoTarget({...shortRecall,kind:'mcq'},'Nursing-Foundations'),'./?doc=Chapters%2FNursing-Foundations%2FMCQs%2F#reader-video-kSAEfbEuA_8');
+assert.equal(noteVideoTarget(shortRecall,'Nursing-Foundations'),require('./study-routes.js').nativeHref('Chapters/Nursing-Foundations/Previous-Year-Questions/','#reader-video-kSAEfbEuA_8'));
+assert.equal(noteVideoTarget({...shortRecall,kind:'mcq'},'Nursing-Foundations'),require('./study-routes.js').nativeHref('Chapters/Nursing-Foundations/MCQs/','#reader-video-kSAEfbEuA_8'));
 assert.equal(noteVideoTarget({...shortRecall,kind:'theory'},'Nursing-Foundations'),'#reader-video-kSAEfbEuA_8');
 assert.equal(noteVideoTarget({id:'invalid',kind:'mcq'},'Nursing-Foundations'),null);
 
@@ -193,3 +193,105 @@ assert.equal(videoCreatorLabel({id:"U83QqnRFuq8"}),"Adda247 Nursing");assert.equ
 assert.equal(videoCreatorLabel({id:"9u34GUxB5cc"}),"Adda247 Nursing");assert.equal(videoProviderBadge({id:"9u34GUxB5cc"}),"Adda247 Nursing");
 assert.equal(videoCreatorLabel({id:"4ngvErUP9a0"}),"Iram fatima");assert.equal(videoProviderBadge({id:"4ngvErUP9a0"}),"");
 assert.equal(videoCreatorLabel({id:"hTBOsskvCSc"}),"Nursing Wallah");assert.equal(videoProviderBadge({id:"hTBOsskvCSc"}),"Nursing Wallah");
+
+// Returning-user refreshes share exactly one synchronous snapshot; detached and ordinary callbacks do not read it.
+{
+ const {refreshProgressEntries}=require('./progress.js');
+ const entries=new Map();let reads=0,ordinary=0,source={marks:{},routine:{banks:{[p]:{questions:{a:{}}}}}},seen=[];
+ const read=()=>{reads++;return JSON.parse(JSON.stringify(source))};
+ for(let i=0;i<240;i++)entries.set({isConnected:true},{usesSnapshot:true,fn:snap=>seen.push([snap,completionState({path:p,slots:2,scoreable:2,questionKeys:['a','b']},snap.marks,snap.routine).checked])});
+ entries.set({isConnected:true},{usesSnapshot:false,fn:(...args)=>{assert.equal(args.length,0);ordinary++}});
+ const removed={isConnected:false};entries.set(removed,{usesSnapshot:true,fn:()=>assert.fail('Detached callback invoked')});
+ refreshProgressEntries(entries,read);assert.equal(reads,1);assert.equal(ordinary,1);assert.equal(entries.has(removed),false);assert.equal(seen.length,240);assert(seen.every(([snap,checked])=>snap===seen[0][0]&&checked===1));
+ const first=seen[0][0];source.routine.banks[p].questions.b={};source.marks[p]={slots:2};seen=[];refreshProgressEntries(entries,read);
+ assert.equal(reads,2);assert.equal(ordinary,2);assert(seen.every(([snap,checked])=>snap!==first&&snap===seen[0][0]&&checked===2));assert.equal(Object.keys(first.routine.banks[p].questions).length,1);
+ refreshProgressEntries(new Map([[{isConnected:true},{usesSnapshot:false,fn:()=>{}}]]),read);assert.equal(reads,2);
+}
+
+// Enumerate the public resource index once, retaining exact chapter-prefix and ordering semantics.
+{
+ let enumerations=0;const extra='Chapters/XY/Concepts/Other.md',nested='Chapters/X/Nested/Concepts/Deep.md';
+ const indexed=new Proxy({...data.resources,[extra]:{type:'Theory',title:'Other'},[nested]:{type:'Theory',title:'Deep'},'Other/X/Concepts/Ignore.md':{type:'Theory',title:'Ignore'}},{ownKeys(target){enumerations++;return Reflect.ownKeys(target)}});
+ const input={chapters:[...data.chapters,{id:'XY',records:[]},{id:'X/Nested',records:[]}],resources:indexed};
+ const result=completionRecords(input);assert.equal(enumerations,1);
+ assert.deepEqual(result.filter(r=>r.chapter==='X').map(r=>r.path),[t,nested,p,m]);
+ assert.deepEqual(result.filter(r=>r.chapter==='XY').map(r=>r.path),[extra]);
+ assert.deepEqual(result.filter(r=>r.chapter==='X/Nested').map(r=>r.path),[nested]);
+ assert.equal(result.some(r=>r.path===draft||r.path.startsWith('Other/')),false);
+}
+
+{
+ const {progressCategoryScope}=require('./progress.js');
+ const records=[{path:'A-mock',chapter:'A',kind:'mock'},{path:'A-mcq',chapter:'A',kind:'mcq'},{path:'A-import',chapter:'A',kind:'imported'},{path:'A-embedded',chapter:'A',kind:'embedded'},{path:'B-mock',chapter:'B',kind:'mock'},{path:'A-pyq',chapter:'A',kind:'pyq'},{path:'A-revision',chapter:'A',kind:'revision'}];
+ const assert=require('node:assert/strict');
+ assert.deepEqual(progressCategoryScope(records,'mock','A').map(r=>r.path),['A-mock']);
+ assert.deepEqual(progressCategoryScope(records,'mcq','A').map(r=>r.path),['A-mcq','A-import','A-embedded']);
+ assert.deepEqual(progressCategoryScope(records,'pyq','A').map(r=>r.path),['A-pyq']);
+ assert.deepEqual(progressCategoryScope(records,'other','A').map(r=>r.path),['A-revision']);
+ assert.deepEqual(progressCategoryScope(records,'videos','A'),[]);
+ assert.equal(progressCategoryScope(records,'all','A').length,6);
+}
+
+// Library first render repeats hundreds of scoped inventory lookups. The index
+// must enumerate a stable resource map once, then preserve exact scope order and
+// content on each call. Replacing the inventory during hydration must reindex.
+const {scopedProgressRecordsFor,invalidateTheoryScopeEntries,invalidateProgressScopeEntries}=require('./progress.js');
+const realTheoryEntries=Object.entries(theoryData.resources);
+const legacyTheory=(d,scope='')=>{const chapter=scope.split('/')[1],overview=scope==='Chapters/'+chapter+'/README.md';return Object.entries(d.resources||{}).filter(([path,m])=>m.type==='Theory'&&!m.draft&&path.startsWith('Chapters/')&&(!scope||(overview?path.startsWith('Chapters/'+chapter+'/'):scope.endsWith('/')?path.startsWith(scope):path===scope))).map(([path,m])=>({path,title:m.title,category:'theory',slots:0,chapter:path.split('/')[1]}))};
+let enumerations=0;
+const indexedData={...theoryData,resources:new Proxy(Object.fromEntries(realTheoryEntries),{ownKeys(o){enumerations++;return Reflect.ownKeys(o)}})};
+const scopedChecks=['Chapters/X/Concepts/','Chapters/Y/Concepts/','Chapters/X/MCQs/','Chapters/X/README.md',t,'Chapters/Z/Concepts/'];
+for(let round=0;round<3;round++)for(const scope of scopedChecks)assert.deepEqual(theoryRecords(indexedData,scope),legacyTheory(theoryData,scope));
+assert.equal(enumerations,1,'Repeated chapter inventory scopes must not rescan all resource metadata');
+assert.deepEqual(theoryRecords(indexedData,''),legacyTheory(theoryData,''));
+assert.deepEqual(theoryRecords(indexedData,'not-a-native-scope'),legacyTheory(theoryData,'not-a-native-scope'));
+const replacement={...indexedData,resources:{...theoryData.resources,'Chapters/X/Concepts/New.md':{type:'Theory',title:'New'}}};
+assert.deepEqual(theoryRecords(replacement,'Chapters/X/Concepts/'),legacyTheory(replacement,'Chapters/X/Concepts/'));
+assert.equal(theoryRecords(indexedData,'Chapters/X/Concepts/').length,1,'Hydration must not leak a different inventory into an older reference');
+// Reader metadata reconciliation replaces the value in place, independent of
+// aggregate inventory identity. Values are not retained by the index.
+indexedData.resources[t]={type:'Theory',title:'Corrected title'};
+assert.equal(theoryRecords(indexedData,'Chapters/X/Concepts/')[0].title,'Corrected title');
+indexedData.resources[t]={type:'Mixed theory and MCQ practice',title:'Corrected classification'};
+assert.deepEqual(theoryRecords(indexedData,'Chapters/X/Concepts/'),[]);
+indexedData.resources[t]={type:'Theory',title:'Restored title'};
+const added='Chapters/X/Concepts/Added.md';
+indexedData.resources[added]={type:'Theory',title:'Added'};
+invalidateTheoryScopeEntries();
+assert.deepEqual(theoryRecords(indexedData,'Chapters/X/Concepts/'),legacyTheory(indexedData,'Chapters/X/Concepts/'));
+delete indexedData.resources[t];
+assert.deepEqual(theoryRecords(indexedData,'Chapters/X/Concepts/'),legacyTheory(indexedData,'Chapters/X/Concepts/'));
+invalidateTheoryScopeEntries();
+indexedData.resources[t]={type:'Theory',title:'Reinserted'};
+invalidateTheoryScopeEntries();
+assert.deepEqual(theoryRecords(indexedData,'Chapters/X/Concepts/'),legacyTheory(indexedData,'Chapters/X/Concepts/'));
+
+const scopeFixture=completionRecords(mixedData).concat([{...mixedProgress,path:'Chapters/Y/Concepts/Mixed.md',chapter:'Y'}]);
+const referenceScope=(rows,scope,d)=>rows.filter(r=>scope.endsWith('/')?resourceInScope(r.path,scope,d):scope.endsWith('/README.md')&&scope.split('/').length===3?r.chapter===scope.split('/')[1]:r.path===scope);
+for(const scope of scopedChecks.concat(['Chapters/X/','Chapters/','Chapters/X/Mock-Tests/','Chapters/X/Concepts/Mixed.md','Chapters/Y/README.md','']))assert.deepEqual(scopedProgressRecordsFor(scopeFixture,scope,mixedData),referenceScope(scopeFixture,scope,mixedData));
+const replacementRows=scopeFixture.concat([{...mixedProgress,path:'Chapters/X/Concepts/New.md',chapter:'X'}]);
+assert.deepEqual(scopedProgressRecordsFor(replacementRows,'Chapters/X/',mixedData),referenceScope(replacementRows,'Chapters/X/',mixedData));
+// registerLiveBank pushes into the same progress array; length changes and
+// explicit membership invalidation both preserve the reference order.
+const mutableRows=scopeFixture.slice(),addedRecord={...mixedProgress,path:'Chapters/X/Concepts/Added.md'};
+scopedProgressRecordsFor(mutableRows,'Chapters/X/',mixedData);
+mutableRows.push(addedRecord);invalidateProgressScopeEntries();
+assert.deepEqual(scopedProgressRecordsFor(mutableRows,'Chapters/X/',mixedData),referenceScope(mutableRows,'Chapters/X/',mixedData));
+mutableRows.push({...addedRecord,path:'Chapters/Y/Concepts/Other.md',chapter:'Y'});
+assert.deepEqual(scopedProgressRecordsFor(mutableRows,'Chapters/Y/',mixedData),referenceScope(mutableRows,'Chapters/Y/',mixedData));
+mutableRows.pop();
+assert.deepEqual(scopedProgressRecordsFor(mutableRows,'Chapters/Y/',mixedData),referenceScope(mutableRows,'Chapters/Y/',mixedData));
+mutableRows[0]={...mutableRows[0],path:'Chapters/Y/MCQs/Changed.md',chapter:'Y'};
+invalidateProgressScopeEntries();
+assert.deepEqual(scopedProgressRecordsFor(mutableRows,'Chapters/X/',mixedData),referenceScope(mutableRows,'Chapters/X/',mixedData));
+assert.deepEqual(scopedProgressRecordsFor(mutableRows,'Chapters/Y/',mixedData),referenceScope(mutableRows,'Chapters/Y/',mixedData));
+
+let coldKeyReads=0;
+const coldRecord={...keyRecord,get questionKeys(){coldKeyReads++;return ['a','b']}};
+assert.deepEqual(completionState(coldRecord,{}, {banks:{}}),{done:false,changed:false,checked:0,slots:2,covered:0,automatic:false});
+assert.equal(coldKeyReads,0,'A fresh learner must not copy untouched question keys');
+assert.equal(completionState(coldRecord,{}, {banks:{[p]:{questions:{a:{},b:{}}}}}).automatic,true);
+assert.equal(coldKeyReads,2,'Returning learners still use exact current keys');
+assert.equal(completionState(coldRecord,{[p]:{mode:'pending',slots:2}},checked).done,false);
+assert.equal(completionState(coldRecord,{[p]:{slots:2,signature:'old'}},{banks:{}}).changed,true);
+console.log('Library scope index parity, source replacement, mixed-folder semantics and fresh/returning completion fast path passed.');

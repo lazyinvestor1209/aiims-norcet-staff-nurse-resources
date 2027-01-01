@@ -8,7 +8,7 @@
  const name='NORCET mock test series';
  entry.hidden=false;entry.textContent=name+' ›';
  // Reuse the page's exact inventory promise instead of a second cold request.
- const inventory=typeof getMetrics==='function'?(selection?.view==='home'&&typeof getHomeMetrics==='function'?getHomeMetrics():getMetrics()):fetch('./study-metrics.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Catalog unavailable');return r.json()});
+ const inventory=typeof getMetrics==='function'?(selection?.view==='home'&&typeof getHomeDisplayMetrics==='function'?getHomeDisplayMetrics():getMetrics()):fetch('./study-metrics.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Catalog unavailable');return r.json()});
  inventory.then(data=>{
   if(!data)return;
   const count=(data.masterSeries?.records||[]).filter(r=>r.profile==='norcet-mains-practice'&&r.scoreable===160).length;

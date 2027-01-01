@@ -1,0 +1,642 @@
+[
+  {
+    "id": "ssc:mts-2025-m03-q01",
+    "chapterId": "quant-number-system",
+    "topicId": "square-roots",
+    "objective": "Recognise a specified positive whole number as a perfect square by checking neighbouring integer squares",
+    "difficulty": "easy",
+    "text": "Which of these numbers is a perfect square?",
+    "options": [
+      "68",
+      "92",
+      "81",
+      "96"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "68 lies between 8²=64 and 9²=81; no whole number has square 68.",
+      "92 lies between 9²=81 and 10²=100.",
+      "9×9=81, so 81 has the whole-number square root 9 and is a perfect square.",
+      "96 also lies strictly between 81 and 100; it is not an integer square."
+    ],
+    "rationale": "A. Incorrect. 68 lies between 8²=64 and 9²=81; no whole number has square 68.\n\nB. Incorrect. 92 lies between 9²=81 and 10²=100.\n\nC. Correct. 9×9=81, so 81 has the whole-number square root 9 and is a perfect square.\n\nD. Incorrect. 96 also lies strictly between 81 and 100; it is not an integer square.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 notice §14.6.1 pp20–21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario and school-level numerical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-q02",
+    "chapterId": "quant-number-system",
+    "topicId": "factors",
+    "objective": "Select an integer that is both a factor of one number and a multiple of another while excluding a stated multiple",
+    "difficulty": "easy",
+    "text": "Which positive integer is a factor of 45 and a multiple of 3, but is not a multiple of 9?",
+    "options": [
+      "5",
+      "15",
+      "18",
+      "9"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "45÷5=9 is a whole number, so 5 is a factor of 45. But 5 is not divisible by 3, so it fails the second requirement.",
+      "45÷15=3 and 15÷3=5, both whole numbers. However 15÷9=5/3 is not a whole number, so 15 meets all three conditions.",
+      "18 is divisible by 3, but 45÷18=2.5 is not a whole number. It also is divisible by 9.",
+      "9 is a factor of 45 and a multiple of 3, but it is a multiple of 9, which is explicitly excluded."
+    ],
+    "rationale": "A. Incorrect. 45÷5=9 is a whole number, so 5 is a factor of 45. But 5 is not divisible by 3, so it fails the second requirement.\n\nB. Correct. 45÷15=3 and 15÷3=5, both whole numbers. However 15÷9=5/3 is not a whole number, so 15 meets all three conditions.\n\nC. Incorrect. 18 is divisible by 3, but 45÷18=2.5 is not a whole number. It also is divisible by 9.\n\nD. Incorrect. 9 is a factor of 45 and a multiple of 3, but it is a multiple of 9, which is explicitly excluded.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 notice §14.6.1 pp20–21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario and school-level numerical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-q03",
+    "chapterId": "quant-number-system",
+    "topicId": "fractions",
+    "objective": "Compare mixed fraction and decimal representations by converting to a common decimal scale",
+    "difficulty": "easy",
+    "text": "Which of the following positive numbers is greatest?",
+    "options": [
+      "3/5",
+      "0.61",
+      "5/9",
+      "0.625"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "3/5=0.60, which is smaller than 0.625.",
+      "0.61=0.610, less than 0.625.",
+      "Long division gives 5/9=0.555… , which is smaller than 0.625.",
+      "0.625 exceeds 3/5=0.6, 0.61, and 5/9=0.555… . Write 0.61 as 0.610 to compare the digits directly: 0.625>0.610."
+    ],
+    "rationale": "A. Incorrect. 3/5=0.60, which is smaller than 0.625.\n\nB. Incorrect. 0.61=0.610, less than 0.625.\n\nC. Incorrect. Long division gives 5/9=0.555… , which is smaller than 0.625.\n\nD. Correct. 0.625 exceeds 3/5=0.6, 0.61, and 5/9=0.555… . Write 0.61 as 0.610 to compare the digits directly: 0.625>0.610.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 notice §14.6.1 pp20–21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario and school-level numerical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-q04",
+    "chapterId": "quant-number-system",
+    "topicId": "signed-numbers",
+    "objective": "Subtract a negative integer by adding its positive opposite",
+    "difficulty": "easy",
+    "text": "What is the value of 15 − (−6)?",
+    "options": [
+      "9",
+      "−21",
+      "21",
+      "−9"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "9=15−6, which ignores the inner negative sign.",
+      "−21 is the negative of the correct result; both operations here lead to positive 21.",
+      "Subtracting a negative is the same as adding the corresponding positive number: 15−(−6)=15+6=21.",
+      "−9 would be −15+6, not 15−(−6)."
+    ],
+    "rationale": "A. Incorrect. 9=15−6, which ignores the inner negative sign.\n\nB. Incorrect. −21 is the negative of the correct result; both operations here lead to positive 21.\n\nC. Correct. Subtracting a negative is the same as adding the corresponding positive number: 15−(−6)=15+6=21.\n\nD. Incorrect. −9 would be −15+6, not 15−(−6).",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 notice §14.6.1 pp20–21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario and school-level numerical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-q05",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Recognise an equivalent ratio of three quantities by applying the same multiplier to every term",
+    "difficulty": "easy",
+    "text": "Which ratio is equivalent to 2:3:5?",
+    "options": [
+      "4:6:15",
+      "6:9:12",
+      "10:12:25",
+      "8:12:20"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The first two terms are doubled, but 5 becomes 15, which triples the third term.",
+      "The first two terms are multiplied by 3, but the third should become 15, not 12.",
+      "The first and third terms are multiplied by 5, but the second should become 15, not 12.",
+      "Multiply all three terms by 4: 2×4=8, 3×4=12, 5×4=20. The ratio is unchanged because every term is scaled equally."
+    ],
+    "rationale": "A. Incorrect. The first two terms are doubled, but 5 becomes 15, which triples the third term.\n\nB. Incorrect. The first two terms are multiplied by 3, but the third should become 15, not 12.\n\nC. Incorrect. The first and third terms are multiplied by 5, but the second should become 15, not 12.\n\nD. Correct. Multiply all three terms by 4: 2×4=8, 3×4=12, 5×4=20. The ratio is unchanged because every term is scaled equally.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 notice §14.6.1 pp20–21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario and school-level numerical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-q06",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate an increased total directly by adding a stated percentage increase to its original value",
+    "difficulty": "easy",
+    "text": "A monthly bus pass costs ₹840. Its price increases by 15%. What is the new price?",
+    "options": [
+      "₹924",
+      "₹855",
+      "₹840",
+      "₹966"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "₹924 implies an increase of ₹84, which is 10% of ₹840, not 15%.",
+      "₹855 adds ₹15, not 15% of the original price.",
+      "₹840 is the original price, before the increase.",
+      "Increase=15% of 840=840×15/100=₹126. New price=840+126=₹966."
+    ],
+    "rationale": "A. Incorrect. ₹924 implies an increase of ₹84, which is 10% of ₹840, not 15%.\n\nB. Incorrect. ₹855 adds ₹15, not 15% of the original price.\n\nC. Incorrect. ₹840 is the original price, before the increase.\n\nD. Correct. Increase=15% of 840=840×15/100=₹126. New price=840+126=₹966.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 notice §14.6.1 pp20–21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario and school-level numerical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-q07",
+    "chapterId": "quant-mensuration",
+    "topicId": "regular-polygons",
+    "objective": "Use the equality of all three sides to calculate an equilateral triangle's perimeter",
+    "difficulty": "easy",
+    "text": "An equilateral triangular sign has side length 19 cm. What is its perimeter?",
+    "options": [
+      "38 cm",
+      "57 cm",
+      "361 cm",
+      "76 cm"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "38=2×19 adds only two of the sides.",
+      "An equilateral triangle has three equal sides. Perimeter=3×19=57 cm.",
+      "361=19²; squaring a length does not find the perimeter.",
+      "76=4×19 would be the perimeter of a square with that side length."
+    ],
+    "rationale": "A. Incorrect. 38=2×19 adds only two of the sides.\n\nB. Correct. An equilateral triangle has three equal sides. Perimeter=3×19=57 cm.\n\nC. Incorrect. 361=19²; squaring a length does not find the perimeter.\n\nD. Incorrect. 76=4×19 would be the perimeter of a square with that side length.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 notice §14.6.1 pp20–21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario and school-level numerical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-q08",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "bar-diagrams",
+    "objective": "Find the difference between the largest and second-largest values in a simple bar chart",
+    "difficulty": "easy",
+    "text": "A bar chart gives weekly book loans by four branches: P=37, Q=58, R=49 and S=62. By how many loans does the highest branch exceed the second-highest?",
+    "options": [
+      "13",
+      "21",
+      "4",
+      "25"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "13=62−49 compares highest with third-highest, not second-highest.",
+      "21=58−37 compares the second-highest with the lowest.",
+      "The highest bar is S=62. The next highest is Q=58. Difference=62−58=4 loans.",
+      "25=62−37 is the full range from highest to lowest, not the gap between the top two."
+    ],
+    "rationale": "A. Incorrect. 13=62−49 compares highest with third-highest, not second-highest.\n\nB. Incorrect. 21=58−37 compares the second-highest with the lowest.\n\nC. Correct. The highest bar is S=62. The next highest is Q=58. Difference=62−58=4 loans.\n\nD. Incorrect. 25=62−37 is the full range from highest to lowest, not the gap between the top two.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 notice §14.6.1 pp20–21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario and school-level numerical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-q09",
+    "chapterId": "quant-arithmetic",
+    "topicId": "averages",
+    "objective": "Update average age when the same fixed amount of time passes for an unchanged group",
+    "difficulty": "medium",
+    "text": "The average age of six people is 27 years today. The same six people remain in the group. What will their average age be after 4 years?",
+    "options": [
+      "27 years",
+      "28 years",
+      "51 years",
+      "31 years"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "27 years ignores the passage of four years.",
+      "28 increases the mean by only one year, although every person ages four years.",
+      "51 adds the total increase of 24 directly to the original average; the increase must first be divided among six people.",
+      "Current total age=6×27=162 years. Each person becomes 4 years older, so total increases by 6×4=24 to 186. New average=186÷6=31 years. Shortcut: a uniform increase of 4 raises the average by 4."
+    ],
+    "rationale": "A. Incorrect. 27 years ignores the passage of four years.\n\nB. Incorrect. 28 increases the mean by only one year, although every person ages four years.\n\nC. Incorrect. 51 adds the total increase of 24 directly to the original average; the increase must first be divided among six people.\n\nD. Correct. Current total age=6×27=162 years. Each person becomes 4 years older, so total increases by 6×4=24 to 186. New average=186÷6=31 years. Shortcut: a uniform increase of 4 raises the average by 4.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 notice §14.6.1 pp20–21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario and school-level numerical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-q10",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Find additions to just one group needed to achieve a new ratio without changing the other group",
+    "difficulty": "medium",
+    "text": "In a club, the ratio of boys to girls is 3:4. There are 18 boys. How many more girls must join (with no boys joining or leaving) for the ratio of boys to girls to become 1:2?",
+    "options": [
+      "6",
+      "12",
+      "18",
+      "36"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Adding 6 gives girls=30; ratio 18:30=3:5, not 1:2.",
+      "Three ratio units equal 18 boys, so one unit=18÷3=6. Current girls=4×6=24. For a ratio 1:2 with 18 boys, girls must be 2×18=36. Girls to add=36−24=12.",
+      "Adding 18 gives 42 girls; ratio 18:42=3:7.",
+      "36 is the required final girl count, not the number to add."
+    ],
+    "rationale": "A. Incorrect. Adding 6 gives girls=30; ratio 18:30=3:5, not 1:2.\n\nB. Correct. Three ratio units equal 18 boys, so one unit=18÷3=6. Current girls=4×6=24. For a ratio 1:2 with 18 boys, girls must be 2×18=36. Girls to add=36−24=12.\n\nC. Incorrect. Adding 18 gives 42 girls; ratio 18:42=3:7.\n\nD. Incorrect. 36 is the required final girl count, not the number to add.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 notice §14.6.1 pp20–21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario and school-level numerical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Calculate the incremental simple interest due for a stated extension of repayment time",
+    "difficulty": "medium",
+    "text": "A loan of ₹8,400 carries 5% annual simple interest. The borrower was to repay after four months but the lender extends the deadline to seven months, with the same simple-interest rate and no interim payments. How much additional interest is due because of the extension?",
+    "options": [
+      "₹105",
+      "₹140",
+      "₹245",
+      "₹420"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Extension=7−4=3 months=3/12=1/4 year. Additional simple interest=P×R×T/100=8,400×5×(1/4)/100=₹105.",
+      "₹140 is interest for the original four months: 420×4/12.",
+      "₹245 is total interest for seven months: 420×7/12. Only the extra interest is asked.",
+      "₹420 is interest for an entire year, since 8,400×5/100=420."
+    ],
+    "rationale": "A. Correct. Extension=7−4=3 months=3/12=1/4 year. Additional simple interest=P×R×T/100=8,400×5×(1/4)/100=₹105.\n\nB. Incorrect. ₹140 is interest for the original four months: 420×4/12.\n\nC. Incorrect. ₹245 is total interest for seven months: 420×7/12. Only the extra interest is asked.\n\nD. Incorrect. ₹420 is interest for an entire year, since 8,400×5/100=420.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 notice §14.6.1 pp20–21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario and school-level numerical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-q12",
+    "chapterId": "quant-mensuration",
+    "topicId": "quadrilaterals",
+    "objective": "Find perimeter of two rectangular regions attached along a shared straight boundary",
+    "difficulty": "medium",
+    "text": "A 12 m by 5 m rectangle and an 8 m by 4 m rectangle are attached without overlap along one complete 4 m side of the smaller rectangle. The only shared boundary is that 4 m segment. Find the perimeter of the combined shape.",
+    "options": [
+      "50 m",
+      "58 m",
+      "54 m",
+      "68 m"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "First perimeter=2(12+5)=34 m. Second=2(8+4)=24 m. Adding gives 58 m, but the shared 4 m edge is counted twice and is now internal. Subtract 2×4=8: combined perimeter=50 m.",
+      "58 counts both copies of the internal shared segment.",
+      "54 subtracts the shared segment only once; it must be excluded from both individual perimeters.",
+      "68 is twice the first rectangle's perimeter and does not account for the actual second rectangle."
+    ],
+    "rationale": "A. Correct. First perimeter=2(12+5)=34 m. Second=2(8+4)=24 m. Adding gives 58 m, but the shared 4 m edge is counted twice and is now internal. Subtract 2×4=8: combined perimeter=50 m.\n\nB. Incorrect. 58 counts both copies of the internal shared segment.\n\nC. Incorrect. 54 subtracts the shared segment only once; it must be excluded from both individual perimeters.\n\nD. Incorrect. 68 is twice the first rectangle's perimeter and does not account for the actual second rectangle.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 notice §14.6.1 pp20–21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario and school-level numerical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-q13",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Compute distance from total elapsed travel time after subtracting a stationary break",
+    "difficulty": "medium",
+    "text": "A bus journey begins at 9:10 a.m. and ends at 11:55 a.m. It stops for 15 minutes and is otherwise moving at a constant 42 km/h. What distance does it travel?",
+    "options": [
+      "115.5 km",
+      "94.5 km",
+      "105 km",
+      "126 km"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "115.5=42×2.75; this incorrectly includes the stop as moving time.",
+      "94.5=42×2.25; it subtracts 30 minutes from the elapsed time instead of 15.",
+      "Elapsed time from 9:10 to 11:55 is 2 h 45 min. Subtract the 15-minute stop to obtain 2 h 30 min=2.5 hours moving. Distance=speed×moving time=42×2.5=105 km.",
+      "126=42×3, treating the journey as three hours of movement."
+    ],
+    "rationale": "A. Incorrect. 115.5=42×2.75; this incorrectly includes the stop as moving time.\n\nB. Incorrect. 94.5=42×2.25; it subtracts 30 minutes from the elapsed time instead of 15.\n\nC. Correct. Elapsed time from 9:10 to 11:55 is 2 h 45 min. Subtract the 15-minute stop to obtain 2 h 30 min=2.5 hours moving. Distance=speed×moving time=42×2.5=105 km.\n\nD. Incorrect. 126=42×3, treating the journey as three hours of movement.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 notice §14.6.1 pp20–21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario and school-level numerical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-q14",
+    "chapterId": "quant-number-system",
+    "topicId": "fractions",
+    "objective": "Count complete fractional portions and determine exact leftover quantity using division with remainder",
+    "difficulty": "medium",
+    "text": "A container holds 2½ litres of juice. Each full glass uses 3/8 litre. What is the maximum number of full glasses that can be filled, and how much juice remains?",
+    "options": [
+      "6 glasses and 3/8 litre",
+      "6 glasses and 1/4 litre",
+      "7 glasses and no juice",
+      "5 glasses and 5/8 litre"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Six glasses use 18/8 litres, leaving 2/8, not 3/8; 3/8 would permit another full glass.",
+      "Total=2½=5/2=20/8 litres. A glass uses 3/8. Divide 20 by 3: quotient 6 and remainder 2. Six glasses use 18/8 litres, leaving 2/8=1/4 litre.",
+      "Seven would require 21/8 litres, more than the available 20/8.",
+      "Five glasses would leave 20/8−15/8=5/8 litre, but that is still enough for another glass. The maximum is six."
+    ],
+    "rationale": "A. Incorrect. Six glasses use 18/8 litres, leaving 2/8, not 3/8; 3/8 would permit another full glass.\n\nB. Correct. Total=2½=5/2=20/8 litres. A glass uses 3/8. Divide 20 by 3: quotient 6 and remainder 2. Six glasses use 18/8 litres, leaving 2/8=1/4 litre.\n\nC. Incorrect. Seven would require 21/8 litres, more than the available 20/8.\n\nD. Incorrect. Five glasses would leave 20/8−15/8=5/8 litre, but that is still enough for another glass. The maximum is six.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 notice §14.6.1 pp20–21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario and school-level numerical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-q15",
+    "chapterId": "quant-geometry",
+    "topicId": "line-angles",
+    "objective": "Calculate larger supplementary angle from the stated difference between the two angles",
+    "difficulty": "medium",
+    "text": "Two adjacent angles form a straight line. One is 24° larger than the other. What is the larger angle?",
+    "options": [
+      "102°",
+      "78°",
+      "114°",
+      "156°"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Let smaller angle=x, larger=x+24°. Their sum is 180°. Thus x+x+24=180, so 2x=156 and x=78°. Larger=78+24=102°. Check: 78+102=180°.",
+      "78° is the smaller angle, not the larger one.",
+      "114° adds 24° to half of 180°, incorrectly ignoring that the smaller angle must decrease by half the difference.",
+      "156° is the sum remaining after subtracting the difference, equal to twice the smaller angle."
+    ],
+    "rationale": "A. Correct. Let smaller angle=x, larger=x+24°. Their sum is 180°. Thus x+x+24=180, so 2x=156 and x=78°. Larger=78+24=102°. Check: 78+102=180°.\n\nB. Incorrect. 78° is the smaller angle, not the larger one.\n\nC. Incorrect. 114° adds 24° to half of 180°, incorrectly ignoring that the smaller angle must decrease by half the difference.\n\nD. Incorrect. 156° is the sum remaining after subtracting the difference, equal to twice the smaller angle.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 notice §14.6.1 pp20–21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario and school-level numerical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-q16",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "bar-diagrams",
+    "objective": "Correct two category counts for opposite-direction classification errors and compute their revised gap",
+    "difficulty": "medium",
+    "text": "A bar chart assigns 68 forms to Category A and 92 to Category B. An audit discovers that 12 of B's forms belong in A, and 5 of A's forms belong in B. After correction, by how many forms does the larger category exceed the smaller?",
+    "options": [
+      "24",
+      "14",
+      "10",
+      "17"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "24=92−68 is the original uncorrected gap.",
+      "14 is the net change in the gap: each of the net 7 transfers from B to A reduces the gap by 2. It is not the final gap.",
+      "Corrected A=68+12−5=75. Corrected B=92−12+5=85. The larger is B, and gap=85−75=10 forms. Total stays 160, as a check.",
+      "17=12+5 is the number of misclassified forms, not the corrected gap."
+    ],
+    "rationale": "A. Incorrect. 24=92−68 is the original uncorrected gap.\n\nB. Incorrect. 14 is the net change in the gap: each of the net 7 transfers from B to A reduces the gap by 2. It is not the final gap.\n\nC. Correct. Corrected A=68+12−5=75. Corrected B=92−12+5=85. The larger is B, and gap=85−75=10 forms. Total stays 160, as a check.\n\nD. Incorrect. 17=12+5 is the number of misclassified forms, not the corrected gap.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 notice §14.6.1 pp20–21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario and school-level numerical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-q17",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Combine work rates stated as fractional outputs and add an explicit shared interruption to the elapsed completion time",
+    "difficulty": "difficult",
+    "text": "Worker A completes one-third of a job in 4 hours. Worker B completes three-fifths of the same job in 9 hours. They work together at these rates from the start, but after two hours both stop for 20 minutes before resuming together. What total time elapses until the job is complete?",
+    "options": [
+      "6 hours 40 minutes",
+      "7 hours 20 minutes",
+      "13 hours 20 minutes",
+      "7 hours"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "6 h 40 min is working time only; it excludes the 20-minute break.",
+      "7 h 20 min adds the interruption twice.",
+      "13 h 20 min is twice the combined productive time of 6 h 40 min. There is no second working period of that length, and this value also omits the 20-minute interruption.",
+      "A rate=(1/3)/4=1/12 job/hour. B rate=(3/5)/9=1/15 job/hour. Together=1/12+1/15=5/60+4/60=9/60=3/20 job/hour. Full job requires 1÷(3/20)=20/3 hours=6 h 40 min of work. The 20-minute interruption adds no output, so elapsed time=6 h 40 min+20 min=7 hours."
+    ],
+    "rationale": "A. Incorrect. 6 h 40 min is working time only; it excludes the 20-minute break.\n\nB. Incorrect. 7 h 20 min adds the interruption twice.\n\nC. Incorrect. 13 h 20 min is twice the combined productive time of 6 h 40 min. There is no second working period of that length, and this value also omits the 20-minute interruption.\n\nD. Correct. A rate=(1/3)/4=1/12 job/hour. B rate=(3/5)/9=1/15 job/hour. Together=1/12+1/15=5/60+4/60=9/60=3/20 job/hour. Full job requires 1÷(3/20)=20/3 hours=6 h 40 min of work. The 20-minute interruption adds no output, so elapsed time=6 h 40 min+20 min=7 hours.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 notice §14.6.1 pp20–21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario and school-level numerical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-q18",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Calculate actual profit percentage after buying in bulk packs, spoilage and selling remaining units in smaller packs",
+    "difficulty": "difficult",
+    "text": "A fruit seller buys five dozen oranges at ₹144 per dozen. Six oranges spoil and are discarded. All the remaining oranges are sold in packs of three for ₹45 per pack. What is the profit percentage on the full original cost?",
+    "options": [
+      "12.5%",
+      "25%",
+      "10%",
+      "20%"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Buy 5×12=60 oranges. Original cost=5×144=₹720. Sellable=60−6=54 oranges, equivalent to 54÷3=18 packs. Revenue=18×45=₹810. Profit=810−720=₹90. Profit%=90/720×100=12.5%.",
+      "25% compares ₹15 selling price per sellable orange to ₹12 purchase price per orange but ignores the six spoiled oranges whose cost is unrecovered.",
+      "10% is not ₹90/₹720; it would imply a ₹72 profit.",
+      "20% would imply profit ₹144, but actual total receipts are ₹810 and original cost is ₹720."
+    ],
+    "rationale": "A. Correct. Buy 5×12=60 oranges. Original cost=5×144=₹720. Sellable=60−6=54 oranges, equivalent to 54÷3=18 packs. Revenue=18×45=₹810. Profit=810−720=₹90. Profit%=90/720×100=12.5%.\n\nB. Incorrect. 25% compares ₹15 selling price per sellable orange to ₹12 purchase price per orange but ignores the six spoiled oranges whose cost is unrecovered.\n\nC. Incorrect. 10% is not ₹90/₹720; it would imply a ₹72 profit.\n\nD. Incorrect. 20% would imply profit ₹144, but actual total receipts are ₹810 and original cost is ₹720.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 notice §14.6.1 pp20–21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario and school-level numerical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-q19",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Maximise number of identical kits bought in indivisible supply packs with no leftover items and a fixed budget",
+    "difficulty": "difficult",
+    "text": "A school needs identical kits with 3 pens and 2 pencils each. Pens are sold only in boxes of 6 for ₹48, pencils only in boxes of 8 for ₹64. The school has ₹930 and must use every purchased pen and pencil in a kit. What is the maximum number of complete kits, and how much money remains?",
+    "options": [
+      "20 kits and ₹130",
+      "24 kits and ₹0",
+      "23 kits and ₹10",
+      "18 kits and ₹210"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Pens in n kits require 3n ÷6 boxes, an integer when n is even. Pencils require 2n÷8 boxes, an integer when n is a multiple of 4. Thus kits come in groups of 4 with no leftovers. Each group uses 2 pen boxes (₹96) and 1 pencil box (₹64), total ₹160. Budget allows 5 complete groups because 5×160=₹800 and 6×160=₹960 exceeds ₹930. Maximum=5×4=20 kits; money left=930−800=₹130.",
+      "24 kits are 6 groups, costing ₹960; the budget is ₹930.",
+      "23 is not divisible by 4, so buying full pencil boxes would leave pencils unused. It also cannot satisfy the specified box costs.",
+      "18 is even but not a multiple of 4; 36 pencils cannot be obtained from full boxes of 8 without leftovers."
+    ],
+    "rationale": "A. Correct. Pens in n kits require 3n ÷6 boxes, an integer when n is even. Pencils require 2n÷8 boxes, an integer when n is a multiple of 4. Thus kits come in groups of 4 with no leftovers. Each group uses 2 pen boxes (₹96) and 1 pencil box (₹64), total ₹160. Budget allows 5 complete groups because 5×160=₹800 and 6×160=₹960 exceeds ₹930. Maximum=5×4=20 kits; money left=930−800=₹130.\n\nB. Incorrect. 24 kits are 6 groups, costing ₹960; the budget is ₹930.\n\nC. Incorrect. 23 is not divisible by 4, so buying full pencil boxes would leave pencils unused. It also cannot satisfy the specified box costs.\n\nD. Incorrect. 18 is even but not a multiple of 4; 36 pencils cannot be obtained from full boxes of 8 without leftovers.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 notice §14.6.1 pp20–21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario and school-level numerical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-q20",
+    "chapterId": "quant-mensuration",
+    "topicId": "quadrilaterals",
+    "objective": "Calculate combined fencing expenditure for two separate rectangular and square boundaries with different gate lengths and rates",
+    "difficulty": "difficult",
+    "text": "A rectangular enclosure is 28 m by 20 m. A separate square pond inside it has side 8 m. A 4 m entrance on the outer boundary and a 2 m entrance on the pond boundary do not need fencing. Fencing costs ₹75/m on the outer boundary and ₹120/m around the pond. Find total fencing cost.",
+    "options": [
+      "₹11,040",
+      "₹10,500",
+      "₹6,900",
+      "₹9,720"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "₹11,040=96×75+32×120, which incorrectly fences both entrances.",
+      "Outer perimeter=2(28+20)=96 m; subtract 4 m gate: 92 m. Outer cost=92×75=₹6,900. Pond perimeter=4×8=32 m; subtract 2 m gate: 30 m. Inner cost=30×120=₹3,600. Total=6,900+3,600=₹10,500.",
+      "₹6,900 covers only the outer boundary and omits the pond boundary.",
+      "₹9,720 does not use both correct fenced lengths and rates; 92×75+30×120=₹10,500."
+    ],
+    "rationale": "A. Incorrect. ₹11,040=96×75+32×120, which incorrectly fences both entrances.\n\nB. Correct. Outer perimeter=2(28+20)=96 m; subtract 4 m gate: 92 m. Outer cost=92×75=₹6,900. Pond perimeter=4×8=32 m; subtract 2 m gate: 30 m. Inner cost=30×120=₹3,600. Total=6,900+3,600=₹10,500.\n\nC. Incorrect. ₹6,900 covers only the outer boundary and omits the pond boundary.\n\nD. Incorrect. ₹9,720 does not use both correct fenced lengths and rates; 92×75+30×120=₹10,500.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC MTS 2025 notice §14.6.1 pp20–21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario and school-level numerical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  }
+]
