@@ -26,6 +26,9 @@ from social_voice.narration import (MODEL,VOICE,VoiceClient,VoiceError,SpeechPha
 PACIFIC=ZoneInfo("America/Los_Angeles")
 IST=ZoneInfo("Asia/Kolkata")
 CAP=7
+# Separate release gate: schedule migration must never activate voice by itself.
+# Change this only in a reviewed, quota-verified, prospective activation PR.
+VOICE_RELEASE_DATE=dt.date.max
 # Conservative full-workflow bound, including slow response streaming. Deny
 # overlapping reservations and any provider-day reset inside that window.
 RESERVATION_GAP=dt.timedelta(minutes=21)
@@ -36,7 +39,7 @@ def voice_required(now=None):
     import schedule_profile
     cutover=getattr(schedule_profile,"THREE_REELS_CUTOVER",None)
     now=now if now is not None else dt.datetime.now(dt.timezone.utc)
-    return cutover is not None and now.astimezone(IST).date()>=cutover
+    return cutover is not None and now.astimezone(IST).date()>=max(cutover,VOICE_RELEASE_DATE)
 
 def require_voice_evidence(meta,environ=None):
     env=os.environ if environ is None else environ
