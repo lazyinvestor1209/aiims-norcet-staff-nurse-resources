@@ -16,7 +16,7 @@ import hashlib
 from urllib import request,error,parse
 from zoneinfo import ZoneInfo
 from publisher import Meta, NoRedirect, run_git, validate_public_images, write_media, DEFAULT_API_VERSION
-from bank import CRONS, SLOTS, NEW_SLOTS, THREE_REEL_SLOTS, SCHEDULE_CUTOVER, THREE_REELS_CUTOVER, slots_for, format_for, choose, history_dates
+from bank import program, CRONS, SLOTS, NEW_SLOTS, THREE_REEL_SLOTS, SCHEDULE_CUTOVER, THREE_REELS_CUTOVER, slots_for, format_for, choose, history_dates
 from exams_recovery_event import event_mode
 from priority import TOPICS
 from reels import timed_plan, concept_plan, encode, reel_caption, MCQ_SECONDS, CONCEPT_SECONDS
@@ -394,6 +394,7 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
         planned_kind=manual_content.KINDS[event.command] if event else slots_for(nominal_day)[hour]
         narrated=planned_kind!="carousel" and voice_enabled(state.data,api,now=dt.datetime.now(TZ))
         require_voice_epoch(planned_kind,narrated,dt.datetime.now(TZ))
+        if not event and planned_kind!="carousel":program.require_program_reel(nominal_day,hour,narrated=narrated)
         if narrated and (slot in state.data.get("voice_attempts",{}) or (not manual and slot.endswith("00") and slot[:-2]+"30" in state.data.get("voice_attempts",{}))):
             raise RuntimeError("Voice slot already reserved; reconcile.")
         narration=None
@@ -412,7 +413,7 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
             if narrated:
                 cap=cap+"\n\n"+DISCLOSURE
                 if len(cap)>2200:raise RuntimeError("Narrated caption exceeds platform limit.")
-                phases=voice_plan(kind,questions)
+                phases=voice_plan(kind,questions,require_3d=True) if not event and program.needs_3d(nominal_day,hour) else voice_plan(kind,questions)
         if kind!="carousel":
             folder=Path(reel_tmp.name)
             if narrated:
@@ -426,6 +427,8 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
                     state.save("Reserve Exams voice quota "+slot)
                     return True
                 hashes,narration=render_voice(phases,folder,reserve_calls,os.environ["EXAMS_GEMINI_API_KEY"])
+                if not event and program.needs_3d(nominal_day,hour) and not narration.get("motion"):
+                    raise RuntimeError("Required verified 3D MCQ output missing; no publication.")
             else:hashes=encode(images,folder)
         verify_account(api,user,username)
         if not same_authorization(): raise RuntimeError("Slot window closed.")

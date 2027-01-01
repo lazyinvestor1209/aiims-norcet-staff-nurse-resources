@@ -41,7 +41,8 @@ def voice_required(now=None):
     import schedule_profile
     cutover=getattr(schedule_profile,"THREE_REELS_CUTOVER",None)
     now=now if now is not None else dt.datetime.now(dt.timezone.utc)
-    return cutover is not None and now.astimezone(IST).date()>=max(cutover,VOICE_RELEASE_DATE)
+    day=now.astimezone(IST).date()
+    return schedule_profile.program.active(day) or (cutover is not None and day>=max(cutover,VOICE_RELEASE_DATE))
 
 def require_voice_evidence(meta,environ=None):
     env=os.environ if environ is None else environ
@@ -139,16 +140,20 @@ def spoken_answer(q):
     from nursing_hindi import answer_transcript
     return answer_transcript(q)
 
-def quiz_plan(q,second,day):
+def quiz_plan(q,second,day,*,require_3d=False):
     from daily_reel_preview import question_frame,answer_frame,daily_promo,design,distinct_second
     from nursing_hindi import no_hindi_cross_clue
     if not distinct_second(q,second) or not no_hindi_cross_clue(q,second):
         raise VoiceError("NURSING_VOICE_SECOND_QUESTION_NOT_DISTINCT")
     base=design.background()
+    answer=SpeechPhase(spoken_answer(q),(disclose(answer_frame(base,q)),),language="hi",min_seconds=6)
+    if require_3d:
+        from social_voice.motion_admissions import require_answer_motion
+        answer=require_answer_motion(answer,account="nursing",source_id=q.id,evidence=q.evidence)
     return (
         SpeechPhase(spoken_question(q),(listening_frame(base,q),),language="en",min_seconds=4),
         CountdownPhase(tuple(disclose(question_frame(base,q,n)) for n in range(15,0,-1))),
-        SpeechPhase(spoken_answer(q),(disclose(answer_frame(base,q)),),language="hi",min_seconds=6),
+        answer,
         SpeechPhase(spoken_question(second),(listening_frame(base,second,True),),language="en",min_seconds=4),
         CountdownPhase(tuple(disclose(question_frame(base,second,n,second=True)) for n in range(15,0,-1))),
         HoldPhase((disclose(daily_promo(base,day)),),seconds=3,effect="clap"),

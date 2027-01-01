@@ -63,10 +63,11 @@ def reserve_voice_attempt(data,slot,run,now,calls):
 VOICE_RELEASE_DATE=dt.date.max
 
 def voice_required(now=None):
-    from bank import THREE_REELS_CUTOVER
+    from bank import THREE_REELS_CUTOVER,program
     instant=now if now is not None else dt.datetime.now(dt.timezone.utc)
     if instant.tzinfo is None:raise RuntimeError("Voice clock must be timezone-aware.")
-    return instant.astimezone(ZoneInfo("Asia/Kolkata")).date()>=max(THREE_REELS_CUTOVER,VOICE_RELEASE_DATE)
+    day=instant.astimezone(ZoneInfo("Asia/Kolkata")).date()
+    return program.active(day) or day>=max(THREE_REELS_CUTOVER,VOICE_RELEASE_DATE)
 
 def require_voice_epoch(kind,narrated,now=None):
     # A Reel may not switch media mode during an attempt. On crossing the
@@ -128,16 +129,20 @@ def listening(q,challenge=False,concept=False):
     t.tx(d,(96,1402),"Explanation follows." if concept else "The timer starts after the options.",26,WHITE)
     return labeled(im)
 
-def voice_plan(kind,questions):
+def voice_plan(kind,questions,*,require_3d=False):
     if not questions or not all(accepted(q) for q in questions):raise RuntimeError("Unreviewed SSC voice content.")
     if kind=="mcq_reel":
         if len(questions)!=2 or not quiz_pair_distinct(*questions) or not reviewed_voice_pair(*questions):raise RuntimeError("Invalid reviewed voice quiz pair.")
         a,b=questions
         qa,la=question_script(a);ans,lb=answer_script(a);qb,lc=question_script(b,True)
         if not does_not_disclose(qa,b) or not does_not_disclose(ans,b) or not challenge_safe(ans,b):raise RuntimeError("Challenge answer disclosed.")
+        answer=SpeechPhase(ans,(labeled(answer_frame(a,b)),),language=lb)
+        if require_3d:
+            from social_voice.motion_admissions import require_answer_motion
+            answer=require_answer_motion(answer,account="exams",source_id=a.id,evidence=a.evidence)
         return (SpeechPhase(qa,(listening(a),),language=la),
                 CountdownPhase(tuple(labeled(question_frame(a,n)) for n in range(15,0,-1))),
-                SpeechPhase(ans,(labeled(answer_frame(a,b)),),language=lb),
+                answer,
                 SpeechPhase(qb,(listening(b,True),),language=lc),
                 CountdownPhase(tuple(labeled(question_frame(b,n,True)) for n in range(15,0,-1))),
                 HoldPhase((labeled(promo_frame(save_tip=True)),),seconds=2,effect="clap"))

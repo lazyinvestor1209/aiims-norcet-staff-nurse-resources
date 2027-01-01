@@ -121,7 +121,7 @@ class ExamsTests(unittest.TestCase):
             os.environ["GITHUB_RUN_ATTEMPT"]="2"
             with self.assertRaises(RuntimeError): p.authorize(now)
         with self.assertRaises(RuntimeError):p.slot_for(now-dt.timedelta(minutes=1),"30 0 * * *")
-        self.assertEqual(set(CRONS.values()),set(NEW_SLOTS)|set(THREE_REEL_SLOTS))
+        self.assertEqual(set(CRONS.values()),set(NEW_SLOTS)|set(THREE_REEL_SLOTS)|{19})
         for hour in (20,22):
             cron=next(k for k,v in CRONS.items() if v==hour)
             with self.assertRaises(RuntimeError):p.slot_for(dt.datetime(2026,12,30,hour,tzinfo=p.TZ),cron)
@@ -392,4 +392,20 @@ class ExamsTests(unittest.TestCase):
         self.assertNotIn("secrets.IG_ACCESS_TOKEN",wf) # exact selected secret through indexed access
         self.assertEqual(wf.count("secrets.EXAMS_GEMINI_API_KEY"),2)
         self.assertNotIn("secrets.GEMINI_API_KEY",wf)
+class HeldProgramTests(unittest.TestCase):
+    def test_prospective_program_native_nominal_route(self):
+        from bank import program
+        day=dt.date(2027,1,5)
+        self.assertIsNone(program.CUTOVER)
+        self.assertEqual(slots_for(day)[20],"concept_reel")
+        with patch.object(program,"CUTOVER",day):
+            self.assertEqual(slots_for(day),{6:"mcq_reel",10:"carousel",16:"concept_reel",19:"mcq_reel"})
+            self.assertEqual(format_for(16,day),"concept_reel")
+            self.assertEqual(p.slot_for(dt.datetime.combine(day,dt.time(19,5),tzinfo=p.TZ),"30 13 * * *"),("2027-01-05-1900",19))
+            with self.assertRaises(RuntimeError):
+                p.slot_for(dt.datetime.combine(day,dt.time(20,5),tzinfo=p.TZ),"30 14 * * *")
+            self.assertEqual(slots_for(day-dt.timedelta(days=1))[20],"concept_reel")
+            with self.assertRaisesRegex(RuntimeError,"requires approved narration"):
+                program.require_program_reel(day,19,narrated=False)
+
 if __name__=="__main__": unittest.main()

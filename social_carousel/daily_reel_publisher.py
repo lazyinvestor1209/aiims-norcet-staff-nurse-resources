@@ -27,7 +27,7 @@ from verified_pyq import ROWS as RESERVED_PYQ
 from reel_test_publisher import (check_mp4_layout,check_checkout,verify_public_media,
                                  build_reel,verified_reel_permalink,MAX_VIDEO,MAX_COVER,FILES)
 from daily_reel_event import REPOSITORY,TZ,FIRST_DAY,event_trigger
-from schedule_profile import SCHEDULE_CUTOVER,THREE_REELS_CUTOVER,carousel_hours,reel_hours,reel_kind,requires_pair
+from schedule_profile import SCHEDULE_CUTOVER,THREE_REELS_CUTOVER,carousel_hours,reel_hours,reel_kind,requires_pair,program
 
 AUDIO_DESCRIPTOR="Original programmed soft tonal mallet/piano harmony, two crisp accelerating countdowns, one bright answer reveal and gentle promotional outro; no sampled music, noise or rain"
 PRIOR_TEST="reel-test-2026-12-28"
@@ -184,7 +184,7 @@ def verify_daily_preview(root,folder,ledger,bank,expected_id=None,allow_pair_slo
 class TemporaryDailyReelMedia:
     """Host only the approved current nominal Reel MP4 and cover."""
     def __init__(self,root,folder,slot):
-        if not re.fullmatch(r"reel-[0-9]{4}-[0-9]{2}-[0-9]{2}-(06|07|18|20|22|manual-nursing-[1-9][0-9]*)",slot):
+        if not re.fullmatch(r"reel-[0-9]{4}-[0-9]{2}-[0-9]{2}-(06|07|16|18|19|20|22|manual-nursing-[1-9][0-9]*)",slot):
             raise RuntimeError("Invalid daily Reel slot.")
         if re.fullmatch(r"reel-\d{4}-\d{2}-\d{2}-\d{2}",slot):
             try: day=dt.date.fromisoformat(slot[5:15]); hour=int(slot[-2:])
@@ -320,6 +320,7 @@ def gemini_draft(anchor,ledger,bank,required=False):
 def prepare_reel(root,folder,ledger,bank,day,hour,*,gemini=False,require_gemini=False,voice_client=None):
     if hour not in reel_hours(day): raise RuntimeError("Unknown Reel slot for nominal date.")
     kind=reel_kind(day,hour)
+    program.require_program_reel(day,hour,narrated=voice_client is not None)
     if kind=="concept_reel":
         from concept_reel_preview import select_concept_reel,render_concept_reel,REEL_LESSONS,preflight_concept
         from gemini_concept import render_or_fallback
@@ -390,7 +391,10 @@ def prepare_reel(root,folder,ledger,bank,day,hour,*,gemini=False,require_gemini=
         from nursing_voice import quiz_plan,render_verified
         from daily_reel_preview import daily_caption
         q=selected
-        caption,hashes,narration=render_verified(folder,quiz_plan(q,second,day),daily_caption(q,second),voice_client)
+        phases=quiz_plan(q,second,day,require_3d=True) if program.needs_3d(day,hour) else quiz_plan(q,second,day)
+        caption,hashes,narration=render_verified(folder,phases,daily_caption(q,second),voice_client)
+        if program.needs_3d(day,hour) and not narration.get("motion"):
+            raise RuntimeError("Required verified 3D MCQ output missing; no publication.")
         timing=narration["phase_seconds"]; remaining=len(set(unused)-{q.id,second.id})
         from nursing_hindi import bank as hindi_bank,fact_body
         approved_hindi=hindi_bank()
