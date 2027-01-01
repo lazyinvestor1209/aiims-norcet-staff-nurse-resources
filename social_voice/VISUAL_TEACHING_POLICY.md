@@ -22,6 +22,8 @@ Regularly rotate source-reviewed visual identification: common surgical instrume
 
 For realistic fictional human characters, reusable objects, Indian village environments, true India maps/elevation and virtual drone-style camera paths, follow the [reusable human and geographic scene guide](REUSABLE_HUMAN_GEO_SCENE_GUIDE.md). Use this source-first geometry, continuity, rights and motion workflow in addition to the canonical narration, editorial and release gates; no installation, provider activation or production authorization follows from the guide.
 
+For the market-first content selection, graphics, shot planning, renderer routing and final review workflow, read the [JustMockAI social video skill](../.agents/skills/justmockai-social-video/SKILL.md). This is an instruction-only repository skill: no third-party skill installation, automatic hosted generation or production admission.
+
 ## Sound effects
 
 No copied songs, melodies, hooks, unlicensed recordings or music tracks. Generate only original, subtle nonmusical sound effects when useful: light ticks during the solving countdown and quiet recognition/transition cues in actual voice gaps. Keep low enough volume that speech and timer remain clear, never overlap narration, avoid startle/alarm confusion, and do not use misleading monitor/medical alarm sounds. No background music added by default. The separately documented optional static-carousel music consideration remains subject to supported, verified original/rights-cleared capability; it is not a permission to add music to these Reels or use undocumented provider fields. No additional posting, provider calls or paid services under this policy.
