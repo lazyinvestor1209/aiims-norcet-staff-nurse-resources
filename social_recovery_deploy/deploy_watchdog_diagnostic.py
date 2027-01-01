@@ -108,7 +108,8 @@ def get_worker(api):
     return w
 
 def worker_config(w):
-    return {k:w.get(k) for k in ("id","name","subdomain","observability","logpush","tags","tail_consumers","previews_base_config","references")}
+    # Only documented mutable deployment/update timestamps can differ.
+    return {k:v for k,v in w.items() if k not in ("updated_on","deployed_on")}
 
 def get_schedules(api):
     rows=api.call("GET",SCRIPT_PATH+"/schedules")
@@ -146,6 +147,17 @@ def stable_config(version):
     config["bindings"]=sorted(bindings,key=lambda b:b["name"])
     return config
 
+def verify_no_migration(version, *, deployed=False):
+    # Cloudflare documents that migration_tag is omitted on an undeployed
+    # version. Before POST, reject any conflicting tag or planned migration,
+    # and any nonempty reconciliation operation/warning. Once deployed, v1
+    # must be present. Never infer absence of destructive migration from tag alone.
+    tag=version.get("migration_tag")
+    require(tag=="v1" if deployed else tag in (None,"v1"),"migration-tag-mismatch")
+    require(version.get("migrations") in (None,{}),"unexpected-migration-plan")
+    rec=version.get("exports_reconciliation")
+    require(rec is None or (isinstance(rec,dict) and all(isinstance(v,list) and not v for v in rec.values())),"unexpected-exports-reconciliation")
+
 def verify_modules(version,mods):
     require(version.get("main_module")=="worker.mjs" and isinstance(version.get("modules"),list),"new-module-read-unconfirmed")
     actual=version["modules"]
@@ -174,9 +186,12 @@ def deploy(api,mods):
     candidate=api.call("GET",WORKER_PATH+"/versions/"+new+"?include=modules")
     require(candidate.get("id")==new,"version-id-mismatch")
     verify_modules(candidate,mods)
+    verify_no_migration(candidate)
     require(stable_config(candidate)==config,"inherited-configuration-mismatch-no-deploy")
     # No second writer; check current active version and latest draft again.
     require(active_version(api)==OLD_VERSION,"active-version-changed-no-deploy")
+    old_again=api.call("GET",WORKER_PATH+"/versions/"+OLD_VERSION+"?include=modules")
+    require(old_again.get("id")==OLD_VERSION and old_again.get("migration_tag")=="v1" and stable_config(old_again)==config,"active-migration-or-config-changed-no-deploy")
     require(api.call("GET",WORKER_PATH+"/versions/latest").get("id")==new,"latest-version-changed-no-deploy")
     require(worker_config(get_worker(api))==worker_config(existing) and get_schedules(api)==schedules,"worker-config-changed-no-deploy")
     # Deploy exact verified immutable version once. Never force or retry.
