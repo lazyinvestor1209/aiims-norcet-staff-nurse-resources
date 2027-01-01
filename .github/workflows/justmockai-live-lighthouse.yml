@@ -1,6 +1,12 @@
-name: JustMockAI live public Lighthouse audit
+name: JustMockAI public Lighthouse audit
 on:
   workflow_dispatch:
+    inputs:
+      target:
+        description: Candidate build or live public host
+        type: choice
+        options: [candidate, live]
+        default: candidate
   pull_request:
     branches: [main]
     paths:
@@ -30,14 +36,22 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/justmock-lighthouse" --no-audit --no-fund lighthouse@13.9.1
           "$RUNNER_TEMP/justmock-lighthouse/node_modules/.bin/lighthouse" --version
           google-chrome --version
-      - name: Check every live sitemap page plus root and progress
+      - name: Package exact PR candidate for offline browser audit
+        if: github.event_name == 'pull_request' || inputs.target != 'live'
+        run: python3 deployment/cloudflare/build_sarkaripe.py
+      - name: Check every sitemap page plus root and progress
         env:
           CHROME_PATH: /usr/bin/google-chrome
+          AUDIT_TARGET: ${{ inputs.target || 'candidate' }}
         run: |
+          extra=()
+          if [ "$AUDIT_TARGET" != live ]; then
+            extra+=(--candidate-dir deployment/cloudflare/public)
+          fi
           python3 deployment/cloudflare/audit_live_lighthouse.py \
             --device "${{ matrix.device }}" \
             --lighthouse "$RUNNER_TEMP/justmock-lighthouse/node_modules/.bin/lighthouse" \
-            --output "$RUNNER_TEMP/justmock-lighthouse-report"
+            --output "$RUNNER_TEMP/justmock-lighthouse-report" "${extra[@]}"
       - name: Preserve per-URL results, including failures
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
