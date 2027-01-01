@@ -1,0 +1,57 @@
+{
+  "status": "HELD visual-only; no narration, no production admission",
+  "source_urls": [
+    "https://cwc.gov.in/sites/default/files/volume-3.pdf#page=118",
+    "https://cdn.s3waas.gov.in/s31068c6e4c8051cfd4e9ea8072e3189e2/uploads/2023/05/2023051265.pdf#page=78",
+    "https://cwc.gov.in/sites/default/files/flood-appraisal-report-nbo-2024.pdf#page=17",
+    "https://cwc.gov.in/sites/default/files/admin/lower-narmada-amp-tapi-subzone-3b.pdf#page=16"
+  ],
+  "original_shapes_only": true,
+  "no_geographic_geometry": true,
+  "motion_qa": [
+    {
+      "scene": 0,
+      "first_hash": "4a7ddbf7ad678ef88d5f26558dcd462092f5aaf7292273f86e2668adee503b77",
+      "second_hash": "fbf3e0d4bc1e001994f90a8357fb4b8ca6dc52037308b1caf3f43fb75ee4cf0a",
+      "motion_distinct": true,
+      "duration_seconds": 5.5
+    },
+    {
+      "scene": 1,
+      "first_hash": "e685b0c7423dd6b74215ce2959a50f745821a9e789209f3a82979368688e1b70",
+      "second_hash": "a625b5c6a58fb6bd9f32f91496b1193b6c42c632b013111103fba1997323056e",
+      "motion_distinct": true,
+      "duration_seconds": 12.5
+    },
+    {
+      "scene": 2,
+      "first_hash": "27f44660fd7657251195a67238677804d150a55523aaa79aaa016ddd0d703c29",
+      "second_hash": "af45824f4c9727319ebdd76931dd2ecb4143486b437679dd5b04bed52b984e38",
+      "motion_distinct": true,
+      "duration_seconds": 9
+    },
+    {
+      "scene": 3,
+      "first_hash": "8c7d6167a63a84fc8d1a4e636be99c57784a6707cbca9c5d3f4d2066f8abdb85",
+      "second_hash": "d519eaff53b91a9e7a65b11976dae84b34b3dee01f70ddbefaf7523d4e05e9fa",
+      "motion_distinct": true,
+      "duration_seconds": 12
+    },
+    {
+      "scene": 4,
+      "first_hash": "46d807f61dec36823079744a868903918a777002276fd50e0ece8916bb4cb6c5",
+      "second_hash": "4e4cd8627039f9f3b83e30b77c17ae9029b79fe63bd40677b30a252f6d623227",
+      "motion_distinct": true,
+      "duration_seconds": 5.5
+    }
+  ],
+  "render_samples": 445,
+  "duration_seconds": 44.5,
+  "video_dimensions": [
+    1080,
+    1920
+  ],
+  "output_fps": "30/1",
+  "audio_streams": 0,
+  "video_sha256": "c1b6eb358d7aef27fa522ec4fa8e78b01b5918239a5c94b43c75cf484eafd04d"
+}
