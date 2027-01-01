@@ -1,0 +1,16 @@
+name = "justmockai-learner-account"
+main = "worker.mjs"
+compatibility_date = "2026-12-01"
+workers_dev = false
+preview_urls = false
+# Exact canonical host and API only. Configure in a verified Cloudflare zone.
+routes = [{ pattern = "www.justmockai.com/api/account/*", zone_name = "justmockai.com" }]
+
+[vars]
+AUTH_ENABLED = "false"
+GOOGLE_CLIENT_ID = "REPLACE_WITH_WEB_CLIENT_ID"
+
+[[d1_databases]]
+binding = "ACCOUNTS_DB"
+database_name = "justmockai-learner-accounts"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"

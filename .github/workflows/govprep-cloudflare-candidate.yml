@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths:
       - 'deployment/cloudflare/**'
+      - 'services/learner-account/**'
+      - 'website/account.*'
       - 'content/ssc/**'
       - 'content/mock-difficulty/**'
       - 'deployment/mock-difficulty.cjs'
@@ -36,6 +38,10 @@ jobs:
           node deployment/ssc/build-catalog.test.cjs
           node website/ssc-catalog.test.cjs
           node website/ssc-source-v2.test.cjs
+      - name: Optional learner account security tests
+        run: |
+          node --check website/account.js
+          node --test services/learner-account/worker.test.mjs
       - name: Offline packaging regression
         run: |
           python3 deployment/cloudflare/test_build.py
