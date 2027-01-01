@@ -13,9 +13,9 @@
       "Northwest"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. Northeast would reverse both the north-south and east-west components, but the north edge has not moved.\n\nB. Incorrect. Southeast preserves the original east component, which must reverse when the map is seen from its back.\n\nC. Correct. Viewing the reverse side while keeping north at the top mirrors east and west. South remains south, so southeast becomes southwest.\n\nD. Incorrect. Northwest would also reverse south to north, which contradicts the specified north-up orientation.",
+    "rationale": "A. Incorrect. Northeast reverses the north–south component while retaining east; the required back view keeps north–south and mirrors east–west.\n\nB. Incorrect. Southeast preserves the original east component, which must reverse when the map is seen from its back.\n\nC. Correct. Viewing the reverse side while keeping north at the top mirrors east and west. South remains south, so southeast becomes southwest.\n\nD. Incorrect. Northwest would also reverse south to north, which contradicts the specified north-up orientation.",
     "optionRationales": [
-      "Northeast would reverse both the north-south and east-west components, but the north edge has not moved.",
+      "Northeast reverses the north–south component while retaining east; the required back view keeps north–south and mirrors east–west.",
       "Southeast preserves the original east component, which must reverse when the map is seen from its back.",
       "Viewing the reverse side while keeping north at the top mirrors east and west. South remains south, so southeast becomes southwest.",
       "Northwest would also reverse south to north, which contradicts the specified north-up orientation."
