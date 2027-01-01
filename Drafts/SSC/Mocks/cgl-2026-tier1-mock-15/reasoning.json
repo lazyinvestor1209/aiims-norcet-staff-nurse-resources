@@ -546,28 +546,28 @@
   {
     "id": "ssc:cgl-t1-m15-r18",
     "chapterId": "reasoning-logical",
-    "topicId": "syllogism",
-    "objective": "Combine universal affirmative and universal negative premises into a universal negative conclusion",
+    "topicId": "statement-inference",
+    "objective": "Apply exclusive choice and conditional rejection to infer an unselected option",
     "difficulty": "medium",
-    "text": "All lanterns are devices. No device is edible. What necessarily follows?",
+    "text": "A club's rule is that exactly one of proposals T and U must be approved. If T is approved, proposal V must also be approved. V is not approved. Which conclusion is unavoidable?",
     "options": [
-      "No lantern is edible",
-      "Some lanterns are edible",
-      "Every device is a lantern",
-      "All edible things are lanterns"
+      "U is approved",
+      "T is approved",
+      "Both T and U are approved",
+      "Neither T nor U is approved"
     ],
     "answer": 0,
-    "rationale": "A. Correct. Every lantern belongs inside the devices set, and zero devices are edible. Therefore no lantern is edible necessarily follows.\n\nB. Incorrect. Saying some lanterns are edible directly violates the disjoint relationship between devices and edible items.\n\nC. Incorrect. All lanterns being devices does not guarantee the reverse statement that every device is a lantern.\n\nD. Incorrect. Because edible items cannot overlap devices at all, they cannot be contained inside the lanterns subset.",
+    "rationale": "A. Correct. V not approved rules out T, since T requires V. Exactly one of T and U must be approved, so U is approved.\n\nB. Incorrect. Approving T would require V to be approved, contradicting the stated condition.\n\nC. Incorrect. Approving both violates exactly one, and T also requires V.\n\nD. Incorrect. Approving neither violates the requirement that exactly one must be approved.",
     "optionRationales": [
-      "Every lantern belongs inside the devices set, and zero devices are edible. Therefore no lantern is edible necessarily follows.",
-      "Saying some lanterns are edible directly violates the disjoint relationship between devices and edible items.",
-      "All lanterns being devices does not guarantee the reverse statement that every device is a lantern.",
-      "Because edible items cannot overlap devices at all, they cannot be contained inside the lanterns subset."
+      "V not approved rules out T, since T requires V. Exactly one of T and U must be approved, so U is approved.",
+      "Approving T would require V to be approved, contradicting the stated condition.",
+      "Approving both violates exactly one, and T also requires V.",
+      "Approving neither violates the requirement that exactly one must be approved."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MB-REASON-06 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Categorical logic check complete."
+      "reference": "Original mock-exclusive new problem after 2027-01-02 full-ref semantic review. Not PYQ. SSC CGL 2026 Tier I syllabus §13.10: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 . R18 near-identical lanterns all/no syllogism in active CGL New Year M14. Held for independent review."
     },
     "examProfiles": [
       "cgl-2026-tier1"

@@ -203,30 +203,32 @@
       {
         "section": "reasoning",
         "rows": 25,
-        "sourceBlob": "e0e8b2db8295e48fbf427763fa95366a7b449eb9",
-        "translationBlob": "e214fac771174ca5e15c757e9ab8983ee0afdd51",
-        "independentAIReview": "First pass complete on earlier head; defects fixed, exact corrected-rows re-review pending",
+        "sourceBlob": "2dfe30601656624b7938cc70e367e4f7d4c16603",
+        "translationBlob": "246582cc301518bc922a6c7c0ea531045fdebdee",
+        "independentAIReview": "Previous 220bed2e peer reviewed all 75; new replacement rows require fresh peer. Previous unchanged rows not human reviewed.",
         "nativeHumanReview": false
       },
       {
         "section": "general-awareness",
         "rows": 25,
-        "sourceBlob": "c57c8bce51b02bed3fa06c072b5492276017f2e4",
-        "translationBlob": "8cf5649143f639704e7c118e84e9b944f0b4438c",
-        "independentAIReview": "First pass complete on earlier head; defects fixed, exact corrected-rows re-review pending",
+        "sourceBlob": "cd4145be668f9be8e3efc601a87826fe6563b426",
+        "translationBlob": "3aaace61672329815d5b6ac21e2a7217d1aa1aa8",
+        "independentAIReview": "Previous 220bed2e peer reviewed all 75; new replacement rows require fresh peer. Previous unchanged rows not human reviewed.",
         "nativeHumanReview": false
       },
       {
         "section": "quant",
         "rows": 25,
-        "sourceBlob": "4396777b7a0347b5b1b3a36ff19f726a1c35d9d6",
-        "translationBlob": "0cbbd10537e1ff5477c456aa8fbc2441cf253014",
-        "independentAIReview": "First pass complete on earlier head; defects fixed, exact corrected-rows re-review pending",
+        "sourceBlob": "91ae314b92d5b7e4e6fbf5c9b6dc18a6e52a61c2",
+        "translationBlob": "d8abdcfd0557c25578abcc356bdcd66d543766c0",
+        "independentAIReview": "Previous 220bed2e peer reviewed all 75; new replacement rows require fresh peer. Previous unchanged rows not human reviewed.",
         "nativeHumanReview": false
       }
     ],
     "correctionsValidatedAt": "eae09d05ba8113b9742a239fcbde7ac6d1e323de",
-    "note": "Both peer agents manually reviewed English-Hindi meaning and option rationales at earlier head 68f00a7e; corrected specific issues and read back current 75 exact IDs, answer indices, option/rationale structures. All locale reviewed:false; corrected rows await independent readback and native human QA. English fixed language, manifest unchanged."
+    "note": "Both peer agents manually reviewed English-Hindi meaning and option rationales at earlier head 68f00a7e; corrected specific issues and read back current 75 exact IDs, answer indices, option/rationale structures. All locale reviewed:false; corrected rows await independent readback and native human QA. English fixed language, manifest unchanged.",
+    "currentUnchangedRowsReviewedByAI": 67,
+    "newReplacementRowsAwaitingAIReview": 8
   },
   "sixLevelCalibration": "pending",
   "crossRepositoryNursingAndUnindexedHeldDrafts": "incomplete; no universal uniqueness claim",
@@ -289,11 +291,10 @@
     "R09 calendar month-length classification vs arithmetic-expression/turn-direction classifications; distinct topic."
   ],
   "unresolved": [
-    "Fresh independent corrected-rows readback and native-human Hindi review all 75 staged eligible JSON localizations; English section remains English.",
-    "Dominant older three-level difficulty labels present; independently calibrate actual six-level mock difficulty, no forced quotas",
-    "Independent full-paper answer/key and rationale review, CGL exam-relative breadth/difficulty and actual 15 min sectional timing through target profile; additional GA primary-source pins for 12 remaining chapter-only references",
-    "Cross-corpus uniqueness against all Nursing, other unindexed/held SSC and Railway drafts and GovPrep provenance/semantic objectives before release; bounded current 3000-row comparison is not repository-wide guarantee",
-    "Draft-only reviewed:true is legacy schema marker, not completed independent editorial admission; never add source-index/schedule/release until all gates pass"
+    "Fresh complete independent review of eight new English/Hindi variants, native-human Hindi review of all 75; all replacement and locale reviewed:false",
+    "Complete all-ref semantic adjudication or rewrite of remaining flagged IDs, including legacy GovPrep intake and corpus not covered by JSON/Markdown/TXT parser; refresh current remote ref SHA snapshot after any change",
+    "Full independent factual/distractor and CGL exam-relative six-level difficulty/section timing review; source additions are direct key evidence, not a claim all distractors independently validated",
+    "Never activate/source-index/schedule/release until all admission gates pass"
   ],
   "noPublication": true,
   "noProviderCalls": true,
@@ -341,6 +342,193 @@
         "G25 standard terminology"
       ],
       "nativeHumanReview": false
+    },
+    "correctedRowsReadback": {
+      "head": "220bed2e498581aa730e05cf454c3be1eb4f1fa4",
+      "reasoningQuant": "PASS independent AI peer exact R08/R13/Q02/Q04/Q12/Q23/Q24/Q25",
+      "generalAwareness": "PASS independent AI peer exact G01/G02/G09/G12/G13/G21/G24/G25",
+      "humanNative": false
     }
+  },
+  "allRefGate": {
+    "candidateHead": "220bed2e498581aa730e05cf454c3be1eb4f1fa4",
+    "mainAtSnapshot": "182d91e536529768d75105771961476c460df850",
+    "candidateLocaleRows": 175,
+    "refs": 2555,
+    "uniqueHeads": 1429,
+    "blobVersions": 8334,
+    "parsedRows": 157160,
+    "unreadable": 0,
+    "distinctComparatorRows": 108256,
+    "distinctStemNeighbors": 59423,
+    "rawMatches": 641,
+    "explicitSameLogicalM15IdsWithApprovedPath": 613,
+    "unresolvedRaw": 28,
+    "unresolvedKinds": {
+      "exact": 4,
+      "masked": 4,
+      "option": 20
+    },
+    "exactHindiImportProvenance": [
+      [
+        "r06",
+        "CGL26-MA-REASON-02",
+        "fixed-mock/014.json"
+      ],
+      [
+        "r09",
+        "CGL26-MB-REASON-07",
+        "fixed-mock/014.json"
+      ],
+      [
+        "r14",
+        "cgl-2026-01-m2-reason-02",
+        "fixed-mock/013.json"
+      ],
+      [
+        "g05",
+        "cgl-2026-01-m2-ga-01",
+        "fixed-mock/013.json"
+      ]
+    ],
+    "exactImportNote": "The four exact Hindi source hits map to original GovPrep IDs already declared in source references. Old intake container remains held and cannot be independently admitted elsewhere; do not treat as unrelated active publication or automatically exempt future admissions. No full uniqueness PASS.",
+    "internalOptionOnly": [
+      "r01",
+      "r17"
+    ],
+    "lexicalThresholds": {
+      ".50": {
+        "localeRows": 83,
+        "ids": 62
+      },
+      ".60": {
+        "localeRows": 57,
+        "ids": 49
+      },
+      ".70": {
+        "localeRows": 40,
+        "ids": 38
+      }
+    },
+    "localArtifactSHA256": {
+      "corpus": "cf5ec473a23f3b9a331b7f0d47cd2a1dfbaf464908fd56948d16ceef079fc392",
+      "exactProvenance": "5d588203d17b27c1a49006add5f3513e720ea874440ddf7179338b5cc38dbab0",
+      "semanticNearest": "33827db644dae9a88b47b8b7ccedb87d88d29f3bc99ee7dd9462c83a8f38a7da"
+    },
+    "method": "Fresh remote ref SHA comparison then every unique tree JSON/Markdown/TXT blob, normalized exact stems, numeric masked stems and sufficiently long option sets; char 3-5gram TFIDF top five nearest neighbors. Legacy parsers cannot prove all paraphrases or script-embedded content; no full semantic PASS."
+  },
+  "replacementBatch": {
+    "previousHead": "220bed2e498581aa730e05cf454c3be1eb4f1fa4",
+    "rows": 8,
+    "preservedQuestionIds": true,
+    "preservedAnswerIndices": true,
+    "previousSourceHistory": [
+      {
+        "id": "ssc:cgl-t1-m15-q01",
+        "priorHead": "220bed2e498581aa730e05cf454c3be1eb4f1fa4",
+        "priorSource": {
+          "kind": "original",
+          "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-quant-05 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Cylinder CSA verified: 2*4*7 = 56."
+        },
+        "previousObjective": "Compute the curved surface area of a right circular cylinder given radius and height",
+        "reason": "Q01 duplicates curved-cylinder formula in held RRB M04; new objective annular end-face area."
+      },
+      {
+        "id": "ssc:cgl-t1-m15-q02",
+        "priorHead": "220bed2e498581aa730e05cf454c3be1eb4f1fa4",
+        "priorSource": {
+          "kind": "original",
+          "reference": "Migrated and enriched from GovPrep staging ID CGL26-MA-QUANT-03 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Volume ratio verified."
+        },
+        "previousObjective": "Compare the volume ratio of a cone to a cylinder sharing equal base and height",
+        "reason": "Q02 same cone:cylinder volume ratio in active CGL M11."
+      },
+      {
+        "id": "ssc:cgl-t1-m15-q07",
+        "priorHead": "220bed2e498581aa730e05cf454c3be1eb4f1fa4",
+        "priorSource": {
+          "kind": "original",
+          "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Rhombus perimeter verified: 4*10=40."
+        },
+        "previousObjective": "Compute the perimeter of a rhombus from its two perpendicular diagonal lengths",
+        "reason": "Q07 exact-method rhombus diagonals-to-perimeter held RRB M06 and Nursing practice."
+      },
+      {
+        "id": "ssc:cgl-t1-m15-q12",
+        "priorHead": "220bed2e498581aa730e05cf454c3be1eb4f1fa4",
+        "priorSource": {
+          "kind": "original",
+          "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m1-quant-02 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Work rate verified: 1/(1/10+1/15)=6."
+        },
+        "previousObjective": "Combine two constant individual work rates to find joint completion time",
+        "reason": "Q12 ordinary two-workers reciprocal sum too close to held SSC GD/CHSL."
+      },
+      {
+        "id": "ssc:cgl-t1-m15-q14",
+        "priorHead": "220bed2e498581aa730e05cf454c3be1eb4f1fa4",
+        "priorSource": {
+          "kind": "original",
+          "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m1-quant-04 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Speed conversion verified: 15*3.6=54."
+        },
+        "previousObjective": "Convert metres-per-second train speed past a point post into kilometres per hour",
+        "reason": "Q14 identical distance/time/train-pole numbers and exact target in Nursing GK Chapter 14."
+      },
+      {
+        "id": "ssc:cgl-t1-m15-q17",
+        "priorHead": "220bed2e498581aa730e05cf454c3be1eb4f1fa4",
+        "priorSource": {
+          "kind": "original",
+          "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-quant-03 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Mixture verified: 10-6=4."
+        },
+        "previousObjective": "Compute the volume of water added to change a fixed-juice mixture ratio from 5:2 to 3:2",
+        "reason": "Q17 same water-addition-to-ratio task held RRB M03 and current SSC practice."
+      },
+      {
+        "id": "ssc:cgl-t1-m15-r18",
+        "priorHead": "220bed2e498581aa730e05cf454c3be1eb4f1fa4",
+        "priorSource": {
+          "kind": "original",
+          "reference": "Migrated and enriched from GovPrep staging ID CGL26-MB-REASON-06 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Categorical logic check complete."
+        },
+        "previousObjective": "Combine universal affirmative and universal negative premises into a universal negative conclusion",
+        "reason": "R18 near-identical lanterns all/no syllogism in active CGL New Year M14."
+      },
+      {
+        "id": "ssc:cgl-t1-m15-g18",
+        "priorHead": "220bed2e498581aa730e05cf454c3be1eb4f1fa4",
+        "priorSource": {
+          "kind": "original",
+          "reference": "Migrated and enriched from GovPrep staging ID CGL26-FULL-18 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class XI Biology Chemical Coordination. Physiology source corroboration, pancreatic beta-cell insulin and glucose uptake: https://www.ncbi.nlm.nih.gov/books/NBK459261/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC4892884/ ."
+        },
+        "previousObjective": "Identify insulin as the pancreatic beta-cell hormone that lowers blood glucose",
+        "reason": "G18 insulin recall duplicated held SSC MTS M04 and nursing endocrine practice. New source FAO Genebank Standards p38: https://www.fao.org/4/i3704e/i3704e.pdf#page=38 ; USDA ARS operations manual p5: https://www.ars.usda.gov/ARSUserFiles/20721500/Operations%20Manual%202020/Chapter%203%20Seed%202020.pdf#page=5 ."
+      }
+    ],
+    "preflight": {
+      "comparatorRows": 108256,
+      "localeRows": 16,
+      "exactMaskedOptionHits": 0,
+      "highestRemainingNearest": 0.5516,
+      "firstScreenSHA256": "c389b751480c07363311b238c938e4cc1fe3a3d75eae5185387221147f66f766",
+      "twoRevisedSHA256": "5c18458e9d09e5841b51b16315c87e452b43cd36b9adddc501765490926944a2",
+      "note": "Bus-stop proposal rejected after same-method neighbor; new Q14 map-scale + two segments. Q01 sleeve dimensions changed and re-screened. Remaining highest Q07 fixed-perimeter area-change vs ordinary rectangle area, distinct method; independent peer and fresh exact-current-ref re-scan pending."
+    },
+    "GAChapterOnlyPinsAdded": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      10,
+      12,
+      14,
+      15,
+      16,
+      17,
+      20
+    ],
+    "GAChapterOnlyPinsCount": 12,
+    "additionalG05LipidEvidence": true
   }
 }
