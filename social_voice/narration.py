@@ -338,16 +338,18 @@ def _validate_plan(phases, resolution, allow_single_question_preview=False):
         allowed += (preview, preview+(HoldPhase,))
     if shape not in allowed:
         raise VoiceError("VOICE_PLAN_ORDER_INVALID")
-    for phase in phases:
+    for index,phase in enumerate(phases):
         frames = phase.visual_frames
         if not isinstance(frames, (tuple, list)) or not 1 <= len(frames) <= 20:
             raise VoiceError("VOICE_FRAME_COUNT_INVALID")
         has_motion = any(type(frame) is MotionCard for frame in frames)
         if has_motion or (isinstance(phase, SpeechPhase) and phase.motion_review is not None):
-            # Dynamic cards are concept-only and must have exact independent
-            # production admission. No motion can obscure questions/countdowns.
-            if not isinstance(phase, SpeechPhase) or shape not in (concept, concept+(HoldPhase,)):
-                raise VoiceError("VOICE_MOTION_CONCEPT_ONLY")
+            # Motion is admitted only for a complete concept or the first
+            # answer explanation. Never obscure question/options or countdowns.
+            concept_motion = shape in (concept, concept+(HoldPhase,)) and index==0
+            first_answer_motion = shape in (quiz,quiz+(HoldPhase,)) and index==2
+            if not isinstance(phase, SpeechPhase) or not (concept_motion or first_answer_motion):
+                raise VoiceError("VOICE_MOTION_PHASE_INVALID")
             try:
                 validate_motion(phase)
             except (MotionError, TypeError, ValueError) as e:
@@ -618,8 +620,11 @@ def assemble_reel(phases, output_path, client: VoiceClient, *,
                     if phase.motion_review is not None:
                         # Never pad, speed up, or truncate speech to fake 50-60s.
                         hold_frames=sum(math.ceil(p.seconds*FPS) for p in phases if isinstance(p,HoldPhase))
-                        if not 50 <= (sum(counts)+hold_frames)/FPS <= 60:
-                            raise VoiceError("VOICE_MOTION_CONCEPT_DURATION")
+                        if len(spoken)==1:
+                            if not 50 <= (sum(counts)+hold_frames)/FPS <= 60:
+                                raise VoiceError("VOICE_MOTION_CONCEPT_DURATION")
+                        elif not 10 <= sum(counts)/FPS <= 30 or min(counts)<FPS:
+                            raise VoiceError("VOICE_MCQ_MOTION_DURATION")
                         if abs(sum(counts)/FPS-samples/RATE) > .05:
                             raise VoiceError("VOICE_MOTION_SPEECH_PAD")
                         admission=phase.motion_review

@@ -64,3 +64,14 @@ def validate_motion(phase):
     if tuple(phase.visual_frames) != cards:
         raise MotionError("VISUAL_SCENE_ORDER_MISMATCH")
     return admission
+
+
+def require_answer_motion(phase, *, account, source_id, evidence):
+    """Motion on Q1 explanation only: selected source and exact speech must match."""
+    admission = PRODUCTION_ADMISSIONS.get((account,source_id))
+    sources = (evidence,) if isinstance(evidence,str) else tuple(evidence)
+    if admission is None or admission.source not in sources:
+        raise MotionError("VISUAL_MCQ_ADMISSION_REQUIRED")
+    updated=apply_reviewed_motion(phase,account=account,source_id=source_id,source=admission.source)
+    validate_motion(updated)
+    return updated

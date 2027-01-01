@@ -1,0 +1,83 @@
+name: Held Jan 2 morning source-specific Reel review
+on:
+  pull_request:
+    paths:
+      - 'social_previews/morning_20270102/**'
+      - '.github/workflows/morning-reel-preview.yml'
+  schedule:
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+    inputs:
+      approval:
+        description: "Exact reviewed preview command (not publication)"
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  offline:
+    if: github.event_name == 'pull_request'
+    strategy:
+      fail-fast: false
+      matrix:
+        account: [nursing, exams]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Install free local renderer dependencies
+        run: |
+          sudo apt-get -o Acquire::Retries=3 update -qq
+          sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends ffmpeg blender python3-pil python3-numpy fonts-dejavu-core fonts-noto-core libraqm0
+      - name: Exact manifest and no-provider release guards
+        run: /usr/bin/python3 -m unittest discover -s social_previews/morning_20270102 -p 'test_preview.py' -v
+      - name: Source-specific complete synthetic-only preflight and decoded media
+        run: /usr/bin/python3 social_previews/morning_20270102/preview.py synthetic ${{ matrix.account }}
+  preview:
+    # Separate reviewed activation required. Setting this variable alone
+    # cannot enable the provider: the code release and exact dated proof are held.
+    if: github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && vars.MORNING_REVIEW_RELEASE == 'true'
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - account: nursing
+            queue: sarkaripe-instagram-publisher
+          - account: exams
+            queue: sarkaripe-exams-instagram-publisher
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    concurrency:
+      group: ${{ matrix.queue }}
+      cancel-in-progress: false
+      queue: max
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: true
+      - name: Install free local renderer dependencies
+        run: |
+          sudo apt-get -o Acquire::Retries=3 update -qq
+          sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends ffmpeg blender python3-pil python3-numpy fonts-dejavu-core fonts-noto-core libraqm0
+      - name: Nursing exact project gate and one durable Kore preview call
+        if: matrix.account == 'nursing'
+        env:
+          MORNING_NURSING_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: /usr/bin/python3 social_previews/morning_20270102/preview.py render nursing
+      - name: Exams exact project gate and one durable Kore preview call
+        if: matrix.account == 'exams'
+        env:
+          MORNING_EXAMS_KEY: ${{ secrets.EXAMS_GEMINI_API_KEY }}
+        run: /usr/bin/python3 social_previews/morning_20270102/preview.py render exams
+      - name: Retain candidate for independent review; no Instagram upload
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.account }}-2027-01-02-06-REVIEW-${{ github.run_id }}
+          path: ${{ matrix.account }}-morning-review-artifact/
+          if-no-files-found: ignore
+          retention-days: 3

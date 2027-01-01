@@ -101,7 +101,7 @@ def hindi_font(size,bold=False):
         font.set_variation_by_axes([700 if a["name"]==b"Weight" else a["default"] for a in axes])
     return font
 
-def hindi_fit(d,x,y,text,width,height,sizes,fill,bold=False):
+def _legacy_hindi_fit(d,x,y,text,width,height,sizes,fill,bold=False):
     """Shape Hindi with RAQM and check actual ink bounds, not only line count."""
     if not text:return
     for size in sizes:
@@ -117,6 +117,37 @@ def hindi_fit(d,x,y,text,width,height,sizes,fill,bold=False):
         boxes=[d.textbbox((x,y+i*step),line,font=font,anchor="lt",language="hi") for i,line in enumerate(lines)]
         if any(a<x or b<y or c>x+width or e>y+height for a,b,c,e in boxes):continue
         for i,line in enumerate(lines):d.text((x,y+i*step),line,font=font,fill=fill,anchor="lt",language="hi")
+        return
+    raise ValueError("Hindi text exceeds readable carousel bounds.")
+
+from quality import legacy_carousel_active
+
+def hindi_fit(d,x,y,text,width,height,sizes,fill,bold=False):
+    if legacy_carousel_active():return _legacy_hindi_fit(d,x,y,text,width,height,sizes,fill,bold)
+    """Shape Hindi with RAQM and check actual ink bounds, not only line count."""
+    if not text:return
+    for size in sizes:
+        font=hindi_font(size,bold)
+        lines=[];line=""
+        for word in text.split():
+            next_line=(line+" "+word).strip()
+            if line and d.textlength(next_line,font=font,language="hi")>width:
+                lines.append(line);line=word
+            else:line=next_line
+        if line:lines.append(line)
+        step=round(size*1.45)
+        positions=[];boxes=[]
+        for i,line in enumerate(lines):
+            top=y+i*step
+            left,ink_top,_,_=d.textbbox((x,top),line,font=font,anchor="lt",language="hi")
+            # Some Devanagari glyphs have a negative left-side bearing.
+            # Move the text origin inward; never cut off the actual ink.
+            position=(x+max(0,x-left),top+max(0,top-ink_top))
+            positions.append(position)
+            boxes.append(d.textbbox(position,line,font=font,anchor="lt",language="hi"))
+        if any(a<x or b<y or c>x+width or e>y+height for a,b,c,e in boxes):continue
+        if any(boxes[i][3]>boxes[i+1][1] for i in range(len(boxes)-1)):continue
+        for position,line in zip(positions,lines):d.text(position,line,font=font,fill=fill,anchor="lt",language="hi")
         return
     raise ValueError("Hindi text exceeds readable carousel bounds.")
 
@@ -156,6 +187,7 @@ SCIENCE={
 }
 def translated_question(q):
     if q.subject=="English":return None
+    if not legacy_carousel_active() and q.hindi_stem:return q.hindi_stem,q.hindi_options
     if q.stem in SCIENCE:
         stem,options=SCIENCE[q.stem]
         if set(q.options)==set(options):return stem,tuple(options[o] for o in q.options)
@@ -181,6 +213,7 @@ SCIENCE_EXPLANATIONS={
 }
 
 def hindi_answer(q):
+    if not legacy_carousel_active() and q.hindi_explanation:return q.hindi_explanation
     lesson=LESSONS[q.topic]
     if not lesson.hindi:return ""
     exact=SCIENCE_EXPLANATIONS.get(q.stem)
@@ -209,7 +242,8 @@ def _oneword_definitions():
 
 def answer_detail(q):
     """Only add distractor meaning from a separately reviewed source record."""
-    if len(q.explanation)>=130:return q.explanation
+    from quality import render_accepted
+    if render_accepted(q) or len(q.explanation)>=130:return q.explanation
     if q.topic=="One-word substitution":
         definitions=_oneword_definitions()
         for option in q.options:
@@ -255,6 +289,7 @@ def safe_carousel_group(pool,first_allowed=lambda q:True):
     return None
 
 def source_reference(q):
+    if not legacy_carousel_active() and q.evidence:return "Topic reference: "+q.evidence
     # SSC syllabus is the source for the assessed topic, not a claim that
     # these authored question stems are official past papers.
     from priority import SYLLABUS,CONSTITUTION,HISTORY,GEOGRAPHY

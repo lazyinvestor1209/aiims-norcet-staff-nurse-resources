@@ -5,6 +5,10 @@ from datetime import date as Date
 from hashlib import sha256
 import random
 import re
+import sys
+from pathlib import Path as _ProgramPath
+sys.path.insert(0,str(_ProgramPath(__file__).resolve().parents[1]))
+import social_program as program
 from math_steps import percentage, average, ratio, profit, work
 
 @dataclass(frozen=True)
@@ -20,6 +24,11 @@ class Question:
     topic: str = ""
     revision_of: str = ""
     calculation: tuple = ()
+    hindi_stem: str = ""
+    hindi_explanation: str = ""
+    hindi_options: tuple = ()
+    evidence: str = ""
+    quality_pattern: str = ""
 
     @property
     def correct(self):
@@ -211,9 +220,10 @@ THREE_REELS_CUTOVER=Date(2027,1,1)
 SLOTS={6:"carousel",10:"concept_reel",14:"carousel",18:"mcq_reel"}
 NEW_SLOTS={6:"mcq_reel",10:"carousel",14:"carousel",18:"mcq_reel",20:"mcq_reel",22:"concept_reel"}
 THREE_REEL_SLOTS={6:"mcq_reel",10:"carousel",16:"mcq_reel",20:"concept_reel"}
-CRONS={"30 0 * * *":6,"30 4 * * *":10,"30 8 * * *":14,"30 10 * * *":16,"30 12 * * *":18,"30 14 * * *":20,"30 16 * * *":22}
+CRONS={"30 0 * * *":6,"30 4 * * *":10,"30 8 * * *":14,"30 10 * * *":16,"30 12 * * *":18,"30 14 * * *":20,"30 16 * * *":22,"30 13 * * *":19}
 
 def slots_for(day):
+    if program.active(day):return program.EXAMS_SLOTS
     if day>=THREE_REELS_CUTOVER:return THREE_REEL_SLOTS
     return NEW_SLOTS if day>=SCHEDULE_CUTOVER else SLOTS
 
@@ -224,6 +234,7 @@ def subject_for(hour,day):
     order=list(SUBJECTS)
     random.Random(f"exams-subject-v5:{cycle}").shuffle(order)
     if day<SCHEDULE_CUTOVER:return order[(offset+list(SLOTS).index(hour))%len(SUBJECTS)]
+    if program.active(day):return order[(offset+list(program.EXAMS_SLOTS).index(hour))%len(SUBJECTS)]
     if day>=THREE_REELS_CUTOVER:return order[(offset+list(THREE_REEL_SLOTS).index(hour))%len(SUBJECTS)]
     challenge=("Quantitative aptitude","Reasoning")[day.toordinal()%2]
     if hour==20:return challenge
@@ -268,6 +279,18 @@ def reel_bank():
     from priority import eligible
     return {q.id:q for q in bank() if eligible(q) and q.difficulty in ("Easy","Medium")}
 
+@lru_cache(maxsize=1)
+def quality_bank():
+    from quality import accepted
+    from quality_rows import reviewed_rows
+    from priority import SYLLABUS,CONSTITUTION,HISTORY,GEOGRAPHY
+    source={"Indian polity":CONSTITUTION,"Indian history":HISTORY,"Indian geography":GEOGRAPHY}
+    rows=[replace(q,evidence=source.get(q.topic,SYLLABUS)) for q in reel_bank().values() if accepted(q)]
+    rows.extend(reviewed_rows())
+    if len({q.id for q in rows})!=len(rows) or len({q.fingerprint for q in rows})!=len(rows):
+        raise ValueError("Duplicate reviewed quality anchor.")
+    return {q.id:q for q in rows if accepted(q)}
+
 def _quiz_words(text):
     return re.sub(r"\W+"," ",text.casefold()).strip()
 
@@ -285,9 +308,9 @@ def quiz_pair_distinct(first,second):
     from carousel_lessons import bonus_safe
     return bool(answer) and (" "+answer+" ") not in _quiz_revealed(first) and bonus_safe(first,second)
 
-def topics_used_on(day,history):
+def topics_used_on(day,history,*,include_reviewed=False):
     from renewable import KEY_TOPICS
-    base=reel_bank()
+    base={**reel_bank(),**quality_bank()} if include_reviewed else reel_bank()
     seen=set()
     for qid,when in history.items():
         if when!=day:continue
@@ -296,18 +319,20 @@ def topics_used_on(day,history):
         if topic:seen.add(topic)
     return seen
 
-def choose_quiz_pair(day,used,prior_stems=(),history=None,*,hour=18,manual_key=None):
+def choose_quiz_pair(day,used,prior_stems=(),history=None,*,hour=18,manual_key=None,force_quality=False):
     """Fresh-first distinct topic pair. Scheduled only: labelled cooldown revision.
     Manual quiz never revisits an anchor. No changes to the original source IDs.
     """
     from collections import Counter
     from priority import TOPICS
     from renewable import candidates, variant, KEY_TOPICS
-    base=reel_bank()
+    from quality import KEYS, accepted, variant as quality_variant
+    upgraded=bool(force_quality or manual_key)
+    base=quality_bank() if upgraded else reel_bank()
     rng=random.Random("exams-quiz-pair-v1:"+str(manual_key or f"{day.isoformat()}-{hour}"))
     used=set(used);prior=set(prior_stems);history=history or {}
     subject=None if manual_key else subject_for(hour,day)
-    today_topics=topics_used_on(day,history) if not manual_key and day>=SCHEDULE_CUTOVER else set()
+    today_topics=topics_used_on(day,history,include_reviewed=upgraded) if not manual_key and day>=SCHEDULE_CUTOVER else set()
     consumed=Counter()
     for qid in used:
         original=original_id(qid)
@@ -322,7 +347,10 @@ def choose_quiz_pair(day,used,prior_stems=(),history=None,*,hour=18,manual_key=N
         if subject is not None and section!=subject:continue
         fresh=[q for q in base.values() if q.topic==topic and q.id not in used and q.fingerprint not in prior]
         if not any(q.difficulty=="Easy" for q in fresh):
-            if manual_key:
+            if upgraded:
+                generated=[quality_variant(topic,rng) for _ in range(24)] if topic in KEYS else []
+                generated=[q for q in generated if accepted(q)]
+            elif manual_key:
                 from renewable import TOPIC_KEYS
                 generated=[variant(topic,rng) for _ in range(18)] if topic in TOPIC_KEYS else []
             else:
@@ -336,7 +364,7 @@ def choose_quiz_pair(day,used,prior_stems=(),history=None,*,hour=18,manual_key=N
             for q in selected:
                 if q.id not in seen_id and q.fingerprint not in seen_stem:
                     pool.append(q);seen_id.add(q.id);seen_stem.add(q.fingerprint)
-                    if sum(x.difficulty==difficulty for x in pool)>=4:break
+                    if sum(x.difficulty==difficulty for x in pool)>=(8 if upgraded else 4):break
         if not manual_key and (not pool or day>=SCHEDULE_CUTOVER):
             old=[q for q in base.values() if q.topic==topic and q.id in history
                  and (day-history[q.id]).days>=REVISION_COOLDOWN
@@ -345,8 +373,12 @@ def choose_quiz_pair(day,used,prior_stems=(),history=None,*,hour=18,manual_key=N
             # Add cooldown candidates only as fallback on the denser schedule.
             # The pair score always prefers fresh questions; this prevents a
             # lone fresh but cross-clue-conflicting candidate exhausting a topic.
-            pool.extend(replace(q,id="revision--"+q.id+"--"+day.isoformat(),revision_of=q.id) for q in old[:4])
+            pool.extend(replace(q,id="revision--"+q.id+"--"+day.isoformat(),revision_of=q.id) for q in old[:10 if upgraded else 4])
         if pool:groups[topic]=pool
+    # A future narrated quiz must also avoid giving away the challenge in
+    # its reviewed Hindi explanation. Historical silent slot replay is unchanged.
+    voice_epoch=bool(force_quality or manual_key)
+    if voice_epoch:from voice_hindi import reviewed_voice_pair
     # Two different topics teach different objectives and prevent the reveal
     # from directly supplying Q2's answer. Both are from one actual exam subject.
     pairs=[]
@@ -356,6 +388,7 @@ def choose_quiz_pair(day,used,prior_stems=(),history=None,*,hour=18,manual_key=N
             for a in items:
                 for b in others:
                     if not quiz_pair_distinct(a,b):continue
+                    if voice_epoch and not reviewed_voice_pair(a,b):continue
                     score=(int(bool(a.revision_of))+int(bool(b.revision_of)),int(topic in today_topics)+int(other in today_topics),int(b.difficulty!="Easy"),
                            int((a.difficulty=="Medium")!=medium_first),
                            consumed[topic]/TOPICS[topic][1]+consumed[other]/TOPICS[other][1])
@@ -365,15 +398,17 @@ def choose_quiz_pair(day,used,prior_stems=(),history=None,*,hour=18,manual_key=N
     _,a,b=rng.choice([x for x in pairs if x[0]==least])
     return [a,b]
 
-def choose(hour,day,used,prior_stems=(),history=None):
+def choose(hour,day,used,prior_stems=(),history=None,*,force_quality=False):
     kind=slots_for(day)[hour]
     fmt=format_for(hour,day)
-    if kind=="mcq_reel":return choose_quiz_pair(day,used,prior_stems,history,hour=hour)
+    if kind=="mcq_reel":return choose_quiz_pair(day,used,prior_stems,history,hour=hour,force_quality=force_quality)
     from collections import Counter
     from priority import TOPICS
     from renewable import candidates, KEY_TOPICS
     from carousel_lessons import safe_carousel_group
-    base=indexed_bank()
+    from quality import KEYS, accepted, variant as quality_variant
+    upgraded=bool(force_quality)
+    base={k:q for k,q in quality_bank().items() if q.difficulty=="Easy"} if upgraded else indexed_bank()
     rng=random.Random(f"exams-v4-{day.isoformat()}-{hour}")
     used=set(used); prior=set(prior_stems); history=history or {}
     subject=subject_for(hour,day)
@@ -390,6 +425,14 @@ def choose(hour,day,used,prior_stems=(),history=None):
     # Only ordinary MCQ carousel examples need an unrevealed third answer.
     def group(pool):
         if len(pool)<count:return None
+        if upgraded:
+            # Prefer distinct assessed rules, not only different numeric values.
+            first=[];later=[];patterns=set()
+            for q in pool:
+                pattern=q.quality_pattern or q.id
+                (later if pattern in patterns else first).append(q)
+                patterns.add(pattern)
+            pool=first+later
         if fmt not in ('carousel','mcq_carousel'):return pool[:count]
         historical_formula=lambda q: bool(q.calculation and int(sha256(q.id.encode()).hexdigest()[:8],16)%3==0)
         if fmt=='carousel' and historical_formula(pool[0]):return pool[:count]
@@ -402,8 +445,9 @@ def choose(hour,day,used,prior_stems=(),history=None):
         # list. Reserve their actual parameter identity and stem as usual.
         selected=group(unused)
         if selected is None:
-            fresh=[q for q in candidates(topic,day,hour) if q.id not in used and q.fingerprint not in prior and all(q.id!=x.id and q.fingerprint!=x.fingerprint for x in unused)]
-            unused+=fresh
+            generated=([quality_variant(topic,rng) for _ in range(48)] if topic in KEYS else []) if upgraded else candidates(topic,day,hour)
+            fresh=[q for q in generated if (not upgraded or accepted(q) and q.difficulty=="Easy") and q.id not in used and q.fingerprint not in prior and all(q.id!=x.id and q.fingerprint!=x.fingerprint for x in unused)]
+            unused+=list({q.fingerprint:q for q in fresh}.values()) if upgraded else fresh
             selected=group(unused)
         if selected is not None:
             groups[topic]=selected;continue
@@ -420,7 +464,7 @@ def choose(hour,day,used,prior_stems=(),history=None):
     if not groups: raise RuntimeError("No new or cooldown-eligible reviewed topic questions.")
     # Randomize equally underserved important topics with their vetted
     # editorial weights. A slot/date remains deterministic across retries.
-    today_topics=topics_used_on(day,history) if day>=SCHEDULE_CUTOVER else set()
+    today_topics=topics_used_on(day,history,include_reviewed=upgraded) if day>=SCHEDULE_CUTOVER else set()
     candidates_without_repeats=[t for t in groups if t not in today_topics]
     eligible_topics=candidates_without_repeats or list(groups)
     least=min(consumed[t]/TOPICS[t][1] for t in eligible_topics)

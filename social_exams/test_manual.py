@@ -55,7 +55,7 @@ class ManualExamsTests(unittest.TestCase):
                 hosted=Mock(ref="refs/heads/temporary",commit="f"*40)
                 e=event(command,i+1)
                 questions=m.select(command,e.key,[],[])
-                with patch.object(p,"authorize_manual",return_value=e),patch.object(p,"configured_exams_user_id"),patch.object(p,"current_main"),patch.object(p,"State",return_value=state),patch.object(p.tempfile,"TemporaryDirectory",return_value=SimpleNamespace(name="/tmp/exams-manual-test",cleanup=lambda:None)),patch.object(p,"meta",return_value=api),patch.object(p,"verify_account",return_value="17841476010893269"),patch.object(p,"build_manual",return_value=(questions,[],"caption","reviewed_bank")),patch.object(p,"build") as scheduled,patch.object(p,"encode",return_value={"reel.mp4":"x","cover.jpg":"y"}),patch.object(p,"TemporaryMedia",return_value=hosted),patch.object(p,"TemporaryReelMedia",return_value=hosted),patch.object(p,"validate_public_images"),patch.object(p,"validate_public_reel"),patch.object(p,"build_reel",return_value="99"),patch.object(p,"verified_reel_permalink",return_value="https://www.instagram.com/reel/Example/"):
+                with patch("bank.THREE_REELS_CUTOVER",dt.date(2099,1,1)),patch.object(p,"authorize_manual",return_value=e),patch.object(p,"configured_exams_user_id"),patch.object(p,"current_main"),patch.object(p,"State",return_value=state),patch.object(p.tempfile,"TemporaryDirectory",return_value=SimpleNamespace(name="/tmp/exams-manual-test",cleanup=lambda:None)),patch.object(p,"meta",return_value=api),patch.object(p,"verify_account",return_value="17841476010893269"),patch.object(p,"build_manual",return_value=(questions,[],"caption","reviewed_bank")),patch.object(p,"build") as scheduled,patch.object(p,"encode",return_value={"reel.mp4":"x","cover.jpg":"y"}),patch.object(p,"TemporaryMedia",return_value=hosted),patch.object(p,"TemporaryReelMedia",return_value=hosted),patch.object(p,"validate_public_images"),patch.object(p,"validate_public_reel"),patch.object(p,"build_reel",return_value="99"),patch.object(p,"verified_reel_permalink",return_value="https://www.instagram.com/reel/Example/"):
                     p.live(trigger="owner_manual",manual=True)
                     p.live(trigger="owner_manual",manual=True)
                     scheduled.assert_not_called()
@@ -121,9 +121,26 @@ class ManualExamsTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError,"expected"):p.live(manual=True)
             meta.assert_called_once()
 
+    def test_generic_manual_reels_held_before_live_verification_provider_or_state(self):
+        before=dt.datetime(2027,1,1,23,59,tzinfo=p.TZ)
+        after=before+dt.timedelta(minutes=2)
+        for command in ("quiz","reel","mcq","concept","visual"):
+            e=event(command)
+            with patch.object(p,"main_context"),patch.dict(os.environ,{"EXAMS_IG_PUBLISH_ENABLED":"true","EXAMS_IG_TOKEN_SOURCE":"dedicated"},clear=True),patch.object(p,"manual_event",return_value=e),patch.object(p,"verify_live_manual") as verify,patch.object(p,"meta") as meta,patch.object(p,"State") as state:
+                self.assertEqual(p.authorize_manual(before),e)
+                verify.reset_mock()
+                if command in ("quiz","reel"):
+                    with self.assertRaisesRegex(ValueError,"EXAMS_GENERIC_MANUAL_REEL_HELD"):p.authorize_manual(after,initial=False)
+                    verify.assert_not_called()
+                    with self.assertRaisesRegex(ValueError,"EXAMS_GENERIC_MANUAL_REEL_HELD"):
+                        p.authorize_manual(after)
+                else:
+                    self.assertEqual(p.authorize_manual(after),e)
+                    verify.assert_called_once_with(e)
+                meta.assert_not_called();state.assert_not_called()
     def test_manual_disabled_or_wrong_mode_before_meta(self):
         with patch.object(p,"main_context"),patch.object(p,"manual_event",return_value=None) as gate:
-            with patch.dict(os.environ,{},clear=True),self.assertRaises(RuntimeError):p.authorize_manual(dt.datetime.now(p.TZ))
+            with patch.dict(os.environ,{},clear=True),self.assertRaises(RuntimeError):p.authorize_manual(dt.datetime(2027,1,1,12,0,tzinfo=p.TZ))
             gate.assert_not_called()
             with patch.dict(os.environ,{"EXAMS_IG_PUBLISH_ENABLED":"true","EXAMS_IG_TOKEN_SOURCE":"dedicated"},clear=True),self.assertRaises(RuntimeError):p.authorize_manual(dt.datetime.now(p.TZ))
 

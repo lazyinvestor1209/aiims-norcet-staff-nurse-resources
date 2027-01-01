@@ -21,6 +21,9 @@ LEGACY_NOMINAL_REELS_HELD_FROM=dt.date(2027,1,2)
 def require_nominal_slot_open(now,day,hour):
     if now.astimezone(TZ).date()>=LEGACY_NOMINAL_REELS_HELD_FROM and slots_for(day)[hour]!="carousel":
         raise ValueError("EXAMS_NOMINAL_REEL_HELD: approved narrated renderer is not released.")
+def require_generic_manual_open(now,command):
+    if command in ("quiz","reel") and now.astimezone(TZ).date()>=LEGACY_NOMINAL_REELS_HELD_FROM:
+        raise ValueError("EXAMS_GENERIC_MANUAL_REEL_HELD: approved narrated renderer is not released.")
 EXTRA_DAY=dt.date(2026,12,29)
 EXTRA_START=dt.datetime.combine(EXTRA_DAY,dt.time(7,25),tzinfo=TZ)
 EXTRA_END=dt.datetime.combine(EXTRA_DAY,dt.time(9,30),tzinfo=TZ)
@@ -59,7 +62,7 @@ def validate(payload,now,environ,initial=True):
         if not 0<=elapsed<=(10 if initial else 30)*60 or not EXTRA_START<=stamp<=local<=EXTRA_END:
             raise ValueError("One-off Exams command outside approved window.")
         return ("extra",EXTRA_DAY.isoformat()+"-extra",6)
-    match=re.fullmatch(r"exams-recover ([0-9]{4}-[0-9]{2}-[0-9]{2}) (06|10|14|16|18|20|22)",body) if isinstance(body,str) else None
+    match=re.fullmatch(r"exams-recover ([0-9]{4}-[0-9]{2}-[0-9]{2}) (06|10|14|16|18|19|20|22)",body) if isinstance(body,str) else None
     if match is None:
         raise ValueError("Exams owner command rejected.")
     try: day=dt.date.fromisoformat(match.group(1)); hour=int(match.group(2))
@@ -86,7 +89,9 @@ if __name__=="__main__":
     from manual_publish_event import manual_event,verify_live_manual
     now=dt.datetime.now(TZ)
     manual=manual_event("exams",now)
-    if manual:verify_live_manual(manual)
+    if manual:
+        require_generic_manual_open(now,manual.command)
+        verify_live_manual(manual)
     mode="manual" if manual else event_mode(now,check_live=True)[0]
     # Fixed enum only. Never pass the body, timestamp or user fields to shell.
     with Path(os.environ["GITHUB_OUTPUT"]).open("a",encoding="utf-8") as fh:
