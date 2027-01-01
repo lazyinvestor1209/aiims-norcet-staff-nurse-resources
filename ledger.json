@@ -534,11 +534,12 @@
       "asset_commit": "42849e92559604de2afd92c49bcdaf5584c3a668",
       "creation_id": "17891996712533697",
       "kind": "concept_reel",
+      "media_id": "18129962608903596",
       "nominal_slot": false,
       "owner_comment_id": 8285100768,
       "permalink_verified": false,
       "source": "https://science.nasa.gov/moon/moon-phases/",
-      "status": "publishing",
+      "status": "published",
       "trigger": "owner_approved_prerendered",
       "voice": "Kore",
       "workflow_run": "53163300876"
