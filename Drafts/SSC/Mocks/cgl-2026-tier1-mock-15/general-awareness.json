@@ -141,10 +141,10 @@
       "Stomach"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. The oesophagus is a muscular tube that moves swallowed food to the stomach without performing nutrient absorption.\n\nB. Correct. The small intestine has a vast surface area lined with villi and microvilli where most digested carbohydrates, proteins and fats enter the bloodstream.\n\nC. Incorrect. The large intestine mainly absorbs water and electrolytes and forms stool rather than absorbing most nutrients.\n\nD. Incorrect. The stomach initiates protein digestion and churns food into chyme but absorbs very few nutrients overall.",
+    "rationale": "A. Incorrect. The oesophagus is a muscular tube that moves swallowed food to the stomach without performing nutrient absorption.\n\nB. Correct. The small intestine has a large absorptive surface lined with villi and microvilli. Most digested carbohydrates and proteins enter blood, while most long-chain dietary fat enters lymph first.\n\nC. Incorrect. The large intestine mainly absorbs water and electrolytes and forms stool rather than absorbing most nutrients.\n\nD. Incorrect. The stomach initiates protein digestion and churns food into chyme but absorbs very few nutrients overall.",
     "optionRationales": [
       "The oesophagus is a muscular tube that moves swallowed food to the stomach without performing nutrient absorption.",
-      "The small intestine has a vast surface area lined with villi and microvilli where most digested carbohydrates, proteins and fats enter the bloodstream.",
+      "The small intestine has a large absorptive surface lined with villi and microvilli. Most digested carbohydrates and proteins enter blood, while most long-chain dietary fat enters lymph first.",
       "The large intestine mainly absorbs water and electrolytes and forms stool rather than absorbing most nutrients.",
       "The stomach initiates protein digestion and churns food into chyme but absorbs very few nutrients overall."
     ],
@@ -247,7 +247,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original mock-exclusive replacement after 2027-01-02 held-content duplicate audit, not PYQ. Pending independent peer review and eligible Hindi localization. SSC CGL 2026 Tier I syllabus (notice §13.10): https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Factual source: National Portal of India, Batik print: https://www.india.gov.in/explore-india/odop/details/batik-print ; Puducherry District Industries Centre https://dic.py.gov.in/bathik-printing-hand-printing-clothes . Replaces platelet recall duplicated in CPO M01 G05."
+      "reference": "Original mock-exclusive replacement after 2027-01-02 held-content duplicate audit, not PYQ. Pending independent peer review and eligible Hindi localization. SSC CGL 2026 Tier I syllabus (notice §13.10): https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Factual source: National Portal of India, Batik print: https://www.india.gov.in/explore-india/odop/details/batik-print ; Puducherry District Industries Centre https://dic.py.gov.in/bathik-printing-hand-printing-clothes . Replaces platelet recall duplicated in CPO M01 G05. Additional government craft evidence: State Institute for Development of Arts and Crafts, Odisha, https://sidac.odisha.gov.in/en/crafts-of-odisha ; CBSE textile processing textbook https://www.cbse.gov.in/publications/vocational/Textile%20Design/CBSE%20CIT%20Textile%20Chemical%20Processing-XII%20text.pdf#page=44."
     },
     "examProfiles": [
       "cgl-2026-tier1"
