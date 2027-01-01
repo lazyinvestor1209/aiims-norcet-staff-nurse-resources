@@ -328,3 +328,16 @@ console.log('Library scope index parity, source replacement, mixed-folder semant
  assert.equal(reads,5);assert.equal(completionReads,5);
  console.log('Library initial and filtered draws share one fresh progress read each; direct callers preserve default reads.');
 }
+
+ // Chapter directory rendering is shared; exact counts and native routes stay caller-owned.
+ {
+ const {createStudyProgressChapterCard}=require('./progress.js');
+ const make=(tag,text='',classes='')=>({tag,textContent:text,className:classes,dataset:{},attrs:{},children:[],append(...nodes){this.children.push(...nodes)},setAttribute(key,value){this.attrs[key]=value}});
+ const nursing=createStudyProgressChapterCard(make,{id:'Anatomy-and-Physiology',name:'Anatomy and Physiology',href:'/nursing-progress/chapters/anatomy-and-physiology/',counts:{mcq:'1,234',pyq:'0',mock:'5'},countDescription:'Question counts are answerable slots.',statusText:'2 / 5 study resources complete',percent:40});
+ const ssc=createStudyProgressChapterCard(make,{id:'ga-geography',name:'Geography',href:'/ssc-progress/chapters/ga-geography/',counts:{mcq:'13',pyq:null,mock:null},statusText:'0 / 13 checked'});
+ for(const result of [nursing,ssc]){assert.equal(result.card.tag,'a');assert.equal(result.card.className,'progress-chapter-card progress-chapter-entry');assert.deepEqual(result.detail.children.map(c=>c.dataset.progressCount),['mcq','pyq','mock']);assert.deepEqual(result.detail.children.map(c=>c.children[1].textContent),['Practice MCQs','PYQ practice','Chapter mocks']);assert.equal(result.meter.max,100);assert.equal(result.card.children[2],result.status);assert.equal(result.card.children[3],result.meter);assert.equal(result.card.children[4].textContent,'View chapter →')}
+ assert.equal(nursing.card.href,'/nursing-progress/chapters/anatomy-and-physiology/');assert.equal(nursing.card.dataset.progressChapter,'Anatomy-and-Physiology');assert.equal(nursing.meter.attrs['aria-label'],'Anatomy and Physiology completion');assert.deepEqual(nursing.detail.children.map(c=>c.children[0].textContent),['1,234','0','5']);assert.equal(nursing.detail.title,'Question counts are answerable slots.');assert.equal(nursing.meter.value,40);
+ nursing.status.textContent='Updated';nursing.meter.value=60;assert.equal(nursing.card.children[2].textContent,'Updated');assert.equal(nursing.card.children[3].value,60);
+ assert.equal(ssc.card.href,'/ssc-progress/chapters/ga-geography/');assert.equal(ssc.card.dataset.progressChapter,'ga-geography');assert.equal(ssc.meter.attrs['aria-label'],'Geography completion');assert.deepEqual(ssc.detail.children.map(c=>c.children[0].textContent),['13','—','—']);assert.equal(ssc.status.textContent,'0 / 13 checked');assert.equal(ssc.meter.value,0);
+ console.log('Shared chapter directory preserves native routes, unavailable counts, semantic progress and refresh references.');
+ }
