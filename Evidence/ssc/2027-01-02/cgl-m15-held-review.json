@@ -204,16 +204,16 @@
         "section": "reasoning",
         "rows": 25,
         "sourceBlob": "2dfe30601656624b7938cc70e367e4f7d4c16603",
-        "translationBlob": "246582cc301518bc922a6c7c0ea531045fdebdee",
-        "independentAIReview": "Previous 220bed2e peer reviewed all 75; new replacement rows require fresh peer. Previous unchanged rows not human reviewed.",
+        "translationBlob": "efe37c29b68e2ed3dc818a478b7a9b995eabd948",
+        "independentAIReview": "Original 75 reviewed on 220bed2e; eight replacement rows independently re-reviewed on 4684ff97; two final wording corrections require corrected-row peer readback. All locale reviewed:false.",
         "nativeHumanReview": false
       },
       {
         "section": "general-awareness",
         "rows": 25,
         "sourceBlob": "cd4145be668f9be8e3efc601a87826fe6563b426",
-        "translationBlob": "3aaace61672329815d5b6ac21e2a7217d1aa1aa8",
-        "independentAIReview": "Previous 220bed2e peer reviewed all 75; new replacement rows require fresh peer. Previous unchanged rows not human reviewed.",
+        "translationBlob": "5ee2f584f1d4206684b9360c10784891a2b74e14",
+        "independentAIReview": "Original 75 reviewed on 220bed2e; eight replacement rows independently re-reviewed on 4684ff97; two final wording corrections require corrected-row peer readback. All locale reviewed:false.",
         "nativeHumanReview": false
       },
       {
@@ -221,14 +221,15 @@
         "rows": 25,
         "sourceBlob": "91ae314b92d5b7e4e6fbf5c9b6dc18a6e52a61c2",
         "translationBlob": "d8abdcfd0557c25578abcc356bdcd66d543766c0",
-        "independentAIReview": "Previous 220bed2e peer reviewed all 75; new replacement rows require fresh peer. Previous unchanged rows not human reviewed.",
+        "independentAIReview": "Original 75 reviewed on 220bed2e; eight replacement rows independently re-reviewed on 4684ff97; two final wording corrections require corrected-row peer readback. All locale reviewed:false.",
         "nativeHumanReview": false
       }
     ],
     "correctionsValidatedAt": "eae09d05ba8113b9742a239fcbde7ac6d1e323de",
     "note": "Both peer agents manually reviewed English-Hindi meaning and option rationales at earlier head 68f00a7e; corrected specific issues and read back current 75 exact IDs, answer indices, option/rationale structures. All locale reviewed:false; corrected rows await independent readback and native human QA. English fixed language, manifest unchanged.",
-    "currentUnchangedRowsReviewedByAI": 67,
-    "newReplacementRowsAwaitingAIReview": 8
+    "currentUnchangedRowsReviewedByAI": 73,
+    "newReplacementRowsAwaitingAIReview": 0,
+    "correctedRowsAwaitingExactReadback": 2
   },
   "sixLevelCalibration": "pending",
   "crossRepositoryNursingAndUnindexedHeldDrafts": "incomplete; no universal uniqueness claim",
@@ -529,6 +530,57 @@
       20
     ],
     "GAChapterOnlyPinsCount": 12,
-    "additionalG05LipidEvidence": true
+    "additionalG05LipidEvidence": true,
+    "freshCurrentAllRef": {
+      "head": "4684ff97a213b2b97f01c50b72865f1ad84cd2d2",
+      "mainAtSnapshot": "182d91e536529768d75105771961476c460df850",
+      "candidateLocaleRows": 175,
+      "refs": 2555,
+      "uniqueHeads": 1429,
+      "blobs": 8334,
+      "parsedRows": 157160,
+      "unreadable": 0,
+      "comparatorRows": 108256,
+      "exactHitsAll": 625,
+      "unrelatedOrUnresolved": 27,
+      "rawUnresolvedKinds": {
+        "exact": 4,
+        "masked": 4,
+        "option": 19
+      },
+      "newEightUnresolved": 0,
+      "nearestMaxNewEight": 0.5516,
+      "lexicalThresholds": {
+        ".50": {
+          "localeRows": 72,
+          "ids": 57
+        },
+        ".60": {
+          "localeRows": 45,
+          "ids": 41
+        },
+        ".70": {
+          "localeRows": 33,
+          "ids": 32
+        }
+      },
+      "provenanceSHA256": "d8e767aa15bc76394da2e25db7876d23620e717593fb346639033eabf86e405a",
+      "corpusSHA256": "4135d286d14d803864f51d745624602f938341415fff271e5f26d7394fcf7b9e",
+      "semanticSHA256": "af77e4f8dc628a60e9137374d4d115dadb667a7cb8bd31702bceda3148ebf6f3",
+      "scope": "Fresh exact remote snapshot; no full-paper semantic PASS (remaining historical GovPrep/other neighbors)."
+    },
+    "independentAIReview": {
+      "head": "4684ff97a213b2b97f01c50b72865f1ad84cd2d2",
+      "rows": 8,
+      "allKeysAndIndividualRationales": "PASS",
+      "nativeHuman": false,
+      "clarifications": [
+        "R18 Hindi option D explicitly neither approved (not 'not both')",
+        "G18 Hindi stem new collected and desiccation-tolerant"
+      ],
+      "G18FAOsource": "PASS actual PDF viewer page38 section4.2; USDA supplemental link not independently opened",
+      "gaSourceSpotChecks": "NASA G02/G10, NOAA G04, NWS G15, BIPM G16, NASA G17, Economic Survey G20 corroborated. MSU G03 text confirms distillation. NITI transport classification indexed, exact PDF viewer page unavailable independently. NIH G05 lacteal study animal research, human textbook corrob separately cited. USGS graphite, Coast Guard buoyancy, IGNCA Diwani, FEMA URL inaccessible to independent web opener; initial indexed primary evidence supports keys but not universal fresh page readback.",
+      "remainingReview": "Two final Hindi wording edits, no key/content changes, targeted comparator recheck exact zero; independent readback still pending."
+    }
   }
 }
