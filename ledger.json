@@ -1100,7 +1100,8 @@
       "model": "gemini-3.8-flash-lite-tts",
       "nominal_slot": false,
       "owner_comment_id": 8299164492,
-      "permalink_verified": false,
+      "permalink": "https://www.instagram.com/reel/DhrjrcKByxl/",
+      "permalink_verified": true,
       "preview_run_id": "53248811689",
       "source": "https://www.who.int/campaigns/world-hand-hygiene-day/2025/frequently-asked-questions",
       "source_id": "nursing.gloves.hand-hygiene.moment2.v1",
@@ -1108,6 +1109,7 @@
       "status": "published",
       "transcript_sha256": "4e869fdb3838c37ed918b27dec5cb766def46db3fae3f1340cec7171fc0683d2",
       "trigger": "owner_approved_actual_generation_extra",
+      "verified_at": "2027-01-02T04:50:36.650775+00:00",
       "voice": "Kore",
       "workflow_run": "53250260971"
     },
