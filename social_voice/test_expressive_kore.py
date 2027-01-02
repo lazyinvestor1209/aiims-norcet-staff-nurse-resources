@@ -49,8 +49,16 @@ class Tests(unittest.TestCase):
             scope.update(kwargs)
             with self.assertRaises(ExpressivePlanError):
                 build_review_payload(text,**scope)
-        for bad in ("Wait <laugh> this is wrong.", "This is [pause] wrong now."):
+        for bad in ("Wait <laugh> this is wrong.", "This is [pause] wrong now.",
+                    "Wait [short pause] then continue.", "A thought [sigh] and more.",
+                    "Wait (long pause) then continue.", "Narrator: Here is the exact answer.",
+                    "This is a sentence.\nVoice-over: Here is more."):
             with self.assertRaises(ExpressivePlanError):
                 build_review_payload(bad,expected_transcript_sha256=digest(bad),language="en",mode="concept")
+    def test_ordinary_parentheses_and_mcq_labels_preserved(self):
+        text="Which finding (acute onset) suggests apnoea (pause in breathing)? A: Normal B: Abnormal C: Unsure D: None"
+        plan=build_review_payload(text,expected_transcript_sha256=digest(text),language="en",mode="quiz_question")
+        self.assertEqual(plan.provider_text,text)
+        self.assertEqual(plan.canonical_transcript,text)
 if __name__=="__main__":
     unittest.main()
