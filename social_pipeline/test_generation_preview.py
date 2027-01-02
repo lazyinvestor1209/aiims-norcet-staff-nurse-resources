@@ -47,4 +47,20 @@ class RuntimeTests(unittest.TestCase):
             require_unchanged_ledger("exams","t","b"*40,{"x"})
         with self.assertRaisesRegex(Held,"ACCOUNT_LEDGER_DRIFT_AFTER_RENDER"):
             require_unchanged_ledger("exams","t","a"*40,{"other"})
+ def test_outage_only_evergreen_choice(self):
+    from types import SimpleNamespace
+    from unittest.mock import Mock
+    now=dt.datetime(2027,1,2,4,tzinfo=UTC)
+    primary=SimpleNamespace(current_eligible=Mock(side_effect=RuntimeError("IBPS_SOURCE_HTTP_403")))
+    evergreen=SimpleNamespace(current_eligible=Mock(return_value={"category":"exam_concept"}))
+    with patch("social_pipeline.generation_preview.importlib.import_module",side_effect=[primary,evergreen]):
+        mod,source,attempts=select_runtime_candidate("exams",now,{"prior"})
+        self.assertIs(mod,evergreen);self.assertEqual(attempts[0]["result"],"source_unavailable")
+        self.assertEqual(attempts[1]["result"],"evergreen_due_to_unavailable");self.assertTrue(attempts[1]["no_news_absence_claim"])
+        evergreen.current_eligible.assert_called_once_with(now,("prior",),correction_review_passed=True)
+    for reason in ("IBPS_NEW_OFFICE_ASSISTANTS_NOTICE_REVIEW","IBPS_ALREADY_POSTED","IBPS_SOURCE_ROWS_MISSING_OR_CHANGED","IBPS_DATE_ONLY_NEWS_NOT_FRESH"):
+        primary.current_eligible.side_effect=RuntimeError(reason)
+        with patch("social_pipeline.generation_preview.importlib.import_module",return_value=primary) as imp:
+            with self.assertRaisesRegex(RuntimeError,reason):select_runtime_candidate("exams",now,set())
+            imp.assert_called_once()
 if __name__=="__main__":unittest.main()

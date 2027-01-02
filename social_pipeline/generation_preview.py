@@ -20,6 +20,28 @@ ADAPTERS={
  "exams":"social_previews.exams_ibps_20270102.candidate",
  "nursing":"social_previews.nursing_crpf_20270102.candidate",
 }
+FALLBACKS={"exams":"social_previews.exams_rain_shadow_20270102.candidate",
+           "nursing":"social_previews.nursing_glove_hygiene_evergreen.candidate"}
+# Distinguish official-source outage from no news, stale facts, new corrections,
+# malformed content, missing review, duplicate identity or unauthorized scope.
+def source_availability_error(reason):
+    return bool(re.fullmatch(r"(?:IBPS_SOURCE|CRPF_(?:LISTING|PDF|SOURCE))_(?:UNAVAILABLE|NETWORK_UNAVAILABLE|TIMEOUT|DNS_TEMPORARY|TLS_UNVERIFIED|TLS_OR_PROTOCOL_INVALID|HTTP_(?:403|429|500|502|503|504))",reason))
+def select_runtime_candidate(account,now,used):
+    try:mod=importlib.import_module(ADAPTERS[account])
+    except ImportError:raise Held("SOURCE_ADAPTER_NOT_MERGED") from None
+    attempts=[]
+    try:source=mod.current_eligible(now,tuple(used),correction_review_passed=True)
+    except Exception as exc:
+        reason=str(exc)
+        if not source_availability_error(reason):raise
+        attempts.append({"adapter":ADAPTERS[account],"result":"source_unavailable","reason":reason})
+        try:mod=importlib.import_module(FALLBACKS[account])
+        except ImportError:raise Held("EVERGREEN_ADAPTER_NOT_MERGED") from None
+        source=mod.current_eligible(now,tuple(used),correction_review_passed=True)
+        req(source.get("category")==("exam_concept" if account=="exams" else "nursing_concept"),"EVERGREEN_WRONG_SCOPE")
+        attempts.append({"adapter":FALLBACKS[account],"result":"evergreen_due_to_unavailable","no_news_absence_claim":True})
+    else:attempts.append({"adapter":ADAPTERS[account],"result":"verified_fresh_candidate"})
+    return mod,source,attempts
 LEDGER={"exams":"sarkaripe-exams-publisher-state","nursing":"sarkaripe-social-publisher-state"}
 LIVE_PREVIEW_ENABLED=False
 class Held(RuntimeError):pass
@@ -82,23 +104,23 @@ def source_preview(account,now,out,token,*,correction_review_passed=False):
     req(account in ADAPTERS and out.is_dir(),"ACCOUNT_SCOPE")
     req(correction_review_passed is True,"CORRECTION_REVIEW_REQUIRED")
     require_test_due(now)
-    try:mod=importlib.import_module(ADAPTERS[account])
-    except ImportError:raise Held("SOURCE_ADAPTER_NOT_MERGED") from None
     commit,used,ledger=read_ledger(account,token)
-    source=mod.current_eligible(now,tuple(used),correction_review_passed=True)
+    mod,source,attempts=select_runtime_candidate(account,now,used)
     m,frame,renderer=mod.frame_source(720)
     req(m["identity"] not in used and m["source_id"] not in used and source["identity"]==m["identity"],
         "SOURCE_ALREADY_USED")
     facts=m["facts"];facts=tuple(facts if isinstance(facts,list) else [k+": "+json.dumps(v,ensure_ascii=False,sort_keys=True) for k,v in sorted(facts.items())])
-    pub=dt.date.fromisoformat(str(source.get("published_date_ist",source.get("published_at","")))[:10])
+    raw_pub=source.get("published_date_ist") or source.get("published_at")
+    pub=dt.date.fromisoformat(str(raw_pub)[:10]) if raw_pub else None
     event=dt.datetime.fromisoformat(source["event_at"]).astimezone(UTC) if source.get("event_at") else None
-    s=Source(account,"banking" if account=="exams" else "nursing_recruitment",m["identity"],m["official_url"],
+    category=source["category"] if source["category"] in ("exam_concept","nursing_concept") else "banking" if account=="exams" else "nursing_recruitment"
+    s=Source(account,category,m["identity"],m["official_url"],
       now.astimezone(UTC),None,facts,digest(list(facts)),True,False,90,pub,event)
     selected=choose_source(account,now.astimezone(UTC),(s,),used_ids=tuple(used))
     # Current candidate registry is bounded; broad discovery adapter and
     # competition/corrigendum review must be completed for production.
     rec={"scope":"repeatable current-source review, not final video or publication admission","account":account,"source":source,
-         "stage_source":selected.__dict__,"manifest_sha256":sha_bytes(json_bytes(m)),"ledger_commit":commit,
+         "stage_source":selected.__dict__,"source_attempts":attempts,"manifest_sha256":sha_bytes(json_bytes(m)),"ledger_commit":commit,
          "transcript_sha256":sha_bytes(m["transcript"].encode()),"source_identity":m["identity"],"publish_authorized":False}
     source_sha=write_json(out/"source-receipt.json",rec)
     manifest_raw=(mod.ROOT/"manifest.json").read_bytes();req(json.loads(manifest_raw)==m,"TEMPLATE_MANIFEST_BYTES_MISMATCH")

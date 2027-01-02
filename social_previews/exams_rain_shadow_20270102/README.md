@@ -1,0 +1,2 @@
+# Evergreen source-outage preview
+Original native 720×1280 conceptual west-east section, not actual map/DEM or quantitative weather model. NCERT India Physical Environment Ch4 p35 and IMD MAUSAM Poona study official primary facts previously checked Jan2. No current news statement. Fresh rendered geometry on each source-only preview. Current recruitment/news source outage is recorded explicitly, not interpreted as no news. No posting, no voice or paid provider. Exact actual listening/source review required before use.
