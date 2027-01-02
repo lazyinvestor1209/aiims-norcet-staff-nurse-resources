@@ -1,0 +1,4931 @@
+[
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q001",
+    "chapterId": "reasoning",
+    "topicId": "number-analogy",
+    "objective": "Deduce linear relation from given pairs",
+    "difficulty": "medium",
+    "text": "17 is related to 21 following a certain logic. Following the same logic, 22 is related to 36. To which of the following is 29 related, following the same logic?",
+    "options": [
+      "58",
+      "49",
+      "46",
+      "57"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Does not satisfy 3n - 30.\n\nB. Incorrect. Does not satisfy 3n - 30.\n\nC. Incorrect. Does not satisfy 3n - 30.\n\nD. Correct. Pattern: 3n - 30 => 3(17)-30=21, 3(22)-30=36, 3(29)-30=57.",
+    "optionRationales": [
+      "Does not satisfy 3n - 30.",
+      "Does not satisfy 3n - 30.",
+      "Does not satisfy 3n - 30.",
+      "Pattern: 3n - 30 => 3(17)-30=21, 3(22)-30=36, 3(29)-30=57."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 1,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q002",
+    "chapterId": "reasoning",
+    "topicId": "syllogism",
+    "objective": "Evaluate deductive conclusions from categorical premises",
+    "difficulty": "easy",
+    "text": "Statements: Some eagles are sparrows. All sparrows are parrots. No parrot is a penguin. Conclusions: (I) Some parrots are eagles. (II) No penguin is a sparrow.",
+    "options": [
+      "Both conclusions I and II follow.",
+      "Neither conclusion I nor II follows.",
+      "Only conclusion II follows.",
+      "Only conclusion I follows."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Both follow: eagle-sparrow overlap lies inside parrots (I), and sparrows lie inside parrots which are disjoint from penguins (II).\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Misses valid conclusion I.\n\nD. Incorrect. Misses valid conclusion II.",
+    "optionRationales": [
+      "Both follow: eagle-sparrow overlap lies inside parrots (I), and sparrows lie inside parrots which are disjoint from penguins (II).",
+      "Incorrect.",
+      "Misses valid conclusion I.",
+      "Misses valid conclusion II."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 2,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q003",
+    "chapterId": "reasoning",
+    "topicId": "number-series",
+    "objective": "Identify next term in multiplicative-offset series",
+    "difficulty": "medium",
+    "text": "Which of the following numbers will replace the question mark (?) in the given series? 3, 17, 83, 329, ?, 1961",
+    "options": [
+      "983",
+      "883",
+      "880",
+      "980"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Pattern: 3*6-1=17, 17*5-2=83, 83*4-3=329, 329*3-4=983, 983*2-5=1961.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Pattern: 3*6-1=17, 17*5-2=83, 83*4-3=329, 329*3-4=983, 983*2-5=1961.",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 3,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q005",
+    "chapterId": "reasoning",
+    "topicId": "coding-decoding",
+    "objective": "Decode letter from overlapping word-number codes",
+    "difficulty": "easy",
+    "text": "In a certain code language, 'TOUGH' is coded as '89251' and 'GHOST' is coded as '93258'. What is the code for 'S' in the given code language?",
+    "options": [
+      "9",
+      "3",
+      "8",
+      "1"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 9 appears in both words.\n\nB. Correct. Common letters {T, O, G, H} map to {8, 9, 2, 5}; remaining 'S' in GHOST maps to 3.\n\nC. Incorrect. 8 appears in both words.\n\nD. Incorrect. 1 maps to 'U' in TOUGH.",
+    "optionRationales": [
+      "9 appears in both words.",
+      "Common letters {T, O, G, H} map to {8, 9, 2, 5}; remaining 'S' in GHOST maps to 3.",
+      "8 appears in both words.",
+      "1 maps to 'U' in TOUGH."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 5,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q007",
+    "chapterId": "reasoning",
+    "topicId": "mathematical-operations",
+    "objective": "Evaluate expression after interchanging signs",
+    "difficulty": "easy",
+    "text": "Which number will come in the place of the question mark (?) in the following equation if '+' and '−' are interchanged and '×' and '÷' are interchanged? 20 + 10 × 2 − 4 ÷ 5 = ?",
+    "options": [
+      "45",
+      "30",
+      "35",
+      "40"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. Transformed: 20 - 10 / 2 + 4 * 5 = 20 - 5 + 20 = 35.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Transformed: 20 - 10 / 2 + 4 * 5 = 20 - 5 + 20 = 35.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 7,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q008",
+    "chapterId": "reasoning",
+    "topicId": "word-analogy",
+    "objective": "Match synonym-based word analogy",
+    "difficulty": "easy",
+    "text": "'Wander' is related to 'Ramble' in the same way as 'Stray' is related to '________'.",
+    "options": [
+      "Trek",
+      "Steady",
+      "Random",
+      "Constant"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Trek means a long purposeful journey.\n\nB. Incorrect. Antonym.\n\nC. Correct. Source key selects Random (aimless/straying; note: synonymity check is weak vs wander/ramble).\n\nD. Incorrect. Antonym.",
+    "optionRationales": [
+      "Trek means a long purposeful journey.",
+      "Antonym.",
+      "Source key selects Random (aimless/straying; note: synonymity check is weak vs wander/ramble).",
+      "Antonym."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 8,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q010",
+    "chapterId": "reasoning",
+    "topicId": "number-series-set",
+    "objective": "Match repeated operation sequence across number sets",
+    "difficulty": "medium",
+    "text": "Which option follows the same set of operations as: 11 – 14 – 8 – 17; 12 – 15 – 9 – 18?",
+    "options": [
+      "3 – 6 – 2 – 8",
+      "5 – 8 – 3 – 10",
+      "4 – 7 – 12 – 18",
+      "6 – 9 – 3 – 12"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Differences are +3, -4, +6.\n\nB. Incorrect. Differences are +3, -5, +7.\n\nC. Incorrect. Differences are +3, +5, +6.\n\nD. Correct. Differences match +3, -6, +9: 6->9 (+3), 9->3 (-6), 3->12 (+9).",
+    "optionRationales": [
+      "Differences are +3, -4, +6.",
+      "Differences are +3, -5, +7.",
+      "Differences are +3, +5, +6.",
+      "Differences match +3, -6, +9: 6->9 (+3), 9->3 (-6), 3->12 (+9)."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 10,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q011",
+    "chapterId": "reasoning",
+    "topicId": "alphabet-test",
+    "objective": "Count letters alphabetically between rearranged word positions",
+    "difficulty": "easy",
+    "text": "Each of the letters in the word 'KEYBOARD' are arranged in the English alphabetical order. How many letters are in the English alphabetical order between the letter which is the third from the right end and the second from the right end in the group of letters thus formed?",
+    "options": [
+      "Four",
+      "Three",
+      "Two",
+      "One"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. Sorted: A B D E K O R Y. 3rd from right = O, 2nd from right = R; between O and R are P, Q (2 letters).\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Sorted: A B D E K O R Y. 3rd from right = O, 2nd from right = R; between O and R are P, Q (2 letters).",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 11,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q013",
+    "chapterId": "reasoning",
+    "topicId": "coding-decoding",
+    "objective": "Decode letter reversal-shift coding pattern",
+    "difficulty": "easy",
+    "text": "In a certain code language, 'SHE' is written as 'EIT' and 'SAD' is written as 'DBT'. How will 'SUN' be written in that language?",
+    "options": [
+      "NTV",
+      "NTY",
+      "NYT",
+      "NVT"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. Reverse letters and add +1: SUN -> NUS -> (N+0, U+1, S+1)? Wait: SHE reversed = EHS -> EIT (+0, +1, +1); SAD reversed = DAS -> DBT (+0, +1, +1); SUN reversed = NUS -> NVT (+0, +1, +1).",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect.",
+      "Reverse letters and add +1: SUN -> NUS -> (N+0, U+1, S+1)? Wait: SHE reversed = EHS -> EIT (+0, +1, +1); SAD reversed = DAS -> DBT (+0, +1, +1); SUN reversed = NUS -> NVT (+0, +1, +1)."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 13,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q014",
+    "chapterId": "reasoning",
+    "topicId": "letter-series",
+    "objective": "Complete repeating block letter series",
+    "difficulty": "medium",
+    "text": "Select the option that represents the letters that when placed from left to right in the blanks below will complete the given letter series: B _ E N B _ C E N B B C _ N B B C E _ B _ C",
+    "options": [
+      "BCENB",
+      "BNECB",
+      "CNEBB",
+      "CBENB"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Does not align repeating blocks.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. Source pattern repeats BBCEN: B(C)EN? Check: filling C,B,E,N,B yields BCEN BBCEN BBCEN BBCEN BBC.",
+    "optionRationales": [
+      "Does not align repeating blocks.",
+      "Incorrect.",
+      "Incorrect.",
+      "Source pattern repeats BBCEN: B(C)EN? Check: filling C,B,E,N,B yields BCEN BBCEN BBCEN BBCEN BBC."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 14,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q016",
+    "chapterId": "reasoning",
+    "topicId": "mathematical-operations",
+    "objective": "Evaluate large arithmetic after swapping operators",
+    "difficulty": "medium",
+    "text": "What will come in place of the question mark (?) in the following equation, if '+' and '–' are interchanged and '×' and '÷' are interchanged? 1205 × 5 + 35 – 197 ÷ 18 = ?",
+    "options": [
+      "3482",
+      "3752",
+      "3824",
+      "3284"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. Transformed: 1205 / 5 - 35 + 197 * 18 = 241 - 35 + 3546 = 3752.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Transformed: 1205 / 5 - 35 + 197 * 18 = 241 - 35 + 3546 = 3752.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 16,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q017",
+    "chapterId": "reasoning",
+    "topicId": "letter-cluster-series",
+    "objective": "Complete 4-letter cyclic alphabetical shift series",
+    "difficulty": "easy",
+    "text": "Which of the following terms will replace the question mark (?) in the given series? AWSO, KGCY, UQMI, EAWS, ?",
+    "options": [
+      "OKGC",
+      "WAEI",
+      "ZWTQ",
+      "OGKH"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Each letter advances by +10 mod 26: E+10=O, A+10=K, W+10=G, S+10=C => OKGC.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Each letter advances by +10 mod 26: E+10=O, A+10=K, W+10=G, S+10=C => OKGC.",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 17,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q019",
+    "chapterId": "reasoning",
+    "topicId": "odd-one-out",
+    "objective": "Identify letter-cluster breaking alphabetical gap rule",
+    "difficulty": "easy",
+    "text": "Based on the English alphabetical order, three of the following four letter-clusters are alike in a certain way and thus form a group. Which is the letter-cluster that DOES NOT belong to that group?",
+    "options": [
+      "CHE",
+      "AGD",
+      "MSP",
+      "FLI"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. C->H (+5), H->E (-3). Others follow +6, -3: A->G(+6),G->D(-3); M->S(+6),S->P(-3); F->L(+6),L->I(-3).\n\nB. Incorrect. Follows +6, -3.\n\nC. Incorrect. Follows +6, -3.\n\nD. Incorrect. Follows +6, -3.",
+    "optionRationales": [
+      "C->H (+5), H->E (-3). Others follow +6, -3: A->G(+6),G->D(-3); M->S(+6),S->P(-3); F->L(+6),L->I(-3).",
+      "Follows +6, -3.",
+      "Follows +6, -3.",
+      "Follows +6, -3."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 19,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q020",
+    "chapterId": "reasoning",
+    "topicId": "number-analogy",
+    "objective": "Apply linear rule to third number pair",
+    "difficulty": "easy",
+    "text": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number: 14 : 30 :: 9 : 20 :: 4 : ?",
+    "options": [
+      "11",
+      "13",
+      "12",
+      "10"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. Pattern: 2n + 2 => 14*2+2=30, 9*2+2=20, 4*2+2=10.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect.",
+      "Pattern: 2n + 2 => 14*2+2=30, 9*2+2=20, 4*2+2=10."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 20,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q022",
+    "chapterId": "reasoning",
+    "topicId": "coding-decoding",
+    "objective": "Apply pairwise letter-swap rule",
+    "difficulty": "easy",
+    "text": "BIRTHDAY - IBTRDHYA; BLAZER - LBZARE; REMOVE - ?",
+    "options": [
+      "ERMOVE",
+      "EROMVE",
+      "EROMEV",
+      "EVOMER"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Only first pair swapped.\n\nB. Incorrect. Last pair not swapped.\n\nC. Correct. Swap each adjacent pair of letters: RE->ER, MO->OM, VE->EV => EROMEV.\n\nD. Incorrect. Full reversal.",
+    "optionRationales": [
+      "Only first pair swapped.",
+      "Last pair not swapped.",
+      "Swap each adjacent pair of letters: RE->ER, MO->OM, VE->EV => EROMEV.",
+      "Full reversal."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 22,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q023",
+    "chapterId": "reasoning",
+    "topicId": "blood-relations",
+    "objective": "Resolve coded blood relation expression",
+    "difficulty": "easy",
+    "text": "If 'A + B' means 'A is the mother of B'; 'A − B' means 'A is the brother of B'; 'A × B' means 'A is the wife of B' and 'A ÷ B' means 'A is the father of B', how is A related to D if 'A × B ÷ C × D'?",
+    "options": [
+      "Father-in-law",
+      "Father's sister",
+      "Wife's mother",
+      "Father's brother"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect gender.\n\nB. Incorrect. Incorrect.\n\nC. Correct. A is wife of B; B is father of C => A is mother of C; C is wife of D => A is D's wife's mother.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect gender.",
+      "Incorrect.",
+      "A is wife of B; B is father of C => A is mother of C; C is wife of D => A is D's wife's mother.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 23,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q024",
+    "chapterId": "reasoning",
+    "topicId": "letter-cluster-analogy",
+    "objective": "Apply positional shift rule across 4-letter cluster",
+    "difficulty": "easy",
+    "text": "'RUCK' is related to 'TWAI' and 'DPHM' is related to 'FRFK'. To which of the following is 'KNOM' related?",
+    "options": [
+      "IQNK",
+      "MQNJ",
+      "MPMK",
+      "IPMJ"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. Pattern (+2, +2, -2, -2): K+2=M, N+2=P, O-2=M, M-2=K => MPMK.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Pattern (+2, +2, -2, -2): K+2=M, N+2=P, O-2=M, M-2=K => MPMK.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 24,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q025",
+    "chapterId": "reasoning",
+    "topicId": "odd-one-out",
+    "objective": "Identify odd number pair breaking multiplicative rule",
+    "difficulty": "easy",
+    "text": "The same operation(s) are followed in all the given number pairs except one. Find that odd number pair.",
+    "options": [
+      "19 : 3",
+      "55 : 9",
+      "49 : 8",
+      "24 : 4"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 6*3 + 1 = 19.\n\nB. Incorrect. 6*9 + 1 = 55.\n\nC. Incorrect. 6*8 + 1 = 49.\n\nD. Correct. 6*4 = 24 (no +1), breaking the 6b+1 pattern.",
+    "optionRationales": [
+      "6*3 + 1 = 19.",
+      "6*9 + 1 = 55.",
+      "6*8 + 1 = 49.",
+      "6*4 = 24 (no +1), breaking the 6b+1 pattern."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 25,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q026",
+    "chapterId": "general-awareness",
+    "topicId": "indian-music",
+    "objective": "Identify guru of Pandit Omkarnath Thakur",
+    "difficulty": "easy",
+    "text": "Pandit Omkar Nath Thakur was a student of ____________.",
+    "options": [
+      "Ustad Abdul Karim Khan",
+      "Pandit Vishnu Digambar Paluskar",
+      "Pandit Gopal Shankar Mishra",
+      "Pandit Vishnu Narayan Bhatkhande"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Founder of Kirana gharana.\n\nB. Correct. Pandit Omkarnath Thakur trained under Pandit Vishnu Digambar Paluskar (Gwalior gharana).\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Musicologist who codified Hindustani ragas.",
+    "optionRationales": [
+      "Founder of Kirana gharana.",
+      "Pandit Omkarnath Thakur trained under Pandit Vishnu Digambar Paluskar (Gwalior gharana).",
+      "Incorrect.",
+      "Musicologist who codified Hindustani ragas."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 26,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q027",
+    "chapterId": "general-awareness",
+    "topicId": "indian-economy",
+    "objective": "Recall unemployment rate of Maharashtra 2021-22",
+    "difficulty": "easy",
+    "text": "As per a report of the Ministry of Labour and Employment, what was the rate of unemployment in Maharashtra for the year 2021-22?",
+    "options": [
+      "3.5%",
+      "3.01%",
+      "4.2%",
+      "4.4%"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Published SSC answer key selects 3.5%.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Published SSC answer key selects 3.5%.",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 27,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q028",
+    "chapterId": "general-awareness",
+    "topicId": "festivals",
+    "objective": "Identify deity associated with Navratri",
+    "difficulty": "easy",
+    "text": "Navratri festival is dedicated to which of the following Goddesses?",
+    "options": [
+      "Jawala",
+      "Laxmi",
+      "Durga",
+      "Saraswati"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Associated primarily with Diwali.\n\nC. Correct. Navratri honors Goddess Durga in her nine forms (Navadurga).\n\nD. Incorrect. Associated with Vasant Panchami.",
+    "optionRationales": [
+      "Incorrect.",
+      "Associated primarily with Diwali.",
+      "Navratri honors Goddess Durga in her nine forms (Navadurga).",
+      "Associated with Vasant Panchami."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 28,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q029",
+    "chapterId": "general-awareness",
+    "topicId": "modern-history",
+    "objective": "Identify founder of Khudai Khidmatgar",
+    "difficulty": "easy",
+    "text": "Khudai Khidmatgar, a voluntary organisation, was established by which of the following leaders of India?",
+    "options": [
+      "Muhammad Ali Jinnah",
+      "Khan Abdul Ghaffar Khan",
+      "Hakim Ajmal Khan",
+      "Maulana Muhammad Ali"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. Founded in 1929 by Khan Abdul Ghaffar Khan (Frontier Gandhi).\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Founded in 1929 by Khan Abdul Ghaffar Khan (Frontier Gandhi).",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 29,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q030",
+    "chapterId": "general-awareness",
+    "topicId": "sports",
+    "objective": "Recall number of Olympic appearances by Vijender Singh",
+    "difficulty": "easy",
+    "text": "Vijender Singh has represented India in Olympics for how many times?",
+    "options": [
+      "4",
+      "5",
+      "3",
+      "2"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. Vijender Singh competed in 3 Olympics: 2004 Athens, 2008 Beijing (bronze), and 2012 London.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Vijender Singh competed in 3 Olympics: 2004 Athens, 2008 Beijing (bronze), and 2012 London.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 30,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q031",
+    "chapterId": "general-awareness",
+    "topicId": "sports",
+    "objective": "Identify sport of India's first individual Olympic medal",
+    "difficulty": "easy",
+    "text": "In which sport did India win its first individual Olympic medal?",
+    "options": [
+      "Swimming",
+      "Judo",
+      "Wrestling",
+      "Shooting"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. KD Jadhav won bronze in wrestling at the 1952 Helsinki Olympics.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "KD Jadhav won bronze in wrestling at the 1952 Helsinki Olympics.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 31,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q032",
+    "chapterId": "general-awareness",
+    "topicId": "awards",
+    "objective": "Identify recipient of inaugural Prof CR Rao Centenary Gold Medal",
+    "difficulty": "easy",
+    "text": "Who among the following was one of the recipients of the inaugural 'Prof CR Rao Centenary Gold Medal' award in 2021?",
+    "options": [
+      "Raghuram Rajan",
+      "Surjit Bhalla",
+      "Amartya Sen",
+      "Jagdish Bhagwati"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. Jagdish Bhagwati (along with C. Rangarajan) received the inaugural award in 2021.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect.",
+      "Jagdish Bhagwati (along with C. Rangarajan) received the inaugural award in 2021."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 32,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q033",
+    "chapterId": "general-awareness",
+    "topicId": "classical-dance",
+    "objective": "Identify dancer not associated with Odissi",
+    "difficulty": "easy",
+    "text": "Who among the following classical dancers is NOT related to Odissi?",
+    "options": [
+      "Geetanjali Lal",
+      "Mayadhar Raut",
+      "Kiran Segal",
+      "Kumkum Mohanty"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Geetanjali Lal is a renowned Kathak dancer, not Odissi.\n\nB. Incorrect. Odissi exponent.\n\nC. Incorrect. Odissi exponent.\n\nD. Incorrect. Odissi exponent.",
+    "optionRationales": [
+      "Geetanjali Lal is a renowned Kathak dancer, not Odissi.",
+      "Odissi exponent.",
+      "Odissi exponent.",
+      "Odissi exponent."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 33,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q034",
+    "chapterId": "general-awareness",
+    "topicId": "indian-polity",
+    "objective": "Identify Article for PM appointment by President",
+    "difficulty": "easy",
+    "text": "Which of the following Articles states that the Prime Minister should be appointed by the President?",
+    "options": [
+      "Article 71",
+      "Article 66",
+      "Article 75",
+      "Article 62"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Deals with Presidential/VP election disputes.\n\nB. Incorrect. Deals with election of Vice-President.\n\nC. Correct. Article 75(1) states the Prime Minister shall be appointed by the President.\n\nD. Incorrect. Deals with timing of Presidential election.",
+    "optionRationales": [
+      "Deals with Presidential/VP election disputes.",
+      "Deals with election of Vice-President.",
+      "Article 75(1) states the Prime Minister shall be appointed by the President.",
+      "Deals with timing of Presidential election."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 34,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q035",
+    "chapterId": "general-awareness",
+    "topicId": "indian-polity",
+    "objective": "Identify who administers oath to Vice-President of India",
+    "difficulty": "easy",
+    "text": "The oath of office to the Vice-President is administered by the ________.",
+    "options": [
+      "Chief Justice of India",
+      "President",
+      "CAG",
+      "Prime Minister"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Administers oath to the President.\n\nB. Correct. Under Article 69, the President (or appointed person) administers the oath to the Vice-President.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Administers oath to the President.",
+      "Under Article 69, the President (or appointed person) administers the oath to the Vice-President.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 35,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q036",
+    "chapterId": "general-awareness",
+    "topicId": "physics-and-instruments",
+    "objective": "Identify wind-speed measuring instrument invented in 1450",
+    "difficulty": "easy",
+    "text": "What was the name of the wind measuring instrument invented for the first time in 1450?",
+    "options": [
+      "Transmissometer",
+      "Dropsonde",
+      "Anemometer",
+      "Ceiling Projector"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Measures atmospheric visibility.\n\nB. Incorrect. Dropped weather sensor.\n\nC. Correct. Leon Battista Alberti described the first mechanical anemometer around 1450.\n\nD. Incorrect. Measures cloud-base height.",
+    "optionRationales": [
+      "Measures atmospheric visibility.",
+      "Dropped weather sensor.",
+      "Leon Battista Alberti described the first mechanical anemometer around 1450.",
+      "Measures cloud-base height."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 36,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q037",
+    "chapterId": "general-awareness",
+    "topicId": "modern-history",
+    "objective": "Identify event prompting Tagore to renounce Knighthood",
+    "difficulty": "easy",
+    "text": "Due to which of the following events did Rabindranath Tagore return the title of 'Knighthood' to the British Government while expressing his anguish?",
+    "options": [
+      "Charan Paduka Incident",
+      "Partition of Bengal",
+      "Jallianwala Bagh massacre",
+      "Chauri Chaura Incident"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Occurred in 1931.\n\nB. Incorrect. Occurred in 1905.\n\nC. Correct. Tagore renounced his Knighthood in 1919 in protest of the Jallianwala Bagh massacre.\n\nD. Incorrect. Occurred in 1922.",
+    "optionRationales": [
+      "Occurred in 1931.",
+      "Occurred in 1905.",
+      "Tagore renounced his Knighthood in 1919 in protest of the Jallianwala Bagh massacre.",
+      "Occurred in 1922."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 37,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q038",
+    "chapterId": "general-awareness",
+    "topicId": "indian-music",
+    "objective": "Identify musical instrument played by Tarun Bhattacharya",
+    "difficulty": "easy",
+    "text": "Tarun Bhattacharya, who was awarded the Sangeet Natak Akademi Award in 2018, is known for playing which musical instrument?",
+    "options": [
+      "Santoor",
+      "Violin",
+      "Tabla",
+      "Sitar"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Pandit Tarun Bhattacharya is an acclaimed Indian classical santoor player.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Pandit Tarun Bhattacharya is an acclaimed Indian classical santoor player.",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 38,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q039",
+    "chapterId": "general-awareness",
+    "topicId": "biology",
+    "objective": "Identify example of Phylum Arthropoda",
+    "difficulty": "easy",
+    "text": "Which of the following is an example of Phylum Arthropoda?",
+    "options": [
+      "Nereis",
+      "Butterfly",
+      "Hirudinaria",
+      "Pila"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Annelida.\n\nB. Correct. Butterflies (insects) belong to Phylum Arthropoda.\n\nC. Incorrect. Annelida (leech).\n\nD. Incorrect. Mollusca.",
+    "optionRationales": [
+      "Annelida.",
+      "Butterflies (insects) belong to Phylum Arthropoda.",
+      "Annelida (leech).",
+      "Mollusca."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 39,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q040",
+    "chapterId": "general-awareness",
+    "topicId": "medieval-history",
+    "objective": "Recall territory held by Kamran Mirza under Timurid sharing",
+    "difficulty": "easy",
+    "text": "As per the Timurid tradition, Humayun had to share power with his brothers. Humayun had the control of Delhi, Agra and Central India, while his brother Kamran controlled which of the following regions?",
+    "options": [
+      "Afghanistan and Punjab",
+      "Deccan",
+      "Gujarat and Rajasthan",
+      "Bengal and Bihar"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Kamran Mirza controlled Kabul/Kandahar (Afghanistan) and Punjab.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Kamran Mirza controlled Kabul/Kandahar (Afghanistan) and Punjab.",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 40,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q041",
+    "chapterId": "general-awareness",
+    "topicId": "chemistry",
+    "objective": "Identify chemists who discovered the peroxide effect (1933)",
+    "difficulty": "easy",
+    "text": "Which two organic chemists are known for observing the peroxide effect in adding reagents to unsaturated compounds in 1933?",
+    "options": [
+      "Morris S Kharasch and Frank R Mayo",
+      "C John Cadogan and Luis M Campos",
+      "B Steven Bachrach and Roald Hoffmann",
+      "Justus von Liebig and Friedrich Wöhler"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Kharasch and Mayo discovered the anti-Markovnikov peroxide effect in HBr addition to alkenes (1933).\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Kharasch and Mayo discovered the anti-Markovnikov peroxide effect in HBr addition to alkenes (1933).",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 41,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q042",
+    "chapterId": "general-awareness",
+    "topicId": "indian-polity",
+    "objective": "Distinguish Fundamental Duties under Article 51A",
+    "difficulty": "easy",
+    "text": "Which of the following is NOT a Fundamental Duty?",
+    "options": [
+      "To prohibit trade in rare and endangered species",
+      "To value and preserve rich heritage of the country's composite culture",
+      "To safeguard public property and to abjure violence",
+      "To uphold and protect the sovereignty, unity and integrity of India"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Not listed verbatim as a Fundamental Duty under Article 51A (conservation is governed by Article 48A/51A(g)).\n\nB. Incorrect. Fundamental Duty 51A(f).\n\nC. Incorrect. Fundamental Duty 51A(i).\n\nD. Incorrect. Fundamental Duty 51A(c).",
+    "optionRationales": [
+      "Not listed verbatim as a Fundamental Duty under Article 51A (conservation is governed by Article 48A/51A(g)).",
+      "Fundamental Duty 51A(f).",
+      "Fundamental Duty 51A(i).",
+      "Fundamental Duty 51A(c)."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 42,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q043",
+    "chapterId": "general-awareness",
+    "topicId": "indian-economy",
+    "objective": "Identify key industrial bottleneck at independence",
+    "difficulty": "easy",
+    "text": "What were the main obstacles during the industrial development of India at the time of independence?",
+    "options": [
+      "Market for industrial produce",
+      "Capital investment in industries",
+      "Employment required for industries",
+      "Land for industrial establishment"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. Shortage of private capital investment/domestic savings was a primary constraint highlighted in NCERT/Five-Year Plan analyses.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Shortage of private capital investment/domestic savings was a primary constraint highlighted in NCERT/Five-Year Plan analyses.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 43,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q044",
+    "chapterId": "general-awareness",
+    "topicId": "physics",
+    "objective": "Distinguish unit of force from units of energy",
+    "difficulty": "easy",
+    "text": "Which of the following is NOT a unit of energy?",
+    "options": [
+      "Joule",
+      "Calorie",
+      "Newton",
+      "Kilowatt hour"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. SI unit of energy.\n\nB. Incorrect. Thermal unit of energy.\n\nC. Correct. Newton is the SI unit of force, not energy.\n\nD. Incorrect. Commercial unit of electrical energy.",
+    "optionRationales": [
+      "SI unit of energy.",
+      "Thermal unit of energy.",
+      "Newton is the SI unit of force, not energy.",
+      "Commercial unit of electrical energy."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 44,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q045",
+    "chapterId": "general-awareness",
+    "topicId": "banking-and-economy",
+    "objective": "Identify component of SHG-Bank Linkage Programme",
+    "difficulty": "medium",
+    "text": "Which of the following is a component of the SHG-bank linkage program in India?",
+    "options": [
+      "Microfinance institutions providing loans directly to SHGs",
+      "Banks providing loans only to individuals who are not in any SHG",
+      "Non-governmental organisations providing capacity building training to SHGs",
+      "State government providing subsidies to SHGs for credit"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Under SBLP, banks lend directly to SHGs rather than solely via MFIs.\n\nB. Incorrect. Opposite of SBLP.\n\nC. Correct. NGOs/SHPIs facilitate group formation, bookkeeping, and capacity-building training.\n\nD. Incorrect. Subsidies are not the defining component of classic NABARD SBLP.",
+    "optionRationales": [
+      "Under SBLP, banks lend directly to SHGs rather than solely via MFIs.",
+      "Opposite of SBLP.",
+      "NGOs/SHPIs facilitate group formation, bookkeeping, and capacity-building training.",
+      "Subsidies are not the defining component of classic NABARD SBLP."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 45,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q046",
+    "chapterId": "general-awareness",
+    "topicId": "laws-and-acts",
+    "objective": "Recall year of Rights of Persons with Disabilities Act",
+    "difficulty": "easy",
+    "text": "In which of the following years was the Right of Persons with Disabilities Act passed?",
+    "options": [
+      "2010",
+      "2002",
+      "2016",
+      "2019"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. The RPwD Act was enacted in 2016 (replacing the 1995 Act).\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "The RPwD Act was enacted in 2016 (replacing the 1995 Act).",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 46,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q047",
+    "chapterId": "general-awareness",
+    "topicId": "indian-geography",
+    "objective": "Identify river basin of the Wardha River",
+    "difficulty": "easy",
+    "text": "The Wardha is a tributary of which of the following rivers?",
+    "options": [
+      "Mahanadi river",
+      "Tapi river",
+      "Godavari river",
+      "Narmada river"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. The Wardha joins the Wainganga (forming Pranhita) and drains into the Godavari river.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "The Wardha joins the Wainganga (forming Pranhita) and drains into the Godavari river.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 47,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q048",
+    "chapterId": "general-awareness",
+    "topicId": "ancient-history",
+    "objective": "Identify dynasty during Fourth Buddhist Council",
+    "difficulty": "easy",
+    "text": "During which of the following rules did Buddhism get split into two schools - Hinayana and Mahayana in the fourth Buddhist council?",
+    "options": [
+      "Kushana",
+      "Parthian",
+      "Gupta",
+      "Shaka"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Held under Kushana emperor Kanishka in Kashmir (~72 CE).\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Held under Kushana emperor Kanishka in Kashmir (~72 CE).",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 48,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q049",
+    "chapterId": "general-awareness",
+    "topicId": "indian-geography",
+    "objective": "Identify state with highest road density (FY 2019)",
+    "difficulty": "easy",
+    "text": "As of Financial year 2019, which of the following state has the highest road density in India?",
+    "options": [
+      "Haryana",
+      "Tamil Nadu",
+      "Kerala",
+      "Punjab"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. Kerala has the highest road density among Indian states.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Kerala has the highest road density among Indian states.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 49,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q050",
+    "chapterId": "general-awareness",
+    "topicId": "biology",
+    "objective": "Recall common clinical name of tetanus",
+    "difficulty": "easy",
+    "text": "What is the other name of tetanus caused by toxin producing bacteria called clostridium tetani?",
+    "options": [
+      "Lockjaw",
+      "Snap jaw",
+      "Cleft jaw",
+      "Broken jaw"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Tetanus causes severe muscle spasms beginning in the jaw (trismus), commonly called lockjaw.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Tetanus causes severe muscle spasms beginning in the jaw (trismus), commonly called lockjaw.",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 50,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q051",
+    "chapterId": "quant",
+    "topicId": "geometry",
+    "objective": "Find diagonal length using congruent right triangles",
+    "difficulty": "easy",
+    "text": "WXYZ is a quadrilateral in which XQ and ZP are perpendicular to WY such that XQ = ZP. Diagonals ZX and WY intersect each other at point O. If OX = 12 cm, then find the value of ZX (in cm).",
+    "options": [
+      "12",
+      "24",
+      "36",
+      "18"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. That is OX alone.\n\nB. Correct. Triangles XOQ and ZOP are congruent (AAS), so OX = OZ = 12 cm; hence ZX = 24 cm.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "That is OX alone.",
+      "Triangles XOQ and ZOP are congruent (AAS), so OX = OZ = 12 cm; hence ZX = 24 cm.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 51,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q052",
+    "chapterId": "quant",
+    "topicId": "mensuration",
+    "objective": "Calculate area of a parallelogram",
+    "difficulty": "easy",
+    "text": "The area of a parallelogram with base 26 cm and height 18 cm is:",
+    "options": [
+      "234 cm²",
+      "936 cm²",
+      "932 cm²",
+      "468 cm²"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 234 is half (triangle area).\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. Area = base * height = 26 * 18 = 468 cm^2.",
+    "optionRationales": [
+      "234 is half (triangle area).",
+      "Incorrect.",
+      "Incorrect.",
+      "Area = base * height = 26 * 18 = 468 cm^2."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 52,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q053",
+    "chapterId": "quant",
+    "topicId": "geometry",
+    "objective": "Apply secant power-of-a-point theorem",
+    "difficulty": "medium",
+    "text": "R is a point outside a circle and is 18 cm away from its centre. A secant drawn from the point R intersects the circle at points A and B in such a way that RA = 7 cm and AB = 5 cm. The radius of the circle (in cm) is:",
+    "options": [
+      "4√15",
+      "5√15",
+      "7√15",
+      "3√15"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. By power of a point: RA*RB = OR^2 - r^2 => 7*(7+5) = 18^2 - r^2 => 84 = 324 - r^2 => r^2 = 240 => r = 4*sqrt(15).\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "By power of a point: RA*RB = OR^2 - r^2 => 7*(7+5) = 18^2 - r^2 => 84 = 324 - r^2 => r^2 = 240 => r = 4*sqrt(15).",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 53,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q054",
+    "chapterId": "quant",
+    "topicId": "trigonometry",
+    "objective": "Evaluate power sum from reciprocal trigonometric identity",
+    "difficulty": "easy",
+    "text": "The value of the expression sin x + cosec x = 2, then the value of sin⁷ x + cosec⁷ x is:",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "4"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. Since sin x + 1/sin x = 2 implies sin x = 1, 1^7 + 1^7 = 2.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Since sin x + 1/sin x = 2 implies sin x = 1, 1^7 + 1^7 = 2.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 54,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q055",
+    "chapterId": "quant",
+    "topicId": "data-interpretation",
+    "objective": "Compute aggregate percentage from marks table",
+    "difficulty": "medium",
+    "text": "Marks of 6 students out of 100 per subject (English, Hindi, Maths, Physics, Chemistry, Biology): C scored 80, 80, 70, 60, 70, 60. Find the percentage scored by C.",
+    "options": [
+      "75%",
+      "70%",
+      "68%",
+      "65%"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. Total = 80+80+70+60+70+60 = 420 out of 600 => 420/600 = 70%.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Total = 80+80+70+60+70+60 = 420 out of 600 => 420/600 = 70%.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 55,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q056",
+    "chapterId": "quant",
+    "topicId": "data-interpretation",
+    "objective": "Compute percentage share of two months from sales table",
+    "difficulty": "medium",
+    "text": "Monthly sales (₹): May 25,000; June 24,000; July 18,000; November 35,000; December 26,000; January 22,000. What is the percentage share of sales during June and July to the total sales?",
+    "options": [
+      "28%",
+      "30%",
+      "33%",
+      "24%"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. June+July = 42,000; Total = 150,000; 42,000/150,000 = 28%.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "June+July = 42,000; Total = 150,000; 42,000/150,000 = 28%.",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 56,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q057",
+    "chapterId": "quant",
+    "topicId": "problems-on-ages",
+    "objective": "Solve system of linear equations on family ages",
+    "difficulty": "medium",
+    "text": "In a family, the combined age of husband, wife and a son is 90 years. The husband is the oldest. The difference in the ages of the husband and wife is 1/3rd the age of their son. After 10 years, the age of the son would be half the age of his father. What is the present age of his mother (in years)?",
+    "options": [
+      "40",
+      "45",
+      "35",
+      "30"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. H=40, W=35, S=15: H+W+S=90; H-W=5=S/3; after 10 yrs S+10=25 = (40+10)/2. Mother's age = 35.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "H=40, W=35, S=15: H+W+S=90; H-W=5=S/3; after 10 yrs S+10=25 = (40+10)/2. Mother's age = 35.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 57,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q058",
+    "chapterId": "quant",
+    "topicId": "algebra",
+    "objective": "Compute x^6 + x^-6 using algebraic identities",
+    "difficulty": "medium",
+    "text": "If (a + 1/a) = 7√3, then what is the value of (a⁶ + a⁻⁶)?",
+    "options": [
+      "3048190",
+      "3048542",
+      "3048132",
+      "3048625"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. a^2+1/a^2 = (7*sqrt(3))^2 - 2 = 147 - 2 = 145. Then a^6+1/a^6 = 145^3 - 3(145) = 3048625 - 435 = 3048190.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Forgot to subtract 3*145.",
+    "optionRationales": [
+      "a^2+1/a^2 = (7*sqrt(3))^2 - 2 = 147 - 2 = 145. Then a^6+1/a^6 = 145^3 - 3(145) = 3048625 - 435 = 3048190.",
+      "Incorrect.",
+      "Incorrect.",
+      "Forgot to subtract 3*145."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 58,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q059",
+    "chapterId": "quant",
+    "topicId": "data-interpretation",
+    "objective": "Calculate aggregate percentage out of 700",
+    "difficulty": "medium",
+    "text": "Maximum marks per subject = 175. Gunja scored: Mathematics 112, Physics 119, Chemistry 99, English 97. What is the aggregate percentage of marks obtained by Gunja in all the four subjects?",
+    "options": [
+      "67",
+      "61",
+      "58",
+      "71"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. Total = 112+119+99+97 = 427 out of 700 => 427/700 = 61%.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Total = 112+119+99+97 = 427 out of 700 => 427/700 = 61%.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 59,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q060",
+    "chapterId": "quant",
+    "topicId": "polynomials",
+    "objective": "Apply remainder theorem to polynomial",
+    "difficulty": "easy",
+    "text": "What number should be subtracted from x³ − 4x² − 8x + 11 to make the number divisible by (x + 2)?",
+    "options": [
+      "9",
+      "5",
+      "3",
+      "7"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. Evaluate at x = -2: (-8) - 16 + 16 + 11 = 3. Subtract 3.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Evaluate at x = -2: (-8) - 16 + 16 + 11 = 3. Subtract 3.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 60,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q061",
+    "chapterId": "quant",
+    "topicId": "trigonometry",
+    "objective": "Evaluate tanA + cotA + 2sinAcosA from sinA + cosA",
+    "difficulty": "medium",
+    "text": "If sinA + cosA = √3, then find the value of tanA + cotA + 2sinAcosA.",
+    "options": [
+      "6",
+      "2",
+      "1",
+      "3"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. tanA+cotA = 1/(sinA cosA). Squaring sinA+cosA=sqrt(3) gives 1+2sinAcosA=3 => sinAcosA=1. Expression = 1/1 + 2(1) = 3.\n\nD. Correct. Wait: 1/1 + 2(1) = 3 (Option D).",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "tanA+cotA = 1/(sinA cosA). Squaring sinA+cosA=sqrt(3) gives 1+2sinAcosA=3 => sinAcosA=1. Expression = 1/1 + 2(1) = 3.",
+      "Wait: 1/1 + 2(1) = 3 (Option D)."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 61,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q062",
+    "chapterId": "quant",
+    "topicId": "profit-and-loss",
+    "objective": "Compute selling price after successive discounts",
+    "difficulty": "easy",
+    "text": "Successive discounts of 10% and 20% are given on the purchase of a purse. If the marked price of the purse is ₹2,250, find the selling price.",
+    "options": [
+      "₹1,320",
+      "₹1,620",
+      "₹1,290",
+      "₹1,520"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. 2250 * 0.9 * 0.8 = 2250 * 0.72 = 1620.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "2250 * 0.9 * 0.8 = 2250 * 0.72 = 1620.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 62,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q063",
+    "chapterId": "quant",
+    "topicId": "ratio-and-proportion",
+    "objective": "Find original price from square-proportional break ratio",
+    "difficulty": "medium",
+    "text": "The cost of a diamond varies directly as the square of its weight. Once, this diamond broke into four pieces with weights in the ratio of 4 : 3 : 2 : 1. When the pieces were sold, the merchant got ₹63,000 less than that of one piece. Find the original price of the diamond.",
+    "options": [
+      "₹86,000",
+      "₹80,000",
+      "₹90,000",
+      "₹75,000"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. Original weight=10 (value 100k); broken value=(16+9+4+1)k=30k; loss=70k=63,000 => k=900; original=100*900=90,000.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Original weight=10 (value 100k); broken value=(16+9+4+1)k=30k; loss=70k=63,000 => k=900; original=100*900=90,000.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 63,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q064",
+    "chapterId": "quant",
+    "topicId": "profit-and-loss",
+    "objective": "Calculate actual percentage change with faulty weight",
+    "difficulty": "medium",
+    "text": "A vendor started selling vegetables at ₹10 per kg, but couldn't find buyers at this rate. So he reduced the price to ₹7.2 per kg, but uses a faulty weight of 900 g instead of 1 kg. Find the percentage change in the actual price.",
+    "options": [
+      "10%",
+      "15%",
+      "20%",
+      "25%"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. Effective price per actual kg = 7.2 / 0.9 = ₹8. Change from ₹10 to ₹8 is a 20% decrease.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Effective price per actual kg = 7.2 / 0.9 = ₹8. Change from ₹10 to ₹8 is a 20% decrease.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 64,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q065",
+    "chapterId": "quant",
+    "topicId": "percentage",
+    "objective": "Compute net expenditure change from price and consumption shifts",
+    "difficulty": "easy",
+    "text": "The cost of tomatoes per kg is increased by 300%. A housewife reduces her consumption of tomatoes by 70%. By what percentage does her expenditure on tomatoes increase or decrease?",
+    "options": [
+      "Decreases, 30%",
+      "Decreases, 20%",
+      "Increases, 30%",
+      "Increases, 20%"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. New price = 4x, new consumption = 0.3y => expenditure = 1.2xy (increases 20%).",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect.",
+      "New price = 4x, new consumption = 0.3y => expenditure = 1.2xy (increases 20%)."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 65,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q066",
+    "chapterId": "quant",
+    "topicId": "geometry",
+    "objective": "Find tangent length to chord of known length and radius",
+    "difficulty": "medium",
+    "text": "AB is a chord of length 32 cm of a circle of radius 20 cm, the tangents at A and B intersect at a point T. Find length TA (rounded off to two digits after decimal).",
+    "options": [
+      "36.50 cm",
+      "21.33 cm",
+      "26.67 cm",
+      "19.93 cm"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. Half-chord AM = 16 cm; OM = sqrt(20^2 - 16^2) = 12 cm. By similar triangles OAM ~ TAO: TA = (OA*AM)/OM = (20*16)/12 = 80/3 = 26.67 cm.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Half-chord AM = 16 cm; OM = sqrt(20^2 - 16^2) = 12 cm. By similar triangles OAM ~ TAO: TA = (OA*AM)/OM = (20*16)/12 = 80/3 = 26.67 cm.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 66,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q067",
+    "chapterId": "quant",
+    "topicId": "simplification",
+    "objective": "Simplify fraction expression with BODMAS",
+    "difficulty": "medium",
+    "text": "The value of 4 1/6 ÷ 25 × 75 ÷ 1/5 of 125 is:",
+    "options": [
+      "1/3",
+      "1/4",
+      "1/6",
+      "1/2"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. (25/6) / 25 * 75 / (25) = (1/6) * 3 = 1/2.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect.",
+      "(25/6) / 25 * 75 / (25) = (1/6) * 3 = 1/2."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 67,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q068",
+    "chapterId": "quant",
+    "topicId": "pipes-and-cisterns",
+    "objective": "Compute fill time with alternating pipes",
+    "difficulty": "medium",
+    "text": "Pipe X can fill a tank in 9 hours and Pipe Y can fill it in 21 hours. If they are opened on alternate hours and Pipe X is opened first, in how many hours shall the tank be full?",
+    "options": [
+      "10 3/7",
+      "12 3/7",
+      "9 3/7",
+      "11 3/7"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. LCM(9,21)=63; X=7/hr, Y=3/hr. 6 cycles (12 hr) fill 60 units. Remaining 3 units filled by X in 3/7 hr => 12 3/7 hr.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "LCM(9,21)=63; X=7/hr, Y=3/hr. 6 cycles (12 hr) fill 60 units. Remaining 3 units filled by X in 3/7 hr => 12 3/7 hr.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 68,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q069",
+    "chapterId": "quant",
+    "topicId": "geometry",
+    "objective": "Find largest angle of triangle from differences",
+    "difficulty": "easy",
+    "text": "P, Q and R are the three angles of a triangle. If P − Q = 20° and Q − R = 26°, then ∠P is equal to:",
+    "options": [
+      "52°",
+      "46°",
+      "92°",
+      "82°"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. Q = P-20, R = P-46; sum = 3P-66 = 180 => 3P = 246 => P = 82°.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect.",
+      "Q = P-20, R = P-46; sum = 3P-66 = 180 => 3P = 246 => P = 82°."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 69,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q070",
+    "chapterId": "quant",
+    "topicId": "simple-interest",
+    "objective": "Find principal invested in scheme B from total SI",
+    "difficulty": "medium",
+    "text": "Aman invested a sum of money in scheme A at the rate of 8% p.a. for a period of 5 years on simple interest. He invested four times of the sum of scheme A in scheme B at the rate of 5% p.a. for 7 years on simple interest. He received a total interest amount of ₹1,620. How much (in ₹) did he invest in scheme B?",
+    "options": [
+      "2,400",
+      "900",
+      "3,200",
+      "3,600"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. 900 is scheme A principal.\n\nC. Incorrect. Incorrect.\n\nD. Correct. SI = P(0.40) + 4P(0.35) = 1.8P = 1620 => P = 900; scheme B = 4*900 = ₹3,600.",
+    "optionRationales": [
+      "Incorrect.",
+      "900 is scheme A principal.",
+      "Incorrect.",
+      "SI = P(0.40) + 4P(0.35) = 1.8P = 1620 => P = 900; scheme B = 4*900 = ₹3,600."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 70,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q071",
+    "chapterId": "quant",
+    "topicId": "average",
+    "objective": "Compute average marks across 6 subjects",
+    "difficulty": "easy",
+    "text": "A student scored the following marks in 6 subjects (out of 100 each): Hindi 98, English 97, Mathematics 93, Social Science 94, Computer 92, Science 93. What are the average marks scored by the student?",
+    "options": [
+      "92.5",
+      "96",
+      "95",
+      "94.5"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. (98+97+93+94+92+93)/6 = 567/6 = 94.5.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect.",
+      "(98+97+93+94+92+93)/6 = 567/6 = 94.5."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 71,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q072",
+    "chapterId": "quant",
+    "topicId": "time-speed-distance",
+    "objective": "Compute speeds of two trains from crossing times",
+    "difficulty": "medium",
+    "text": "Two trains of lengths 150 m and 250 m run on parallel lines. When they run in the same direction, they take 20 seconds to cross each other and, when they run in the opposite direction, they take 5 seconds to cross each other. What is the speed of the two trains?",
+    "options": [
+      "150 km/h and 105 km/h",
+      "150 km/h and 250 km/h",
+      "180 km/h and 108 km/h",
+      "160 km/h and 106 km/h"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. Sum length = 400 m. v1-v2 = 400/20 = 20 m/s; v1+v2 = 400/5 = 80 m/s => v1=50 m/s (180 km/h), v2=30 m/s (108 km/h).\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Sum length = 400 m. v1-v2 = 400/20 = 20 m/s; v1+v2 = 400/5 = 80 m/s => v1=50 m/s (180 km/h), v2=30 m/s (108 km/h).",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 72,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q073",
+    "chapterId": "quant",
+    "topicId": "linear-equations",
+    "objective": "Solve word problem for number of marbles",
+    "difficulty": "medium",
+    "text": "Each of Ravi and Kavita had some marbles. Kavita had 12 more marbles than Ravi had. If each of them had one more marble, then three times the number of marbles Kavita would then have had would have been equal to four times the number of marbles Ravi would then have had. How many marbles did Kavita actually have?",
+    "options": [
+      "43",
+      "47",
+      "51",
+      "48"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. Let Ravi=r, Kavita=r+12. 3(r+13) = 4(r+1) => 3r+39 = 4r+4 => r=35; Kavita = 35+12 = 47.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Let Ravi=r, Kavita=r+12. 3(r+13) = 4(r+1) => 3r+39 = 4r+4 => r=35; Kavita = 35+12 = 47.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 73,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q074",
+    "chapterId": "quant",
+    "topicId": "mixture-and-alligation",
+    "objective": "Compute price of costlier wheat in weighted mixture",
+    "difficulty": "easy",
+    "text": "15 kg of ₹10 per kg wheat is mixed with 5 kg of another type of wheat to get a mixture costing ₹30 per kg. Find the price (per kg) of the costlier wheat.",
+    "options": [
+      "₹70",
+      "₹80",
+      "₹60",
+      "₹90"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. 15*10 + 5*x = 20*30 => 150 + 5x = 600 => 5x = 450 => x = ₹90/kg.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect.",
+      "15*10 + 5*x = 20*30 => 150 + 5x = 600 => 5x = 450 => x = ₹90/kg."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 74,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q075",
+    "chapterId": "quant",
+    "topicId": "trigonometry",
+    "objective": "Evaluate tan(theta) from linear equation in sin^2 and cos^2",
+    "difficulty": "easy",
+    "text": "If 3sin²θ + 5cos²θ = 4 and θ is an acute angle, then the value of tanθ is:",
+    "options": [
+      "1/√2",
+      "1/√3",
+      "1/2",
+      "1"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. 3 + 2cos^2(theta) = 4 => cos^2(theta) = 1/2 => theta = 45° => tan(45°) = 1.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect.",
+      "3 + 2cos^2(theta) = 4 => cos^2(theta) = 1/2 => theta = 45° => tan(45°) = 1."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 75,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q076",
+    "chapterId": "english",
+    "topicId": "idioms-and-phrases",
+    "objective": "Identify meaning of idiom 'Start from scratch'",
+    "difficulty": "easy",
+    "text": "Select the most appropriate meaning of the given idiom: Start from scratch",
+    "options": [
+      "To start or create something from the very beginning",
+      "To address an issue",
+      "To develop something out of waste material",
+      "To point out something wrong"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Correct idiomatic meaning.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Correct idiomatic meaning.",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 76,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q077",
+    "chapterId": "english",
+    "topicId": "antonyms",
+    "objective": "Select antonym of 'dark'",
+    "difficulty": "easy",
+    "text": "Select the most appropriate ANTONYM of the underlined word: Evenings get dark very early in this cold weather. (dark)",
+    "options": [
+      "Shadowy",
+      "Dim",
+      "Bright",
+      "Gloomy"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Synonym.\n\nB. Incorrect. Synonym.\n\nC. Correct. Bright is the direct antonym of dark.\n\nD. Incorrect. Synonym.",
+    "optionRationales": [
+      "Synonym.",
+      "Synonym.",
+      "Bright is the direct antonym of dark.",
+      "Synonym."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 77,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q078",
+    "chapterId": "english",
+    "topicId": "para-jumbles",
+    "objective": "Arrange four sentences into coherent paragraph",
+    "difficulty": "medium",
+    "text": "Arrange sentences A-D: A. However, their population is declining nowadays due to noise pollution. B. It is one of the most common birds along with the other two species, the European starling, and the rock pigeon. C. Their constant presence outside our homes makes it easy to overlook them. D. House sparrows can be found in most places with and without houses (or other structures).",
+    "options": [
+      "DACB",
+      "BDCA",
+      "DABC",
+      "DBCA"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect flow.\n\nB. Incorrect. B opens with pronoun 'It'.\n\nC. Incorrect. Incorrect flow.\n\nD. Correct. D introduces house sparrows -> B identifies them ('It') -> C explains presence -> A contrasts decline ('However').",
+    "optionRationales": [
+      "Incorrect flow.",
+      "B opens with pronoun 'It'.",
+      "Incorrect flow.",
+      "D introduces house sparrows -> B identifies them ('It') -> C explains presence -> A contrasts decline ('However')."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 78,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q079",
+    "chapterId": "english",
+    "topicId": "one-word-substitution",
+    "objective": "Select one-word substitute for entertainer performing magic",
+    "difficulty": "easy",
+    "text": "A person who performs magic to entertain people:",
+    "options": [
+      "Alchemist",
+      "Angel",
+      "Magician",
+      "Palmist"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Medieval proto-chemist.\n\nB. Incorrect. Spiritual being.\n\nC. Correct. Magician performs magic tricks for entertainment.\n\nD. Incorrect. Reads palms.",
+    "optionRationales": [
+      "Medieval proto-chemist.",
+      "Spiritual being.",
+      "Magician performs magic tricks for entertainment.",
+      "Reads palms."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 79,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q080",
+    "chapterId": "english",
+    "topicId": "sentence-improvement",
+    "objective": "Select contextually accurate substitute for underlined words",
+    "difficulty": "medium",
+    "text": "Substitute underlined segment: Transnational linkages, for example, sever the nation-state's [integrity and corrupt] state-society relations.",
+    "options": [
+      "cohesion and erode",
+      "divergence and relativity",
+      "severance and revolution",
+      "controversy and diminution"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Correct collocation: sever cohesion and erode state-society relations.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Correct collocation: sever cohesion and erode state-society relations.",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 80,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q081",
+    "chapterId": "english",
+    "topicId": "antonyms",
+    "objective": "Select antonym of 'Desolate'",
+    "difficulty": "easy",
+    "text": "Select the most appropriate ANTONYM of the given word: Desolate",
+    "options": [
+      "Festive",
+      "Allusive",
+      "Frugal",
+      "Melancholic"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Festive conveys cheer/liveliness, opposite of bleak/desolate.\n\nB. Incorrect. Unrelated.\n\nC. Incorrect. Means thrifty.\n\nD. Incorrect. Synonym.",
+    "optionRationales": [
+      "Festive conveys cheer/liveliness, opposite of bleak/desolate.",
+      "Unrelated.",
+      "Means thrifty.",
+      "Synonym."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 81,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q082",
+    "chapterId": "english",
+    "topicId": "active-passive-voice",
+    "objective": "Convert past perfect active sentence to passive",
+    "difficulty": "easy",
+    "text": "Select the option that expresses the given sentence in passive voice: The cashier had finished the assigned task on time.",
+    "options": [
+      "The assigned task is finished by the cashier on time.",
+      "The assigned task has been finished by the cashier on time.",
+      "The assigned task had been finished by the cashier on time.",
+      "The assigned task was finished by the cashier on time."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Simple present passive.\n\nB. Incorrect. Present perfect passive.\n\nC. Correct. Past perfect active ('had finished') becomes 'had been finished'.\n\nD. Incorrect. Simple past passive.",
+    "optionRationales": [
+      "Simple present passive.",
+      "Present perfect passive.",
+      "Past perfect active ('had finished') becomes 'had been finished'.",
+      "Simple past passive."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 82,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q083",
+    "chapterId": "english",
+    "topicId": "idioms-and-phrases",
+    "objective": "Identify meaning of 'a blessing in disguise'",
+    "difficulty": "easy",
+    "text": "His illness became a blessing in disguise when he married his nurse.",
+    "options": [
+      "an apparent misfortune that eventually has good results",
+      "when someone finds it difficult to choose between two alternatives",
+      "to present a counter-argument",
+      "deal with a problem if and when it becomes necessary"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Correct meaning.\n\nB. Incorrect. Between a rock and a hard place.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Cross that bridge when you come to it.",
+    "optionRationales": [
+      "Correct meaning.",
+      "Between a rock and a hard place.",
+      "Incorrect.",
+      "Cross that bridge when you come to it."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 83,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q084",
+    "chapterId": "english",
+    "topicId": "synonyms",
+    "objective": "Select synonym of 'Garnish'",
+    "difficulty": "easy",
+    "text": "Select the most appropriate synonym of the given word: Garnish",
+    "options": [
+      "Dwindle",
+      "Tarnish",
+      "Blemish",
+      "Decorate"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Shrink.\n\nB. Incorrect. Dull/damage.\n\nC. Incorrect. Flaw/mark.\n\nD. Correct. Garnish means to decorate or embellish (especially food).",
+    "optionRationales": [
+      "Shrink.",
+      "Dull/damage.",
+      "Flaw/mark.",
+      "Garnish means to decorate or embellish (especially food)."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 84,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q085",
+    "chapterId": "english",
+    "topicId": "synonyms",
+    "objective": "Select synonym of 'Determined'",
+    "difficulty": "easy",
+    "text": "Select the most appropriate synonym of the given word: Determined",
+    "options": [
+      "hesitant",
+      "loathe",
+      "faltering",
+      "resolute"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Antonym.\n\nB. Incorrect. Dislike intensely.\n\nC. Incorrect. Antonym.\n\nD. Correct. Resolute means firmly determined.",
+    "optionRationales": [
+      "Antonym.",
+      "Dislike intensely.",
+      "Antonym.",
+      "Resolute means firmly determined."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 85,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q086",
+    "chapterId": "english",
+    "topicId": "synonyms",
+    "objective": "Select synonym of 'Fallacy'",
+    "difficulty": "easy",
+    "text": "Select the most appropriate synonym of the given word: Fallacy",
+    "options": [
+      "Error",
+      "Veracity",
+      "Evidence",
+      "Verify"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. A fallacy is a mistaken belief or logical error.\n\nB. Incorrect. Truthfulness (antonym).\n\nC. Incorrect. Proof.\n\nD. Incorrect. Confirm.",
+    "optionRationales": [
+      "A fallacy is a mistaken belief or logical error.",
+      "Truthfulness (antonym).",
+      "Proof.",
+      "Confirm."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 86,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q087",
+    "chapterId": "english",
+    "topicId": "antonyms",
+    "objective": "Fill blank with antonym of 'Capricious'",
+    "difficulty": "easy",
+    "text": "Select the most appropriate ANTONYM of 'Capricious' to fill in the blank: Share market prices have remained __________ for weeks.",
+    "options": [
+      "fickle",
+      "stable",
+      "mischievous",
+      "volatile"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Synonym.\n\nB. Correct. Stable is the antonym of capricious/changeable.\n\nC. Incorrect. Unrelated.\n\nD. Incorrect. Synonym.",
+    "optionRationales": [
+      "Synonym.",
+      "Stable is the antonym of capricious/changeable.",
+      "Unrelated.",
+      "Synonym."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 87,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q088",
+    "chapterId": "english",
+    "topicId": "sentence-rearrangement",
+    "objective": "Order four clauses into grammatical sentence",
+    "difficulty": "medium",
+    "text": "Order segments to complete: Though Sheela loves watching horror movies, ____ / ____ / ____ / ____ she rented another romantic today.",
+    "options": [
+      "she planned to try something different yesterday / so she rented the latest romantic / and to her surprise she enjoyed it very much / so much so that",
+      "and to her surprise she enjoyed it very much / so much so that / so she rented the latest romantic / she planned to try something different yesterday",
+      "so she rented the latest romantic / and to her surprise she enjoyed it very much / so much so that / she planned to try something different yesterday",
+      "so much so that / and to her surprise she enjoyed it very much / she planned to try something different yesterday / so she rented the latest romantic"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Natural cause-effect progression leading into 'she rented another romantic today'.\n\nB. Incorrect. Incorrect order.\n\nC. Incorrect. Incorrect order.\n\nD. Incorrect. Incorrect order.",
+    "optionRationales": [
+      "Natural cause-effect progression leading into 'she rented another romantic today'.",
+      "Incorrect order.",
+      "Incorrect order.",
+      "Incorrect order."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 88,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q089",
+    "chapterId": "english",
+    "topicId": "spotting-errors",
+    "objective": "Identify phrasal verb error in sentence",
+    "difficulty": "easy",
+    "text": "Select the option that contains an error: The police told the agitators to back in, else they would lathi-charge.",
+    "options": [
+      "lathi-charge",
+      "else they would",
+      "the agitators to back in",
+      "The police told"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Correct.\n\nB. Incorrect. Correct.\n\nC. Correct. Incorrect phrasal verb: should be 'back off' or 'back down', not 'back in'.\n\nD. Incorrect. Correct.",
+    "optionRationales": [
+      "Correct.",
+      "Correct.",
+      "Incorrect phrasal verb: should be 'back off' or 'back down', not 'back in'.",
+      "Correct."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 89,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q090",
+    "chapterId": "english",
+    "topicId": "active-passive-voice",
+    "objective": "Convert present continuous passive to active voice",
+    "difficulty": "easy",
+    "text": "Select the option that expresses the given sentence in active voice: Data is being collected by the researcher.",
+    "options": [
+      "The researcher has collected data.",
+      "The researcher is collecting data.",
+      "The researcher has been collecting data.",
+      "The researcher will be collecting data."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Present perfect.\n\nB. Correct. Present continuous passive ('is being collected') becomes 'is collecting'.\n\nC. Incorrect. Present perfect continuous.\n\nD. Incorrect. Future continuous.",
+    "optionRationales": [
+      "Present perfect.",
+      "Present continuous passive ('is being collected') becomes 'is collecting'.",
+      "Present perfect continuous.",
+      "Future continuous."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 90,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q091",
+    "chapterId": "english",
+    "topicId": "sentence-improvement",
+    "objective": "Fix faulty comparison pronoun",
+    "difficulty": "easy",
+    "text": "Substitute underlined segment: His house [is smaller than you].",
+    "options": [
+      "is smaller than yours",
+      "is small as you",
+      "is small than you",
+      "is smaller than your"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Compares house to your house ('yours').\n\nB. Incorrect. Missing 'as'.\n\nC. Incorrect. Incorrect comparative.\n\nD. Incorrect. Missing noun after 'your'.",
+    "optionRationales": [
+      "Compares house to your house ('yours').",
+      "Missing 'as'.",
+      "Incorrect comparative.",
+      "Missing noun after 'your'."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 91,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q092",
+    "chapterId": "english",
+    "topicId": "spotting-errors",
+    "objective": "Identify article error on repeated noun",
+    "difficulty": "easy",
+    "text": "Select the option that contains an error: We took dinner in a Chinese restaurant and were amazed to see the interior of a restaurant.",
+    "options": [
+      "and were amazed to see",
+      "the interior of a restaurant",
+      "We took dinner",
+      "in a Chinese restaurant"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Correct.\n\nB. Correct. Should use definite article 'the restaurant' since it was already introduced.\n\nC. Incorrect. Correct.\n\nD. Incorrect. Correct.",
+    "optionRationales": [
+      "Correct.",
+      "Should use definite article 'the restaurant' since it was already introduced.",
+      "Correct.",
+      "Correct."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 92,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q093",
+    "chapterId": "english",
+    "topicId": "spelling",
+    "objective": "Identify misspelled word in sentence",
+    "difficulty": "easy",
+    "text": "Select the INCORRECTLY spelt word: Fundamentels of every subject need to be learnt on priority basis.",
+    "options": [
+      "priority",
+      "basis",
+      "Fundamentels",
+      "learnt"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Correct.\n\nB. Incorrect. Correct.\n\nC. Correct. Misspelled: correct spelling is 'Fundamentals'.\n\nD. Incorrect. Correct (British English).",
+    "optionRationales": [
+      "Correct.",
+      "Correct.",
+      "Misspelled: correct spelling is 'Fundamentals'.",
+      "Correct (British English)."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 93,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q094",
+    "chapterId": "english",
+    "topicId": "spelling",
+    "objective": "Identify sentence free of spelling errors",
+    "difficulty": "easy",
+    "text": "Out of the four sentences given, three have spelling errors. Identify the sentence that has no spelling error.",
+    "options": [
+      "What advice did he give to young entreprenuers?",
+      "She tried to manoeuvre her trolley around people.",
+      "The computer's software detected an anamoly caused by a virus.",
+      "A clergyman read the litturgy from the prayer-book."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Misspelled 'entreprenuers' (entrepreneurs).\n\nB. Correct. Correct British spelling: 'manoeuvre'.\n\nC. Incorrect. Misspelled 'anamoly' (anomaly).\n\nD. Incorrect. Misspelled 'litturgy' (liturgy).",
+    "optionRationales": [
+      "Misspelled 'entreprenuers' (entrepreneurs).",
+      "Correct British spelling: 'manoeuvre'.",
+      "Misspelled 'anamoly' (anomaly).",
+      "Misspelled 'litturgy' (liturgy)."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 94,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q095",
+    "chapterId": "english",
+    "topicId": "one-word-substitution",
+    "objective": "Select one-word substitute for person held for ransom/demands",
+    "difficulty": "easy",
+    "text": "A person who is kept captive for fulfilment of demands of money or conditions:",
+    "options": [
+      "Hostage",
+      "Hermit",
+      "Heretic",
+      "Introvert"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Hostage is correct.\n\nB. Incorrect. Recluse.\n\nC. Incorrect. Dissenter from orthodoxy.\n\nD. Incorrect. Reserved personality.",
+    "optionRationales": [
+      "Hostage is correct.",
+      "Recluse.",
+      "Dissenter from orthodoxy.",
+      "Reserved personality."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 95,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q096",
+    "chapterId": "english",
+    "topicId": "cloze-test",
+    "objective": "Select word for cloze blank 1",
+    "difficulty": "medium",
+    "text": "Cloze passage (Ohio kindergarten): 'When Ojeya Cruz Banks moved to Ohio from New Zealand (1) ________ years ago, she was overwhelmed by the logistics of uprooting her life.'",
+    "options": [
+      "several",
+      "particular",
+      "enormous",
+      "immense"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 'several years ago' is the idiomatic quantifier.\n\nB. Incorrect. Awkward.\n\nC. Incorrect. Size adjective.\n\nD. Incorrect. Size adjective.",
+    "optionRationales": [
+      "'several years ago' is the idiomatic quantifier.",
+      "Awkward.",
+      "Size adjective.",
+      "Size adjective."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 96,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q097",
+    "chapterId": "english",
+    "topicId": "cloze-test",
+    "objective": "Select word for cloze blank 2",
+    "difficulty": "medium",
+    "text": "Cloze passage: 'But Cruz Banks, a Denison University professor and a single mom... was (2) ________ to find a house next to a public elementary school.'",
+    "options": [
+      "distraught",
+      "dispassionate",
+      "relieved",
+      "worried"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Opposite tone.\n\nB. Incorrect. Uninvolved.\n\nC. Correct. Context describes convenience/good news — 'relieved' fits best.\n\nD. Incorrect. Opposite tone.",
+    "optionRationales": [
+      "Opposite tone.",
+      "Uninvolved.",
+      "Context describes convenience/good news — 'relieved' fits best.",
+      "Opposite tone."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 97,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q098",
+    "chapterId": "english",
+    "topicId": "cloze-test",
+    "objective": "Select word for cloze blank 3",
+    "difficulty": "medium",
+    "text": "Cloze passage: 'Unfortunately, when she went to register her daughter for kindergarten, she was met with an (3) ________ surprise:'",
+    "options": [
+      "agreeable",
+      "unpleasant",
+      "amusing",
+      "enjoyable"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Positive — clashes with 'Unfortunately'.\n\nB. Correct. Matches 'Unfortunately' and disappointment over half-day slots.\n\nC. Incorrect. Lighthearted.\n\nD. Incorrect. Positive.",
+    "optionRationales": [
+      "Positive — clashes with 'Unfortunately'.",
+      "Matches 'Unfortunately' and disappointment over half-day slots.",
+      "Lighthearted.",
+      "Positive."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 98,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q099",
+    "chapterId": "english",
+    "topicId": "cloze-test",
+    "objective": "Select word for cloze blank 4",
+    "difficulty": "medium",
+    "text": "Cloze passage: 'The only (4) ________ option was a half-day program that would bus students to a day-care centre on the outskirts of the town for the afternoon.'",
+    "options": [
+      "futile",
+      "available",
+      "nonviable",
+      "inaccessible"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Meaningless.\n\nB. Correct. 'available option' fits logically.\n\nC. Incorrect. Unworkable.\n\nD. Incorrect. Unreachable.",
+    "optionRationales": [
+      "Meaningless.",
+      "'available option' fits logically.",
+      "Unworkable.",
+      "Unreachable."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 99,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q100",
+    "chapterId": "english",
+    "topicId": "cloze-test",
+    "objective": "Select word for cloze blank 5",
+    "difficulty": "medium",
+    "text": "Cloze passage: 'Many parents across the United States... may assume that free, full-day kindergarten is a (5) ________ part of the country's public education system.'",
+    "options": [
+      "disapproved",
+      "ceaseless",
+      "inessential",
+      "required"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Negative.\n\nB. Incorrect. Unending.\n\nC. Incorrect. Optional.\n\nD. Correct. 'required part' aligns with parents' assumption that public school provides it.",
+    "optionRationales": [
+      "Negative.",
+      "Unending.",
+      "Optional.",
+      "'required part' aligns with parents' assumption that public school provides it."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2024,
+      "date": "2024-09-19",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 100,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_response_sheet",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  }
+]

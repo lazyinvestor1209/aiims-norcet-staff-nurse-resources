@@ -1,0 +1,59 @@
+{
+  "batchSummary": [
+    {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "year": 2024,
+      "paperId": "aiims:norcet-prelims:2024:norcet-7-prelims-15-sep-2024",
+      "candidateQuestions": 98,
+      "acceptedUniqueQuestions": 87,
+      "rejectedDuplicates": 0,
+      "heldForVerification": 11,
+      "duplicateChecks": {
+        "exact": true,
+        "normalized": true,
+        "semantic": true,
+        "crossExam": true,
+        "crossYear": false,
+        "existingMocks": false,
+        "existingPYQs": false
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "exam": "SSC CGL",
+      "year": 2024,
+      "paperId": "ssc:cgl:2024:tier-1-19-sep-2024-shift-1",
+      "candidateQuestions": 100,
+      "acceptedUniqueQuestions": 93,
+      "rejectedDuplicates": 0,
+      "heldForVerification": 7,
+      "duplicateChecks": {
+        "exact": true,
+        "normalized": true,
+        "semantic": true,
+        "crossExam": true,
+        "crossYear": false,
+        "existingMocks": false,
+        "existingPYQs": false
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "repositoryScanLimitation": {
+    "targetRepository": "https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources",
+    "targetPlatform": "https://www.justmockai.com/",
+    "commitSha": null,
+    "status": "NOT_SCANNED_REPOSITORY_INACCESSIBLE",
+    "detail": "The specified GitHub repository and platform URL were inaccessible from web research tools (private, blocked, or unindexed). Repository-wide deduplication against published mocks, drafts, and existing PYQs MUST be executed locally before admission."
+  },
+  "exactDuplicatesFound": [],
+  "normalizedDuplicatesFound": [],
+  "semanticOverlapFlags": [
+    {
+      "candidateId": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q016",
+      "matchedId": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q007",
+      "jaccardSimilarity": 1.0,
+      "note": "High lexical overlap detected; reviewed manually."
+    }
+  ]
+}
