@@ -18,9 +18,9 @@
   "section": 1,
   "plannedSectionSize": 40,
   "plannedFullPaperSize": 160,
-  "authoredCandidates": 5,
+  "authoredCandidates": 4,
   "language": "en",
-  "sourceReview": "Primary guideline scope checked by author; independent content and nearest-comparator review pending. Original questions, no verbatim PYQ. Five-provider coaching review and complete all-bank/open-candidate semantic clearance remain pending. Each item explicitly proposes a substantively different objective in original chapter for a saturated/rejected blueprint slot. No blueprint or prior batch is modified.",
+  "sourceReview": "Independent reviewer verified 5 keys and 20 rationale cells; precise source/scope updates implemented on four retained items. S1-23 conservatively removed after comparing exact existing Q32 explanatory rationale. Independent exact amended head recheck, five-provider coaching evidence and complete all-bank/open-candidate semantic clearance still pending. Original questions, no verbatim PYQ. Each item proposes a distinct replacement objective in the original chapter. No blueprint or prior batch modified.",
   "comparison": {
     "nursingSnapshot": "5226d792691b57c14a58ff180bd25a32548862fd",
     "currentMainAtCheck": "182d91e536529768d75105771961476c460df850",
@@ -42,6 +42,10 @@
       {
         "objectiveId": "S1-22",
         "reason": "Retinal detachment with intraocular gas and nitrous oxide already tested in Eye-and-ENT-Nursing/MCQs/Retinal-Detachment-Additional-29-MCQs.md Q24/Q26."
+      },
+      {
+        "objectiveId": "S1-23",
+        "reason": "Existing Chapters/Gynecological-and-Reproductive-Nursing/MCQs/04B-RTI-STI-PID-Clinical-Expansion-Q21-40.md Q32 correct rationale explicitly teaches false-positive RPR and confirmatory treponemal testing plus clinical history. Although autoimmune causation is distinct, the functional confirmation decision overlaps; excluded conservatively."
       }
     ]
   },
@@ -54,7 +58,7 @@
         "replacementObjective": "Evaluate appropriate diagnostic follow-up after positive FIT",
         "reason": "Prior blueprint objective is saturated in existing material; propose a distinct clinical learning objective in the same chapter without changing the section structure."
       },
-      "stem": "A 56-year-old adult with no bowel symptoms returns to the clinic after a colorectal screening faecal immunochemical test (FIT) shows an abnormal result. The clinic uses the USPSTF screening framework. The patient asks to repeat FIT at home instead of attending the referral. Which explanation is most appropriate?",
+      "stem": "A 56-year-old adult at average risk, without bowel symptoms, inflammatory bowel disease or a known hereditary colorectal cancer syndrome returns to the clinic after a colorectal screening faecal immunochemical test (FIT) shows an abnormal result. The clinic uses the USPSTF screening framework. The patient asks to repeat FIT at home instead of attending the referral. Which explanation is most appropriate?",
       "options": {
         "A": "Arrange colonoscopic evaluation to identify the source of the finding.",
         "B": "Repeat FIT after dietary changes to confirm the initial finding.",
@@ -69,8 +73,8 @@
         "D": "CT colonography is another screening method, not the recommended replacement for diagnostic follow-up of a positive FIT."
       },
       "source": {
-        "url": "https://www.uspreventiveservicestaskforce.org/home/getfilebytoken/2Wc3FRHpVDPX2jT_WzjEXX#page=4",
-        "sourceScope": "USPSTF 2021, Stool-Based Tests and Table 1. Positive FIT requires colonoscopic follow-up; screening is not diagnosis."
+        "url": "https://uspstf.ahrq.gov/home/getfilebytoken/2Wc3FRHpVDPX2jT_WzjEXX#page=6",
+        "sourceScope": "USPSTF 2021 screening recommendation p6, stool-based positive results require colonoscopy. Average-risk asymptomatic adults, no known hereditary high-risk syndrome or inflammatory bowel disease; screening is not diagnosis."
       },
       "scenario": true,
       "language": "en",
@@ -80,7 +84,7 @@
       "topic": "Evaluate appropriate diagnostic follow-up after positive FIT",
       "duplicateScreen": {
         "authorDistinction": "Drafts/Gastrointestinal-System/Mock-01-Q031-Q034-Exclusive-Candidates.md Q034 asks interval after inadequate prep at a completed diagnostic colonoscopy; our decision is whether to pursue diagnostic colonoscopy after abnormal FIT, before first colonoscopy. Biochemistry stool tests assess analytic properties, not diagnostic referral.",
-        "status": "author targeted nearest comparison only; independent review/full all-bank clearance pending"
+        "status": "author and prior-version independent clinical/nearest-comparator checks; exact amended head and full-bank semantic audit pending"
       }
     },
     {
@@ -91,7 +95,7 @@
         "replacementObjective": "Anticipate imaging for suspected occult hip fracture after adequate radiographs are negative",
         "reason": "Prior blueprint objective is saturated in existing material; propose a distinct clinical learning objective in the same chapter without changing the section structure."
       },
-      "stem": "An older adult cannot bear weight after a fall. Adequate initial hip radiographs have not identified a fracture, but the treating clinician still strongly suspects a hip fracture. An MRI scanner is available promptly and the patient has no MRI contraindication. Following NICE CG124, which further investigation should the nurse anticipate?",
+      "stem": "An older adult cannot bear weight after a fall. Adequate initial hip radiographs have not identified a fracture, but the treating clinician still strongly suspects a hip fracture. An MRI scanner is available within 24 hours and the patient has no MRI contraindication. Following NICE CG124, which further investigation should the nurse anticipate?",
       "options": {
         "A": "Repeat the same plain radiographic examination as the preferred next study.",
         "B": "CT of the hip as the preferred next study in this situation.",
@@ -106,7 +110,7 @@
         "D": "MRI is recommended in this exact scenario because a radiographically occult fracture may be detected."
       },
       "source": {
-        "url": "https://www.nice.org.uk/guidance/cg124/resources/hip-fracturee-management-35109449902789#page=6",
+        "url": "https://www.nice.org.uk/guidance/cg124/resources/hip-fracture-management-pdf-35109449902789#page=6",
         "sourceScope": "NICE CG124 recommendation 1.1.1. MRI when suspected despite adequate negative radiographs; CT alternative if MRI unavailable within 24h or contraindicated."
       },
       "scenario": true,
@@ -117,44 +121,7 @@
       "topic": "Anticipate imaging for suspected occult hip fracture after adequate radiographs are negative",
       "duplicateScreen": {
         "authorDistinction": "CKD Mineral Bone Disorder Q9 assesses immediate safe action after fall, not occult fracture imaging after negative adequate radiographs. Targeted MRI/negative radiograph + hip fracture scan returned zero; nearest skull-base fracture vascular imaging is unrelated.",
-        "status": "author targeted nearest comparison only; independent review/full all-bank clearance pending"
-      }
-    },
-    {
-      "objectiveId": "S1-23",
-      "chapter": "Immunology-Allergy-and-Rheumatology",
-      "blueprintRevision": {
-        "originalObjective": "Immune-mediated rash with joint and renal findings; integrate multisystem clues and monitoring.",
-        "replacementObjective": "Understand biologic false-positive nontreponemal syphilis testing in autoimmune disease",
-        "reason": "Prior blueprint objective is saturated in existing material; propose a distinct clinical learning objective in the same chapter without changing the section structure."
-      },
-      "stem": "A person with established systemic lupus erythematosus has an unexpectedly reactive rapid plasma reagin (RPR) result during screening. The confirmatory treponemal test has not yet been performed. Which explanation best supports arranging confirmatory testing and clinical assessment?",
-      "options": {
-        "A": "RPR identifies a specific lupus antibody and therefore establishes the autoimmune diagnosis.",
-        "B": "Autoimmune-associated antibodies can produce a reactive RPR without syphilis.",
-        "C": "Reactive RPR identifies the anatomical site of Treponema pallidum infection.",
-        "D": "A positive RPR reliably distinguishes active infection from previously treated infection without additional information."
-      },
-      "answer": "B",
-      "rationales": {
-        "A": "RPR is a nontreponemal screening assay; it is not a specific diagnostic test for lupus.",
-        "B": "Autoimmune conditions can produce biologic false-positive nontreponemal results. A treponemal test and clinical history are needed for interpretation; lupus does not itself exclude syphilis.",
-        "C": "RPR does not identify the anatomical location or directly detect the organism.",
-        "D": "RPR titres may help monitor treatment, but a single reactive result does not establish stage or distinguish all possible clinical histories."
-      },
-      "source": {
-        "url": "https://www.cdc.gov/mmwr/volumes/73/rr/pdfs/rr7301a1-H.pdf#page=10",
-        "sourceScope": "CDC Laboratory Recommendations for Syphilis Testing, 2024, Biologic False Positive; interpret with confirmatory test and clinical findings."
-      },
-      "scenario": true,
-      "language": "en",
-      "origin": "original-practice",
-      "difficulty": "unclassified-review-pending",
-      "releaseState": "held",
-      "topic": "Understand biologic false-positive nontreponemal syphilis testing in autoimmune disease",
-      "duplicateScreen": {
-        "authorDistinction": "Gynecological RTI-STI-PID Q32 asks which test category follows positive RPR; our question specifically tests autoimmune-associated biologic false-positive principle (not next test choice). Other RPR questions assess titers/prozone/congenital syphilis/reverse algorithm. Independent strict review needed; reject if reviewer deems this overlap.",
-        "status": "author targeted nearest comparison only; independent review/full all-bank clearance pending"
+        "status": "author and prior-version independent clinical/nearest-comparator checks; exact amended head and full-bank semantic audit pending"
       }
     },
     {
@@ -176,12 +143,12 @@
       "rationales": {
         "A": "Only a small amount of maternal contrast passes into milk, and infant intestinal absorption is limited; routine 48-hour discarding is not required.",
         "B": "Repeat maternal concentration testing is not required to continue breastfeeding in this scenario.",
-        "C": "The expected absorbed amount is very small; the mother can continue breastfeeding and make an informed choice after discussing concerns.",
+        "C": "Available evidence is limited, but the expected absorbed amount is very small. Routine interruption is not required; the mother can make an informed choice after discussing concerns with the care team.",
         "D": "A formula substitution is not routinely indicated for this iodinated contrast scenario. Advice for other agents or procedure-related medicines is separate."
       },
       "source": {
-        "url": "https://cs.acr.org/-/media/ACR/Files/Clinical-Resources/Contrast_Media.pdf#page=96",
-        "sourceScope": "ACR Manual on Contrast Media, administration to breastfeeding patients, iodinated contrast. No claim of zero exposure; distinguish radionuclides and sedation."
+        "url": "https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/Clinical/Contrast-Manual/ACR-Manual-on-Contrast-Media.pdf#page=92",
+        "sourceScope": "ACR 2026 Manual on Contrast Media pp92–93, breastfeeding recommendation and limited available evidence/kinetic basis. Applies to routine IV iodinated contrast, not other agents or procedure-related medicines."
       },
       "scenario": true,
       "language": "en",
@@ -191,7 +158,7 @@
       "topic": "Counsel lactating mother about infant exposure after routine IV iodinated CT contrast",
       "duplicateScreen": {
         "authorDistinction": "Prior S1-29 milk transfer objective was excluded. New item targets infant exposure from IV iodinated contrast. Neurological Investigations Q54 identifies MRI contrast class, not breastfeeding guidance; lactation questions assess milk transfer, infection or neonatal care. Combined contrast/breastfeeding scan zero.",
-        "status": "author targeted nearest comparison only; independent review/full all-bank clearance pending"
+        "status": "author and prior-version independent clinical/nearest-comparator checks; exact amended head and full-bank semantic audit pending"
       }
     },
     {
@@ -218,7 +185,7 @@
       },
       "source": {
         "url": "https://www.ispn.org.in/pdf/Steroid_Resistant_Nephrotic_Syndrome_Guidelines.pdf#page=29",
-        "sourceScope": "Indian Society of Pediatric Nephrology SRNS guideline p29; IPNA 2020 https://pmc.ncbi.nlm.nih.gov/articles/PMC7316686/ thyroid hormone replacement discussion. Surveillance, not diagnosis or dose."
+        "sourceScope": "Indian Society of Pediatric Nephrology SRNS guideline Table IV p29 (binding protein loss) and Table V p30 (thyroid surveillance); IPNA 2020 https://pmc.ncbi.nlm.nih.gov/articles/PMC7316686/ thyroid hormone replacement discussion. Surveillance, not diagnosis or dose."
       },
       "scenario": true,
       "language": "en",
@@ -228,28 +195,28 @@
       "topic": "Explain thyroid surveillance in persistent heavy proteinuria from childhood steroid-resistant nephrotic syndrome",
       "duplicateScreen": {
         "authorDistinction": "Child Health Mock02 Q021/039 address SRNS second-line and genetic disease treatment, Q036 rituximab/immunoglobulin surveillance; our item assesses thyroid insufficiency from ongoing binding protein loss. Targeted thyroid/nephrotic combination scan zero.",
-        "status": "author targeted nearest comparison only; independent review/full all-bank clearance pending"
+        "status": "author and prior-version independent clinical/nearest-comparator checks; exact amended head and full-bank semantic audit pending"
       }
     }
   ],
   "structuralAuthorChecks": {
-    "uniqueObjectiveIds": 5,
-    "optionRationales": 20,
+    "uniqueObjectiveIds": 4,
+    "optionRationales": 16,
     "answerDistribution": {
       "A": 1,
-      "B": 1,
+      "B": 0,
       "C": 2,
       "D": 1
     },
-    "priorCombinedCandidateCount": 16,
+    "priorCombinedCandidateCount": 15,
     "priorCombinedAnswerDistribution": {
       "A": 4,
-      "B": 4,
+      "B": 3,
       "C": 4,
       "D": 4
     },
     "difficultyUnclassified": true,
     "admitted": false
   },
-  "independentReview": "PENDING exact-head clinical/source and conceptual overlap review; do not publish."
+  "independentReview": "Initial exact 07954173e15e4ac8e054ec0e9acddeb88089dabe: independent clinically supported all five. Four retained after peer source corrections and conservative S1-23 exclusion. Exact amended head pending recheck; do not publish."
 }
