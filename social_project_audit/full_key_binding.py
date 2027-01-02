@@ -7,6 +7,10 @@ COMMAND="verify-full-key-binding-20270102"
 WORKFLOW="full-gemini-key-binding.yml"
 N_HINT="bfad98f7c3b820e7c553eb39ad07be84bcd676dec9f26f14f329f39001b780da"
 E_HINT="2d3740d8ff7f9b3e48502b6cea1af4cf303693b2844590ca04e776f809fff01c"
+PUBLIC_DER_SHA256="d17778f2441bdb695e0cc229cd54b23106064f7ebc4e9fff397bdb948bd91388"
+def verify_public_key():
+    der=subprocess.check_output(["openssl","pkey","-pubin","-in",str(ROOT/"owner-key-diagnostic-public.pem"),"-outform","DER"],stderr=subprocess.DEVNULL,timeout=20)
+    if not hmac.compare_digest(hashlib.sha256(der).hexdigest(),PUBLIC_DER_SHA256):raise ValueError("PUBLIC_KEY_PIN_MISMATCH")
 def authorize():
     # Reuse exact previously reviewed repo/owner/live locked issue gate,
     # but explicit distinct one-time command/date/workflow, never old route.
@@ -20,6 +24,7 @@ def classify(n,e):
     return a,b,"SAME" if same else "DISTINCT"
 def encrypted_receipt(key,account,mapping,event,env):
     # Full raw-key SHA only inside randomized RSA OAEP encrypted receipt.
+    verify_public_key()
     if not prior.valid_key(key):raise ValueError("KEY_UNAVAILABLE")
     payload={"schema":1,"account":account,"mapping":mapping,
        "key_sha256":hashlib.sha256(key.encode("ascii")).hexdigest(),"run_id":env["GITHUB_RUN_ID"],
@@ -32,7 +37,7 @@ def encrypted_receipt(key,account,mapping,event,env):
     if len(ciphertext)!=384:raise ValueError("ENCRYPTION_INVALID")
     return base64.b64encode(ciphertext).decode("ascii")
 def main():
-    authorize()
+    authorize();verify_public_key()
     if sys.argv[1:]==["--gate"]:
         with Path(os.environ["GITHUB_OUTPUT"]).open("a") as o:o.write("authorized=true\n")
         return
