@@ -7,7 +7,7 @@ REPO = "lazyinvestor1209/aiims-norcet-staff-nurse-resources"
 OWNER, OWNER_ID, REPO_ID = "lazyinvestor1209", 360935507, 1471139370
 WORKFLOW = ".github/workflows/deploy-watchdog-diagnostic-once.yml"
 ISSUE, ISSUE_ID = 1148, 7441028952  # dedicated locked owner issue
-COMMAND = "deploy-reviewed-watchdog-diagnostic-2d35d1fe-once"
+COMMAND = "deploy-reviewed-watchdog-diagnostic-2d35d1fe-authfix1-once"
 SOURCE = "2d35d1fe0d164ee6d0bf615fefc46342c7b43c0c"
 OLD = "b9382580-5ac6-4b76-b68b-95d50d9c4e1b"
 WORKER = "sarkaripe-recovery-watchdog"
@@ -64,7 +64,9 @@ class NoRedirect(request.HTTPRedirectHandler):
     def redirect_request(self,*args,**kwargs): return None
 class GitHub:
     def __init__(self,token,opener=None):
-        require(isinstance(token,str) and 20<=len(token)<=300 and not any(c.isspace() for c in token),"missing-github-token")
+        # GitHub installation tokens can now be stateless ghs_APPID_JWT.
+        # The authenticated API validates the credential; do not assume a byte length.
+        require(isinstance(token,str) and re.fullmatch(r"[A-Za-z0-9._~+/-]+=*",token),"missing-or-invalid-github-bearer")
         self.token=token;self.opener=opener or request.build_opener(NoRedirect())
     def call(self,method,path,body=None,*,absent_ok=False):
         readonly=(path in ("/git/ref/heads/main","/git/ref/"+CLAIM.removeprefix("refs/"),"/issues/"+str(ISSUE)) or bool(re.fullmatch(r"/issues/comments/[1-9][0-9]*",path)) or bool(re.fullmatch(r"/git/(commits|trees|blobs)/[a-f0-9]{40}",path)))
