@@ -15,7 +15,7 @@ from social_pipeline.stage_machine import Source,choose_source,digest,Store,Scri
 UTC=dt.timezone.utc
 IST=ZoneInfo("Asia/Kolkata")
 ROOT=Path(__file__).resolve().parents[1]
-REPO="lazyinvestor1209/aiims-norcet-staff-nurse-resources"
+REPO="lazyinvestor1209/test-ai-platform"
 ADAPTERS={
  "exams":"social_previews.exams_ibps_20270102.candidate",
  "nursing":"social_previews.nursing_crpf_20270102.candidate",
