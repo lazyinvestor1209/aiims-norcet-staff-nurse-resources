@@ -8,7 +8,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 from schedule_profile import SCHEDULE_CUTOVER,THREE_REELS_CUTOVER,reel_hours,delivery_minutes,program
 
-REPOSITORY="lazyinvestor1209/aiims-norcet-staff-nurse-resources"
+REPOSITORY="lazyinvestor1209/test-ai-platform"
 REPO_ID=1471139370
 OWNER_ID=360935507
 OWNER_LOGIN="lazyinvestor1209"

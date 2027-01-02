@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "Kore",
+  "provider_day": "2027-01-02",
+  "scripts": {
+    "nursing-concept": {
+      "project": "nursing",
+      "language": "en_hi",
+      "mode": "concept",
+      "source": "nursing.pressure-injury.evergreen.v1",
+      "sections": [
+        "एक मरीज बिस्तर पर है और खुद करवट नहीं बदल पा रहा। एड़ी और कमर के नीचे की हड्डी के पास ज्यादा खतरा क्यों है?",
+        "जब शरीर का वजन लंबे समय तक उसी जगह पड़ता है, तो skin और नीचे के tissue को नुकसान हो सकता है।",
+        "लंबे दबाव से वहां खून की सप्लाई कम हो सकती है। खून कम पहुंचेगा, तो tissue को नुकसान का खतरा बढ़ेगा।",
+        "इसीलिए heel और tailbone जैसी हड्डी वाली जगहों पर ध्यान देते हैं। चलने फिरने में मुश्किल होने पर risk भी बढ़ता है।",
+        "Exam के लिए याद रखो, लंबे दबाव से tissue का नुकसान हो सकता है। Care plan मरीज की हालत और risk assessment के हिसाब से बनता है।"
+      ],
+      "transcript_sha256": "d463a726599f3bfb11361801f1715dd3aa09e73c513eedf66f05601a801d34a1"
+    },
+    "ssc-mcq": {
+      "project": "exams",
+      "language": "en_hi",
+      "mode": "concept",
+      "source": "original-ssc-quant-batch-20270102",
+      "sections": [
+        "Quick SSC challenge! A price is increased by twenty percent and then decreased by twenty percent. What is the net change? पंद्रह सेकंड हैं, सोच कर बताओ!",
+        "अगर आपने no change सोचा, तो ध्यान दो। सौ रुपये से शुरू करो। बीस प्रतिशत बढ़ा तो एक सौ बीस। अब बीस प्रतिशत घटाओ—चौबीस रुपये कम हुए। बचा छियानवे। यानी चार प्रतिशत decrease। सही जवाब B है।",
+        "अब आपकी बारी। A and B can complete a job in twelve and eighteen days respectively. How many days will they take working together? अपना जवाब comment में बताओ!",
+        "ऐसे और सवालों के लिए follow कर लो!"
+      ],
+      "transcript_sha256": "ed0eabfe53a24dbf6a5f88fc02fd90da4a917436e374724f56c08ad7a75be187"
+    },
+    "ssc-geography": {
+      "project": "exams",
+      "language": "en_hi",
+      "mode": "concept",
+      "source": "exams.geo.western-ghats-rain-shadow.ncert.v1",
+      "sections": [
+        "सोचो, पहाड़ के एक तरफ खूब बारिश, लेकिन दूसरी तरफ कम! ऐसा Western Ghats में क्यों होता है? देखो, अरब सागर से आने वाली मानसून की हवा में काफी नमी होती है।",
+        "जब ये हवा पहाड़ से टकराती है, तो ऊपर उठती है। ऊपर जाते-जाते हवा ठंडी होती है। उसमें मौजूद water vapour से बादल बनने लगते हैं।",
+        "इसी वजह से पश्चिम वाली ढलान पर ज्यादा बारिश होती है। इस तरफ को windward side कहते हैं। अब देखो, बारिश होने के बाद हवा दूसरी तरफ पहुँचती है।",
+        "नीचे उतरते हुए हवा गर्म होती है, और पूर्व वाली तरफ बारिश कम होती है। इसे rain shadow कहते हैं। Exam में याद रखना, windward पर ज्यादा, leeward पर कम।"
+      ],
+      "transcript_sha256": "36f360624ef2d8718fb58895e2da39203ab381a1f101d1ec9d64acc0ee65ffde"
+    },
+    "youtube-continuation": {
+      "project": "youtube",
+      "language": "hi",
+      "mode": "concept",
+      "source": "village-horror-ghanti-continuation-20270102",
+      "sections": [
+        "हरि ने राहत की साँस ली। लेकिन मिट्टी का वह निशान उसके अपने पैर से बड़ा था। वह धीरे-धीरे घर की तरफ बढ़ा। दरवाज़े पर पहुँचकर उसने पीछे देखा… रास्ता बिल्कुल खाली था।",
+        "तभी लालटेन की लौ काँपने लगी। हरि ने दरवाज़ा खटखटाया। अंदर से उसकी माँ की आवाज़ आई, ‘बेटा, बाहर कौन है?’ हरि बोला, ‘माँ, मैं हूँ!’",
+        "उसी पल गली के छोर पर फिर वही घंटी हिली। इस बार आवाज़ नहीं आई। हरि की नज़र नीचे गई। दो गीले निशान दरवाज़े तक आ चुके थे।",
+        "माँ ने किवाड़ खोला और हरि अंदर भागा। सुबह दरवाज़े पर निशान गायब थे। बस घंटी के नीचे उसकी बुझी हुई लालटेन पड़ी थी। हरि को आज भी नहीं पता… वह अकेला घर लौटा था या नहीं।"
+      ],
+      "transcript_sha256": "7f12b44bee3a8bbfcd84d65cf078a6e53c1c2ac8a7cd06d768c442f09f163b0b"
+    }
+  }
+}

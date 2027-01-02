@@ -24,10 +24,6 @@
 .practice-section-count{min-width:1.75rem;text-align:center;font-size:.75rem;font-weight:700;line-height:1.3;padding:.2rem .4rem;border:1px solid var(--line);background:var(--paper);color:var(--muted);border-radius:.5rem;flex:none}
 .practice-series-context{font-size:.8rem;margin:.25rem 0}
 .practice-schedule-section{gap:.4rem;margin:.5rem 0}
-.practice-schedule-section .exam-series-card:has(.practice-window[data-practice-phase=live]){border-inline-start:3px solid #b91c1c}
-.practice-schedule-section .exam-series-card:has(.practice-window[data-practice-phase=upcoming]){border-inline-start:3px solid #15803d}
-[data-theme=dark] .practice-schedule-section .exam-series-card:has(.practice-window[data-practice-phase=live]){border-inline-start-color:#f87171}
-[data-theme=dark] .practice-schedule-section .exam-series-card:has(.practice-window[data-practice-phase=upcoming]){border-inline-start-color:#4ade80}
 @media(max-width:420px){.practice-window{padding:.38rem .48rem;margin:.15rem 0}.practice-section-heading h2{font-size:1rem}.practice-window-countdown{font-size:.78rem}.practice-window-date{font-size:.72rem}}
 
 /* Mock-series top context is one compact row, with a real availability badge. */
@@ -126,8 +122,8 @@ html[data-exam=ssc] .ssc-mock-series [data-schedule-section=live] .exam-series-g
  --series-paper:var(--paper);--series-edge:var(--line);
  --series-brand:var(--ds-action,var(--accent));--series-ink:var(--ink);
  --series-tint:color-mix(in srgb,var(--series-paper) 92%,var(--series-brand));
- --series-shadow:0 3px 14px color-mix(in srgb,var(--ink) 7%,transparent);
- --series-radius:16px;min-width:0;display:grid;gap:14px;
+ --series-shadow:var(--ds-elevation-1);
+ --series-radius:var(--ds-radius-panel);min-width:0;display:grid;gap:14px;
 }
 body:is(.master-series-page,.exam-workspace-page) :is(#catalog.mock-series-premium,.ssc-mock-series.mock-series-premium) .series-premium-hero{
  border:1px solid var(--series-edge);border-radius:var(--series-radius);box-shadow:var(--series-shadow);
@@ -172,14 +168,8 @@ html.studio-react body:is(.master-series-page,.exam-workspace-page) .mock-series
  padding:14px;gap:9px;background-color:var(--series-paper);background-image:none;border:1px solid var(--series-edge);
  border-radius:var(--series-radius);box-shadow:var(--series-shadow);align-content:start;min-width:0
 }
-html.studio-react body:is(.master-series-page,.exam-workspace-page) .mock-series-premium [data-schedule-section=live] .exam-series-grid>.exam-series-card{
- border:1px solid color-mix(in srgb,#be123c 37%,var(--series-edge));border-inline-start:4px solid #be123c;
- background-image:linear-gradient(135deg,color-mix(in srgb,#be123c 4%,var(--series-paper)),var(--series-paper) 65%);
- box-shadow:0 5px 18px color-mix(in srgb,#be123c 9%,transparent)
-}
-html.studio-react body:is(.master-series-page,.exam-workspace-page) .mock-series-premium [data-schedule-section=upcoming] .exam-series-grid>.exam-series-card{border-inline-start:3px solid #15803d}
 .mock-series-premium .exam-series-card-heading{align-items:flex-start;gap:6px 8px}
-.mock-series-premium .exam-series-card-title{font-size:17px;line-height:1.3;font-weight:750;color:var(--series-ink)}
+.mock-series-premium .exam-series-card-title{font-size:var(--ds-type-title);line-height:1.3;font-weight:750;color:var(--series-ink);letter-spacing:-.015em}
 .mock-series-premium [data-schedule-section=live] .exam-series-card-title{font-size:20px;line-height:1.25}
 .mock-series-premium .exam-series-card-info{gap:5px}
 .mock-series-premium .exam-series-card-state{font-size:12px}
@@ -294,8 +284,38 @@ html.studio-react :is(#catalog.mock-series-premium,#exam-main .mock-series-premi
 /* Exact special badge: visible label only; no fake availability or extra layout. */
 .practice-special-label{display:inline-flex;align-items:center;gap:.25rem;padding:.2rem .48rem;border-radius:.6rem;background:#f5e5aa;color:#513a00;font-weight:700;font-size:.78rem;white-space:normal}
 
-/* Unwindowed reviewed Railway tests use the same full mock frame without an artificial live window. */
+/* Intrinsic widths keep single releases and parallel live windows usable. */
+html.studio-react body .mock-series-premium .practice-schedule-section>.exam-series-grid{
+ grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));
+ gap:var(--ds-space-3);align-items:stretch;
+}
+html.studio-react body .mock-series-premium [data-schedule-section=live]>.exam-series-grid{
+ grid-template-columns:repeat(auto-fit,minmax(min(100%,23rem),1fr));
+}
+html.studio-react body .mock-series-premium .exam-series-card .exam-series-card-actions{align-self:end}
+html.studio-react body .mock-series-premium .exam-series-card .ssc-mock-entry-action{
+ background:var(--ds-action);color:var(--ds-on-action);border-color:var(--ds-action-border);
+ padding-inline:var(--ds-space-4);border-radius:var(--ds-radius-control);
+}
+html.studio-react body .mock-series-premium .exam-series-card .ssc-mock-entry-action:hover{background:var(--ds-action-hover)}
+.mock-series-premium .series-empty:not([hidden]){
+ padding:var(--ds-space-4);background:var(--ds-tint);border-radius:var(--ds-radius-control);margin:0;
+}
+.mock-series-premium .series-jump-nav:not(:has(button:not([hidden]))){display:none}
+html.studio-react body .mock-series-premium .ssc-mock-series-heading h1{font-size:var(--ds-type-heading);margin-block:var(--ds-space-1)}
 @media(min-width:701px){
- html.studio-react[data-exam=railway] .railway-mock-series [data-schedule-section=available] .exam-series-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:12px}
- html.studio-react[data-exam=railway] .railway-mock-series [data-schedule-section=available] .exam-series-card-heading{align-items:center}
+ html.studio-react .mock-series-premium [data-schedule-section=available] .exam-series-card-heading{align-items:center}
+ html.studio-react body .mock-series-premium [data-schedule-section=available] .exam-series-card:only-child{
+  grid-template-columns:minmax(0,1fr) auto;align-items:center;
+ }
+ .mock-series-premium [data-schedule-section=available] .exam-series-card:only-child .exam-series-card-actions{
+  grid-area:1/2/3;align-self:center;
+ }
+}
+/* A single live timer, with the exact IST boundary retained for assistive technology. */
+.practice-window[data-practice-phase=live] .practice-window-date {
+ position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;
+}
+.exam-series-card .practice-window[data-practice-phase=live] .practice-special-label {
+ position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;
 }

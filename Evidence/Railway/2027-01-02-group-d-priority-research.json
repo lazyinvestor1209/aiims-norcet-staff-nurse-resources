@@ -1,0 +1,120 @@
+{
+  "date": "2027-01-02",
+  "priority": "Group D first by owner clarification, high historical candidate volume; ten additional independently reviewed full mocks goal",
+  "market": {
+    "primaryCandidateCounts": {
+      "groupD": 10828261,
+      "ntpcUG": 6327473,
+      "ntpcGraduate": 5841774,
+      "rpfConstable": 4530288,
+      "technician": 2699892,
+      "alp": 1840347,
+      "je": 1101266
+    },
+    "source": "https://indianrailways.gov.in/public/cms/downloadCmsDoc?filePath=%2Fopt%2Fmount%2FIndianRailways%2FuploadedFile%2F178471830235022JUL2026-2.pdf#page=1",
+    "qualification": "Historical recruitment-cycle candidate counts are not unique users or current search volume.",
+    "cen10_2026": {
+      "vacanciesApprox": 35600,
+      "tentativeApplicationStart": "2027-01-05",
+      "tentativeApplicationEnd": "2027-02-03",
+      "cbtDate": null,
+      "noticeMirror": "https://rank.qmaths.in/pdfs/rrb-group-d-cen-10-2026/RRB-Group-D-Level-1-CEN-10-2026-Notification.pdf#page=2",
+      "caveat": "Indicative notice copy; confirm on official RRB before updating public claims. New cycle's detailed CBT pattern not verified."
+    },
+    "searchDemand": {
+      "absoluteMonthlyVolume": null,
+      "reason": "No reliable keyword volume or Trends comparison retrieved; treat applicant volume, new notice and competitor SERP presence as demand proxies.",
+      "targetQueries": [
+        "RRB Group D mock test 2027",
+        "railway group d mock test free",
+        "RRB Group D mock test in Hindi",
+        "RRB Group D 100 questions mock test",
+        "रेलवे ग्रुप डी मॉक टेस्ट"
+      ],
+      "competitors": [
+        {
+          "url": "https://www.oliveboard.in/rrb-group-d-mock-test/",
+          "finding": "Advertises 2 free tests, only one full-length."
+        },
+        {
+          "url": "https://www.adda247.com/rrb-group-d/mock-test",
+          "finding": "Bilingual test series with free samples; total test number mixes categories."
+        },
+        {
+          "url": "https://testbook.com/rrb-group-d/test-series",
+          "finding": "Search presence and bilingual offerings, full free inventory not independently counted."
+        }
+      ],
+      "positioning": "All complete admitted mocks free, no forced sign-in, mobile bilingual simulation, useful explanations and progress analytics. Do not claim no free competition."
+    }
+  },
+  "pattern": {
+    "basis": "CEN 09/2025",
+    "primary": "https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28",
+    "sections": [
+      {
+        "id": "science",
+        "count": 25
+      },
+      {
+        "id": "quant",
+        "count": 25
+      },
+      {
+        "id": "reasoning",
+        "count": 30
+      },
+      {
+        "id": "general-awareness",
+        "count": 20
+      }
+    ],
+    "minutes": 90,
+    "marksCorrect": 1,
+    "negativeWrong": "1/3",
+    "sectionCountsIndicative": true,
+    "doNotClaimCEN10_2026Pattern": true
+  },
+  "pastPaperTrend": [
+    {
+      "url": "https://viijeta.com/previous-year-question-paper/rrb/rrb-group-d/cbt-26-december-2025-shift-1",
+      "analysis": "60 easy,28 medium,12 hard per third party; 8 CA, strong series and arrangement."
+    },
+    {
+      "url": "https://viijeta.com/previous-year-question-paper/rrb/rrb-group-d/cbt-12-december-2025-shift-1",
+      "analysis": "55 easy,36 medium,9 hard; 11 CA, word/letter and series frequent."
+    },
+    {
+      "url": "https://viijeta.com/previous-year-question-paper/rrb/rrb-group-d/cbt-27-december-2025-shift-1",
+      "analysis": "95% easy/medium, 5% hard or very hard, frequent series and ranking."
+    }
+  ],
+  "method": "Use aggregate analysis to guide topic mix and pacing; questions independently authored, no copying or PYQ claims.",
+  "priorInventory": {
+    "indexedMocks": 1,
+    "heldMain": [
+      "02",
+      "03",
+      "05",
+      "06"
+    ],
+    "activePeerPR1140": "reviewed candidate 02 held",
+    "otherCandidate": "partial 04 quant held",
+    "newDraft": "07",
+    "note": "Counts are source index not a deployment check. Finish held papers where legitimate before duplicating work."
+  },
+  "targetTenAdditional": {
+    "releaseUnits": "100 questions each",
+    "totalNewLiveQuestions": 1000,
+    "priorityOrder": [
+      "review 02 in PR1140 without overwriting active owner",
+      "recover 03 exact section sources",
+      "finish 05 replacement and quant ownership",
+      "finish 06 bilingual/source/dedup",
+      "review 07 new original draft",
+      "resolve 04 if complete else new mock 08",
+      "write next original papers to reach 10 additional approved"
+    ],
+    "admission": "No count for held drafts. Independently reviewed exact sources, Hindi option/rationale parity, all refs lexical/masked/semantic uniqueness, correct pattern, L1-L6 actual review, CI, production verification. Avoid delaying all releases until all ten are ready."
+  }
+}

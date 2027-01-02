@@ -1,6 +1,6 @@
 // Reviewed recovery interfaces on main 48db37c26c432a84f965f13c36d0a1f913bb37bb.
 // Changes to workflow or gate require explicit review and pin update.
-export const REPO = "lazyinvestor1209/aiims-norcet-staff-nurse-resources";
+export const REPO = "lazyinvestor1209/test-ai-platform";
 export const REPO_ID = 1471139370;
 export const OWNER = "lazyinvestor1209";
 export const OWNER_ID = 360935507;
@@ -23,20 +23,20 @@ export const OWNER_WAIVERS=Object.freeze({
  "1471139370:exams:2026-12-30-1000":"owner-requested-no-backfill-2026-12-30"
 });
 export function ownerWaiver(slot){const exact=slotFromKey(slot?.recoveryKey);return exact&&exact.nominal===slot.nominal&&Object.hasOwn(OWNER_WAIVERS,exact.recoveryKey)?OWNER_WAIVERS[exact.recoveryKey]:null}
-export const HELPER_SHA = "3bca4a1c5655bd4aa0e86257f4f7789ac46c34f6";
+export const HELPER_SHA = "32c1c3c452d4e8c9909a8b2b868e669cebe2a509";
 export const ASSET_IDS = Object.freeze({nursing:"17841425951616122",exams:"17841476010893269"});
 const make = (id, account, issue, prefix, branch, kind, legacyHours, middleHours, hours, workflow, workflowSha, gate, gateSha) =>
   Object.freeze({id, account, issue, prefix, branch, kind, legacyHours:Object.freeze(legacyHours), middleHours:Object.freeze(middleHours), hours:Object.freeze(hours), workflow, workflowSha, gate, gateSha});
 export const ROUTES = Object.freeze([
   make("nursing-carousel", "nursing", 800, "recover", "sarkaripe-social-publisher-state",
-    "carousel", [6,13,18], [7,13], [10], "sarkaripe-instagram-carousels.yml", "805a02be1de2ae81efdad40277215912fa5e7e69",
-    "social_carousel/recovery_event.py", "9766cdc595d6df05359acd52243162776fd08dea"),
+    "carousel", [6,13,18], [7,13], [10], "sarkaripe-instagram-carousels.yml", "ec79747fb8f4c15e4ecd3b9e127377f6b0e36ae4",
+    "social_carousel/recovery_event.py", "3e61b1cbd04361bfa535e7e0de92cf9b6f003c1b"),
   make("nursing-reel", "nursing", 820, "reel-recover", "sarkaripe-social-publisher-state",
-    "reel", [7,20,22], [6,18,20,22], [6,16,20], "sarkaripe-instagram-daily-reels.yml", "5372392e93b73e96f8ac59796ee6145351621c6b",
-    "social_carousel/daily_reel_event.py", "86093532a0fcd0052470825b8f540fcaae3f447e"),
+    "reel", [7,20,22], [6,18,20,22], [6,16,20], "sarkaripe-instagram-daily-reels.yml", "5036c2b2bfd26fee06a40a52dcdcecc006cc7e0d",
+    "social_carousel/daily_reel_event.py", "30ed3af3a54c2bd57b9b2f2d1d19685adf1a02a1"),
   make("exams", "exams", 886, "exams-recover", "sarkaripe-exams-publisher-state",
-    "mixed", [6,10,14,18], [6,10,14,18,20,22], [6,10,16,20], "sarkaripe-exams-instagram.yml", "8292940dea6058556451fe6a6f62565e1dff12cd",
-    "social_exams/exams_recovery_event.py", "12886b23be2b605ec1d1a4258aeeb43dccbf1fe7"),
+    "mixed", [6,10,14,18], [6,10,14,18,20,22], [6,10,16,20], "sarkaripe-exams-instagram.yml", "f3ab6ca811b6197a85cbaae5e0b26af60208a394",
+    "social_exams/exams_recovery_event.py", "2962dc7c36af64a9dd206c878e72156d3b08a478"),
 ]);
 const SHA = /^[a-f0-9]{40}$/;
 const OFFSET=330*60_000,DAY_MS=86_400_000;
