@@ -1,0 +1,1801 @@
+{
+  "id": "norcet-mains-replacement-20270102-blueprint",
+  "status": "HELD_EDITORIAL_PLAN_ONLY",
+  "publication": false,
+  "scoredQuestionCount": 0,
+  "officialPattern": {
+    "authority": "AIIMS NORCET-11 Notice 103/2026 pp 10–11, prior confirmed pattern; NORCET-12 notice not assumed",
+    "source": "https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf#page=11",
+    "questions": 160,
+    "durationMinutes": 180,
+    "sections": 4,
+    "questionsPerSection": 40,
+    "minutesPerSection": 45,
+    "marking": {
+      "correct": 1,
+      "incorrect": "-1/3",
+      "unanswered": 0
+    },
+    "nursingOnly": true,
+    "caseScenarioEmphasis": true
+  },
+  "curriculumReference": "https://www.indiannursingcouncil.org/gazette-notification",
+  "editorialMix": {
+    "note": "Internal editorial blueprint, not claimed official domain quotas; objective entries are not questions, not active counts, and not released difficulty labels.",
+    "perSection": {
+      "F": 8,
+      "A": 16,
+      "M": 7,
+      "C": 5,
+      "L": 4
+    },
+    "groups": {
+      "F": "Foundations, anatomy, skills, pharmacology",
+      "A": "Adult health, emergency and clinical mechanisms",
+      "M": "Maternal, newborn and child health",
+      "C": "Community, infection, mental and psychosocial nursing",
+      "L": "Management, education, research, professional practice"
+    }
+  },
+  "sourceFamilies": {
+    "FUND": {
+      "url": "https://openstax.org/books/fundamentals-nursing/pages/preface",
+      "scope": "Academic nursing fundamentals and professional practice; exact chapter and current applicable Indian standard required.",
+      "status": "family-vetted; exact item verification pending"
+    },
+    "CLIN": {
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing",
+      "scope": "Clinical skills and safety; select exact relevant chapter/standard, verify medication label before any drug-specific question.",
+      "status": "family-vetted; exact item verification pending"
+    },
+    "MED": {
+      "url": "https://openstax.org/books/medical-surgical-nursing/pages/preface",
+      "scope": "Academic adult nursing and clinical judgment; exact topic and current relevant primary guideline needed for clinical decisions.",
+      "status": "family-vetted; exact item verification pending"
+    },
+    "AP": {
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/preface",
+      "scope": "Mechanistic anatomy and physiology, select precise section.",
+      "status": "family-vetted; exact item verification pending"
+    },
+    "MAT": {
+      "url": "https://openstax.org/books/maternal-newborn-nursing/pages/preface",
+      "scope": "Maternal, reproductive and newborn education; verify applicable latest local clinical guideline.",
+      "status": "family-vetted; exact item verification pending"
+    },
+    "PED": {
+      "url": "https://www.who.int/publications/i/item/9789241548373",
+      "scope": "WHO referral hospital pediatric care; older edition, check current topic-specific recommendations and Indian context; specialist topics require additional exact evidence.",
+      "status": "family-vetted; exact item verification pending"
+    },
+    "BEC": {
+      "url": "https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured",
+      "scope": "WHO first-contact emergency assessment; no protocol thresholds until current chapter and local scope reviewed.",
+      "status": "family-vetted; exact item verification pending"
+    },
+    "PPH": {
+      "url": "https://www.who.int/publications/i/item/9789240115637",
+      "scope": "WHO consolidated postpartum hemorrhage guidelines; pin exact diagnostic distinction and escalation.",
+      "status": "family-vetted; exact item verification pending"
+    },
+    "FBNC": {
+      "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf",
+      "scope": "Indian national facility-based newborn care; verify exact section and current institutional protocol.",
+      "status": "family-vetted; exact item verification pending"
+    },
+    "IMCI": {
+      "url": "https://cdn.who.int/media/docs/default-source/mca-documents/child/imci-integrated-management-of-childhood-illness/imci-in-service-training/imci-chart-booklet.pdf",
+      "scope": "WHO integrated childhood illness; verify current Indian IMNCI adaptation and age boundaries.",
+      "status": "family-vetted; exact item verification pending"
+    },
+    "IPC": {
+      "url": "https://www.cdc.gov/infection-control/hcp/core-practices/",
+      "scope": "CDC core infection prevention; verify exact standard and Indian institutional applicability, especially exposure protocol.",
+      "status": "family-vetted; exact item verification pending"
+    },
+    "NHM": {
+      "url": "https://www.nhm.gov.in/index1.php?lang=1&level=3&lid=378&sublinkid=944",
+      "scope": "India immunization guidance directory; pin current applicable schedule/handbook/operational document.",
+      "status": "family-vetted; exact item verification pending"
+    },
+    "MHGAP": {
+      "url": "https://www.who.int/publications/i/item/9789240084278",
+      "scope": "WHO mhGAP third edition; pin exact assessment recommendation and service referral.",
+      "status": "family-vetted; exact item verification pending"
+    },
+    "TEAM": {
+      "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html",
+      "scope": "TeamSTEPPS communication and team safety; pin exact tool/module.",
+      "status": "family-vetted; exact item verification pending"
+    },
+    "ICMR": {
+      "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Ethical_Guidelines_2017.pdf",
+      "scope": "Research ethics guidance; verify latest supplement and distinction from clinical consent.",
+      "status": "family-vetted; exact item verification pending"
+    }
+  },
+  "comparison": {
+    "baseCommit": "5226d792691b57c14a58ff180bd25a32548862fd",
+    "draftComparison": {
+      "pr": 1083,
+      "head": "d1331f6dc64bdae5d97347a4852249df15965977",
+      "rows": 1600,
+      "normalizedStemCount": 678,
+      "topicLabelCount": 63,
+      "conservativeMethod": "Lowercase, numeric/case numbering normalization, punctuation stripped. Excluded repetitive objectives (e.g. GCS scoring, dosage arithmetic, anion gap, ABG, hyperkalemia ECG, nitrate interaction, renal filtration unit, intussusception). Related fields may be revisited only for substantively different mechanisms or decisions."
+    },
+    "activeAndHistoricalScan": {
+      "roots": [
+        "Chapters",
+        "Mock-Tests",
+        "content/nursing"
+      ],
+      "files": 2938,
+      "method": "Exact lowercased five-lexeme contiguous phrases against text in JSON and Markdown files. Includes question, note and evidence prose; hits are NOT duplicate findings, zero hits are NOT clearance.",
+      "matchedObjectives": 9,
+      "requiredNext": "Inspect each phrase-hit objective and compare drafted stems, answer concepts and distractors against complete active/archived/PYQ/released/held bank; include unrelated directory aliases where appropriate."
+    },
+    "clinicalConcern": "Do not repair or release #1083 paper020 by mechanically rewording. Unsafe fictional dose premises, mismatched ABG variables and irrelevant evidence require a fresh paper."
+  },
+  "coachingDiscovery": {
+    "status": "Discovery only; no playback or exact question-level evidence claimed; required five-provider research incomplete.",
+    "results": [
+      {
+        "provider": "PW Nursing Wallah",
+        "url": "https://www.youtube.com/watch?v=q4pI8nzTclw",
+        "status": "candidate FON metadata only"
+      },
+      {
+        "provider": "Utkarsh",
+        "url": "https://www.youtube.com/watch?v=aikDBYStxZk",
+        "status": "candidate general NORCET case-based metadata only"
+      },
+      {
+        "provider": "Adda247",
+        "url": "https://www.youtube.com/watch?v=Lu6ZsGXvnBQ",
+        "status": "candidate NORCET case-based metadata only"
+      },
+      {
+        "provider": "NPrep",
+        "url": "https://nprep.in/",
+        "status": "generic provider found; specific topic evidence pending"
+      },
+      {
+        "provider": "Vijay Education",
+        "url": "https://www.youtube.com/@VijayEducationNews/courses",
+        "status": "channel known; exact relevant source unresolved"
+      }
+    ]
+  },
+  "releaseGates": [
+    "Write fully original English nursing scenarios and four plausible options, unique decision mechanism; no actual PYQ copying and no superficial name, digit, setting variants.",
+    "For every scored item, pin exact authoritative source edition, section/page and factual support for correct and all distractor rationales; use original prose, no copied textbook material or coaching question.",
+    "Check exact dose, formulation, units, contraindications, timing, patient context, age, special population, coherent lab values and safe nursing escalation. Provide independent clinical review before admitting any row.",
+    "Complete topic-relevant five coaching-provider discovery and evidence logging without copying; record genuine gaps and resolve release blockers.",
+    "Compare exact, normalized and semantic duplicates across all live/archived/held question sources and this entire paper; replace collisions substantively.",
+    "Review actual difficulty, cognitive demand, timing and answer positions; only assign six-level paper difficulty from item-level evidence; satisfy actual runtime schema separately without forcing arbitrary labels.",
+    "No active manifest, publication, schedule, score, or count change until 160 reviewed items pass all structural, content, uniqueness and release gates."
+  ],
+  "sections": [
+    {
+      "section": 1,
+      "objectives": [
+        {
+          "id": "S1-01",
+          "group": "F",
+          "chapter": "Nursing-Foundations",
+          "evidenceFamily": "FUND",
+          "objective": "Unexpected discrepancy between wristband and bedside list; design a positive identification decision before care.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-02",
+          "group": "F",
+          "chapter": "Nursing-Foundations",
+          "evidenceFamily": "FUND",
+          "objective": "Orthostatic symptoms after first mobilization; distinguish positional blood-pressure change from baseline hypertension.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-03",
+          "group": "F",
+          "chapter": "Pharmacology",
+          "evidenceFamily": "CLIN",
+          "objective": "Insulin order written ambiguously in units; recognize medication communication hazard before preparation.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-04",
+          "group": "F",
+          "chapter": "Anatomy-and-Physiology",
+          "evidenceFamily": "AP",
+          "objective": "Reduced venous return during prolonged immobility; connect skeletal muscle pump function to circulation.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-05",
+          "group": "F",
+          "chapter": "Biochemistry-and-Pathology",
+          "evidenceFamily": "MED",
+          "objective": "Persistent low albumin and edema; reason about plasma oncotic pressure rather than sodium alone.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-06",
+          "group": "F",
+          "chapter": "Nutrition-and-Dietetics",
+          "evidenceFamily": "FUND",
+          "objective": "Poor dietary intake with swallowing difficulty; choose an appropriate nutrition assessment referral.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-07",
+          "group": "F",
+          "chapter": "Nursing-Foundations",
+          "evidenceFamily": "CLIN",
+          "objective": "Peripheral infusion site becomes cool and swollen; distinguish infiltration from vein inflammation.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-08",
+          "group": "F",
+          "chapter": "Perioperative-Nursing",
+          "evidenceFamily": "CLIN",
+          "objective": "New aspiration risk during preoperative assessment; recognize why fasting history and anesthesia review matter.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-09",
+          "group": "A",
+          "chapter": "Cardiovascular-System",
+          "evidenceFamily": "MED",
+          "objective": "Worsening orthopnea with fluid retention; link left ventricular dysfunction to pulmonary congestion.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-10",
+          "group": "A",
+          "chapter": "Respiratory-System",
+          "evidenceFamily": "MED",
+          "objective": "Unilateral absent breath sounds after chest trauma; interpret impaired ventilation and urgent reassessment.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-11",
+          "group": "A",
+          "chapter": "Renal-and-Urinary-System",
+          "evidenceFamily": "MED",
+          "objective": "Unexpectedly distended bladder despite scant urine; distinguish retention from low production.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-12",
+          "group": "A",
+          "chapter": "Gastrointestinal-System",
+          "evidenceFamily": "MED",
+          "objective": "Absent stool with distension and vomiting; interpret evolving mechanical obstruction.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-13",
+          "group": "A",
+          "chapter": "Hepatobiliary-and-Pancreatic-System",
+          "evidenceFamily": "MED",
+          "objective": "Jaundice with pale stool and dark urine; distinguish impaired bile passage from isolated hemolysis.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-14",
+          "group": "A",
+          "chapter": "Hematology-and-Blood-Disorders",
+          "evidenceFamily": "MED",
+          "objective": "Bruising with low platelets despite stable hemoglobin; identify the impaired hemostatic process.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-15",
+          "group": "A",
+          "chapter": "Endocrine-System",
+          "evidenceFamily": "MED",
+          "objective": "Hypotension and fatigue after abrupt chronic steroid interruption; connect adrenal suppression and deterioration.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-16",
+          "group": "A",
+          "chapter": "Fluids-Electrolytes-and-Acid-Base",
+          "evidenceFamily": "MED",
+          "objective": "Increasing extracellular fluid from impaired renal excretion; distinguish dilutional edema from dehydrating losses.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-17",
+          "group": "A",
+          "chapter": "Nervous-System",
+          "evidenceFamily": "MED",
+          "objective": "Progressive ascending weakness with reduced cough; recognize respiratory muscle involvement.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-18",
+          "group": "A",
+          "chapter": "Neurological-System",
+          "evidenceFamily": "MED",
+          "objective": "Unilateral facial weakness involving the forehead; distinguish peripheral from supranuclear facial pattern with appropriate assessment.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-19",
+          "group": "A",
+          "chapter": "Musculoskeletal-System",
+          "evidenceFamily": "MED",
+          "objective": "Painful swollen hip after fall with altered limb alignment; prioritize safe handling and fracture assessment.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-20",
+          "group": "A",
+          "chapter": "Integumentary-System-and-Burns",
+          "evidenceFamily": "MED",
+          "objective": "Enclosed-space smoke exposure with new hoarseness; recognize potential inhalation injury.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-21",
+          "group": "A",
+          "chapter": "Emergency-and-Critical-Care-Nursing",
+          "evidenceFamily": "BEC",
+          "objective": "Trauma with deteriorating perfusion despite little visible bleeding; identify concealed hemorrhage risk.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-22",
+          "group": "A",
+          "chapter": "Eye-and-ENT-Nursing",
+          "evidenceFamily": "MED",
+          "objective": "Sudden flashes and curtain-like visual field change; recognize retinal warning symptom.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-23",
+          "group": "A",
+          "chapter": "Immunology-Allergy-and-Rheumatology",
+          "evidenceFamily": "MED",
+          "objective": "Immune-mediated rash with joint and renal findings; integrate multisystem clues and monitoring.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-24",
+          "group": "A",
+          "chapter": "Oncology-and-Palliative-Care",
+          "evidenceFamily": "MED",
+          "objective": "Patient with advanced illness and breakthrough dyspnea; distinguish comfort goals and symptom reassessment from abandoning care.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-25",
+          "group": "M",
+          "chapter": "Obstetric-and-Midwifery-Nursing",
+          "evidenceFamily": "MAT",
+          "objective": "Painful bleeding and a tense uterus later in pregnancy; recognize why placental separation is an urgent differential.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 1
+        },
+        {
+          "id": "S1-26",
+          "group": "M",
+          "chapter": "Obstetric-and-Midwifery-Nursing",
+          "evidenceFamily": "PPH",
+          "objective": "Ongoing postpartum bleeding despite a firm uterus; distinguish possible trauma from poor uterine contraction.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 1
+        },
+        {
+          "id": "S1-27",
+          "group": "M",
+          "chapter": "Gynecological-and-Reproductive-Nursing",
+          "evidenceFamily": "MAT",
+          "objective": "New contraceptive counseling after a serious thrombotic history; identify the need for method-specific eligibility review.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-28",
+          "group": "M",
+          "chapter": "Neonatal-Nursing",
+          "evidenceFamily": "FBNC",
+          "objective": "Newborn with inadequate feeding and lethargy; recognize deterioration requiring prompt newborn assessment.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-29",
+          "group": "M",
+          "chapter": "Neonatal-Nursing",
+          "evidenceFamily": "MAT",
+          "objective": "Poor milk transfer despite prolonged feeding; assess attachment and swallowing before simple duration advice.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-30",
+          "group": "M",
+          "chapter": "Child-Health-Nursing",
+          "evidenceFamily": "IMCI",
+          "objective": "Cough plus increased work of breathing in a young child; prioritize danger-sign assessment without adult thresholds.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-31",
+          "group": "M",
+          "chapter": "Child-Health-Nursing",
+          "evidenceFamily": "PED",
+          "objective": "Nephrotic syndrome with periorbital swelling; link urinary protein loss to edema and monitoring.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-32",
+          "group": "C",
+          "chapter": "Mental-Health-Nursing",
+          "evidenceFamily": "MHGAP",
+          "objective": "Patient describes command hallucinations; assess immediate safety and nature of the commands.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-33",
+          "group": "C",
+          "chapter": "Community-Health-Nursing",
+          "evidenceFamily": "NHM",
+          "objective": "Missed scheduled childhood vaccination; identify catch-up assessment instead of reflex restarting.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-34",
+          "group": "C",
+          "chapter": "Communicable-and-Tropical-Diseases",
+          "evidenceFamily": "MED",
+          "objective": "Fever with mosquito exposure and anemia; differentiate diagnostic evaluation of malaria from presumptive treatment.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-35",
+          "group": "C",
+          "chapter": "Infection-Control-and-Microbiology",
+          "evidenceFamily": "IPC",
+          "objective": "Gloves removed between contaminated and clean tasks; reason about hand hygiene before next contact.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-36",
+          "group": "C",
+          "chapter": "Psychology-and-Sociology",
+          "evidenceFamily": "FUND",
+          "objective": "New diagnosis and family conflict about care decisions; assess support, preferences and adjustment.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-37",
+          "group": "L",
+          "chapter": "Nursing-Management-and-Education",
+          "evidenceFamily": "TEAM",
+          "objective": "Ambiguous urgent telephone order; use closed-loop verbal verification.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-38",
+          "group": "L",
+          "chapter": "Nursing-Research-and-Statistics",
+          "evidenceFamily": "ICMR",
+          "objective": "Research participant changes their mind after enrollment; distinguish ongoing voluntary consent from initial signature.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-39",
+          "group": "L",
+          "chapter": "Professional-Ethics-Law-and-Informatics",
+          "evidenceFamily": "FUND",
+          "objective": "Clinical information requested by an unrelated person; identify confidentiality safeguards and limits.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S1-40",
+          "group": "L",
+          "chapter": "Nursing-Management-and-Education",
+          "evidenceFamily": "FUND",
+          "objective": "Learner correctly repeats information but cannot perform the skill; choose performance-based evaluation.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "objectives": [
+        {
+          "id": "S2-01",
+          "group": "F",
+          "chapter": "Anatomy-and-Physiology",
+          "evidenceFamily": "AP",
+          "objective": "Inspiratory muscle fatigue and shallow breathing; connect diaphragmatic function to ventilation.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-02",
+          "group": "F",
+          "chapter": "Biochemistry-and-Pathology",
+          "evidenceFamily": "MED",
+          "objective": "Hemoglobin structural change alters red-cell deformability; connect microvascular obstruction to tissue perfusion.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-03",
+          "group": "F",
+          "chapter": "Pharmacology",
+          "evidenceFamily": "CLIN",
+          "objective": "Oral modified-release formulation cannot be swallowed; identify why crushing requires formulation-specific review.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-04",
+          "group": "F",
+          "chapter": "Nursing-Foundations",
+          "evidenceFamily": "CLIN",
+          "objective": "Repositioning a patient with restricted weight-bearing; select equipment and assistance based on assessment.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-05",
+          "group": "F",
+          "chapter": "Nutrition-and-Dietetics",
+          "evidenceFamily": "MED",
+          "objective": "Poor intake masked by fluid-related weight gain; distinguish nutritional trends from water balance.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-06",
+          "group": "F",
+          "chapter": "Nursing-Foundations",
+          "evidenceFamily": "FUND",
+          "objective": "Pain scale response differs in nonverbal adult; choose an appropriate observable assessment method.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-07",
+          "group": "F",
+          "chapter": "Perioperative-Nursing",
+          "evidenceFamily": "MED",
+          "objective": "Persistent postoperative nausea and abdominal distension; assess recovery of bowel function and complications.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 1
+        },
+        {
+          "id": "S2-08",
+          "group": "F",
+          "chapter": "Pharmacology",
+          "evidenceFamily": "CLIN",
+          "objective": "New dizziness after multiple newly prescribed sedating medicines; identify additive drug effect and escalation.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-09",
+          "group": "A",
+          "chapter": "Cardiovascular-System",
+          "evidenceFamily": "MED",
+          "objective": "Chest discomfort during exertion resolves at rest; distinguish evolving symptom pattern and assess unstable features.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-10",
+          "group": "A",
+          "chapter": "Respiratory-System",
+          "evidenceFamily": "MED",
+          "objective": "Reduced oxygenation despite adequate observed respiratory rate; distinguish gas exchange from frequency alone.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-11",
+          "group": "A",
+          "chapter": "Renal-and-Urinary-System",
+          "evidenceFamily": "MED",
+          "objective": "Urine drainage becomes obstructed by tubing position; distinguish mechanical drainage failure from kidney decline.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-12",
+          "group": "A",
+          "chapter": "Gastrointestinal-System",
+          "evidenceFamily": "MED",
+          "objective": "New ostomy appears unusually discolored; distinguish expected postoperative change from impaired perfusion.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-13",
+          "group": "A",
+          "chapter": "Hepatobiliary-and-Pancreatic-System",
+          "evidenceFamily": "MED",
+          "objective": "Pancreatic exocrine dysfunction with oily stools and weight loss; connect enzyme insufficiency with malabsorption.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-14",
+          "group": "A",
+          "chapter": "Hematology-and-Blood-Disorders",
+          "evidenceFamily": "MED",
+          "objective": "Microcytic anemia with differing iron indices; interpret why iron replacement needs evidence of deficiency.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-15",
+          "group": "A",
+          "chapter": "Endocrine-System",
+          "evidenceFamily": "MED",
+          "objective": "Cold intolerance and slowed bowel activity; connect reduced thyroid hormone to systemic metabolism.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-16",
+          "group": "A",
+          "chapter": "Fluids-Electrolytes-and-Acid-Base",
+          "evidenceFamily": "MED",
+          "objective": "Water loss from prolonged fever with limited access; understand hypertonic fluid deficit mechanism.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-17",
+          "group": "A",
+          "chapter": "Nervous-System",
+          "evidenceFamily": "MED",
+          "objective": "New inability to coordinate purposeful movement despite preserved strength; distinguish coordination deficit.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-18",
+          "group": "A",
+          "chapter": "Neurological-System",
+          "evidenceFamily": "MED",
+          "objective": "Progressive rigidity and bradykinesia; plan safe movement support rather than assuming cognitive loss.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-19",
+          "group": "A",
+          "chapter": "Musculoskeletal-System",
+          "evidenceFamily": "MED",
+          "objective": "Persistent warmth and swelling around a joint after trauma; evaluate neurovascular baseline and injury progression.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-20",
+          "group": "A",
+          "chapter": "Integumentary-System-and-Burns",
+          "evidenceFamily": "MED",
+          "objective": "Loss of protective barrier on extensive skin injury; connect evaporative loss and infection risk.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-21",
+          "group": "A",
+          "chapter": "Emergency-and-Critical-Care-Nursing",
+          "evidenceFamily": "BEC",
+          "objective": "Deteriorating breathing with visible foreign-body risk; identify airway obstruction pathway rather than supplemental oxygen alone.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-22",
+          "group": "A",
+          "chapter": "Eye-and-ENT-Nursing",
+          "evidenceFamily": "MED",
+          "objective": "Cerumen versus sudden sensorineural hearing loss; distinguish concerning onset and appropriate evaluation.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-23",
+          "group": "A",
+          "chapter": "Geriatric-Nursing",
+          "evidenceFamily": "MED",
+          "objective": "Reduced thirst and access to beverages in a frail older adult; plan hydration monitoring.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-24",
+          "group": "A",
+          "chapter": "Oncology-and-Palliative-Care",
+          "evidenceFamily": "MED",
+          "objective": "Pain severity persists despite analgesia; assess timing, mechanism and patient-reported goals.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-25",
+          "group": "M",
+          "chapter": "Obstetric-and-Midwifery-Nursing",
+          "evidenceFamily": "MAT",
+          "objective": "Prolonged rupture of membranes with maternal fever; recognize possible infection and reassessment needs.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-26",
+          "group": "M",
+          "chapter": "Obstetric-and-Midwifery-Nursing",
+          "evidenceFamily": "MAT",
+          "objective": "Anticipated Rh incompatibility risk; identify maternal sensitization mechanism and indication-specific prevention review.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-27",
+          "group": "M",
+          "chapter": "Gynecological-and-Reproductive-Nursing",
+          "evidenceFamily": "MAT",
+          "objective": "Abnormal uterine bleeding with symptomatic anemia; prioritize stability assessment before routine counseling.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-28",
+          "group": "M",
+          "chapter": "Neonatal-Nursing",
+          "evidenceFamily": "FBNC",
+          "objective": "Jaundice appearing unusually early; identify why bilirubin timing and risk assessment matter.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-29",
+          "group": "M",
+          "chapter": "Neonatal-Nursing",
+          "evidenceFamily": "FBNC",
+          "objective": "Poor respiratory adaptation soon after birth; assess work of breathing and stabilization within neonatal protocol.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-30",
+          "group": "M",
+          "chapter": "Child-Health-Nursing",
+          "evidenceFamily": "IMCI",
+          "objective": "Infant feeding difficulty during respiratory illness; connect respiratory effort with hydration and aspiration risk.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-31",
+          "group": "M",
+          "chapter": "Child-Health-Nursing",
+          "evidenceFamily": "PED",
+          "objective": "Child with chronic growth faltering despite reported adequate intake; identify assessment of growth trajectory and underlying disease.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-32",
+          "group": "C",
+          "chapter": "Mental-Health-Nursing",
+          "evidenceFamily": "MHGAP",
+          "objective": "Severe depressive symptoms with recent suicidal planning; distinguish immediate safety assessment from routine advice.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-33",
+          "group": "C",
+          "chapter": "Community-Health-Nursing",
+          "evidenceFamily": "NHM",
+          "objective": "Vaccine vial monitor interpretation scenario; recognize cumulative heat exposure indicator versus expiry.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-34",
+          "group": "C",
+          "chapter": "Communicable-and-Tropical-Diseases",
+          "evidenceFamily": "MED",
+          "objective": "Patient recovering from communicable enteric illness; identify transmission-prevention teaching in household care.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-35",
+          "group": "C",
+          "chapter": "Infection-Control-and-Microbiology",
+          "evidenceFamily": "IPC",
+          "objective": "Multidose medication vial moved into immediate patient treatment area; recognize contamination risk.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-36",
+          "group": "C",
+          "chapter": "Psychology-and-Sociology",
+          "evidenceFamily": "FUND",
+          "objective": "Patient understands information but has low confidence in managing illness; assess self-efficacy and incremental goals.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-37",
+          "group": "L",
+          "chapter": "Nursing-Management-and-Education",
+          "evidenceFamily": "TEAM",
+          "objective": "Two team members disagree about deterioration; choose graded concern escalation approach.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-38",
+          "group": "L",
+          "chapter": "Nursing-Research-and-Statistics",
+          "evidenceFamily": "ICMR",
+          "objective": "Survey recruitment by treating nurse; identify influence on voluntariness and protections.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-39",
+          "group": "L",
+          "chapter": "Professional-Ethics-Law-and-Informatics",
+          "evidenceFamily": "FUND",
+          "objective": "Incorrect chart entry discovered after shift; identify transparent correction preserving audit trail.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S2-40",
+          "group": "L",
+          "chapter": "Nursing-Management-and-Education",
+          "evidenceFamily": "FUND",
+          "objective": "Patient education plan fails because literacy needs were overlooked; adapt materials and verify understanding.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        }
+      ]
+    },
+    {
+      "section": 3,
+      "objectives": [
+        {
+          "id": "S3-01",
+          "group": "F",
+          "chapter": "Anatomy-and-Physiology",
+          "evidenceFamily": "AP",
+          "objective": "Sensory feedback lost in one neurological pathway; distinguish proprioception from cutaneous pain perception.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-02",
+          "group": "F",
+          "chapter": "Biochemistry-and-Pathology",
+          "evidenceFamily": "MED",
+          "objective": "Inflammatory response at local injury; distinguish vascular permeability change from impaired clotting.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-03",
+          "group": "F",
+          "chapter": "Pharmacology",
+          "evidenceFamily": "CLIN",
+          "objective": "New cough after starting a specific antihypertensive class; investigate mechanism and medication review rather than abrupt discontinuation.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-04",
+          "group": "F",
+          "chapter": "Nursing-Foundations",
+          "evidenceFamily": "CLIN",
+          "objective": "Incorrect cuff size during blood pressure assessment; recognize systematic measurement error.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-05",
+          "group": "F",
+          "chapter": "Nutrition-and-Dietetics",
+          "evidenceFamily": "MED",
+          "objective": "Restricted food intake and prolonged wound recovery; identify need for nutrition evaluation and repair substrates.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-06",
+          "group": "F",
+          "chapter": "Nursing-Foundations",
+          "evidenceFamily": "CLIN",
+          "objective": "Specimen sent without correct label; assess recollection and identification requirements.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-07",
+          "group": "F",
+          "chapter": "Perioperative-Nursing",
+          "evidenceFamily": "MED",
+          "objective": "New unilateral calf symptoms after surgery; recognize thromboembolic warning signs without massage.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-08",
+          "group": "F",
+          "chapter": "Pharmacology",
+          "evidenceFamily": "CLIN",
+          "objective": "Concomitant medicines alter renal clearance of a narrow-therapeutic-index drug; identify need for medication reconciliation.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 2
+        },
+        {
+          "id": "S3-09",
+          "group": "A",
+          "chapter": "Cardiovascular-System",
+          "evidenceFamily": "MED",
+          "objective": "New palpitations with irregular pulse and dizziness; integrate symptom severity and rhythm confirmation.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-10",
+          "group": "A",
+          "chapter": "Respiratory-System",
+          "evidenceFamily": "MED",
+          "objective": "Postoperative shallow respirations with reduced basal expansion; connect immobility and atelectasis.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-11",
+          "group": "A",
+          "chapter": "Renal-and-Urinary-System",
+          "evidenceFamily": "MED",
+          "objective": "Hematuria, proteinuria and rising pressure after infection; recognize glomerular involvement.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-12",
+          "group": "A",
+          "chapter": "Gastrointestinal-System",
+          "evidenceFamily": "MED",
+          "objective": "Pain shifts from diffuse to localized with guarding; explain visceral versus parietal irritation and urgency.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-13",
+          "group": "A",
+          "chapter": "Hepatobiliary-and-Pancreatic-System",
+          "evidenceFamily": "MED",
+          "objective": "Chronic liver disease with easy bruising; connect reduced synthesis of clotting proteins to monitoring.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-14",
+          "group": "A",
+          "chapter": "Hematology-and-Blood-Disorders",
+          "evidenceFamily": "MED",
+          "objective": "Fatigue with macrocytosis plus sensory symptoms; recognize why vitamin deficiency evaluation must distinguish causes.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-15",
+          "group": "A",
+          "chapter": "Endocrine-System",
+          "evidenceFamily": "MED",
+          "objective": "Polyuria with dilute urine and rising serum concentration; distinguish impaired antidiuretic water conservation.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 1
+        },
+        {
+          "id": "S3-16",
+          "group": "A",
+          "chapter": "Fluids-Electrolytes-and-Acid-Base",
+          "evidenceFamily": "MED",
+          "objective": "High output from intestinal losses; reason about volume depletion and replacement monitoring without unsupported fixed recipes.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-17",
+          "group": "A",
+          "chapter": "Nervous-System",
+          "evidenceFamily": "MED",
+          "objective": "New weakness worsens with repeated use; recognize fatigable neuromuscular transmission and respiratory assessment.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-18",
+          "group": "A",
+          "chapter": "Neurological-System",
+          "evidenceFamily": "MED",
+          "objective": "Acute seizure followed by transient confusion; distinguish recovery monitoring from ongoing seizure signs.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-19",
+          "group": "A",
+          "chapter": "Musculoskeletal-System",
+          "evidenceFamily": "MED",
+          "objective": "Long-term immobility and fracture risk; connect loss of mechanical loading to bone remodeling.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-20",
+          "group": "A",
+          "chapter": "Integumentary-System-and-Burns",
+          "evidenceFamily": "MED",
+          "objective": "Diabetic foot wound with absent protective sensation; recognize why absence of pain does not indicate healing.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 7
+        },
+        {
+          "id": "S3-21",
+          "group": "A",
+          "chapter": "Emergency-and-Critical-Care-Nursing",
+          "evidenceFamily": "BEC",
+          "objective": "Severe heat exposure with altered mentation; identify time-critical heat illness assessment.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-22",
+          "group": "A",
+          "chapter": "Eye-and-ENT-Nursing",
+          "evidenceFamily": "MED",
+          "objective": "Painful red eye with photophobia after contact lens use; identify urgent diagnostic assessment needs.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 1
+        },
+        {
+          "id": "S3-23",
+          "group": "A",
+          "chapter": "Immunology-Allergy-and-Rheumatology",
+          "evidenceFamily": "MED",
+          "objective": "Localized versus systemic reaction after a new exposure; assess multisystem progression without confusing rash severity and stability.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-24",
+          "group": "A",
+          "chapter": "Oncology-and-Palliative-Care",
+          "evidenceFamily": "MED",
+          "objective": "New focal weakness in patient with cancer and back pain; recognize possible spinal cord compression urgency.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-25",
+          "group": "M",
+          "chapter": "Obstetric-and-Midwifery-Nursing",
+          "evidenceFamily": "MAT",
+          "objective": "Persistent fetal-position-related labor difficulty; examine how position affects progress without prescribing unsupported obstetric maneuvers.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-26",
+          "group": "M",
+          "chapter": "Obstetric-and-Midwifery-Nursing",
+          "evidenceFamily": "MAT",
+          "objective": "Postpartum unilateral breast tenderness with systemic symptoms; distinguish inflammatory and infection assessment needs.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-27",
+          "group": "M",
+          "chapter": "Gynecological-and-Reproductive-Nursing",
+          "evidenceFamily": "MAT",
+          "objective": "Pelvic pain with fever and discharge; recognize possible reproductive tract infection and referral.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-28",
+          "group": "M",
+          "chapter": "Neonatal-Nursing",
+          "evidenceFamily": "FBNC",
+          "objective": "Low-birth-weight infant unable to sustain adequate feeding; assess readiness and feeding support.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-29",
+          "group": "M",
+          "chapter": "Neonatal-Nursing",
+          "evidenceFamily": "FBNC",
+          "objective": "Newborn urine/stool patterns and feeding adequacy; identify indicators requiring further evaluation.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-30",
+          "group": "M",
+          "chapter": "Child-Health-Nursing",
+          "evidenceFamily": "IMCI",
+          "objective": "Child with fever and reduced responsiveness; prioritize pediatric danger signs over temperature alone.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-31",
+          "group": "M",
+          "chapter": "Child-Health-Nursing",
+          "evidenceFamily": "PED",
+          "objective": "Child with cyanotic congenital cardiac condition; connect altered oxygenation to observation and escalation.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-32",
+          "group": "C",
+          "chapter": "Mental-Health-Nursing",
+          "evidenceFamily": "MHGAP",
+          "objective": "Manic patient engages in risky activity with little sleep; prioritize structured safety and assessment.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-33",
+          "group": "C",
+          "chapter": "Community-Health-Nursing",
+          "evidenceFamily": "NHM",
+          "objective": "Vaccination session documentation discrepancy; identify reconciliation of individual record and session tally.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-34",
+          "group": "C",
+          "chapter": "Communicable-and-Tropical-Diseases",
+          "evidenceFamily": "MED",
+          "objective": "Prolonged fever with exposure history; distinguish need for diagnostic evaluation from unsupported antibiotic assumptions.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-35",
+          "group": "C",
+          "chapter": "Infection-Control-and-Microbiology",
+          "evidenceFamily": "IPC",
+          "objective": "Reusable shared equipment passes between patients; recognize need for cleaning and disinfection between uses.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 2
+        },
+        {
+          "id": "S3-36",
+          "group": "C",
+          "chapter": "Psychology-and-Sociology",
+          "evidenceFamily": "FUND",
+          "objective": "Family interprets symptoms through cultural beliefs; explore meaning respectfully while maintaining safety.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-37",
+          "group": "L",
+          "chapter": "Nursing-Management-and-Education",
+          "evidenceFamily": "TEAM",
+          "objective": "Handover during patient transfer omits pending critical investigations; identify transfer-of-accountability safeguards.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-38",
+          "group": "L",
+          "chapter": "Nursing-Research-and-Statistics",
+          "evidenceFamily": "FUND",
+          "objective": "Observed association in nonrandomized data; distinguish possible confounding from causal evidence.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-39",
+          "group": "L",
+          "chapter": "Professional-Ethics-Law-and-Informatics",
+          "evidenceFamily": "ICMR",
+          "objective": "Participant has limited decision-making capacity; recognize need for applicable protections and assent/consent review.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S3-40",
+          "group": "L",
+          "chapter": "Nursing-Management-and-Education",
+          "evidenceFamily": "FUND",
+          "objective": "Skill-lab error recurs after lecture; select targeted feedback and supervised practice.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        }
+      ]
+    },
+    {
+      "section": 4,
+      "objectives": [
+        {
+          "id": "S4-01",
+          "group": "F",
+          "chapter": "Anatomy-and-Physiology",
+          "evidenceFamily": "AP",
+          "objective": "Impaired gut absorption after specific bowel resection; connect anatomical site and nutrient processing.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-02",
+          "group": "F",
+          "chapter": "Biochemistry-and-Pathology",
+          "evidenceFamily": "MED",
+          "objective": "Compensatory rise in lactate during impaired tissue oxygen use; distinguish metabolic stress from simple blood-pressure reading.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-03",
+          "group": "F",
+          "chapter": "Pharmacology",
+          "evidenceFamily": "CLIN",
+          "objective": "Unexplained therapeutic failure after altered administration timing; investigate absorption and interactions for the exact drug.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-04",
+          "group": "F",
+          "chapter": "Nursing-Foundations",
+          "evidenceFamily": "FUND",
+          "objective": "Patient has reduced hearing and misunderstood instructions; tailor accessible communication and confirmation.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-05",
+          "group": "F",
+          "chapter": "Nutrition-and-Dietetics",
+          "evidenceFamily": "MED",
+          "objective": "Chronic intestinal disease with restrictive eating; identify risk of micronutrient deficiency and individualized assessment.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-06",
+          "group": "F",
+          "chapter": "Nursing-Foundations",
+          "evidenceFamily": "CLIN",
+          "objective": "Unexpectedly low pulse oximeter signal with poor peripheral perfusion; assess reliability and clinical context.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-07",
+          "group": "F",
+          "chapter": "Perioperative-Nursing",
+          "evidenceFamily": "MED",
+          "objective": "Postoperative pain suddenly changes character and location; distinguish new complication assessment from routine analgesia only.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-08",
+          "group": "F",
+          "chapter": "Pharmacology",
+          "evidenceFamily": "CLIN",
+          "objective": "New medication recorded under two brand names; identify potential duplicate active ingredient through reconciliation.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-09",
+          "group": "A",
+          "chapter": "Cardiovascular-System",
+          "evidenceFamily": "MED",
+          "objective": "Peripheral edema with distended neck veins; link systemic venous congestion to right-sided cardiac dysfunction.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-10",
+          "group": "A",
+          "chapter": "Respiratory-System",
+          "evidenceFamily": "MED",
+          "objective": "Patient with pleural fluid has restricted expansion; explain mechanical effect and monitoring.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-11",
+          "group": "A",
+          "chapter": "Renal-and-Urinary-System",
+          "evidenceFamily": "MED",
+          "objective": "Dialysis access develops altered thrill or bruit; identify possible access dysfunction and urgent review.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-12",
+          "group": "A",
+          "chapter": "Gastrointestinal-System",
+          "evidenceFamily": "MED",
+          "objective": "Persistent diarrhea with skin injury around perineum; connect moisture-associated damage to protective care.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-13",
+          "group": "A",
+          "chapter": "Hepatobiliary-and-Pancreatic-System",
+          "evidenceFamily": "MED",
+          "objective": "Progressive abdominal distension in chronic liver disease; distinguish ascites monitoring from bowel gas assumption.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-14",
+          "group": "A",
+          "chapter": "Hematology-and-Blood-Disorders",
+          "evidenceFamily": "MED",
+          "objective": "Patient on anticoagulant reports occult bleeding symptoms; identify safety assessment and escalation.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-15",
+          "group": "A",
+          "chapter": "Endocrine-System",
+          "evidenceFamily": "MED",
+          "objective": "Excess thyroid hormone with changing heart rate and thermoregulation; identify systemic deterioration and assessment.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-16",
+          "group": "A",
+          "chapter": "Fluids-Electrolytes-and-Acid-Base",
+          "evidenceFamily": "MED",
+          "objective": "Neuromuscular excitability with altered calcium physiology; identify symptom pattern and appropriate confirmation rather than computed correction alone.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-17",
+          "group": "A",
+          "chapter": "Nervous-System",
+          "evidenceFamily": "MED",
+          "objective": "Spinal injury causes loss of temperature regulation; reason about autonomic disruption separately from dysreflexia.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-18",
+          "group": "A",
+          "chapter": "Neurological-System",
+          "evidenceFamily": "MED",
+          "objective": "New difficulty swallowing after neurological injury; recognize aspiration-risk assessment prior to oral intake.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-19",
+          "group": "A",
+          "chapter": "Musculoskeletal-System",
+          "evidenceFamily": "MED",
+          "objective": "Long-term inflammatory joint disease with functional limitations; plan joint protection and assess disease activity.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-20",
+          "group": "A",
+          "chapter": "Integumentary-System-and-Burns",
+          "evidenceFamily": "MED",
+          "objective": "Adhesive-related epidermal injury in fragile skin; recognize mechanical skin damage and prevention.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-21",
+          "group": "A",
+          "chapter": "Emergency-and-Critical-Care-Nursing",
+          "evidenceFamily": "BEC",
+          "objective": "Acute physiological deterioration after toxic exposure; prioritize exposure history, personal safety and ABCDE assessment.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-22",
+          "group": "A",
+          "chapter": "Eye-and-ENT-Nursing",
+          "evidenceFamily": "MED",
+          "objective": "Dysphagia with new voice change after neck surgery; identify airway-related assessment priority.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-23",
+          "group": "A",
+          "chapter": "Geriatric-Nursing",
+          "evidenceFamily": "MED",
+          "objective": "Multiple medicines with impaired mobility and cognition; identify potentially reversible contributors to functional decline.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-24",
+          "group": "A",
+          "chapter": "Oncology-and-Palliative-Care",
+          "evidenceFamily": "MED",
+          "objective": "Patient unable to communicate usual symptom burden; choose an appropriate observational comfort assessment and reassessment.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-25",
+          "group": "M",
+          "chapter": "Obstetric-and-Midwifery-Nursing",
+          "evidenceFamily": "MAT",
+          "objective": "Labor-associated fetal heart pattern changes after maternal positioning; use context-specific interpretation and escalation.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-26",
+          "group": "M",
+          "chapter": "Obstetric-and-Midwifery-Nursing",
+          "evidenceFamily": "MAT",
+          "objective": "Postpartum new severe headache with concerning associated symptoms; distinguish urgent reassessment from routine discomfort.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-27",
+          "group": "M",
+          "chapter": "Gynecological-and-Reproductive-Nursing",
+          "evidenceFamily": "MAT",
+          "objective": "Menopausal symptoms with unexpected bleeding; recognize why bleeding needs evaluation rather than attributing all symptoms to menopause.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 1
+        },
+        {
+          "id": "S4-28",
+          "group": "M",
+          "chapter": "Neonatal-Nursing",
+          "evidenceFamily": "FBNC",
+          "objective": "Newborn with abdominal distension and feeding intolerance; recognize clinical changes requiring neonatal assessment.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-29",
+          "group": "M",
+          "chapter": "Neonatal-Nursing",
+          "evidenceFamily": "FBNC",
+          "objective": "Neonate with risk factors for infection and subtle clinical changes; identify early deterioration assessment.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-30",
+          "group": "M",
+          "chapter": "Child-Health-Nursing",
+          "evidenceFamily": "IMCI",
+          "objective": "Vomiting with reduced urine and altered activity; evaluate dehydration severity using age-appropriate assessment.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-31",
+          "group": "M",
+          "chapter": "Child-Health-Nursing",
+          "evidenceFamily": "PED",
+          "objective": "Young child with recurrent wheeze and caregiver device-use errors; evaluate technique and action-plan comprehension.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-32",
+          "group": "C",
+          "chapter": "Mental-Health-Nursing",
+          "evidenceFamily": "MHGAP",
+          "objective": "Patient with substance withdrawal develops increasing autonomic symptoms; identify deterioration risk and appropriate clinical assessment.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-33",
+          "group": "C",
+          "chapter": "Community-Health-Nursing",
+          "evidenceFamily": "NHM",
+          "objective": "Caregiver expresses vaccine hesitancy; use eligibility and risk communication based on current national guidance.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-34",
+          "group": "C",
+          "chapter": "Communicable-and-Tropical-Diseases",
+          "evidenceFamily": "MED",
+          "objective": "Contact of confirmed infection has no symptoms; distinguish screening and preventive assessment from assuming absence of risk.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-35",
+          "group": "C",
+          "chapter": "Infection-Control-and-Microbiology",
+          "evidenceFamily": "IPC",
+          "objective": "Needlestick exposure during clinical duty; identify immediate reporting and protocol-driven evaluation rather than unsupported measures.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-36",
+          "group": "C",
+          "chapter": "Psychology-and-Sociology",
+          "evidenceFamily": "FUND",
+          "objective": "Patient experiences stigma affecting healthcare attendance; assess barriers and nonjudgmental support.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-37",
+          "group": "L",
+          "chapter": "Nursing-Management-and-Education",
+          "evidenceFamily": "TEAM",
+          "objective": "New staff member notices an unsafe assumption before a procedure; use team cross-monitoring and escalation.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-38",
+          "group": "L",
+          "chapter": "Nursing-Research-and-Statistics",
+          "evidenceFamily": "FUND",
+          "objective": "Measurement tool gives inconsistent readings; distinguish reliability from validity and clinical significance.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-39",
+          "group": "L",
+          "chapter": "Professional-Ethics-Law-and-Informatics",
+          "evidenceFamily": "ICMR",
+          "objective": "Identifiable research data exported from secure records; recognize data minimization and safeguards.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        },
+        {
+          "id": "S4-40",
+          "group": "L",
+          "chapter": "Nursing-Management-and-Education",
+          "evidenceFamily": "FUND",
+          "objective": "Audit shows recurrent missed reassessment; identify process improvement measurement and feedback cycle.",
+          "exactItemEvidence": "pending",
+          "semanticBankReview": "pending",
+          "corpusPhraseHitFiles": 0
+        }
+      ]
+    }
+  ]
+}
