@@ -1,0 +1,90 @@
+name: Held new-format generation preview
+on:
+  pull_request:
+    paths:
+      - 'social_pipeline/generation_preview.py'
+      - 'social_pipeline/test_generation_preview.py'
+      - '.github/workflows/new-format-generation-preview.yml'
+  workflow_dispatch:
+    inputs:
+      account:
+        type: choice
+        options: [nursing, exams]
+        required: true
+      mode:
+        type: choice
+        options: [dry-run, source-preview]
+        required: true
+        default: dry-run
+      source_review:
+        type: boolean
+        required: true
+        default: false
+  issue_comment:
+    types: [created]
+permissions:
+  contents: read
+jobs:
+  offline:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - run: |
+          /usr/bin/python3 -c 'import PIL,numpy' || {
+            sudo apt-get -o Acquire::Retries=3 update -qq
+            sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends python3-pil python3-numpy
+          }
+      - run: /usr/bin/python3 -m unittest social_pipeline.test_generation_preview -v
+  owner-preview:
+    if: >-
+      github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' &&
+      github.ref == 'refs/heads/main' &&
+      ((github.event_name == 'workflow_dispatch' && github.actor_id == '360935507') ||
+      (github.event_name == 'issue_comment' && github.event.issue.locked && !github.event.issue.pull_request &&
+      github.event.issue.state == 'open' && github.event.sender.id == 360935507 && github.event.comment.user.id == 360935507 &&
+      github.event.comment.author_association == 'OWNER' && (github.event.issue.number == 800 || github.event.issue.number == 886) &&
+      github.event.comment.body == 'generate-preview-2027-01-02 source-only'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    concurrency:
+      group: ${{ (github.event.issue.number == 800 || inputs.account == 'nursing') && 'justmockai-nursing-source-preview-only' || 'justmockai-exams-source-preview-only' }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Existing free renderer dependencies
+        run: |
+          sudo apt-get -o Acquire::Retries=3 update -qq
+          sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends python3-pil python3-numpy fonts-dejavu-core fonts-noto-core libraqm0 libegl1 libgles2 libgl1-mesa-dri
+      - name: Select exact owner scope and run fresh source generation
+        env:
+          PIPELINE_READ_TOKEN: ${{ github.token }}
+          EVENT_NAME: ${{ github.event_name }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          INPUT_ACCOUNT: ${{ inputs.account }}
+          INPUT_MODE: ${{ inputs.mode }}
+          INPUT_REVIEW: ${{ inputs.source_review }}
+        run: |
+          set -euo pipefail
+          if [[ "$EVENT_NAME" == issue_comment ]]; then
+            [[ "$ISSUE_NUMBER" == 800 ]] && account=nursing || account=exams
+            mode=source-preview; review=true
+          else
+            account="$INPUT_ACCOUNT";mode="$INPUT_MODE";review="$INPUT_REVIEW"
+          fi
+          args=()
+          if [[ "$review" == true ]]; then args+=(--correction-review); fi
+          /usr/bin/python3 -m social_pipeline.generation_preview --account "$account" --mode "$mode" --out "$RUNNER_TEMP/new-format-review" "${args[@]}"
+      - name: Retain review-only results, no publication
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: new-format-generation-REVIEW-${{ github.run_id }}
+          path: ${{ runner.temp }}/new-format-review/
+          retention-days: 1
+          if-no-files-found: ignore
