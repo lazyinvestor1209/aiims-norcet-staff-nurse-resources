@@ -1,0 +1,18 @@
+name: Held clinical 3D room offline source tests
+on:
+  pull_request:
+    paths:
+      - 'social_visuals/clinical_storyboard/**'
+      - '.github/workflows/clinical-storyboard-offline.yml'
+permissions:
+  contents: read
+jobs:
+  source-tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest social_visuals.clinical_storyboard.test_source_storyboard -v
+      - run: python3 -m py_compile social_visuals/clinical_storyboard/room.py social_visuals/clinical_storyboard/prepare_assets.py social_visuals/clinical_storyboard/render_local.py

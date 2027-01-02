@@ -1,0 +1,145 @@
+name: Held native pressure injury visual proof
+on:
+  pull_request:
+    types: [labeled]
+    paths:
+      - 'social_visuals/clinical_storyboard/**'
+      - '.github/workflows/clinical-storyboard-hosted-visual.yml'
+permissions:
+  contents: read
+concurrency:
+  group: held-native-pressure-injury-pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+jobs:
+  bake:
+    # The original exact-head hosted render succeeded. Future re-render requires
+    # a deliberate new label event, so finishing-source updates do not repeat it.
+    # This remains a held single-PR visual experiment only, never production.
+    if: github.event.pull_request.number == 1195 && github.event.pull_request.head.repo.id == github.event.repository.id && github.event.pull_request.head.ref == 'draft/clinical-rigged-storytelling-room-20270102' && github.event.repository.private == false && github.event.action == 'labeled' && github.event.label.name == 'held-native-render-approved'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - name: Verify the source before asset preparation
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m unittest social_visuals.clinical_storyboard.test_source_storyboard -v
+          python3 -m py_compile social_visuals/clinical_storyboard/pressure_injury_proof.py social_visuals/clinical_storyboard/hosted_visual_stage.py
+      - name: Install exact Blender release and check official release checksum
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get -o Acquire::Retries=3 update -qq
+          sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends libxi6 libxrender1 libxxf86vm1 libxfixes3 libxkbcommon0 libsm6 libice6 libx11-6 libfontconfig1 libxext6 libxrandr2 libegl1 libgl1 libgl1-mesa-dri
+          mkdir -p "$RUNNER_TEMP/clinical-tool"
+          cd "$RUNNER_TEMP/clinical-tool"
+          release=https://download.blender.org/release/Blender4.3
+          file=blender-4.3.2-linux-x64.tar.xz
+          curl --fail --silent --show-error --location --proto '=https' --retry 2 --max-time 180 "$release/blender-4.3.2.sha256" -o blender-checksums.txt
+          awk -v filename="$file" '$2==filename || $2=="*"filename {print}' blender-checksums.txt > selected-checksum.txt
+          test "$(wc -l < selected-checksum.txt)" = 1
+          curl --fail --silent --show-error --location --proto '=https' --retry 2 --max-time 360 "$release/$file" -o "$file"
+          sha256sum -c selected-checksum.txt
+          tar -xJf "$file"
+          "$RUNNER_TEMP/clinical-tool/blender-4.3.2-linux-x64/blender" --version | tee blender-version.txt
+          grep -q '^Blender 4.3.2' blender-version.txt
+          echo "$RUNNER_TEMP/clinical-tool/blender-4.3.2-linux-x64" >> "$GITHUB_PATH"
+      - name: Prepare pinned CC0 assets and bake actual five camera/pose tracks
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m social_visuals.clinical_storyboard.prepare_assets "$RUNNER_TEMP/clinical-assets"
+          python3 -m social_visuals.clinical_storyboard.render_local "$RUNNER_TEMP/clinical-assets" "$RUNNER_TEMP/clinical-glb" --width 720 --mode gltf-bench --topic pressure-injury-proof --shots 0 1 2 3 4
+          cp "$RUNNER_TEMP/clinical-assets/asset-provenance.json" "$RUNNER_TEMP/clinical-glb/"
+          cp "$RUNNER_TEMP/clinical-tool/selected-checksum.txt" "$RUNNER_TEMP/clinical-glb/blender-release-sha256.txt"
+          cp "$RUNNER_TEMP/clinical-tool/blender-version.txt" "$RUNNER_TEMP/clinical-glb/"
+          git rev-parse HEAD > "$RUNNER_TEMP/clinical-glb/source-head.txt"
+          test -s "$RUNNER_TEMP/clinical-glb/clinical-shot.glb"
+      - name: Retain immutable native scene stage for recovery
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: pressure-native-glb-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/clinical-glb/
+          if-no-files-found: error
+          retention-days: 14
+          compression-level: 1
+  raster:
+    needs: bake
+    runs-on: ubuntu-24.04
+    timeout-minutes: 16
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        shot: [0, 1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: pressure-native-glb-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/clinical-glb
+      - name: Install bounded free software-EGL renderer dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get -o Acquire::Retries=3 update -qq
+          sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends ffmpeg libegl1 libegl-mesa0 libgl1 libgl1-mesa-dri python3-venv
+          python3 -m venv "$RUNNER_TEMP/native-venv"
+          "$RUNNER_TEMP/native-venv/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: moderngl==5.12.0 glcontext==3.0.0 numpy==2.2.6 Pillow==11.3.0
+      - name: Render one 10-second native scene and verify complete decode
+        env:
+          LIBGL_ALWAYS_SOFTWARE: '1'
+          EGL_PLATFORM: surfaceless
+          LP_NUM_THREADS: '4'
+          OMP_NUM_THREADS: '1'
+          OPENBLAS_NUM_THREADS: '1'
+        shell: bash
+        run: |
+          set -euo pipefail
+          head="$(git rev-parse HEAD)"
+          test "$head" = "$(cat "$RUNNER_TEMP/clinical-glb/source-head.txt")"
+          "$RUNNER_TEMP/native-venv/bin/python" -m social_visuals.clinical_storyboard.hosted_visual_stage render "$RUNNER_TEMP/clinical-glb" "$RUNNER_TEMP/shot-${{ matrix.shot }}" "${{ matrix.shot }}" "$head"
+      - name: Retain independently recoverable clip and measured receipt
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: pressure-native-shot-${{ matrix.shot }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/shot-${{ matrix.shot }}/
+          if-no-files-found: error
+          retention-days: 14
+          compression-level: 1
+  assemble:
+    needs: raster
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          pattern: pressure-native-shot-*-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/independent-shots
+          merge-multiple: false
+      - name: Validate and assemble all five exact native clips
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get -o Acquire::Retries=3 update -qq
+          sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends ffmpeg python3-pil
+          /usr/bin/python3 -m social_visuals.clinical_storyboard.hosted_visual_stage assemble "$RUNNER_TEMP/independent-shots" "$RUNNER_TEMP/visual-stage" "$(git rev-parse HEAD)"
+      - name: Retain complete native 50-second visual stage, not a final voice Reel
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: pressure-native-visual-stage-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/visual-stage/
+          if-no-files-found: error
+          retention-days: 14
+          compression-level: 1
