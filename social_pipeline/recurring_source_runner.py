@@ -2,13 +2,14 @@
 import datetime as dt,json,os,shutil,subprocess,sys
 from pathlib import Path
 from social_pipeline import recurring_generation as r,generation_preview as g,recurring_runtime_bridge as bridge
+from social_pipeline.catalog_scene_director import verify_catalog_direction
 from social_pipeline.recurring_source_release import load_gate,bundle,output,hash_file,need,strict_json,ROOT,UTC
 def native_motion(candidate,out):
-    m=candidate.manifest;fps=24;count=48*len(m["sections"]);need(1<=len(m["sections"])<=10,"SCENE_COUNT")
+    m=candidate.manifest;indices=verify_catalog_direction(m,candidate.receipt);fps=24;count=48*len(indices);need(1<=len(indices)<=10,"SCENE_COUNT")
     video=out/"native-preview.mp4"
     proc=subprocess.Popen(["ffmpeg","-v","error","-n","-f","rawvideo","-pix_fmt","rgb24","-s","720x1280","-r","24","-i","pipe:0","-an","-c:v","libx264","-threads","2","-preset","veryfast","-crf","22","-pix_fmt","yuv420p","-movflags","+faststart",str(video)],stdin=subprocess.PIPE,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
     try:
-        for i in range(len(m["sections"])):
+        for i in indices:
             for j in range(48):
                 im=candidate.frame(i,j/47);need(im.size==(720,1280),"NATIVE_FRAME_SIZE")
                 proc.stdin.write(im.convert("RGB").tobytes())
