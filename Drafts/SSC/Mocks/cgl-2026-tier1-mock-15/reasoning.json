@@ -749,9 +749,9 @@
     ],
     "answer": 1,
     "difficulty": "medium",
-    "rationale": "A. Incorrect.  Monday is already assigned to S, so P cannot be on Tuesday if Q must be before Thursday? The only valid order is P Tuesday, Q Wednesday and R Thursday.\n\nB. Correct. With S on Monday and P before Q, P must be Tuesday and Q Wednesday; R is Thursday.\n\nC. Incorrect.  Wednesday is assigned to Q in the only valid order.\n\nD. Incorrect.  Monday is assigned to S.",
+    "rationale": "A. Incorrect.  S is on Monday. P cannot be Monday, and Q cannot be Thursday. Therefore P must be Tuesday, Q Wednesday and R Thursday.\n\nB. Correct. With S on Monday and P before Q, P must be Tuesday and Q Wednesday; R is Thursday.\n\nC. Incorrect.  Wednesday is assigned to Q in the only valid order.\n\nD. Incorrect.  Monday is assigned to S.",
     "optionRationales": [
-      "Monday is already assigned to S, so P cannot be on Tuesday if Q must be before Thursday? The only valid order is P Tuesday, Q Wednesday and R Thursday.",
+      "S is on Monday. P cannot be Monday, and Q cannot be Thursday. Therefore P must be Tuesday, Q Wednesday and R Thursday.",
       "With S on Monday and P before Q, P must be Tuesday and Q Wednesday; R is Thursday.",
       "Wednesday is assigned to Q in the only valid order.",
       "Monday is assigned to S."
