@@ -1,0 +1,135 @@
+{
+  "status": "held",
+  "authorReviewOnly": true,
+  "officialPattern": "https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28",
+  "sectionCounts": [
+    {
+      "id": "science",
+      "count": 25
+    },
+    {
+      "id": "quant",
+      "count": 25
+    },
+    {
+      "id": "reasoning",
+      "count": 30
+    },
+    {
+      "id": "general-awareness",
+      "count": 20
+    }
+  ],
+  "items": 100,
+  "answerKeys": [
+    25,
+    25,
+    25,
+    25
+  ],
+  "maxConsecutiveKeys": 4,
+  "itemMix": {
+    "easy": 45,
+    "medium": 48,
+    "difficult": 7
+  },
+  "exactNormalizedRailwayScreen": {
+    "comparisonRecords": 520,
+    "scope": "17 main Railway section shards and four revised #1140 candidate shards (where recognizable stem)",
+    "mainTree": "6514a0b453d2ab4b64a24eafe56b8432bfbe5063",
+    "peerHead": "3d5ead22c8aa4e13cf6e908aad86f06c3a8c9bfb",
+    "exactOrNumberMaskedMatches": [],
+    "internalNormalizedDuplicates": 0,
+    "internalNumberMaskedDuplicates": 0,
+    "limitations": "Not full-repository screening, not proof of semantic originality. Existing all-ref gate required. Hindi intake excluded from uniqueness pass as not reviewed.",
+    "status": "stale after replacements; rerun expanded all-ref audit"
+  },
+  "structuralErrors": [],
+  "hindi": {
+    "eligible": 100,
+    "firstDraftStemsAndOptions": 100,
+    "completeDraft": 100,
+    "completeReviewed": 0,
+    "draftOptionRationales": 400,
+    "integrated": true,
+    "checks": "All 100 IDs align with manifest and have four nonempty distinct options, four separate rationales and answer-index-aligned composite rationale in both languages. Not independent semantic/factual review."
+  },
+  "difficulty": {
+    "level": "L3 provisional",
+    "itemMix": {
+      "easy": 45,
+      "medium": 48,
+      "difficult": 7
+    },
+    "reason": "Science and reasoning contain direct conceptual and routine applications, quant includes multi-stage work, mixtures and algebra, 7 longer multi-step tasks. This is editorial, not official."
+  },
+  "release": "Candidate shards are intentionally not indexed. All item reviewed flags false until substantive gate and final review.",
+  "structuralNote": "Option distinctness preserves case (genotypes) and arithmetic signs (signed values).",
+  "translationCommitNote": "All Hindi drafts integrated into four section shards; remove superseded math intake to prevent a duplicate copy in the candidate tree. All reviewed flags remain false; no active registration.",
+  "replacementAudit": {
+    "status": "draft replacements not independently reviewed",
+    "items": [
+      {
+        "id": "rrb:level1-cbt-m07-s13",
+        "reason": "Different objective from Mock 02 unsaturated bonding"
+      },
+      {
+        "id": "rrb:level1-cbt-m07-g02",
+        "reason": "Different fact from Mock 02 Dakar host country"
+      },
+      {
+        "id": "rrb:level1-cbt-m07-q09",
+        "reason": "Different calculation from Mock 02 same-term interest difference"
+      }
+    ],
+    "scienceSourceLocatorsUpdated": 23,
+    "remaining": "S06 dispersion source and concept overlap review; edition locators, bilingual factual and substantive audit pending."
+  },
+  "editorialPass": {
+    "date": "2027-01-02",
+    "scope": "100 English stems, choices, keys and Hindi stems, choices and all four distractor rationales per locale reviewed in separate editorial pass; arithmetic and logic checked; 20 general-awareness source claims rechecked against ministry, public legal, RBI, UNESCO and NCERT sources. Science exact source edition checks remain for some locators; semantic screening against all refs and actual publication admission pending.",
+    "changes": [
+      "Hindi wording and answer leakage in R09 corrected; precise 90° turns R16; absolute difference R07; clarifications Q02/Q07/Q11/Q15/Q22, S03/S17/S20/S24; relevant source locators S03/S06/S09/S11/G11/G19 and GA G14/G18 wording.",
+      "Nine 2026 current-affairs facts corroborated by official ministry year-end reports. All item reviewed flags remain false until independent substantive uniqueness screening and final release checks."
+    ],
+    "sourceEvidence": [
+      "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=161183&id=161183&lang=1&reg=1",
+      "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355519&lang=1&reg=1",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350944&lang=1&reg=3",
+      "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2354870&lang=1&reg=3",
+      "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357872&lang=1&reg=1"
+    ]
+  },
+  "sourcePR": 1179,
+  "originalHeldPaper": "rrb-level1-cen09-2025-cbt-mock-07",
+  "originalHead": "434b8e599ee194f49d32c0795f874a3bb29e3d23",
+  "releaseCandidate": "rrb-level1-cen09-2025-cbt-mock-08",
+  "reasonForNewIdentity": "Concurrent PR #1175 was merged into main with a different, held Mock 07 and 100 colliding draft IDs. Both papers were unpublished. This PR retains its content and reassigns only the draft IDs to Mock 08; main's Mock 07 and NTPC files stay untouched.",
+  "lineage": [
+    {
+      "originalPath": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-07/science.json",
+      "blob": "0a5ff65654d182cf82484c6ab4ac19723ca7d06b"
+    },
+    {
+      "originalPath": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-07/quant.json",
+      "blob": "ae74d1fd1057b5514f4db1c1db81d46b8b98ebb6"
+    },
+    {
+      "originalPath": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-07/reasoning.json",
+      "blob": "1c595a8648e185affc01b05ac83c5c539487efef"
+    },
+    {
+      "originalPath": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-07/general-awareness.json",
+      "blob": "72661b98cf70e130587f7ae646f4136c2167292d"
+    },
+    {
+      "originalPath": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-07/manifest.json",
+      "blob": "07e5544e2bcbd356be7851a4a13510a89c2cc72a"
+    },
+    {
+      "originalPath": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-07/review-status.json",
+      "blob": "2dfde6cc0dac5e84239d493ae7a3db67cbbc5f8d"
+    }
+  ],
+  "activeAdmission": false
+}

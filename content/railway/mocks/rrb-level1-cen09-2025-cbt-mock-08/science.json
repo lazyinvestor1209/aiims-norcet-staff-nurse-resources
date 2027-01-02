@@ -1,0 +1,1277 @@
+[
+  {
+    "id": "rrb:level1-cbt-m08-s01",
+    "section": "science",
+    "chapterId": "physics",
+    "topicId": "physics-motion",
+    "objective": "Distinguish acceleration of uniformly moving objects",
+    "difficulty": "easy",
+    "text": "A trolley moves east along a straight level line at a steady 4 m/s. What is its acceleration?",
+    "options": [
+      "4 m/s²",
+      "0 m/s²",
+      "8 m/s²",
+      "−4 m/s²"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 4 is its speed, not acceleration.\n\nB. Correct. Its velocity has no change in magnitude or direction, so acceleration is zero.\n\nC. Incorrect. 8 would require a change in velocity.\n\nD. Incorrect. Negative acceleration would require slowing eastward.",
+    "optionRationales": [
+      "4 is its speed, not acceleration.",
+      "Its velocity has no change in magnitude or direction, so acceleration is zero.",
+      "8 would require a change in velocity.",
+      "Negative acceleration would require slowing eastward."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application; NCERT Grade 9 motion, acceleration https://ncert.nic.in/textbook/pdf/iesc104.pdf#page=7."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "एक ट्रॉली समतल सीधी रेखा में पूर्व की ओर 4 मी/से की स्थिर चाल से चलती है। उसका त्वरण कितना है?",
+        "options": [
+          "4 मी/से²",
+          "0 मी/से²",
+          "8 मी/से²",
+          "−4 मी/से²"
+        ],
+        "optionRationales": [
+          "4 उसकी चाल है, त्वरण नहीं।",
+          "वेग के परिमाण या दिशा में बदलाव नहीं है, इसलिए त्वरण शून्य है।",
+          "8 के लिए वेग में परिवर्तन चाहिए।",
+          "पूर्व की ओर चाल घटने पर ऋणात्मक त्वरण होगा।"
+        ],
+        "rationale": "A. गलत। 4 उसकी चाल है, त्वरण नहीं।\n\nB. सही। वेग के परिमाण या दिशा में बदलाव नहीं है, इसलिए त्वरण शून्य है।\n\nC. गलत। 8 के लिए वेग में परिवर्तन चाहिए।\n\nD. गलत। पूर्व की ओर चाल घटने पर ऋणात्मक त्वरण होगा।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-s02",
+    "section": "science",
+    "chapterId": "physics",
+    "topicId": "physics-motion",
+    "objective": "Interpret displacement from out and back motion",
+    "difficulty": "medium",
+    "text": "A cyclist rides 240 m north and then 90 m south in 30 s. What is the magnitude of average velocity?",
+    "options": [
+      "3 m/s",
+      "11 m/s",
+      "5 m/s",
+      "8 m/s"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 3 uses only second leg.\n\nB. Incorrect. 11 is average speed using total distance 330 m.\n\nC. Correct. Displacement=150 m north; divide by 30 s to get 5 m/s.\n\nD. Incorrect. 8 uses only first leg.",
+    "optionRationales": [
+      "3 uses only second leg.",
+      "11 is average speed using total distance 330 m.",
+      "Displacement=150 m north; divide by 30 s to get 5 m/s.",
+      "8 uses only first leg."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application; NCERT Grade 9 motion, average velocity and displacement https://ncert.nic.in/textbook/pdf/iesc104.pdf#page=6."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "एक साइकिल चालक 30 सेकंड में 240 मी उत्तर और फिर 90 मी दक्षिण जाता है। औसत वेग का परिमाण क्या है?",
+        "options": [
+          "3 मी/से",
+          "11 मी/से",
+          "5 मी/से",
+          "8 मी/से"
+        ],
+        "optionRationales": [
+          "3 में केवल दूसरे भाग की दूरी ली गई है।",
+          "11 कुल दूरी 330 मी से प्राप्त औसत चाल है।",
+          "विस्थापन=150 मी उत्तर; 30 सेकंड से भाग देने पर 5 मी/से।",
+          "8 में केवल पहले भाग की दूरी ली गई है।"
+        ],
+        "rationale": "A. गलत। 3 में केवल दूसरे भाग की दूरी ली गई है।\n\nB. गलत। 11 कुल दूरी 330 मी से प्राप्त औसत चाल है।\n\nC. सही। विस्थापन=150 मी उत्तर; 30 सेकंड से भाग देने पर 5 मी/से।\n\nD. गलत। 8 में केवल पहले भाग की दूरी ली गई है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-s03",
+    "section": "science",
+    "chapterId": "physics",
+    "topicId": "physics-force",
+    "objective": "Relate mass and weight on different gravitational fields",
+    "difficulty": "easy",
+    "text": "A sealed 6 kg box is carried from Earth to the Moon. What happens to its mass?",
+    "options": [
+      "It becomes 1 kg",
+      "It remains 6 kg",
+      "It increases sixfold",
+      "It becomes zero"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The lunar weight is approximately one-sixth of the terrestrial weight, but mass does not change.\n\nB. Correct. Mass measures amount of matter and stays the same.\n\nC. Incorrect. Lower gravity does not increase mass.\n\nD. Incorrect. The contents still have mass.",
+    "optionRationales": [
+      "The lunar weight is approximately one-sixth of the terrestrial weight, but mass does not change.",
+      "Mass measures amount of matter and stays the same.",
+      "Lower gravity does not increase mass.",
+      "The contents still have mass."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application; NCERT Science Class IX, 2025–26 reprint, Section 9.4.1, p.105 (PDF p.6) https://www.ncert.nic.in/textbook/pdf/iesc109.pdf#page=6; edition-specific reference, Grade 9 textbook URL may now serve a revised edition."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "6 किग्रा का बंद डिब्बा पृथ्वी से चंद्रमा पर ले जाया जाता है। उसके द्रव्यमान का क्या होगा?",
+        "options": [
+          "1 किग्रा हो जाएगा",
+          "6 किग्रा ही रहेगा",
+          "छह गुना हो जाएगा",
+          "शून्य हो जाएगा"
+        ],
+        "optionRationales": [
+          "चंद्रमा पर भार पृथ्वी के भार का लगभग छठा हिस्सा होता है, लेकिन द्रव्यमान नहीं बदलता।",
+          "द्रव्यमान पदार्थ की मात्रा का माप है और समान रहता है।",
+          "कम गुरुत्व से द्रव्यमान नहीं बढ़ता।",
+          "डिब्बे की सामग्री का द्रव्यमान बना रहता है।"
+        ],
+        "rationale": "A. गलत। चंद्रमा पर भार पृथ्वी के भार का लगभग छठा हिस्सा होता है, लेकिन द्रव्यमान नहीं बदलता।\n\nB. सही। द्रव्यमान पदार्थ की मात्रा का माप है और समान रहता है।\n\nC. गलत। कम गुरुत्व से द्रव्यमान नहीं बढ़ता।\n\nD. गलत। डिब्बे की सामग्री का द्रव्यमान बना रहता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-s04",
+    "section": "science",
+    "chapterId": "physics",
+    "topicId": "physics-energy",
+    "objective": "Compare energy after two losses of mechanical potential energy",
+    "difficulty": "difficult",
+    "text": "A 2 kg object starts from rest at a height of 10 m. At a height of 4 m, 20 J of mechanical energy has been dissipated by friction. Take g=10 m/s². What is its kinetic energy there?",
+    "options": [
+      "100 J",
+      "80 J",
+      "180 J",
+      "120 J"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Initial potential=200 J, remaining potential=80 J and friction loss=20 J. Kinetic=200−80−20=100 J.\n\nB. Incorrect. 80 J is remaining potential energy.\n\nC. Incorrect. 180 J ignores remaining potential energy.\n\nD. Incorrect. 120 J ignores friction.",
+    "optionRationales": [
+      "Initial potential=200 J, remaining potential=80 J and friction loss=20 J. Kinetic=200−80−20=100 J.",
+      "80 J is remaining potential energy.",
+      "180 J ignores remaining potential energy.",
+      "120 J ignores friction."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application; NCERT Class IX Exemplar answers Chapter 11 (mechanical energy) https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/science/ieep1an.pdf#page=45; NCERT Class XI work/energy p77, p87 corroboration https://ncert.nic.in/textbook/pdf/keph105.pdf#page=7 and https://ncert.nic.in/textbook/pdf/keph105.pdf#page=17 (formula, energy accounting)."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "2 किग्रा की वस्तु 10 मी ऊँचाई पर विराम से चलना शुरू करती है। 4 मी ऊँचाई तक पहुँचते-पहुँचते घर्षण से 20 J यांत्रिक ऊर्जा ऊष्मा में बदल गई है। g=10 मी/से² लें। वहाँ गतिज ऊर्जा कितनी है?",
+        "options": [
+          "100 J",
+          "80 J",
+          "180 J",
+          "120 J"
+        ],
+        "optionRationales": [
+          "प्रारंभिक स्थितिज ऊर्जा=200 J, शेष स्थितिज=80 J, घर्षण हानि=20 J। गतिज=200−80−20=100 J।",
+          "80 J शेष स्थितिज ऊर्जा है।",
+          "180 J में शेष स्थितिज ऊर्जा नहीं घटाई गई।",
+          "120 J में घर्षण की हानि नहीं घटाई गई।"
+        ],
+        "rationale": "A. सही। प्रारंभिक स्थितिज ऊर्जा=200 J, शेष स्थितिज=80 J, घर्षण हानि=20 J। गतिज=200−80−20=100 J।\n\nB. गलत। 80 J शेष स्थितिज ऊर्जा है।\n\nC. गलत। 180 J में शेष स्थितिज ऊर्जा नहीं घटाई गई।\n\nD. गलत। 120 J में घर्षण की हानि नहीं घटाई गई।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-s05",
+    "section": "science",
+    "chapterId": "physics",
+    "topicId": "physics-sound",
+    "objective": "Explain effect of sound absorption on audibility of speech",
+    "difficulty": "easy",
+    "text": "Two identical halls differ only in wall covering: one has thick porous fabric, the other bare polished stone. Which hall is likely to have less persistence of speech after the speaker stops?",
+    "options": [
+      "The polished-stone hall",
+      "Both necessarily equal",
+      "The fabric-covered hall",
+      "Neither because sound cannot reflect"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Hard polished stone reflects more sound.\n\nB. Incorrect. Different absorption makes persistence different.\n\nC. Correct. Porous fabric absorbs sound, reducing repeated reflections and reverberation.\n\nD. Incorrect. Sound can reflect from surfaces.",
+    "optionRationales": [
+      "Hard polished stone reflects more sound.",
+      "Different absorption makes persistence different.",
+      "Porous fabric absorbs sound, reducing repeated reflections and reverberation.",
+      "Sound can reflect from surfaces."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application; NCERT Class IX Sound, section 10.7.2 reverberation: https://www.ncert.nic.in/textbook/pdf/iesc110.pdf#page=18."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "दो समान सभागारों में केवल दीवार का आवरण अलग है: एक में मोटा छिद्रयुक्त कपड़ा है, दूसरे में चिकना खुला पत्थर। वक्ता के रुकने के बाद किसमें आवाज कम समय तक गूँजती रहेगी?",
+        "options": [
+          "चिकने पत्थर वाला सभागार",
+          "दोनों में अनिवार्य रूप से समान",
+          "कपड़े से ढका सभागार",
+          "किसी में नहीं, क्योंकि ध्वनि परावर्तित नहीं होती"
+        ],
+        "optionRationales": [
+          "कठोर चिकना पत्थर अधिक ध्वनि परावर्तित करता है।",
+          "अलग अवशोषण के कारण ध्वनि के बने रहने का समय अलग है।",
+          "छिद्रयुक्त कपड़ा ध्वनि अवशोषित करता है और बार-बार परावर्तन तथा अनुरणन घटाता है।",
+          "ध्वनि सतहों से परावर्तित हो सकती है।"
+        ],
+        "rationale": "A. गलत। कठोर चिकना पत्थर अधिक ध्वनि परावर्तित करता है।\n\nB. गलत। अलग अवशोषण के कारण ध्वनि के बने रहने का समय अलग है।\n\nC. सही। छिद्रयुक्त कपड़ा ध्वनि अवशोषित करता है और बार-बार परावर्तन तथा अनुरणन घटाता है।\n\nD. गलत। ध्वनि सतहों से परावर्तित हो सकती है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-s06",
+    "section": "science",
+    "chapterId": "physics",
+    "topicId": "physics-light",
+    "objective": "Predict colour pattern from white light through glass prism",
+    "difficulty": "easy",
+    "text": "Which visible colour bends least when white light passes through an ordinary glass prism?",
+    "options": [
+      "Red",
+      "Blue",
+      "Green",
+      "Violet"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Red generally has the smallest refractive index in glass among these visible colours.\n\nB. Incorrect. Blue bends more than red.\n\nC. Incorrect. Green also bends more than red.\n\nD. Incorrect. Violet is deviated more strongly.",
+    "optionRationales": [
+      "Red generally has the smallest refractive index in glass among these visible colours.",
+      "Blue bends more than red.",
+      "Green also bends more than red.",
+      "Violet is deviated more strongly."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application; NCERT Class X Science, The Human Eye and the Colourful World, §10.4 dispersion, p.7 of the chapter PDF, NCERT textbook mirror https://ncert.waala.in/uploads/ncert-class-10/science/chapter-10-the-human-eye-and-the-colourful-world-1764840683.pdf#page=7."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "सफेद प्रकाश साधारण काँच के प्रिज्म से गुजरे तो कौन-सा दृश्य रंग सबसे कम विचलित होता है?",
+        "options": [
+          "लाल",
+          "नीला",
+          "हरा",
+          "बैंगनी"
+        ],
+        "optionRationales": [
+          "इन दृश्य रंगों में काँच में लाल का अपवर्तनांक सामान्यतः सबसे कम है।",
+          "नीला लाल से अधिक विचलित होता है।",
+          "हरा भी लाल से अधिक विचलित होता है।",
+          "बैंगनी का विचलन अधिक होता है।"
+        ],
+        "rationale": "A. सही। इन दृश्य रंगों में काँच में लाल का अपवर्तनांक सामान्यतः सबसे कम है।\n\nB. गलत। नीला लाल से अधिक विचलित होता है।\n\nC. गलत। हरा भी लाल से अधिक विचलित होता है।\n\nD. गलत। बैंगनी का विचलन अधिक होता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-s07",
+    "section": "science",
+    "chapterId": "physics",
+    "topicId": "physics-electricity",
+    "objective": "Calculate heat in a selected series resistor using total circuit resistance and duration",
+    "difficulty": "difficult",
+    "text": "A 4 Ω resistor and a 6 Ω resistor are connected in series across an ideal 20 V supply for 15 s. How much heat is produced in the 6 Ω resistor?",
+    "options": [
+      "600 J",
+      "360 J",
+      "240 J",
+      "900 J"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 600 J is heat in both resistors combined.\n\nB. Correct. Series resistance=10 Ω and current=2 A. Heat in 6 Ω is I²Rt=4×6×15=360 J.\n\nC. Incorrect. 240 J is heat in 4 Ω.\n\nD. Incorrect. 900 J would require a different resistance or current.",
+    "optionRationales": [
+      "600 J is heat in both resistors combined.",
+      "Series resistance=10 Ω and current=2 A. Heat in 6 Ω is I²Rt=4×6×15=360 J.",
+      "240 J is heat in 4 Ω.",
+      "900 J would require a different resistance or current."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application; NCERT Class X Electricity, series resistance and Joule heating https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=15 and https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=19."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "4 Ω और 6 Ω के प्रतिरोधक 20 V की आदर्श आपूर्ति से श्रेणीक्रम में 15 सेकंड तक जुड़े हैं। 6 Ω प्रतिरोधक में कितनी ऊष्मा उत्पन्न हुई?",
+        "options": [
+          "600 J",
+          "360 J",
+          "240 J",
+          "900 J"
+        ],
+        "optionRationales": [
+          "600 J दोनों प्रतिरोधकों की कुल ऊष्मा है।",
+          "श्रेणी प्रतिरोध=10 Ω और धारा=2 A। 6 Ω में ऊष्मा=I²Rt=4×6×15=360 J।",
+          "240 J, 4 Ω में उत्पन्न ऊष्मा है।",
+          "900 J के लिए अलग प्रतिरोध या धारा चाहिए।"
+        ],
+        "rationale": "A. गलत। 600 J दोनों प्रतिरोधकों की कुल ऊष्मा है।\n\nB. सही। श्रेणी प्रतिरोध=10 Ω और धारा=2 A। 6 Ω में ऊष्मा=I²Rt=4×6×15=360 J।\n\nC. गलत। 240 J, 4 Ω में उत्पन्न ऊष्मा है।\n\nD. गलत। 900 J के लिए अलग प्रतिरोध या धारा चाहिए।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-s08",
+    "section": "science",
+    "chapterId": "physics",
+    "topicId": "physics-electricity",
+    "objective": "Describe voltmeter connection and measuring variable",
+    "difficulty": "easy",
+    "text": "A student wants to measure the potential difference across just one resistor in a circuit. How should the voltmeter be connected?",
+    "options": [
+      "In place of the battery",
+      "Across an unrelated switch",
+      "Across the two ends of that resistor",
+      "In series with the resistor"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Replacing the source removes the normal supply.\n\nB. Incorrect. An unrelated switch does not measure the resistor voltage.\n\nC. Correct. Potential difference between two points is measured in parallel across them.\n\nD. Incorrect. A series connection is used for current with an ammeter.",
+    "optionRationales": [
+      "Replacing the source removes the normal supply.",
+      "An unrelated switch does not measure the resistor voltage.",
+      "Potential difference between two points is measured in parallel across them.",
+      "A series connection is used for current with an ammeter."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application; NCERT Class X Electricity, voltmeter connection https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=15."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "एक छात्र परिपथ में केवल एक प्रतिरोधक के सिरों के बीच विभवांतर मापना चाहता है। वोल्टमीटर कैसे जोड़ा जाए?",
+        "options": [
+          "बैटरी की जगह",
+          "असंबंधित स्विच के सिरों पर",
+          "उस प्रतिरोधक के दोनों सिरों पर",
+          "प्रतिरोधक के साथ श्रेणीक्रम में"
+        ],
+        "optionRationales": [
+          "स्रोत हटाने से सामान्य आपूर्ति हट जाएगी।",
+          "असंबंधित स्विच से प्रतिरोधक का विभवांतर नहीं मपेगा।",
+          "दो बिंदुओं के बीच विभवांतर उनके समानांतर जोड़कर मापा जाता है।",
+          "धारा मापने वाला अमीटर श्रेणीक्रम में जोड़ा जाता है।"
+        ],
+        "rationale": "A. गलत। स्रोत हटाने से सामान्य आपूर्ति हट जाएगी।\n\nB. गलत। असंबंधित स्विच से प्रतिरोधक का विभवांतर नहीं मपेगा।\n\nC. सही। दो बिंदुओं के बीच विभवांतर उनके समानांतर जोड़कर मापा जाता है।\n\nD. गलत। धारा मापने वाला अमीटर श्रेणीक्रम में जोड़ा जाता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-s09",
+    "section": "science",
+    "chapterId": "physics",
+    "topicId": "physics-magnetism",
+    "objective": "Recognise electromagnet core behaviour",
+    "difficulty": "easy",
+    "text": "Why is soft iron suitable as the core of a temporary electromagnet?",
+    "options": [
+      "It retains permanent magnetism strongly",
+      "It generates electric charge by itself",
+      "It gains and loses magnetism readily",
+      "It cannot be magnetised"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. High permanent retention is undesirable for switching.\n\nB. Incorrect. The magnetic field is produced by current, not spontaneous charge generation.\n\nC. Correct. Soft iron is easily magnetised and demagnetised, useful when the current switches.\n\nD. Incorrect. Soft iron can be magnetised.",
+    "optionRationales": [
+      "High permanent retention is undesirable for switching.",
+      "The magnetic field is produced by current, not spontaneous charge generation.",
+      "Soft iron is easily magnetised and demagnetised, useful when the current switches.",
+      "Soft iron can be magnetised."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application; NCERT Class X Laboratory Manual Science, electromagnet with soft iron core https://www.ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classX/science/jelm105.pdf#page=28; NCERT senior secondary magnetism reference https://www.ncert.nic.in/textbook/pdf/leph105.pdf#page=14 corroboration."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "अस्थायी विद्युतचुंबक के क्रोड के लिए नरम लोहा क्यों उपयुक्त है?",
+        "options": [
+          "यह स्थायी चुंबकत्व मजबूती से बनाए रखता है",
+          "यह स्वयं विद्युत आवेश बनाता है",
+          "यह आसानी से चुंबकित और विचुंबकित हो जाता है",
+          "इसे चुंबकित नहीं किया जा सकता"
+        ],
+        "optionRationales": [
+          "स्विचिंग में लंबे समय तक चुंबकत्व बनाए रखना अवांछनीय है।",
+          "चुंबकीय क्षेत्र धारा से बनता है, स्वतः आवेश बनने से नहीं।",
+          "नरम लोहा आसानी से चुंबकित और विचुंबकित होता है, इसलिए धारा चालू-बंद करने में उपयोगी है।",
+          "नरम लोहे को चुंबकित किया जा सकता है।"
+        ],
+        "rationale": "A. गलत। स्विचिंग में लंबे समय तक चुंबकत्व बनाए रखना अवांछनीय है।\n\nB. गलत। चुंबकीय क्षेत्र धारा से बनता है, स्वतः आवेश बनने से नहीं।\n\nC. सही। नरम लोहा आसानी से चुंबकित और विचुंबकित होता है, इसलिए धारा चालू-बंद करने में उपयोगी है।\n\nD. गलत। नरम लोहे को चुंबकित किया जा सकता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-s10",
+    "section": "science",
+    "chapterId": "chemistry",
+    "topicId": "chemistry-reactions",
+    "objective": "Distinguish conservation of mass in sealed reaction",
+    "difficulty": "medium",
+    "text": "A sealed flask contains 12 g of reacting substances. A gas forms but none escapes. What is the total mass of the flask contents after complete reaction?",
+    "options": [
+      "12 g",
+      "Zero",
+      "Less than 12 g",
+      "More than 12 g"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Atoms rearrange in a chemical reaction; no matter leaves the closed flask, so mass stays 12 g.\n\nB. Incorrect. Gas has mass, so forming gas does not remove matter.\n\nC. Incorrect. A lower reading would require material to leave.\n\nD. Incorrect. A higher reading would require additional matter.",
+    "optionRationales": [
+      "Atoms rearrange in a chemical reaction; no matter leaves the closed flask, so mass stays 12 g.",
+      "Gas has mass, so forming gas does not remove matter.",
+      "A lower reading would require material to leave.",
+      "A higher reading would require additional matter."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application; NCERT Manual of Science Kit Classes IX–X, section 9.3.1 activity on mass conservation in a sealed flask, https://www.ncert.nic.in/pdf/school-kit/Manual_Sci_KitClass%20IX%20%26%20X.pdf#page=53."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "एक बंद फ्लास्क में 12 ग्राम अभिकारक हैं। गैस बनती है पर बाहर नहीं निकलती। पूरी अभिक्रिया के बाद अंदर की सामग्री का कुल द्रव्यमान कितना है?",
+        "options": [
+          "12 ग्राम",
+          "शून्य",
+          "12 ग्राम से कम",
+          "12 ग्राम से अधिक"
+        ],
+        "optionRationales": [
+          "रासायनिक अभिक्रिया में परमाणुओं का पुनर्विन्यास होता है; बंद पात्र से पदार्थ नहीं निकलता, इसलिए द्रव्यमान 12 ग्राम रहता है।",
+          "गैस का भी द्रव्यमान है।",
+          "कम द्रव्यमान के लिए पदार्थ बाहर जाना चाहिए।",
+          "अधिक द्रव्यमान के लिए अतिरिक्त पदार्थ चाहिए।"
+        ],
+        "rationale": "A. सही। रासायनिक अभिक्रिया में परमाणुओं का पुनर्विन्यास होता है; बंद पात्र से पदार्थ नहीं निकलता, इसलिए द्रव्यमान 12 ग्राम रहता है।\n\nB. गलत। गैस का भी द्रव्यमान है।\n\nC. गलत। कम द्रव्यमान के लिए पदार्थ बाहर जाना चाहिए।\n\nD. गलत। अधिक द्रव्यमान के लिए अतिरिक्त पदार्थ चाहिए।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-s11",
+    "section": "science",
+    "chapterId": "chemistry",
+    "topicId": "chemistry-acids-bases",
+    "objective": "Interpret hydration formula as a fixed water-to-salt formula-unit ratio",
+    "difficulty": "medium",
+    "text": "A sample contains 3 formula units of crystalline CuSO₄·5H₂O. How many water molecules of crystallisation are associated with those formula units?",
+    "options": [
+      "15",
+      "5",
+      "8",
+      "3"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Each formula unit contains 5 water molecules; 3×5=15.\n\nB. Incorrect. 5 is the amount for one formula unit.\n\nC. Incorrect. 8 adds 3 and 5 rather than multiplying.\n\nD. Incorrect. 3 counts sulfate formula units only.",
+    "optionRationales": [
+      "Each formula unit contains 5 water molecules; 3×5=15.",
+      "5 is the amount for one formula unit.",
+      "8 adds 3 and 5 rather than multiplying.",
+      "3 counts sulfate formula units only."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application; NCERT Class X Acids Bases and Salts, water of crystallisation: https://www.ncert.nic.in/textbook/pdf/jesc102.pdf#page=16."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "एक नमूने में क्रिस्टलीय CuSO₄·5H₂O की 3 सूत्र इकाइयाँ हैं। उन सूत्र इकाइयों के साथ क्रिस्टलीकरण जल के कितने अणु जुड़े हैं?",
+        "options": [
+          "15",
+          "5",
+          "8",
+          "3"
+        ],
+        "optionRationales": [
+          "हर सूत्र इकाई में जल के 5 अणु हैं; 3×5=15।",
+          "5 केवल एक सूत्र इकाई के लिए है।",
+          "8 में 3 और 5 का गुणन के बजाय योग किया गया है।",
+          "3 केवल सल्फेट की सूत्र इकाइयाँ गिनता है।"
+        ],
+        "rationale": "A. सही। हर सूत्र इकाई में जल के 5 अणु हैं; 3×5=15।\n\nB. गलत। 5 केवल एक सूत्र इकाई के लिए है।\n\nC. गलत। 8 में 3 और 5 का गुणन के बजाय योग किया गया है।\n\nD. गलत। 3 केवल सल्फेट की सूत्र इकाइयाँ गिनता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-s12",
+    "section": "science",
+    "chapterId": "chemistry",
+    "topicId": "chemistry-metals",
+    "objective": "Relate metal activity to displacement with copper",
+    "difficulty": "easy",
+    "text": "Why cannot a clean copper strip displace zinc from an aqueous zinc sulphate solution under normal conditions?",
+    "options": [
+      "Sulphate is always insoluble",
+      "Zinc is a non-metal",
+      "Copper is more reactive than zinc",
+      "Copper is less reactive than zinc"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Many sulphates, including zinc sulphate, are soluble.\n\nB. Incorrect. Zinc is a metal.\n\nC. Incorrect. The reactivity order is reversed in this statement.\n\nD. Correct. A less reactive metal cannot displace a more reactive metal from its salt.",
+    "optionRationales": [
+      "Many sulphates, including zinc sulphate, are soluble.",
+      "Zinc is a metal.",
+      "The reactivity order is reversed in this statement.",
+      "A less reactive metal cannot displace a more reactive metal from its salt."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application; NCERT PARAKH Class X sample science questions, activity series concept https://ncert.nic.in/parakh/samplequestions/pdf/jscience103.pdf#page=1."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "सामान्य परिस्थितियों में ताँबे की साफ पट्टी जलीय जिंक सल्फेट विलयन से जिंक को क्यों नहीं विस्थापित कर सकती?",
+        "options": [
+          "सल्फेट हमेशा अघुलनशील है",
+          "जिंक अधातु है",
+          "ताँबा जिंक से अधिक क्रियाशील है",
+          "ताँबा जिंक से कम क्रियाशील है"
+        ],
+        "optionRationales": [
+          "जिंक सल्फेट सहित कई सल्फेट घुलनशील हैं।",
+          "जिंक धातु है।",
+          "यह कथन क्रियाशीलता क्रम उलट देता है।",
+          "कम क्रियाशील धातु अधिक क्रियाशील धातु को उसके लवण से विस्थापित नहीं कर सकती।"
+        ],
+        "rationale": "A. गलत। जिंक सल्फेट सहित कई सल्फेट घुलनशील हैं।\n\nB. गलत। जिंक धातु है।\n\nC. गलत। यह कथन क्रियाशीलता क्रम उलट देता है।\n\nD. सही। कम क्रियाशील धातु अधिक क्रियाशील धातु को उसके लवण से विस्थापित नहीं कर सकती।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-s13",
+    "section": "science",
+    "chapterId": "chemistry",
+    "topicId": "chemistry-carbon",
+    "objective": "Identify sodium ethoxide as the non-gaseous product of ethanol reacting with sodium",
+    "difficulty": "easy",
+    "text": "In the equation 2C₂H₅OH + 2Na → 2X + H₂, which formula correctly represents X?",
+    "options": [
+      "C₂H₅ONa",
+      "CH₃COONa",
+      "Na₂CO₃",
+      "NaOH"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Sodium replaces the hydrogen of the hydroxyl group. X is sodium ethoxide, C₂H₅ONa; the equation balances.\n\nB. Incorrect. Sodium acetate has the carboxylate group; it is not the product of this reaction of ethanol.\n\nC. Incorrect. Sodium carbonate is not produced by sodium replacing the hydroxyl hydrogen of ethanol.\n\nD. Incorrect. Sodium hydroxide would be the product of sodium reacting with water, not ethanol.",
+    "optionRationales": [
+      "Sodium replaces the hydrogen of the hydroxyl group. X is sodium ethoxide, C₂H₅ONa; the equation balances.",
+      "Sodium acetate has the carboxylate group; it is not the product of this reaction of ethanol.",
+      "Sodium carbonate is not produced by sodium replacing the hydroxyl hydrogen of ethanol.",
+      "Sodium hydroxide would be the product of sodium reacting with water, not ethanol."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original equation-completion concept. Directorate of Education Delhi, Class X Science 2026–27, p64 (PDF p86), chemical reactions of ethanol: https://edustud.nic.in/edu/SupportMaterial202627/10/Class10_2026_2027_Science_English_Medium_Batch%20Compress.pdf#page=86. NCERT Class X exemplar Ch 4 p35 corroborates reaction https://ncert.nic.in/pdf/publication/exemplarproblem/classX/science/jeep104.pdf#page=8."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "समीकरण 2C₂H₅OH + 2Na → 2X + H₂ में X का सही सूत्र कौन-सा है?",
+        "options": [
+          "C₂H₅ONa",
+          "CH₃COONa",
+          "Na₂CO₃",
+          "NaOH"
+        ],
+        "optionRationales": [
+          "सोडियम हाइड्रॉक्सिल समूह के हाइड्रोजन का स्थान लेता है। X सोडियम एथॉक्साइड, C₂H₅ONa है; समीकरण संतुलित है।",
+          "सोडियम एसीटेट में कार्बोक्सिलेट समूह है; यह एथेनॉल की इस अभिक्रिया का उत्पाद नहीं है।",
+          "एथेनॉल के हाइड्रॉक्सिल हाइड्रोजन को सोडियम से बदलने पर सोडियम कार्बोनेट नहीं बनता।",
+          "सोडियम की जल के साथ अभिक्रिया में सोडियम हाइड्रॉक्साइड बनता है, एथेनॉल के साथ नहीं।"
+        ],
+        "rationale": "A. सही। सोडियम हाइड्रॉक्सिल समूह के हाइड्रोजन का स्थान लेता है। X सोडियम एथॉक्साइड, C₂H₅ONa है; समीकरण संतुलित है।\n\nB. गलत। सोडियम एसीटेट में कार्बोक्सिलेट समूह है; यह एथेनॉल की इस अभिक्रिया का उत्पाद नहीं है।\n\nC. गलत। एथेनॉल के हाइड्रॉक्सिल हाइड्रोजन को सोडियम से बदलने पर सोडियम कार्बोनेट नहीं बनता।\n\nD. गलत। सोडियम की जल के साथ अभिक्रिया में सोडियम हाइड्रॉक्साइड बनता है, एथेनॉल के साथ नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-s14",
+    "section": "science",
+    "chapterId": "chemistry",
+    "topicId": "chemistry-atomic-structure",
+    "objective": "Infer charge from relative electron and proton counts",
+    "difficulty": "medium",
+    "text": "A particle has 13 protons and 10 electrons. What is its net charge in units of elementary charge?",
+    "options": [
+      "0",
+      "−3",
+      "+13",
+      "+3"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Equal electron and proton counts would give zero.\n\nB. Incorrect. −3 would require three excess electrons.\n\nC. Incorrect. +13 ignores electrons.\n\nD. Correct. Protons contribute +13 and electrons −10, giving +3.",
+    "optionRationales": [
+      "Equal electron and proton counts would give zero.",
+      "−3 would require three excess electrons.",
+      "+13 ignores electrons.",
+      "Protons contribute +13 and electrons −10, giving +3."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application; NCERT Class IX Journey Inside the Atom, Table 8.1 relative charges, https://ncert.nic.in/textbook/pdf/iesc108.pdf#page=8."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "एक कण में 13 प्रोटॉन और 10 इलेक्ट्रॉन हैं। मूल आवेश की इकाइयों में उसका कुल आवेश क्या है?",
+        "options": [
+          "0",
+          "−3",
+          "+13",
+          "+3"
+        ],
+        "optionRationales": [
+          "प्रोटॉन और इलेक्ट्रॉन समान हों तो शून्य होगा।",
+          "−3 के लिए तीन अतिरिक्त इलेक्ट्रॉन चाहिए।",
+          "+13 में इलेक्ट्रॉन नहीं गिने गए।",
+          "प्रोटॉन +13 और इलेक्ट्रॉन −10 देते हैं, कुल +3।"
+        ],
+        "rationale": "A. गलत। प्रोटॉन और इलेक्ट्रॉन समान हों तो शून्य होगा।\n\nB. गलत। −3 के लिए तीन अतिरिक्त इलेक्ट्रॉन चाहिए।\n\nC. गलत। +13 में इलेक्ट्रॉन नहीं गिने गए।\n\nD. सही। प्रोटॉन +13 और इलेक्ट्रॉन −10 देते हैं, कुल +3।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-s15",
+    "section": "science",
+    "chapterId": "chemistry",
+    "topicId": "chemistry-separation",
+    "objective": "Reason from unequal travel distances in paper chromatography",
+    "difficulty": "medium",
+    "text": "Two dyes in a soluble ink move different distances on a chromatography strip under the same conditions. What permits the dyes to separate?",
+    "options": [
+      "Different initial volumes alone",
+      "Different rates of movement on the paper",
+      "Formation of new elements",
+      "Conversion of both dyes into gas"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Initial volumes alone do not explain separation.\n\nB. Correct. Different affinities for the solvent and paper cause different movement rates.\n\nC. Incorrect. Chromatography is a physical separation, not creation of elements.\n\nD. Incorrect. The dyes move with the solvent on paper, not as gases.",
+    "optionRationales": [
+      "Initial volumes alone do not explain separation.",
+      "Different affinities for the solvent and paper cause different movement rates.",
+      "Chromatography is a physical separation, not creation of elements.",
+      "The dyes move with the solvent on paper, not as gases."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application; NCERT Grade IX Exploring Mixtures and their Separation, chromatography: https://ncert.nic.in/textbook/pdf/iesc105.pdf#page=18."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "समान परिस्थितियों में घुलनशील स्याही के दो रंजक वर्णलेखन पट्टी पर अलग-अलग दूरियाँ तय करते हैं। रंजक अलग क्यों हो पाते हैं?",
+        "options": [
+          "केवल आरंभिक आयतन अलग होना",
+          "कागज पर गति की अलग-अलग दरें",
+          "नए तत्वों का बनना",
+          "दोनों रंजकों का गैस में बदलना"
+        ],
+        "optionRationales": [
+          "केवल आरंभिक आयतन से पृथक्करण नहीं समझाया जा सकता।",
+          "विलायक और कागज के प्रति अलग आकर्षण के कारण गति की दरें अलग होती हैं।",
+          "वर्णलेखन भौतिक पृथक्करण है, नए तत्व नहीं बनते।",
+          "रंजक कागज पर विलायक के साथ चलते हैं, गैस बनकर नहीं।"
+        ],
+        "rationale": "A. गलत। केवल आरंभिक आयतन से पृथक्करण नहीं समझाया जा सकता।\n\nB. सही। विलायक और कागज के प्रति अलग आकर्षण के कारण गति की दरें अलग होती हैं।\n\nC. गलत। वर्णलेखन भौतिक पृथक्करण है, नए तत्व नहीं बनते।\n\nD. गलत। रंजक कागज पर विलायक के साथ चलते हैं, गैस बनकर नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-s16",
+    "section": "science",
+    "chapterId": "chemistry",
+    "topicId": "chemistry-materials",
+    "objective": "Distinguish physical change in melting",
+    "difficulty": "easy",
+    "text": "When a piece of pure wax melts without burning, which statement is correct?",
+    "options": [
+      "Wax loses all its mass",
+      "The atoms become new elements",
+      "No new chemical substance is necessarily formed",
+      "Wax changes into carbon dioxide only"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The melted wax still has mass.\n\nB. Incorrect. Melting does not alter atomic nuclei.\n\nC. Correct. Melting is a change of physical state, not a chemical reaction.\n\nD. Incorrect. Carbon dioxide would be a combustion product.",
+    "optionRationales": [
+      "The melted wax still has mass.",
+      "Melting does not alter atomic nuclei.",
+      "Melting is a change of physical state, not a chemical reaction.",
+      "Carbon dioxide would be a combustion product."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application; NCERT Class VII science physical and chemical changes https://ncert.nic.in/textbook/pdf/gesc105.pdf#page=8."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "शुद्ध मोम का टुकड़ा बिना जले पिघलता है। कौन-सा कथन सही है?",
+        "options": [
+          "मोम का पूरा द्रव्यमान समाप्त होता है",
+          "परमाणु नए तत्वों में बदल जाते हैं",
+          "नया रासायनिक पदार्थ बनना आवश्यक नहीं है",
+          "मोम केवल कार्बन डाइऑक्साइड बन जाता है"
+        ],
+        "optionRationales": [
+          "पिघले मोम का भी द्रव्यमान है।",
+          "पिघलने में परमाणु नाभिक नहीं बदलते।",
+          "पिघलना भौतिक अवस्था का बदलाव है, रासायनिक अभिक्रिया नहीं।",
+          "कार्बन डाइऑक्साइड दहन का उत्पाद हो सकता है।"
+        ],
+        "rationale": "A. गलत। पिघले मोम का भी द्रव्यमान है।\n\nB. गलत। पिघलने में परमाणु नाभिक नहीं बदलते।\n\nC. सही। पिघलना भौतिक अवस्था का बदलाव है, रासायनिक अभिक्रिया नहीं।\n\nD. गलत। कार्बन डाइऑक्साइड दहन का उत्पाद हो सकता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-s17",
+    "section": "science",
+    "chapterId": "biology",
+    "topicId": "biology-plants",
+    "objective": "Interpret purpose of recording chlorophyll-bearing areas before starch assay",
+    "difficulty": "medium",
+    "text": "In a variegated-leaf photosynthesis experiment, a student marks the green and pale regions before removing the leaf's pigments. Why is that record important?",
+    "options": [
+      "It allows the later starch-test colour to be compared with the original chlorophyll distribution.",
+      "It adds extra starch to the green regions.",
+      "It prevents oxygen from entering the leaf.",
+      "It changes the chlorophyll into iodine."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The initial tracing lets the investigator compare where starch appears with where chlorophyll was present before decolourisation.\n\nB. Incorrect. Marking does not provide starch.\n\nC. Incorrect. Recording regions does not block oxygen.\n\nD. Incorrect. Chlorophyll is not transformed into iodine.",
+    "optionRationales": [
+      "The initial tracing lets the investigator compare where starch appears with where chlorophyll was present before decolourisation.",
+      "Marking does not provide starch.",
+      "Recording regions does not block oxygen.",
+      "Chlorophyll is not transformed into iodine."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application; NCERT Class X Life Processes, Activity 5.1 and Fig. 5.2, https://ncert.nic.in/textbook/pdf/jesc105.pdf#page=4."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "चित्तीदार पत्ती के प्रकाश संश्लेषण प्रयोग में विद्यार्थी पत्ती के वर्णक हटाने से पहले हरे और फीके भागों का चिह्नांकन करता है। यह अभिलेख क्यों महत्वपूर्ण है?",
+        "options": [
+          "इससे बाद के स्टार्च परीक्षण का रंग मूल क्लोरोफिल वितरण से तुलना किया जा सकता है।",
+          "इससे हरे भागों में अतिरिक्त स्टार्च जुड़ता है।",
+          "इससे ऑक्सीजन पत्ती में प्रवेश नहीं करती।",
+          "इससे क्लोरोफिल आयोडीन में बदल जाता है।"
+        ],
+        "optionRationales": [
+          "पहले का चिह्नांकन रंग हटाने से पहले क्लोरोफिल कहाँ था और बाद में स्टार्च कहाँ मिला, इसकी तुलना संभव बनाता है।",
+          "चिह्नांकन से स्टार्च नहीं मिलता।",
+          "भागों का अभिलेखन ऑक्सीजन को नहीं रोकता।",
+          "क्लोरोफिल आयोडीन में नहीं बदलता।"
+        ],
+        "rationale": "A. सही। पहले का चिह्नांकन रंग हटाने से पहले क्लोरोफिल कहाँ था और बाद में स्टार्च कहाँ मिला, इसकी तुलना संभव बनाता है।\n\nB. गलत। चिह्नांकन से स्टार्च नहीं मिलता।\n\nC. गलत। भागों का अभिलेखन ऑक्सीजन को नहीं रोकता।\n\nD. गलत। क्लोरोफिल आयोडीन में नहीं बदलता।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-s18",
+    "section": "science",
+    "chapterId": "biology",
+    "topicId": "biology-plants",
+    "objective": "Explain active ion uptake as precursor to water influx into roots",
+    "difficulty": "medium",
+    "text": "Root cells of a plant actively take up dissolved mineral ions from the soil. Which immediate change helps water enter the root from the soil?",
+    "options": [
+      "The roots stop containing dissolved substances.",
+      "Water molecules become mineral ions.",
+      "A difference in dissolved-ion concentration develops between root and soil.",
+      "The soil transforms into starch."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Ions are being accumulated, not eliminated.\n\nB. Incorrect. Water is not converted into mineral ions.\n\nC. Correct. Ion uptake changes the solute concentration and promotes water movement into the root.\n\nD. Incorrect. Starch formation does not explain water entry.",
+    "optionRationales": [
+      "Ions are being accumulated, not eliminated.",
+      "Water is not converted into mineral ions.",
+      "Ion uptake changes the solute concentration and promotes water movement into the root.",
+      "Starch formation does not explain water entry."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application; NCERT Class X Life Processes, transport of water, pp.94–95, https://ncert.nic.in/textbook/pdf/jesc105.pdf#page=16 and https://ncert.nic.in/textbook/pdf/jesc105.pdf#page=17."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "पौधे की जड़ कोशिकाएँ मिट्टी से घुले खनिज आयन सक्रिय रूप से ग्रहण करती हैं। किस तत्काल परिवर्तन से मिट्टी से जल जड़ में आने में सहायता मिलती है?",
+        "options": [
+          "जड़ों में घुले पदार्थ समाप्त हो जाते हैं।",
+          "जल के अणु खनिज आयन बन जाते हैं।",
+          "जड़ और मिट्टी के बीच घुले आयनों की सांद्रता का अंतर बनता है।",
+          "मिट्टी स्टार्च में बदल जाती है।"
+        ],
+        "optionRationales": [
+          "आयन जमा होते हैं, समाप्त नहीं।",
+          "जल खनिज आयनों में नहीं बदलता।",
+          "आयन ग्रहण से विलेय की सांद्रता बदलती है और जल के जड़ में आने में सहायता मिलती है।",
+          "स्टार्च बनना जल के प्रवेश को नहीं समझाता।"
+        ],
+        "rationale": "A. गलत। आयन जमा होते हैं, समाप्त नहीं।\n\nB. गलत। जल खनिज आयनों में नहीं बदलता।\n\nC. सही। आयन ग्रहण से विलेय की सांद्रता बदलती है और जल के जड़ में आने में सहायता मिलती है।\n\nD. गलत। स्टार्च बनना जल के प्रवेश को नहीं समझाता।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-s19",
+    "section": "science",
+    "chapterId": "biology",
+    "topicId": "biology-digestion",
+    "objective": "Explain acidic conditions supporting gastric protein enzyme activity",
+    "difficulty": "medium",
+    "text": "Two otherwise identical test tubes contain a protein and active pepsin; one has an acidic medium like the stomach and the other is strongly alkaline. Which observation is most consistent with pepsin's normal gastric role?",
+    "options": [
+      "Protein breakdown is favoured in the acidic tube.",
+      "Protein breakdown is favoured in the strongly alkaline tube.",
+      "Only fat is broken down in either tube.",
+      "Pepsin itself is a carbohydrate."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Stomach acid supplies the acidic conditions in which pepsin acts on proteins.\n\nB. Incorrect. Strongly alkaline conditions do not favour gastric pepsin.\n\nC. Incorrect. Pepsin digests protein, not fat.\n\nD. Incorrect. Pepsin is a protein enzyme.",
+    "optionRationales": [
+      "Stomach acid supplies the acidic conditions in which pepsin acts on proteins.",
+      "Strongly alkaline conditions do not favour gastric pepsin.",
+      "Pepsin digests protein, not fat.",
+      "Pepsin is a protein enzyme."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application; NCERT Class X Life Processes, gastric glands and pepsin: https://ncert.nic.in/textbook/pdf/jesc105.pdf#page=7."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "दो समान परखनलियों में प्रोटीन और सक्रिय पेप्सिन हैं; एक माध्यम पेट की तरह अम्लीय और दूसरा प्रबल क्षारीय है। पेप्सिन के सामान्य जठरीय कार्य से कौन-सा अवलोकन सबसे सुसंगत है?",
+        "options": [
+          "अम्लीय परखनली में प्रोटीन का विघटन अनुकूल होगा।",
+          "प्रबल क्षारीय परखनली में प्रोटीन का विघटन अनुकूल होगा।",
+          "दोनों में केवल वसा टूटती है।",
+          "पेप्सिन स्वयं कार्बोहाइड्रेट है।"
+        ],
+        "optionRationales": [
+          "पेट का अम्ल पेप्सिन द्वारा प्रोटीन पर क्रिया के लिए अनुकूल अम्लीय माध्यम देता है।",
+          "प्रबल क्षारीय परिस्थितियाँ जठरीय पेप्सिन के लिए अनुकूल नहीं हैं।",
+          "पेप्सिन प्रोटीन पचाता है, वसा नहीं।",
+          "पेप्सिन एक प्रोटीन एंजाइम है।"
+        ],
+        "rationale": "A. सही। पेट का अम्ल पेप्सिन द्वारा प्रोटीन पर क्रिया के लिए अनुकूल अम्लीय माध्यम देता है।\n\nB. गलत। प्रबल क्षारीय परिस्थितियाँ जठरीय पेप्सिन के लिए अनुकूल नहीं हैं।\n\nC. गलत। पेप्सिन प्रोटीन पचाता है, वसा नहीं।\n\nD. गलत। पेप्सिन एक प्रोटीन एंजाइम है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-s20",
+    "section": "science",
+    "chapterId": "biology",
+    "topicId": "biology-respiration",
+    "objective": "Relate air remaining in lungs between breaths to continuous gas exchange",
+    "difficulty": "medium",
+    "text": "Why is it useful that some air remains in healthy human lungs even between successive breaths?",
+    "options": [
+      "Blood ceases to circulate during exhalation.",
+      "It permanently prevents carbon dioxide leaving.",
+      "It removes the need for respiratory muscles.",
+      "Gas exchange can continue between breaths."
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Blood continues to circulate during breathing.\n\nB. Incorrect. Carbon dioxide is released via gas exchange and exhalation.\n\nC. Incorrect. Respiratory muscles are still needed for ventilation.\n\nD. Correct. Remaining air helps maintain opportunity for oxygen uptake and carbon dioxide release throughout the breathing cycle.",
+    "optionRationales": [
+      "Blood continues to circulate during breathing.",
+      "Carbon dioxide is released via gas exchange and exhalation.",
+      "Respiratory muscles are still needed for ventilation.",
+      "Remaining air helps maintain opportunity for oxygen uptake and carbon dioxide release throughout the breathing cycle."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application; NCERT Class X Life Processes, residual air and gas exchange: https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=12."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "स्वस्थ मानव के फेफड़ों में लगातार दो श्वासों के बीच भी कुछ वायु बनी रहना क्यों उपयोगी है?",
+        "options": [
+          "उच्छ्वसन के दौरान रक्त परिसंचरण बंद हो जाता है।",
+          "यह कार्बन डाइऑक्साइड के बाहर जाने को स्थायी रूप से रोकता है।",
+          "यह श्वसन पेशियों की आवश्यकता समाप्त करता है।",
+          "श्वासों के बीच गैसों का आदान-प्रदान जारी रह सकता है।"
+        ],
+        "optionRationales": [
+          "श्वसन के दौरान रक्त परिसंचरण जारी रहता है।",
+          "कार्बन डाइऑक्साइड गैस विनिमय और उच्छ्वसन से बाहर निकलती है।",
+          "वातन के लिए श्वसन पेशियाँ अभी भी आवश्यक हैं।",
+          "शेष वायु श्वसन चक्र के दौरान ऑक्सीजन ग्रहण करने और कार्बन डाइऑक्साइड छोड़ने का अवसर बनाए रखती है।"
+        ],
+        "rationale": "A. गलत। श्वसन के दौरान रक्त परिसंचरण जारी रहता है।\n\nB. गलत। कार्बन डाइऑक्साइड गैस विनिमय और उच्छ्वसन से बाहर निकलती है।\n\nC. गलत। वातन के लिए श्वसन पेशियाँ अभी भी आवश्यक हैं।\n\nD. सही। शेष वायु श्वसन चक्र के दौरान ऑक्सीजन ग्रहण करने और कार्बन डाइऑक्साइड छोड़ने का अवसर बनाए रखती है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-s21",
+    "section": "science",
+    "chapterId": "biology",
+    "topicId": "biology-heredity",
+    "objective": "Infer all offspring phenotype for homozygous dominant and recessive cross",
+    "difficulty": "medium",
+    "text": "In peas, round seed shape R is completely dominant over wrinkled r. Plants RR and rr are crossed. What is the expected genotype of every first-generation offspring?",
+    "options": [
+      "RR",
+      "Rr",
+      "rr",
+      "Half RR and half rr"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. RR would require R from the rr parent.\n\nB. Correct. Each offspring receives R from one parent and r from the other.\n\nC. Incorrect. rr would require r from the RR parent.\n\nD. Incorrect. Neither parental homozygote can occur in this first cross.",
+    "optionRationales": [
+      "RR would require R from the rr parent.",
+      "Each offspring receives R from one parent and r from the other.",
+      "rr would require r from the RR parent.",
+      "Neither parental homozygote can occur in this first cross."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application; NCERT Class X Heredity, Mendel cross https://ncert.nic.in/textbook/pdf/jesc108.pdf#page=3."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "मटर में गोल बीज का लक्षण R, झुर्रीदार r पर पूर्ण प्रभावी है। RR और rr पौधों का संकरण किया जाता है। पहली पीढ़ी के हर पौधे का अपेक्षित जीनोटाइप क्या है?",
+        "options": [
+          "RR",
+          "Rr",
+          "rr",
+          "आधे RR और आधे rr"
+        ],
+        "optionRationales": [
+          "RR के लिए rr जनक से R चाहिए, जो संभव नहीं है।",
+          "हर संतति को एक जनक से R और दूसरे से r मिलता है।",
+          "rr के लिए RR जनक से r चाहिए, जो संभव नहीं है।",
+          "इस पहली पीढ़ी में कोई जनकीय समयुग्मजी नहीं बनता।"
+        ],
+        "rationale": "A. गलत। RR के लिए rr जनक से R चाहिए, जो संभव नहीं है।\n\nB. सही। हर संतति को एक जनक से R और दूसरे से r मिलता है।\n\nC. गलत। rr के लिए RR जनक से r चाहिए, जो संभव नहीं है।\n\nD. गलत। इस पहली पीढ़ी में कोई जनकीय समयुग्मजी नहीं बनता।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-s22",
+    "section": "science",
+    "chapterId": "biology",
+    "topicId": "biology-reproduction",
+    "objective": "Identify functional role of seed reserve in early growth before photosynthesis",
+    "difficulty": "easy",
+    "text": "In germinating Bengal gram, the two thick cotyledons shrink as the new shoot and root grow. What mainly explains this change?",
+    "options": [
+      "Cotyledons become pollen grains.",
+      "Stored food is used by the developing seedling.",
+      "They turn into flower petals.",
+      "They carry blood to the young root."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Pollen is formed in reproductive structures, not cotyledons.\n\nB. Correct. Cotyledons store food that supports early seedling development.\n\nC. Incorrect. Petals form in flowers, not from shrinking cotyledons.\n\nD. Incorrect. Plants do not have animal-like blood circulation.",
+    "optionRationales": [
+      "Pollen is formed in reproductive structures, not cotyledons.",
+      "Cotyledons store food that supports early seedling development.",
+      "Petals form in flowers, not from shrinking cotyledons.",
+      "Plants do not have animal-like blood circulation."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application; NCERT Class X How do Organisms Reproduce, Fig. 7.9 germination: https://ncert.nic.in/textbook/pdf/jesc107.pdf#page=9."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "अंकुरित चने में नई प्ररोह और जड़ बढ़ते समय दो मोटे बीजपत्र सिकुड़ते हैं। इसका मुख्य कारण क्या है?",
+        "options": [
+          "बीजपत्र परागकण बन जाते हैं।",
+          "संग्रहित भोजन बढ़ते अंकुर द्वारा उपयोग किया जाता है।",
+          "वे फूल की पंखुड़ियों में बदल जाते हैं।",
+          "वे नई जड़ तक रक्त पहुँचाते हैं।"
+        ],
+        "optionRationales": [
+          "पराग प्रजनन अंगों में बनता है, बीजपत्रों में नहीं।",
+          "बीजपत्र भोजन संग्रहित करते हैं जो प्रारंभिक अंकुर वृद्धि में उपयोग होता है।",
+          "पंखुड़ियाँ फूल में बनती हैं, सिकुड़ते बीजपत्रों से नहीं।",
+          "पौधों में जंतुओं जैसा रक्त परिसंचरण नहीं होता।"
+        ],
+        "rationale": "A. गलत। पराग प्रजनन अंगों में बनता है, बीजपत्रों में नहीं।\n\nB. सही। बीजपत्र भोजन संग्रहित करते हैं जो प्रारंभिक अंकुर वृद्धि में उपयोग होता है।\n\nC. गलत। पंखुड़ियाँ फूल में बनती हैं, सिकुड़ते बीजपत्रों से नहीं।\n\nD. गलत। पौधों में जंतुओं जैसा रक्त परिसंचरण नहीं होता।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-s23",
+    "section": "science",
+    "chapterId": "biology",
+    "topicId": "biology-control",
+    "objective": "Identify plant hormone that promotes shoot bending towards light",
+    "difficulty": "easy",
+    "text": "Which plant hormone is redistributed during a shoot's bending towards light?",
+    "options": [
+      "Auxin",
+      "Adrenaline",
+      "Insulin",
+      "Thyroxine"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Unequal auxin distribution helps produce unequal growth on opposite sides of a shoot.\n\nB. Incorrect. Adrenaline is an animal hormone involved in stress responses.\n\nC. Incorrect. Insulin regulates glucose in animals.\n\nD. Incorrect. Thyroxine is a thyroid hormone in animals.",
+    "optionRationales": [
+      "Unequal auxin distribution helps produce unequal growth on opposite sides of a shoot.",
+      "Adrenaline is an animal hormone involved in stress responses.",
+      "Insulin regulates glucose in animals.",
+      "Thyroxine is a thyroid hormone in animals."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application; NCERT Class X control and coordination, auxin and phototropism https://ncert.nic.in/textbook/pdf/jesc106.pdf#page=9."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "प्रकाश की ओर प्ररोह के मुड़ने के दौरान कौन-सा पादप हार्मोन पुनर्वितरित होता है?",
+        "options": [
+          "ऑक्सिन",
+          "एड्रेनालिन",
+          "इंसुलिन",
+          "थायरॉक्सिन"
+        ],
+        "optionRationales": [
+          "ऑक्सिन के असमान वितरण से प्ररोह के विपरीत पक्षों पर असमान वृद्धि होती है।",
+          "एड्रेनालिन तनाव प्रतिक्रिया से जुड़ा जंतु हार्मोन है।",
+          "इंसुलिन जंतुओं में ग्लूकोज नियंत्रित करता है।",
+          "थायरॉक्सिन जंतुओं का थायरॉइड हार्मोन है।"
+        ],
+        "rationale": "A. सही। ऑक्सिन के असमान वितरण से प्ररोह के विपरीत पक्षों पर असमान वृद्धि होती है।\n\nB. गलत। एड्रेनालिन तनाव प्रतिक्रिया से जुड़ा जंतु हार्मोन है।\n\nC. गलत। इंसुलिन जंतुओं में ग्लूकोज नियंत्रित करता है।\n\nD. गलत। थायरॉक्सिन जंतुओं का थायरॉइड हार्मोन है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-s24",
+    "section": "science",
+    "chapterId": "biology",
+    "topicId": "biology-environment",
+    "objective": "Identify trophic role of organisms breaking down dead materials",
+    "difficulty": "easy",
+    "text": "Which organisms convert dead organic matter into simpler substances and recycle nutrients?",
+    "options": [
+      "Decomposers",
+      "Herbivores only",
+      "Primary producers only",
+      "Top carnivores only"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Many fungi and bacteria decompose remains and release nutrients.\n\nB. Incorrect. Herbivores feed on plants rather than acting as the principal decomposers of dead matter.\n\nC. Incorrect. Producers typically make organic matter from inorganic resources.\n\nD. Incorrect. Top carnivores feed on other animals.",
+    "optionRationales": [
+      "Many fungi and bacteria decompose remains and release nutrients.",
+      "Herbivores feed on plants rather than acting as the principal decomposers of dead matter.",
+      "Producers typically make organic matter from inorganic resources.",
+      "Top carnivores feed on other animals."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application; NCERT Class X Our Environment, decomposers https://ncert.nic.in/textbook/pdf/jesc113.pdf#page=2."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "कौन-से जीव मृत कार्बनिक पदार्थ को सरल पदार्थों में बदलकर पोषक तत्वों का पुनर्चक्रण करते हैं?",
+        "options": [
+          "अपघटक",
+          "केवल शाकाहारी",
+          "केवल प्राथमिक उत्पादक",
+          "केवल शीर्ष मांसाहारी"
+        ],
+        "optionRationales": [
+          "कई कवक और जीवाणु अवशेषों का अपघटन करके पोषक तत्व मुक्त करते हैं।",
+          "शाकाहारी पौधों को खाते हैं; मृत पदार्थ के मुख्य अपघटक के रूप में काम नहीं करते।",
+          "उत्पादक सामान्यतः अकार्बनिक संसाधनों से कार्बनिक पदार्थ बनाते हैं।",
+          "शीर्ष मांसाहारी अन्य जंतुओं को खाते हैं।"
+        ],
+        "rationale": "A. सही। कई कवक और जीवाणु अवशेषों का अपघटन करके पोषक तत्व मुक्त करते हैं।\n\nB. गलत। शाकाहारी पौधों को खाते हैं; मृत पदार्थ के मुख्य अपघटक के रूप में काम नहीं करते।\n\nC. गलत। उत्पादक सामान्यतः अकार्बनिक संसाधनों से कार्बनिक पदार्थ बनाते हैं।\n\nD. गलत। शीर्ष मांसाहारी अन्य जंतुओं को खाते हैं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-s25",
+    "section": "science",
+    "chapterId": "biology",
+    "topicId": "biology-environment",
+    "objective": "Recognise variable trophic role of omnivore across food web paths",
+    "difficulty": "medium",
+    "text": "In a field food web, a bird eats both grain directly and insects that feed only on grain. Which statement correctly describes the bird's trophic role?",
+    "options": [
+      "It is a primary consumer on the grain path and a secondary consumer on the insect path.",
+      "It is a producer on both paths.",
+      "It is a decomposer on the insect path.",
+      "It is a tertiary consumer on both paths."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Eating plants directly makes it primary; eating a herbivorous insect makes it secondary in that path.\n\nB. Incorrect. The bird does not make its food by photosynthesis.\n\nC. Incorrect. Eating living insects is predation, not decomposition.\n\nD. Incorrect. Neither path involves three consumer stages before the bird.",
+    "optionRationales": [
+      "Eating plants directly makes it primary; eating a herbivorous insect makes it secondary in that path.",
+      "The bird does not make its food by photosynthesis.",
+      "Eating living insects is predation, not decomposition.",
+      "Neither path involves three consumer stages before the bird."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application; NCERT Class X Our Environment, food chains and food webs, https://ncert.nic.in/textbook/pdf/jesc113.pdf#page=3."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "खेत के खाद्य जाल में एक पक्षी सीधे अनाज भी खाता है और ऐसे कीट भी खाता है जो केवल अनाज खाते हैं। पक्षी के पोषण स्तर के बारे में कौन-सा कथन सही है?",
+        "options": [
+          "अनाज मार्ग पर प्राथमिक और कीट मार्ग पर द्वितीयक उपभोक्ता है।",
+          "दोनों मार्गों पर उत्पादक है।",
+          "कीट मार्ग पर अपघटक है।",
+          "दोनों मार्गों पर तृतीयक उपभोक्ता है।"
+        ],
+        "optionRationales": [
+          "पौधे को सीधे खाने पर प्राथमिक और शाकाहारी कीट को खाने पर उस मार्ग का द्वितीयक उपभोक्ता होता है।",
+          "पक्षी प्रकाश संश्लेषण से भोजन नहीं बनाता।",
+          "जीवित कीट खाना परभक्षण है, अपघटन नहीं।",
+          "किसी मार्ग में पक्षी से पहले तीन उपभोक्ता चरण नहीं हैं।"
+        ],
+        "rationale": "A. सही। पौधे को सीधे खाने पर प्राथमिक और शाकाहारी कीट को खाने पर उस मार्ग का द्वितीयक उपभोक्ता होता है।\n\nB. गलत। पक्षी प्रकाश संश्लेषण से भोजन नहीं बनाता।\n\nC. गलत। जीवित कीट खाना परभक्षण है, अपघटन नहीं।\n\nD. गलत। किसी मार्ग में पक्षी से पहले तीन उपभोक्ता चरण नहीं हैं।"
+      }
+    }
+  }
+]
