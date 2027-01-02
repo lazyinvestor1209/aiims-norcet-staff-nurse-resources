@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "mockId": "cgl-2026-tier1-mock-15",
+  "status": "draft-held-not-admitted",
+  "branch": "drafts/ssc-cgl-tier1-mock-15-original-20270102",
+  "createdFromMain": "da29b1d7f9af395f25a9777fbe8fa138b842e24e",
+  "counts": {
+    "reasoning": 25,
+    "generalAwareness": 25,
+    "quant": 25,
+    "english": 25,
+    "total": 100,
+    "hindiEligible": 75,
+    "hindiTranslated": 75
+  },
+  "answerPositions": {
+    "A": 25,
+    "B": 25,
+    "C": 25,
+    "D": 25
+  },
+  "itemDifficulty": {
+    "medium": 51,
+    "easy": 35,
+    "difficult": 14
+  },
+  "wholeMockDifficulty": {
+    "candidate": "L3 Moderate",
+    "status": "provisional-pending-review",
+    "basis": "Four official 25-question/15-minute sections; mixed calculation, inference and comprehension demand. Not calibrated against candidate timing data."
+  },
+  "gates": {
+    "jsonSchema": "draft-shape-check-passed; existing CI pending",
+    "englishEditorial": "pending independent second pass",
+    "answerAndDistractorReview": "pending independent second pass",
+    "hindiTranslationReview": "pending 75-row subject-aware language review",
+    "semanticUniqueness": "pending repository-wide exact-head CI and held-corpus comparison",
+    "gaPrimarySources": "25 official/authoritative source locators supplied; factual verification pending",
+    "difficultyApproval": "pending reviewer",
+    "sourceIndexAdmission": "not admitted",
+    "production": "not published"
+  },
+  "rules": {
+    "jsonOnly": true,
+    "originalOnly": true,
+    "notPYQ": true,
+    "stableIds": true,
+    "englishComprehensionEnglishOnly": true,
+    "reviewedFlagsMustRemainFalseUntilApproval": true,
+    "doNotUpdateSourceIndexBeforeAllGates": true
+  },
+  "remaining": [
+    "Review all 100 question stems, keys, distractors and four rationales.",
+    "Verify all 25 GA facts against cited primary or authoritative sources.",
+    "Review all 75 Hindi translations for meaning, terminology, numerals, options and answer parity.",
+    "Run exact-head existing SSC duplicate-objective CI against all active and held content; resolve every reported overlap.",
+    "Review six-level whole-mock difficulty from actual complexity/time evidence; L3 is provisional.",
+    "Only after approvals, add digest-bound locale sidecars and source files to the canonical source index in a separate guarded release PR."
+  ]
+}

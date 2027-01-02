@@ -615,17 +615,17 @@
     "difficulty": "easy",
     "text": "Choose the word that best completes the sentence: “The committee postponed the meeting because the chairperson was ___.”",
     "options": [
-      "absent",
-      "absence",
       "absently",
+      "absence",
+      "absent",
       "absentee"
     ],
-    "answer": 0,
-    "rationale": "A. Correct. Absent is an adjective and correctly describes the chairperson.\n\nB. Incorrect.  Absence is a noun and does not fit after “was” in this sentence.\n\nC. Incorrect.  Absently is an adverb and cannot describe the chairperson here.\n\nD. Incorrect.  Absentee is a noun for a person who is absent, but the adjective is required.",
+    "answer": 2,
+    "rationale": "A. Incorrect.  Absently is an adverb and cannot describe the chairperson here.\n\nB. Incorrect.  Absence is a noun and does not fit after “was” in this sentence.\n\nC. Correct. Absent is an adjective and correctly describes the chairperson.\n\nD. Incorrect.  Absentee is a noun for a person who is absent, but the adjective is required.",
     "optionRationales": [
-      "Absent is an adjective and correctly describes the chairperson.",
-      "Absence is a noun and does not fit after “was” in this sentence.",
       "Absently is an adverb and cannot describe the chairperson here.",
+      "Absence is a noun and does not fit after “was” in this sentence.",
+      "Absent is an adjective and correctly describes the chairperson.",
       "Absentee is a noun for a person who is absent, but the adjective is required."
     ],
     "reviewed": false,

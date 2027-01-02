@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "mockId": "cgl-2026-tier1-mock-15",
+  "status": "automated-structural-checkpoint-only",
+  "sourceBranch": "drafts/ssc-cgl-tier1-mock-15-original-20270102",
+  "sections": [
+    {
+      "name": "reasoning.json",
+      "count": 25,
+      "idsUnique": 25,
+      "optionsPerQuestion": 4,
+      "optionRationalesPerQuestion": 4
+    },
+    {
+      "name": "general-awareness.json",
+      "count": 25,
+      "idsUnique": 25,
+      "optionsPerQuestion": 4,
+      "optionRationalesPerQuestion": 4
+    },
+    {
+      "name": "quant.json",
+      "count": 25,
+      "idsUnique": 25,
+      "optionsPerQuestion": 4,
+      "optionRationalesPerQuestion": 4
+    },
+    {
+      "name": "english.json",
+      "count": 25,
+      "idsUnique": 25,
+      "optionsPerQuestion": 4,
+      "optionRationalesPerQuestion": 4
+    }
+  ],
+  "hindi": {
+    "files": 3,
+    "rows": 75,
+    "uniqueIds": 75,
+    "answerParity": true,
+    "allFourOptions": true,
+    "allFourRationales": true
+  },
+  "answerPositions": {
+    "A": 25,
+    "B": 25,
+    "C": 25,
+    "D": 25
+  },
+  "itemDifficulty": {
+    "medium": 51,
+    "easy": 35,
+    "difficult": 14
+  },
+  "objectiveCount": 100,
+  "reviewedFlags": {
+    "english": true,
+    "hindi": true
+  },
+  "limitations": [
+    "No independent reviewer sign-off has been recorded.",
+    "No repository-wide semantic uniqueness result is claimed yet.",
+    "No canonical source-index update or production release has occurred."
+  ]
+}
