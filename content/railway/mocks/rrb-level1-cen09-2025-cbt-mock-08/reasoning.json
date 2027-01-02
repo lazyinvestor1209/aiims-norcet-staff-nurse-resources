@@ -1,0 +1,1532 @@
+[
+  {
+    "id": "rrb:level1-cbt-m08-r01",
+    "section": "reasoning",
+    "chapterId": "reasoning-series",
+    "topicId": "series",
+    "objective": "Infer position-dependent subtraction from sequence differences",
+    "difficulty": "medium",
+    "text": "A sequence begins at 100. Its first step subtracts 1, its next subtracts 4, then 9, then 16. If the rule continues, what is the fifth subtraction's result?",
+    "options": [
+      "70",
+      "46",
+      "45",
+      "55"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 70 is the result after four subtractions.\n\nB. Incorrect. 46 does not subtract the full fifth square.\n\nC. Correct. The subtractions are 1²,2²,3²,4²,5². 100−(1+4+9+16+25)=45.\n\nD. Incorrect. 55 is the total subtracted, not the remainder.",
+    "optionRationales": [
+      "70 is the result after four subtractions.",
+      "46 does not subtract the full fifth square.",
+      "The subtractions are 1²,2²,3²,4²,5². 100−(1+4+9+16+25)=45.",
+      "55 is the total subtracted, not the remainder."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "एक शृंखला 100 से शुरू होती है। पहले 1, फिर 4, फिर 9, फिर 16 घटाए जाते हैं। नियम जारी रहे तो पाँचवीं बार घटाने के बाद कितना बचेगा?",
+        "options": [
+          "70",
+          "46",
+          "45",
+          "55"
+        ],
+        "optionRationales": [
+          "70 चार बार घटाने के बाद बचता है।",
+          "46 में पाँचवाँ पूरा वर्ग नहीं घटाया गया है।",
+          "घटाई गई संख्याएँ 1²,2²,3²,4²,5² हैं। 100−(1+4+9+16+25)=45।",
+          "55 कुल घटाई गई राशि है, शेष नहीं।"
+        ],
+        "rationale": "A. गलत। 70 चार बार घटाने के बाद बचता है।\n\nB. गलत। 46 में पाँचवाँ पूरा वर्ग नहीं घटाया गया है।\n\nC. सही। घटाई गई संख्याएँ 1²,2²,3²,4²,5² हैं। 100−(1+4+9+16+25)=45।\n\nD. गलत। 55 कुल घटाई गई राशि है, शेष नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r02",
+    "section": "reasoning",
+    "chapterId": "reasoning-series",
+    "topicId": "series",
+    "objective": "Infer separate alternating subsequences",
+    "difficulty": "medium",
+    "text": "Find the missing term: 10, 2, 15, 6, 20, 18, 25, ?",
+    "options": [
+      "54",
+      "36",
+      "22",
+      "30"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Odd places increase by 5; even places multiply by 3: 2,6,18,54.\n\nB. Incorrect. 36 doubles the last even term.\n\nC. Incorrect. 22 adds 4 to the last even term.\n\nD. Incorrect. 30 continues the odd series.",
+    "optionRationales": [
+      "Odd places increase by 5; even places multiply by 3: 2,6,18,54.",
+      "36 doubles the last even term.",
+      "22 adds 4 to the last even term.",
+      "30 continues the odd series."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "लुप्त पद ज्ञात कीजिए: 10, 2, 15, 6, 20, 18, 25, ?",
+        "options": [
+          "54",
+          "36",
+          "22",
+          "30"
+        ],
+        "optionRationales": [
+          "विषम स्थानों पर 5 बढ़ता है; सम स्थानों पर ×3: 2,6,18,54।",
+          "36 में अंतिम सम पद का दोगुना लिया गया है।",
+          "22 में अंतिम सम पद में 4 जोड़ा गया है।",
+          "30 विषम स्थानों की शृंखला जारी रखता है।"
+        ],
+        "rationale": "A. सही। विषम स्थानों पर 5 बढ़ता है; सम स्थानों पर ×3: 2,6,18,54।\n\nB. गलत। 36 में अंतिम सम पद का दोगुना लिया गया है।\n\nC. गलत। 22 में अंतिम सम पद में 4 जोड़ा गया है।\n\nD. गलत। 30 विषम स्थानों की शृंखला जारी रखता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r03",
+    "section": "reasoning",
+    "chapterId": "reasoning-series",
+    "topicId": "series",
+    "objective": "Identify missing term via triad rule using products and offsets",
+    "difficulty": "medium",
+    "text": "The triples (2,5,12), (3,7,23) and (4,6,26) follow the same rule connecting their first two numbers to the third. What completes (5,9, ?)?",
+    "options": [
+      "45",
+      "47",
+      "46",
+      "50"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 45 omits the addition of 2.\n\nB. Correct. The third is the product of the first two plus 2; 5×9+2=47.\n\nC. Incorrect. 46 adds only 1.\n\nD. Incorrect. 50 does not apply the shared rule.",
+    "optionRationales": [
+      "45 omits the addition of 2.",
+      "The third is the product of the first two plus 2; 5×9+2=47.",
+      "46 adds only 1.",
+      "50 does not apply the shared rule."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "त्रिक (2,5,12), (3,7,23) और (4,6,26) में पहले दो पदों से तीसरा पद समान नियम से बनता है। (5,9, ?) का तीसरा पद क्या होगा?",
+        "options": [
+          "45",
+          "47",
+          "46",
+          "50"
+        ],
+        "optionRationales": [
+          "45 में 2 नहीं जोड़ा गया है।",
+          "तीसरा पद पहले दो का गुणनफल और 2 का योग है; 5×9+2=47।",
+          "46 में केवल 1 जोड़ा गया है।",
+          "50 समान नियम लागू नहीं करता।"
+        ],
+        "rationale": "A. गलत। 45 में 2 नहीं जोड़ा गया है।\n\nB. सही। तीसरा पद पहले दो का गुणनफल और 2 का योग है; 5×9+2=47।\n\nC. गलत। 46 में केवल 1 जोड़ा गया है।\n\nD. गलत। 50 समान नियम लागू नहीं करता।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r04",
+    "section": "reasoning",
+    "chapterId": "reasoning-letters",
+    "topicId": "letters",
+    "objective": "Track increasing alphabet gaps in reverse order",
+    "difficulty": "easy",
+    "text": "Find the next letter: Y, V, R, M, ?",
+    "options": [
+      "I",
+      "H",
+      "F",
+      "G"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. I moves back 4.\n\nB. Incorrect. H moves back 5.\n\nC. Incorrect. F moves back 7.\n\nD. Correct. Differences backward are 3,4,5,6, so M−6=G.",
+    "optionRationales": [
+      "I moves back 4.",
+      "H moves back 5.",
+      "F moves back 7.",
+      "Differences backward are 3,4,5,6, so M−6=G."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "अगला अक्षर ज्ञात कीजिए: Y, V, R, M, ?",
+        "options": [
+          "I",
+          "H",
+          "F",
+          "G"
+        ],
+        "optionRationales": [
+          "I चार स्थान पीछे है।",
+          "H पाँच स्थान पीछे है।",
+          "F सात स्थान पीछे है।",
+          "पीछे के अंतर 3,4,5,6 हैं, अतः M−6=G।"
+        ],
+        "rationale": "A. गलत। I चार स्थान पीछे है।\n\nB. गलत। H पाँच स्थान पीछे है।\n\nC. गलत। F सात स्थान पीछे है।\n\nD. सही। पीछे के अंतर 3,4,5,6 हैं, अतः M−6=G।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r05",
+    "section": "reasoning",
+    "chapterId": "reasoning-letters",
+    "topicId": "letters",
+    "objective": "Identify position pair with internally reversed consecutive blocks",
+    "difficulty": "medium",
+    "text": "Complete the sequence of groups: CBA, FED, IHG, ?",
+    "options": [
+      "KJI",
+      "JKL",
+      "LKJ",
+      "MLK"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. KJI overlaps the preceding block.\n\nB. Incorrect. JKL is forward rather than reverse.\n\nC. Correct. Each group is a consecutive block in reverse order, starting with C,F,I,L.\n\nD. Incorrect. MLK skips J.",
+    "optionRationales": [
+      "KJI overlaps the preceding block.",
+      "JKL is forward rather than reverse.",
+      "Each group is a consecutive block in reverse order, starting with C,F,I,L.",
+      "MLK skips J."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "अक्षर समूहों की शृंखला पूरी कीजिए: CBA, FED, IHG, ?",
+        "options": [
+          "KJI",
+          "JKL",
+          "LKJ",
+          "MLK"
+        ],
+        "optionRationales": [
+          "KJI पिछले समूह के I को दोहराता है।",
+          "JKL सीधा क्रम है, उलटा नहीं।",
+          "हर समूह लगातार तीन अक्षरों का उलटा क्रम है, जिनकी शुरुआत C,F,I,L से होती है।",
+          "MLK में J छूट गया है।"
+        ],
+        "rationale": "A. गलत। KJI पिछले समूह के I को दोहराता है।\n\nB. गलत। JKL सीधा क्रम है, उलटा नहीं।\n\nC. सही। हर समूह लगातार तीन अक्षरों का उलटा क्रम है, जिनकी शुरुआत C,F,I,L से होती है।\n\nD. गलत। MLK में J छूट गया है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r06",
+    "section": "reasoning",
+    "chapterId": "reasoning-coding",
+    "topicId": "coding",
+    "objective": "Decode endpoint swap preserving interior characters",
+    "difficulty": "easy",
+    "text": "A code writes the last character first, then the interior characters unchanged, then the first character last. Which original word would produce NARDEG?",
+    "options": [
+      "NARDEG",
+      "GEDRAN",
+      "GREDAN",
+      "GARDEN"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. NARDEG is the encoded string.\n\nB. Incorrect. GEDRAN reverses the entire string.\n\nC. Incorrect. GREDAN alters the interior order.\n\nD. Correct. Swapping the endpoints back gives GARDEN; ARDE is unchanged.",
+    "optionRationales": [
+      "NARDEG is the encoded string.",
+      "GEDRAN reverses the entire string.",
+      "GREDAN alters the interior order.",
+      "Swapping the endpoints back gives GARDEN; ARDE is unchanged."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "एक कूट में अंतिम अक्षर पहले, बीच के अक्षर बिना बदले और पहला अक्षर अंत में लिखा जाता है। किस मूल शब्द से NARDEG कूट बनेगा?",
+        "options": [
+          "NARDEG",
+          "GEDRAN",
+          "GREDAN",
+          "GARDEN"
+        ],
+        "optionRationales": [
+          "NARDEG कूटित शब्द है।",
+          "GEDRAN पूरी शृंखला उलटता है।",
+          "GREDAN बीच का क्रम बदलता है।",
+          "दोनों छोर वापस बदलने पर GARDEN मिलता है; ARDE अपरिवर्तित है।"
+        ],
+        "rationale": "A. गलत। NARDEG कूटित शब्द है।\n\nB. गलत। GEDRAN पूरी शृंखला उलटता है।\n\nC. गलत। GREDAN बीच का क्रम बदलता है।\n\nD. सही। दोनों छोर वापस बदलने पर GARDEN मिलता है; ARDE अपरिवर्तित है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r07",
+    "section": "reasoning",
+    "chapterId": "reasoning-coding",
+    "topicId": "coding",
+    "objective": "Encode using first and last letter index difference",
+    "difficulty": "medium",
+    "text": "A word is assigned the absolute difference between the alphabet positions of its first and last letters. What code is assigned to TRAIN?",
+    "options": [
+      "14",
+      "34",
+      "6",
+      "20"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 14 is N's position.\n\nB. Incorrect. 34 is their sum.\n\nC. Correct. T=20, N=14; difference=6.\n\nD. Incorrect. 20 is T's position.",
+    "optionRationales": [
+      "14 is N's position.",
+      "34 is their sum.",
+      "T=20, N=14; difference=6.",
+      "20 is T's position."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "किसी शब्द का कूट उसके पहले और अंतिम अक्षरों के अंग्रेजी वर्णमाला में स्थानों का निरपेक्ष अंतर है। TRAIN का कूट क्या है?",
+        "options": [
+          "14",
+          "34",
+          "6",
+          "20"
+        ],
+        "optionRationales": [
+          "14, N का स्थान है।",
+          "34 दोनों स्थानों का योग है।",
+          "T=20, N=14; अंतर=6।",
+          "20, T का स्थान है।"
+        ],
+        "rationale": "A. गलत। 14, N का स्थान है।\n\nB. गलत। 34 दोनों स्थानों का योग है।\n\nC. सही। T=20, N=14; अंतर=6।\n\nD. गलत। 20, T का स्थान है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r08",
+    "section": "reasoning",
+    "chapterId": "reasoning-coding",
+    "topicId": "coding",
+    "objective": "Decode word from letter-value frequency rule",
+    "difficulty": "medium",
+    "text": "The code for a string is the sum of alphabet positions of the letters that occur exactly once. If A=1, B=2,…, Z=26, what is the code for BALLOON?",
+    "options": [
+      "44",
+      "17",
+      "43",
+      "14"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 44 includes L and O once each.\n\nB. Correct. B, A and N occur once: 2+1+14=17. L and O occur twice.\n\nC. Incorrect. 43 includes letters that occur twice but excludes A.\n\nD. Incorrect. 14 counts only N.",
+    "optionRationales": [
+      "44 includes L and O once each.",
+      "B, A and N occur once: 2+1+14=17. L and O occur twice.",
+      "43 includes letters that occur twice but excludes A.",
+      "14 counts only N."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "किसी अक्षर-समूह का कूट उन अक्षरों के वर्णमाला स्थानों का योग है जो ठीक एक बार आते हैं। यदि A=1, B=2,…, Z=26 है, तो BALLOON का कूट क्या है?",
+        "options": [
+          "44",
+          "17",
+          "43",
+          "14"
+        ],
+        "optionRationales": [
+          "44 में L और O को एक-एक बार शामिल किया गया है।",
+          "B, A और N एक बार आते हैं: 2+1+14=17। L और O दो बार आते हैं।",
+          "43 में दो बार आने वाले अक्षर शामिल हैं लेकिन A नहीं।",
+          "14 में केवल N गिना गया है।"
+        ],
+        "rationale": "A. गलत। 44 में L और O को एक-एक बार शामिल किया गया है।\n\nB. सही। B, A और N एक बार आते हैं: 2+1+14=17। L और O दो बार आते हैं।\n\nC. गलत। 43 में दो बार आने वाले अक्षर शामिल हैं लेकिन A नहीं।\n\nD. गलत। 14 में केवल N गिना गया है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r09",
+    "section": "reasoning",
+    "chapterId": "reasoning-analogy",
+    "topicId": "analogy",
+    "objective": "Match container to material in conventional use",
+    "difficulty": "easy",
+    "text": "A quiver is to arrows as a scabbard is to which item?",
+    "options": [
+      "Shield",
+      "Bow",
+      "Helmet",
+      "Sword"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. A shield is not placed in a scabbard.\n\nB. Incorrect. A bow launches arrows.\n\nC. Incorrect. A helmet is worn on the head.\n\nD. Correct. A quiver carries arrows; a scabbard holds a sword.",
+    "optionRationales": [
+      "A shield is not placed in a scabbard.",
+      "A bow launches arrows.",
+      "A helmet is worn on the head.",
+      "A quiver carries arrows; a scabbard holds a sword."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "तरकश का संबंध तीरों से है, उसी प्रकार म्यान का संबंध किस वस्तु से है?",
+        "options": [
+          "ढाल",
+          "धनुष",
+          "शिरस्त्राण",
+          "तलवार"
+        ],
+        "optionRationales": [
+          "ढाल म्यान में नहीं रखी जाती।",
+          "धनुष तीर चलाता है।",
+          "शिरस्त्राण सिर पर पहना जाता है।",
+          "तरकश में तीर और म्यान में तलवार रखी जाती है।"
+        ],
+        "rationale": "A. गलत। ढाल म्यान में नहीं रखी जाती।\n\nB. गलत। धनुष तीर चलाता है।\n\nC. गलत। शिरस्त्राण सिर पर पहना जाता है।\n\nD. सही। तरकश में तीर और म्यान में तलवार रखी जाती है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r10",
+    "section": "reasoning",
+    "chapterId": "reasoning-analogy",
+    "topicId": "analogy",
+    "objective": "Match physical unit with quantity",
+    "difficulty": "easy",
+    "text": "Litre is to volume as hectare is to what?",
+    "options": [
+      "Time",
+      "Mass",
+      "Force",
+      "Area"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Time uses seconds etc.\n\nB. Incorrect. Mass uses units such as kilograms.\n\nC. Incorrect. Force uses newtons.\n\nD. Correct. A hectare measures area, just as a litre measures volume.",
+    "optionRationales": [
+      "Time uses seconds etc.",
+      "Mass uses units such as kilograms.",
+      "Force uses newtons.",
+      "A hectare measures area, just as a litre measures volume."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "लीटर का संबंध आयतन से है, उसी प्रकार हेक्टेयर का संबंध किससे है?",
+        "options": [
+          "समय",
+          "द्रव्यमान",
+          "बल",
+          "क्षेत्रफल"
+        ],
+        "optionRationales": [
+          "समय की इकाइयों में सेकंड आदि हैं।",
+          "द्रव्यमान की इकाइयों में किलोग्राम हैं।",
+          "बल न्यूटन में मापा जाता है।",
+          "हेक्टेयर क्षेत्रफल की इकाई है, जैसे लीटर आयतन की।"
+        ],
+        "rationale": "A. गलत। समय की इकाइयों में सेकंड आदि हैं।\n\nB. गलत। द्रव्यमान की इकाइयों में किलोग्राम हैं।\n\nC. गलत। बल न्यूटन में मापा जाता है।\n\nD. सही। हेक्टेयर क्षेत्रफल की इकाई है, जैसे लीटर आयतन की।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r11",
+    "section": "reasoning",
+    "chapterId": "reasoning-classification",
+    "topicId": "classification",
+    "objective": "Classify English word by simultaneous adjacent-letter constraints",
+    "difficulty": "easy",
+    "text": "Which English word has a pair of consecutive identical consonants but does not have two consecutive vowels (A, E, I, O, U)?",
+    "options": [
+      "COOL",
+      "LETTER",
+      "TRAIN",
+      "RIVER"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. COOL has adjacent vowels OO and no doubled consonant.\n\nB. Correct. LETTER has TT together and no adjacent vowels.\n\nC. Incorrect. TRAIN has adjacent vowels AI and no doubled consonant.\n\nD. Incorrect. RIVER has no pair of adjacent identical consonants.",
+    "optionRationales": [
+      "COOL has adjacent vowels OO and no doubled consonant.",
+      "LETTER has TT together and no adjacent vowels.",
+      "TRAIN has adjacent vowels AI and no doubled consonant.",
+      "RIVER has no pair of adjacent identical consonants."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "किस अंग्रेजी शब्द में लगातार दो समान व्यंजन हैं, लेकिन लगातार दो स्वर (A, E, I, O, U) नहीं हैं?",
+        "options": [
+          "COOL",
+          "LETTER",
+          "TRAIN",
+          "RIVER"
+        ],
+        "optionRationales": [
+          "COOL में OO आसन्न स्वर हैं और दोहरा व्यंजन नहीं है।",
+          "LETTER में TT साथ हैं और कोई आसन्न स्वर नहीं है।",
+          "TRAIN में AI आसन्न स्वर हैं और दोहरा व्यंजन नहीं है।",
+          "RIVER में लगातार समान व्यंजन का युग्म नहीं है।"
+        ],
+        "rationale": "A. गलत। COOL में OO आसन्न स्वर हैं और दोहरा व्यंजन नहीं है।\n\nB. सही। LETTER में TT साथ हैं और कोई आसन्न स्वर नहीं है।\n\nC. गलत। TRAIN में AI आसन्न स्वर हैं और दोहरा व्यंजन नहीं है।\n\nD. गलत। RIVER में लगातार समान व्यंजन का युग्म नहीं है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r12",
+    "section": "reasoning",
+    "chapterId": "reasoning-classification",
+    "topicId": "classification",
+    "objective": "Recognise number pair with nonconstant second-first multiplication factor",
+    "difficulty": "easy",
+    "text": "Which pair differs from the other three under the rule that the second is three times the first?",
+    "options": [
+      "7, 21",
+      "14, 42",
+      "9, 27",
+      "12, 30"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 7×3=21.\n\nB. Incorrect. 14×3=42.\n\nC. Incorrect. 9×3=27.\n\nD. Correct. 12×3=36, not 30.",
+    "optionRationales": [
+      "7×3=21.",
+      "14×3=42.",
+      "9×3=27.",
+      "12×3=36, not 30."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "दूसरी संख्या पहली की तीन गुनी होने के नियम के अनुसार कौन-सा युग्म अन्य तीन से अलग है?",
+        "options": [
+          "7, 21",
+          "14, 42",
+          "9, 27",
+          "12, 30"
+        ],
+        "optionRationales": [
+          "7×3=21।",
+          "14×3=42।",
+          "9×3=27।",
+          "12×3=36 है, 30 नहीं।"
+        ],
+        "rationale": "A. गलत। 7×3=21।\n\nB. गलत। 14×3=42।\n\nC. गलत। 9×3=27।\n\nD. सही। 12×3=36 है, 30 नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r13",
+    "section": "reasoning",
+    "chapterId": "reasoning-family",
+    "topicId": "family",
+    "objective": "Count distinct family roles with overlapping identities",
+    "difficulty": "medium",
+    "text": "One couple has exactly three children, each of whom has exactly two children. There are no other descendants and all family members mentioned are distinct. How many people are either children or grandchildren of the couple?",
+    "options": [
+      "6",
+      "11",
+      "9",
+      "12"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 6 counts only grandchildren.\n\nB. Incorrect. 11 also counts the couple themselves.\n\nC. Correct. There are 3 children and 3×2=6 grandchildren, totaling 9.\n\nD. Incorrect. 12 overcounts the descendants.",
+    "optionRationales": [
+      "6 counts only grandchildren.",
+      "11 also counts the couple themselves.",
+      "There are 3 children and 3×2=6 grandchildren, totaling 9.",
+      "12 overcounts the descendants."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "एक दंपति के ठीक तीन बच्चे हैं और हर बच्चे के ठीक दो बच्चे हैं। अन्य कोई वंशज नहीं है और बताए गए सभी व्यक्ति अलग-अलग हैं। दंपति के बच्चे या पोते-पोतियाँ/नाती-नातिन कुल कितने हैं?",
+        "options": [
+          "6",
+          "11",
+          "9",
+          "12"
+        ],
+        "optionRationales": [
+          "6 केवल दूसरी पीढ़ी गिनता है।",
+          "11 में स्वयं दंपति भी गिने गए हैं।",
+          "3 बच्चे और 3×2=6 पोते-पोतियाँ/नाती-नातिन हैं, कुल 9।",
+          "12 में वंशज अधिक गिने गए हैं।"
+        ],
+        "rationale": "A. गलत। 6 केवल दूसरी पीढ़ी गिनता है।\n\nB. गलत। 11 में स्वयं दंपति भी गिने गए हैं।\n\nC. सही। 3 बच्चे और 3×2=6 पोते-पोतियाँ/नाती-नातिन हैं, कुल 9।\n\nD. गलत। 12 में वंशज अधिक गिने गए हैं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r14",
+    "section": "reasoning",
+    "chapterId": "reasoning-family",
+    "topicId": "family",
+    "objective": "Infer maternal relation through three-generation chain",
+    "difficulty": "medium",
+    "text": "R is S's mother. T is R's father. U is T's wife and R's mother. How is U related to S?",
+    "options": [
+      "Sister",
+      "Paternal grandmother",
+      "Mother",
+      "Maternal grandmother"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. U is two generations earlier.\n\nB. Incorrect. Paternal grandmother is father's mother.\n\nC. Incorrect. R is S's mother.\n\nD. Correct. U is the mother of S's mother, hence maternal grandmother.",
+    "optionRationales": [
+      "U is two generations earlier.",
+      "Paternal grandmother is father's mother.",
+      "R is S's mother.",
+      "U is the mother of S's mother, hence maternal grandmother."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "R, S की माँ है। T, R का पिता है। U, T की पत्नी और R की माँ है। U का S से क्या संबंध है?",
+        "options": [
+          "बहन",
+          "दादी",
+          "माँ",
+          "नानी"
+        ],
+        "optionRationales": [
+          "U दो पीढ़ी पहले की हैं।",
+          "दादी पिता की माँ होती हैं।",
+          "R, S की माँ है।",
+          "U, S की माँ की माँ यानी नानी है।"
+        ],
+        "rationale": "A. गलत। U दो पीढ़ी पहले की हैं।\n\nB. गलत। दादी पिता की माँ होती हैं।\n\nC. गलत। R, S की माँ है।\n\nD. सही। U, S की माँ की माँ यानी नानी है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r15",
+    "section": "reasoning",
+    "chapterId": "reasoning-directions",
+    "topicId": "directions",
+    "objective": "Infer net movement after opposite legs and repeated eastward moves",
+    "difficulty": "easy",
+    "text": "A worker walks 12 m east, 5 m north, 4 m east and 5 m south. In which direction is the finish from the start?",
+    "options": [
+      "East",
+      "West",
+      "North-east",
+      "South-east"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. North and south cancel; net 16 m east.\n\nB. Incorrect. Eastward displacement is positive.\n\nC. Incorrect. No northward displacement remains.\n\nD. Incorrect. No southward displacement remains.",
+    "optionRationales": [
+      "North and south cancel; net 16 m east.",
+      "Eastward displacement is positive.",
+      "No northward displacement remains.",
+      "No southward displacement remains."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "एक कर्मचारी 12 मी पूर्व, 5 मी उत्तर, 4 मी पूर्व और 5 मी दक्षिण चलता है। अंतिम स्थान शुरुआती स्थान से किस दिशा में है?",
+        "options": [
+          "पूर्व",
+          "पश्चिम",
+          "उत्तर-पूर्व",
+          "दक्षिण-पूर्व"
+        ],
+        "optionRationales": [
+          "उत्तर और दक्षिण निरस्त होते हैं; शुद्ध विस्थापन 16 मी पूर्व है।",
+          "विस्थापन पूर्व की ओर है।",
+          "उत्तर की ओर विस्थापन शेष नहीं है।",
+          "दक्षिण की ओर विस्थापन शेष नहीं है।"
+        ],
+        "rationale": "A. सही। उत्तर और दक्षिण निरस्त होते हैं; शुद्ध विस्थापन 16 मी पूर्व है।\n\nB. गलत। विस्थापन पूर्व की ओर है।\n\nC. गलत। उत्तर की ओर विस्थापन शेष नहीं है।\n\nD. गलत। दक्षिण की ओर विस्थापन शेष नहीं है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r16",
+    "section": "reasoning",
+    "chapterId": "reasoning-directions",
+    "topicId": "directions",
+    "objective": "Infer checkpoint location from perpendicular bisector and directional constraint",
+    "difficulty": "medium",
+    "text": "Two posts P and Q lie on an east-west straight path, P west of Q. A third post R is due north of the midpoint of P and Q. Which is necessarily true?",
+    "options": [
+      "R is closer to P than Q.",
+      "R lies west of P.",
+      "R lies on the same east-west path.",
+      "R is equally far from P and Q."
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The equal right triangles rule out a shorter distance to P.\n\nB. Incorrect. R is north of the midpoint between P and Q.\n\nC. Incorrect. R is north of, not on, the path.\n\nD. Correct. The two right triangles from the midpoint have equal horizontal legs and the same vertical leg; distances are equal.",
+    "optionRationales": [
+      "The equal right triangles rule out a shorter distance to P.",
+      "R is north of the midpoint between P and Q.",
+      "R is north of, not on, the path.",
+      "The two right triangles from the midpoint have equal horizontal legs and the same vertical leg; distances are equal."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "दो खंभे P और Q पूर्व-पश्चिम की सीधी राह पर हैं, P, Q के पश्चिम में है। तीसरा खंभा R, P और Q के मध्यबिंदु के ठीक उत्तर में है। कौन-सा कथन अनिवार्य रूप से सही है?",
+        "options": [
+          "R, Q से अधिक P के पास है।",
+          "R, P के पश्चिम में है।",
+          "R उसी पूर्व-पश्चिम की राह पर है।",
+          "R, P और Q से समान दूरी पर है।"
+        ],
+        "optionRationales": [
+          "समान समकोण त्रिभुजों के कारण P की दूरी छोटी नहीं हो सकती।",
+          "R, P और Q के मध्यबिंदु के उत्तर में है।",
+          "R राह पर नहीं, उसके उत्तर में है।",
+          "मध्यबिंदु से बने दोनों समकोण त्रिभुजों की क्षैतिज भुजाएँ बराबर और ऊर्ध्वाधर भुजा समान है; दूरियाँ बराबर हैं।"
+        ],
+        "rationale": "A. गलत। समान समकोण त्रिभुजों के कारण P की दूरी छोटी नहीं हो सकती।\n\nB. गलत। R, P और Q के मध्यबिंदु के उत्तर में है।\n\nC. गलत। R राह पर नहीं, उसके उत्तर में है।\n\nD. सही। मध्यबिंदु से बने दोनों समकोण त्रिभुजों की क्षैतिज भुजाएँ बराबर और ऊर्ध्वाधर भुजा समान है; दूरियाँ बराबर हैं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r17",
+    "section": "reasoning",
+    "chapterId": "reasoning-ranking",
+    "topicId": "ranking",
+    "objective": "Infer total distinct row positions from overlap of two three-position spans",
+    "difficulty": "medium",
+    "text": "Three consecutive seats numbered from the left are occupied by P, Q, R in that order. P is eighth from the left; R is sixth from the right. How many seats are in the row?",
+    "options": [
+      "13",
+      "14",
+      "16",
+      "15"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 13 treats P as R.\n\nB. Incorrect. 14 misses one seat between P and R.\n\nC. Incorrect. 16 double-counts R.\n\nD. Correct. R is 10th from left and 6th from right, so total=10+6−1=15.",
+    "optionRationales": [
+      "13 treats P as R.",
+      "14 misses one seat between P and R.",
+      "16 double-counts R.",
+      "R is 10th from left and 6th from right, so total=10+6−1=15."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "बाएँ से क्रमांकित तीन लगातार सीटों पर P, Q, R इसी क्रम में बैठे हैं। P बाएँ से आठवाँ और R दाएँ से छठा है। पंक्ति में कितनी सीटें हैं?",
+        "options": [
+          "13",
+          "14",
+          "16",
+          "15"
+        ],
+        "optionRationales": [
+          "13 में P को R मान लिया गया है।",
+          "14 में P और R की दूरी में एक सीट कम ली गई है।",
+          "16 में R को दो बार गिना गया है।",
+          "R बाएँ से 10वाँ और दाएँ से 6वाँ है, इसलिए कुल=10+6−1=15।"
+        ],
+        "rationale": "A. गलत। 13 में P को R मान लिया गया है।\n\nB. गलत। 14 में P और R की दूरी में एक सीट कम ली गई है।\n\nC. गलत। 16 में R को दो बार गिना गया है।\n\nD. सही। R बाएँ से 10वाँ और दाएँ से 6वाँ है, इसलिए कुल=10+6−1=15।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r18",
+    "section": "reasoning",
+    "chapterId": "reasoning-arrangement",
+    "topicId": "arrangement",
+    "objective": "Determine task order with two fixed adjacencies and forbidden endpoint",
+    "difficulty": "difficult",
+    "text": "Five numbered lockers 1–5 contain A,B,C,D,E, one letter each. A is immediately before B. D is immediately after E. A is before E. C is before E but not next to A. Which letter must be in locker 3?",
+    "options": [
+      "A",
+      "E",
+      "B",
+      "C"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. A cannot appear third in the only valid order.\n\nB. Incorrect. E must be fourth in ABCED.\n\nC. Incorrect. B must be second in ABCED.\n\nD. Correct. The blocks AB and ED must appear in that order, and C precedes ED. C cannot precede AB because it would touch A. Only A,B,C,E,D fits, so locker 3 contains C.",
+    "optionRationales": [
+      "A cannot appear third in the only valid order.",
+      "E must be fourth in ABCED.",
+      "B must be second in ABCED.",
+      "The blocks AB and ED must appear in that order, and C precedes ED. C cannot precede AB because it would touch A. Only A,B,C,E,D fits, so locker 3 contains C."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "1–5 क्रमांक के पाँच लॉकरों में A,B,C,D,E में से एक-एक अक्षर है। A, B के ठीक पहले है। D, E के ठीक बाद है। A, E से पहले है। C, E से पहले है लेकिन A के बगल में नहीं है। लॉकर 3 में कौन-सा अक्षर होना चाहिए?",
+        "options": [
+          "A",
+          "E",
+          "B",
+          "C"
+        ],
+        "optionRationales": [
+          "एकमात्र मान्य क्रम में A तीसरा नहीं हो सकता।",
+          "ABCED क्रम में E चौथा है।",
+          "ABCED क्रम में B दूसरा है।",
+          "AB और ED इसी क्रम में होने चाहिए तथा C, ED से पहले है। C, AB से पहले नहीं हो सकता क्योंकि तब A के बगल में होगा। केवल A,B,C,E,D संभव है, इसलिए तीसरा C है।"
+        ],
+        "rationale": "A. गलत। एकमात्र मान्य क्रम में A तीसरा नहीं हो सकता।\n\nB. गलत। ABCED क्रम में E चौथा है।\n\nC. गलत। ABCED क्रम में B दूसरा है।\n\nD. सही। AB और ED इसी क्रम में होने चाहिए तथा C, ED से पहले है। C, AB से पहले नहीं हो सकता क्योंकि तब A के बगल में होगा। केवल A,B,C,E,D संभव है, इसलिए तीसरा C है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r19",
+    "section": "reasoning",
+    "chapterId": "reasoning-arrangement",
+    "topicId": "arrangement",
+    "objective": "Infer middle floor from partial ordering on three floors",
+    "difficulty": "medium",
+    "text": "A, B and C occupy distinct floors 1–3. A is above B, and C is not on floor 1. B is not on floor 2. Which person is certainly on floor 1?",
+    "options": [
+      "Cannot be determined",
+      "B",
+      "A",
+      "C"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The restrictions determine B uniquely.\n\nB. Correct. B cannot be on floor 3 because A is above, or on floor 2 by condition. B is on floor 1.\n\nC. Incorrect. A is above B.\n\nD. Incorrect. C is excluded from floor 1.",
+    "optionRationales": [
+      "The restrictions determine B uniquely.",
+      "B cannot be on floor 3 because A is above, or on floor 2 by condition. B is on floor 1.",
+      "A is above B.",
+      "C is excluded from floor 1."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "A, B और C अलग-अलग मंजिलों 1–3 पर हैं। A, B से ऊपर है और C पहली मंजिल पर नहीं है। B दूसरी मंजिल पर नहीं है। पहली मंजिल पर कौन निश्चित रूप से है?",
+        "options": [
+          "निर्धारित नहीं किया जा सकता",
+          "B",
+          "A",
+          "C"
+        ],
+        "optionRationales": [
+          "शर्तें B का स्थान निश्चित करती हैं।",
+          "A ऊपर है, इसलिए B तीसरी पर नहीं हो सकता; शर्त से दूसरी पर भी नहीं। B पहली पर है।",
+          "A, B से ऊपर है।",
+          "C पहली मंजिल पर नहीं है।"
+        ],
+        "rationale": "A. गलत। शर्तें B का स्थान निश्चित करती हैं।\n\nB. सही। A ऊपर है, इसलिए B तीसरी पर नहीं हो सकता; शर्त से दूसरी पर भी नहीं। B पहली पर है।\n\nC. गलत। A, B से ऊपर है।\n\nD. गलत। C पहली मंजिल पर नहीं है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r20",
+    "section": "reasoning",
+    "chapterId": "reasoning-syllogism",
+    "topicId": "syllogism",
+    "objective": "Deduce guaranteed intersection using union coverage and counts",
+    "difficulty": "medium",
+    "text": "Among 20 workers, 14 have badge X and 11 have badge Y. Every worker has at least one of the two badges. How many workers have both badges?",
+    "options": [
+      "9",
+      "6",
+      "5",
+      "3"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 9 have only X.\n\nB. Incorrect. 6 have only Y.\n\nC. Correct. By inclusion-exclusion, |X∩Y|=14+11−20=5.\n\nD. Incorrect. 3 is the difference between the two totals.",
+    "optionRationales": [
+      "9 have only X.",
+      "6 have only Y.",
+      "By inclusion-exclusion, |X∩Y|=14+11−20=5.",
+      "3 is the difference between the two totals."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "20 कर्मचारियों में 14 के पास बैज X और 11 के पास बैज Y है। हर कर्मचारी के पास इन दोनों में से कम-से-कम एक बैज है। दोनों बैज कितने कर्मचारियों के पास हैं?",
+        "options": [
+          "9",
+          "6",
+          "5",
+          "3"
+        ],
+        "optionRationales": [
+          "9 के पास केवल X है।",
+          "6 के पास केवल Y है।",
+          "समावेशन-बहिष्करण से |X∩Y|=14+11−20=5।",
+          "3 दोनों कुल संख्याओं का अंतर है।"
+        ],
+        "rationale": "A. गलत। 9 के पास केवल X है।\n\nB. गलत। 6 के पास केवल Y है।\n\nC. सही। समावेशन-बहिष्करण से |X∩Y|=14+11−20=5।\n\nD. गलत। 3 दोनों कुल संख्याओं का अंतर है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r21",
+    "section": "reasoning",
+    "chapterId": "reasoning-syllogism",
+    "topicId": "syllogism",
+    "objective": "Infer set relationship from a necessary condition and its contrapositive",
+    "difficulty": "medium",
+    "text": "A rule says that any valid pass must carry a red stamp or a blue stamp (or both). A particular pass has neither stamp. What can be concluded?",
+    "options": [
+      "The pass is not valid.",
+      "The pass is valid.",
+      "All red-stamped passes are valid.",
+      "No blue-stamped pass is valid."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. A valid pass necessarily has at least one stamp; neither stamp rules out validity.\n\nB. Incorrect. It violates a necessary condition of validity.\n\nC. Incorrect. The rule does not say a red stamp alone is sufficient.\n\nD. Incorrect. The rule allows blue stamps on valid passes.",
+    "optionRationales": [
+      "A valid pass necessarily has at least one stamp; neither stamp rules out validity.",
+      "It violates a necessary condition of validity.",
+      "The rule does not say a red stamp alone is sufficient.",
+      "The rule allows blue stamps on valid passes."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "एक नियम के अनुसार किसी भी वैध पास पर लाल या नीली मुहर (या दोनों) होना अनिवार्य है। एक पास पर दोनों में से कोई भी मुहर नहीं है। क्या निष्कर्ष निकलता है?",
+        "options": [
+          "पास वैध नहीं है।",
+          "पास वैध है।",
+          "सभी लाल मुहर वाले पास वैध हैं।",
+          "कोई नीली मुहर वाला पास वैध नहीं है।"
+        ],
+        "optionRationales": [
+          "वैध पास पर कम-से-कम एक मुहर आवश्यक है; दोनों का अभाव वैधता को नकारता है।",
+          "यह वैधता की आवश्यक शर्त तोड़ता है।",
+          "नियम यह नहीं कहता कि केवल लाल मुहर पर्याप्त है।",
+          "नियम वैध पास पर नीली मुहर की अनुमति देता है।"
+        ],
+        "rationale": "A. सही। वैध पास पर कम-से-कम एक मुहर आवश्यक है; दोनों का अभाव वैधता को नकारता है।\n\nB. गलत। यह वैधता की आवश्यक शर्त तोड़ता है।\n\nC. गलत। नियम यह नहीं कहता कि केवल लाल मुहर पर्याप्त है।\n\nD. गलत। नियम वैध पास पर नीली मुहर की अनुमति देता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r22",
+    "section": "reasoning",
+    "chapterId": "reasoning-statement-conclusion",
+    "topicId": "statement-conclusion",
+    "objective": "Distinguish evidence from unsupported generalisation",
+    "difficulty": "easy",
+    "text": "A library record shows that all 12 returned books today were undamaged. Which conclusion is warranted?",
+    "options": [
+      "No library book is ever damaged",
+      "All books will return tomorrow",
+      "None of those 12 returned books was damaged",
+      "All readers return books on time"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The record cannot establish all-time condition.\n\nB. Incorrect. It contains no future-return information.\n\nC. Correct. The conclusion is restricted to the observed 12 books.\n\nD. Incorrect. It does not report lateness.",
+    "optionRationales": [
+      "The record cannot establish all-time condition.",
+      "It contains no future-return information.",
+      "The conclusion is restricted to the observed 12 books.",
+      "It does not report lateness."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "एक पुस्तकालय के रिकॉर्ड में आज लौटाई गई सभी 12 पुस्तकें बिना क्षति की थीं। कौन-सा निष्कर्ष उचित है?",
+        "options": [
+          "पुस्तकालय की कोई पुस्तक कभी क्षतिग्रस्त नहीं होती",
+          "सभी पुस्तकें कल लौट आएँगी",
+          "लौटाई गई उन 12 पुस्तकों में से कोई क्षतिग्रस्त नहीं थी",
+          "सभी पाठक समय पर पुस्तकें लौटाते हैं"
+        ],
+        "optionRationales": [
+          "रिकॉर्ड सभी समय की स्थिति सिद्ध नहीं करता।",
+          "भविष्य में पुस्तक लौटने की जानकारी नहीं है।",
+          "निष्कर्ष केवल देखी गई 12 पुस्तकों तक सीमित है।",
+          "देर से लौटाने की जानकारी नहीं है।"
+        ],
+        "rationale": "A. गलत। रिकॉर्ड सभी समय की स्थिति सिद्ध नहीं करता।\n\nB. गलत। भविष्य में पुस्तक लौटने की जानकारी नहीं है।\n\nC. सही। निष्कर्ष केवल देखी गई 12 पुस्तकों तक सीमित है।\n\nD. गलत। देर से लौटाने की जानकारी नहीं है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r23",
+    "section": "reasoning",
+    "chapterId": "reasoning-calendar",
+    "topicId": "calendar",
+    "objective": "Identify weekday by offset from known day",
+    "difficulty": "easy",
+    "text": "A meeting is scheduled 17 days after a Tuesday. On what weekday does it occur?",
+    "options": [
+      "Thursday",
+      "Monday",
+      "Saturday",
+      "Friday"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Thursday is two days later.\n\nB. Incorrect. Monday is six days later.\n\nC. Incorrect. Saturday is four days later.\n\nD. Correct. 17=14+3, so three days after Tuesday is Friday.",
+    "optionRationales": [
+      "Thursday is two days later.",
+      "Monday is six days later.",
+      "Saturday is four days later.",
+      "17=14+3, so three days after Tuesday is Friday."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "मंगलवार के 17 दिन बाद एक बैठक निर्धारित है। बैठक किस वार को होगी?",
+        "options": [
+          "गुरुवार",
+          "सोमवार",
+          "शनिवार",
+          "शुक्रवार"
+        ],
+        "optionRationales": [
+          "गुरुवार दो दिन बाद है।",
+          "सोमवार छह दिन बाद है।",
+          "शनिवार चार दिन बाद है।",
+          "17=14+3, अतः मंगलवार से तीन दिन बाद शुक्रवार।"
+        ],
+        "rationale": "A. गलत। गुरुवार दो दिन बाद है।\n\nB. गलत। सोमवार छह दिन बाद है।\n\nC. गलत। शनिवार चार दिन बाद है।\n\nD. सही। 17=14+3, अतः मंगलवार से तीन दिन बाद शुक्रवार।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r24",
+    "section": "reasoning",
+    "chapterId": "reasoning-clock",
+    "topicId": "clock",
+    "objective": "Infer elapsed time from relative progress of hour hand",
+    "difficulty": "medium",
+    "text": "At exactly 7:00, the hour hand of a correctly running clock points to 7. After how many minutes will it first be one-third of the way from 7 to 8?",
+    "options": [
+      "10",
+      "30",
+      "20",
+      "40"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 10 minutes is one-sixth of the interval.\n\nB. Incorrect. 30 minutes is one-half.\n\nC. Correct. The hour hand moves from 7 to 8 in 60 minutes, so one-third takes 20 minutes.\n\nD. Incorrect. 40 minutes is two-thirds.",
+    "optionRationales": [
+      "10 minutes is one-sixth of the interval.",
+      "30 minutes is one-half.",
+      "The hour hand moves from 7 to 8 in 60 minutes, so one-third takes 20 minutes.",
+      "40 minutes is two-thirds."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "ठीक 7:00 बजे सही चलती घड़ी की घंटे की सुई 7 पर है। कितने मिनट बाद वह पहली बार 7 से 8 तक की दूरी का एक-तिहाई तय करेगी?",
+        "options": [
+          "10",
+          "30",
+          "20",
+          "40"
+        ],
+        "optionRationales": [
+          "10 मिनट इस अंतराल का एक-छठा है।",
+          "30 मिनट आधा है।",
+          "घंटे की सुई 7 से 8 तक 60 मिनट में जाती है; एक-तिहाई में 20 मिनट लगते हैं।",
+          "40 मिनट दो-तिहाई है।"
+        ],
+        "rationale": "A. गलत। 10 मिनट इस अंतराल का एक-छठा है।\n\nB. गलत। 30 मिनट आधा है।\n\nC. सही। घंटे की सुई 7 से 8 तक 60 मिनट में जाती है; एक-तिहाई में 20 मिनट लगते हैं।\n\nD. गलत। 40 मिनट दो-तिहाई है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r25",
+    "section": "reasoning",
+    "chapterId": "reasoning-dictionary",
+    "topicId": "dictionary",
+    "objective": "Identify lexicographic order from later letters",
+    "difficulty": "easy",
+    "text": "Which word comes second in alphabetical order: CABLE, CAGE, CALL, CAMP?",
+    "options": [
+      "CAMP",
+      "CAGE",
+      "CABLE",
+      "CALL"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. CAMP is fourth.\n\nB. Correct. After CA, B comes before G, then L, then M.\n\nC. Incorrect. CABLE is first.\n\nD. Incorrect. CALL is third.",
+    "optionRationales": [
+      "CAMP is fourth.",
+      "After CA, B comes before G, then L, then M.",
+      "CABLE is first.",
+      "CALL is third."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "अंग्रेजी वर्णमाला के क्रम में कौन-सा शब्द दूसरे स्थान पर आएगा: CABLE, CAGE, CALL, CAMP?",
+        "options": [
+          "CAMP",
+          "CAGE",
+          "CABLE",
+          "CALL"
+        ],
+        "optionRationales": [
+          "CAMP चौथा है।",
+          "CA के बाद B पहले आता है, फिर G, L और M।",
+          "CABLE पहला है।",
+          "CALL तीसरा है।"
+        ],
+        "rationale": "A. गलत। CAMP चौथा है।\n\nB. सही। CA के बाद B पहले आता है, फिर G, L और M।\n\nC. गलत। CABLE पहला है।\n\nD. गलत। CALL तीसरा है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r26",
+    "section": "reasoning",
+    "chapterId": "reasoning-words",
+    "topicId": "words",
+    "objective": "Identify remaining occurrences after position-specific deletion",
+    "difficulty": "medium",
+    "text": "In the string ENGINEERING, delete the third and seventh characters of the original string. How many letters E remain?",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. E occurs at positions 1,6,7. Positions 3 and 7 are G and E, so two E letters remain.\n\nB. Incorrect. 3 fails to delete the E in position 7.\n\nC. Incorrect. 1 incorrectly assumes two E letters were removed.\n\nD. Incorrect. 4 exceeds the original E count.",
+    "optionRationales": [
+      "E occurs at positions 1,6,7. Positions 3 and 7 are G and E, so two E letters remain.",
+      "3 fails to delete the E in position 7.",
+      "1 incorrectly assumes two E letters were removed.",
+      "4 exceeds the original E count."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "ENGINEERING अक्षर-समूह के मूल क्रम से तीसरा और सातवाँ अक्षर हटाएँ। कितने E शेष हैं?",
+        "options": [
+          "2",
+          "3",
+          "1",
+          "4"
+        ],
+        "optionRationales": [
+          "E स्थान 1,6,7 पर है। स्थान 3 और 7 पर G और E हैं, इसलिए दो E शेष हैं।",
+          "3 में सातवें स्थान का E नहीं हटाया गया है।",
+          "1 में दो E हटाए गए मान लिए गए हैं।",
+          "4 मूल E की संख्या से अधिक है।"
+        ],
+        "rationale": "A. सही। E स्थान 1,6,7 पर है। स्थान 3 और 7 पर G और E हैं, इसलिए दो E शेष हैं।\n\nB. गलत। 3 में सातवें स्थान का E नहीं हटाया गया है।\n\nC. गलत। 1 में दो E हटाए गए मान लिए गए हैं।\n\nD. गलत। 4 मूल E की संख्या से अधिक है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r27",
+    "section": "reasoning",
+    "chapterId": "reasoning-mathematical-operations",
+    "topicId": "mathematical-operations",
+    "objective": "Evaluate substituted operators including brackets",
+    "difficulty": "medium",
+    "text": "If △ means subtract and □ means divide, evaluate (48 △ 12) □ 9.",
+    "options": [
+      "4",
+      "3",
+      "12",
+      "6"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The expression becomes (48−12)/9=36/9=4.\n\nB. Incorrect. 3 results from 27/9.\n\nC. Incorrect. 12 results from dividing by 3.\n\nD. Incorrect. 6 results from 54/9, not 36/9.",
+    "optionRationales": [
+      "The expression becomes (48−12)/9=36/9=4.",
+      "3 results from 27/9.",
+      "12 results from dividing by 3.",
+      "6 results from 54/9, not 36/9."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "यदि △ का अर्थ घटाना और □ का अर्थ भाग देना है, तो (48 △ 12) □ 9 का मान ज्ञात करें।",
+        "options": [
+          "4",
+          "3",
+          "12",
+          "6"
+        ],
+        "optionRationales": [
+          "व्यंजक (48−12)/9=36/9=4 बनता है।",
+          "3 का मान 27/9 से मिलता है।",
+          "12 में 3 से भाग दिया गया है।",
+          "6, 54/9 का मान है, 36/9 का नहीं।"
+        ],
+        "rationale": "A. सही। व्यंजक (48−12)/9=36/9=4 बनता है।\n\nB. गलत। 3 का मान 27/9 से मिलता है।\n\nC. गलत। 12 में 3 से भाग दिया गया है।\n\nD. गलत। 6, 54/9 का मान है, 36/9 का नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r28",
+    "section": "reasoning",
+    "chapterId": "reasoning-data-sufficiency",
+    "topicId": "data-sufficiency",
+    "objective": "Determine whether sum and difference jointly establish a count",
+    "difficulty": "medium",
+    "text": "Find the number of red counters. I: red plus blue equals 32. II: red exceeds blue by 6. Which facts are sufficient?",
+    "options": [
+      "I and II together, but neither alone",
+      "I alone only",
+      "Neither even together",
+      "II alone only"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Solving both equations gives red=(32+6)/2=19. Each alone allows many values.\n\nB. Incorrect. I alone does not fix the split.\n\nC. Incorrect. Together they uniquely establish 19.\n\nD. Incorrect. II alone does not fix the total.",
+    "optionRationales": [
+      "Solving both equations gives red=(32+6)/2=19. Each alone allows many values.",
+      "I alone does not fix the split.",
+      "Together they uniquely establish 19.",
+      "II alone does not fix the total."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "लाल गोटियों की संख्या ज्ञात करनी है। I: लाल और नीली गोटियों का योग 32 है। II: लाल गोटियाँ नीली से 6 अधिक हैं। कौन-से तथ्य पर्याप्त हैं?",
+        "options": [
+          "I और II साथ में, अकेले कोई नहीं",
+          "केवल I अकेला",
+          "दोनों साथ में भी नहीं",
+          "केवल II अकेला"
+        ],
+        "optionRationales": [
+          "दोनों समीकरण हल करने पर लाल=(32+6)/2=19। अकेले प्रत्येक के कई मान संभव हैं।",
+          "I अकेला दोनों की अलग-अलग संख्या निश्चित नहीं करता।",
+          "दोनों साथ मिलकर 19 निश्चित करते हैं।",
+          "II अकेला कुल संख्या निश्चित नहीं करता।"
+        ],
+        "rationale": "A. सही। दोनों समीकरण हल करने पर लाल=(32+6)/2=19। अकेले प्रत्येक के कई मान संभव हैं।\n\nB. गलत। I अकेला दोनों की अलग-अलग संख्या निश्चित नहीं करता।\n\nC. गलत। दोनों साथ मिलकर 19 निश्चित करते हैं।\n\nD. गलत। II अकेला कुल संख्या निश्चित नहीं करता।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r29",
+    "section": "reasoning",
+    "chapterId": "reasoning-visual-spatial",
+    "topicId": "visual-spatial",
+    "objective": "Track a marked square through two operations and read corner after folding",
+    "difficulty": "difficult",
+    "text": "A square card has marks at the upper-left and lower-right corners. It is viewed face-on, rotated 90° clockwise, then reflected in its vertical centreline (left and right exchanged). Where do the marks end up?",
+    "options": [
+      "Upper-left and lower-right",
+      "Upper-left and upper-right",
+      "Lower-left and lower-right",
+      "Upper-right and lower-left"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. After rotation the marks are upper-right and lower-left. The vertical reflection sends them to upper-left and lower-right.\n\nB. Incorrect. The two marks remain opposite, not on the same upper side.\n\nC. Incorrect. The two marks remain opposite, not on the same lower side.\n\nD. Incorrect. This is the configuration after rotation only.",
+    "optionRationales": [
+      "After rotation the marks are upper-right and lower-left. The vertical reflection sends them to upper-left and lower-right.",
+      "The two marks remain opposite, not on the same upper side.",
+      "The two marks remain opposite, not on the same lower side.",
+      "This is the configuration after rotation only."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "एक वर्गाकार कार्ड के ऊपर-बाएँ और नीचे-दाएँ कोनों पर चिह्न हैं। सामने से देखने पर इसे 90° दक्षिणावर्त घुमाया जाता है, फिर इसकी ऊर्ध्वाधर मध्य रेखा में परावर्तित किया जाता है (बाएँ-दाएँ बदलते हैं)। चिह्न कहाँ होंगे?",
+        "options": [
+          "ऊपर-बाएँ और नीचे-दाएँ",
+          "ऊपर-बाएँ और ऊपर-दाएँ",
+          "नीचे-बाएँ और नीचे-दाएँ",
+          "ऊपर-दाएँ और नीचे-बाएँ"
+        ],
+        "optionRationales": [
+          "घुमाने के बाद चिह्न ऊपर-दाएँ और नीचे-बाएँ हैं। ऊर्ध्वाधर परावर्तन इन्हें ऊपर-बाएँ और नीचे-दाएँ करता है।",
+          "दोनों चिह्न विपरीत कोनों में रहते हैं, एक ही ऊपरी तरफ नहीं।",
+          "दोनों चिह्न विपरीत कोनों में रहते हैं, एक ही निचली तरफ नहीं।",
+          "यह केवल घुमाने के बाद का विन्यास है।"
+        ],
+        "rationale": "A. सही। घुमाने के बाद चिह्न ऊपर-दाएँ और नीचे-बाएँ हैं। ऊर्ध्वाधर परावर्तन इन्हें ऊपर-बाएँ और नीचे-दाएँ करता है।\n\nB. गलत। दोनों चिह्न विपरीत कोनों में रहते हैं, एक ही ऊपरी तरफ नहीं।\n\nC. गलत। दोनों चिह्न विपरीत कोनों में रहते हैं, एक ही निचली तरफ नहीं।\n\nD. गलत। यह केवल घुमाने के बाद का विन्यास है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-r30",
+    "section": "reasoning",
+    "chapterId": "reasoning-puzzle",
+    "topicId": "puzzle",
+    "objective": "Infer unique task schedule constrained by adjacency and exclusion",
+    "difficulty": "medium",
+    "text": "Three tasks X,Y,Z use three successive slots. X cannot be first, Z must immediately follow X. What is the task order?",
+    "options": [
+      "Y,Z,X",
+      "Z,X,Y",
+      "Y,X,Z",
+      "X,Z,Y"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Z precedes X.\n\nB. Incorrect. Z precedes X.\n\nC. Correct. X cannot be first and needs a following slot, so X is second and Z third; Y first.\n\nD. Incorrect. X is first, violating its condition.",
+    "optionRationales": [
+      "Z precedes X.",
+      "Z precedes X.",
+      "X cannot be first and needs a following slot, so X is second and Z third; Y first.",
+      "X is first, violating its condition."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "तीन कार्य X,Y,Z लगातार तीन समय-खंडों में होते हैं। X पहला नहीं हो सकता और Z, X के ठीक बाद होना चाहिए। कार्यों का क्रम क्या है?",
+        "options": [
+          "Y,Z,X",
+          "Z,X,Y",
+          "Y,X,Z",
+          "X,Z,Y"
+        ],
+        "optionRationales": [
+          "Z, X से पहले है।",
+          "Z, X से पहले है।",
+          "X पहला नहीं है और उसके बाद स्थान चाहिए, इसलिए X दूसरा और Z तीसरा; Y पहला है।",
+          "X पहला है, जो शर्त के विरुद्ध है।"
+        ],
+        "rationale": "A. गलत। Z, X से पहले है।\n\nB. गलत। Z, X से पहले है।\n\nC. सही। X पहला नहीं है और उसके बाद स्थान चाहिए, इसलिए X दूसरा और Z तीसरा; Y पहला है।\n\nD. गलत। X पहला है, जो शर्त के विरुद्ध है।"
+      }
+    }
+  }
+]

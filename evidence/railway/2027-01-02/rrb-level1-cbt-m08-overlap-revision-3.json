@@ -1,0 +1,25 @@
+{
+  "status": "held",
+  "previousHead": "685a6b7fa807425f9d3bac5545427a9f5893c390",
+  "exactScan": {
+    "job": 165026863926,
+    "refs": 2690,
+    "existingStems": 94669,
+    "candidates": 200,
+    "unreadable": 0,
+    "hits": 0
+  },
+  "substantiveReview": {
+    "job": 165026863944,
+    "records": 200,
+    "additionalReplacements": [
+      "q10",
+      "r11"
+    ]
+  },
+  "sourceRefinement": [
+    "s10"
+  ],
+  "notes": "Rechecked answer calculations and correct option alignment against revised 100-item intake. Subsequent exact-head ranking and CI still required; keep unpublished.",
+  "admission": false
+}

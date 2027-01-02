@@ -1,0 +1,37 @@
+{
+  "status": "release-candidate-not-yet-published",
+  "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+  "editorialReview": "Agent editorial review of questions, answers, four distractor rationales and Hindi parity; not external human review.",
+  "priorHead": "806f413ba4f6cf741c101dd239e82e986952cf61",
+  "strictScan": {
+    "job": 165031454644,
+    "refs": 2690,
+    "existingStems": 94696,
+    "candidates": 200,
+    "hits": 0,
+    "unreadableJson": 0,
+    "snapshot": "3a382729f3eaae684533fef21420b51440cf67bc77ed8d81d69bb2c867024a1d"
+  },
+  "substantiveScan": {
+    "job": 165031455014,
+    "records": 200,
+    "method": "Ranked nearest objective/stem review and replacement iterations. Last revised q06 and q10 distinguish labour-hours and multi-measure rounding bounds from nearest candidates. Rankings are screening, not mathematical proof of absence of all possible paraphrases."
+  },
+  "identity": "Unpublished original Mock 07 in PR 1179 renamed to Mock 08 to preserve concurrent merged held Mock 07; published Mock01 and Mock02 IDs and source digests unchanged.",
+  "count": 100,
+  "hindi": 100,
+  "keyDistribution": [
+    25,
+    25,
+    25,
+    25
+  ],
+  "difficulty": {
+    "easy": 32,
+    "medium": 62,
+    "difficult": 6
+  },
+  "wholeMockLevel": "L3",
+  "currentHeadCIRequired": true,
+  "productionVerified": false
+}
