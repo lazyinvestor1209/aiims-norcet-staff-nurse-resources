@@ -1077,6 +1077,7 @@
       "concept_reel_id": "nursing-gloves-hand-hygiene-moment2-v1",
       "content_id": "nursing-gloves-hand-hygiene-moment2-v1",
       "content_mode": "concept_reel",
+      "creation_id": "18136550794865054",
       "generation_artifact_id": "18446082142",
       "generation_head": "7342667d68f9fb8c136370b6da92cd91ef90da01",
       "generation_receipts_sha256": {
@@ -1103,7 +1104,7 @@
       "source": "https://www.who.int/campaigns/world-hand-hygiene-day/2025/frequently-asked-questions",
       "source_id": "nursing.gloves.hand-hygiene.moment2.v1",
       "source_identity": "nursing-gloves-hand-hygiene-moment2-v1",
-      "status": "reserved",
+      "status": "publishing",
       "transcript_sha256": "4e869fdb3838c37ed918b27dec5cb766def46db3fae3f1340cec7171fc0683d2",
       "trigger": "owner_approved_actual_generation_extra",
       "voice": "Kore",
