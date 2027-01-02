@@ -2,7 +2,7 @@ import unittest,json,subprocess
 from tempfile import TemporaryDirectory
 from pathlib import Path
 from raw_git_seal import SealError,git_oid
-from full_raw_inventory import BatchRaw,parse_tree,mdrows,jsonrows,keyset
+from full_raw_inventory import BatchRaw,parse_tree,mdrows,jsonrows,keyset,selected_pair_review_ok
 class FullRawFixtures(unittest.TestCase):
     def test_binary_tree_names_modes_and_hashes(self):
         h='a'*40;b=b'100644 question.json\0'+bytes.fromhex(h)+b'40000 folder\0'+bytes.fromhex('b'*40)
@@ -25,4 +25,11 @@ class FullRawFixtures(unittest.TestCase):
         q={'text':{'en':'English','hi':'हिंदी'},'options':{'en':['a','b'],'hi':['क','ख']}};r=list(jsonrows(q));self.assertEqual({x['lang'] for x in r},{'en','hi'});self.assertTrue(all(not x['id'] and not x['paper'] for x in r))
     def test_key_mask_and_option_order_check_remains_canonical(self):
         opts=['an extremely long option one','an extremely long option two','an extremely long option three','an extremely long option four'];x=dict(keyset('24 units?',opts));y=dict(keyset('42 units?',list(reversed(opts))));self.assertNotEqual(x['exact'],y['exact']);self.assertEqual(x['masked'],y['masked']);self.assertEqual(x['options'],y['options']);self.assertIsNone(dict(keyset('symbols',['●','○','□','▲']))['options'])
+    def test_inherited_hindi_identity_does_not_change_canonical_option_fallback(self):
+        opts=[{'en':'first','hi':'पहला'},{'en':'second','hi':'दूसरा'}];q={'id':'q','mockId':'p','text':'English','answer':1,'options':opts,'translations':{'hi':{'text':'हिंदी','options':opts}}};r=list(jsonrows(q));self.assertEqual(r[1]['lang'],'hi');self.assertEqual(r[1]['options'],['first','second']);self.assertEqual(r[1]['answer'],1)
+        explicit={'text':{'en':'English','hi':'हिंदी'},'options':{'en':opts,'hi':opts}};r=list(jsonrows(explicit));self.assertEqual(r[1]['options'],['पहला','दूसरा'])
+    def test_selected_option_pair_review_only_requires_exact_order_and_key(self):
+        from raw_git_seal import digest
+        h=digest(['first','second','third','fourth']);a={'kind':'options','candidateOrderedOptionsSha256':h,'sourceOrderedOptionsSha256':h,'candidateAnswer':1,'sourceAnswer':1};self.assertTrue(selected_pair_review_ok(a))
+        for bad in [dict(a,kind='exact'),dict(a,sourceOrderedOptionsSha256=digest(['second','first','third','fourth'])),dict(a,sourceAnswer=2),dict(a,sourceAnswer=None),dict(a,sourceAnswer=True)]:self.assertFalse(selected_pair_review_ok(bad))
 if __name__=='__main__':unittest.main()

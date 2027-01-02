@@ -70,3 +70,15 @@ This command intentionally returns nonzero while held. Missing/incomplete acquis
 Registry scope is deliberately `evidence-only`, `strictPolicy=historical-same-language-only`, `optionalClauseEnabled=false`, `admissionAuthorized=false`. Even correctly signed synthetic fixtures yield `AUTHENTICATED_EVIDENCE_ONLY`, `releaseAuthorized=false`, `historicalExemptionsAuthorized=0`; they cannot activate the historical options clause or set reviewed/admission flags. The optional clause remains separate disabled fixtures. Missing external owner/independent reviewer trust keys and authenticated exact receipt are **the concrete unsatisfied authorization blocker**. No real key material, signature, authorization registry, owner approval or release receipt has been created. Synthetic tests generate ephemeral keypairs only in memory; `cryptography` is a fixture dependency available in the isolated review environment, not an addition to the production site dependency manifest.
 
 85 local fixture tests pass across the strict core, raw scoped/full acquisition, parser/provenance and evidence-only signature fixtures. No release or canonical gate change.
+
+### Exact canonical parser oracle on the immutable full graph
+
+The independently noted Hindi option-object fallback edge is corrected: inherited `hi` is provenance only. As in the existing canonical `from_json`, a string stem (even nested under `translations.hi`) uses the unlabelled `en` option-object fallback; an explicit language-keyed stem uses that explicit language. No normalization change. Selected paired-options **review-only** classification now also requires literally identical ordered option strings and the same integer answer index; no exemption or authorization follows.
+
+`canonical_parser_oracle.py` reads the canonical parser source from the exact sealed graph's main commit `182d91e5…`, verifies raw blob `6bd6c7d20c751a594252ac401e6c6274e75a7d27`, and executes only the two existing pure parser function definitions plus their constants. For **every 8,336 blob-extension pair** from the prior immutable raw inventory, it checks exact multisets of extracted stem and ordered option arrays. `M02_CANONICAL_PARSER_ORACLE_SUMMARY.json` records 159,679 canonical rows = 159,679 tagged rows, zero differences, 1,331 unique canonical/tagged/prior raw match records each, zero missing/extra matches. It independently checks all 10 unique selected paired-option matches (20 ref occurrences) against actual raw ordered choices and answer indexes. All pass review-only, not authorization. This is an **exact prior snapshot** parser-equivalence check, not a fresh ref snapshot or semantic pass. The previous raw graph/receipt bytes are preserved. Exit1 deliberately remains held; any parity/match/order regression exits2 and must block.
+
+```
+python3 canonical_parser_oracle.py --repo /path/to/isolated/review-clone --graph /tmp/m02-full-raw-graph.json.gz --receipt /tmp/m02-full-raw-receipt.json --output /tmp/m02-canonical-oracle.json
+```
+
+87 fixture tests pass. Zero historical exemptions authorized, strict canonical gate remains red, no optional policy enable or production changes.

@@ -56,11 +56,11 @@ def mdrows(text):
         st=re.sub(r'^[#\s]*\**\s*(PYQ|Question|Q)?\s*\d+\s*[.):\-]*\**\s*','',' '.join(stem))
         if len(vals)==4 and st:yield {'id':'','paper':'','lang':'unknown','locator':'line:'+str(i+1),'text':st,'options':vals,'rowSha256':digest({'stem':st,'options':vals})}
 
-def jsonrows(o,ident='',paper='',lang='unknown',loc='$',parent_row_digest=None):
+def jsonrows(o,ident='',paper='',lang='unknown',loc='$',parent_row_digest=None,parent_answer=None):
     # Retain ancestry without claiming unknown source IDs are approved lineage.
     if isinstance(o,dict):
         i=o.get('id',o.get('questionId',ident));ident=i if isinstance(i,str) else '';p=o.get('mockId',o.get('paperId',paper));paper=p if isinstance(p,str) else ''
-        opts=o.get('options') or o.get('choices');st=next((o[k] for k in STEM_KEYS if o.get(k)),None)
+        opts=o.get('options') or o.get('choices');st=next((o[k] for k in STEM_KEYS if o.get(k)),None);answer=o.get('answer',parent_answer);answer=answer if type(answer) is int else None
         vals=[]
         if isinstance(st,dict):vals=[(l,s,opts.get(l,opts) if isinstance(opts,dict) else opts) for l,s in st.items() if isinstance(s,str)]
         elif isinstance(st,str):vals=[(lang,st,opts)]
@@ -68,15 +68,22 @@ def jsonrows(o,ident='',paper='',lang='unknown',loc='$',parent_row_digest=None):
         for l,s,v in vals:
             v=list(v.values()) if isinstance(v,dict) else v
             if isinstance(v,list) and len(v)>=2:
-                v=[x.get('text',x.get(l if l!='unknown' else 'en','')) if isinstance(x,dict) else x for x in v]
+                # Canonical from_json has no explicit language when stem is a string, even under translations.hi.
+                # Keep inherited provenance label separate from option extraction fallback.
+                fallback=(l or 'en') if isinstance(st,dict) else 'en'
+                v=[x.get('text',x.get(fallback,'')) if isinstance(x,dict) else x for x in v]
                 if own_digest is None:own_digest=digest(o)
                 # Candidate-style JSON rows are English at root and Hindi under translations.hi.
                 label=l if l!='unknown' else ('en' if isinstance(o.get('translations'),dict) and 'hi' in o['translations'] else 'unknown')
-                yield {'id':ident,'paper':paper,'lang':label,'locator':loc,'text':s,'options':v,'rowSha256':own_digest,'parentRowSha256':parent_row_digest}
+                yield {'id':ident,'paper':paper,'lang':label,'locator':loc,'text':s,'options':v,'rowSha256':own_digest,'parentRowSha256':parent_row_digest,'answer':answer}
         inherited=own_digest or parent_row_digest
-        for k,v in o.items():yield from jsonrows(v,ident,paper,k if k in ('en','hi') else lang,loc+'/'+str(k).replace('~','~0').replace('/','~1'),inherited)
+        for k,v in o.items():yield from jsonrows(v,ident,paper,k if k in ('en','hi') else lang,loc+'/'+str(k).replace('~','~0').replace('/','~1'),inherited,answer)
     elif isinstance(o,list):
-        for n,v in enumerate(o):yield from jsonrows(v,ident,paper,lang,loc+'/'+str(n),parent_row_digest)
+        for n,v in enumerate(o):yield from jsonrows(v,ident,paper,lang,loc+'/'+str(n),parent_row_digest,parent_answer)
+
+def selected_pair_review_ok(a):
+    # Review-only category, never a release exemption. Literal ordered option strings and key must agree.
+    return a.get('kind')=='options' and a.get('candidateOrderedOptionsSha256')==a.get('sourceOrderedOptionsSha256') and isinstance(a.get('candidateOrderedOptionsSha256'),str) and type(a.get('candidateAnswer')) is int and type(a.get('sourceAnswer')) is int and 0<=a['candidateAnswer']<4 and a['candidateAnswer']==a['sourceAnswer']
 
 def run(repo,graph_path,receipt_path):
     g=GitObjects(repo);before=g.remote_snapshot(URL);snapshot_equal(before,g.local_snapshot(),before);require(g.cmd('rev-parse','--show-object-format').strip()==b'sha1','unsupported object format')
@@ -118,7 +125,7 @@ def run(repo,graph_path,receipt_path):
                     records+=1;parsercounts[ext]+=1
                     for kind,key in keyset(a['text'],a['options']):
                         if not key:continue
-                        for c in ci.get((kind,key),[]):byblob[oid].append({'candidateId':c['id'],'candidateLang':c['lang'],'candidateLocaleSha256':c['localeSha256'],'kind':kind,'sourceId':a['id'],'sourcePaper':a['paper'],'sourceLang':a['lang'],'sourceLocator':a['locator'],'sourceRowSha256':a['rowSha256'],'sourceParentRowSha256':a.get('parentRowSha256'),'ext':ext})
+                        for c in ci.get((kind,key),[]):byblob[oid].append({'candidateId':c['id'],'candidateLang':c['lang'],'candidateLocaleSha256':c['localeSha256'],'kind':kind,'sourceId':a['id'],'sourcePaper':a['paper'],'sourceLang':a['lang'],'sourceLocator':a['locator'],'sourceRowSha256':a['rowSha256'],'sourceParentRowSha256':a.get('parentRowSha256'),'candidateOrderedOptionsSha256':digest(c['options']),'sourceOrderedOptionsSha256':digest(a['options']),'candidateAnswer':c['answer'],'sourceAnswer':a.get('answer'),'ext':ext})
             except (ValueError,UnicodeError,TypeError,RecursionError) as e:unreadable.append({'blob':oid,'ext':ext,'error':type(e).__name__+': '+str(e)[:160]})
         if (n+1)%2000==0:print('blobs',n+1,'parsed records',records,'matching blobs',len(byblob),'unreadable',len(unreadable),flush=True)
     match_oids=set(byblob)|{x['blob'] for x in unreadable};matches=[];unreadable_locations=[]
@@ -142,7 +149,7 @@ def run(repo,graph_path,receipt_path):
                 selected_identity=(path.startswith(PREFIX) and FILES.get(path[len(PREFIX):])==oid and cmt==HEAD and ref in ALIASES and same)
                 historical_identity=(path in HISTORICAL and HISTORICAL[path]==(oid,cmt) and same)
                 if selected_identity and same_lang:decision='selected_same_language_REVIEW_ONLY'
-                elif selected_identity and not same_lang and a['kind']=='options':decision='selected_pair_options_REVIEW_ONLY'
+                elif selected_identity and not same_lang and selected_pair_review_ok(a):decision='selected_pair_options_REVIEW_ONLY'
                 elif historical_identity and same_lang:decision='historical_same_language_NOT_AUTHORIZED'
                 elif historical_identity:decision='historical_cross_locale_BLOCK'
                 else:decision='unrelated_or_unresolved_BLOCK'
