@@ -1123,19 +1123,19 @@
   },
   {
     "id": "rrb:level1-cbt-m06-r23",
-    "text": "A 30-day month begins on a Friday. In that month, which pair of consecutive weekdays occurs five times each?",
+    "text": "An inspection takes place on the first day of a month and then at intervals of exactly four days. The month's first day is Wednesday. On which date does an inspection first fall on Monday?",
     "options": [
-      "Thursday and Friday",
-      "Saturday and Sunday",
-      "Friday and Saturday",
-      "Sunday and Monday"
+      "9th",
+      "17th",
+      "13th",
+      "21st"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. Thursday has only four occurrences.\n\nB. Incorrect. Sunday has only four occurrences.\n\nC. Correct. Four full weeks use 28 days; days 29 and 30 are Friday and Saturday, giving them five occurrences.\n\nD. Incorrect. Both Sunday and Monday occur only four times.",
+    "rationale": "A. Incorrect. The 9th is Thursday.\n\nB. Incorrect. The 17th is Friday.\n\nC. Correct. The dates 1, 5, 9 and 13 are Wednesday, Sunday, Thursday and Monday respectively.\n\nD. Incorrect. The 21st is Tuesday.",
     "section": "reasoning",
     "chapterId": "reasoning",
     "topicId": "calendar",
-    "objective": "Use consecutive weekday occurrence to infer maximum frequency in a month",
+    "objective": "Combine a four-day repeating inspection roster with weekday cycle",
     "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
@@ -1145,30 +1145,30 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+      "reference": "Original Group D calendar reasoning problem; substantive and exact screening pending."
     },
     "optionRationales": [
-      "Thursday has only four occurrences.",
-      "Sunday has only four occurrences.",
-      "Four full weeks use 28 days; days 29 and 30 are Friday and Saturday, giving them five occurrences.",
-      "Both Sunday and Monday occur only four times."
+      "The 9th is Thursday.",
+      "The 17th is Friday.",
+      "The dates 1, 5, 9 and 13 are Wednesday, Sunday, Thursday and Monday respectively.",
+      "The 21st is Tuesday."
     ],
     "translations": {
       "hi": {
-        "text": "30 दिन का एक महीना शुक्रवार से शुरू होता है। उस महीने में लगातार कौन-से दो वार पाँच-पाँच बार आते हैं?",
+        "text": "एक निरीक्षण महीने की पहली तारीख को होता है और फिर ठीक चार-चार दिन के अंतराल पर होता है। महीने की पहली तारीख बुधवार है। पहला सोमवार वाला निरीक्षण किस तारीख को होगा?",
         "options": [
-          "गुरुवार और शुक्रवार",
-          "शनिवार और रविवार",
-          "शुक्रवार और शनिवार",
-          "रविवार और सोमवार"
+          "9वीं",
+          "17वीं",
+          "13वीं",
+          "21वीं"
         ],
         "optionRationales": [
-          "गुरुवार केवल चार बार है।",
-          "रविवार केवल चार बार है।",
-          "चार पूरे सप्ताह 28 दिन लेते हैं; 29वाँ और 30वाँ दिन शुक्रवार और शनिवार हैं, अतः दोनों पाँच बार आते हैं।",
-          "रविवार और सोमवार दोनों चार बार हैं।"
+          "9 तारीख गुरुवार है।",
+          "17 तारीख शुक्रवार है।",
+          "1, 5, 9 और 13 तारीख क्रमशः बुधवार, रविवार, गुरुवार और सोमवार हैं।",
+          "21 तारीख मंगलवार है।"
         ],
-        "rationale": "A. गलत। गुरुवार केवल चार बार है।\n\nB. गलत। रविवार केवल चार बार है।\n\nC. सही। चार पूरे सप्ताह 28 दिन लेते हैं; 29वाँ और 30वाँ दिन शुक्रवार और शनिवार हैं, अतः दोनों पाँच बार आते हैं।\n\nD. गलत। रविवार और सोमवार दोनों चार बार हैं।"
+        "rationale": "A. गलत। 9 तारीख गुरुवार है।\n\nB. गलत। 17 तारीख शुक्रवार है।\n\nC. सही। 1, 5, 9 और 13 तारीख क्रमशः बुधवार, रविवार, गुरुवार और सोमवार हैं।\n\nD. गलत। 21 तारीख मंगलवार है।"
       }
     }
   },
