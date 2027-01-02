@@ -22,7 +22,8 @@ def validate_workspace(work):
  ext=p/"config/blender/4.3/extensions/user_default/mpfb"
  if ext.resolve()!=p/"mpfb2/src/mpfb":raise RuntimeError("CLINICAL_EXTENSION_SCOPE")
  return p
-def render(work,out,width=540,samples=24,mode="sheet",shots=None):
+def render(work,out,width=540,samples=24,mode="sheet",shots=None,topic="hand-hygiene-proof"):
+ if topic not in ("hand-hygiene-proof","pressure-injury-proof"):raise ValueError("Unsupported held proof topic")
  p=validate_workspace(work);out=Path(out).resolve()
  if width not in (360,540,720,1080) or type(samples) is not int or not 4<=samples<=64 or mode not in ("sheet","motion-sheet","gltf-bench"):raise ValueError("Invalid proof settings")
  if out.exists():raise RuntimeError("CLINICAL_OUTPUT_ALREADY_EXISTS")
@@ -34,14 +35,14 @@ def render(work,out,width=540,samples=24,mode="sheet",shots=None):
    "CLINICAL_SAMPLES":str(samples),"CLINICAL_MODE":mode})
  if mode=="gltf-bench" and shots is not None:raise ValueError("GLB benchmark supports its pinned hook shot only")
  if shots is not None:env["CLINICAL_SHOTS"]=",".join(map(str,shots))
- source=Path(__file__).with_name("room.py").resolve()
+ source=Path(__file__).with_name("room.py" if topic=="hand-hygiene-proof" else "pressure_injury_proof.py").resolve()
  expr="import addon_utils; addon_utils.enable('bl_ext.user_default.mpfb',default_set=True,persistent=True); p="+repr(str(source))+"; exec(compile(open(p).read(),p,'exec'),{'__name__':'__main__'})"
  result=subprocess.run(["blender","-b","--factory-startup","--python-expr",expr],cwd=p,env=env,timeout=1800)
  if result.returncode!=0 or not (out/"render-receipt.json").is_file():raise RuntimeError("CLINICAL_RENDER_FAILED")
  receipt=json.loads((out/"render-receipt.json").read_text())
  if mode=="gltf-bench":
   asset=out/"clinical-shot.glb"
-  if not asset.is_file() or receipt.get("mode")!="rigged_gltf_benchmark" or receipt.get("duration_frames")!=72 or receipt.get("fps")!=24 or receipt.get("preview_only") is not True or receipt.get("actual_tts") is not False or receipt.get("publication_allowed") is not False:raise RuntimeError("CLINICAL_GLB_RECEIPT_INVALID")
+  if not asset.is_file() or receipt.get("mode")!="rigged_gltf_benchmark" or receipt.get("duration_frames")!=(72 if topic=="hand-hygiene-proof" else 360) or receipt.get("fps")!=24 or receipt.get("preview_only") is not True or receipt.get("actual_tts") is not False or receipt.get("publication_allowed") is not False:raise RuntimeError("CLINICAL_GLB_RECEIPT_INVALID")
   receipt["asset_sha256"]=sha_file(asset);(out/"render-receipt.json").write_text(json.dumps(receipt,sort_keys=True,indent=2)+"\n");return receipt
  names=sorted(out.glob("shot-*.png"));expected=(len(shots) if shots is not None else 5)*(2 if mode=="motion-sheet" else 1)
  if len(names)!=expected or receipt.get("native")!=[width,width*16//9] or receipt.get("preview_only") is not True or receipt.get("actual_tts") is not False or receipt.get("publication_allowed") is not False:raise RuntimeError("CLINICAL_RENDER_RECEIPT_INVALID")
@@ -49,6 +50,6 @@ def render(work,out,width=540,samples=24,mode="sheet",shots=None):
  (out/"render-receipt.json").write_text(json.dumps(receipt,sort_keys=True,indent=2)+"\n")
  return receipt
 def main():
- a=argparse.ArgumentParser();a.add_argument("workspace",type=Path);a.add_argument("out",type=Path);a.add_argument("--width",type=int,default=540);a.add_argument("--samples",type=int,default=24);a.add_argument("--mode",choices=("sheet","motion-sheet","gltf-bench"),default="sheet");a.add_argument("--shots",type=int,nargs="+");v=a.parse_args()
- print(json.dumps(render(v.workspace,v.out,v.width,v.samples,v.mode,v.shots),indent=2))
+ a=argparse.ArgumentParser();a.add_argument("workspace",type=Path);a.add_argument("out",type=Path);a.add_argument("--width",type=int,default=540);a.add_argument("--samples",type=int,default=24);a.add_argument("--mode",choices=("sheet","motion-sheet","gltf-bench"),default="sheet");a.add_argument("--shots",type=int,nargs="+");a.add_argument("--topic",choices=("hand-hygiene-proof","pressure-injury-proof"),default="hand-hygiene-proof");v=a.parse_args()
+ print(json.dumps(render(v.workspace,v.out,v.width,v.samples,v.mode,v.shots,v.topic),indent=2))
 if __name__=="__main__":main()
