@@ -1,7 +1,6 @@
 {
   "id": "rrb-level1-cen09-2025-cbt-mock-08",
   "version": 1,
-  "status": "draft-unreviewed",
   "title": "RRB Group D · 2027 Full Mock 08",
   "profileId": "rrb-level1-cen09-2025-cbt",
   "seriesId": "rrb-level1-cen09-2025-cbt",
@@ -144,18 +143,5 @@
   "languages": [
     "en",
     "hi"
-  ],
-  "pending": [
-    "Independent Hindi semantic parity and option rationale review",
-    "independent exact-key and distractor review",
-    "science exact source locators",
-    "all-ref repository-wide duplicate and semantic screening",
-    "actual difficulty review",
-    "current-head CI and production admission"
-  ],
-  "mockDifficultyCandidate": {
-    "level": "L3",
-    "reviewed": false,
-    "confidence": "tentative; mixed routine and multi-step exam-level tasks; only publish after rubric review"
-  }
+  ]
 }

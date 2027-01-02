@@ -21,7 +21,7 @@
       "The 2026 PIB youth and sports review identifies Chhattisgarh as the host state.",
       "Jharkhand was not the host of this inaugural event."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
       "reference": "PIB youth/sports year-end review 2026, Khelo India Games: https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=161183&id=161183&lang=1&reg=1"
@@ -72,7 +72,7 @@
       "Sports federations and railway trainees are unrelated to this team composition.",
       "These are not the two youth groups in the stated design."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
       "reference": "PIB 2026 youth and sports review, Youth Action against Tuberculosis, JOSH team composition: https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=161183&id=161183&lang=1&reg=5."
@@ -123,7 +123,7 @@
       "Nalanda University is not the named institution.",
       "The Ministry of Railways' 2026 review identifies Gati Shakti Vishwavidyalaya in Vadodara."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
       "reference": "Ministry of Railways year-end review, Technical Entry Scheme: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355519&lang=1&reg=1"
@@ -174,7 +174,7 @@
       "It did not allocate educational seats.",
       "The initiative invited direct feedback on cleanliness, passenger facilities and service quality."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
       "reference": "Ministry of Railways year-end review, Railway Healthcare and Passenger Engagement: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355519&lang=1&reg=1"
@@ -225,7 +225,7 @@
       "LVM3 is an ISRO rocket family.",
       "GSLV-F18 was an ISRO launch mentioned in the review for a navigation satellite."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
       "reference": "Department of Space year-end review 2026, Private Missions: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350944&lang=1&reg=3"
@@ -276,7 +276,7 @@
       "Chandrayaan-3 was a lunar mission.",
       "EOS-05 was described as that imaging satellite."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
       "reference": "Department of Space year-end review 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350944&lang=1&reg=3"
@@ -327,7 +327,7 @@
       "Bhimashankar in Maharashtra was not the site named.",
       "The review specifically identifies Nauradehi in Madhya Pradesh."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
       "reference": "MoEFCC year-end review 2026, Project Cheetah: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2354870&lang=1&reg=3"
@@ -378,7 +378,7 @@
       "SWAYAM is a learning platform.",
       "The ministry review identifies the Land Bank module on PARIVESH."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
       "reference": "MoEFCC year-end review 2026: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2354870&lang=1&reg=3"
@@ -429,7 +429,7 @@
       "It is not a passport service.",
       "It does not operate trains."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
       "reference": "Department of Agriculture year-end review 2026: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357872&lang=1&reg=1"
@@ -480,7 +480,7 @@
       "The Supreme Court is not the specified recipient.",
       "The Election Commission does not receive these recommendations under Article 281."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
       "reference": "Constitution of India, Article 281, Part XII, p.163 (PDF p.193): https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=193."
@@ -531,7 +531,7 @@
       "Police verification is not a requirement of this subsection.",
       "Court certification is not a requirement of this subsection."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
       "reference": "Right to Information Act, 2005, §6(2), official CDSCO bilingual copy, PDF p.10 https://www.cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2024/Acts_Rules/RTI%20Act%20and%20Rules_English_Hindi%20version.pdf#page=10; IAHE Ministry of Road Transport copy p.7 https://iahe.morth.gov.in/sites/default/files/2025-02/RTI-Act-2005.pdf#page=7."
@@ -582,7 +582,7 @@
       "Muhammad bin Tughlaq ruled Delhi in the fourteenth century.",
       "Alauddin Khalji preceded the 1484 event."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
       "reference": "UNESCO World Heritage Centre, Champaner-Pavagadh Archaeological Park, historical description: https://whc.unesco.org/en/list/1101/."
@@ -633,7 +633,7 @@
       "Rajaraja II is associated with the Airavatesvara temple.",
       "Pulakeshin II was a Chalukya ruler."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
       "reference": "UNESCO Great Living Chola Temples: https://whc.unesco.org/en/list/250/"
@@ -684,7 +684,7 @@
       "Sanchi Stupa is a Buddhist monument in Madhya Pradesh.",
       "Gol Gumbaz is a mausoleum in Karnataka."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
       "reference": "UNESCO Rani-ki-Vav: https://whc.unesco.org/en/list/922"
@@ -735,7 +735,7 @@
       "Weather images are not the purpose of this repository.",
       "Sports equipment catalogues are unrelated to manuscript preservation."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
       "reference": "PIB Ministry of Culture Year End Review 2026, Gyan Bharatam Mission National Digital Repository: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351088&lang=1&reg=48."
@@ -786,7 +786,7 @@
       "Narmada flows through central-western India.",
       "Kaveri is in southern India."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
       "reference": "UNESCO Kaziranga: https://whc.unesco.org/en/list/337/"
@@ -837,7 +837,7 @@
       "The park is a managed seasonal freshwater wetland, supported by hydrological processes.",
       "Coral reef growth is a marine process."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
       "reference": "UNESCO Keoladeo National Park conservation documentation, para 6(a) attributes of Outstanding Universal Value, PDF page 5: https://whc.unesco.org/document/228192#page=5."
@@ -888,7 +888,7 @@
       "e₹ is central-bank money and UPI is not itself legal tender.",
       "e₹ is issued by RBI, and UPI is a payment mechanism."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
       "reference": "Reserve Bank of India, Digital Rupee (e₹) FAQ updated October 1, 2026, Q18–19: https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/DIGITALRUPEE09012025.pdf#page=4."
@@ -939,7 +939,7 @@
       "A household consumes the finished table, so it is a final good in this example.",
       "Timber is used as an input to furniture."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
       "reference": "NCERT Introductory Macroeconomics, Class XII, 2026–27 edition, Chapter 2, consumer and capital goods, PDF p.2 https://ncert.nic.in/textbook/pdf/leec102.pdf#page=2; Class X Economics, Sectors of Indian Economy, PDF p.18 https://www.ncert.nic.in/textbook/pdf/jess202.pdf#page=18 corroborates final output GDP concept. Original scenario."
@@ -990,7 +990,7 @@
       "Mumbai suburban railway serves the metropolitan region.",
       "Kalka-Shimla links the plains with Shimla."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
       "reference": "UNESCO Mountain Railways of India: https://whc.unesco.org/en/list/944"

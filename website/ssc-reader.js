@@ -124,12 +124,13 @@ function mountMock(host,data,mockId,storage,options={}){
   }catch{fail('This result could not be read. Your stored attempt is unchanged.');return}
   if(justCompleted&&g.SarkariPeExamInstructions?.completedAction){
    const id=attempt.id;resultPending=true;host.replaceChildren(el('p','Test completed. Your results are ready.','ssc-mock-completion-pending'));
-   g.SarkariPeExamInstructions.completedAction({owner:host}).then(()=>{resultPending=false;if(!blocked&&host.isConnected&&attempt?.id===id)renderResult(score)});return
+   g.SarkariPeExamInstructions.completedAction({owner:host}).then(()=>{resultPending=false;if(!blocked&&host.isConnected&&attempt?.id===id)renderResult(score,true)});return
   }
   renderResult(score)
  }
- function renderResult(score){
+ function renderResult(score,fresh=false){
   const box=el('section','','ssc-mock-result exam-result-surface');box.id='ssc-mock-result';const p=profileFor(attempt),grouped=Boolean(p.timedWindows),combined=grouped&&attempt.mode==='flexible',maximum=p.counts.reduce((n,c,i)=>n+(!combined&&p.qualifying.includes(p.subjects[i])?0:c*p.mark),0);
+  if(fresh)g.JustMockAICelebrate?.(document.body,score.score,maximum);
   const header=el('header','','ssc-mock-result-heading'),copy=el('div'),resultTitle=el('h2',railway?(attempt.mockTitle||attempt.title||m?.title||attempt.mockId):(g.SarkariPeExamInstructions?.sscMockTitle?.(attempt.profileId,attempt.mockId)||'SSC saved full mock'));resultTitle.tabIndex=-1;copy.append(el('p','Test Completed','exam-result-kicker'),resultTitle,el('p',modeName(attempt)+' · '+formatDate(attempt.completedAt),'muted'));const ratingUI=g.SarkariPeExamInstructions,difficulty=ratingUI?.mockDifficultyBadge?.(railway?(data&&m?m.mockDifficulty??null:null):ratingUI.mockDifficultyForSSCResult?.(data,m,profile,attempt)??null);if(difficulty)copy.append(difficulty);header.append(copy,backLink());box.append(header);
   const totals=el('div','','ssc-mock-result-grid');
   const metric=(label,value,kind='')=>{const item=el('div','','ssc-mock-metric '+kind);item.append(el('span',label),el('strong',String(value)));return item};

@@ -184,4 +184,5 @@ test('locked paper has a name, a difficulty and no launch target',()=>{
  assert.equal(card.dataset.mockDifficulty,'pending');
  assert.equal(nodes.find(node=>node.tag==='a'),undefined);
  assert.equal(nodes.find(node=>node.textContent==='Locked').tag,'span');
+ assert.equal(nodes.find(node=>node.textContent==='Free').tag,'span');
 });

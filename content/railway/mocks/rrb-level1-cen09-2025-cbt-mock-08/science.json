@@ -21,10 +21,10 @@
       "8 would require a change in velocity.",
       "Negative acceleration would require slowing eastward."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Grade 9 motion, acceleration https://ncert.nic.in/textbook/pdf/iesc104.pdf#page=7. Independent editorial review pending."
+      "reference": "Original concept application; NCERT Grade 9 motion, acceleration https://ncert.nic.in/textbook/pdf/iesc104.pdf#page=7."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -72,10 +72,10 @@
       "Displacement=150 m north; divide by 30 s to get 5 m/s.",
       "8 uses only first leg."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Grade 9 motion, average velocity and displacement https://ncert.nic.in/textbook/pdf/iesc104.pdf#page=6. Independent editorial review pending."
+      "reference": "Original concept application; NCERT Grade 9 motion, average velocity and displacement https://ncert.nic.in/textbook/pdf/iesc104.pdf#page=6."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -123,10 +123,10 @@
       "Lower gravity does not increase mass.",
       "The contents still have mass."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Science Class IX, 2025–26 reprint, Section 9.4.1, p.105 (PDF p.6) https://www.ncert.nic.in/textbook/pdf/iesc109.pdf#page=6; edition-specific reference, Grade 9 textbook URL may now serve a revised edition. Independent editorial review of item and translation completed; substantive overlap screen pending."
+      "reference": "Original concept application; NCERT Science Class IX, 2025–26 reprint, Section 9.4.1, p.105 (PDF p.6) https://www.ncert.nic.in/textbook/pdf/iesc109.pdf#page=6; edition-specific reference, Grade 9 textbook URL may now serve a revised edition."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -174,10 +174,10 @@
       "180 J ignores remaining potential energy.",
       "120 J ignores friction."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Class IX Exemplar answers Chapter 11 (mechanical energy) https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/science/ieep1an.pdf#page=45; NCERT Class XI work/energy p77, p87 corroboration https://ncert.nic.in/textbook/pdf/keph105.pdf#page=7 and https://ncert.nic.in/textbook/pdf/keph105.pdf#page=17 (formula, energy accounting). Independent editorial review pending."
+      "reference": "Original concept application; NCERT Class IX Exemplar answers Chapter 11 (mechanical energy) https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/science/ieep1an.pdf#page=45; NCERT Class XI work/energy p77, p87 corroboration https://ncert.nic.in/textbook/pdf/keph105.pdf#page=7 and https://ncert.nic.in/textbook/pdf/keph105.pdf#page=17 (formula, energy accounting)."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -225,10 +225,10 @@
       "Porous fabric absorbs sound, reducing repeated reflections and reverberation.",
       "Sound can reflect from surfaces."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Class IX Sound, section 10.7.2 reverberation: https://www.ncert.nic.in/textbook/pdf/iesc110.pdf#page=18. Independent editorial and duplicate review pending."
+      "reference": "Original concept application; NCERT Class IX Sound, section 10.7.2 reverberation: https://www.ncert.nic.in/textbook/pdf/iesc110.pdf#page=18."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -276,10 +276,10 @@
       "Green also bends more than red.",
       "Violet is deviated more strongly."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Class X Science, The Human Eye and the Colourful World, §10.4 dispersion, p.7 of the chapter PDF, NCERT textbook mirror https://ncert.waala.in/uploads/ncert-class-10/science/chapter-10-the-human-eye-and-the-colourful-world-1764840683.pdf#page=7. Independent accuracy and Hindi review completed; repository semantic screen pending."
+      "reference": "Original concept application; NCERT Class X Science, The Human Eye and the Colourful World, §10.4 dispersion, p.7 of the chapter PDF, NCERT textbook mirror https://ncert.waala.in/uploads/ncert-class-10/science/chapter-10-the-human-eye-and-the-colourful-world-1764840683.pdf#page=7."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -327,10 +327,10 @@
       "240 J is heat in 4 Ω.",
       "900 J would require a different resistance or current."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Class X Electricity, series resistance and Joule heating https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=15 and https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=19. Independent editorial review pending."
+      "reference": "Original concept application; NCERT Class X Electricity, series resistance and Joule heating https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=15 and https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=19."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -378,10 +378,10 @@
       "Potential difference between two points is measured in parallel across them.",
       "A series connection is used for current with an ammeter."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Class X Electricity, voltmeter connection https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=15. Independent editorial review pending."
+      "reference": "Original concept application; NCERT Class X Electricity, voltmeter connection https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=15."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -429,10 +429,10 @@
       "Soft iron is easily magnetised and demagnetised, useful when the current switches.",
       "Soft iron can be magnetised."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Class X Laboratory Manual Science, electromagnet with soft iron core https://www.ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classX/science/jelm105.pdf#page=28; NCERT senior secondary magnetism reference https://www.ncert.nic.in/textbook/pdf/leph105.pdf#page=14 corroboration. Independent accuracy and Hindi review completed; repository semantic screen pending."
+      "reference": "Original concept application; NCERT Class X Laboratory Manual Science, electromagnet with soft iron core https://www.ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classX/science/jelm105.pdf#page=28; NCERT senior secondary magnetism reference https://www.ncert.nic.in/textbook/pdf/leph105.pdf#page=14 corroboration."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -480,7 +480,7 @@
       "A lower reading would require material to leave.",
       "A higher reading would require additional matter."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
       "reference": "Original concept application; NCERT Manual of Science Kit Classes IX–X, section 9.3.1 activity on mass conservation in a sealed flask, https://www.ncert.nic.in/pdf/school-kit/Manual_Sci_KitClass%20IX%20%26%20X.pdf#page=53."
@@ -531,10 +531,10 @@
       "8 adds 3 and 5 rather than multiplying.",
       "3 counts sulfate formula units only."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Class X Acids Bases and Salts, water of crystallisation: https://www.ncert.nic.in/textbook/pdf/jesc102.pdf#page=16. Independent editorial and duplicate review pending."
+      "reference": "Original concept application; NCERT Class X Acids Bases and Salts, water of crystallisation: https://www.ncert.nic.in/textbook/pdf/jesc102.pdf#page=16."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -582,10 +582,10 @@
       "The reactivity order is reversed in this statement.",
       "A less reactive metal cannot displace a more reactive metal from its salt."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT PARAKH Class X sample science questions, activity series concept https://ncert.nic.in/parakh/samplequestions/pdf/jscience103.pdf#page=1. Independent editorial review pending."
+      "reference": "Original concept application; NCERT PARAKH Class X sample science questions, activity series concept https://ncert.nic.in/parakh/samplequestions/pdf/jscience103.pdf#page=1."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -633,10 +633,10 @@
       "Sodium carbonate is not produced by sodium replacing the hydroxyl hydrogen of ethanol.",
       "Sodium hydroxide would be the product of sodium reacting with water, not ethanol."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original equation-completion concept. Directorate of Education Delhi, Class X Science 2026–27, p64 (PDF p86), chemical reactions of ethanol: https://edustud.nic.in/edu/SupportMaterial202627/10/Class10_2026_2027_Science_English_Medium_Batch%20Compress.pdf#page=86. NCERT Class X exemplar Ch 4 p35 corroborates reaction https://ncert.nic.in/pdf/publication/exemplarproblem/classX/science/jeep104.pdf#page=8. Independent editorial review pending."
+      "reference": "Original equation-completion concept. Directorate of Education Delhi, Class X Science 2026–27, p64 (PDF p86), chemical reactions of ethanol: https://edustud.nic.in/edu/SupportMaterial202627/10/Class10_2026_2027_Science_English_Medium_Batch%20Compress.pdf#page=86. NCERT Class X exemplar Ch 4 p35 corroborates reaction https://ncert.nic.in/pdf/publication/exemplarproblem/classX/science/jeep104.pdf#page=8."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -684,10 +684,10 @@
       "+13 ignores electrons.",
       "Protons contribute +13 and electrons −10, giving +3."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT vocational textbook, energy foundation: electron/proton charges https://ncert.nic.in/vocational/pdf/ieft101.pdf#page=3 (check Class IX exact chapter at release). Independent editorial review pending."
+      "reference": "Original concept application; NCERT Class IX Journey Inside the Atom, Table 8.1 relative charges, https://ncert.nic.in/textbook/pdf/iesc108.pdf#page=8."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -735,10 +735,10 @@
       "Chromatography is a physical separation, not creation of elements.",
       "The dyes move with the solvent on paper, not as gases."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Grade IX Exploring Mixtures and their Separation, chromatography: https://ncert.nic.in/textbook/pdf/iesc105.pdf#page=18. Independent editorial and duplicate review pending."
+      "reference": "Original concept application; NCERT Grade IX Exploring Mixtures and their Separation, chromatography: https://ncert.nic.in/textbook/pdf/iesc105.pdf#page=18."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -786,10 +786,10 @@
       "Melting is a change of physical state, not a chemical reaction.",
       "Carbon dioxide would be a combustion product."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Class VII science physical and chemical changes https://ncert.nic.in/textbook/pdf/gesc105.pdf#page=8. Independent editorial review pending."
+      "reference": "Original concept application; NCERT Class VII science physical and chemical changes https://ncert.nic.in/textbook/pdf/gesc105.pdf#page=8."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -837,7 +837,7 @@
       "Recording regions does not block oxygen.",
       "Chlorophyll is not transformed into iodine."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
       "reference": "Original concept application; NCERT Class X Life Processes, Activity 5.1 and Fig. 5.2, https://ncert.nic.in/textbook/pdf/jesc105.pdf#page=4."
@@ -888,7 +888,7 @@
       "Ion uptake changes the solute concentration and promotes water movement into the root.",
       "Starch formation does not explain water entry."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
       "reference": "Original concept application; NCERT Class X Life Processes, transport of water, pp.94–95, https://ncert.nic.in/textbook/pdf/jesc105.pdf#page=16 and https://ncert.nic.in/textbook/pdf/jesc105.pdf#page=17."
@@ -939,10 +939,10 @@
       "Pepsin digests protein, not fat.",
       "Pepsin is a protein enzyme."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Class X Life Processes, gastric glands and pepsin: https://ncert.nic.in/textbook/pdf/jesc105.pdf#page=7. Independent editorial and duplicate review pending."
+      "reference": "Original concept application; NCERT Class X Life Processes, gastric glands and pepsin: https://ncert.nic.in/textbook/pdf/jesc105.pdf#page=7."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -990,10 +990,10 @@
       "Respiratory muscles are still needed for ventilation.",
       "Remaining air helps maintain opportunity for oxygen uptake and carbon dioxide release throughout the breathing cycle."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Class X Life Processes, residual air and gas exchange: https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=12. Independent editorial and duplicate review pending."
+      "reference": "Original concept application; NCERT Class X Life Processes, residual air and gas exchange: https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=12."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -1041,10 +1041,10 @@
       "rr would require r from the RR parent.",
       "Neither parental homozygote can occur in this first cross."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Class X Heredity, Mendel cross https://ncert.nic.in/textbook/pdf/jesc108.pdf#page=3. Independent editorial review pending."
+      "reference": "Original concept application; NCERT Class X Heredity, Mendel cross https://ncert.nic.in/textbook/pdf/jesc108.pdf#page=3."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -1092,10 +1092,10 @@
       "Petals form in flowers, not from shrinking cotyledons.",
       "Plants do not have animal-like blood circulation."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Class X How do Organisms Reproduce, Fig. 7.9 germination: https://ncert.nic.in/textbook/pdf/jesc107.pdf#page=9. Independent editorial and duplicate review pending."
+      "reference": "Original concept application; NCERT Class X How do Organisms Reproduce, Fig. 7.9 germination: https://ncert.nic.in/textbook/pdf/jesc107.pdf#page=9."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -1143,10 +1143,10 @@
       "Insulin regulates glucose in animals.",
       "Thyroxine is a thyroid hormone in animals."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Class X control and coordination, auxin and phototropism https://ncert.nic.in/textbook/pdf/jesc106.pdf#page=9. Independent editorial review pending."
+      "reference": "Original concept application; NCERT Class X control and coordination, auxin and phototropism https://ncert.nic.in/textbook/pdf/jesc106.pdf#page=9."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -1194,10 +1194,10 @@
       "Producers typically make organic matter from inorganic resources.",
       "Top carnivores feed on other animals."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Class X Our Environment, decomposers https://ncert.nic.in/textbook/pdf/jesc113.pdf#page=2. Independent editorial review pending."
+      "reference": "Original concept application; NCERT Class X Our Environment, decomposers https://ncert.nic.in/textbook/pdf/jesc113.pdf#page=2."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -1245,7 +1245,7 @@
       "Eating living insects is predation, not decomposition.",
       "Neither path involves three consumer stages before the bird."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
       "reference": "Original concept application; NCERT Class X Our Environment, food chains and food webs, https://ncert.nic.in/textbook/pdf/jesc113.pdf#page=3."

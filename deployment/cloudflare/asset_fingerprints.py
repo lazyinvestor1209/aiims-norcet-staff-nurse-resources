@@ -15,6 +15,7 @@ ALLOWED = frozenset([
   "app.js",
   "brand.css",
   "card-feedback.css",
+  "celebration.js",
   "collection-compact.css",
   "community-footer.css",
   "design-system.css",

@@ -11,7 +11,7 @@ import threading
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parent
-SCRIPTS = ["exam-registry.js", "practice-schedule.js", "ssc-catalog.js", "ssc-source-v2.js", "exam-instructions.js", "ssc-reader.js"]
+SCRIPTS = ["celebration.js", "exam-registry.js", "practice-schedule.js", "ssc-catalog.js", "ssc-source-v2.js", "exam-instructions.js", "ssc-reader.js"]
 CSS = ["exam-instructions.css", "exam-ssc-workspace.css"]
 
 
@@ -95,6 +95,14 @@ def main():
                         assert "प्रश्न" not in stem.inner_text()
                         assert page.locator("[data-ssc-question-language]").count() == 0
                         page.locator('button[aria-label^="Question 1,"]').click()
+                    if mode == "flexible":
+                        # Exercise a high-scoring result on the synthetic bilingual paper.
+                        page.evaluate("""() => {
+                            const S=SarkariPeSSCData, a=S.load(localStorage)[0];
+                            a.questionOrder.forEach((q,i)=>S.choose(a,i,q.answer));
+                            a.lastIndex=0;
+                            S.save(localStorage,a);
+                        }""")
                     page.reload()
                     page.wait_for_selector('body[data-fixture-ready="yes"]')
                     stem.wait_for()
@@ -105,8 +113,14 @@ def main():
                     page.locator("dialog.exam-action-dialog").get_by_role("button", name="OK", exact=True).click()
                     result = page.locator("#ssc-mock-result")
                     result.wait_for()
-                    assert result.get_attribute("data-right") == "1"
-                    assert result.get_attribute("data-score") == "2"
+                    high = mode == "flexible"
+                    assert result.get_attribute("data-right") == ("100" if high else "1")
+                    assert result.get_attribute("data-score") == ("200" if high else "2")
+                    assert page.locator(".petals > span").count() == (32 if high else 0)
+                    if high:
+                        page.reload()
+                        result.wait_for()
+                        assert page.locator(".petals").count() == 0
                     assert page.url.endswith(route + "result/")
                     result.locator("[data-ssc-question-language]").first.select_option("en")
                     assert "Question reasoning" in result.locator(".ssc-mock-review-card h4").first.inner_text()

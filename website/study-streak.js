@@ -146,14 +146,32 @@
   try{return rootStorage()}catch{return null}
  }
  function rootStorage(){return typeof localStorage==='undefined'?null:localStorage}
+ function streakStore(backing,prefix){
+  const validDay=s=>dayOrdinal(s.replace(/^manual:/,''))!==null;
+  const validKey=key=>typeof key==='string'&&key.startsWith(DAY_PREFIX)&&validDay(key.slice(DAY_PREFIX.length));
+  const storageKey=key=>prefix+key.slice(DAY_PREFIX.length);
+  return Object.freeze({
+   // Translate keys lazily so scanning a long history stays linear.
+   get length(){try{return backing?.length||0}catch{return 0}},
+   key(index){
+    const key=backing?.key(index);
+    if(!key?.startsWith(prefix))return null;
+    const day=key.slice(prefix.length);
+    return validDay(day)?DAY_PREFIX+day:null;
+   },
+   getItem(key){if(!validKey(key))return null;try{return backing?.getItem(storageKey(key))??null}catch{return null}},
+   removeItem(key){if(validKey(key)&&key.startsWith(DAY_PREFIX+'manual:'))backing.removeItem(storageKey(key))},
+   setItem(key,value){if(!validKey(key)||value!=='1'||!backing)throw Error('Invalid study day');backing.setItem(storageKey(key),value)}
+  });
+ }
  function readRecordedDays(store){
-  store=resolveStore(store);const days=[];
+  store=resolveStore(store);const days=new Set();
   try{for(let i=0;i<(store?.length||0);i++){
    const key=store.key(i);if(typeof key!=='string'||!key.startsWith(DAY_PREFIX))continue;
-   const day=key.slice(DAY_PREFIX.length);
-   if(dayOrdinal(day)!==null&&store.getItem(key)==='1')days.push(day);
+   const day=key.slice(DAY_PREFIX.length).replace(/^manual:/,"");
+   if(dayOrdinal(day)!==null&&store.getItem(key)==='1')days.add(day);
   }}catch{/* storage can be unavailable; existing in-memory routine still works */}
-  return days;
+  return [...days];
  }
  function recordStudyDay(kind,{store,now=new Date()}={}){
   const day=localStudyDay(now);
@@ -321,7 +339,9 @@
   const fmtDate=new Intl.DateTimeFormat('en-IN',{day:'numeric',month:'short',timeZone:'UTC'});
   const dayDate=day=>new Date(dayOrdinal(day)*DAY_MS);
   const plural=n=>n+' '+(n===1?'day':'days');
-  let state;
+  // Keep check-ins separate so undo can never delete a real answer or a legacy day.
+  const backing=resolveStore(store);
+  let state,manualKey,checked;
   function refresh(){
    const source=typeof getRoutine==='function'?getRoutine():routine;
    const instant=typeof now==='function'?now():now||new Date();
@@ -339,26 +359,40 @@
     week.append(item);
    }}
    detail.textContent=state.solvedToday.toLocaleString('en-IN')+' '+(state.solvedToday===1?'answer':'answers')+' recorded today.';
-   if(action){action.textContent=state.todayDone?'Today counted ✓':'I studied today';action.setAttribute('aria-disabled',String(state.todayDone))}
-   status.textContent=readOnly?(state.todayDone?'Study recorded today.':state.travelAhead?'Previously recorded local study date preserved.':'No study recorded for today.'):state.todayDone?'You studied today. Keep your routine going at your own pace.':state.travelAhead?'Your previously recorded study date is preserved. Check in after studying on your local date.':state.current?'Study a question or check in after studying to keep your streak.':'Start with one question or check in after studying.';
+   manualKey=DAY_PREFIX+'manual:'+state.today;
+   try{checked=backing?.getItem(manualKey)==='1'}catch{checked=false}
+   if(action){
+    action.textContent=state.todayDone?'Today counted ✓':'I studied today';
+    action.setAttribute('aria-pressed',String(state.todayDone));
+    action.setAttribute('aria-disabled',String(state.todayDone&&!checked));
+   }
+   status.textContent=checked&&!readOnly?'Tap again to undo your check-in.':state.todayDone?'Study recorded today.':state.travelAhead?'Previously recorded local study date preserved.':readOnly?'No study recorded for today.':'Answer a question or check in after studying.';
   }
   if(action)action.onclick=()=>{
    refresh();
-   if(state?.todayDone)return;
-   const result=recordStudyDay('check-in',{store,now:typeof now==='function'?now():now||new Date()});
-   refresh();
-   if(!result.saved)status.textContent='Could not save your check-in on this device. Your study answers are unchanged.';
-   else if(!result.already&&state.todayDone){
-    if(!(typeof matchMedia==='function'&&matchMedia('(prefers-reduced-motion: reduce)').matches)){
-     action.classList?.add('streak-check-in-success');
-     action.addEventListener?.('animationend',()=>action.classList?.remove('streak-check-in-success'),{once:true});
-    }
-    if(typeof addStudyCelebration==='function')addStudyCelebration(section,true,['check-in:'+result.day]);
+   if(!state.today||state.todayDone&&!checked)return;
+   const undo=checked;
+   try{
+    if(undo)backing.removeItem(manualKey);
+    else backing.setItem(manualKey,'1');
+    refresh();
+    if(checked===undo)throw Error();
+   }catch{status.textContent='Could not update your check-in on this device. Your answers are unchanged.';return}
+   action.classList?.remove('streak-check-in-success');
+   if(undo){
+    section.querySelector?.('.study-celebration')?.remove();
+    section.querySelector?.('.study-confetti')?.remove();
+    status.textContent=state.todayDone?'Check-in removed. Your study activity still counts.':'Check-in removed.';
+    return;
    }
+   if(typeof matchMedia==='function'&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+   action.classList?.add('streak-check-in-success');
+   action.addEventListener?.('animationend',()=>action.classList?.remove('streak-check-in-success'),{once:true});
+   if(typeof window!=='undefined')window.JustMockAICelebrate?.(section);
   };
   // Exposed for an existing page lifecycle refresh; no global listeners are attached per render.
   section.refreshStudyStreak=refresh;refresh();
   return section;
  }
- return {DAY_PREFIX,ANSWER_PREFIX,answerFingerprint,restoreAnswerEvents,captureAnswer,saveAnswerEvent,persistAnswerEvents,mergeRecordedAnswers,readRecordedAnswers,localStudyDay,dayOrdinal,ordinalDay,answerCount,readRecordedDays,recordStudyDay,getStudyStreak,getStudyActivityYear,renderStudyStreak};
+ return {DAY_PREFIX,ANSWER_PREFIX,streakStore,answerFingerprint,restoreAnswerEvents,captureAnswer,saveAnswerEvent,persistAnswerEvents,mergeRecordedAnswers,readRecordedAnswers,localStudyDay,dayOrdinal,ordinalDay,answerCount,readRecordedDays,recordStudyDay,getStudyStreak,getStudyActivityYear,renderStudyStreak};
 });
