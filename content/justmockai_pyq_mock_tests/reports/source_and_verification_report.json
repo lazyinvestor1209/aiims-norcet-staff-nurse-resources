@@ -1,0 +1,183 @@
+{
+  "generatedAt": "2027-01-02",
+  "sourcesUsed": [
+    {
+      "paperId": "aiims:norcet-prelims:2024:norcet-7-prelims-15-sep-2024",
+      "url": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "sourceAuthority": "Third-party memory-based archive (NurseRank)",
+      "officialSourceAvailable": false,
+      "notes": "AIIMS does not publish official NORCET question papers or answer keys. Independent review detected 1 math key error (Q94), 1 contradictory rationale (Q42), 1 flawed arithmetic explanation (Q93), 2 wording/terminology issues (Q3, Q51, Q52), 2 clinical/epidemiological precision flags (Q7, Q68), and 3 likely 2021-era GK questions (Q81, Q82, Q88)."
+    },
+    {
+      "paperId": "ssc:cgl:2024:tier-1-19-sep-2024-shift-1",
+      "url": "https://cetking.com/ssc/cgl/pyq/2024-19-sep-shift-1-question-paper",
+      "sourceAuthority": "Third-party compiled shift archive (Cetking)",
+      "officialSourceAvailable": false,
+      "notes": "All 100 questions and key entries reviewed. 7 figure-dependent Reasoning questions (Q4, Q6, Q9, Q12, Q15, Q18, Q21) held pending visual diagram assets. SSC CGL officially permits Hindi for Reasoning, GA, and Quant; Hindi translations are marked pending_translation."
+    }
+  ],
+  "programmaticMathVerification": [
+    {
+      "check": "norcet_q094_bridge_length",
+      "passed": true,
+      "detail": "computed=245.0m (Option C=245m vs source key D=250m)"
+    },
+    {
+      "check": "norcet_q095_bodmas",
+      "passed": true,
+      "detail": "12*12=144"
+    },
+    {
+      "check": "norcet_q096_ages",
+      "passed": true,
+      "detail": "Harish=3*2.0=6"
+    },
+    {
+      "check": "norcet_q097_work",
+      "passed": true,
+      "detail": "hours/day=9.0"
+    },
+    {
+      "check": "norcet_q098_series",
+      "passed": true,
+      "detail": "5^3+5=130"
+    },
+    {
+      "check": "ssc_q001_analogy",
+      "passed": true,
+      "detail": "3n-30"
+    },
+    {
+      "check": "ssc_q003_series",
+      "passed": true,
+      "detail": "983"
+    },
+    {
+      "check": "ssc_q007_ops",
+      "passed": true,
+      "detail": "35"
+    },
+    {
+      "check": "ssc_q016_ops",
+      "passed": true,
+      "detail": "3752"
+    },
+    {
+      "check": "ssc_q020_analogy",
+      "passed": true,
+      "detail": "10"
+    },
+    {
+      "check": "ssc_q052_parallelogram",
+      "passed": true,
+      "detail": "468"
+    },
+    {
+      "check": "ssc_q053_secant",
+      "passed": true,
+      "detail": "r=15.4919"
+    },
+    {
+      "check": "ssc_q055_di_c",
+      "passed": true,
+      "detail": "70%"
+    },
+    {
+      "check": "ssc_q056_di_sales",
+      "passed": true,
+      "detail": "28%"
+    },
+    {
+      "check": "ssc_q057_ages",
+      "passed": true,
+      "detail": "W=35"
+    },
+    {
+      "check": "ssc_q058_algebra",
+      "passed": true,
+      "detail": "a6=3048190"
+    },
+    {
+      "check": "ssc_q059_di_gunja",
+      "passed": true,
+      "detail": "61%"
+    },
+    {
+      "check": "ssc_q060_poly",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "check": "ssc_q062_discount",
+      "passed": true,
+      "detail": "1620"
+    },
+    {
+      "check": "ssc_q063_diamond",
+      "passed": true,
+      "detail": "90000"
+    },
+    {
+      "check": "ssc_q064_weight",
+      "passed": true,
+      "detail": "20%"
+    },
+    {
+      "check": "ssc_q065_pct",
+      "passed": true,
+      "detail": "+20%"
+    },
+    {
+      "check": "ssc_q066_tangent",
+      "passed": true,
+      "detail": "TA=26.67"
+    },
+    {
+      "check": "ssc_q067_simplify",
+      "passed": true,
+      "detail": "1/2"
+    },
+    {
+      "check": "ssc_q068_pipes",
+      "passed": true,
+      "detail": "12 3/7"
+    },
+    {
+      "check": "ssc_q069_triangle",
+      "passed": true,
+      "detail": "82"
+    },
+    {
+      "check": "ssc_q070_si",
+      "passed": true,
+      "detail": "schemeB=3600.0000000000005"
+    },
+    {
+      "check": "ssc_q071_avg",
+      "passed": true,
+      "detail": "94.5"
+    },
+    {
+      "check": "ssc_q072_trains",
+      "passed": true,
+      "detail": "180 & 108 km/h"
+    },
+    {
+      "check": "ssc_q073_marbles",
+      "passed": true,
+      "detail": "Kavita=47"
+    },
+    {
+      "check": "ssc_q074_mixture",
+      "passed": true,
+      "detail": "90"
+    },
+    {
+      "check": "ssc_q075_trig",
+      "passed": true,
+      "detail": "tan=1"
+    }
+  ],
+  "totalMathChecksPassed": 32,
+  "publicationStatus": "DRAFT_ONLY_NOT_PUBLISHED"
+}

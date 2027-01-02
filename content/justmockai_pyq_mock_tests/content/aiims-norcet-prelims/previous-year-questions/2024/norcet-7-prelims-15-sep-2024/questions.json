@@ -1,0 +1,4613 @@
+[
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q001",
+    "chapterId": "anatomy-and-physiology",
+    "topicId": "tissues-and-storage",
+    "objective": "Identify primary storage site of fat in the human body",
+    "difficulty": "easy",
+    "text": "Fat is stored in:",
+    "options": [
+      "Blood",
+      "Liver",
+      "Muscles",
+      "Adipose tissue"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Blood transports lipids but does not serve as the primary storage depot.\n\nB. Incorrect. The liver metabolizes fats and stores glycogen, not bulk fat.\n\nC. Incorrect. Skeletal muscles store glycogen primarily, not triglycerides as primary depot.\n\nD. Correct. Adipose tissue is the primary site for fat storage, insulation, and energy reserves.",
+    "optionRationales": [
+      "Blood transports lipids but does not serve as the primary storage depot.",
+      "The liver metabolizes fats and stores glycogen, not bulk fat.",
+      "Skeletal muscles store glycogen primarily, not triglycerides as primary depot.",
+      "Adipose tissue is the primary site for fat storage, insulation, and energy reserves."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 1,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q002",
+    "chapterId": "microbiology-and-infection-control",
+    "topicId": "immunoglobulins",
+    "objective": "Identify the predominant immunoglobulin in breast milk",
+    "difficulty": "easy",
+    "text": "The immunoglobulin that is found in breast milk is:",
+    "options": [
+      "IgG",
+      "IgM",
+      "IgD",
+      "IgA"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. IgG is the most abundant serum immunoglobulin and crosses the placenta.\n\nB. Incorrect. IgM mediates the primary acute immune response in blood.\n\nC. Incorrect. IgD functions mainly as a B-cell receptor.\n\nD. Correct. Secretory IgA predominates in breast milk and protects infant mucosal surfaces.",
+    "optionRationales": [
+      "IgG is the most abundant serum immunoglobulin and crosses the placenta.",
+      "IgM mediates the primary acute immune response in blood.",
+      "IgD functions mainly as a B-cell receptor.",
+      "Secretory IgA predominates in breast milk and protects infant mucosal surfaces."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 2,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q004",
+    "chapterId": "microbiology-and-infection-control",
+    "topicId": "infection-control",
+    "objective": "Define nosocomial infections",
+    "difficulty": "easy",
+    "text": "Nosocomial infections are also known as:",
+    "options": [
+      "Hospital-acquired infection",
+      "Idiopathic infection",
+      "Primary infection",
+      "Iatrogenic infection"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Nosocomial infections are acquired in a hospital or healthcare facility, typically >=48 hours after admission.\n\nB. Incorrect. Idiopathic denotes a disease of unknown cause.\n\nC. Incorrect. Primary infection refers to the initial infection by a pathogen.\n\nD. Incorrect. Iatrogenic conditions result from medical treatment or procedures specifically.",
+    "optionRationales": [
+      "Nosocomial infections are acquired in a hospital or healthcare facility, typically >=48 hours after admission.",
+      "Idiopathic denotes a disease of unknown cause.",
+      "Primary infection refers to the initial infection by a pathogen.",
+      "Iatrogenic conditions result from medical treatment or procedures specifically."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 4,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q005",
+    "chapterId": "microbiology-and-infection-control",
+    "topicId": "parasitology",
+    "objective": "Identify the causative organism of malaria",
+    "difficulty": "easy",
+    "text": "Malaria is caused by:",
+    "options": [
+      "Plasmodium falciparum",
+      "Entamoeba",
+      "Retrovirus",
+      "Salmonella"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Plasmodium species (including P. falciparum, the most severe) are protozoan parasites causing malaria.\n\nB. Incorrect. Entamoeba histolytica causes amoebiasis.\n\nC. Incorrect. Retroviruses such as HIV cause viral infections.\n\nD. Incorrect. Salmonella species cause typhoid fever and gastroenteritis.",
+    "optionRationales": [
+      "Plasmodium species (including P. falciparum, the most severe) are protozoan parasites causing malaria.",
+      "Entamoeba histolytica causes amoebiasis.",
+      "Retroviruses such as HIV cause viral infections.",
+      "Salmonella species cause typhoid fever and gastroenteritis."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 5,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q006",
+    "chapterId": "microbiology-and-infection-control",
+    "topicId": "sterilization",
+    "objective": "Identify the gaseous sterilant for heat-sensitive medical instruments",
+    "difficulty": "easy",
+    "text": "Which of the following gases is used in sterilization of medical equipment?",
+    "options": [
+      "Ethylene oxide gas",
+      "Methylene oxide gas",
+      "Methane gas",
+      "Ethane gas"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Ethylene oxide (EtO) is widely used for low-temperature sterilization of heat- and moisture-sensitive equipment.\n\nB. Incorrect. Methylene oxide is not a standard hospital sterilant.\n\nC. Incorrect. Methane is a fuel gas without sterilizing action.\n\nD. Incorrect. Ethane is an alkane hydrocarbon not used for sterilization.",
+    "optionRationales": [
+      "Ethylene oxide (EtO) is widely used for low-temperature sterilization of heat- and moisture-sensitive equipment.",
+      "Methylene oxide is not a standard hospital sterilant.",
+      "Methane is a fuel gas without sterilizing action.",
+      "Ethane is an alkane hydrocarbon not used for sterilization."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 6,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q008",
+    "chapterId": "nutrition-and-biochemistry",
+    "topicId": "vitamins",
+    "objective": "Identify the major nutrient in oranges",
+    "difficulty": "easy",
+    "text": "Orange is a major source of:",
+    "options": [
+      "Carbohydrates",
+      "Fats",
+      "Proteins",
+      "Vitamin C"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Oranges contain modest sugars but are best known for vitamin C.\n\nB. Incorrect. Oranges contain negligible fat.\n\nC. Incorrect. Oranges have minimal protein.\n\nD. Correct. Oranges are a rich citrus source of Vitamin C (ascorbic acid).",
+    "optionRationales": [
+      "Oranges contain modest sugars but are best known for vitamin C.",
+      "Oranges contain negligible fat.",
+      "Oranges have minimal protein.",
+      "Oranges are a rich citrus source of Vitamin C (ascorbic acid)."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 8,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q009",
+    "chapterId": "nutrition-and-biochemistry",
+    "topicId": "proteins",
+    "objective": "Identify the structural monomer of proteins",
+    "difficulty": "easy",
+    "text": "The smallest structural unit of a protein is:",
+    "options": [
+      "Amino Acid",
+      "Protease",
+      "Peptides",
+      "Peptones"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Amino acids are the fundamental monomeric building blocks of proteins.\n\nB. Incorrect. Protease is a protein-digesting enzyme.\n\nC. Incorrect. Peptides are short chains of multiple amino acids.\n\nD. Incorrect. Peptones are partially hydrolyzed protein products.",
+    "optionRationales": [
+      "Amino acids are the fundamental monomeric building blocks of proteins.",
+      "Protease is a protein-digesting enzyme.",
+      "Peptides are short chains of multiple amino acids.",
+      "Peptones are partially hydrolyzed protein products."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 9,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q010",
+    "chapterId": "nutrition-and-biochemistry",
+    "topicId": "vitamins",
+    "objective": "Distinguish vitamins from metabolic organic acids",
+    "difficulty": "easy",
+    "text": "Which of the following is not a vitamin?",
+    "options": [
+      "Folic Acid",
+      "Lactic Acid",
+      "Nicotinic Acid",
+      "Ascorbic Acid"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Folic acid is Vitamin B9.\n\nB. Correct. Lactic acid is an organic acid formed during anaerobic glycolysis, not a vitamin.\n\nC. Incorrect. Nicotinic acid (niacin) is Vitamin B3.\n\nD. Incorrect. Ascorbic acid is Vitamin C.",
+    "optionRationales": [
+      "Folic acid is Vitamin B9.",
+      "Lactic acid is an organic acid formed during anaerobic glycolysis, not a vitamin.",
+      "Nicotinic acid (niacin) is Vitamin B3.",
+      "Ascorbic acid is Vitamin C."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 10,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q011",
+    "chapterId": "nutrition-and-biochemistry",
+    "topicId": "lipids",
+    "objective": "Identify the false statement regarding energy density and properties of fats",
+    "difficulty": "easy",
+    "text": "Select the false statement regarding fat:",
+    "options": [
+      "They are heat regulators.",
+      "They provide less energy than carbohydrates.",
+      "These are unsaturated compounds of C, H, and O.",
+      "Together with proteins, they form the cell membrane."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Subcutaneous fat provides thermal insulation and heat regulation.\n\nB. Correct. False: fats yield ~9 kcal/g, more than double carbohydrates (~4 kcal/g).\n\nC. Incorrect. Fats are organic compounds composed of C, H, and O (saturated or unsaturated).\n\nD. Incorrect. Phospholipids combine with proteins to form biological membranes.",
+    "optionRationales": [
+      "Subcutaneous fat provides thermal insulation and heat regulation.",
+      "False: fats yield ~9 kcal/g, more than double carbohydrates (~4 kcal/g).",
+      "Fats are organic compounds composed of C, H, and O (saturated or unsaturated).",
+      "Phospholipids combine with proteins to form biological membranes."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 11,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q012",
+    "chapterId": "pharmacology",
+    "topicId": "corticosteroids",
+    "objective": "Identify clinical indications for glucocorticoid therapy",
+    "difficulty": "easy",
+    "text": "In which of the following disease conditions is Glucocorticoid therapy applicable?",
+    "options": [
+      "Chronic adrenal insufficiency",
+      "Bronchial asthma",
+      "Preventing graft rejection in organ transplantation",
+      "All of the above"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Glucocorticoids replace deficient cortisol in adrenal insufficiency.\n\nB. Incorrect. They suppress airway inflammation in bronchial asthma.\n\nC. Incorrect. They provide immunosuppression to prevent organ transplant rejection.\n\nD. Correct. All three listed conditions are established indications for glucocorticoids.",
+    "optionRationales": [
+      "Glucocorticoids replace deficient cortisol in adrenal insufficiency.",
+      "They suppress airway inflammation in bronchial asthma.",
+      "They provide immunosuppression to prevent organ transplant rejection.",
+      "All three listed conditions are established indications for glucocorticoids."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 12,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q013",
+    "chapterId": "pharmacology",
+    "topicId": "corticosteroids",
+    "objective": "Recognize adverse effects of long-term glucocorticoid use",
+    "difficulty": "easy",
+    "text": "Side effects of long-term glucocorticoid therapy are:",
+    "options": [
+      "Peptic Ulcer",
+      "Sensitivity to Infection",
+      "Cataract and Glaucoma",
+      "All of the above"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Prolonged use impairs mucosal defense and elevates peptic ulcer risk.\n\nB. Incorrect. Immunosuppression raises susceptibility to infections.\n\nC. Incorrect. Chronic systemic steroids can cause posterior subcapsular cataracts and glaucoma.\n\nD. Correct. All listed complications are well-recognized long-term adverse effects.",
+    "optionRationales": [
+      "Prolonged use impairs mucosal defense and elevates peptic ulcer risk.",
+      "Immunosuppression raises susceptibility to infections.",
+      "Chronic systemic steroids can cause posterior subcapsular cataracts and glaucoma.",
+      "All listed complications are well-recognized long-term adverse effects."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 13,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q014",
+    "chapterId": "pharmacology",
+    "topicId": "corticosteroids",
+    "objective": "Explain why prolonged glucocorticoids must be tapered",
+    "difficulty": "easy",
+    "text": "Glucocorticoid therapy should not be stopped suddenly because:",
+    "options": [
+      "Sudden discontinuation may result in serious mental disorder.",
+      "Sudden discontinuation may cause allergic reactions.",
+      "Sudden discontinuation may cause severe adrenal insufficiency.",
+      "None of the above."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Mood disturbances may occur but are not the primary life-threatening risk of abrupt withdrawal.\n\nB. Incorrect. Allergic reactions are not the classic withdrawal mechanism.\n\nC. Correct. Chronic therapy suppresses the HPA axis; abrupt withdrawal can precipitate acute adrenal crisis/insufficiency.\n\nD. Incorrect. Option C is correct.",
+    "optionRationales": [
+      "Mood disturbances may occur but are not the primary life-threatening risk of abrupt withdrawal.",
+      "Allergic reactions are not the classic withdrawal mechanism.",
+      "Chronic therapy suppresses the HPA axis; abrupt withdrawal can precipitate acute adrenal crisis/insufficiency.",
+      "Option C is correct."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 14,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q015",
+    "chapterId": "pharmacology",
+    "topicId": "drug-administration",
+    "objective": "Define instillation route of drug administration",
+    "difficulty": "easy",
+    "text": "Keeping a medicine in the internal cavity of the body in liquid form is called:",
+    "options": [
+      "Inhalation",
+      "Instillation",
+      "Interval or Insertion",
+      "Insufflation"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Inhalation delivers aerosolized or gaseous drug into the respiratory tract.\n\nB. Correct. Instillation means placing liquid medication drop-by-drop into a body cavity such as the eye, ear, or bladder.\n\nC. Incorrect. Insertion refers to placing solid forms such as suppositories.\n\nD. Incorrect. Insufflation blows powder or gas into a body cavity.",
+    "optionRationales": [
+      "Inhalation delivers aerosolized or gaseous drug into the respiratory tract.",
+      "Instillation means placing liquid medication drop-by-drop into a body cavity such as the eye, ear, or bladder.",
+      "Insertion refers to placing solid forms such as suppositories.",
+      "Insufflation blows powder or gas into a body cavity."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 15,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q016",
+    "chapterId": "pharmacology",
+    "topicId": "drug-administration",
+    "objective": "Identify medication commonly given by Z-track IM technique",
+    "difficulty": "easy",
+    "text": "Which (preparation) is given in the depth of the muscles by 'Z' technique?",
+    "options": [
+      "Zinc",
+      "Iron",
+      "Vitamin-C",
+      "Calcium"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Zinc is typically administered orally or IV in parenteral nutrition.\n\nB. Correct. Parenteral iron (iron dextran) is given deep IM via Z-track to prevent skin staining and tissue irritation.\n\nC. Incorrect. Vitamin C is usually given orally or IV.\n\nD. Incorrect. Calcium is given orally or IV, not via Z-track IM.",
+    "optionRationales": [
+      "Zinc is typically administered orally or IV in parenteral nutrition.",
+      "Parenteral iron (iron dextran) is given deep IM via Z-track to prevent skin staining and tissue irritation.",
+      "Vitamin C is usually given orally or IV.",
+      "Calcium is given orally or IV, not via Z-track IM."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 16,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q017",
+    "chapterId": "fundamentals-of-nursing",
+    "topicId": "airway-and-suctioning",
+    "objective": "Recall neonatal oral/nasal suction catheter size",
+    "difficulty": "easy",
+    "text": "Size of suction catheter used in neonate for oral and nasal suction is:",
+    "options": [
+      "8 Fr",
+      "12 Fr",
+      "14 Fr",
+      "16 Fr"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. An 8 Fr (6-8 Fr) catheter is standard for neonatal oral/nasal suctioning.\n\nB. Incorrect. 12 Fr is sized for older children or small adults.\n\nC. Incorrect. 14 Fr is an adult suction catheter size.\n\nD. Incorrect. 16 Fr is used for adults with thick secretions.",
+    "optionRationales": [
+      "An 8 Fr (6-8 Fr) catheter is standard for neonatal oral/nasal suctioning.",
+      "12 Fr is sized for older children or small adults.",
+      "14 Fr is an adult suction catheter size.",
+      "16 Fr is used for adults with thick secretions."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 17,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q018",
+    "chapterId": "fundamentals-of-nursing",
+    "topicId": "patient-positioning",
+    "objective": "Identify recommended patient position for rectal examination",
+    "difficulty": "easy",
+    "text": "Which position is mostly recommended for rectal examination?",
+    "options": [
+      "Lithotomy position",
+      "Dorsal recumbent position",
+      "Sims position",
+      "Prone position"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Lithotomy is primarily for gynecologic and urologic examinations.\n\nB. Incorrect. Dorsal recumbent is used for abdominal or female catheterization exams.\n\nC. Correct. Sims' (left lateral semi-prone) position provides optimal access for rectal examination and enema administration.\n\nD. Incorrect. Prone position lies flat on the abdomen and is not standard for routine rectal exam.",
+    "optionRationales": [
+      "Lithotomy is primarily for gynecologic and urologic examinations.",
+      "Dorsal recumbent is used for abdominal or female catheterization exams.",
+      "Sims' (left lateral semi-prone) position provides optimal access for rectal examination and enema administration.",
+      "Prone position lies flat on the abdomen and is not standard for routine rectal exam."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 18,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q019",
+    "chapterId": "medical-surgical-nursing",
+    "topicId": "cardiovascular",
+    "objective": "Identify the vessel commonly occluded in myocardial infarction",
+    "difficulty": "easy",
+    "text": "Which artery is commonly affected during myocardial infarction (MI)?",
+    "options": [
+      "Renal artery",
+      "Celiac artery",
+      "Coronary artery",
+      "Hepatic artery"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Renal arteries supply the kidneys.\n\nB. Incorrect. The celiac trunk supplies foregut organs (stomach, liver, spleen).\n\nC. Correct. Coronary arteries perfuse the myocardium; their occlusion causes MI.\n\nD. Incorrect. The hepatic artery supplies the liver.",
+    "optionRationales": [
+      "Renal arteries supply the kidneys.",
+      "The celiac trunk supplies foregut organs (stomach, liver, spleen).",
+      "Coronary arteries perfuse the myocardium; their occlusion causes MI.",
+      "The hepatic artery supplies the liver."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 19,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q020",
+    "chapterId": "medical-surgical-nursing",
+    "topicId": "cardiovascular",
+    "objective": "Classify angina pectoris by organ system",
+    "difficulty": "easy",
+    "text": "What is the main reason for angina pectoris?",
+    "options": [
+      "Neurological disease",
+      "Gastric disease",
+      "Respiratory disease",
+      "Cardiac disease"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Neurological disorders do not cause true ischemic angina.\n\nB. Incorrect. Gastric reflux can mimic chest pain but is not true angina.\n\nC. Incorrect. Respiratory disease causes dyspnea/pleuritic pain, not angina.\n\nD. Correct. Angina pectoris results from myocardial ischemia due to underlying cardiac (coronary artery) disease.",
+    "optionRationales": [
+      "Neurological disorders do not cause true ischemic angina.",
+      "Gastric reflux can mimic chest pain but is not true angina.",
+      "Respiratory disease causes dyspnea/pleuritic pain, not angina.",
+      "Angina pectoris results from myocardial ischemia due to underlying cardiac (coronary artery) disease."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 20,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q021",
+    "chapterId": "medical-surgical-nursing",
+    "topicId": "cardiovascular",
+    "objective": "Classify Raynaud's disease",
+    "difficulty": "easy",
+    "text": "Raynaud's disease is a:",
+    "options": [
+      "Nervous system disease",
+      "Digestive system disease",
+      "Heart circulatory disease",
+      "Respiratory diseases"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. It is primarily a vasospastic vascular disorder, not a primary nerve disease.\n\nB. Incorrect. It does not originate in the digestive tract.\n\nC. Correct. Raynaud's disease is a peripheral circulatory disorder involving episodic vasospasm of digital arteries.\n\nD. Incorrect. It does not involve the respiratory tract.",
+    "optionRationales": [
+      "It is primarily a vasospastic vascular disorder, not a primary nerve disease.",
+      "It does not originate in the digestive tract.",
+      "Raynaud's disease is a peripheral circulatory disorder involving episodic vasospasm of digital arteries.",
+      "It does not involve the respiratory tract."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 21,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q022",
+    "chapterId": "medical-surgical-nursing",
+    "topicId": "cardiovascular",
+    "objective": "Identify shock type following MI and dysrhythmias",
+    "difficulty": "easy",
+    "text": "The trauma caused during myocardial infarction (MI) and dysrhythmias is:",
+    "options": [
+      "Cardiogenic trauma",
+      "Hypovolemic trauma",
+      "Neurogenic trauma",
+      "Septic trauma"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Cardiogenic shock (rendered 'trauma' in source translation) results from pump failure after MI or severe dysrhythmias.\n\nB. Incorrect. Hypovolemic shock follows blood or fluid loss.\n\nC. Incorrect. Neurogenic shock follows loss of sympathetic tone in spinal cord injury.\n\nD. Incorrect. Septic shock results from overwhelming systemic infection.",
+    "optionRationales": [
+      "Cardiogenic shock (rendered 'trauma' in source translation) results from pump failure after MI or severe dysrhythmias.",
+      "Hypovolemic shock follows blood or fluid loss.",
+      "Neurogenic shock follows loss of sympathetic tone in spinal cord injury.",
+      "Septic shock results from overwhelming systemic infection."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 22,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q023",
+    "chapterId": "medical-surgical-nursing",
+    "topicId": "endocrine",
+    "objective": "Identify diagnostic test for diabetes mellitus",
+    "difficulty": "easy",
+    "text": "The most useful test for the diagnosis of Diabetes mellitus is:",
+    "options": [
+      "Urine glucose",
+      "ESR",
+      "Glucose tolerance test",
+      "Ketone body level"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Urine glucose is insensitive because it only turns positive above the renal threshold.\n\nB. Incorrect. ESR measures nonspecific inflammation.\n\nC. Correct. The oral glucose tolerance test (OGTT) evaluates glucose handling over time and is diagnostic (alongside HbA1c/FPG).\n\nD. Incorrect. Ketones detect ketoacidosis rather than diagnosing diabetes mellitus itself.",
+    "optionRationales": [
+      "Urine glucose is insensitive because it only turns positive above the renal threshold.",
+      "ESR measures nonspecific inflammation.",
+      "The oral glucose tolerance test (OGTT) evaluates glucose handling over time and is diagnostic (alongside HbA1c/FPG).",
+      "Ketones detect ketoacidosis rather than diagnosing diabetes mellitus itself."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 23,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q024",
+    "chapterId": "medical-surgical-nursing",
+    "topicId": "endocrine",
+    "objective": "Identify hormone secreted by the anterior pituitary",
+    "difficulty": "easy",
+    "text": "Which among the following hormone is secreted by the pituitary gland?",
+    "options": [
+      "Calcitonin",
+      "Glucocorticoids",
+      "Glucagon",
+      "Prolactin"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Calcitonin is secreted by thyroid parafollicular (C) cells.\n\nB. Incorrect. Glucocorticoids are secreted by the adrenal cortex.\n\nC. Incorrect. Glucagon is secreted by pancreatic alpha cells.\n\nD. Correct. Prolactin is secreted by the anterior pituitary gland.",
+    "optionRationales": [
+      "Calcitonin is secreted by thyroid parafollicular (C) cells.",
+      "Glucocorticoids are secreted by the adrenal cortex.",
+      "Glucagon is secreted by pancreatic alpha cells.",
+      "Prolactin is secreted by the anterior pituitary gland."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 24,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q025",
+    "chapterId": "medical-surgical-nursing",
+    "topicId": "fluid-and-electrolytes",
+    "objective": "Identify electrolyte disturbance causing tetany",
+    "difficulty": "easy",
+    "text": "Change in the amount of which of the following electrolytes causes 'tetany' disease?",
+    "options": [
+      "Hypocalcemia",
+      "Hypermagnesemia",
+      "Hypercalcemia",
+      "Hyponatremia"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Hypocalcemia increases neuromuscular excitability and produces tetany (Chvostek/Trousseau signs).\n\nB. Incorrect. Hypermagnesemia suppresses neuromuscular excitability.\n\nC. Incorrect. Hypercalcemia causes lethargy, constipation, and weakness.\n\nD. Incorrect. Hyponatremia primarily causes neurologic edema/confusion.",
+    "optionRationales": [
+      "Hypocalcemia increases neuromuscular excitability and produces tetany (Chvostek/Trousseau signs).",
+      "Hypermagnesemia suppresses neuromuscular excitability.",
+      "Hypercalcemia causes lethargy, constipation, and weakness.",
+      "Hyponatremia primarily causes neurologic edema/confusion."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 25,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q026",
+    "chapterId": "medical-surgical-nursing",
+    "topicId": "ent-nursing",
+    "objective": "Interpret Weber's tuning fork test lateralization",
+    "difficulty": "medium",
+    "text": "In Weber's test, lateralization of sound to the diseased ear indicates:",
+    "options": [
+      "Conductive deafness",
+      "Sensorineural deafness",
+      "Tympanic deafness",
+      "Combination of both sensorineural deafness and conductive deafness"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. In conductive hearing loss, bone conduction is relatively preserved/unmasked and sound lateralizes to the affected ear.\n\nB. Incorrect. In sensorineural hearing loss, sound lateralizes to the better (normal) ear.\n\nC. Incorrect. Tympanic deafness is not standard clinical classification.\n\nD. Incorrect. Mixed loss lateralization varies by dominant component.",
+    "optionRationales": [
+      "In conductive hearing loss, bone conduction is relatively preserved/unmasked and sound lateralizes to the affected ear.",
+      "In sensorineural hearing loss, sound lateralizes to the better (normal) ear.",
+      "Tympanic deafness is not standard clinical classification.",
+      "Mixed loss lateralization varies by dominant component."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 26,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q027",
+    "chapterId": "medical-surgical-nursing",
+    "topicId": "gastrointestinal",
+    "objective": "Identify the most common site of liver abscess",
+    "difficulty": "easy",
+    "text": "Liver abscess mainly occurs in:",
+    "options": [
+      "Right lobe of the liver",
+      "Left lobe of the liver",
+      "Both lobes",
+      "None of the above"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The right lobe is larger and receives preferential portal venous blood flow, making abscesses more common there.\n\nB. Incorrect. Left lobe abscesses are less frequent.\n\nC. Incorrect. Bilobar involvement is uncommon.\n\nD. Incorrect. Option A is correct.",
+    "optionRationales": [
+      "The right lobe is larger and receives preferential portal venous blood flow, making abscesses more common there.",
+      "Left lobe abscesses are less frequent.",
+      "Bilobar involvement is uncommon.",
+      "Option A is correct."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 27,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q028",
+    "chapterId": "medical-surgical-nursing",
+    "topicId": "gastrointestinal",
+    "objective": "Define cholelithiasis",
+    "difficulty": "easy",
+    "text": "Cholelithiasis is:",
+    "options": [
+      "Inflammation of gall bladder",
+      "Stone in Kidney",
+      "Stone in gall bladder",
+      "Infection in Kidney"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Inflammation of the gallbladder is cholecystitis.\n\nB. Incorrect. Kidney stone is nephrolithiasis.\n\nC. Correct. Cholelithiasis denotes the presence of gallstones in the gallbladder.\n\nD. Incorrect. Kidney infection is pyelonephritis.",
+    "optionRationales": [
+      "Inflammation of the gallbladder is cholecystitis.",
+      "Kidney stone is nephrolithiasis.",
+      "Cholelithiasis denotes the presence of gallstones in the gallbladder.",
+      "Kidney infection is pyelonephritis."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 28,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q029",
+    "chapterId": "medical-surgical-nursing",
+    "topicId": "gastrointestinal",
+    "objective": "Identify the most specific enzyme test for hepatocellular injury",
+    "difficulty": "easy",
+    "text": "Which is the best test for detecting liver dysfunction?",
+    "options": [
+      "Serum albumin",
+      "Serum bilirubin",
+      "SGPT",
+      "Prothrombin time"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Albumin reflects synthetic capacity and nutrition, less specific for acute injury.\n\nB. Incorrect. Bilirubin rises with hemolysis, cholestasis, or liver dysfunction.\n\nC. Correct. SGPT (ALT) is the most liver-specific transaminase for detecting hepatocellular injury.\n\nD. Incorrect. PT reflects severe synthetic impairment or vitamin K deficiency.",
+    "optionRationales": [
+      "Albumin reflects synthetic capacity and nutrition, less specific for acute injury.",
+      "Bilirubin rises with hemolysis, cholestasis, or liver dysfunction.",
+      "SGPT (ALT) is the most liver-specific transaminase for detecting hepatocellular injury.",
+      "PT reflects severe synthetic impairment or vitamin K deficiency."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 29,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q030",
+    "chapterId": "medical-surgical-nursing",
+    "topicId": "gastrointestinal",
+    "objective": "Recall classical nursing-exam description of dyspepsia",
+    "difficulty": "easy",
+    "text": "In Dyspepsia:",
+    "options": [
+      "Small amount of acid secreted in the stomach.",
+      "Acid is secreted in excess in the stomach.",
+      "No relation to acid secretion in the stomach.",
+      "None of the above."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Dyspepsia is classically taught as associated with excess gastric acid/irritation in standard nursing exams.\n\nB. Correct. Matches the accepted key (excess gastric acid irritation leading to indigestion/heartburn).\n\nC. Incorrect. Acid irritation contributes to functional/acid dyspepsia.\n\nD. Incorrect. Option B is selected in the exam key.",
+    "optionRationales": [
+      "Dyspepsia is classically taught as associated with excess gastric acid/irritation in standard nursing exams.",
+      "Matches the accepted key (excess gastric acid irritation leading to indigestion/heartburn).",
+      "Acid irritation contributes to functional/acid dyspepsia.",
+      "Option B is selected in the exam key."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 30,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q031",
+    "chapterId": "medical-surgical-nursing",
+    "topicId": "gastrointestinal",
+    "objective": "Identify vitamin deficiency risk in chronic gastritis",
+    "difficulty": "easy",
+    "text": "The nurse is caring for a male client with a diagnosis of chronic gastritis. The nurse monitors the client knowing that this client is at risk for which vitamin deficiency?",
+    "options": [
+      "Vitamin A",
+      "Vitamin B12",
+      "Vitamin C",
+      "Vitamin E"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Vitamin A deficiency links to fat malabsorption/poor diet.\n\nB. Correct. Chronic atrophic gastritis reduces intrinsic factor and gastric acid, impairing Vitamin B12 absorption.\n\nC. Incorrect. Vitamin C is not the primary classic deficiency here.\n\nD. Incorrect. Vitamin E deficiency links to fat malabsorption syndromes.",
+    "optionRationales": [
+      "Vitamin A deficiency links to fat malabsorption/poor diet.",
+      "Chronic atrophic gastritis reduces intrinsic factor and gastric acid, impairing Vitamin B12 absorption.",
+      "Vitamin C is not the primary classic deficiency here.",
+      "Vitamin E deficiency links to fat malabsorption syndromes."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 31,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q032",
+    "chapterId": "medical-surgical-nursing",
+    "topicId": "gastrointestinal",
+    "objective": "Identify surgical procedure requiring T-tube drainage",
+    "difficulty": "easy",
+    "text": "T-tube drainage is used after which surgery:",
+    "options": [
+      "Lobectomy",
+      "Billroth",
+      "Cholecystectomy",
+      "Ileostomy"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Lobectomy uses closed water-seal chest drainage.\n\nB. Incorrect. Billroth procedures reconstruct the stomach/duodenum.\n\nC. Correct. T-tube drains bile from the common bile duct following open cholecystectomy/choledochotomy.\n\nD. Incorrect. Ileostomy creates a fecal diversion stoma.",
+    "optionRationales": [
+      "Lobectomy uses closed water-seal chest drainage.",
+      "Billroth procedures reconstruct the stomach/duodenum.",
+      "T-tube drains bile from the common bile duct following open cholecystectomy/choledochotomy.",
+      "Ileostomy creates a fecal diversion stoma."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 32,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q033",
+    "chapterId": "medical-surgical-nursing",
+    "topicId": "hematology",
+    "objective": "Identify iron chelator used in thalassemia",
+    "difficulty": "easy",
+    "text": "What is the drug of choice for Thalassemia?",
+    "options": [
+      "Vincristine",
+      "Vinblastine",
+      "Dilantin",
+      "Deferoxamine"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Vincristine is a vinca alkaloid chemotherapy agent.\n\nB. Incorrect. Vinblastine is a chemotherapy drug.\n\nC. Incorrect. Dilantin (phenytoin) is an anticonvulsant.\n\nD. Correct. Deferoxamine is an iron chelator used to treat transfusion-induced iron overload in thalassemia.",
+    "optionRationales": [
+      "Vincristine is a vinca alkaloid chemotherapy agent.",
+      "Vinblastine is a chemotherapy drug.",
+      "Dilantin (phenytoin) is an anticonvulsant.",
+      "Deferoxamine is an iron chelator used to treat transfusion-induced iron overload in thalassemia."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 33,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q034",
+    "chapterId": "medical-surgical-nursing",
+    "topicId": "oncology",
+    "objective": "Classify malignant tumors of connective tissue",
+    "difficulty": "easy",
+    "text": "Cancer found in connective tissue is:",
+    "options": [
+      "Carcinoma",
+      "Sarcoma",
+      "Leukemia",
+      "Metastasis"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Carcinomas arise from epithelial tissues.\n\nB. Correct. Sarcomas originate in mesenchymal/connective tissues (bone, muscle, fat, cartilage).\n\nC. Incorrect. Leukemia arises in blood-forming tissues.\n\nD. Incorrect. Metastasis describes spread of cancer to distant sites.",
+    "optionRationales": [
+      "Carcinomas arise from epithelial tissues.",
+      "Sarcomas originate in mesenchymal/connective tissues (bone, muscle, fat, cartilage).",
+      "Leukemia arises in blood-forming tissues.",
+      "Metastasis describes spread of cancer to distant sites."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 34,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q035",
+    "chapterId": "medical-surgical-nursing",
+    "topicId": "musculoskeletal",
+    "objective": "Identify bone density loss disorder",
+    "difficulty": "easy",
+    "text": "Which of the following is a bone disease that causes loss of bone density and increases the risk of fractures?",
+    "options": [
+      "Osteoporosis",
+      "Hyperglycemia",
+      "Hypoglycemia",
+      "Emphysema"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Osteoporosis reduces bone mineral density and increases fragility fracture risk.\n\nB. Incorrect. Hyperglycemia means high blood glucose.\n\nC. Incorrect. Hypoglycemia means low blood glucose.\n\nD. Incorrect. Emphysema is a chronic lung disease.",
+    "optionRationales": [
+      "Osteoporosis reduces bone mineral density and increases fragility fracture risk.",
+      "Hyperglycemia means high blood glucose.",
+      "Hypoglycemia means low blood glucose.",
+      "Emphysema is a chronic lung disease."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 35,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q036",
+    "chapterId": "medical-surgical-nursing",
+    "topicId": "musculoskeletal",
+    "objective": "Distinguish accurate description of musculoskeletal disorders",
+    "difficulty": "easy",
+    "text": "Select the correct statement regarding the specific disorder of muscular or skeletal system:",
+    "options": [
+      "Osteoporosis - decrease in bone mass and higher chances of fractures with advancing age",
+      "Myasthenia gravis - an autoimmune disorder characterized by inflammation of the joints.",
+      "Gout - inflammation of joints due to extra deposition of calcium",
+      "Age-related shortening of muscles"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Accurate definition of osteoporosis.\n\nB. Incorrect. Incorrect: myasthenia gravis affects neuromuscular junction acetylcholine receptors, not joints.\n\nC. Incorrect. Incorrect: gout results from monosodium urate crystal deposition, not calcium.\n\nD. Incorrect. Incomplete/non-specific statement.",
+    "optionRationales": [
+      "Accurate definition of osteoporosis.",
+      "Incorrect: myasthenia gravis affects neuromuscular junction acetylcholine receptors, not joints.",
+      "Incorrect: gout results from monosodium urate crystal deposition, not calcium.",
+      "Incomplete/non-specific statement."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 36,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q037",
+    "chapterId": "medical-surgical-nursing",
+    "topicId": "neurology",
+    "objective": "Select appropriate patient teaching prior to cerebral angiography",
+    "difficulty": "easy",
+    "text": "A patient with cerebral thrombosis is scheduled for cerebral angiography. Which of the following nursing care is appropriate for this client?",
+    "options": [
+      "Inform the client that a warm, flushed feeling and a salty taste may occur.",
+      "Avoid applying a pressure dressing over the site of puncture.",
+      "Keep the extremity used as puncture site flexed to prevent bleeding.",
+      "All of the above"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Contrast media commonly causes a transient warm flush and metallic/salty taste; preparing the patient reduces anxiety.\n\nB. Incorrect. Pressure dressing is required to prevent hematoma/bleeding.\n\nC. Incorrect. The puncture-site extremity must remain straight/extended, not flexed.\n\nD. Incorrect. Options B and C are unsafe.",
+    "optionRationales": [
+      "Contrast media commonly causes a transient warm flush and metallic/salty taste; preparing the patient reduces anxiety.",
+      "Pressure dressing is required to prevent hematoma/bleeding.",
+      "The puncture-site extremity must remain straight/extended, not flexed.",
+      "Options B and C are unsafe."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 37,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q038",
+    "chapterId": "medical-surgical-nursing",
+    "topicId": "perioperative",
+    "objective": "Explain preoperative removal of nail polish and lipstick",
+    "difficulty": "easy",
+    "text": "Why lipstick and nail polish is removed before surgery?",
+    "options": [
+      "Surgery becomes easier",
+      "Surgery becomes more successful",
+      "Psychological benefits to the patient",
+      "Cyanosis is checked"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Cosmetics do not change surgical mechanics.\n\nB. Incorrect. Does not directly alter technical surgical success.\n\nC. Incorrect. Not a psychological intervention.\n\nD. Correct. Nail polish and lipstick obscure skin/nailbed assessment for cyanosis and can interfere with pulse oximetry.",
+    "optionRationales": [
+      "Cosmetics do not change surgical mechanics.",
+      "Does not directly alter technical surgical success.",
+      "Not a psychological intervention.",
+      "Nail polish and lipstick obscure skin/nailbed assessment for cyanosis and can interfere with pulse oximetry."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 38,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q039",
+    "chapterId": "medical-surgical-nursing",
+    "topicId": "renal",
+    "objective": "Recall daily urine output threshold for oliguria",
+    "difficulty": "easy",
+    "text": "The volume of urine in oliguria is:",
+    "options": [
+      "Less than 100 ml",
+      "Less than 400 ml",
+      "Less than 800 ml",
+      "Does not make urine"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Less than 100 mL/24 hr defines anuria.\n\nB. Correct. Oliguria in adults is typically defined as <400 mL/24 hr.\n\nC. Incorrect. 800 mL/24 hr is above the oliguria threshold.\n\nD. Incorrect. Complete absence of urine is anuria.",
+    "optionRationales": [
+      "Less than 100 mL/24 hr defines anuria.",
+      "Oliguria in adults is typically defined as <400 mL/24 hr.",
+      "800 mL/24 hr is above the oliguria threshold.",
+      "Complete absence of urine is anuria."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 39,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q040",
+    "chapterId": "medical-surgical-nursing",
+    "topicId": "renal",
+    "objective": "Define glycosuria",
+    "difficulty": "easy",
+    "text": "Presence of sugar in urine:",
+    "options": [
+      "Oliguria",
+      "Glycosuria",
+      "Hematuria",
+      "Pyuria"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Oliguria means low urine volume.\n\nB. Correct. Glycosuria is glucose in urine, typically when serum glucose exceeds renal threshold.\n\nC. Incorrect. Hematuria is blood in urine.\n\nD. Incorrect. Pyuria is pus/WBCs in urine.",
+    "optionRationales": [
+      "Oliguria means low urine volume.",
+      "Glycosuria is glucose in urine, typically when serum glucose exceeds renal threshold.",
+      "Hematuria is blood in urine.",
+      "Pyuria is pus/WBCs in urine."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 40,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q041",
+    "chapterId": "medical-surgical-nursing",
+    "topicId": "respiratory",
+    "objective": "Identify hallmark symptom of pulmonary tuberculosis",
+    "difficulty": "easy",
+    "text": "What is the main sign of tuberculosis?",
+    "options": [
+      "Coughing more than 3 weeks",
+      "Coughing occasionally",
+      "Coughing only at night time",
+      "Mild coughing"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Persistent cough lasting >=2-3 weeks is a classic hallmark symptom of pulmonary TB.\n\nB. Incorrect. Occasional cough is nonspecific.\n\nC. Incorrect. Nocturnal cough points more to asthma or GERD.\n\nD. Incorrect. Mild transient cough is nonspecific.",
+    "optionRationales": [
+      "Persistent cough lasting >=2-3 weeks is a classic hallmark symptom of pulmonary TB.",
+      "Occasional cough is nonspecific.",
+      "Nocturnal cough points more to asthma or GERD.",
+      "Mild transient cough is nonspecific."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 41,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q043",
+    "chapterId": "medical-surgical-nursing",
+    "topicId": "respiratory",
+    "objective": "Identify the leading preventable cause of lung cancer",
+    "difficulty": "easy",
+    "text": "The main cause of lung cancer is:",
+    "options": [
+      "Smoking",
+      "Alcohol",
+      "Exposure to sunlight",
+      "All of the above"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Tobacco smoking is the leading cause of lung cancer (~85-90% of cases).\n\nB. Incorrect. Alcohol is not a primary cause of lung cancer.\n\nC. Incorrect. UV sunlight primarily causes skin cancers.\n\nD. Incorrect. Option A is the single correct choice.",
+    "optionRationales": [
+      "Tobacco smoking is the leading cause of lung cancer (~85-90% of cases).",
+      "Alcohol is not a primary cause of lung cancer.",
+      "UV sunlight primarily causes skin cancers.",
+      "Option A is the single correct choice."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 43,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q044",
+    "chapterId": "obstetrics-and-gynaecology-nursing",
+    "topicId": "antenatal-care",
+    "objective": "Recall formula for estimated date of delivery",
+    "difficulty": "easy",
+    "text": "Estimated date of delivery is calculated using:",
+    "options": [
+      "Mc Donald's rule",
+      "Naegele's rule",
+      "Rule of nine",
+      "Dawn's formula"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. McDonald's rule estimates gestational age from fundal height.\n\nB. Correct. Naegele's rule adds 9 months and 7 days to the first day of the LMP.\n\nC. Incorrect. Rule of nine estimates burn TBSA percentage.\n\nD. Incorrect. Dawn's formula is not a standard EDD rule.",
+    "optionRationales": [
+      "McDonald's rule estimates gestational age from fundal height.",
+      "Naegele's rule adds 9 months and 7 days to the first day of the LMP.",
+      "Rule of nine estimates burn TBSA percentage.",
+      "Dawn's formula is not a standard EDD rule."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 44,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q045",
+    "chapterId": "obstetrics-and-gynaecology-nursing",
+    "topicId": "pregnancy-signs",
+    "objective": "Define quickening in pregnancy",
+    "difficulty": "easy",
+    "text": "The feeling of the child's movement by the mother is called:",
+    "options": [
+      "Lightning",
+      "Engagement",
+      "Quickening",
+      "Ballottement"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Lightening is fetal descent into the pelvis near term.\n\nB. Incorrect. Engagement is entry of the biparietal diameter through the pelvic inlet.\n\nC. Correct. Quickening is the mother's first perception of fetal movement (~16-20 weeks).\n\nD. Incorrect. Ballottement is rebounding of the fetus felt on vaginal/abdominal palpation.",
+    "optionRationales": [
+      "Lightening is fetal descent into the pelvis near term.",
+      "Engagement is entry of the biparietal diameter through the pelvic inlet.",
+      "Quickening is the mother's first perception of fetal movement (~16-20 weeks).",
+      "Ballottement is rebounding of the fetus felt on vaginal/abdominal palpation."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 45,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q046",
+    "chapterId": "obstetrics-and-gynaecology-nursing",
+    "topicId": "pregnancy-signs",
+    "objective": "Identify synonym for Jacquemier's sign",
+    "difficulty": "easy",
+    "text": "Jacquemier's sign is also known as:",
+    "options": [
+      "Osiander sign",
+      "Chadwick sign",
+      "Goodell's sign",
+      "Hegar's sign"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Osiander's sign is increased lateral vaginal fornix pulsation.\n\nB. Correct. Jacquemier's/Chadwick's sign is bluish-violet discoloration of cervix/vagina.\n\nC. Incorrect. Goodell's sign is softening of the cervix.\n\nD. Incorrect. Hegar's sign is softening of the lower uterine segment.",
+    "optionRationales": [
+      "Osiander's sign is increased lateral vaginal fornix pulsation.",
+      "Jacquemier's/Chadwick's sign is bluish-violet discoloration of cervix/vagina.",
+      "Goodell's sign is softening of the cervix.",
+      "Hegar's sign is softening of the lower uterine segment."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 46,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q047",
+    "chapterId": "obstetrics-and-gynaecology-nursing",
+    "topicId": "antenatal-care",
+    "objective": "Recall gestational week when fundal height reaches xiphisternum",
+    "difficulty": "easy",
+    "text": "At which of the following weeks of gestation does the uterus normally reach the level of the xiphisternum?",
+    "options": [
+      "32 weeks",
+      "36 weeks",
+      "40 weeks",
+      "42 weeks"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. At 32 weeks the fundus is roughly midway between umbilicus and xiphisternum.\n\nB. Correct. At 36 weeks the fundus reaches its peak at the xiphisternum.\n\nC. Incorrect. At 40 weeks lightening lowers the fundus slightly.\n\nD. Incorrect. Post-term (42 weeks) remains lower than peak.",
+    "optionRationales": [
+      "At 32 weeks the fundus is roughly midway between umbilicus and xiphisternum.",
+      "At 36 weeks the fundus reaches its peak at the xiphisternum.",
+      "At 40 weeks lightening lowers the fundus slightly.",
+      "Post-term (42 weeks) remains lower than peak."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 47,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q048",
+    "chapterId": "obstetrics-and-gynaecology-nursing",
+    "topicId": "pregnancy-diagnosis",
+    "objective": "Identify hormone detected by pregnancy tests",
+    "difficulty": "easy",
+    "text": "Which hormone is necessary for the positive pregnancy test?",
+    "options": [
+      "Progesterone",
+      "hCG",
+      "Estrogen",
+      "Placental Lactogen"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Progesterone maintains endometrium but is not the standard pregnancy-test target.\n\nB. Correct. Human chorionic gonadotropin (hCG) secreted by syncytiotrophoblasts is detected in urine/serum pregnancy tests.\n\nC. Incorrect. Estrogen rises in pregnancy but is not diagnostic on urine strips.\n\nD. Incorrect. hPL modulates maternal metabolism.",
+    "optionRationales": [
+      "Progesterone maintains endometrium but is not the standard pregnancy-test target.",
+      "Human chorionic gonadotropin (hCG) secreted by syncytiotrophoblasts is detected in urine/serum pregnancy tests.",
+      "Estrogen rises in pregnancy but is not diagnostic on urine strips.",
+      "hPL modulates maternal metabolism."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 48,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q049",
+    "chapterId": "obstetrics-and-gynaecology-nursing",
+    "topicId": "reproductive-health",
+    "objective": "Define aspermia",
+    "difficulty": "easy",
+    "text": "Inability to produce semen in a man is called:",
+    "options": [
+      "Aspermia",
+      "Azoospermia",
+      "Asthenospermia",
+      "Tetrazoospermia"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Aspermia is complete absence/inability to produce or ejaculate semen.\n\nB. Incorrect. Azoospermia is absence of sperm in ejaculated semen.\n\nC. Incorrect. Asthenospermia is reduced sperm motility.\n\nD. Incorrect. Teratozoospermia is abnormal sperm morphology.",
+    "optionRationales": [
+      "Aspermia is complete absence/inability to produce or ejaculate semen.",
+      "Azoospermia is absence of sperm in ejaculated semen.",
+      "Asthenospermia is reduced sperm motility.",
+      "Teratozoospermia is abnormal sperm morphology."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 49,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q050",
+    "chapterId": "obstetrics-and-gynaecology-nursing",
+    "topicId": "reproductive-health",
+    "objective": "Define male intersex / pseudohermaphroditism",
+    "difficulty": "medium",
+    "text": "What does male intersex mean?",
+    "options": [
+      "Presence of female external genitalia with male gonads",
+      "Presence of male external genitalia with female gonads",
+      "A man having sexual relation with another man",
+      "A man having sexual relation with a woman"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Classical exam definition of male pseudohermaphroditism (46,XY with testes and female/ambiguous external genitalia).\n\nB. Incorrect. Describes female pseudohermaphroditism.\n\nC. Incorrect. Refers to sexual orientation, not intersex anatomy.\n\nD. Incorrect. Refers to sexual orientation, not intersex anatomy.",
+    "optionRationales": [
+      "Classical exam definition of male pseudohermaphroditism (46,XY with testes and female/ambiguous external genitalia).",
+      "Describes female pseudohermaphroditism.",
+      "Refers to sexual orientation, not intersex anatomy.",
+      "Refers to sexual orientation, not intersex anatomy."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 50,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q053",
+    "chapterId": "obstetrics-and-gynaecology-nursing",
+    "topicId": "gynaecology",
+    "objective": "Define metrorrhagia",
+    "difficulty": "easy",
+    "text": "An irregular, acyclic bleeding from the uterus is known as:",
+    "options": [
+      "Polymenorrhea",
+      "Metrorrhagia",
+      "Oligomenorrhea",
+      "Menorrhagia"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Polymenorrhea denotes frequent regular cycles (<21 days).\n\nB. Correct. Metrorrhagia is irregular, acyclic uterine bleeding between periods.\n\nC. Incorrect. Oligomenorrhea denotes infrequent cycles (>35 days).\n\nD. Incorrect. Menorrhagia is heavy/prolonged bleeding at regular intervals.",
+    "optionRationales": [
+      "Polymenorrhea denotes frequent regular cycles (<21 days).",
+      "Metrorrhagia is irregular, acyclic uterine bleeding between periods.",
+      "Oligomenorrhea denotes infrequent cycles (>35 days).",
+      "Menorrhagia is heavy/prolonged bleeding at regular intervals."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 53,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q054",
+    "chapterId": "obstetrics-and-gynaecology-nursing",
+    "topicId": "neonatology",
+    "objective": "Define fetal macrosomia",
+    "difficulty": "easy",
+    "text": "Macrosomia means:",
+    "options": [
+      "Baby with large tongue",
+      "Baby with large head",
+      "Large size baby",
+      "Baby whose birthweight is not adequate to the length"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Large tongue is macroglossia.\n\nB. Incorrect. Large head is macrocephaly.\n\nC. Correct. Macrosomia denotes an excessively large newborn (typically >4,000 g birthweight).\n\nD. Incorrect. Inadequate weight for gestational age describes IUGR/SGA.",
+    "optionRationales": [
+      "Large tongue is macroglossia.",
+      "Large head is macrocephaly.",
+      "Macrosomia denotes an excessively large newborn (typically >4,000 g birthweight).",
+      "Inadequate weight for gestational age describes IUGR/SGA."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 54,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q055",
+    "chapterId": "obstetrics-and-gynaecology-nursing",
+    "topicId": "pelvimetry",
+    "objective": "Identify the most favorable female pelvic shape",
+    "difficulty": "easy",
+    "text": "What is the most common and ideal pelvis?",
+    "options": [
+      "Android",
+      "Gynecoid",
+      "Platypelloid",
+      "Anthropoid"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Android pelvis is heart-shaped and narrower.\n\nB. Correct. Gynecoid pelvis is round/slightly oval and ideal for vaginal delivery.\n\nC. Incorrect. Platypelloid is flat anteroposteriorly.\n\nD. Incorrect. Anthropoid is oval with long AP diameter.",
+    "optionRationales": [
+      "Android pelvis is heart-shaped and narrower.",
+      "Gynecoid pelvis is round/slightly oval and ideal for vaginal delivery.",
+      "Platypelloid is flat anteroposteriorly.",
+      "Anthropoid is oval with long AP diameter."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 55,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q056",
+    "chapterId": "obstetrics-and-gynaecology-nursing",
+    "topicId": "labour-and-delivery",
+    "objective": "Identify contraindication for obstetric forceps",
+    "difficulty": "easy",
+    "text": "Forceps should not be used in:",
+    "options": [
+      "Twin delivery",
+      "Hydrocephalus",
+      "Postmaturity",
+      "After coming head of the breech"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. May be used cautiously on a second twin if indicated.\n\nB. Correct. Contraindicated in hydrocephalus due to extreme head size and risk of severe cranial trauma.\n\nC. Incorrect. May be used if second-stage indications arise.\n\nD. Incorrect. Piper forceps may assist the after-coming head in breech.",
+    "optionRationales": [
+      "May be used cautiously on a second twin if indicated.",
+      "Contraindicated in hydrocephalus due to extreme head size and risk of severe cranial trauma.",
+      "May be used if second-stage indications arise.",
+      "Piper forceps may assist the after-coming head in breech."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 56,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q057",
+    "chapterId": "obstetrics-and-gynaecology-nursing",
+    "topicId": "labour-and-delivery",
+    "objective": "Identify stage of labor for episiotomy",
+    "difficulty": "easy",
+    "text": "At what stage of labor is Episiotomy usually done?",
+    "options": [
+      "First stage",
+      "Third stage",
+      "Fourth stage",
+      "Second stage"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. First stage covers cervical dilation to 10 cm.\n\nB. Incorrect. Third stage covers placental delivery.\n\nC. Incorrect. Fourth stage is immediate postpartum recovery.\n\nD. Correct. Episiotomy is performed during the second stage at crowning to enlarge the vaginal outlet.",
+    "optionRationales": [
+      "First stage covers cervical dilation to 10 cm.",
+      "Third stage covers placental delivery.",
+      "Fourth stage is immediate postpartum recovery.",
+      "Episiotomy is performed during the second stage at crowning to enlarge the vaginal outlet."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 57,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q058",
+    "chapterId": "obstetrics-and-gynaecology-nursing",
+    "topicId": "neonatology",
+    "objective": "Identify incorrect hypothermia-prevention measure for preterm neonates",
+    "difficulty": "medium",
+    "text": "All interventions prevent hypothermia in preterm babies except:",
+    "options": [
+      "Use of polyethylene plastic wraps",
+      "Using double layered incubators",
+      "Using woolen caps to cover head",
+      "Keeping the delivery room temperature at 22 degrees Celsius"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Plastic wraps minimize evaporative heat loss immediately at birth.\n\nB. Incorrect. Double-walled incubators cut radiant and convective loss.\n\nC. Incorrect. Caps curb heat loss from the large neonatal head.\n\nD. Correct. 22°C is too cold; WHO recommends a delivery-room temperature of at least 25°C (25-28°C) for thermal protection.",
+    "optionRationales": [
+      "Plastic wraps minimize evaporative heat loss immediately at birth.",
+      "Double-walled incubators cut radiant and convective loss.",
+      "Caps curb heat loss from the large neonatal head.",
+      "22°C is too cold; WHO recommends a delivery-room temperature of at least 25°C (25-28°C) for thermal protection."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 58,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q059",
+    "chapterId": "obstetrics-and-gynaecology-nursing",
+    "topicId": "neonatology",
+    "objective": "Identify condition causing surfactant inactivation",
+    "difficulty": "medium",
+    "text": "Surfactant inactivation occurs in:",
+    "options": [
+      "Infant of diabetic mother",
+      "Meconium aspiration syndrome",
+      "Transient tachypnea of newborn",
+      "Bronchopulmonary dysplasia"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. IDM causes delayed surfactant synthesis rather than inactivation.\n\nB. Correct. Meconium directly inactivates pulmonary surfactant and causes airway obstruction.\n\nC. Incorrect. TTN results from delayed lung fluid absorption.\n\nD. Incorrect. BPD is chronic lung injury from prolonged ventilation/O2.",
+    "optionRationales": [
+      "IDM causes delayed surfactant synthesis rather than inactivation.",
+      "Meconium directly inactivates pulmonary surfactant and causes airway obstruction.",
+      "TTN results from delayed lung fluid absorption.",
+      "BPD is chronic lung injury from prolonged ventilation/O2."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 59,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q060",
+    "chapterId": "obstetrics-and-gynaecology-nursing",
+    "topicId": "neonatology",
+    "objective": "Recall approximate total lung capacity of a newborn",
+    "difficulty": "medium",
+    "text": "Total lung capacity in a newborn is:",
+    "options": [
+      "100 mL",
+      "350 mL",
+      "500 mL",
+      "150 mL"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 100 mL is below typical newborn TLC.\n\nB. Incorrect. 350 mL exceeds newborn TLC.\n\nC. Incorrect. 500 mL approximates adult resting tidal volume.\n\nD. Correct. Newborn TLC is approximately 150 mL (~50-60 mL/kg).",
+    "optionRationales": [
+      "100 mL is below typical newborn TLC.",
+      "350 mL exceeds newborn TLC.",
+      "500 mL approximates adult resting tidal volume.",
+      "Newborn TLC is approximately 150 mL (~50-60 mL/kg)."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 60,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q061",
+    "chapterId": "obstetrics-and-gynaecology-nursing",
+    "topicId": "neonatology",
+    "objective": "Identify abnormal newborn vital sign",
+    "difficulty": "easy",
+    "text": "All the following are normal manifestations in a newborn baby EXCEPT:",
+    "options": [
+      "Uneven head shape",
+      "Respirations are irregular, abdominal, 30-60 bpm",
+      "Positive moro reflex",
+      "Heart rate is 80 bpm"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Molding produces temporary uneven head shape normally.\n\nB. Incorrect. Irregular abdominal breathing at 30-60/min is normal.\n\nC. Incorrect. Positive Moro reflex is expected at birth.\n\nD. Correct. Abnormal: normal newborn heart rate is 110-160 bpm; 80 bpm is bradycardia.",
+    "optionRationales": [
+      "Molding produces temporary uneven head shape normally.",
+      "Irregular abdominal breathing at 30-60/min is normal.",
+      "Positive Moro reflex is expected at birth.",
+      "Abnormal: normal newborn heart rate is 110-160 bpm; 80 bpm is bradycardia."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 61,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q062",
+    "chapterId": "obstetrics-and-gynaecology-nursing",
+    "topicId": "neonatology",
+    "objective": "Select best site to assess capillary refill time in neonates",
+    "difficulty": "medium",
+    "text": "What is the most appropriate site to assess capillary refill time (CRT) in a neonate or infant?",
+    "options": [
+      "Nail bed",
+      "Sternum",
+      "Ear lobule",
+      "Great toe"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Peripheral nailbeds in infants are sensitive to cool ambient temperatures.\n\nB. Correct. The central sternum gives the most reliable central perfusion assessment in neonates/infants.\n\nC. Incorrect. Poor reliability in infants.\n\nD. Incorrect. Peripheral site prone to vasoconstriction.",
+    "optionRationales": [
+      "Peripheral nailbeds in infants are sensitive to cool ambient temperatures.",
+      "The central sternum gives the most reliable central perfusion assessment in neonates/infants.",
+      "Poor reliability in infants.",
+      "Peripheral site prone to vasoconstriction."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 62,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q063",
+    "chapterId": "paediatric-nursing",
+    "topicId": "child-health-services",
+    "objective": "Identify components of an Under-Five Clinic",
+    "difficulty": "easy",
+    "text": "Components of the Under Five clinic include:",
+    "options": [
+      "Vaccination",
+      "Nutrition Survey",
+      "O.R.S. Therapy",
+      "All of these"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Immunization is a core pillar.\n\nB. Incorrect. Growth monitoring and nutrition screening are core pillars.\n\nC. Incorrect. Care in illness including ORS for diarrhea is included.\n\nD. Correct. All three are components of the Under-Five Clinic model.",
+    "optionRationales": [
+      "Immunization is a core pillar.",
+      "Growth monitoring and nutrition screening are core pillars.",
+      "Care in illness including ORS for diarrhea is included.",
+      "All three are components of the Under-Five Clinic model."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 63,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q064",
+    "chapterId": "community-health-nursing",
+    "topicId": "mch",
+    "objective": "Recall WHO definition of low birth weight",
+    "difficulty": "easy",
+    "text": "Which of the following is the correct criterion for low birth weight?",
+    "options": [
+      "Baby weighing less than 1.5 kg at birth.",
+      "Overall baby weight at birth less than 2.5 kg.",
+      "Baby weighing less than 4 kg at birth.",
+      "Baby weighing less than 3 kg at birth."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. <1.5 kg defines very low birth weight (VLBW).\n\nB. Correct. WHO defines low birth weight (LBW) as <2.5 kg (2,500 g) at birth.\n\nC. Incorrect. Above normal/macrosomia cutoff.\n\nD. Incorrect. 3 kg is normal birth weight.",
+    "optionRationales": [
+      "<1.5 kg defines very low birth weight (VLBW).",
+      "WHO defines low birth weight (LBW) as <2.5 kg (2,500 g) at birth.",
+      "Above normal/macrosomia cutoff.",
+      "3 kg is normal birth weight."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 64,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q065",
+    "chapterId": "community-health-nursing",
+    "topicId": "communicable-diseases",
+    "objective": "Distinguish bacterial from viral diseases",
+    "difficulty": "easy",
+    "text": "Which of the following diseases is not caused by viruses?",
+    "options": [
+      "Polio",
+      "Chicken pox",
+      "AIDS",
+      "TB"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Caused by poliovirus.\n\nB. Incorrect. Caused by varicella-zoster virus.\n\nC. Incorrect. Caused by HIV.\n\nD. Correct. Tuberculosis is caused by the bacterium Mycobacterium tuberculosis.",
+    "optionRationales": [
+      "Caused by poliovirus.",
+      "Caused by varicella-zoster virus.",
+      "Caused by HIV.",
+      "Tuberculosis is caused by the bacterium Mycobacterium tuberculosis."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 65,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q066",
+    "chapterId": "community-health-nursing",
+    "topicId": "immunization",
+    "objective": "Identify target age group of Pulse Polio Immunization",
+    "difficulty": "easy",
+    "text": "Pulse polio immunization covers:",
+    "options": [
+      "0 - 5 yr children",
+      "0 - 1 yr children",
+      "1 - 5 yr children",
+      "0 - 2 yr children"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Pulse Polio targets all children aged 0-5 years nationwide.\n\nB. Incorrect. Excludes ages 1-5.\n\nC. Incorrect. Excludes infants under 1 year.\n\nD. Incorrect. Excludes ages 2-5.",
+    "optionRationales": [
+      "Pulse Polio targets all children aged 0-5 years nationwide.",
+      "Excludes ages 1-5.",
+      "Excludes infants under 1 year.",
+      "Excludes ages 2-5."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 66,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q067",
+    "chapterId": "community-health-nursing",
+    "topicId": "health-education",
+    "objective": "Recall principles of health education",
+    "difficulty": "easy",
+    "text": "The following are the principles of health education, except:",
+    "options": [
+      "Unknown to known",
+      "Comprehension",
+      "Credibility",
+      "Interest"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Correct principle is 'known to unknown', not 'unknown to known'.\n\nB. Incorrect. Comprehension is a valid principle.\n\nC. Incorrect. Credibility is a valid principle.\n\nD. Incorrect. Interest is a valid principle.",
+    "optionRationales": [
+      "Correct principle is 'known to unknown', not 'unknown to known'.",
+      "Comprehension is a valid principle.",
+      "Credibility is a valid principle.",
+      "Interest is a valid principle."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 67,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q069",
+    "chapterId": "mental-health-nursing",
+    "topicId": "psychopharmacology",
+    "objective": "Identify drug classes associated with euphoria",
+    "difficulty": "easy",
+    "text": "Euphoria is caused by which of the following?",
+    "options": [
+      "Sedative drugs",
+      "Psychotropic drugs",
+      "Fumigant substances",
+      "Both (1) and (2)"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Sedative-hypnotics can induce euphoria/relaxation.\n\nB. Incorrect. Psychotropic/stimulant drugs can induce euphoria.\n\nC. Incorrect. Fumigants are toxic pesticides, not therapeutic mood agents.\n\nD. Correct. Both sedative and psychotropic drugs can produce euphoria.",
+    "optionRationales": [
+      "Sedative-hypnotics can induce euphoria/relaxation.",
+      "Psychotropic/stimulant drugs can induce euphoria.",
+      "Fumigants are toxic pesticides, not therapeutic mood agents.",
+      "Both sedative and psychotropic drugs can produce euphoria."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 69,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q070",
+    "chapterId": "mental-health-nursing",
+    "topicId": "anxiety-and-phobias",
+    "objective": "Define acrophobia",
+    "difficulty": "easy",
+    "text": "What is unnecessarily excessive fear of high places called?",
+    "options": [
+      "Agoraphobia",
+      "Acrophobia",
+      "Algophobia",
+      "Genophobia"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Fear of open/crowded spaces where escape may be hard.\n\nB. Correct. Acrophobia is the excessive fear of heights.\n\nC. Incorrect. Fear of pain.\n\nD. Incorrect. Fear of sexual intimacy.",
+    "optionRationales": [
+      "Fear of open/crowded spaces where escape may be hard.",
+      "Acrophobia is the excessive fear of heights.",
+      "Fear of pain.",
+      "Fear of sexual intimacy."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 70,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q071",
+    "chapterId": "mental-health-nursing",
+    "topicId": "mental-health-law",
+    "objective": "Recall chapter of Mental Health Act covering discharge",
+    "difficulty": "medium",
+    "text": "In which chapter of the Mental Health Act, there is a rule regarding the discharge of a mental patient from the hospital?",
+    "options": [
+      "Chapter-5",
+      "Chapter-6",
+      "Chapter-7",
+      "Chapter-8"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Source key selects Chapter-5 (Mental Health Act 1987: Part/Chapter V covers Inspection, Discharge, Leave of Absence and Removal).\n\nB. Incorrect. Not the discharge chapter under MHA 1987.\n\nC. Incorrect. Not the discharge chapter.\n\nD. Incorrect. Not the discharge chapter.",
+    "optionRationales": [
+      "Source key selects Chapter-5 (Mental Health Act 1987: Part/Chapter V covers Inspection, Discharge, Leave of Absence and Removal).",
+      "Not the discharge chapter under MHA 1987.",
+      "Not the discharge chapter.",
+      "Not the discharge chapter."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 71,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q072",
+    "chapterId": "mental-health-nursing",
+    "topicId": "anxiety-and-phobias",
+    "objective": "Define zoophobia",
+    "difficulty": "easy",
+    "text": "What does zoophobia mean?",
+    "options": [
+      "Inexplicable fear of closed places",
+      "Inexplicable fear of water",
+      "Inexplicable fear of animals",
+      "Inexplicable fear of open spaces"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Claustrophobia.\n\nB. Incorrect. Hydrophobia.\n\nC. Correct. Zoophobia is the irrational fear of animals.\n\nD. Incorrect. Agoraphobia.",
+    "optionRationales": [
+      "Claustrophobia.",
+      "Hydrophobia.",
+      "Zoophobia is the irrational fear of animals.",
+      "Agoraphobia."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 72,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q073",
+    "chapterId": "mental-health-nursing",
+    "topicId": "neurocognitive-disorders",
+    "objective": "Identify a cause of reversible dementia",
+    "difficulty": "easy",
+    "text": "Reversible dementia is seen in:",
+    "options": [
+      "Wilson",
+      "Myxedema",
+      "Alzheimer's",
+      "Huntington disease"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Wilson's disease can cause cognitive impairment if untreated.\n\nB. Correct. Myxedema (severe hypothyroidism) causes reversible dementia-like cognitive slowing.\n\nC. Incorrect. Alzheimer's is progressive and irreversible.\n\nD. Incorrect. Huntington's is hereditary and irreversible.",
+    "optionRationales": [
+      "Wilson's disease can cause cognitive impairment if untreated.",
+      "Myxedema (severe hypothyroidism) causes reversible dementia-like cognitive slowing.",
+      "Alzheimer's is progressive and irreversible.",
+      "Huntington's is hereditary and irreversible."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 73,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q074",
+    "chapterId": "mental-health-nursing",
+    "topicId": "mood-disorders",
+    "objective": "Identify highest-priority risk in severe depression",
+    "difficulty": "easy",
+    "text": "Common risk factor in patients with severe depression is:",
+    "options": [
+      "Fatigability",
+      "Hallucination",
+      "Agitation",
+      "Suicidal tendency"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Common symptom but not the primary life-safety risk.\n\nB. Incorrect. Occurs in psychotic depression, less universal.\n\nC. Incorrect. Common symptom but lower acute lethality.\n\nD. Correct. Suicidal ideation/behavior is the most critical safety risk requiring immediate precautions.",
+    "optionRationales": [
+      "Common symptom but not the primary life-safety risk.",
+      "Occurs in psychotic depression, less universal.",
+      "Common symptom but lower acute lethality.",
+      "Suicidal ideation/behavior is the most critical safety risk requiring immediate precautions."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 74,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q075",
+    "chapterId": "mental-health-nursing",
+    "topicId": "somatic-disorders",
+    "objective": "Define somatoform disorder",
+    "difficulty": "easy",
+    "text": "Mental illnesses that cause bodily symptoms, including pain, and the symptoms can't be traced back to any physical cause are known as:",
+    "options": [
+      "PTSD",
+      "Obsessive-Compulsive Disorder",
+      "Somatoform disorder",
+      "Dissociative disorder"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Trauma- and stressor-related disorder.\n\nB. Incorrect. Characterized by obsessions and compulsions.\n\nC. Correct. Somatoform (somatic symptom) disorders present with physical symptoms unexplained by organic pathology.\n\nD. Incorrect. Involves disruptions in identity, memory, or consciousness.",
+    "optionRationales": [
+      "Trauma- and stressor-related disorder.",
+      "Characterized by obsessions and compulsions.",
+      "Somatoform (somatic symptom) disorders present with physical symptoms unexplained by organic pathology.",
+      "Involves disruptions in identity, memory, or consciousness."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 75,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q076",
+    "chapterId": "mental-health-nursing",
+    "topicId": "psychotic-disorders",
+    "objective": "Identify schizophrenia subtype with prominent motor disturbance",
+    "difficulty": "easy",
+    "text": "In which type of schizophrenia is the patient's motor behavior greatly disturbed?",
+    "options": [
+      "Catatonic schizophrenia",
+      "Residual schizophrenia",
+      "Hebephrenic schizophrenia",
+      "Paranoid schizophrenia"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Catatonic type features stupor, immobility, waxy flexibility, or purposeless agitation.\n\nB. Incorrect. Predominantly negative symptoms after acute phase.\n\nC. Incorrect. Marked by disorganized speech/behavior.\n\nD. Incorrect. Marked by delusions and auditory hallucinations.",
+    "optionRationales": [
+      "Catatonic type features stupor, immobility, waxy flexibility, or purposeless agitation.",
+      "Predominantly negative symptoms after acute phase.",
+      "Marked by disorganized speech/behavior.",
+      "Marked by delusions and auditory hallucinations."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 76,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q077",
+    "chapterId": "mental-health-nursing",
+    "topicId": "mood-disorders",
+    "objective": "Identify core characteristic of mania",
+    "difficulty": "easy",
+    "text": "Mania is characterized by:",
+    "options": [
+      "Paranoid delusion",
+      "High self-esteem",
+      "Loss of insight",
+      "Loss of orientation"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. More characteristic of schizophrenia.\n\nB. Correct. Elevated mood and inflated self-esteem/grandiosity are hallmark features of mania.\n\nC. Incorrect. Secondary feature, not the defining core symptom.\n\nD. Incorrect. Orientation is typically intact in uncomplicated mania.",
+    "optionRationales": [
+      "More characteristic of schizophrenia.",
+      "Elevated mood and inflated self-esteem/grandiosity are hallmark features of mania.",
+      "Secondary feature, not the defining core symptom.",
+      "Orientation is typically intact in uncomplicated mania."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 77,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q078",
+    "chapterId": "nursing-research-and-statistics",
+    "topicId": "research-classification",
+    "objective": "Classify qualitative vs quantitative research",
+    "difficulty": "easy",
+    "text": "Qualitative and Quantitative Research are the classification of research on the basis of:",
+    "options": [
+      "Use of the research",
+      "Time dimensions",
+      "Techniques used",
+      "Purpose of the research"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Classifies basic vs applied research.\n\nB. Incorrect. Classifies cross-sectional vs longitudinal research.\n\nC. Correct. Based on data collection/analysis techniques used (numerical vs narrative).\n\nD. Incorrect. Classifies exploratory, descriptive, explanatory research.",
+    "optionRationales": [
+      "Classifies basic vs applied research.",
+      "Classifies cross-sectional vs longitudinal research.",
+      "Based on data collection/analysis techniques used (numerical vs narrative).",
+      "Classifies exploratory, descriptive, explanatory research."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 78,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q079",
+    "chapterId": "nursing-management-education-and-ethics",
+    "topicId": "nursing-education",
+    "objective": "Recall standard nursing-education MCQ on sex education at primary stage",
+    "difficulty": "medium",
+    "text": "Sex Education may be introduced at the primary stage through:",
+    "options": [
+      "A separate subject",
+      "Knowledge about hygiene",
+      "Integration with physical education",
+      "Lessons on nature study"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Not typically taught as an isolated primary-stage subject.\n\nB. Incorrect. Hygiene alone is narrower.\n\nC. Correct. Integration with physical education is the accepted curriculum-integration key.\n\nD. Incorrect. Nature study does not directly address human development.",
+    "optionRationales": [
+      "Not typically taught as an isolated primary-stage subject.",
+      "Hygiene alone is narrower.",
+      "Integration with physical education is the accepted curriculum-integration key.",
+      "Nature study does not directly address human development."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 79,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q080",
+    "chapterId": "nursing-management-education-and-ethics",
+    "topicId": "material-management",
+    "objective": "Identify purpose of ABC analysis",
+    "difficulty": "easy",
+    "text": "What is the main purpose of ABC analysis in material management?",
+    "options": [
+      "To control purchasing",
+      "To control inventories",
+      "To control obsolescence",
+      "To determine stocking"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Procurement decisions follow classification, not sole purpose.\n\nB. Correct. ABC analysis classifies inventory items by consumption value to optimize inventory control.\n\nC. Incorrect. Secondary effect.\n\nD. Incorrect. Stocking policies derive from inventory classification.",
+    "optionRationales": [
+      "Procurement decisions follow classification, not sole purpose.",
+      "ABC analysis classifies inventory items by consumption value to optimize inventory control.",
+      "Secondary effect.",
+      "Stocking policies derive from inventory classification."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 80,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q083",
+    "chapterId": "general-knowledge",
+    "topicId": "indian-geography",
+    "objective": "Identify Varanasi-Kanyakumari highway number",
+    "difficulty": "easy",
+    "text": "The Varanasi Kanyakumari National Highway is:",
+    "options": [
+      "NH 15",
+      "NH 2",
+      "NH 7",
+      "NH 47"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Connects Pathankot to Samakhiali.\n\nB. Incorrect. Old NH 2 connected Delhi to Kolkata.\n\nC. Correct. Old NH 7 (now part of NH 44) connects Varanasi to Kanyakumari.\n\nD. Incorrect. Regional southern highway.",
+    "optionRationales": [
+      "Connects Pathankot to Samakhiali.",
+      "Old NH 2 connected Delhi to Kolkata.",
+      "Old NH 7 (now part of NH 44) connects Varanasi to Kanyakumari.",
+      "Regional southern highway."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 83,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q084",
+    "chapterId": "general-knowledge",
+    "topicId": "static-gk",
+    "objective": "Identify the 182 m Sardar Patel statue",
+    "difficulty": "easy",
+    "text": "The tallest statue in the world of Sardar Patel, inaugurated by Sh. Narendra Modi, is 182 meters tall. This statue is called:",
+    "options": [
+      "Statue of Liberty",
+      "Statue of Unity",
+      "Statue of Integrity",
+      "Statue of Courage"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Located in New York, USA.\n\nB. Correct. Statue of Unity in Kevadia/Ekta Nagar, Gujarat.\n\nC. Incorrect. Not its name.\n\nD. Incorrect. Not its name.",
+    "optionRationales": [
+      "Located in New York, USA.",
+      "Statue of Unity in Kevadia/Ekta Nagar, Gujarat.",
+      "Not its name.",
+      "Not its name."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 84,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q085",
+    "chapterId": "general-knowledge",
+    "topicId": "polity",
+    "objective": "Identify political party with elephant election symbol",
+    "difficulty": "easy",
+    "text": "The Elephant is a symbol of which Indian political party?",
+    "options": [
+      "National Congress Party",
+      "Communist Party of India",
+      "Bahujan Samaj Party",
+      "Rashtriya Janata Dal"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. INC uses hand; NCP uses clock.\n\nB. Incorrect. CPI uses ears of corn and sickle.\n\nC. Correct. Bahujan Samaj Party (BSP) uses the elephant symbol.\n\nD. Incorrect. RJD uses the lantern symbol.",
+    "optionRationales": [
+      "INC uses hand; NCP uses clock.",
+      "CPI uses ears of corn and sickle.",
+      "Bahujan Samaj Party (BSP) uses the elephant symbol.",
+      "RJD uses the lantern symbol."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 85,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q086",
+    "chapterId": "general-knowledge",
+    "topicId": "important-days",
+    "objective": "Recall date of World No Tobacco Day",
+    "difficulty": "easy",
+    "text": "World “No Tobacco Day” was observed globally on:",
+    "options": [
+      "31 May",
+      "2 June",
+      "15 June",
+      "20 June"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. WHO observes World No Tobacco Day annually on 31 May.\n\nB. Incorrect. Not observed on 2 June.\n\nC. Incorrect. Not observed on 15 June.\n\nD. Incorrect. Not observed on 20 June.",
+    "optionRationales": [
+      "WHO observes World No Tobacco Day annually on 31 May.",
+      "Not observed on 2 June.",
+      "Not observed on 15 June.",
+      "Not observed on 20 June."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 86,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q087",
+    "chapterId": "general-knowledge",
+    "topicId": "ecology",
+    "objective": "Identify ecosystem dominated by grass and herbs",
+    "difficulty": "easy",
+    "text": "In which ecosystem is the vegetation dominated by grass and herbs?",
+    "options": [
+      "Forest Ecosystem",
+      "Grassland Ecosystem",
+      "Tundra Ecosystem",
+      "Desert Ecosystem"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Dominated by trees.\n\nB. Correct. Grassland ecosystems are dominated by grasses and herbaceous plants.\n\nC. Incorrect. Dominated by mosses, lichens, low shrubs.\n\nD. Incorrect. Sparse xerophytic vegetation.",
+    "optionRationales": [
+      "Dominated by trees.",
+      "Grassland ecosystems are dominated by grasses and herbaceous plants.",
+      "Dominated by mosses, lichens, low shrubs.",
+      "Sparse xerophytic vegetation."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 87,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q089",
+    "chapterId": "general-knowledge",
+    "topicId": "indian-history",
+    "objective": "Identify the father of Tipu Sultan",
+    "difficulty": "easy",
+    "text": "Who was the father of Tipu Sultan?",
+    "options": [
+      "Mir Qasim",
+      "Mir Jafar",
+      "Haider Ali",
+      "Shah Alam"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Nawab of Bengal.\n\nB. Incorrect. Nawab of Bengal.\n\nC. Correct. Hyder Ali was ruler of Mysore and father of Tipu Sultan.\n\nD. Incorrect. Mughal emperor.",
+    "optionRationales": [
+      "Nawab of Bengal.",
+      "Nawab of Bengal.",
+      "Hyder Ali was ruler of Mysore and father of Tipu Sultan.",
+      "Mughal emperor."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 89,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q090",
+    "chapterId": "general-knowledge",
+    "topicId": "chemistry",
+    "objective": "Identify the molecular formula of ammonia",
+    "difficulty": "easy",
+    "text": "Ammonia is a compound with the molecular formula of:",
+    "options": [
+      "N₂O",
+      "NaHCO₃",
+      "NaOH",
+      "NH₃"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Nitrous oxide (laughing gas).\n\nB. Incorrect. Sodium bicarbonate (baking soda).\n\nC. Incorrect. Sodium hydroxide (caustic soda).\n\nD. Correct. Ammonia is NH3.",
+    "optionRationales": [
+      "Nitrous oxide (laughing gas).",
+      "Sodium bicarbonate (baking soda).",
+      "Sodium hydroxide (caustic soda).",
+      "Ammonia is NH3."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 90,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q091",
+    "chapterId": "general-knowledge",
+    "topicId": "banking-and-economy",
+    "objective": "Identify headquarters city of RBI",
+    "difficulty": "easy",
+    "text": "The headquarters of RBI is in which city?",
+    "options": [
+      "Delhi",
+      "Kanpur",
+      "Mumbai",
+      "None of the above"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Not the headquarters.\n\nB. Incorrect. Not the headquarters.\n\nC. Correct. Reserve Bank of India is headquartered in Mumbai.\n\nD. Incorrect. Option C is correct.",
+    "optionRationales": [
+      "Not the headquarters.",
+      "Not the headquarters.",
+      "Reserve Bank of India is headquartered in Mumbai.",
+      "Option C is correct."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 91,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q092",
+    "chapterId": "general-knowledge-and-aptitude",
+    "topicId": "alphabetical-order",
+    "objective": "Arrange words in English dictionary order",
+    "difficulty": "easy",
+    "text": "Which of the following words will come second in the English dictionary?",
+    "options": [
+      "Magical",
+      "Magnify",
+      "Material",
+      "Magnetic"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Comes 1st (M-a-g-i).\n\nB. Incorrect. Comes 3rd (M-a-g-n).\n\nC. Incorrect. Comes 4th (M-a-t).\n\nD. Correct. Comes 2nd (M-a-g-n-e comes after M-a-g-i and before M-a-g-n-i).",
+    "optionRationales": [
+      "Comes 1st (M-a-g-i).",
+      "Comes 3rd (M-a-g-n).",
+      "Comes 4th (M-a-t).",
+      "Comes 2nd (M-a-g-n-e comes after M-a-g-i and before M-a-g-n-i)."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 92,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q095",
+    "chapterId": "general-knowledge-and-aptitude",
+    "topicId": "simplification",
+    "objective": "Evaluate BODMAS expression with 'of'",
+    "difficulty": "easy",
+    "text": "What should come in place of the question mark (?) in the following question: (72 ÷ 6) of (15 − 3) = ?",
+    "options": [
+      "156",
+      "72",
+      "144",
+      "196"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. 12 * 12 = 144.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "12 * 12 = 144.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 95,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q096",
+    "chapterId": "general-knowledge-and-aptitude",
+    "topicId": "ratio-and-ages",
+    "objective": "Solve age-ratio word problem",
+    "difficulty": "easy",
+    "text": "The ratio of ages of Aman and Harish is 2:3. After 1 year, the sum of their ages will be 12. Find the age of Harish.",
+    "options": [
+      "60",
+      "3",
+      "6",
+      "4"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. (2x+1)+(3x+1)=12 => 5x=10 => x=2; Harish = 3*2 = 6.\n\nD. Incorrect. 2*2 = 4 is Aman's age.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "(2x+1)+(3x+1)=12 => 5x=10 => x=2; Harish = 3*2 = 6.",
+      "2*2 = 4 is Aman's age."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 96,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q097",
+    "chapterId": "general-knowledge-and-aptitude",
+    "topicId": "time-and-work",
+    "objective": "Compute required working hours/day for remaining workforce",
+    "difficulty": "medium",
+    "text": "27 men can complete the work of digging a well in 20 days working 5 hours/day. The work starts. After 4 days, 12 men leave. To complete the digging within the schedule, the remaining men need to work how many hours/day?",
+    "options": [
+      "8",
+      "6",
+      "9",
+      "10"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. Total = 27*20*5 = 2700 man-hours; done = 27*4*5 = 540; left = 2160; remaining 15 men * 16 days = 240 man-days; 2160/240 = 9 hours/day.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Total = 27*20*5 = 2700 man-hours; done = 27*4*5 = 540; left = 2160; remaining 15 men * 16 days = 240 man-days; 2160/240 = 9 hours/day.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 97,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "aiims:norcet-prelims:2024:norcet-7:q098",
+    "chapterId": "general-knowledge-and-aptitude",
+    "topicId": "number-series",
+    "objective": "Identify next term in cubic-sum pattern series",
+    "difficulty": "medium",
+    "text": "What should come at the end in the following number series? 0, 2, 10, 30, 68, ?",
+    "options": [
+      "125",
+      "130",
+      "135",
+      "140"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 5^3 = 125, missing +5.\n\nB. Correct. Pattern n^3 + n for n=0..5 => 5^3 + 5 = 130 (also verified via second differences +6,+12,+18,+24).\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "5^3 = 125, missing +5.",
+      "Pattern n^3 + n for n=0..5 => 5^3 + 5 = 130 (also verified via second differences +6,+12,+18,+24).",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/"
+    },
+    "examProfiles": [
+      "aiims-norcet-prelims"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "AIIMS NORCET 7 Prelims",
+      "authority": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "year": 2024,
+      "date": "2024-09-15",
+      "shift": "Single Shift (Prelims)",
+      "stage": "Prelims (Stage I)",
+      "paperCode": null,
+      "questionNumber": 98,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "memory_based_independently_reviewed",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://nurserank.in/norcet-previous-year-papers/norcet-7-prelims-2024/",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  }
+]

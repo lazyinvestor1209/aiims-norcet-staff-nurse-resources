@@ -1,0 +1,248 @@
+{
+  "rejectedDuplicates": [],
+  "heldQuestions": {
+    "aiims-norcet-7-prelims-2024": [
+      {
+        "id": "aiims:norcet-prelims:2024:norcet-7:q003",
+        "questionNumber": 3,
+        "text": "The cause of pneumonia in AIDS patients is:",
+        "reason": "Source text contains species name typo 'Pneumocystis coryni' instead of 'Pneumocystis jirovecii' (formerly P. carinii); held for editorial spelling correction while preserving original source wording.",
+        "sourceAnswerIndex": 2,
+        "sourceOptions": [
+          "Staphylococcus",
+          "Streptococcus",
+          "Pneumocystis coryni",
+          "Mycoplasma"
+        ]
+      },
+      {
+        "id": "aiims:norcet-prelims:2024:norcet-7:q007",
+        "questionNumber": 7,
+        "text": "Iron supplementation in a healthy term breastfed baby should be started at the age of:",
+        "reason": "Clinical guideline discrepancy: source key gives '6 weeks', whereas AAP/IAP generally recommend starting iron supplementation around 4-6 months for healthy term exclusively breastfed infants (earlier for preterm/LBW). Held for nursing editorial review.",
+        "sourceAnswerIndex": 3,
+        "sourceOptions": [
+          "2 weeks",
+          "4 weeks",
+          "8 weeks",
+          "6 weeks"
+        ]
+      },
+      {
+        "id": "aiims:norcet-prelims:2024:norcet-7:q042",
+        "questionNumber": 42,
+        "text": "The goal of clinical management of a patient with COPD is:",
+        "reason": "Source answer-key vs explanation contradiction: source key selects A while source explanation endorses D ('All of the above'); furthermore option B ('Increase in bronchial secretions') is clinically incorrect.",
+        "sourceAnswerIndex": 0,
+        "sourceOptions": [
+          "Improvement in ventilation",
+          "Increase in bronchial secretions",
+          "Improvement in general health",
+          "All of the above"
+        ]
+      },
+      {
+        "id": "aiims:norcet-prelims:2024:norcet-7:q051",
+        "questionNumber": 51,
+        "text": "What does cystocele mean?",
+        "reason": "Source wording typo: option B says 'Bladder sloughing' instead of 'Bladder bulging/prolapse (herniation) into the anterior vaginal wall'. Held for editorial fix.",
+        "sourceAnswerIndex": 1,
+        "sourceOptions": [
+          "Accumulation of fluid in the urinary bladder",
+          "Bladder sloughing",
+          "Bladder infection",
+          "Having bladder atrophy"
+        ]
+      },
+      {
+        "id": "aiims:norcet-prelims:2024:norcet-7:q052",
+        "questionNumber": 52,
+        "text": "The forward bending of the uterus in relation to the vagina is called:",
+        "reason": "Anatomical terminology precision check: source key gives 'Anteflexion' while stem describes uterus 'in relation to the vagina' (strictly 'Anteversion'). Held for OBG review.",
+        "sourceAnswerIndex": 0,
+        "sourceOptions": [
+          "Anteflexion",
+          "Plantar flexion",
+          "Anteversion",
+          "Dorsiflexion"
+        ]
+      },
+      {
+        "id": "aiims:norcet-prelims:2024:norcet-7:q068",
+        "questionNumber": 68,
+        "text": "The percentage of population suffering from serious mental illness is:",
+        "reason": "Epidemiological precision flag: stem asks for 'serious mental illness' (~1%) whereas source key selects 10% (overall mental morbidity rate). Held for review.",
+        "sourceAnswerIndex": 2,
+        "sourceOptions": [
+          "3%",
+          "1%",
+          "10%",
+          "5%"
+        ]
+      },
+      {
+        "id": "aiims:norcet-prelims:2024:norcet-7:q081",
+        "questionNumber": 81,
+        "text": "Which of the following states has the largest forest area according to India State of Forest Report (ISFR), 2019?",
+        "reason": "Source-year provenance anomaly: references ISFR 2019 (typical of 2021 exam cycles rather than Sep 2024 NORCET 7); held pending independent NORCET 7 confirmation.",
+        "sourceAnswerIndex": 0,
+        "sourceOptions": [
+          "Madhya Pradesh",
+          "Nagaland",
+          "Karnataka",
+          "Maharashtra"
+        ]
+      },
+      {
+        "id": "aiims:norcet-prelims:2024:norcet-7:q082",
+        "questionNumber": 82,
+        "text": "In September 2021, who among the following was elected as the new Chief Minister of Punjab?",
+        "reason": "Source-year provenance anomaly: 2021 current-affairs question strongly suggests mixed/recycled 2021 paper data in the third-party NORCET 7 memory-based compilation.",
+        "sourceAnswerIndex": 3,
+        "sourceOptions": [
+          "Ambika Soni",
+          "Navjot Singh Sidhu",
+          "Sunil Kumar Jakhar",
+          "Charanjit Singh Channi"
+        ]
+      },
+      {
+        "id": "aiims:norcet-prelims:2024:norcet-7:q088",
+        "questionNumber": 88,
+        "text": "Who was appointed as the Chief Election Commissioner in 2021?",
+        "reason": "Source-year provenance anomaly: 2021 appointment question suggests mixed 2021 exam data inside the third-party NORCET 7 memory-based compilation.",
+        "sourceAnswerIndex": 0,
+        "sourceOptions": [
+          "Sushil Chandra",
+          "Sunil Arora",
+          "Sukumar Sen",
+          "Rajiv Kumar"
+        ]
+      },
+      {
+        "id": "aiims:norcet-prelims:2024:norcet-7:q093",
+        "questionNumber": 93,
+        "text": "Select the related number from the given alternatives. LION : 40 :: TIGER : ?",
+        "reason": "Source rationale math error: explanation writes '50/5 = 40' while selecting 59 for TIGER (59 is raw sum without the same operation applied to LION=40). Held for verification.",
+        "sourceAnswerIndex": 0,
+        "sourceOptions": [
+          "59",
+          "50",
+          "40",
+          "39"
+        ]
+      },
+      {
+        "id": "aiims:norcet-prelims:2024:norcet-7:q094",
+        "questionNumber": 94,
+        "text": "The length of the bridge, which a train 130 m long and traveling at 45 km/hr can cross in 30 seconds, is:",
+        "reason": "Key discrepancy: source key marks D (250 m) without explanation, whereas exact math gives 45*(5/18)*30 - 130 = 375 - 130 = 245 m (Option C). Preserved and held.",
+        "sourceAnswerIndex": 2,
+        "sourceOptions": [
+          "200 m",
+          "225 m",
+          "245 m",
+          "250 m"
+        ]
+      }
+    ],
+    "ssc-cgl-2024-19-sep-shift-1": [
+      {
+        "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q004",
+        "questionNumber": 4,
+        "text": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.",
+        "reason": "Missing image asset: visual figure required for question and options (Figure A-D).",
+        "sourceAnswerIndex": 0,
+        "sourceOptions": [
+          "Figure (A)",
+          "Figure (B)",
+          "Figure (C)",
+          "Figure (D)"
+        ]
+      },
+      {
+        "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q006",
+        "questionNumber": 6,
+        "text": "How many triangles are there in the given figure?",
+        "reason": "Missing image asset: visual diagram required to verify triangle count.",
+        "sourceAnswerIndex": 3,
+        "sourceOptions": [
+          "14",
+          "13",
+          "16",
+          "15"
+        ]
+      },
+      {
+        "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q009",
+        "questionNumber": 9,
+        "text": "Select the correct mirror image of the given figure when the mirror is placed at MN.",
+        "reason": "Missing image asset: visual figure required for question and options.",
+        "sourceAnswerIndex": 2,
+        "sourceOptions": [
+          "Figure (A)",
+          "Figure (B)",
+          "Figure (C)",
+          "Figure (D)"
+        ]
+      },
+      {
+        "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q012",
+        "questionNumber": 12,
+        "text": "Identify the figure from among the given options which when put in place of the question mark (?) will logically complete the series.",
+        "reason": "Missing image asset: visual figure series required.",
+        "sourceAnswerIndex": 2,
+        "sourceOptions": [
+          "Figure (A)",
+          "Figure (B)",
+          "Figure (C)",
+          "Figure (D)"
+        ]
+      },
+      {
+        "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q015",
+        "questionNumber": 15,
+        "text": "Six Roman numbers I, II, III, IV, V and VI are written on different faces of a dice. Two positions of this dice are shown in the figure below. Find the Roman number on the face opposite to 'VI'.",
+        "reason": "Missing image asset: dice positions diagram required.",
+        "sourceAnswerIndex": 1,
+        "sourceOptions": [
+          "V",
+          "II",
+          "III",
+          "IV"
+        ]
+      },
+      {
+        "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q018",
+        "questionNumber": 18,
+        "text": "Six numbers 5, 6, 7, 8, 9 and 10 are written on different faces of a dice. Two positions of this dice are shown in the figure below. Find the number on the face opposite to '7'.",
+        "reason": "Missing image asset: dice positions diagram required.",
+        "sourceAnswerIndex": 3,
+        "sourceOptions": [
+          "6",
+          "9",
+          "8",
+          "10"
+        ]
+      },
+      {
+        "id": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q021",
+        "questionNumber": 21,
+        "text": "Identify the figure given in the options which when put in place of ? will logically complete the series.",
+        "reason": "Missing image asset: visual figure series required.",
+        "sourceAnswerIndex": 0,
+        "sourceOptions": [
+          "Figure (A)",
+          "Figure (B)",
+          "Figure (C)",
+          "Figure (D)"
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "norcetHeldCount": 11,
+    "sscCglHeldCount": 7,
+    "totalHeld": 18
+  }
+}
