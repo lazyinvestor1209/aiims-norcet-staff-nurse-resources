@@ -102,6 +102,28 @@ class Tests(unittest.TestCase):
             r.reconcile_publish_fixture(self.intent,self.rel,self.now,ports,p)
             self.assertEqual(r.run_nominal_fixture(self.intent,self.rel,self.now,self.c,ports,window,p)["state"]["status"],"complete")
             self.assertEqual(ports.send_calls,1)
+ def test_crash_after_acceptance_write_preserves_exact_effect(self):
+    from unittest.mock import patch
+    class RunnerLost(BaseException):pass
+    window=r.ProjectWindow("nursing","a"*64,True,self.now.astimezone(r.PT).date(),(),True,3,True)
+    ports=FakePorts();complete0=r.Store.complete
+    def stop(store,claim,*args,**kwargs):
+        if claim.stage=="publish_send":raise RunnerLost()
+        return complete0(store,claim,*args,**kwargs)
+    with tempfile.TemporaryDirectory() as d:
+        p=Path(d)
+        with patch.object(r.Store,"complete",stop):
+            with self.assertRaises(RunnerLost):
+                r.run_nominal_fixture(self.intent,self.rel,self.now,self.c,ports,window,p)
+        accepted=r.g.sha_file(p/"published-effect.json")
+        later=self.now+dt.timedelta(minutes=3)
+        s=r.run_nominal_fixture(self.intent,self.rel,later,self.c,ports,window,p)
+        self.assertEqual(s["state"]["reason"],"UNKNOWN_PREVIOUS_EFFECT")
+        r.reconcile_publish_fixture(self.intent,self.rel,later,ports,p)
+        self.assertEqual(r.g.sha_file(p/"published-effect.json"),accepted)
+        self.assertTrue((p/"reconciled-publish-confirmation.json").exists())
+        self.assertEqual(r.run_nominal_fixture(self.intent,self.rel,later,self.c,ports,window,p)["state"]["status"],"complete")
+        self.assertEqual(ports.send_calls,1)
  def test_reserved_project_day_rollover_no_voice(self):
     # Simulate crash immediately after a completed durable reservation by
     # interrupting claim for the next stage, then resume next Pacific day.
