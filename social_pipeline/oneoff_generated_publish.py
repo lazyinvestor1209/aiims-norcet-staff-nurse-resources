@@ -4,7 +4,8 @@ Empty reviewed pins stop before network or provider. Actual send only on exact f
 owner issue comment. Existing account state/queue/Meta v27 used, no retry on POST.
 """
 from __future__ import annotations
-import array,datetime as dt,hashlib,json,math,os,re,subprocess,sys,tempfile,time
+import array,base64,datetime as dt,hashlib,json,math,os,re,subprocess,sys,tempfile,time
+from contextlib import contextmanager
 from pathlib import Path
 from urllib import request,error
 from zoneinfo import ZoneInfo
@@ -211,8 +212,40 @@ def create_public_media(account,video,x):
    if e.code!=404 or n==3:raise Held("GENERATED_PUBLIC_MEDIA_UNAVAILABLE") from None
    time.sleep(3)
  raise Held("GENERATED_PUBLIC_MEDIA_UNAVAILABLE")
+@contextmanager
+def ephemeral_git_auth(token):
+ """Only final publish step receives a Git write token. Git config stays in
+ the current process environment, never in repository config or command logs."""
+ req(isinstance(token,str) and token and token.strip()==token and not any(c.isspace() for c in token),"GIT_WRITE_TOKEN_REQUIRED")
+ req(git("remote","get-url","origin") in ("https://github.com/"+REPO,"https://github.com/"+REPO+".git"),"GIT_ORIGIN_SCOPE")
+ names=("GIT_CONFIG_COUNT","GIT_CONFIG_KEY_0","GIT_CONFIG_VALUE_0")
+ snapshot={k:os.environ.get(k) for k in names}
+ req(snapshot["GIT_CONFIG_COUNT"] in (None,"","0"),"GIT_CONFIG_ALREADY_PRESENT")
+ try:
+  os.environ.update({"GIT_CONFIG_COUNT":"1","GIT_CONFIG_KEY_0":"http.https://github.com/.extraheader",
+    "GIT_CONFIG_VALUE_0":"AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+token).encode()).decode()})
+  yield
+ finally:
+  for k,v in snapshot.items():
+   if v is None:os.environ.pop(k,None)
+   else:os.environ[k]=v
+
+def verify_account_and_quota(api,user,actual_username,expected_username):
+ req(api.verify()==user and actual_username()==expected_username,"ACCOUNT_ID_MISMATCH")
+ # Direct explicit current quota read, before any public media ref/reserve and
+ # again before the durable send intent; never infer quota from identity.
+ api.verify_quota(user)
+
+def add_used_source(ledger,x):
+ for identity in (x["source_id"],x["source_identity"]):
+  if identity not in ledger["used_ids"]:ledger["used_ids"].append(identity)
+
 def publish(account,folder):
  event,x=authorize(account);m,video=verify_bundle(account,x,folder)
+ token=os.environ.pop("GENERATED_PUBLISH_WRITE_TOKEN","")
+ with ephemeral_git_auth(token):return _publish_validated(account,event,x,m,video)
+
+def _publish_validated(account,event,x,m,video):
  issue,user_expected,username,key,branch,_=ACCOUNTS[account]
  if account=="nursing":
   sys.path.insert(0,str(ROOT/"social_carousel"))
@@ -221,14 +254,14 @@ def publish(account,folder):
   from reel_test_publisher import verified_reel_permalink
   user=p.required_nursing_user_id(os.environ.get("IG_USER_ID",""));req(user==user_expected,"ACCOUNT_ID_MISMATCH")
   api=p.Meta(os.environ.get("IG_ACCESS_TOKEN",""),API_VERSION,user)
-  def check():req(p.verify_nursing_account(api,user)==user and brand.current_username()==username,"ACCOUNT_ID_MISMATCH")
+  def check():verify_account_and_quota(api,user,brand.current_username,username)
   def checkout():p.check_carousel_checkout(p.ROOT)
  else:
   sys.path.insert(0,str(ROOT/"social_exams"));sys.path.insert(1,str(ROOT/"social_carousel"))
   import publish as p
   user=p.configured_exams_user_id();req(user==user_expected,"ACCOUNT_ID_MISMATCH")
   api=p.ExamsMeta(os.environ.get("EXAMS_META_TOKEN",""),API_VERSION,user)
-  def check():req(p.verify_account(api,user,username)==user,"ACCOUNT_ID_MISMATCH")
+  def check():verify_account_and_quota(api,user,lambda:api.verified_username,username)
   def checkout():p.current_main(p.ROOT)
   verified_reel_permalink=p.verified_reel_permalink
  checkout();req(git("ls-remote","--heads","origin","refs/heads/"+branch).split()[:1],"ACCOUNT_LEDGER_MISSING")
@@ -258,7 +291,7 @@ def publish(account,folder):
   checkout();req(authorize(account,initial=False)==(event,x),"OWNER_OR_PIN_CHANGED")
   mid=api.publish(user,cid)
   req(numeric(str(mid)),"META_MEDIA_ID_INVALID")
-  entry.update(status="published",media_id=mid);state.save("Record confirmed exact generated Reel "+key)
+  entry.update(status="published",media_id=mid);add_used_source(state.data,x);state.save("Record confirmed exact generated Reel "+key)
   link=verified_reel_permalink(api,user,mid)
   entry.update(permalink=link,permalink_verified=True,verified_at=dt.datetime.now(UTC).isoformat());state.save("Verify exact generated Reel permalink "+key)
   print("Verified generated Reel:",link,flush=True)
