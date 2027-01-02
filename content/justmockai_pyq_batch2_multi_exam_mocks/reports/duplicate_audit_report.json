@@ -1,0 +1,728 @@
+{
+  "batch": "JustMockAI PYQ Batch 2 (10 Mock Tests)",
+  "generatedAt": "2027-01-02",
+  "baselineCorpusScanned": {
+    "turn1AiimsNorcet7Prelims2024": 87,
+    "turn1SscCgl2024Sep19S1": 93,
+    "totalBaselineQuestions": 180
+  },
+  "totals": {
+    "papers": 10,
+    "candidateQuestions": 962,
+    "acceptedUniqueQuestions": 886,
+    "rejectedDuplicates": 42,
+    "heldForVerification": 34,
+    "semanticOverlapFlags": 32
+  },
+  "batchSummary": [
+    {
+      "exam": "SSC CGL",
+      "year": 2024,
+      "paperId": "ssc-cgl:2024:tier-1:2024-09-23:shift-2",
+      "candidateQuestions": 100,
+      "acceptedUniqueQuestions": 85,
+      "rejectedDuplicates": 4,
+      "heldForVerification": 11,
+      "duplicateChecks": {
+        "exact": true,
+        "normalized": true,
+        "semantic": true,
+        "crossExam": true,
+        "crossYear": true,
+        "batch1Baseline": true,
+        "existingMocksRemoteRepo": false,
+        "existingPYQsRemoteRepo": false
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "exam": "SSC CGL",
+      "year": 2024,
+      "paperId": "ssc-cgl:2024:tier-1:2024-09-24:shift-1",
+      "candidateQuestions": 100,
+      "acceptedUniqueQuestions": 90,
+      "rejectedDuplicates": 2,
+      "heldForVerification": 8,
+      "duplicateChecks": {
+        "exact": true,
+        "normalized": true,
+        "semantic": true,
+        "crossExam": true,
+        "crossYear": true,
+        "batch1Baseline": true,
+        "existingMocksRemoteRepo": false,
+        "existingPYQsRemoteRepo": false
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "exam": "SSC CGL",
+      "year": 2024,
+      "paperId": "ssc-cgl:2024:tier-1:2024-09-17:shift-2",
+      "candidateQuestions": 100,
+      "acceptedUniqueQuestions": 91,
+      "rejectedDuplicates": 1,
+      "heldForVerification": 8,
+      "duplicateChecks": {
+        "exact": true,
+        "normalized": true,
+        "semantic": true,
+        "crossExam": true,
+        "crossYear": true,
+        "batch1Baseline": true,
+        "existingMocksRemoteRepo": false,
+        "existingPYQsRemoteRepo": false
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "exam": "RRB NTPC",
+      "year": 2026,
+      "paperId": "rrb-ntpc:2026:cbt-1:2026-03-24:shift-3",
+      "candidateQuestions": 100,
+      "acceptedUniqueQuestions": 97,
+      "rejectedDuplicates": 2,
+      "heldForVerification": 1,
+      "duplicateChecks": {
+        "exact": true,
+        "normalized": true,
+        "semantic": true,
+        "crossExam": true,
+        "crossYear": true,
+        "batch1Baseline": true,
+        "existingMocksRemoteRepo": false,
+        "existingPYQsRemoteRepo": false
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "exam": "RRB NTPC",
+      "year": 2026,
+      "paperId": "rrb-ntpc:2026:cbt-1:2026-03-16:shift-1",
+      "candidateQuestions": 100,
+      "acceptedUniqueQuestions": 98,
+      "rejectedDuplicates": 2,
+      "heldForVerification": 0,
+      "duplicateChecks": {
+        "exact": true,
+        "normalized": true,
+        "semantic": true,
+        "crossExam": true,
+        "crossYear": true,
+        "batch1Baseline": true,
+        "existingMocksRemoteRepo": false,
+        "existingPYQsRemoteRepo": false
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "exam": "RRB NTPC",
+      "year": 2026,
+      "paperId": "rrb-ntpc:2026:cbt-1:2026-03-18:shift-2",
+      "candidateQuestions": 100,
+      "acceptedUniqueQuestions": 90,
+      "rejectedDuplicates": 9,
+      "heldForVerification": 1,
+      "duplicateChecks": {
+        "exact": true,
+        "normalized": true,
+        "semantic": true,
+        "crossExam": true,
+        "crossYear": true,
+        "batch1Baseline": true,
+        "existingMocksRemoteRepo": false,
+        "existingPYQsRemoteRepo": false
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "exam": "RRB Group D",
+      "year": 2025,
+      "paperId": "rrb-group-d:2025:cbt:2025-12-14:shift-2",
+      "candidateQuestions": 94,
+      "acceptedUniqueQuestions": 89,
+      "rejectedDuplicates": 5,
+      "heldForVerification": 0,
+      "duplicateChecks": {
+        "exact": true,
+        "normalized": true,
+        "semantic": true,
+        "crossExam": true,
+        "crossYear": true,
+        "batch1Baseline": true,
+        "existingMocksRemoteRepo": false,
+        "existingPYQsRemoteRepo": false
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "exam": "RRB Group D",
+      "year": 2025,
+      "paperId": "rrb-group-d:2025:cbt:2025-12-19:shift-1",
+      "candidateQuestions": 93,
+      "acceptedUniqueQuestions": 88,
+      "rejectedDuplicates": 5,
+      "heldForVerification": 0,
+      "duplicateChecks": {
+        "exact": true,
+        "normalized": true,
+        "semantic": true,
+        "crossExam": true,
+        "crossYear": true,
+        "batch1Baseline": true,
+        "existingMocksRemoteRepo": false,
+        "existingPYQsRemoteRepo": false
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "exam": "SSC GD Constable",
+      "year": 2025,
+      "paperId": "ssc-gd:2025:cbt:2025-02-21:shift-1",
+      "candidateQuestions": 100,
+      "acceptedUniqueQuestions": 89,
+      "rejectedDuplicates": 6,
+      "heldForVerification": 5,
+      "duplicateChecks": {
+        "exact": true,
+        "normalized": true,
+        "semantic": true,
+        "crossExam": true,
+        "crossYear": true,
+        "batch1Baseline": true,
+        "existingMocksRemoteRepo": false,
+        "existingPYQsRemoteRepo": false
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "exam": "RRB ALP",
+      "year": 2026,
+      "paperId": "rrb-alp:2026:cbt-1:2026-02-13:shift-1",
+      "candidateQuestions": 75,
+      "acceptedUniqueQuestions": 69,
+      "rejectedDuplicates": 6,
+      "heldForVerification": 0,
+      "duplicateChecks": {
+        "exact": true,
+        "normalized": true,
+        "semantic": true,
+        "crossExam": true,
+        "crossYear": true,
+        "batch1Baseline": true,
+        "existingMocksRemoteRepo": false,
+        "existingPYQsRemoteRepo": false
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "repositoryScanLimitations": [
+    {
+      "targetRepository": "https://github.com/lazyinvestor1209/test-ai-platform",
+      "commitSha": null,
+      "status": "NOT_SCANNED_REPOSITORY_INACCESSIBLE",
+      "detail": "Remote GitHub repository was inaccessible from web tools and sandbox VM has no outbound internet. Run scripts/dedup_against_repo.py locally against the cloned repo (published + draft JSON files) before admission."
+    },
+    {
+      "targetRepository": "https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources",
+      "commitSha": null,
+      "status": "NOT_SCANNED_REPOSITORY_INACCESSIBLE",
+      "detail": "Remote GitHub repository was inaccessible from web tools and sandbox VM has no outbound internet. Run scripts/dedup_against_repo.py locally against the cloned repo before admission."
+    },
+    {
+      "targetPlatform": "https://www.justmockai.com/",
+      "status": "NOT_SCANNED_SITE_INACCESSIBLE",
+      "detail": "Platform URL was inaccessible from web tools during research."
+    }
+  ],
+  "rejectedDuplicates": [
+    {
+      "candidateId": "ssc-cgl:2024:23sep-s2:q002",
+      "matchedId": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q016",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What will come in place of the question mark (?) in the following equation, if '+' and '−' are interchanged and '×' and '÷' are interchanged? 6408 × 8 + 27 − 15"
+    },
+    {
+      "candidateId": "ssc-cgl:2024:23sep-s2:q015",
+      "matchedId": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q025",
+      "level": "exact",
+      "reason": "exact_text_match",
+      "candidateText": "The same operation(s) are followed in all the given number pairs except one. Find that odd number pair."
+    },
+    {
+      "candidateId": "ssc-cgl:2024:23sep-s2:q019",
+      "matchedId": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q003",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "Which of the following numbers will replace the question mark (?) in the given series? 81, 65, 50, ?, 23, 11"
+    },
+    {
+      "candidateId": "ssc-cgl:2024:23sep-s2:q022",
+      "matchedId": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q016",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What will come in place of the question mark (?) in the following equation if '+' and '−' are interchanged and '×' and '÷' are interchanged? 15 − 7 ÷ 4 + 36 × 9"
+    },
+    {
+      "candidateId": "ssc-cgl:2024:24sep-s1:q009",
+      "matchedId": "ssc-cgl:2024:24sep-s1:q004",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What will come in place of '?' if '+' and '÷' are interchanged and '×' and '−' are interchanged? 20 + 4 ÷ 2 × 3 − 6 = ?"
+    },
+    {
+      "candidateId": "ssc-cgl:2024:24sep-s1:q091",
+      "matchedId": "ssc-cgl:2024:24sep-s1:q083",
+      "level": "exact",
+      "reason": "exact_text_match",
+      "candidateText": "Select the INCORRECTLY spelt word."
+    },
+    {
+      "candidateId": "ssc-cgl:2024:17sep-s2:q014",
+      "matchedId": "ssc-cgl:2024:17sep-s2:q006",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "If '+' and '−' are interchanged and '×' and '÷' are interchanged: 31 ÷ 3 − 186 × 6 + 17 = ?"
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:24mar-s3:q033",
+      "matchedId": "rrb-ntpc:2026:24mar-s3:q004",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "Evaluate: (-9) - (-56) ÷ (-8) + (-4) × 6"
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:24mar-s3:q049",
+      "matchedId": "rrb-ntpc:2026:24mar-s3:q024",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What should come in place of '?' in the given series? 21, 22, 26, 35, 51, ?"
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:16mar-s1:q039",
+      "matchedId": "rrb-ntpc:2026:24mar-s3:q004",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "Evaluate: (-9) - (-56) ÷ (-14) + (-4) × 7"
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:16mar-s1:q046",
+      "matchedId": "rrb-ntpc:2026:24mar-s3:q041",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "Which option follows the same operations as: 7 − 21 − 31 − 62 ; 9 − 27 − 37 − 74 ?"
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:18mar-s2:q001",
+      "matchedId": "rrb-ntpc:2026:16mar-s1:q003",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "20% of a number is more than 20% of 620 by 170. The number is:"
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:18mar-s2:q008",
+      "matchedId": "rrb-ntpc:2026:16mar-s1:q073",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "There are 48 members in group A, 46 members in group B and 36 members in group C. Average amounts spent per member are ₹477, ₹236 and ₹348, respectively. The ov"
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:18mar-s2:q058",
+      "matchedId": "rrb-ntpc:2026:24mar-s3:q066",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "A typist takes 40 minutes to type 2 pages. How long (in minutes) will he take to type 83 pages?"
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:18mar-s2:q067",
+      "matchedId": "rrb-ntpc:2026:24mar-s3:q004",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "Evaluate: (-9) - (-56) ÷ (-14) + (-2) × 7"
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:18mar-s2:q094",
+      "matchedId": "rrb-ntpc:2026:24mar-s3:q004",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "Evaluate: 16 + 20 ÷ 5 - 3 × 3"
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:18mar-s2:q023",
+      "matchedId": "rrb-ntpc:2026:16mar-s1:q100",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What should come in place of '?' in: 325, 200, 136, 109, 101, ?"
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:18mar-s2:q051",
+      "matchedId": "rrb-ntpc:2026:16mar-s1:q100",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What should come in place of '?' in: 56, 58, 61, 66, 73, ?"
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:18mar-s2:q071",
+      "matchedId": "rrb-ntpc:2026:24mar-s3:q025",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "12 is related to 66 following a certain logic. Following the same logic, 24 is related to 276. To which of the following is 10 related?"
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:18mar-s2:q098",
+      "matchedId": "rrb-ntpc:2026:18mar-s2:q097",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "210 is related to 148; 185 is related to 123. To which is 125 related?"
+    },
+    {
+      "candidateId": "rrb-group-d:2025:14dec-s2:q051",
+      "matchedId": "rrb-ntpc:2026:16mar-s1:q100",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What should come in place of '?' in: 0, −2, −3, 8, 95, ?"
+    },
+    {
+      "candidateId": "rrb-group-d:2025:14dec-s2:q057",
+      "matchedId": "ssc-cgl:2024:17sep-s2:q006",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "If '+' and '−' are interchanged and '×' and '÷' are interchanged: 36 × 6 − 2 ÷ 13 + 9 = ?"
+    },
+    {
+      "candidateId": "rrb-group-d:2025:14dec-s2:q059",
+      "matchedId": "rrb-ntpc:2026:16mar-s1:q100",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What should come in place of '?' in: 264, 239, 216, 195, 176, ?"
+    },
+    {
+      "candidateId": "rrb-group-d:2025:14dec-s2:q060",
+      "matchedId": "rrb-ntpc:2026:16mar-s1:q100",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What should come in place of '?' in: 131, 132, 135, 140, 147, ?"
+    },
+    {
+      "candidateId": "rrb-group-d:2025:14dec-s2:q080",
+      "matchedId": "ssc-cgl:2024:17sep-s2:q006",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "If '+' and '−' are interchanged and '×' and '÷' are interchanged: 172 ÷ 4 + 183 × 3 − 164 = ?"
+    },
+    {
+      "candidateId": "rrb-group-d:2025:19dec-s1:q012",
+      "matchedId": "ssc-cgl:2024:24sep-s1:q043",
+      "level": "exact",
+      "reason": "exact_text_match",
+      "candidateText": "Which of the following statements is correct?"
+    },
+    {
+      "candidateId": "rrb-group-d:2025:19dec-s1:q057",
+      "matchedId": "rrb-group-d:2025:19dec-s1:q053",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What replaces '?' in: 115, 85, 60, 40, 25, ?"
+    },
+    {
+      "candidateId": "rrb-group-d:2025:19dec-s1:q064",
+      "matchedId": "rrb-group-d:2025:14dec-s2:q064",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "Select the set related like (25, 72, 194) and (32, 80, 224)."
+    },
+    {
+      "candidateId": "rrb-group-d:2025:19dec-s1:q068",
+      "matchedId": "rrb-group-d:2025:19dec-s1:q053",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What replaces '?' in: 84, 86, 90, 92, 96, ?"
+    },
+    {
+      "candidateId": "rrb-group-d:2025:19dec-s1:q076",
+      "matchedId": "rrb-group-d:2025:14dec-s2:q063",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "Refer to (Left) 1 9 9 7 7 5 6 4 3 3 3 1 5 9 7 9 4 9 1 2 5 7 9 5 8 5 2 (Right). How many even digits are immediately preceded by an odd digit AND followed by an "
+    },
+    {
+      "candidateId": "ssc-gd:2025:21feb-s1:q004",
+      "matchedId": "rrb-group-d:2025:19dec-s1:q053",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What replaces '?' in: 451, 460, 470, ?, 493, 506"
+    },
+    {
+      "candidateId": "ssc-gd:2025:21feb-s1:q010",
+      "matchedId": "rrb-group-d:2025:19dec-s1:q053",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What replaces '?' in: 567, 570, 575, 582, 591, ?"
+    },
+    {
+      "candidateId": "ssc-gd:2025:21feb-s1:q017",
+      "matchedId": "rrb-group-d:2025:19dec-s1:q071",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "If '+'↔'×' and '−'↔'÷': 51 ÷ 6 + 9 × 84 − 4 = ?"
+    },
+    {
+      "candidateId": "ssc-gd:2025:21feb-s1:q043",
+      "matchedId": "rrb-ntpc:2026:24mar-s3:q004",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "Evaluate: 16 + 12 ÷ 4 - 2 × 3"
+    },
+    {
+      "candidateId": "ssc-gd:2025:21feb-s1:q065",
+      "matchedId": "ssc-cgl:2024:24sep-s1:q083",
+      "level": "exact",
+      "reason": "exact_text_match",
+      "candidateText": "Select the INCORRECTLY spelt word."
+    },
+    {
+      "candidateId": "ssc-gd:2025:21feb-s1:q072",
+      "matchedId": "ssc-cgl:2024:24sep-s1:q083",
+      "level": "exact",
+      "reason": "exact_text_match",
+      "candidateText": "Select the INCORRECTLY spelt word."
+    },
+    {
+      "candidateId": "rrb-alp:2026:13feb-s1:q008",
+      "matchedId": "rrb-group-d:2025:14dec-s2:q058",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "Given: 567, 154, 264, 614, 328. Resultant if 3rd digit of highest number is added to 2nd digit of lowest number?"
+    },
+    {
+      "candidateId": "rrb-alp:2026:13feb-s1:q014",
+      "matchedId": "rrb-group-d:2025:19dec-s1:q071",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "If '+'↔'÷' and '−'↔'×': 243 + 9 × 4 − 19 ÷ 200 = ?"
+    },
+    {
+      "candidateId": "rrb-alp:2026:13feb-s1:q024",
+      "matchedId": "rrb-group-d:2025:19dec-s1:q053",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What replaces '?' in: 214, 201, 190, 181, 174, ?"
+    },
+    {
+      "candidateId": "rrb-alp:2026:13feb-s1:q034",
+      "matchedId": "rrb-group-d:2025:19dec-s1:q071",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "If '+'↔'−' and '×'↔'÷': 22 ÷ 11 × 11 + 50 − 32 = ?"
+    },
+    {
+      "candidateId": "rrb-alp:2026:13feb-s1:q058",
+      "matchedId": "rrb-ntpc:2026:18mar-s2:q097",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "18 is related to 321; 13 is related to 166. To which is 25 related?"
+    },
+    {
+      "candidateId": "rrb-alp:2026:13feb-s1:q072",
+      "matchedId": "rrb-group-d:2025:19dec-s1:q053",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What replaces '?' in: 32, 40, 50, 58, 68, ?"
+    }
+  ],
+  "semanticOverlapFlags": [
+    {
+      "candidateId": "ssc-cgl:2024:23sep-s2:q006",
+      "matchedId": "ssc-cgl:2024:23sep-s2:q001",
+      "jaccardSimilarity": 0.833,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "ssc-cgl:2024:24sep-s1:q012",
+      "matchedId": "ssc-cgl:2024:23sep-s2:q017",
+      "jaccardSimilarity": 0.833,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "ssc-cgl:2024:24sep-s1:q058",
+      "matchedId": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q075",
+      "jaccardSimilarity": 0.8,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "ssc-cgl:2024:17sep-s2:q003",
+      "matchedId": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q023",
+      "jaccardSimilarity": 1.0,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:24mar-s3:q011",
+      "matchedId": "ssc-cgl:2024:23sep-s2:q006",
+      "jaccardSimilarity": 1.0,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:24mar-s3:q034",
+      "matchedId": "rrb-ntpc:2026:24mar-s3:q003",
+      "jaccardSimilarity": 0.846,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:24mar-s3:q088",
+      "matchedId": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q023",
+      "jaccardSimilarity": 0.833,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:16mar-s1:q007",
+      "matchedId": "rrb-ntpc:2026:24mar-s3:q080",
+      "jaccardSimilarity": 0.829,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:16mar-s1:q070",
+      "matchedId": "rrb-ntpc:2026:24mar-s3:q032",
+      "jaccardSimilarity": 0.769,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:16mar-s1:q071",
+      "matchedId": "ssc-cgl:2024:23sep-s2:q006",
+      "jaccardSimilarity": 0.8,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:16mar-s1:q081",
+      "matchedId": "rrb-ntpc:2026:24mar-s3:q086",
+      "jaccardSimilarity": 1.0,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:18mar-s2:q037",
+      "matchedId": "rrb-ntpc:2026:16mar-s1:q045",
+      "jaccardSimilarity": 0.875,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:18mar-s2:q003",
+      "matchedId": "rrb-ntpc:2026:16mar-s1:q093",
+      "jaccardSimilarity": 1.0,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:18mar-s2:q060",
+      "matchedId": "rrb-ntpc:2026:16mar-s1:q023",
+      "jaccardSimilarity": 0.727,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "rrb-group-d:2025:14dec-s2:q054",
+      "matchedId": "rrb-ntpc:2026:24mar-s3:q098",
+      "jaccardSimilarity": 0.8,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "rrb-group-d:2025:14dec-s2:q074",
+      "matchedId": "rrb-group-d:2025:14dec-s2:q061",
+      "jaccardSimilarity": 0.8,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "rrb-group-d:2025:14dec-s2:q075",
+      "matchedId": "rrb-ntpc:2026:18mar-s2:q069",
+      "jaccardSimilarity": 0.733,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "rrb-group-d:2025:19dec-s1:q027",
+      "matchedId": "rrb-ntpc:2026:18mar-s2:q092",
+      "jaccardSimilarity": 0.727,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "rrb-group-d:2025:19dec-s1:q048",
+      "matchedId": "rrb-ntpc:2026:16mar-s1:q011",
+      "jaccardSimilarity": 1.0,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "rrb-group-d:2025:19dec-s1:q058",
+      "matchedId": "rrb-group-d:2025:14dec-s2:q075",
+      "jaccardSimilarity": 0.857,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "rrb-group-d:2025:19dec-s1:q077",
+      "matchedId": "rrb-group-d:2025:19dec-s1:q058",
+      "jaccardSimilarity": 0.867,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "rrb-group-d:2025:19dec-s1:q079",
+      "matchedId": "rrb-ntpc:2026:18mar-s2:q060",
+      "jaccardSimilarity": 1.0,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "rrb-group-d:2025:19dec-s1:q080",
+      "matchedId": "rrb-ntpc:2026:16mar-s1:q023",
+      "jaccardSimilarity": 0.9,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "ssc-gd:2025:21feb-s1:q006",
+      "matchedId": "rrb-group-d:2025:19dec-s1:q077",
+      "jaccardSimilarity": 0.929,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "ssc-gd:2025:21feb-s1:q012",
+      "matchedId": "ssc-gd:2025:21feb-s1:q006",
+      "jaccardSimilarity": 0.929,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "rrb-alp:2026:13feb-s1:q029",
+      "matchedId": "rrb-ntpc:2026:18mar-s2:q060",
+      "jaccardSimilarity": 1.0,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "rrb-alp:2026:13feb-s1:q043",
+      "matchedId": "rrb-group-d:2025:19dec-s1:q078",
+      "jaccardSimilarity": 1.0,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "rrb-alp:2026:13feb-s1:q057",
+      "matchedId": "rrb-group-d:2025:14dec-s2:q075",
+      "jaccardSimilarity": 0.923,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "rrb-alp:2026:13feb-s1:q062",
+      "matchedId": "rrb-ntpc:2026:18mar-s2:q060",
+      "jaccardSimilarity": 0.9,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "rrb-alp:2026:13feb-s1:q066",
+      "matchedId": "rrb-ntpc:2026:24mar-s3:q003",
+      "jaccardSimilarity": 0.833,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "rrb-alp:2026:13feb-s1:q067",
+      "matchedId": "rrb-ntpc:2026:24mar-s3:q098",
+      "jaccardSimilarity": 0.9,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    },
+    {
+      "candidateId": "rrb-alp:2026:13feb-s1:q074",
+      "matchedId": "ssc-gd:2025:21feb-s1:q006",
+      "jaccardSimilarity": 0.846,
+      "note": "High lexical overlap detected across batch/baseline; flagged for editorial review."
+    }
+  ]
+}

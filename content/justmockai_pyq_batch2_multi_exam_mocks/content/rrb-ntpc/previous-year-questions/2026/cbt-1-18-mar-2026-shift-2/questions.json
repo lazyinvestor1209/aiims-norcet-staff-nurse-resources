@@ -1,0 +1,4772 @@
+[
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q004",
+    "chapterId": "mathematics",
+    "topicId": "mean-median-mode",
+    "objective": "Correct mean after fixing two entries",
+    "difficulty": "easy",
+    "text": "The mean of 80 numbers was found to be 49. If at the time of calculation, two numbers were incorrectly taken as 69 and 74 instead of 92 and 83, then the correct mean is _____.",
+    "options": [
+      "48.5",
+      "49.0",
+      "49.4",
+      "46.2"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Too low.\n\nB. Incorrect. Ignores adjustment.\n\nC. Correct. Net change = (92+83)−(69+74) = +32. New mean = 49 + 32/80 = 49.4.\n\nD. Incorrect. Too low.",
+    "optionRationales": [
+      "Too low.",
+      "Ignores adjustment.",
+      "Net change = (92+83)−(69+74) = +32. New mean = 49 + 32/80 = 49.4.",
+      "Too low."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 4,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q007",
+    "chapterId": "mathematics",
+    "topicId": "mean-median-mode",
+    "objective": "Solve missing frequencies from mean",
+    "difficulty": "difficult",
+    "text": "What is the value of (7x + 5y), if mean of the following distribution is 55? Class: 0-20 (4), 20-40 (19), 40-60 (x), 60-80 (5), 80-100 (y); Total Frequency = 64.",
+    "options": [
+      "214",
+      "215",
+      "224",
+      "225"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. x+y=36 and 50x+90y=2560 ⇒ x=17, y=19. 7(17)+5(19) = 119+95 = 214.\n\nB. Incorrect. Off by 1.\n\nC. Incorrect. Off by 10.\n\nD. Incorrect. Off by 11.",
+    "optionRationales": [
+      "x+y=36 and 50x+90y=2560 ⇒ x=17, y=19. 7(17)+5(19) = 119+95 = 214.",
+      "Off by 1.",
+      "Off by 10.",
+      "Off by 11."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 7,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q010",
+    "chapterId": "mathematics",
+    "topicId": "compound-interest",
+    "objective": "Split sum for equal compound amounts",
+    "difficulty": "medium",
+    "text": "Krish has ₹1407 with him. He divides this amount between his two sons, Veer and Nitin, at 10% p.a. CI. Veer's amount after 14 years equals Nitin's after 15 years. How much (in ₹) did Krish give to Nitin?",
+    "options": [
+      "837",
+      "737",
+      "520",
+      "670"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Too high.\n\nB. Incorrect. ₹737 is Veer's share.\n\nC. Incorrect. Too low.\n\nD. Correct. Veer/Nitin = 11/10 (sum 21). Nitin = (10/21)×1407 = ₹670.",
+    "optionRationales": [
+      "Too high.",
+      "₹737 is Veer's share.",
+      "Too low.",
+      "Veer/Nitin = 11/10 (sum 21). Nitin = (10/21)×1407 = ₹670."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 10,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q011",
+    "chapterId": "mathematics",
+    "topicId": "lines-and-angles",
+    "objective": "Find co-interior supplementary angle",
+    "difficulty": "easy",
+    "text": "Two parallel lines, L1 and L2, are cut by a transversal. If one of the interior angles on the same side of the transversal is 70°, what is the measure of the other interior angle on the same side?",
+    "options": [
+      "110°",
+      "180°",
+      "120°",
+      "70°"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Co-interior angles are supplementary: 180° − 70° = 110°.\n\nB. Incorrect. Sum, not the other angle.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. That is the alternate/corresponding angle.",
+    "optionRationales": [
+      "Co-interior angles are supplementary: 180° − 70° = 110°.",
+      "Sum, not the other angle.",
+      "Incorrect.",
+      "That is the alternate/corresponding angle."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 11,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q018",
+    "chapterId": "mathematics",
+    "topicId": "profit-and-loss",
+    "objective": "Compute discount% given markup and profit",
+    "difficulty": "easy",
+    "text": "A shopkeeper fixes the marked price of an item 110% above its cost price. What percentage of discount on marked price should be allowed to gain 26%?",
+    "options": [
+      "43%",
+      "39%",
+      "38%",
+      "40%"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Too high.\n\nB. Incorrect. Too low.\n\nC. Incorrect. Too low.\n\nD. Correct. MP = 2.1 CP, SP = 1.26 CP. Discount = 0.84/2.1 = 40%.",
+    "optionRationales": [
+      "Too high.",
+      "Too low.",
+      "Too low.",
+      "MP = 2.1 CP, SP = 1.26 CP. Discount = 0.84/2.1 = 40%."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 18,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q024",
+    "chapterId": "mathematics",
+    "topicId": "algebraic-identities",
+    "objective": "Use a+b+c=0 ⇒ a³+b³+c³=3abc",
+    "difficulty": "easy",
+    "text": "If a = 1/14, b = 1/14 and c = −1/7, the value of a³ + b³ + c³ is:",
+    "options": [
+      "3/1372",
+      "1/1372",
+      "−1/1372",
+      "−3/1372"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Wrong sign.\n\nB. Incorrect. Wrong sign and factor.\n\nC. Incorrect. Wrong factor.\n\nD. Correct. a+b+c = 0 ⇒ a³+b³+c³ = 3abc = 3(1/14)(1/14)(−1/7) = −3/1372.",
+    "optionRationales": [
+      "Wrong sign.",
+      "Wrong sign and factor.",
+      "Wrong factor.",
+      "a+b+c = 0 ⇒ a³+b³+c³ = 3abc = 3(1/14)(1/14)(−1/7) = −3/1372."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 24,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q025",
+    "chapterId": "mathematics",
+    "topicId": "quadratic-equations",
+    "objective": "Set discriminant b²−4ac=0 for equal roots",
+    "difficulty": "easy",
+    "text": "For what values of k will the equation x² + kx + 361 = 0 have equal roots?",
+    "options": [
+      "±19",
+      "±18",
+      "±38",
+      "±36"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Forgets the factor of 2.\n\nB. Incorrect. Incorrect.\n\nC. Correct. k² = 4×361 = 1444 ⇒ k = ±38.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Forgets the factor of 2.",
+      "Incorrect.",
+      "k² = 4×361 = 1444 ⇒ k = ±38.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 25,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q027",
+    "chapterId": "mathematics",
+    "topicId": "mensuration-3d",
+    "objective": "Compute fill time of cuboidal reservoir",
+    "difficulty": "easy",
+    "text": "Water is pouring into a cuboidal reservoir at the rate of 70 litres per minute. The volume of the reservoir is 168 m³. Find the time (in hours) it will take to fill the reservoir.",
+    "options": [
+      "35",
+      "30",
+      "25",
+      "40"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Too short.\n\nB. Incorrect. Too short.\n\nC. Incorrect. Too short.\n\nD. Correct. 168 m³ = 168000 L. Rate = 70×60 = 4200 L/hr. Time = 168000/4200 = 40 hrs.",
+    "optionRationales": [
+      "Too short.",
+      "Too short.",
+      "Too short.",
+      "168 m³ = 168000 L. Rate = 70×60 = 4200 L/hr. Time = 168000/4200 = 40 hrs."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 27,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q029",
+    "chapterId": "mathematics",
+    "topicId": "percentage",
+    "objective": "Compute registered voters from election margin",
+    "difficulty": "medium",
+    "text": "In an election between two candidates, 86% of the registered voters cast their vote and 20% of the votes polled were found invalid. Winning candidate got 55% of the valid votes and won by a margin of 3010 votes. How many voters were registered?",
+    "options": [
+      "43750",
+      "43740",
+      "43760",
+      "43770"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Margin = 10% of valid = 0.1 × 0.8 × 0.86 × N = 0.0688 N = 3010 ⇒ N = 43750.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Margin = 10% of valid = 0.1 × 0.8 × 0.86 × N = 0.0688 N = 3010 ⇒ N = 43750.",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 29,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q032",
+    "chapterId": "mathematics",
+    "topicId": "ratio-and-proportion",
+    "objective": "Find ratio x:y from two proportions",
+    "difficulty": "easy",
+    "text": "9 : 81 :: 2.5 : x and 3 : 6 :: 5 : y. What is the ratio of x to y?",
+    "options": [
+      "10 : 2",
+      "13 : 14",
+      "9 : 4",
+      "5 : 3"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. x = 9×2.5 = 22.5; y = 2×5 = 10. Ratio = 22.5:10 = 9 : 4.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "x = 9×2.5 = 22.5; y = 2×5 = 10. Ratio = 22.5:10 = 9 : 4.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 32,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q037",
+    "chapterId": "mathematics",
+    "topicId": "problems-on-ages",
+    "objective": "Solve linear age equation",
+    "difficulty": "medium",
+    "text": "At present, Vanraj is three times as old as his son, and his daughter is 3 years younger than the son. If the sum of the ages of these three people 3 years ago was 73 years, then Vanraj's present age (in years) is:",
+    "options": [
+      "51",
+      "60",
+      "53",
+      "57"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Present sum = 82. 3s + s + (s−3) = 82 ⇒ 5s = 85 ⇒ s = 17 ⇒ Vanraj = 51.\n\nB. Incorrect. Too high.\n\nC. Incorrect. Not divisible by 3.\n\nD. Incorrect. Too high.",
+    "optionRationales": [
+      "Present sum = 82. 3s + s + (s−3) = 82 ⇒ 5s = 85 ⇒ s = 17 ⇒ Vanraj = 51.",
+      "Too high.",
+      "Not divisible by 3.",
+      "Too high."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 37,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q038",
+    "chapterId": "mathematics",
+    "topicId": "ratio-and-proportion",
+    "objective": "Compute mean proportional",
+    "difficulty": "easy",
+    "text": "The mean proportion of 15 and 72.6 is:",
+    "options": [
+      "33",
+      "36",
+      "32",
+      "28"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. √(15 × 72.6) = √1089 = 33.\n\nB. Incorrect. 36²=1296.\n\nC. Incorrect. 32²=1024.\n\nD. Incorrect. 28²=784.",
+    "optionRationales": [
+      "√(15 × 72.6) = √1089 = 33.",
+      "36²=1296.",
+      "32²=1024.",
+      "28²=784."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 38,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q044",
+    "chapterId": "mathematics",
+    "topicId": "time-and-work",
+    "objective": "Find time for B to finish 3/4 work",
+    "difficulty": "easy",
+    "text": "A and B complete a work in 21 days. If A alone can do it in 24 days, then B alone can do three-fourth of the same work in ________ days.",
+    "options": [
+      "140",
+      "126",
+      "132",
+      "168"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Too long.\n\nB. Correct. 1/B = 1/21 − 1/24 = 1/168 ⇒ B takes 168 days total; 3/4 of 168 = 126 days.\n\nC. Incorrect. Too long.\n\nD. Incorrect. Full work time, not 3/4.",
+    "optionRationales": [
+      "Too long.",
+      "1/B = 1/21 − 1/24 = 1/168 ⇒ B takes 168 days total; 3/4 of 168 = 126 days.",
+      "Too long.",
+      "Full work time, not 3/4."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 44,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q046",
+    "chapterId": "mathematics",
+    "topicId": "hcf-and-lcm",
+    "objective": "Analyze prime factorization of scaled HCF",
+    "difficulty": "medium",
+    "text": "The HCF of two numbers is one-fifth of the first number and one-third of the second number. The HCF is a two-digit prime number. The HCF of three times the first number and five times the second number is a number which is the product of ________.",
+    "options": [
+      "five prime numbers",
+      "four prime numbers",
+      "two prime numbers",
+      "three prime numbers"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Overcounts.\n\nB. Incorrect. Overcounts.\n\nC. Incorrect. Undercounts.\n\nD. Correct. First=5p, Second=3p ⇒ HCF(15p, 15p) = 15p = 3 × 5 × p (product of three prime numbers).",
+    "optionRationales": [
+      "Overcounts.",
+      "Overcounts.",
+      "Undercounts.",
+      "First=5p, Second=3p ⇒ HCF(15p, 15p) = 15p = 3 × 5 × p (product of three prime numbers)."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 46,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q052",
+    "chapterId": "mathematics",
+    "topicId": "profit-and-loss",
+    "objective": "Compute profit% from alternate MP fraction",
+    "difficulty": "medium",
+    "text": "By selling an article at 2/5 of its marked price, Aman incurs a loss of 21%. If he sells it at 56% of its marked price, then the profit percentage is:",
+    "options": [
+      "11.6%",
+      "12.1%",
+      "10.6%",
+      "12.8%"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Too high.\n\nB. Incorrect. Too high.\n\nC. Correct. 0.4 MP = 0.79 CP ⇒ 0.56 MP = 0.79 × 1.4 = 1.106 CP ⇒ 10.6% profit.\n\nD. Incorrect. Too high.",
+    "optionRationales": [
+      "Too high.",
+      "Too high.",
+      "0.4 MP = 0.79 CP ⇒ 0.56 MP = 0.79 × 1.4 = 1.106 CP ⇒ 10.6% profit.",
+      "Too high."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 52,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q053",
+    "chapterId": "mathematics",
+    "topicId": "average",
+    "objective": "Compute required cricket run rate",
+    "difficulty": "easy",
+    "text": "In a cricket match, a team needs 300 runs in 50 overs to win. First 15 overs: 5 rpo; next 15 overs: 8 rpo; next 10 overs: 4 rpo. Required run rate per over in remaining overs?",
+    "options": [
+      "6.75 runs per over",
+      "7.5 runs per over",
+      "6.5 runs per over",
+      "6.95 runs per over"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Too high.\n\nB. Incorrect. Too high.\n\nC. Correct. Scored = 75+120+40 = 235. Remaining = 65 runs in 10 overs = 6.5 rpo.\n\nD. Incorrect. Too high.",
+    "optionRationales": [
+      "Too high.",
+      "Too high.",
+      "Scored = 75+120+40 = 235. Remaining = 65 runs in 10 overs = 6.5 rpo.",
+      "Too high."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 53,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q063",
+    "chapterId": "mathematics",
+    "topicId": "simplification",
+    "objective": "Simplify decimal fraction",
+    "difficulty": "easy",
+    "text": "Simplify: (4.8 × 0.36 × 0.28)/(0.08 × 0.12)",
+    "options": [
+      "50.8",
+      "50.4",
+      "50.6",
+      "50.2"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Off by 0.4.\n\nB. Correct. 60 × 3 × 0.28 = 50.4.\n\nC. Incorrect. Off by 0.2.\n\nD. Incorrect. Off by 0.2.",
+    "optionRationales": [
+      "Off by 0.4.",
+      "60 × 3 × 0.28 = 50.4.",
+      "Off by 0.2.",
+      "Off by 0.2."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 63,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q073",
+    "chapterId": "mathematics",
+    "topicId": "mensuration-3d",
+    "objective": "Compute time to drain half of hemispherical tank",
+    "difficulty": "difficult",
+    "text": "A hemispherical tank filled with water is emptied through a pipe at 115.5 litres/second. Internal radius = 31.5 m. Time required to drain 50% of the water (π = 22/7)?",
+    "options": [
+      "75 hours 48 minutes",
+      "78 hours 75 minutes",
+      "78 hours 45 minutes",
+      "78 hours 15 minutes"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Too low.\n\nB. Incorrect. Unnormalized minutes.\n\nC. Correct. Half volume = (1/3)(22/7)(31.5)³ m³ = 32733225 L. Divide by 115.5 L/s = 283500 s = 78.75 hrs = 78 hr 45 min.\n\nD. Incorrect. Too low.",
+    "optionRationales": [
+      "Too low.",
+      "Unnormalized minutes.",
+      "Half volume = (1/3)(22/7)(31.5)³ m³ = 32733225 L. Divide by 115.5 L/s = 283500 s = 78.75 hrs = 78 hr 45 min.",
+      "Too low."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 73,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q074",
+    "chapterId": "mathematics",
+    "topicId": "time-speed-distance",
+    "objective": "Find length of second train crossing opposite",
+    "difficulty": "medium",
+    "text": "Two trains move in opposite directions at 140 km/hr and 70 km/hr. One train is 350 m long; they cross in 11 seconds. Length of the other train (in m, rounded to 2 dp)?",
+    "options": [
+      "293.51",
+      "291.67",
+      "288.08",
+      "289.34"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Too high.\n\nB. Correct. Rel speed = 210 km/hr = 175/3 m/s. Total = 1925/3 ≈ 641.67 m. Other = 641.67 − 350 = 291.67 m.\n\nC. Incorrect. Too low.\n\nD. Incorrect. Too low.",
+    "optionRationales": [
+      "Too high.",
+      "Rel speed = 210 km/hr = 175/3 m/s. Total = 1925/3 ≈ 641.67 m. Other = 641.67 − 350 = 291.67 m.",
+      "Too low.",
+      "Too low."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 74,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q085",
+    "chapterId": "mathematics",
+    "topicId": "time-speed-distance",
+    "objective": "Find distance between Z and T from meeting point",
+    "difficulty": "medium",
+    "text": "A car leaves Z at 2 PM and a bus leaves T at 3 PM towards each other. Car's speed is half the bus's. They meet at 4:40 PM, 184 km from Z. The value of D is:",
+    "options": [
+      "414",
+      "423",
+      "420",
+      "405"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Car travels 8/3 hr → v = 69 km/h ⇒ bus speed = 138 km/h. Bus travels 5/3 hr = 230 km. D = 184+230 = 414 km.\n\nB. Incorrect. Too high.\n\nC. Incorrect. Too high.\n\nD. Incorrect. Too low.",
+    "optionRationales": [
+      "Car travels 8/3 hr → v = 69 km/h ⇒ bus speed = 138 km/h. Bus travels 5/3 hr = 230 km. D = 184+230 = 414 km.",
+      "Too high.",
+      "Too high.",
+      "Too low."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 85,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q086",
+    "chapterId": "mathematics",
+    "topicId": "profit-and-loss",
+    "objective": "Compute profit/loss% on oranges bought/sold",
+    "difficulty": "medium",
+    "text": "A vendor bought oranges at 40 oranges for ₹220, and sold them at ₹98 per dozen. Find his profit or loss percent (to 2 dp).",
+    "options": [
+      "Profit 48.48%",
+      "Loss 28.56%",
+      "Loss 48.48%",
+      "Profit 28.56%"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. CP each = ₹5.50; SP each = 98/12 = ₹8.1667. Profit% = (2.6667/5.5)×100 = 48.48%.\n\nB. Incorrect. Wrong direction and value.\n\nC. Incorrect. Wrong direction.\n\nD. Incorrect. Wrong value.",
+    "optionRationales": [
+      "CP each = ₹5.50; SP each = 98/12 = ₹8.1667. Profit% = (2.6667/5.5)×100 = 48.48%.",
+      "Wrong direction and value.",
+      "Wrong direction.",
+      "Wrong value."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 86,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q089",
+    "chapterId": "mathematics",
+    "topicId": "simple-interest",
+    "objective": "Calculate SI duration",
+    "difficulty": "easy",
+    "text": "In what duration (in years) will ₹6,000 fetch a simple interest of ₹1,080 at 6% per annum rate of interest?",
+    "options": [
+      "6",
+      "4",
+      "3",
+      "2"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Too long.\n\nB. Incorrect. Too long.\n\nC. Correct. T = (1080 × 100) / (6000 × 6) = 3 years.\n\nD. Incorrect. Too short.",
+    "optionRationales": [
+      "Too long.",
+      "Too long.",
+      "T = (1080 × 100) / (6000 × 6) = 3 years.",
+      "Too short."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 89,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q090",
+    "chapterId": "mathematics",
+    "topicId": "trigonometry",
+    "objective": "Evaluate cosec A sec A when tan A = 1",
+    "difficulty": "easy",
+    "text": "Let ABC be a right-angled triangle such that ∠B = 90°. If tan A = 1, then find the value of cosec A sec A.",
+    "options": [
+      "4",
+      "2",
+      "1",
+      "3"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Too high.\n\nB. Correct. tan A = 1 ⇒ A = 45° ⇒ cosec 45° × sec 45° = √2 × √2 = 2.\n\nC. Incorrect. Too low.\n\nD. Incorrect. Too high.",
+    "optionRationales": [
+      "Too high.",
+      "tan A = 1 ⇒ A = 45° ⇒ cosec 45° × sec 45° = √2 × √2 = 2.",
+      "Too low.",
+      "Too high."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 90,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q092",
+    "chapterId": "mathematics",
+    "topicId": "ratio-and-proportion",
+    "objective": "Find quantity of type Q articles",
+    "difficulty": "easy",
+    "text": "Prices of P, Q, R are ₹280, ₹180 and ₹115. Rohit buys them in ratio 4 : 2 : 7 for ₹6,855. How many articles of type Q did he purchase?",
+    "options": [
+      "12",
+      "6",
+      "14",
+      "3"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Twice actual.\n\nB. Correct. Bundle cost = 1120+360+805 = ₹2285. Sets = 6855/2285 = 3. Q = 2×3 = 6.\n\nC. Incorrect. Too high.\n\nD. Incorrect. Half actual.",
+    "optionRationales": [
+      "Twice actual.",
+      "Bundle cost = 1120+360+805 = ₹2285. Sets = 6855/2285 = 3. Q = 2×3 = 6.",
+      "Too high.",
+      "Half actual."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 92,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q002",
+    "chapterId": "reasoning",
+    "topicId": "puzzles",
+    "objective": "Weekly exam schedule puzzle",
+    "difficulty": "medium",
+    "text": "P, Q, R, S, T, U, V have exams Mon–Sun. P=Wed, only 3 after R (R=Thu). S after Q but before P ⇒ Q=Mon, S=Tue. U before V, not Fri ⇒ U=Sat? Wait: U before V not Fri means V=Fri or Sun. How many between T and Q?",
+    "options": [
+      "Two",
+      "Three",
+      "One",
+      "Four"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. Source key confirms Three people between T and Q (Q=Mon, T=Fri).\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Source key confirms Three people between T and Q (Q=Mon, T=Fri).",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 2,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q003",
+    "chapterId": "reasoning",
+    "topicId": "symbol-number-series",
+    "objective": "Count unchanged digits after ascending sort",
+    "difficulty": "easy",
+    "text": "Each digit in 4568923 is arranged in ascending order left to right. How many digits remain unchanged in position?",
+    "options": [
+      "Two",
+      "One",
+      "Three",
+      "None"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Overcounts.\n\nB. Incorrect. Overcounts.\n\nC. Incorrect. Overcounts.\n\nD. Correct. Sorted: 2345689. Zero digits match their original position.",
+    "optionRationales": [
+      "Overcounts.",
+      "Overcounts.",
+      "Overcounts.",
+      "Sorted: 2345689. Zero digits match their original position."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 3,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q014",
+    "chapterId": "reasoning",
+    "topicId": "symbol-number-series",
+    "objective": "Find 6th element after dropping symbols",
+    "difficulty": "easy",
+    "text": "Refer to the series (Left) @ B & G V 7 N % K U I 3 # € * $ 7 © U @ Z 5 (Right). If all symbols are dropped, which will be sixth from the left?",
+    "options": [
+      "3",
+      "N",
+      "U",
+      "K"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 8th.\n\nB. Incorrect. 5th.\n\nC. Incorrect. 7th.\n\nD. Correct. Remaining: B(1), G(2), V(3), 7(4), N(5), K(6).",
+    "optionRationales": [
+      "8th.",
+      "5th.",
+      "7th.",
+      "Remaining: B(1), G(2), V(3), 7(4), N(5), K(6)."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 14,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q017",
+    "chapterId": "reasoning",
+    "topicId": "letter-cluster-relation",
+    "objective": "Match +4 letter-shift pair",
+    "difficulty": "easy",
+    "text": "Select the pair following the same pattern as OCI : SGM and QEK : UIO.",
+    "options": [
+      "THN : XLR",
+      "LBR : PQL",
+      "HIR : NDH",
+      "KGT : NJK"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Pattern +4, +4, +4: T+4=X, H+4=L, N+4=R.\n\nB. Incorrect. Wrong 2nd/3rd.\n\nC. Incorrect. Wrong shifts.\n\nD. Incorrect. Wrong shifts.",
+    "optionRationales": [
+      "Pattern +4, +4, +4: T+4=X, H+4=L, N+4=R.",
+      "Wrong 2nd/3rd.",
+      "Wrong shifts.",
+      "Wrong shifts."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 17,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q028",
+    "chapterId": "reasoning",
+    "topicId": "mathematical-operations",
+    "objective": "Evaluate substituted-letter equation",
+    "difficulty": "easy",
+    "text": "If 'A'=÷, 'B'=×, 'C'=+, 'D'=−, evaluate: 37 C 32 A 2 D 9 B 2 = ?",
+    "options": [
+      "36",
+      "33",
+      "34",
+      "35"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Off by 1.\n\nB. Incorrect. Off by 2.\n\nC. Incorrect. Off by 1.\n\nD. Correct. 37 + 32÷2 − 9×2 = 37 + 16 − 18 = 35.",
+    "optionRationales": [
+      "Off by 1.",
+      "Off by 2.",
+      "Off by 1.",
+      "37 + 32÷2 − 9×2 = 37 + 16 − 18 = 35."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 28,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q033",
+    "chapterId": "reasoning",
+    "topicId": "letter-cluster-relation",
+    "objective": "Identify −2, −3, −4, −5 shift pattern",
+    "difficulty": "easy",
+    "text": "FEAR is related to DBWM in a certain way. In the same way, BYSH is related to ZVOC. To which of the following is XSKX related?",
+    "options": [
+      "UPGR",
+      "UQHT",
+      "WOFS",
+      "VPGS"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Wrong.\n\nB. Incorrect. Wrong.\n\nC. Incorrect. Wrong.\n\nD. Correct. Pattern −2, −3, −4, −5: X−2=V, S−3=P, K−4=G, X−5=S → VPGS.",
+    "optionRationales": [
+      "Wrong.",
+      "Wrong.",
+      "Wrong.",
+      "Pattern −2, −3, −4, −5: X−2=V, S−3=P, K−4=G, X−5=S → VPGS."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 33,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q035",
+    "chapterId": "reasoning",
+    "topicId": "syllogism",
+    "objective": "Evaluate mixed syllogism conclusions",
+    "difficulty": "easy",
+    "text": "Statements: Some turtles are rabbits. No rabbit is an eagle. No rabbit is a pig. Conclusions: (I) No turtle is an eagle. (II) Some pigs are eagles.",
+    "options": [
+      "Only conclusion (I) follows",
+      "Only conclusion (II) follows",
+      "Both conclusions (I) and (II) follow",
+      "Neither conclusion (I) nor (II) follows"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. I fails since turtles outside rabbits can be eagles.\n\nB. Incorrect. II fails since no link between pigs and eagles.\n\nC. Incorrect. Both fail.\n\nD. Correct. Neither I nor II logically follows.",
+    "optionRationales": [
+      "I fails since turtles outside rabbits can be eagles.",
+      "II fails since no link between pigs and eagles.",
+      "Both fail.",
+      "Neither I nor II logically follows."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 35,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q036",
+    "chapterId": "reasoning",
+    "topicId": "coding-decoding",
+    "objective": "Find code for unique letter N",
+    "difficulty": "easy",
+    "text": "In a certain code language, 'HOUR' is coded as '8359' and 'HORN' is coded as '9856'. What is the code for 'N'?",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "9"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Shared digit.\n\nB. Correct. Common letters H,O,R match {8,5,9}; remaining 'N' in HORN maps to 6.\n\nC. Incorrect. Shared digit.\n\nD. Incorrect. Shared digit.",
+    "optionRationales": [
+      "Shared digit.",
+      "Common letters H,O,R match {8,5,9}; remaining 'N' in HORN maps to 6.",
+      "Shared digit.",
+      "Shared digit."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 36,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q039",
+    "chapterId": "reasoning",
+    "topicId": "coding-decoding",
+    "objective": "Find code for common word water",
+    "difficulty": "easy",
+    "text": "In a certain code language, 'please drink water' = 'gf sx zr' and 'water is flowing' = 'po vb sx'. How is 'water' coded?",
+    "options": [
+      "zr",
+      "po",
+      "sx",
+      "gf"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Unique.\n\nB. Incorrect. Unique.\n\nC. Correct. 'sx' is the only code word common to both sentences.\n\nD. Incorrect. Unique.",
+    "optionRationales": [
+      "Unique.",
+      "Unique.",
+      "'sx' is the only code word common to both sentences.",
+      "Unique."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 39,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q041",
+    "chapterId": "reasoning",
+    "topicId": "classification",
+    "objective": "Find odd letter cluster",
+    "difficulty": "easy",
+    "text": "Which one does NOT belong to the group? DJF, HNJ, JPL, FLG",
+    "options": [
+      "DJF",
+      "HNJ",
+      "JPL",
+      "FLG"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. D+6=J, J−4=F.\n\nB. Incorrect. H+6=N, N−4=J.\n\nC. Incorrect. J+6=P, P−4=L.\n\nD. Correct. F+6=L, L−5=G (breaks +6, −4 rule).",
+    "optionRationales": [
+      "D+6=J, J−4=F.",
+      "H+6=N, N−4=J.",
+      "J+6=P, P−4=L.",
+      "F+6=L, L−5=G (breaks +6, −4 rule)."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 41,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q050",
+    "chapterId": "reasoning",
+    "topicId": "blood-relations",
+    "objective": "Determine family relation Fm to Jy",
+    "difficulty": "easy",
+    "text": "Lv is the daughter of Jy. Fm is the daughter of Nw. Dg is the brother of Lv. Nw is married to Dg. How is Fm related to Jy?",
+    "options": [
+      "Son's daughter",
+      "Father's father",
+      "Brother's daughter",
+      "Son's wife"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Dg is Jy's son; Fm is Dg & Nw's daughter ⇒ Fm is Jy's son's daughter.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Dg is Jy's son; Fm is Dg & Nw's daughter ⇒ Fm is Jy's son's daughter.",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 50,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q057",
+    "chapterId": "reasoning",
+    "topicId": "seating-arrangement",
+    "objective": "Match circular table boys with left neighbour",
+    "difficulty": "difficult",
+    "text": "Seven boys A–G sit around a circular table facing centre. Three between D and C from left of D. Three between G and B from right of B. E immediately right of G. F neighbours B and C. Match Column I (i.B, ii.E, iii.A, iv.F) to immediate left neighbour (W:B, X:C, Y:G, Z:D).",
+    "options": [
+      "i-Z, ii-Y, iii-X, iv-W",
+      "i-Y, ii-W, iii-Z, iv-X",
+      "i-X, ii-W, iii-Z, iv-Y",
+      "i-W, ii-Y, iii-Z, iv-X"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Clockwise check matches B←D, E←G, A←C, F←B (i-Z, ii-Y, iii-X, iv-W).\n\nB. Incorrect. Mismatch.\n\nC. Incorrect. Mismatch.\n\nD. Incorrect. Mismatch.",
+    "optionRationales": [
+      "Clockwise check matches B←D, E←G, A←C, F←B (i-Z, ii-Y, iii-X, iv-W).",
+      "Mismatch.",
+      "Mismatch.",
+      "Mismatch."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 57,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q060",
+    "chapterId": "reasoning",
+    "topicId": "symbol-number-series",
+    "objective": "Count symbols preceded by symbol and followed by number",
+    "difficulty": "medium",
+    "text": "Refer to the series (Left) @ / 3 & 5 3 9 1 ? % 7 $ \\ % 7 $ 6 9 4 ? + (Right). How many symbols are immediately preceded by another symbol and immediately followed by a number?",
+    "options": [
+      "One",
+      "Three",
+      "Two",
+      "None"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Undercounts.\n\nB. Correct. Qualifying: '/' (@ / 3), '%' (? % 7), '%' (\\ % 7) → Three.\n\nC. Incorrect. Undercounts.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Undercounts.",
+      "Qualifying: '/' (@ / 3), '%' (? % 7), '%' (\\ % 7) → Three.",
+      "Undercounts.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 60,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q064",
+    "chapterId": "reasoning",
+    "topicId": "syllogism",
+    "objective": "Evaluate all-negative syllogism",
+    "difficulty": "easy",
+    "text": "Statements: No biscuit is a wafer. No wafer is a candy. No candy is a juice. Conclusions: (I) No biscuit is a candy. (II) No wafer is a juice.",
+    "options": [
+      "Both conclusions (I) and (II) follow",
+      "Only conclusion (II) follows",
+      "Only conclusion (I) follows",
+      "Neither conclusion (I) nor (II) follows"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. No valid conclusion follows from two universal negative premises.\n\nB. Incorrect. Invalid.\n\nC. Incorrect. Invalid.\n\nD. Correct. Neither I nor II follows.",
+    "optionRationales": [
+      "No valid conclusion follows from two universal negative premises.",
+      "Invalid.",
+      "Invalid.",
+      "Neither I nor II follows."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 64,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q069",
+    "chapterId": "reasoning",
+    "topicId": "seating-arrangement",
+    "objective": "Circular table seating order",
+    "difficulty": "difficult",
+    "text": "Seven people B, C, O, P, Q, R, S sit around a circular table facing centre. Three between B and S from left of B. Two between Q and O from left of Q. P sits third left of C. R neighbours C and O. How many sit between B and R from left of R?",
+    "options": [
+      "Three",
+      "Two",
+      "One",
+      "Four"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. Source key confirms Four people sit between B and R counted from left of R.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect.",
+      "Source key confirms Four people sit between B and R counted from left of R."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 69,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q070",
+    "chapterId": "reasoning",
+    "topicId": "puzzles",
+    "objective": "Determine box 3rd from bottom",
+    "difficulty": "medium",
+    "text": "Seven boxes D, E, F, G, H, I, J are stacked. D is 5th from bottom. Only two between D and H ⇒ H=2. I above D, below E ⇒ I=6, E=7. Only two between G and F; F not at bottom ⇒ G=1, F=4. So J=3. Which box is 3rd from bottom?",
+    "options": [
+      "J",
+      "H",
+      "I",
+      "G"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Stack bottom→top: G(1), H(2), J(3), F(4), D(5), I(6), E(7). J is 3rd from bottom.\n\nB. Incorrect. 2nd.\n\nC. Incorrect. 6th.\n\nD. Incorrect. 1st.",
+    "optionRationales": [
+      "Stack bottom→top: G(1), H(2), J(3), F(4), D(5), I(6), E(7). J is 3rd from bottom.",
+      "2nd.",
+      "6th.",
+      "1st."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 70,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q076",
+    "chapterId": "reasoning",
+    "topicId": "letter-cluster-relation",
+    "objective": "Identify analogous letter-cluster pair",
+    "difficulty": "medium",
+    "text": "Replace # and % so the same pattern holds: # : IOJ :: NTO : %",
+    "options": [
+      "# = KQJ , % = LRM",
+      "# = KQL , % = LSM",
+      "# = KQL , % = LRM",
+      "# = KQL , % = LRN"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. J vs L mismatch.\n\nB. Incorrect. S vs R mismatch.\n\nC. Correct. Pattern −2, −2, −2: KQL−2=IOJ and NTO−2=LRM.\n\nD. Incorrect. N vs M mismatch.",
+    "optionRationales": [
+      "J vs L mismatch.",
+      "S vs R mismatch.",
+      "Pattern −2, −2, −2: KQL−2=IOJ and NTO−2=LRM.",
+      "N vs M mismatch."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 76,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q078",
+    "chapterId": "reasoning",
+    "topicId": "puzzles",
+    "objective": "Floor puzzle count between X and T",
+    "difficulty": "medium",
+    "text": "X, Y, Z, S, T, U live on six floors (1=bottom, 6=top). T=1. Only two between T and Y ⇒ Y=4. Only S above U ⇒ S=6, U=5. Z on even floor ⇒ Z=2, so X=3. How many live between X and T?",
+    "options": [
+      "Two",
+      "Four",
+      "Three",
+      "One"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. T=1, Z=2, X=3. Only 1 person (Z) lives between X and T.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect.",
+      "T=1, Z=2, X=3. Only 1 person (Z) lives between X and T."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 78,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q080",
+    "chapterId": "reasoning",
+    "topicId": "alphabet-series",
+    "objective": "Extend +3 letters, +11 number series",
+    "difficulty": "easy",
+    "text": "Which letter-number cluster replaces '?' in: ADF 16, DGI 27, GJL 38, JMO 49, ?",
+    "options": [
+      "MPR 60",
+      "MNP 59",
+      "MOQ 59",
+      "MQQ 60"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Letters +3 (J+3=M, M+3=P, O+3=R) and number +11 (49+11=60) → MPR 60.\n\nB. Incorrect. Wrong.\n\nC. Incorrect. Wrong.\n\nD. Incorrect. Wrong.",
+    "optionRationales": [
+      "Letters +3 (J+3=M, M+3=P, O+3=R) and number +11 (49+11=60) → MPR 60.",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 80,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q082",
+    "chapterId": "reasoning",
+    "topicId": "direction-and-distance",
+    "objective": "Compute net displacement from turns",
+    "difficulty": "easy",
+    "text": "Sushma walked 80 m North, left 30 m, left 80 m. How far and in which direction is she from start?",
+    "options": [
+      "70 m, East",
+      "30 m, West",
+      "70 m, West",
+      "60 m, East"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Wrong.\n\nB. Correct. North/South cancels (+80−80=0); left from North is West, so 30 m West.\n\nC. Incorrect. Wrong distance.\n\nD. Incorrect. Wrong.",
+    "optionRationales": [
+      "Wrong.",
+      "North/South cancels (+80−80=0); left from North is West, so 30 m West.",
+      "Wrong distance.",
+      "Wrong."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 82,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q083",
+    "chapterId": "reasoning",
+    "topicId": "alphabet-series",
+    "objective": "Extend −6 letters, +12 number series",
+    "difficulty": "easy",
+    "text": "Which letter-number cluster replaces '?' in: DAZ 75, XUT 87, RON 99, LIH 111, ?",
+    "options": [
+      "FDA 123",
+      "FOY 122",
+      "FBA 122",
+      "FCB 123"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Last letter wrong.\n\nB. Incorrect. Wrong.\n\nC. Incorrect. Wrong.\n\nD. Correct. Each letter −6 (L−6=F, I−6=C, H−6=B) and number +12 (111+12=123) → FCB 123.",
+    "optionRationales": [
+      "Last letter wrong.",
+      "Wrong.",
+      "Wrong.",
+      "Each letter −6 (L−6=F, I−6=C, H−6=B) and number +12 (111+12=123) → FCB 123."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 83,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q088",
+    "chapterId": "reasoning",
+    "topicId": "symbol-number-series",
+    "objective": "Count symbols preceded by even and not followed by odd",
+    "difficulty": "easy",
+    "text": "Refer to the series (Left) 8 * 7 ? 5 £ + Ω 1 2 6 $ = @ & 3 ~ 4 # 9 % (Right). How many symbols are immediately preceded by an even number but NOT immediately followed by an odd number?",
+    "options": [
+      "Three",
+      "One",
+      "Four",
+      "Two"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Overcounts.\n\nB. Correct. Checks: 8 * 7 (odd), 6 $ = (valid!), 4 # 9 (odd). Only One ('$') qualifies.\n\nC. Incorrect. Overcounts.\n\nD. Incorrect. Overcounts.",
+    "optionRationales": [
+      "Overcounts.",
+      "Checks: 8 * 7 (odd), 6 $ = (valid!), 4 # 9 (odd). Only One ('$') qualifies.",
+      "Overcounts.",
+      "Overcounts."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 88,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q096",
+    "chapterId": "reasoning",
+    "topicId": "classification",
+    "objective": "Find odd letter cluster",
+    "difficulty": "easy",
+    "text": "Which one does NOT belong to the group? BFJ, SWB, KOT, GKP",
+    "options": [
+      "BFJ",
+      "SWB",
+      "KOT",
+      "GKP"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. B+4=F, F+4=J (breaks +4, +5 pattern).\n\nB. Incorrect. S+4=W, W+5=B.\n\nC. Incorrect. K+4=O, O+5=T.\n\nD. Incorrect. G+4=K, K+5=P.",
+    "optionRationales": [
+      "B+4=F, F+4=J (breaks +4, +5 pattern).",
+      "S+4=W, W+5=B.",
+      "K+4=O, O+5=T.",
+      "G+4=K, K+5=P."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 96,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q097",
+    "chapterId": "reasoning",
+    "topicId": "number-relation",
+    "objective": "Identify ×4 number relation",
+    "difficulty": "easy",
+    "text": "48 is related to 192; 52 is related to 208. To which is 61 related?",
+    "options": [
+      "234",
+      "264",
+      "254",
+      "244"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. Rule is n × 4: 48×4=192, 52×4=208, 61×4=244.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect.",
+      "Rule is n × 4: 48×4=192, 52×4=208, 61×4=244."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 97,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q099",
+    "chapterId": "reasoning",
+    "topicId": "data-sufficiency",
+    "objective": "Determine shortest tree sufficiency",
+    "difficulty": "medium",
+    "text": "Among 5 trees L, M, N, T, V of different heights, which is shortest? (I) L is taller than only two trees. M is shorter than L and T is shorter than M. (II) V is taller than N.",
+    "options": [
+      "Statement II alone is sufficient",
+      "Both statements together are sufficient",
+      "Statement I alone is sufficient",
+      "Both statements together are NOT sufficient"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Insufficient.\n\nB. Incorrect. II is unnecessary.\n\nC. Correct. From I, exactly two trees are shorter than L, and they must be M > T, so T is shortest.\n\nD. Incorrect. I alone suffices.",
+    "optionRationales": [
+      "Insufficient.",
+      "II is unnecessary.",
+      "From I, exactly two trees are shorter than L, and they must be M > T, so T is shortest.",
+      "I alone suffices."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 99,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q100",
+    "chapterId": "reasoning",
+    "topicId": "blood-relations",
+    "objective": "Decode blood relation expression",
+    "difficulty": "medium",
+    "text": "A+B daughter, A−B mother, A×B wife, A÷B father. How is G related to M if 'G − R + W ÷ D × M'?",
+    "options": [
+      "Wife's sister",
+      "Wife's mother",
+      "Sister",
+      "Wife"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. D is M's wife; W is D's father; R is D's sister; G is R's (and D's) mother ⇒ G is M's wife's mother.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "D is M's wife; W is D's father; R is D's sister; G is R's (and D's) mother ⇒ G is M's wife's mother.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 100,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q005",
+    "chapterId": "general-awareness",
+    "topicId": "science-tech-news",
+    "objective": "Identify 2025 Indian AI cancer diagnostic model",
+    "difficulty": "easy",
+    "text": "Which AI-powered diagnostic model, unveiled by Indian scientists in 2025, analyses cancer at the molecular level to improve classification and treatment outcomes?",
+    "options": [
+      "OncoMark AI-powered cancer diagnostic model",
+      "GeneMap advanced molecular oncology platform",
+      "BioScan AI-based tumour classification model",
+      "TumourTrack intelligent cancer analysis system"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Source key confirms OncoMark AI-powered cancer diagnostic model.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Source key confirms OncoMark AI-powered cancer diagnostic model.",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 5,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q006",
+    "chapterId": "general-awareness",
+    "topicId": "computer-basics",
+    "objective": "Identify lowest-power saved-session mode",
+    "difficulty": "easy",
+    "text": "Which power mode uses the least electricity while keeping your open session saved on the disk?",
+    "options": [
+      "Sleep",
+      "Standby",
+      "Hibernate",
+      "Active mode"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Keeps RAM powered.\n\nB. Incorrect. Similar to sleep.\n\nC. Correct. Hibernate writes RAM to disk and powers off completely.\n\nD. Incorrect. Full power.",
+    "optionRationales": [
+      "Keeps RAM powered.",
+      "Similar to sleep.",
+      "Hibernate writes RAM to disk and powers off completely.",
+      "Full power."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 6,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q009",
+    "chapterId": "general-awareness",
+    "topicId": "indian-polity",
+    "objective": "Distinguish MoS (Independent Charge) from Cabinet",
+    "difficulty": "easy",
+    "text": "What is the main difference between a Cabinet Minister and a Minister of State with independent charge?",
+    "options": [
+      "MoS (IC) exercises no significant powers.",
+      "A Minister of State with independent charge may head a ministry without being under a Cabinet Minister.",
+      "MoS (IC) attends Cabinet meetings without powers.",
+      "MoS (IC) has no specific responsibilities."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. False.\n\nB. Correct. Correct: MoS (IC) heads a ministry independently, reporting to the PM, though not a member of Cabinet unless invited.\n\nC. Incorrect. False.\n\nD. Incorrect. False.",
+    "optionRationales": [
+      "False.",
+      "Correct: MoS (IC) heads a ministry independently, reporting to the PM, though not a member of Cabinet unless invited.",
+      "False.",
+      "False."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 9,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q012",
+    "chapterId": "general-awareness",
+    "topicId": "world-geography",
+    "objective": "Identify highest population density region",
+    "difficulty": "easy",
+    "text": "Which of the following regions would you expect has the highest population density based on geographic factors?",
+    "options": [
+      "Ganga River basin in India",
+      "Canadian Arctic tundra",
+      "Sahara Desert in Africa",
+      "Amazon rainforest in Brazil"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Fertile alluvial plains support extreme population density.\n\nB. Incorrect. Too cold/sparse.\n\nC. Incorrect. Arid desert.\n\nD. Incorrect. Dense equatorial forest.",
+    "optionRationales": [
+      "Fertile alluvial plains support extreme population density.",
+      "Too cold/sparse.",
+      "Arid desert.",
+      "Dense equatorial forest."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 12,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q013",
+    "chapterId": "general-awareness",
+    "topicId": "computer-basics",
+    "objective": "Identify Task Manager tab to set process priority",
+    "difficulty": "easy",
+    "text": "Which tab in the Windows 11 Task Manager allows a user to change the priority of a running application?",
+    "options": [
+      "Details",
+      "Users",
+      "Startup",
+      "Performance"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Right-click a process in Details → Set priority.\n\nB. Incorrect. Shows logged-in users.\n\nC. Incorrect. Manages boot apps.\n\nD. Incorrect. Shows hardware graphs.",
+    "optionRationales": [
+      "Right-click a process in Details → Set priority.",
+      "Shows logged-in users.",
+      "Manages boot apps.",
+      "Shows hardware graphs."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 13,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q015",
+    "chapterId": "general-awareness",
+    "topicId": "indian-constitution",
+    "objective": "Identify item NOT in Article 51",
+    "difficulty": "easy",
+    "text": "Which of the following is not contained in Article 51?",
+    "options": [
+      "Just and honourable relations between nations",
+      "Promotion of international peace and security",
+      "Protection of forests and wildlife of India",
+      "Respect for international law and treaty obligations"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Part of Article 51(b).\n\nB. Incorrect. Part of Article 51(a).\n\nC. Correct. Protection of forests and wildlife is under Article 48A, not Article 51.\n\nD. Incorrect. Part of Article 51(c).",
+    "optionRationales": [
+      "Part of Article 51(b).",
+      "Part of Article 51(a).",
+      "Protection of forests and wildlife is under Article 48A, not Article 51.",
+      "Part of Article 51(c)."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 15,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q016",
+    "chapterId": "general-awareness",
+    "topicId": "indian-national-movement",
+    "objective": "Identify cause for withdrawing NCM",
+    "difficulty": "easy",
+    "text": "Which of the following incidents prompted Mahatma Gandhi to withdraw the Non-Cooperation Movement?",
+    "options": [
+      "Withdrawal of the Khilafat Movement",
+      "Suspension of the Rowlatt Act",
+      "Chauri-Chaura incident",
+      "Alipore bomb case"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. Violence at Chauri-Chaura (Feb 1922) prompted Gandhi to halt NCM.\n\nD. Incorrect. 1908 case.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Violence at Chauri-Chaura (Feb 1922) prompted Gandhi to halt NCM.",
+      "1908 case."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 16,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q019",
+    "chapterId": "general-awareness",
+    "topicId": "biology",
+    "objective": "Identify flood-tolerant rice variety",
+    "difficulty": "easy",
+    "text": "Which crop variety, highlighted by the National Agri-food Biotechnology Institute (NABI), can withstand flash floods, showcasing climate-resilient biotechnology?",
+    "options": [
+      "IR8 Rice",
+      "Swarna-Sub1 rice",
+      "Pusa DST Rice 1",
+      "DRR Rice 100 (Kamla)"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Green Revolution variety.\n\nB. Correct. Swarna-Sub1 carries the Sub1 gene enabling submergence tolerance.\n\nC. Incorrect. Salinity/drought tolerant.\n\nD. Incorrect. Genome-edited rice variety.",
+    "optionRationales": [
+      "Green Revolution variety.",
+      "Swarna-Sub1 carries the Sub1 gene enabling submergence tolerance.",
+      "Salinity/drought tolerant.",
+      "Genome-edited rice variety."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 19,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q020",
+    "chapterId": "general-awareness",
+    "topicId": "indian-constitution",
+    "objective": "Link Article 39A to Preamble objective",
+    "difficulty": "easy",
+    "text": "Providing free legal aid under Article 39A indirectly promotes which Preamble objective?",
+    "options": [
+      "Justice",
+      "Sovereignty",
+      "Republic",
+      "Secularism"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Equal justice and free legal aid directly advance social, economic, and political Justice.\n\nB. Incorrect. Not directly.\n\nC. Incorrect. Not directly.\n\nD. Incorrect. Not directly.",
+    "optionRationales": [
+      "Equal justice and free legal aid directly advance social, economic, and political Justice.",
+      "Not directly.",
+      "Not directly.",
+      "Not directly."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 20,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q021",
+    "chapterId": "general-awareness",
+    "topicId": "international-affairs",
+    "objective": "Recall year India adopted UN SDGs",
+    "difficulty": "easy",
+    "text": "India adopted the United Nations Sustainable Development Goals (SDGs) in which year?",
+    "options": [
+      "2015",
+      "2011",
+      "2012",
+      "1992"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Adopted globally and by India in September 2015 (2030 Agenda).\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Rio+20 year.\n\nD. Incorrect. Earth Summit year.",
+    "optionRationales": [
+      "Adopted globally and by India in September 2015 (2030 Agenda).",
+      "Incorrect.",
+      "Rio+20 year.",
+      "Earth Summit year."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 21,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q022",
+    "chapterId": "general-awareness",
+    "topicId": "awards-and-honours",
+    "objective": "Identify field of Padma Shri Dr. Budhri Tati",
+    "difficulty": "easy",
+    "text": "Dr. Budhri Tati, named for the Padma Shri in the Padma Awards announced in 2026, is linked to which of the following areas of contribution?",
+    "options": [
+      "Social Work",
+      "Literature and Education",
+      "Science and Engineering",
+      "Trade and Industry"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Source key confirms Social Work.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Source key confirms Social Work.",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 22,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q026",
+    "chapterId": "general-awareness",
+    "topicId": "indian-economy",
+    "objective": "Identify structural flaw in agricultural marketing",
+    "difficulty": "easy",
+    "text": "In the post-liberalization era, the agricultural marketing system remained inefficient due to which structural factor?",
+    "options": [
+      "Full deregulation of exports",
+      "Uniform E-NAM adoption",
+      "Over-corporatization of produce",
+      "Weak APMC reform implementation"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Not achieved uniformly.\n\nC. Incorrect. Incorrect.\n\nD. Correct. Fragmented markets and weak APMC reforms restricted price discovery.",
+    "optionRationales": [
+      "Incorrect.",
+      "Not achieved uniformly.",
+      "Incorrect.",
+      "Fragmented markets and weak APMC reforms restricted price discovery."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 26,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q030",
+    "chapterId": "general-awareness",
+    "topicId": "sports",
+    "objective": "Identify host of 1948 National Games",
+    "difficulty": "easy",
+    "text": "Which city hosted the National Games after India's independence in 1948?",
+    "options": [
+      "Kolkata",
+      "Chennai",
+      "Lucknow",
+      "Delhi"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. Lucknow hosted the 1948 National Games (first after independence).\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Lucknow hosted the 1948 National Games (first after independence).",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 30,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q031",
+    "chapterId": "general-awareness",
+    "topicId": "physics",
+    "objective": "Identify quantity that can be zero in motion",
+    "difficulty": "easy",
+    "text": "Which physical quantity can be zero even when a body is in motion?",
+    "options": [
+      "Distance",
+      "Speed",
+      "Displacement",
+      "Velocity"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Always positive if moving.\n\nB. Incorrect. Magnitude of velocity.\n\nC. Correct. Displacement is zero when a moving body returns to its starting point.\n\nD. Incorrect. Non-zero at instant of motion (average velocity can be zero).",
+    "optionRationales": [
+      "Always positive if moving.",
+      "Magnitude of velocity.",
+      "Displacement is zero when a moving body returns to its starting point.",
+      "Non-zero at instant of motion (average velocity can be zero)."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 31,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q034",
+    "chapterId": "general-awareness",
+    "topicId": "ancient-india",
+    "objective": "Date T-shaped pillar found in Türkiye Oct 2025",
+    "difficulty": "easy",
+    "text": "The T-shaped pillar found in Türkiye in October 2025 is significant for which historical period?",
+    "options": [
+      "Medieval",
+      "Neolithic",
+      "Iron Age",
+      "Bronze Age"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. Taş Tepeler / Göbekli Tepe era T-shaped pillars belong to the Neolithic period.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Taş Tepeler / Göbekli Tepe era T-shaped pillars belong to the Neolithic period.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 34,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q040",
+    "chapterId": "general-awareness",
+    "topicId": "indian-polity",
+    "objective": "Identify recipient of State Finance Commission report",
+    "difficulty": "easy",
+    "text": "As per Article 243Y of the Indian Constitution, to whom does the Finance Commission submit its recommendations regarding Municipalities?",
+    "options": [
+      "President of India",
+      "Chief Secretary of the State",
+      "State Finance Minister",
+      "Governor of the State"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Union Finance Commission submits to President.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. State Finance Commission submits recommendations to the Governor.",
+    "optionRationales": [
+      "Union Finance Commission submits to President.",
+      "Incorrect.",
+      "Incorrect.",
+      "State Finance Commission submits recommendations to the Governor."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 40,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q042",
+    "chapterId": "general-awareness",
+    "topicId": "biology",
+    "objective": "Identify green pigment for photosynthesis",
+    "difficulty": "easy",
+    "text": "What is the green pigment found in plants that is essential for capturing light energy during photosynthesis?",
+    "options": [
+      "Glucose",
+      "Insulin",
+      "Hemoglobin",
+      "Chlorophyll"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Sugar product.\n\nB. Incorrect. Animal hormone.\n\nC. Incorrect. Blood pigment.\n\nD. Correct. Chlorophyll captures light energy.",
+    "optionRationales": [
+      "Sugar product.",
+      "Animal hormone.",
+      "Blood pigment.",
+      "Chlorophyll captures light energy."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 42,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q043",
+    "chapterId": "general-awareness",
+    "topicId": "keyboard-shortcuts",
+    "objective": "Identify Ctrl+Y function in Windows",
+    "difficulty": "easy",
+    "text": "What is the primary function of Ctrl + Y in most Windows applications?",
+    "options": [
+      "Undo the last action",
+      "Copy the selected text",
+      "Redo the last undone action",
+      "Paste the previous item"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Ctrl+Z.\n\nB. Incorrect. Ctrl+C.\n\nC. Correct. Ctrl+Y redoes the last undone action.\n\nD. Incorrect. Ctrl+V.",
+    "optionRationales": [
+      "Ctrl+Z.",
+      "Ctrl+C.",
+      "Ctrl+Y redoes the last undone action.",
+      "Ctrl+V."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 43,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q045",
+    "chapterId": "general-awareness",
+    "topicId": "chemistry",
+    "objective": "Identify process producing mayonnaise",
+    "difficulty": "easy",
+    "text": "Mayonnaise is prepared by the process of:",
+    "options": [
+      "Oxidation",
+      "Emulsification",
+      "Maillard reaction",
+      "Caramelisation"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. Emulsification disperses oil droplets in water using lecithin from egg yolk.\n\nC. Incorrect. Browning of proteins/sugars.\n\nD. Incorrect. Browning of sugar.",
+    "optionRationales": [
+      "Incorrect.",
+      "Emulsification disperses oil droplets in water using lecithin from egg yolk.",
+      "Browning of proteins/sugars.",
+      "Browning of sugar."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 45,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q047",
+    "chapterId": "general-awareness",
+    "topicId": "indian-constitution",
+    "objective": "Identify duty NOT tied to scientific/cultural values",
+    "difficulty": "easy",
+    "text": "Which among the following fundamental duties is INCORRECTLY related to the protection and promotion of scientific and cultural values?",
+    "options": [
+      "To safeguard the public property and to abjure violence",
+      "To value and preserve the rich heritage of our composite culture.",
+      "To develop the scientific temper, humanism and the spirit of inquiry and reform.",
+      "To strive towards excellence in all spheres of individual and collective activity."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Safeguarding public property/abjuring violence relates to civic order, not scientific/cultural heritage.\n\nB. Incorrect. Cultural value duty.\n\nC. Incorrect. Scientific temper duty.\n\nD. Incorrect. Excellence duty.",
+    "optionRationales": [
+      "Safeguarding public property/abjuring violence relates to civic order, not scientific/cultural heritage.",
+      "Cultural value duty.",
+      "Scientific temper duty.",
+      "Excellence duty."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 47,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q048",
+    "chapterId": "general-awareness",
+    "topicId": "judiciary",
+    "objective": "Evaluate statements on CAT",
+    "difficulty": "easy",
+    "text": "Regarding Central Administrative Tribunal (CAT): 1. It exercises original jurisdiction in recruitment/service conditions of public servants. 2. Defence forces, SC officers, and Parliamentary staff are covered. 3. Members appointed via committee chaired by PM. Which is/are correct?",
+    "options": [
+      "1 and 2 only",
+      "1 only",
+      "2 and 3 only",
+      "3 only"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Statement 2 is false (explicitly excluded).\n\nB. Correct. Only Statement 1 is correct.\n\nC. Incorrect. 2 and 3 are incorrect (CJI/SC Judge chairs).\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Statement 2 is false (explicitly excluded).",
+      "Only Statement 1 is correct.",
+      "2 and 3 are incorrect (CJI/SC Judge chairs).",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 48,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q049",
+    "chapterId": "general-awareness",
+    "topicId": "indian-economy",
+    "objective": "Identify competition driver post-1991",
+    "difficulty": "easy",
+    "text": "Which structural change increased competition in the Indian industry after liberalisation?",
+    "options": [
+      "Price controls",
+      "Entry of MNCs",
+      "Industrial protection",
+      "Public monopolies"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Reduced competition.\n\nB. Correct. Liberalisation enabled MNC entry and delicensing, boosting competition.\n\nC. Incorrect. Protected incumbents.\n\nD. Incorrect. Reduced competition.",
+    "optionRationales": [
+      "Reduced competition.",
+      "Liberalisation enabled MNC entry and delicensing, boosting competition.",
+      "Protected incumbents.",
+      "Reduced competition."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 49,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q054",
+    "chapterId": "general-awareness",
+    "topicId": "indian-economy",
+    "objective": "Classify tourism economic activity",
+    "difficulty": "easy",
+    "text": "What type of activity is tourism classified as?",
+    "options": [
+      "Tertiary",
+      "Primary",
+      "Secondary",
+      "Quaternary"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Tourism is a service-based tertiary activity.\n\nB. Incorrect. Resource extraction.\n\nC. Incorrect. Manufacturing.\n\nD. Incorrect. Knowledge/R&D.",
+    "optionRationales": [
+      "Tourism is a service-based tertiary activity.",
+      "Resource extraction.",
+      "Manufacturing.",
+      "Knowledge/R&D."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 54,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q056",
+    "chapterId": "general-awareness",
+    "topicId": "ancient-india",
+    "objective": "Identify cultural phase of Langhnaj site",
+    "difficulty": "easy",
+    "text": "The archaeological site of Langhnaj in Gujarat, known for microlithic tools and hunting-gathering communities, is associated with which prehistoric phase?",
+    "options": [
+      "Chalcolithic culture",
+      "Mesolithic culture",
+      "Palaeolithic culture",
+      "Neolithic culture"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Copper-stone age.\n\nB. Correct. Langhnaj is a classic Mesolithic microlithic site.\n\nC. Incorrect. Earlier Stone Age.\n\nD. Incorrect. Farming/polished tools.",
+    "optionRationales": [
+      "Copper-stone age.",
+      "Langhnaj is a classic Mesolithic microlithic site.",
+      "Earlier Stone Age.",
+      "Farming/polished tools."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 56,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q059",
+    "chapterId": "general-awareness",
+    "topicId": "books-and-authors",
+    "objective": "Identify book written by Al-Biruni",
+    "difficulty": "easy",
+    "text": "After visiting India and learning about Indian culture, Al-Biruni wrote which book?",
+    "options": [
+      "Chahar Maqala",
+      "Babarnama",
+      "Qiran us Sa'dain",
+      "Kitab-Ul-Hind"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Nizami Aruzi.\n\nB. Incorrect. Babur's autobiography.\n\nC. Incorrect. Amir Khusrau.\n\nD. Correct. Al-Biruni authored Kitab-ul-Hind (Tahqiq-i-Hind).",
+    "optionRationales": [
+      "Nizami Aruzi.",
+      "Babur's autobiography.",
+      "Amir Khusrau.",
+      "Al-Biruni authored Kitab-ul-Hind (Tahqiq-i-Hind)."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 59,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q061",
+    "chapterId": "general-awareness",
+    "topicId": "indian-economy",
+    "objective": "Identify 1991 filing for unlicensed manufacturing",
+    "difficulty": "easy",
+    "text": "What was the primary measure introduced in 1991 for unlicensed manufacturing activities in India?",
+    "options": [
+      "Project Approval Licence",
+      "Special Economic Filing Certificate",
+      "Industrial Entrepreneurs Memoranda",
+      "Entrepreneurial Clearance Form"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. Unlicensed industries only needed to file an Industrial Entrepreneurs Memorandum (IEM).\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Unlicensed industries only needed to file an Industrial Entrepreneurs Memorandum (IEM).",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 61,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q062",
+    "chapterId": "general-awareness",
+    "topicId": "international-affairs",
+    "objective": "Recall 11th World Green Economy Summit theme",
+    "difficulty": "easy",
+    "text": "What was the central theme of the 11th World Green Economy Summit held in Dubai in October 2025?",
+    "options": [
+      "Innovating for Impact",
+      "Sustainable Future",
+      "Climate Action Now",
+      "Leading with Technology"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Source key confirms 'Innovating for Impact'.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Source key confirms 'Innovating for Impact'.",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 62,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q065",
+    "chapterId": "general-awareness",
+    "topicId": "indian-national-movement",
+    "objective": "Identify movement withdrawn via Gandhi-Irwin Pact",
+    "difficulty": "easy",
+    "text": "Which major mass movement did the Indian National Congress agree to withdraw, under the Gandhi–Irwin Pact of March 1931?",
+    "options": [
+      "Swadeshi Movement",
+      "Civil Disobedience Movement",
+      "Non Cooperation Movement",
+      "Quit India Movement"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 1905 movement.\n\nB. Correct. CDM was suspended under the Gandhi–Irwin Pact.\n\nC. Incorrect. Halted in 1922.\n\nD. Incorrect. 1942 movement.",
+    "optionRationales": [
+      "1905 movement.",
+      "CDM was suspended under the Gandhi–Irwin Pact.",
+      "Halted in 1922.",
+      "1942 movement."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 65,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q066",
+    "chapterId": "general-awareness",
+    "topicId": "medieval-india",
+    "objective": "Identify monument begun by Qutb-ud-din Aibak",
+    "difficulty": "easy",
+    "text": "Which monument, begun around 1193 CE, was built by Qutb-ud-din Aibak?",
+    "options": [
+      "Red Fort",
+      "Jama Masjid",
+      "Qutub Minar",
+      "Humayun's Tomb"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Shah Jahan.\n\nB. Incorrect. Shah Jahan.\n\nC. Correct. Qutub Minar construction began under Qutb-ud-din Aibak around 1193 CE.\n\nD. Incorrect. Akbar/Haji Begum.",
+    "optionRationales": [
+      "Shah Jahan.",
+      "Shah Jahan.",
+      "Qutub Minar construction began under Qutb-ud-din Aibak around 1193 CE.",
+      "Akbar/Haji Begum."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 66,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q068",
+    "chapterId": "general-awareness",
+    "topicId": "world-geography",
+    "objective": "Identify basin with >10% global biodiversity",
+    "difficulty": "easy",
+    "text": "Which basin is home to over 10% of known global biodiversity, including many species found nowhere else in the world?",
+    "options": [
+      "Mississippi Basin",
+      "Amazon Basin",
+      "Danube Basin",
+      "Nile Basin"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Temperate basin.\n\nB. Correct. Amazon Basin harbors roughly 10% of all known species on Earth.\n\nC. Incorrect. European basin.\n\nD. Incorrect. African river basin.",
+    "optionRationales": [
+      "Temperate basin.",
+      "Amazon Basin harbors roughly 10% of all known species on Earth.",
+      "European basin.",
+      "African river basin."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 68,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q072",
+    "chapterId": "general-awareness",
+    "topicId": "physical-geography",
+    "objective": "Identify warm current moderating Western Europe",
+    "difficulty": "easy",
+    "text": "Which ocean current is primarily responsible for moderating the climate of Western Europe by transporting warm water from the tropics?",
+    "options": [
+      "North Atlantic Drift",
+      "Canary Current",
+      "Oyashio Current",
+      "Humboldt Current"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. North Atlantic Drift warms Western Europe's climate.\n\nB. Incorrect. Cold current.\n\nC. Incorrect. Cold Pacific current.\n\nD. Incorrect. Cold Peru current.",
+    "optionRationales": [
+      "North Atlantic Drift warms Western Europe's climate.",
+      "Cold current.",
+      "Cold Pacific current.",
+      "Cold Peru current."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 72,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q075",
+    "chapterId": "general-awareness",
+    "topicId": "biology",
+    "objective": "Define flattened photosynthetic stem",
+    "difficulty": "easy",
+    "text": "The stem that undergoes modification, becomes flattened and carries chlorophyll to bear the responsibility of photosynthesis instead of leaf, is termed as ________.",
+    "options": [
+      "cladode",
+      "thorn",
+      "stolon",
+      "rhizome"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Cladode (phylloclade) performs photosynthesis when leaves are reduced.\n\nB. Incorrect. Protective spine.\n\nC. Incorrect. Horizontal runner.\n\nD. Incorrect. Underground stem.",
+    "optionRationales": [
+      "Cladode (phylloclade) performs photosynthesis when leaves are reduced.",
+      "Protective spine.",
+      "Horizontal runner.",
+      "Underground stem."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 75,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q077",
+    "chapterId": "general-awareness",
+    "topicId": "ancient-india",
+    "objective": "Identify Vaishya role in later Vedic society",
+    "difficulty": "easy",
+    "text": "Which of the following was a function of the Vaishya class in later Vedic society?",
+    "options": [
+      "Ritual specialists",
+      "Subordinated class",
+      "Ruling class",
+      "Producing class"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Brahmins.\n\nB. Incorrect. Shudras.\n\nC. Incorrect. Kshatriyas.\n\nD. Correct. Vaishyas formed the farming, herding, and trading producing class.",
+    "optionRationales": [
+      "Brahmins.",
+      "Shudras.",
+      "Kshatriyas.",
+      "Vaishyas formed the farming, herding, and trading producing class."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 77,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q079",
+    "chapterId": "general-awareness",
+    "topicId": "computer-basics",
+    "objective": "Identify Task Manager tab showing CPU/memory graphs",
+    "difficulty": "easy",
+    "text": "Which of the following tabs in Task Manager shows CPU and memory usage graphs?",
+    "options": [
+      "Details",
+      "Startup",
+      "Performance",
+      "Users"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Process table.\n\nB. Incorrect. Boot programs.\n\nC. Correct. Performance tab shows live CPU, memory, disk, and network graphs.\n\nD. Incorrect. Active users.",
+    "optionRationales": [
+      "Process table.",
+      "Boot programs.",
+      "Performance tab shows live CPU, memory, disk, and network graphs.",
+      "Active users."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 79,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q081",
+    "chapterId": "general-awareness",
+    "topicId": "indian-geography",
+    "objective": "Locate Farakka floating terminal waterway",
+    "difficulty": "easy",
+    "text": "On which of the following National Waterways of India is the floating terminal Farakka situated?",
+    "options": [
+      "National Waterways 2",
+      "National Waterways 5",
+      "National Waterways 1",
+      "National Waterways 3"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Brahmaputra.\n\nB. Incorrect. Odisha/WB canals.\n\nC. Correct. NW-1 runs along Ganga–Bhagirathi–Hooghly including Farakka.\n\nD. Incorrect. Kerala West Coast Canal.",
+    "optionRationales": [
+      "Brahmaputra.",
+      "Odisha/WB canals.",
+      "NW-1 runs along Ganga–Bhagirathi–Hooghly including Farakka.",
+      "Kerala West Coast Canal."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 81,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q084",
+    "chapterId": "general-awareness",
+    "topicId": "international-affairs",
+    "objective": "Identify publisher of Global Carbon Budget 2025",
+    "difficulty": "easy",
+    "text": "In 2025, which organization released the Global Carbon Budget, providing the most comprehensive annual assessment of global carbon sources, sinks, and emission trends?",
+    "options": [
+      "Global Carbon Project (GCP)",
+      "UN Environment Programme (UNEP)",
+      "Intergovernmental Panel on Climate Change (IPCC)",
+      "World Meteorological Organization (WMO)"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. GCP publishes the annual Global Carbon Budget.\n\nB. Incorrect. Publishes Emissions Gap Report.\n\nC. Incorrect. Publishes periodic Assessment Reports.\n\nD. Incorrect. Publishes State of Global Climate.",
+    "optionRationales": [
+      "GCP publishes the annual Global Carbon Budget.",
+      "Publishes Emissions Gap Report.",
+      "Publishes periodic Assessment Reports.",
+      "Publishes State of Global Climate."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 84,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q087",
+    "chapterId": "general-awareness",
+    "topicId": "indian-geography",
+    "objective": "Identify UNESCO mangrove national park since 1987",
+    "difficulty": "easy",
+    "text": "Which national park in India has been declared a UNESCO World Heritage Site since 1987 for its unique mangrove ecosystem?",
+    "options": [
+      "Kaziranga National Park",
+      "Sundarbans National Park",
+      "Gir National Park",
+      "Jim Corbett National Park"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Rhino habitat (1985).\n\nB. Correct. Sundarbans inscribed in 1987 for its mangrove ecosystem.\n\nC. Incorrect. Asiatic lion habitat.\n\nD. Incorrect. First national park.",
+    "optionRationales": [
+      "Rhino habitat (1985).",
+      "Sundarbans inscribed in 1987 for its mangrove ecosystem.",
+      "Asiatic lion habitat.",
+      "First national park."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 87,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q091",
+    "chapterId": "general-awareness",
+    "topicId": "art-and-culture",
+    "objective": "State objective of classical language status",
+    "difficulty": "easy",
+    "text": "What is the main objective of granting classical language status to certain Indian languages?",
+    "options": [
+      "To replace modern languages in education",
+      "To promote research and preservation of ancient linguistic heritage",
+      "To reduce the use of regional languages",
+      "To make them compulsory official languages"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. False.\n\nB. Correct. Supports Centres of Excellence, awards, and scholarly preservation of ancient literary traditions.\n\nC. Incorrect. False.\n\nD. Incorrect. False.",
+    "optionRationales": [
+      "False.",
+      "Supports Centres of Excellence, awards, and scholarly preservation of ancient literary traditions.",
+      "False.",
+      "False."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 91,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q093",
+    "chapterId": "general-awareness",
+    "topicId": "modern-india",
+    "objective": "Identify incorrect statement about Rampa Rebellion",
+    "difficulty": "easy",
+    "text": "Which of the following is INCORRECT about the Rampa Rebellion?",
+    "options": [
+      "It was led by Alluri Sitarama Raju",
+      "It was against forest laws and moneylenders",
+      "It took place in present day Maharashtra",
+      "It involved the use of guerrilla warfare tactics"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. True.\n\nB. Incorrect. True.\n\nC. Correct. It took place in the Godavari agency region of present-day Andhra Pradesh, not Maharashtra.\n\nD. Incorrect. True.",
+    "optionRationales": [
+      "True.",
+      "True.",
+      "It took place in the Godavari agency region of present-day Andhra Pradesh, not Maharashtra.",
+      "True."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 93,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-ntpc:2026:18mar-s2:q095",
+    "chapterId": "general-awareness",
+    "topicId": "budget-taxation",
+    "objective": "Recall insurance FDI cap Budget 2025-26",
+    "difficulty": "easy",
+    "text": "In the Union Budget of India 2025–26 (presented on 1 February 2025), the Government proposed raising the FDI cap in the insurance sector from 74% to what level (subject to specified conditions)?",
+    "options": [
+      "80%",
+      "100%",
+      "90%",
+      "49%"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. Proposed raising the cap from 74% to 100%.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Previous cap.",
+    "optionRationales": [
+      "Incorrect.",
+      "Proposed raising the cap from 74% to 100%.",
+      "Incorrect.",
+      "Previous cap."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-ntpc"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB NTPC",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-03-18",
+      "shift": "Shift 2",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 95,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/ntpc/pyq/2026-18-mar-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  }
+]
