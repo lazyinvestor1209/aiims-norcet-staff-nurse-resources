@@ -1,0 +1,44 @@
+name: Held Manim native diagram proof
+on:
+  pull_request:
+    paths:
+      - 'social_motion/manim_adapter.py'
+      - 'social_motion/manim_native_scene.py'
+      - 'social_motion/test_manim_adapter.py'
+      - 'social_motion/manim_smoke.py'
+      - 'social_motion/MANIM_NATIVE_DIAGRAM_GUIDE.md'
+      - '.github/workflows/manim-held-offline-ci.yml'
+permissions:
+  contents: read
+jobs:
+  native-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Strict declarative validation (no renderer required)
+        working-directory: social_motion
+        run: python -m unittest -v test_manim_adapter
+      - name: Install bounded development-only Cairo/Pango/FFmpeg dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libcairo2-dev libpango1.0-dev pkg-config ffmpeg fonts-dejavu-core
+          python -m venv "$RUNNER_TEMP/manim-held-venv"
+          "$RUNNER_TEMP/manim-held-venv/bin/python" -m pip install --disable-pip-version-check "manim==0.19.0" "Pillow==11.3.0"
+          "$RUNNER_TEMP/manim-held-venv/bin/python" -m pip check
+      - name: Actual 3-second native Manim Cairo vs Pillow baseline
+        working-directory: social_motion
+        run: |
+          "$RUNNER_TEMP/manim-held-venv/bin/python" manim_smoke.py --output "$RUNNER_TEMP/manim-held-review"
+          "$RUNNER_TEMP/manim-held-venv/bin/python" -m pip freeze > "$RUNNER_TEMP/manim-held-review/development-pip-freeze.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: held-manim-native-proof-${{ github.run_id }}
+          path: ${{ runner.temp }}/manim-held-review/
+          retention-days: 3
+          if-no-files-found: error
