@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "status": "visual_prototype_only",
+  "account": "nursing",
+  "source_identity": "nursing-gloves-hand-hygiene-moment2-v1",
+  "do_not_republish_existing": true,
+  "source_reviewed": true,
+  "source_urls": [
+    "https://www.who.int/campaigns/world-hand-hygiene-day/2025/frequently-asked-questions",
+    "https://www.cdc.gov/clean-hands/hcp/clinical-safety/index.html"
+  ],
+  "clinical_scope": "Qualitative educational fictional scene; no actual procedural instruction or patient diagnosis; gloves only when indicated. Existing published concept not scheduled again.",
+  "factual_foci": [
+    "Hand hygiene before clean or aseptic tasks (WHO Moment 2)",
+    "Gloves can be contaminated; no substitute for hand hygiene",
+    "Change gloves and clean hands when moving from contaminated to clean site; new pair only if indicated",
+    "Clean hands before donning when required and after removal",
+    "Soap and water for visibly soiled hands"
+  ],
+  "voice": {
+    "name": "Kore",
+    "locale": "hi-IN",
+    "delivery": "Natural conversational excited Hindi, English nursing terms read in Indian English; brief curiosity pause around question; no new TTS"
+  },
+  "sections": [
+    {
+      "title": "Bedside decision",
+      "script": "रुको! वही gloves? इससे infection फैल सकता है। देखो, नर्स ने अभी गंदी dressing छुई है। अब वो साफ dressing उठाने वाली है।",
+      "visual": "Wide bedside nurse and fictional patient, separate closed used/clean packaged items, nurse pauses before contact.",
+      "cue": {
+        "kind": "pop",
+        "purpose": "hook",
+        "marker": "visual pause"
+      }
+    },
+    {
+      "title": "How germs travel",
+      "script": "Gloves बाहर से गंदे हो सकते हैं। अगर उसी glove से मरीज की साफ जगह छू ली, तो germs वहां भी पहुंच सकते हैं।",
+      "visual": "Medium three-quarter camera then tighter look at distinct clean and used supplies; avoid actual contact or wound.",
+      "cue": {
+        "kind": "clap",
+        "purpose": "contrast_reveal",
+        "marker": "separate trays revealed"
+      }
+    },
+    {
+      "title": "The safe choice",
+      "script": "तो सही क्रम क्या है? पुराने gloves हटाओ, हाथ साफ करो, फिर जरूरत हो तो नए gloves पहनो।",
+      "visual": "Nurse near clearly visible sink and hand rub station, original gesture; qualitative sequence, not technical doffing or handrub demo.",
+      "cue": {
+        "kind": "tap",
+        "purpose": "hand_rub",
+        "marker": "station enters frame"
+      }
+    },
+    {
+      "title": "When to wash",
+      "script": "WHO का Moment Two याद रखो। साफ या aseptic काम से पहले hand hygiene जरूरी है। हाथों पर गंदगी दिखे तो साबुन और पानी से धोओ।",
+      "visual": "Return view with clean supplies and hand hygiene station visible, patient remains clothed; no invasive action.",
+      "cue": {
+        "kind": "swish",
+        "purpose": "camera_motion",
+        "marker": "return camera cut"
+      }
+    },
+    {
+      "title": "Takeaway",
+      "script": "याद रखो, gloves पहनने से पहले और उतारने के बाद हाथ साफ करो। Gloves hand hygiene की जगह नहीं ले सकते। इसे सेव कर लो।",
+      "visual": "Nurse bedside calm gesture, patient resting, minimal takeaway label. End on room and people, one friendly CTA.",
+      "cue": {
+        "kind": "clap",
+        "purpose": "key_point",
+        "marker": "takeaway reveal"
+      }
+    }
+  ],
+  "transcript": "रुको! वही gloves? इससे infection फैल सकता है। देखो, नर्स ने अभी गंदी dressing छुई है। अब वो साफ dressing उठाने वाली है। Gloves बाहर से गंदे हो सकते हैं। अगर उसी glove से मरीज की साफ जगह छू ली, तो germs वहां भी पहुंच सकते हैं। तो सही क्रम क्या है? पुराने gloves हटाओ, हाथ साफ करो, फिर जरूरत हो तो नए gloves पहनो। WHO का Moment Two याद रखो। साफ या aseptic काम से पहले hand hygiene जरूरी है। हाथों पर गंदगी दिखे तो साबुन और पानी से धोओ। याद रखो, gloves पहनने से पहले और उतारने के बाद हाथ साफ करो। Gloves hand hygiene की जगह नहीं ले सकते। इसे सेव कर लो।",
+  "caption_policy": "Tiny JustMockAI identity, no persistent title bars, only essential short educational labels; speech captions only from actual measured verified ASR, omission warning if uncertain. Cue timestamps measured from real rendered scene/actual audio timing, not fixed arbitrary text offsets.",
+  "target_seconds": [
+    50,
+    60
+  ],
+  "publication_allowed": false
+}
