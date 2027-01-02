@@ -1,0 +1,163 @@
+name: Held actual Kore generation preview
+on:
+  pull_request:
+    paths:
+      - 'social_pipeline/actual_generation_preview.py'
+      - 'social_pipeline/test_actual_generation_preview.py'
+      - 'social_pipeline/actual_generation_gate.py'
+      - 'social_pipeline/actual_generation_admissions.json'
+      - '.github/workflows/actual-generation-preview.yml'
+  issue_comment:
+    types: [created]
+permissions:
+  contents: read
+  issues: read
+jobs:
+  offline:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - run: |
+          sudo apt-get -o Acquire::Retries=3 update -qq
+          sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends python3-pil python3-numpy ffmpeg
+          /usr/bin/python3 -m unittest social_pipeline.test_actual_generation_preview -v
+  eligibility:
+    if: >-
+      github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' &&
+      github.ref == 'refs/heads/main' && github.event_name == 'issue_comment' &&
+      github.event.issue.locked && !github.event.issue.pull_request && github.event.issue.state == 'open' &&
+      github.event.sender.id == 360935507 && github.event.comment.user.id == 360935507 &&
+      github.event.comment.author_association == 'OWNER' && (github.event.issue.number == 800 || github.event.issue.number == 886) &&
+      github.event.comment.body == 'generate-real-preview-2027-01-02-0920'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Stdlib immutable proof and unedited owner event before any dependencies
+        run: /usr/bin/python3 -m social_pipeline.actual_generation_gate ${{ github.event.issue.number == 800 && 'nursing' || 'exams' }}
+  source-model-prep:
+    needs: eligibility
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    concurrency:
+      group: ${{ github.event.issue.number == 800 && 'nursing-actual-preview-prep' || 'exams-actual-preview-prep' }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Bounded verified public local renderer and speech-measure dependencies
+        run: |
+          sudo apt-get -o Acquire::Retries=3 update -qq
+          sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends ffmpeg python3-pil python3-numpy python3-venv fonts-dejavu-core fonts-noto-core libraqm0 libegl1 libgles2 libgl1-mesa-dri
+          /usr/bin/python3 -m venv --system-site-packages "$RUNNER_TEMP/asr-venv"
+          "$RUNNER_TEMP/asr-venv/bin/python" -m pip install --disable-pip-version-check "faster-whisper==1.2.1" "huggingface-hub==0.36.0" "ctranslate2==4.6.0" "tokenizers==0.22.1" "av==15.1.0" "onnxruntime==1.23.2"
+          "$RUNNER_TEMP/asr-venv/bin/python" -m pip check
+      - name: Read-only fresh source, native evidence and actual pinned model verification
+        env:
+          PIPELINE_READ_TOKEN: ${{ github.token }}
+          HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+          HF_HUB_DISABLE_TELEMETRY: '1'
+        run: |
+          "$RUNNER_TEMP/asr-venv/bin/python" -m social_pipeline.actual_generation_preview ${{ github.event.issue.number == 800 && 'nursing' || 'exams' }} "$RUNNER_TEMP/source-model-review" "$RUNNER_TEMP/asr-model" prepare
+      - name: Nursing full normalized key commitment, no provider
+        if: github.event.issue.number == 800
+        env:
+          ACCOUNT_GEMINI_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PIPELINE_READ_TOKEN: ${{ github.token }}
+        run: '/usr/bin/python3 -m social_pipeline.actual_generation_gate nursing bind-key "$RUNNER_TEMP/source-model-review/prepare-receipt.json"'
+      - name: Exams full normalized key commitment, no provider
+        if: github.event.issue.number == 886
+        env:
+          ACCOUNT_GEMINI_KEY: ${{ secrets.EXAMS_GEMINI_API_KEY }}
+          PIPELINE_READ_TOKEN: ${{ github.token }}
+        run: '/usr/bin/python3 -m social_pipeline.actual_generation_gate exams bind-key "$RUNNER_TEMP/source-model-review/prepare-receipt.json"'
+      - name: Retain only small exact prep receipt; no model weights or paid artifact storage
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: source-model-prep-${{ github.run_id }}
+          path: ${{ runner.temp }}/source-model-review/prepare-receipt.json
+          if-no-files-found: error
+          retention-days: 1
+  reserve-once:
+    needs: source-model-prep
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    concurrency:
+      group: ${{ github.event.issue.number == 800 && 'sarkaripe-instagram-publisher' || 'sarkaripe-exams-instagram-publisher' }}
+      queue: max
+      cancel-in-progress: false
+    permissions:
+      contents: write
+      issues: read
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: source-model-prep-${{ github.run_id }}
+          path: ${{ runner.temp }}/prep
+      - name: Exact readback and create-only remote reservation, no dependencies or Gemini key
+        env:
+          PIPELINE_WRITE_TOKEN: ${{ github.token }}
+        run: |
+          /usr/bin/python3 -m social_pipeline.actual_generation_gate ${{ github.event.issue.number == 800 && 'nursing' || 'exams' }} reserve "$RUNNER_TEMP/prep/prepare-receipt.json"
+  actual-review:
+    needs: reserve-once
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    concurrency:
+      group: ${{ github.event.issue.number == 800 && 'sarkaripe-instagram-publisher' || 'sarkaripe-exams-instagram-publisher' }}
+      queue: max
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Bounded verified public local renderer and speech-measure dependencies
+        run: |
+          sudo apt-get -o Acquire::Retries=3 update -qq
+          sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends ffmpeg python3-pil python3-numpy python3-venv fonts-dejavu-core fonts-noto-core libraqm0 libegl1 libgles2 libgl1-mesa-dri
+          /usr/bin/python3 -m venv --system-site-packages "$RUNNER_TEMP/asr-venv"
+          "$RUNNER_TEMP/asr-venv/bin/python" -m pip install --disable-pip-version-check "faster-whisper==1.2.1" "huggingface-hub==0.36.0" "ctranslate2==4.6.0" "tokenizers==0.22.1" "av==15.1.0" "onnxruntime==1.23.2"
+          "$RUNNER_TEMP/asr-venv/bin/python" -m pip check
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: source-model-prep-${{ github.run_id }}
+          path: ${{ runner.temp }}/prep
+      - name: Repeat exact public local model verification on this runner; no provider key
+        env:
+          HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+          HF_HUB_DISABLE_TELEMETRY: '1'
+        run: '"$RUNNER_TEMP/asr-venv/bin/python" -m social_pipeline.actual_asr --prepare-model "$RUNNER_TEMP/asr-model"'
+      - name: Nursing exact guarded single request + native review
+        if: github.event.issue.number == 800
+        env:
+          ACCOUNT_GEMINI_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PIPELINE_READ_TOKEN: ${{ github.token }}
+          HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+          HF_HUB_DISABLE_TELEMETRY: '1'
+        run: '"$RUNNER_TEMP/asr-venv/bin/python" -m social_pipeline.actual_generation_preview nursing "$RUNNER_TEMP/actual-review" "$RUNNER_TEMP/asr-model" actual "$RUNNER_TEMP/prep/prepare-receipt.json"'
+      - name: Exams exact guarded single request + native review
+        if: github.event.issue.number == 886
+        env:
+          ACCOUNT_GEMINI_KEY: ${{ secrets.EXAMS_GEMINI_API_KEY }}
+          PIPELINE_READ_TOKEN: ${{ github.token }}
+          HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+          HF_HUB_DISABLE_TELEMETRY: '1'
+        run: '"$RUNNER_TEMP/asr-venv/bin/python" -m social_pipeline.actual_generation_preview exams "$RUNNER_TEMP/actual-review" "$RUNNER_TEMP/asr-model" actual "$RUNNER_TEMP/prep/prepare-receipt.json"'
+      - name: Keep actual review or held partial result for independent QA, never publish
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: actual-kore-generation-REVIEW-${{ github.run_id }}
+          path: ${{ runner.temp }}/actual-review/
+          retention-days: 1
+          if-no-files-found: ignore

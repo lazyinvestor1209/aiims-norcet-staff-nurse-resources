@@ -23,16 +23,40 @@
       "path": "mocks/rrb-level1-cen09-2025-cbt-mock-01/general-awareness.json",
       "count": 20,
       "sha256": "a11c910c3f0f2937ad4086b70446962ae33da45527646812e320f53396baf6c7"
+    },
+    {
+      "path": "mocks/rrb-level1-cen09-2025-cbt-mock-02/science.json",
+      "count": 25,
+      "sha256": "7752bf64e2bbb42a5aa58846504308774c97e1991f7738d8307e2ac6d1b6bcd6"
+    },
+    {
+      "path": "mocks/rrb-level1-cen09-2025-cbt-mock-02/quant.json",
+      "count": 25,
+      "sha256": "799e9b29d80e0eed5e0691cbf659fa83332611787cf6a66f8aa4cd716dc683b4"
+    },
+    {
+      "path": "mocks/rrb-level1-cen09-2025-cbt-mock-02/reasoning.json",
+      "count": 30,
+      "sha256": "bf5eaed1e3f5efdd2dadf1277decd28bb2a44ad17a93692adf41e3c1c1d420dc"
+    },
+    {
+      "path": "mocks/rrb-level1-cen09-2025-cbt-mock-02/general-awareness.json",
+      "count": 20,
+      "sha256": "4d9f6322f3797d20072246344aa27df16cff1362b01302c6c609634b189e4188"
     }
   ],
   "mockManifests": [
     {
       "path": "mocks/rrb-level1-cen09-2025-cbt-mock-01/manifest.json",
       "sha256": "b9f7689c09bdefe91c97d0bffefbae0e52d46efd42cd3f806c7ebf046b3b592f"
+    },
+    {
+      "path": "mocks/rrb-level1-cen09-2025-cbt-mock-02/manifest.json",
+      "sha256": "f9fb55cadb26bcac0616be1c2aba80a52cbb5368db6a14cd1450fa70b27bbba4"
     }
   ],
   "expectedCounts": {
-    "questions": 100,
-    "mocks": 1
+    "questions": 200,
+    "mocks": 2
   }
 }

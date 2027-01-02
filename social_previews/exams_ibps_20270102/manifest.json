@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "account": "exams",
+  "category": "banking",
+  "identity": "ibps-crp-rrbs-xiv-office-assistants-reserve-list-20261231",
+  "source_id": "exams.ibps.rrbs-xiv.office-assistants.reserve-list.20261231.v1",
+  "official_url": "https://www.ibps.in/index.php/rural-bank-xiv/",
+  "published_date_ist": "2026-12-31",
+  "publication_precision": "date-only official listing; exact hour unknown",
+  "current_reviewed_html_sha256": "4fca55f24f70886276866abba2260127e217724f7d9412ed0f7d88c22155c273",
+  "facts": [
+    "IBPS official Regional Rural Banks XIV page lists a dated 31 Dec 2026 provisional allotment under reserve list for Office Assistants (Multipurpose).",
+    "Same date and exam listing also contains a notification regarding CRP-RRBs-XIV provisional allotment reserve list for Office Assistants.",
+    "This is Regional Rural Banks, not Railway Recruitment Board; provisional allotment is not final joining.",
+    "Official site offers candidate-specific result link; user's own private login and HTTPS/domain check, no personal data fetched.",
+    "No selection count, new applications, deadline, salary, final appointment or individual status is verified."
+  ],
+  "sections": [
+    {
+      "title": "IBPS RRB Office Assistants",
+      "script": "IBPS RRB Office Assistant की reserve list का इंतज़ार था? सुनो! इकतीस दिसंबर को IBPS ने इस भर्ती की provisional allotment under reserve list वाली update जारी की।",
+      "labels": [
+        "IBPS RRBs XIV",
+        "31 Dec 2026",
+        "Office Assistants"
+      ],
+      "visual": "Original bank building and raised notice document, date card; no official logo or imitation."
+    },
+    {
+      "title": "Regional Rural Banks",
+      "script": "ये Regional Rural Banks की भर्ती है, Railway नहीं। नई application की खबर नहीं है, ये उसी cycle की reserve list है।",
+      "labels": [
+        "Regional Rural Banks",
+        "Not Railway RRB"
+      ],
+      "visual": "Original bank façade rotates slowly; a checked notice prop, no invented candidate counts."
+    },
+    {
+      "title": "Check the official source",
+      "script": "इसी cycle में exam दिया था? IBPS की official website खोलो। CRP Regional Rural Banks, फिर XIV में Office Assistants की reserve list वाली link देखो।",
+      "labels": [
+        "ibps.in",
+        "CRP RRBs → XIV",
+        "Office Assistants"
+      ],
+      "visual": "Original touchscreen slab and sequential navigation labels, no replica login screen or credentials."
+    },
+    {
+      "title": "Privacy and status",
+      "script": "Result खुद check करो। Login से पहले secure HTTPS और official domain देख लेना। Password या OTP किसी से share मत करना।",
+      "labels": [
+        "Check privately",
+        "Official secure website"
+      ],
+      "visual": "Original generic lock and phone prop; no personal data or fake login UI."
+    },
+    {
+      "title": "Provisional is not joining",
+      "script": "याद रखना, provisional allotment final joining letter नहीं है। आगे की official instructions पढ़ना। अपने bank exam वाले दोस्त को भेज दो!",
+      "labels": [
+        "Provisional allotment",
+        "Not final joining letter"
+      ],
+      "visual": "Original layered paper and calendar fact marker. No final appointment claim."
+    }
+  ],
+  "transcript": "IBPS RRB Office Assistant की reserve list का इंतज़ार था? सुनो! इकतीस दिसंबर को IBPS ने इस भर्ती की provisional allotment under reserve list वाली update जारी की। ये Regional Rural Banks की भर्ती है, Railway नहीं। नई application की खबर नहीं है, ये उसी cycle की reserve list है। इसी cycle में exam दिया था? IBPS की official website खोलो। CRP Regional Rural Banks, फिर XIV में Office Assistants की reserve list वाली link देखो। Result खुद check करो। Login से पहले secure HTTPS और official domain देख लेना। Password या OTP किसी से share मत करना। याद रखना, provisional allotment final joining letter नहीं है। आगे की official instructions पढ़ना। अपने bank exam वाले दोस्त को भेज दो!",
+  "voice": {
+    "model": "gemini-3.8-flash-lite-tts",
+    "name": "Kore",
+    "language": "en_hi",
+    "delivery": "Natural conversational Indian Hindi, high-energy hook, English exam terms exact, no textbook narration."
+  },
+  "rights": "Original native projected 3D props and original non-musical Foley; no logos, proprietary forms, footage, music or credentials.",
+  "status": "Held candidate, runtime source/date/ledger and actual speech/scene review; no fixed final video.",
+  "source_reviewed": true,
+  "caption": "IBPS CRP RRBs–XIV: Office Assistants (Multipurpose) reserve-list provisional allotment update, dated 31 Dec 2026. Check the official IBPS Regional Rural Banks XIV page https://www.ibps.in/index.php/rural-bank-xiv/ . Verify secure official site before private login. Provisional allotment is not final joining. AI-generated narration. Original 3D educational visuals; independently produced update.",
+  "transcript_sha256": "e422d5e1930f2519ad626be9f61c34965420588e5a7646f842d758ef02a54561",
+  "normalized_content_sha256": "5894aec5e51842601a5b00d6a2c95d5494112d37047677b0e9c05d59d991bace",
+  "scene_plan_sha256": "13fb59a960e69d3f1b8bc067fb0fb8136e0ecb5f0232e4ce39bbf3dfa1f5022a",
+  "caption_sha256": "d138fb350dbaeb2f913057661c4ef67e7fb1a5769671980a6b945ffdfa4733e2"
+}

@@ -1,0 +1,34 @@
+name: Railway substantive review
+on:
+  pull_request:
+    paths:
+      - 'content/railway/mocks/**'
+      - 'deployment/railway/semantic_review.py'
+      - '.github/workflows/railway-substantive-review.yml'
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Rank possible substantive overlaps for editorial review
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          BASE_REF: ${{ github.event.pull_request.base.ref }}
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          git fetch --depth=1 origin "$BASE_SHA"
+          mapfile -t files < <(git diff --name-only --diff-filter=AMR "$BASE_SHA" HEAD -- ':(glob)content/railway/mocks/**/*.json' ':(exclude,glob)content/railway/mocks/**/manifest.json')
+          if [ "${#files[@]}" -eq 0 ]; then echo "No question files changed"; exit 0; fi
+          git fetch --depth=1 origin '+refs/heads/*:refs/remotes/origin/*' '+refs/pull/*/head:refs/remotes/pr/*'
+          python3 deployment/railway/semantic_review.py "${files[@]}" --own-ref "origin/$HEAD_REF" --own-ref "pr/$PR" --own-ref "origin/$BASE_REF" --report "$RUNNER_TEMP/railway-substantive-report.json"
+      - name: Preserve ranked review report
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: railway-substantive-report
+          path: ${{ runner.temp }}/railway-substantive-report.json
+          if-no-files-found: ignore

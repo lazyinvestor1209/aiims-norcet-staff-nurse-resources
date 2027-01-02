@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "paperId": "rrb-level1-cen09-2025-cbt-mock-02",
+  "status": "release-candidate-held",
+  "sourceCommit": "3d5ead22c8aa4e13cf6e908aad86f06c3a8c9bfb",
+  "sourcePR": 1140,
+  "sourceOriginal": true,
+  "reviewedQuestionCount": 100,
+  "reviewedLocales": [
+    "en",
+    "hi"
+  ],
+  "priorExactAudit": {
+    "workflowRun": 53249038235,
+    "gateHead": "19c0eab5c4e928b6985fb8d10b1d64ca78c7bb8b",
+    "refsScanned": 2654,
+    "fileVersionsScanned": 8416,
+    "fileLocationsScanned": 9029,
+    "existingStems": 94677,
+    "candidateLocaleRecords": 200,
+    "unreadableJson": 0,
+    "unresolvedHits": 0,
+    "samePaperArchiveMatches": 1331,
+    "sameRowLocaleMatches": 5
+  },
+  "limitations": [
+    "Exact duplicate audit does not prove substantive uniqueness; expanded ranked overlap review is pending.",
+    "Publication requires current-head full CI, editorial adjudication of flagged overlaps and production verification. This evidence is not publication clearance."
+  ]
+}

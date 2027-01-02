@@ -1,0 +1,21 @@
+name: Cosmetic interaction offline QA
+on:
+  pull_request:
+    paths:
+      - 'social_motion/physical_interaction.py'
+      - 'social_motion/test_physical_interaction.py'
+      - 'social_motion/physical_interaction_smoke.py'
+      - 'social_motion/PHYSICAL_INTERACTION_GUIDE.md'
+      - '.github/workflows/physical-interaction-offline.yml'
+permissions:
+  contents: read
+jobs:
+  numeric-preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s social_motion -p test_physical_interaction.py -v
+      - run: python3 social_motion/physical_interaction_smoke.py

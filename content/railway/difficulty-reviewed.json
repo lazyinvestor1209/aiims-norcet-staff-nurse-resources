@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "rubric": "weighted-five-factor-v1",
-  "sourceCommit": "f33124e8c7cc6ce6b15281f7e867ac16685cbded",
+  "sourceCommit": "3d5ead22c8aa4e13cf6e908aad86f06c3a8c9bfb",
   "reviews": [
     {
       "family": "railway",
@@ -59,6 +59,65 @@
           "Q15 reflection symmetry is a direct geometry distinction; Q21 ticket receipts is a short two-category arithmetic calculation; Q22 tank phases and Q24 inclusion-exclusion require more steps.",
           "R22 tests compatible task-choice constraints rather than an existing syllogism; R28–R30 require toggles, permutations and successive percentages.",
           "90 minutes for 100 items yields 54 seconds per question, moderately demanding even with one overall window. Independently verified 45/45/10 and exact answer balance unchanged."
+        ]
+      }
+    },
+    {
+      "family": "railway",
+      "sourceId": "rrb-level1-cen09-2025-cbt-mock-02",
+      "sourcePath": "content/railway/mocks/rrb-level1-cen09-2025-cbt-mock-02/manifest.json",
+      "sourceDigest": "f9fb55cadb26bcac0616be1c2aba80a52cbb5368db6a14cd1450fa70b27bbba4",
+      "sourceFiles": [
+        {
+          "path": "content/railway/mocks/rrb-level1-cen09-2025-cbt-mock-02/manifest.json",
+          "sha256": "f9fb55cadb26bcac0616be1c2aba80a52cbb5368db6a14cd1450fa70b27bbba4"
+        },
+        {
+          "path": "content/railway/mocks/rrb-level1-cen09-2025-cbt-mock-02/science.json",
+          "sha256": "7752bf64e2bbb42a5aa58846504308774c97e1991f7738d8307e2ac6d1b6bcd6"
+        },
+        {
+          "path": "content/railway/mocks/rrb-level1-cen09-2025-cbt-mock-02/quant.json",
+          "sha256": "799e9b29d80e0eed5e0691cbf659fa83332611787cf6a66f8aa4cd716dc683b4"
+        },
+        {
+          "path": "content/railway/mocks/rrb-level1-cen09-2025-cbt-mock-02/reasoning.json",
+          "sha256": "bf5eaed1e3f5efdd2dadf1277decd28bb2a44ad17a93692adf41e3c1c1d420dc"
+        },
+        {
+          "path": "content/railway/mocks/rrb-level1-cen09-2025-cbt-mock-02/general-awareness.json",
+          "sha256": "4d9f6322f3797d20072246344aa27df16cff1362b01302c6c609634b189e4188"
+        },
+        {
+          "path": "content/railway/profile.json",
+          "sha256": "04c699c08ca0d29895a0d1caaf861b20bc0723753221f7af7ecddbb1bde4db41"
+        }
+      ],
+      "level": "L2",
+      "confidence": "medium",
+      "dimensions": {
+        "conceptualComplexity": 2,
+        "itemDifficulty": 2,
+        "timeDemand": 3,
+        "multiStepReasoning": 2,
+        "distractorComplexity": 2
+      },
+      "weightedScore": 2.2,
+      "evidence": {
+        "items": 100,
+        "itemMix": {
+          "easy": 51,
+          "medium": 42,
+          "difficult": 7
+        },
+        "pattern": "Earlier CEN 09/2025 Level-1 CBT: 100 questions in 90 minutes, +1/-1/3/0; indicative 25/25/30/20.",
+        "reviewNotes": [
+          "Editorial comparison with earlier official CBT profile, not measured candidate performance. Concept breadth is secondary-school level.",
+          "51 easy, 42 medium and 7 difficult; answer choices are balanced 25 per key; one overall 90-minute window.",
+          "Science S23–S25 require circuit-power calculation, complete-reaction limiting reagent accounting and independent assortment; other items largely conceptual or one-step.",
+          "Q11–Q23 include separate rounding and aggregation, interest, profit, concentration, shifts, geometry, meter cost and trigonometry; Q24–Q25 need multiple conditions.",
+          "R14 combines two folds; R16 decodes a regrouping rule; R29–R30 require truth constraints and worst-case pair reasoning. Most remaining reasoning is short.",
+          "GA has direct static recall, source-linked 2026 events and governance/economic distinctions. 54 seconds per item is moderate time demand but many direct items ease the paper."
         ]
       }
     }
