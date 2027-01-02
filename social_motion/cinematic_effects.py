@@ -161,7 +161,8 @@ def _box(bpy,scene,bounds,density):
     volume.inputs["Density"].default_value=density;volume.inputs["Anisotropy"].default_value=.12
     volume.inputs["Color"].default_value=(.68,.76,.88,1)
     nt.links.new(volume.outputs["Volume"],output.inputs["Volume"])
-    return _mesh(bpy,scene,"FX atmosphere volume",verts,faces,mat)
+    fog=_mesh(bpy,scene,"FX atmosphere volume",verts,faces,mat);fog["justmockai_atmosphere"]=VERSION
+    return fog
 
 def _particle_geometry(positions,r):
     verts=[];faces=[]
