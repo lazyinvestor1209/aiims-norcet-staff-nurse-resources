@@ -7,7 +7,8 @@ from PIL import ImageChops
 def fixture(extra=""):
     rows=[]
     for date,title,host,path in c.ROWS:
-        rows.append(f'<a href="https://{host}{path}"><div>{date}</div><div>{title}</div></a>')
+        query="?appid=90b1ad7b90550254cc0f88aecc883b22" if host=="ibpsreg.ibps.in" else ""
+        rows.append(f'<a href="https://{host}{path}{query}"><div>{date}</div><div>{title}</div></a>')
     return ("<html>"+" ".join(rows)+extra+"</html>").encode()
 class CandidateTests(unittest.TestCase):
     def test_exact_manifest_and_current_source(self):
@@ -27,6 +28,9 @@ class CandidateTests(unittest.TestCase):
         with self.assertRaises(c.CandidateError):c.verify_listing(fixture('<a href="https://www.ibps.in/new">31 Dec 2026 Corrigendum Office Assistants</a>'))
         with self.assertRaises(c.CandidateError):c.verify_listing(fixture().replace(b"Reserve List for",b"Final Joining for"))
         with self.assertRaises(c.CandidateError):c.verify_listing(fixture().replace(b"ibpsreg.ibps.in",b"ibpsreg.ibps.in.evil.example"))
+        with self.assertRaises(c.CandidateError):c.verify_listing(fixture().replace(b"ibpsreg.ibps.in",b"ibpsreg.ibps.in:443"))
+        with self.assertRaises(c.CandidateError):c.verify_listing(fixture().replace(b"?appid=",b"?unexpected="))
+        with self.assertRaises(c.CandidateError):c.verify_listing(fixture('<a href="https://www.ibps.in/new">Office Assistants corrigendum</a>'))
     def test_actual_native_frames(self):
         m,frame,r=c.frame_source(720)
         for i in range(5):

@@ -75,6 +75,8 @@ def verify_listing(data):
     for text,href in parser.links:
         if "office assistants" not in text.lower():continue
         match=re.match(r"^(\d{1,2} [A-Za-z]{3} \d{4}) ",text)
+        if not match and re.search(r"reserve list|provisional allotment|corrigendum|correction",text,re.I):
+            raise CandidateError("IBPS_UNDATED_RELEVANT_NOTICE_REVIEW")
         if match:
             try:day=dt.datetime.strptime(match[1],"%d %b %Y").date()
             except ValueError:raise CandidateError("IBPS_SOURCE_DATE_CHANGED") from None
@@ -85,8 +87,13 @@ def verify_listing(data):
         for date,title,host,path in ROWS:
             if text==date+" "+title:
                 u=urlparse(href)
-                if u.hostname!=host or u.path!=path or u.scheme not in ("https","http") or u.username or u.password:
+                try:port=u.port
+                except ValueError:raise CandidateError("IBPS_SOURCE_LINK_CHANGED") from None
+                if u.hostname!=host or u.path!=path or u.scheme not in ("https","http") or u.username or u.password or port is not None or u.fragment:
                     raise CandidateError("IBPS_SOURCE_LINK_CHANGED")
+                if host=="ibpsreg.ibps.in":
+                    if sha256(u.query.encode()).hexdigest()!="55505adfcb8f5f7001fbaeac8760fc915986cf2b5b77ed19cf3b720e1cbe86db":raise CandidateError("IBPS_SOURCE_LINK_CHANGED")
+                elif u.query:raise CandidateError("IBPS_SOURCE_LINK_CHANGED")
                 found.append((date,title,host,path))
     if sorted(found)!=sorted(ROWS):raise CandidateError("IBPS_SOURCE_ROWS_MISSING_OR_CHANGED")
     # Do not return or navigate result login URL (raw listing uses HTTP).
