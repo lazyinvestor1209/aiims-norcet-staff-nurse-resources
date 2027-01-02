@@ -1,5 +1,79 @@
 {
-  "manifest": {
+  "formatVersion": 1,
+  "intakeStatus": "held_incomplete_source_upload",
+  "approved": false,
+  "published": false,
+  "reviewed": false,
+  "origin": {
+    "pullRequest": 1214,
+    "commit": "0c914f2384cfaceea41e7522c76b5e649bd4be18",
+    "path": "content/nursing/drafgt 3",
+    "blobSha": "a153a602088944f75cf7cd2a5cc1a07b0da27e5f"
+  },
+  "intake": {
+    "mockId": "norcet-preliminary-mock-05",
+    "expectedQuestionCount": 100,
+    "recoveredQuestionCount": 80,
+    "missingQuestionCount": 20,
+    "missingQuestionIds": [
+      "norcet-pre-m05-q081",
+      "norcet-pre-m05-q082",
+      "norcet-pre-m05-q083",
+      "norcet-pre-m05-q084",
+      "norcet-pre-m05-q085",
+      "norcet-pre-m05-q086",
+      "norcet-pre-m05-q087",
+      "norcet-pre-m05-q088",
+      "norcet-pre-m05-q089",
+      "norcet-pre-m05-q090",
+      "norcet-pre-m05-q091",
+      "norcet-pre-m05-q092",
+      "norcet-pre-m05-q093",
+      "norcet-pre-m05-q094",
+      "norcet-pre-m05-q095",
+      "norcet-pre-m05-q096",
+      "norcet-pre-m05-q097",
+      "norcet-pre-m05-q098",
+      "norcet-pre-m05-q099",
+      "norcet-pre-m05-q100"
+    ],
+    "sectionCoverage": [
+      {
+        "sectionId": "sec-1-gk-aptitude",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 20
+      },
+      {
+        "sectionId": "sec-2-fon-anat-micro-nutr",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 20
+      },
+      {
+        "sectionId": "sec-3-msn-pharmacology",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 20
+      },
+      {
+        "sectionId": "sec-4-obg-pediatrics",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 20
+      },
+      {
+        "sectionId": "sec-5-chn-psych-mgmt-emerg",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 0
+      }
+    ],
+    "note": "Recovered complete JSON objects only; missing and truncated questions have not been reconstructed. Submitted difficulty and source claims are unverified. Not an active paper or countable published inventory.",
+    "remainingReviewGates": [
+      "Recover complete original source or author independently reviewed replacement questions",
+      "Verify every answer and rationale with authoritative evidence",
+      "Review all normalized and semantic duplicates across repository and concurrent drafts",
+      "Calibrate item-level and six-level whole-mock difficulty",
+      "Validate canonical source schema, official current pattern and current-base CI before release"
+    ]
+  },
+  "submittedManifest": {
     "mockId": "norcet-preliminary-mock-05",
     "mockNumber": 5,
     "examName": "AIIMS NORCET Preliminary (Stage I)",
@@ -2926,19 +3000,6 @@
       ],
       "purpose": "mock",
       "mockId": "norcet-preliminary-mock-05"
-    },
-    {
-      "id": "norcet-pre-m05-q081",
-      "sectionId": "sec-5-chn-psych-mgmt-emerg",
-      "chapterId": "chn-basics",
-      "topicId": "phc-full-form",
-      "objective": "Expand the acronym PHC in Indian public healthcare.",
-      "difficulty": "easy",
-      "text": "In India's rural healthcare system, what does PHC stand for?",
-      "options": [
-        "Private Hygiene Company",
-        "Primary Health Centre",
-        "Public Hospital Corporation",
-        "Pediatric Heart Clinic"
-      ],
-      "a
+    }
+  ]
+}
