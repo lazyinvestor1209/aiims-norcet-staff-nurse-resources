@@ -72,5 +72,14 @@ class Tests(unittest.TestCase):
   self.assertEqual(verified_caption_ass(actual,50)[1],1)
   with self.assertRaises(ValueError):validate_timing(m,actual,50,"wrong_hash")
   with self.assertRaises(ValueError):validate_timing({**m,"timing_reviewed":False},actual,50,"example")
+ def test_hosted_exact_native_track_bounds(self):
+  from .hosted_visual_stage import sample_time,COUNT,FPS,SHOT_SECONDS
+  self.assertEqual((COUNT,FPS,SHOT_SECONDS),(240,24,10))
+  self.assertAlmostEqual(sample_time(0,0),1/24)
+  self.assertAlmostEqual(sample_time(0,239),48/24)
+  self.assertAlmostEqual(sample_time(1,0),49/24)
+  self.assertAlmostEqual(sample_time(4,239),240/24)
+  with self.assertRaises(ValueError):sample_time(5,0)
+  with self.assertRaises(ValueError):sample_time(0,240)
 if __name__=="__main__":unittest.main()
 
