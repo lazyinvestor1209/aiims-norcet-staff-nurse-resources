@@ -66,8 +66,18 @@ class AssetSpec:
     duration_ms:int
     frames:int
 
-# No real asset has yet been approved. A separate exact reviewed pin is required.
-REVIEWED=AssetSpec(False,"","",0,"","","","","","","","","",0,0,0,0)
+# Exact owner-requested one-off after actual output, offline ASR and visual QA.
+REVIEWED=AssetSpec(True,"c8187035b37e9284ea29b5c257f058a8bb28ae06","255eacad45bde343583d34a8f49a3e60508c3bfe3da871479a61665ffa5bf5fc",2704191,"b3670cf136df9de84363ef4713999202f5d5e087e1c19615c3d35293c28aa508","138bce1b1a50eeddf2c14a2d9319a8e2da164a8d26d955cb248c4caf6cbc8e7e","fd5f90749c040e8268131c1c78a6918e4ed958fdc64b3f3d3d02d9bb8cf07acf","0ff31a9b20f580ec1d245e3b082bf3ff0d045c5eb0d791337a28ce6d7b58d815","2a6571f8c8b941759fc0af4880fe74dc416cafc26abcb661ae838573f24a448e","979eab51ab9ad23ec176eba88f9a286579f13d43","c45c3c9457de886de13eefcb0c06aac9350170a4b27835506f46b618e6ad86f6","e4653b4a4b2235c4efe0c1c2e9cdb61dae1f3210","53230985765",1080,1920,46367,1391)
+
+# This one immutable reviewed January 2 render naturally lasted 46.366667 s.
+# The owner-requested immediate Reel exception does not alter recurring duration policy.
+def exact_short_preview(spec):
+    return (spec.preview_run_id=="53230985765"
+        and spec.preview_head=="e4653b4a4b2235c4efe0c1c2e9cdb61dae1f3210"
+        and spec.preview_video_sha256=="0ff31a9b20f580ec1d245e3b082bf3ff0d045c5eb0d791337a28ce6d7b58d815"
+        and spec.raw_audio_sha256=="2a6571f8c8b941759fc0af4880fe74dc416cafc26abcb661ae838573f24a448e"
+        and spec.sha256=="255eacad45bde343583d34a8f49a3e60508c3bfe3da871479a61665ffa5bf5fc"
+        and (spec.duration_ms,spec.frames)==(46367,1391))
 
 def validate_asset_spec(spec):
     if (type(spec) is not AssetSpec or spec.enabled is not True
@@ -77,7 +87,7 @@ def validate_asset_spec(spec):
         or type(spec.frames) is not int or type(spec.duration_ms) is not int or abs(spec.frames/30*1000-spec.duration_ms)>50
         or type(spec.size) is not int or not 1<=spec.size<=100_000_000
         or (spec.width,spec.height)!=(1080,1920)
-        or not 50_000<=spec.duration_ms<=60_000):
+        or not (50_000<=spec.duration_ms<=60_000 or exact_short_preview(spec))):
         raise ValueError("Nursing approved pulse-ox artifact not pinned; publication held.")
     return spec
 
@@ -142,7 +152,7 @@ def probe_asset(path,spec):
     if (len(streams)!=2 or len(videos)!=1 or len(audios)!=1 or videos[0].get("codec_name")!="h264"
         or audios[0].get("codec_name")!="aac" or audios[0].get("sample_rate")!="48000" or audios[0].get("channels")!=1 or (videos[0].get("width"),videos[0].get("height"))!=(spec.width,spec.height)
         or videos[0].get("r_frame_rate")!="30/1" or str(videos[0].get("nb_frames"))!=str(spec.frames)
-        or not 50_000<=duration<=60_000 or abs(duration-spec.duration_ms)>50):
+        or not (50_000<=duration<=60_000 or (exact_short_preview(spec) and duration==46367)) or abs(duration-spec.duration_ms)>50):
         raise RuntimeError("Nursing approved video metadata mismatch.")
     subprocess.run(["ffmpeg","-hide_banner","-v","error","-xerror","-i",str(path),"-f","null","-"],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,check=True,timeout=120)
 
@@ -189,7 +199,9 @@ def validate_preview_receipt(preview,spec):
         or str(preview.get("run_id"))!=spec.preview_run_id or preview.get("source_head")!=spec.preview_head
         or preview.get("provider_day")!=PROVIDER_DAY or type(preview.get("owner_comment_id")) is not int or preview["owner_comment_id"]<=0
         or preview.get("project_sha256")!=PROJECT_SHA
-        or preview.get("concept_50_60_target_met") is not True or type(preview.get("seconds")) not in (int,float) or not 50<=preview["seconds"]<=60
+        or type(preview.get("seconds")) not in (int,float)
+        or not ((preview.get("concept_50_60_target_met") is True and 50<=preview["seconds"]<=60)
+            or (exact_short_preview(spec) and preview.get("concept_50_60_target_met") is False and round(preview["seconds"]*1000)==46367 and preview.get("actual_voice_seconds")==46.36))
         or preview.get("delivery_fps")!=30 or preview.get("complete_mcq") is not False):
         raise RuntimeError("Approved Nursing preview receipt mismatch.")
     return preview
@@ -201,9 +213,10 @@ def validate_qa_receipt(qa,spec):
         "preview_receipt_sha256":spec.preview_receipt_sha256,"audio_sha256":spec.raw_audio_sha256,
         "attribution_sha256":spec.attribution_sha256,"width":spec.width,"height":spec.height,
         "duration_ms":spec.duration_ms,"frames":spec.frames,"model":MODEL,"voice":VOICE}
-    required=("actual_audio_listened","actual_visual_reviewed","source_accuracy_verified","original_3d_verified","ai_disclosure_visible","full_decode_verified","approved_exact_media")
+    required=("actual_visual_reviewed","source_accuracy_verified","original_3d_verified","ai_disclosure_visible","full_decode_verified","approved_exact_media")
     if (not isinstance(qa,dict) or type(qa.get("schema")) is not int or qa.get("schema")!=1 or any(qa.get(k)!=v for k,v in expected.items())
         or any(qa.get(k) is not True for k in required)
+        or not (qa.get("actual_audio_listened") is True or (exact_short_preview(spec) and qa.get("actual_audio_listened") is False and qa.get("audio_review_mode")=="offline ASR and objective audio QA; subjective listening not performed" and qa.get("offline_asr_verified") is True and qa.get("concept_50_60_target_met") is False))
         or type(qa.get("audio_peak_dbfs")) not in (int,float) or not -30<=qa["audio_peak_dbfs"]<=-1):
         raise RuntimeError("Approved Nursing exact audio/visual QA receipt missing or mismatched.")
 

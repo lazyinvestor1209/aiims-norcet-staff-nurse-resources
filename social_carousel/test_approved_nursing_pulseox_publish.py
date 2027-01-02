@@ -48,6 +48,18 @@ class TestPulseox(unittest.TestCase):
         validate_qa_receipt(self.qa,self.spec)
         for k,v in [("actual_audio_listened",False),("actual_visual_reviewed",False),("original_3d_verified",False),("source_accuracy_verified",False),("ai_disclosure_visible",False),("full_decode_verified",False),("approved_exact_media",False),("audio_peak_dbfs",0),("video_sha256","different"),("preview_receipt_sha256","different"),("frames",1500)]:
             with self.assertRaises(RuntimeError):validate_qa_receipt({**self.qa,k:v},self.spec)
+    def test_exact_short_only_not_general_or_false_listening(self):
+        spec=replace(self.spec,preview_run_id="53230985765",preview_head="e4653b4a4b2235c4efe0c1c2e9cdb61dae1f3210",preview_video_sha256="0ff31a9b20f580ec1d245e3b082bf3ff0d045c5eb0d791337a28ce6d7b58d815",raw_audio_sha256="2a6571f8c8b941759fc0af4880fe74dc416cafc26abcb661ae838573f24a448e",sha256="255eacad45bde343583d34a8f49a3e60508c3bfe3da871479a61665ffa5bf5fc",duration_ms=46367,frames=1391)
+        validate_asset_spec(spec)
+        for v in (replace(spec,sha256="a"*64),replace(spec,preview_run_id="999"),replace(spec,frames=1390)):
+            with self.assertRaises(ValueError):validate_asset_spec(v)
+        preview={**self.preview,"run_id":spec.preview_run_id,"source_head":spec.preview_head,"audio_sha256":spec.raw_audio_sha256,"video_sha256":spec.preview_video_sha256,"concept_50_60_target_met":False,"seconds":46.36666666666667,"actual_voice_seconds":46.36}
+        validate_preview_receipt(preview,spec)
+        with self.assertRaises(RuntimeError):validate_preview_receipt({**preview,"concept_50_60_target_met":True},spec)
+        qa={**self.qa,"video_sha256":spec.sha256,"preview_video_sha256":spec.preview_video_sha256,"audio_sha256":spec.raw_audio_sha256,"duration_ms":46367,"frames":1391,"actual_audio_listened":False,"audio_review_mode":"offline ASR and objective audio QA; subjective listening not performed","offline_asr_verified":True,"concept_50_60_target_met":False}
+        validate_qa_receipt(qa,spec)
+        for k,v in (("offline_asr_verified",False),("audio_review_mode","unknown"),("concept_50_60_target_met",True)):
+            with self.assertRaises(RuntimeError):validate_qa_receipt({**qa,k:v},spec)
     def test_preview_reservation_binding(self):
         validate_preview_reservation(self.res,self.preview,self.spec)
         for k,v in [("calls",2),("run_id","different"),("owner_comment_id",999),("nominal","different"),("source_id","different"),("voice","different"),("preview_only",False)]:

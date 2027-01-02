@@ -24,6 +24,9 @@ jobs:
       - name: Smoke import real Nursing publisher at runtime
         run: /usr/bin/python3 -c 'import sys; sys.path.insert(0,"social_carousel"); import publisher, daily_reel_publisher, reel_test_publisher, nursing_brand; assert nursing_brand.ACCOUNT_ID == "17841425951616122"'
       - run: /usr/bin/python3 -m unittest discover -s social_carousel -p 'test_approved_nursing_pulseox_publish.py' -v
+      - name: Verify exact immutable public media and receipt with runtime gate only
+        run: /usr/bin/python3 -c 'import sys; sys.path.insert(0,"social_carousel"); import publisher as p; import approved_nursing_pulseox_publish as a; a.verify_asset(a.request.build_opener(p.NoRedirect()),a.REVIEWED) if a.REVIEWED.enabled else None'
+
   owner-gate:
     if: github.event_name == 'issue_comment' && github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && github.ref == 'refs/heads/main' && github.event.issue.number == 800 && github.event.issue.locked && !github.event.issue.pull_request && github.event.issue.state == 'open' && github.event.sender.id == 360935507 && github.event.comment.user.id == 360935507 && github.event.comment.author_association == 'OWNER' && github.event.comment.body == 'approved-pulseox-hindi-reel-2027-01-02' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true') && (vars.IG_REEL_PUBLISH_ENABLED == '' || vars.IG_REEL_PUBLISH_ENABLED == 'true')
     runs-on: ubuntu-latest

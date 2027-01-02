@@ -1,0 +1,81 @@
+name: Held Jan 2 Exams Narmada concept one-time Kore preview
+run-name: Owner Narmada concept review ${{ github.event.comment.id }}
+on:
+  issue_comment:
+    types: [created]
+  pull_request:
+    paths:
+      - 'social_previews/exams_20270102_oneoff/**'
+      - 'social_previews/morning_20270102/exams/**'
+      - 'social_previews/morning_20270102/preview.py'
+      - 'social_voice/narration.py'
+      - '.github/workflows/oneoff-exams-narmada-preview.yml'
+permissions:
+  contents: read
+jobs:
+  offline:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Install reviewed local preview dependencies
+        run: |
+          sudo apt-get -o Acquire::Retries=3 update -qq
+          sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends ffmpeg python3-pil fonts-dejavu-core fonts-noto-core libraqm0
+      - name: Exact owner and reservation guards, actual voice import smoke
+        run: /usr/bin/python3 -m unittest social_previews.exams_20270102_oneoff.test_preview -v
+      - name: Full synthetic-only source-specific decode
+        run: /usr/bin/python3 -m social_previews.exams_20270102_oneoff.preview synthetic
+  owner-gate:
+    if: github.event_name == 'issue_comment' && github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && github.ref == 'refs/heads/main' && github.event.issue.number == 886 && github.event.issue.locked && !github.event.issue.pull_request && github.event.issue.state == 'open' && github.event.sender.id == 360935507 && github.event.comment.user.id == 360935507 && github.event.comment.author_association == 'OWNER' && github.event.comment.body == 'preview-exams-narmada-2027-01-02 free-tts1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    permissions:
+      contents: read
+      issues: read
+    outputs:
+      authorized: ${{ steps.gate.outputs.authorized }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - id: gate
+        env:
+          EXAMS_PREVIEW_READ_TOKEN: ${{ github.token }}
+        run: /usr/bin/python3 -m social_previews.exams_20270102_oneoff.preview gate
+  preview:
+    needs: owner-gate
+    if: needs.owner-gate.result == 'success' && needs.owner-gate.outputs.authorized == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    concurrency:
+      group: sarkaripe-exams-instagram-publisher
+      cancel-in-progress: false
+      queue: max
+    permissions:
+      contents: write
+      issues: read
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: true
+      - name: Install reviewed local preview dependencies
+        run: |
+          sudo apt-get -o Acquire::Retries=3 update -qq
+          sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends ffmpeg python3-pil fonts-dejavu-core fonts-noto-core libraqm0
+      - name: One owner-authorized attempt with existing Exams free project
+        env:
+          EXAMS_PREVIEW_READ_TOKEN: ${{ github.token }}
+          EXAMS_PREVIEW_KEY: ${{ secrets.EXAMS_GEMINI_API_KEY }}
+        run: /usr/bin/python3 -m social_previews.exams_20270102_oneoff.preview render
+      - name: Retain source-specific preview only; no Instagram upload
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: exams-narmada-kore-REVIEW-${{ github.run_id }}
+          path: exams-narmada-review-artifact/
+          if-no-files-found: ignore
+          retention-days: 1

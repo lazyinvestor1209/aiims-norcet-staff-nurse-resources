@@ -1,0 +1,41 @@
+{
+  "lesson_id": "narmada-rift-concept-20270102",
+  "source_id": "exams.geo.narmada-rift-westflow-concept-20270102-v1",
+  "sources": [
+    "https://cwc.gov.in/sites/default/files/volume-3.pdf#page=118",
+    "https://cdn.s3waas.gov.in/s31068c6e4c8051cfd4e9ea8072e3189e2/uploads/2023/05/2023051265.pdf#page=78",
+    "https://cwc.gov.in/sites/default/files/flood-appraisal-report-nbo-2024.pdf#page=17",
+    "https://cwc.gov.in/sites/default/files/admin/lower-narmada-amp-tapi-subzone-3b.pdf#page=16"
+  ],
+  "transcript": "नर्मदा पश्चिम की ओर क्यों बहती है? ये मध्य प्रदेश के अमरकंटक से निकलती है। उत्तर में विंध्य और दक्षिण में सतपुड़ा हैं। इनके बीच धरती की परतों में टूट-फूट से बनी लंबी नीची घाटी है, इसे रिफ्ट वैली कहते हैं। यहाँ से नर्मदा पश्चिम की ओर बहकर गुजरात में खंभात की खाड़ी से अरब सागर में मिलती है। नदी का जहाँ समुद्र से मिलना होता है और समुद्र का पानी ज्वार के साथ नदी में आता है, उस मुहाने को एस्टुअरी कहते हैं। याद रखो, नर्मदा और ताप्ती दोनों पश्चिम की ओर बहती हैं। ऐसे सवाल याद रखने के लिए इसे सेव कर लो।",
+  "sections": [
+    {
+      "title": "Origin",
+      "words": 15,
+      "script": "नर्मदा पश्चिम की ओर क्यों बहती है? ये मध्य प्रदेश के अमरकंटक से निकलती है।"
+    },
+    {
+      "title": "Rift valley",
+      "words": 26,
+      "script": "उत्तर में विंध्य और दक्षिण में सतपुड़ा हैं। इनके बीच धरती की परतों में टूट-फूट से बनी लंबी नीची घाटी है, इसे रिफ्ट वैली कहते हैं।"
+    },
+    {
+      "title": "Westward flow",
+      "words": 18,
+      "script": "यहाँ से नर्मदा पश्चिम की ओर बहकर गुजरात में खंभात की खाड़ी से अरब सागर में मिलती है।"
+    },
+    {
+      "title": "Estuary",
+      "words": 25,
+      "script": "नदी का जहाँ समुद्र से मिलना होता है और समुद्र का पानी ज्वार के साथ नदी में आता है, उस मुहाने को एस्टुअरी कहते हैं।"
+    },
+    {
+      "title": "Exam tip",
+      "words": 21,
+      "script": "याद रखो, नर्मदा और ताप्ती दोनों पश्चिम की ओर बहती हैं। ऐसे सवाल याद रखने के लिए इसे सेव कर लो।"
+    }
+  ],
+  "visual_rights": "Original procedural illustration; no geospatial terrain geometry or boundary claim; labelled schematic. No competitor assets or copied audio.",
+  "timing": "Original source-specific concept with fresh spoken question-hook, no quiz countdown or scored question. Actual voice and scene cue sync require independent review.",
+  "transcript_sha256": "e7bd4b6434131b0b26df97d508b730428d055fa649d244f3e9f3f04fa73835ac"
+}
