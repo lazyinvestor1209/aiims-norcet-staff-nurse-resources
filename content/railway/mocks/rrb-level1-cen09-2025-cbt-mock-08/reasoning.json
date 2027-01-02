@@ -769,22 +769,22 @@
     "section": "reasoning",
     "chapterId": "reasoning-directions",
     "topicId": "directions",
-    "objective": "Determine final orientation from nested clock-direction turn description",
+    "objective": "Infer checkpoint location from perpendicular bisector and directional constraint",
     "difficulty": "medium",
-    "text": "A sign has an arrow pointing northeast. It is rotated clockwise through an angle equal to the smaller angle between clock hands at 3:00. The sign is then rotated anticlockwise through half that angle. Which way does the arrow point?",
+    "text": "Two posts P and Q lie on an east-west straight path, P west of Q. A third post R is due north of the midpoint of P and Q. Which is necessarily true?",
     "options": [
-      "Southeast",
-      "North",
-      "South",
-      "East"
+      "R is closer to P than Q.",
+      "R lies west of P.",
+      "R lies on the same east-west path.",
+      "R is equally far from P and Q."
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. Southeast ignores the second turn.\n\nB. Incorrect. North uses a net anticlockwise turn.\n\nC. Incorrect. South would require 135° clockwise.\n\nD. Correct. The clock angle is 90°; net turn is 45° clockwise from northeast to east.",
+    "rationale": "A. Incorrect. The equal right triangles rule out a shorter distance to P.\n\nB. Incorrect. R is north of the midpoint between P and Q.\n\nC. Incorrect. R is north of, not on, the path.\n\nD. Correct. The two right triangles from the midpoint have equal horizontal legs and the same vertical leg; distances are equal.",
     "optionRationales": [
-      "Southeast ignores the second turn.",
-      "North uses a net anticlockwise turn.",
-      "South would require 135° clockwise.",
-      "The clock angle is 90°; net turn is 45° clockwise from northeast to east."
+      "The equal right triangles rule out a shorter distance to P.",
+      "R is north of the midpoint between P and Q.",
+      "R is north of, not on, the path.",
+      "The two right triangles from the midpoint have equal horizontal legs and the same vertical leg; distances are equal."
     ],
     "reviewed": false,
     "source": {
@@ -798,20 +798,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "एक संकेतक का तीर उत्तर-पूर्व की ओर है। संकेतक को 3:00 बजे घड़ी की सुइयों के छोटे कोण के बराबर दक्षिणावर्त घुमाया जाता है। फिर उसका आधा कोण वामावर्त घुमाया जाता है। तीर अब किस दिशा में है?",
+        "text": "दो खंभे P और Q पूर्व-पश्चिम की सीधी राह पर हैं, P, Q के पश्चिम में है। तीसरा खंभा R, P और Q के मध्यबिंदु के ठीक उत्तर में है। कौन-सा कथन अनिवार्य रूप से सही है?",
         "options": [
-          "दक्षिण-पूर्व",
-          "उत्तर",
-          "दक्षिण",
-          "पूर्व"
+          "R, Q से अधिक P के पास है।",
+          "R, P के पश्चिम में है।",
+          "R उसी पूर्व-पश्चिम की राह पर है।",
+          "R, P और Q से समान दूरी पर है।"
         ],
         "optionRationales": [
-          "दक्षिण-पूर्व में दूसरा घुमाव नहीं गिना गया।",
-          "उत्तर के लिए कुल घुमाव वामावर्त माना गया है।",
-          "दक्षिण के लिए 135° दक्षिणावर्त घुमाव चाहिए।",
-          "घड़ी का कोण 90° है; कुल घुमाव 45° दक्षिणावर्त है, अतः उत्तर-पूर्व से पूर्व।"
+          "समान समकोण त्रिभुजों के कारण P की दूरी छोटी नहीं हो सकती।",
+          "R, P और Q के मध्यबिंदु के उत्तर में है।",
+          "R राह पर नहीं, उसके उत्तर में है।",
+          "मध्यबिंदु से बने दोनों समकोण त्रिभुजों की क्षैतिज भुजाएँ बराबर और ऊर्ध्वाधर भुजा समान है; दूरियाँ बराबर हैं।"
         ],
-        "rationale": "A. गलत। दक्षिण-पूर्व में दूसरा घुमाव नहीं गिना गया।\n\nB. गलत। उत्तर के लिए कुल घुमाव वामावर्त माना गया है।\n\nC. गलत। दक्षिण के लिए 135° दक्षिणावर्त घुमाव चाहिए।\n\nD. सही। घड़ी का कोण 90° है; कुल घुमाव 45° दक्षिणावर्त है, अतः उत्तर-पूर्व से पूर्व।"
+        "rationale": "A. गलत। समान समकोण त्रिभुजों के कारण P की दूरी छोटी नहीं हो सकती।\n\nB. गलत। R, P और Q के मध्यबिंदु के उत्तर में है।\n\nC. गलत। R राह पर नहीं, उसके उत्तर में है।\n\nD. सही। मध्यबिंदु से बने दोनों समकोण त्रिभुजों की क्षैतिज भुजाएँ बराबर और ऊर्ध्वाधर भुजा समान है; दूरियाँ बराबर हैं।"
       }
     }
   },

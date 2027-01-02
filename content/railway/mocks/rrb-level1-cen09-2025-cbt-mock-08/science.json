@@ -820,27 +820,27 @@
     "section": "science",
     "chapterId": "biology",
     "topicId": "biology-plants",
-    "objective": "Predict pore response when guard cells take up water",
-    "difficulty": "easy",
-    "text": "Under suitable light and water conditions, a leaf's paired guard cells gain water and become turgid. What happens to the stomatal opening?",
+    "objective": "Interpret purpose of recording chlorophyll-bearing areas before starch assay",
+    "difficulty": "medium",
+    "text": "In a variegated-leaf photosynthesis experiment, a student marks the green and pale regions before removing the leaf's pigments. Why is that record important?",
     "options": [
-      "It opens wider.",
-      "It closes.",
-      "It becomes a root hair.",
-      "It loses its cell walls."
+      "It allows the later starch-test colour to be compared with the original chlorophyll distribution.",
+      "It adds extra starch to the green regions.",
+      "It prevents oxygen from entering the leaf.",
+      "It changes the chlorophyll into iodine."
     ],
     "answer": 0,
-    "rationale": "A. Correct. Guard cells change shape on gaining water, widening the pore.\n\nB. Incorrect. Loss of water and shrinking tend to close the pore.\n\nC. Incorrect. A stoma is not converted into a root hair.\n\nD. Incorrect. Guard-cell walls remain intact.",
+    "rationale": "A. Correct. The initial tracing lets the investigator compare where starch appears with where chlorophyll was present before decolourisation.\n\nB. Incorrect. Marking does not provide starch.\n\nC. Incorrect. Recording regions does not block oxygen.\n\nD. Incorrect. Chlorophyll is not transformed into iodine.",
     "optionRationales": [
-      "Guard cells change shape on gaining water, widening the pore.",
-      "Loss of water and shrinking tend to close the pore.",
-      "A stoma is not converted into a root hair.",
-      "Guard-cell walls remain intact."
+      "The initial tracing lets the investigator compare where starch appears with where chlorophyll was present before decolourisation.",
+      "Marking does not provide starch.",
+      "Recording regions does not block oxygen.",
+      "Chlorophyll is not transformed into iodine."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Class X Life Processes, guard cells and stomatal opening: https://ncert.nic.in/textbook/pdf/jesc105.pdf#page=5. Independent editorial and duplicate review pending."
+      "reference": "Original concept application; NCERT Class X Life Processes, Activity 5.1 and Fig. 5.2, https://ncert.nic.in/textbook/pdf/jesc105.pdf#page=4."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -849,20 +849,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "उचित प्रकाश और जल की परिस्थितियों में पत्ती की रक्षक कोशिकाओं का युग्म पानी लेकर स्फीत हो जाता है। रंध्र के छिद्र में क्या परिवर्तन होता है?",
+        "text": "चित्तीदार पत्ती के प्रकाश संश्लेषण प्रयोग में विद्यार्थी पत्ती के वर्णक हटाने से पहले हरे और फीके भागों का चिह्नांकन करता है। यह अभिलेख क्यों महत्वपूर्ण है?",
         "options": [
-          "वह अधिक खुल जाता है।",
-          "वह बंद हो जाता है।",
-          "वह मूल रोम बन जाता है।",
-          "उसकी कोशिका भित्तियाँ नष्ट हो जाती हैं।"
+          "इससे बाद के स्टार्च परीक्षण का रंग मूल क्लोरोफिल वितरण से तुलना किया जा सकता है।",
+          "इससे हरे भागों में अतिरिक्त स्टार्च जुड़ता है।",
+          "इससे ऑक्सीजन पत्ती में प्रवेश नहीं करती।",
+          "इससे क्लोरोफिल आयोडीन में बदल जाता है।"
         ],
         "optionRationales": [
-          "पानी लेने पर रक्षक कोशिकाओं का आकार बदलता है और छिद्र चौड़ा होता है।",
-          "पानी खोने और सिकुड़ने से छिद्र बंद होता है।",
-          "रंध्र मूल रोम में नहीं बदलता।",
-          "रक्षक कोशिकाओं की भित्तियाँ बनी रहती हैं।"
+          "पहले का चिह्नांकन रंग हटाने से पहले क्लोरोफिल कहाँ था और बाद में स्टार्च कहाँ मिला, इसकी तुलना संभव बनाता है।",
+          "चिह्नांकन से स्टार्च नहीं मिलता।",
+          "भागों का अभिलेखन ऑक्सीजन को नहीं रोकता।",
+          "क्लोरोफिल आयोडीन में नहीं बदलता।"
         ],
-        "rationale": "A. सही। पानी लेने पर रक्षक कोशिकाओं का आकार बदलता है और छिद्र चौड़ा होता है।\n\nB. गलत। पानी खोने और सिकुड़ने से छिद्र बंद होता है।\n\nC. गलत। रंध्र मूल रोम में नहीं बदलता।\n\nD. गलत। रक्षक कोशिकाओं की भित्तियाँ बनी रहती हैं।"
+        "rationale": "A. सही। पहले का चिह्नांकन रंग हटाने से पहले क्लोरोफिल कहाँ था और बाद में स्टार्च कहाँ मिला, इसकी तुलना संभव बनाता है।\n\nB. गलत। चिह्नांकन से स्टार्च नहीं मिलता।\n\nC. गलत। भागों का अभिलेखन ऑक्सीजन को नहीं रोकता।\n\nD. गलत। क्लोरोफिल आयोडीन में नहीं बदलता।"
       }
     }
   },
@@ -871,27 +871,27 @@
     "section": "science",
     "chapterId": "biology",
     "topicId": "biology-plants",
-    "objective": "Distinguish relative importance of root pressure during reduced transpiration",
+    "objective": "Explain active ion uptake as precursor to water influx into roots",
     "difficulty": "medium",
-    "text": "In a well-watered plant at night, leaf evaporation is much reduced. Which mechanism becomes relatively more important for pushing water upward from the roots?",
+    "text": "Root cells of a plant actively take up dissolved mineral ions from the soil. Which immediate change helps water enter the root from the soil?",
     "options": [
-      "Pollen germination",
-      "Gravity pulling water upward",
-      "Root pressure",
-      "Starch breakdown in the leaf"
+      "The roots stop containing dissolved substances.",
+      "Water molecules become mineral ions.",
+      "A difference in dissolved-ion concentration develops between root and soil.",
+      "The soil transforms into starch."
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. Pollen germination concerns reproduction.\n\nB. Incorrect. Gravity acts downward, not upward.\n\nC. Correct. With lower transpiration, pressure generated at roots contributes more to upward transport.\n\nD. Incorrect. Starch breakdown is not the mechanism pushing water up xylem.",
+    "rationale": "A. Incorrect. Ions are being accumulated, not eliminated.\n\nB. Incorrect. Water is not converted into mineral ions.\n\nC. Correct. Ion uptake changes the solute concentration and promotes water movement into the root.\n\nD. Incorrect. Starch formation does not explain water entry.",
     "optionRationales": [
-      "Pollen germination concerns reproduction.",
-      "Gravity acts downward, not upward.",
-      "With lower transpiration, pressure generated at roots contributes more to upward transport.",
-      "Starch breakdown is not the mechanism pushing water up xylem."
+      "Ions are being accumulated, not eliminated.",
+      "Water is not converted into mineral ions.",
+      "Ion uptake changes the solute concentration and promotes water movement into the root.",
+      "Starch formation does not explain water entry."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Class X Life Processes, transport of water at night: https://ncert.nic.in/textbook/pdf/jesc105.pdf#page=17. Independent editorial and duplicate review pending."
+      "reference": "Original concept application; NCERT Class X Life Processes, transport of water, pp.94–95, https://ncert.nic.in/textbook/pdf/jesc105.pdf#page=16 and https://ncert.nic.in/textbook/pdf/jesc105.pdf#page=17."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -900,20 +900,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "पर्याप्त जल वाले पौधे में रात के समय पत्तियों से वाष्पीकरण बहुत कम हो जाता है। जड़ों से जल ऊपर धकेलने में तुलनात्मक रूप से कौन-सा तंत्र अधिक महत्वपूर्ण हो जाता है?",
+        "text": "पौधे की जड़ कोशिकाएँ मिट्टी से घुले खनिज आयन सक्रिय रूप से ग्रहण करती हैं। किस तत्काल परिवर्तन से मिट्टी से जल जड़ में आने में सहायता मिलती है?",
         "options": [
-          "पराग का अंकुरण",
-          "गुरुत्व द्वारा जल को ऊपर खींचना",
-          "मूल दाब",
-          "पत्ती में स्टार्च का टूटना"
+          "जड़ों में घुले पदार्थ समाप्त हो जाते हैं।",
+          "जल के अणु खनिज आयन बन जाते हैं।",
+          "जड़ और मिट्टी के बीच घुले आयनों की सांद्रता का अंतर बनता है।",
+          "मिट्टी स्टार्च में बदल जाती है।"
         ],
         "optionRationales": [
-          "पराग अंकुरण प्रजनन से संबंधित है।",
-          "गुरुत्व नीचे की ओर लगता है, ऊपर नहीं।",
-          "वाष्पोत्सर्जन घटने पर जड़ों में उत्पन्न दाब जल के ऊपर परिवहन में अधिक योगदान देता है।",
-          "स्टार्च का टूटना जाइलम में जल ऊपर धकेलने का तंत्र नहीं है।"
+          "आयन जमा होते हैं, समाप्त नहीं।",
+          "जल खनिज आयनों में नहीं बदलता।",
+          "आयन ग्रहण से विलेय की सांद्रता बदलती है और जल के जड़ में आने में सहायता मिलती है।",
+          "स्टार्च बनना जल के प्रवेश को नहीं समझाता।"
         ],
-        "rationale": "A. गलत। पराग अंकुरण प्रजनन से संबंधित है।\n\nB. गलत। गुरुत्व नीचे की ओर लगता है, ऊपर नहीं।\n\nC. सही। वाष्पोत्सर्जन घटने पर जड़ों में उत्पन्न दाब जल के ऊपर परिवहन में अधिक योगदान देता है।\n\nD. गलत। स्टार्च का टूटना जाइलम में जल ऊपर धकेलने का तंत्र नहीं है।"
+        "rationale": "A. गलत। आयन जमा होते हैं, समाप्त नहीं।\n\nB. गलत। जल खनिज आयनों में नहीं बदलता।\n\nC. सही। आयन ग्रहण से विलेय की सांद्रता बदलती है और जल के जड़ में आने में सहायता मिलती है।\n\nD. गलत। स्टार्च बनना जल के प्रवेश को नहीं समझाता।"
       }
     }
   },
@@ -1228,27 +1228,27 @@
     "section": "science",
     "chapterId": "biology",
     "topicId": "biology-environment",
-    "objective": "Compare energy available to same predator through short and long food-chain paths",
+    "objective": "Recognise variable trophic role of omnivore across food web paths",
     "difficulty": "medium",
-    "text": "Consider two simplified paths with equal producer energy: grass→rabbit→fox, and grass→grasshopper→frog→fox. If about 10% of usable energy moves to each next trophic level, which statement about energy available to foxes is correct?",
+    "text": "In a field food web, a bird eats both grain directly and insects that feed only on grain. Which statement correctly describes the bird's trophic role?",
     "options": [
-      "The rabbit path provides about ten times as much energy.",
-      "The frog path provides about ten times as much energy.",
-      "Both paths provide equal energy.",
-      "The frog path provides one hundred times as much energy."
+      "It is a primary consumer on the grain path and a secondary consumer on the insect path.",
+      "It is a producer on both paths.",
+      "It is a decomposer on the insect path.",
+      "It is a tertiary consumer on both paths."
     ],
     "answer": 0,
-    "rationale": "A. Correct. Two transfers leave 0.01 of producer energy, three leave 0.001; ratio is 10:1.\n\nB. Incorrect. The longer path loses more energy.\n\nC. Incorrect. Equal starting energy does not cancel the extra transfer.\n\nD. Incorrect. The longer path provides less, not more, energy.",
+    "rationale": "A. Correct. Eating plants directly makes it primary; eating a herbivorous insect makes it secondary in that path.\n\nB. Incorrect. The bird does not make its food by photosynthesis.\n\nC. Incorrect. Eating living insects is predation, not decomposition.\n\nD. Incorrect. Neither path involves three consumer stages before the bird.",
     "optionRationales": [
-      "Two transfers leave 0.01 of producer energy, three leave 0.001; ratio is 10:1.",
-      "The longer path loses more energy.",
-      "Equal starting energy does not cancel the extra transfer.",
-      "The longer path provides less, not more, energy."
+      "Eating plants directly makes it primary; eating a herbivorous insect makes it secondary in that path.",
+      "The bird does not make its food by photosynthesis.",
+      "Eating living insects is predation, not decomposition.",
+      "Neither path involves three consumer stages before the bird."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Class X Our Environment, energy transfer across trophic levels: https://www.ncert.nic.in/textbook/pdf/jesc113.pdf#page=3. Independent editorial and duplicate review pending."
+      "reference": "Original concept application; NCERT Class X Our Environment, food chains and food webs, https://ncert.nic.in/textbook/pdf/jesc113.pdf#page=3."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -1257,20 +1257,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "समान उत्पादक ऊर्जा वाले दो सरल मार्ग मानें: घास→खरगोश→लोमड़ी और घास→टिड्डा→मेंढक→लोमड़ी। यदि लगभग 10% उपयोगी ऊर्जा हर अगले पोषण स्तर तक जाती है, तो लोमड़ी को उपलब्ध ऊर्जा के बारे में कौन-सा कथन सही है?",
+        "text": "खेत के खाद्य जाल में एक पक्षी सीधे अनाज भी खाता है और ऐसे कीट भी खाता है जो केवल अनाज खाते हैं। पक्षी के पोषण स्तर के बारे में कौन-सा कथन सही है?",
         "options": [
-          "खरगोश वाले मार्ग से लगभग दस गुनी ऊर्जा मिलती है।",
-          "मेंढक वाले मार्ग से लगभग दस गुनी ऊर्जा मिलती है।",
-          "दोनों से समान ऊर्जा मिलती है।",
-          "मेंढक वाले मार्ग से लगभग सौ गुनी ऊर्जा मिलती है।"
+          "अनाज मार्ग पर प्राथमिक और कीट मार्ग पर द्वितीयक उपभोक्ता है।",
+          "दोनों मार्गों पर उत्पादक है।",
+          "कीट मार्ग पर अपघटक है।",
+          "दोनों मार्गों पर तृतीयक उपभोक्ता है।"
         ],
         "optionRationales": [
-          "दो स्थानांतरणों से उत्पादक ऊर्जा का 0.01 भाग और तीन से 0.001 भाग मिलता है; अनुपात 10:1 है।",
-          "लंबे मार्ग में अधिक ऊर्जा घटती है।",
-          "समान आरंभिक ऊर्जा अतिरिक्त स्थानांतरण का प्रभाव समाप्त नहीं करती।",
-          "लंबे मार्ग में ऊर्जा कम मिलती है, अधिक नहीं।"
+          "पौधे को सीधे खाने पर प्राथमिक और शाकाहारी कीट को खाने पर उस मार्ग का द्वितीयक उपभोक्ता होता है।",
+          "पक्षी प्रकाश संश्लेषण से भोजन नहीं बनाता।",
+          "जीवित कीट खाना परभक्षण है, अपघटन नहीं।",
+          "किसी मार्ग में पक्षी से पहले तीन उपभोक्ता चरण नहीं हैं।"
         ],
-        "rationale": "A. सही। दो स्थानांतरणों से उत्पादक ऊर्जा का 0.01 भाग और तीन से 0.001 भाग मिलता है; अनुपात 10:1 है।\n\nB. गलत। लंबे मार्ग में अधिक ऊर्जा घटती है।\n\nC. गलत। समान आरंभिक ऊर्जा अतिरिक्त स्थानांतरण का प्रभाव समाप्त नहीं करती।\n\nD. गलत। लंबे मार्ग में ऊर्जा कम मिलती है, अधिक नहीं।"
+        "rationale": "A. सही। पौधे को सीधे खाने पर प्राथमिक और शाकाहारी कीट को खाने पर उस मार्ग का द्वितीयक उपभोक्ता होता है।\n\nB. गलत। पक्षी प्रकाश संश्लेषण से भोजन नहीं बनाता।\n\nC. गलत। जीवित कीट खाना परभक्षण है, अपघटन नहीं।\n\nD. गलत। किसी मार्ग में पक्षी से पहले तीन उपभोक्ता चरण नहीं हैं।"
       }
     }
   }
