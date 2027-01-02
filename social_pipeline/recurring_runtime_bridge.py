@@ -86,7 +86,8 @@ def send_with_existing_meta(plan,api,user,actual_username,expected_username,stat
     # Reuse lower Meta/account/quota helper, only after actual admitted
     # durable publishing intent and exact journal claim. Not activated.
     need(LIVE_RUNTIME is True,"LIVE_META_NOT_ADMITTED")
-    from social_pipeline.oneoff_generated_publish import verify_account_and_quota
+    from social_pipeline.oneoff_generated_publish import verify_account_and_quota,ACCOUNTS
+    need(plan.get("account") in ACCOUNTS and user==ACCOUNTS[plan["account"]][1] and expected_username==ACCOUNTS[plan["account"]][2],"META_ACCOUNT_ROUTE")
     entry=state.data["slots"].get(plan["ledger_key"],{})
     need(user==plan["expected_account_id"] and entry.get("status")=="publishing" and entry.get("creation_id")==creation_id
       and entry.get("content_id")==plan["content_id"] and entry.get("video_sha256")==plan["video_sha256"] and remote_claim.get("stage")=="publish_send"
