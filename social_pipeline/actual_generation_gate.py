@@ -2,7 +2,7 @@
 from pathlib import Path
 from datetime import datetime,timedelta,date,time,timezone
 from zoneinfo import ZoneInfo
-import hashlib,json,os,re,subprocess,sys,base64
+import hashlib,hmac,json,os,re,subprocess,sys,base64
 from urllib import request
 ROOT=Path(__file__).resolve().parents[1]
 OWNER="360935507";REPO="lazyinvestor1209/aiims-norcet-staff-nurse-resources"
@@ -86,6 +86,15 @@ def ledger_tip(account,token):
     return sha
 def reservation_ref(account):
     return f"refs/heads/preview-voice-reservations/2027-01-02-0920/{account}"
+def normalize_key(value):
+    require(isinstance(value,str),"VOICE_KEY_UNAVAILABLE")
+    key=value.strip()
+    require(bool(key) and not any(ord(x)<32 or ord(x)==127 for x in key),"VOICE_KEY_UNAVAILABLE")
+    return key
+def bind_key(account,raw,admission,env,event):
+    key=normalize_key(raw);full=hashlib.sha256(key.encode()).hexdigest()
+    require(hmac.compare_digest(hashlib.sha256(key[-4:].encode()).hexdigest(),admission["mapping_hint_sha256"]),"CONFIRMED_FREE_PROJECT_HINT_MISMATCH")
+    return key,full,key_commitment(account,admission,full,env,event)
 def key_commitment(account,admission,full_key_sha256,env,event):
     require(re.fullmatch("[a-f0-9]{64}",full_key_sha256 or "") is not None,"FULL_KEY_DIGEST_INVALID")
     return digest_obj(["runtime-key-binding-v1",account,admission["project_sha256"],env["GITHUB_RUN_ID"],event["comment"]["id"],full_key_sha256])
@@ -107,6 +116,14 @@ def validate_prep(account,admission,prep,env,event,now,*,require_binding=True):
        and re.fullmatch("[a-f0-9]{64}",prep.get("fresh_visual_preflight_sha256","")) is not None
        and re.fullmatch("[a-f0-9]{40}",prep.get("ledger_commit","")) is not None,"PREPARATION_RECEIPT_MISMATCH")
     if require_binding:require(prep.get("key_mapping_verified") is True and re.fullmatch("[a-f0-9]{64}",prep.get("key_binding_sha256","")) is not None,"RUNTIME_FULL_KEY_BINDING_REQUIRED")
+def bind_prepared_receipt(account,env,event,path,token,raw,now):
+    admission=authorize(account,env,event,now);live_owner(token,event)
+    prep=json.loads(path.read_text());validate_prep(account,admission,prep,env,event,now,require_binding=False)
+    require(ledger_tip(account,token)==prep["ledger_commit"],"ACCOUNT_LEDGER_DRIFT")
+    _,_,binding=bind_key(account,raw,admission,env,event)
+    prep["key_binding_sha256"]=binding;prep["key_mapping_verified"]=True
+    validate_prep(account,admission,prep,env,event,now)
+    path.write_text(json.dumps(prep,sort_keys=True,ensure_ascii=False)+"\n")
 def git_auth_env(token):
     require(isinstance(token,str) and token and token.strip()==token,"RESERVATION_WRITE_TOKEN_REQUIRED")
     child=dict(os.environ);child["GIT_CONFIG_COUNT"]="1";child["GIT_CONFIG_KEY_0"]="http.https://github.com/.extraheader"
@@ -152,6 +169,8 @@ def main():
        env=os.environ;event=json.loads(Path(env["GITHUB_EVENT_PATH"]).read_text());now=datetime.now(timezone.utc)
        if len(sys.argv)>2 and sys.argv[2]=="reserve":
            reserve(account,env,event,json.loads(Path(sys.argv[3]).read_text()),env.get("PIPELINE_WRITE_TOKEN",""),now)
+       elif len(sys.argv)>2 and sys.argv[2]=="bind-key":
+           bind_prepared_receipt(account,env,event,Path(sys.argv[3]),env.get("PIPELINE_READ_TOKEN",""),env.get("ACCOUNT_GEMINI_KEY",""),now)
        else:authorize(account,env,event,now)
        print("Exact held-route admission present")
     except Exception as e:

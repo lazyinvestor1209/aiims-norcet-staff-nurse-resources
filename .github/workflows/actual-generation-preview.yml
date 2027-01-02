@@ -71,13 +71,13 @@ jobs:
         env:
           ACCOUNT_GEMINI_KEY: ${{ secrets.GEMINI_API_KEY }}
           PIPELINE_READ_TOKEN: ${{ github.token }}
-        run: '"$RUNNER_TEMP/asr-venv/bin/python" -m social_pipeline.actual_generation_preview nursing "$RUNNER_TEMP/source-model-review" "$RUNNER_TEMP/asr-model" bind-key'
+        run: '/usr/bin/python3 -m social_pipeline.actual_generation_gate nursing bind-key "$RUNNER_TEMP/source-model-review/prepare-receipt.json"'
       - name: Exams full normalized key commitment, no provider
         if: github.event.issue.number == 886
         env:
           ACCOUNT_GEMINI_KEY: ${{ secrets.EXAMS_GEMINI_API_KEY }}
           PIPELINE_READ_TOKEN: ${{ github.token }}
-        run: '"$RUNNER_TEMP/asr-venv/bin/python" -m social_pipeline.actual_generation_preview exams "$RUNNER_TEMP/source-model-review" "$RUNNER_TEMP/asr-model" bind-key'
+        run: '/usr/bin/python3 -m social_pipeline.actual_generation_gate exams bind-key "$RUNNER_TEMP/source-model-review/prepare-receipt.json"'
       - name: Retain only small exact prep receipt; no model weights or paid artifact storage
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
