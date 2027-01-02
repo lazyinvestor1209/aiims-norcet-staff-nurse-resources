@@ -31,12 +31,14 @@ jobs:
       cancel-in-progress: false
     permissions:
       contents: write
+      issues: read
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           persist-credentials: true
       - name: Owner and exact source gate, one durable dedicated free TTS reservation
         env:
+          VILLAGE_GITHUB_READ_TOKEN: ${{ github.token }}
           YOUTUBE_GEMINI_API_KEY: ${{ secrets.YOUTUBE_GEMINI_API_KEY }}
         run: python3 social_previews/village_kore_once/review.py render
       - name: Encrypted review only

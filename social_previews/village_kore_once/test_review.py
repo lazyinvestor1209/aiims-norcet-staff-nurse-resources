@@ -22,7 +22,7 @@ class TestVillageReview(unittest.TestCase):
   now=dt.datetime(2027,1,2,0,0,tzinfo=dt.timezone.utc);head="a"*40;key="synthetic-test-key-not-real-Z001"
   e={"GITHUB_REPOSITORY":r.REPO,"GITHUB_REPOSITORY_ID":r.REPO_ID,"GITHUB_REF":"refs/heads/main","GITHUB_WORKFLOW_REF":r.WORKFLOW,"GITHUB_EVENT_NAME":"issue_comment","GITHUB_RUN_ATTEMPT":"1","GITHUB_ACTOR_ID":r.OWNER_ID,"GITHUB_RUN_ID":"123","GITHUB_SHA":head}
   date=now.isoformat()
-  p={"action":"created","sender":{"id":int(r.OWNER_ID)},"issue":{"number":1143,"id":7440758727,"locked":True,"state":"open","user":{"id":int(r.OWNER_ID)}},"comment":{"body":f"village-ghanti-60s-kore-review {head} dedicated-youtube-free-no-billing-one-call","user":{"id":int(r.OWNER_ID)},"created_at":date,"updated_at":date}}
+  p={"action":"created","sender":{"id":int(r.OWNER_ID)},"issue":{"number":1143,"id":7440758727,"locked":True,"state":"open","user":{"id":int(r.OWNER_ID)}},"comment":{"id":1234,"issue_url":r.ISSUE_URL,"author_association":"OWNER","body":f"village-ghanti-60s-kore-review {head} dedicated-youtube-free-no-billing-one-call","user":{"id":int(r.OWNER_ID)},"created_at":date,"updated_at":date}}
   f=dict(r.FREE_PROOF);v=dict(r.VISUAL_PROOF);c=b"-----BEGIN CERTIFICATE----- fixture"
   kw={"enabled":True,"free":f,"visual":v,"cert_pin":r.sha(c),"cert_bytes":c,"key":key}
   self.assertEqual(r.auth(now,e,p,**kw)["head"],head)
@@ -39,6 +39,25 @@ class TestVillageReview(unittest.TestCase):
   with self.assertRaises(r.Held):r.auth(now,e,p,**kw)
   v.update(r.VISUAL_PROOF);p["comment"]["user"]["id"]=1
   with self.assertRaises(r.Held):r.auth(now,e,p,**kw)
+ def test_live_comment_readback(self):
+  date="2027-01-02T00:00:00Z"
+  c={"id":1234,"issue_url":r.ISSUE_URL,"author_association":"OWNER","body":"exact body","created_at":date,"updated_at":date,"user":{"id":int(r.OWNER_ID)}}
+  i={"id":7440758727,"number":1143,"locked":True,"state":"open","user":{"id":int(r.OWNER_ID)},"url":r.ISSUE_URL}
+  op=MagicMock()
+  def call(req,timeout):
+   obj=i if req.full_url==r.ISSUE_URL else c
+   resp=MagicMock();resp.__enter__.return_value.read.return_value=json.dumps(obj).encode();return resp
+  op.open.side_effect=call
+  self.assertTrue(r.verify_live_comment({"comment":dict(c)},"synthetic-token",op))
+  self.assertEqual(op.open.call_count,2)
+  i["locked"]=False
+  with self.assertRaisesRegex(r.Held,"VILLAGE_LIVE_OWNER_COMMENT_CHANGED"):r.verify_live_comment({"comment":dict(c)},"synthetic-token",op)
+  i["locked"]=True;pending=dict(c);c["updated_at"]="2027-01-02T00:01:00Z"
+  with self.assertRaisesRegex(r.Held,"VILLAGE_LIVE_OWNER_COMMENT_CHANGED"):r.verify_live_comment({"comment":pending},"synthetic-token",op)
+  c["updated_at"]=date;c["author_association"]="MEMBER"
+  with self.assertRaisesRegex(r.Held,"VILLAGE_LIVE_OWNER_COMMENT_CHANGED"):r.verify_live_comment({"comment":pending},"synthetic-token",op)
+  op.open.side_effect=OSError("private error")
+  with self.assertRaisesRegex(r.Held,"VILLAGE_LIVE_ISSUE_READ_REQUIRED"):r.verify_live_comment({"comment":pending},"synthetic-token",op)
  def test_one_request_and_reservation(self):
   j={"status":"completed","steps":[{"type":"model_output","content":[{"type":"audio","data":base64.b64encode(self.wav).decode()}]}]}
   op=MagicMock();op.open.return_value.__enter__.return_value.read.return_value=json.dumps(j).encode()

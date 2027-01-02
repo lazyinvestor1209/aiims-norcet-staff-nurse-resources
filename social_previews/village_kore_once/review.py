@@ -39,6 +39,8 @@ CERT=ROOT/"social_previews/village_kore_once/recipient-cert.pem"
 OUT=ROOT/"village-kore-encrypted-review"
 MAX_RESPONSE=16_000_000
 PACIFIC=ZoneInfo("America/Los_Angeles")
+IST=ZoneInfo("Asia/Kolkata")
+ISSUE_URL="https://api.github.com/repos/"+REPO+"/issues/1143"
 
 class Held(RuntimeError): pass
 def sha(data): return hashlib.sha256(data).hexdigest()
@@ -78,6 +80,8 @@ def auth(now,env,payload,*,enabled=LIVE_ENABLED,free=FREE_PROOF,visual=VISUAL_PR
         or issue.get("state")!="open" or "pull_request" in issue
         or str(issue.get("user",{}).get("id"))!=OWNER_ID
         or str(c.get("user",{}).get("id"))!=OWNER_ID or c.get("body")!=expected
+        or type(c.get("id")) is not int or c["id"]<=0 or c.get("issue_url")!=ISSUE_URL
+        or c.get("author_association")!="OWNER"
         or c.get("created_at")!=c.get("updated_at")):
         raise Held("VILLAGE_EXACT_OWNER_COMMENT_REQUIRED")
     if free!={"project_name":"youtube 3d video token","owner_attestation":"dedicated-youtube-free-no-billing-one-call"}:
@@ -86,7 +90,9 @@ def auth(now,env,payload,*,enabled=LIVE_ENABLED,free=FREE_PROOF,visual=VISUAL_PR
     except (ValueError,TypeError,AttributeError,KeyError):raise Held("VILLAGE_OWNER_COMMENT_TIME_REQUIRED") from None
     provider_day=now.astimezone(PACIFIC).date()
     reset=dt.datetime.combine(provider_day+dt.timedelta(days=1),dt.time(),tzinfo=PACIFIC).astimezone(dt.timezone.utc)
-    if confirmed.tzinfo is None or not dt.timedelta(0)<=now-confirmed<=dt.timedelta(minutes=30) or reset-now<=dt.timedelta(minutes=5):
+    if (confirmed.tzinfo is None or not dt.timedelta(0)<=now-confirmed<=dt.timedelta(minutes=30) or reset-now<=dt.timedelta(minutes=5)
+        or provider_day.isoformat()!="2027-01-01" or now.astimezone(IST).date().isoformat()!="2027-01-02"
+        or confirmed.astimezone(PACIFIC).date()!=provider_day or confirmed.astimezone(IST).date()!=now.astimezone(IST).date()):
         raise Held("VILLAGE_QUOTA_DAY_OR_PROOF_STALE")
     if not isinstance(key,str) or len(key)<20 or any(c.isspace() for c in key):
         raise Held("VILLAGE_DEDICATED_KEY_PROOF_MISMATCH")
@@ -100,13 +106,39 @@ def auth(now,env,payload,*,enabled=LIVE_ENABLED,free=FREE_PROOF,visual=VISUAL_PR
     if not digest(cert_pin) or not isinstance(cert_bytes,bytes) or sha(cert_bytes)!=cert_pin or b"PRIVATE KEY" in cert_bytes or not cert_bytes.startswith(b"-----BEGIN CERTIFICATE-----"):
         raise Held("VILLAGE_RECIPIENT_PUBLIC_CERT_REQUIRED")
     exact_script()
-    return {"head":head,"run":env["GITHUB_RUN_ID"],"owner_confirmed_free_project":free["project_name"],"project_id_verified":False,"provider_day":provider_day.isoformat(),"visual_sha256":visual["video_sha256"],"recipient_cert_sha256":cert_pin}
+    return {"head":head,"run":env["GITHUB_RUN_ID"],"comment_id":c["id"],"owner_confirmed_free_project":free["project_name"],"project_id_verified":False,"provider_day":provider_day.isoformat(),"visual_sha256":visual["video_sha256"],"recipient_cert_sha256":cert_pin}
+
+def verify_live_comment(payload,token,opener=None):
+    if not isinstance(token,str) or not token or any(c.isspace() for c in token):
+        raise Held("VILLAGE_LIVE_ISSUE_READ_REQUIRED")
+    c=payload["comment"]
+    client=opener or urllib.request.build_opener(NoRedirect())
+    def get(url):
+        req=urllib.request.Request(url,headers={"Authorization":"Bearer "+token,"Accept":"application/vnd.github+json","User-Agent":"village-held-review"},method="GET")
+        try:
+            with client.open(req,timeout=15) as res:raw=res.read(1000001)
+            if len(raw)>1000000:raise ValueError
+            result=json.loads(raw)
+            if type(result) is not dict:raise ValueError
+            return result
+        except Exception:raise Held("VILLAGE_LIVE_ISSUE_READ_REQUIRED") from None
+    issue=get(ISSUE_URL)
+    live=get("https://api.github.com/repos/"+REPO+"/issues/comments/"+str(c["id"]))
+    if (issue.get("id")!=7440758727 or issue.get("number")!=1143 or issue.get("locked") is not True
+        or issue.get("state")!="open" or "pull_request" in issue
+        or str(issue.get("user",{}).get("id"))!=OWNER_ID or issue.get("url")!=ISSUE_URL
+        or any(live.get(k)!=c.get(k) for k in ("id","body","created_at","updated_at","issue_url","author_association"))
+        or live.get("author_association")!="OWNER" or live.get("issue_url")!=ISSUE_URL
+        or str(live.get("user",{}).get("id"))!=OWNER_ID or live.get("created_at")!=live.get("updated_at")):
+        raise Held("VILLAGE_LIVE_OWNER_COMMENT_CHANGED")
+    return True
 
 def live_auth(now=None):
     now=now or dt.datetime.now(dt.timezone.utc)
     if LIVE_ENABLED is not True:raise Held("VILLAGE_RELEASE_HELD")
     payload=json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
     a=auth(now,os.environ,payload,cert_bytes=CERT.read_bytes(),key=os.environ.get("YOUTUBE_GEMINI_API_KEY",""))
+    verify_live_comment(payload,os.environ.get("VILLAGE_GITHUB_READ_TOKEN",""))
     if git("rev-parse","HEAD")!=a["head"] or git("ls-remote","--heads","origin","refs/heads/main").split()[:1]!=[a["head"]]:
         raise Held("VILLAGE_CURRENT_MAIN_CHANGED")
     return a
