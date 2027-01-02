@@ -1,0 +1,95 @@
+name: Held exact generated Jan2 extra Reel publication
+run-name: Exact generated Reel owner comment ${{ github.event.comment.id }}
+on:
+  issue_comment:
+    types: [created]
+  pull_request:
+    paths:
+      - 'social_pipeline/oneoff_generated_publish*'
+      - 'social_pipeline/test_oneoff_generated_publish.py'
+      - '.github/workflows/oneoff-generated-0920-publish.yml'
+permissions:
+  contents: read
+jobs:
+  offline-test:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg python3-pil fonts-inter inkscape
+      - run: /usr/bin/python3 -m unittest social_pipeline.test_oneoff_generated_publish -v
+      - name: Verify existing exact account publisher imports separately
+        run: |
+          /usr/bin/python3 -c 'import sys; sys.path.insert(0,"social_carousel"); import publisher,daily_reel_publisher,reel_test_publisher,nursing_brand; assert nursing_brand.ACCOUNT_ID=="17841425951616122"'
+          /usr/bin/python3 -c 'import sys; sys.path.insert(0,"social_exams"); import publish; assert publish.EXACT_EXAMS_ID=="17841476010893269"'
+  owner-gate:
+    if: github.event_name == 'issue_comment' && github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && github.ref == 'refs/heads/main' && (github.event.issue.number == 800 || github.event.issue.number == 886) && github.event.issue.locked && !github.event.issue.pull_request && github.event.issue.state == 'open' && github.event.sender.id == 360935507 && github.event.comment.user.id == 360935507 && github.event.comment.author_association == 'OWNER' && github.event.comment.body == 'publish-generated-reel-2027-01-02-0920'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: read
+      actions: read
+    outputs:
+      authorized: ${{ steps.gate.outputs.authorized }}
+      run_id: ${{ steps.gate.outputs.run_id }}
+      artifact_id: ${{ steps.gate.outputs.artifact_id }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - id: gate
+        env:
+          GENERATED_PUBLISH_READ_TOKEN: ${{ github.token }}
+          IG_PUBLISH_ENABLED: ${{ vars.IG_PUBLISH_ENABLED }}
+          IG_REEL_PUBLISH_ENABLED: ${{ vars.IG_REEL_PUBLISH_ENABLED }}
+          EXAMS_IG_PUBLISH_ENABLED: ${{ vars.EXAMS_IG_PUBLISH_ENABLED }}
+          EXAMS_IG_TOKEN_SOURCE: ${{ vars.EXAMS_IG_TOKEN_SOURCE }}
+        run: /usr/bin/python3 -m social_pipeline.oneoff_generated_publish ${{ github.event.issue.number == 800 && 'nursing' || 'exams' }} --gate
+  publish:
+    needs: owner-gate
+    if: needs.owner-gate.result == 'success' && needs.owner-gate.outputs.authorized == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    concurrency:
+      group: ${{ github.event.issue.number == 800 && 'sarkaripe-instagram-publisher' || 'sarkaripe-exams-instagram-publisher' }}
+      cancel-in-progress: false
+      queue: max
+    permissions:
+      contents: write
+      issues: read
+      actions: read
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: true
+      - run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg python3-pil fonts-inter inkscape
+      - name: Download only the exact pinned completed generation artifact
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          artifact-ids: ${{ needs.owner-gate.outputs.artifact_id }}
+          run-id: ${{ needs.owner-gate.outputs.run_id }}
+          github-token: ${{ github.token }}
+          repository: lazyinvestor1209/aiims-norcet-staff-nurse-resources
+          path: ${{ runner.temp }}/generated-asset
+      - name: Nursing exact generated audio/video and one non-replay send
+        if: github.event.issue.number == 800
+        env:
+          GENERATED_PUBLISH_READ_TOKEN: ${{ github.token }}
+          IG_PUBLISH_ENABLED: ${{ vars.IG_PUBLISH_ENABLED }}
+          IG_REEL_PUBLISH_ENABLED: ${{ vars.IG_REEL_PUBLISH_ENABLED }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: '/usr/bin/python3 -m social_pipeline.oneoff_generated_publish nursing --publish "$RUNNER_TEMP/generated-asset"'
+      - name: Exams exact generated audio/video and one non-replay send
+        if: github.event.issue.number == 886
+        env:
+          GENERATED_PUBLISH_READ_TOKEN: ${{ github.token }}
+          EXAMS_IG_PUBLISH_ENABLED: ${{ vars.EXAMS_IG_PUBLISH_ENABLED }}
+          EXAMS_IG_TOKEN_SOURCE: ${{ vars.EXAMS_IG_TOKEN_SOURCE }}
+          EXAMS_IG_USER_ID: ${{ vars.EXAMS_IG_USER_ID }}
+          EXAMS_META_TOKEN: ${{ secrets.EXAMS_IG_ACCESS_TOKEN }}
+        run: '/usr/bin/python3 -m social_pipeline.oneoff_generated_publish exams --publish "$RUNNER_TEMP/generated-asset"'
