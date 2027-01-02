@@ -41,6 +41,18 @@ class Bridge(unittest.TestCase):
         self.assertEqual(self.execute(ports,"f"*32)["status"],"effect_reserved")
         b.reconcile_fixture_publish(self.journal,self.slot,ports,self.vault)
         self.assertEqual(self.execute(ports,"f"*32)["status"],"complete");self.assertEqual(ports.send_calls,1)
+    def test_malformed_voice_reservation_blocks_spend(self):
+        for change in ({"account":"exams"},{"slot":"wrong"},{"contract_sha256":"f"*64},{"transcript_sha256":"f"*64},{"status":"ready"},{"provider_day":"2027-01-01"},{"project_sha256":"f"*64},{"calls":2}):
+            self.journal=Journal(FakeGit());self.vault=b.MemoryArtifacts();ports=FakePorts();old=ports.reserve_voice
+            ports.reserve_voice=lambda i,m,w: old(i,m,w)|change
+            with self.assertRaisesRegex(Held,"VOICE_RESERVE_SCOPE"):self.execute(ports)
+            self.assertEqual(ports.voice_calls,0);self.assertEqual(ports.send_calls,0)
+    def test_malformed_publish_reservation_blocks_send(self):
+        for change in ({"plan_sha256":"f"*64},{"account_verified":False},{"quota_verified":False},{"status":"ready"}):
+            self.journal=Journal(FakeGit());self.vault=b.MemoryArtifacts();ports=FakePorts();old=ports.reserve_publish
+            ports.reserve_publish=lambda plan: old(plan)|change
+            with self.assertRaisesRegex(Held,"PUBLISH_RESERVATION"):self.execute(ports)
+            self.assertEqual(ports.voice_calls,1);self.assertEqual(ports.send_calls,0)
     def test_actual_provider_and_meta_static_hold(self):
         with self.assertRaisesRegex(Held,"LIVE_PROVIDER_NOT_ADMITTED"):b.generate_with_existing_client(None,None,None,None,None,None)
         with self.assertRaisesRegex(Held,"LIVE_META_NOT_ADMITTED"):b.send_with_existing_meta(None,None,None,None,None,None,None,None)

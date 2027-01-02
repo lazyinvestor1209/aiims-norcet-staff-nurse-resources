@@ -105,6 +105,18 @@ class MemoryArtifacts:
         artifact(descriptor);raw=self.data[descriptor["uri"]]
         need(len(raw)==descriptor["size"] and g.sha_bytes(raw)==descriptor["sha256"],"ARTIFACT_BYTES_DRIFT")
         return json.loads(raw)
+def exact_voice_reservation(intent,release,m,window,record):
+    key=r.slot(intent.account,intent.day,intent.hour)
+    need(type(record) is dict and record.get("account")==intent.account and record.get("slot")==key
+      and record.get("contract_sha256")==release.contract_sha256 and record.get("transcript_sha256")==m["transcript_sha256"]
+      and record.get("status")=="reserved-do-not-replay" and record.get("calls")==1
+      and record.get("provider_day")==window.provider_day.isoformat() and record.get("project_sha256")==window.project_sha256,"VOICE_RESERVE_SCOPE")
+    return True
+def exact_meta_reservation(plan,p):
+    r.exact_publish_receipt(plan,p)
+    need(p.get("status")=="reserved-do-not-replay" and p.get("account_verified") is True and p.get("quota_verified") is True
+      and p.get("plan_sha256")==g.sha_bytes(g.json_bytes(plan)),"PUBLISH_RESERVATION")
+    return True
 def run_remote_fixture(journal,slot,run,intent,release,now,candidate,ports,vault,window):
     """Real remote journal traversal with synthetic explicit fixture ports.
     Resumed runs load exact stage artifacts, never call earlier effects.
@@ -136,10 +148,10 @@ def run_remote_fixture(journal,slot,run,intent,release,now,candidate,ports,vault
             record={"dimensions":list(im.size),"frame_sha256":g.sha_bytes(im.convert("RGB").tobytes())}
         elif stage=="voice_reserve":
             r.check_project(window,intent.account,now);record=ports.reserve_voice(intent,m,window)
-            need(record.get("calls")==1 and record.get("provider_day")==window.provider_day.isoformat() and record.get("project_sha256")==window.project_sha256,"VOICE_RESERVE_SCOPE")
+            exact_voice_reservation(intent,release,m,window,record)
         elif stage=="voice_generate":
             r.check_project(window,intent.account,now);v=previous["voice_reserve"]
-            need(v.get("provider_day")==window.provider_day.isoformat() and v.get("project_sha256")==window.project_sha256,"VOICE_DAY_DRIFT")
+            exact_voice_reservation(intent,release,m,window,v)
             record=ports.voice(intent,m,v)
             need(record.get("account")==intent.account and record.get("voice")=="Kore" and record.get("actual_one_kore_call") is True and record.get("provider_response_validated_by_voice_client") is True and record.get("transcript_sha256")==m["transcript_sha256"] and sha(record.get("audio_sha256")),"VOICE_RECEIPT_SCOPE")
         elif stage=="actual_asr":
@@ -154,11 +166,10 @@ def run_remote_fixture(journal,slot,run,intent,release,now,candidate,ports,vault
         elif stage=="publish_reserve":
             vh=next(e["result"]["sha256"] for e in row["history"] if e["claim"]["stage"]=="voice_generate")
             plan=r.build_publish_plan(intent,release,now,candidate,previous["voice_generate"],vh,previous["actual_asr"],previous["render_final"],ports.ledger())
-            p=ports.reserve_publish(plan);r.exact_publish_receipt(plan,p)
-            need(p.get("status")=="reserved-do-not-replay" and p.get("account_verified") is True and p.get("quota_verified") is True,"PUBLISH_RESERVATION")
+            p=ports.reserve_publish(plan);exact_meta_reservation(plan,p)
             record={"plan":plan,"reservation":p}
         elif stage=="publish_send":
-            p=previous["publish_reserve"];plan=p["plan"]
+            p=previous["publish_reserve"];plan=p["plan"];exact_meta_reservation(plan,p["reservation"])
             r.choose_reviewed(intent.account,now,(candidate,),ports.ledger())
             need(plan["ledger_key"] not in ports.ledger()["slots"] and ports.check_publish(plan) is True,"PUBLISH_DUPLICATE_OR_QUOTA")
             record=ports.publish(plan,p["reservation"]);r.exact_publish_receipt(plan,record)
