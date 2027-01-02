@@ -1,5 +1,8 @@
 # Prospective real dispatch: research and release boundary
 
+> **Retired as a social scheduling mechanism (2027-01-02 IST).** The owner chose cron-job.org as the sole Instagram clock. Native Actions schedules and Wrangler cron triggers are removed. Historical slot keys, state and manual recovery paths are preserved for reconciliation. Do not deploy or arm this historical watchdog or recreate its cron. Live removal is a separate administrative action; a separate source-reviewed receiver handles external scheduling. The material below is historical reference, not active operating instructions.
+
+
 ## Root causes
 
 GitHub's scheduled events arrived late: exact Jan2 run 53292271180 Nursing carousel 10:00 arrived 17:10 IST; Nursing Reel 53263051354 arrived 12:26 IST; Exams 53292328844 job165039366223 reported nominal 10:00 late. [Official GitHub troubleshooting](https://docs.github.com/en/actions/how-tos/troubleshoot-workflows) documents delays/drops under high load. The repository rename separately broke slug/API reads; #1223 corrected it. Real Cloudflare audit-only natural tick run 53323443668 at 21:50:13 IST verified Nursing 28 and Exams 20 GETs, exact main and zero writes. This proves clock/read path, not dispatch or publication. Existing held_router is offline-fixture only. Current recurring-reel.yml implements source and dated Nursing voice preview, not final publishing. Source/voice admissions null; Exams and carousel full receivers held. Reuse existing oneoff_generated_publish.py real sender for future recurring final stage.

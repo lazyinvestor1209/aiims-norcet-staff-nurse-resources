@@ -1,5 +1,8 @@
 # JustMockAI independent recovery watchdog (Cloudflare Workers Free)
 
+> **Retired as a social scheduling mechanism (2027-01-02 IST).** The owner chose cron-job.org as the sole Instagram clock. Native Actions schedules and Wrangler cron triggers are removed. Historical slot keys, state and manual recovery paths are preserved for reconciliation. Do not deploy or arm this historical watchdog or recreate its cron. Live removal is a separate administrative action; a separate source-reviewed receiver handles external scheduling. The material below is historical reference, not active operating instructions.
+
+
 The historical Worker, state branches and recovery issue identifiers remain stable across the rebrand.
 
 This is an **opt-in backup trigger**, not another Instagram publisher. The existing GitHub scheduled workflows, owner recovery commands, account secrets, manual commands, shared publisher queues and state ledgers remain authoritative. No new Instagram/Meta/Gemini credential, no new GitHub issue, no site or DNS change, and no direct publication are required. This PR does not deploy anything.

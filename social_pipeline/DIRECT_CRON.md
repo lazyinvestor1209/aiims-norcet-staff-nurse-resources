@@ -5,11 +5,11 @@ After this PR is reviewed and merged, create a cron-job.org job:
 
 - URL: `https://api.github.com/repos/lazyinvestor1209/test-ai-platform/actions/workflows/social-cron-dispatch.yml/dispatches`
 - Method: POST
-- Headers: `Authorization: Bearer <OWNER_FINE_GRAINED_PAT>`, `Accept: application/vnd.github+json`, `Content-Type: application/json`, `User-Agent: JustMockAI-external-clock`
+- Headers: `Authorization: Bearer <OWNER_FINE_GRAINED_PAT>`, `Accept: application/vnd.github+json`, `Content-Type: application/json`, `User-Agent: JustMockAI-external-clock`, `X-GitHub-Api-Version: 2026-03-10`
 - Body: `{"ref":"main"}`
 - Timezone Asia/Kolkata; custom hours 06, 10, 16, 19; minute 00, every day (IST).
 - Owner fine-grained PAT scoped only to this actual repository; Actions read/write, Metadata read (automatic), short expiration. Never put token in this file or a URL.
-- Test Run: 204 or 200 is API acceptance, not proof of posting. Verify receipt in this workflow's actual Actions run. Current source/voice/full release admissions remain held: this is a **real scheduler diagnostic** with no publication, provider or journal writes.
+- Test Run: with the pinned API version, HTTP 200 returns a workflow run ID. Older API behavior may return 204; either is API acceptance, not proof of posting. Verify receipt in this workflow's actual Actions run. Current source/voice/full release admissions remain held: this is a **real scheduler diagnostic** with no publication, provider or journal writes.
 
 Only an independently approved full publisher release can turn on the dispatch job. In later release use the SAME owner PAT as repository Actions secret `GH_SOCIAL_DISPATCH_TOKEN`: source receiver currently verifies owner actor and GITHUB_TOKEN downstream would be a bot. No extra PAT needed now; diagnostic does not use this secret. GitHub Actions' ephemeral token writes only the append-only clock state refs; no Cloudflare token.
 

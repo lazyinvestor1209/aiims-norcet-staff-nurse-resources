@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import {plannedSlots,validateEvent,releaseReady,runDirect,GitStateStore} from "./direct_cron.mjs";
+import {plannedSlots,validateEvent,releaseReady,runDirect,GitStateStore,DirectGithub} from "./direct_cron.mjs";
 const head="a".repeat(40), hash="b".repeat(64), now=Date.parse("2027-01-03T00:30:00Z");
 const route=(kind)=>({workflow:"recurring-"+kind+".yml",workflow_id:1,issue_id:2,workflow_blob:head,contract_sha256:hash,schedule_sha256:hash,route_map_sha256:hash,ready:"verified-full-publisher"});
 const admitted={schema:1,release:{starts_at:"2027-01-02T18:30:00Z",repo_id:1471139370,owner_id:360935507,approval_sha256:hash,accounts:{nursing:{routes:{reel:route("reel"),carousel:route("carousel")}},exams:{routes:{reel:route("reel"),carousel:route("carousel")}}}}};
@@ -72,4 +72,15 @@ test("CAS appends a commit without force and observes collisions",async()=>{
  const won=await s.transaction(async tx=>{assert.deepEqual(await tx.get("prospective-v1"),{});await tx.put("prospective-v1",{flight:1});return true});
  assert.equal(won,false);assert.deepEqual(calls.find(x=>x[1]==="PATCH")[2],{sha:head,force:false});
  assert.deepEqual(calls.find(x=>x[0].endsWith("/git/commits"))[2].parents,[head]);
+});
+
+test("missing current ledger plus existing stable remote journal holds the slot",async()=>{
+ const g=new DirectGithub("fake",head,async(url)=>{
+  const u=String(url);
+  if(u.includes("/git/ref/heads/social-slots-v1/"))return new Response("{}",{status:200});
+  if(u.includes("/git/ref/heads/"))return new Response(JSON.stringify({ref:"refs/heads/sarkaripe-exams-publisher-state",object:{sha:head,type:"commit"}}),{status:200});
+  if(u.includes("/contents/ledger.json"))return new Response(JSON.stringify({version:1,account:"sarkaripe.exams",slots:{},used_ids:[],used_stems:[]}),{status:200});
+  throw Error("Unexpected scope");
+ });
+ assert.equal(await g.ledger(plannedSlots(now).find(s=>s.account==="exams")),"journal-existing");
 });
