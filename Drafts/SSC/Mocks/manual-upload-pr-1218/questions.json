@@ -82,7 +82,7 @@
             },
             {
               "q_no": 6,
-              "question": "Pointing to a photograph of a boy, Ravi said, 'He is the only son of my father's only daughter.' How is Ravi related to the boy?",
+              "question": "Ravi, a man, points to a photograph of a boy and says, 'He is the only son of my father's only daughter.' How is Ravi related to the boy?",
               "options": {
                 "A": "Maternal uncle",
                 "B": "Father",
@@ -92,7 +92,7 @@
               "correct_answer": "A",
               "difficulty": "Moderate",
               "topic": "Blood Relations",
-              "explanation": "Break it down backward: 'My father's only daughter' means Ravi's sister (since Ravi is male). 'The only son of Ravi's sister' is Ravi's nephew. Therefore, Ravi is the boy's maternal uncle. Wrong options: Father applies only if Ravi were female; Brother misses a generation; Grandfather adds an extra generation."
+              "explanation": "Ravi's father's only daughter is Ravi's sister. Her son is his nephew, so Ravi is the child's maternal uncle. The child's father is a different relationship, a brother is in the same generation, and a grandfather is two generations above the child."
             },
             {
               "q_no": 7,
@@ -222,7 +222,7 @@
             },
             {
               "q_no": 16,
-              "question": "Arrange in a logical meaningful sequence: 1. Seed, 2. Fruit, 3. Plant, 4. Flower, 5. Tree",
+              "question": "Arrange the stages in the growth and reproduction of a fruit-bearing tree in order: 1. Seed, 2. Fruit, 3. Young plant, 4. Flower, 5. Mature tree.",
               "options": {
                 "A": "3, 1, 5, 4, 2",
                 "B": "1, 5, 3, 4, 2",
@@ -232,7 +232,7 @@
               "correct_answer": "C",
               "difficulty": "Easy",
               "topic": "Logical Sequence",
-              "explanation": "Natural plant growth order: Seed (1) → grows into a small Plant (3) → matures into a Tree (5) → blooms a Flower (4) → produces a Fruit (2). Wrong options scramble plant/tree or flower/fruit chronology."
+              "explanation": "A seed germinates into a young plant, which grows into a mature tree. The mature tree produces flowers and the fertilized flowers can develop into fruit. The other sequences place stages before their prerequisites."
             },
             {
               "q_no": 17,
@@ -451,7 +451,7 @@
             },
             {
               "q_no": 32,
-              "question": "Which Indian river is popularly called 'Dakshin Ganga' (Ganga of the South)?",
+              "question": "Which of the following is the longest peninsular river in India, also called Dakshin Ganga?",
               "options": {
                 "A": "Godavari",
                 "B": "Kaveri",
@@ -461,7 +461,11 @@
               "correct_answer": "A",
               "difficulty": "Easy",
               "topic": "Indian Geography",
-              "explanation": "The Godavari is the longest peninsular river in India (~1,465 km) and is traditionally called 'Dakshin Ganga' or 'Vriddha Ganga'. Note: Kaveri is sometimes termed 'Ganga of the South' in cultural references, so SSC specifically prefers **Godavari** for length/basin title 'Dakshin Ganga'."
+              "explanation": "The Godavari is the largest peninsular river system and flows about 1,465 km according to the Central Water Commission profile. Kaveri is sometimes given a similar cultural nickname, so the length and peninsular qualification distinguish the intended answer. Krishna and Narmada are other major peninsular rivers.",
+              "source": {
+                "kind": "authoritative_reference",
+                "url": "https://cwc.gov.in/sites/default/files/admin/About-Godavari-Basin-kgbo.pdf#page=1"
+              }
             },
             {
               "q_no": 33,
@@ -1147,17 +1151,21 @@
             },
             {
               "q_no": 81,
-              "question": "Spot the error: 'Neither of the two brothers / have completed / their homework / today.'",
+              "question": "Identify the error in formal written English: 'Neither of the two brothers / have completed / the assignment / today.'",
               "options": {
                 "A": "today.",
                 "B": "Neither of the two brothers",
-                "C": "their homework",
+                "C": "the assignment",
                 "D": "have completed"
               },
               "correct_answer": "D",
               "difficulty": "Moderate",
               "topic": "Error Spotting",
-              "explanation": "'Neither of' is ALWAYS grammatically singular! Therefore it takes a singular verb (**has** completed, not 'have completed'). Also strictly formal grammar uses 'his' homework."
+              "explanation": "In formal written English, neither of the two brothers takes a singular verb. Use 'has completed' instead of 'have completed'. Informal speech sometimes uses the plural verb, which is why this question specifies formal usage. The other segments are grammatically acceptable.",
+              "source": {
+                "kind": "authoritative_reference",
+                "url": "https://dictionary.cambridge.org/grammar/british-grammar/neither-neither-nor-and-not-either_2"
+              }
             },
             {
               "q_no": 82,
@@ -1255,7 +1263,7 @@
               "correct_answer": "B",
               "difficulty": "Easy",
               "topic": "Idioms & Phrases",
-              "explanation": "A 'blue moon' (two full moons in a single month) happens very infrequently, so the idiom means an event that occurs **very rarely**."
+              "explanation": "The idiom means that something happens very rarely. A blue moon is an uncommon calendar event; one common definition is the second full moon in a calendar month. A daily event is the opposite, and the other choices have unrelated meanings."
             },
             {
               "q_no": 89,
@@ -1339,7 +1347,7 @@
               "correct_answer": "D",
               "difficulty": "Easy",
               "topic": "Sentence Improvement",
-              "explanation": "Just like senior/junior, the verb **prefer** always takes the preposition **to** when comparing two nouns ('prefers tea **to** coffee')."
+              "explanation": "When comparing two nouns with the standard construction 'prefer X to Y', use 'to': She prefers tea to coffee. 'From' and 'than' do not fit this construction. 'Over than' is also incorrect."
             },
             {
               "q_no": 95,
@@ -1367,7 +1375,7 @@
               "correct_answer": "B",
               "difficulty": "Easy",
               "topic": "Antonyms",
-              "explanation": "'Transparent' means you can see straight through it (clear). Its exact opposite is **Opaque** (blocks light completely). Wrong options are all synonyms of transparent."
+              "explanation": "Opaque means that light cannot pass through the material, which is the opposite of transparent. Clear and lucid are related to transparency or clarity. Crystal names a substance or describes something crystal-clear, but it is not the intended antonym."
             },
             {
               "q_no": 97,
@@ -1427,20 +1435,31 @@
             }
           ]
         }
-      ]
+      ],
+      "reviewStatus": "held",
+      "approved": false,
+      "published": false,
+      "intakeReview": {
+        "originalCommit": "efddf2afd432097266bc26e5eca47e70b5e285df",
+        "originalPath": "content/draft need to review",
+        "formatStatus": "100 questions, parsed JSON, 25 per section; trailing chat removed",
+        "correctedQuestions": [
+          6,
+          16,
+          32,
+          81,
+          88,
+          94,
+          96
+        ],
+        "remainingGates": [
+          "repository-wide exact and semantic originality",
+          "all GA authoritative source evidence and complete answer/distractor review",
+          "75 independently reviewed Hindi localizations",
+          "whole-mock L1-L6 classification and actual item-difficulty calibration",
+          "canonical source-index admission and current-base CI"
+        ]
+      }
     }
   ]
 }
-Exam pattern matched: SSC CGL 2026 Tier-I — 100 MCQs, 200 marks, 60 minutes (4 sections × 25 questions × 15-minute locked timer each, +2 / −0.50).   
-Career Power
-+ 2
-
-Validation & quality: 69,575 bytes, 100/100 unique stems, all quantitative answers verified programmatically, balanced 25/25/25/25 across options A–D, and plain layman explanations covering why the answer is right, why distractors are wrong, formulas/shortcuts, and memory tips (67 Easy, 32 Moderate, 1 Hard).
-
-Repo/PR deduplication caveat: I cannot inspect your GitHub repository or its open PRs from my tools, so I can only guarantee uniqueness against files generated here unless you upload your existing JSON bank or stem list.
-
-Why batched: Writing 20 full 100-question mocks (2,000 original MCQs with step-by-step layman explanations) in one turn would force shallow filler or duplicate templates; delivering them in batches keeps every question verified and original.
-
-Generate SSC CGL Mock 02 (Previous Year Style) and SSC CHSL Mock 01 next?
-
-Yes
