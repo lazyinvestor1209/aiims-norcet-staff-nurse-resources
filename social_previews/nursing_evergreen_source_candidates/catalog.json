@@ -1,0 +1,400 @@
+{
+  "schema": 1,
+  "status": "held_source_candidates_only",
+  "catalog_ready_for_runtime": false,
+  "candidates": [
+    {
+      "account": "nursing",
+      "category": "nursing_concept",
+      "identity": "nursing-nephron-filtration-evergreen-v1",
+      "source_id": "nursing.nephron-filtration.evergreen.v1",
+      "canonical_topic": "glomerular filtration and tubular reabsorption",
+      "topic_aliases": [
+        "nephron filtration",
+        "kidney urine formation",
+        "glomerulus and tubule",
+        "renal filtration and reabsorption"
+      ],
+      "title": "Nephron: why does the kidney keep useful substances?",
+      "official_url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work",
+      "supporting_url": "https://www.niddk.nih.gov/health-information/kidney-disease/glomerular-disease",
+      "source_reviewed": true,
+      "source_review_date": "2027-01-02",
+      "source_anchor_candidates": {
+        "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work": [
+          "glomerulus filters your blood",
+          "tubule returns needed substances"
+        ],
+        "https://www.niddk.nih.gov/health-information/kidney-disease/glomerular-disease": [
+          "glomeruli filter out waste products",
+          "cells and proteins the body needs"
+        ]
+      },
+      "published_at": null,
+      "event_at": null,
+      "fresh_news": false,
+      "publication_allowed": false,
+      "renderer_ready": false,
+      "source_readiness": "source_reviewed_pending_native_geometry_review",
+      "facts": {
+        "filter": "The nephron starts by filtering fluid and small solutes through its glomerulus.",
+        "retention": "Blood cells and most large proteins normally remain in the blood.",
+        "return": "Tubular reabsorption returns needed water and substances to the blood.",
+        "urine": "The fluid and wastes remaining in the tubule contribute to urine."
+      },
+      "normalized_content_sha256": "7e5555a0baef5682449719a519a32edba7026f7dcae9cfe20ab95cb42b9230d3",
+      "sections": [
+        {
+          "title": "Hook",
+          "script": "Kidney खून साफ करती है, लेकिन जरूरी चीजें वापस कैसे बचाती है? सोचो, क्लास में एक नर्स nephron का मॉडल समझा रही है।",
+          "visual": "Slow kidney establishing shot, zoom into one anatomically reviewed nephron; cutaway is not to scale.",
+          "labels": [
+            "Nephron"
+          ]
+        },
+        {
+          "title": "Filter",
+          "script": "Nephron के शुरू में glomerulus होता है। यह छोटी रक्त नलियों का गुच्छा है। यहां से पानी और छोटी चीजें छनकर tubule की तरफ जाती हैं।",
+          "visual": "Reviewed glomerular capillary tuft inside capsule; show filtrate crossing into capsular space, blood remaining inside vessels.",
+          "labels": [
+            "Glomerulus"
+          ]
+        },
+        {
+          "title": "Retained",
+          "script": "लेकिन blood cells और ज्यादातर बड़े proteins सामान्य हालत में खून में ही रहते हैं। यानी हर चीज filter होकर बाहर नहीं निकलती।",
+          "visual": "Two distinct model objects stay within capillary; tiny illustrative solutes enter filtrate. No diagnostic interpretation.",
+          "labels": [
+            "Blood cells",
+            "Proteins"
+          ]
+        },
+        {
+          "title": "Return",
+          "script": "अब tubule में शरीर अपनी जरूरत का पानी और जरूरी चीजें वापस खून में लेता है। इसे tubular reabsorption कहते हैं।",
+          "visual": "Proximal tubular segment and adjacent capillary; returned fluid travels tubule to capillary only; no proportions or transporter mechanism.",
+          "labels": [
+            "Reabsorption"
+          ]
+        },
+        {
+          "title": "Recall",
+          "script": "याद रखो, glomerulus छानता है और tubule जरूरत की चीजें वापस देता है। बचा हुआ पानी और waste आगे urine बनते हैं। इसे सेव कर लो।",
+          "visual": "Side-by-side glomerular filter and tubule; outgoing remaining filtrate into collecting path. Freeze for recall.",
+          "labels": [
+            "Filtration",
+            "Reabsorption"
+          ]
+        }
+      ],
+      "scene_plan_sha256": "5dc39c957a85484443c37111dd3363df299a2d2c16fa5e2c79702c0294da97e9",
+      "transcript": "Kidney खून साफ करती है, लेकिन जरूरी चीजें वापस कैसे बचाती है? सोचो, क्लास में एक नर्स nephron का मॉडल समझा रही है। Nephron के शुरू में glomerulus होता है। यह छोटी रक्त नलियों का गुच्छा है। यहां से पानी और छोटी चीजें छनकर tubule की तरफ जाती हैं। लेकिन blood cells और ज्यादातर बड़े proteins सामान्य हालत में खून में ही रहते हैं। यानी हर चीज filter होकर बाहर नहीं निकलती। अब tubule में शरीर अपनी जरूरत का पानी और जरूरी चीजें वापस खून में लेता है। इसे tubular reabsorption कहते हैं। याद रखो, glomerulus छानता है और tubule जरूरत की चीजें वापस देता है। बचा हुआ पानी और waste आगे urine बनते हैं। इसे सेव कर लो।",
+      "transcript_sha256": "b0f26ac1c05be832c5c28a6fe4643dc91014b311eab51cac734e9bc024be31f0",
+      "caption": "Nephron revision: filtration and reabsorption are different. Blood cells and most large proteins normally stay in the blood; needed water and substances return through tubular reabsorption. Original educational concept, not clinical advice. Sources: https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work and https://www.niddk.nih.gov/health-information/kidney-disease/glomerular-disease",
+      "caption_sha256": "713ad6f391756382b329f9687d58bd0ab793c33cc845d352c58ca49d03daada6",
+      "voice": {
+        "name": "Kore",
+        "locale": "hi-IN",
+        "delivery": "Natural expressive Indian female voice; read English clinical terms naturally and explain in simple Hindi."
+      },
+      "rights": "Original proposed script and original native geometry specification only. No existing third-party images, audio, patient likeness or assets included. Final asset rights require review.",
+      "renderer_requirements": "Requires independently reviewed nephron geometry with correctly separated capillary, capsule and tubule. No generic sphere or wrong anatomy.",
+      "clinical_guard": "No numerical filtration rate, diagnosis, medication or urine interpretation."
+    },
+    {
+      "account": "nursing",
+      "category": "nursing_concept",
+      "identity": "nursing-pressure-injury-evergreen-v1",
+      "source_id": "nursing.pressure-injury.evergreen.v1",
+      "canonical_topic": "sustained pressure and pressure injury risk",
+      "topic_aliases": [
+        "pressure injury risk",
+        "pressure ulcer mechanism",
+        "bedsores pressure points",
+        "pressure sore mechanism"
+      ],
+      "title": "Why sustained pressure harms skin and tissue",
+      "official_url": "https://www.nhs.uk/conditions/pressure-sores/",
+      "supporting_url": "https://medlineplus.gov/ency/patientinstructions/000228.htm",
+      "source_reviewed": true,
+      "source_review_date": "2027-01-02",
+      "source_anchor_candidates": {
+        "https://www.nhs.uk/conditions/pressure-sores/": [
+          "heels, elbows, hips and tailbone",
+          "problems moving"
+        ],
+        "https://medlineplus.gov/ency/patientinstructions/000228.htm": [
+          "skin and soft tissue press against",
+          "Lack of blood supply"
+        ]
+      },
+      "published_at": null,
+      "event_at": null,
+      "fresh_news": false,
+      "publication_allowed": false,
+      "renderer_ready": false,
+      "source_readiness": "source_reviewed_pending_native_geometry_review",
+      "facts": {
+        "definition": "Sustained pressure on skin and tissue may cause a pressure injury.",
+        "risk": "Limited mobility can keep load concentrated on the same site.",
+        "mechanism": "Reduced local blood supply can damage tissue.",
+        "sites": "Heel and tailbone are examples of vulnerable bony prominences.",
+        "assessment": "Care teams assess risk and plan appropriate prevention individually."
+      },
+      "normalized_content_sha256": "40cad3f8a3e2e023b0c32b908d802c3cbd64bf8c55b52f22782694e7d9a7403a",
+      "sections": [
+        {
+          "title": "Hook",
+          "script": "एक मरीज बिस्तर पर है और खुद करवट नहीं बदल पा रहा। एड़ी और कमर के नीचे की हड्डी के पास ज्यादा खतरा क्यों है?",
+          "visual": "Original upright nurse observes fully clothed reclining adult in hospital bed; no identifiable patient or procedure.",
+          "labels": [
+            "Pressure injury"
+          ]
+        },
+        {
+          "title": "Risk",
+          "script": "जब शरीर का वजन लंबे समय तक उसी जगह पड़ता है, तो skin और नीचे के tissue को नुकसान हो सकता है।",
+          "visual": "Side view of mattress and clothed heel contact. Qualitative contact overlay only, not a measured pressure map.",
+          "labels": [
+            "Sustained pressure"
+          ]
+        },
+        {
+          "title": "Mechanism",
+          "script": "लंबे दबाव से वहां खून की सप्लाई कम हो सकती है। खून कम पहुंचेगा, तो tissue को नुकसान का खतरा बढ़ेगा।",
+          "visual": "Original non-gory magnified tissue cross-section with compressed local vessels; motion qualitative, no ulcer stage.",
+          "labels": [
+            "Blood supply"
+          ]
+        },
+        {
+          "title": "Sites",
+          "script": "इसीलिए heel और tailbone जैसी हड्डी वाली जगहों पर ध्यान देते हैं। चलने फिरने में मुश्किल होने पर risk भी बढ़ता है।",
+          "visual": "Clothed figure silhouette with exact heel and sacral-region callouts, avoid exposed anatomy and fabricated wound photos.",
+          "labels": [
+            "Heel",
+            "Tailbone"
+          ]
+        },
+        {
+          "title": "Recall",
+          "script": "Exam के लिए याद रखो, लंबे दबाव से tissue का नुकसान हो सकता है। Care plan मरीज की हालत और risk assessment के हिसाब से बनता है।",
+          "visual": "Nurse reviewing generic paper care plan without personal data, then same bedside view.",
+          "labels": [
+            "Risk assessment"
+          ]
+        }
+      ],
+      "scene_plan_sha256": "bbe7bf37c548a781e51ccd499dbdd350f120acf34b48d3bd340a698738233e41",
+      "transcript": "एक मरीज बिस्तर पर है और खुद करवट नहीं बदल पा रहा। एड़ी और कमर के नीचे की हड्डी के पास ज्यादा खतरा क्यों है? जब शरीर का वजन लंबे समय तक उसी जगह पड़ता है, तो skin और नीचे के tissue को नुकसान हो सकता है। लंबे दबाव से वहां खून की सप्लाई कम हो सकती है। खून कम पहुंचेगा, तो tissue को नुकसान का खतरा बढ़ेगा। इसीलिए heel और tailbone जैसी हड्डी वाली जगहों पर ध्यान देते हैं। चलने फिरने में मुश्किल होने पर risk भी बढ़ता है। Exam के लिए याद रखो, लंबे दबाव से tissue का नुकसान हो सकता है। Care plan मरीज की हालत और risk assessment के हिसाब से बनता है।",
+      "transcript_sha256": "d463a726599f3bfb11361801f1715dd3aa09e73c513eedf66f05601a801d34a1",
+      "caption": "Pressure injury revision: sustained pressure can reduce local blood supply and damage tissue, particularly around bony prominences in patients with limited mobility. Prevention requires an individualized clinical care plan. Sources: https://www.nhs.uk/conditions/pressure-sores/ and https://medlineplus.gov/ency/patientinstructions/000228.htm",
+      "caption_sha256": "87082ea28ff0fbd6d7854be0cc8e844dd42d05c724392b4814823d7a46172ff9",
+      "voice": {
+        "name": "Kore",
+        "locale": "hi-IN",
+        "delivery": "Natural expressive Indian female voice; read English clinical terms naturally and explain in simple Hindi."
+      },
+      "rights": "Original proposed script and original native geometry specification only. No existing third-party images, audio, patient likeness or assets included. Final asset rights require review.",
+      "renderer_requirements": "Best match for held rigged clinical-room Blender prototype; anatomical pressure-site and tissue illustration separately reviewed.",
+      "clinical_guard": "No turning interval, treatment instructions, manual handling procedure, wound staging or skin-color-based diagnosis."
+    },
+    {
+      "account": "nursing",
+      "category": "nursing_concept",
+      "identity": "nursing-myelin-cns-evergreen-v1",
+      "source_id": "nursing.myelin-cns.evergreen.v1",
+      "canonical_topic": "myelin insulation and multiple sclerosis",
+      "topic_aliases": [
+        "myelin sheath function",
+        "multiple sclerosis myelin CNS",
+        "demyelination and nerve signals",
+        "axon insulation"
+      ],
+      "title": "Myelin: why damaged insulation disrupts nerve messages",
+      "official_url": "https://www.ninds.nih.gov/health-information/disorders/multiple-sclerosis-ms",
+      "supporting_url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-know-your-brain",
+      "source_reviewed": true,
+      "source_review_date": "2027-01-02",
+      "source_anchor_candidates": {
+        "https://www.ninds.nih.gov/health-information/disorders/multiple-sclerosis-ms": [
+          "attacks myelin in the central nervous system",
+          "helps with communication between neurons"
+        ],
+        "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-know-your-brain": [
+          "wrap around the axon",
+          "myelin sheath"
+        ]
+      },
+      "published_at": null,
+      "event_at": null,
+      "fresh_news": false,
+      "publication_allowed": false,
+      "renderer_ready": false,
+      "source_readiness": "source_reviewed_pending_native_geometry_review",
+      "facts": {
+        "axon": "The axon carries nerve signals.",
+        "insulation": "Some nerve fibers have an insulating myelin sheath that supports communication.",
+        "ms": "Multiple sclerosis involves immune attack against myelin in the central nervous system.",
+        "consequence": "Myelin damage can interfere with nerve communication; MS can also affect axons."
+      },
+      "normalized_content_sha256": "a732e2447c9b0a6c98eec53c6ea10672bf6fc4a306154b7bdff30ed62d0e002a",
+      "sections": [
+        {
+          "title": "Hook",
+          "script": "Nerve का message सही जगह पहुंचने में उसके ऊपर बनी परत कैसे मदद करती है? मॉडल देखकर समझते हैं।",
+          "visual": "Native 3D reviewed neuron and axon, then macro focus on insulation; no patient or electrical equipment.",
+          "labels": [
+            "Neuron"
+          ]
+        },
+        {
+          "title": "Myelin",
+          "script": "Neuron का लंबा हिस्सा axon है। कुछ nerve fibers पर myelin sheath नाम की ढकने वाली परत होती है। यह insulation की तरह काम करती है।",
+          "visual": "Myelinated axon showing discrete wraps and natural gaps on an original schematic; no claim anatomical scale.",
+          "labels": [
+            "Axon",
+            "Myelin sheath"
+          ]
+        },
+        {
+          "title": "Communication",
+          "script": "यह परत nerve signals के संचार में मदद करती है। सोचो तार की सुरक्षा वाली परत खराब हो जाए। यह बस एक मिसाल है।",
+          "visual": "Show qualitative signal along axon, not free electrons. Separate everyday insulated-wire analogy, clearly separate from biology.",
+          "labels": [
+            "Nerve signal"
+          ]
+        },
+        {
+          "title": "Disease",
+          "script": "Multiple sclerosis में शरीर का immune system central nervous system की myelin पर हमला करता है। इससे nerve messages में रुकावट आ सकती है।",
+          "visual": "Same axon with separately illustrated localized myelin damage and disrupted signal; avoid implying every patient has same lesion pattern.",
+          "labels": [
+            "Myelin damage",
+            "CNS"
+          ]
+        },
+        {
+          "title": "Recall",
+          "script": "याद रखो, myelin signal भेजने में मदद करती है। Multiple sclerosis में brain और spinal cord की myelin प्रभावित होती है। दोस्त को भी भेज देना।",
+          "visual": "Hold reviewed CNS outline and central myelinated-fiber callout. No speed or disease prognosis.",
+          "labels": [
+            "Brain",
+            "Spinal cord"
+          ]
+        }
+      ],
+      "scene_plan_sha256": "177475b7122936366e9b05c8cdfc73403bde12883e7f1cbd423941d6130535c8",
+      "transcript": "Nerve का message सही जगह पहुंचने में उसके ऊपर बनी परत कैसे मदद करती है? मॉडल देखकर समझते हैं। Neuron का लंबा हिस्सा axon है। कुछ nerve fibers पर myelin sheath नाम की ढकने वाली परत होती है। यह insulation की तरह काम करती है। यह परत nerve signals के संचार में मदद करती है। सोचो तार की सुरक्षा वाली परत खराब हो जाए। यह बस एक मिसाल है। Multiple sclerosis में शरीर का immune system central nervous system की myelin पर हमला करता है। इससे nerve messages में रुकावट आ सकती है। याद रखो, myelin signal भेजने में मदद करती है। Multiple sclerosis में brain और spinal cord की myelin प्रभावित होती है। दोस्त को भी भेज देना।",
+      "transcript_sha256": "7350a4e74b43214a5bd786a75d77e92107db53bdc4358e7e0b74b7e673ed6566",
+      "caption": "Myelin supports communication between nerve cells; in multiple sclerosis the immune system attacks myelin in the central nervous system. This is a mechanism illustration, not diagnosis or treatment advice. Sources: https://www.ninds.nih.gov/health-information/disorders/multiple-sclerosis-ms and https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-know-your-brain",
+      "caption_sha256": "a2c7b32c4e098afc5501512b188cf78ad58733c573c89bb4be2f136646e99cf4",
+      "voice": {
+        "name": "Kore",
+        "locale": "hi-IN",
+        "delivery": "Natural expressive Indian female voice; read English clinical terms naturally and explain in simple Hindi."
+      },
+      "rights": "Original proposed script and original native geometry specification only. No existing third-party images, audio, patient likeness or assets included. Final asset rights require review.",
+      "renderer_requirements": "Requires independently reviewed original neuron and myelin geometry, distinct from previously published CNS protection topic.",
+      "clinical_guard": "No nerve-conduction speed, electrical circuit equivalence, patient diagnosis, treatment or peripheral CNS confusion."
+    },
+    {
+      "account": "nursing",
+      "category": "nursing_concept",
+      "identity": "nursing-vestibular-head-rotation-evergreen-v1",
+      "source_id": "nursing.vestibular-head-rotation.evergreen.v1",
+      "canonical_topic": "semicircular canals and head rotation",
+      "topic_aliases": [
+        "vestibular head rotation",
+        "semicircular canals balance",
+        "endolymph head turn",
+        "inner ear rotation sensing"
+      ],
+      "title": "How the inner ear senses a head turn",
+      "official_url": "https://www.nidcd.nih.gov/health/balance-disorders",
+      "supporting_url": "https://www.nidcd.nih.gov/glossary/endolymph",
+      "source_reviewed": true,
+      "source_review_date": "2027-01-02",
+      "source_anchor_candidates": {
+        "https://www.nidcd.nih.gov/health/balance-disorders": [
+          "fluid inside the semicircular canals moves",
+          "which way your head has turned"
+        ],
+        "https://www.nidcd.nih.gov/glossary/endolymph": [
+          "fluid in the labyrinth",
+          "three semicircular canals"
+        ]
+      },
+      "published_at": null,
+      "event_at": null,
+      "fresh_news": false,
+      "publication_allowed": false,
+      "renderer_ready": false,
+      "source_readiness": "source_reviewed_pending_native_geometry_review",
+      "facts": {
+        "rotation": "Semicircular canals in the vestibular system sense head rotation.",
+        "fluid": "Head movement causes endolymph movement relative to the canals.",
+        "sensor": "Movement bends sensory structures, producing nerve signals to inform the brain about head turning.",
+        "integration": "Balance also depends on other sensory systems; semicircular canals are not the sole balance organ."
+      },
+      "normalized_content_sha256": "dbdeacfcf8f322277ea14d8519a1a87ab0b5778620ddcb9c6829c097fc48d099",
+      "sections": [
+        {
+          "title": "Hook",
+          "script": "सिर घुमाते हो, तो बिना आईना देखे भी दिमाग को कैसे पता चलता है? इसका जवाब inner ear के एक खास हिस्से में है।",
+          "visual": "Original adult turns head slowly; cross-dissolve into independently reviewed inner-ear model, not a clinical dizziness test.",
+          "labels": [
+            "Inner ear"
+          ]
+        },
+        {
+          "title": "Canals",
+          "script": "Inner ear की semicircular canals सिर के घूमने की जानकारी देती हैं। इनके अंदर एक fluid होता है जिसे endolymph कहते हैं।",
+          "visual": "Show reviewed three curved canals, spatial orientations and cutaway of one canal; cochlea separate, no hearing-path replay.",
+          "labels": [
+            "Semicircular canals",
+            "Endolymph"
+          ]
+        },
+        {
+          "title": "Motion",
+          "script": "सिर घूमता है, तो canals के अंदर fluid की गति बदलती है। इससे छोटी sensory structures पर असर पड़ता है।",
+          "visual": "Small deliberate head rotation with a truthful relative fluid displacement cue inside selected canal; no spinning model for decoration.",
+          "labels": [
+            "Head rotation"
+          ]
+        },
+        {
+          "title": "Signal",
+          "script": "इनकी हलचल से nerve signal बनता है, जिससे brain को सिर के घूमने का पता चलता है। Balance में दूसरे sensory signals भी काम करते हैं।",
+          "visual": "Macro qualitative bending of reviewed cupula and hair-cell projections, then vestibular nerve signal toward brain; no diagnostic implication.",
+          "labels": [
+            "Vestibular signal"
+          ]
+        },
+        {
+          "title": "Recall",
+          "script": "Exam में head rotation का सवाल आए, तो semicircular canals याद रखना। सुनने में cochlea की भूमिका है। इस concept को सेव कर लो।",
+          "visual": "Freeze distinction between separate reviewed canals and cochlea using concise labels, not reused hearing animation.",
+          "labels": [
+            "Rotation",
+            "Hearing"
+          ]
+        }
+      ],
+      "scene_plan_sha256": "854d9c6291d16d00274c23c1b229c07da7992106232df5478a3c83cbb57282f3",
+      "transcript": "सिर घुमाते हो, तो बिना आईना देखे भी दिमाग को कैसे पता चलता है? इसका जवाब inner ear के एक खास हिस्से में है। Inner ear की semicircular canals सिर के घूमने की जानकारी देती हैं। इनके अंदर एक fluid होता है जिसे endolymph कहते हैं। सिर घूमता है, तो canals के अंदर fluid की गति बदलती है। इससे छोटी sensory structures पर असर पड़ता है। इनकी हलचल से nerve signal बनता है, जिससे brain को सिर के घूमने का पता चलता है। Balance में दूसरे sensory signals भी काम करते हैं। Exam में head rotation का सवाल आए, तो semicircular canals याद रखना। सुनने में cochlea की भूमिका है। इस concept को सेव कर लो।",
+      "transcript_sha256": "2ac66b5b15a123f485a7966479f59290a459dad8bf20df9a3f93a571e3fdeec9",
+      "caption": "Semicircular canals help sense head rotation: endolymph movement affects sensory structures that send information to the brain. Balance uses other sensory signals too. Distinct from the hearing pathway. Sources: https://www.nidcd.nih.gov/health/balance-disorders and https://www.nidcd.nih.gov/glossary/endolymph",
+      "caption_sha256": "377068c5cebd4d6ca380f76b8b33dcfab564e0c6fa574694800f6ea4d06d1315",
+      "voice": {
+        "name": "Kore",
+        "locale": "hi-IN",
+        "delivery": "Natural expressive Indian female voice; read English clinical terms naturally and explain in simple Hindi."
+      },
+      "rights": "Original proposed script and original native geometry specification only. No existing third-party images, audio, patient likeness or assets included. Final asset rights require review.",
+      "renderer_requirements": "Requires verified original vestibular anatomy including correct canals/ampulla/cupula and physically meaningful relative fluid motion; not already admitted.",
+      "clinical_guard": "No diagnosis of dizziness, vestibular test, particle count or manoeuvre."
+    }
+  ]
+}
