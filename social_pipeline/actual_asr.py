@@ -118,8 +118,8 @@ def spans(text):
         # Preserve standalone semantic symbols when they are part of a
         # numerical expression (even when spacing differs), not prose hyphens.
         left=text[:i].rstrip();right=text[i+1:].lstrip()
-        near=(bool(left) and left[-1].isdecimal()) or (bool(right) and right[0].isdecimal())
-        if ch in "%％₹$±" or (ch in "+-−./:" and near):
+        left_num=bool(left) and left[-1].isdecimal();right_num=bool(right) and right[0].isdecimal()
+        if ch in "%％₹$±" or (ch in "+-−–—" and (left_num or right_num)) or (ch in "./:" and left_num and right_num):
             out.append((numeric_normal(ch),i,i+1));i+=1;continue
         if unicodedata.category(ch)[0] in "LMN":
             j=i+1
