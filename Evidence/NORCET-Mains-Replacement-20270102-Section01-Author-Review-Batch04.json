@@ -1,0 +1,263 @@
+{
+  "id": "norcet-mains-replacement-20270102-section01-author-review-batch04",
+  "blueprintRef": "Evidence/NORCET-Mains-Replacement-20270102-Blueprint.json",
+  "priorBatches": [
+    {
+      "retained": 6,
+      "blobSha": "3626e6a353aac9954195f02226d0f034263b6762"
+    },
+    {
+      "retained": 5,
+      "blobSha": "7e51cbf4b18268071fdce816133af8b33c3d61f4"
+    },
+    {
+      "retained": 4,
+      "blobSha": "51baacb4aeae7d9596d9bc0b66ecfdff689c02d5"
+    }
+  ],
+  "status": "HELD_PARTIAL_AUTHOR_REVIEW",
+  "publication": false,
+  "releaseAdmission": false,
+  "publishedScoredQuestionCount": 0,
+  "section": 1,
+  "plannedSectionSize": 40,
+  "plannedFullPaperSize": 160,
+  "authoredCandidates": 5,
+  "language": "en",
+  "sourceReview": "Primary official source scope checked; clinical phenotype for steroid myopathy corroborated from published peer-reviewed review plus official prednisone labeling. Original questions and separate rationales; no verbatim PYQ; no medication dosing or procedural instructions. All retained candidates remain subject to independent source, concept and option review. Five-provider coaching evidence and complete all-bank/open-candidate semantic clearance pending. No blueprint or previous batch modified.",
+  "comparison": {
+    "nursingSnapshot": "c22b0c16163539122d72bde62cf5b3f02457d842",
+    "coverage": {
+      "currentMainExtractedStemRows": 53807,
+      "pathsWithExtractedStems": 2573,
+      "heldPr1083Rows": 1600,
+      "previousRetained": 15,
+      "method": "Current fresh public repository comparison checkout (Chapters, Mock-Tests, Evidence, Drafts, content/nursing), MD heading and recursive JSON stem extraction, stopword-filtered stem/objective/key-overlap scores with manual nearest actual stem and rationale readback, multiple targeted keyword searches. Held #1083 exact prior reviewed 1600 rows. Not exhaustive semantic or open-PR clearance."
+    },
+    "excludedCandidates": [
+      {
+        "objectiveId": "S1-20",
+        "reason": "Potentially clinically relevant mafenide-induced metabolic acidosis excluded for conservatism: FEA Mock01 Q030 zonisamide rationale explicitly teaches carbonic anhydrase inhibition and reduced bicarbonate, same underlying mechanism, despite different drug and burn setting."
+      },
+      {
+        "objectiveId": "S1-22",
+        "reason": "Ear irrigation after tympanic reconstruction matches Eye-and-ENT Mock01 Q17."
+      },
+      {
+        "objectiveId": "S1-11",
+        "reason": "PD-related hydrothorax mechanism matches Renal MCQs 12B-Peritoneal-Dialysis-Complications."
+      },
+      {
+        "objectiveId": "S1-32",
+        "reason": "Catatonia hydration/physical needs recognition matches Mental Health 01 Mental Status MCQs."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "objectiveId": "S1-05",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Consider beta-agonist-associated lactate elevation during monitored acute asthma care",
+      "blueprintRevision": {
+        "originalObjective": "Persistent low albumin and edema; reason about plasma oncotic pressure rather than sodium alone.",
+        "replacementObjective": "Consider beta-agonist-associated lactate elevation during monitored acute asthma care",
+        "reason": "Prior blueprint objective is saturated in existing material; propose a distinct clinical learning objective in the same chapter without changing the section structure."
+      },
+      "stem": "A patient receiving repeated high therapeutic doses of nebulised salbutamol for a severe asthma exacerbation has improved air entry, but rapid breathing persists and the measured serum lactate has risen. The team is reassessing oxygenation, perfusion and other possible causes. Which additional explanation should the nurse raise?",
+      "options": {
+        "A": "An elevated lactate may be related to beta-agonist therapy despite improved bronchospasm.",
+        "B": "The lactate result is best explained by falling arterial oxygen saturation even if oxygenation has not been reassessed.",
+        "C": "Persistent tachypnoea proves that airflow obstruction is still worsening.",
+        "D": "Improved air entry makes the elevated lactate a normal result that needs no further assessment."
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "High therapeutic exposure to short-acting beta agonists can be associated with elevated lactate and compensatory rapid breathing. This is one possible contribution, not proof that shock or other causes have been excluded.",
+        "B": "Tissue hypoxia is an important possible cause, but elevated lactate alone does not establish that oxygen saturation has fallen; ongoing reassessment is required.",
+        "C": "Rapid breathing may also reflect metabolic acidosis. Clinical reassessment must integrate airflow, oxygenation, perfusion and metabolic results.",
+        "D": "The rising lactate remains an abnormal finding even when bronchospasm improves; it needs contextual evaluation."
+      },
+      "source": {
+        "url": "https://www.safetyandquality.gov.au/medicine-finder/ventolin",
+        "sourceScope": "Australian Commission on Safety and Quality in Health Care Ventolin product information, adverse effects and warnings; corroborating manufacturer Ventolin Respirator Solution SmPC sections 4.4/4.9 https://www.medicines.org.uk/emc/product/852/smpc. No diagnosis or change of dose inferred from lactate alone."
+      },
+      "scenario": true,
+      "language": "en",
+      "origin": "original-practice",
+      "difficulty": "unclassified-review-pending",
+      "releaseState": "held",
+      "duplicateScreen": {
+        "authorDistinction": "Child Health Mock04 Q073 asks which laboratory surveillance WHO advises during IV SABA; rationale includes lactate and potassium monitoring but not persistent tachypnoea from elevated lactate despite improved airflow. Our question asks interpretation of discordant clinical/laboratory improvement after nebulised therapy, not tests to order. Strict independent semantic review needed.",
+        "status": "Author screened current main corpus and held #1083; independent clinical and strict nearest-neighbour review pending"
+      }
+    },
+    {
+      "objectiveId": "S1-06",
+      "chapter": "Nutrition-and-Dietetics",
+      "topic": "Recognise that acid suppression can alter gastric aspirate pH during tube-position safety assessment",
+      "blueprintRevision": {
+        "originalObjective": "Poor dietary intake with swallowing difficulty; choose an appropriate nutrition assessment referral.",
+        "replacementObjective": "Recognise that acid suppression can alter gastric aspirate pH during tube-position safety assessment",
+        "reason": "Prior blueprint objective is saturated in existing material; propose a distinct clinical learning objective in the same chapter without changing the section structure."
+      },
+      "stem": "A patient receiving a proton pump inhibitor has a newly inserted nasogastric feeding tube. During the authorised tube-position check, the gastric aspirate pH is higher than the institution's accepted safe-use threshold. Which explanation helps the nurse interpret the result?",
+      "options": {
+        "A": "A high aspirate pH establishes that the tube lies in the respiratory tract.",
+        "B": "The proton pump inhibitor may reduce gastric acidity, but the tube's position still requires approved confirmation before use.",
+        "C": "The aspirate's visual appearance can replace the pH result if the patient is taking acid suppression.",
+        "D": "The accepted pH threshold can be automatically raised for patients receiving acid-suppressing drugs."
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Elevated pH may occur even when the tube is gastric, particularly with acid suppression; it cannot independently establish respiratory placement.",
+        "B": "Reduced gastric acid may raise aspirate pH. An out-of-range result does not establish safe tube placement: do not introduce feed, water or medicines until approved confirmation.",
+        "C": "Appearance alone does not provide approved confirmation of tube placement.",
+        "D": "Medication history helps explain pH variation but is not permission to change the institutional safety threshold."
+      },
+      "source": {
+        "url": "https://doclibrary-rcht.cornwall.nhs.uk/DocumentsLibrary/RoyalCornwallHospitalsTrust/Clinical/Dietetics/OngoingCareandManagementofFineBoreNasogastricFeedingTubesNGinAdultsPolicy.pdf#page=26",
+        "sourceScope": "Royal Cornwall Hospitals NHS Trust 2026, adult NG tube policy p26: acid suppression raises pH; follow institutional approved confirmation. Corroborating CUH official patient guidance https://www.cuh.nhs.uk/patient-information/how-do-i-look-after-my-nasogastric-tube-ngt/ no use of tube outside accepted pH threshold until confirmation."
+      },
+      "scenario": true,
+      "language": "en",
+      "origin": "original-practice",
+      "difficulty": "unclassified-review-pending",
+      "releaseState": "held",
+      "duplicateScreen": {
+        "authorDistinction": "Foundations Mock02 Q102 / Nutrition Feeding Aspiration Q6 require approved tube placement confirmation before first use, and explain escalation for unsafe pH. Held #1083 q055/074/005 also ask reliable initial-placement indicator. New candidate specifically tests acid-suppressing medication's influence on aspirate pH, not choice of initial confirmation test; generic safety preserved as qualifier. Strict independent review needed. Hepatobiliary Evidence Mock01 Q098 mentions acid suppression and elevated gastric pH in suspected gastrinoma, but evaluates gastrinoma diagnosis rather than NG position-check confound.",
+        "status": "Author screened current main corpus and held #1083; independent clinical and strict nearest-neighbour review pending"
+      }
+    },
+    {
+      "objectiveId": "S1-15",
+      "chapter": "Endocrine-System",
+      "topic": "Recognise chronic glucocorticoid-related proximal muscle weakness even with normal CK",
+      "blueprintRevision": {
+        "originalObjective": "Hypotension and fatigue after abrupt chronic steroid interruption; connect adrenal suppression and deterioration.",
+        "replacementObjective": "Recognise chronic glucocorticoid-related proximal muscle weakness even with normal CK",
+        "reason": "Prior blueprint objective is saturated in existing material; propose a distinct clinical learning objective in the same chapter without changing the section structure."
+      },
+      "stem": "An adult taking prescribed systemic glucocorticoids for several months reports increasing difficulty getting out of a low chair and climbing stairs. The weakness is symmetrical, mainly around the hips, and not painful. The creatine kinase result is within the reference range. Which complication should the nurse discuss with the treating team?",
+      "options": {
+        "A": "A focal radiculopathy caused by a single compressed lumbar nerve root.",
+        "B": "Acute rhabdomyolysis producing extensive muscle cell breakdown.",
+        "C": "Chronic glucocorticoid-associated myopathy.",
+        "D": "An isolated sensory neuropathy affecting touch perception in the feet."
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "A single nerve-root lesion more often produces an anatomically localised pattern rather than this symmetrical proximal weakness.",
+        "B": "Major acute muscle breakdown usually elevates creatine kinase substantially; the gradual painless pattern does not favour it.",
+        "C": "Long-term glucocorticoid exposure can cause proximal muscle weakness from muscle protein catabolism, with normal creatine kinase in chronic presentations. The team should assess other causes and review the treatment; the patient should not abruptly stop steroids.",
+        "D": "An isolated sensory neuropathy would predominantly affect sensation rather than cause this characteristic proximal motor pattern."
+      },
+      "source": {
+        "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7d52bf53-76e3-4826-a12b-b16a8560bafc",
+        "sourceScope": "Prednisone official label, adverse reactions (musculoskeletal): loss of muscle mass, weakness and steroid myopathy. Clinical phenotype and CK contextual evidence: Gupta & Gupta 2013 https://pmc.ncbi.nlm.nih.gov/articles/PMC3784879/ diagnostic evaluation and clinical features. Nursing recognition; no diagnosis without assessment or self-directed medication change."
+      },
+      "scenario": true,
+      "language": "en",
+      "origin": "original-practice",
+      "difficulty": "unclassified-review-pending",
+      "releaseState": "held",
+      "duplicateScreen": {
+        "authorDistinction": "Biochemistry 22 Q10 discusses elevated aldolase despite normal CK in suspected inflammatory myopathy. Musculoskeletal 04C Q13 high CK after exertion; immunology colchicine Q115 and statin Q48 have different medication mechanism/CK profile. Targeted steroid-myopathy term scan zero. New chronic glucocorticoid proximal weakness/normal CK objective; prior cortisol-binding proposal rejected.",
+        "status": "Author screened current main corpus and held #1083; independent clinical and strict nearest-neighbour review pending"
+      }
+    },
+    {
+      "objectiveId": "S1-23",
+      "chapter": "Immunology-Allergy-and-Rheumatology",
+      "topic": "Identify latex-fruit allergy association as a reason to review peri-procedure sensitivity history",
+      "blueprintRevision": {
+        "originalObjective": "Immune-mediated rash with joint and renal findings; integrate multisystem clues and monitoring.",
+        "replacementObjective": "Identify latex-fruit allergy association as a reason to review peri-procedure sensitivity history",
+        "reason": "Prior blueprint objective is saturated in existing material; propose a distinct clinical learning objective in the same chapter without changing the section structure."
+      },
+      "stem": "During pre-procedure assessment, a patient reports immediate oral itching and swelling after eating both avocado and banana, but has no documented latex allergy. Which relationship should the nurse consider when reviewing the allergy history with the team?",
+      "options": {
+        "A": "The history confirms latex allergy without need for additional history or testing.",
+        "B": "The foods suggest a delayed irritant reaction to additives in synthetic gloves.",
+        "C": "The food association is mainly an allergy to synthetic nitrile polymer proteins.",
+        "D": "These foods contain similar proteins to natural rubber latex in some patients, so the history is a reason for further latex allergy assessment."
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Food reactions alone cannot diagnose latex allergy. A clinician must review the actual exposure and reaction history and assess whether testing is appropriate.",
+        "B": "Immediate oral itching and swelling after food exposure do not support a delayed contact reaction to glove additives.",
+        "C": "The recognised protein cross-reactivity is linked to natural rubber latex, not synthetic nitrile material.",
+        "D": "Certain food allergies, including banana and avocado, are associated with natural rubber latex sensitivity because of protein cross-reactivity. The history warrants assessment, not a definite latex allergy diagnosis."
+      },
+      "source": {
+        "url": "https://archive.cdc.gov/www_cdc_gov/niosh/updates/latexpr.html",
+        "sourceScope": "NIOSH CDC alert on work-related latex allergy: association with avocado, banana and other food allergies; distinction of immediate latex and delayed/irritant reactions https://www.cdc.gov/niosh/docs/2012-119/pdfs/2012-119.pdf#page=1. Association is not a diagnosis. Specific cross-reacting natural rubber allergen Hev b 6.02 with banana and avocado in CDC-hosted Vandenplas et al. Table1 https://stacks.cdc.gov/view/cdc/191047/cdc_191047_DS1.pdf#page=4."
+      },
+      "scenario": true,
+      "language": "en",
+      "origin": "original-practice",
+      "difficulty": "unclassified-review-pending",
+      "releaseState": "held",
+      "duplicateScreen": {
+        "authorDistinction": "Foundations Mock03 Q97 / Safety Q9 and Immunology Q13 require latex precautions in known severe latex allergy. Existing NORCET Mains007 Q126 addresses latex packaging warning in allergic infant. Our learning objective is food-associated cross-reactivity prompting sensitivity-risk review before confirmed allergy; no targeted avocado/kiwi/chestnut and latex co-occurrence.",
+        "status": "Author screened current main corpus and held #1083; independent clinical and strict nearest-neighbour review pending"
+      }
+    },
+    {
+      "objectiveId": "S1-24",
+      "chapter": "Oncology-and-Palliative-Care",
+      "topic": "Recognise radiation recall reaction after resolved prior radiation dermatitis and later systemic anticancer therapy",
+      "blueprintRevision": {
+        "originalObjective": "Patient with advanced illness and breakthrough dyspnea; distinguish comfort goals and symptom reassessment from abandoning care.",
+        "replacementObjective": "Recognise radiation recall reaction after resolved prior radiation dermatitis and later systemic anticancer therapy",
+        "reason": "Prior blueprint objective is saturated in existing material; propose a distinct clinical learning objective in the same chapter without changing the section structure."
+      },
+      "stem": "A patient completed radiotherapy several months ago and the treated skin area had healed. Days after beginning prescribed gemcitabine, new redness, swelling and discomfort appear sharply within the former radiation treatment field. Which potential complication should the oncology nurse raise for clinical evaluation?",
+      "options": {
+        "A": "An immediate local radiation burn from a current treatment session.",
+        "B": "Radiation recall dermatitis triggered after previous radiotherapy.",
+        "C": "A generalised drug eruption expected to follow the distribution of clothing.",
+        "D": "An acute infusion-site injury at the unrelated intravenous cannula site."
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "By history there is no current radiation treatment; the skin had healed before the later systemic therapy.",
+        "B": "Some systemic anticancer drugs can trigger inflammation in previously irradiated tissue after radiation has ended. The old treatment-field distribution and chronology support consideration of radiation recall; other causes still need evaluation.",
+        "C": "A generalised drug eruption can occur with oncology treatment, but the exact previous radiation-field localisation is more characteristic of recall.",
+        "D": "An infusion-site injury would be expected at or around the cannula rather than solely in a distant prior radiation field."
+      },
+      "source": {
+        "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/radiation-recall",
+        "sourceScope": "NCI radiation recall definition, adverse events CTCAE v6 p153 https://dctd.cancer.gov/research/ctep-trials/for-sites/adverse-events/ctcae-v6.pdf#page=153; official gemcitabine label https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d1f3951c-d13f-4662-ad4b-ecfc07f59104 reports recall after prior radiation. No definitive diagnosis or treatment instructions."
+      },
+      "scenario": true,
+      "language": "en",
+      "origin": "original-practice",
+      "difficulty": "unclassified-review-pending",
+      "releaseState": "held",
+      "duplicateScreen": {
+        "authorDistinction": "Neurological Mock03 Q047 delayed brain injury after stereotactic radiation, Oncology Mock01 Q028 delayed pelvic radiation injury versus other bleeding causes. Our objective is drug-triggered recurrence of skin inflammation recently after new systemic anticancer medication, confined to former healed radiation field. Targeted radiation recall scan zero.",
+        "status": "Author screened current main corpus and held #1083; independent clinical and strict nearest-neighbour review pending"
+      }
+    }
+  ],
+  "structuralAuthorChecks": {
+    "uniqueObjectiveIds": 5,
+    "optionRationales": 20,
+    "answerDistribution": {
+      "A": 1,
+      "B": 2,
+      "C": 1,
+      "D": 1
+    },
+    "priorCombinedCandidateCount": 20,
+    "priorCombinedAnswerDistribution": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+    },
+    "difficultyUnclassified": true,
+    "admitted": false
+  },
+  "independentReview": "PENDING exact-head clinical/source and strict semantic review; do not publish."
+}
