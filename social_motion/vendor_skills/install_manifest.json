@@ -1,0 +1,203 @@
+{
+  "schema": 1,
+  "status": "held_project_local_skill_installation",
+  "runtime_activation": false,
+  "provider_calls": false,
+  "packages": [
+    {
+      "repo": "digitalkeed/blender-agent-skills",
+      "commit": "98ce7f7d4d5b9eea79782736cf08e671e0a7e87c",
+      "license": "MIT",
+      "mode": "project-local discovered text skills after separate merge",
+      "upstream_skills": 8,
+      "files": [
+        {
+          "source": "skills/3d-art-director/SKILL.md",
+          "path": ".agents/skills/3d-art-director/SKILL.md",
+          "git_blob_sha": "31bc7847cd4424e937eec4ab3348b1895a5f430c"
+        },
+        {
+          "source": "LICENSE",
+          "path": ".agents/skills/3d-art-director/LICENSE",
+          "git_blob_sha": "80fbf3f22bfe3992f7412df88a7e3ae18e3df32f"
+        },
+        {
+          "source": "skills/3d-modeling/SKILL.md",
+          "path": ".agents/skills/3d-modeling/SKILL.md",
+          "git_blob_sha": "04b2f40dbd87741d17f06568b19ccd340628500f"
+        },
+        {
+          "source": "LICENSE",
+          "path": ".agents/skills/3d-modeling/LICENSE",
+          "git_blob_sha": "80fbf3f22bfe3992f7412df88a7e3ae18e3df32f"
+        },
+        {
+          "source": "skills/3d-materials/SKILL.md",
+          "path": ".agents/skills/3d-materials/SKILL.md",
+          "git_blob_sha": "37426eb5ab8e879adf9fb2930be97c7d465d1bf6"
+        },
+        {
+          "source": "LICENSE",
+          "path": ".agents/skills/3d-materials/LICENSE",
+          "git_blob_sha": "80fbf3f22bfe3992f7412df88a7e3ae18e3df32f"
+        },
+        {
+          "source": "skills/3d-lighting/SKILL.md",
+          "path": ".agents/skills/3d-lighting/SKILL.md",
+          "git_blob_sha": "40811dc7e72669a5ff0215362f19cca8e97e8e77"
+        },
+        {
+          "source": "LICENSE",
+          "path": ".agents/skills/3d-lighting/LICENSE",
+          "git_blob_sha": "80fbf3f22bfe3992f7412df88a7e3ae18e3df32f"
+        },
+        {
+          "source": "skills/3d-composition/SKILL.md",
+          "path": ".agents/skills/3d-composition/SKILL.md",
+          "git_blob_sha": "d682aa09cdd7c770ad68eb3e41a58f617110af4a"
+        },
+        {
+          "source": "LICENSE",
+          "path": ".agents/skills/3d-composition/LICENSE",
+          "git_blob_sha": "80fbf3f22bfe3992f7412df88a7e3ae18e3df32f"
+        },
+        {
+          "source": "skills/3d-rendering/SKILL.md",
+          "path": ".agents/skills/3d-rendering/SKILL.md",
+          "git_blob_sha": "e6a81a7ca7e9043c087938752c1866ff0de79f1b"
+        },
+        {
+          "source": "LICENSE",
+          "path": ".agents/skills/3d-rendering/LICENSE",
+          "git_blob_sha": "80fbf3f22bfe3992f7412df88a7e3ae18e3df32f"
+        },
+        {
+          "source": "skills/3d-review/SKILL.md",
+          "path": ".agents/skills/3d-review/SKILL.md",
+          "git_blob_sha": "bb52b3852a3934b05d917da61bf8cb77bdec9036"
+        },
+        {
+          "source": "LICENSE",
+          "path": ".agents/skills/3d-review/LICENSE",
+          "git_blob_sha": "80fbf3f22bfe3992f7412df88a7e3ae18e3df32f"
+        },
+        {
+          "source": "skills/3d-export/SKILL.md",
+          "path": ".agents/skills/3d-export/SKILL.md",
+          "git_blob_sha": "4bc2888b091bb05a64041fef27312f78fa35baa3"
+        },
+        {
+          "source": "LICENSE",
+          "path": ".agents/skills/3d-export/LICENSE",
+          "git_blob_sha": "80fbf3f22bfe3992f7412df88a7e3ae18e3df32f"
+        }
+      ],
+      "omissions": "Optional audit/example scripts, gallery assets, install.py, agent settings and helpers not installed. Portable skills reviewed for local Blender; upstream tested 5.2.3, actual installed Blender 4.3.2 needs scene-specific capability checks."
+    },
+    {
+      "repo": "LottieFiles/motion-design-skill",
+      "commit": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb",
+      "license": "MIT",
+      "mode": "held reference only; outside .agents/skills",
+      "upstream_skills": 1,
+      "files": [
+        {
+          "source": "skills/motion-design/SKILL.md",
+          "path": "social_motion/vendor_skills/lottiefiles-motion-design/SKILL.md",
+          "git_blob_sha": "4246c64986636d6ed2ab8ed4a571eaa77b455502"
+        },
+        {
+          "source": "skills/motion-design/director/core-philosophy.md",
+          "path": "social_motion/vendor_skills/lottiefiles-motion-design/director/core-philosophy.md",
+          "git_blob_sha": "b48ea367dca840ec251b4cc36adbdc6df34c243f"
+        },
+        {
+          "source": "skills/motion-design/director/decision-framework.md",
+          "path": "social_motion/vendor_skills/lottiefiles-motion-design/director/decision-framework.md",
+          "git_blob_sha": "040e1ed776993ea0071388425143e39bc7664d0b"
+        },
+        {
+          "source": "skills/motion-design/director/disney-principles.md",
+          "path": "social_motion/vendor_skills/lottiefiles-motion-design/director/disney-principles.md",
+          "git_blob_sha": "4e573031d960aaf69aeea9aa42a2d00a1985afcc"
+        },
+        {
+          "source": "skills/motion-design/director/motion-personality.md",
+          "path": "social_motion/vendor_skills/lottiefiles-motion-design/director/motion-personality.md",
+          "git_blob_sha": "63e319397123f15169af44e3da904d32fd8a34c9"
+        },
+        {
+          "source": "skills/motion-design/director/emotion-mapping.md",
+          "path": "social_motion/vendor_skills/lottiefiles-motion-design/director/emotion-mapping.md",
+          "git_blob_sha": "3a923b76b405231074881f5f27415a7ec8978fd6"
+        },
+        {
+          "source": "skills/motion-design/director/choreography.md",
+          "path": "social_motion/vendor_skills/lottiefiles-motion-design/director/choreography.md",
+          "git_blob_sha": "8b0322efe715247e4e120c561d2023308d2273a2"
+        },
+        {
+          "source": "skills/motion-design/director/narrative-structure.md",
+          "path": "social_motion/vendor_skills/lottiefiles-motion-design/director/narrative-structure.md",
+          "git_blob_sha": "c989603d1e8749220e66d7273f349bb69db72b82"
+        },
+        {
+          "source": "skills/motion-design/director/context-adaptation.md",
+          "path": "social_motion/vendor_skills/lottiefiles-motion-design/director/context-adaptation.md",
+          "git_blob_sha": "97bc36ee57deb70b2c721caaad41b76191a066dd"
+        },
+        {
+          "source": "skills/motion-design/reference/timing-easing-tables.md",
+          "path": "social_motion/vendor_skills/lottiefiles-motion-design/reference/timing-easing-tables.md",
+          "git_blob_sha": "810de35c9923d8f43ffc37aeef70faebb7e5bbfc"
+        },
+        {
+          "source": "skills/motion-design/reference/property-selection.md",
+          "path": "social_motion/vendor_skills/lottiefiles-motion-design/reference/property-selection.md",
+          "git_blob_sha": "21e8594a4eb360093b22aa3ed3146dbb513618ce"
+        },
+        {
+          "source": "skills/motion-design/reference/troubleshooting.md",
+          "path": "social_motion/vendor_skills/lottiefiles-motion-design/reference/troubleshooting.md",
+          "git_blob_sha": "dbae0ebed28c920893393d9210661c1c4e27bf64"
+        },
+        {
+          "source": "skills/motion-design/reference/quality-checklist.md",
+          "path": "social_motion/vendor_skills/lottiefiles-motion-design/reference/quality-checklist.md",
+          "git_blob_sha": "a3d7033f744256e3b6d45468b64a3f19b48ebb6e"
+        },
+        {
+          "source": "skills/motion-design/reference/export-and-render.md",
+          "path": "social_motion/vendor_skills/lottiefiles-motion-design/reference/export-and-render.md",
+          "git_blob_sha": "4d1979f658c162ce12f56ac3696b9437c72a60e7"
+        },
+        {
+          "source": "skills/motion-design/patterns/entrance-exit.md",
+          "path": "social_motion/vendor_skills/lottiefiles-motion-design/patterns/entrance-exit.md",
+          "git_blob_sha": "4f3dc318565fce5ae410da5c95448bc786d1407f"
+        },
+        {
+          "source": "skills/motion-design/patterns/state-feedback.md",
+          "path": "social_motion/vendor_skills/lottiefiles-motion-design/patterns/state-feedback.md",
+          "git_blob_sha": "8efb7209986ee450a11df829c413a943ff156de7"
+        },
+        {
+          "source": "skills/motion-design/patterns/ambient-continuous.md",
+          "path": "social_motion/vendor_skills/lottiefiles-motion-design/patterns/ambient-continuous.md",
+          "git_blob_sha": "17d6533571b39a1e8a171b6366623bf8df6c1e1b"
+        },
+        {
+          "source": "skills/motion-design/patterns/multi-element.md",
+          "path": "social_motion/vendor_skills/lottiefiles-motion-design/patterns/multi-element.md",
+          "git_blob_sha": "68aab1c0ccfd08a535a59bc01b3d39ad4823dc72"
+        },
+        {
+          "source": "LICENSE",
+          "path": "social_motion/vendor_skills/lottiefiles-motion-design/LICENSE",
+          "git_blob_sha": "cf29711a87aa93532c1253aa71c8c9815938abe2"
+        }
+      ],
+      "omissions": "Exact original SKILL.md includes remote Creator MCP handoff/login instructions. Local design reference only; no remote MCP or hosted export, do not run installation commands. No bundled assets."
+    }
+  ]
+}

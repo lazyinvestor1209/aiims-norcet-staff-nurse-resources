@@ -55,7 +55,7 @@ assert not learner_hidden_resource(archive_fixture, {**expected["resources"][arc
 
 # The trusted checkout, not the live page, defines required version declarations.
 # Keep the fixed required asset set so a missing declaration cannot weaken the gate.
-REQUIRED_VERSIONED_ASSETS = {"styles.css","ambient.css","studio.css","design-system.css","studio.js","app.js","titles.js","progress.js","routine.js","study-ui.js","quiz.js","timing.js","media.js","favicon.svg","master-entry.js","learning-insights.css","learning-insights.js","weekly-challenge.js","study-streak.css","study-streak.js"}
+REQUIRED_VERSIONED_ASSETS = {"styles.css","ambient.css","studio.css","design-system.css","studio.js","app.js","titles.js","progress.js","routine.js","study-ui.js","quiz.js","timing.js","media.js","favicon.svg","master-entry.js","learning-insights.css","learning-insights.js","weekly-challenge.js","study-streak.css","study-streak.js","celebration.js"}
 THEME_ASSETS = {"theme-presets.js", "theme-presets.css"}
 theme_source_assets = {name for name in THEME_ASSETS if (site/name).is_file()}
 assert not theme_source_assets or theme_source_assets == THEME_ASSETS, "Partial expected theme assets"

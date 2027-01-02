@@ -1,55 +1,13 @@
 {
-  "id": "rrb-level1-cen09-2025-cbt-mock-06",
-  "status": "draft-unreviewed",
-  "questions": 100,
-  "minutes": 90,
-  "sections": [
-    {
-      "id": "science",
-      "count": 25,
-      "path": "science.json"
-    },
-    {
-      "id": "quant",
-      "count": 25,
-      "path": "quant.json"
-    },
-    {
-      "id": "reasoning",
-      "count": 30,
-      "path": "reasoning.json"
-    },
-    {
-      "id": "general-awareness",
-      "count": 20,
-      "path": "general-awareness.json"
-    }
-  ],
-  "pending": [
-    "Science and remaining GA exact source pins, bilingual editorial parity review",
-    "Repository-wide exact and substantive uniqueness screen, replace duplicate objectives",
-    "Difficulty calibration, key balance and current-head CI",
-    "Active catalog admission and production verification"
-  ],
-  "editorialIntake": {
-    "bilingualDraftQuestions": 100,
-    "science": 25,
-    "quant": 25,
-    "reviewedForRelease": 0,
-    "archive": "Main preserves original held paper; working branch updates same IDs only.",
-    "reasoning": 30,
-    "reasoningCorrections": [
-      "R25 had two impossible words; replace MAXIM with MAXI while retaining correct key and ID.",
-      "R27 restrict punch to interior away from folds to ensure distinct four holes.",
-      "R16 true-hour and R29 grid-line qualification."
-    ],
-    "generalAwareness": 20,
-    "answerKeys": [
-      20,
-      28,
-      27,
-      25
-    ],
-    "uniqueIds": 100
-  }
+ "id": "rrb-level1-cen09-2025-cbt-mock-06",
+ "status": "draft-unreviewed",
+ "questions": 100,
+ "minutes": 90,
+ "sections": [
+  {"id": "science", "count": 25, "path": "science.json"},
+  {"id": "quant", "count": 25, "path": "quant.json"},
+  {"id": "reasoning", "count": 30, "path": "reasoning.json"},
+  {"id": "general-awareness", "count": 20, "path": "general-awareness.json"}
+ ],
+ "pending": ["Hindi translations", "per-option rationales", "difficulty labels and topic IDs", "source references", "independent review"]
 }

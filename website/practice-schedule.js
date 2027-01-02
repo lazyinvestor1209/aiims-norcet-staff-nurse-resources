@@ -117,6 +117,7 @@
   const counter=piece(doc,'span','practice-window-countdown');counter.dataset.practiceCountdown='true';counter.setAttribute('aria-hidden','true');
   const context=piece(doc,'span','practice-window-date'),time=doc.createElement('time'),boundary=slot.phase==='upcoming'?slot.start:slot.end;
   time.dateTime=new Date(boundary).toISOString();time.textContent=date(boundary);context.append(slot.phase==='upcoming'?'Opens ':'Ends ',time);
+  if(slot.phase==='live')counter.title=context.textContent;
   el.replaceChildren(...(festive?[festive,' ']:[]),status,' ',counter,' ',context);
  }
  function paint(el,now=Date.now()){

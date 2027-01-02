@@ -1,0 +1,1022 @@
+[
+  {
+    "id": "rrb:level1-cbt-m02-g01",
+    "chapterId": "ga-static",
+    "topicId": "current-affairs",
+    "section": "general-awareness",
+    "objective": "Recognise Kavach as Indian Railways' automatic train protection system",
+    "difficulty": "easy",
+    "text": "According to the Ministry of Railways' December 2026 safety update, what is the main role of Kavach?",
+    "options": [
+      "Online passenger ticket booking",
+      "Automatic train protection",
+      "Freight wagon weighing",
+      "Station platform display management"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Booking seats and tickets is a passenger reservation service. Kavach is installed to assist safe train operation, not to reserve a seat.\n\nB. Correct. Kavach is India's indigenous Automatic Train Protection system. It supervises train movement and can apply brakes automatically when specified safety conditions are breached.\n\nC. Incorrect. Weighing freight wagons measures their load. Kavach addresses train-operation safety rather than measuring cargo weight.\n\nD. Incorrect. Passenger displays show train information at stations. Kavach protects train movement and is not a platform-display system.",
+    "optionRationales": [
+      "Booking seats and tickets is a passenger reservation service. Kavach is installed to assist safe train operation, not to reserve a seat.",
+      "Kavach is India's indigenous Automatic Train Protection system. It supervises train movement and can apply brakes automatically when specified safety conditions are breached.",
+      "Weighing freight wagons measures their load. Kavach addresses train-operation safety rather than measuring cargo weight.",
+      "Passenger displays show train information at stations. Kavach protects train movement and is not a platform-display system."
+    ],
+    "translations": {
+      "hi": {
+        "text": "रेल मंत्रालय की दिसंबर 2026 की सुरक्षा संबंधी जानकारी के अनुसार कवच का मुख्य काम क्या है?",
+        "options": [
+          "यात्री टिकट की ऑनलाइन बुकिंग",
+          "स्वचालित ट्रेन सुरक्षा",
+          "मालगाड़ी के डिब्बों का वजन करना",
+          "स्टेशन प्लेटफॉर्म के सूचना-पटल का प्रबंधन"
+        ],
+        "optionRationales": [
+          "यात्रियों की सीट और टिकट बुक करना आरक्षण सेवा का काम है। कवच सुरक्षित ट्रेन संचालन में सहायता करता है, सीट आरक्षित नहीं करता।",
+          "कवच भारत में विकसित स्वचालित ट्रेन सुरक्षा प्रणाली है। यह ट्रेन की गति पर निगरानी रखती है और निर्धारित सुरक्षा शर्तों का उल्लंघन होने पर अपने आप ब्रेक लगा सकती है।",
+          "मालगाड़ी का वजन करने से माल का भार पता चलता है। कवच माल का भार नहीं मापता, बल्कि ट्रेन संचालन की सुरक्षा से जुड़ा है।",
+          "यात्री सूचना-पटल स्टेशन पर ट्रेनों की जानकारी दिखाते हैं। कवच ट्रेन की आवाजाही की सुरक्षा करता है, सूचना-पटल का संचालन नहीं।"
+        ],
+        "rationale": "A. गलत। यात्रियों की सीट और टिकट बुक करना आरक्षण सेवा का काम है। कवच सुरक्षित ट्रेन संचालन में सहायता करता है, सीट आरक्षित नहीं करता।\n\nB. सही। कवच भारत में विकसित स्वचालित ट्रेन सुरक्षा प्रणाली है। यह ट्रेन की गति पर निगरानी रखती है और निर्धारित सुरक्षा शर्तों का उल्लंघन होने पर अपने आप ब्रेक लगा सकती है।\n\nC. गलत। मालगाड़ी का वजन करने से माल का भार पता चलता है। कवच माल का भार नहीं मापता, बल्कि ट्रेन संचालन की सुरक्षा से जुड़ा है।\n\nD. गलत। यात्री सूचना-पटल स्टेशन पर ट्रेनों की जानकारी दिखाते हैं। कवच ट्रेन की आवाजाही की सुरक्षा करता है, सूचना-पटल का संचालन नहीं।"
+      }
+    },
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not an actual PYQ. Official CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. Ministry of Railways PIB December 2026 safety reply, Kavach definition and braking assistance: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2354384&lang=1&reg=1 . Author source/solution and Hindi meaning check; independent bilingual content review passed; aggregate evidence only, publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "purpose": "mock"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-g02",
+    "chapterId": "ga-static",
+    "topicId": "current-affairs",
+    "section": "general-awareness",
+    "objective": "Associate Manisha Bhanwala with women's wrestling gold at Astana 2026",
+    "difficulty": "easy",
+    "text": "Manisha Bhanwala became India's first woman to win senior world championship gold in which sport at Astana in October 2026?",
+    "options": [
+      "Judo",
+      "Boxing",
+      "Weightlifting",
+      "Wrestling"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Judo has separate weight-category tournaments; the cited Astana result was in women's freestyle wrestling.\n\nB. Incorrect. Boxing also uses weight classes, but this gold was won on the wrestling mat, not in a boxing ring.\n\nC. Incorrect. Weightlifting ranks competitors by successful lifts; Manisha's cited event was a wrestling competition.\n\nD. Correct. The United World Wrestling result lists Manisha first in the women's 59 kg category at the 2026 Senior World Championships. This was India's first women's senior wrestling world title.",
+    "optionRationales": [
+      "Judo has separate weight-category tournaments; the cited Astana result was in women's freestyle wrestling.",
+      "Boxing also uses weight classes, but this gold was won on the wrestling mat, not in a boxing ring.",
+      "Weightlifting ranks competitors by successful lifts; Manisha's cited event was a wrestling competition.",
+      "The United World Wrestling result lists Manisha first in the women's 59 kg category at the 2026 Senior World Championships. This was India's first women's senior wrestling world title."
+    ],
+    "translations": {
+      "hi": {
+        "text": "अक्टूबर 2026 में अस्ताना में मनीषा भानवाला किस खेल में सीनियर विश्व चैंपियनशिप का स्वर्ण जीतने वाली पहली भारतीय महिला बनीं?",
+        "options": [
+          "जूडो",
+          "मुक्केबाजी",
+          "भारोत्तोलन",
+          "कुश्ती"
+        ],
+        "optionRationales": [
+          "जूडो की अपनी अलग भार-वर्ग प्रतियोगिताएँ होती हैं। अस्ताना में मनीषा का यह परिणाम महिला फ्रीस्टाइल कुश्ती में था।",
+          "मुक्केबाजी में भी भार-वर्ग होते हैं, लेकिन यह स्वर्ण मुक्केबाजी के रिंग में नहीं, कुश्ती में जीता गया था।",
+          "भारोत्तोलन में सफलतापूर्वक उठाए गए वजन के आधार पर परिणाम तय होता है। मनीषा का यह मुकाबला कुश्ती का था।",
+          "यूनाइटेड वर्ल्ड रेसलिंग के 2026 सीनियर विश्व चैंपियनशिप परिणाम में मनीषा महिला 59 किलोग्राम वर्ग में प्रथम हैं। यह भारत की महिला सीनियर कुश्ती का पहला विश्व खिताब था।"
+        ],
+        "rationale": "A. गलत। जूडो की अपनी अलग भार-वर्ग प्रतियोगिताएँ होती हैं। अस्ताना में मनीषा का यह परिणाम महिला फ्रीस्टाइल कुश्ती में था।\n\nB. गलत। मुक्केबाजी में भी भार-वर्ग होते हैं, लेकिन यह स्वर्ण मुक्केबाजी के रिंग में नहीं, कुश्ती में जीता गया था।\n\nC. गलत। भारोत्तोलन में सफलतापूर्वक उठाए गए वजन के आधार पर परिणाम तय होता है। मनीषा का यह मुकाबला कुश्ती का था।\n\nD. सही। यूनाइटेड वर्ल्ड रेसलिंग के 2026 सीनियर विश्व चैंपियनशिप परिणाम में मनीषा महिला 59 किलोग्राम वर्ग में प्रथम हैं। यह भारत की महिला सीनियर कुश्ती का पहला विश्व खिताब था।"
+      }
+    },
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not an actual PYQ. Official CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. United World Wrestling, Astana October 30 2026 result https://uww.org/articles/manisha-becomes-indias-first-ever-womens-world-champion and official ranking p180 https://cdn.uww.org/2026-11/results_10_astana.pdf#page=180 . PIB year-end review names Manisha Bhanwala https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=161183&lang=1&reg=3 . Author source/solution and Hindi meaning check; independent bilingual content review passed; aggregate evidence only, publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "purpose": "mock"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-g03",
+    "chapterId": "ga-static",
+    "topicId": "current-affairs",
+    "section": "general-awareness",
+    "objective": "Identify Senegal as host nation of Dakar 2026 Summer Youth Olympic Games",
+    "difficulty": "easy",
+    "text": "Which country hosted the Summer Youth Olympic Games held in Dakar from 31 October to 13 November 2026?",
+    "options": [
+      "Senegal",
+      "Kenya",
+      "Morocco",
+      "Ghana"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Dakar is Senegal's capital. The IOC recorded the 2026 Summer Youth Olympic Games there as the first Olympic sporting event hosted on African soil.\n\nB. Incorrect. Kenya is an East African country. Its capital, Nairobi, was not the host city of the Dakar Games.\n\nC. Incorrect. Morocco is in North Africa. Dakar is not a Moroccan city, and Morocco was not the host of this edition.\n\nD. Incorrect. Ghana is a West African country, but its capital is Accra, not Dakar. Senegal hosted the event.",
+    "optionRationales": [
+      "Dakar is Senegal's capital. The IOC recorded the 2026 Summer Youth Olympic Games there as the first Olympic sporting event hosted on African soil.",
+      "Kenya is an East African country. Its capital, Nairobi, was not the host city of the Dakar Games.",
+      "Morocco is in North Africa. Dakar is not a Moroccan city, and Morocco was not the host of this edition.",
+      "Ghana is a West African country, but its capital is Accra, not Dakar. Senegal hosted the event."
+    ],
+    "translations": {
+      "hi": {
+        "text": "31 अक्टूबर से 13 नवंबर 2026 तक डकार में आयोजित ग्रीष्मकालीन युवा ओलंपिक खेलों की मेजबानी किस देश ने की?",
+        "options": [
+          "सेनेगल",
+          "केन्या",
+          "मोरक्को",
+          "घाना"
+        ],
+        "optionRationales": [
+          "डकार सेनेगल की राजधानी है। अंतरराष्ट्रीय ओलंपिक समिति के अनुसार 2026 के ये युवा ओलंपिक अफ्रीकी धरती पर आयोजित पहला ओलंपिक खेल आयोजन थे।",
+          "केन्या पूर्वी अफ्रीका में है। इसकी राजधानी नैरोबी है, जो डकार खेलों का मेजबान शहर नहीं था।",
+          "मोरक्को उत्तरी अफ्रीका में है। डकार मोरक्को का शहर नहीं है और मोरक्को ने इस आयोजन की मेजबानी नहीं की।",
+          "घाना पश्चिमी अफ्रीका में है, लेकिन उसकी राजधानी अकरा है, डकार नहीं। खेलों की मेजबानी सेनेगल ने की।"
+        ],
+        "rationale": "A. सही। डकार सेनेगल की राजधानी है। अंतरराष्ट्रीय ओलंपिक समिति के अनुसार 2026 के ये युवा ओलंपिक अफ्रीकी धरती पर आयोजित पहला ओलंपिक खेल आयोजन थे।\n\nB. गलत। केन्या पूर्वी अफ्रीका में है। इसकी राजधानी नैरोबी है, जो डकार खेलों का मेजबान शहर नहीं था।\n\nC. गलत। मोरक्को उत्तरी अफ्रीका में है। डकार मोरक्को का शहर नहीं है और मोरक्को ने इस आयोजन की मेजबानी नहीं की।\n\nD. गलत। घाना पश्चिमी अफ्रीका में है, लेकिन उसकी राजधानी अकरा है, डकार नहीं। खेलों की मेजबानी सेनेगल ने की।"
+      }
+    },
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not an actual PYQ. Official CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. IOC Newsroom closing ceremony, 13 November 2026 https://newsroom.olympics.com/record/3937 ; official dated media advisory p1 https://stillmed.olympics.com/media/Documents/News/2026/04/Dakar-2026-Media-Advisory-Full-ENG.pdf#page=1 . Author source/solution and Hindi meaning check; independent bilingual content review passed; aggregate evidence only, publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "purpose": "mock"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-g04",
+    "chapterId": "ga-history",
+    "topicId": "modern-india",
+    "section": "general-awareness",
+    "objective": "Recognise Nilgiri rack-and-pinion engineering",
+    "difficulty": "easy",
+    "text": "UNESCO's Mountain Railways of India description identifies a railway using rack-and-pinion traction to climb steep gradients. Which railway is it?",
+    "options": [
+      "Darjeeling Himalayan Railway",
+      "Kalka–Shimla Railway",
+      "Nilgiri Mountain Railway",
+      "Konkan Railway"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Darjeeling is noted for loops and zigzag reverses.\n\nB. Incorrect. Kalka–Shimla is known for hill engineering and bridges.\n\nC. Correct. Nilgiri uses rack-and-pinion traction for steep gradients.\n\nD. Incorrect. Konkan is a separate coastal railway, not one of the three heritage lines.",
+    "optionRationales": [
+      "Darjeeling is noted for loops and zigzag reverses.",
+      "Kalka–Shimla is known for hill engineering and bridges.",
+      "Nilgiri uses rack-and-pinion traction for steep gradients.",
+      "Konkan is a separate coastal railway, not one of the three heritage lines."
+    ],
+    "translations": {
+      "hi": {
+        "text": "यूनेस्को के भारत की पर्वतीय रेलों के विवरण में खड़ी ढलान चढ़ने के लिए रैक-पिनियन प्रणाली वाली रेल कौन-सी है?",
+        "options": [
+          "दार्जिलिंग हिमालयन रेलवे",
+          "कालका–शिमला रेलवे",
+          "नीलगिरि माउंटेन रेलवे",
+          "कोंकण रेलवे"
+        ],
+        "optionRationales": [
+          "दार्जिलिंग लूप और जिगजैग मोड़ों के लिए जानी जाती है।",
+          "कालका–शिमला पहाड़ी इंजीनियरिंग और पुलों के लिए जानी जाती है।",
+          "नीलगिरि खड़ी ढलान के लिए रैक-पिनियन प्रणाली का उपयोग करती है।",
+          "कोंकण अलग तटीय रेल है, तीन धरोहर रेलों में नहीं।"
+        ],
+        "rationale": "A. गलत। दार्जिलिंग लूप और जिगजैग मोड़ों के लिए जानी जाती है।\n\nB. गलत। कालका–शिमला पहाड़ी इंजीनियरिंग और पुलों के लिए जानी जाती है।\n\nC. सही। नीलगिरि खड़ी ढलान के लिए रैक-पिनियन प्रणाली का उपयोग करती है।\n\nD. गलत। कोंकण अलग तटीय रेल है, तीन धरोहर रेलों में नहीं।"
+      }
+    },
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 practice, not PYQ. UNESCO https://whc.unesco.org/en/list/944. CEN 09/2025 §14.1 p28; publication pending. Official syllabus: https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "purpose": "mock"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-g05",
+    "chapterId": "ga-history",
+    "topicId": "national-movement",
+    "section": "general-awareness",
+    "objective": "Recognise Khan Abdul Ghaffar Khan as founder of Khudai Khidmatgar movement",
+    "difficulty": "easy",
+    "text": "Who founded the Khudai Khidmatgar movement, also known as the Red Shirt movement, in the North-West Frontier Province?",
+    "options": [
+      "Lala Lajpat Rai",
+      "Khan Abdul Ghaffar Khan",
+      "Bipin Chandra Pal",
+      "Maulana Abul Kalam Azad"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Lala Lajpat Rai was an influential nationalist leader associated with Punjab; he did not found the Khudai Khidmatgar movement.\n\nB. Correct. Khan Abdul Ghaffar Khan, often called the Frontier Gandhi, founded the Khudai Khidmatgar movement among the Pashtuns and promoted nonviolent resistance.\n\nC. Incorrect. Bipin Chandra Pal was a major nationalist and Swadeshi advocate; the Red Shirt movement was founded by Ghaffar Khan.\n\nD. Incorrect. Maulana Azad was a prominent Congress leader. He was not the founder of this Frontier Province movement.",
+    "optionRationales": [
+      "Lala Lajpat Rai was an influential nationalist leader associated with Punjab; he did not found the Khudai Khidmatgar movement.",
+      "Khan Abdul Ghaffar Khan, often called the Frontier Gandhi, founded the Khudai Khidmatgar movement among the Pashtuns and promoted nonviolent resistance.",
+      "Bipin Chandra Pal was a major nationalist and Swadeshi advocate; the Red Shirt movement was founded by Ghaffar Khan.",
+      "Maulana Azad was a prominent Congress leader. He was not the founder of this Frontier Province movement."
+    ],
+    "translations": {
+      "hi": {
+        "text": "उत्तर-पश्चिम सीमा प्रांत में खुदाई खिदमतगार आंदोलन, जिसे लाल कुर्ती आंदोलन भी कहा जाता है, की स्थापना किसने की?",
+        "options": [
+          "लाला लाजपत राय",
+          "खान अब्दुल गफ्फार खान",
+          "बिपिन चंद्र पाल",
+          "मौलाना अबुल कलाम आजाद"
+        ],
+        "optionRationales": [
+          "लाला लाजपत राय पंजाब से जुड़े प्रमुख राष्ट्रवादी नेता थे। उन्होंने खुदाई खिदमतगार आंदोलन की स्थापना नहीं की।",
+          "सीमांत गांधी के नाम से प्रसिद्ध खान अब्दुल गफ्फार खान ने पश्तून लोगों के बीच खुदाई खिदमतगार आंदोलन की स्थापना की और अहिंसक प्रतिरोध को बढ़ावा दिया।",
+          "बिपिन चंद्र पाल प्रमुख राष्ट्रवादी और स्वदेशी आंदोलन के समर्थक थे। लाल कुर्ती आंदोलन के संस्थापक गफ्फार खान थे।",
+          "मौलाना आजाद कांग्रेस के प्रमुख नेता थे। वे सीमा प्रांत के इस आंदोलन के संस्थापक नहीं थे।"
+        ],
+        "rationale": "A. गलत। लाला लाजपत राय पंजाब से जुड़े प्रमुख राष्ट्रवादी नेता थे। उन्होंने खुदाई खिदमतगार आंदोलन की स्थापना नहीं की।\n\nB. सही। सीमांत गांधी के नाम से प्रसिद्ध खान अब्दुल गफ्फार खान ने पश्तून लोगों के बीच खुदाई खिदमतगार आंदोलन की स्थापना की और अहिंसक प्रतिरोध को बढ़ावा दिया।\n\nC. गलत। बिपिन चंद्र पाल प्रमुख राष्ट्रवादी और स्वदेशी आंदोलन के समर्थक थे। लाल कुर्ती आंदोलन के संस्थापक गफ्फार खान थे।\n\nD. गलत। मौलाना आजाद कांग्रेस के प्रमुख नेता थे। वे सीमा प्रांत के इस आंदोलन के संस्थापक नहीं थे।"
+      }
+    },
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not an actual PYQ. Official CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. Public broadcaster Akashvani biography https://newsonair.gov.in/bulletins-detail/aaj-savere-301/ and PIB biography p37 https://newindiasamachar.pib.gov.in/archive/pdf/NIS%20English%20February1-15.pdf#page=37 . Author source/solution and Hindi meaning check; independent bilingual content review passed; aggregate evidence only, publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "purpose": "mock"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-g06",
+    "chapterId": "ga-economy",
+    "topicId": "banking",
+    "section": "general-awareness",
+    "objective": "Identify PM Jan-Dhan Yojana as financial inclusion through access to banking",
+    "difficulty": "easy",
+    "text": "An adult who has no bank account wants access to basic banking and other affordable financial services. Which national mission was designed for this purpose?",
+    "options": [
+      "Pradhan Mantri Jan-Dhan Yojana",
+      "Pradhan Mantri Fasal Bima Yojana",
+      "PM-KUSUM",
+      "Pradhan Mantri Gram Sadak Yojana"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Jan-Dhan is the national mission for financial inclusion. It aims to expand access to basic bank accounts and affordable financial services, including remittances, insurance and pension access.\n\nB. Incorrect. Fasal Bima Yojana concerns crop insurance for farmers, not opening a basic bank account as its primary goal.\n\nC. Incorrect. PM-KUSUM concerns solar-energy applications in agriculture. Its purpose is different from general banking access.\n\nD. Incorrect. Gram Sadak Yojana focuses on rural road connectivity. It is not a basic bank-account inclusion scheme.",
+    "optionRationales": [
+      "Jan-Dhan is the national mission for financial inclusion. It aims to expand access to basic bank accounts and affordable financial services, including remittances, insurance and pension access.",
+      "Fasal Bima Yojana concerns crop insurance for farmers, not opening a basic bank account as its primary goal.",
+      "PM-KUSUM concerns solar-energy applications in agriculture. Its purpose is different from general banking access.",
+      "Gram Sadak Yojana focuses on rural road connectivity. It is not a basic bank-account inclusion scheme."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक वयस्क के पास बैंक खाता नहीं है और वह बुनियादी बैंकिंग तथा कम खर्च वाली वित्तीय सेवाएँ चाहता है। इस उद्देश्य के लिए कौन-सा राष्ट्रीय मिशन बनाया गया था?",
+        "options": [
+          "प्रधानमंत्री जन-धन योजना",
+          "प्रधानमंत्री फसल बीमा योजना",
+          "पीएम-कुसुम",
+          "प्रधानमंत्री ग्राम सड़क योजना"
+        ],
+        "optionRationales": [
+          "जन-धन वित्तीय समावेशन का राष्ट्रीय मिशन है। इसका उद्देश्य बुनियादी बैंक खाते और पैसे भेजने, बीमा व पेंशन जैसी सस्ती वित्तीय सेवाओं तक पहुँच बढ़ाना है।",
+          "फसल बीमा योजना किसानों की फसल के बीमे से जुड़ी है। बुनियादी बैंक खाता खोलना इसका मुख्य उद्देश्य नहीं है।",
+          "पीएम-कुसुम कृषि में सौर ऊर्जा के उपयोग से जुड़ी है। इसका उद्देश्य सामान्य बैंकिंग सेवाओं तक पहुँच देने से अलग है।",
+          "ग्राम सड़क योजना ग्रामीण क्षेत्रों को सड़कों से जोड़ती है। यह बुनियादी बैंक खाते की योजना नहीं है।"
+        ],
+        "rationale": "A. सही। जन-धन वित्तीय समावेशन का राष्ट्रीय मिशन है। इसका उद्देश्य बुनियादी बैंक खाते और पैसे भेजने, बीमा व पेंशन जैसी सस्ती वित्तीय सेवाओं तक पहुँच बढ़ाना है।\n\nB. गलत। फसल बीमा योजना किसानों की फसल के बीमे से जुड़ी है। बुनियादी बैंक खाता खोलना इसका मुख्य उद्देश्य नहीं है।\n\nC. गलत। पीएम-कुसुम कृषि में सौर ऊर्जा के उपयोग से जुड़ी है। इसका उद्देश्य सामान्य बैंकिंग सेवाओं तक पहुँच देने से अलग है।\n\nD. गलत। ग्राम सड़क योजना ग्रामीण क्षेत्रों को सड़कों से जोड़ती है। यह बुनियादी बैंक खाते की योजना नहीं है।"
+      }
+    },
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not an actual PYQ. Official CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. Department of Financial Services official scheme overview https://pmjdy.gov.in/scheme-detail.aspx . Other scheme names used only for subject differentiation; official PM-KUSUM https://pmkusum.mnre.gov.in/ , PMGSY https://pmgsy.nic.in/ and PMFBY https://www.pmfby.gov.in/faq . Author source/solution and Hindi meaning check; independent bilingual content review passed; aggregate revised candidate, held for current-corpus and release review."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "purpose": "mock"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-g07",
+    "chapterId": "ga-economy",
+    "topicId": "money-banking",
+    "section": "general-awareness",
+    "objective": "Identify NPCI as developer of Unified Payments Interface",
+    "difficulty": "easy",
+    "text": "Which organisation developed Unified Payments Interface (UPI), the instant system used for bank-account transfers?",
+    "options": [
+      "Securities and Exchange Board of India",
+      "NABARD",
+      "Insurance Regulatory and Development Authority of India",
+      "National Payments Corporation of India"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. SEBI regulates India's securities market. UPI was not developed by the securities regulator.\n\nB. Incorrect. NABARD focuses on agriculture and rural development finance. It is not the developer of UPI.\n\nC. Incorrect. IRDAI regulates the insurance sector. Instant bank-account payments are outside this body's stated role.\n\nD. Correct. NPCI's official UPI FAQ identifies NPCI, an RBI-regulated entity, as the developer of UPI, which enables instant transfers between bank accounts.",
+    "optionRationales": [
+      "SEBI regulates India's securities market. UPI was not developed by the securities regulator.",
+      "NABARD focuses on agriculture and rural development finance. It is not the developer of UPI.",
+      "IRDAI regulates the insurance sector. Instant bank-account payments are outside this body's stated role.",
+      "NPCI's official UPI FAQ identifies NPCI, an RBI-regulated entity, as the developer of UPI, which enables instant transfers between bank accounts."
+    ],
+    "translations": {
+      "hi": {
+        "text": "बैंक खातों के बीच तुरंत पैसे भेजने वाली यूपीआई (यूनिफाइड पेमेंट्स इंटरफेस) प्रणाली किस संस्था ने विकसित की?",
+        "options": [
+          "भारतीय प्रतिभूति और विनिमय बोर्ड",
+          "नाबार्ड",
+          "भारतीय बीमा विनियामक और विकास प्राधिकरण",
+          "भारतीय राष्ट्रीय भुगतान निगम"
+        ],
+        "optionRationales": [
+          "सेबी भारत के प्रतिभूति बाजार का नियमन करता है। यूपीआई को इस बाजार नियामक ने विकसित नहीं किया।",
+          "नाबार्ड कृषि और ग्रामीण विकास के वित्त पर काम करता है। वह यूपीआई का विकासकर्ता नहीं है।",
+          "आईआरडीएआई बीमा क्षेत्र का नियमन करता है। तुरंत बैंक खातों के बीच भुगतान करना इस संस्था का कार्य नहीं है।",
+          "एनपीसीआई के आधिकारिक यूपीआई प्रश्नोत्तर के अनुसार भारतीय रिजर्व बैंक द्वारा विनियमित एनपीसीआई ने यूपीआई विकसित किया, जो बैंक खातों के बीच तुरंत पैसे भेजने की सुविधा देता है।"
+        ],
+        "rationale": "A. गलत। सेबी भारत के प्रतिभूति बाजार का नियमन करता है। यूपीआई को इस बाजार नियामक ने विकसित नहीं किया।\n\nB. गलत। नाबार्ड कृषि और ग्रामीण विकास के वित्त पर काम करता है। वह यूपीआई का विकासकर्ता नहीं है।\n\nC. गलत। आईआरडीएआई बीमा क्षेत्र का नियमन करता है। तुरंत बैंक खातों के बीच भुगतान करना इस संस्था का कार्य नहीं है।\n\nD. सही। एनपीसीआई के आधिकारिक यूपीआई प्रश्नोत्तर के अनुसार भारतीय रिजर्व बैंक द्वारा विनियमित एनपीसीआई ने यूपीआई विकसित किया, जो बैंक खातों के बीच तुरंत पैसे भेजने की सुविधा देता है।"
+      }
+    },
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not an actual PYQ. Official CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NPCI official frequently asked questions https://www.npci.org.in/what-we-do/upi/faqs . Author source/solution and Hindi meaning check; independent bilingual content review passed; aggregate evidence only, publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "purpose": "mock"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-g08",
+    "chapterId": "ga-geography",
+    "topicId": "physiography",
+    "section": "general-awareness",
+    "objective": "Identify Kolleru wetland and flood-balancing role",
+    "difficulty": "easy",
+    "text": "Which Ramsar wetland in Andhra Pradesh acts as a natural flood-balancing water body between the Krishna and Godavari river deltas?",
+    "options": [
+      "Chilika Lake",
+      "Kolleru Lake",
+      "Loktak Lake",
+      "Vembanad-Kol Wetland"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Chilika is in Odisha.\n\nB. Correct. Kolleru lies between the two river basins and balances floods.\n\nC. Incorrect. Loktak is in Manipur.\n\nD. Incorrect. Vembanad-Kol lies in Kerala.",
+    "optionRationales": [
+      "Chilika is in Odisha.",
+      "Kolleru lies between the two river basins and balances floods.",
+      "Loktak is in Manipur.",
+      "Vembanad-Kol lies in Kerala."
+    ],
+    "translations": {
+      "hi": {
+        "text": "आंध्र प्रदेश में कृष्णा और गोदावरी नदी के डेल्टा के बीच प्राकृतिक रूप से बाढ़ का पानी संतुलित करने वाला रामसर आर्द्र क्षेत्र कौन-सा है?",
+        "options": [
+          "चिलिका झील",
+          "कोल्लेरू झील",
+          "लोकटक झील",
+          "वेम्बनाड-कोल आर्द्र क्षेत्र"
+        ],
+        "optionRationales": [
+          "चिलिका ओडिशा में है।",
+          "कोल्लेरू दोनों नदी घाटियों के बीच है और बाढ़ का पानी संतुलित करती है।",
+          "लोकटक मणिपुर में है।",
+          "वेम्बनाड-कोल केरल में है।"
+        ],
+        "rationale": "A. गलत। चिलिका ओडिशा में है।\n\nB. सही। कोल्लेरू दोनों नदी घाटियों के बीच है और बाढ़ का पानी संतुलित करती है।\n\nC. गलत। लोकटक मणिपुर में है।\n\nD. गलत। वेम्बनाड-कोल केरल में है।"
+      }
+    },
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 practice, not PYQ. Ramsar official https://rsis.ramsar.org/RISapp/files/RISrep/IN1209RIS.pdf#page=1. CEN 09/2025 §14.1 p28; publication pending. Official syllabus: https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "purpose": "mock"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-g09",
+    "chapterId": "ga-culture",
+    "topicId": "intangible-heritage",
+    "section": "general-awareness",
+    "objective": "Associate ritual Sankirtana singing drumming and dance tradition with Manipur",
+    "difficulty": "easy",
+    "text": "UNESCO's heritage entry for Sankirtana describes ritual singing, drumming and dancing connected with Vaishnava community life. Which Indian state is named in that entry?",
+    "options": [
+      "Assam",
+      "Mizoram",
+      "Manipur",
+      "Tripura"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Assam has its own Vaishnava heritage and performance traditions, but the specific UNESCO Sankirtana entry concerns Manipur.\n\nB. Incorrect. Mizoram has diverse music and dance traditions. It is not the state named in this UNESCO entry.\n\nC. Correct. UNESCO's entry is Sankirtana, ritual singing, drumming and dancing of Manipur. It describes community and religious performances centred on devotional song and dance.\n\nD. Incorrect. Tripura has its own cultural traditions, but the specified Sankirtana entry is for Manipur.",
+    "optionRationales": [
+      "Assam has its own Vaishnava heritage and performance traditions, but the specific UNESCO Sankirtana entry concerns Manipur.",
+      "Mizoram has diverse music and dance traditions. It is not the state named in this UNESCO entry.",
+      "UNESCO's entry is Sankirtana, ritual singing, drumming and dancing of Manipur. It describes community and religious performances centred on devotional song and dance.",
+      "Tripura has its own cultural traditions, but the specified Sankirtana entry is for Manipur."
+    ],
+    "translations": {
+      "hi": {
+        "text": "यूनेस्को की संकीर्तन विरासत प्रविष्टि में वैष्णव समुदाय के जीवन से जुड़े धार्मिक गायन, ढोल वादन और नृत्य का वर्णन है। इस प्रविष्टि में भारत के किस राज्य का नाम है?",
+        "options": [
+          "असम",
+          "मिजोरम",
+          "मणिपुर",
+          "त्रिपुरा"
+        ],
+        "optionRationales": [
+          "असम की अपनी वैष्णव विरासत और प्रदर्शन कलाएँ हैं, लेकिन यूनेस्को की यह विशेष संकीर्तन प्रविष्टि मणिपुर की है।",
+          "मिजोरम में संगीत और नृत्य की विविध परंपराएँ हैं। इस यूनेस्को प्रविष्टि में उसका नाम नहीं है।",
+          "यूनेस्को की प्रविष्टि मणिपुर के संकीर्तन, धार्मिक गायन, ढोल वादन और नृत्य की है। इसमें सामुदायिक और धार्मिक अवसरों पर भक्ति गीत व नृत्य की परंपरा का वर्णन है।",
+          "त्रिपुरा की अपनी सांस्कृतिक परंपराएँ हैं, लेकिन संकीर्तन की यह विशिष्ट प्रविष्टि मणिपुर से संबंधित है।"
+        ],
+        "rationale": "A. गलत। असम की अपनी वैष्णव विरासत और प्रदर्शन कलाएँ हैं, लेकिन यूनेस्को की यह विशेष संकीर्तन प्रविष्टि मणिपुर की है।\n\nB. गलत। मिजोरम में संगीत और नृत्य की विविध परंपराएँ हैं। इस यूनेस्को प्रविष्टि में उसका नाम नहीं है।\n\nC. सही। यूनेस्को की प्रविष्टि मणिपुर के संकीर्तन, धार्मिक गायन, ढोल वादन और नृत्य की है। इसमें सामुदायिक और धार्मिक अवसरों पर भक्ति गीत व नृत्य की परंपरा का वर्णन है।\n\nD. गलत। त्रिपुरा की अपनी सांस्कृतिक परंपराएँ हैं, लेकिन संकीर्तन की यह विशिष्ट प्रविष्टि मणिपुर से संबंधित है।"
+      }
+    },
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not an actual PYQ. Official CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. UNESCO Representative List entry 00843 https://ich.unesco.org/en/RL/sankirtana-ritual-singing-drumming-and-dancing-of-manipur-00843 and inscription decision https://ich.unesco.org/en/decisions/8.COM/8.14 . Author source/solution and Hindi meaning check; independent bilingual content review passed; aggregate evidence only, publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "purpose": "mock"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-g10",
+    "chapterId": "ga-static",
+    "topicId": "national-symbols",
+    "section": "general-awareness",
+    "objective": "Recognise Indian elephant as national heritage animal declared in 2010",
+    "difficulty": "easy",
+    "text": "Which animal was declared India's National Heritage Animal in 2010 in recognition of its conservation and cultural importance?",
+    "options": [
+      "Indian elephant",
+      "Asiatic lion",
+      "One-horned rhinoceros",
+      "Snow leopard"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The Ministry of Environment records that the Indian elephant was declared the National Heritage Animal in 2010, recognising its cultural importance and conservation needs.\n\nB. Incorrect. The Asiatic lion is a protected species of great importance, but the 2010 National Heritage Animal designation cited here was for the elephant.\n\nC. Incorrect. The one-horned rhinoceros is a protected conservation priority. It was not the animal named in the specified designation.\n\nD. Incorrect. The snow leopard is a protected mountain species. The National Heritage Animal designation described here refers to the Indian elephant.",
+    "optionRationales": [
+      "The Ministry of Environment records that the Indian elephant was declared the National Heritage Animal in 2010, recognising its cultural importance and conservation needs.",
+      "The Asiatic lion is a protected species of great importance, but the 2010 National Heritage Animal designation cited here was for the elephant.",
+      "The one-horned rhinoceros is a protected conservation priority. It was not the animal named in the specified designation.",
+      "The snow leopard is a protected mountain species. The National Heritage Animal designation described here refers to the Indian elephant."
+    ],
+    "translations": {
+      "hi": {
+        "text": "संरक्षण और सांस्कृतिक महत्व को देखते हुए 2010 में किस जानवर को भारत का राष्ट्रीय विरासत पशु घोषित किया गया?",
+        "options": [
+          "भारतीय हाथी",
+          "एशियाई शेर",
+          "एक सींग वाला गैंडा",
+          "हिम तेंदुआ"
+        ],
+        "optionRationales": [
+          "पर्यावरण मंत्रालय के अनुसार भारतीय हाथी को उसके सांस्कृतिक महत्व और संरक्षण की आवश्यकता के कारण 2010 में राष्ट्रीय विरासत पशु घोषित किया गया।",
+          "एशियाई शेर एक महत्वपूर्ण संरक्षित प्रजाति है, लेकिन 2010 में दिया गया यह राष्ट्रीय विरासत पशु का दर्जा हाथी को मिला था।",
+          "एक सींग वाला गैंडा संरक्षण की दृष्टि से महत्वपूर्ण है, पर इस निर्दिष्ट दर्जे में उसका नाम नहीं था।",
+          "हिम तेंदुआ पहाड़ी क्षेत्रों की संरक्षित प्रजाति है। यहाँ बताया गया राष्ट्रीय विरासत पशु का दर्जा भारतीय हाथी को मिला था।"
+        ],
+        "rationale": "A. सही। पर्यावरण मंत्रालय के अनुसार भारतीय हाथी को उसके सांस्कृतिक महत्व और संरक्षण की आवश्यकता के कारण 2010 में राष्ट्रीय विरासत पशु घोषित किया गया।\n\nB. गलत। एशियाई शेर एक महत्वपूर्ण संरक्षित प्रजाति है, लेकिन 2010 में दिया गया यह राष्ट्रीय विरासत पशु का दर्जा हाथी को मिला था।\n\nC. गलत। एक सींग वाला गैंडा संरक्षण की दृष्टि से महत्वपूर्ण है, पर इस निर्दिष्ट दर्जे में उसका नाम नहीं था।\n\nD. गलत। हिम तेंदुआ पहाड़ी क्षेत्रों की संरक्षित प्रजाति है। यहाँ बताया गया राष्ट्रीय विरासत पशु का दर्जा भारतीय हाथी को मिला था।"
+      }
+    },
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not an actual PYQ. Official CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. Ministry of Environment PIB World Elephant Day 2018, confirms 2010 declaration https://www.pib.gov.in/PressReleasePage.aspx?PRID=1542815&lang=2&reg=3 . Author source/solution and Hindi meaning check; independent bilingual content review passed; aggregate evidence only, publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "purpose": "mock"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-g11",
+    "chapterId": "ga-static",
+    "topicId": "current-affairs",
+    "section": "general-awareness",
+    "objective": "Identify July 2026 hydrogen fuel-cell train inauguration section Jind–Sonipat",
+    "difficulty": "medium",
+    "text": "Match the Indian Railways milestone of 17 July 2026, the inauguration of its indigenously designed hydrogen fuel-cell train, with the railway section named in the official year-end review.",
+    "options": [
+      "Ambala–Chandigarh",
+      "Rohtak–Bhiwani",
+      "Kalka–Shimla",
+      "Jind–Sonipat"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Ambala–Chandigarh is not the section named for the July 2026 hydrogen fuel-cell train inauguration. The official review specifies a different Northern Railway section.\n\nB. Incorrect. Rohtak–Bhiwani is a plausible Haryana rail corridor, but the official inauguration record names Jind and Sonipat instead.\n\nC. Incorrect. Kalka–Shimla is a historic hill railway. It is not the section identified for this hydrogen fuel-cell milestone.\n\nD. Correct. The Ministry of Railways' December 2026 review states that the indigenously designed hydrogen fuel-cell train was inaugurated on 17 July 2026 on the Jind–Sonipat section.",
+    "optionRationales": [
+      "Ambala–Chandigarh is not the section named for the July 2026 hydrogen fuel-cell train inauguration. The official review specifies a different Northern Railway section.",
+      "Rohtak–Bhiwani is a plausible Haryana rail corridor, but the official inauguration record names Jind and Sonipat instead.",
+      "Kalka–Shimla is a historic hill railway. It is not the section identified for this hydrogen fuel-cell milestone.",
+      "The Ministry of Railways' December 2026 review states that the indigenously designed hydrogen fuel-cell train was inaugurated on 17 July 2026 on the Jind–Sonipat section."
+    ],
+    "translations": {
+      "hi": {
+        "text": "भारतीय रेल की 17 जुलाई 2026 की उपलब्धि, देश में डिजाइन की गई हाइड्रोजन फ्यूल सेल ट्रेन के उद्घाटन, का मिलान आधिकारिक वर्षांत समीक्षा में बताए गए रेल खंड से करें।",
+        "options": [
+          "अंबाला–चंडीगढ़",
+          "रोहतक–भिवानी",
+          "कालका–शिमला",
+          "जींद–सोनीपत"
+        ],
+        "optionRationales": [
+          "अंबाला–चंडीगढ़ जुलाई 2026 में हाइड्रोजन फ्यूल सेल ट्रेन के उद्घाटन के लिए बताया गया रेल खंड नहीं है। आधिकारिक समीक्षा उत्तर रेलवे के किसी दूसरे खंड का नाम देती है।",
+          "रोहतक–भिवानी हरियाणा का रेल मार्ग है, लेकिन उद्घाटन के आधिकारिक रिकॉर्ड में जींद और सोनीपत का नाम है।",
+          "कालका–शिमला ऐतिहासिक पहाड़ी रेल मार्ग है। हाइड्रोजन फ्यूल सेल ट्रेन के इस उद्घाटन के लिए यह खंड नहीं बताया गया था।",
+          "रेल मंत्रालय की दिसंबर 2026 की समीक्षा के अनुसार देश में डिजाइन की गई हाइड्रोजन फ्यूल सेल ट्रेन का उद्घाटन 17 जुलाई 2026 को जींद–सोनीपत खंड पर हुआ।"
+        ],
+        "rationale": "A. गलत। अंबाला–चंडीगढ़ जुलाई 2026 में हाइड्रोजन फ्यूल सेल ट्रेन के उद्घाटन के लिए बताया गया रेल खंड नहीं है। आधिकारिक समीक्षा उत्तर रेलवे के किसी दूसरे खंड का नाम देती है।\n\nB. गलत। रोहतक–भिवानी हरियाणा का रेल मार्ग है, लेकिन उद्घाटन के आधिकारिक रिकॉर्ड में जींद और सोनीपत का नाम है।\n\nC. गलत। कालका–शिमला ऐतिहासिक पहाड़ी रेल मार्ग है। हाइड्रोजन फ्यूल सेल ट्रेन के इस उद्घाटन के लिए यह खंड नहीं बताया गया था।\n\nD. सही। रेल मंत्रालय की दिसंबर 2026 की समीक्षा के अनुसार देश में डिजाइन की गई हाइड्रोजन फ्यूल सेल ट्रेन का उद्घाटन 17 जुलाई 2026 को जींद–सोनीपत खंड पर हुआ।"
+      }
+    },
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not an actual PYQ. Official CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. Ministry of Railways 2026 year-end review, exact inauguration date and section https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355519&lang=1&reg=3 . Author source/solution and Hindi meaning check; independent bilingual content review passed; aggregate evidence only, publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "purpose": "mock"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-g12",
+    "chapterId": "ga-static",
+    "topicId": "current-affairs",
+    "section": "general-awareness",
+    "objective": "Recall 2026 National Soil Resources Atlas scale",
+    "difficulty": "medium",
+    "text": "According to ISRO's 2026 year-end review, the National Soil Resources Atlas of India was released at the 47th Asian Conference on Remote Sensing in New Delhi on 12 October. What scale was reported?",
+    "options": [
+      "1:5,000",
+      "1:50,000",
+      "1:500,000",
+      "1:5,000,000"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This is a larger scale than reported.\n\nB. Correct. The official review records 1:50,000.\n\nC. Incorrect. This is ten times smaller than reported.\n\nD. Incorrect. This is much smaller than reported.",
+    "optionRationales": [
+      "This is a larger scale than reported.",
+      "The official review records 1:50,000.",
+      "This is ten times smaller than reported.",
+      "This is much smaller than reported."
+    ],
+    "translations": {
+      "hi": {
+        "text": "इसरो की 2026 की वर्षांत समीक्षा के अनुसार 12 अक्टूबर को नई दिल्ली में 47वें एशियाई सुदूर संवेदन सम्मेलन में भारत का राष्ट्रीय मृदा संसाधन एटलस जारी हुआ। इसका मानचित्र पैमाना क्या था?",
+        "options": [
+          "1:5,000",
+          "1:50,000",
+          "1:500,000",
+          "1:5,000,000"
+        ],
+        "optionRationales": [
+          "यह बताए पैमाने से बड़ा है।",
+          "आधिकारिक समीक्षा में 1:50,000 बताया गया है।",
+          "यह बताए पैमाने से दस गुना छोटा है।",
+          "यह बताए पैमाने से बहुत छोटा है।"
+        ],
+        "rationale": "A. गलत। यह बताए पैमाने से बड़ा है।\n\nB. सही। आधिकारिक समीक्षा में 1:50,000 बताया गया है।\n\nC. गलत। यह बताए पैमाने से दस गुना छोटा है।\n\nD. गलत। यह बताए पैमाने से बहुत छोटा है।"
+      }
+    },
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 practice, not PYQ. ISRO official review https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html. CEN 09/2025 §14.1 p28; publication pending. Official syllabus: https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "purpose": "mock"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-g13",
+    "chapterId": "ga-polity",
+    "topicId": "panchayat-constitutional-provisions",
+    "section": "general-awareness",
+    "objective": "Apply Article 243D(1) local population basis for SC and ST Panchayat seat reservation",
+    "difficulty": "medium",
+    "text": "In an ordinary Panchayat covered by Article 243D(1), what is the basis for the approximate share of directly elected seats reserved for Scheduled Tribes?",
+    "options": [
+      "Scheduled Tribe population as a share of India's population",
+      "Scheduled Tribe population as a share of the entire state's population",
+      "Scheduled Tribe population as a share of that Panchayat area's population",
+      "The number of Scheduled Tribe candidates filing nominations"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Article 243D(1) uses the Panchayat area, not the country's population.\n\nB. Incorrect. For directly elected Panchayat seats, the reference population is the local Panchayat area, not the entire state.\n\nC. Correct. Clause (1) sets the reserved-seat proportion as nearly as may be according to the relevant community's proportion of the Panchayat area population.\n\nD. Incorrect. Reservation is based on the population proportion, not the number of candidates nominated.",
+    "optionRationales": [
+      "Article 243D(1) uses the Panchayat area, not the country's population.",
+      "For directly elected Panchayat seats, the reference population is the local Panchayat area, not the entire state.",
+      "Clause (1) sets the reserved-seat proportion as nearly as may be according to the relevant community's proportion of the Panchayat area population.",
+      "Reservation is based on the population proportion, not the number of candidates nominated."
+    ],
+    "translations": {
+      "hi": {
+        "text": "अनुच्छेद 243D(1) के अंतर्गत आने वाली सामान्य पंचायत में सीधे चुनाव से भरी जाने वाली अनुसूचित जनजातियों के लिए आरक्षित सीटों के लगभग अनुपात का आधार क्या है?",
+        "options": [
+          "भारत की कुल जनसंख्या में अनुसूचित जनजातियों का अनुपात",
+          "पूरे राज्य की जनसंख्या में अनुसूचित जनजातियों का अनुपात",
+          "उसी पंचायत क्षेत्र की जनसंख्या में अनुसूचित जनजातियों का अनुपात",
+          "नामांकन दाखिल करने वाले अनुसूचित जनजाति के उम्मीदवारों की संख्या"
+        ],
+        "optionRationales": [
+          "अनुच्छेद 243D(1) पंचायत क्षेत्र को आधार बनाता है, पूरे देश को नहीं।",
+          "पंचायत में सीधे निर्वाचित सीटों के लिए स्थानीय पंचायत क्षेत्र की जनसंख्या आधार है, पूरे राज्य की नहीं।",
+          "खंड (1) आरक्षित सीटों का अनुपात यथासंभव पंचायत क्षेत्र की कुल जनसंख्या में संबंधित समुदाय के अनुपात के अनुसार निर्धारित करता है।",
+          "आरक्षण का आधार जनसंख्या का अनुपात है, नामांकित उम्मीदवारों की संख्या नहीं।"
+        ],
+        "rationale": "A. गलत। अनुच्छेद 243D(1) पंचायत क्षेत्र को आधार बनाता है, पूरे देश को नहीं।\n\nB. गलत। पंचायत में सीधे निर्वाचित सीटों के लिए स्थानीय पंचायत क्षेत्र की जनसंख्या आधार है, पूरे राज्य की नहीं।\n\nC. सही। खंड (1) आरक्षित सीटों का अनुपात यथासंभव पंचायत क्षेत्र की कुल जनसंख्या में संबंधित समुदाय के अनुपात के अनुसार निर्धारित करता है।\n\nD. गलत। आरक्षण का आधार जनसंख्या का अनुपात है, नामांकित उम्मीदवारों की संख्या नहीं।"
+      }
+    },
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 practice. Legislative Department, Constitution of India (11 November 2025 edition), Article 243D(1), PDF p297 https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf#page=297; separate clause-specific verification 2027-01-02, distinguishing local direct-election ST seats under (1) from women's minimum under (3) and chairperson reservation under (4). Bilingual options/rationales reviewed."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "purpose": "mock"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-g14",
+    "chapterId": "ga-polity",
+    "topicId": "federalism",
+    "section": "general-awareness",
+    "objective": "Apply Article323A authority to legislate for administrative tribunals over public service disputes",
+    "difficulty": "easy",
+    "text": "Under Article 323A of the Constitution, which institution may make a law to provide for administrative tribunals to decide disputes over recruitment and conditions of public service?",
+    "options": [
+      "Parliament",
+      "The Union Public Service Commission",
+      "A State Public Service Commission",
+      "The Election Commission of India"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Article 323A(1) expressly authorises Parliament to pass a law for administrative tribunals dealing with specified public service recruitment and service-condition disputes.\n\nB. Incorrect. The UPSC has recruitment and advisory functions. Article 323A does not grant it the power to make the law establishing these tribunals.\n\nC. Incorrect. A State Public Service Commission serves state recruitment and related advisory functions, but the constitutional law-making power in this article is Parliament's.\n\nD. Incorrect. The Election Commission administers constitutional elections. It is not the law-making institution identified in Article 323A.",
+    "optionRationales": [
+      "Article 323A(1) expressly authorises Parliament to pass a law for administrative tribunals dealing with specified public service recruitment and service-condition disputes.",
+      "The UPSC has recruitment and advisory functions. Article 323A does not grant it the power to make the law establishing these tribunals.",
+      "A State Public Service Commission serves state recruitment and related advisory functions, but the constitutional law-making power in this article is Parliament's.",
+      "The Election Commission administers constitutional elections. It is not the law-making institution identified in Article 323A."
+    ],
+    "translations": {
+      "hi": {
+        "text": "संविधान के अनुच्छेद 323A के अंतर्गत लोक सेवाओं की भर्ती और सेवा शर्तों से जुड़े विवादों के निपटारे के लिए प्रशासनिक अधिकरण बनाने का कानून कौन-सी संस्था बना सकती है?",
+        "options": [
+          "संसद",
+          "संघ लोक सेवा आयोग",
+          "राज्य लोक सेवा आयोग",
+          "भारत निर्वाचन आयोग"
+        ],
+        "optionRationales": [
+          "अनुच्छेद 323A(1) स्पष्ट रूप से संसद को लोक सेवा भर्ती और सेवा शर्तों के निर्दिष्ट विवादों के लिए प्रशासनिक अधिकरण संबंधी कानून बनाने का अधिकार देता है।",
+          "संघ लोक सेवा आयोग भर्ती और परामर्श संबंधी कार्य करता है। अनुच्छेद 323A इसे इन अधिकरणों की स्थापना का कानून बनाने का अधिकार नहीं देता।",
+          "राज्य लोक सेवा आयोग राज्य की भर्ती और संबंधित परामर्श का कार्य करता है। इस अनुच्छेद में कानून बनाने की शक्ति संसद को दी गई है।",
+          "भारत निर्वाचन आयोग संवैधानिक चुनावों का संचालन करता है। अनुच्छेद 323A में बताई गई कानून बनाने वाली संस्था यह नहीं है।"
+        ],
+        "rationale": "A. सही। अनुच्छेद 323A(1) स्पष्ट रूप से संसद को लोक सेवा भर्ती और सेवा शर्तों के निर्दिष्ट विवादों के लिए प्रशासनिक अधिकरण संबंधी कानून बनाने का अधिकार देता है।\n\nB. गलत। संघ लोक सेवा आयोग भर्ती और परामर्श संबंधी कार्य करता है। अनुच्छेद 323A इसे इन अधिकरणों की स्थापना का कानून बनाने का अधिकार नहीं देता।\n\nC. गलत। राज्य लोक सेवा आयोग राज्य की भर्ती और संबंधित परामर्श का कार्य करता है। इस अनुच्छेद में कानून बनाने की शक्ति संसद को दी गई है।\n\nD. गलत। भारत निर्वाचन आयोग संवैधानिक चुनावों का संचालन करता है। अनुच्छेद 323A में बताई गई कानून बनाने वाली संस्था यह नहीं है।"
+      }
+    },
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not an actual PYQ. Official CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. Legislative Department Constitution of India, Article 323A(1), official text PDF p421 https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf#page=421 . Author source/solution and Hindi meaning check; independent bilingual content review passed; aggregate revised candidate, held for current-corpus and release review."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "purpose": "mock"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-g15",
+    "chapterId": "ga-history",
+    "topicId": "national-movement",
+    "section": "general-awareness",
+    "objective": "Associate Ghadar Party's Yugantar Ashram publishing headquarters with San Francisco",
+    "difficulty": "medium",
+    "text": "A museum caption describes Yugantar Ashram, where the Hindustan Ghadar Party operated its press and organised its independence campaign from 1913. In which city was that headquarters?",
+    "options": [
+      "London",
+      "San Francisco",
+      "Tokyo",
+      "Paris"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. London was the base of other Indian independence activities, but the Yugantar Ashram named in the Ghadar records was not in London.\n\nB. Correct. The Indian Consulate in San Francisco identifies 436 Hill Street in San Francisco as the Ghadar Party's original operating base, Yugantar Ashram, with a printing press.\n\nC. Incorrect. Tokyo was not the location of the headquarters described in the Consulate's record of Yugantar Ashram.\n\nD. Incorrect. Paris also hosted Indian expatriate political activity, but the specific Ghadar Party headquarters and press described here were in San Francisco.",
+    "optionRationales": [
+      "London was the base of other Indian independence activities, but the Yugantar Ashram named in the Ghadar records was not in London.",
+      "The Indian Consulate in San Francisco identifies 436 Hill Street in San Francisco as the Ghadar Party's original operating base, Yugantar Ashram, with a printing press.",
+      "Tokyo was not the location of the headquarters described in the Consulate's record of Yugantar Ashram.",
+      "Paris also hosted Indian expatriate political activity, but the specific Ghadar Party headquarters and press described here were in San Francisco."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक संग्रहालय में युगांतर आश्रम का वर्णन है, जहाँ 1913 से हिंदुस्तान गदर पार्टी अपना छापाखाना चलाती और स्वतंत्रता अभियान का काम करती थी। यह मुख्यालय किस शहर में था?",
+        "options": [
+          "लंदन",
+          "सैन फ्रांसिस्को",
+          "टोक्यो",
+          "पेरिस"
+        ],
+        "optionRationales": [
+          "लंदन भारतीय स्वतंत्रता आंदोलन की अन्य गतिविधियों का केंद्र रहा, लेकिन गदर पार्टी के रिकॉर्ड में बताया गया युगांतर आश्रम लंदन में नहीं था।",
+          "सैन फ्रांसिस्को स्थित भारतीय वाणिज्य दूतावास के अनुसार गदर पार्टी का प्रारंभिक कार्यस्थल युगांतर आश्रम, 436 हिल स्ट्रीट, सैन फ्रांसिस्को में था और वहाँ छापाखाना भी था।",
+          "वाणिज्य दूतावास के युगांतर आश्रम संबंधी रिकॉर्ड में बताए गए मुख्यालय का स्थान टोक्यो नहीं था।",
+          "पेरिस में भी प्रवासी भारतीयों की राजनीतिक गतिविधियाँ थीं, लेकिन यहाँ बताया गया गदर पार्टी का मुख्यालय और छापाखाना सैन फ्रांसिस्को में था।"
+        ],
+        "rationale": "A. गलत। लंदन भारतीय स्वतंत्रता आंदोलन की अन्य गतिविधियों का केंद्र रहा, लेकिन गदर पार्टी के रिकॉर्ड में बताया गया युगांतर आश्रम लंदन में नहीं था।\n\nB. सही। सैन फ्रांसिस्को स्थित भारतीय वाणिज्य दूतावास के अनुसार गदर पार्टी का प्रारंभिक कार्यस्थल युगांतर आश्रम, 436 हिल स्ट्रीट, सैन फ्रांसिस्को में था और वहाँ छापाखाना भी था।\n\nC. गलत। वाणिज्य दूतावास के युगांतर आश्रम संबंधी रिकॉर्ड में बताए गए मुख्यालय का स्थान टोक्यो नहीं था।\n\nD. गलत। पेरिस में भी प्रवासी भारतीयों की राजनीतिक गतिविधियाँ थीं, लेकिन यहाँ बताया गया गदर पार्टी का मुख्यालय और छापाखाना सैन फ्रांसिस्को में था।"
+      }
+    },
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not an actual PYQ. Official CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. Consulate General of India San Francisco, Gadar Memorial Hall overview https://www.cgisf.gov.in/page/gadar-memorial-hall/ ; Home Ministry freedom struggle records p8 https://www.mha.gov.in/sites/default/files/MovementSSSPensionSch_170415.pdf#page=8 . Author source/solution and Hindi meaning check; independent bilingual content review passed; aggregate evidence only, publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "purpose": "mock"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-g16",
+    "chapterId": "ga-geography",
+    "topicId": "river-systems",
+    "section": "general-awareness",
+    "objective": "Identify National Waterway 1 as Ganga–Bhagirathi–Hooghly river system",
+    "difficulty": "medium",
+    "text": "A cargo navigation plan lists the route from Haldia towards Prayagraj through National Waterway-1. Which river system forms the basis of this waterway?",
+    "options": [
+      "Godavari–Krishna",
+      "Brahmaputra",
+      "Narmada–Tapi",
+      "Ganga–Bhagirathi–Hooghly"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The Godavari and Krishna are separate major peninsular rivers. The specified Haldia–Prayagraj waterway lies in the Ganga system.\n\nB. Incorrect. The Brahmaputra is associated with National Waterway-2, not the Haldia–Prayagraj stretch of National Waterway-1.\n\nC. Incorrect. Narmada and Tapi flow towards the Arabian Sea in western India. The route in this question follows an eastern river system from Haldia inland.\n\nD. Correct. The Inland Waterways Authority of India identifies NW-1 as the Ganga–Bhagirathi–Hooghly river system from Haldia (Sagar) to Allahabad, now Prayagraj.",
+    "optionRationales": [
+      "The Godavari and Krishna are separate major peninsular rivers. The specified Haldia–Prayagraj waterway lies in the Ganga system.",
+      "The Brahmaputra is associated with National Waterway-2, not the Haldia–Prayagraj stretch of National Waterway-1.",
+      "Narmada and Tapi flow towards the Arabian Sea in western India. The route in this question follows an eastern river system from Haldia inland.",
+      "The Inland Waterways Authority of India identifies NW-1 as the Ganga–Bhagirathi–Hooghly river system from Haldia (Sagar) to Allahabad, now Prayagraj."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक माल परिवहन योजना में राष्ट्रीय जलमार्ग-1 के रास्ते हल्दिया से प्रयागराज की ओर का मार्ग दिया गया है। यह जलमार्ग किस नदी तंत्र पर आधारित है?",
+        "options": [
+          "गोदावरी–कृष्णा",
+          "ब्रह्मपुत्र",
+          "नर्मदा–तापी",
+          "गंगा–भागीरथी–हुगली"
+        ],
+        "optionRationales": [
+          "गोदावरी और कृष्णा प्रायद्वीपीय भारत की अलग प्रमुख नदियाँ हैं। हल्दिया–प्रयागराज का बताया गया जलमार्ग गंगा तंत्र में है।",
+          "ब्रह्मपुत्र राष्ट्रीय जलमार्ग-2 से जुड़ी है, न कि राष्ट्रीय जलमार्ग-1 के हल्दिया–प्रयागराज खंड से।",
+          "नर्मदा और तापी पश्चिमी भारत में अरब सागर की ओर बहती हैं। प्रश्न वाला मार्ग हल्दिया से पूर्वी नदी तंत्र के रास्ते देश के अंदर जाता है।",
+          "भारतीय अंतर्देशीय जलमार्ग प्राधिकरण के अनुसार राष्ट्रीय जलमार्ग-1 हल्दिया (सागर) से इलाहाबाद, जिसका वर्तमान नाम प्रयागराज है, तक गंगा–भागीरथी–हुगली नदी तंत्र पर है।"
+        ],
+        "rationale": "A. गलत। गोदावरी और कृष्णा प्रायद्वीपीय भारत की अलग प्रमुख नदियाँ हैं। हल्दिया–प्रयागराज का बताया गया जलमार्ग गंगा तंत्र में है।\n\nB. गलत। ब्रह्मपुत्र राष्ट्रीय जलमार्ग-2 से जुड़ी है, न कि राष्ट्रीय जलमार्ग-1 के हल्दिया–प्रयागराज खंड से।\n\nC. गलत। नर्मदा और तापी पश्चिमी भारत में अरब सागर की ओर बहती हैं। प्रश्न वाला मार्ग हल्दिया से पूर्वी नदी तंत्र के रास्ते देश के अंदर जाता है।\n\nD. सही। भारतीय अंतर्देशीय जलमार्ग प्राधिकरण के अनुसार राष्ट्रीय जलमार्ग-1 हल्दिया (सागर) से इलाहाबाद, जिसका वर्तमान नाम प्रयागराज है, तक गंगा–भागीरथी–हुगली नदी तंत्र पर है।"
+      }
+    },
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not an actual PYQ. Official CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. IWAI official National Waterway 1 planning chart https://iwai.nic.in/rivernavigationalchart/planning-chart-1 and NW-1 overview p1 https://iwai.nic.in/sites/default/files/NW1.pdf#page=1 ; IWAI 2023–24 annual report p17 confirms NW-2 Brahmaputra https://iwai.nic.in/sites/default/files/IWAI_annual_report_2023_24.pdf#page=17 . Author source/solution and Hindi meaning check; independent bilingual content review passed; aggregate evidence only, publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "purpose": "mock"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-g17",
+    "chapterId": "ga-geography",
+    "topicId": "physiography",
+    "section": "general-awareness",
+    "objective": "Identify Western DFC endpoints",
+    "difficulty": "medium",
+    "text": "A logistics planner traces India's Western Dedicated Freight Corridor from its Uttar Pradesh end to the major port-side terminal in Maharashtra. Which endpoint pair describes it?",
+    "options": [
+      "Dadri–JNPT",
+      "Ludhiana–Sonnagar",
+      "Chennai–Visakhapatnam",
+      "Jaipur–Patna"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. DFCCIL identifies Dadri and JNPT as the Western DFC endpoints.\n\nB. Incorrect. Ludhiana and Sonnagar relate to the Eastern DFC.\n\nC. Incorrect. Chennai and Visakhapatnam are on the eastern coastal side.\n\nD. Incorrect. Jaipur and Patna are not the identified Western DFC endpoints.",
+    "optionRationales": [
+      "DFCCIL identifies Dadri and JNPT as the Western DFC endpoints.",
+      "Ludhiana and Sonnagar relate to the Eastern DFC.",
+      "Chennai and Visakhapatnam are on the eastern coastal side.",
+      "Jaipur and Patna are not the identified Western DFC endpoints."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक माल परिवहन योजनाकार भारत के पश्चिमी समर्पित माल गलियारे का मार्ग उत्तर प्रदेश से महाराष्ट्र के प्रमुख बंदरगाह के पास तक देखता है। सही छोरों का युग्म कौन-सा है?",
+        "options": [
+          "दादरी–जेएनपीटी",
+          "लुधियाना–सोननगर",
+          "चेन्नई–विशाखापत्तनम",
+          "जयपुर–पटना"
+        ],
+        "optionRationales": [
+          "डीएफसीसीआईएल दादरी और जेएनपीटी को पश्चिमी डीएफसी के छोर बताता है।",
+          "लुधियाना और सोननगर पूर्वी डीएफसी से जुड़े हैं।",
+          "चेन्नई और विशाखापत्तनम पूर्वी तटीय भाग में हैं।",
+          "जयपुर और पटना पश्चिमी डीएफसी के बताए छोर नहीं हैं।"
+        ],
+        "rationale": "A. सही। डीएफसीसीआईएल दादरी और जेएनपीटी को पश्चिमी डीएफसी के छोर बताता है।\n\nB. गलत। लुधियाना और सोननगर पूर्वी डीएफसी से जुड़े हैं।\n\nC. गलत। चेन्नई और विशाखापत्तनम पूर्वी तटीय भाग में हैं।\n\nD. गलत। जयपुर और पटना पश्चिमी डीएफसी के बताए छोर नहीं हैं।"
+      }
+    },
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 practice, not PYQ. DFCCIL official https://events.dfccil.com/about; no full-operational claim. CEN 09/2025 §14.1 p28; publication pending. Official syllabus: https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=28. DFCCIL corporate plan p8 corroborates endpoints https://dfccil.com/images/uploads/img/Corporate-plan_-2020-2024_DP63.pdf#page=8."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "purpose": "mock"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-g18",
+    "chapterId": "ga-static",
+    "topicId": "current-affairs",
+    "section": "general-awareness",
+    "objective": "Recognise IndiaAI CATCH 2.0 focus",
+    "difficulty": "medium",
+    "text": "According to MeitY's 2026 year-end review, IndiaAI's CATCH 2.0 initiative was launched in Mumbai on 1 December 2026. Which area is the initiative designed to support through development and clinical validation of AI solutions?",
+    "options": [
+      "Cardiac care",
+      "Tuberculosis screening",
+      "Cancer care",
+      "Maternal and newborn care"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Cardiac care uses AI in some settings, but this is not the named initiative's focus.\n\nB. Incorrect. AI can support TB screening; CATCH 2.0 is not the launch identified for that application.\n\nC. Correct. MeitY identifies CATCH 2.0, launched with the National Cancer Grid, as supporting AI solutions across cancer care.\n\nD. Incorrect. Maternal and newborn care is a separate area of digital health.",
+    "optionRationales": [
+      "Cardiac care uses AI in some settings, but this is not the named initiative's focus.",
+      "AI can support TB screening; CATCH 2.0 is not the launch identified for that application.",
+      "MeitY identifies CATCH 2.0, launched with the National Cancer Grid, as supporting AI solutions across cancer care.",
+      "Maternal and newborn care is a separate area of digital health."
+    ],
+    "translations": {
+      "hi": {
+        "text": "इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय की 2026 की वर्षांत समीक्षा के अनुसार इंडिया एआई की CATCH 2.0 पहल 1 दिसंबर 2026 को मुंबई में शुरू हुई। एआई समाधानों के विकास और क्लिनिकल जाँच के माध्यम से यह पहल किस क्षेत्र में मदद करती है?",
+        "options": [
+          "हृदय रोग की देखभाल",
+          "टीबी की जाँच",
+          "कैंसर की देखभाल",
+          "माँ और नवजात की देखभाल"
+        ],
+        "optionRationales": [
+          "हृदय रोग में एआई का उपयोग होता है, लेकिन यह पहल का केंद्र नहीं।",
+          "एआई टीबी की जाँच में उपयोगी हो सकता है, पर CATCH 2.0 इस काम के लिए नहीं शुरू हुई।",
+          "नेशनल कैंसर ग्रिड के साथ शुरू हुई CATCH 2.0 कैंसर देखभाल में एआई समाधानों की मदद करती है।",
+          "माँ और नवजात की देखभाल डिजिटल स्वास्थ्य का अलग क्षेत्र है।"
+        ],
+        "rationale": "A. गलत। हृदय रोग में एआई का उपयोग होता है, लेकिन यह पहल का केंद्र नहीं।\n\nB. गलत। एआई टीबी की जाँच में उपयोगी हो सकता है, पर CATCH 2.0 इस काम के लिए नहीं शुरू हुई।\n\nC. सही। नेशनल कैंसर ग्रिड के साथ शुरू हुई CATCH 2.0 कैंसर देखभाल में एआई समाधानों की मदद करती है।\n\nD. गलत। माँ और नवजात की देखभाल डिजिटल स्वास्थ्य का अलग क्षेत्र है।"
+      }
+    },
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 practice, not PYQ. MeitY PIB https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353332&lang=1&reg=3; programme fact. CEN 09/2025 §14.1 p28; publication pending. Official syllabus: https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "purpose": "mock"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-g19",
+    "chapterId": "ga-polity",
+    "topicId": "rights",
+    "section": "general-awareness",
+    "objective": "Apply Article342(2) Parliament by law requirement for changes to notified Scheduled Tribes list",
+    "difficulty": "medium",
+    "text": "A State requests that an additional community be included in a Scheduled Tribes list already notified under Article 342(1). Under Article 342(2), who may make the inclusion by law?",
+    "options": [
+      "The Governor alone by an executive order",
+      "Parliament",
+      "The State Chief Minister alone by a notification",
+      "The National Commission for Scheduled Tribes by recommendation alone"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The Governor is consulted in the initial notification process for a State, but a Governor's own order cannot make the Article 342(2) alteration to an already notified list.\n\nB. Correct. Article 342(2) provides that Parliament may by law include or exclude communities from the notified list. The separate initial notification by the President under clause (1) must not be confused with later statutory changes.\n\nC. Incorrect. A State Chief Minister may be involved in a proposal, but a notification by that office alone does not enact the inclusion required by clause (2).\n\nD. Incorrect. A commission may make relevant recommendations, but a recommendation alone is not the parliamentary law required under Article 342(2).",
+    "optionRationales": [
+      "The Governor is consulted in the initial notification process for a State, but a Governor's own order cannot make the Article 342(2) alteration to an already notified list.",
+      "Article 342(2) provides that Parliament may by law include or exclude communities from the notified list. The separate initial notification by the President under clause (1) must not be confused with later statutory changes.",
+      "A State Chief Minister may be involved in a proposal, but a notification by that office alone does not enact the inclusion required by clause (2).",
+      "A commission may make relevant recommendations, but a recommendation alone is not the parliamentary law required under Article 342(2)."
+    ],
+    "translations": {
+      "hi": {
+        "text": "कोई राज्य अनुच्छेद 342(1) के अंतर्गत पहले से अधिसूचित अनुसूचित जनजातियों की सूची में एक और समुदाय को शामिल करने का अनुरोध करता है। अनुच्छेद 342(2) के अनुसार कानून बनाकर यह बदलाव कौन कर सकता है?",
+        "options": [
+          "केवल राज्यपाल, कार्यकारी आदेश द्वारा",
+          "संसद",
+          "केवल राज्य का मुख्यमंत्री, अधिसूचना द्वारा",
+          "केवल राष्ट्रीय अनुसूचित जनजाति आयोग, सिफारिश द्वारा"
+        ],
+        "optionRationales": [
+          "राज्य के लिए प्रारंभिक अधिसूचना में राज्यपाल से परामर्श लिया जाता है, लेकिन राज्यपाल का अकेला आदेश पहले से अधिसूचित सूची में अनुच्छेद 342(2) वाला बदलाव नहीं कर सकता।",
+          "अनुच्छेद 342(2) के अनुसार संसद कानून बनाकर अधिसूचित सूची में किसी समुदाय को शामिल कर सकती है या हटा सकती है। इसे खंड (1) के अंतर्गत राष्ट्रपति की प्रारंभिक अधिसूचना से अलग समझना चाहिए।",
+          "राज्य का मुख्यमंत्री प्रस्ताव से जुड़ा हो सकता है, लेकिन उसकी अकेली अधिसूचना खंड (2) में अपेक्षित कानून नहीं बनाती।",
+          "आयोग संबंधित सिफारिश दे सकता है, लेकिन केवल सिफारिश अनुच्छेद 342(2) में अपेक्षित संसदीय कानून नहीं है।"
+        ],
+        "rationale": "A. गलत। राज्य के लिए प्रारंभिक अधिसूचना में राज्यपाल से परामर्श लिया जाता है, लेकिन राज्यपाल का अकेला आदेश पहले से अधिसूचित सूची में अनुच्छेद 342(2) वाला बदलाव नहीं कर सकता।\n\nB. सही। अनुच्छेद 342(2) के अनुसार संसद कानून बनाकर अधिसूचित सूची में किसी समुदाय को शामिल कर सकती है या हटा सकती है। इसे खंड (1) के अंतर्गत राष्ट्रपति की प्रारंभिक अधिसूचना से अलग समझना चाहिए।\n\nC. गलत। राज्य का मुख्यमंत्री प्रस्ताव से जुड़ा हो सकता है, लेकिन उसकी अकेली अधिसूचना खंड (2) में अपेक्षित कानून नहीं बनाती।\n\nD. गलत। आयोग संबंधित सिफारिश दे सकता है, लेकिन केवल सिफारिश अनुच्छेद 342(2) में अपेक्षित संसदीय कानून नहीं है।"
+      }
+    },
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not an actual PYQ. Official CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. Legislative Department Constitution of India, Article 342(1)–(2), official text PDF p422 https://www.legislative.gov.in/static/uploads/2025/08/7af1daa22d65f9d04c00ae9b9aa5a799.pdf#page=422 . Author source/solution and Hindi meaning check; independent bilingual content review passed; aggregate evidence only, publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "purpose": "mock"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-g20",
+    "chapterId": "ga-economy",
+    "topicId": "public-finance",
+    "section": "general-awareness",
+    "objective": "Identify asset-creation grants as the additional component of effective capital expenditure",
+    "difficulty": "medium",
+    "text": "The Union Budget reports both capital expenditure and effective capital expenditure. Which additional category accounts for the difference between these two measures?",
+    "options": [
+      "Interest payments on earlier borrowing",
+      "Salaries and pensions",
+      "Recovery of loans given earlier",
+      "Grants-in-aid for creation of capital assets"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Interest on earlier borrowing is not included in the additional asset-creation component.\n\nB. Incorrect. Salaries and pensions are routine revenue expenditure, not the additional asset-creation grant category.\n\nC. Incorrect. Loan recovery is a receipt, not expenditure.\n\nD. Correct. Effective capital expenditure adds grants provided for creating capital assets to direct capital expenditure.",
+    "optionRationales": [
+      "Interest on earlier borrowing is not included in the additional asset-creation component.",
+      "Salaries and pensions are routine revenue expenditure, not the additional asset-creation grant category.",
+      "Loan recovery is a receipt, not expenditure.",
+      "Effective capital expenditure adds grants provided for creating capital assets to direct capital expenditure."
+    ],
+    "translations": {
+      "hi": {
+        "text": "केंद्रीय बजट में पूंजीगत व्यय और प्रभावी पूंजीगत व्यय दोनों बताए जाते हैं। इन दोनों मापों के अंतर में कौन-सी अतिरिक्त श्रेणी शामिल होती है?",
+        "options": [
+          "पहले लिए गए ऋण पर ब्याज भुगतान",
+          "वेतन और पेंशन",
+          "पहले दिए गए ऋण की वसूली",
+          "पूंजीगत परिसंपत्तियों के निर्माण के लिए सहायता अनुदान"
+        ],
+        "optionRationales": [
+          "पहले लिए गए ऋण का ब्याज परिसंपत्ति निर्माण के अतिरिक्त हिस्से में नहीं आता।",
+          "वेतन और पेंशन सामान्य राजस्व व्यय हैं, परिसंपत्ति निर्माण के लिए अतिरिक्त अनुदान नहीं।",
+          "ऋण की वसूली प्राप्ति है, व्यय नहीं।",
+          "प्रभावी पूंजीगत व्यय में प्रत्यक्ष पूंजीगत व्यय के साथ पूंजीगत परिसंपत्तियों के निर्माण के लिए दिए गए सहायता अनुदान जोड़े जाते हैं।"
+        ],
+        "rationale": "A. गलत। पहले लिए गए ऋण का ब्याज परिसंपत्ति निर्माण के अतिरिक्त हिस्से में नहीं आता।\n\nB. गलत। वेतन और पेंशन सामान्य राजस्व व्यय हैं, परिसंपत्ति निर्माण के लिए अतिरिक्त अनुदान नहीं।\n\nC. गलत। ऋण की वसूली प्राप्ति है, व्यय नहीं।\n\nD. सही। प्रभावी पूंजीगत व्यय में प्रत्यक्ष पूंजीगत व्यय के साथ पूंजीगत परिसंपत्तियों के निर्माण के लिए दिए गए सहायता अनुदान जोड़े जाते हैं।"
+      }
+    },
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 practice, not PYQ. Official Budget at a Glance 2025-26 p1 https://www.indiabudget.gov.in/budget2025-26/doc/Budget_at_Glance/bag1.pdf#page=1 and Economic Survey 2025-26 p18 https://indiabudget.gov.in/economicsurvey/doc/eschapter/echap02.pdf#page=18. CEN 09/2025 §14.1 p28; publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "purpose": "mock"
+  }
+]

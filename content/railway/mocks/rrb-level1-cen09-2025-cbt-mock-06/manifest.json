@@ -1,0 +1,182 @@
+{
+  "id": "rrb-level1-cen09-2025-cbt-mock-06",
+  "version": 1,
+  "status": "draft-unreviewed",
+  "title": "RRB Group D · 2027 Full Mock 06",
+  "profileId": "rrb-level1-cen09-2025-cbt",
+  "seriesId": "rrb-level1-cen09-2025-cbt",
+  "questionIds": [
+    "rrb:level1-cbt-m06-s01",
+    "rrb:level1-cbt-m06-s02",
+    "rrb:level1-cbt-m06-s03",
+    "rrb:level1-cbt-m06-s04",
+    "rrb:level1-cbt-m06-s05",
+    "rrb:level1-cbt-m06-s06",
+    "rrb:level1-cbt-m06-s07",
+    "rrb:level1-cbt-m06-s08",
+    "rrb:level1-cbt-m06-s09",
+    "rrb:level1-cbt-m06-s10",
+    "rrb:level1-cbt-m06-s11",
+    "rrb:level1-cbt-m06-s12",
+    "rrb:level1-cbt-m06-s13",
+    "rrb:level1-cbt-m06-s14",
+    "rrb:level1-cbt-m06-s15",
+    "rrb:level1-cbt-m06-s16",
+    "rrb:level1-cbt-m06-s17",
+    "rrb:level1-cbt-m06-s18",
+    "rrb:level1-cbt-m06-s19",
+    "rrb:level1-cbt-m06-s20",
+    "rrb:level1-cbt-m06-s21",
+    "rrb:level1-cbt-m06-s22",
+    "rrb:level1-cbt-m06-s23",
+    "rrb:level1-cbt-m06-s24",
+    "rrb:level1-cbt-m06-s25",
+    "rrb:level1-cbt-m06-q01",
+    "rrb:level1-cbt-m06-q02",
+    "rrb:level1-cbt-m06-q03",
+    "rrb:level1-cbt-m06-q04",
+    "rrb:level1-cbt-m06-q05",
+    "rrb:level1-cbt-m06-q06",
+    "rrb:level1-cbt-m06-q07",
+    "rrb:level1-cbt-m06-q08",
+    "rrb:level1-cbt-m06-q09",
+    "rrb:level1-cbt-m06-q10",
+    "rrb:level1-cbt-m06-q11",
+    "rrb:level1-cbt-m06-q12",
+    "rrb:level1-cbt-m06-q13",
+    "rrb:level1-cbt-m06-q14",
+    "rrb:level1-cbt-m06-q15",
+    "rrb:level1-cbt-m06-q16",
+    "rrb:level1-cbt-m06-q17",
+    "rrb:level1-cbt-m06-q18",
+    "rrb:level1-cbt-m06-q19",
+    "rrb:level1-cbt-m06-q20",
+    "rrb:level1-cbt-m06-q21",
+    "rrb:level1-cbt-m06-q22",
+    "rrb:level1-cbt-m06-q23",
+    "rrb:level1-cbt-m06-q24",
+    "rrb:level1-cbt-m06-q25",
+    "rrb:level1-cbt-m06-r01",
+    "rrb:level1-cbt-m06-r02",
+    "rrb:level1-cbt-m06-r03",
+    "rrb:level1-cbt-m06-r04",
+    "rrb:level1-cbt-m06-r05",
+    "rrb:level1-cbt-m06-r06",
+    "rrb:level1-cbt-m06-r07",
+    "rrb:level1-cbt-m06-r08",
+    "rrb:level1-cbt-m06-r09",
+    "rrb:level1-cbt-m06-r10",
+    "rrb:level1-cbt-m06-r11",
+    "rrb:level1-cbt-m06-r12",
+    "rrb:level1-cbt-m06-r13",
+    "rrb:level1-cbt-m06-r14",
+    "rrb:level1-cbt-m06-r15",
+    "rrb:level1-cbt-m06-r16",
+    "rrb:level1-cbt-m06-r17",
+    "rrb:level1-cbt-m06-r18",
+    "rrb:level1-cbt-m06-r19",
+    "rrb:level1-cbt-m06-r20",
+    "rrb:level1-cbt-m06-r21",
+    "rrb:level1-cbt-m06-r22",
+    "rrb:level1-cbt-m06-r23",
+    "rrb:level1-cbt-m06-r24",
+    "rrb:level1-cbt-m06-r25",
+    "rrb:level1-cbt-m06-r26",
+    "rrb:level1-cbt-m06-r27",
+    "rrb:level1-cbt-m06-r28",
+    "rrb:level1-cbt-m06-r29",
+    "rrb:level1-cbt-m06-r30",
+    "rrb:level1-cbt-m06-g01",
+    "rrb:level1-cbt-m06-g02",
+    "rrb:level1-cbt-m06-g03",
+    "rrb:level1-cbt-m06-g04",
+    "rrb:level1-cbt-m06-g05",
+    "rrb:level1-cbt-m06-g06",
+    "rrb:level1-cbt-m06-g07",
+    "rrb:level1-cbt-m06-g08",
+    "rrb:level1-cbt-m06-g09",
+    "rrb:level1-cbt-m06-g10",
+    "rrb:level1-cbt-m06-g11",
+    "rrb:level1-cbt-m06-g12",
+    "rrb:level1-cbt-m06-g13",
+    "rrb:level1-cbt-m06-g14",
+    "rrb:level1-cbt-m06-g15",
+    "rrb:level1-cbt-m06-g16",
+    "rrb:level1-cbt-m06-g17",
+    "rrb:level1-cbt-m06-g18",
+    "rrb:level1-cbt-m06-g19",
+    "rrb:level1-cbt-m06-g20"
+  ],
+  "questions": 100,
+  "minutes": 90,
+  "sectionCounts": [
+    {
+      "id": "science",
+      "count": 25
+    },
+    {
+      "id": "quant",
+      "count": 25
+    },
+    {
+      "id": "reasoning",
+      "count": 30
+    },
+    {
+      "id": "general-awareness",
+      "count": 20
+    }
+  ],
+  "scoring": {
+    "correct": {
+      "numerator": 1,
+      "denominator": 1
+    },
+    "incorrect": {
+      "numerator": -1,
+      "denominator": 3
+    },
+    "blank": {
+      "numerator": 0,
+      "denominator": 1
+    }
+  },
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "pending": [
+    "Science and remaining GA exact source pins, bilingual editorial parity review",
+    "Repository-wide exact and substantive uniqueness screen, replace duplicate objectives",
+    "Difficulty calibration, key balance and current-head CI",
+    "Active catalog admission and production verification"
+  ],
+  "editorialIntake": {
+    "bilingualDraftQuestions": 100,
+    "science": 25,
+    "quant": 25,
+    "reviewedForRelease": 0,
+    "archive": "Pinned original main draft blobs retained unchanged; candidate staging remains unindexed.",
+    "reasoning": 30,
+    "reasoningCorrections": [
+      "R25 had two impossible words; replace MAXIM with MAXI while retaining correct key and ID.",
+      "R27 restrict punch to interior away from folds to ensure distinct four holes.",
+      "R16 true-hour and R29 grid-line qualification."
+    ],
+    "generalAwareness": 20,
+    "answerKeys": [
+      25,
+      25,
+      25,
+      25
+    ],
+    "uniqueIds": 100,
+    "balancedOptionPositions": [
+      "rrb:level1-cbt-m06-q03",
+      "rrb:level1-cbt-m06-q04",
+      "rrb:level1-cbt-m06-q09",
+      "rrb:level1-cbt-m06-q02",
+      "rrb:level1-cbt-m06-q07"
+    ]
+  }
+}

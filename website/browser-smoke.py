@@ -1833,8 +1833,8 @@ def verify_railway_native_mock(browser):
             expect(p.get_by_role("heading",name="RRB Group D · Level 1",exact=True)).to_be_visible(timeout=30000)
             assert p.url==base+"railway/mock-tests/"
             rail_series=p.locator(".railway-mock-series.mock-series-premium")
-            expect(rail_series.locator("[data-schedule-section=available] .exam-series-card")).to_have_count(1)
-            rail_card=rail_series.locator(".exam-series-card")
+            expect(rail_series.locator("[data-schedule-section=available] .exam-series-card")).to_have_count(len(data["mocks"]))
+            rail_card=rail_series.locator(".exam-series-card").filter(has=p.locator(f'a[href$="/{mock["id"]}/"]'))
             expect(rail_card.locator(".mock-difficulty-badge")).to_have_count(1)
             expect(rail_card.locator(".exam-series-card-meta")).to_contain_text("90 min")
             expect(rail_series.locator("[data-schedule-section=live],[data-schedule-section=upcoming],.practice-window-countdown")).to_have_count(0)
@@ -1842,7 +1842,7 @@ def verify_railway_native_mock(browser):
             expect(open_series).to_be_visible()
             assert open_series.bounding_box()["height"]>=44
             assert rail_card.evaluate("e=>parseFloat(getComputedStyle(e).borderRadius)>=14")
-            if width>=701:
+            if width>=701 and len(data["mocks"])==1:
                 assert abs(rail_card.bounding_box()["width"]-rail_card.locator("..").bounding_box()["width"])<=2
             assert open_series.evaluate("e=>e.href")==route
             if width<701:
@@ -1918,6 +1918,7 @@ def verify_railway_native_mock(browser):
 
 def verify_exam_switcher(browser):
     manifest=json.loads((site/'ssc-data/v2/manifest.json').read_bytes())
+    railway_manifest=json.loads((site/"railway-manifest.json").read_bytes())
     practice_chapters=[c for c in manifest['chapters'] if c['practiceCount']>0]
     expected_chapter_ids={c['id'] for c in practice_chapters}
     expected_study_areas=len({c['subject'] for c in practice_chapters})
@@ -1960,7 +1961,7 @@ def verify_exam_switcher(browser):
             expect(page.locator(".exam-family-count[data-family=ssc]")).to_have_text(f"{manifest['questionCount']:,} questions")
             # Railway is a separate validated family; discovery must not create an attempt.
             expect(page.get_by_role("link",name="Open Railway ›",exact=True)).to_be_visible()
-            expect(page.locator(".exam-family-count[data-family=railway]")).to_have_text("100 questions")
+            expect(page.locator(".exam-family-count[data-family=railway]")).to_have_text(f"{railway_manifest['questionCount']:,} questions")
             saved_before=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
             selector.select_option("railway")
             expect(page.locator("html")).to_have_attribute("data-exam","railway")
@@ -1971,8 +1972,9 @@ def verify_exam_switcher(browser):
             expect(page.locator("h1:visible")).to_have_count(1)
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Mock series",exact=True).click()
             expect(page.get_by_role("heading",name="RRB Group D · Level 1",exact=True)).to_be_visible()
-            expect(page.locator(".railway-mock-series .exam-series-card")).to_have_count(1)
-            expect(page.locator(".railway-mock-series .exam-series-card")).to_contain_text("90 min")
+            expect(page.locator(".railway-mock-series .exam-series-card")).to_have_count(len(railway_manifest["mocks"]))
+            for card in page.locator(".railway-mock-series .exam-series-card").all():
+                expect(card).to_contain_text("90 min")
             expect(page.locator("meta[name=robots][content*=noindex]")).to_have_count(0)
             expect(page.locator("link[rel=canonical]")).to_have_attribute("href","https://www.justmockai.com/railway/mock-tests/")
             expect(page.locator(".ssc-native-guide-disclosure")).to_be_visible()
@@ -1983,7 +1985,7 @@ def verify_exam_switcher(browser):
                 expect(page.locator("meta[name=robots]")).to_have_attribute("content","noindex, follow")
                 expect(page.locator("link[rel=canonical]")).to_have_attribute("href","https://www.justmockai.com/railway/mock-tests/")
                 page.goto(base+"railway/mock-tests/",wait_until="domcontentloaded")
-                expect(page.locator(".railway-mock-series .exam-series-card")).to_have_count(1)
+                expect(page.locator(".railway-mock-series .exam-series-card")).to_have_count(len(railway_manifest["mocks"]))
                 expect(page.locator(".ssc-native-guide-disclosure")).to_be_visible()
             assert page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")==dict(saved_before,**{"sarkaripe-exam-v1":"railway"})
             page.get_by_role("combobox",name="Switch exam").select_option("all")
@@ -1994,7 +1996,8 @@ def verify_exam_switcher(browser):
             expected_mains=page.evaluate("""async()=>{const data=await (await fetch('./study-metrics.json')).json();return new Set(data.masterSeries.records.filter(r=>r.profile==='norcet-mains-practice'&&r.scoreable===160).map(r=>r.path)).size}""")
             mains=page.locator(".ts-card[data-series-id=norcet-mains-practice]")
             expect(mains).to_be_visible()
-            expect(mains).to_contain_text("NORCET 12 2027 preparation · Free practice")
+            expect(mains.locator(".ts-description").first).to_have_text("NORCET 12 2027 preparation")
+            expect(mains.locator(".ts-state")).to_have_text("Free")
             chapter_mocks=page.locator('[data-chapter-mock-family="nursing"]')
             published_chapter_mocks=page.evaluate("""async()=>{const d=await (await fetch('./study-metrics.json')).json();return new Set(d.chapters.flatMap(c=>c.records.filter(r=>/^Chapters\\/[^/]+\\/Mock-Tests\\//.test(r.path)&&r.category==='mock'&&r.slots>0&&d.resources[r.path]?.type==='Mock test'&&!d.resources[r.path].draft).map(r=>r.path))).size}""")
             assert published_chapter_mocks>0
@@ -2050,7 +2053,8 @@ def verify_exam_switcher(browser):
             cgl=page.locator(".ts-card[data-series-id=cgl-2026-tier1]")
             expect(cgl).to_be_visible()
             expect(cgl).to_contain_text("SSC CGL Tier I")
-            expect(cgl).to_contain_text("SSC CGL 2027 preparation · Free practice")
+            expect(cgl.locator(".ts-description").first).to_have_text("SSC CGL 2027 preparation")
+            expect(cgl.locator(".ts-state")).to_have_text("Free")
             expect(page.locator(".ts-card .practice-window")).to_have_count(0)
             page.get_by_role("searchbox",name="Search test series").fill("2027")
             expect(page.locator(".ts-card")).to_have_count(expected_ssc_series)
@@ -2102,7 +2106,7 @@ def verify_exam_switcher(browser):
             expect(page.get_by_role("button",name="I studied today")).to_be_visible()
             page.get_by_role("button",name="I studied today").click()
             expect(page.get_by_role("button",name="Today counted ✓")).to_be_visible()
-            assert page.evaluate("d=>localStorage.getItem('sarkaripe-exam:ssc:study-day-v1:'+d)",today)=="1"
+            assert page.evaluate("d=>localStorage.getItem('sarkaripe-exam:ssc:study-day-v1:manual:'+d)",today)=="1"
             assert page.evaluate("d=>localStorage.getItem('nursing-study-streak-day-v1:'+d)",today)==nursing_streak
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Metrics",exact=True).click()
             expect(page.locator("#metrics .study-streak-annual")).to_be_visible()
@@ -2113,7 +2117,7 @@ def verify_exam_switcher(browser):
             union=page.evaluate("""()=>{const today=localDay(),nursing=offsetDay(today,-2),ssc=offsetDay(today,-1);
              localStorage.setItem('nursing-study-streak-day-v1:'+nursing,'1');
              localStorage.setItem('sarkaripe-exam:ssc:study-day-v1:'+ssc,'1');
-             const keys=['nursing-study-streak-day-v1:'+nursing,'nursing-study-streak-day-v1:'+today,'sarkaripe-exam:ssc:study-day-v1:'+ssc,'sarkaripe-exam:ssc:study-day-v1:'+today];
+             const keys=['nursing-study-streak-day-v1:'+nursing,'nursing-study-streak-day-v1:'+today,'sarkaripe-exam:ssc:study-day-v1:'+ssc,'sarkaripe-exam:ssc:study-day-v1:manual:'+today];
              return {today,nursing,ssc,keys,values:keys.map(k=>localStorage.getItem(k))}}""")
             page.reload(wait_until="domcontentloaded")
             expect(page.locator("#metrics .study-streak-annual .streak-stat strong").first).to_have_text("2 days")
@@ -4458,7 +4462,7 @@ try:
             expect(page.locator(panel_id+" > .study-panel-body")).to_be_hidden()
         page.locator("#library-link").click()
         expect(cards).to_have_count(count,timeout=30000)
-        assert page.locator("#library .library-toolbar").evaluate("e=>Math.abs(e.querySelector('h1').getBoundingClientRect().left-e.getBoundingClientRect().left)<2")
+        assert page.locator("#library .library-toolbar").evaluate("e=>{const pad=parseFloat(getComputedStyle(e).paddingLeft);return pad>=12&&Math.abs(e.querySelector('h1').getBoundingClientRect().left-e.getBoundingClientRect().left-pad)<2}")
         toolbar=page.locator("#library-results .library-results-toolbar")
         expect(toolbar.locator("#count")).to_be_visible()
         expect(toolbar.locator("#master-series-entry")).to_be_visible()
@@ -5531,7 +5535,7 @@ try:
                 assert mobile.locator("#library-search-toggle").bounding_box()["height"]>=44
                 assert mobile.locator("#library-search-toggle").evaluate("e=>Math.abs(e.getBoundingClientRect().top-document.querySelector('#library-panel-toggle').getBoundingClientRect().top)<1")
                 print(f"V12 compact mobile library and independent panels passed at {width}x{height}.",flush=True)
-            assert mobile.locator("#library .library-toolbar").evaluate("e=>Math.abs(e.querySelector('h1').getBoundingClientRect().left-e.getBoundingClientRect().left)<2")
+            assert mobile.locator("#library .library-toolbar").evaluate("e=>{const pad=parseFloat(getComputedStyle(e).paddingLeft);return pad>=12&&Math.abs(e.querySelector('h1').getBoundingClientRect().left-e.getBoundingClientRect().left-pad)<2}")
             assert mobile.locator("#library .library-toolbar .panel-icon").evaluate_all("els=>els.every(e=>e.getBoundingClientRect().width>=44&&e.getBoundingClientRect().height>=44)")
             toolbar=mobile.locator("#library-results .library-results-toolbar")
             expect(toolbar.locator("#count")).to_be_visible()
@@ -5755,7 +5759,8 @@ try:
                     icon_box=filter_icon.bounding_box()
                     heading_box=mobile.locator(".progress-heading").bounding_box()
                     assert icon_box["width"]>=44 and icon_box["height"]>=44
-                    assert abs(icon_box["x"]+icon_box["width"]-heading_box["x"]-heading_box["width"])<=2
+                    inset=mobile.locator(".progress-heading").evaluate("e=>parseFloat(getComputedStyle(e).paddingRight)")
+                    assert inset>=12 and abs(icon_box["x"]+icon_box["width"]+inset-heading_box["x"]-heading_box["width"])<=2
                     filter_icon.tap()
                     expect(mobile.locator("#progress-chapter")).to_be_visible()
                     expect(mobile.locator("#progress-chapter")).to_have_value("Nursing-Foundations")
@@ -5872,7 +5877,7 @@ try:
         motion_page=motion_ctx.new_page()
         motion_page.goto(base+"?"+urlencode({"doc":sample}))
         ready(motion_page)
-        assert motion_page.evaluate("""()=>{const card=NursingStreak.renderStudyStreak();document.body.append(card);const action=card.querySelector('.streak-check-in');action.click();const first=card.querySelectorAll('.study-confetti').length;action.click();const repeat=card.querySelectorAll('.study-confetti').length;const saved=NursingStreak.readRecordedDays().length;card.remove();return first===1&&repeat===1&&saved===1}""")
+        assert motion_page.evaluate("""()=>{const card=NursingStreak.renderStudyStreak();document.body.append(card);const action=card.querySelector('.streak-check-in');action.click();const first=card.querySelectorAll('.study-confetti').length;action.click();const repeat=card.querySelectorAll('.study-confetti').length;const saved=NursingStreak.readRecordedDays().length;card.remove();return first===1&&repeat===0&&saved===0&&action.getAttribute('aria-pressed')==='false'}""")
         assert motion_page.evaluate("""async p=>{
           const bank=parseBank(await read(p)).items,day=localDay();localStorage.setItem('nursing-daily-challenge-v1',JSON.stringify({day,path:p}));
           const a=Object.fromEntries(bank.slice(0,4).map(q=>[q.id,q.key]));const before=recordRoutine(p,bank,a);

@@ -70,3 +70,30 @@ test('all local HTTP config names including URL-specific redirect, custom CA and
   assert.throws(()=>p.hydrateSourceHistory(__dirname,['c'.repeat(40)],{git}),/history hydration failed/);
  }
 });
+
+test('a depth-one checkout can reach the active release pins within the provider fetch budget',()=>{
+ const {execFileSync}=require('node:child_process');
+ const root=require('node:path').resolve(__dirname,'../..');
+ const git=(...args)=>execFileSync('git',args,{cwd:root,encoding:'utf8',env:{...process.env,GIT_NO_REPLACE_OBJECTS:'1',GIT_NO_LAZY_FETCH:'1'}});
+ const release=p.releaseFromSource(require('node:fs').readFileSync(root+'/website/practice-schedule.js'));
+ if(release===null)return;
+ const required=new Set([release.integrationCommit,p.OLD_COMMIT,...release.admissions.map(item=>item.reviewCommit)]);
+ // Walk parent edges, not the number of commits returned across merged branches.
+ const parents=new Map(git('rev-list','--parents','HEAD').trim().split('\n').map(line=>{
+  const [id,...ancestors]=line.split(' ');
+  return [id,ancestors];
+ }));
+ let frontier=[git('rev-parse','HEAD').trim()];
+ const visited=new Set();
+ for(let depth=0;depth<=p.HISTORY_DEPTH && required.size && frontier.length;depth++){
+  const next=[];
+  for(const id of frontier){
+   if(visited.has(id))continue;
+   visited.add(id);
+   required.delete(id);
+   next.push(...(parents.get(id)||[]));
+  }
+  frontier=next;
+ }
+ assert.deepEqual([...required],[],'Release history exceeds the bounded fetch. Review the provider budget before publishing.');
+});
