@@ -33,29 +33,10 @@ from social_motion.effects import Cue, render_effects, pcm16
 MODEL = "gemini-3.8-flash-lite-tts"
 VOICE = "Kore"
 ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/interactions"
-# Owner-approved Moon Phases reference delivery, adapted to each spoken phase.
-# Keep these directions separate from the source-exact spoken transcript.
-STYLES = {
-    "en": (
-        "Natural Indian female teacher, curious energetic opening and warm clear delivery, "
-        "conversational Indian English, brisk steady pace, short gentle pauses between options, "
-        "pronounce numbers and technical terms clearly, no sing-song, no music, "
-        "read only the exact transcript without adding words."
-    ),
-    "hi": (
-        "Natural Indian female science explainer, curious energetic opening and warm clear delivery, "
-        "conversational daily-use Hindi and familiar English exam terms, brisk steady pace, "
-        "short gentle pauses at key terms, no sing-song, no music, "
-        "read only the exact transcript without adding words."
-    ),
-    "en_hi": (
-        "Natural Indian female teacher, curious energetic opening and warm clear delivery. "
-        "Read questions and options in natural Indian English, then explain in conversational "
-        "daily-use Hindi and familiar English exam terms exactly as written. Brisk steady pace, "
-        "short gentle pauses between ideas, no sing-song, no music, "
-        "read only the exact transcript without adding words."
-    ),
-}
+# Future TTS uses the latest owner-approved expressive creator delivery; the
+# previously published/approved source and audio bytes remain unchanged.
+from social_voice.creator_style import CREATOR_STYLES, CreatorStyleError, creator_text_review
+STYLES = CREATOR_STYLES
 MAX_REQUESTS_PER_REEL = 3
 MAX_RESPONSE_BYTES = 16_000_000
 MAX_WAV_SECONDS = 60
@@ -169,6 +150,10 @@ def _validate_transcript(text, language):
         or any(ord(c) < 32 and c not in ("\n", "\t") for c in text)
     ):
         raise VoiceError("VOICE_TRANSCRIPT_INVALID")
+    try:
+        creator_text_review(text,language)
+    except CreatorStyleError as exc:
+        raise VoiceError(str(exc)) from None
 
 
 def _inspect_wav(data: bytes) -> tuple[float, int, int]:
