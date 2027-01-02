@@ -46,8 +46,12 @@
   "structuralErrors": [],
   "hindi": {
     "eligible": 100,
-    "firstDraftStemsAndOptions": 25,
-    "completeReviewed": 0
+    "firstDraftStemsAndOptions": 100,
+    "completeDraft": 100,
+    "completeReviewed": 0,
+    "draftOptionRationales": 400,
+    "integrated": true,
+    "checks": "All 100 IDs align with manifest and have four nonempty distinct options, four separate rationales and answer-index-aligned composite rationale in both languages. Not independent semantic/factual review."
   },
   "difficulty": {
     "level": "L3 provisional",
@@ -59,5 +63,6 @@
     "reason": "Science and reasoning contain direct conceptual and routine applications, quant includes multi-stage work, mixtures and algebra, 7 longer multi-step tasks. This is editorial, not official."
   },
   "release": "No active index or public count changes.",
-  "structuralNote": "Option distinctness preserves case (genotypes) and arithmetic signs (signed values)."
+  "structuralNote": "Option distinctness preserves case (genotypes) and arithmetic signs (signed values).",
+  "translationCommitNote": "All Hindi drafts integrated into four section shards; remove superseded math intake to prevent a duplicate copy in the candidate tree. All reviewed flags remain false; no active registration."
 }

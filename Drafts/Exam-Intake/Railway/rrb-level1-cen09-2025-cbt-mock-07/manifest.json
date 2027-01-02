@@ -142,10 +142,11 @@
     }
   },
   "languages": [
-    "en"
+    "en",
+    "hi"
   ],
   "pending": [
-    "Hindi localization including option rationales",
+    "Independent Hindi semantic parity and option rationale review",
     "independent exact-key and distractor review",
     "science exact source locators",
     "all-ref repository-wide duplicate and semantic screening",
