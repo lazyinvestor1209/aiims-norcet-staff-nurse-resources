@@ -4,6 +4,7 @@ on:
     paths:
       - 'social_pipeline/generation_preview.py'
       - 'social_pipeline/test_generation_preview.py'
+      - 'social_previews/exams_rain_shadow_20270102/**'
       - '.github/workflows/new-format-generation-preview.yml'
   workflow_dispatch:
     inputs:
@@ -36,9 +37,9 @@ jobs:
       - run: |
           /usr/bin/python3 -c 'import PIL,numpy' || {
             sudo apt-get -o Acquire::Retries=3 update -qq
-            sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends python3-pil python3-numpy
+            sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends python3-pil python3-numpy fonts-dejavu-core
           }
-      - run: /usr/bin/python3 -m unittest social_pipeline.test_generation_preview -v
+      - run: /usr/bin/python3 -m unittest social_pipeline.test_generation_preview social_previews.exams_rain_shadow_20270102.test_candidate -v
   owner-preview:
     if: >-
       github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' &&

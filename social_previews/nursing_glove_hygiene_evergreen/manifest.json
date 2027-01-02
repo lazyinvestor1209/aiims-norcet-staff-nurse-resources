@@ -1,0 +1,61 @@
+{
+  "account": "nursing",
+  "category": "nursing_concept",
+  "source_id": "nursing.gloves.hand-hygiene.moment2.v1",
+  "identity": "nursing-gloves-hand-hygiene-moment2-v1",
+  "official_url": "https://www.who.int/campaigns/world-hand-hygiene-day/2025/frequently-asked-questions",
+  "supporting_url": "https://www.cdc.gov/clean-hands/hcp/clinical-safety/index.html",
+  "source_reviewed": true,
+  "published_at": null,
+  "event_at": null,
+  "facts": {
+    "moment2": "Hand hygiene is required before a clean or aseptic task.",
+    "gloves": "Gloves do not replace hand hygiene and can transfer microorganisms.",
+    "transition": "Remove used gloves and clean hands when moving from a contaminated site to a clean site on the same patient. Use a fresh pair if indicated.",
+    "before_after": "Hand hygiene before donning gloves where required and after glove removal.",
+    "visible_soiling": "Soap and water for visibly soiled hands."
+  },
+  "sections": [
+    {
+      "script": "Gloves पहन लिए, तो क्या हाथ साफ करने की जरूरत खत्म हो गई? एक नर्स साफ dressing करने जा रही है। यहीं पर अक्सर गलती होती है।",
+      "visual": "Blue glove approaching separate packaged dressing; dispenser beside it. A stylized clinical prop vignette, not a procedure."
+    },
+    {
+      "script": "WHO का Moment Two, before a clean or aseptic procedure, कहता है कि साफ काम से पहले hand hygiene जरूरी है। Gloves इसका विकल्प नहीं हैं।",
+      "visual": "Bare hand beside hand rub dispenser and sealed clean pouch, illustrative sequence only."
+    },
+    {
+      "script": "सोचो, उसी मरीज की गंदी dressing छूने के बाद अगर उसी glove से साफ जगह छू ली, तो germs वहां भी पहुंच सकते हैं।",
+      "visual": "Used dressing tray with gloved hand withdrawing, separated from unopened supplies; no real patient."
+    },
+    {
+      "script": "इसलिए गंदे से साफ काम पर जाते समय पुराने gloves हटाओ, हाथ साफ करो, और जरूरत हो तो नए gloves पहनो।",
+      "visual": "Waste bin with a discarded glove prop and separate dispenser, no simulated technical doffing tutorial."
+    },
+    {
+      "script": "Gloves पहनने से पहले और उतारने के बाद hand hygiene याद रखो। हाथ दिखने में गंदे हों तो साबुन और पानी। इस सवाल का जवाब अब याद रहेगा, सेव कर लो।",
+      "visual": "Soap/water sink and clean spare glove shown side by side, with minimal English summary label."
+    }
+  ],
+  "transcript": "Gloves पहन लिए, तो क्या हाथ साफ करने की जरूरत खत्म हो गई? एक नर्स साफ dressing करने जा रही है। यहीं पर अक्सर गलती होती है। WHO का Moment Two, before a clean or aseptic procedure, कहता है कि साफ काम से पहले hand hygiene जरूरी है। Gloves इसका विकल्प नहीं हैं। सोचो, उसी मरीज की गंदी dressing छूने के बाद अगर उसी glove से साफ जगह छू ली, तो germs वहां भी पहुंच सकते हैं। इसलिए गंदे से साफ काम पर जाते समय पुराने gloves हटाओ, हाथ साफ करो, और जरूरत हो तो नए gloves पहनो। Gloves पहनने से पहले और उतारने के बाद hand hygiene याद रखो। हाथ दिखने में गंदे हों तो साबुन और पानी। इस सवाल का जवाब अब याद रहेगा, सेव कर लो।",
+  "caption": "Do gloves replace hand hygiene? No. Clean your hands before an aseptic task and before putting on gloves when required; clean them after removal. Change gloves and clean hands when moving from a soiled site to a clean site. Soap and water if visibly soiled. Independent nursing revision; AI narration, original qualitative 3D props. Sources: https://www.who.int/campaigns/world-hand-hygiene-day/2025/frequently-asked-questions and https://www.cdc.gov/clean-hands/hcp/clinical-safety/index.html",
+  "voice": {
+    "name": "Kore",
+    "locale": "hi-IN",
+    "delivery": "expressive natural Hindi; read English terms naturally"
+  },
+  "rights": "Original procedural 3D geometry, labels and script; no third-party footage, sound, patient or logo.",
+  "transcript_sha256": "4e869fdb3838c37ed918b27dec5cb766def46db3fae3f1340cec7171fc0683d2",
+  "scene_plan_sha256": "f4fd9323321a4cac5630ea4eafbe9720dd4ef8d56047f4fa505687465a94801e",
+  "normalized_content_sha256": "98698934e86243788704b8de11e35f32bf27e5cc376597d7f443512b556fd7e7",
+  "caption_sha256": "2d2a271fb43a9b149bd8d311ec56b75383457c35ecec5475f8dd24368507cc66",
+  "canonical_topic": "hand hygiene and medical glove use",
+  "topic_aliases": [
+    "gloves and hand hygiene",
+    "hand hygiene before aseptic procedure",
+    "nursing-gloves-hand-hygiene-moment2-v1",
+    "hand-hygiene-gloves",
+    "moment 2 hand hygiene",
+    "gloves do not replace hand hygiene"
+  ]
+}

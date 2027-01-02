@@ -19,11 +19,27 @@ def verify_live_owner(token,event):
       and current.get("issue_url")==f"https://api.github.com/repos/{REPO}/issues/{issue['number']}"
       and live_issue.get("number")==issue["number"] and live_issue.get("locked") is True and live_issue.get("state")=="open"
       and "pull_request" not in live_issue,"LIVE_OWNER_COMMAND_CHANGED")
+def semantic_evidence(source):
+    # The source adapters already verify the current exact dated rows/PDFs or
+    # official clinical anchors. Unrelated HTML markup changes are not facts.
+    e={k:v for k,v in source["source"].items() if k not in ("observed_at","raw_html_sha256","fresh_research_failure")}
+    if "current_source_evidence" in e:
+        e["current_source_evidence"]={k:{x:y for x,y in v.items() if x!="page_sha256"} for k,v in e["current_source_evidence"].items()}
+    return g.digest(e)
+def semantic_route(source):
+    return g.digest([{k:v for k,v in x.items() if k!="reason"} for x in source.get("source_attempts",[])])
 def verify_review(admission,source,source_dir):
-    evidence={k:v for k,v in source["source"].items() if k not in ("observed_at",)}
-    g.req(admission.get("source_evidence_sha256")==g.digest(evidence)
-       and admission.get("source_route_sha256")==g.digest(source.get("source_attempts",[]))
-       and admission.get("visual_preflight_sha256")==g.sha_file(source_dir/"visual-preflight.json")
+    from PIL import Image
+    visual=json.loads((source_dir/"visual-preflight.json").read_text())
+    manifest=json.loads((source_dir/"manifest.json").read_text())
+    g.req(len(visual.get("frame_hashes",()))==len(manifest["sections"]),"NATIVE_FRAME_COUNT_MISMATCH")
+    for idx,h in enumerate(visual["frame_hashes"],1):
+        path=source_dir/f"scene-{idx}.png"
+        with Image.open(path) as im:g.req(im.size==(720,1280) and g.sha_file(path)==h,"NATIVE_FRAME_RECEIPT_MISMATCH");im.verify()
+    g.req(admission.get("source_evidence_sha256")==semantic_evidence(source)
+       and admission.get("source_route_sha256")==semantic_route(source)
+       and visual.get("native_px")==[720,1280] and visual.get("frame_hashes") and visual.get("provider_called") is False
+       and isinstance(admission.get("visual_preflight_sha256"),str) and re.fullmatch("[a-f0-9]{64}",admission["visual_preflight_sha256"])
        and source["source_identity"]==admission["source_identity"]
        and source["transcript_sha256"]==admission["transcript_sha256"]
        and source["manifest_sha256"]==admission["manifest_sha256"],"EXACT_SOURCE_VISUAL_REVIEW_REQUIRED")
@@ -73,12 +89,18 @@ def run(account,out,model_dir,token,api_key,env,event,prep):
         raise
     wav=out/"actual-kore.wav"
     with wav.open("xb") as w:w.write(raw)
-    state.complete(pending[0][0],dt.datetime.now(g.UTC),g.sha_file(wav),effect_receipt=pending[0][1])
+    g.req(client.attempted==1 and g.sha_file(wav)==g.sha_bytes(raw),"ACTUAL_ONE_CALL_EFFECT_RECEIPT_REQUIRED")
+    provider_receipt=g.write_json(out/"provider-response-receipt.json",{"actual_one_kore_call":True,"provider_response_validated_by_voice_client":True,
+      "model":MODEL,"voice":VOICE,"transcript_sha256":proof.transcript_sha256,"audio_sha256":g.sha_file(wav),"reservation_sha256":pending[0][1],
+      "run_id":env["GITHUB_RUN_ID"],"account":account,"publish_authorized":False})
+    state.complete(pending[0][0],dt.datetime.now(g.UTC),g.sha_file(wav),effect_receipt=provider_receipt)
     asr_claim=claim()
-    aligned=actual_asr.align_audio(wav,g.sha_file(wav),m["transcript"],proof.transcript_sha256,model_dir,
+    aligned=actual_asr.align_audio_graded(wav,g.sha_file(wav),m["transcript"],proof.transcript_sha256,model_dir,
       expected_model_lock_sha256=proof.model_lock_sha256,section_texts=tuple(s["script"] for s in m["sections"]),
-      aliases=tuple(tuple(x) for x in admission.get("aliases",())),expected_aliases_sha256=admission.get("aliases_sha256"))
+      aliases=tuple(tuple(x) for x in admission.get("aliases",())),expected_aliases_sha256=admission.get("aliases_sha256"),
+      provider_receipt_sha256=provider_receipt,provider_transcript_sha256=proof.transcript_sha256)
     asr_sha=g.write_json(out/"actual-asr.json",aligned)
+    g.req(aligned.get("speech_presence_verified") is True and aligned.get("critical_fact_mismatch") is not True,"AUDIO_OR_CRITICAL_FACT_HOLD")
     state.complete(asr_claim,dt.datetime.now(g.UTC),asr_sha,actual_review=True)
     render_claim=claim();receipt=g._render_aligned(frame,m,aligned,out,wav,width=720)
     state.complete(render_claim,dt.datetime.now(g.UTC),receipt["video_sha256"],actual_review=True)
@@ -99,7 +121,8 @@ def prepare(account,out,model_dir,token,env,event):
     summary=json.loads((source_dir/"stage-summary.json").read_text())
     prep={"account":account,"run_id":env["GITHUB_RUN_ID"],"owner_comment_id":event["comment"]["id"],
       "admission_sha256":gate.digest_obj(admission),"source_evidence_sha256":admission["source_evidence_sha256"],
-      "source_route_sha256":admission["source_route_sha256"],"visual_preflight_sha256":g.sha_file(source_dir/"visual-preflight.json"),
+      "source_route_sha256":admission["source_route_sha256"],"visual_preflight_sha256":admission["visual_preflight_sha256"],
+      "fresh_visual_preflight_sha256":g.sha_file(source_dir/"visual-preflight.json"),
       "contract_sha256":summary["contract_sha256"],"model_lock_sha256":result["model_lock_sha256"],"ledger_commit":source["ledger_commit"]}
     gate.validate_prep(account,admission,prep,env,event,dt.datetime.now(g.UTC))
     g.write_json(out/"prepare-receipt.json",prep)

@@ -47,4 +47,46 @@ class RuntimeTests(unittest.TestCase):
             require_unchanged_ledger("exams","t","b"*40,{"x"})
         with self.assertRaisesRegex(Held,"ACCOUNT_LEDGER_DRIFT_AFTER_RENDER"):
             require_unchanged_ledger("exams","t","a"*40,{"other"})
+ def test_outage_only_evergreen_choice(self):
+    from types import SimpleNamespace
+    from unittest.mock import Mock
+    now=dt.datetime(2027,1,2,4,tzinfo=UTC)
+    class CandidateError(RuntimeError):pass
+    primary=SimpleNamespace(CandidateError=CandidateError,current_eligible=Mock(side_effect=CandidateError("IBPS_SOURCE_HTTP_403")))
+    evergreen=SimpleNamespace(current_eligible=Mock(return_value={"category":"exam_concept"}))
+    with patch("social_pipeline.generation_preview.importlib.import_module",side_effect=[primary,evergreen]):
+        mod,source,attempts=select_runtime_candidate("exams",now,{"prior"})
+        self.assertIs(mod,evergreen);self.assertEqual(attempts[0]["result"],"source_unavailable")
+        self.assertEqual(attempts[1]["result"],"evergreen_due_to_unavailable");self.assertTrue(attempts[1]["no_news_absence_claim"])
+        evergreen.current_eligible.assert_called_once_with(now,("prior",),correction_review_passed=True)
+    for reason in ("IBPS_NEW_OFFICE_ASSISTANTS_NOTICE_REVIEW","IBPS_ALREADY_POSTED","IBPS_SOURCE_ROWS_MISSING_OR_CHANGED","IBPS_DATE_ONLY_NEWS_NOT_FRESH"):
+        primary.current_eligible.side_effect=CandidateError(reason)
+        with patch("social_pipeline.generation_preview.importlib.import_module",return_value=primary) as imp:
+            with self.assertRaisesRegex(RuntimeError,reason):select_runtime_candidate("exams",now,set())
+            imp.assert_called_once()
+    primary.current_eligible.side_effect=RuntimeError("IBPS_SOURCE_HTTP_403")
+    with patch("social_pipeline.generation_preview.importlib.import_module",return_value=primary) as imp:
+        with self.assertRaisesRegex(RuntimeError,"IBPS_SOURCE_HTTP_403"):select_runtime_candidate("exams",now,set())
+        imp.assert_called_once()
+ def test_nursing_outage_exact_enum_handoff(self):
+    from types import SimpleNamespace
+    from unittest.mock import Mock
+    class CandidateError(RuntimeError):pass
+    reason="CRPF_LISTING_HTTP_503"
+    primary=SimpleNamespace(CandidateError=CandidateError,current_eligible=Mock(side_effect=CandidateError(reason)))
+    evergreen=SimpleNamespace(FRESH_UNAVAILABLE={reason},current_eligible=Mock(return_value={"category":"nursing_concept"}))
+    now=dt.datetime(2027,1,2,4,tzinfo=UTC)
+    with patch("social_pipeline.generation_preview.importlib.import_module",side_effect=[primary,evergreen]):
+        select_runtime_candidate("nursing",now,set())
+    evergreen.current_eligible.assert_called_once_with(now,(),correction_review_passed=True,fresh_research_failure=reason)
+    evergreen.FRESH_UNAVAILABLE=set()
+    with patch("social_pipeline.generation_preview.importlib.import_module",side_effect=[primary,evergreen]):
+        with self.assertRaisesRegex(Held,"EVERGREEN_OUTAGE_REASON_NOT_ADMITTED"):select_runtime_candidate("nursing",now,set())
+ def test_topic_alias_holds_and_known_distinct_geography(self):
+    m={"identity":"rain","source_id":"r1","canonical_topic":"western-ghats-rain-shadow","topic_aliases":["western ghats rain shadow"]}
+    with self.assertRaisesRegex(Held,"TOPIC_ALREADY_USED"):
+        assert_topic_unused(m,{"slots":{"old":{"title":"Western Ghats rain shadow explained"}}},set())
+    with self.assertRaisesRegex(Held,"HISTORICAL_TOPIC_ALIAS_REVIEW_REQUIRED"):
+        assert_topic_unused(m,{"slots":{"old":{"topics":["Indian geography"]}}},set())
+    assert_topic_unused(m,{"slots":{"2026-12-29-0001":{"topics":["Indian geography"],"questions":["gk-geography-7","gk-geography-8","gk-geography-9"]}}},set())
 if __name__=="__main__":unittest.main()

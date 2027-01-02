@@ -27,10 +27,13 @@ def authorize(account,env,event,now):
     require(account in ("nursing","exams") and env.get("GITHUB_REPOSITORY")==REPO and env.get("GITHUB_REF")=="refs/heads/main"
         and env.get("GITHUB_WORKFLOW_REF")==FLOW and env.get("GITHUB_RUN_ATTEMPT")=="1"
         and env.get("GITHUB_ACTOR_ID")==OWNER and env.get("GITHUB_EVENT_NAME")=="issue_comment"
+        and env.get("GITHUB_REPOSITORY_ID")=="1471139370"
         and re.fullmatch("[1-9][0-9]*",env.get("GITHUB_RUN_ID","")) is not None,
         "REAL_PREVIEW_OWNER_GATE")
     issue=event.get("issue",{});comment=event.get("comment",{})
-    require(issue.get("number")==({"nursing":800,"exams":886}[account]) and issue.get("locked") is True
+    repo=event.get("repository",{})
+    require(event.get("action")=="created" and repo.get("id")==1471139370 and repo.get("full_name")==REPO and repo.get("default_branch")=="main"
+        and str(repo.get("owner",{}).get("id"))==OWNER and issue.get("number")==({"nursing":800,"exams":886}[account]) and issue.get("locked") is True
         and issue.get("state")=="open" and "pull_request" not in issue
         and comment.get("body")==COMMAND and comment.get("author_association")=="OWNER"
         and str(comment.get("user",{}).get("id"))==OWNER and str(event.get("sender",{}).get("id"))==OWNER
@@ -85,7 +88,7 @@ def validate_prep(account,admission,prep,env,event,now):
     pt=ZoneInfo("America/Los_Angeles")
     checked=datetime.fromisoformat(admission["checked_at"])
     reset=datetime.combine(now.astimezone(pt).date()+timedelta(days=1),time(),pt).astimezone(timezone.utc)
-    require(admission.get("free_tier") is True and type(admission.get("remaining")) is int and 1<=admission["remaining"]<=10
+    require(admission.get("free_tier") is True and ((type(admission.get("remaining")) is int and 1<=admission["remaining"]<=10) or (admission.get("remaining")=="unknown" and admission.get("owner_one_attempt_unknown_quota") is True))
       and timedelta(0)<=now-checked<=timedelta(hours=6) and admission.get("provider_day")==now.astimezone(pt).date().isoformat()
       and reset-now>timedelta(minutes=3) and admission.get("durable_slot")==f"{account}:2027-01-02:0920:test",
       "CURRENT_FREE_PROJECT_PROOF_REQUIRED")

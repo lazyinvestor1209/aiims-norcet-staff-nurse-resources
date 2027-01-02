@@ -3,6 +3,9 @@ import unittest
 from dataclasses import replace
 from social_previews.exams_ibps_20270102 import candidate as c
 from PIL import ImageChops
+from unittest.mock import Mock
+from urllib.error import HTTPError,URLError
+import ssl
 
 def fixture(extra=""):
     rows=[]
@@ -31,6 +34,22 @@ class CandidateTests(unittest.TestCase):
         with self.assertRaises(c.CandidateError):c.verify_listing(fixture().replace(b"ibpsreg.ibps.in",b"ibpsreg.ibps.in:443"))
         with self.assertRaises(c.CandidateError):c.verify_listing(fixture().replace(b"?appid=",b"?unexpected="))
         with self.assertRaises(c.CandidateError):c.verify_listing(fixture('<a href="https://www.ibps.in/new">Office Assistants corrigendum</a>'))
+    def test_safe_source_retries_and_permanent_failures(self):
+        def error(status,headers=None):return HTTPError(c.URL,status,"hidden",headers,None)
+        for exc,reason,calls in [(error(403),"IBPS_SOURCE_HTTP_403",1),(error(503),"IBPS_SOURCE_HTTP_503",3),
+          (error(429,{"Retry-After":"90"}),"IBPS_SOURCE_HTTP_429",1),
+          (URLError(ssl.SSLCertVerificationError("hidden")),"IBPS_SOURCE_TLS_UNVERIFIED",1),
+          (URLError(TimeoutError()),"IBPS_SOURCE_TIMEOUT",3)]:
+            opener=Mock();opener.open.side_effect=exc;pause=Mock()
+            with self.assertRaisesRegex(c.CandidateError,reason):c.fetch_listing(c.URL,opener=opener,pause=pause)
+            self.assertEqual(opener.open.call_count,calls);self.assertEqual(pause.call_count,calls-1)
+        opener=Mock();response=Mock();response.status=200;response.geturl.return_value=c.URL
+        response.headers={"Content-Type":"text/html"};response.read.return_value=fixture()
+        from unittest.mock import MagicMock
+        success=MagicMock();success.__enter__.return_value=response
+        opener.open.side_effect=[error(503),success];pause=Mock()
+        self.assertEqual(c.fetch_listing(c.URL,opener=opener,pause=pause),fixture())
+        pause.assert_called_once_with(1)
     def test_actual_native_frames(self):
         m,frame,r=c.frame_source(720)
         for i in range(5):

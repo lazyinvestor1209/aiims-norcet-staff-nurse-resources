@@ -4,8 +4,8 @@ from unittest.mock import patch
 from social_pipeline import actual_generation_preview as r
 class Tests(unittest.TestCase):
  def setUp(self):
-    self.env={"GITHUB_REPOSITORY":r.REPO,"GITHUB_REF":"refs/heads/main","GITHUB_WORKFLOW_REF":r.FLOW,"GITHUB_RUN_ATTEMPT":"1","GITHUB_ACTOR_ID":r.OWNER,"GITHUB_EVENT_NAME":"issue_comment","GITHUB_RUN_ID":"123","GITHUB_SHA":"f"*40}
-    self.event={"issue":{"number":886,"locked":True,"state":"open"},"comment":{"id":99,"created_at":"2027-01-02T03:55:00Z","updated_at":"2027-01-02T03:55:00Z","body":r.COMMAND,"author_association":"OWNER","user":{"id":int(r.OWNER)}},"sender":{"id":int(r.OWNER)}}
+    self.env={"GITHUB_REPOSITORY":r.REPO,"GITHUB_REPOSITORY_ID":"1471139370","GITHUB_REF":"refs/heads/main","GITHUB_WORKFLOW_REF":r.FLOW,"GITHUB_RUN_ATTEMPT":"1","GITHUB_ACTOR_ID":r.OWNER,"GITHUB_EVENT_NAME":"issue_comment","GITHUB_RUN_ID":"123","GITHUB_SHA":"f"*40}
+    self.event={"action":"created","repository":{"id":1471139370,"full_name":r.REPO,"default_branch":"main","owner":{"id":int(r.OWNER)}},"issue":{"number":886,"locked":True,"state":"open"},"comment":{"id":99,"created_at":"2027-01-02T03:55:00Z","updated_at":"2027-01-02T03:55:00Z","body":r.COMMAND,"author_association":"OWNER","user":{"id":int(r.OWNER)}},"sender":{"id":int(r.OWNER)}}
     self.now=dt.datetime(2027,1,2,4,tzinfo=r.g.UTC)
  def test_empty_proof_stops_before_dependency_or_provider(self):
     with patch.object(r.g,"source_preview") as source,patch.object(r,"VoiceClient") as voice,patch.object(r.gate,"_git") as git:
@@ -34,4 +34,31 @@ class Tests(unittest.TestCase):
     self.assertTrue(r.g.validate_voice_proof(proof,"exams",key,m,now))
     with self.assertRaisesRegex(r.g.Held,"VOICE_PROJECT_OR_QUOTA_PROOF_REQUIRED"):
         r.g.validate_voice_proof(proof,"exams",other,m,now)
+ def test_semantics_ignore_only_incidental_source_bytes(self):
+    s={"source":{"facts":["same truth"],"raw_html_sha256":"a","observed_at":"now","normalized_rows_sha256":"b","current_source_evidence":{"u":{"page_sha256":"old","reviewed_anchor_sha256":"same"}}},"source_attempts":[{"result":"source_unavailable","reason":"timeout"}]}
+    import copy
+    t=copy.deepcopy(s);t["source"]["raw_html_sha256"]="changed";t["source"]["current_source_evidence"]["u"]["page_sha256"]="new";t["source_attempts"][0]["reason"]="403"
+    self.assertEqual(r.semantic_evidence(s),r.semantic_evidence(t));self.assertEqual(r.semantic_route(s),r.semantic_route(t))
+    t["source"]["current_source_evidence"]["u"]["reviewed_anchor_sha256"]="different"
+    self.assertNotEqual(r.semantic_evidence(s),r.semantic_evidence(t))
+ def test_partial_measured_caption_render_technical_fixture(self):
+    # Synthetic non-public waveform + fake measured status only for renderer
+    # wiring. Not real ASR, real speech, source or publication evidence.
+    import wave,array,math
+    from PIL import Image
+    with tempfile.TemporaryDirectory() as td:
+        p=Path(td);wav=p/"fixture.wav"
+        with wave.open(str(wav),"wb") as w:
+            w.setnchannels(1);w.setsampwidth(2);w.setframerate(16000)
+            w.writeframes(array.array("h",(int(1600*math.sin(i*.17)) for i in range(16000*10))).tobytes())
+        m={"sections":[{"title":"synthetic opening","script":"fixture visual only"},{"title":"synthetic conclusion","script":"fixture ending"}]}
+        def frame(i,t):return Image.new("RGB",(180,320),((i+1)*70,30,40+int(t*80)))
+        asr={"actual_asr_executed":True,"audio_sha256":r.g.sha_file(wav),"alignment_passed":False,"speech_presence_verified":True,"verified_phrases":[]}
+        receipt=r.g._render_aligned(frame,m,asr,p,wav,width=180)
+        self.assertTrue(receipt["decoded_full"]);self.assertFalse(receipt["actual_asr_aligned"]);self.assertFalse(receipt["actual_captions_from_measured_phrases"])
+        self.assertEqual(receipt["scene_timing_mode"],"approximate_script_weighted_visual_pacing")
+        self.assertFalse(receipt["publish_authorized"]);self.assertFalse(receipt["actual_audio_listened"])
+        self.assertTrue(receipt["sound_cues"])
+        with self.assertRaisesRegex(r.g.Held,"ACTUAL_AUDIO_OR_FACT_HOLD"):
+            r.g._render_aligned(frame,m,{**asr,"critical_fact_mismatch":True},p,wav,width=180)
 if __name__=="__main__":unittest.main()
