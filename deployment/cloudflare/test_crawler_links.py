@@ -2,7 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from urllib.parse import urljoin
-from crawler_links import StaticLinks, short_title, single_workspace_heading, repair_crawler_pages, ORIGIN
+from crawler_links import StaticLinks, short_title, single_workspace_heading, repair_crawler_pages, known_redirects, validate_redirect_file, ORIGIN
 
 class CrawlerLinksTest(unittest.TestCase):
     def test_crawlers_without_base_resolve_same_path(self):
@@ -56,6 +56,20 @@ class CrawlerLinksTest(unittest.TestCase):
             self.assertIn("/nursing/editorial.html /editorial 301", rules)
             self.assertNotIn("*", rules)
             self.assertNotIn("unknown", rules)
+            expected = known_redirects(site)
+            file = site / "_redirects"
+            self.assertEqual(file.read_bytes(), ("\n".join(f"{source} {dest} 301" for source, dest in sorted(expected.items())) + "\n").encode("utf-8"))
+            self.assertEqual(len(rules.splitlines()), len(expected))
+            self.assertIn("/nursing/nursing/neonatal-nursing /nursing/neonatal-nursing/ 301", rules.splitlines())
+            self.assertIn("/norcet/mock-tests/privacy.html /privacy 301", rules.splitlines())
+            validate_redirect_file(site)
+            # The production defect: literal backslash-n rather than actual LF.
+            file.write_bytes(file.read_bytes().replace(b"\n", b"\\n"))
+            with self.assertRaisesRegex(ValueError, "real LF-separated lines"):
+                validate_redirect_file(site)
+            file.write_text("/nursing/nursing/neonatal-nursing/ /nursing/neonatal-nursing/ 301\n", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "does not match exact legacy inventory"):
+                validate_redirect_file(site)
 
 if __name__ == "__main__":
     unittest.main()

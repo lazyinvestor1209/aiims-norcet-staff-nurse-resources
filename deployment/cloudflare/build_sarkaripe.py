@@ -12,6 +12,7 @@ from pathlib import Path
 import build
 from asset_fingerprints import fingerprint_assets
 from legacy_site_notice import apply_legacy_notice
+from crawler_links import validate_redirect_file
 
 PUBLIC_HOST = "https://www.justmockai.com"
 # Existing public HTML ownership proof issued for the earlier pages.dev URL prefix.
@@ -98,6 +99,7 @@ def finalize(site):
     apply_legacy_notice(site)
     # Fingerprint the final served bytes, after every brand/trust/SEO rewrite.
     assets = fingerprint_assets(site)
+    validate_redirect_file(Path(site))
     count = sum(1 for path in Path(site).rglob("*") if path.is_file())
     if count > build.MAX_FILES:
         raise RuntimeError("Fingerprint output exceeds Cloudflare free-plan asset limit")

@@ -113,6 +113,34 @@ def known_redirects(site):
                     rules[wrong.rstrip("/")] = dest
     return rules
 
+def validate_redirect_file(site):
+    """Fail the release if the actual artifact cannot be parsed by Pages."""
+    expected = known_redirects(site)
+    path = site / "_redirects"
+    if not expected:
+        if path.exists():
+            raise ValueError("Unexpected redirect artifact")
+        return
+    if not path.is_file():
+        raise ValueError("Missing redirect artifact")
+    raw = path.read_bytes()
+    if not raw.endswith(b"\n") or b"\\n" in raw or b"\r" in raw:
+        raise ValueError("Redirect artifact must use real LF-separated lines")
+    parsed = {}
+    for line in raw.decode("utf-8").splitlines():
+        fields = line.split()
+        if len(fields) != 3 or fields[2] != "301" or len(line) > 1000:
+            raise ValueError("Invalid static redirect rule")
+        source, dest, _ = fields
+        if source in parsed or source == dest or "*" in source:
+            raise ValueError("Duplicate, recursive or wildcard redirect rule")
+        if not source.startswith("/") or not dest.startswith("/") or dest.startswith("//"):
+            raise ValueError("Redirect must use local root-relative paths")
+        parsed[source] = dest
+    if parsed != expected:
+        raise ValueError("Redirect artifact does not match exact legacy inventory")
+
+
 def repair_crawler_pages(site):
     changed = 0
     for path in sorted(site.rglob("*.html")):
@@ -129,5 +157,7 @@ def repair_crawler_pages(site):
     if len(rules) > 2000 or (site / "_redirects").exists():
         raise ValueError("Unexpected redirect inventory")
     if rules:
-        (site / "_redirects").write_text("".join(f"{src} {dest} 301\\n" for src, dest in sorted(rules.items())), encoding="utf-8")
+        lines = [f"{src} {dest} 301" for src, dest in sorted(rules.items())]
+        (site / "_redirects").write_bytes(("\n".join(lines) + "\n").encode("utf-8"))
+    validate_redirect_file(site)
     print(f"Crawler navigation repaired in {changed} HTML files; {len(rules)} exact legacy redirects.")
