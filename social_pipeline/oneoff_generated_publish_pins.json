@@ -1,4 +1,30 @@
 {
-  "nursing": null,
+  "nursing": {
+    "enabled": true,
+    "run_id": "53248811689",
+    "artifact_id": "18446082142",
+    "generation_head": "7342667d68f9fb8c136370b6da92cd91ef90da01",
+    "generation_comment_id": 8298931469,
+    "video_size": 2042448,
+    "files_sha256": {
+      "narrated-native-REVIEW.mp4": "11546d979f7efa06dd3d35aadc6ae9ce16d49619fddb098bae0f882c210a9c31",
+      "media-receipt.json": "9e277729bfdf9bf500a747222829a9da25ce2199a54ff17bb1992224aabd02b5",
+      "actual-kore.wav": "5edaaaf8c1f348950693eeaf6a30de9ec6713f562dc5658aa2756c9f7d1ac557",
+      "mixed.wav": "2e9fa291f00bd425af0d2c1c4f217a525ef6ce98a22be98ad42eb412d362e1ee",
+      "provider-response-receipt.json": "00c9c935f69a562b43b4ccaf295d9236acbac7a86e032b69210f1eac8eed7f54",
+      "voice-reservation.json": "6f2c7270915e41ec3e655019fbabb1163260719a19ed36ce205a489080b2c2d5",
+      "actual-asr.json": "65966b112faae74739ccf7066bdf7813bee9cf8ea81fda6633cf45139600a27d",
+      "actual-stage-summary.json": "732998b8ebbc70f7315cd126b0d94181f1516c6699320f581582a41c3dd411bb",
+      "source/manifest.json": "37667616e0a857ad14a9b745d9c766c30f6f476b741323b97ce5478e568e0fc0",
+      "source/source-receipt.json": "0648f3c6329344a04c7bbdb5760d589d3c324b69d8f7138f47b954448541f132"
+    },
+    "source_identity": "nursing-gloves-hand-hygiene-moment2-v1",
+    "source_id": "nursing.gloves.hand-hygiene.moment2.v1",
+    "transcript_sha256": "4e869fdb3838c37ed918b27dec5cb766def46db3fae3f1340cec7171fc0683d2",
+    "manifest_sha256": "e2755aa67cf291ce2625852e2c2e25d9bb59a273b339657e400daeba42831b7f",
+    "contract_sha256": "0ce1ca2f75c2a5b0a9933a39710561f5879fc3ee3773964c7bc1a8c3f90e493e",
+    "reservation_commit": "d23a650c5ccf4e3b94947495c17da98a7c1cf459",
+    "reviewed_source_verified": true
+  },
   "exams": null
 }
