@@ -35,6 +35,20 @@ def valid(w,duration):
     return (type(w) is dict and set(w)=={"text","start","end","probability"} and type(w["text"]) is str
         and all(type(w[k]) in (int,float) and math.isfinite(w[k]) for k in ("start","end","probability"))
         and 0<=w["start"]<w["end"]<=duration+.001 and 0<=w["probability"]<=1)
+def _detached_numeric_operator(words):
+    # Independently inspect actual recognizer word boundaries, even when
+    # strict alignment stopped earlier at a malformed timing or a different
+    # mismatch. A detached sign/decimal/ratio is not a captionable fragment.
+    def text(i):
+        w=words[i] if 0<=i<len(words) else None
+        return w["text"].strip() if type(w) is dict and type(w.get("text")) is str else ""
+    for i in range(len(words)):
+        mark=text(i);left=text(i-1);right=text(i+1)
+        lnum=bool(left) and left[-1].isdecimal();rnum=bool(right) and right[0].isdecimal()
+        if ((mark in ("-","−","–","—","+") and (lnum or rnum))
+            or (mark=="." and rnum) or (mark in ("/",":") and lnum and rnum)):
+            return True
+    return False
 def _tokens_with_times(words,duration):
     out=[];prior=0.0
     for i,w in enumerate(words):
@@ -160,7 +174,8 @@ def grade_measured(reviewed_script,section_texts,measured,*,aliases=(),expected_
             overlaps=[w for w in words if valid(w,duration) and w["start"]<p["end"] and w["end"]>p["start"]]
             if overlaps and all(w["probability"]>=CAPTION_CONFIDENCE for w in overlaps):verified.append(p)
     else:verified=_partial_phrases(sections,loc,expected,obs,opcodes)
-    if critical:verified=[]
+    detached=_detached_numeric_operator(words) or strict_reason=="ASR_AMBIGUOUS_STANDALONE_NUMERIC_OPERATOR"
+    if critical or detached:verified=[]
     warning="ASR_CRITICAL_FACT_MISMATCH" if critical else (
         None if full is not None and len(verified)==len(full["phrases"]) else
         "ASR_PARTIAL_EXACT_PHRASES" if verified else "ASR_NO_VERIFIED_CAPTIONS")
@@ -170,6 +185,7 @@ def grade_measured(reviewed_script,section_texts,measured,*,aliases=(),expected_
         "speech_presence_verified":True,"observed_word_count":len(words),
         "word_timestamps_measured":any(valid(w,duration) for w in words),"warning_reason":warning,
         "strict_alignment_reason":strict_reason,"critical_fact_mismatch":bool(critical),"critical_reasons":critical,
+        "caption_suppression_reason":"ASR_AMBIGUOUS_STANDALONE_NUMERIC_OPERATOR" if detached else None,
         "caption_policy":"exact_measured_high_confidence_only","aliases_sha256":alias_sha,
         "human_listening_reviewed":False,"human_listening_review_required":True,"publication_allowed":False})
     return result
