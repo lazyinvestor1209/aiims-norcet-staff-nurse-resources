@@ -3,7 +3,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import {createHash} from "node:crypto";
-import {ROUTES,HELPER_SHA,THREE_REELS_CUTOVER_DAY,dueSlots,slotFromKey,REPO_ID} from "./registry.mjs";
+import {ROUTES,HELPER_SHA,THREE_REELS_CUTOVER_DAY,dueSlots,slotFromKey,REPO,REPO_ID,OWNER_ID} from "./registry.mjs";
 import {MIDDLE_APPROVAL_KEYS} from "./github.mjs";
 const file=path=>readFileSync(new URL("../"+path,import.meta.url));
 const blob=bytes=>createHash("sha1").update(Buffer.from("blob "+bytes.length+"\0")).update(bytes).digest("hex");
@@ -70,4 +70,23 @@ test("old deployed watchdog is fail-closed on date-bound bridge source drift",()
   assert.equal(slotFromKey(REPO_ID+":nursing-carousel:"+THREE_REELS_CUTOVER_DAY+"-07"),null);
   assert.ok(slotFromKey(REPO_ID+":nursing-carousel:2026-12-31-07"));
   assert.ok(slotFromKey(REPO_ID+":exams:2026-12-31-2200"));
+});
+
+// A repo rename must neither broaden the caller identity nor silently redirect API writes.
+test("canonical renamed repository and immutable IDs remain bound to current scheduler gates",()=>{
+  assert.equal(REPO,"lazyinvestor1209/test-ai-platform");
+  assert.equal(REPO_ID,1471139370);assert.equal(OWNER_ID,360935507);
+  for(const r of ROUTES){
+    const workflow=file(".github/workflows/"+r.workflow).toString();
+    assert.match(workflow,/github\.repository_id == '1471139370'/);
+    assert.match(workflow,/github\.repository_owner_id == '360935507'/);
+    assert.doesNotMatch(workflow,/aiims-norcet-staff-nurse-resources/);
+    assert.match(file(r.gate).toString(),/lazyinvestor1209\/test-ai-platform/);
+  }
+  const recurring=file(".github/workflows/recurring-reel.yml").toString();
+  assert.match(recurring,/github\.repository_id == '1471139370'/);
+  assert.match(recurring,/github\.repository_owner_id == '360935507'/);
+  assert.doesNotMatch(recurring,/aiims-norcet-staff-nurse-resources/);
+  assert.equal(JSON.parse(file("social_pipeline/recurring_source_admission.json")).admission,null);
+  assert.equal(JSON.parse(file("social_pipeline/recurring_voice_admission.json")).admission,null);
 });

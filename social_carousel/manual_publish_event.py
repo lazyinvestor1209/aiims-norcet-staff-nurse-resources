@@ -17,7 +17,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-REPOSITORY = "lazyinvestor1209/aiims-norcet-staff-nurse-resources"
+REPOSITORY = "lazyinvestor1209/test-ai-platform"
 REPOSITORY_ID = 1471139370
 OWNER_ID = 360935507
 OWNER_LOGIN = "lazyinvestor1209"
