@@ -11,6 +11,7 @@ from dataclasses import dataclass,asdict
 from zoneinfo import ZoneInfo
 from social_pipeline.stage_machine import Store,Source,ScriptAdmission,EffectReconciliation,Held as StageHeld,choose_source,digest,slot,sha
 from social_pipeline import generation_preview as g
+from social_pipeline.catalog_scene_director import build_catalog_direction,verify_catalog_direction
 UTC=dt.timezone.utc;IST=ZoneInfo("Asia/Kolkata");PT=ZoneInfo("America/Los_Angeles")
 REPO_ID=1471139370;OWNER_ID=360935507
 HOURS=(6,16,19)
@@ -125,6 +126,7 @@ def catalog_entry(account,module_name,now,verified_result,source_status):
     receipt={"account":account,"source_identity":m["identity"],"normalized_content_sha256":m["normalized_content_sha256"],
       "official_facts_verified":True,"rights_verified":True,"transcript_sha256":m["transcript_sha256"],"source_id":m["source_id"],"source_status":source_status,"no_news_absence_claim":True,
       "actual_source_result":verified_result,"catalog":module_name}
+    receipt["scene_director"]=build_catalog_direction(module_name,m,receipt)
     return Candidate(src,m,frame,receipt)
 def choose_reviewed(account,now,options,ledger):
     # Resolver must freshly verify official current facts/corrections for each
@@ -154,6 +156,7 @@ def choose_reviewed(account,now,options,ledger):
             and " ".join(x["script"] for x in m["sections"])==m["transcript"]
             and sha(m.get("scene_plan_sha256")) and digest(m["sections"])==m["scene_plan_sha256"]
             and isinstance(m.get("rights"),str) and bool(m["rights"]),"REVIEWED_MANIFEST_REQUIRED")
+        verify_catalog_direction(m,c.receipt)
         if m["identity"] in used or m.get("source_id") in used or m["normalized_content_sha256"] in used_hashes:continue
         # Current shared duplicate checker includes canonical topic aliases.
         try:g.assert_topic_unused(m,ledger,used)
@@ -202,7 +205,7 @@ def prepare_nominal(intent,release,now,options,ledger,out):
         state.complete(claim(script_admission=admission),now,m["transcript_sha256"])
         state.complete(claim(),now,m["scene_plan_sha256"])
         rc=claim();frames=[]
-        for i in range(len(m["sections"])):
+        for i in verify_catalog_direction(m,candidate.receipt):
             im=candidate.frame(i,.5);req(im.size==(720,1280),"NATIVE_FRAME_REQUIRED")
             p=out/f"scene-{i+1}.png";im.save(p);frames.append(g.sha_file(p))
         visual={"native_px":[720,1280],"frame_hashes":frames,"actual_voice":False,"actual_asr":False,
