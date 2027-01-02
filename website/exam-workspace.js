@@ -108,7 +108,7 @@
    const illustration=window.SarkariPeTestCatalog?.familyIcon(document,f.id),symbol=article.querySelector('.chapter-icon');if(illustration&&symbol){symbol.classList.add('ts-chooser-illustration');symbol.replaceChildren(illustration);}
    state.dataset.examStatus=row.upcoming?'upcoming':row.loaded?'available':'unavailable';
    const facts=n('div','','exam-family-facts');facts.append(state);
-   if(!row.upcoming&&row.loaded){const countLine=n('strong',number(row.questions)+' questions','exam-family-count');countLine.dataset.family=f.id;facts.append(countLine,n('span',(f.id==='railway'?'':number(row.chapters)+' chapters · ')+number(row.mocks)+' full mocks','muted exam-family-detail'))}
+   if(!row.upcoming&&row.loaded){const countLine=n('strong',number(row.questions)+' questions','exam-family-count');countLine.dataset.family=f.id;facts.append(countLine,n('span',(f.id==='railway'?'':number(row.chapters)+' chapters · ')+number(row.mocks)+(row.mocks===1?' full mock':' full mocks'),'muted exam-family-detail'))}
    else if(row.upcoming)facts.append(n('span','Study resources are being prepared.','muted exam-family-detail'));
    else facts.append(n('span','Resource totals are temporarily unavailable.','muted exam-family-detail'));
    const action=link(row.upcoming?'Explore '+f.name:'Open '+f.name,E.href(f.id),'panel-text-link personal-preview-link exam-family-action');action.append(n('span',' ›','exam-action-arrow'));
@@ -201,7 +201,7 @@
     body.append(item,meter,n('small',percent+'% checked','muted'));
     if(summary.mockTotal)body.append(n('small',number(summary.mockComplete)+' / '+number(summary.mockTotal)+' chapter mock banks complete','muted'));
     body.append(link('Open Nursing progress ›',E.href(row.f.id,'progress'),'studio-action'));
-   }else if(row.f.id==='railway'&&row.loaded&&window.JustMockAIRailwayData){const D=window.JustMockAIRailwayData,attempts=D.load(localStorage),completed=new Set(attempts.filter(a=>a.completedAt!==null&&row.catalog.mocks.some(m=>m.id===a.mockId)).map(a=>a.mockId));body.append(n('strong',number(completed.size)+' / '+number(row.mocks)+' full mocks completed'),link('Open Railway mock series ›',E.href('railway','mocks'),'studio-action'));
+   }else if(row.f.id==='railway'&&row.loaded&&window.JustMockAIRailwayData){const D=window.JustMockAIRailwayData,attempts=D.load(localStorage),completed=new Set(attempts.filter(a=>a.completedAt!==null&&row.catalog.mocks.some(m=>m.id===a.mockId)).map(a=>a.mockId));body.append(n('strong',number(completed.size)+' / '+number(row.mocks)+(row.mocks===1?' full mock completed':' full mocks completed')),link('Open Railway mock series ›',E.href('railway','mocks'),'studio-action'));
    }else if(row.upcoming){body.append(label('Coming soon'),empty('No published study resources yet.'))}
    else body.append(empty(row.loaded?'Progress will appear when study records are available.':'Progress unavailable. Your saved activity is unchanged.'));
    article.append(body);grid.append(article)
@@ -316,8 +316,15 @@
  }
  function homeHeading(){
   const hero=n('div','','hero exam-family-hero'),copy=n('div','','hero-copy');
-  copy.append(n('p',id==='all'?'JUSTMOCKAI EXAMS':selected.name.toUpperCase(),'eyebrow'),n('h1',id==='all'?'Choose your exam':selected.name+' preparation'),n('p',id==='all'?'Choose a workspace and pick up where you left off.':selected.subtitle+(selected.id==='railway'?' · Free 2027 preparation using the prior CEN 09/2025 pattern.':' · Study resources coming soon.')));
-  hero.append(copy);return hero
+  copy.append(n('p',id==='all'?'JUSTMOCKAI EXAMS':selected.name.toUpperCase(),'eyebrow'),n('h1',id==='all'?'Choose your exam':selected.name+' preparation'),n('p',id==='all'?'Explore practice questions, mock tests and your saved progress.':selected.subtitle+(selected.id==='railway'?' · Free 2027 preparation using the prior CEN 09/2025 pattern.':' · Study resources coming soon.')));
+  hero.append(copy);
+  if(id==='all'){
+   hero.classList.add('exam-chooser-hero');
+   const entry=n('div','','ts-home-entry');
+   entry.append(link('Browse test series ›',E.href('all','mocks'),'chooser-browse'));
+   hero.append(entry);
+  }
+  return hero
  }
  function railwayMockSeries(surface,row,R,D){
   const shared=window.SarkariPeExamInstructions,tests=row.catalog.mocks,p=D.profile;
@@ -327,28 +334,18 @@
   const context=n('div','','practice-series-context compact-series-context'),notice=link('Official notice ↗','https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28','series-calendar-link');
   notice.target='_blank';notice.rel='noopener noreferrer';context.append(notice);
   const rank=shared.rankNotice();rank.querySelector('.exam-rank-copy')?.remove();context.append(rank);top.append(context);host.append(top);
-  const region=n('section','','practice-schedule-section'),grid=shared.seriesGrid('ssc-mock-series-grid');
-  region.dataset.scheduleSection='available';
-  const title=n('div','','practice-section-heading'),total=n('span',String(tests.length),'practice-section-count');
-  title.append(n('h2','Available mock tests'),total);region.append(title,grid);host.append(region);
-  const cards=[];
   const saved=D.load(localStorage),readable=D.historyStatus(localStorage);
-  for(const mock of tests){
-   const href=R.paper(mock.profileId,mock.id);if(!href)continue;
+  shared.examPageTemplate({host,groups:{available:tests.map(record=>({record}))},gridClass:'ssc-mock-series-grid',render(mock){
+   const href=R.paper(mock.profileId,mock.id);if(!href)return null;
    const serial=mock.id.match(/-mock-([0-9]{2})$/)?.[1];
-   const frame=shared.seriesCard({title:serial?'RRB Group D · 2027 Full Mock '+serial:mock.title,meta:mock.questions+' questions · '+mock.minutes+' min · '+mock.questions*mock.correctMarks+' marks',state:'Available',headingTag:'h3',className:'ssc-mock-series-card',actionsClass:'ssc-mock-series-card-actions',mockDifficulty:mock.mockDifficulty??null});
-   const item=frame.card;item.dataset.railwayMock=mock.id;
-   const open=link('Open Mock Test',href,'studio-action ssc-mock-entry-action'),heading=item.querySelector('h3');
-   heading.id='railway-mock-card-title-'+mock.id;open.setAttribute('aria-describedby',heading.id);
-   frame.actions.append(open);item.append(frame.actions);shared.linkCard(item,open);grid.append(item);cards.push({mock,item});
-  }
-  total.textContent=String(cards.length);
-  const none=n('p','No mock tests match this difficulty.','muted');none.hidden=true;
-  const toolbar=n('div','','series-filter-toolbar');toolbar.append(shared.mockDifficultyFilter(tests,level=>{let shown=0;for(const {mock,item} of cards){item.hidden=!shared.mockDifficultyMatches(mock,level);if(!item.hidden)shown++}total.textContent=String(shown);none.hidden=shown!==0}));host.append(toolbar,none);
+   return shared.manifestCard({family:'railway',mock,href,
+    title:serial?'RRB Group D · 2027 Full Mock '+serial:mock.title,
+    state:saved.some(a=>a.mockId===mock.id&&a.completedAt!==null)?'Completed':'Available'});
+  }});
   const study=n('nav','','master-chapter-actions');study.setAttribute('aria-label','Your Railway study tools');
   const progress=link('',E.href('railway','progress'),'master-chapter-action series-tool-practice'),resume=link('',E.href('railway','resume'),'master-chapter-action');
   const complete=new Set(saved.filter(a=>a.completedAt!==null&&tests.some(m=>m.id===a.mockId)).map(a=>a.mockId)).size;
-  progress.append(n('strong','My Progress'),n('small',readable.parseError?'History unavailable':complete+' of '+tests.length+' full mocks completed'));resume.append(n('strong','Resume study'),n('small','Your saved attempts'));study.append(progress,resume);
+  progress.append(n('strong','My Progress'),n('small',readable.parseError?'History unavailable':complete+' of '+tests.length+(tests.length===1?' full mock completed':' full mocks completed')));resume.append(n('strong','Resume study'),n('small','Your saved attempts'));study.append(progress,resume);
   const rules=n('details','','series-rules compact-series-rules');rules.append(n('summary','Exam rules & your progress'),n('p','Practice follows the earlier CEN 09/2025 CBT pattern, not a confirmed 2027 exam notice. 100 questions in 90 minutes; +1 correct, −⅓ incorrect, zero for unanswered. One overall timer. The published subject distribution is indicative. English and Hindi practice; check the official notice for accommodations and the latest rules.','muted'),stats([['Published full mocks',number(tests.length)],[readable.unreadable>0?'Readable attempts':'Tests attempted',readable.parseError?'Unavailable':number(saved.length)],['Completed mocks',readable.parseError?'Unavailable':number(complete)]]));
   host.append(shared.seriesTools(rules,study),panel('Mock test history',historyList([row],'resume',10)));
   surface.replaceChildren(host);
@@ -373,7 +370,7 @@
   }
   // An exact saved SSC attempt is opened from its existing local snapshot. No catalog fetch can block resume.
   if(view==='mocks'&&id==='ssc'&&window.SarkariPeSSC){const params=E.routeParams(new URL(location.href));if(params.has('attempt')||params.has('result')||params.has('saved-paper')||E.sscAttemptSelection?.()){let backing=null;try{backing=window.localStorage}catch{}const row={f:selected,loaded:false,questions:null,chapters:null,mocks:null},route=window.SarkariPeSSC.mockRoute?.(row,params,backing);if(route&&!route.invalid&&(route.attemptId||route.resultUnavailable)&&window.SarkariPeSSC.render(surface,row,view,{E,n,link,card,heading,panel,studyArea,stats,empty,manifestList,number,labels,resultPeriods,mockRoute:route}))return;}}
-  const loading=n('p','Loading study resources…','muted');loading.setAttribute('role','status');surface.append(loading);
+  const loading=n('p','Loading study resources…','muted series-loading');loading.setAttribute('role','status');surface.append(loading);
   const crossHistory=id==='all'&&(view==='saved'||view==='resume');
   const rows=await Promise.all(list.map(crossHistory?historyInventory:inventory));if(!surface.isConnected)return;loading.remove();
   if(view==='mocks'&&id==='railway'&&window.JustMockAIRailwayRoutes&&window.JustMockAIRailwayData){
@@ -402,9 +399,18 @@
   if(home){
    if(id==='all'){
     surface.append(familyCards(rows));
-    const catalogEntry=n('div','','ts-home-entry');catalogEntry.append(link('Browse test series ›',E.href('all','mocks'),'studio-action personal-preview-link'));if(rows.some(row=>row.f.id==='railway'&&row.upcoming)||!rows.some(row=>row.f.id==='railway'))catalogEntry.append(link('Railway · Group D coming soon ›',E.href('all','mocks')+'#railway','panel-text-link ts-railway-teaser'));surface.append(catalogEntry);
+    if(rows.some(row=>row.f.id==='railway'&&row.upcoming)||!rows.some(row=>row.f.id==='railway')){
+     surface.append(link('Railway · Group D coming soon ›',E.href('all','mocks')+'#railway','panel-text-link ts-railway-teaser'));
+    }
+   }else{
+    const grid=n('div','','chapter-grid exam-family-grid');
+    const descriptions={library:'Browse chapters and practice questions',mocks:'View full tests and exam rules',
+     progress:'Review your attempts and results',metrics:'See your study activity'};
+    for(const key of selected.workspaceLinks||Object.keys(descriptions)){
+     grid.append(card(labels[key],rows[0].upcoming?'Coming soon':descriptions[key],E.href(id,key),key));
+    }
+    surface.append(panel('Your workspace',grid));
    }
-   else{const grid=n('div','','chapter-grid exam-family-grid');for(const key of (id==='railway'?['mocks','progress','metrics']:['library','mocks','progress','metrics']))grid.append(card(labels[key],rows[0].upcoming?'Coming soon':'Study workspace',E.href(id,key),key));surface.append(panel('Your workspace',grid))}
    surface.append(panel('Daily study',studyActivity(rows)),panel('My performance',studyPerformance(rows)),panel('Recent study',historyList(rows,'resume',3)),panel('Saved questions',historyList(rows,'saved',3)));
    if(allExamGuide)surface.append(allExamGuide);
    if(id==='railway'&&rows[0]?.loaded)compactNativeGuide(surface);

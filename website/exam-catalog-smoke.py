@@ -1,0 +1,90 @@
+"""Check generated exam surfaces with no external traffic or learner data."""
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from threading import Thread
+from urllib.parse import urlsplit
+import os
+from playwright.sync_api import sync_playwright, expect
+
+
+class QuietHandler(SimpleHTTPRequestHandler):
+    def log_message(self, *args):
+        pass
+
+
+site = Path(__file__).resolve().parent
+screens = Path(os.environ.get("CROSS_EXAM_SCREENSHOTS", "/tmp/cross-exam-preview"))
+screens.mkdir(parents=True, exist_ok=True)
+routes = [
+    ("chooser", "/exams.html?exam=all", ".exam-chooser-grid"),
+    ("nursing", "/?exam=nursing", "#home .hero"),
+    ("ssc", "/ssc/", ".ssc-hero"),
+    ("railway", "/railway/", ".exam-family-hero"),
+    ("library", "/nursing/", "#library"),
+    ("directory", "/ssc/mock-tests/", ".ts-card"),
+    ("norcet-series", "/norcet/mock-tests/", ".exam-series-card"),
+    ("ssc-series", "/ssc/mock-tests/cgl-2026-tier1/", ".exam-series-card"),
+    ("railway-series", "/railway/mock-tests/", ".exam-series-card"),
+]
+widths = [320, 360, 375, 390, 430, 768, 1366, 1920]
+
+
+def verify(page, name, path, selector):
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    page.route("**/*", lambda r: r.continue_() if urlsplit(r.request.url).netloc == urlsplit(base).netloc else r.abort())
+    response = page.goto(base + path)
+    assert response.status == 200
+    page.locator(selector).first.wait_for(state="visible")
+    page.locator("#workspace-startup").wait_for(state="detached")
+    for width in widths:
+        page.set_viewport_size({"width": width, "height": 844 if width < 600 else 940})
+        page.evaluate("()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>resolve())))")
+        assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1"), (name, width)
+        if name.endswith("-series"):
+            assert page.locator(".exam-series-card:visible").evaluate_all("""cards=>cards.length>0 && cards.every(card=>{
+                const box=card.getBoundingClientRect();
+                return box.left>=0 && box.right<=innerWidth+1 && card.scrollWidth<=card.clientWidth+1 &&
+                  card.querySelector('h3.exam-series-card-title') && card.querySelectorAll('.mock-difficulty-badge rect').length===6
+            })"""), (name, width)
+        if width in (390, 1366):
+            page.screenshot(path=screens/f"{name}-{width}.png", animations="disabled")
+    if name.endswith("-series"):
+        control = page.get_by_role("combobox", name="Mock difficulty", exact=True)
+        cards = page.locator(".exam-series-card:visible")
+        total = cards.count()
+        before = page.evaluate("JSON.stringify(localStorage)")
+        control.select_option("pending")
+        expect(cards).to_have_count(page.locator('.exam-series-card[data-mock-difficulty=pending]').count())
+        if not cards.count():
+            expect(page.locator(".series-empty")).to_be_visible()
+        control.select_option("all")
+        expect(cards).to_have_count(total)
+        expect(page.locator(".series-empty")).to_be_hidden()
+        assert page.evaluate("JSON.stringify(localStorage)") == before
+        page.emulate_media(color_scheme="dark", reduced_motion="reduce")
+        page.set_viewport_size({"width": 375, "height": 812})
+        page.reload()
+        page.locator(selector).first.wait_for(state="visible")
+        expect(page.locator("html")).to_have_attribute("data-theme", "dark")
+        page.screenshot(path=screens/f"{name}-dark.png", animations="disabled")
+    assert not errors, (name, errors)
+    print("PASS", name, widths, flush=True)
+
+
+if __name__ == "__main__":
+    server = ThreadingHTTPServer(("127.0.0.1", 0), partial(QuietHandler, directory=str(site)))
+    base = f"http://127.0.0.1:{server.server_port}"
+    Thread(target=server.serve_forever, daemon=True).start()
+    try:
+        with sync_playwright() as p:
+            browser = p.chromium.launch()
+            for route in routes:
+                page = browser.new_page(viewport={"width": 390, "height": 844})
+                verify(page, *route)
+                page.close()
+            browser.close()
+    finally:
+        server.shutdown()
+        server.server_close()

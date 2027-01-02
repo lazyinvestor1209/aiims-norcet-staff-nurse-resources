@@ -190,28 +190,15 @@
    top.append(context);host.append(top);
    const shared=root.SarkariPeExamInstructions;
    const partition=calendar?calendar.partition(tests,m=>[route.series,m.id]):{live:[],upcoming:[],past:tests.map(record=>({record}))};
-   const buckets={};
    if(!calendar)host.append(n('p','Practice calendar unavailable. Refresh before starting a new test.','muted'));
-   for(const [phase,label] of [['live','Live mock tests'],['upcoming','Upcoming mock tests'],['past','Past mocks']]){
-    const region=n('section','','practice-schedule-section'),grid=shared?.seriesGrid?.('ssc-mock-series-grid')||n('div','','ssc-mock-series-grid');region.dataset.scheduleSection=phase;
-    const heading=n('div','','practice-section-heading'),count=n('span',String(partition[phase].length),'practice-section-count');heading.append(n('h2',label),count);region.append(heading,grid);host.append(region);region.hidden=phase==='upcoming'&&!partition[phase].length;
-    if(!partition[phase].length&&phase!=='upcoming')grid.append(n('p',phase==='live'?'No live practice window right now.':'No past mocks currently available.','muted'));
-    buckets[phase]={region,grid,count};
-    if(phase==='live'){const explore=chapterStudyActions(),dock=shared?.seriesTools?.(rules,explore);if(dock)host.append(dock);else host.append(rules,explore)}
-   }
-   const jump=shared?.seriesSectionNav?.(buckets);const mockCards=[];
-   for(const phase of ['live','upcoming','past'])for(const {record:m} of partition[phase]){
-    const grid=buckets[phase].grid,locked=!calendar||phase==='upcoming';
-    const meta=m.questions+' questions · '+m.minutes+' min · '+(m.questions*m.correctMarks)+' marks';
-    const frame=shared?.seriesCard?.({title:displayMockTitle(m.profileId,m.id),meta,headingTag:'h2',className:'ssc-mock-series-card',actionsClass:'ssc-mock-series-card-actions',mockDifficulty:m.mockDifficulty??null});
-    const item=frame?.card||n('article','','ssc-mock-series-card');item.dataset.sscMock=m.id;
-    const open=link('Open Mock Test',E.href('ssc','mocks',{series:route.series,mock:m.id}),'studio-action ssc-mock-entry-action');
-    if(frame){if(!locked)frame.actions.append(open)}else{const copy=n('div');copy.append(n('h2',displayMockTitle(m.profileId,m.id)),n('p',meta,'muted'));item.append(copy)}
-    if(calendar)item.append(calendar.badge(surface.ownerDocument,route.series,m.id));if(!locked)item.append(frame?.actions||open);
-    const title=item.querySelector('h2');if(title){title.id='ssc-mock-card-title-'+m.id;open.setAttribute('aria-describedby',title.id)}
-    if(!locked)shared?.linkCard?.(item,open);grid.append(item);mockCards.push({record:m,card:item,phase})
-   }
-   if(shared?.mockDifficultyFilter&&tests.length){const empty=n('p','No mock tests match this difficulty.','muted');empty.hidden=true;const filter=shared.mockDifficultyFilter(tests,level=>{let shown=0;for(const {record,card} of mockCards){card.hidden=!shared.mockDifficultyMatches(record,level);if(!card.hidden)shown++}for(const phase of ['live','upcoming','past']){const visible=mockCards.filter(x=>x.phase===phase&&!x.card.hidden).length;buckets[phase].count.textContent=String(visible);buckets[phase].region.hidden=level==='all'?phase==='upcoming'&&!partition[phase].length:visible===0;}empty.hidden=shown>0;jump?.update()});const toolbar=n('div','','series-filter-toolbar');if(jump)toolbar.append(jump.nav);toolbar.append(filter);buckets.live.region.after(toolbar,empty);}else if(jump)buckets.live.region.after(jump.nav);
+   shared.examPageTemplate({host,groups:partition,gridClass:'ssc-mock-series-grid',
+    tools:shared.seriesTools(rules,chapterStudyActions()),render(m,phase){
+    const locked=!calendar||phase==='upcoming';
+    const state=locked?'Locked':saved.some(a=>a.mockId===m.id&&a.completedAt!==null)?'Completed':'';
+    return shared.manifestCard({family:'ssc',mock:m,state,title:displayMockTitle(m.profileId,m.id),
+     href:locked?null:E.href('ssc','mocks',{series:route.series,mock:m.id}),
+     windowBadge:calendar?.badge(surface.ownerDocument,route.series,m.id)});
+   }});
    const upcoming=n('p','More SSC mock tests are in preparation.','muted');upcoming.dataset.upcomingFamily='ssc';host.append(upcoming);
    host.append(sectionPanel('Mock test history',history('resume',{series:route.series})));
    const stop=calendar?.watch(host,()=>{stop?.();if(host.isConnected)host.replaceWith(mockSeries())});return host
