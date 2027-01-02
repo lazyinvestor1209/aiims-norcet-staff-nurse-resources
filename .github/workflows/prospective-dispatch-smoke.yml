@@ -1,0 +1,36 @@
+name: Prospective Cloudflare dispatch smoke (no publishing)
+run-name: Prospective ${{ fromJSON(inputs.intent).request_id }}
+on:
+  workflow_dispatch:
+    inputs:
+      intent:
+        description: One-use harmless Cloudflare smoke receipt
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  receipt:
+    if: github.repository_id == '1471139370' && github.repository_owner_id == '360935507' && github.actor_id == '360935507' && github.ref == 'refs/heads/main' && github.run_attempt == '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Verify exact dispatch and emit harmless receipt
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json,os,re
+          from pathlib import Path
+          import datetime as dt
+          e=os.environ
+          raw=json.loads(Path(e["GITHUB_EVENT_PATH"]).read_bytes())
+          intent=json.loads(raw["inputs"]["intent"])
+          assert e["GITHUB_EVENT_NAME"]=="workflow_dispatch" and e["GITHUB_REPOSITORY"]=="lazyinvestor1209/test-ai-platform"
+          assert e["GITHUB_REPOSITORY_ID"]=="1471139370" and e["GITHUB_REPOSITORY_OWNER_ID"]=="360935507"
+          assert e["GITHUB_ACTOR_ID"]=="360935507" and e["GITHUB_REF"]=="refs/heads/main" and e["GITHUB_RUN_ATTEMPT"]=="1"
+          assert raw["repository"]["id"]==1471139370 and raw["repository"]["owner"]["id"]==360935507 and raw["sender"]["id"]==360935507
+          assert set(intent)=={"scope","request_id","repo_id","owner_id","head"}
+          assert intent["scope"]=="prospective-dispatch-smoke" and intent["repo_id"]==1471139370 and intent["owner_id"]==360935507
+          assert re.fullmatch("[a-f0-9]{32}",intent["request_id"]) and intent["head"]==e["GITHUB_SHA"]
+          print(json.dumps({"scope":intent["scope"],"request_id":intent["request_id"],"run_id":e["GITHUB_RUN_ID"],"head":e["GITHUB_SHA"],"received_at":dt.datetime.now(dt.timezone.utc).isoformat(),"providerCalls":0,"publication":False},separators=(",",":")))
+          PY
