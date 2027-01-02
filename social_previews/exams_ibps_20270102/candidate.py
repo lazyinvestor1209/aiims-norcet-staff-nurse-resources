@@ -8,7 +8,8 @@ from __future__ import annotations
 import datetime as dt
 from hashlib import sha256
 from html.parser import HTMLParser
-import json,re
+import json,re,socket,ssl,time
+from urllib.error import HTTPError,URLError
 from pathlib import Path
 from urllib import request
 from urllib.parse import urlparse
@@ -46,16 +47,44 @@ def manifest():
     return x
 class NoRedirect(request.HTTPRedirectHandler):
     def redirect_request(self,*a,**k):raise CandidateError("IBPS_SOURCE_REDIRECT_HELD")
-def fetch_listing(url):
+def fetch_listing(url,*,opener=None,pause=time.sleep):
     if url!=URL:raise CandidateError("IBPS_SOURCE_URL_REJECTED")
-    try:
-        with request.build_opener(NoRedirect()).open(request.Request(url,headers={"User-Agent":"JustMockAI-source-review/1.0","Accept":"text/html"}),timeout=25) as r:
-            if r.status!=200 or r.geturl()!=URL or r.headers.get("Content-Type","").split(";")[0].lower()!="text/html":
-                raise CandidateError("IBPS_SOURCE_RESPONSE_INVALID")
-            data=r.read(3*1024*1024+1)
-    except CandidateError:raise
-    except Exception:raise CandidateError("IBPS_SOURCE_UNAVAILABLE") from None
-    return data
+    op=request.build_opener(NoRedirect()) if opener is None else opener
+    for attempt in range(3):
+        delay=2**attempt;reason="IBPS_SOURCE_NETWORK_UNAVAILABLE"
+        transient=False
+        try:
+            with op.open(request.Request(url,headers={"User-Agent":"JustMockAI-source-review/1.0","Accept":"text/html"}),timeout=25) as r:
+                if r.status!=200 or r.geturl()!=URL or r.headers.get("Content-Type","").split(";")[0].lower()!="text/html":
+                    raise CandidateError("IBPS_SOURCE_RESPONSE_INVALID")
+                data=r.read(3*1024*1024+1)
+            return data
+        except CandidateError:raise
+        except HTTPError as exc:
+            reason="IBPS_SOURCE_HTTP_"+str(exc.code);transient=exc.code in (429,500,502,503,504)
+            retry_after=exc.headers.get("Retry-After") if exc.headers else None
+            if retry_after is not None:
+                # Numeric short source retry only. Unknown date/long delay holds.
+                if not retry_after.isdecimal() or int(retry_after)>10:transient=False
+                else:delay=max(delay,int(retry_after))
+        except (TimeoutError,socket.timeout):
+            reason="IBPS_SOURCE_TIMEOUT";transient=True
+        except URLError as exc:
+            cause=exc.reason
+            if isinstance(cause,ssl.SSLCertVerificationError):
+                reason="IBPS_SOURCE_TLS_UNVERIFIED"
+            elif isinstance(cause,(TimeoutError,socket.timeout)):
+                reason="IBPS_SOURCE_TIMEOUT";transient=True
+            elif isinstance(cause,socket.gaierror) and cause.errno==socket.EAI_AGAIN:
+                reason="IBPS_SOURCE_DNS_TEMPORARY";transient=True
+            else:reason="IBPS_SOURCE_NETWORK_UNAVAILABLE"
+        except (ssl.SSLError,ValueError):
+            reason="IBPS_SOURCE_TLS_OR_PROTOCOL_INVALID"
+        except Exception:
+            reason="IBPS_SOURCE_UNAVAILABLE"
+        if not transient or attempt==2:raise CandidateError(reason) from None
+        pause(delay)
+    raise CandidateError("IBPS_SOURCE_UNAVAILABLE")
 class Listing(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True);self.links=[];self.href=None;self.words=[]
