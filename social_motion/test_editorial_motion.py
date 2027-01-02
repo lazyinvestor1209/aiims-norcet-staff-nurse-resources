@@ -1,0 +1,54 @@
+import unittest,hashlib
+from dataclasses import replace
+from editorial_motion import *
+from cinematic_mix import mix, metrics
+
+def sample():
+    items=(
+      ("title","Why does a cube cast this shadow?",("A simple light test",),""),
+      ("timeline","Start with a light source",("Light","Object","Screen"),""),
+      ("list","Three things matter",("Distance","Size","Direction"),""),
+      ("reveal","Which makes it larger?",("Move the object","Keep the screen still"),"shadow-size"),
+      ("document","Here is the clue",("Object nearer light","Larger screen shadow"),"shadow-size"),
+      ("number","Try the idea next time",("3","things to check"),""),
+    )
+    return tuple(Beat(role,kind,head,words,2.,"hold","original geometry demonstration",True,key,SEMANTIC_EFFECTS[role])
+                 for role,(kind,head,words,key) in zip(ROLES,items))
+class Tests(unittest.TestCase):
+    def test_story_and_real_frames(self):
+        b=sample();self.assertTrue(validate_story("science",b))
+        a=render_frame(b[1],.1);c=render_frame(b[1],1.5)
+        self.assertEqual(a.size,(360,640));self.assertNotEqual(a.tobytes(),c.tobytes())
+        self.assertEqual(c.tobytes(),render_frame(b[1],1.5).tobytes())
+        for beat in b:
+            for t in (0,1.5):self.assertEqual(render_frame(beat,t).mode,"RGB")
+    def test_truthful_gap_and_camera(self):
+        b=sample()
+        with self.assertRaises(ValueError):validate_story("science",(*b[:4],replace(b[4],resolution_key="wrong"),b[-1]))
+        self.assertEqual(camera_recipe("fictional_story","orbit")["native_recipe"],"held_native_path_review")
+        self.assertFalse(camera_recipe("science","push")["native_3d_rendered"])
+        with self.assertRaises(ValueError):camera_recipe("clinical","crash_zoom")
+        with self.assertRaises(ValueError):render_frame(replace(b[0],camera="orbit"),.5)
+    def test_geography_and_critical_data(self):
+        b=sample();geo=(replace(b[0],format="map"),replace(b[1],format="map"),*b[2:])
+        m=MapGraphic(((.2,.4),(.7,.6)),(.2,.3,.5,.7),"a"*64,"original-owned",True,True)
+        # Synthetic non-geographic shape tests the gate only; no actual India claim.
+        self.assertTrue(validate_story("india_geography",geo,map_graphic=m))
+        with self.assertRaises(ValueError):validate_story("india_geography",geo,map_graphic=replace(m,exact_registration_reviewed=False))
+        with self.assertRaises(ValueError):validate_story("india_geography",b,map_graphic=m)
+        with self.assertRaises(ValueError):render_frame(geo[0],.5,map_graphic=replace(m,non_boundary=False))
+    def test_original_audio_cue_timing(self):
+        b=sample();c=cue_plan(b)
+        self.assertEqual(tuple(x.start for x in c),(.1,2.1,4.1,6.1,8.1,10.1))
+        track,gain=mix(12,c)
+        self.assertLess(metrics(track)["sample_peak_dbfs"],-15)
+        self.assertEqual(len(track),12*48000*2)
+    def test_actual_caption_contract(self):
+        base=render_frame(sample()[0],.6)
+        args=dict(caption=Caption(.2,1.4,"A simple light test","light"),actual_audio_sha256="b"*64,
+                  timing_receipt_sha256="c"*64,actual_alignment_reviewed=True,actual_voice_present=True)
+        # Synthetic gate test; not an actual narrated clip.
+        self.assertNotEqual(base.tobytes(),verified_caption_overlay(base,.5,**args).tobytes())
+        self.assertEqual(base.tobytes(),verified_caption_overlay(base,1.5,**args).tobytes())
+        with self.assertRaises(ValueError):verified_caption_overlay(base,.5,**dict(args,actual_alignment_reviewed=False))
+if __name__=="__main__":unittest.main()
