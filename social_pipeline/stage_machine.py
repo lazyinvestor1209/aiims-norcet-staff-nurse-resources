@@ -12,12 +12,12 @@ from zoneinfo import ZoneInfo
 UTC=dt.timezone.utc
 IST=ZoneInfo("Asia/Kolkata")
 PACIFIC=ZoneInfo("America/Los_Angeles")
-STAGES=("research","source_review","script","scene_plan","render","voice_reserve","voice_generate",
+STAGES=("research","source_review","script_reserve","script","scene_plan","render","voice_reserve","voice_generate",
         "actual_asr","sound_mix","actual_media_qa","publish_reserve","publish_send","verify_permalink")
-SIDE_EFFECTS={"voice_generate","publish_send"}
+SIDE_EFFECTS={"script","voice_generate","publish_send"}
 # A text model request can also be chargeable/ambiguous. Until a real provider
 # idempotency contract exists, script generation is never auto-retried.
-NO_REPLAY={"script","voice_reserve","voice_generate","publish_reserve","publish_send"}
+NO_REPLAY={"script_reserve","script","voice_reserve","voice_generate","publish_reserve","publish_send"}
 MAX_ATTEMPTS=3
 ACCOUNTS=("nursing","exams")
 CATEGORIES={"nursing":("norcet","nursing_recruitment","nursing_result","nursing_concept"),
@@ -102,6 +102,7 @@ def choose_source(account,now,candidates,*,used_ids=(),used_content=()):
 @dataclass(frozen=True)
 class Claim:
     key:str
+    contract_sha256:str
     stage:str
     revision:int
     attempt:int
@@ -109,19 +110,40 @@ class Claim:
     inputs_sha256:str
     content_id:str|None
 
+@dataclass(frozen=True)
+class TestPublishAdmission:
+    key:str
+    contract_sha256:str
+    quality_receipt_sha256:str
+    owner_approval_sha256:str
+    approved_at:dt.datetime
+    expires_at:dt.datetime
+
+@dataclass(frozen=True)
+class EffectReconciliation:
+    key:str
+    contract_sha256:str
+    stage:str
+    expected_revision:int
+    expected_input_sha256:str
+    artifact_sha256:str
+    effect_receipt_sha256:str
+    read_only_confirmed:bool
+    outcome:str
+
 class Store:
     def __init__(self,path):
         self.db=sqlite3.connect(path,isolation_level=None,timeout=3)
         self.db.row_factory=sqlite3.Row
         self.db.execute("PRAGMA journal_mode=WAL")
         self.db.execute("CREATE TABLE IF NOT EXISTS stages (key TEXT PRIMARY KEY,stage INTEGER,rev INTEGER,status TEXT,"
-                        "owner TEXT,lease REAL,attempt INTEGER,next_at REAL,outputs TEXT,content_id TEXT,reason TEXT,created REAL)")
+                        "owner TEXT,lease REAL,attempt INTEGER,next_at REAL,outputs TEXT,content_id TEXT,reason TEXT,created REAL,contract TEXT,test_admission TEXT)")
         self.db.execute("CREATE TABLE IF NOT EXISTS source_claims (account TEXT,identity TEXT,content_hash TEXT,key TEXT UNIQUE,"
                         "PRIMARY KEY(account,identity),UNIQUE(account,content_hash))")
     def close(self):self.db.close()
     def _row(self,key):
         r=self.db.execute("SELECT * FROM stages WHERE key=?",(key,)).fetchone();req(r is not None,"SLOT_UNKNOWN");return r
-    def start(self,key,now,*,owner_authorized_test=False):
+    def start(self,key,now,*,contract_sha256,owner_authorized_test=False):
         m=re.fullmatch(r"(nursing|exams):(\d{4}-\d{2}-\d{2}):(0600|1600|1900|0920):(nominal|test)",key)
         req(m is not None,"SLOT_INVALID")
         day=dt.date.fromisoformat(m[2]);h=int(m[3][:2]);mi=int(m[3][2:])
@@ -129,14 +151,16 @@ class Store:
         req(m[4]!="test" or owner_authorized_test is True,"TEST_AUTHORIZATION_REQUIRED")
         due=dt.datetime.combine(day,dt.time(h,mi),IST).astimezone(UTC)
         req(stamp(now)>=stamp(due),"SLOT_NOT_DUE")
-        self.db.execute("INSERT OR IGNORE INTO stages VALUES (?,0,0,'pending',NULL,NULL,0,0,'{}',NULL,NULL,?)",(key,stamp(now)))
+        req(sha(contract_sha256),"CONTRACT_SHA_REQUIRED")
+        self.db.execute("INSERT OR IGNORE INTO stages VALUES (?,0,0,'pending',NULL,NULL,0,0,'{}',NULL,NULL,?,?,NULL)",(key,stamp(now),contract_sha256))
+        req(self._row(key)["contract"]==contract_sha256,"CONTRACT_DRIFT")
         return self.summary(key)
     def _inputs(self,row):
-        return digest({"key":row["key"],"stage":STAGES[row["stage"]],"outputs":json.loads(row["outputs"]),"content_id":row["content_id"]})
+        return digest({"key":row["key"],"stage":STAGES[row["stage"]],"outputs":json.loads(row["outputs"]),"content_id":row["content_id"],"contract":row["contract"],"test_admission":row["test_admission"]})
     def _txn(self): self.db.execute("BEGIN IMMEDIATE")
     def _commit(self):self.db.execute("COMMIT")
     def _rollback(self):self.db.execute("ROLLBACK")
-    def claim(self,key,owner,now,*,lease_seconds=120,side_effect_authorized=False):
+    def claim(self,key,owner,now,*,lease_seconds=120,side_effect_authorized=False,test_publish_admission=None):
         req(isinstance(owner,str) and 1<=len(owner)<=100 and type(lease_seconds) is int and 1<=lease_seconds<=1800,"LEASE_INVALID")
         t=stamp(now);self._txn()
         try:
@@ -155,13 +179,27 @@ class Store:
             # Reference local state never actually integrates external effects.
             # A future adapter must verify project/queue/ledger and owner gates
             # before passing true; stage reservation alone is not authority.
-            if stage in SIDE_EFFECTS or stage in ("voice_reserve","publish_reserve"):
+            if stage in SIDE_EFFECTS or stage in ("script_reserve","voice_reserve","publish_reserve"):
                 req(side_effect_authorized is True,"EXTERNAL_EFFECT_ADAPTER_NOT_ADMITTED")
+            if key.endswith(":test") and stage in ("publish_reserve","publish_send"):
+                a=test_publish_admission
+                quality=json.loads(r["outputs"]).get("actual_media_qa",{}).get("artifact_sha256")
+                req(type(a) is TestPublishAdmission and a.key==key and a.contract_sha256==r["contract"]
+                    and sha(a.quality_receipt_sha256) and a.quality_receipt_sha256==quality and sha(a.owner_approval_sha256)
+                    and aware(a.approved_at) and aware(a.expires_at) and stamp(a.approved_at)<=t<stamp(a.expires_at)
+                    and 0<stamp(a.expires_at)-stamp(a.approved_at)<=3600,"EXACT_TEST_PUBLISH_ADMISSION_REQUIRED")
+                ad=digest([a.key,a.contract_sha256,a.quality_receipt_sha256,a.owner_approval_sha256,
+                           a.approved_at.isoformat(),a.expires_at.isoformat()])
+                req(r["test_admission"] in (None,ad),"TEST_PUBLISH_ADMISSION_DRIFT")
+                if r["test_admission"] is None:
+                    req(stage=="publish_reserve","TEST_PUBLISH_RESERVATION_REQUIRED")
+                    self.db.execute("UPDATE stages SET test_admission=? WHERE key=? AND rev=?",(ad,key,r["rev"]))
+                    r=self._row(key)
             rev=r["rev"]+1;attempt=r["attempt"]+1
             result=self.db.execute("UPDATE stages SET rev=?,status='running',owner=?,lease=?,attempt=? WHERE key=? AND rev=?",
                                   (rev,owner,t+lease_seconds,attempt,key,r["rev"]))
             req(result.rowcount==1,"CAS_CONFLICT");inp=self._inputs(r)
-            self._commit();return Claim(key,stage,rev,attempt,owner,inp,r["content_id"])
+            self._commit();return Claim(key,r["contract"],stage,rev,attempt,owner,inp,r["content_id"])
         except BaseException:
             if self.db.in_transaction:self._rollback()
             raise
@@ -169,7 +207,8 @@ class Store:
         req(type(c) is Claim and aware(now),"CLAIM_INVALID")
         r=self._row(c.key)
         req(r["status"]=="running" and r["rev"]==c.revision and r["owner"]==c.owner and r["lease"]>=stamp(now)
-            and STAGES[r["stage"]]==c.stage and c.inputs_sha256==self._inputs(r),"STALE_OR_TAMPERED_CLAIM")
+            and STAGES[r["stage"]]==c.stage and c.contract_sha256==r["contract"]
+            and c.attempt==r["attempt"] and c.content_id==r["content_id"] and c.inputs_sha256==self._inputs(r),"STALE_OR_TAMPERED_CLAIM")
         return r
     def complete(self,c,now,artifact_sha256,*,source=None,actual_review=False,effect_receipt=None):
         req(sha(artifact_sha256),"EXACT_ARTIFACT_SHA_REQUIRED");self._txn()
@@ -185,7 +224,7 @@ class Store:
             if c.stage in SIDE_EFFECTS:req(isinstance(effect_receipt,str) and sha(effect_receipt),"EXACT_EFFECT_RECEIPT_REQUIRED")
             outputs[c.stage]={"artifact_sha256":artifact_sha256,"input_sha256":c.inputs_sha256,
                               "attempt":c.attempt,"effect_receipt_sha256":effect_receipt}
-            idx=r["stage"]+1;status="complete" if idx==len(STAGES) else "pending"
+            idx=r["stage"]+1;status="complete" if idx==len(STAGES) else "review_ready" if c.key.endswith(":test") and c.stage=="actual_media_qa" else "pending"
             result=self.db.execute("UPDATE stages SET stage=?,rev=rev+1,status=?,owner=NULL,lease=NULL,attempt=0,next_at=0,"
                 "outputs=?,content_id=?,reason=NULL WHERE key=? AND rev=?",(idx,status,json.dumps(outputs,sort_keys=True),identity,c.key,r["rev"]))
             req(result.rowcount==1,"CAS_CONFLICT");self._commit();return self.summary(c.key)
@@ -213,32 +252,31 @@ class Store:
         except BaseException:
             if self.db.in_transaction:self._rollback()
             raise
-    def reconcile_effect(self,key,now,*,expected_revision,expected_input_sha256,artifact_sha256,effect_receipt_sha256,
-                         read_only_confirmed,outcome_verified):
-        """Reconcile known success by exact read-only evidence; never resend.
-
-        A future trusted adapter supplies provider readback/result hash; false
-        or absent proof remains held, not an implicit retry.
-        """
-        req(aware(now) and type(expected_revision) is int and all(sha(x) for x in
-            (expected_input_sha256,artifact_sha256,effect_receipt_sha256)) and
-            read_only_confirmed is True and outcome_verified is True,"RECONCILIATION_PROOF_REQUIRED")
+    def reconcile_effect(self,e,now):
+        """Adopt verified success using typed read-only exact evidence; no resend."""
+        req(type(e) is EffectReconciliation and aware(now) and type(e.expected_revision) is int and all(sha(x) for x in
+            (e.contract_sha256,e.expected_input_sha256,e.artifact_sha256,e.effect_receipt_sha256)) and
+            e.read_only_confirmed is True and e.outcome=="confirmed_success","RECONCILIATION_PROOF_REQUIRED")
         self._txn()
         try:
-            r=self._row(key);req(r["status"]=="held" and r["rev"]==expected_revision and r["stage"]<len(STAGES)
-                and STAGES[r["stage"]] in SIDE_EFFECTS and self._inputs(r)==expected_input_sha256,
+            r=self._row(e.key);stage=STAGES[r["stage"]] if r["stage"]<len(STAGES) else None
+            uncertain=r["reason"]=="UNKNOWN_PREVIOUS_EFFECT" or (
+                r["reason"]=="UNKNOWN_PROVIDER_OUTCOME" and stage in ("script","voice_generate")) or (
+                r["reason"]=="UNKNOWN_META_POST" and stage=="publish_send")
+            req(r["status"]=="held" and uncertain and r["rev"]==e.expected_revision and r["contract"]==e.contract_sha256
+                and stage==e.stage and stage in SIDE_EFFECTS and self._inputs(r)==e.expected_input_sha256,
                 "RECONCILIATION_STATE_MISMATCH")
-            outputs=json.loads(r["outputs"]);stage=STAGES[r["stage"]]
-            outputs[stage]={"artifact_sha256":artifact_sha256,"input_sha256":expected_input_sha256,
-                            "attempt":r["attempt"],"effect_receipt_sha256":effect_receipt_sha256,"reconciled_read_only":True}
+            outputs=json.loads(r["outputs"])
+            outputs[stage]={"artifact_sha256":e.artifact_sha256,"input_sha256":e.expected_input_sha256,
+                            "attempt":r["attempt"],"effect_receipt_sha256":e.effect_receipt_sha256,"reconciled_read_only":True}
             result=self.db.execute("UPDATE stages SET stage=stage+1,rev=rev+1,status='pending',owner=NULL,lease=NULL,attempt=0,next_at=0,"
-                "outputs=?,reason=NULL WHERE key=? AND rev=?",(json.dumps(outputs,sort_keys=True),key,expected_revision))
-            req(result.rowcount==1,"CAS_CONFLICT");self._commit();return self.summary(key)
+                "outputs=?,reason=NULL WHERE key=? AND rev=?",(json.dumps(outputs,sort_keys=True),e.key,e.expected_revision))
+            req(result.rowcount==1,"CAS_CONFLICT");self._commit();return self.summary(e.key)
         except BaseException:
             if self.db.in_transaction:self._rollback()
             raise
     def summary(self,key):
         r=self._row(key);return {"key":key,"stage":STAGES[r["stage"]] if r["stage"]<len(STAGES) else None,
             "status":r["status"],"attempt":r["attempt"],"reason":r["reason"],"content_id":r["content_id"],
-            "revision":r["rev"],"next_at":r["next_at"],"outputs":json.loads(r["outputs"]),
+            "revision":r["rev"],"contract_sha256":r["contract"],"test_admission_sha256":r["test_admission"],"next_at":r["next_at"],"outputs":json.loads(r["outputs"]),
             "publish_authorized":False,"notify":r["status"]=="held"}

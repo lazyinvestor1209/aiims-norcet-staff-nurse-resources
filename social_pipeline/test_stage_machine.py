@@ -8,7 +8,7 @@ class Tests(unittest.TestCase):
  def setUp(self):
     self.tmp=tempfile.TemporaryDirectory();self.path=Path(self.tmp.name)/"state.db"
     self.db=Store(self.path);self.now=dt.datetime(2027,1,2,4,0,tzinfo=UTC)
-    self.key=slot("exams",dt.date(2027,1,2),6);self.db.start(self.key,self.now)
+    self.key=slot("exams",dt.date(2027,1,2),6);self.db.start(self.key,self.now,contract_sha256="c"*64)
     facts=("official reviewed source fact",);self.source=Source("exams","banking","IBPS-original","https://www.ibps.in/index.php/rural-bank-xiv/",
         self.now,self.now-dt.timedelta(hours=22),facts,digest(list(facts)),True,True,80)
  def tearDown(self):self.db.close();self.tmp.cleanup()
@@ -34,12 +34,15 @@ class Tests(unittest.TestCase):
         with self.assertRaises(Held):choose_source("exams",self.now,(s,))
  def test_exact_nominal_and_test_isolated(self):
     t=slot("exams",dt.date(2027,1,2),9,20,test=True)
-    with self.assertRaises(Held):self.db.start(t,self.now)
-    self.assertTrue(self.db.start(t,self.now,owner_authorized_test=True)["key"].endswith(":test"))
-    self.assertEqual(self.db.start(self.key,self.now)["revision"],0)
-    with self.assertRaises(Held):self.db.start(slot("exams",dt.date(2027,1,2),16),self.now)
+    with self.assertRaises(Held):self.db.start(t,self.now,contract_sha256="c"*64)
+    self.assertTrue(self.db.start(t,self.now,contract_sha256="c"*64,owner_authorized_test=True)["key"].endswith(":test"))
+    self.assertEqual(self.db.start(self.key,self.now,contract_sha256="c"*64)["revision"],0)
+    with self.assertRaisesRegex(Held,"CONTRACT_DRIFT"):self.db.start(self.key,self.now,contract_sha256="d"*64)
+    with self.assertRaises(Held):self.db.start(slot("exams",dt.date(2027,1,2),16),self.now,contract_sha256="c"*64)
  def test_atomic_lease_and_stale_completion(self):
     c=self.claim(lease_seconds=10);other=Store(self.path)
+    for forged in (replace(c,attempt=2),replace(c,content_id="forged"),replace(c,contract_sha256="d"*64)):
+        with self.assertRaises(Held):self.db.complete(forged,self.now,"a"*64)
     try:
         with self.assertRaises(Held):other.claim(self.key,"second",self.now)
         now=self.now+dt.timedelta(seconds=11)
@@ -57,10 +60,10 @@ class Tests(unittest.TestCase):
     r=self.db.fail(c,now,"HTTP_429",transient=True,quota_available=False)
     self.assertTrue(r["notify"]);self.assertEqual(r["status"],"held")
  def test_crash_script_or_reservation_no_replay(self):
-    for stage in ("script","voice_reserve","voice_generate","publish_reserve","publish_send"):
+    for stage in ("script_reserve","script","voice_reserve","voice_generate","publish_reserve","publish_send"):
         path=Path(self.tmp.name)/(stage+".db");db=Store(path)
         try:
-            db.start(self.key,self.now)
+            db.start(self.key,self.now,contract_sha256="c"*64)
             while db.summary(self.key)["stage"]!=stage:
                 c=db.claim(self.key,"runner",self.now,side_effect_authorized=True)
                 db.complete(c,self.now,"a"*64,source=self.source if c.stage=="source_review" else None,
@@ -71,12 +74,11 @@ class Tests(unittest.TestCase):
             r=db.summary(self.key);self.assertEqual(r["reason"],"UNKNOWN_PREVIOUS_EFFECT")
             with self.assertRaises(Held):db.claim(self.key,"again",now,side_effect_authorized=True)
             if stage in SIDE_EFFECTS:
-                kw=dict(expected_revision=r["revision"],expected_input_sha256=c.inputs_sha256,artifact_sha256="a"*64,
-                        effect_receipt_sha256="e"*64,read_only_confirmed=True,outcome_verified=True)
-                with self.assertRaises(Held):db.reconcile_effect(self.key,now,**dict(kw,outcome_verified=False))
-                adopted=db.reconcile_effect(self.key,now,**kw)
+                e=EffectReconciliation(self.key,"c"*64,stage,r["revision"],c.inputs_sha256,"a"*64,"e"*64,True,"confirmed_success")
+                with self.assertRaises(Held):db.reconcile_effect(replace(e,outcome="unverified"),now)
+                adopted=db.reconcile_effect(e,now)
                 self.assertNotEqual(adopted["stage"],stage);self.assertTrue(adopted["outputs"][stage]["reconciled_read_only"])
-                with self.assertRaises(Held):db.reconcile_effect(self.key,now,**kw)
+                with self.assertRaises(Held):db.reconcile_effect(e,now)
         finally:db.close()
  def test_restart_after_completed_persistence(self):
     self.fill("voice_generate")
@@ -94,11 +96,11 @@ class Tests(unittest.TestCase):
  def test_duplicate_source_and_independent_accounts(self):
     self.fill("script")
     test_key=slot("exams",dt.date(2027,1,2),9,20,test=True)
-    self.db.start(test_key,self.now,owner_authorized_test=True)
+    self.db.start(test_key,self.now,contract_sha256="c"*64,owner_authorized_test=True)
     c=self.claim(test_key);self.db.complete(c,self.now,"a"*64)
     c=self.claim(test_key);self.assertIsNone(self.db.complete(c,self.now,"a"*64,source=self.source))
     self.assertEqual(self.db.summary(test_key)["reason"],"SOURCE_DUPLICATE")
-    nurse=slot("nursing",dt.date(2027,1,2),6);self.db.start(nurse,self.now)
+    nurse=slot("nursing",dt.date(2027,1,2),6);self.db.start(nurse,self.now,contract_sha256="c"*64)
     c=self.claim(nurse);self.db.complete(c,self.now,"a"*64)
     self.assertEqual(self.db.summary(nurse)["stage"],"source_review")
     self.assertEqual(self.db.summary(test_key)["status"],"held")
@@ -109,11 +111,27 @@ class Tests(unittest.TestCase):
     c=self.claim(side_effect_authorized=True)
     r=self.db.fail(c,self.now,"HTTP_429",transient=True,retry_after=20,quota_available=True)
     self.assertEqual(r["status"],"held");self.assertTrue(r["notify"])
+    e=EffectReconciliation(self.key,"c"*64,"voice_generate",r["revision"],c.inputs_sha256,"a"*64,"b"*64,True,"confirmed_success")
+    with self.assertRaises(Held):self.db.reconcile_effect(e,self.now)
+ def test_test_publication_exact_admission(self):
+    key=slot("exams",dt.date(2027,1,2),9,20,test=True)
+    self.db.start(key,self.now,contract_sha256="c"*64,owner_authorized_test=True)
+    self.fill("publish_reserve",key)
+    self.assertEqual(self.db.summary(key)["status"],"review_ready")
+    with self.assertRaisesRegex(Held,"EXACT_TEST_PUBLISH"):self.claim(key,side_effect_authorized=True)
+    a=TestPublishAdmission(key,"c"*64,"a"*64,"e"*64,self.now,self.now+dt.timedelta(minutes=30))
+    with self.assertRaises(Held):self.claim(key,side_effect_authorized=True,test_publish_admission=replace(a,quality_receipt_sha256="b"*64))
+    c=self.claim(key,side_effect_authorized=True,test_publish_admission=a)
+    self.db.complete(c,self.now,"a"*64)
+    with self.assertRaises(Held):self.claim(key,side_effect_authorized=True,test_publish_admission=replace(a,owner_approval_sha256="d"*64))
+    c=self.claim(key,side_effect_authorized=True,test_publish_admission=a)
+    self.db.complete(c,self.now,"a"*64,effect_receipt="b"*64)
+    self.assertEqual(self.db.summary(key)["stage"],"verify_permalink")
  def test_timeout_fault_at_every_pure_stage(self):
     for stage in set(STAGES)-NO_REPLAY:
         db=Store(Path(self.tmp.name)/(stage+"-pure.db"))
         try:
-            db.start(self.key,self.now)
+            db.start(self.key,self.now,contract_sha256="c"*64)
             while db.summary(self.key)["stage"]!=stage:
                 c=db.claim(self.key,"runner",self.now,side_effect_authorized=True)
                 db.complete(c,self.now,"a"*64,source=self.source if c.stage=="source_review" else None,
