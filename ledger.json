@@ -1063,6 +1063,52 @@
       "verified_at": "2027-01-02T01:54:16.853914+00:00",
       "voice": "Kore"
     },
+    "reel-2027-01-02-extra-generated-0920": {
+      "ai_disclosure_requested": true,
+      "approved_asset_sha256": "11546d979f7efa06dd3d35aadc6ae9ce16d49619fddb098bae0f882c210a9c31",
+      "asset_commit": "bddeb6efa442a32e70fd4c72c78fe1596d99d387",
+      "asset_ref": "refs/heads/sarkaripe-social-media/2027-01-02-extra-generated-0920",
+      "asset_sha256": {
+        "reel.mp4": "11546d979f7efa06dd3d35aadc6ae9ce16d49619fddb098bae0f882c210a9c31"
+      },
+      "canonical_topic": "hand hygiene and medical glove use",
+      "caption": "Do gloves replace hand hygiene? No. Clean your hands before an aseptic task and before putting on gloves when required; clean them after removal. Change gloves and clean hands when moving from a soiled site to a clean site. Soap and water if visibly soiled. Independent nursing revision; AI narration, original qualitative 3D props. Sources: https://www.who.int/campaigns/world-hand-hygiene-day/2025/frequently-asked-questions and https://www.cdc.gov/clean-hands/hcp/clinical-safety/index.html",
+      "concept_id": "nursing-gloves-hand-hygiene-moment2-v1",
+      "concept_reel_id": "nursing-gloves-hand-hygiene-moment2-v1",
+      "content_id": "nursing-gloves-hand-hygiene-moment2-v1",
+      "content_mode": "concept_reel",
+      "generation_artifact_id": "18446082142",
+      "generation_head": "7342667d68f9fb8c136370b6da92cd91ef90da01",
+      "generation_receipts_sha256": {
+        "actual-asr.json": "65966b112faae74739ccf7066bdf7813bee9cf8ea81fda6633cf45139600a27d",
+        "actual-kore.wav": "5edaaaf8c1f348950693eeaf6a30de9ec6713f562dc5658aa2756c9f7d1ac557",
+        "actual-stage-summary.json": "732998b8ebbc70f7315cd126b0d94181f1516c6699320f581582a41c3dd411bb",
+        "media-receipt.json": "9e277729bfdf9bf500a747222829a9da25ce2199a54ff17bb1992224aabd02b5",
+        "mixed.wav": "2e9fa291f00bd425af0d2c1c4f217a525ef6ce98a22be98ad42eb412d362e1ee",
+        "narrated-native-REVIEW.mp4": "11546d979f7efa06dd3d35aadc6ae9ce16d49619fddb098bae0f882c210a9c31",
+        "provider-response-receipt.json": "00c9c935f69a562b43b4ccaf295d9236acbac7a86e032b69210f1eac8eed7f54",
+        "source/manifest.json": "37667616e0a857ad14a9b745d9c766c30f6f476b741323b97ce5478e568e0fc0",
+        "source/source-receipt.json": "0648f3c6329344a04c7bbdb5760d589d3c324b69d8f7138f47b954448541f132",
+        "voice-reservation.json": "6f2c7270915e41ec3e655019fbabb1163260719a19ed36ce205a489080b2c2d5"
+      },
+      "generation_slot": "nursing:2027-01-02:0920:test",
+      "github_run_id": "53250260971",
+      "kind": "concept_reel",
+      "local_date": "2027-01-02",
+      "model": "gemini-3.8-flash-lite-tts",
+      "nominal_slot": false,
+      "owner_comment_id": 8299164492,
+      "permalink_verified": false,
+      "preview_run_id": "53248811689",
+      "source": "https://www.who.int/campaigns/world-hand-hygiene-day/2025/frequently-asked-questions",
+      "source_id": "nursing.gloves.hand-hygiene.moment2.v1",
+      "source_identity": "nursing-gloves-hand-hygiene-moment2-v1",
+      "status": "reserved",
+      "transcript_sha256": "4e869fdb3838c37ed918b27dec5cb766def46db3fae3f1340cec7171fc0683d2",
+      "trigger": "owner_approved_actual_generation_extra",
+      "voice": "Kore",
+      "workflow_run": "53250260971"
+    },
     "reel-test-2026-12-28": {
       "asset_sha256": {
         "cover.jpg": "599a31b53f4ef0fdfeeed8bb82cba058872d230a92fa108e65331ae7a940d5ba",
