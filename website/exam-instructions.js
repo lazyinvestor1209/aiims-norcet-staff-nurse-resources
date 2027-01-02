@@ -72,7 +72,7 @@
   const head=node('div',undefined,'card-heading exam-series-card-heading');
   head.append(node(headingTag,title,'exam-series-card-title'));
   if(mockDifficulty!==undefined){const aside=node('div',undefined,'exam-series-card-info');card.dataset.mockDifficulty=mockDifficultyLevel(mockDifficulty);if(state!=='Archived')aside.append(node('span','Free','exam-free'));
-   if(state&&!['Available','Not started','Locked'].includes(state))aside.append(node('span',state,'card-state exam-series-card-state'+(running?' running':'')));aside.append(mockDifficultyBadge(mockDifficulty));head.append(aside)}
+   if(state&&!['Available','Not started'].includes(state))aside.append(node('span',state,'card-state exam-series-card-state'+(running?' running':'')));aside.append(mockDifficultyBadge(mockDifficulty));head.append(aside)}
   else if(state)head.append(node('span',state,'card-state exam-series-card-state'+(running?' running':'')));
   card.append(head);if(meta)card.append(node('p',meta,'card-meta exam-series-card-meta'));
   const actions=node('div',undefined,(actionsClass+' exam-series-card-actions').trim());
@@ -82,7 +82,8 @@
  // deliberately creates no navigation target, including for future releases.
  function manifestCard({family,mock,title,state,href,windowBadge}){
   const meta=mock.questions+' questions · '+mock.minutes+' min · '+mock.questions*mock.correctMarks+' marks';
-  const {card,actions}=seriesCard({title,meta,state,className:'ssc-mock-series-card',
+  const {card,actions}=seriesCard({title,meta,
+   state:state==='Locked'&&windowBadge?.dataset?.practicePhase==='upcoming'?'':state,className:'ssc-mock-series-card',
    actionsClass:'ssc-mock-series-card-actions',mockDifficulty:mock.mockDifficulty??null});
   card.dataset[family+'Mock']=mock.id;
   if(windowBadge)card.append(windowBadge);
