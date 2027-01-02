@@ -1,0 +1,55 @@
+name: Actual local ASR held proof
+on:
+  pull_request:
+    paths:
+      - 'social_pipeline/actual_asr.py'
+      - 'social_pipeline/test_actual_asr.py'
+      - 'social_pipeline/ACTUAL_ASR_GUIDE.md'
+      - '.github/workflows/actual-local-asr.yml'
+permissions:
+  contents: read
+jobs:
+  bounded-local-asr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Pure strict alignment tests
+        run: python3 -m unittest social_pipeline.test_actual_asr -v
+      - name: Isolated pinned public development dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends espeak-ng
+          python3 -m venv "$RUNNER_TEMP/asr-venv"
+          "$RUNNER_TEMP/asr-venv/bin/python" -m pip install --disable-pip-version-check "faster-whisper==1.2.1" "huggingface-hub==0.36.0" "ctranslate2==4.6.0" "tokenizers==0.22.1" "av==15.1.0" "onnxruntime==1.23.2"
+          "$RUNNER_TEMP/asr-venv/bin/python" -m pip check
+          "$RUNNER_TEMP/asr-venv/bin/python" -m pip freeze > "$RUNNER_TEMP/asr-dependency-freeze.txt"
+      - name: Exact verified public multilingual model snapshot
+        env:
+          HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+          HF_HUB_DISABLE_TELEMETRY: '1'
+        run: |
+          "$RUNNER_TEMP/asr-venv/bin/python" -m social_pipeline.actual_asr --prepare-model "$RUNNER_TEMP/asr-model" > "$RUNNER_TEMP/asr-model-receipt.json"
+      - name: Actual inference on original synthetic technical speech fixture, never a published voice
+        env:
+          HF_HUB_OFFLINE: '1'
+          HF_HUB_DISABLE_TELEMETRY: '1'
+          HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+        run: |
+          espeak-ng -v en-us -s 140 -w "$RUNNER_TEMP/asr-fixture.wav" "Hello. This is a test."
+          "$RUNNER_TEMP/asr-venv/bin/python" - <<'PY'
+          import json,os,time
+          from pathlib import Path
+          from social_pipeline.actual_asr import align_audio,digest,file_hash,Held
+          p=Path(os.environ["RUNNER_TEMP"]);a=p/"asr-fixture.wav"
+          receipt=json.loads((p/"asr-model-receipt.json").read_text())
+          text="Hello. This is a test."
+          start=time.monotonic()
+          r=align_audio(a,file_hash(a),text,digest(text.encode()),p/"asr-model",expected_model_lock_sha256=receipt["model_lock_sha256"])
+          assert r["actual_asr_executed"] and r["word_timestamps_measured"] and r["alignment_passed"] and not r["publication_allowed"]
+          r["fixture_only"]=True;r["elapsed_seconds"]=round(time.monotonic()-start,3)
+          (p/"asr-actual-proof.json").write_text(json.dumps(r,ensure_ascii=False,indent=2))
+          print(json.dumps({"synthetic_fixture_only":True,"duration":r["duration_seconds"],"elapsed_seconds":r["elapsed_seconds"],"tokens":r["expected_tokens"],"publication_allowed":False}))
+          PY
