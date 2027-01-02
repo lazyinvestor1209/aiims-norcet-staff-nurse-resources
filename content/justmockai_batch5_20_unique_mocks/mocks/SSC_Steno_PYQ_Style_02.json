@@ -1,0 +1,220 @@
+{
+  "test_id": "SSC_Steno_PYQ_Style_02",
+  "exam": "SSC Stenographer",
+  "type": "Previous Year Style",
+  "total_questions": 14,
+  "duration_minutes": 120,
+  "sections": [
+    {
+      "section_name": "General Intelligence & Reasoning",
+      "questions": [
+        {
+          "q_no": 1,
+          "question": "In a row of 55 students facing north, Kabir is ranked 22th from the left end. What is Kabir's position from the right end?",
+          "options": {
+            "A": "35th",
+            "B": "33th",
+            "C": "32th",
+            "D": "34th"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Ranking & Order",
+          "explanation": "Option D (34th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 22 removes Kabir along with everyone to the left! So (55 − 22) + 1 = 34th. Option A (35th) is incorrect as it does not match the result of the calculation. Option B (33th) is incorrect as it does not match the result of the calculation. Option C (32th) is incorrect as it does not match the result of the calculation. Double-check: 22 + 34 − 1 = 55."
+        },
+        {
+          "q_no": 2,
+          "question": "In a certain code language, 'PLANT' is written as 'RNCPV'. Following the same rule, how will 'HEART' be written in that code?",
+          "options": {
+            "A": "JFCTV",
+            "B": "JGCTV",
+            "C": "JGCTW",
+            "D": "KGCTV"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option B (JGCTV) is correct. Compare 'PLANT' with 'RNCPV' letter by letter: every letter shifts 2 place(s) forward in the English alphabet. Applying the same +2 shift to 'HEART': H→J, E→G, A→C, R→T, T→V, which gives 'JGCTV'. Option A (JFCTV) is incorrect as it does not match the result of the calculation. Option C (JGCTW) is incorrect as it does not match the result of the calculation. Option D (KGCTV) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 3,
+          "question": "Ravi walks 13 km east from home, then turns left and walks 12 km north, and finally turns left again and walks 4 km west. How far (shortest straight-line distance) is Ravi from home now?",
+          "options": {
+            "A": "21 km",
+            "B": "17 km",
+            "C": "13 km",
+            "D": "15 km"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Direction & Distance",
+          "explanation": "Option D (15 km) is correct. East and West cancel each other out! Net East distance = (13 − 4) = 9 km. Net North distance = 12 km. By Pythagoras' theorem, shortest straight-line distance = √(9² + 12²) = √(81 + 144) = √225 = 15 km. Option A (21 km) is incorrect as it does not match the result of the calculation. Option B (17 km) is incorrect as it does not match the result of the calculation. Option C (13 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 4,
+          "question": "In a row of 33 students facing north, Gaurav is ranked 8th from the left end. What is Gaurav's position from the right end?",
+          "options": {
+            "A": "24th",
+            "B": "25th",
+            "C": "27th",
+            "D": "26th"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Ranking & Order",
+          "explanation": "Option D (26th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 8 removes Gaurav along with everyone to the left! So (33 − 8) + 1 = 26th. Option A (24th) is incorrect as it does not match the result of the calculation. Option B (25th) is incorrect as it does not match the result of the calculation. Option C (27th) is incorrect as it does not match the result of the calculation. Double-check: 8 + 26 − 1 = 33."
+        },
+        {
+          "q_no": 5,
+          "question": "In a row of 67 students facing north, Arjun is ranked 41th from the left end. What is Arjun's position from the right end?",
+          "options": {
+            "A": "27th",
+            "B": "25th",
+            "C": "26th",
+            "D": "28th"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Ranking & Order",
+          "explanation": "Option A (27th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 41 removes Arjun along with everyone to the left! So (67 − 41) + 1 = 27th. Option B (25th) is incorrect as it does not match the result of the calculation. Option C (26th) is incorrect as it does not match the result of the calculation. Option D (28th) is incorrect as it does not match the result of the calculation. Double-check: 41 + 27 − 1 = 67."
+        },
+        {
+          "q_no": 6,
+          "question": "In a certain code language, 'CLOCK' is written as 'ENQEM'. Following the same rule, how will 'GRADE' be written in that code?",
+          "options": {
+            "A": "ITCFG",
+            "B": "ISCFG",
+            "C": "JTCFG",
+            "D": "ITCFH"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Coding-Decoding",
+          "explanation": "Option A (ITCFG) is correct. Compare 'CLOCK' with 'ENQEM' letter by letter: every letter shifts 2 place(s) forward in the English alphabet. Applying the same +2 shift to 'GRADE': G→I, R→T, A→C, D→F, E→G, which gives 'ITCFG'. Option B (ISCFG) is incorrect as it does not match the result of the calculation. Option C (JTCFG) is incorrect as it does not match the result of the calculation. Option D (ITCFH) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 7,
+          "question": "In a row of 38 students facing north, Manish is ranked 11th from the left end. What is Manish's position from the right end?",
+          "options": {
+            "A": "28th",
+            "B": "27th",
+            "C": "29th",
+            "D": "26th"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Ranking & Order",
+          "explanation": "Option A (28th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 11 removes Manish along with everyone to the left! So (38 − 11) + 1 = 28th. Option B (27th) is incorrect as it does not match the result of the calculation. Option C (29th) is incorrect as it does not match the result of the calculation. Option D (26th) is incorrect as it does not match the result of the calculation. Double-check: 11 + 28 − 1 = 38."
+        },
+        {
+          "q_no": 8,
+          "question": "If today is Thursday, what day of the week will it be after 50 days?",
+          "options": {
+            "A": "Saturday",
+            "B": "Thursday",
+            "C": "Friday",
+            "D": "Sunday"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Calendar",
+          "explanation": "Option C (Friday) is correct. Divide 50 by 7 (days in a week): 50 = 7 full weeks + 1 leftover ('odd') days. Full weeks bring you right back to Thursday, so simply count 1 day(s) forward to reach Friday. Option A (Saturday) is incorrect as it does not match the result of the calculation. Option B (Thursday) is incorrect as it does not match the result of the calculation. Option D (Sunday) is incorrect as it does not match the result of the calculation. Calendar shortcut: ignore full multiples of 7 and focus only on the remainder!"
+        },
+        {
+          "q_no": 9,
+          "question": "Nitin walks 10 km east from home, then turns left and walks 8 km north, and finally turns left again and walks 4 km west. How far (shortest straight-line distance) is Nitin from home now?",
+          "options": {
+            "A": "10 km",
+            "B": "12 km",
+            "C": "14 km",
+            "D": "8 km"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Direction & Distance",
+          "explanation": "Option A (10 km) is correct. East and West cancel each other out! Net East distance = (10 − 4) = 6 km. Net North distance = 8 km. By Pythagoras' theorem, shortest straight-line distance = √(6² + 8²) = √(36 + 64) = √100 = 10 km. Option B (12 km) is incorrect as it does not match the result of the calculation. Option C (14 km) is incorrect as it does not match the result of the calculation. Option D (8 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 10,
+          "question": "In a row of 62 students facing north, Tanvi is ranked 26th from the left end. What is Tanvi's position from the right end?",
+          "options": {
+            "A": "37th",
+            "B": "38th",
+            "C": "35th",
+            "D": "36th"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Ranking & Order",
+          "explanation": "Option A (37th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 26 removes Tanvi along with everyone to the left! So (62 − 26) + 1 = 37th. Option B (38th) is incorrect as it does not match the result of the calculation. Option C (35th) is incorrect as it does not match the result of the calculation. Option D (36th) is incorrect as it does not match the result of the calculation. Double-check: 26 + 37 − 1 = 62."
+        },
+        {
+          "q_no": 11,
+          "question": "In a row of 42 students facing north, Kabir is ranked 8th from the left end. What is Kabir's position from the right end?",
+          "options": {
+            "A": "36th",
+            "B": "33th",
+            "C": "34th",
+            "D": "35th"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Ranking & Order",
+          "explanation": "Option D (35th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 8 removes Kabir along with everyone to the left! So (42 − 8) + 1 = 35th. Option A (36th) is incorrect as it does not match the result of the calculation. Option B (33th) is incorrect as it does not match the result of the calculation. Option C (34th) is incorrect as it does not match the result of the calculation. Double-check: 8 + 35 − 1 = 42."
+        },
+        {
+          "q_no": 12,
+          "question": "What should come in place of the question mark (?) in the following number series? 17, 33, 49, 65, 81, ?",
+          "options": {
+            "A": "101",
+            "B": "97",
+            "C": "95",
+            "D": "113"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Number Series",
+          "explanation": "Option B (97) is correct. Look at the pattern: every next number increases by a steady +16. Applying that exact step to 81 gives 97. Option A (101) is incorrect as it does not match the result of the calculation. Option C (95) is incorrect as it does not match the result of the calculation. Option D (113) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        }
+      ]
+    },
+    {
+      "section_name": "General Awareness",
+      "questions": [
+        {
+          "q_no": 13,
+          "question": "Which bank is known as the 'Banker's Bank' in India?",
+          "options": {
+            "A": "State Bank of India",
+            "B": "Punjab National Bank",
+            "C": "Reserve Bank of India",
+            "D": "Bank of Baroda"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Indian Economy",
+          "explanation": "Option C (Reserve Bank of India) is correct. Just as ordinary people keep accounts at commercial banks, commercial banks keep reserves and borrow emergency funds from the RBI."
+        }
+      ]
+    },
+    {
+      "section_name": "English Language & Comprehension",
+      "questions": [
+        {
+          "q_no": 14,
+          "question": "Choose the synonym of 'Diligent'.",
+          "options": {
+            "A": "Lazy",
+            "B": "Hardworking",
+            "C": "Careless",
+            "D": "Arrogant"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Synonyms",
+          "explanation": "Option B (Hardworking) is correct. A diligent student puts in steady, careful effort every day. Options A (Lazy) and C (Careless) are antonyms."
+        }
+      ]
+    }
+  ]
+}

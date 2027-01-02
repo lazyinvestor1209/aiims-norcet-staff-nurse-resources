@@ -1,0 +1,379 @@
+{
+  "test_id": "RRB_JE_PYQ_Style_04",
+  "exam": "RRB JE",
+  "type": "Previous Year Style",
+  "total_questions": 25,
+  "duration_minutes": 90,
+  "sections": [
+    {
+      "section_name": "Mathematics",
+      "questions": [
+        {
+          "q_no": 1,
+          "question": "A train travelling at a steady speed of 45 km/h completely passes a signal pole in 24 seconds. What is the length of the train?",
+          "options": {
+            "A": "330 m",
+            "B": "300 m",
+            "C": "270 m",
+            "D": "360 m"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Time, Speed & Distance",
+          "explanation": "Option B (300 m) is correct. First convert speed from km/h to m/s by multiplying by 5/18: 45 × 5/18 = 12.5 m/s. Since a pole has negligible width, the train travels its own length: Length = Speed × Time = 12.5 × 24 = 300 m. Option A (330 m) is incorrect as it does not match the result of the calculation. Option C (270 m) is incorrect as it does not match the result of the calculation. Option D (360 m) is incorrect as it does not match the result of the calculation. Memory tip: 5/18 is smaller than 1, so use it to go DOWN from km/h to m/s; use 18/5 to go UP."
+        },
+        {
+          "q_no": 2,
+          "question": "Gauri can complete a task in 12 days and Amit can complete the same task in 18 days. Working together, in how many days will they finish the task?",
+          "options": {
+            "A": "7.2 days",
+            "B": "6.0 days",
+            "C": "8.7 days",
+            "D": "15 days"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Time & Work",
+          "explanation": "Option A (7.2 days) is correct. Use the easy LCM trick to avoid fractions! Let total work = LCM(12, 18) = 36 units. Gauri does 36÷12 = 3 units/day, and Amit does 36÷18 = 2 units/day. Together they complete 3 + 2 = 5 units/day. So time needed = 36 ÷ 5 = 7.2 days. Option B (6.0 days) is incorrect as it does not match the result of the calculation. Option C (8.7 days) is incorrect as it does not match the result of the calculation. Option D (15 days) is incorrect as it does not match the result of the calculation. Memory tip: never average the two days — teamwork is always faster than even the quicker worker!"
+        },
+        {
+          "q_no": 3,
+          "question": "Priya deposits ₹3000 in a savings scheme that pays simple interest at 6% per annum. How much total interest will Priya earn after 5 years?",
+          "options": {
+            "A": "₹720",
+            "B": "₹1100",
+            "C": "₹900",
+            "D": "₹1080"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Simple Interest",
+          "explanation": "Option C (₹900) is correct. Simple Interest stays the exact same every year! In 1 year, 6% of ₹3000 is ₹180. Over 5 years, total interest = ₹180 × 5 = ₹900. Option A (₹720) is incorrect as it does not match the result of the calculation. Option B (₹1100) is incorrect as it does not match the result of the calculation. Option D (₹1080) is incorrect as it does not match the result of the calculation. Formula: SI = (P × R × T) ÷ 100 = (3000 × 6 × 5) ÷ 100 = ₹900. This is a frequent Tier-1 / CBT-1 scoring question."
+        },
+        {
+          "q_no": 4,
+          "question": "The present ages of Ritu and Nisha are in the ratio 3 : 5. After 8 years, the ratio of their ages becomes 5 : 7. What is the sum of their present ages?",
+          "options": {
+            "A": "32 years",
+            "B": "28 years",
+            "C": "36 years",
+            "D": "40 years"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Problems on Ages",
+          "explanation": "Option A (32 years) is correct. Let their present ages be 3x and 5x. After 8 years, (3x + 8) ÷ (5x + 8) = 5 ÷ 7. Solving gives x = 4, so their present ages are 12 and 20. Sum = 12 + 20 = 32 years. Option B (28 years) is incorrect as it does not match the result of the calculation. Option C (36 years) is incorrect as it does not match the result of the calculation. Option D (40 years) is incorrect as it does not match the result of the calculation. Shortcut: the age gap between two people never changes over time!"
+        },
+        {
+          "q_no": 5,
+          "question": "Chetan can complete a task in 8 days and Farhan can complete the same task in 24 days. Working together, in how many days will they finish the task?",
+          "options": {
+            "A": "4 days",
+            "B": "6 days",
+            "C": "16 days",
+            "D": "8 days"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Time & Work",
+          "explanation": "Option B (6 days) is correct. Use the easy LCM trick to avoid fractions! Let total work = LCM(8, 24) = 24 units. Chetan does 24÷8 = 3 units/day, and Farhan does 24÷24 = 1 units/day. Together they complete 3 + 1 = 4 units/day. So time needed = 24 ÷ 4 = 6 days. Option A (4 days) is incorrect as it does not match the result of the calculation. Option C (16 days) is incorrect as it does not match the result of the calculation. Option D (8 days) is incorrect as it does not match the result of the calculation. Memory tip: never average the two days — teamwork is always faster than even the quicker worker!"
+        },
+        {
+          "q_no": 6,
+          "question": "A shopkeeper sells a bluetooth speaker for ₹3000 and earns a profit of 25%. At what price should the shopkeeper sell it to earn a profit of 20%?",
+          "options": {
+            "A": "₹2880",
+            "B": "₹3000",
+            "C": "₹2830",
+            "D": "₹2930"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Profit & Loss",
+          "explanation": "Option A (₹2880) is correct. Step 1: Find the Cost Price (CP). Since selling at ₹3000 gives 25% profit, ₹3000 equals 125% of CP. So CP = (3000 × 100) ÷ 125 = ₹2400. Step 2: For a 20% profit, new SP = ₹2400 × 120% = ₹2880. Option B (₹3000) is incorrect as it does not match the result of the calculation. Option C (₹2830) is incorrect as it does not match the result of the calculation. Option D (₹2930) is incorrect as it does not match the result of the calculation. Key shortcut: New SP = Old SP × (120 ÷ 125). Always calculate profit on Cost Price, never on Selling Price!"
+        },
+        {
+          "q_no": 7,
+          "question": "The average age of 6 members in a study group is 24 years. When a mentor joins the group, the average age rises to 26 years. What is the mentor's age?",
+          "options": {
+            "A": "50 years",
+            "B": "42 years",
+            "C": "38 years",
+            "D": "32 years"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Average",
+          "explanation": "Option C (38 years) is correct. Step 1: Total age before mentor = 6 × 24 = 144 years. Step 2: Total age after mentor joins (7 people) = 7 × 26 = 182 years. Step 3: Mentor's age = 182 − 144 = 38 years. Option A (50 years) is incorrect as it does not match the result of the calculation. Option B (42 years) is incorrect as it does not match the result of the calculation. Option D (32 years) is incorrect as it does not match the result of the calculation. Mental shortcut: Mentor brings the old average (24) plus +2 extra for all 7 people = 24 + 14 = 38!"
+        },
+        {
+          "q_no": 8,
+          "question": "What is the cost of fencing a rectangular garden of length 14 m and breadth 12 m at the rate of ₹10 per metre?",
+          "options": {
+            "A": "₹520",
+            "B": "₹620",
+            "C": "₹1680",
+            "D": "₹260"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Mensuration 2D",
+          "explanation": "Option A (₹520) is correct. Fencing goes around the OUTSIDE boundary, so you need the Perimeter — NOT the area! Perimeter = 2 × (length + breadth) = 2 × (14 + 12) = 52 m. Total cost = 52 × ₹10 = ₹520. Option B (₹620) is incorrect as it does not match the result of the calculation. Option C (₹1680) is incorrect as it does not match the result of the calculation. Option D (₹260) is incorrect as it does not match the result of the calculation. Exam trap reminder: fencing = perimeter (m); painting/tiling/flooring = area (m²)."
+        },
+        {
+          "q_no": 9,
+          "question": "Gauri can complete a task in 12 days and Chetan can complete the same task in 18 days. Working together, in how many days will they finish the task?",
+          "options": {
+            "A": "8.7 days",
+            "B": "6.0 days",
+            "C": "7.2 days",
+            "D": "15 days"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Time & Work",
+          "explanation": "Option C (7.2 days) is correct. Use the easy LCM trick to avoid fractions! Let total work = LCM(12, 18) = 36 units. Gauri does 36÷12 = 3 units/day, and Chetan does 36÷18 = 2 units/day. Together they complete 3 + 2 = 5 units/day. So time needed = 36 ÷ 5 = 7.2 days. Option A (8.7 days) is incorrect as it does not match the result of the calculation. Option B (6.0 days) is incorrect as it does not match the result of the calculation. Option D (15 days) is incorrect as it does not match the result of the calculation. Memory tip: never average the two days — teamwork is always faster than even the quicker worker!"
+        },
+        {
+          "q_no": 10,
+          "question": "When the price of lentils drops by 30%, by what percentage can a family increase its consumption without changing its monthly budget?",
+          "options": {
+            "A": "48.86%",
+            "B": "42.86%",
+            "C": "30%",
+            "D": "37.86%"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Percentage",
+          "explanation": "Option B (42.86%) is correct. Suppose you spend ₹100 on lentils. After a 30% price drop, the same amount now costs ₹70. You save ₹30, which buys (30 ÷ 70) × 100 = 42.86% more lentils on the same ₹100 budget! Option A (48.86%) is incorrect as it does not match the result of the calculation. Option C (30%) is incorrect as it does not match the result of the calculation. Option D (37.86%) is incorrect as it does not match the result of the calculation. Key formula: Increase % = [R ÷ (100 − R)] × 100. Memory tip: when prices go DOWN, the extra quantity % is always BIGGER than the drop %."
+        },
+        {
+          "q_no": 11,
+          "question": "Ishaan can complete a task in 16 days and Jaya can complete the same task in 48 days. Working together, in how many days will they finish the task?",
+          "options": {
+            "A": "10 days",
+            "B": "12 days",
+            "C": "14 days",
+            "D": "32 days"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Time & Work",
+          "explanation": "Option B (12 days) is correct. Use the easy LCM trick to avoid fractions! Let total work = LCM(16, 48) = 48 units. Ishaan does 48÷16 = 3 units/day, and Jaya does 48÷48 = 1 units/day. Together they complete 3 + 1 = 4 units/day. So time needed = 48 ÷ 4 = 12 days. Option A (10 days) is incorrect as it does not match the result of the calculation. Option C (14 days) is incorrect as it does not match the result of the calculation. Option D (32 days) is incorrect as it does not match the result of the calculation. Memory tip: never average the two days — teamwork is always faster than even the quicker worker!"
+        },
+        {
+          "q_no": 12,
+          "question": "Gauri can complete a task in 15 days and Chetan can complete the same task in 30 days. Working together, in how many days will they finish the task?",
+          "options": {
+            "A": "8 days",
+            "B": "22 days",
+            "C": "12 days",
+            "D": "10 days"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Time & Work",
+          "explanation": "Option D (10 days) is correct. Use the easy LCM trick to avoid fractions! Let total work = LCM(15, 30) = 30 units. Gauri does 30÷15 = 2 units/day, and Chetan does 30÷30 = 1 units/day. Together they complete 2 + 1 = 3 units/day. So time needed = 30 ÷ 3 = 10 days. Option A (8 days) is incorrect as it does not match the result of the calculation. Option B (22 days) is incorrect as it does not match the result of the calculation. Option C (12 days) is incorrect as it does not match the result of the calculation. Memory tip: never average the two days — teamwork is always faster than even the quicker worker!"
+        }
+      ]
+    },
+    {
+      "section_name": "General Intelligence & Reasoning",
+      "questions": [
+        {
+          "q_no": 13,
+          "question": "In a row of 65 students facing north, Arjun is ranked 10th from the left end. What is Arjun's position from the right end?",
+          "options": {
+            "A": "56th",
+            "B": "57th",
+            "C": "54th",
+            "D": "55th"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Ranking & Order",
+          "explanation": "Option A (56th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 10 removes Arjun along with everyone to the left! So (65 − 10) + 1 = 56th. Option B (57th) is incorrect as it does not match the result of the calculation. Option C (54th) is incorrect as it does not match the result of the calculation. Option D (55th) is incorrect as it does not match the result of the calculation. Double-check: 10 + 56 − 1 = 65."
+        },
+        {
+          "q_no": 14,
+          "question": "Ravi walks 12 km east from home, then turns left and walks 15 km north, and finally turns left again and walks 4 km west. How far (shortest straight-line distance) is Ravi from home now?",
+          "options": {
+            "A": "19 km",
+            "B": "15 km",
+            "C": "23 km",
+            "D": "17 km"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Direction & Distance",
+          "explanation": "Option D (17 km) is correct. East and West cancel each other out! Net East distance = (12 − 4) = 8 km. Net North distance = 15 km. By Pythagoras' theorem, shortest straight-line distance = √(8² + 15²) = √(64 + 225) = √289 = 17 km. Option A (19 km) is incorrect as it does not match the result of the calculation. Option B (15 km) is incorrect as it does not match the result of the calculation. Option C (23 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 15,
+          "question": "What should come in place of the question mark (?) in the following number series? 47, 54, 61, 68, 75, ?",
+          "options": {
+            "A": "80",
+            "B": "89",
+            "C": "86",
+            "D": "82"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Number Series",
+          "explanation": "Option D (82) is correct. Look at the pattern: every next number increases by a steady +7. Applying that exact step to 75 gives 82. Option A (80) is incorrect as it does not match the result of the calculation. Option B (89) is incorrect as it does not match the result of the calculation. Option C (86) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 16,
+          "question": "In a row of 36 students facing north, Manish is ranked 26th from the left end. What is Manish's position from the right end?",
+          "options": {
+            "A": "12th",
+            "B": "9th",
+            "C": "10th",
+            "D": "11th"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Ranking & Order",
+          "explanation": "Option D (11th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 26 removes Manish along with everyone to the left! So (36 − 26) + 1 = 11th. Option A (12th) is incorrect as it does not match the result of the calculation. Option B (9th) is incorrect as it does not match the result of the calculation. Option C (10th) is incorrect as it does not match the result of the calculation. Double-check: 26 + 11 − 1 = 36."
+        },
+        {
+          "q_no": 17,
+          "question": "What should come in place of the question mark (?) in the following number series? 52, 61, 70, 79, 88, ?",
+          "options": {
+            "A": "97",
+            "B": "101",
+            "C": "106",
+            "D": "95"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Number Series",
+          "explanation": "Option A (97) is correct. Look at the pattern: every next number increases by a steady +9. Applying that exact step to 88 gives 97. Option B (101) is incorrect as it does not match the result of the calculation. Option C (106) is incorrect as it does not match the result of the calculation. Option D (95) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 18,
+          "question": "In a certain code language, 'SMART' is written as 'QKYPR'. Following the same rule, how will 'CLOUD' be written in that code?",
+          "options": {
+            "A": "AIMSB",
+            "B": "AJMSB",
+            "C": "AJMSC",
+            "D": "BJMSB"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option B (AJMSB) is correct. Compare 'SMART' with 'QKYPR' letter by letter: every letter shifts 2 place(s) backward in the English alphabet. Applying the same -2 shift to 'CLOUD': C→A, L→J, O→M, U→S, D→B, which gives 'AJMSB'. Option A (AIMSB) is incorrect as it does not match the result of the calculation. Option C (AJMSC) is incorrect as it does not match the result of the calculation. Option D (BJMSB) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 19,
+          "question": "Dev walks 10 km east from home, then turns left and walks 8 km north, and finally turns left again and walks 4 km west. How far (shortest straight-line distance) is Dev from home now?",
+          "options": {
+            "A": "12 km",
+            "B": "10 km",
+            "C": "14 km",
+            "D": "8 km"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Direction & Distance",
+          "explanation": "Option B (10 km) is correct. East and West cancel each other out! Net East distance = (10 − 4) = 6 km. Net North distance = 8 km. By Pythagoras' theorem, shortest straight-line distance = √(6² + 8²) = √(36 + 64) = √100 = 10 km. Option A (12 km) is incorrect as it does not match the result of the calculation. Option C (14 km) is incorrect as it does not match the result of the calculation. Option D (8 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 20,
+          "question": "If today is Monday, what day of the week will it be after 90 days?",
+          "options": {
+            "A": "Monday",
+            "B": "Sunday",
+            "C": "Tuesday",
+            "D": "Saturday"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Calendar",
+          "explanation": "Option B (Sunday) is correct. Divide 90 by 7 (days in a week): 90 = 12 full weeks + 6 leftover ('odd') days. Full weeks bring you right back to Monday, so simply count 6 day(s) forward to reach Sunday. Option A (Monday) is incorrect as it does not match the result of the calculation. Option C (Tuesday) is incorrect as it does not match the result of the calculation. Option D (Saturday) is incorrect as it does not match the result of the calculation. Calendar shortcut: ignore full multiples of 7 and focus only on the remainder!"
+        },
+        {
+          "q_no": 21,
+          "question": "In a row of 38 students facing north, Manish is ranked 23th from the left end. What is Manish's position from the right end?",
+          "options": {
+            "A": "14th",
+            "B": "17th",
+            "C": "15th",
+            "D": "16th"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Ranking & Order",
+          "explanation": "Option D (16th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 23 removes Manish along with everyone to the left! So (38 − 23) + 1 = 16th. Option A (14th) is incorrect as it does not match the result of the calculation. Option B (17th) is incorrect as it does not match the result of the calculation. Option C (15th) is incorrect as it does not match the result of the calculation. Double-check: 23 + 16 − 1 = 38."
+        },
+        {
+          "q_no": 22,
+          "question": "In a certain code language, 'STONE' is written as 'RSNMD'. Following the same rule, how will 'BRAIN' be written in that code?",
+          "options": {
+            "A": "AQZHM",
+            "B": "BQZHM",
+            "C": "AQZHN",
+            "D": "APZHM"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option A (AQZHM) is correct. Compare 'STONE' with 'RSNMD' letter by letter: every letter shifts 1 place(s) backward in the English alphabet. Applying the same -1 shift to 'BRAIN': B→A, R→Q, A→Z, I→H, N→M, which gives 'AQZHM'. Option B (BQZHM) is incorrect as it does not match the result of the calculation. Option C (AQZHN) is incorrect as it does not match the result of the calculation. Option D (APZHM) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        }
+      ]
+    },
+    {
+      "section_name": "General Science",
+      "questions": [
+        {
+          "q_no": 23,
+          "question": "Which vitamin deficiency causes scurvy (bleeding gums and slow wound healing)?",
+          "options": {
+            "A": "Vitamin A",
+            "B": "Vitamin B1",
+            "C": "Vitamin C",
+            "D": "Vitamin D"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Biology - Nutrition",
+          "explanation": "Option C (Vitamin C — ascorbic acid) is correct. Sailors on long voyages without fresh citrus fruits developed scurvy! Option A = night blindness; B1 = beriberi; D = rickets."
+        },
+        {
+          "q_no": 24,
+          "question": "Which metal is the BEST conductor of electricity at room temperature?",
+          "options": {
+            "A": "Aluminium",
+            "B": "Copper",
+            "C": "Silver",
+            "D": "Gold"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Physics - Electricity",
+          "explanation": "Option C (Silver) is correct. Silver has the lowest electrical resistivity of all metals. Copper is used in house wiring simply because it's far cheaper while still conducting very well!"
+        }
+      ]
+    },
+    {
+      "section_name": "General Awareness",
+      "questions": [
+        {
+          "q_no": 25,
+          "question": "Which organ in the human body produces bile juice to help digest fats?",
+          "options": {
+            "A": "Pancreas",
+            "B": "Liver",
+            "C": "Stomach",
+            "D": "Spleen"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Biology & GK",
+          "explanation": "Option B (Liver) is correct. Remember the common trap: the LIVER makes bile, while the gallbladder merely STORES it!"
+        }
+      ]
+    }
+  ]
+}

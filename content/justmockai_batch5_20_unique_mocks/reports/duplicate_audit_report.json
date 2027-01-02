@@ -1,0 +1,68 @@
+{
+  "batch": "JustMockAI Batch 5 — 20 Unique Mock Tests (Requested Schema)",
+  "baselineIndexedLocal": {
+    "batch1": 180,
+    "batch2": 886,
+    "batch3": 1143,
+    "batch4": 482,
+    "total": 2691
+  },
+  "remoteRepositoriesAuditStatus": {
+    "https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources": "INACCESSIBLE_IN_ENVIRONMENT_RUN_LOCAL_SCRIPT",
+    "https://github.com/lazyinvestor1209/test-ai-platform": "INACCESSIBLE_IN_ENVIRONMENT_RUN_LOCAL_SCRIPT",
+    "openPullRequestsAndDrafts": "INACCESSIBLE_IN_ENVIRONMENT_RUN_LOCAL_SCRIPT"
+  },
+  "summary": {
+    "totalMocks": 20,
+    "byExam": {
+      "SSC CGL": 2,
+      "SSC CHSL": 1,
+      "SSC CPO": 1,
+      "SSC MTS": 1,
+      "SSC GD Constable": 1,
+      "SSC Stenographer": 1,
+      "RRB NTPC": 3,
+      "RRB Group D": 2,
+      "RRB ALP": 2,
+      "RRB JE": 2,
+      "RRB Technician": 1,
+      "NCHMCT JEE": 3
+    },
+    "totalUniqueQuestions": 457,
+    "staticDuplicatesSkippedAgainstPriorBatches": 2,
+    "skippedDetails": [
+      {
+        "kind": "english",
+        "reason": "exact",
+        "matched": "b4:SSC_Steno_PYQ_Style_01:q16",
+        "question": "Select the correctly spelt word."
+      },
+      {
+        "kind": "hindi",
+        "reason": "exact",
+        "matched": "b4:SSC_GD_Mock_01:q29",
+        "question": "सही वर्तनी वाला शब्द चुनिए:"
+      }
+    ],
+    "internalExactDuplicates": 0,
+    "difficultyBreakdown": {
+      "Easy": 213,
+      "Hard": 38,
+      "Moderate": 206
+    },
+    "topTopics": {
+      "Coding-Decoding": 69,
+      "Ranking & Order": 47,
+      "Number Series": 38,
+      "Direction & Distance": 37,
+      "Simple Interest": 28,
+      "Ratio & Proportion": 23,
+      "Problems on Ages": 22,
+      "Profit & Loss": 20,
+      "Compound Interest": 19,
+      "Time & Work": 17,
+      "Average": 16,
+      "Time, Speed & Distance": 14
+    }
+  }
+}

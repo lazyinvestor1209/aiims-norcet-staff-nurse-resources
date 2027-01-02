@@ -1,0 +1,342 @@
+{
+  "test_id": "NCHMCT_JEE_Mock_04",
+  "exam": "NCHMCT JEE",
+  "type": "Full Mock",
+  "total_questions": 22,
+  "duration_minutes": 120,
+  "sections": [
+    {
+      "section_name": "English Language",
+      "questions": [
+        {
+          "q_no": 1,
+          "question": "Fill in the blank: If I ______ a bird, I would fly across the mountains.",
+          "options": {
+            "A": "am",
+            "B": "was",
+            "C": "were",
+            "D": "will be"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Conditionals",
+          "explanation": "Option C (were) is correct. For imaginary or impossible wishes ('If I were you', 'If I were a bird'), English grammar always uses 'were', even with 'I' or 'he/she'."
+        },
+        {
+          "q_no": 2,
+          "question": "Choose the antonym of 'Transparent'.",
+          "options": {
+            "A": "Clear",
+            "B": "Opaque",
+            "C": "Glassy",
+            "D": "Honest"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Antonyms",
+          "explanation": "Option B (Opaque) is correct. If light passes straight through something, it's transparent; if you cannot see through it at all, it's opaque."
+        }
+      ]
+    },
+    {
+      "section_name": "Aptitude for the Service Sector",
+      "questions": [
+        {
+          "q_no": 3,
+          "question": "A hotel guest mistakenly drops a wallet in the corridor and you find it. What should you do?",
+          "options": {
+            "A": "Open it and count cash in public",
+            "B": "Hand it immediately to Lost & Found / Front Office Supervisor and record it in the register",
+            "C": "Leave it lying on the floor",
+            "D": "Put it in your locker till the weekend"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Hospitality Ethics",
+          "explanation": "Option B is correct. Honest chain-of-custody logging protects both the guest's valuables and your own professional integrity."
+        },
+        {
+          "q_no": 4,
+          "question": "Which department in a hotel is responsible for cleaning, laundry, and maintaining guest rooms and public corridors?",
+          "options": {
+            "A": "Sales & Marketing",
+            "B": "Housekeeping",
+            "C": "Accounts",
+            "D": "Security"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Hotel Departments",
+          "explanation": "Option B (Housekeeping) is correct. Housekeeping keeps the entire property spotless, stocked, and comfortable — directly shaping every guest's first impression."
+        },
+        {
+          "q_no": 5,
+          "question": "If a guest praises your team for an unforgettable stay, how should you respond?",
+          "options": {
+            "A": "Say 'Obviously, we are expensive'",
+            "B": "Thank them warmly, share the compliment with your team, and welcome them back",
+            "C": "Ignore the comment",
+            "D": "Immediately demand a five-star online tip"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Guest Relations",
+          "explanation": "Option B is correct. Gracious gratitude reinforces warm memories and motivates the whole team behind the scenes."
+        }
+      ]
+    },
+    {
+      "section_name": "Numerical Ability & Analytical Aptitude",
+      "questions": [
+        {
+          "q_no": 6,
+          "question": "If the price of rice increases by 60%, by what percentage should a household reduce its consumption so that total spending stays the same?",
+          "options": {
+            "A": "37.50%",
+            "B": "33.50%",
+            "C": "42.50%",
+            "D": "60%"
+          },
+          "correct_answer": "A",
+          "difficulty": "Hard",
+          "topic": "Percentage",
+          "explanation": "Option A (37.50%) is correct. Think of it with a ₹100 budget: before the hike, you bought ₹100 worth of rice. After a 60% hike, the exact same quantity costs ₹160. To keep spending only ₹100, you must cut ₹60 out of ₹160, which is (60 ÷ 160) × 100 = 37.50%. Option B (33.50%) is incorrect as it does not match the result of the calculation. Option C (42.50%) is incorrect as it does not match the result of the calculation. Option D (60%) is incorrect as it does not match the result of the calculation. Key formula: Reduction % = [R ÷ (100 + R)] × 100. Memory tip: when prices go UP, the cut % is always SMALLER than the hike %."
+        },
+        {
+          "q_no": 7,
+          "question": "Kavya invests ₹2000 at 10% per annum compound interest, compounded annually. What is the compound interest earned at the end of 2 years?",
+          "options": {
+            "A": "₹320",
+            "B": "₹400",
+            "C": "₹420",
+            "D": "₹440"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Compound Interest",
+          "explanation": "Option C (₹420) is correct. Think of compound interest as 'interest on interest': Year 1 interest = 10% of ₹2000 = ₹200, making the balance ₹2200. Year 2 interest = 10% of ₹2200 = ₹220. Total CI = ₹200 + ₹220 = ₹420. Note that ₹400 would be Simple Interest (missing the extra ₹20 earned on Year 1's interest). Option A (₹320) is incorrect as it does not match the result of the calculation. Option B (₹400) is incorrect as it does not match the result of the calculation. Option D (₹440) is incorrect as it does not match the result of the calculation. Shortcut for 2 years: effective CI% = 2R + R²/100."
+        },
+        {
+          "q_no": 8,
+          "question": "The average age of 6 members in a study group is 28 years. When a mentor joins the group, the average age rises to 31 years. What is the mentor's age?",
+          "options": {
+            "A": "43 years",
+            "B": "53 years",
+            "C": "49 years",
+            "D": "59 years"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Average",
+          "explanation": "Option C (49 years) is correct. Step 1: Total age before mentor = 6 × 28 = 168 years. Step 2: Total age after mentor joins (7 people) = 7 × 31 = 217 years. Step 3: Mentor's age = 217 − 168 = 49 years. Option A (43 years) is incorrect as it does not match the result of the calculation. Option B (53 years) is incorrect as it does not match the result of the calculation. Option D (59 years) is incorrect as it does not match the result of the calculation. Mental shortcut: Mentor brings the old average (28) plus +3 extra for all 7 people = 28 + 21 = 49!"
+        },
+        {
+          "q_no": 9,
+          "question": "Meera deposits ₹4000 in a savings scheme that pays simple interest at 6% per annum. How much total interest will Meera earn after 4 years?",
+          "options": {
+            "A": "₹720",
+            "B": "₹960",
+            "C": "₹1200",
+            "D": "₹1160"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Simple Interest",
+          "explanation": "Option B (₹960) is correct. Simple Interest stays the exact same every year! In 1 year, 6% of ₹4000 is ₹240. Over 4 years, total interest = ₹240 × 4 = ₹960. Option A (₹720) is incorrect as it does not match the result of the calculation. Option C (₹1200) is incorrect as it does not match the result of the calculation. Option D (₹1160) is incorrect as it does not match the result of the calculation. Formula: SI = (P × R × T) ÷ 100 = (4000 × 6 × 4) ÷ 100 = ₹960. This is a frequent Tier-1 / CBT-1 scoring question."
+        },
+        {
+          "q_no": 10,
+          "question": "A shopkeeper sells a wrist watch for ₹1000 and earns a profit of 25%. At what price should the shopkeeper sell it to earn a profit of 30%?",
+          "options": {
+            "A": "₹1040",
+            "B": "₹1160",
+            "C": "₹1090",
+            "D": "₹990"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Profit & Loss",
+          "explanation": "Option A (₹1040) is correct. Step 1: Find the Cost Price (CP). Since selling at ₹1000 gives 25% profit, ₹1000 equals 125% of CP. So CP = (1000 × 100) ÷ 125 = ₹800. Step 2: For a 30% profit, new SP = ₹800 × 130% = ₹1040. Option B (₹1160) is incorrect as it does not match the result of the calculation. Option C (₹1090) is incorrect as it does not match the result of the calculation. Option D (₹990) is incorrect as it does not match the result of the calculation. Key shortcut: New SP = Old SP × (130 ÷ 125). Always calculate profit on Cost Price, never on Selling Price!"
+        },
+        {
+          "q_no": 11,
+          "question": "A train travelling at a steady speed of 108 km/h completely passes a signal pole in 18 seconds. What is the length of the train?",
+          "options": {
+            "A": "540 m",
+            "B": "570 m",
+            "C": "510 m",
+            "D": "600 m"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Time, Speed & Distance",
+          "explanation": "Option A (540 m) is correct. First convert speed from km/h to m/s by multiplying by 5/18: 108 × 5/18 = 30 m/s. Since a pole has negligible width, the train travels its own length: Length = Speed × Time = 30 × 18 = 540 m. Option B (570 m) is incorrect as it does not match the result of the calculation. Option C (510 m) is incorrect as it does not match the result of the calculation. Option D (600 m) is incorrect as it does not match the result of the calculation. Memory tip: 5/18 is smaller than 1, so use it to go DOWN from km/h to m/s; use 18/5 to go UP."
+        },
+        {
+          "q_no": 12,
+          "question": "A sum of ₹3000 is divided among P, Q, and R in the ratio 2 : 3 : 5. What is the share of Q?",
+          "options": {
+            "A": "₹1500",
+            "B": "₹900",
+            "C": "₹600",
+            "D": "₹1200"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Ratio & Proportion",
+          "explanation": "Option B (₹900) is correct. Think of ratios as equal slices of a pie: total slices = 2 + 3 + 5 = 10. Value of 1 slice = ₹3000 ÷ 10 = ₹300. Q gets 3 slices = 3 × ₹300 = ₹900. Option A (₹1500) is incorrect as it does not match the result of the calculation. Option C (₹600) is incorrect as it does not match the result of the calculation. Option D (₹1200) is incorrect as it does not match the result of the calculation. Quick check: add all three shares back to confirm they equal ₹3000!"
+        },
+        {
+          "q_no": 13,
+          "question": "The average age of 8 members in a study group is 28 years. When a mentor joins the group, the average age rises to 29 years. What is the mentor's age?",
+          "options": {
+            "A": "37 years",
+            "B": "41 years",
+            "C": "57 years",
+            "D": "29 years"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Average",
+          "explanation": "Option A (37 years) is correct. Step 1: Total age before mentor = 8 × 28 = 224 years. Step 2: Total age after mentor joins (9 people) = 9 × 29 = 261 years. Step 3: Mentor's age = 261 − 224 = 37 years. Option B (41 years) is incorrect as it does not match the result of the calculation. Option C (57 years) is incorrect as it does not match the result of the calculation. Option D (29 years) is incorrect as it does not match the result of the calculation. Mental shortcut: Mentor brings the old average (28) plus +1 extra for all 9 people = 28 + 9 = 37!"
+        }
+      ]
+    },
+    {
+      "section_name": "Reasoning & Logical Deduction",
+      "questions": [
+        {
+          "q_no": 14,
+          "question": "In a certain code language, 'CROWN' is written as 'BQNVM'. Following the same rule, how will 'GUIDE' be written in that code?",
+          "options": {
+            "A": "FTHCD",
+            "B": "FSHCD",
+            "C": "GTHCD",
+            "D": "FTHCE"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option A (FTHCD) is correct. Compare 'CROWN' with 'BQNVM' letter by letter: every letter shifts 1 place(s) backward in the English alphabet. Applying the same -1 shift to 'GUIDE': G→F, U→T, I→H, D→C, E→D, which gives 'FTHCD'. Option B (FSHCD) is incorrect as it does not match the result of the calculation. Option C (GTHCD) is incorrect as it does not match the result of the calculation. Option D (FTHCE) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 15,
+          "question": "Ravi walks 9 km east from home, then turns left and walks 12 km north, and finally turns left again and walks 4 km west. How far (shortest straight-line distance) is Ravi from home now?",
+          "options": {
+            "A": "13 km",
+            "B": "15 km",
+            "C": "17 km",
+            "D": "11 km"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Direction & Distance",
+          "explanation": "Option A (13 km) is correct. East and West cancel each other out! Net East distance = (9 − 4) = 5 km. Net North distance = 12 km. By Pythagoras' theorem, shortest straight-line distance = √(5² + 12²) = √(25 + 144) = √169 = 13 km. Option B (15 km) is incorrect as it does not match the result of the calculation. Option C (17 km) is incorrect as it does not match the result of the calculation. Option D (11 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 16,
+          "question": "In a certain code language, 'STONE' is written as 'UVQPG'. Following the same rule, how will 'BRAIN' be written in that code?",
+          "options": {
+            "A": "DSCKP",
+            "B": "DTCKP",
+            "C": "ETCKP",
+            "D": "DTCKQ"
+          },
+          "correct_answer": "B",
+          "difficulty": "Hard",
+          "topic": "Coding-Decoding",
+          "explanation": "Option B (DTCKP) is correct. Compare 'STONE' with 'UVQPG' letter by letter: every letter shifts 2 place(s) forward in the English alphabet. Applying the same +2 shift to 'BRAIN': B→D, R→T, A→C, I→K, N→P, which gives 'DTCKP'. Option A (DSCKP) is incorrect as it does not match the result of the calculation. Option C (ETCKP) is incorrect as it does not match the result of the calculation. Option D (DTCKQ) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 17,
+          "question": "In a certain code language, 'SPARK' is written as 'ROZQJ'. Following the same rule, how will 'SMART' be written in that code?",
+          "options": {
+            "A": "RLZQS",
+            "B": "SLZQS",
+            "C": "RLZQT",
+            "D": "RKZQS"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Coding-Decoding",
+          "explanation": "Option A (RLZQS) is correct. Compare 'SPARK' with 'ROZQJ' letter by letter: every letter shifts 1 place(s) backward in the English alphabet. Applying the same -1 shift to 'SMART': S→R, M→L, A→Z, R→Q, T→S, which gives 'RLZQS'. Option B (SLZQS) is incorrect as it does not match the result of the calculation. Option C (RLZQT) is incorrect as it does not match the result of the calculation. Option D (RKZQS) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 18,
+          "question": "In a certain code language, 'CLOUD' is written as 'AJMSB'. Following the same rule, how will 'FRAME' be written in that code?",
+          "options": {
+            "A": "DPYKC",
+            "B": "EPYKC",
+            "C": "DPYKD",
+            "D": "DOYKC"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option A (DPYKC) is correct. Compare 'CLOUD' with 'AJMSB' letter by letter: every letter shifts 2 place(s) backward in the English alphabet. Applying the same -2 shift to 'FRAME': F→D, R→P, A→Y, M→K, E→C, which gives 'DPYKC'. Option B (EPYKC) is incorrect as it does not match the result of the calculation. Option C (DPYKD) is incorrect as it does not match the result of the calculation. Option D (DOYKC) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 19,
+          "question": "What should come in place of the question mark (?) in the following number series? 60, 67, 74, 81, 88, ?",
+          "options": {
+            "A": "99",
+            "B": "102",
+            "C": "93",
+            "D": "95"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Number Series",
+          "explanation": "Option D (95) is correct. Look at the pattern: every next number increases by a steady +7. Applying that exact step to 88 gives 95. Option A (99) is incorrect as it does not match the result of the calculation. Option B (102) is incorrect as it does not match the result of the calculation. Option C (93) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 20,
+          "question": "In a certain code language, 'CLOUD' is written as 'AJMSB'. Following the same rule, how will 'CLOCK' be written in that code?",
+          "options": {
+            "A": "AJMAJ",
+            "B": "AIMAI",
+            "C": "BJMAI",
+            "D": "AJMAI"
+          },
+          "correct_answer": "D",
+          "difficulty": "Hard",
+          "topic": "Coding-Decoding",
+          "explanation": "Option D (AJMAI) is correct. Compare 'CLOUD' with 'AJMSB' letter by letter: every letter shifts 2 place(s) backward in the English alphabet. Applying the same -2 shift to 'CLOCK': C→A, L→J, O→M, C→A, K→I, which gives 'AJMAI'. Option A (AJMAJ) is incorrect as it does not match the result of the calculation. Option B (AIMAI) is incorrect as it does not match the result of the calculation. Option C (BJMAI) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 21,
+          "question": "In a row of 41 students facing north, Arjun is ranked 21th from the left end. What is Arjun's position from the right end?",
+          "options": {
+            "A": "19th",
+            "B": "20th",
+            "C": "21th",
+            "D": "22th"
+          },
+          "correct_answer": "C",
+          "difficulty": "Hard",
+          "topic": "Ranking & Order",
+          "explanation": "Option C (21th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 21 removes Arjun along with everyone to the left! So (41 − 21) + 1 = 21th. Option A (19th) is incorrect as it does not match the result of the calculation. Option B (20th) is incorrect as it does not match the result of the calculation. Option D (22th) is incorrect as it does not match the result of the calculation. Double-check: 21 + 21 − 1 = 41."
+        }
+      ]
+    },
+    {
+      "section_name": "General Knowledge & Current Affairs",
+      "questions": [
+        {
+          "q_no": 22,
+          "question": "Which planet has the hottest average surface temperature in our solar system?",
+          "options": {
+            "A": "Mercury",
+            "B": "Venus",
+            "C": "Mars",
+            "D": "Jupiter"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Geography & Astronomy",
+          "explanation": "Option B (Venus) is correct. Even though Mercury is closer to the Sun, Venus has a super-thick carbon dioxide atmosphere that traps heat like a giant blanket (runaway greenhouse effect), pushing temperatures past 460 °C!"
+        }
+      ]
+    }
+  ]
+}

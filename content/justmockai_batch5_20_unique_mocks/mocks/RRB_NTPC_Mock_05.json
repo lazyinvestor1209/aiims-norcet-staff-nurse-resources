@@ -1,0 +1,374 @@
+{
+  "test_id": "RRB_NTPC_Mock_05",
+  "exam": "RRB NTPC",
+  "type": "Full Mock",
+  "total_questions": 25,
+  "duration_minutes": 90,
+  "sections": [
+    {
+      "section_name": "Mathematics",
+      "questions": [
+        {
+          "q_no": 1,
+          "question": "A train travelling at a steady speed of 108 km/h completely passes a signal pole in 12 seconds. What is the length of the train?",
+          "options": {
+            "A": "360 m",
+            "B": "330 m",
+            "C": "390 m",
+            "D": "420 m"
+          },
+          "correct_answer": "A",
+          "difficulty": "Hard",
+          "topic": "Time, Speed & Distance",
+          "explanation": "Option A (360 m) is correct. First convert speed from km/h to m/s by multiplying by 5/18: 108 × 5/18 = 30 m/s. Since a pole has negligible width, the train travels its own length: Length = Speed × Time = 30 × 12 = 360 m. Option B (330 m) is incorrect as it does not match the result of the calculation. Option C (390 m) is incorrect as it does not match the result of the calculation. Option D (420 m) is incorrect as it does not match the result of the calculation. Memory tip: 5/18 is smaller than 1, so use it to go DOWN from km/h to m/s; use 18/5 to go UP."
+        },
+        {
+          "q_no": 2,
+          "question": "The present ages of Rajesh and Sonia are in the ratio 3 : 5. After 10 years, the ratio of their ages becomes 5 : 7. What is the sum of their present ages?",
+          "options": {
+            "A": "40 years",
+            "B": "44 years",
+            "C": "50 years",
+            "D": "36 years"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Problems on Ages",
+          "explanation": "Option A (40 years) is correct. Let their present ages be 3x and 5x. After 10 years, (3x + 10) ÷ (5x + 10) = 5 ÷ 7. Solving gives x = 5, so their present ages are 15 and 25. Sum = 15 + 25 = 40 years. Option B (44 years) is incorrect as it does not match the result of the calculation. Option C (50 years) is incorrect as it does not match the result of the calculation. Option D (36 years) is incorrect as it does not match the result of the calculation. Shortcut: the age gap between two people never changes over time!"
+        },
+        {
+          "q_no": 3,
+          "question": "Meera deposits ₹4000 in a savings scheme that pays simple interest at 4% per annum. How much total interest will Meera earn after 4 years?",
+          "options": {
+            "A": "₹840",
+            "B": "₹800",
+            "C": "₹480",
+            "D": "₹640"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Simple Interest",
+          "explanation": "Option D (₹640) is correct. Simple Interest stays the exact same every year! In 1 year, 4% of ₹4000 is ₹160. Over 4 years, total interest = ₹160 × 4 = ₹640. Option A (₹840) is incorrect as it does not match the result of the calculation. Option B (₹800) is incorrect as it does not match the result of the calculation. Option C (₹480) is incorrect as it does not match the result of the calculation. Formula: SI = (P × R × T) ÷ 100 = (4000 × 4 × 4) ÷ 100 = ₹640. This is a frequent Tier-1 / CBT-1 scoring question."
+        },
+        {
+          "q_no": 4,
+          "question": "Ishaan can complete a task in 20 days and Amit can complete the same task in 30 days. Working together, in how many days will they finish the task?",
+          "options": {
+            "A": "12 days",
+            "B": "14 days",
+            "C": "25 days",
+            "D": "10 days"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Time & Work",
+          "explanation": "Option A (12 days) is correct. Use the easy LCM trick to avoid fractions! Let total work = LCM(20, 30) = 60 units. Ishaan does 60÷20 = 3 units/day, and Amit does 60÷30 = 2 units/day. Together they complete 3 + 2 = 5 units/day. So time needed = 60 ÷ 5 = 12 days. Option B (14 days) is incorrect as it does not match the result of the calculation. Option C (25 days) is incorrect as it does not match the result of the calculation. Option D (10 days) is incorrect as it does not match the result of the calculation. Memory tip: never average the two days — teamwork is always faster than even the quicker worker!"
+        },
+        {
+          "q_no": 5,
+          "question": "What is the cost of fencing a rectangular garden of length 25 m and breadth 16 m at the rate of ₹15 per metre?",
+          "options": {
+            "A": "₹6000",
+            "B": "₹1230",
+            "C": "₹615",
+            "D": "₹1380"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Mensuration 2D",
+          "explanation": "Option B (₹1230) is correct. Fencing goes around the OUTSIDE boundary, so you need the Perimeter — NOT the area! Perimeter = 2 × (length + breadth) = 2 × (25 + 16) = 82 m. Total cost = 82 × ₹15 = ₹1230. Option A (₹6000) is incorrect as it does not match the result of the calculation. Option C (₹615) is incorrect as it does not match the result of the calculation. Option D (₹1380) is incorrect as it does not match the result of the calculation. Exam trap reminder: fencing = perimeter (m); painting/tiling/flooring = area (m²)."
+        },
+        {
+          "q_no": 6,
+          "question": "A shopkeeper sells a kitchen mixer for ₹575 and earns a profit of 15%. At what price should the shopkeeper sell it to earn a profit of 25%?",
+          "options": {
+            "A": "₹625",
+            "B": "₹745",
+            "C": "₹575",
+            "D": "₹675"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Profit & Loss",
+          "explanation": "Option A (₹625) is correct. Step 1: Find the Cost Price (CP). Since selling at ₹575 gives 15% profit, ₹575 equals 115% of CP. So CP = (575 × 100) ÷ 115 = ₹500. Step 2: For a 25% profit, new SP = ₹500 × 125% = ₹625. Option B (₹745) is incorrect as it does not match the result of the calculation. Option C (₹575) is incorrect as it does not match the result of the calculation. Option D (₹675) is incorrect as it does not match the result of the calculation. Key shortcut: New SP = Old SP × (125 ÷ 115). Always calculate profit on Cost Price, never on Selling Price!"
+        },
+        {
+          "q_no": 7,
+          "question": "A sum of ₹3200 is divided among P, Q, and R in the ratio 1 : 3 : 4. What is the share of Q?",
+          "options": {
+            "A": "₹1202",
+            "B": "₹800",
+            "C": "₹1600",
+            "D": "₹1200"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Ratio & Proportion",
+          "explanation": "Option D (₹1200) is correct. Think of ratios as equal slices of a pie: total slices = 1 + 3 + 4 = 8. Value of 1 slice = ₹3200 ÷ 8 = ₹400. Q gets 3 slices = 3 × ₹400 = ₹1200. Option A (₹1202) is incorrect as it does not match the result of the calculation. Option B (₹800) is incorrect as it does not match the result of the calculation. Option C (₹1600) is incorrect as it does not match the result of the calculation. Quick check: add all three shares back to confirm they equal ₹3200!"
+        },
+        {
+          "q_no": 8,
+          "question": "A sum of ₹4800 is divided among P, Q, and R in the ratio 2 : 3 : 7. What is the share of P?",
+          "options": {
+            "A": "₹1200",
+            "B": "₹400",
+            "C": "₹800",
+            "D": "₹802"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Ratio & Proportion",
+          "explanation": "Option C (₹800) is correct. Think of ratios as equal slices of a pie: total slices = 2 + 3 + 7 = 12. Value of 1 slice = ₹4800 ÷ 12 = ₹400. P gets 2 slices = 2 × ₹400 = ₹800. Option A (₹1200) is incorrect as it does not match the result of the calculation. Option B (₹400) is incorrect as it does not match the result of the calculation. Option D (₹802) is incorrect as it does not match the result of the calculation. Quick check: add all three shares back to confirm they equal ₹4800!"
+        },
+        {
+          "q_no": 9,
+          "question": "What is the cost of fencing a rectangular garden of length 14 m and breadth 16 m at the rate of ₹15 per metre?",
+          "options": {
+            "A": "₹900",
+            "B": "₹450",
+            "C": "₹1050",
+            "D": "₹3360"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Mensuration 2D",
+          "explanation": "Option A (₹900) is correct. Fencing goes around the OUTSIDE boundary, so you need the Perimeter — NOT the area! Perimeter = 2 × (length + breadth) = 2 × (14 + 16) = 60 m. Total cost = 60 × ₹15 = ₹900. Option B (₹450) is incorrect as it does not match the result of the calculation. Option C (₹1050) is incorrect as it does not match the result of the calculation. Option D (₹3360) is incorrect as it does not match the result of the calculation. Exam trap reminder: fencing = perimeter (m); painting/tiling/flooring = area (m²)."
+        },
+        {
+          "q_no": 10,
+          "question": "A shopkeeper sells a running shoe pair for ₹1725 and earns a profit of 15%. At what price should the shopkeeper sell it to earn a profit of 30%?",
+          "options": {
+            "A": "₹2000",
+            "B": "₹1900",
+            "C": "₹1950",
+            "D": "₹2070"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Profit & Loss",
+          "explanation": "Option C (₹1950) is correct. Step 1: Find the Cost Price (CP). Since selling at ₹1725 gives 15% profit, ₹1725 equals 115% of CP. So CP = (1725 × 100) ÷ 115 = ₹1500. Step 2: For a 30% profit, new SP = ₹1500 × 130% = ₹1950. Option A (₹2000) is incorrect as it does not match the result of the calculation. Option B (₹1900) is incorrect as it does not match the result of the calculation. Option D (₹2070) is incorrect as it does not match the result of the calculation. Key shortcut: New SP = Old SP × (130 ÷ 115). Always calculate profit on Cost Price, never on Selling Price!"
+        },
+        {
+          "q_no": 11,
+          "question": "A sum of ₹2500 is divided among P, Q, and R in the ratio 2 : 3 : 5. What is the share of P?",
+          "options": {
+            "A": "₹750",
+            "B": "₹500",
+            "C": "₹502",
+            "D": "₹250"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Ratio & Proportion",
+          "explanation": "Option B (₹500) is correct. Think of ratios as equal slices of a pie: total slices = 2 + 3 + 5 = 10. Value of 1 slice = ₹2500 ÷ 10 = ₹250. P gets 2 slices = 2 × ₹250 = ₹500. Option A (₹750) is incorrect as it does not match the result of the calculation. Option C (₹502) is incorrect as it does not match the result of the calculation. Option D (₹250) is incorrect as it does not match the result of the calculation. Quick check: add all three shares back to confirm they equal ₹2500!"
+        },
+        {
+          "q_no": 12,
+          "question": "The present ages of Sumit and Ritu are in the ratio 2 : 3. After 12 years, the ratio of their ages becomes 4 : 5. What is the sum of their present ages?",
+          "options": {
+            "A": "42 years",
+            "B": "26 years",
+            "C": "34 years",
+            "D": "30 years"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Problems on Ages",
+          "explanation": "Option D (30 years) is correct. Let their present ages be 2x and 3x. After 12 years, (2x + 12) ÷ (3x + 12) = 4 ÷ 5. Solving gives x = 6, so their present ages are 12 and 18. Sum = 12 + 18 = 30 years. Option A (42 years) is incorrect as it does not match the result of the calculation. Option B (26 years) is incorrect as it does not match the result of the calculation. Option C (34 years) is incorrect as it does not match the result of the calculation. Shortcut: the age gap between two people never changes over time!"
+        }
+      ]
+    },
+    {
+      "section_name": "General Intelligence & Reasoning",
+      "questions": [
+        {
+          "q_no": 13,
+          "question": "What should come in place of the question mark (?) in the following number series? 21, 30, 39, 48, 57, ?",
+          "options": {
+            "A": "75",
+            "B": "70",
+            "C": "64",
+            "D": "66"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Number Series",
+          "explanation": "Option D (66) is correct. Look at the pattern: every next number increases by a steady +9. Applying that exact step to 57 gives 66. Option A (75) is incorrect as it does not match the result of the calculation. Option B (70) is incorrect as it does not match the result of the calculation. Option C (64) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 14,
+          "question": "In a row of 33 students facing north, Aditi is ranked 10th from the left end. What is Aditi's position from the right end?",
+          "options": {
+            "A": "23th",
+            "B": "24th",
+            "C": "22th",
+            "D": "25th"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Ranking & Order",
+          "explanation": "Option B (24th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 10 removes Aditi along with everyone to the left! So (33 − 10) + 1 = 24th. Option A (23th) is incorrect as it does not match the result of the calculation. Option C (22th) is incorrect as it does not match the result of the calculation. Option D (25th) is incorrect as it does not match the result of the calculation. Double-check: 10 + 24 − 1 = 33."
+        },
+        {
+          "q_no": 15,
+          "question": "In a certain code language, 'TRACK' is written as 'VTCEM'. Following the same rule, how will 'TRAIN' be written in that code?",
+          "options": {
+            "A": "VTCKQ",
+            "B": "VTCKP",
+            "C": "VSCKP",
+            "D": "WTCKP"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option B (VTCKP) is correct. Compare 'TRACK' with 'VTCEM' letter by letter: every letter shifts 2 place(s) forward in the English alphabet. Applying the same +2 shift to 'TRAIN': T→V, R→T, A→C, I→K, N→P, which gives 'VTCKP'. Option A (VTCKQ) is incorrect as it does not match the result of the calculation. Option C (VSCKP) is incorrect as it does not match the result of the calculation. Option D (WTCKP) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 16,
+          "question": "Dev walks 9 km east from home, then turns left and walks 8 km north, and finally turns left again and walks 3 km west. How far (shortest straight-line distance) is Dev from home now?",
+          "options": {
+            "A": "10 km",
+            "B": "14 km",
+            "C": "8 km",
+            "D": "12 km"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Direction & Distance",
+          "explanation": "Option A (10 km) is correct. East and West cancel each other out! Net East distance = (9 − 3) = 6 km. Net North distance = 8 km. By Pythagoras' theorem, shortest straight-line distance = √(6² + 8²) = √(36 + 64) = √100 = 10 km. Option B (14 km) is incorrect as it does not match the result of the calculation. Option C (8 km) is incorrect as it does not match the result of the calculation. Option D (12 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 17,
+          "question": "In a certain code language, 'HEART' is written as 'FCYPR'. Following the same rule, how will 'BRAIN' be written in that code?",
+          "options": {
+            "A": "ZPYGM",
+            "B": "APYGL",
+            "C": "ZPYGL",
+            "D": "ZOYGL"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option C (ZPYGL) is correct. Compare 'HEART' with 'FCYPR' letter by letter: every letter shifts 2 place(s) backward in the English alphabet. Applying the same -2 shift to 'BRAIN': B→Z, R→P, A→Y, I→G, N→L, which gives 'ZPYGL'. Option A (ZPYGM) is incorrect as it does not match the result of the calculation. Option B (APYGL) is incorrect as it does not match the result of the calculation. Option D (ZOYGL) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 18,
+          "question": "In a row of 60 students facing north, Kabir is ranked 23th from the left end. What is Kabir's position from the right end?",
+          "options": {
+            "A": "38th",
+            "B": "36th",
+            "C": "37th",
+            "D": "39th"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Ranking & Order",
+          "explanation": "Option A (38th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 23 removes Kabir along with everyone to the left! So (60 − 23) + 1 = 38th. Option B (36th) is incorrect as it does not match the result of the calculation. Option C (37th) is incorrect as it does not match the result of the calculation. Option D (39th) is incorrect as it does not match the result of the calculation. Double-check: 23 + 38 − 1 = 60."
+        },
+        {
+          "q_no": 19,
+          "question": "If today is Saturday, what day of the week will it be after 80 days?",
+          "options": {
+            "A": "Wednesday",
+            "B": "Tuesday",
+            "C": "Monday",
+            "D": "Thursday"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Calendar",
+          "explanation": "Option B (Tuesday) is correct. Divide 80 by 7 (days in a week): 80 = 11 full weeks + 3 leftover ('odd') days. Full weeks bring you right back to Saturday, so simply count 3 day(s) forward to reach Tuesday. Option A (Wednesday) is incorrect as it does not match the result of the calculation. Option C (Monday) is incorrect as it does not match the result of the calculation. Option D (Thursday) is incorrect as it does not match the result of the calculation. Calendar shortcut: ignore full multiples of 7 and focus only on the remainder!"
+        },
+        {
+          "q_no": 20,
+          "question": "In a certain code language, 'SPARK' is written as 'TQBSL'. Following the same rule, how will 'HEART' be written in that code?",
+          "options": {
+            "A": "JFBSU",
+            "B": "IFBSU",
+            "C": "IFBSV",
+            "D": "IEBSU"
+          },
+          "correct_answer": "B",
+          "difficulty": "Hard",
+          "topic": "Coding-Decoding",
+          "explanation": "Option B (IFBSU) is correct. Compare 'SPARK' with 'TQBSL' letter by letter: every letter shifts 1 place(s) forward in the English alphabet. Applying the same +1 shift to 'HEART': H→I, E→F, A→B, R→S, T→U, which gives 'IFBSU'. Option A (JFBSU) is incorrect as it does not match the result of the calculation. Option C (IFBSV) is incorrect as it does not match the result of the calculation. Option D (IEBSU) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 21,
+          "question": "In a certain code language, 'SPARK' is written as 'TQBSL'. Following the same rule, how will 'SMART' be written in that code?",
+          "options": {
+            "A": "TMBSU",
+            "B": "UNBSU",
+            "C": "TNBSU",
+            "D": "TNBSV"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option C (TNBSU) is correct. Compare 'SPARK' with 'TQBSL' letter by letter: every letter shifts 1 place(s) forward in the English alphabet. Applying the same +1 shift to 'SMART': S→T, M→N, A→B, R→S, T→U, which gives 'TNBSU'. Option A (TMBSU) is incorrect as it does not match the result of the calculation. Option B (UNBSU) is incorrect as it does not match the result of the calculation. Option D (TNBSV) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 22,
+          "question": "Nitin walks 12 km east from home, then turns left and walks 12 km north, and finally turns left again and walks 3 km west. How far (shortest straight-line distance) is Nitin from home now?",
+          "options": {
+            "A": "13 km",
+            "B": "15 km",
+            "C": "21 km",
+            "D": "17 km"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Direction & Distance",
+          "explanation": "Option B (15 km) is correct. East and West cancel each other out! Net East distance = (12 − 3) = 9 km. Net North distance = 12 km. By Pythagoras' theorem, shortest straight-line distance = √(9² + 12²) = √(81 + 144) = √225 = 15 km. Option A (13 km) is incorrect as it does not match the result of the calculation. Option C (21 km) is incorrect as it does not match the result of the calculation. Option D (17 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 23,
+          "question": "In a certain code language, 'FLAME' is written as 'HNCOG'. Following the same rule, how will 'LIGHT' be written in that code?",
+          "options": {
+            "A": "NJIJV",
+            "B": "OKIJV",
+            "C": "NKIJW",
+            "D": "NKIJV"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option D (NKIJV) is correct. Compare 'FLAME' with 'HNCOG' letter by letter: every letter shifts 2 place(s) forward in the English alphabet. Applying the same +2 shift to 'LIGHT': L→N, I→K, G→I, H→J, T→V, which gives 'NKIJV'. Option A (NJIJV) is incorrect as it does not match the result of the calculation. Option B (OKIJV) is incorrect as it does not match the result of the calculation. Option C (NKIJW) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 24,
+          "question": "Tara walks 10 km east from home, then turns left and walks 8 km north, and finally turns left again and walks 4 km west. How far (shortest straight-line distance) is Tara from home now?",
+          "options": {
+            "A": "10 km",
+            "B": "12 km",
+            "C": "8 km",
+            "D": "14 km"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Direction & Distance",
+          "explanation": "Option A (10 km) is correct. East and West cancel each other out! Net East distance = (10 − 4) = 6 km. Net North distance = 8 km. By Pythagoras' theorem, shortest straight-line distance = √(6² + 8²) = √(36 + 64) = √100 = 10 km. Option B (12 km) is incorrect as it does not match the result of the calculation. Option C (8 km) is incorrect as it does not match the result of the calculation. Option D (14 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        }
+      ]
+    },
+    {
+      "section_name": "General Awareness",
+      "questions": [
+        {
+          "q_no": 25,
+          "question": "Which instrument converts mechanical energy into electrical energy?",
+          "options": {
+            "A": "Electric motor",
+            "B": "Generator (Dynamo)",
+            "C": "Transformer",
+            "D": "Galvanometer"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Physics & GK",
+          "explanation": "Option B (Generator / Dynamo) is correct. Think of a diesel or hydro generator: spinning turbines (mechanical motion) create electricity! By contrast, an electric motor does the reverse (electrical → mechanical)."
+        }
+      ]
+    }
+  ]
+}

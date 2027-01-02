@@ -1,0 +1,337 @@
+{
+  "test_id": "SSC_CGL_PYQ_Style_04",
+  "exam": "SSC CGL",
+  "type": "Previous Year Style",
+  "total_questions": 22,
+  "duration_minutes": 60,
+  "sections": [
+    {
+      "section_name": "General Intelligence & Reasoning",
+      "questions": [
+        {
+          "q_no": 1,
+          "question": "In a certain code language, 'CROWN' is written as 'BQNVM'. Following the same rule, how will 'CLOUD' be written in that code?",
+          "options": {
+            "A": "BJNTC",
+            "B": "CKNTC",
+            "C": "BKNTC",
+            "D": "BKNTD"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Coding-Decoding",
+          "explanation": "Option C (BKNTC) is correct. Compare 'CROWN' with 'BQNVM' letter by letter: every letter shifts 1 place(s) backward in the English alphabet. Applying the same -1 shift to 'CLOUD': C→B, L→K, O→N, U→T, D→C, which gives 'BKNTC'. Option A (BJNTC) is incorrect as it does not match the result of the calculation. Option B (CKNTC) is incorrect as it does not match the result of the calculation. Option D (BKNTD) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 2,
+          "question": "What should come in place of the question mark (?) in the following number series? 45, 61, 77, 93, 109, ?",
+          "options": {
+            "A": "123",
+            "B": "141",
+            "C": "125",
+            "D": "129"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Number Series",
+          "explanation": "Option C (125) is correct. Look at the pattern: every next number increases by a steady +16. Applying that exact step to 109 gives 125. Option A (123) is incorrect as it does not match the result of the calculation. Option B (141) is incorrect as it does not match the result of the calculation. Option D (129) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 3,
+          "question": "What should come in place of the question mark (?) in the following number series? 5, 17, 53, 161, 485, ?",
+          "options": {
+            "A": "1457",
+            "B": "1455",
+            "C": "1460",
+            "D": "1459"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Number Series",
+          "explanation": "Option A (1457) is correct. Look at the pattern: each term is obtained by multiplying the previous term by 3 and adding 2. Applying that exact step to 485 gives 1457. Option B (1455) is incorrect as it does not match the result of the calculation. Option C (1460) is incorrect as it does not match the result of the calculation. Option D (1459) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 4,
+          "question": "In a row of 66 students facing north, Manish is ranked 12th from the left end. What is Manish's position from the right end?",
+          "options": {
+            "A": "54th",
+            "B": "55th",
+            "C": "56th",
+            "D": "53th"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Ranking & Order",
+          "explanation": "Option B (55th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 12 removes Manish along with everyone to the left! So (66 − 12) + 1 = 55th. Option A (54th) is incorrect as it does not match the result of the calculation. Option C (56th) is incorrect as it does not match the result of the calculation. Option D (53th) is incorrect as it does not match the result of the calculation. Double-check: 12 + 55 − 1 = 66."
+        },
+        {
+          "q_no": 5,
+          "question": "In a certain code language, 'PLANT' is written as 'SODQW'. Following the same rule, how will 'CROWN' be written in that code?",
+          "options": {
+            "A": "FURZQ",
+            "B": "FTRZQ",
+            "C": "GURZQ",
+            "D": "FURZR"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Coding-Decoding",
+          "explanation": "Option A (FURZQ) is correct. Compare 'PLANT' with 'SODQW' letter by letter: every letter shifts 3 place(s) forward in the English alphabet. Applying the same +3 shift to 'CROWN': C→F, R→U, O→R, W→Z, N→Q, which gives 'FURZQ'. Option B (FTRZQ) is incorrect as it does not match the result of the calculation. Option C (GURZQ) is incorrect as it does not match the result of the calculation. Option D (FURZR) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 6,
+          "question": "What should come in place of the question mark (?) in the following number series? 5, 14, 41, 122, 365, ?",
+          "options": {
+            "A": "1094",
+            "B": "1092",
+            "C": "1097",
+            "D": "1095"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Number Series",
+          "explanation": "Option A (1094) is correct. Look at the pattern: each term is obtained by multiplying the previous term by 3 and subtracting 1. Applying that exact step to 365 gives 1094. Option B (1092) is incorrect as it does not match the result of the calculation. Option C (1097) is incorrect as it does not match the result of the calculation. Option D (1095) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 7,
+          "question": "Sonal walks 12 km east from home, then turns left and walks 12 km north, and finally turns left again and walks 3 km west. How far (shortest straight-line distance) is Sonal from home now?",
+          "options": {
+            "A": "17 km",
+            "B": "21 km",
+            "C": "13 km",
+            "D": "15 km"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Direction & Distance",
+          "explanation": "Option D (15 km) is correct. East and West cancel each other out! Net East distance = (12 − 3) = 9 km. Net North distance = 12 km. By Pythagoras' theorem, shortest straight-line distance = √(9² + 12²) = √(81 + 144) = √225 = 15 km. Option A (17 km) is incorrect as it does not match the result of the calculation. Option B (21 km) is incorrect as it does not match the result of the calculation. Option C (13 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 8,
+          "question": "Varun walks 14 km east from home, then turns left and walks 12 km north, and finally turns left again and walks 5 km west. How far (shortest straight-line distance) is Varun from home now?",
+          "options": {
+            "A": "17 km",
+            "B": "21 km",
+            "C": "13 km",
+            "D": "15 km"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Direction & Distance",
+          "explanation": "Option D (15 km) is correct. East and West cancel each other out! Net East distance = (14 − 5) = 9 km. Net North distance = 12 km. By Pythagoras' theorem, shortest straight-line distance = √(9² + 12²) = √(81 + 144) = √225 = 15 km. Option A (17 km) is incorrect as it does not match the result of the calculation. Option B (21 km) is incorrect as it does not match the result of the calculation. Option C (13 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 9,
+          "question": "Kiran walks 10 km east from home, then turns left and walks 15 km north, and finally turns left again and walks 2 km west. How far (shortest straight-line distance) is Kiran from home now?",
+          "options": {
+            "A": "23 km",
+            "B": "19 km",
+            "C": "17 km",
+            "D": "15 km"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Direction & Distance",
+          "explanation": "Option C (17 km) is correct. East and West cancel each other out! Net East distance = (10 − 2) = 8 km. Net North distance = 15 km. By Pythagoras' theorem, shortest straight-line distance = √(8² + 15²) = √(64 + 225) = √289 = 17 km. Option A (23 km) is incorrect as it does not match the result of the calculation. Option B (19 km) is incorrect as it does not match the result of the calculation. Option D (15 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 10,
+          "question": "Varun walks 13 km east from home, then turns left and walks 15 km north, and finally turns left again and walks 5 km west. How far (shortest straight-line distance) is Varun from home now?",
+          "options": {
+            "A": "19 km",
+            "B": "23 km",
+            "C": "15 km",
+            "D": "17 km"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Direction & Distance",
+          "explanation": "Option D (17 km) is correct. East and West cancel each other out! Net East distance = (13 − 5) = 8 km. Net North distance = 15 km. By Pythagoras' theorem, shortest straight-line distance = √(8² + 15²) = √(64 + 225) = √289 = 17 km. Option A (19 km) is incorrect as it does not match the result of the calculation. Option B (23 km) is incorrect as it does not match the result of the calculation. Option C (15 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        }
+      ]
+    },
+    {
+      "section_name": "Quantitative Aptitude",
+      "questions": [
+        {
+          "q_no": 11,
+          "question": "A sum of ₹3000 is divided among P, Q, and R in the ratio 3 : 5 : 7. What is the share of R?",
+          "options": {
+            "A": "₹1400",
+            "B": "₹1600",
+            "C": "₹1200",
+            "D": "₹600"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Ratio & Proportion",
+          "explanation": "Option A (₹1400) is correct. Think of ratios as equal slices of a pie: total slices = 3 + 5 + 7 = 15. Value of 1 slice = ₹3000 ÷ 15 = ₹200. R gets 7 slices = 7 × ₹200 = ₹1400. Option B (₹1600) is incorrect as it does not match the result of the calculation. Option C (₹1200) is incorrect as it does not match the result of the calculation. Option D (₹600) is incorrect as it does not match the result of the calculation. Quick check: add all three shares back to confirm they equal ₹3000!"
+        },
+        {
+          "q_no": 12,
+          "question": "Ananya deposits ₹7500 in a savings scheme that pays simple interest at 10% per annum. How much total interest will Ananya earn after 3 years?",
+          "options": {
+            "A": "₹2250",
+            "B": "₹3000",
+            "C": "₹2450",
+            "D": "₹1500"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Simple Interest",
+          "explanation": "Option A (₹2250) is correct. Simple Interest stays the exact same every year! In 1 year, 10% of ₹7500 is ₹750. Over 3 years, total interest = ₹750 × 3 = ₹2250. Option B (₹3000) is incorrect as it does not match the result of the calculation. Option C (₹2450) is incorrect as it does not match the result of the calculation. Option D (₹1500) is incorrect as it does not match the result of the calculation. Formula: SI = (P × R × T) ÷ 100 = (7500 × 10 × 3) ÷ 100 = ₹2250. This is a frequent Tier-1 / CBT-1 scoring question."
+        },
+        {
+          "q_no": 13,
+          "question": "The present ages of Rajesh and Sumit are in the ratio 3 : 5. After 5 years, the ratio of their ages becomes 2 : 3. What is the sum of their present ages?",
+          "options": {
+            "A": "50 years",
+            "B": "44 years",
+            "C": "36 years",
+            "D": "40 years"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Problems on Ages",
+          "explanation": "Option D (40 years) is correct. Let their present ages be 3x and 5x. After 5 years, (3x + 5) ÷ (5x + 5) = 2 ÷ 3. Solving gives x = 5, so their present ages are 15 and 25. Sum = 15 + 25 = 40 years. Option A (50 years) is incorrect as it does not match the result of the calculation. Option B (44 years) is incorrect as it does not match the result of the calculation. Option C (36 years) is incorrect as it does not match the result of the calculation. Shortcut: the age gap between two people never changes over time!"
+        },
+        {
+          "q_no": 14,
+          "question": "Chetan can complete a task in 18 days and Gauri can complete the same task in 36 days. Working together, in how many days will they finish the task?",
+          "options": {
+            "A": "14 days",
+            "B": "27 days",
+            "C": "10 days",
+            "D": "12 days"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Time & Work",
+          "explanation": "Option D (12 days) is correct. Use the easy LCM trick to avoid fractions! Let total work = LCM(18, 36) = 36 units. Chetan does 36÷18 = 2 units/day, and Gauri does 36÷36 = 1 units/day. Together they complete 2 + 1 = 3 units/day. So time needed = 36 ÷ 3 = 12 days. Option A (14 days) is incorrect as it does not match the result of the calculation. Option B (27 days) is incorrect as it does not match the result of the calculation. Option C (10 days) is incorrect as it does not match the result of the calculation. Memory tip: never average the two days — teamwork is always faster than even the quicker worker!"
+        },
+        {
+          "q_no": 15,
+          "question": "When the price of wheat flour drops by 40%, by what percentage can a family increase its consumption without changing its monthly budget?",
+          "options": {
+            "A": "61.67%",
+            "B": "40%",
+            "C": "66.67%",
+            "D": "72.67%"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Percentage",
+          "explanation": "Option C (66.67%) is correct. Suppose you spend ₹100 on wheat flour. After a 40% price drop, the same amount now costs ₹60. You save ₹40, which buys (40 ÷ 60) × 100 = 66.67% more wheat flour on the same ₹100 budget! Option A (61.67%) is incorrect as it does not match the result of the calculation. Option B (40%) is incorrect as it does not match the result of the calculation. Option D (72.67%) is incorrect as it does not match the result of the calculation. Key formula: Increase % = [R ÷ (100 − R)] × 100. Memory tip: when prices go DOWN, the extra quantity % is always BIGGER than the drop %."
+        },
+        {
+          "q_no": 16,
+          "question": "A sum of ₹1440 is divided among P, Q, and R in the ratio 2 : 3 : 7. What is the share of Q?",
+          "options": {
+            "A": "₹240",
+            "B": "₹480",
+            "C": "₹840",
+            "D": "₹360"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Ratio & Proportion",
+          "explanation": "Option D (₹360) is correct. Think of ratios as equal slices of a pie: total slices = 2 + 3 + 7 = 12. Value of 1 slice = ₹1440 ÷ 12 = ₹120. Q gets 3 slices = 3 × ₹120 = ₹360. Option A (₹240) is incorrect as it does not match the result of the calculation. Option B (₹480) is incorrect as it does not match the result of the calculation. Option C (₹840) is incorrect as it does not match the result of the calculation. Quick check: add all three shares back to confirm they equal ₹1440!"
+        },
+        {
+          "q_no": 17,
+          "question": "If the price of cooking oil increases by 25%, by what percentage should a household reduce its consumption so that total spending stays the same?",
+          "options": {
+            "A": "25%",
+            "B": "20% (Alt 1)",
+            "C": "16%",
+            "D": "20%"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Percentage",
+          "explanation": "Option D (20%) is correct. Think of it with a ₹100 budget: before the hike, you bought ₹100 worth of cooking oil. After a 25% hike, the exact same quantity costs ₹125. To keep spending only ₹100, you must cut ₹25 out of ₹125, which is (25 ÷ 125) × 100 = 20%. Option A (25%) is incorrect as it does not match the result of the calculation. Option B (20% (Alt 1)) is incorrect as it does not match the result of the calculation. Option C (16%) is incorrect as it does not match the result of the calculation. Key formula: Reduction % = [R ÷ (100 + R)] × 100. Memory tip: when prices go UP, the cut % is always SMALLER than the hike %."
+        },
+        {
+          "q_no": 18,
+          "question": "Ananya deposits ₹7500 in a savings scheme that pays simple interest at 12% per annum. How much total interest will Ananya earn after 3 years?",
+          "options": {
+            "A": "₹2900",
+            "B": "₹1800",
+            "C": "₹3600",
+            "D": "₹2700"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Simple Interest",
+          "explanation": "Option D (₹2700) is correct. Simple Interest stays the exact same every year! In 1 year, 12% of ₹7500 is ₹900. Over 3 years, total interest = ₹900 × 3 = ₹2700. Option A (₹2900) is incorrect as it does not match the result of the calculation. Option B (₹1800) is incorrect as it does not match the result of the calculation. Option C (₹3600) is incorrect as it does not match the result of the calculation. Formula: SI = (P × R × T) ÷ 100 = (7500 × 12 × 3) ÷ 100 = ₹2700. This is a frequent Tier-1 / CBT-1 scoring question."
+        },
+        {
+          "q_no": 19,
+          "question": "The HCF and LCM of two numbers are 12 and 180, respectively. If one of the numbers is 36, find the other number.",
+          "options": {
+            "A": "36",
+            "B": "60",
+            "C": "48",
+            "D": "72"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "HCF & LCM",
+          "explanation": "Option B (60) is correct. Remember the golden rule for any two numbers: First Number × Second Number = HCF × LCM. So Second Number = (12 × 180) ÷ 36 = 60. Option A (36) is incorrect as it does not match the result of the calculation. Option C (48) is incorrect as it does not match the result of the calculation. Option D (72) is incorrect as it does not match the result of the calculation. Sanity check: HCF(36, 60) = 12 and LCM(36, 60) = 180. Note: this product rule only works for TWO numbers, not three!"
+        },
+        {
+          "q_no": 20,
+          "question": "Pooja invests ₹10000 at 10% per annum compound interest, compounded annually. What is the compound interest earned at the end of 2 years?",
+          "options": {
+            "A": "₹2200",
+            "B": "₹2100",
+            "C": "₹1600",
+            "D": "₹2000"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Compound Interest",
+          "explanation": "Option B (₹2100) is correct. Think of compound interest as 'interest on interest': Year 1 interest = 10% of ₹10000 = ₹1000, making the balance ₹11000. Year 2 interest = 10% of ₹11000 = ₹1100. Total CI = ₹1000 + ₹1100 = ₹2100. Note that ₹2000 would be Simple Interest (missing the extra ₹100 earned on Year 1's interest). Option A (₹2200) is incorrect as it does not match the result of the calculation. Option C (₹1600) is incorrect as it does not match the result of the calculation. Option D (₹2000) is incorrect as it does not match the result of the calculation. Shortcut for 2 years: effective CI% = 2R + R²/100."
+        }
+      ]
+    },
+    {
+      "section_name": "General Awareness",
+      "questions": [
+        {
+          "q_no": 21,
+          "question": "Who founded the Indian National Congress in December 1885?",
+          "options": {
+            "A": "Dadabhai Naoroji",
+            "B": "Allan Octavian Hume (A.O. Hume)",
+            "C": "Womesh Chandra Bonnerjee",
+            "D": "Gopal Krishna Gokhale"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Modern History",
+          "explanation": "Option B (A.O. Hume) is correct. A retired British civil servant, he played the key role in establishing the INC in 1885 in Bombay. Option C (W.C. Bonnerjee) was its first President — don't confuse 'founder' with 'first president'!"
+        }
+      ]
+    },
+    {
+      "section_name": "English Comprehension",
+      "questions": [
+        {
+          "q_no": 22,
+          "question": "Fill in the blank: He is senior ______ me by three years.",
+          "options": {
+            "A": "than",
+            "B": "to",
+            "C": "from",
+            "D": "with"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Prepositions",
+          "explanation": "Option B (to) is correct. Classic SSC grammar rule: Latin-origin adjectives ending in '-ior' (senior, junior, superior, inferior, prior) ALWAYS take 'to', never 'than'!"
+        }
+      ]
+    }
+  ]
+}

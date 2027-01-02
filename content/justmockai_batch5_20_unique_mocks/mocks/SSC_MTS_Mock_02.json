@@ -1,0 +1,337 @@
+{
+  "test_id": "SSC_MTS_Mock_02",
+  "exam": "SSC MTS",
+  "type": "Full Mock",
+  "total_questions": 22,
+  "duration_minutes": 90,
+  "sections": [
+    {
+      "section_name": "Numerical & Mathematical Ability",
+      "questions": [
+        {
+          "q_no": 1,
+          "question": "Gauri can complete a task in 20 days and Amit can complete the same task in 30 days. Working together, in how many days will they finish the task?",
+          "options": {
+            "A": "25 days",
+            "B": "10 days",
+            "C": "12 days",
+            "D": "14 days"
+          },
+          "correct_answer": "C",
+          "difficulty": "Hard",
+          "topic": "Time & Work",
+          "explanation": "Option C (12 days) is correct. Use the easy LCM trick to avoid fractions! Let total work = LCM(20, 30) = 60 units. Gauri does 60÷20 = 3 units/day, and Amit does 60÷30 = 2 units/day. Together they complete 3 + 2 = 5 units/day. So time needed = 60 ÷ 5 = 12 days. Option A (25 days) is incorrect as it does not match the result of the calculation. Option B (10 days) is incorrect as it does not match the result of the calculation. Option D (14 days) is incorrect as it does not match the result of the calculation. Memory tip: never average the two days — teamwork is always faster than even the quicker worker!"
+        },
+        {
+          "q_no": 2,
+          "question": "The HCF and LCM of two numbers are 18 and 270, respectively. If one of the numbers is 54, find the other number.",
+          "options": {
+            "A": "108",
+            "B": "54",
+            "C": "72",
+            "D": "90"
+          },
+          "correct_answer": "D",
+          "difficulty": "Hard",
+          "topic": "HCF & LCM",
+          "explanation": "Option D (90) is correct. Remember the golden rule for any two numbers: First Number × Second Number = HCF × LCM. So Second Number = (18 × 270) ÷ 54 = 90. Option A (108) is incorrect as it does not match the result of the calculation. Option B (54) is incorrect as it does not match the result of the calculation. Option C (72) is incorrect as it does not match the result of the calculation. Sanity check: HCF(54, 90) = 18 and LCM(54, 90) = 270. Note: this product rule only works for TWO numbers, not three!"
+        },
+        {
+          "q_no": 3,
+          "question": "A shopkeeper sells a ceiling fan for ₹2700 and earns a profit of 35%. At what price should the shopkeeper sell it to earn a profit of 25%?",
+          "options": {
+            "A": "₹2500",
+            "B": "₹2450",
+            "C": "₹2550",
+            "D": "₹2620"
+          },
+          "correct_answer": "A",
+          "difficulty": "Hard",
+          "topic": "Profit & Loss",
+          "explanation": "Option A (₹2500) is correct. Step 1: Find the Cost Price (CP). Since selling at ₹2700 gives 35% profit, ₹2700 equals 135% of CP. So CP = (2700 × 100) ÷ 135 = ₹2000. Step 2: For a 25% profit, new SP = ₹2000 × 125% = ₹2500. Option B (₹2450) is incorrect as it does not match the result of the calculation. Option C (₹2550) is incorrect as it does not match the result of the calculation. Option D (₹2620) is incorrect as it does not match the result of the calculation. Key shortcut: New SP = Old SP × (125 ÷ 135). Always calculate profit on Cost Price, never on Selling Price!"
+        },
+        {
+          "q_no": 4,
+          "question": "Deepak invests ₹12000 at 5% per annum compound interest, compounded annually. What is the compound interest earned at the end of 2 years?",
+          "options": {
+            "A": "₹930",
+            "B": "₹1200",
+            "C": "₹1290",
+            "D": "₹1230"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Compound Interest",
+          "explanation": "Option D (₹1230) is correct. Think of compound interest as 'interest on interest': Year 1 interest = 5% of ₹12000 = ₹600, making the balance ₹12600. Year 2 interest = 5% of ₹12600 = ₹630. Total CI = ₹600 + ₹630 = ₹1230. Note that ₹1200 would be Simple Interest (missing the extra ₹30 earned on Year 1's interest). Option A (₹930) is incorrect as it does not match the result of the calculation. Option B (₹1200) is incorrect as it does not match the result of the calculation. Option C (₹1290) is incorrect as it does not match the result of the calculation. Shortcut for 2 years: effective CI% = 2R + R²/100."
+        },
+        {
+          "q_no": 5,
+          "question": "A sum of ₹4500 is divided among P, Q, and R in the ratio 3 : 5 : 7. What is the share of P?",
+          "options": {
+            "A": "₹600",
+            "B": "₹1200",
+            "C": "₹900",
+            "D": "₹1500"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Ratio & Proportion",
+          "explanation": "Option C (₹900) is correct. Think of ratios as equal slices of a pie: total slices = 3 + 5 + 7 = 15. Value of 1 slice = ₹4500 ÷ 15 = ₹300. P gets 3 slices = 3 × ₹300 = ₹900. Option A (₹600) is incorrect as it does not match the result of the calculation. Option B (₹1200) is incorrect as it does not match the result of the calculation. Option D (₹1500) is incorrect as it does not match the result of the calculation. Quick check: add all three shares back to confirm they equal ₹4500!"
+        },
+        {
+          "q_no": 6,
+          "question": "Vikram deposits ₹8000 in a savings scheme that pays simple interest at 4% per annum. How much total interest will Vikram earn after 4 years?",
+          "options": {
+            "A": "₹1480",
+            "B": "₹960",
+            "C": "₹1600",
+            "D": "₹1280"
+          },
+          "correct_answer": "D",
+          "difficulty": "Hard",
+          "topic": "Simple Interest",
+          "explanation": "Option D (₹1280) is correct. Simple Interest stays the exact same every year! In 1 year, 4% of ₹8000 is ₹320. Over 4 years, total interest = ₹320 × 4 = ₹1280. Option A (₹1480) is incorrect as it does not match the result of the calculation. Option B (₹960) is incorrect as it does not match the result of the calculation. Option C (₹1600) is incorrect as it does not match the result of the calculation. Formula: SI = (P × R × T) ÷ 100 = (8000 × 4 × 4) ÷ 100 = ₹1280. This is a frequent Tier-1 / CBT-1 scoring question."
+        },
+        {
+          "q_no": 7,
+          "question": "The average age of 8 members in a study group is 22 years. When a mentor joins the group, the average age rises to 25 years. What is the mentor's age?",
+          "options": {
+            "A": "47 years",
+            "B": "41 years",
+            "C": "53 years",
+            "D": "49 years"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Average",
+          "explanation": "Option D (49 years) is correct. Step 1: Total age before mentor = 8 × 22 = 176 years. Step 2: Total age after mentor joins (9 people) = 9 × 25 = 225 years. Step 3: Mentor's age = 225 − 176 = 49 years. Option A (47 years) is incorrect as it does not match the result of the calculation. Option B (41 years) is incorrect as it does not match the result of the calculation. Option C (53 years) is incorrect as it does not match the result of the calculation. Mental shortcut: Mentor brings the old average (22) plus +3 extra for all 9 people = 22 + 27 = 49!"
+        },
+        {
+          "q_no": 8,
+          "question": "Divya can complete a task in 15 days and Ishaan can complete the same task in 30 days. Working together, in how many days will they finish the task?",
+          "options": {
+            "A": "10 days",
+            "B": "8 days",
+            "C": "12 days",
+            "D": "22 days"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Time & Work",
+          "explanation": "Option A (10 days) is correct. Use the easy LCM trick to avoid fractions! Let total work = LCM(15, 30) = 30 units. Divya does 30÷15 = 2 units/day, and Ishaan does 30÷30 = 1 units/day. Together they complete 2 + 1 = 3 units/day. So time needed = 30 ÷ 3 = 10 days. Option B (8 days) is incorrect as it does not match the result of the calculation. Option C (12 days) is incorrect as it does not match the result of the calculation. Option D (22 days) is incorrect as it does not match the result of the calculation. Memory tip: never average the two days — teamwork is always faster than even the quicker worker!"
+        },
+        {
+          "q_no": 9,
+          "question": "A train travelling at a steady speed of 90 km/h completely passes a signal pole in 15 seconds. What is the length of the train?",
+          "options": {
+            "A": "405 m",
+            "B": "435 m",
+            "C": "345 m",
+            "D": "375 m"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Time, Speed & Distance",
+          "explanation": "Option D (375 m) is correct. First convert speed from km/h to m/s by multiplying by 5/18: 90 × 5/18 = 25 m/s. Since a pole has negligible width, the train travels its own length: Length = Speed × Time = 25 × 15 = 375 m. Option A (405 m) is incorrect as it does not match the result of the calculation. Option B (435 m) is incorrect as it does not match the result of the calculation. Option C (345 m) is incorrect as it does not match the result of the calculation. Memory tip: 5/18 is smaller than 1, so use it to go DOWN from km/h to m/s; use 18/5 to go UP."
+        },
+        {
+          "q_no": 10,
+          "question": "The present ages of Nisha and Ritu are in the ratio 2 : 3. After 5 years, the ratio of their ages becomes 3 : 4. What is the sum of their present ages?",
+          "options": {
+            "A": "35 years",
+            "B": "29 years",
+            "C": "25 years",
+            "D": "21 years"
+          },
+          "correct_answer": "C",
+          "difficulty": "Hard",
+          "topic": "Problems on Ages",
+          "explanation": "Option C (25 years) is correct. Let their present ages be 2x and 3x. After 5 years, (2x + 5) ÷ (3x + 5) = 3 ÷ 4. Solving gives x = 5, so their present ages are 10 and 15. Sum = 10 + 15 = 25 years. Option A (35 years) is incorrect as it does not match the result of the calculation. Option B (29 years) is incorrect as it does not match the result of the calculation. Option D (21 years) is incorrect as it does not match the result of the calculation. Shortcut: the age gap between two people never changes over time!"
+        }
+      ]
+    },
+    {
+      "section_name": "Reasoning Ability & Problem Solving",
+      "questions": [
+        {
+          "q_no": 11,
+          "question": "Kiran walks 8 km east from home, then turns left and walks 4 km north, and finally turns left again and walks 5 km west. How far (shortest straight-line distance) is Kiran from home now?",
+          "options": {
+            "A": "7 km",
+            "B": "9 km",
+            "C": "5 km",
+            "D": "3 km"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Direction & Distance",
+          "explanation": "Option C (5 km) is correct. East and West cancel each other out! Net East distance = (8 − 5) = 3 km. Net North distance = 4 km. By Pythagoras' theorem, shortest straight-line distance = √(3² + 4²) = √(9 + 16) = √25 = 5 km. Option A (7 km) is incorrect as it does not match the result of the calculation. Option B (9 km) is incorrect as it does not match the result of the calculation. Option D (3 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 12,
+          "question": "In a row of 59 students facing north, Aditi is ranked 12th from the left end. What is Aditi's position from the right end?",
+          "options": {
+            "A": "47th",
+            "B": "48th",
+            "C": "49th",
+            "D": "46th"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Ranking & Order",
+          "explanation": "Option B (48th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 12 removes Aditi along with everyone to the left! So (59 − 12) + 1 = 48th. Option A (47th) is incorrect as it does not match the result of the calculation. Option C (49th) is incorrect as it does not match the result of the calculation. Option D (46th) is incorrect as it does not match the result of the calculation. Double-check: 12 + 48 − 1 = 59."
+        },
+        {
+          "q_no": 13,
+          "question": "Ravi walks 12 km east from home, then turns left and walks 12 km north, and finally turns left again and walks 3 km west. How far (shortest straight-line distance) is Ravi from home now?",
+          "options": {
+            "A": "17 km",
+            "B": "13 km",
+            "C": "15 km",
+            "D": "21 km"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Direction & Distance",
+          "explanation": "Option C (15 km) is correct. East and West cancel each other out! Net East distance = (12 − 3) = 9 km. Net North distance = 12 km. By Pythagoras' theorem, shortest straight-line distance = √(9² + 12²) = √(81 + 144) = √225 = 15 km. Option A (17 km) is incorrect as it does not match the result of the calculation. Option B (13 km) is incorrect as it does not match the result of the calculation. Option D (21 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 14,
+          "question": "In a certain code language, 'CROWN' is written as 'APMUL'. Following the same rule, how will 'STONE' be written in that code?",
+          "options": {
+            "A": "RRMLC",
+            "B": "QRMLD",
+            "C": "QQMLC",
+            "D": "QRMLC"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option D (QRMLC) is correct. Compare 'CROWN' with 'APMUL' letter by letter: every letter shifts 2 place(s) backward in the English alphabet. Applying the same -2 shift to 'STONE': S→Q, T→R, O→M, N→L, E→C, which gives 'QRMLC'. Option A (RRMLC) is incorrect as it does not match the result of the calculation. Option B (QRMLD) is incorrect as it does not match the result of the calculation. Option C (QQMLC) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 15,
+          "question": "In a row of 61 students facing north, Arjun is ranked 36th from the left end. What is Arjun's position from the right end?",
+          "options": {
+            "A": "24th",
+            "B": "26th",
+            "C": "27th",
+            "D": "25th"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Ranking & Order",
+          "explanation": "Option B (26th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 36 removes Arjun along with everyone to the left! So (61 − 36) + 1 = 26th. Option A (24th) is incorrect as it does not match the result of the calculation. Option C (27th) is incorrect as it does not match the result of the calculation. Option D (25th) is incorrect as it does not match the result of the calculation. Double-check: 36 + 26 − 1 = 61."
+        },
+        {
+          "q_no": 16,
+          "question": "What should come in place of the question mark (?) in the following number series? 24, 33, 42, 51, 60, ?",
+          "options": {
+            "A": "69",
+            "B": "73",
+            "C": "78",
+            "D": "67"
+          },
+          "correct_answer": "A",
+          "difficulty": "Hard",
+          "topic": "Number Series",
+          "explanation": "Option A (69) is correct. Look at the pattern: every next number increases by a steady +9. Applying that exact step to 60 gives 69. Option B (73) is incorrect as it does not match the result of the calculation. Option C (78) is incorrect as it does not match the result of the calculation. Option D (67) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 17,
+          "question": "In a row of 43 students facing north, Aditi is ranked 31th from the left end. What is Aditi's position from the right end?",
+          "options": {
+            "A": "14th",
+            "B": "13th",
+            "C": "12th",
+            "D": "11th"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Ranking & Order",
+          "explanation": "Option B (13th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 31 removes Aditi along with everyone to the left! So (43 − 31) + 1 = 13th. Option A (14th) is incorrect as it does not match the result of the calculation. Option C (12th) is incorrect as it does not match the result of the calculation. Option D (11th) is incorrect as it does not match the result of the calculation. Double-check: 31 + 13 − 1 = 43."
+        },
+        {
+          "q_no": 18,
+          "question": "If today is Saturday, what day of the week will it be after 90 days?",
+          "options": {
+            "A": "Saturday",
+            "B": "Sunday",
+            "C": "Friday",
+            "D": "Thursday"
+          },
+          "correct_answer": "C",
+          "difficulty": "Hard",
+          "topic": "Calendar",
+          "explanation": "Option C (Friday) is correct. Divide 90 by 7 (days in a week): 90 = 12 full weeks + 6 leftover ('odd') days. Full weeks bring you right back to Saturday, so simply count 6 day(s) forward to reach Friday. Option A (Saturday) is incorrect as it does not match the result of the calculation. Option B (Sunday) is incorrect as it does not match the result of the calculation. Option D (Thursday) is incorrect as it does not match the result of the calculation. Calendar shortcut: ignore full multiples of 7 and focus only on the remainder!"
+        },
+        {
+          "q_no": 19,
+          "question": "In a certain code language, 'GRADE' is written as 'HSBEF'. Following the same rule, how will 'LIGHT' be written in that code?",
+          "options": {
+            "A": "NJHIU",
+            "B": "MJHIU",
+            "C": "MIHIU",
+            "D": "MJHIV"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Coding-Decoding",
+          "explanation": "Option B (MJHIU) is correct. Compare 'GRADE' with 'HSBEF' letter by letter: every letter shifts 1 place(s) forward in the English alphabet. Applying the same +1 shift to 'LIGHT': L→M, I→J, G→H, H→I, T→U, which gives 'MJHIU'. Option A (NJHIU) is incorrect as it does not match the result of the calculation. Option C (MIHIU) is incorrect as it does not match the result of the calculation. Option D (MJHIV) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 20,
+          "question": "In a certain code language, 'STONE' is written as 'RSNMD'. Following the same rule, how will 'SPARK' be written in that code?",
+          "options": {
+            "A": "RNZQJ",
+            "B": "ROZQJ",
+            "C": "ROZQK",
+            "D": "SOZQJ"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Coding-Decoding",
+          "explanation": "Option B (ROZQJ) is correct. Compare 'STONE' with 'RSNMD' letter by letter: every letter shifts 1 place(s) backward in the English alphabet. Applying the same -1 shift to 'SPARK': S→R, P→O, A→Z, R→Q, K→J, which gives 'ROZQJ'. Option A (RNZQJ) is incorrect as it does not match the result of the calculation. Option C (ROZQK) is incorrect as it does not match the result of the calculation. Option D (SOZQJ) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        }
+      ]
+    },
+    {
+      "section_name": "General Awareness",
+      "questions": [
+        {
+          "q_no": 21,
+          "question": "In India, who is the ex-officio Chairman of the Rajya Sabha?",
+          "options": {
+            "A": "Prime Minister",
+            "B": "Speaker of Lok Sabha",
+            "C": "Vice-President of India",
+            "D": "President of India"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Indian Constitution",
+          "explanation": "Option C (Vice-President of India) is correct. Under Article 64, whoever holds the office of Vice-President automatically chairs the Rajya Sabha. Note: the Vice-President is not a member of the House and votes only in a tie."
+        }
+      ]
+    },
+    {
+      "section_name": "English Language & Comprehension",
+      "questions": [
+        {
+          "q_no": 22,
+          "question": "What does the idiom 'Spill the beans' mean?",
+          "options": {
+            "A": "Waste food",
+            "B": "Reveal a secret accidentally or intentionally",
+            "C": "Cook quickly",
+            "D": "Apologise deeply"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Idioms & Phrases",
+          "explanation": "Option B is correct. Spilling the beans means letting out hidden information or spoiling a surprise."
+        }
+      ]
+    }
+  ]
+}
