@@ -5,7 +5,7 @@ fresh native representative frames from reviewed source candidates. Full Kore
 preview requires separately admitted exact free-project/receipt/ASR adapters.
 Synthetic fixtures are isolated, never production review evidence.
 """
-import argparse,datetime as dt,hashlib,importlib,json,os,re,subprocess,sys,tempfile,wave
+import argparse,datetime as dt,hashlib,hmac,importlib,json,os,re,subprocess,sys,tempfile,wave
 from pathlib import Path
 from urllib import request
 from zoneinfo import ZoneInfo
@@ -155,7 +155,7 @@ def source_preview(account,now,out,token,*,correction_review_passed=False):
     manifest_raw=(mod.ROOT/"manifest.json").read_bytes();req(json.loads(manifest_raw)==m,"TEMPLATE_MANIFEST_BYTES_MISMATCH")
     (out/"manifest.json").write_bytes(manifest_raw);template_sha=sha_file(out/"manifest.json")
     # An actual runner-local reference chain, never shared production ledger.
-    contract=digest([sha_file(Path(__file__)),sha_file(ROOT/"social_pipeline/stage_machine.py"),template_sha,commit])
+    contract=digest([sha_file(Path(__file__)),sha_file(ROOT/"social_pipeline/stage_machine.py"),template_sha])
     key=slot(account,now.astimezone(IST).date(),9,20,test=True)
     state=Store(out/"preview-state.sqlite")
     def claim(**kw):
@@ -186,7 +186,7 @@ from dataclasses import dataclass
 class VoiceProof:
     account:str
     project_sha256:str
-    key_hint_sha256:str
+    key_sha256:str
     free_tier:bool
     remaining:int
     provider_day:str
@@ -196,19 +196,20 @@ class VoiceProof:
     transcript_sha256:str
     durable_slot:str
     model_lock_sha256:str
+    owner_one_attempt_unknown_quota:bool=False
 
 def validate_voice_proof(proof,account,key,m,now):
     from zoneinfo import ZoneInfo
     pt=ZoneInfo("America/Los_Angeles")
     req(type(proof) is VoiceProof and proof.account==account and proof.free_tier is True
-        and type(proof.remaining) is int and 1<=proof.remaining<=10 and proof.checked_at.tzinfo is not None
+        and ((type(proof.remaining) is int and 1<=proof.remaining<=10) or (proof.remaining=='unknown' and proof.owner_one_attempt_unknown_quota is True)) and proof.checked_at.tzinfo is not None
         and dt.timedelta(0)<=now-proof.checked_at<=dt.timedelta(hours=6)
         and proof.provider_day==now.astimezone(pt).date().isoformat()
         and all(isinstance(x,str) and re.fullmatch("[a-f0-9]{64}",x) for x in
-          (proof.project_sha256,proof.key_hint_sha256,proof.owner_review_sha256,proof.contract_sha256,
+          (proof.project_sha256,proof.key_sha256,proof.owner_review_sha256,proof.contract_sha256,
            proof.transcript_sha256,proof.model_lock_sha256))
         and proof.transcript_sha256==sha_bytes(m["transcript"].encode()) and proof.durable_slot.startswith(account+":")
-        and isinstance(key,str) and len(key)>=20 and key.strip()==key and sha_bytes(key[-4:].encode())==proof.key_hint_sha256,
+        and isinstance(key,str) and bool(key) and key.strip()==key and not any(ord(c)<32 or ord(c)==127 for c in key) and hmac.compare_digest(sha_bytes(key.encode()),proof.key_sha256),
         "VOICE_PROJECT_OR_QUOTA_PROOF_REQUIRED")
     reset=dt.datetime.combine(now.astimezone(pt).date()+dt.timedelta(days=1),dt.time(),pt).astimezone(UTC)
     req(reset-now>dt.timedelta(minutes=3),"VOICE_PROVIDER_RESET_BOUNDARY")
@@ -220,41 +221,60 @@ def _render_aligned(frame,m,asr,out,wav,*,width=1080):
     import math,numpy as np
     from PIL import ImageFont,ImageDraw,features
     from social_motion.cinematic_mix import Cue,synth,RATE
-    req(asr.get("alignment_passed") is True and asr.get("audio_sha256")==sha_file(wav) and
-        len(asr.get("sections",()))==len(m["sections"]) and asr.get("phrases"),"ACTUAL_ASR_REQUIRED")
-    req(features.check("raqm"),"HINDI_CAPTION_SHAPING_REQUIRED")
-    sections=asr["sections"];phrases=asr["phrases"];fps=24
+    req(asr.get("actual_asr_executed") is True and asr.get("speech_presence_verified") is True and asr.get("audio_sha256")==sha_file(wav) and
+        asr.get("critical_fact_mismatch") is not True and asr.get("critical_mismatch") is not True,"ACTUAL_AUDIO_OR_FACT_HOLD")
+    warnings=[];full=asr.get("alignment_passed") is True
+    sections=asr.get("sections",()) if full else ()
+    # Only the local ASR adapter's exact measured high-confidence phrases may become captions.
+    phrases=asr.get("verified_phrases",())
+    if not full:warnings.append("ASR_PARTIAL_OR_UNMATCHED_CAPTIONS_OMITTED")
+    fps=24
     pcm=out/"voice-48k.wav"
     subprocess.run(["ffmpeg","-v","error","-n","-i",str(wav),"-ar","48000","-ac","1","-c:a","pcm_s16le",str(pcm)],check=True,timeout=90)
     with wave.open(str(pcm),"rb") as r:
         req(r.getframerate()==RATE and r.getnchannels()==1 and r.getsampwidth()==2,"VOICE_PCM_FORMAT")
         voice=np.frombuffer(r.readframes(r.getnframes()),dtype="<i2").astype(np.float32)/32768
-    duration=len(voice)/RATE;count=math.ceil(duration*fps);starts=[0]+[round(float(s["start"])*fps) for s in sections[1:]]
-    req(starts==sorted(set(starts)) and starts[-1]<count and all(b-a>=fps for a,b in zip(starts,starts[1:]+[count])),"ACTUAL_ASR_SCENE_TIMING")
+    duration=len(voice)/RATE;count=math.ceil(duration*fps)
+    req(10<=duration<=120 and float(np.sqrt(np.mean(voice**2)))>=.003 and np.count_nonzero(np.abs(voice)>.01)>=RATE//2,"AUDIO_EMPTY_BROKEN_OR_INAUDIBLE")
+    if not 45<=duration<=65:warnings.append("DURATION_OUTSIDE_CREATOR_TARGET")
+    starts=[0]+[round(float(s["start"])*fps) for s in sections[1:]] if len(sections)==len(m["sections"]) else []
+    mode="measured_asr_sections"
+    if not starts or starts!=sorted(set(starts)) or starts[-1]>=count or not all(b-a>=fps for a,b in zip(starts,starts[1:]+[count])):
+        # Honest visual pacing estimate, not an invented word/phrase timestamp.
+        weights=[len(s["script"].split()) for s in m["sections"]];total_weight=sum(weights)
+        req(total_weight>0 and min(weights)>0,"REVIEWED_SCENE_SCRIPT_REQUIRED")
+        starts=[0]+[round(count*sum(weights[:i])/total_weight) for i in range(1,len(weights))]
+        mode="approximate_script_weighted_visual_pacing";warnings.append("SCENE_PACING_APPROXIMATE_NOT_CAPTION_TIMINGS")
+    req(starts==sorted(set(starts)) and starts[-1]<count,"VISUAL_SCENE_TIMING_INVALID")
     # Original nonmusic cue underlay, low and speech-aware, never overwrite voice.
-    # Skip privacy/clinical warning section 3; exact final mix review remains.
+    # Protect privacy and clinical warning narration; cue follows visual beat.
     total=count*(RATE//fps);v=np.pad(voice,(0,total-len(voice)))
-    req(float(np.max(np.abs(v)))<=.96,"VOICE_HEADROOM_REVIEW_REQUIRED")
+    peak=float(np.max(np.abs(v)))
+    if peak>.92:
+        v*=.92/peak;warnings.append("VOICE_PEAK_NORMALIZED_FOR_HEADROOM")
     fx=np.zeros_like(v);cues=[]
     for i,start in enumerate(starts):
-        if i==3:continue
-        cue=Cue("whoosh" if i==1 else "clap" if i==len(starts)-1 else "pop",start/fps+.08,.18,-25,0,67+i,
-                "scene "+str(i+1)+" meaningful transition")
+        label=str(m["sections"][i].get("title","")).casefold()
+        if any(word in label for word in ("private","warning","dirty to clean","symptoms","caution")):continue
+        kind="whoosh" if i==1 else "metal_clink" if any(x in label for x in ("calendar","checkmark","notice")) else "pop"
+        cue=Cue(kind,start/fps+.08,.18,-27,0,67+i,
+                "visual beat: "+str(m["sections"][i].get("title","scene reveal"))[:90])
         y=np.asarray(synth(cue),dtype=np.float32);at=round(cue.start*RATE)
         if at+len(y)>len(v):continue
         rms=float(np.sqrt(np.mean(v[at:at+len(y)]**2)));gain=.20 if rms>.025 else .55
         fx[at:at+len(y)]+=y*gain;cues.append({"at":cue.start,"kind":cue.kind,"gain":gain,"scene":i})
-    req(bool(cues),"ORIGINAL_SOUND_CUE_REQUIRED")
+    if not cues:warnings.append("CUES_OMITTED_FOR_REVIEWED_SPEECH_PROTECTION")
     headroom=.98;gain=1.
-    for a,b in zip(v,fx):
-        if b>0:gain=min(gain,(headroom-a)/b)
-        elif b<0:gain=min(gain,(-headroom-a)/b)
+    positive=fx>0;negative=fx<0
+    if np.any(positive):gain=min(gain,float(np.min((headroom-v[positive])/fx[positive])))
+    if np.any(negative):gain=min(gain,float(np.min((-headroom-v[negative])/fx[negative])))
     mixed=v+fx*max(0,min(1,gain));mix=out/"mixed.wav"
     with wave.open(str(mix),"wb") as w:
         w.setnchannels(1);w.setsampwidth(2);w.setframerate(RATE);w.writeframes(np.round(mixed*32767).astype("<i2").tobytes())
     h=width*16//9
     font_path="/usr/share/fonts/truetype/noto/NotoSansDevanagari-Bold.ttf"
-    req(Path(font_path).is_file(),"HINDI_CAPTION_FONT_REQUIRED")
+    if not features.check("raqm") or not Path(font_path).is_file():
+        phrases=();warnings.append("CAPTIONS_UNAVAILABLE_SHAPING_FONT")
     from functools import lru_cache
     @lru_cache(None)
     def font(px):return ImageFont.truetype(font_path,px,layout_engine=ImageFont.Layout.RAQM)
@@ -263,7 +283,9 @@ def _render_aligned(frame,m,asr,out,wav,*,width=1080):
         if not active:return im
         text=active["text"];d=ImageDraw.Draw(im,"RGBA");size=round(width*.047)
         while size>=round(width*.030) and d.textlength(text,font=font(size))>width*.9:size-=1
-        req(d.textlength(text,font=font(size))<=width*.90,"ACTUAL_SUBTITLE_OVERFLOW")
+        if d.textlength(text,font=font(size))>width*.90:
+            if "LONG_CAPTION_OMITTED" not in warnings:warnings.append("LONG_CAPTION_OMITTED")
+            return im
         ww=d.textlength(text,font=font(size));y=round(h*.855);x=(width-ww)/2
         d.rounded_rectangle((round(x-12),y-size-9,round(x+ww+12),y+12),radius=12,fill=(9,19,28,210))
         # Highlight actual first spoken token (short purposeful color accent).
@@ -292,7 +314,7 @@ def _render_aligned(frame,m,asr,out,wav,*,width=1080):
         and (vs[0]["width"],vs[0]["height"],int(vs[0]["nb_frames"]))==(width,h,count),"FINAL_MEDIA_CONTRACT")
     receipt={"video_sha256":sha_file(video),"source_audio_sha256":sha_file(wav),"mixed_audio_sha256":sha_file(mix),
         "native_dimensions":[width,h],"frames":count,"fps":fps,"seconds":count/fps,"scene_starts":starts,"sound_cues":cues,
-        "actual_asr_aligned":True,"decoded_full":True,"actual_audio_listened":False,"actual_visual_reviewed":False,
+        "actual_asr_aligned":full,"scene_timing_mode":mode,"quality_warnings":warnings,"actual_captions_from_measured_phrases":bool(phrases),"decoded_full":True,"actual_audio_listened":False,"actual_visual_reviewed":False,
         "source_and_disclosure_review_required":True,"publish_authorized":False}
     write_json(out/"media-receipt.json",receipt);return receipt
 def preview_one_call(account,m,frame,out,*,api_key,proof,reserve_calls,asr_model_dir,aliases=(),aliases_sha=None):
