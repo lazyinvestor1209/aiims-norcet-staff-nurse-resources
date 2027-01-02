@@ -1,0 +1,16 @@
+{
+  "status": "held-unreviewed",
+  "priorHead": "b3c0364f504c92fa2cb576de63c223f24950fa0f",
+  "translatedScience": 25,
+  "totalTranslated": 50,
+  "remaining": 50,
+  "changedObjectives": [
+    "s01",
+    "s06"
+  ],
+  "clarified": [
+    "s11",
+    "s15"
+  ],
+  "notes": "Retained answer keys; improved explanations in both languages. Exact source locators, source and difficulty editorial review, full-repository exact/substantive gates and native admission pending."
+}

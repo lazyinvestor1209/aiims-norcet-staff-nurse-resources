@@ -1,0 +1,44 @@
+{
+  "paper": "rrb-level1-cen09-2025-cbt-mock-07",
+  "status": "held-unreviewed",
+  "previousHead": "6606b9495cee83dfba6aefb71710a8f93e928a48",
+  "currentMain": "da29b1d7f9af395f25a9777fbe8fa138b842e24e",
+  "count": 100,
+  "translations": 100,
+  "sections": {
+    "quant": 25,
+    "science": 25,
+    "reasoning": 30,
+    "general-awareness": 20
+  },
+  "answerPositions": [
+    25,
+    26,
+    25,
+    24
+  ],
+  "changedObjectives": [
+    "s01",
+    "s06",
+    "r11",
+    "r24"
+  ],
+  "clarifiedStems": [
+    "s11",
+    "s15",
+    "r06",
+    "r19",
+    "r22",
+    "r26",
+    "r30",
+    "g15"
+  ],
+  "remainingGates": [
+    "Full repository exact/substantive uniqueness: especially common legacy one-line items",
+    "GA current-affairs balance, exact primary source locators and factual review",
+    "Hindi and English parity review",
+    "Exam-calibrated difficulty",
+    "Native manifest and source index admission after review"
+  ],
+  "publication": false
+}

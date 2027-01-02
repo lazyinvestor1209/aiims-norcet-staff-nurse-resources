@@ -1,1 +1,1212 @@
-[{"id":"rrb:level1-cbt-m07-r01","section":"reasoning","topicId":"number-series","difficulty":"easy","text":"Find the next term: 4, 9, 19, 39, ?","options":["69","79","78","89"],"answer":1,"rationale":"Each term is double the previous plus 1: 39 x 2 + 1 = 79."},{"id":"rrb:level1-cbt-m07-r02","section":"reasoning","topicId":"letter-series","difficulty":"medium","text":"Which letter continues the series C, D, F, I, M?","options":["P","Q","R","S"],"answer":2,"rationale":"Gaps are 1, 2, 3, 4, then 5. M + 5 = R."},{"id":"rrb:level1-cbt-m07-r03","section":"reasoning","topicId":"coding","difficulty":"medium","text":"If RAIL is written as SBJM, how is TRACK written?","options":["USBDL","SQZBJ","USBDK","VTCEM"],"answer":0,"rationale":"Each letter moves one step forward."},{"id":"rrb:level1-cbt-m07-r04","section":"reasoning","topicId":"coding","difficulty":"easy","text":"If A = 1, B = 2 and so on, what is the sum for BELL?","options":["29","30","33","31"],"answer":3,"rationale":"2 + 5 + 12 + 12 = 31."},{"id":"rrb:level1-cbt-m07-r05","section":"reasoning","topicId":"analogy","difficulty":"easy","text":"Thermometer is to temperature as barometer is to:","options":["Humidity","Pressure","Speed","Current"],"answer":1,"rationale":"A barometer measures atmospheric pressure."},{"id":"rrb:level1-cbt-m07-r06","section":"reasoning","topicId":"analogy","difficulty":"easy","text":"6 : 35 :: 9 : ?","options":["72","81","80","82"],"answer":2,"rationale":"Square minus 1: 81 - 1 = 80."},{"id":"rrb:level1-cbt-m07-r07","section":"reasoning","topicId":"classification","difficulty":"easy","text":"Find the odd one out.","options":["Copper","Iron","Silver","Sulphur"],"answer":3,"rationale":"Sulphur is a non-metal; the others are metals."},{"id":"rrb:level1-cbt-m07-r08","section":"reasoning","topicId":"classification","difficulty":"medium","text":"Find the odd number out.","options":["51","53","59","61"],"answer":0,"rationale":"51 = 3 x 17; the others are prime."},{"id":"rrb:level1-cbt-m07-r09","section":"reasoning","topicId":"blood-relations","difficulty":"medium","text":"M is the brother of N. N is the mother of K. How is M related to K?","options":["Father","Maternal uncle","Paternal uncle","Brother"],"answer":1,"rationale":"M is the brother of K's mother."},{"id":"rrb:level1-cbt-m07-r10","section":"reasoning","topicId":"direction","difficulty":"easy","text":"A man faces north, turns right, then right again, then left. Which direction does he face?","options":["North","South","East","West"],"answer":2,"rationale":"North to east to south to east."},{"id":"rrb:level1-cbt-m07-r11","section":"reasoning","topicId":"direction","difficulty":"medium","text":"Rita walks 8 m south, 6 m west, then 8 m north. Where is she from the start?","options":["6 m east","14 m west","8 m south","6 m west"],"answer":3,"rationale":"The north and south walks cancel, leaving 6 m west."},{"id":"rrb:level1-cbt-m07-r12","section":"reasoning","topicId":"ranking","difficulty":"easy","text":"In a row of 40 students, Anil is 12th from the left. What is his position from the right?","options":["29th","28th","27th","30th"],"answer":0,"rationale":"40 - 12 + 1 = 29."},{"id":"rrb:level1-cbt-m07-r13","section":"reasoning","topicId":"order","difficulty":"medium","text":"P is taller than Q. R is taller than P. S is shorter than Q. Who is tallest?","options":["P","R","Q","S"],"answer":1,"rationale":"R > P > Q > S."},{"id":"rrb:level1-cbt-m07-r14","section":"reasoning","topicId":"syllogism","difficulty":"medium","text":"Statements: All pens are tools. All tools are useful. Conclusions: I. All pens are useful. II. All useful things are pens.","options":["Only II follows","Both follow","Only I follows","Neither follows"],"answer":2,"rationale":"The chain gives I. It cannot be reversed to give II."},{"id":"rrb:level1-cbt-m07-r15","section":"reasoning","topicId":"syllogism","difficulty":"medium","text":"Statements: Some books are red. No red thing is heavy. Which conclusion follows?","options":["All books are heavy","No book is heavy","All red things are books","Some books are not heavy"],"answer":3,"rationale":"The books that are red cannot be heavy."},{"id":"rrb:level1-cbt-m07-r16","section":"reasoning","topicId":"math-operations","difficulty":"medium","text":"If + means x and - means +, what is 6 + 4 - 5?","options":["29","15","5","54"],"answer":0,"rationale":"6 x 4 + 5 = 29."},{"id":"rrb:level1-cbt-m07-r17","section":"reasoning","topicId":"missing-number","difficulty":"medium","text":"(3, 4, 25), (5, 12, 169), (8, 6, ?). Find the missing number.","options":["48","100","96","196"],"answer":1,"rationale":"Sum of squares: 64 + 36 = 100."},{"id":"rrb:level1-cbt-m07-r18","section":"reasoning","topicId":"calendar","difficulty":"easy","text":"If today is Wednesday, what day is it after 45 days?","options":["Friday","Sunday","Saturday","Monday"],"answer":2,"rationale":"45 leaves remainder 3 on division by 7. Wednesday + 3 = Saturday."},{"id":"rrb:level1-cbt-m07-r19","section":"reasoning","topicId":"clock","difficulty":"medium","text":"What is the angle between the clock hands at 3:30?","options":["60 degrees","90 degrees","105 degrees","75 degrees"],"answer":3,"rationale":"Hour hand at 105 degrees, minute hand at 180. Difference 75."},{"id":"rrb:level1-cbt-m07-r20","section":"reasoning","topicId":"word-order","difficulty":"easy","text":"Which word comes first in dictionary order?","options":["Plain","Plane","Plant","Plate"],"answer":0,"rationale":"Plai comes before Plan and Plat."},{"id":"rrb:level1-cbt-m07-r21","section":"reasoning","topicId":"logical-sequence","difficulty":"easy","text":"Arrange: 1 Harvest, 2 Sow, 3 Plough, 4 Sell.","options":["2,3,1,4","3,2,1,4","3,1,2,4","1,2,3,4"],"answer":1,"rationale":"Plough, sow, harvest, sell."},{"id":"rrb:level1-cbt-m07-r22","section":"reasoning","topicId":"venn","difficulty":"easy","text":"Which describes the relation among mothers, women and doctors?","options":["Three separate circles","Three circles one inside another","Mothers inside women; doctors overlapping both","Doctors inside mothers"],"answer":2,"rationale":"All mothers are women. Doctors may or may not be women or mothers."},{"id":"rrb:level1-cbt-m07-r23","section":"reasoning","topicId":"seating","difficulty":"medium","text":"A, B, C, D and E sit in a row facing north. C is in the middle. A is at the left end. B is just right of C. D is at the right end. Where is E?","options":["Right of B","Left of A","Between C and B","Between A and C"],"answer":3,"rationale":"The order is A, E, C, B, D."},{"id":"rrb:level1-cbt-m07-r24","section":"reasoning","topicId":"number-series","difficulty":"medium","text":"Find the next term: 2, 6, 12, 20, 30, ?","options":["42","40","44","36"],"answer":0,"rationale":"Differences 4, 6, 8, 10, then 12."},{"id":"rrb:level1-cbt-m07-r25","section":"reasoning","topicId":"alphabet","difficulty":"easy","text":"Which letter is 5th to the right of the 10th letter of the English alphabet?","options":["N","O","P","E"],"answer":1,"rationale":"10 + 5 = 15th letter, O."},{"id":"rrb:level1-cbt-m07-r26","section":"reasoning","topicId":"data-sufficiency","difficulty":"medium","text":"What is x? I. x is even. II. x is a prime number.","options":["I alone is enough","II alone is enough","Both together are enough","Even both are not enough"],"answer":2,"rationale":"The only even prime is 2."},{"id":"rrb:level1-cbt-m07-r27","section":"reasoning","topicId":"statement","difficulty":"easy","text":"Statement: A station notice says, Use the footbridge to cross the tracks. Which assumption is implicit?","options":["Nobody reads notices","Trains never stop","The footbridge is closed","Passengers can use the footbridge"],"answer":3,"rationale":"The instruction assumes the bridge is available to passengers."},{"id":"rrb:level1-cbt-m07-r28","section":"reasoning","topicId":"counting","difficulty":"medium","text":"How many times does the digit 7 appear in the numbers from 1 to 100?","options":["20","19","18","11"],"answer":0,"rationale":"10 times in the units place and 10 in the tens place."},{"id":"rrb:level1-cbt-m07-r29","section":"reasoning","topicId":"coding","difficulty":"medium","text":"In a code, 'go home now' is 'pa ti ku' and 'come home' is 'lo ti'. What is the code for 'home'?","options":["pa","ti","ku","lo"],"answer":1,"rationale":"'ti' is common to both sentences, like 'home'."},{"id":"rrb:level1-cbt-m07-r30","section":"reasoning","topicId":"mirror","difficulty":"medium","text":"A clock shows 2:00. What time does its mirror image appear to show?","options":["8:00","9:00","10:00","4:00"],"answer":2,"rationale":"Subtract from 12:00 to get 10:00."}]
+[
+  {
+    "id": "rrb:level1-cbt-m07-r01",
+    "section": "reasoning",
+    "topicId": "number-series",
+    "difficulty": "easy",
+    "text": "Find the next term: 4, 9, 19, 39, ?",
+    "options": [
+      "69",
+      "79",
+      "78",
+      "89"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 69 does not equal twice 39 plus 1.\n\nB. Correct. 39×2+1=79.\n\nC. Incorrect. 78 doubles 39 but omits the added 1.\n\nD. Incorrect. 89 does not follow the rule.",
+    "optionRationales": [
+      "69 does not equal twice 39 plus 1.",
+      "39×2+1=79.",
+      "78 doubles 39 but omits the added 1.",
+      "89 does not follow the rule."
+    ],
+    "translations": {
+      "hi": {
+        "text": "अगला पद ज्ञात करें: 4, 9, 19, 39, ?",
+        "options": [
+          "69",
+          "79",
+          "78",
+          "89"
+        ],
+        "optionRationales": [
+          "69, 39 के दोगुने में 1 जोड़ने से नहीं मिलता।",
+          "39×2+1=79।",
+          "78 केवल 39 का दोगुना है, इसमें 1 नहीं जोड़ा गया।",
+          "89 नियम का पालन नहीं करता।"
+        ],
+        "rationale": "A. गलत। 69, 39 के दोगुने में 1 जोड़ने से नहीं मिलता।\n\nB. सही। 39×2+1=79।\n\nC. गलत। 78 केवल 39 का दोगुना है, इसमें 1 नहीं जोड़ा गया।\n\nD. गलत। 89 नियम का पालन नहीं करता।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r02",
+    "section": "reasoning",
+    "topicId": "letter-series",
+    "difficulty": "medium",
+    "text": "Which letter continues the series C, D, F, I, M?",
+    "options": [
+      "P",
+      "Q",
+      "R",
+      "S"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. M→P advances 3 positions rather than 5.\n\nB. Incorrect. M→Q advances 4, not 5.\n\nC. Correct. The gaps are +1,+2,+3,+4; next +5 takes M to R.\n\nD. Incorrect. M→S advances 6.",
+    "optionRationales": [
+      "M→P advances 3 positions rather than 5.",
+      "M→Q advances 4, not 5.",
+      "The gaps are +1,+2,+3,+4; next +5 takes M to R.",
+      "M→S advances 6."
+    ],
+    "translations": {
+      "hi": {
+        "text": "शृंखला C, D, F, I, M में अगला अक्षर कौन-सा है?",
+        "options": [
+          "P",
+          "Q",
+          "R",
+          "S"
+        ],
+        "optionRationales": [
+          "M→P में 3 स्थान बढ़ते हैं, 5 नहीं।",
+          "M→Q में 4 स्थान बढ़ते हैं।",
+          "अंतर +1,+2,+3,+4 हैं; अगला +5, M से R है।",
+          "M→S में 6 स्थान बढ़ते हैं।"
+        ],
+        "rationale": "A. गलत। M→P में 3 स्थान बढ़ते हैं, 5 नहीं।\n\nB. गलत। M→Q में 4 स्थान बढ़ते हैं।\n\nC. सही। अंतर +1,+2,+3,+4 हैं; अगला +5, M से R है।\n\nD. गलत। M→S में 6 स्थान बढ़ते हैं।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r03",
+    "section": "reasoning",
+    "topicId": "coding",
+    "difficulty": "medium",
+    "text": "If RAIL is written as SBJM, how is TRACK written?",
+    "options": [
+      "USBDL",
+      "SQZBJ",
+      "USBDK",
+      "VTCEM"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Advance every letter by 1: T→U,R→S,A→B,C→D,K→L.\n\nB. Incorrect. This does not shift all letters forward by one.\n\nC. Incorrect. The final K was not shifted to L.\n\nD. Incorrect. The shifts are not the same as in RAIL.",
+    "optionRationales": [
+      "Advance every letter by 1: T→U,R→S,A→B,C→D,K→L.",
+      "This does not shift all letters forward by one.",
+      "The final K was not shifted to L.",
+      "The shifts are not the same as in RAIL."
+    ],
+    "translations": {
+      "hi": {
+        "text": "यदि RAIL को SBJM लिखा जाता है, तो TRACK कैसे लिखा जाएगा?",
+        "options": [
+          "USBDL",
+          "SQZBJ",
+          "USBDK",
+          "VTCEM"
+        ],
+        "optionRationales": [
+          "हर अक्षर 1 स्थान आगे: T→U,R→S,A→B,C→D,K→L।",
+          "सभी अक्षर एक स्थान आगे नहीं बढ़े हैं।",
+          "अंतिम K को L में नहीं बदला गया।",
+          "इसमें RAIL वाला समान परिवर्तन नहीं है।"
+        ],
+        "rationale": "A. सही। हर अक्षर 1 स्थान आगे: T→U,R→S,A→B,C→D,K→L।\n\nB. गलत। सभी अक्षर एक स्थान आगे नहीं बढ़े हैं।\n\nC. गलत। अंतिम K को L में नहीं बदला गया।\n\nD. गलत। इसमें RAIL वाला समान परिवर्तन नहीं है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r04",
+    "section": "reasoning",
+    "topicId": "coding",
+    "difficulty": "easy",
+    "text": "If A = 1, B = 2 and so on, what is the sum for BELL?",
+    "options": [
+      "29",
+      "30",
+      "33",
+      "31"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 29 is below the actual sum of all four positions.\n\nB. Incorrect. 30 is one below the sum.\n\nC. Incorrect. 33 is two above the sum.\n\nD. Correct. 2+5+12+12=31.",
+    "optionRationales": [
+      "29 is below the actual sum of all four positions.",
+      "30 is one below the sum.",
+      "33 is two above the sum.",
+      "2+5+12+12=31."
+    ],
+    "translations": {
+      "hi": {
+        "text": "यदि A=1, B=2 आदि है, तो BELL के अक्षरों के स्थानों का योग क्या है?",
+        "options": [
+          "29",
+          "30",
+          "33",
+          "31"
+        ],
+        "optionRationales": [
+          "29 चारों स्थानों के वास्तविक योग से कम है।",
+          "30 योग से 1 कम है।",
+          "33 योग से 2 अधिक है।",
+          "2+5+12+12=31।"
+        ],
+        "rationale": "A. गलत। 29 चारों स्थानों के वास्तविक योग से कम है।\n\nB. गलत। 30 योग से 1 कम है।\n\nC. गलत। 33 योग से 2 अधिक है।\n\nD. सही। 2+5+12+12=31।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r05",
+    "section": "reasoning",
+    "topicId": "analogy",
+    "difficulty": "easy",
+    "text": "Thermometer is to temperature as barometer is to:",
+    "options": [
+      "Humidity",
+      "Pressure",
+      "Speed",
+      "Current"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Humidity is measured with a hygrometer.\n\nB. Correct. A barometer measures atmospheric pressure.\n\nC. Incorrect. Speed is measured with a speedometer in vehicles.\n\nD. Incorrect. Current can be measured with an ammeter.",
+    "optionRationales": [
+      "Humidity is measured with a hygrometer.",
+      "A barometer measures atmospheric pressure.",
+      "Speed is measured with a speedometer in vehicles.",
+      "Current can be measured with an ammeter."
+    ],
+    "translations": {
+      "hi": {
+        "text": "थर्मामीटर : तापमान :: बैरोमीटर : ?",
+        "options": [
+          "आर्द्रता",
+          "दाब",
+          "गति",
+          "विद्युत धारा"
+        ],
+        "optionRationales": [
+          "आर्द्रता हाइग्रोमीटर से मापी जाती है।",
+          "बैरोमीटर वायुमंडलीय दाब मापता है।",
+          "वाहन की गति स्पीडोमीटर से मापी जाती है।",
+          "धारा अमीटर से मापी जा सकती है।"
+        ],
+        "rationale": "A. गलत। आर्द्रता हाइग्रोमीटर से मापी जाती है।\n\nB. सही। बैरोमीटर वायुमंडलीय दाब मापता है।\n\nC. गलत। वाहन की गति स्पीडोमीटर से मापी जाती है।\n\nD. गलत। धारा अमीटर से मापी जा सकती है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r06",
+    "section": "reasoning",
+    "topicId": "analogy",
+    "difficulty": "easy",
+    "text": "Rule: square the first number and subtract 1. 6 : 35 :: 9 : ?",
+    "options": [
+      "72",
+      "81",
+      "80",
+      "82"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 72 equals 9×8, not 9²−1.\n\nB. Incorrect. 81 omits the subtraction of 1.\n\nC. Correct. 9²−1=81−1=80.\n\nD. Incorrect. 82 adds 1 instead of subtracting.",
+    "optionRationales": [
+      "72 equals 9×8, not 9²−1.",
+      "81 omits the subtraction of 1.",
+      "9²−1=81−1=80.",
+      "82 adds 1 instead of subtracting."
+    ],
+    "translations": {
+      "hi": {
+        "text": "नियम: पहली संख्या का वर्ग करके उसमें से 1 घटाया जाता है। 6 : 35 :: 9 : ?",
+        "options": [
+          "72",
+          "81",
+          "80",
+          "82"
+        ],
+        "optionRationales": [
+          "72=9×8 है, 9²−1 नहीं।",
+          "81 में 1 घटाया नहीं गया।",
+          "9²−1=81−1=80।",
+          "82 में 1 घटाने की जगह जोड़ा गया।"
+        ],
+        "rationale": "A. गलत। 72=9×8 है, 9²−1 नहीं।\n\nB. गलत। 81 में 1 घटाया नहीं गया।\n\nC. सही। 9²−1=81−1=80।\n\nD. गलत। 82 में 1 घटाने की जगह जोड़ा गया।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r07",
+    "section": "reasoning",
+    "topicId": "classification",
+    "difficulty": "easy",
+    "text": "Find the odd one out.",
+    "options": [
+      "Copper",
+      "Iron",
+      "Silver",
+      "Sulphur"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Copper is a metal like iron and silver.\n\nB. Incorrect. Iron is a metal.\n\nC. Incorrect. Silver is a metal.\n\nD. Correct. Sulphur is a non-metal.",
+    "optionRationales": [
+      "Copper is a metal like iron and silver.",
+      "Iron is a metal.",
+      "Silver is a metal.",
+      "Sulphur is a non-metal."
+    ],
+    "translations": {
+      "hi": {
+        "text": "असंगत तत्त्व चुनें।",
+        "options": [
+          "ताँबा",
+          "लोहा",
+          "चाँदी",
+          "गंधक"
+        ],
+        "optionRationales": [
+          "ताँबा लोहा और चाँदी की तरह धातु है।",
+          "लोहा धातु है।",
+          "चाँदी धातु है।",
+          "गंधक अधातु है।"
+        ],
+        "rationale": "A. गलत। ताँबा लोहा और चाँदी की तरह धातु है।\n\nB. गलत। लोहा धातु है।\n\nC. गलत। चाँदी धातु है।\n\nD. सही। गंधक अधातु है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r08",
+    "section": "reasoning",
+    "topicId": "classification",
+    "difficulty": "medium",
+    "text": "Find the odd number out.",
+    "options": [
+      "51",
+      "53",
+      "59",
+      "61"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 51=3×17 is composite; the rest are prime.\n\nB. Incorrect. 53 is prime.\n\nC. Incorrect. 59 is prime.\n\nD. Incorrect. 61 is prime.",
+    "optionRationales": [
+      "51=3×17 is composite; the rest are prime.",
+      "53 is prime.",
+      "59 is prime.",
+      "61 is prime."
+    ],
+    "translations": {
+      "hi": {
+        "text": "असंगत संख्या चुनें।",
+        "options": [
+          "51",
+          "53",
+          "59",
+          "61"
+        ],
+        "optionRationales": [
+          "51=3×17 भाज्य है; बाकी अभाज्य हैं।",
+          "53 अभाज्य है।",
+          "59 अभाज्य है।",
+          "61 अभाज्य है।"
+        ],
+        "rationale": "A. सही। 51=3×17 भाज्य है; बाकी अभाज्य हैं।\n\nB. गलत। 53 अभाज्य है।\n\nC. गलत। 59 अभाज्य है।\n\nD. गलत। 61 अभाज्य है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r09",
+    "section": "reasoning",
+    "topicId": "blood-relations",
+    "difficulty": "medium",
+    "text": "M is the brother of N. N is the mother of K. How is M related to K?",
+    "options": [
+      "Father",
+      "Maternal uncle",
+      "Paternal uncle",
+      "Brother"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. M is the brother of K's mother, not K's father.\n\nB. Correct. A mother's brother is a maternal uncle.\n\nC. Incorrect. A paternal uncle is the father's brother.\n\nD. Incorrect. M is in the parent's generation, not K's.",
+    "optionRationales": [
+      "M is the brother of K's mother, not K's father.",
+      "A mother's brother is a maternal uncle.",
+      "A paternal uncle is the father's brother.",
+      "M is in the parent's generation, not K's."
+    ],
+    "translations": {
+      "hi": {
+        "text": "M, N का भाई है। N, K की माता है। M का K से क्या संबंध है?",
+        "options": [
+          "पिता",
+          "मामा",
+          "चाचा/ताऊ",
+          "भाई"
+        ],
+        "optionRationales": [
+          "M, K की माता का भाई है, पिता नहीं।",
+          "माता का भाई मामा होता है।",
+          "चाचा/ताऊ पिता के भाई होते हैं।",
+          "M माता की पीढ़ी में है, K की नहीं।"
+        ],
+        "rationale": "A. गलत। M, K की माता का भाई है, पिता नहीं।\n\nB. सही। माता का भाई मामा होता है।\n\nC. गलत। चाचा/ताऊ पिता के भाई होते हैं।\n\nD. गलत। M माता की पीढ़ी में है, K की नहीं।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r10",
+    "section": "reasoning",
+    "topicId": "direction",
+    "difficulty": "easy",
+    "text": "A man faces north, turns right, then right again, then left. Which direction does he face?",
+    "options": [
+      "North",
+      "South",
+      "East",
+      "West"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. North is the initial direction, not the final one.\n\nB. Incorrect. South is reached after the second right turn.\n\nC. Correct. North→east→south→east.\n\nD. Incorrect. West is not reached by these turns.",
+    "optionRationales": [
+      "North is the initial direction, not the final one.",
+      "South is reached after the second right turn.",
+      "North→east→south→east.",
+      "West is not reached by these turns."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक व्यक्ति उत्तर की ओर मुख किए है। वह दाएँ, फिर दाएँ और फिर बाएँ मुड़ता है। अब किस दिशा में मुख है?",
+        "options": [
+          "उत्तर",
+          "दक्षिण",
+          "पूर्व",
+          "पश्चिम"
+        ],
+        "optionRationales": [
+          "उत्तर आरंभिक दिशा है, अंतिम नहीं।",
+          "दूसरे दाएँ मोड़ के बाद दक्षिण आता है।",
+          "उत्तर→पूर्व→दक्षिण→पूर्व।",
+          "इन मोड़ों में पश्चिम दिशा नहीं आती।"
+        ],
+        "rationale": "A. गलत। उत्तर आरंभिक दिशा है, अंतिम नहीं।\n\nB. गलत। दूसरे दाएँ मोड़ के बाद दक्षिण आता है।\n\nC. सही। उत्तर→पूर्व→दक्षिण→पूर्व।\n\nD. गलत। इन मोड़ों में पश्चिम दिशा नहीं आती।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r11",
+    "section": "reasoning",
+    "topicId": "direction",
+    "difficulty": "medium",
+    "text": "A station has two marked paths from a common gate: one leads due north to the ticket office, the other due east to the waiting room. From the ticket office, in which general direction is the waiting room?",
+    "options": [
+      "North-east",
+      "South-west",
+      "North-west",
+      "South-east"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The room is not north of the office.\n\nB. Incorrect. The room lies east, not west.\n\nC. Incorrect. Both north and west are wrong.\n\nD. Correct. From the northern office, the room is east and south.",
+    "objective": "Infer relative direction from perpendicular marked paths without assuming the viewer's orientation",
+    "optionRationales": [
+      "The room is not north of the office.",
+      "The room lies east, not west.",
+      "Both north and west are wrong.",
+      "From the northern office, the room is east and south."
+    ],
+    "reviewed": false,
+    "translations": {
+      "hi": {
+        "text": "एक स्टेशन के एक ही द्वार से दो चिह्नित मार्ग जाते हैं: एक ठीक उत्तर में टिकट कार्यालय तक और दूसरा ठीक पूर्व में प्रतीक्षालय तक। टिकट कार्यालय से प्रतीक्षालय किस सामान्य दिशा में है?",
+        "options": [
+          "उत्तर-पूर्व",
+          "दक्षिण-पश्चिम",
+          "उत्तर-पश्चिम",
+          "दक्षिण-पूर्व"
+        ],
+        "optionRationales": [
+          "प्रतीक्षालय कार्यालय के उत्तर में नहीं है।",
+          "प्रतीक्षालय पूर्व में है, पश्चिम में नहीं।",
+          "उत्तर और पश्चिम दोनों गलत हैं।",
+          "उत्तर में स्थित कार्यालय से प्रतीक्षालय पूर्व और दक्षिण की ओर है।"
+        ],
+        "rationale": "A. गलत। प्रतीक्षालय कार्यालय के उत्तर में नहीं है।\n\nB. गलत। प्रतीक्षालय पूर्व में है, पश्चिम में नहीं।\n\nC. गलत। उत्तर और पश्चिम दोनों गलत हैं।\n\nD. सही। उत्तर में स्थित कार्यालय से प्रतीक्षालय पूर्व और दक्षिण की ओर है।"
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Original draft; exact and substantive screen pending."
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r12",
+    "section": "reasoning",
+    "topicId": "ranking",
+    "difficulty": "easy",
+    "text": "In a row of 40 students, Anil is 12th from the left. What is his position from the right?",
+    "options": [
+      "29th",
+      "28th",
+      "27th",
+      "30th"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 40−12+1=29.\n\nB. Incorrect. 28 fails to count Anil's own position.\n\nC. Incorrect. 27 excludes an additional position.\n\nD. Incorrect. 30 would correspond to 11th from the left.",
+    "optionRationales": [
+      "40−12+1=29.",
+      "28 fails to count Anil's own position.",
+      "27 excludes an additional position.",
+      "30 would correspond to 11th from the left."
+    ],
+    "translations": {
+      "hi": {
+        "text": "40 विद्यार्थियों की पंक्ति में अनिल बाएँ से 12वाँ है। दाएँ से उसका स्थान क्या है?",
+        "options": [
+          "29वाँ",
+          "28वाँ",
+          "27वाँ",
+          "30वाँ"
+        ],
+        "optionRationales": [
+          "40−12+1=29।",
+          "28 में अनिल के अपने स्थान को नहीं गिना गया।",
+          "27 में एक और स्थान कम गिना गया।",
+          "30 दाएँ से होने पर बाएँ से 11वाँ होता।"
+        ],
+        "rationale": "A. सही। 40−12+1=29।\n\nB. गलत। 28 में अनिल के अपने स्थान को नहीं गिना गया।\n\nC. गलत। 27 में एक और स्थान कम गिना गया।\n\nD. गलत। 30 दाएँ से होने पर बाएँ से 11वाँ होता।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r13",
+    "section": "reasoning",
+    "topicId": "order",
+    "difficulty": "medium",
+    "text": "P is taller than Q. R is taller than P. S is shorter than Q. Who is tallest?",
+    "options": [
+      "P",
+      "R",
+      "Q",
+      "S"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. P is shorter than R.\n\nB. Correct. R>P>Q>S, so R is tallest.\n\nC. Incorrect. Q is shorter than P and R.\n\nD. Incorrect. S is the shortest.",
+    "optionRationales": [
+      "P is shorter than R.",
+      "R>P>Q>S, so R is tallest.",
+      "Q is shorter than P and R.",
+      "S is the shortest."
+    ],
+    "translations": {
+      "hi": {
+        "text": "P, Q से लंबा है। R, P से लंबा है। S, Q से छोटा है। सबसे लंबा कौन है?",
+        "options": [
+          "P",
+          "R",
+          "Q",
+          "S"
+        ],
+        "optionRationales": [
+          "P, R से छोटा है।",
+          "R>P>Q>S, अतः R सबसे लंबा है।",
+          "Q, P और R से छोटा है।",
+          "S सबसे छोटा है।"
+        ],
+        "rationale": "A. गलत। P, R से छोटा है।\n\nB. सही। R>P>Q>S, अतः R सबसे लंबा है।\n\nC. गलत। Q, P और R से छोटा है।\n\nD. गलत। S सबसे छोटा है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r14",
+    "section": "reasoning",
+    "topicId": "syllogism",
+    "difficulty": "medium",
+    "text": "Statements: All pens are tools. All tools are useful. Conclusions: I. All pens are useful. II. All useful things are pens.",
+    "options": [
+      "Only II follows",
+      "Both follow",
+      "Only I follows",
+      "Neither follows"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. II wrongly reverses the inclusion.\n\nB. Incorrect. II is not implied, so both do not follow.\n\nC. Correct. Pens are tools and tools useful, so I follows. II does not.\n\nD. Incorrect. I necessarily follows.",
+    "optionRationales": [
+      "II wrongly reverses the inclusion.",
+      "II is not implied, so both do not follow.",
+      "Pens are tools and tools useful, so I follows. II does not.",
+      "I necessarily follows."
+    ],
+    "translations": {
+      "hi": {
+        "text": "कथन: सभी पेन औजार हैं। सभी औजार उपयोगी हैं। निष्कर्ष: I. सभी पेन उपयोगी हैं। II. सभी उपयोगी वस्तुएँ पेन हैं।",
+        "options": [
+          "केवल II अनुसरण करता है",
+          "दोनों अनुसरण करते हैं",
+          "केवल I अनुसरण करता है",
+          "कोई नहीं"
+        ],
+        "optionRationales": [
+          "II में समावेशन उलट दिया गया है।",
+          "II सिद्ध नहीं है, इसलिए दोनों नहीं।",
+          "पेन औजार हैं और औजार उपयोगी हैं, अतः I सही है; II नहीं।",
+          "I आवश्यक रूप से अनुसरण करता है।"
+        ],
+        "rationale": "A. गलत। II में समावेशन उलट दिया गया है।\n\nB. गलत। II सिद्ध नहीं है, इसलिए दोनों नहीं।\n\nC. सही। पेन औजार हैं और औजार उपयोगी हैं, अतः I सही है; II नहीं।\n\nD. गलत। I आवश्यक रूप से अनुसरण करता है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r15",
+    "section": "reasoning",
+    "topicId": "syllogism",
+    "difficulty": "medium",
+    "text": "Statements: Some books are red. No red thing is heavy. Which conclusion follows?",
+    "options": [
+      "All books are heavy",
+      "No book is heavy",
+      "All red things are books",
+      "Some books are not heavy"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Red books are not heavy, so not all books can be heavy.\n\nB. Incorrect. The status of non-red books is unknown.\n\nC. Incorrect. Some books red does not imply all red items are books.\n\nD. Correct. The red books are examples that cannot be heavy.",
+    "optionRationales": [
+      "Red books are not heavy, so not all books can be heavy.",
+      "The status of non-red books is unknown.",
+      "Some books red does not imply all red items are books.",
+      "The red books are examples that cannot be heavy."
+    ],
+    "translations": {
+      "hi": {
+        "text": "कथन: कुछ पुस्तकें लाल हैं। कोई लाल वस्तु भारी नहीं है। कौन-सा निष्कर्ष अनुसरण करता है?",
+        "options": [
+          "सभी पुस्तकें भारी हैं",
+          "कोई पुस्तक भारी नहीं है",
+          "सभी लाल वस्तुएँ पुस्तकें हैं",
+          "कुछ पुस्तकें भारी नहीं हैं"
+        ],
+        "optionRationales": [
+          "लाल पुस्तकें भारी नहीं हैं, अतः सभी पुस्तकें भारी नहीं हो सकतीं।",
+          "लाल न होने वाली पुस्तकों की स्थिति अज्ञात है।",
+          "कुछ पुस्तकें लाल होने से सभी लाल वस्तुएँ पुस्तकें नहीं हो जातीं।",
+          "लाल पुस्तकें ऐसी पुस्तकें हैं जो भारी नहीं हैं।"
+        ],
+        "rationale": "A. गलत। लाल पुस्तकें भारी नहीं हैं, अतः सभी पुस्तकें भारी नहीं हो सकतीं।\n\nB. गलत। लाल न होने वाली पुस्तकों की स्थिति अज्ञात है।\n\nC. गलत। कुछ पुस्तकें लाल होने से सभी लाल वस्तुएँ पुस्तकें नहीं हो जातीं।\n\nD. सही। लाल पुस्तकें ऐसी पुस्तकें हैं जो भारी नहीं हैं।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r16",
+    "section": "reasoning",
+    "topicId": "math-operations",
+    "difficulty": "medium",
+    "text": "If + means x and - means +, what is 6 + 4 - 5?",
+    "options": [
+      "29",
+      "15",
+      "5",
+      "54"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Replace operators: 6×4+5=29.\n\nB. Incorrect. 15 does not follow the replacement operations.\n\nC. Incorrect. 5 ignores most of the expression.\n\nD. Incorrect. 54 does not follow the stated operators.",
+    "optionRationales": [
+      "Replace operators: 6×4+5=29.",
+      "15 does not follow the replacement operations.",
+      "5 ignores most of the expression.",
+      "54 does not follow the stated operators."
+    ],
+    "translations": {
+      "hi": {
+        "text": "यदि + का अर्थ × और − का अर्थ + है, तो 6 + 4 − 5 का मान क्या है?",
+        "options": [
+          "29",
+          "15",
+          "5",
+          "54"
+        ],
+        "optionRationales": [
+          "चिह्न बदलें: 6×4+5=29।",
+          "15 बदली हुई संक्रियाओं का परिणाम नहीं है।",
+          "5 में अधिकांश व्यंजक छोड़ दिया गया है।",
+          "54 दिए गए चिह्नों के अर्थ का पालन नहीं करता।"
+        ],
+        "rationale": "A. सही। चिह्न बदलें: 6×4+5=29।\n\nB. गलत। 15 बदली हुई संक्रियाओं का परिणाम नहीं है।\n\nC. गलत। 5 में अधिकांश व्यंजक छोड़ दिया गया है।\n\nD. गलत। 54 दिए गए चिह्नों के अर्थ का पालन नहीं करता।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r17",
+    "section": "reasoning",
+    "topicId": "missing-number",
+    "difficulty": "medium",
+    "text": "(3, 4, 25), (5, 12, 169), (8, 6, ?). Find the missing number.",
+    "options": [
+      "48",
+      "100",
+      "96",
+      "196"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 48 is the product, not the sum of squares.\n\nB. Correct. 8²+6²=64+36=100.\n\nC. Incorrect. 96 is twice the product, not the intended rule.\n\nD. Incorrect. 196=(8+6)², not the sum of the squares.",
+    "optionRationales": [
+      "48 is the product, not the sum of squares.",
+      "8²+6²=64+36=100.",
+      "96 is twice the product, not the intended rule.",
+      "196=(8+6)², not the sum of the squares."
+    ],
+    "translations": {
+      "hi": {
+        "text": "(3, 4, 25), (5, 12, 169), (8, 6, ?)। लुप्त संख्या ज्ञात करें।",
+        "options": [
+          "48",
+          "100",
+          "96",
+          "196"
+        ],
+        "optionRationales": [
+          "48 गुणनफल है, वर्गों का योग नहीं।",
+          "8²+6²=64+36=100।",
+          "96 गुणनफल का दोगुना है, अपेक्षित नियम नहीं।",
+          "196=(8+6)² है, वर्गों का योग नहीं।"
+        ],
+        "rationale": "A. गलत। 48 गुणनफल है, वर्गों का योग नहीं।\n\nB. सही। 8²+6²=64+36=100।\n\nC. गलत। 96 गुणनफल का दोगुना है, अपेक्षित नियम नहीं।\n\nD. गलत। 196=(8+6)² है, वर्गों का योग नहीं।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r18",
+    "section": "reasoning",
+    "topicId": "calendar",
+    "difficulty": "easy",
+    "text": "If today is Wednesday, what day is it after 45 days?",
+    "options": [
+      "Friday",
+      "Sunday",
+      "Saturday",
+      "Monday"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Friday is 2 weekdays after Wednesday, not 3.\n\nB. Incorrect. Sunday is 4 days after Wednesday.\n\nC. Correct. 45 mod 7=3; Wednesday+3 days is Saturday.\n\nD. Incorrect. Monday is 5 weekdays after Wednesday.",
+    "optionRationales": [
+      "Friday is 2 weekdays after Wednesday, not 3.",
+      "Sunday is 4 days after Wednesday.",
+      "45 mod 7=3; Wednesday+3 days is Saturday.",
+      "Monday is 5 weekdays after Wednesday."
+    ],
+    "translations": {
+      "hi": {
+        "text": "यदि आज बुधवार है, तो 45 दिन बाद कौन-सा वार होगा?",
+        "options": [
+          "शुक्रवार",
+          "रविवार",
+          "शनिवार",
+          "सोमवार"
+        ],
+        "optionRationales": [
+          "शुक्रवार बुधवार के 2 दिन बाद है, 3 नहीं।",
+          "रविवार बुधवार के 4 दिन बाद है।",
+          "45 को 7 से भाग देने पर शेष 3; बुधवार से 3 दिन बाद शनिवार।",
+          "सोमवार बुधवार के 5 दिन बाद है।"
+        ],
+        "rationale": "A. गलत। शुक्रवार बुधवार के 2 दिन बाद है, 3 नहीं।\n\nB. गलत। रविवार बुधवार के 4 दिन बाद है।\n\nC. सही। 45 को 7 से भाग देने पर शेष 3; बुधवार से 3 दिन बाद शनिवार।\n\nD. गलत। सोमवार बुधवार के 5 दिन बाद है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r19",
+    "section": "reasoning",
+    "topicId": "clock",
+    "difficulty": "medium",
+    "text": "What is the smaller angle between the clock hands at 3:30?",
+    "options": [
+      "60 degrees",
+      "90 degrees",
+      "105 degrees",
+      "75 degrees"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 60° ignores the actual hour-hand position.\n\nB. Incorrect. 90° would assume the hour hand is still at 3.\n\nC. Incorrect. 105° is the hour hand's angle from 12, not the separation.\n\nD. Correct. Hour hand 105°, minute hand 180°; difference 75°.",
+    "optionRationales": [
+      "60° ignores the actual hour-hand position.",
+      "90° would assume the hour hand is still at 3.",
+      "105° is the hour hand's angle from 12, not the separation.",
+      "Hour hand 105°, minute hand 180°; difference 75°."
+    ],
+    "translations": {
+      "hi": {
+        "text": "3:30 बजे घड़ी की सुइयों के बीच छोटा कोण कितना है?",
+        "options": [
+          "60°",
+          "90°",
+          "105°",
+          "75°"
+        ],
+        "optionRationales": [
+          "60° वास्तविक घंटे की सुई की स्थिति नहीं दर्शाता।",
+          "90° में घंटे की सुई को ठीक 3 पर मान लिया गया है।",
+          "105° घंटे की सुई का 12 से कोण है, दोनों का अंतर नहीं।",
+          "घंटे की सुई 105°, मिनट की 180°; अंतर 75°।"
+        ],
+        "rationale": "A. गलत। 60° वास्तविक घंटे की सुई की स्थिति नहीं दर्शाता।\n\nB. गलत। 90° में घंटे की सुई को ठीक 3 पर मान लिया गया है।\n\nC. गलत। 105° घंटे की सुई का 12 से कोण है, दोनों का अंतर नहीं।\n\nD. सही। घंटे की सुई 105°, मिनट की 180°; अंतर 75°।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r20",
+    "section": "reasoning",
+    "topicId": "word-order",
+    "difficulty": "easy",
+    "text": "Which word comes first in dictionary order?",
+    "options": [
+      "Plain",
+      "Plane",
+      "Plant",
+      "Plate"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. After Pla, i precedes n and t.\n\nB. Incorrect. Plan follows Plai.\n\nC. Incorrect. Plant follows Plain because n follows i.\n\nD. Incorrect. Plat follows both Plai and Plan.",
+    "optionRationales": [
+      "After Pla, i precedes n and t.",
+      "Plan follows Plai.",
+      "Plant follows Plain because n follows i.",
+      "Plat follows both Plai and Plan."
+    ],
+    "translations": {
+      "hi": {
+        "text": "शब्दकोश क्रम में सबसे पहले कौन-सा अंग्रेजी शब्द आएगा?",
+        "options": [
+          "Plain",
+          "Plane",
+          "Plant",
+          "Plate"
+        ],
+        "optionRationales": [
+          "Pla के बाद i, n और t से पहले आता है।",
+          "Plan, Plai के बाद आता है।",
+          "Plant, Plain के बाद है क्योंकि n, i के बाद है।",
+          "Plat, Plai और Plan दोनों के बाद है।"
+        ],
+        "rationale": "A. सही। Pla के बाद i, n और t से पहले आता है।\n\nB. गलत। Plan, Plai के बाद आता है।\n\nC. गलत। Plant, Plain के बाद है क्योंकि n, i के बाद है।\n\nD. गलत। Plat, Plai और Plan दोनों के बाद है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r21",
+    "section": "reasoning",
+    "topicId": "logical-sequence",
+    "difficulty": "easy",
+    "text": "Arrange: 1 Harvest, 2 Sow, 3 Plough, 4 Sell.",
+    "options": [
+      "2,3,1,4",
+      "3,2,1,4",
+      "3,1,2,4",
+      "1,2,3,4"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Ploughing normally precedes sowing.\n\nB. Correct. Plough, sow, harvest, then sell.\n\nC. Incorrect. Harvesting cannot precede sowing in this crop cycle.\n\nD. Incorrect. Harvesting occurs after sowing, not first.",
+    "optionRationales": [
+      "Ploughing normally precedes sowing.",
+      "Plough, sow, harvest, then sell.",
+      "Harvesting cannot precede sowing in this crop cycle.",
+      "Harvesting occurs after sowing, not first."
+    ],
+    "translations": {
+      "hi": {
+        "text": "सही कालानुक्रमिक क्रम लगाएँ: 1 फसल काटना, 2 बीज बोना, 3 खेत जोतना, 4 बेचना।",
+        "options": [
+          "2,3,1,4",
+          "3,2,1,4",
+          "3,1,2,4",
+          "1,2,3,4"
+        ],
+        "optionRationales": [
+          "सामान्यतः बुवाई से पहले जुताई होती है।",
+          "जुताई, बुवाई, कटाई, फिर बिक्री।",
+          "इस फसल चक्र में कटाई बुवाई से पहले नहीं होती।",
+          "कटाई सबसे पहले नहीं, बुवाई के बाद होती है।"
+        ],
+        "rationale": "A. गलत। सामान्यतः बुवाई से पहले जुताई होती है।\n\nB. सही। जुताई, बुवाई, कटाई, फिर बिक्री।\n\nC. गलत। इस फसल चक्र में कटाई बुवाई से पहले नहीं होती।\n\nD. गलत। कटाई सबसे पहले नहीं, बुवाई के बाद होती है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r22",
+    "section": "reasoning",
+    "topicId": "venn",
+    "difficulty": "easy",
+    "text": "Which diagram best represents the possible class relationships among mothers, women and doctors?",
+    "options": [
+      "Three separate circles",
+      "Three circles one inside another",
+      "Mothers inside women; doctors overlapping both",
+      "Doctors inside mothers"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. All mothers are women, so the two sets cannot be disjoint.\n\nB. Incorrect. Not all doctors are women or mothers, and not all women are doctors.\n\nC. Correct. Mothers form a subset of women; the doctor class can overlap both and include men.\n\nD. Incorrect. Doctors are not necessarily mothers.",
+    "optionRationales": [
+      "All mothers are women, so the two sets cannot be disjoint.",
+      "Not all doctors are women or mothers, and not all women are doctors.",
+      "Mothers form a subset of women; the doctor class can overlap both and include men.",
+      "Doctors are not necessarily mothers."
+    ],
+    "translations": {
+      "hi": {
+        "text": "माताओं, महिलाओं और चिकित्सकों के बीच संभावित वर्ग-संबंध को कौन-सा चित्र सबसे ठीक दर्शाता है?",
+        "options": [
+          "तीन अलग वृत्त",
+          "एक के भीतर एक तीन वृत्त",
+          "माताएँ महिलाओं के भीतर; चिकित्सक वृत्त दोनों से अतिव्यापित",
+          "चिकित्सक माताओं के भीतर"
+        ],
+        "optionRationales": [
+          "सभी माताएँ महिलाएँ हैं, अतः दोनों समूह अलग नहीं हो सकते।",
+          "सभी चिकित्सक महिलाएँ या माताएँ नहीं हैं और सभी महिलाएँ चिकित्सक नहीं हैं।",
+          "माताएँ महिलाओं का उपसमूह हैं; चिकित्सक दोनों से अतिव्यापित हो सकते हैं और पुरुष भी हो सकते हैं।",
+          "चिकित्सकों का माता होना आवश्यक नहीं है।"
+        ],
+        "rationale": "A. गलत। सभी माताएँ महिलाएँ हैं, अतः दोनों समूह अलग नहीं हो सकते।\n\nB. गलत। सभी चिकित्सक महिलाएँ या माताएँ नहीं हैं और सभी महिलाएँ चिकित्सक नहीं हैं।\n\nC. सही। माताएँ महिलाओं का उपसमूह हैं; चिकित्सक दोनों से अतिव्यापित हो सकते हैं और पुरुष भी हो सकते हैं।\n\nD. गलत। चिकित्सकों का माता होना आवश्यक नहीं है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r23",
+    "section": "reasoning",
+    "topicId": "seating",
+    "difficulty": "medium",
+    "text": "A, B, C, D and E sit in a row facing north. C is in the middle. A is at the left end. B is just right of C. D is at the right end. Where is E?",
+    "options": [
+      "Right of B",
+      "Left of A",
+      "Between C and B",
+      "Between A and C"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The only position right of B is occupied by D.\n\nB. Incorrect. A is already at the left end.\n\nC. Incorrect. C and B are adjacent, leaving no gap.\n\nD. Correct. The order is A,E,C,B,D.",
+    "optionRationales": [
+      "The only position right of B is occupied by D.",
+      "A is already at the left end.",
+      "C and B are adjacent, leaving no gap.",
+      "The order is A,E,C,B,D."
+    ],
+    "translations": {
+      "hi": {
+        "text": "A, B, C, D और E उत्तर की ओर मुख करके पंक्ति में बैठे हैं। C बीच में है। A बाएँ छोर पर है। B, C के ठीक दाएँ है। D दाएँ छोर पर है। E कहाँ है?",
+        "options": [
+          "B के दाएँ",
+          "A के बाएँ",
+          "C और B के बीच",
+          "A और C के बीच"
+        ],
+        "optionRationales": [
+          "B के दाएँ एकमात्र स्थान पर D बैठा है।",
+          "A पहले से बाएँ छोर पर है।",
+          "C और B पास-पास हैं, बीच में स्थान नहीं।",
+          "क्रम A,E,C,B,D है।"
+        ],
+        "rationale": "A. गलत। B के दाएँ एकमात्र स्थान पर D बैठा है।\n\nB. गलत। A पहले से बाएँ छोर पर है।\n\nC. गलत। C और B पास-पास हैं, बीच में स्थान नहीं।\n\nD. सही। क्रम A,E,C,B,D है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r24",
+    "section": "reasoning",
+    "topicId": "number-series",
+    "difficulty": "medium",
+    "text": "In the sequence 14, 20, 15, 24, 16, 28, 17, ?, the odd-position and even-position terms each follow their own arithmetic pattern. What replaces the question mark?",
+    "options": [
+      "32",
+      "31",
+      "30",
+      "36"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Even positions rise by 4: 20,24,28,32; odd positions rise by 1.\n\nB. Incorrect. 31 does not follow the even-position +4 rule.\n\nC. Incorrect. 30 is only 2 more than 28.\n\nD. Incorrect. 36 skips the next even-position term 32.",
+    "objective": "Complete interleaved increasing digit-count series",
+    "optionRationales": [
+      "Even positions rise by 4: 20,24,28,32; odd positions rise by 1.",
+      "31 does not follow the even-position +4 rule.",
+      "30 is only 2 more than 28.",
+      "36 skips the next even-position term 32."
+    ],
+    "reviewed": false,
+    "translations": {
+      "hi": {
+        "text": "शृंखला 14, 20, 15, 24, 16, 28, 17, ? में विषम और सम स्थानों के पद अपनी अलग अंकगणितीय शृंखला बनाते हैं। प्रश्नचिह्न के स्थान पर क्या आएगा?",
+        "options": [
+          "32",
+          "31",
+          "30",
+          "36"
+        ],
+        "optionRationales": [
+          "सम स्थानों के पद 4 से बढ़ते हैं: 20,24,28,32; विषम स्थानों के पद 1 से।",
+          "31 सम स्थान के +4 नियम का पालन नहीं करता।",
+          "30, 28 से केवल 2 अधिक है।",
+          "36 अगला सम स्थान का पद 32 छोड़ देता है।"
+        ],
+        "rationale": "A. सही। सम स्थानों के पद 4 से बढ़ते हैं: 20,24,28,32; विषम स्थानों के पद 1 से।\n\nB. गलत। 31 सम स्थान के +4 नियम का पालन नहीं करता।\n\nC. गलत। 30, 28 से केवल 2 अधिक है।\n\nD. गलत। 36 अगला सम स्थान का पद 32 छोड़ देता है।"
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "Original held candidate; ranking review pending."
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r25",
+    "section": "reasoning",
+    "topicId": "alphabet",
+    "difficulty": "easy",
+    "text": "Which letter is 5th to the right of the 10th letter of the English alphabet?",
+    "options": [
+      "N",
+      "O",
+      "P",
+      "E"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. N is the 14th letter, four steps beyond J.\n\nB. Correct. 10+5=15; the 15th letter is O.\n\nC. Incorrect. P is the 16th letter, six steps beyond J.\n\nD. Incorrect. E is left of J, not right.",
+    "optionRationales": [
+      "N is the 14th letter, four steps beyond J.",
+      "10+5=15; the 15th letter is O.",
+      "P is the 16th letter, six steps beyond J.",
+      "E is left of J, not right."
+    ],
+    "translations": {
+      "hi": {
+        "text": "अंग्रेजी वर्णमाला के 10वें अक्षर के दाएँ 5वाँ अक्षर कौन-सा है?",
+        "options": [
+          "N",
+          "O",
+          "P",
+          "E"
+        ],
+        "optionRationales": [
+          "N 14वाँ अक्षर है, J से चार स्थान आगे।",
+          "10+5=15; 15वाँ अक्षर O है।",
+          "P 16वाँ अक्षर है, J से छह स्थान आगे।",
+          "E, J के बाएँ है, दाएँ नहीं।"
+        ],
+        "rationale": "A. गलत। N 14वाँ अक्षर है, J से चार स्थान आगे।\n\nB. सही। 10+5=15; 15वाँ अक्षर O है।\n\nC. गलत। P 16वाँ अक्षर है, J से छह स्थान आगे।\n\nD. गलत। E, J के बाएँ है, दाएँ नहीं।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r26",
+    "section": "reasoning",
+    "topicId": "data-sufficiency",
+    "difficulty": "medium",
+    "text": "What is the positive integer x? I. x is even. II. x is a prime number.",
+    "options": [
+      "I alone is enough",
+      "II alone is enough",
+      "Both together are enough",
+      "Even both are not enough"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Many positive integers are even.\n\nB. Incorrect. Many positive integers are prime.\n\nC. Correct. Only 2 is both even and prime.\n\nD. Incorrect. The two statements together uniquely fix x=2.",
+    "optionRationales": [
+      "Many positive integers are even.",
+      "Many positive integers are prime.",
+      "Only 2 is both even and prime.",
+      "The two statements together uniquely fix x=2."
+    ],
+    "translations": {
+      "hi": {
+        "text": "धनात्मक पूर्णांक x क्या है? I. x सम है। II. x अभाज्य है।",
+        "options": [
+          "केवल I पर्याप्त है",
+          "केवल II पर्याप्त है",
+          "दोनों मिलकर पर्याप्त हैं",
+          "दोनों भी पर्याप्त नहीं हैं"
+        ],
+        "optionRationales": [
+          "कई धनात्मक पूर्णांक सम हैं।",
+          "कई धनात्मक पूर्णांक अभाज्य हैं।",
+          "केवल 2 सम और अभाज्य दोनों है।",
+          "दोनों कथन मिलकर x=2 निश्चित करते हैं।"
+        ],
+        "rationale": "A. गलत। कई धनात्मक पूर्णांक सम हैं।\n\nB. गलत। कई धनात्मक पूर्णांक अभाज्य हैं।\n\nC. सही। केवल 2 सम और अभाज्य दोनों है।\n\nD. गलत। दोनों कथन मिलकर x=2 निश्चित करते हैं।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r27",
+    "section": "reasoning",
+    "topicId": "statement",
+    "difficulty": "easy",
+    "text": "Statement: A station notice says, Use the footbridge to cross the tracks. Which assumption is implicit?",
+    "options": [
+      "Nobody reads notices",
+      "Trains never stop",
+      "The footbridge is closed",
+      "Passengers can use the footbridge"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The instruction does not assume that no one reads it.\n\nB. Incorrect. The instruction does not depend on trains never stopping.\n\nC. Incorrect. The instruction presumes availability, not closure.\n\nD. Correct. The instruction assumes passengers have access to a usable footbridge.",
+    "optionRationales": [
+      "The instruction does not assume that no one reads it.",
+      "The instruction does not depend on trains never stopping.",
+      "The instruction presumes availability, not closure.",
+      "The instruction assumes passengers have access to a usable footbridge."
+    ],
+    "translations": {
+      "hi": {
+        "text": "कथन: स्टेशन की सूचना में लिखा है, पटरियाँ पार करने के लिए पैदल पुल का उपयोग करें। कौन-सी धारणा निहित है?",
+        "options": [
+          "कोई सूचना नहीं पढ़ता",
+          "रेलगाड़ियाँ कभी नहीं रुकतीं",
+          "पैदल पुल बंद है",
+          "यात्री पैदल पुल का उपयोग कर सकते हैं"
+        ],
+        "optionRationales": [
+          "निर्देश में यह धारणा नहीं है कि कोई इसे नहीं पढ़ता।",
+          "निर्देश रेलगाड़ियों के कभी न रुकने पर निर्भर नहीं है।",
+          "निर्देश पुल की उपलब्धता मानता है, बंद होना नहीं।",
+          "निर्देश मानता है कि यात्रियों के लिए उपयोग योग्य पैदल पुल उपलब्ध है।"
+        ],
+        "rationale": "A. गलत। निर्देश में यह धारणा नहीं है कि कोई इसे नहीं पढ़ता।\n\nB. गलत। निर्देश रेलगाड़ियों के कभी न रुकने पर निर्भर नहीं है।\n\nC. गलत। निर्देश पुल की उपलब्धता मानता है, बंद होना नहीं।\n\nD. सही। निर्देश मानता है कि यात्रियों के लिए उपयोग योग्य पैदल पुल उपलब्ध है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r28",
+    "section": "reasoning",
+    "topicId": "counting",
+    "difficulty": "medium",
+    "text": "How many times does the digit 7 appear in the numbers from 1 to 100?",
+    "options": [
+      "20",
+      "19",
+      "18",
+      "11"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Ten units-position occurrences and ten tens-position occurrences; 77 contributes two.\n\nB. Incorrect. 19 counts 77 only once.\n\nC. Incorrect. 18 misses two occurrences.\n\nD. Incorrect. 11 omits most of one position.",
+    "optionRationales": [
+      "Ten units-position occurrences and ten tens-position occurrences; 77 contributes two.",
+      "19 counts 77 only once.",
+      "18 misses two occurrences.",
+      "11 omits most of one position."
+    ],
+    "translations": {
+      "hi": {
+        "text": "1 से 100 तक की संख्याओं में अंक 7 कुल कितनी बार आता है?",
+        "options": [
+          "20",
+          "19",
+          "18",
+          "11"
+        ],
+        "optionRationales": [
+          "इकाई स्थान पर 10 और दहाई स्थान पर 10 बार; 77 दो बार योगदान देता है।",
+          "19 में 77 को केवल एक बार गिना गया।",
+          "18 में दो बार कम गिना गया।",
+          "11 में एक स्थान के अधिकांश अंक छूट गए हैं।"
+        ],
+        "rationale": "A. सही। इकाई स्थान पर 10 और दहाई स्थान पर 10 बार; 77 दो बार योगदान देता है।\n\nB. गलत। 19 में 77 को केवल एक बार गिना गया।\n\nC. गलत। 18 में दो बार कम गिना गया।\n\nD. गलत। 11 में एक स्थान के अधिकांश अंक छूट गए हैं।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r29",
+    "section": "reasoning",
+    "topicId": "coding",
+    "difficulty": "medium",
+    "text": "In a code, 'go home now' is 'pa ti ku' and 'come home' is 'lo ti'. What is the code for 'home'?",
+    "options": [
+      "pa",
+      "ti",
+      "ku",
+      "lo"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. pa is absent from the second code.\n\nB. Correct. ti is the common code and home is the common word.\n\nC. Incorrect. ku is absent from the second code.\n\nD. Incorrect. lo is absent from the first code.",
+    "optionRationales": [
+      "pa is absent from the second code.",
+      "ti is the common code and home is the common word.",
+      "ku is absent from the second code.",
+      "lo is absent from the first code."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक कूट में 'go home now' को 'pa ti ku' और 'come home' को 'lo ti' लिखा जाता है। 'home' का कूट क्या है?",
+        "options": [
+          "pa",
+          "ti",
+          "ku",
+          "lo"
+        ],
+        "optionRationales": [
+          "pa दूसरे कूट में नहीं है।",
+          "ti साझा कूट और home साझा शब्द है।",
+          "ku दूसरे कूट में नहीं है।",
+          "lo पहले कूट में नहीं है।"
+        ],
+        "rationale": "A. गलत। pa दूसरे कूट में नहीं है।\n\nB. सही। ti साझा कूट और home साझा शब्द है।\n\nC. गलत। ku दूसरे कूट में नहीं है।\n\nD. गलत। lo पहले कूट में नहीं है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-r30",
+    "section": "reasoning",
+    "topicId": "mirror",
+    "difficulty": "medium",
+    "text": "An analogue clock shows 2:00. What time does its mirror image appear to show?",
+    "options": [
+      "8:00",
+      "9:00",
+      "10:00",
+      "4:00"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 8:00 would be the mirror reading of 4:00.\n\nB. Incorrect. 9:00 would be the mirror reading of 3:00.\n\nC. Correct. For a conventional analogue clock, 12:00−2:00=10:00.\n\nD. Incorrect. 4:00 is not the mirror position of 2:00.",
+    "optionRationales": [
+      "8:00 would be the mirror reading of 4:00.",
+      "9:00 would be the mirror reading of 3:00.",
+      "For a conventional analogue clock, 12:00−2:00=10:00.",
+      "4:00 is not the mirror position of 2:00."
+    ],
+    "translations": {
+      "hi": {
+        "text": "घड़ी 2:00 दिखाती है। उसके दर्पण प्रतिबिंब में समय क्या दिखाई देगा?",
+        "options": [
+          "8:00",
+          "9:00",
+          "10:00",
+          "4:00"
+        ],
+        "optionRationales": [
+          "8:00, 4:00 का दर्पण प्रतिबिंब है।",
+          "9:00, 3:00 का दर्पण प्रतिबिंब है।",
+          "परंपरागत सुई वाली घड़ी में 12:00−2:00=10:00।",
+          "4:00, 2:00 का दर्पण प्रतिबिंब नहीं है।"
+        ],
+        "rationale": "A. गलत। 8:00, 4:00 का दर्पण प्रतिबिंब है।\n\nB. गलत। 9:00, 3:00 का दर्पण प्रतिबिंब है।\n\nC. सही। परंपरागत सुई वाली घड़ी में 12:00−2:00=10:00।\n\nD. गलत। 4:00, 2:00 का दर्पण प्रतिबिंब नहीं है।"
+      }
+    },
+    "reviewed": false
+  }
+]

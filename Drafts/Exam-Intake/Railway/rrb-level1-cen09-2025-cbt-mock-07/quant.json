@@ -1,1 +1,1002 @@
-[{"id":"rrb:level1-cbt-m07-q01","section":"quant","topicId":"percentage","difficulty":"easy","text":"What is 35% of 640?","options":["204","224","234","244"],"answer":1,"rationale":"640 x 35/100 = 224."},{"id":"rrb:level1-cbt-m07-q02","section":"quant","topicId":"profit-loss","difficulty":"easy","text":"A fan bought for Rs 1250 is sold for Rs 1100. What is the loss percentage?","options":["10%","15%","12%","14%"],"answer":2,"rationale":"Loss = 150. 150/1250 x 100 = 12%."},{"id":"rrb:level1-cbt-m07-q03","section":"quant","topicId":"simple-interest","difficulty":"medium","text":"At what annual rate of simple interest will Rs 4000 earn Rs 960 in 3 years?","options":["8%","6%","7%","9%"],"answer":0,"rationale":"Rate = 960 x 100 / (4000 x 3) = 8%."},{"id":"rrb:level1-cbt-m07-q04","section":"quant","topicId":"compound-interest","difficulty":"medium","text":"What is the compound interest on Rs 5000 at 10% a year for 2 years, compounded annually?","options":["Rs 1000","Rs 1100","Rs 1150","Rs 1050"],"answer":3,"rationale":"Amount = 5000 x 1.1 x 1.1 = 6050. Interest = 1050."},{"id":"rrb:level1-cbt-m07-q05","section":"quant","topicId":"ratio","difficulty":"easy","text":"If a:b = 2:3 and b:c = 4:5, what is a:c?","options":["2:5","8:15","6:5","3:5"],"answer":1,"rationale":"a/c = (2/3) x (4/5) = 8/15."},{"id":"rrb:level1-cbt-m07-q06","section":"quant","topicId":"average","difficulty":"medium","text":"The average of 6 numbers is 15. When one number is removed, the average becomes 14. What was removed?","options":["18","19","20","21"],"answer":2,"rationale":"6 x 15 - 5 x 14 = 90 - 70 = 20."},{"id":"rrb:level1-cbt-m07-q07","section":"quant","topicId":"time-work","difficulty":"medium","text":"P completes a job in 12 days and Q in 24 days. How long do they take together?","options":["8 days","9 days","10 days","18 days"],"answer":0,"rationale":"1/12 + 1/24 = 1/8, so 8 days."},{"id":"rrb:level1-cbt-m07-q08","section":"quant","topicId":"pipes","difficulty":"medium","text":"A pipe fills a tank in 6 hours and a drain empties it in 10 hours. With both open, how long to fill the empty tank?","options":["8 hours","12 hours","16 hours","15 hours"],"answer":3,"rationale":"Net rate = 1/6 - 1/10 = 1/15, so 15 hours."},{"id":"rrb:level1-cbt-m07-q09","section":"quant","topicId":"speed","difficulty":"easy","text":"Convert 72 km/h into metres per second.","options":["18 m/s","20 m/s","24 m/s","25 m/s"],"answer":1,"rationale":"72 x 5/18 = 20 m/s."},{"id":"rrb:level1-cbt-m07-q10","section":"quant","topicId":"trains","difficulty":"medium","text":"A 180 m train running at 54 km/h crosses a pole in how many seconds?","options":["10","11","12","15"],"answer":2,"rationale":"54 km/h = 15 m/s. 180/15 = 12 s."},{"id":"rrb:level1-cbt-m07-q11","section":"quant","topicId":"lcm-hcf","difficulty":"easy","text":"What is the LCM of 18, 24 and 30?","options":["360","180","240","720"],"answer":0,"rationale":"LCM = 8 x 9 x 5 = 360."},{"id":"rrb:level1-cbt-m07-q12","section":"quant","topicId":"number-system","difficulty":"medium","text":"What is the remainder when 2 to the power 10 is divided by 7?","options":["1","3","4","2"],"answer":3,"rationale":"2^10 = 1024. 7 x 146 = 1022, remainder 2."},{"id":"rrb:level1-cbt-m07-q13","section":"quant","topicId":"simplification","difficulty":"easy","text":"Find the value of 48 / 6 x 2 + 5 - 3.","options":["6","18","12","14"],"answer":1,"rationale":"48/6 = 8, 8 x 2 = 16, 16 + 5 - 3 = 18."},{"id":"rrb:level1-cbt-m07-q14","section":"quant","topicId":"algebra","difficulty":"medium","text":"If x + 1/x = 5, what is x squared + 1/x squared?","options":["25","27","23","21"],"answer":2,"rationale":"Square both sides: 25 = value + 2, so value = 23."},{"id":"rrb:level1-cbt-m07-q15","section":"quant","topicId":"linear-equation","difficulty":"easy","text":"Solve 5x - 7 = 3x + 11.","options":["9","2","8","4"],"answer":0,"rationale":"2x = 18, so x = 9."},{"id":"rrb:level1-cbt-m07-q16","section":"quant","topicId":"geometry","difficulty":"easy","text":"Two angles of a triangle are 47 and 68 degrees. What is the third?","options":["55","60","75","65"],"answer":3,"rationale":"180 - 47 - 68 = 65 degrees."},{"id":"rrb:level1-cbt-m07-q17","section":"quant","topicId":"pythagoras","difficulty":"easy","text":"The legs of a right triangle are 9 cm and 12 cm. What is the hypotenuse?","options":["14 cm","15 cm","16 cm","21 cm"],"answer":1,"rationale":"Square root of 81 + 144 = 15."},{"id":"rrb:level1-cbt-m07-q18","section":"quant","topicId":"mensuration","difficulty":"easy","text":"What is the area of a circle of radius 7 cm? Use pi = 22/7.","options":["44 sq cm","144 sq cm","154 sq cm","164 sq cm"],"answer":2,"rationale":"22/7 x 49 = 154."},{"id":"rrb:level1-cbt-m07-q19","section":"quant","topicId":"mensuration","difficulty":"medium","text":"A cuboid is 8 cm by 6 cm by 5 cm. What is its total surface area?","options":["236 sq cm","240 sq cm","188 sq cm","118 sq cm"],"answer":0,"rationale":"2(48 + 30 + 40) = 236."},{"id":"rrb:level1-cbt-m07-q20","section":"quant","topicId":"trigonometry","difficulty":"medium","text":"If sin A = 3/5 and A is acute, what is tan A?","options":["4/5","5/4","4/3","3/4"],"answer":3,"rationale":"cos A = 4/5, so tan A = 3/4."},{"id":"rrb:level1-cbt-m07-q21","section":"quant","topicId":"heights","difficulty":"medium","text":"From a point 20 m from a tower's base, the angle of elevation of the top is 45 degrees. Ignoring eye height, how tall is the tower?","options":["10 m","20 m","30 m","40 m"],"answer":1,"rationale":"tan 45 = 1, so height = 20 m."},{"id":"rrb:level1-cbt-m07-q22","section":"quant","topicId":"statistics","difficulty":"easy","text":"What is the median of 11, 3, 9, 7, 15?","options":["7","11","9","15"],"answer":2,"rationale":"Sorted: 3, 7, 9, 11, 15. Middle value is 9."},{"id":"rrb:level1-cbt-m07-q23","section":"quant","topicId":"discount","difficulty":"medium","text":"What single discount equals successive discounts of 20% and 10%?","options":["28%","30%","25%","32%"],"answer":0,"rationale":"Price left = 0.8 x 0.9 = 0.72, so discount = 28%."},{"id":"rrb:level1-cbt-m07-q24","section":"quant","topicId":"roots","difficulty":"easy","text":"What is the square root of 2304?","options":["42","46","52","48"],"answer":3,"rationale":"48 x 48 = 2304."},{"id":"rrb:level1-cbt-m07-q25","section":"quant","topicId":"age","difficulty":"medium","text":"The ages of A and B are in the ratio 5:7. After 4 years the ratio becomes 3:4. What is A's present age?","options":["15","20","25","28"],"answer":1,"rationale":"(5x+4)/(7x+4) = 3/4 gives x = 4, so A = 20."}]
+[
+  {
+    "id": "rrb:level1-cbt-m07-q01",
+    "section": "quant",
+    "topicId": "percentage",
+    "difficulty": "easy",
+    "text": "What is 35% of 640?",
+    "options": [
+      "204",
+      "224",
+      "234",
+      "244"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 204/640 is 31.875%, not 35%.\n\nB. Correct. 640×35/100=224.\n\nC. Incorrect. 234/640 exceeds 35%.\n\nD. Incorrect. 244/640 exceeds 35% by still more.",
+    "optionRationales": [
+      "204/640 is 31.875%, not 35%.",
+      "640×35/100=224.",
+      "234/640 exceeds 35%.",
+      "244/640 exceeds 35% by still more."
+    ],
+    "translations": {
+      "hi": {
+        "text": "640 का 35% कितना है?",
+        "options": [
+          "204",
+          "224",
+          "234",
+          "244"
+        ],
+        "optionRationales": [
+          "204/640 का प्रतिशत 31.875% है, 35% नहीं।",
+          "640×35/100=224।",
+          "234/640 का प्रतिशत 35% से अधिक है।",
+          "244/640 का प्रतिशत 35% से और अधिक है।"
+        ],
+        "rationale": "A. गलत। 204/640 का प्रतिशत 31.875% है, 35% नहीं।\n\nB. सही। 640×35/100=224।\n\nC. गलत। 234/640 का प्रतिशत 35% से अधिक है।\n\nD. गलत। 244/640 का प्रतिशत 35% से और अधिक है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-q02",
+    "section": "quant",
+    "topicId": "profit-loss",
+    "difficulty": "easy",
+    "text": "A fan bought for Rs 1250 is sold for Rs 1100. What is the loss percentage?",
+    "options": [
+      "10%",
+      "15%",
+      "12%",
+      "14%"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 10% would mean a ₹125 loss.\n\nB. Incorrect. 15% would mean a ₹187.50 loss.\n\nC. Correct. Loss ₹150 divided by cost ₹1,250 ×100=12%.\n\nD. Incorrect. 14% would mean a ₹175 loss.",
+    "optionRationales": [
+      "10% would mean a ₹125 loss.",
+      "15% would mean a ₹187.50 loss.",
+      "Loss ₹150 divided by cost ₹1,250 ×100=12%.",
+      "14% would mean a ₹175 loss."
+    ],
+    "translations": {
+      "hi": {
+        "text": "₹1250 में खरीदा गया पंखा ₹1100 में बेचा जाता है। हानि प्रतिशत कितना है?",
+        "options": [
+          "10%",
+          "15%",
+          "12%",
+          "14%"
+        ],
+        "optionRationales": [
+          "10% पर हानि ₹125 होती।",
+          "15% पर हानि ₹187.50 होती।",
+          "हानि ₹150 है; ₹150/₹1250×100=12%।",
+          "14% पर हानि ₹175 होती।"
+        ],
+        "rationale": "A. गलत। 10% पर हानि ₹125 होती।\n\nB. गलत। 15% पर हानि ₹187.50 होती।\n\nC. सही। हानि ₹150 है; ₹150/₹1250×100=12%।\n\nD. गलत। 14% पर हानि ₹175 होती।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-q03",
+    "section": "quant",
+    "topicId": "simple-interest",
+    "difficulty": "medium",
+    "text": "At what annual rate of simple interest will Rs 4000 earn Rs 960 in 3 years?",
+    "options": [
+      "8%",
+      "6%",
+      "7%",
+      "9%"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 960×100/(4000×3)=8%.\n\nB. Incorrect. 6% gives ₹720 interest.\n\nC. Incorrect. 7% gives ₹840 interest.\n\nD. Incorrect. 9% gives ₹1080 interest.",
+    "optionRationales": [
+      "960×100/(4000×3)=8%.",
+      "6% gives ₹720 interest.",
+      "7% gives ₹840 interest.",
+      "9% gives ₹1080 interest."
+    ],
+    "translations": {
+      "hi": {
+        "text": "किस वार्षिक साधारण ब्याज दर पर ₹4000 से 3 वर्षों में ₹960 ब्याज मिलेगा?",
+        "options": [
+          "8%",
+          "6%",
+          "7%",
+          "9%"
+        ],
+        "optionRationales": [
+          "960×100/(4000×3)=8%।",
+          "6% पर ब्याज ₹720 होगा।",
+          "7% पर ब्याज ₹840 होगा।",
+          "9% पर ब्याज ₹1080 होगा।"
+        ],
+        "rationale": "A. सही। 960×100/(4000×3)=8%।\n\nB. गलत। 6% पर ब्याज ₹720 होगा।\n\nC. गलत। 7% पर ब्याज ₹840 होगा।\n\nD. गलत। 9% पर ब्याज ₹1080 होगा।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-q04",
+    "section": "quant",
+    "topicId": "compound-interest",
+    "difficulty": "medium",
+    "text": "What is the compound interest on Rs 5000 at 10% a year for 2 years, compounded annually?",
+    "options": [
+      "Rs 1000",
+      "Rs 1100",
+      "Rs 1150",
+      "Rs 1050"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. ₹1000 is simple interest, not compound interest.\n\nB. Incorrect. ₹1100 overstates the interest.\n\nC. Incorrect. ₹1150 overstates the interest.\n\nD. Correct. Amount=5000×1.1²=6050; interest=₹1050.",
+    "optionRationales": [
+      "₹1000 is simple interest, not compound interest.",
+      "₹1100 overstates the interest.",
+      "₹1150 overstates the interest.",
+      "Amount=5000×1.1²=6050; interest=₹1050."
+    ],
+    "translations": {
+      "hi": {
+        "text": "₹5000 पर 10% वार्षिक दर से 2 वर्षों का चक्रवृद्धि ब्याज कितना होगा, यदि ब्याज वार्षिक रूप से जोड़ा जाता है?",
+        "options": [
+          "₹1000",
+          "₹1100",
+          "₹1150",
+          "₹1050"
+        ],
+        "optionRationales": [
+          "₹1000 साधारण ब्याज है, चक्रवृद्धि नहीं।",
+          "₹1100 सही ब्याज से अधिक है।",
+          "₹1150 सही ब्याज से अधिक है।",
+          "मिश्रधन=5000×1.1²=6050; ब्याज=₹1050।"
+        ],
+        "rationale": "A. गलत। ₹1000 साधारण ब्याज है, चक्रवृद्धि नहीं।\n\nB. गलत। ₹1100 सही ब्याज से अधिक है।\n\nC. गलत। ₹1150 सही ब्याज से अधिक है।\n\nD. सही। मिश्रधन=5000×1.1²=6050; ब्याज=₹1050।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-q05",
+    "section": "quant",
+    "topicId": "ratio",
+    "difficulty": "easy",
+    "text": "If a:b = 2:3 and b:c = 4:5, what is a:c?",
+    "options": [
+      "2:5",
+      "8:15",
+      "6:5",
+      "3:5"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. You cannot cancel b without putting the same value on it.\n\nB. Correct. a/c=(2/3)×(4/5)=8/15.\n\nC. Incorrect. This ratio reverses or miscombines the factors.\n\nD. Incorrect. This uses one ratio only and does not combine them.",
+    "optionRationales": [
+      "You cannot cancel b without putting the same value on it.",
+      "a/c=(2/3)×(4/5)=8/15.",
+      "This ratio reverses or miscombines the factors.",
+      "This uses one ratio only and does not combine them."
+    ],
+    "translations": {
+      "hi": {
+        "text": "यदि a:b=2:3 और b:c=4:5 है, तो a:c क्या है?",
+        "options": [
+          "2:5",
+          "8:15",
+          "6:5",
+          "3:5"
+        ],
+        "optionRationales": [
+          "b का मान बराबर किए बिना उसे हटा नहीं सकते।",
+          "a/c=(2/3)×(4/5)=8/15।",
+          "इसमें गुणनखंड गलत ढंग से जोड़े गए हैं।",
+          "इसमें दोनों अनुपातों का संयोजन नहीं लिया गया।"
+        ],
+        "rationale": "A. गलत। b का मान बराबर किए बिना उसे हटा नहीं सकते।\n\nB. सही। a/c=(2/3)×(4/5)=8/15।\n\nC. गलत। इसमें गुणनखंड गलत ढंग से जोड़े गए हैं।\n\nD. गलत। इसमें दोनों अनुपातों का संयोजन नहीं लिया गया।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-q06",
+    "section": "quant",
+    "topicId": "average",
+    "difficulty": "medium",
+    "text": "The average of 6 numbers is 15. When one number is removed, the average becomes 14. What was removed?",
+    "options": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 18 would leave a sum of 72, mean 14.4.\n\nB. Incorrect. 19 would leave 71, mean 14.2.\n\nC. Correct. Initial sum 90; remaining sum 70; removed value 20.\n\nD. Incorrect. 21 would leave 69, mean 13.8.",
+    "optionRationales": [
+      "18 would leave a sum of 72, mean 14.4.",
+      "19 would leave 71, mean 14.2.",
+      "Initial sum 90; remaining sum 70; removed value 20.",
+      "21 would leave 69, mean 13.8."
+    ],
+    "translations": {
+      "hi": {
+        "text": "6 संख्याओं का औसत 15 है। एक संख्या हटाने पर औसत 14 हो जाता है। कौन-सी संख्या हटाई गई?",
+        "options": [
+          "18",
+          "19",
+          "20",
+          "21"
+        ],
+        "optionRationales": [
+          "18 हटाने पर योग 72 और औसत 14.4 होगा।",
+          "19 हटाने पर योग 71 और औसत 14.2 होगा।",
+          "प्रारंभिक योग 90; शेष योग 70; हटाई गई संख्या 20।",
+          "21 हटाने पर योग 69 और औसत 13.8 होगा।"
+        ],
+        "rationale": "A. गलत। 18 हटाने पर योग 72 और औसत 14.4 होगा।\n\nB. गलत। 19 हटाने पर योग 71 और औसत 14.2 होगा।\n\nC. सही। प्रारंभिक योग 90; शेष योग 70; हटाई गई संख्या 20।\n\nD. गलत। 21 हटाने पर योग 69 और औसत 13.8 होगा।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-q07",
+    "section": "quant",
+    "topicId": "time-work",
+    "difficulty": "medium",
+    "text": "P completes a job in 12 days and Q in 24 days. How long do they take together?",
+    "options": [
+      "8 days",
+      "9 days",
+      "10 days",
+      "18 days"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 1/12+1/24=1/8 work per day.\n\nB. Incorrect. In 9 days they would finish 9/8 of the job at that rate.\n\nC. Incorrect. 10 days exceeds the required 8 days.\n\nD. Incorrect. Working together must take less time than P alone.",
+    "optionRationales": [
+      "1/12+1/24=1/8 work per day.",
+      "In 9 days they would finish 9/8 of the job at that rate.",
+      "10 days exceeds the required 8 days.",
+      "Working together must take less time than P alone."
+    ],
+    "translations": {
+      "hi": {
+        "text": "P एक काम 12 दिन में और Q 24 दिन में पूरा करता है। दोनों मिलकर कितने समय में करेंगे?",
+        "options": [
+          "8 दिन",
+          "9 दिन",
+          "10 दिन",
+          "18 दिन"
+        ],
+        "optionRationales": [
+          "1/12+1/24=1/8 काम प्रतिदिन।",
+          "9 दिन में इस दर से 9/8 काम होगा।",
+          "10 दिन आवश्यक 8 दिन से अधिक है।",
+          "दोनों का संयुक्त समय अकेले P से कम होगा।"
+        ],
+        "rationale": "A. सही। 1/12+1/24=1/8 काम प्रतिदिन।\n\nB. गलत। 9 दिन में इस दर से 9/8 काम होगा।\n\nC. गलत। 10 दिन आवश्यक 8 दिन से अधिक है।\n\nD. गलत। दोनों का संयुक्त समय अकेले P से कम होगा।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-q08",
+    "section": "quant",
+    "topicId": "pipes",
+    "difficulty": "medium",
+    "text": "A pipe fills a tank in 6 hours and a drain empties it in 10 hours. With both open, how long to fill the empty tank?",
+    "options": [
+      "8 hours",
+      "12 hours",
+      "16 hours",
+      "15 hours"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 8 hours would fill only 8/15 of the tank.\n\nB. Incorrect. 12 hours would fill 12/15.\n\nC. Incorrect. 16 hours exceeds the time required.\n\nD. Correct. Net rate 1/6−1/10=1/15; time 15 hours.",
+    "optionRationales": [
+      "8 hours would fill only 8/15 of the tank.",
+      "12 hours would fill 12/15.",
+      "16 hours exceeds the time required.",
+      "Net rate 1/6−1/10=1/15; time 15 hours."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक पाइप टंकी को 6 घंटे में भरता है और निकासी पाइप 10 घंटे में खाली करता है। दोनों खुले हों तो खाली टंकी भरने में कितना समय लगेगा?",
+        "options": [
+          "8 घंटे",
+          "12 घंटे",
+          "16 घंटे",
+          "15 घंटे"
+        ],
+        "optionRationales": [
+          "8 घंटे में टंकी का 8/15 भाग भरेगा।",
+          "12 घंटे में 12/15 भाग भरेगा।",
+          "16 घंटे आवश्यक समय से अधिक है।",
+          "शुद्ध दर 1/6−1/10=1/15; समय 15 घंटे।"
+        ],
+        "rationale": "A. गलत। 8 घंटे में टंकी का 8/15 भाग भरेगा।\n\nB. गलत। 12 घंटे में 12/15 भाग भरेगा।\n\nC. गलत। 16 घंटे आवश्यक समय से अधिक है।\n\nD. सही। शुद्ध दर 1/6−1/10=1/15; समय 15 घंटे।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-q09",
+    "section": "quant",
+    "topicId": "speed",
+    "difficulty": "easy",
+    "text": "Convert 72 km/h into metres per second.",
+    "options": [
+      "18 m/s",
+      "20 m/s",
+      "24 m/s",
+      "25 m/s"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 18 m/s corresponds to 64.8 km/h.\n\nB. Correct. 72×5/18=20 m/s.\n\nC. Incorrect. 24 m/s equals 86.4 km/h.\n\nD. Incorrect. 25 m/s equals 90 km/h.",
+    "optionRationales": [
+      "18 m/s corresponds to 64.8 km/h.",
+      "72×5/18=20 m/s.",
+      "24 m/s equals 86.4 km/h.",
+      "25 m/s equals 90 km/h."
+    ],
+    "translations": {
+      "hi": {
+        "text": "72 किमी/घंटा को मीटर प्रति सेकंड में बदलें।",
+        "options": [
+          "18 मी/से",
+          "20 मी/से",
+          "24 मी/से",
+          "25 मी/से"
+        ],
+        "optionRationales": [
+          "18 मी/से = 64.8 किमी/घंटा।",
+          "72×5/18=20 मी/से।",
+          "24 मी/से = 86.4 किमी/घंटा।",
+          "25 मी/से = 90 किमी/घंटा।"
+        ],
+        "rationale": "A. गलत। 18 मी/से = 64.8 किमी/घंटा।\n\nB. सही। 72×5/18=20 मी/से।\n\nC. गलत। 24 मी/से = 86.4 किमी/घंटा।\n\nD. गलत। 25 मी/से = 90 किमी/घंटा।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-q10",
+    "section": "quant",
+    "topicId": "trains",
+    "difficulty": "medium",
+    "text": "A 180 m train running at 54 km/h crosses a pole in how many seconds?",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "15"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 10 seconds covers 150 m at 15 m/s.\n\nB. Incorrect. 11 seconds covers 165 m.\n\nC. Correct. 54 km/h=15 m/s; 180/15=12 seconds.\n\nD. Incorrect. 15 seconds covers 225 m.",
+    "optionRationales": [
+      "10 seconds covers 150 m at 15 m/s.",
+      "11 seconds covers 165 m.",
+      "54 km/h=15 m/s; 180/15=12 seconds.",
+      "15 seconds covers 225 m."
+    ],
+    "translations": {
+      "hi": {
+        "text": "180 मीटर लंबी रेलगाड़ी 54 किमी/घंटा की गति से चल रही है। वह एक खंभे को कितने सेकंड में पार करेगी?",
+        "options": [
+          "10",
+          "11",
+          "12",
+          "15"
+        ],
+        "optionRationales": [
+          "10 सेकंड में 15 मी/से पर 150 मीटर तय होंगे।",
+          "11 सेकंड में 165 मीटर तय होंगे।",
+          "54 किमी/घंटा=15 मी/से; 180/15=12 सेकंड।",
+          "15 सेकंड में 225 मीटर तय होंगे।"
+        ],
+        "rationale": "A. गलत। 10 सेकंड में 15 मी/से पर 150 मीटर तय होंगे।\n\nB. गलत। 11 सेकंड में 165 मीटर तय होंगे।\n\nC. सही। 54 किमी/घंटा=15 मी/से; 180/15=12 सेकंड।\n\nD. गलत। 15 सेकंड में 225 मीटर तय होंगे।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-q11",
+    "section": "quant",
+    "topicId": "lcm-hcf",
+    "difficulty": "easy",
+    "text": "What is the LCM of 18, 24 and 30?",
+    "options": [
+      "360",
+      "180",
+      "240",
+      "720"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Prime powers 2³×3²×5=360.\n\nB. Incorrect. 180 is not divisible by 24.\n\nC. Incorrect. 240 is not divisible by 18.\n\nD. Incorrect. 720 is a common multiple but not the least.",
+    "optionRationales": [
+      "Prime powers 2³×3²×5=360.",
+      "180 is not divisible by 24.",
+      "240 is not divisible by 18.",
+      "720 is a common multiple but not the least."
+    ],
+    "translations": {
+      "hi": {
+        "text": "18, 24 और 30 का लघुत्तम समापवर्त्य (LCM) क्या है?",
+        "options": [
+          "360",
+          "180",
+          "240",
+          "720"
+        ],
+        "optionRationales": [
+          "अभाज्य घातें 2³×3²×5=360।",
+          "180, 24 से विभाज्य नहीं है।",
+          "240, 18 से विभाज्य नहीं है।",
+          "720 समापवर्त्य है, पर लघुत्तम नहीं।"
+        ],
+        "rationale": "A. सही। अभाज्य घातें 2³×3²×5=360।\n\nB. गलत। 180, 24 से विभाज्य नहीं है।\n\nC. गलत। 240, 18 से विभाज्य नहीं है।\n\nD. गलत। 720 समापवर्त्य है, पर लघुत्तम नहीं।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-q12",
+    "section": "quant",
+    "topicId": "number-system",
+    "difficulty": "medium",
+    "text": "What is the remainder when 2 to the power 10 is divided by 7?",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 1024 is not 1 more than a multiple of 7.\n\nB. Incorrect. 1024−3=1021 is not divisible by 7.\n\nC. Incorrect. 1024−4=1020 is not divisible by 7.\n\nD. Correct. 1024=7×146+2.",
+    "optionRationales": [
+      "1024 is not 1 more than a multiple of 7.",
+      "1024−3=1021 is not divisible by 7.",
+      "1024−4=1020 is not divisible by 7.",
+      "1024=7×146+2."
+    ],
+    "translations": {
+      "hi": {
+        "text": "2 की घात 10 को 7 से भाग देने पर शेषफल क्या होगा?",
+        "options": [
+          "1",
+          "3",
+          "4",
+          "2"
+        ],
+        "optionRationales": [
+          "1024, 7 के किसी गुणज से 1 अधिक नहीं है।",
+          "1024−3=1021, 7 से विभाज्य नहीं है।",
+          "1024−4=1020, 7 से विभाज्य नहीं है।",
+          "1024=7×146+2।"
+        ],
+        "rationale": "A. गलत। 1024, 7 के किसी गुणज से 1 अधिक नहीं है।\n\nB. गलत। 1024−3=1021, 7 से विभाज्य नहीं है।\n\nC. गलत। 1024−4=1020, 7 से विभाज्य नहीं है।\n\nD. सही। 1024=7×146+2।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-q13",
+    "section": "quant",
+    "topicId": "simplification",
+    "difficulty": "easy",
+    "text": "Find the value of 48 / 6 x 2 + 5 - 3.",
+    "options": [
+      "6",
+      "18",
+      "12",
+      "14"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 6 does not follow left-to-right division and multiplication.\n\nB. Correct. 48÷6=8; 8×2=16; 16+5−3=18.\n\nC. Incorrect. 12 does not include the operations correctly.\n\nD. Incorrect. 14 would result from an incorrect sign or order.",
+    "optionRationales": [
+      "6 does not follow left-to-right division and multiplication.",
+      "48÷6=8; 8×2=16; 16+5−3=18.",
+      "12 does not include the operations correctly.",
+      "14 would result from an incorrect sign or order."
+    ],
+    "translations": {
+      "hi": {
+        "text": "48 ÷ 6 × 2 + 5 − 3 का मान ज्ञात करें।",
+        "options": [
+          "6",
+          "18",
+          "12",
+          "14"
+        ],
+        "optionRationales": [
+          "6 के लिए भाग और गुणा का बाएँ से दाएँ क्रम नहीं माना गया।",
+          "48÷6=8; 8×2=16; 16+5−3=18।",
+          "12 में संक्रियाएँ सही नहीं की गई हैं।",
+          "14 गलत चिह्न या क्रम से मिलता है।"
+        ],
+        "rationale": "A. गलत। 6 के लिए भाग और गुणा का बाएँ से दाएँ क्रम नहीं माना गया।\n\nB. सही। 48÷6=8; 8×2=16; 16+5−3=18।\n\nC. गलत। 12 में संक्रियाएँ सही नहीं की गई हैं।\n\nD. गलत। 14 गलत चिह्न या क्रम से मिलता है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-q14",
+    "section": "quant",
+    "topicId": "algebra",
+    "difficulty": "medium",
+    "text": "If x + 1/x = 5, what is x squared + 1/x squared?",
+    "options": [
+      "25",
+      "27",
+      "23",
+      "21"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Squaring the sum introduces the cross-term 2.\n\nB. Incorrect. The cross-term must be subtracted, not added.\n\nC. Correct. (x+1/x)²=x²+2+1/x²=25, so 23.\n\nD. Incorrect. Subtracting 4 instead of 2 gives 21.",
+    "optionRationales": [
+      "Squaring the sum introduces the cross-term 2.",
+      "The cross-term must be subtracted, not added.",
+      "(x+1/x)²=x²+2+1/x²=25, so 23.",
+      "Subtracting 4 instead of 2 gives 21."
+    ],
+    "translations": {
+      "hi": {
+        "text": "यदि x+1/x=5 है, तो x²+1/x² का मान क्या है?",
+        "options": [
+          "25",
+          "27",
+          "23",
+          "21"
+        ],
+        "optionRationales": [
+          "योग के वर्ग में 2 का मिश्र पद आता है।",
+          "मिश्र पद घटाना है, जोड़ना नहीं।",
+          "(x+1/x)²=x²+2+1/x²=25, अतः 23।",
+          "2 की जगह 4 घटाने पर 21 मिलता है।"
+        ],
+        "rationale": "A. गलत। योग के वर्ग में 2 का मिश्र पद आता है।\n\nB. गलत। मिश्र पद घटाना है, जोड़ना नहीं।\n\nC. सही। (x+1/x)²=x²+2+1/x²=25, अतः 23।\n\nD. गलत। 2 की जगह 4 घटाने पर 21 मिलता है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-q15",
+    "section": "quant",
+    "topicId": "linear-equation",
+    "difficulty": "easy",
+    "text": "Solve 5x - 7 = 3x + 11.",
+    "options": [
+      "9",
+      "2",
+      "8",
+      "4"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 2x=18, so x=9.\n\nB. Incorrect. x=2 does not satisfy the equation.\n\nC. Incorrect. x=8 gives 33 on the left and 35 on the right.\n\nD. Incorrect. x=4 gives 13 on the left and 23 on the right.",
+    "optionRationales": [
+      "2x=18, so x=9.",
+      "x=2 does not satisfy the equation.",
+      "x=8 gives 33 on the left and 35 on the right.",
+      "x=4 gives 13 on the left and 23 on the right."
+    ],
+    "translations": {
+      "hi": {
+        "text": "5x−7=3x+11 को हल करें।",
+        "options": [
+          "9",
+          "2",
+          "8",
+          "4"
+        ],
+        "optionRationales": [
+          "2x=18, अतः x=9।",
+          "x=2 समीकरण को संतुष्ट नहीं करता।",
+          "x=8 पर बायाँ पक्ष 33 और दायाँ 35 है।",
+          "x=4 पर बायाँ पक्ष 13 और दायाँ 23 है।"
+        ],
+        "rationale": "A. सही। 2x=18, अतः x=9।\n\nB. गलत। x=2 समीकरण को संतुष्ट नहीं करता।\n\nC. गलत। x=8 पर बायाँ पक्ष 33 और दायाँ 35 है।\n\nD. गलत। x=4 पर बायाँ पक्ष 13 और दायाँ 23 है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-q16",
+    "section": "quant",
+    "topicId": "geometry",
+    "difficulty": "easy",
+    "text": "Two angles of a triangle are 47 and 68 degrees. What is the third?",
+    "options": [
+      "55",
+      "60",
+      "75",
+      "65"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 47+68+55=170°.\n\nB. Incorrect. 47+68+60=175°.\n\nC. Incorrect. 47+68+75=190°.\n\nD. Correct. 180−47−68=65°.",
+    "optionRationales": [
+      "47+68+55=170°.",
+      "47+68+60=175°.",
+      "47+68+75=190°.",
+      "180−47−68=65°."
+    ],
+    "translations": {
+      "hi": {
+        "text": "त्रिभुज के दो कोण 47° और 68° हैं। तीसरा कोण कितना है?",
+        "options": [
+          "55",
+          "60",
+          "75",
+          "65"
+        ],
+        "optionRationales": [
+          "47+68+55=170°।",
+          "47+68+60=175°।",
+          "47+68+75=190°।",
+          "180−47−68=65°।"
+        ],
+        "rationale": "A. गलत। 47+68+55=170°।\n\nB. गलत। 47+68+60=175°।\n\nC. गलत। 47+68+75=190°।\n\nD. सही। 180−47−68=65°।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-q17",
+    "section": "quant",
+    "topicId": "pythagoras",
+    "difficulty": "easy",
+    "text": "The legs of a right triangle are 9 cm and 12 cm. What is the hypotenuse?",
+    "options": [
+      "14 cm",
+      "15 cm",
+      "16 cm",
+      "21 cm"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 14²=196, not 225.\n\nB. Correct. √(9²+12²)=√225=15 cm.\n\nC. Incorrect. 16²=256, not 225.\n\nD. Incorrect. 21 is the sum of the legs, not the hypotenuse.",
+    "optionRationales": [
+      "14²=196, not 225.",
+      "√(9²+12²)=√225=15 cm.",
+      "16²=256, not 225.",
+      "21 is the sum of the legs, not the hypotenuse."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक समकोण त्रिभुज की दो लंबवत भुजाएँ 9 सेमी और 12 सेमी हैं। कर्ण कितना है?",
+        "options": [
+          "14 सेमी",
+          "15 सेमी",
+          "16 सेमी",
+          "21 सेमी"
+        ],
+        "optionRationales": [
+          "14²=196 है, 225 नहीं।",
+          "√(9²+12²)=√225=15 सेमी।",
+          "16²=256 है, 225 नहीं।",
+          "21 दोनों भुजाओं का योग है, कर्ण नहीं।"
+        ],
+        "rationale": "A. गलत। 14²=196 है, 225 नहीं।\n\nB. सही। √(9²+12²)=√225=15 सेमी।\n\nC. गलत। 16²=256 है, 225 नहीं।\n\nD. गलत। 21 दोनों भुजाओं का योग है, कर्ण नहीं।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-q18",
+    "section": "quant",
+    "topicId": "mensuration",
+    "difficulty": "easy",
+    "text": "What is the area of a circle of radius 7 cm? Use pi = 22/7.",
+    "options": [
+      "44 sq cm",
+      "144 sq cm",
+      "154 sq cm",
+      "164 sq cm"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 44 is the circumference in cm, not area.\n\nB. Incorrect. 144 is not π×49 with the given π.\n\nC. Correct. (22/7)×7²=154 square cm.\n\nD. Incorrect. 164 overstates the area by 10.",
+    "optionRationales": [
+      "44 is the circumference in cm, not area.",
+      "144 is not π×49 with the given π.",
+      "(22/7)×7²=154 square cm.",
+      "164 overstates the area by 10."
+    ],
+    "translations": {
+      "hi": {
+        "text": "7 सेमी त्रिज्या वाले वृत्त का क्षेत्रफल क्या है? π=22/7 लें।",
+        "options": [
+          "44 वर्ग सेमी",
+          "144 वर्ग सेमी",
+          "154 वर्ग सेमी",
+          "164 वर्ग सेमी"
+        ],
+        "optionRationales": [
+          "44 सेमी परिधि है, क्षेत्रफल नहीं।",
+          "दिए गए π से π×49 का मान 144 नहीं है।",
+          "(22/7)×7²=154 वर्ग सेमी।",
+          "164 सही क्षेत्रफल से 10 अधिक है।"
+        ],
+        "rationale": "A. गलत। 44 सेमी परिधि है, क्षेत्रफल नहीं।\n\nB. गलत। दिए गए π से π×49 का मान 144 नहीं है।\n\nC. सही। (22/7)×7²=154 वर्ग सेमी।\n\nD. गलत। 164 सही क्षेत्रफल से 10 अधिक है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-q19",
+    "section": "quant",
+    "topicId": "mensuration",
+    "difficulty": "medium",
+    "text": "A cuboid is 8 cm by 6 cm by 5 cm. What is its total surface area?",
+    "options": [
+      "236 sq cm",
+      "240 sq cm",
+      "188 sq cm",
+      "118 sq cm"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 2(8×6+6×5+8×5)=236.\n\nB. Incorrect. 240 is the volume in cubic cm, not surface area.\n\nC. Incorrect. 188 omits a portion of the required faces.\n\nD. Incorrect. 118 is half the total surface area.",
+    "optionRationales": [
+      "2(8×6+6×5+8×5)=236.",
+      "240 is the volume in cubic cm, not surface area.",
+      "188 omits a portion of the required faces.",
+      "118 is half the total surface area."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक घनाभ की लंबाई 8 सेमी, चौड़ाई 6 सेमी और ऊँचाई 5 सेमी है। कुल पृष्ठीय क्षेत्रफल कितना है?",
+        "options": [
+          "236 वर्ग सेमी",
+          "240 वर्ग सेमी",
+          "188 वर्ग सेमी",
+          "118 वर्ग सेमी"
+        ],
+        "optionRationales": [
+          "2(8×6+6×5+8×5)=236।",
+          "240 घन सेमी आयतन है, पृष्ठीय क्षेत्रफल नहीं।",
+          "188 में आवश्यक फलकों का कुछ भाग छूट गया है।",
+          "118 कुल पृष्ठीय क्षेत्रफल का आधा है।"
+        ],
+        "rationale": "A. सही। 2(8×6+6×5+8×5)=236।\n\nB. गलत। 240 घन सेमी आयतन है, पृष्ठीय क्षेत्रफल नहीं।\n\nC. गलत। 188 में आवश्यक फलकों का कुछ भाग छूट गया है।\n\nD. गलत। 118 कुल पृष्ठीय क्षेत्रफल का आधा है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-q20",
+    "section": "quant",
+    "topicId": "trigonometry",
+    "difficulty": "medium",
+    "text": "If sin A = 3/5 and A is acute, what is tan A?",
+    "options": [
+      "4/5",
+      "5/4",
+      "4/3",
+      "3/4"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 4/5 is cos A.\n\nB. Incorrect. 5/4 is sec A.\n\nC. Incorrect. 4/3 is cot A.\n\nD. Correct. cos A=4/5; tan A=(3/5)/(4/5)=3/4.",
+    "optionRationales": [
+      "4/5 is cos A.",
+      "5/4 is sec A.",
+      "4/3 is cot A.",
+      "cos A=4/5; tan A=(3/5)/(4/5)=3/4."
+    ],
+    "translations": {
+      "hi": {
+        "text": "यदि sin A=3/5 और A न्यून कोण है, तो tan A क्या है?",
+        "options": [
+          "4/5",
+          "5/4",
+          "4/3",
+          "3/4"
+        ],
+        "optionRationales": [
+          "4/5, cos A है।",
+          "5/4, sec A है।",
+          "4/3, cot A है।",
+          "cos A=4/5; tan A=(3/5)/(4/5)=3/4।"
+        ],
+        "rationale": "A. गलत। 4/5, cos A है।\n\nB. गलत। 5/4, sec A है।\n\nC. गलत। 4/3, cot A है।\n\nD. सही। cos A=4/5; tan A=(3/5)/(4/5)=3/4।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-q21",
+    "section": "quant",
+    "topicId": "heights",
+    "difficulty": "medium",
+    "text": "From a point 20 m from a tower's base, the angle of elevation of the top is 45 degrees. Ignoring eye height, how tall is the tower?",
+    "options": [
+      "10 m",
+      "20 m",
+      "30 m",
+      "40 m"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 10/20=0.5, not tan 45°.\n\nB. Correct. tan 45°=1; height equals the horizontal distance, 20 m.\n\nC. Incorrect. 30/20=1.5, not 1.\n\nD. Incorrect. 40/20=2, not 1.",
+    "optionRationales": [
+      "10/20=0.5, not tan 45°.",
+      "tan 45°=1; height equals the horizontal distance, 20 m.",
+      "30/20=1.5, not 1.",
+      "40/20=2, not 1."
+    ],
+    "translations": {
+      "hi": {
+        "text": "मीनार के आधार से 20 मीटर दूर एक बिंदु से उसके शीर्ष का उन्नयन कोण 45° है। आँख की ऊँचाई की उपेक्षा करने पर मीनार की ऊँचाई कितनी है?",
+        "options": [
+          "10 मी",
+          "20 मी",
+          "30 मी",
+          "40 मी"
+        ],
+        "optionRationales": [
+          "10/20=0.5 है, tan 45° नहीं।",
+          "tan 45°=1; ऊँचाई क्षैतिज दूरी के बराबर, 20 मीटर है।",
+          "30/20=1.5 है, 1 नहीं।",
+          "40/20=2 है, 1 नहीं।"
+        ],
+        "rationale": "A. गलत। 10/20=0.5 है, tan 45° नहीं।\n\nB. सही। tan 45°=1; ऊँचाई क्षैतिज दूरी के बराबर, 20 मीटर है।\n\nC. गलत। 30/20=1.5 है, 1 नहीं।\n\nD. गलत। 40/20=2 है, 1 नहीं।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-q22",
+    "section": "quant",
+    "topicId": "statistics",
+    "difficulty": "easy",
+    "text": "What is the median of 11, 3, 9, 7, 15?",
+    "options": [
+      "7",
+      "11",
+      "9",
+      "15"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 7 is second in the sorted list.\n\nB. Incorrect. 11 is fourth in the sorted list.\n\nC. Correct. Order 3,7,9,11,15; middle is 9.\n\nD. Incorrect. 15 is the maximum, not the median.",
+    "optionRationales": [
+      "7 is second in the sorted list.",
+      "11 is fourth in the sorted list.",
+      "Order 3,7,9,11,15; middle is 9.",
+      "15 is the maximum, not the median."
+    ],
+    "translations": {
+      "hi": {
+        "text": "11, 3, 9, 7, 15 का माध्यक क्या है?",
+        "options": [
+          "7",
+          "11",
+          "9",
+          "15"
+        ],
+        "optionRationales": [
+          "क्रमबद्ध सूची में 7 दूसरे स्थान पर है।",
+          "क्रमबद्ध सूची में 11 चौथे स्थान पर है।",
+          "क्रम 3,7,9,11,15 है; बीच की संख्या 9।",
+          "15 अधिकतम मान है, माध्यक नहीं।"
+        ],
+        "rationale": "A. गलत। क्रमबद्ध सूची में 7 दूसरे स्थान पर है।\n\nB. गलत। क्रमबद्ध सूची में 11 चौथे स्थान पर है।\n\nC. सही। क्रम 3,7,9,11,15 है; बीच की संख्या 9।\n\nD. गलत। 15 अधिकतम मान है, माध्यक नहीं।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-q23",
+    "section": "quant",
+    "topicId": "discount",
+    "difficulty": "medium",
+    "text": "What single discount equals successive discounts of 20% and 10%?",
+    "options": [
+      "28%",
+      "30%",
+      "25%",
+      "32%"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Remaining price=0.8×0.9=0.72; discount=28%.\n\nB. Incorrect. Discounts on different bases cannot simply be added.\n\nC. Incorrect. 25% would leave 75%, not 72%.\n\nD. Incorrect. 32% would leave 68%, not 72%.",
+    "optionRationales": [
+      "Remaining price=0.8×0.9=0.72; discount=28%.",
+      "Discounts on different bases cannot simply be added.",
+      "25% would leave 75%, not 72%.",
+      "32% would leave 68%, not 72%."
+    ],
+    "translations": {
+      "hi": {
+        "text": "20% और 10% की क्रमिक छूट के बराबर एकल छूट कितनी होगी?",
+        "options": [
+          "28%",
+          "30%",
+          "25%",
+          "32%"
+        ],
+        "optionRationales": [
+          "शेष मूल्य=0.8×0.9=0.72; छूट=28%।",
+          "अलग आधार पर लगी छूटों को सीधे नहीं जोड़ सकते।",
+          "25% से 75% मूल्य बचेगा, 72% नहीं।",
+          "32% से 68% मूल्य बचेगा, 72% नहीं।"
+        ],
+        "rationale": "A. सही। शेष मूल्य=0.8×0.9=0.72; छूट=28%।\n\nB. गलत। अलग आधार पर लगी छूटों को सीधे नहीं जोड़ सकते।\n\nC. गलत। 25% से 75% मूल्य बचेगा, 72% नहीं।\n\nD. गलत। 32% से 68% मूल्य बचेगा, 72% नहीं।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-q24",
+    "section": "quant",
+    "topicId": "roots",
+    "difficulty": "easy",
+    "text": "What is the square root of 2304?",
+    "options": [
+      "42",
+      "46",
+      "52",
+      "48"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 42²=1764.\n\nB. Incorrect. 46²=2116.\n\nC. Incorrect. 52²=2704.\n\nD. Correct. 48²=2304.",
+    "optionRationales": [
+      "42²=1764.",
+      "46²=2116.",
+      "52²=2704.",
+      "48²=2304."
+    ],
+    "translations": {
+      "hi": {
+        "text": "2304 का वर्गमूल क्या है?",
+        "options": [
+          "42",
+          "46",
+          "52",
+          "48"
+        ],
+        "optionRationales": [
+          "42²=1764।",
+          "46²=2116।",
+          "52²=2704।",
+          "48²=2304।"
+        ],
+        "rationale": "A. गलत। 42²=1764।\n\nB. गलत। 46²=2116।\n\nC. गलत। 52²=2704।\n\nD. सही। 48²=2304।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-q25",
+    "section": "quant",
+    "topicId": "age",
+    "difficulty": "medium",
+    "text": "The ages of A and B are in the ratio 5:7. After 4 years the ratio becomes 3:4. What is A's present age?",
+    "options": [
+      "15",
+      "20",
+      "25",
+      "28"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. With A=15, B=21; future ratio 19:25, not 3:4.\n\nB. Correct. Let ages 5x,7x. 4(5x+4)=3(7x+4) gives x=4, so A=20.\n\nC. Incorrect. With A=25, B=35; future ratio 29:39, not 3:4.\n\nD. Incorrect. 28 is B's present age when x=4.",
+    "optionRationales": [
+      "With A=15, B=21; future ratio 19:25, not 3:4.",
+      "Let ages 5x,7x. 4(5x+4)=3(7x+4) gives x=4, so A=20.",
+      "With A=25, B=35; future ratio 29:39, not 3:4.",
+      "28 is B's present age when x=4."
+    ],
+    "translations": {
+      "hi": {
+        "text": "A और B की आयु का अनुपात 5:7 है। 4 वर्ष बाद अनुपात 3:4 हो जाता है। A की वर्तमान आयु कितनी है?",
+        "options": [
+          "15",
+          "20",
+          "25",
+          "28"
+        ],
+        "optionRationales": [
+          "A=15 पर B=21; भविष्य का अनुपात 19:25 है, 3:4 नहीं।",
+          "आयु 5x,7x मानें। 4(5x+4)=3(7x+4) से x=4, अतः A=20।",
+          "A=25 पर B=35; भविष्य का अनुपात 29:39 है।",
+          "x=4 पर 28, B की वर्तमान आयु है।"
+        ],
+        "rationale": "A. गलत। A=15 पर B=21; भविष्य का अनुपात 19:25 है, 3:4 नहीं।\n\nB. सही। आयु 5x,7x मानें। 4(5x+4)=3(7x+4) से x=4, अतः A=20।\n\nC. गलत। A=25 पर B=35; भविष्य का अनुपात 29:39 है।\n\nD. गलत। x=4 पर 28, B की वर्तमान आयु है।"
+      }
+    },
+    "reviewed": false
+  }
+]

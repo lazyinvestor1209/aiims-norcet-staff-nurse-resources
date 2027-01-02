@@ -1,1 +1,1012 @@
-[{"id":"rrb:level1-cbt-m07-s01","section":"science","topicId":"physics-motion","difficulty":"easy","text":"A body moving with uniform velocity has an acceleration of:","options":["Zero","9.8 m/s2","Equal to its velocity","Increasing value"],"answer":0,"rationale":"Velocity does not change, so acceleration is zero."},{"id":"rrb:level1-cbt-m07-s02","section":"science","topicId":"physics-force","difficulty":"medium","text":"What force gives a 5 kg body an acceleration of 3 m/s2?","options":["8 N","15 N","1.7 N","53 N"],"answer":1,"rationale":"F = ma = 5 x 3 = 15 N."},{"id":"rrb:level1-cbt-m07-s03","section":"science","topicId":"physics-work","difficulty":"easy","text":"The SI unit of power is:","options":["Joule","Newton","Watt","Pascal"],"answer":2,"rationale":"Power is work per unit time, measured in watts."},{"id":"rrb:level1-cbt-m07-s04","section":"science","topicId":"physics-electricity","difficulty":"medium","text":"Two resistors of 6 ohm and 3 ohm are joined in parallel. The equivalent resistance is:","options":["9 ohm","18 ohm","4.5 ohm","2 ohm"],"answer":3,"rationale":"(6 x 3)/(6 + 3) = 2 ohm."},{"id":"rrb:level1-cbt-m07-s05","section":"science","topicId":"physics-light","difficulty":"easy","text":"Which mirror is commonly used as a rear-view mirror in vehicles?","options":["Convex","Concave","Plane","Parabolic concave"],"answer":0,"rationale":"A convex mirror gives an erect image and a wider field of view."},{"id":"rrb:level1-cbt-m07-s06","section":"science","topicId":"physics-vision","difficulty":"easy","text":"Myopia is corrected using a:","options":["Convex lens","Concave lens","Cylindrical mirror","Prism"],"answer":1,"rationale":"A concave lens moves the image back onto the retina."},{"id":"rrb:level1-cbt-m07-s07","section":"science","topicId":"physics-sound","difficulty":"easy","text":"Sound cannot travel through:","options":["Water","Steel","Vacuum","Air"],"answer":2,"rationale":"Sound needs a material medium."},{"id":"rrb:level1-cbt-m07-s08","section":"science","topicId":"physics-magnetism","difficulty":"medium","text":"An electric generator works mainly on:","options":["Reflection","Chemical decomposition","Nuclear fusion","Electromagnetic induction"],"answer":3,"rationale":"A changing magnetic flux induces a voltage."},{"id":"rrb:level1-cbt-m07-s09","section":"science","topicId":"chemistry-formula","difficulty":"easy","text":"The chemical formula of washing soda is:","options":["Na2CO3.10H2O","NaHCO3","NaOH","CaCO3"],"answer":0,"rationale":"Washing soda is sodium carbonate decahydrate."},{"id":"rrb:level1-cbt-m07-s10","section":"science","topicId":"chemistry-acids","difficulty":"easy","text":"A solution with a pH of 2 is:","options":["Neutral","Strongly acidic","Weakly basic","Strongly basic"],"answer":1,"rationale":"A pH far below 7 shows strong acidity."},{"id":"rrb:level1-cbt-m07-s11","section":"science","topicId":"chemistry-reactions","difficulty":"medium","text":"A small piece of sodium is dropped into water. Which gas is produced?","options":["Oxygen","Nitrogen","Hydrogen","Chlorine"],"answer":2,"rationale":"2Na + 2H2O gives 2NaOH and H2."},{"id":"rrb:level1-cbt-m07-s12","section":"science","topicId":"chemistry-metals","difficulty":"easy","text":"Which metal is liquid at room temperature?","options":["Sodium","Aluminium","Zinc","Mercury"],"answer":3,"rationale":"Mercury is a liquid metal at ordinary temperatures."},{"id":"rrb:level1-cbt-m07-s13","section":"science","topicId":"chemistry-atom","difficulty":"medium","text":"An atom has 11 protons and 12 neutrons. Its mass number is:","options":["23","11","12","1"],"answer":0,"rationale":"Mass number = protons + neutrons = 23."},{"id":"rrb:level1-cbt-m07-s14","section":"science","topicId":"chemistry-periodic","difficulty":"easy","text":"Elements in group 18 of the periodic table are called:","options":["Halogens","Noble gases","Alkali metals","Alkaline earth metals"],"answer":1,"rationale":"Group 18 contains the noble gases."},{"id":"rrb:level1-cbt-m07-s15","section":"science","topicId":"chemistry-carbon","difficulty":"medium","text":"The general formula of alkanes is:","options":["CnH2n","CnH2n-2","CnH2n+2","CnHn"],"answer":2,"rationale":"Alkanes are saturated: CnH2n+2."},{"id":"rrb:level1-cbt-m07-s16","section":"science","topicId":"chemistry-corrosion","difficulty":"easy","text":"Coating iron with zinc to prevent rusting is called:","options":["Anodising","Alloying","Tinning","Galvanisation"],"answer":3,"rationale":"Zinc coating is galvanisation."},{"id":"rrb:level1-cbt-m07-s17","section":"science","topicId":"biology-cell","difficulty":"easy","text":"Which organelle is called the powerhouse of the cell?","options":["Mitochondrion","Ribosome","Golgi body","Lysosome"],"answer":0,"rationale":"Mitochondria produce most cellular ATP."},{"id":"rrb:level1-cbt-m07-s18","section":"science","topicId":"biology-plants","difficulty":"easy","text":"Which tissue carries water from the roots to the leaves?","options":["Phloem","Xylem","Epidermis","Cambium"],"answer":1,"rationale":"Xylem conducts water and minerals."},{"id":"rrb:level1-cbt-m07-s19","section":"science","topicId":"biology-digestion","difficulty":"medium","text":"Bile is produced by the:","options":["Gall bladder","Pancreas","Liver","Stomach"],"answer":2,"rationale":"The liver makes bile; the gall bladder stores it."},{"id":"rrb:level1-cbt-m07-s20","section":"science","topicId":"biology-blood","difficulty":"easy","text":"Which blood component mainly helps in clotting?","options":["Red cells","Lymphocytes","Plasma water","Platelets"],"answer":3,"rationale":"Platelets start clot formation."},{"id":"rrb:level1-cbt-m07-s21","section":"science","topicId":"biology-hormones","difficulty":"easy","text":"Which hormone lowers blood glucose?","options":["Insulin","Glucagon","Adrenaline","Thyroxine"],"answer":0,"rationale":"Insulin increases glucose uptake and storage."},{"id":"rrb:level1-cbt-m07-s22","section":"science","topicId":"biology-genetics","difficulty":"medium","text":"Which sex chromosomes are typically present in a human male?","options":["XX","XY","YY","XO"],"answer":1,"rationale":"Typical males are XY."},{"id":"rrb:level1-cbt-m07-s23","section":"science","topicId":"biology-disease","difficulty":"easy","text":"Malaria is caused by:","options":["A virus","A bacterium","A protozoan","A fungus"],"answer":2,"rationale":"Plasmodium is a protozoan."},{"id":"rrb:level1-cbt-m07-s24","section":"science","topicId":"environment","difficulty":"medium","text":"The ozone layer lies mainly in the:","options":["Troposphere","Mesosphere","Thermosphere","Stratosphere"],"answer":3,"rationale":"Most atmospheric ozone is in the stratosphere."},{"id":"rrb:level1-cbt-m07-s25","section":"science","topicId":"environment","difficulty":"medium","text":"In a food chain, roughly what share of energy passes to the next trophic level?","options":["10%","50%","75%","90%"],"answer":0,"rationale":"The ten per cent law."}]
+[
+  {
+    "id": "rrb:level1-cbt-m07-s01",
+    "section": "science",
+    "topicId": "physics-motion",
+    "difficulty": "medium",
+    "text": "An object moves around a circular track at constant speed. Why is its acceleration not zero?",
+    "options": [
+      "Its velocity changes direction continuously",
+      "Its mass increases continuously",
+      "Its speed must be increasing",
+      "Its path has no centre"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Velocity changes direction even though speed is fixed, causing acceleration.\n\nB. Incorrect. Mass change is not implied by circular motion.\n\nC. Incorrect. The stated speed is constant.\n\nD. Incorrect. A circular path has a centre.",
+    "objective": "Distinguish acceleration due to changing direction despite constant speed",
+    "optionRationales": [
+      "Velocity changes direction even though speed is fixed, causing acceleration.",
+      "Mass change is not implied by circular motion.",
+      "The stated speed is constant.",
+      "A circular path has a centre."
+    ],
+    "reviewed": false,
+    "translations": {
+      "hi": {
+        "text": "एक वस्तु वृत्ताकार मार्ग पर स्थिर चाल से चलती है। उसका त्वरण शून्य क्यों नहीं है?",
+        "options": [
+          "उसके वेग की दिशा लगातार बदलती है",
+          "उसका द्रव्यमान लगातार बढ़ता है",
+          "उसकी चाल अवश्य बढ़ रही है",
+          "उसके पथ का केंद्र नहीं है"
+        ],
+        "optionRationales": [
+          "चाल स्थिर होने पर भी वेग की दिशा बदलती है, जिससे त्वरण होता है।",
+          "वृत्तीय गति से द्रव्यमान परिवर्तन अनिवार्य नहीं है।",
+          "दी गई चाल स्थिर है।",
+          "वृत्ताकार पथ का केंद्र होता है।"
+        ],
+        "rationale": "A. सही। चाल स्थिर होने पर भी वेग की दिशा बदलती है, जिससे त्वरण होता है।\n\nB. गलत। वृत्तीय गति से द्रव्यमान परिवर्तन अनिवार्य नहीं है।\n\nC. गलत। दी गई चाल स्थिर है।\n\nD. गलत। वृत्ताकार पथ का केंद्र होता है।"
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "NCERT Class IX Motion; source and substantive review pending."
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s02",
+    "section": "science",
+    "topicId": "physics-force",
+    "difficulty": "medium",
+    "text": "What force gives a 5 kg body an acceleration of 3 m/s2?",
+    "options": [
+      "8 N",
+      "15 N",
+      "1.7 N",
+      "53 N"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Adding mass and acceleration is not valid for force.\n\nB. Correct. F=ma=5×3=15 N.\n\nC. Incorrect. Division rather than multiplication gives this approximate value.\n\nD. Incorrect. Combining the digits is not a physical calculation.",
+    "optionRationales": [
+      "Adding mass and acceleration is not valid for force.",
+      "F=ma=5×3=15 N.",
+      "Division rather than multiplication gives this approximate value.",
+      "Combining the digits is not a physical calculation."
+    ],
+    "translations": {
+      "hi": {
+        "text": "कौन-सा बल 5 किग्रा की वस्तु में 3 मी/से² का त्वरण उत्पन्न करता है?",
+        "options": [
+          "8 N",
+          "15 N",
+          "1.7 N",
+          "53 N"
+        ],
+        "optionRationales": [
+          "द्रव्यमान और त्वरण जोड़ना बल की सही गणना नहीं है।",
+          "F=ma=5×3=15 N।",
+          "गुणा की जगह भाग देने से यह लगभग मान मिलता है।",
+          "अंकों को जोड़कर लिखना भौतिक गणना नहीं है।"
+        ],
+        "rationale": "A. गलत। द्रव्यमान और त्वरण जोड़ना बल की सही गणना नहीं है।\n\nB. सही। F=ma=5×3=15 N।\n\nC. गलत। गुणा की जगह भाग देने से यह लगभग मान मिलता है।\n\nD. गलत। अंकों को जोड़कर लिखना भौतिक गणना नहीं है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s03",
+    "section": "science",
+    "topicId": "physics-work",
+    "difficulty": "easy",
+    "text": "The SI unit of power is:",
+    "options": [
+      "Joule",
+      "Newton",
+      "Watt",
+      "Pascal"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Joule measures work or energy.\n\nB. Incorrect. Newton measures force.\n\nC. Correct. Watt is joule per second, the SI power unit.\n\nD. Incorrect. Pascal measures pressure.",
+    "optionRationales": [
+      "Joule measures work or energy.",
+      "Newton measures force.",
+      "Watt is joule per second, the SI power unit.",
+      "Pascal measures pressure."
+    ],
+    "translations": {
+      "hi": {
+        "text": "शक्ति की SI इकाई क्या है?",
+        "options": [
+          "जूल",
+          "न्यूटन",
+          "वाट",
+          "पास्कल"
+        ],
+        "optionRationales": [
+          "जूल कार्य या ऊर्जा की इकाई है।",
+          "न्यूटन बल की इकाई है।",
+          "वाट जूल प्रति सेकंड है, शक्ति की SI इकाई।",
+          "पास्कल दाब की इकाई है।"
+        ],
+        "rationale": "A. गलत। जूल कार्य या ऊर्जा की इकाई है।\n\nB. गलत। न्यूटन बल की इकाई है।\n\nC. सही। वाट जूल प्रति सेकंड है, शक्ति की SI इकाई।\n\nD. गलत। पास्कल दाब की इकाई है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s04",
+    "section": "science",
+    "topicId": "physics-electricity",
+    "difficulty": "medium",
+    "text": "Two resistors of 6 ohm and 3 ohm are joined in parallel. The equivalent resistance is:",
+    "options": [
+      "9 ohm",
+      "18 ohm",
+      "4.5 ohm",
+      "2 ohm"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 9 Ω is the total for a series connection.\n\nB. Incorrect. 18 is the product, not the equivalent resistance.\n\nC. Incorrect. 4.5 Ω is the arithmetic mean, not parallel equivalent.\n\nD. Correct. (6×3)/(6+3)=2 Ω.",
+    "optionRationales": [
+      "9 Ω is the total for a series connection.",
+      "18 is the product, not the equivalent resistance.",
+      "4.5 Ω is the arithmetic mean, not parallel equivalent.",
+      "(6×3)/(6+3)=2 Ω."
+    ],
+    "translations": {
+      "hi": {
+        "text": "6 ओम और 3 ओम के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। तुल्य प्रतिरोध कितना है?",
+        "options": [
+          "9 ओम",
+          "18 ओम",
+          "4.5 ओम",
+          "2 ओम"
+        ],
+        "optionRationales": [
+          "9 Ω श्रेणी क्रम में कुल प्रतिरोध है।",
+          "18 गुणनफल है, तुल्य प्रतिरोध नहीं।",
+          "4.5 Ω समांतर तुल्य प्रतिरोध नहीं, अंकगणितीय माध्य है।",
+          "(6×3)/(6+3)=2 Ω।"
+        ],
+        "rationale": "A. गलत। 9 Ω श्रेणी क्रम में कुल प्रतिरोध है।\n\nB. गलत। 18 गुणनफल है, तुल्य प्रतिरोध नहीं।\n\nC. गलत। 4.5 Ω समांतर तुल्य प्रतिरोध नहीं, अंकगणितीय माध्य है।\n\nD. सही। (6×3)/(6+3)=2 Ω।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s05",
+    "section": "science",
+    "topicId": "physics-light",
+    "difficulty": "easy",
+    "text": "Which mirror is commonly used as a rear-view mirror in vehicles?",
+    "options": [
+      "Convex",
+      "Concave",
+      "Plane",
+      "Parabolic concave"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. A convex mirror gives an upright, diminished image and wide field of view.\n\nB. Incorrect. A concave mirror may invert images depending on distance.\n\nC. Incorrect. A plane mirror offers a narrower field for comparable size.\n\nD. Incorrect. A parabolic concave reflector is not the usual wide-view vehicle mirror.",
+    "optionRationales": [
+      "A convex mirror gives an upright, diminished image and wide field of view.",
+      "A concave mirror may invert images depending on distance.",
+      "A plane mirror offers a narrower field for comparable size.",
+      "A parabolic concave reflector is not the usual wide-view vehicle mirror."
+    ],
+    "translations": {
+      "hi": {
+        "text": "वाहनों में पीछे का दृश्य देखने के लिए सामान्यतः कौन-सा दर्पण लगाया जाता है?",
+        "options": [
+          "उत्तल",
+          "अवतल",
+          "समतल",
+          "परवलयिक अवतल"
+        ],
+        "optionRationales": [
+          "उत्तल दर्पण सीधा, छोटा प्रतिबिंब और विस्तृत दृष्टि क्षेत्र देता है।",
+          "अवतल दर्पण दूरी के अनुसार उलटा प्रतिबिंब दे सकता है।",
+          "समान आकार में समतल दर्पण का दृष्टि क्षेत्र कम होता है।",
+          "परवलयिक अवतल परावर्तक सामान्य विस्तृत दृश्य वाला वाहन दर्पण नहीं है।"
+        ],
+        "rationale": "A. सही। उत्तल दर्पण सीधा, छोटा प्रतिबिंब और विस्तृत दृष्टि क्षेत्र देता है।\n\nB. गलत। अवतल दर्पण दूरी के अनुसार उलटा प्रतिबिंब दे सकता है।\n\nC. गलत। समान आकार में समतल दर्पण का दृष्टि क्षेत्र कम होता है।\n\nD. गलत। परवलयिक अवतल परावर्तक सामान्य विस्तृत दृश्य वाला वाहन दर्पण नहीं है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s06",
+    "section": "science",
+    "topicId": "physics-vision",
+    "difficulty": "medium",
+    "text": "A thin converging lens has a power of +4 dioptres. What is its focal length in centimetres?",
+    "options": [
+      "4 cm",
+      "25 cm",
+      "40 cm",
+      "250 cm"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This treats power as the focal length.\n\nB. Correct. f=1/P metres=1/4 m=25 cm.\n\nC. Incorrect. 4 D does not correspond to 0.4 m.\n\nD. Incorrect. 250 cm is 2.5 m and would mean 0.4 D.",
+    "objective": "Calculate converging lens focal length from stated dioptre power",
+    "optionRationales": [
+      "This treats power as the focal length.",
+      "f=1/P metres=1/4 m=25 cm.",
+      "4 D does not correspond to 0.4 m.",
+      "250 cm is 2.5 m and would mean 0.4 D."
+    ],
+    "reviewed": false,
+    "translations": {
+      "hi": {
+        "text": "एक पतले अभिसारी लेंस की क्षमता +4 डायॉप्टर है। उसकी फोकस दूरी सेंटीमीटर में कितनी है?",
+        "options": [
+          "4 सेमी",
+          "25 सेमी",
+          "40 सेमी",
+          "250 सेमी"
+        ],
+        "optionRationales": [
+          "इसमें क्षमता को फोकस दूरी मान लिया गया है।",
+          "f=1/P मीटर=1/4 मीटर=25 सेमी।",
+          "4 D का अर्थ 0.4 मीटर नहीं है।",
+          "250 सेमी=2.5 मीटर, जो 0.4 D के बराबर होगा।"
+        ],
+        "rationale": "A. गलत। इसमें क्षमता को फोकस दूरी मान लिया गया है।\n\nB. सही। f=1/P मीटर=1/4 मीटर=25 सेमी।\n\nC. गलत। 4 D का अर्थ 0.4 मीटर नहीं है।\n\nD. गलत। 250 सेमी=2.5 मीटर, जो 0.4 D के बराबर होगा।"
+      }
+    },
+    "source": {
+      "kind": "original",
+      "reference": "NCERT Class X Light, lens power, https://www.ncert.nic.in/textbook/pdf/jesc109.pdf#page=25."
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s07",
+    "section": "science",
+    "topicId": "physics-sound",
+    "difficulty": "easy",
+    "text": "Sound cannot travel through:",
+    "options": [
+      "Water",
+      "Steel",
+      "Vacuum",
+      "Air"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Water transmits mechanical sound waves.\n\nB. Incorrect. Steel transmits vibrations.\n\nC. Correct. A vacuum has no material particles to carry sound.\n\nD. Incorrect. Sound travels through air.",
+    "optionRationales": [
+      "Water transmits mechanical sound waves.",
+      "Steel transmits vibrations.",
+      "A vacuum has no material particles to carry sound.",
+      "Sound travels through air."
+    ],
+    "translations": {
+      "hi": {
+        "text": "ध्वनि किस माध्यम से होकर नहीं जा सकती?",
+        "options": [
+          "जल",
+          "इस्पात",
+          "निर्वात",
+          "वायु"
+        ],
+        "optionRationales": [
+          "जल यांत्रिक ध्वनि तरंगों का संचरण करता है।",
+          "इस्पात कंपन का संचरण करता है।",
+          "निर्वात में ध्वनि ले जाने वाले पदार्थ के कण नहीं होते।",
+          "ध्वनि वायु से गुजरती है।"
+        ],
+        "rationale": "A. गलत। जल यांत्रिक ध्वनि तरंगों का संचरण करता है।\n\nB. गलत। इस्पात कंपन का संचरण करता है।\n\nC. सही। निर्वात में ध्वनि ले जाने वाले पदार्थ के कण नहीं होते।\n\nD. गलत। ध्वनि वायु से गुजरती है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s08",
+    "section": "science",
+    "topicId": "physics-magnetism",
+    "difficulty": "medium",
+    "text": "An electric generator works mainly on:",
+    "options": [
+      "Reflection",
+      "Chemical decomposition",
+      "Nuclear fusion",
+      "Electromagnetic induction"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Reflection is an optical process.\n\nB. Incorrect. Chemical decomposition is not the main generator principle.\n\nC. Incorrect. Nuclear fusion is not the electrical generator mechanism.\n\nD. Correct. Changing magnetic flux induces an emf.",
+    "optionRationales": [
+      "Reflection is an optical process.",
+      "Chemical decomposition is not the main generator principle.",
+      "Nuclear fusion is not the electrical generator mechanism.",
+      "Changing magnetic flux induces an emf."
+    ],
+    "translations": {
+      "hi": {
+        "text": "विद्युत जनित्र मुख्यतः किस सिद्धांत पर काम करता है?",
+        "options": [
+          "परावर्तन",
+          "रासायनिक अपघटन",
+          "नाभिकीय संलयन",
+          "विद्युतचुंबकीय प्रेरण"
+        ],
+        "optionRationales": [
+          "परावर्तन प्रकाशिकी की प्रक्रिया है।",
+          "रासायनिक अपघटन जनित्र का मुख्य सिद्धांत नहीं है।",
+          "नाभिकीय संलयन विद्युत जनित्र की क्रियाविधि नहीं है।",
+          "चुंबकीय फ्लक्स में परिवर्तन प्रेरित विद्युत वाहक बल उत्पन्न करता है।"
+        ],
+        "rationale": "A. गलत। परावर्तन प्रकाशिकी की प्रक्रिया है।\n\nB. गलत। रासायनिक अपघटन जनित्र का मुख्य सिद्धांत नहीं है।\n\nC. गलत। नाभिकीय संलयन विद्युत जनित्र की क्रियाविधि नहीं है।\n\nD. सही। चुंबकीय फ्लक्स में परिवर्तन प्रेरित विद्युत वाहक बल उत्पन्न करता है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s09",
+    "section": "science",
+    "topicId": "chemistry-formula",
+    "difficulty": "easy",
+    "text": "The chemical formula of washing soda is:",
+    "options": [
+      "Na2CO3.10H2O",
+      "NaHCO3",
+      "NaOH",
+      "CaCO3"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Washing soda is sodium carbonate decahydrate.\n\nB. Incorrect. NaHCO₃ is sodium hydrogen carbonate.\n\nC. Incorrect. NaOH is sodium hydroxide.\n\nD. Incorrect. CaCO₃ is calcium carbonate.",
+    "optionRationales": [
+      "Washing soda is sodium carbonate decahydrate.",
+      "NaHCO₃ is sodium hydrogen carbonate.",
+      "NaOH is sodium hydroxide.",
+      "CaCO₃ is calcium carbonate."
+    ],
+    "translations": {
+      "hi": {
+        "text": "धावन सोडा का रासायनिक सूत्र क्या है?",
+        "options": [
+          "Na₂CO₃·10H₂O",
+          "NaHCO₃",
+          "NaOH",
+          "CaCO₃"
+        ],
+        "optionRationales": [
+          "धावन सोडा सोडियम कार्बोनेट डेकाहाइड्रेट है।",
+          "NaHCO₃ सोडियम हाइड्रोजन कार्बोनेट है।",
+          "NaOH सोडियम हाइड्रॉक्साइड है।",
+          "CaCO₃ कैल्शियम कार्बोनेट है।"
+        ],
+        "rationale": "A. सही। धावन सोडा सोडियम कार्बोनेट डेकाहाइड्रेट है।\n\nB. गलत। NaHCO₃ सोडियम हाइड्रोजन कार्बोनेट है।\n\nC. गलत। NaOH सोडियम हाइड्रॉक्साइड है।\n\nD. गलत। CaCO₃ कैल्शियम कार्बोनेट है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s10",
+    "section": "science",
+    "topicId": "chemistry-acids",
+    "difficulty": "easy",
+    "text": "A solution with a pH of 2 is:",
+    "options": [
+      "Neutral",
+      "Strongly acidic",
+      "Weakly basic",
+      "Strongly basic"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. A neutral aqueous solution is around pH 7 at room temperature.\n\nB. Correct. pH 2 is strongly acidic relative to pH 7; pH alone does not classify the acid's dissociation strength.\n\nC. Incorrect. Basic solutions have pH above 7 under ordinary classroom conditions.\n\nD. Incorrect. A strongly basic solution has high rather than low pH.",
+    "optionRationales": [
+      "A neutral aqueous solution is around pH 7 at room temperature.",
+      "pH 2 is strongly acidic relative to pH 7; pH alone does not classify the acid's dissociation strength.",
+      "Basic solutions have pH above 7 under ordinary classroom conditions.",
+      "A strongly basic solution has high rather than low pH."
+    ],
+    "translations": {
+      "hi": {
+        "text": "pH 2 वाला विलयन कैसा है?",
+        "options": [
+          "उदासीन",
+          "अत्यधिक अम्लीय",
+          "कम क्षारीय",
+          "अत्यधिक क्षारीय"
+        ],
+        "optionRationales": [
+          "कमरे के तापमान पर उदासीन जलीय विलयन का pH लगभग 7 होता है।",
+          "pH 2, pH 7 की तुलना में अत्यधिक अम्लीय है; केवल pH से अम्ल की वियोजन-शक्ति तय नहीं होती।",
+          "सामान्य कक्षा की परिस्थितियों में क्षारीय विलयन का pH 7 से अधिक होता है।",
+          "अत्यधिक क्षारीय विलयन का pH अधिक होता है, कम नहीं।"
+        ],
+        "rationale": "A. गलत। कमरे के तापमान पर उदासीन जलीय विलयन का pH लगभग 7 होता है।\n\nB. सही। pH 2, pH 7 की तुलना में अत्यधिक अम्लीय है; केवल pH से अम्ल की वियोजन-शक्ति तय नहीं होती।\n\nC. गलत। सामान्य कक्षा की परिस्थितियों में क्षारीय विलयन का pH 7 से अधिक होता है।\n\nD. गलत। अत्यधिक क्षारीय विलयन का pH अधिक होता है, कम नहीं।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s11",
+    "section": "science",
+    "topicId": "chemistry-reactions",
+    "difficulty": "medium",
+    "text": "Which gas is produced when sodium reacts with water?",
+    "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Hydrogen",
+      "Chlorine"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Oxygen is not the gas product of this reaction.\n\nB. Incorrect. Nitrogen is not released in this reaction.\n\nC. Correct. 2Na+2H₂O→2NaOH+H₂; the gas is hydrogen.\n\nD. Incorrect. Neither reagent provides chlorine.",
+    "optionRationales": [
+      "Oxygen is not the gas product of this reaction.",
+      "Nitrogen is not released in this reaction.",
+      "2Na+2H₂O→2NaOH+H₂; the gas is hydrogen.",
+      "Neither reagent provides chlorine."
+    ],
+    "translations": {
+      "hi": {
+        "text": "सोडियम और जल की अभिक्रिया में कौन-सी गैस बनती है?",
+        "options": [
+          "ऑक्सीजन",
+          "नाइट्रोजन",
+          "हाइड्रोजन",
+          "क्लोरीन"
+        ],
+        "optionRationales": [
+          "ऑक्सीजन इस अभिक्रिया का गैसीय उत्पाद नहीं है।",
+          "इस अभिक्रिया में नाइट्रोजन नहीं निकलती।",
+          "2Na+2H₂O→2NaOH+H₂; गैस हाइड्रोजन है।",
+          "किसी अभिकारक में क्लोरीन नहीं है।"
+        ],
+        "rationale": "A. गलत। ऑक्सीजन इस अभिक्रिया का गैसीय उत्पाद नहीं है।\n\nB. गलत। इस अभिक्रिया में नाइट्रोजन नहीं निकलती।\n\nC. सही। 2Na+2H₂O→2NaOH+H₂; गैस हाइड्रोजन है।\n\nD. गलत। किसी अभिकारक में क्लोरीन नहीं है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s12",
+    "section": "science",
+    "topicId": "chemistry-metals",
+    "difficulty": "easy",
+    "text": "Which metal is liquid at room temperature?",
+    "options": [
+      "Sodium",
+      "Aluminium",
+      "Zinc",
+      "Mercury"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Sodium is solid at ordinary room temperature.\n\nB. Incorrect. Aluminium is solid at room temperature.\n\nC. Incorrect. Zinc is solid at room temperature.\n\nD. Correct. Mercury has a melting point below ordinary room temperature, so it is liquid.",
+    "optionRationales": [
+      "Sodium is solid at ordinary room temperature.",
+      "Aluminium is solid at room temperature.",
+      "Zinc is solid at room temperature.",
+      "Mercury has a melting point below ordinary room temperature, so it is liquid."
+    ],
+    "translations": {
+      "hi": {
+        "text": "कमरे के सामान्य तापमान पर कौन-सी धातु द्रव होती है?",
+        "options": [
+          "सोडियम",
+          "ऐलुमिनियम",
+          "जस्ता",
+          "पारा"
+        ],
+        "optionRationales": [
+          "सोडियम सामान्य कमरे के तापमान पर ठोस है।",
+          "ऐलुमिनियम कमरे के तापमान पर ठोस है।",
+          "जस्ता कमरे के तापमान पर ठोस है।",
+          "पारे का गलनांक कमरे के सामान्य तापमान से कम है, इसलिए यह द्रव है।"
+        ],
+        "rationale": "A. गलत। सोडियम सामान्य कमरे के तापमान पर ठोस है।\n\nB. गलत। ऐलुमिनियम कमरे के तापमान पर ठोस है।\n\nC. गलत। जस्ता कमरे के तापमान पर ठोस है।\n\nD. सही। पारे का गलनांक कमरे के सामान्य तापमान से कम है, इसलिए यह द्रव है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s13",
+    "section": "science",
+    "topicId": "chemistry-atom",
+    "difficulty": "medium",
+    "text": "An atom has 11 protons and 12 neutrons. Its mass number is:",
+    "options": [
+      "23",
+      "11",
+      "12",
+      "1"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Mass number equals 11+12=23.\n\nB. Incorrect. 11 is the atomic number, not mass number.\n\nC. Incorrect. 12 is the neutron count alone.\n\nD. Incorrect. 1 is the difference, not the total.",
+    "optionRationales": [
+      "Mass number equals 11+12=23.",
+      "11 is the atomic number, not mass number.",
+      "12 is the neutron count alone.",
+      "1 is the difference, not the total."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक परमाणु में 11 प्रोटॉन और 12 न्यूट्रॉन हैं। उसकी द्रव्यमान संख्या क्या है?",
+        "options": [
+          "23",
+          "11",
+          "12",
+          "1"
+        ],
+        "optionRationales": [
+          "द्रव्यमान संख्या 11+12=23 है।",
+          "11 परमाणु संख्या है, द्रव्यमान संख्या नहीं।",
+          "12 केवल न्यूट्रॉनों की संख्या है।",
+          "1 अंतर है, योग नहीं।"
+        ],
+        "rationale": "A. सही। द्रव्यमान संख्या 11+12=23 है।\n\nB. गलत। 11 परमाणु संख्या है, द्रव्यमान संख्या नहीं।\n\nC. गलत। 12 केवल न्यूट्रॉनों की संख्या है।\n\nD. गलत। 1 अंतर है, योग नहीं।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s14",
+    "section": "science",
+    "topicId": "chemistry-periodic",
+    "difficulty": "easy",
+    "text": "Elements in group 18 of the periodic table are called:",
+    "options": [
+      "Halogens",
+      "Noble gases",
+      "Alkali metals",
+      "Alkaline earth metals"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Halogens belong to group 17.\n\nB. Correct. Group 18 contains the noble gases.\n\nC. Incorrect. Alkali metals belong to group 1 (excluding hydrogen).\n\nD. Incorrect. Alkaline earth metals belong to group 2.",
+    "optionRationales": [
+      "Halogens belong to group 17.",
+      "Group 18 contains the noble gases.",
+      "Alkali metals belong to group 1 (excluding hydrogen).",
+      "Alkaline earth metals belong to group 2."
+    ],
+    "translations": {
+      "hi": {
+        "text": "आवर्त सारणी के समूह 18 के तत्त्व क्या कहलाते हैं?",
+        "options": [
+          "हैलोजन",
+          "उत्कृष्ट गैसें",
+          "क्षार धातुएँ",
+          "क्षारीय मृदा धातुएँ"
+        ],
+        "optionRationales": [
+          "हैलोजन समूह 17 में आते हैं।",
+          "समूह 18 में उत्कृष्ट गैसें होती हैं।",
+          "क्षार धातुएँ समूह 1 में हैं (हाइड्रोजन को छोड़कर)।",
+          "क्षारीय मृदा धातुएँ समूह 2 में हैं।"
+        ],
+        "rationale": "A. गलत। हैलोजन समूह 17 में आते हैं।\n\nB. सही। समूह 18 में उत्कृष्ट गैसें होती हैं।\n\nC. गलत। क्षार धातुएँ समूह 1 में हैं (हाइड्रोजन को छोड़कर)।\n\nD. गलत। क्षारीय मृदा धातुएँ समूह 2 में हैं।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s15",
+    "section": "science",
+    "topicId": "chemistry-carbon",
+    "difficulty": "medium",
+    "text": "The general formula of acyclic alkanes is:",
+    "options": [
+      "CnH2n",
+      "CnH2n-2",
+      "CnH2n+2",
+      "CnHn"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. CₙH₂ₙ can represent an acyclic alkene with one double bond or a cycloalkane.\n\nB. Incorrect. CₙH₂ₙ₋₂ can represent an acyclic alkyne with one triple bond.\n\nC. Correct. A saturated acyclic hydrocarbon follows CₙH₂ₙ₊₂.\n\nD. Incorrect. CₙHₙ is not the general alkane formula.",
+    "optionRationales": [
+      "CₙH₂ₙ can represent an acyclic alkene with one double bond or a cycloalkane.",
+      "CₙH₂ₙ₋₂ can represent an acyclic alkyne with one triple bond.",
+      "A saturated acyclic hydrocarbon follows CₙH₂ₙ₊₂.",
+      "CₙHₙ is not the general alkane formula."
+    ],
+    "translations": {
+      "hi": {
+        "text": "खुली शृंखला वाले ऐल्केन का सामान्य सूत्र क्या है?",
+        "options": [
+          "CₙH₂ₙ",
+          "CₙH₂ₙ₋₂",
+          "CₙH₂ₙ₊₂",
+          "CₙHₙ"
+        ],
+        "optionRationales": [
+          "CₙH₂ₙ एक द्विबंध वाले खुली शृंखला ऐल्कीन या चक्रीय ऐल्केन का सूत्र हो सकता है।",
+          "CₙH₂ₙ₋₂ एक त्रिबंध वाले खुले ऐल्काइन का सूत्र हो सकता है।",
+          "संतृप्त खुली शृंखला हाइड्रोकार्बन का सूत्र CₙH₂ₙ₊₂ है।",
+          "CₙHₙ ऐल्केन का सामान्य सूत्र नहीं है।"
+        ],
+        "rationale": "A. गलत। CₙH₂ₙ एक द्विबंध वाले खुली शृंखला ऐल्कीन या चक्रीय ऐल्केन का सूत्र हो सकता है।\n\nB. गलत। CₙH₂ₙ₋₂ एक त्रिबंध वाले खुले ऐल्काइन का सूत्र हो सकता है।\n\nC. सही। संतृप्त खुली शृंखला हाइड्रोकार्बन का सूत्र CₙH₂ₙ₊₂ है।\n\nD. गलत। CₙHₙ ऐल्केन का सामान्य सूत्र नहीं है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s16",
+    "section": "science",
+    "topicId": "chemistry-corrosion",
+    "difficulty": "easy",
+    "text": "Coating iron with zinc to prevent rusting is called:",
+    "options": [
+      "Anodising",
+      "Alloying",
+      "Tinning",
+      "Galvanisation"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Anodising builds an oxide layer, often on aluminium.\n\nB. Incorrect. Alloying combines elements to form a metallic material.\n\nC. Incorrect. Tinning coats a surface with tin, not zinc.\n\nD. Correct. Galvanisation coats iron or steel with zinc.",
+    "optionRationales": [
+      "Anodising builds an oxide layer, often on aluminium.",
+      "Alloying combines elements to form a metallic material.",
+      "Tinning coats a surface with tin, not zinc.",
+      "Galvanisation coats iron or steel with zinc."
+    ],
+    "translations": {
+      "hi": {
+        "text": "लोहे को जंग से बचाने के लिए उस पर जस्ते की परत चढ़ाने की प्रक्रिया क्या कहलाती है?",
+        "options": [
+          "एनोडीकरण",
+          "मिश्रधातु बनाना",
+          "टिन की परत चढ़ाना",
+          "यशदलेपन (गैल्वनीकरण)"
+        ],
+        "optionRationales": [
+          "एनोडीकरण में प्रायः ऐलुमिनियम पर ऑक्साइड परत बनाई जाती है।",
+          "मिश्रधातु बनाने में तत्त्वों को मिलाकर धात्विक पदार्थ तैयार होता है।",
+          "टिन चढ़ाने में टिन की परत लगती है, जस्ते की नहीं।",
+          "यशदलेपन में लोहे या इस्पात पर जस्ते की परत चढ़ती है।"
+        ],
+        "rationale": "A. गलत। एनोडीकरण में प्रायः ऐलुमिनियम पर ऑक्साइड परत बनाई जाती है।\n\nB. गलत। मिश्रधातु बनाने में तत्त्वों को मिलाकर धात्विक पदार्थ तैयार होता है।\n\nC. गलत। टिन चढ़ाने में टिन की परत लगती है, जस्ते की नहीं।\n\nD. सही। यशदलेपन में लोहे या इस्पात पर जस्ते की परत चढ़ती है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s17",
+    "section": "science",
+    "topicId": "biology-cell",
+    "difficulty": "easy",
+    "text": "Which organelle is called the powerhouse of the cell?",
+    "options": [
+      "Mitochondrion",
+      "Ribosome",
+      "Golgi body",
+      "Lysosome"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Mitochondria produce much of the ATP during aerobic cellular respiration.\n\nB. Incorrect. Ribosomes synthesise proteins.\n\nC. Incorrect. Golgi apparatus modifies and sorts cellular products.\n\nD. Incorrect. Lysosomes digest cellular material.",
+    "optionRationales": [
+      "Mitochondria produce much of the ATP during aerobic cellular respiration.",
+      "Ribosomes synthesise proteins.",
+      "Golgi apparatus modifies and sorts cellular products.",
+      "Lysosomes digest cellular material."
+    ],
+    "translations": {
+      "hi": {
+        "text": "किस कोशिकांग को कोशिका का ऊर्जा गृह कहा जाता है?",
+        "options": [
+          "माइटोकॉन्ड्रिया",
+          "राइबोसोम",
+          "गॉल्जी तंत्र",
+          "लाइसोसोम"
+        ],
+        "optionRationales": [
+          "वायवीय कोशिकीय श्वसन में माइटोकॉन्ड्रिया अधिकांश ATP बनाते हैं।",
+          "राइबोसोम प्रोटीन संश्लेषण करते हैं।",
+          "गॉल्जी तंत्र कोशिकीय उत्पादों का संशोधन और वर्गीकरण करता है।",
+          "लाइसोसोम कोशिकीय पदार्थों का पाचन करते हैं।"
+        ],
+        "rationale": "A. सही। वायवीय कोशिकीय श्वसन में माइटोकॉन्ड्रिया अधिकांश ATP बनाते हैं।\n\nB. गलत। राइबोसोम प्रोटीन संश्लेषण करते हैं।\n\nC. गलत। गॉल्जी तंत्र कोशिकीय उत्पादों का संशोधन और वर्गीकरण करता है।\n\nD. गलत। लाइसोसोम कोशिकीय पदार्थों का पाचन करते हैं।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s18",
+    "section": "science",
+    "topicId": "biology-plants",
+    "difficulty": "easy",
+    "text": "Which tissue carries water from the roots to the leaves?",
+    "options": [
+      "Phloem",
+      "Xylem",
+      "Epidermis",
+      "Cambium"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Phloem mainly translocates organic food.\n\nB. Correct. Xylem transports water and dissolved mineral ions.\n\nC. Incorrect. Epidermis covers and protects plant surfaces.\n\nD. Incorrect. Cambium produces new vascular tissues during growth.",
+    "optionRationales": [
+      "Phloem mainly translocates organic food.",
+      "Xylem transports water and dissolved mineral ions.",
+      "Epidermis covers and protects plant surfaces.",
+      "Cambium produces new vascular tissues during growth."
+    ],
+    "translations": {
+      "hi": {
+        "text": "कौन-सा ऊतक जड़ों से पत्तियों तक जल पहुँचाता है?",
+        "options": [
+          "फ्लोएम",
+          "जाइलम",
+          "एपिडर्मिस",
+          "कैम्बियम"
+        ],
+        "optionRationales": [
+          "फ्लोएम मुख्यतः कार्बनिक भोजन का स्थानांतरण करता है।",
+          "जाइलम जल और घुले खनिज आयनों का परिवहन करता है।",
+          "एपिडर्मिस पौधे की सतह ढकता और रक्षा करता है।",
+          "कैम्बियम वृद्धि के दौरान नए संवहनी ऊतक बनाता है।"
+        ],
+        "rationale": "A. गलत। फ्लोएम मुख्यतः कार्बनिक भोजन का स्थानांतरण करता है।\n\nB. सही। जाइलम जल और घुले खनिज आयनों का परिवहन करता है।\n\nC. गलत। एपिडर्मिस पौधे की सतह ढकता और रक्षा करता है।\n\nD. गलत। कैम्बियम वृद्धि के दौरान नए संवहनी ऊतक बनाता है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s19",
+    "section": "science",
+    "topicId": "biology-digestion",
+    "difficulty": "medium",
+    "text": "Bile is produced by the:",
+    "options": [
+      "Gall bladder",
+      "Pancreas",
+      "Liver",
+      "Stomach"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The gallbladder stores and concentrates bile.\n\nB. Incorrect. The pancreas produces pancreatic juice and hormones.\n\nC. Correct. The liver produces bile.\n\nD. Incorrect. The stomach secretes gastric juice.",
+    "optionRationales": [
+      "The gallbladder stores and concentrates bile.",
+      "The pancreas produces pancreatic juice and hormones.",
+      "The liver produces bile.",
+      "The stomach secretes gastric juice."
+    ],
+    "translations": {
+      "hi": {
+        "text": "पित्त का निर्माण किस अंग में होता है?",
+        "options": [
+          "पित्ताशय",
+          "अग्न्याशय",
+          "यकृत",
+          "आमाशय"
+        ],
+        "optionRationales": [
+          "पित्ताशय पित्त का भंडारण और सांद्रण करता है।",
+          "अग्न्याशय अग्न्याशयी रस और हार्मोन बनाता है।",
+          "यकृत पित्त बनाता है।",
+          "आमाशय जठर रस स्रावित करता है।"
+        ],
+        "rationale": "A. गलत। पित्ताशय पित्त का भंडारण और सांद्रण करता है।\n\nB. गलत। अग्न्याशय अग्न्याशयी रस और हार्मोन बनाता है।\n\nC. सही। यकृत पित्त बनाता है।\n\nD. गलत। आमाशय जठर रस स्रावित करता है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s20",
+    "section": "science",
+    "topicId": "biology-blood",
+    "difficulty": "easy",
+    "text": "Which blood component mainly helps in clotting?",
+    "options": [
+      "Red cells",
+      "Lymphocytes",
+      "Plasma water",
+      "Platelets"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Red cells primarily transport oxygen.\n\nB. Incorrect. Lymphocytes are involved in immune responses.\n\nC. Incorrect. Water is a solvent, not the specific clot-initiating cellular component.\n\nD. Correct. Platelets participate in the initial plug and help clotting.",
+    "optionRationales": [
+      "Red cells primarily transport oxygen.",
+      "Lymphocytes are involved in immune responses.",
+      "Water is a solvent, not the specific clot-initiating cellular component.",
+      "Platelets participate in the initial plug and help clotting."
+    ],
+    "translations": {
+      "hi": {
+        "text": "रक्त का कौन-सा घटक थक्का बनने में मुख्य रूप से सहायता करता है?",
+        "options": [
+          "लाल रक्त कोशिकाएँ",
+          "लिम्फोसाइट",
+          "प्लाज्मा का जल",
+          "प्लेटलेट्स"
+        ],
+        "optionRationales": [
+          "लाल कोशिकाएँ मुख्यतः ऑक्सीजन पहुँचाती हैं।",
+          "लिम्फोसाइट प्रतिरक्षा प्रतिक्रिया में भाग लेते हैं।",
+          "जल विलायक है, थक्का आरंभ करने वाला विशिष्ट कोशिकीय घटक नहीं।",
+          "प्लेटलेट्स प्रारंभिक प्लग बनाने और थक्का बनने में सहायता करते हैं।"
+        ],
+        "rationale": "A. गलत। लाल कोशिकाएँ मुख्यतः ऑक्सीजन पहुँचाती हैं।\n\nB. गलत। लिम्फोसाइट प्रतिरक्षा प्रतिक्रिया में भाग लेते हैं।\n\nC. गलत। जल विलायक है, थक्का आरंभ करने वाला विशिष्ट कोशिकीय घटक नहीं।\n\nD. सही। प्लेटलेट्स प्रारंभिक प्लग बनाने और थक्का बनने में सहायता करते हैं।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s21",
+    "section": "science",
+    "topicId": "biology-hormones",
+    "difficulty": "easy",
+    "text": "Which hormone lowers blood glucose?",
+    "options": [
+      "Insulin",
+      "Glucagon",
+      "Adrenaline",
+      "Thyroxine"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Insulin promotes glucose uptake and storage, lowering blood glucose.\n\nB. Incorrect. Glucagon generally raises blood glucose.\n\nC. Incorrect. Adrenaline can increase glucose availability in stress.\n\nD. Incorrect. Thyroxine regulates metabolism, not the principal glucose-lowering response.",
+    "optionRationales": [
+      "Insulin promotes glucose uptake and storage, lowering blood glucose.",
+      "Glucagon generally raises blood glucose.",
+      "Adrenaline can increase glucose availability in stress.",
+      "Thyroxine regulates metabolism, not the principal glucose-lowering response."
+    ],
+    "translations": {
+      "hi": {
+        "text": "कौन-सा हार्मोन रक्त में ग्लूकोज का स्तर घटाता है?",
+        "options": [
+          "इंसुलिन",
+          "ग्लूकागॉन",
+          "एड्रेनालिन",
+          "थायरॉक्सिन"
+        ],
+        "optionRationales": [
+          "इंसुलिन ग्लूकोज का ग्रहण और भंडारण बढ़ाकर रक्त ग्लूकोज घटाता है।",
+          "ग्लूकागॉन सामान्यतः रक्त ग्लूकोज बढ़ाता है।",
+          "तनाव में एड्रेनालिन ग्लूकोज उपलब्धता बढ़ा सकता है।",
+          "थायरॉक्सिन चयापचय नियंत्रित करता है, प्रमुख ग्लूकोज घटाने वाली प्रतिक्रिया नहीं।"
+        ],
+        "rationale": "A. सही। इंसुलिन ग्लूकोज का ग्रहण और भंडारण बढ़ाकर रक्त ग्लूकोज घटाता है।\n\nB. गलत। ग्लूकागॉन सामान्यतः रक्त ग्लूकोज बढ़ाता है।\n\nC. गलत। तनाव में एड्रेनालिन ग्लूकोज उपलब्धता बढ़ा सकता है।\n\nD. गलत। थायरॉक्सिन चयापचय नियंत्रित करता है, प्रमुख ग्लूकोज घटाने वाली प्रतिक्रिया नहीं।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s22",
+    "section": "science",
+    "topicId": "biology-genetics",
+    "difficulty": "medium",
+    "text": "Which sex chromosomes are typically present in a human male?",
+    "options": [
+      "XX",
+      "XY",
+      "YY",
+      "XO"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. XX is the typical female sex-chromosome pattern.\n\nB. Correct. XY is the typical male sex-chromosome pattern.\n\nC. Incorrect. YY is not a standard viable human karyotype.\n\nD. Incorrect. XO represents a single X pattern rather than typical male XY.",
+    "optionRationales": [
+      "XX is the typical female sex-chromosome pattern.",
+      "XY is the typical male sex-chromosome pattern.",
+      "YY is not a standard viable human karyotype.",
+      "XO represents a single X pattern rather than typical male XY."
+    ],
+    "translations": {
+      "hi": {
+        "text": "मानव पुरुष में सामान्यतः कौन-से लैंगिक गुणसूत्र होते हैं?",
+        "options": [
+          "XX",
+          "XY",
+          "YY",
+          "XO"
+        ],
+        "optionRationales": [
+          "XX सामान्य महिला लैंगिक गुणसूत्र पैटर्न है।",
+          "XY सामान्य पुरुष लैंगिक गुणसूत्र पैटर्न है।",
+          "YY सामान्य जीवनक्षम मानव गुणसूत्र पैटर्न नहीं है।",
+          "XO एकल X को दर्शाता है, सामान्य पुरुष XY को नहीं।"
+        ],
+        "rationale": "A. गलत। XX सामान्य महिला लैंगिक गुणसूत्र पैटर्न है।\n\nB. सही। XY सामान्य पुरुष लैंगिक गुणसूत्र पैटर्न है।\n\nC. गलत। YY सामान्य जीवनक्षम मानव गुणसूत्र पैटर्न नहीं है।\n\nD. गलत। XO एकल X को दर्शाता है, सामान्य पुरुष XY को नहीं।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s23",
+    "section": "science",
+    "topicId": "biology-disease",
+    "difficulty": "easy",
+    "text": "Malaria is caused by:",
+    "options": [
+      "A virus",
+      "A bacterium",
+      "A protozoan",
+      "A fungus"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Malaria is not viral.\n\nB. Incorrect. Malaria is not bacterial.\n\nC. Correct. Plasmodium is a protozoan parasite.\n\nD. Incorrect. Plasmodium is not a fungus.",
+    "optionRationales": [
+      "Malaria is not viral.",
+      "Malaria is not bacterial.",
+      "Plasmodium is a protozoan parasite.",
+      "Plasmodium is not a fungus."
+    ],
+    "translations": {
+      "hi": {
+        "text": "मलेरिया किस प्रकार के जीव से होता है?",
+        "options": [
+          "विषाणु",
+          "जीवाणु",
+          "प्रोटोजोआ",
+          "कवक"
+        ],
+        "optionRationales": [
+          "मलेरिया विषाणुजनित नहीं है।",
+          "मलेरिया जीवाणुजनित नहीं है।",
+          "प्लाज्मोडियम एक प्रोटोजोआ परजीवी है।",
+          "प्लाज्मोडियम कवक नहीं है।"
+        ],
+        "rationale": "A. गलत। मलेरिया विषाणुजनित नहीं है।\n\nB. गलत। मलेरिया जीवाणुजनित नहीं है।\n\nC. सही। प्लाज्मोडियम एक प्रोटोजोआ परजीवी है।\n\nD. गलत। प्लाज्मोडियम कवक नहीं है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s24",
+    "section": "science",
+    "topicId": "environment",
+    "difficulty": "medium",
+    "text": "The ozone layer lies mainly in the:",
+    "options": [
+      "Troposphere",
+      "Mesosphere",
+      "Thermosphere",
+      "Stratosphere"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The troposphere contains some ozone but not the main ozone layer.\n\nB. Incorrect. The mesosphere is above the stratosphere.\n\nC. Incorrect. The thermosphere is much higher.\n\nD. Correct. The ozone layer is concentrated in the stratosphere.",
+    "optionRationales": [
+      "The troposphere contains some ozone but not the main ozone layer.",
+      "The mesosphere is above the stratosphere.",
+      "The thermosphere is much higher.",
+      "The ozone layer is concentrated in the stratosphere."
+    ],
+    "translations": {
+      "hi": {
+        "text": "ओजोन परत मुख्यतः वायुमंडल की किस परत में पाई जाती है?",
+        "options": [
+          "क्षोभमंडल",
+          "मध्यमंडल",
+          "तापमंडल",
+          "समतापमंडल"
+        ],
+        "optionRationales": [
+          "क्षोभमंडल में कुछ ओजोन होती है, मुख्य परत नहीं।",
+          "मध्यमंडल समतापमंडल के ऊपर है।",
+          "तापमंडल उससे भी ऊँचा है।",
+          "ओजोन परत समतापमंडल में केंद्रित होती है।"
+        ],
+        "rationale": "A. गलत। क्षोभमंडल में कुछ ओजोन होती है, मुख्य परत नहीं।\n\nB. गलत। मध्यमंडल समतापमंडल के ऊपर है।\n\nC. गलत। तापमंडल उससे भी ऊँचा है।\n\nD. सही। ओजोन परत समतापमंडल में केंद्रित होती है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s25",
+    "section": "science",
+    "topicId": "environment",
+    "difficulty": "medium",
+    "text": "In a food chain, roughly what share of energy passes to the next trophic level?",
+    "options": [
+      "10%",
+      "50%",
+      "75%",
+      "90%"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The school-level ten per cent rule approximates the transfer between successive trophic levels.\n\nB. Incorrect. 50% is not the standard approximation.\n\nC. Incorrect. 75% is much above this approximation.\n\nD. Incorrect. About 90% is not transferred under the approximation.",
+    "optionRationales": [
+      "The school-level ten per cent rule approximates the transfer between successive trophic levels.",
+      "50% is not the standard approximation.",
+      "75% is much above this approximation.",
+      "About 90% is not transferred under the approximation."
+    ],
+    "translations": {
+      "hi": {
+        "text": "खाद्य शृंखला में लगभग कितनी ऊर्जा अगले पोषण स्तर तक पहुँचती है?",
+        "options": [
+          "10%",
+          "50%",
+          "75%",
+          "90%"
+        ],
+        "optionRationales": [
+          "विद्यालय स्तर का दस प्रतिशत नियम क्रमिक पोषण स्तरों में ऊर्जा हस्तांतरण का अनुमान है।",
+          "50% मानक अनुमान नहीं है।",
+          "75% इस अनुमान से बहुत अधिक है।",
+          "इस अनुमान में लगभग 90% ऊर्जा अगले स्तर को नहीं मिलती।"
+        ],
+        "rationale": "A. सही। विद्यालय स्तर का दस प्रतिशत नियम क्रमिक पोषण स्तरों में ऊर्जा हस्तांतरण का अनुमान है।\n\nB. गलत। 50% मानक अनुमान नहीं है।\n\nC. गलत। 75% इस अनुमान से बहुत अधिक है।\n\nD. गलत। इस अनुमान में लगभग 90% ऊर्जा अगले स्तर को नहीं मिलती।"
+      }
+    },
+    "reviewed": false
+  }
+]
