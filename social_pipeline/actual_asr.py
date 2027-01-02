@@ -168,6 +168,17 @@ def align_measured_words(reviewed_script,section_texts,words,duration,*,aliases=
             and all(type(w[k]) in (float,int) and math.isfinite(w[k]) for k in ("start","end","probability"))
             and previous<=w["start"]<w["end"]<=duration+0.001 and 0<=w["probability"]<=1,"ASR_INTERVAL_INVALID")
         previous=w["end"]
+        # ASR may emit an operator as its own timed word. Do not let
+        # per-word tokenization silently discard a sign or decimal separator
+        # that only becomes meaningful beside a neighbouring numeric word.
+        mark=w["text"].strip()
+        if mark in ("-","−","–","—","+",".","/",":"):
+            p=words[j-1] if j else {};n=words[j+1] if j+1<len(words) else {}
+            left=p.get("text","").strip() if type(p) is dict and type(p.get("text")) is str else ""
+            right=n.get("text","").strip() if type(n) is dict and type(n.get("text")) is str else ""
+            lnum=bool(left) and left[-1].isdecimal();rnum=bool(right) and right[0].isdecimal()
+            req(not ((mark in ("-","−","–","—","+") and (lnum or rnum))
+                     or (mark=="." and rnum) or (mark in ("/",":") and lnum and rnum)),"ASR_AMBIGUOUS_STANDALONE_NUMERIC_OPERATOR")
         for t in tokens(w["text"]):
             req(w["probability"]>=.10,"ASR_LOW_TOKEN_CONFIDENCE")
             heard.append(t);wordmap.append(j)
