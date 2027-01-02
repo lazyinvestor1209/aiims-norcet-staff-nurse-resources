@@ -1,5 +1,94 @@
 {
-  "manifest": {
+  "formatVersion": 1,
+  "intakeStatus": "held_incomplete_source_upload",
+  "approved": false,
+  "published": false,
+  "reviewed": false,
+  "origin": {
+    "pullRequest": 1215,
+    "commit": "5c3aadf2b81585c7f5af46f011e7e7287a9d755d",
+    "path": "content/nursing/draftmocktest",
+    "blobSha": "a48337e64de1a21a875ca4da362b47aae01d63c4"
+  },
+  "intake": {
+    "mockId": "norcet-preliminary-mock-03",
+    "expectedQuestionCount": 100,
+    "recoveredQuestionCount": 65,
+    "missingQuestionCount": 35,
+    "missingQuestionIds": [
+      "norcet-pre-m03-q066",
+      "norcet-pre-m03-q067",
+      "norcet-pre-m03-q068",
+      "norcet-pre-m03-q069",
+      "norcet-pre-m03-q070",
+      "norcet-pre-m03-q071",
+      "norcet-pre-m03-q072",
+      "norcet-pre-m03-q073",
+      "norcet-pre-m03-q074",
+      "norcet-pre-m03-q075",
+      "norcet-pre-m03-q076",
+      "norcet-pre-m03-q077",
+      "norcet-pre-m03-q078",
+      "norcet-pre-m03-q079",
+      "norcet-pre-m03-q080",
+      "norcet-pre-m03-q081",
+      "norcet-pre-m03-q082",
+      "norcet-pre-m03-q083",
+      "norcet-pre-m03-q084",
+      "norcet-pre-m03-q085",
+      "norcet-pre-m03-q086",
+      "norcet-pre-m03-q087",
+      "norcet-pre-m03-q088",
+      "norcet-pre-m03-q089",
+      "norcet-pre-m03-q090",
+      "norcet-pre-m03-q091",
+      "norcet-pre-m03-q092",
+      "norcet-pre-m03-q093",
+      "norcet-pre-m03-q094",
+      "norcet-pre-m03-q095",
+      "norcet-pre-m03-q096",
+      "norcet-pre-m03-q097",
+      "norcet-pre-m03-q098",
+      "norcet-pre-m03-q099",
+      "norcet-pre-m03-q100"
+    ],
+    "sectionCoverage": [
+      {
+        "sectionId": "sec-1-gk-aptitude",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 20
+      },
+      {
+        "sectionId": "sec-2-fon-anat-micro-nutr",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 20
+      },
+      {
+        "sectionId": "sec-3-msn-pharmacology",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 20
+      },
+      {
+        "sectionId": "sec-4-obg-pediatrics",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 5
+      },
+      {
+        "sectionId": "sec-5-chn-psych-mgmt-emerg",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 0
+      }
+    ],
+    "note": "Recovered complete JSON objects only; missing and truncated questions have not been reconstructed. Submitted difficulty and source claims are unverified. Not an active paper or countable published inventory.",
+    "remainingReviewGates": [
+      "Recover complete original source or author independently reviewed replacement questions",
+      "Verify every answer and rationale with authoritative evidence",
+      "Review all normalized and semantic duplicates across repository and concurrent drafts",
+      "Calibrate item-level and six-level whole-mock difficulty",
+      "Validate canonical source schema, official current pattern and current-base CI before release"
+    ]
+  },
+  "submittedManifest": {
     "mockId": "norcet-preliminary-mock-03",
     "mockNumber": 3,
     "examName": "AIIMS NORCET Preliminary (Stage I)",
@@ -2433,14 +2522,6 @@
       ],
       "purpose": "mock",
       "mockId": "norcet-preliminary-mock-03"
-    },
-    {
-      "id": "norcet-pre-m03-q066",
-      "sectionId": "sec-4-obg-pediatrics",
-      "chapterId": "obg-high-risk",
-      "topicId": "gestational-htn-definition",
-      "objective": "Distinguish chronic hypertension from gestational hypertension using the 20-week cutoff.",
-      "difficulty": "medium",
-      "text": "Blood pressure ≥140/90 mmHg first detected AFTER 20 weeks of gestation on two occasions ≥4 hours apart, WITHOUT proteinuria or severe end-organ features, is classified as:",
-      "options": [
- Preview shows the beginning of the file. Download it to see the rest.
+    }
+  ]
+}
