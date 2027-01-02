@@ -48,7 +48,7 @@ class GradedTests(unittest.TestCase):
   self.assertTrue(r["speech_presence_verified"]);self.assertFalse(r["word_timestamps_measured"])
   self.assertEqual(r["observed_word_count"],0);self.assertEqual(r["warning_reason"],"ASR_NO_VERIFIED_CAPTIONS")
  def test_missing_audible_speech_is_hard_hold(self):
-  for bad in ({"pcm_peak":0},{"pcm_rms":0},{"vad_speech_seconds":0},{"actual_asr_executed":False}):
+  for bad in ({"pcm_peak":0},{"pcm_rms":0},{"vad_speech_seconds":0},{"vad_speech_seconds":1},{"actual_asr_executed":False}):
    with self.assertRaises(Held):grade_measured("hello there",None,measured(["hello","there"],**bad))
  def test_high_confidence_exact_reviewed_alias_not_contradiction(self):
   s="The answer is पाँच today"
@@ -58,6 +58,20 @@ class GradedTests(unittest.TestCase):
   m=measured(["hello","there","reader"]);m["words"][1]["end"]=m["words"][1]["start"]
   r=grade_measured("hello there reader",None,m)
   self.assertFalse(r["alignment_passed"]);self.assertEqual(r["verified_phrases"],[])
+ def test_detached_numeric_operators_omit_all_captions_not_render(self):
+  for script,heard in [
+   ("The score is 5 marks today","The score is - 5 marks today"),
+   ("The score is 5 marks today","The score is . 5 marks today"),
+   ("The score is 5 2 marks today","The score is 5 / 2 marks today")]:
+   m=measured(heard.split())
+   r=grade_measured(script,None,m)
+   self.assertTrue(r["speech_presence_verified"]);self.assertFalse(r["critical_fact_mismatch"])
+   self.assertEqual(r["verified_phrases"],[]);self.assertEqual(r["warning_reason"],"ASR_NO_VERIFIED_CAPTIONS")
+   self.assertEqual(r["caption_suppression_reason"],"ASR_AMBIGUOUS_STANDALONE_NUMERIC_OPERATOR")
+   # Strict failure may precede the detached operator: still no partial captions.
+   m["words"][0]["end"]=m["words"][0]["start"]
+   r=grade_measured(script,None,m)
+   self.assertEqual(r["verified_phrases"],[]);self.assertEqual(r["caption_suppression_reason"],"ASR_AMBIGUOUS_STANDALONE_NUMERIC_OPERATOR")
  def test_provider_receipt_pin_before_asr(self):
   with patch("social_pipeline.actual_asr.measure_actual_audio") as m:
    with self.assertRaisesRegex(Held,"PROVIDER_TRANSCRIPT"):
