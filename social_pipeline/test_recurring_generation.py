@@ -15,7 +15,7 @@ class Tests(unittest.TestCase):
        "transcript":"original fixture concept fixture ending","rights":"original fixture; no third-party assets"}
     m["transcript_sha256"]=r.g.sha_bytes(m["transcript"].encode());m["caption"]="Fixture only; original synthetic";m["caption_sha256"]=r.g.sha_bytes(m["caption"].encode())
     source=Source("nursing","nursing_concept",m["identity"],m["official_url"],self.now,None,tuple(facts),digest(facts),True)
-    self.c=r.Candidate(source,m,lambda i,t:Image.new("RGB",(720,1280),(80+i,20,30)),{"official_facts_verified":True,"rights_verified":True,"source_identity":m["identity"],"no_news_absence_claim":True,"normalized_content_sha256":m["normalized_content_sha256"],"transcript_sha256":m["transcript_sha256"]})
+    self.c=r.Candidate(source,m,lambda i,t:Image.new("RGB",(720,1280),(80+i,20,30)),{"account":"nursing","source_id":m["source_id"],"official_facts_verified":True,"rights_verified":True,"source_identity":m["identity"],"no_news_absence_claim":True,"normalized_content_sha256":m["normalized_content_sha256"],"transcript_sha256":m["transcript_sha256"]})
     self.ledger={"used_ids":[],"slots":{}}
  def test_prospective_19_only_and_exact_identity(self):
     key,legacy=r.checked_intent(self.intent,self.rel,self.now)
