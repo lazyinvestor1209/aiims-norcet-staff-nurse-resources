@@ -61,5 +61,18 @@
     "No independent reviewer sign-off has been recorded.",
     "No repository-wide semantic uniqueness result is claimed yet.",
     "No canonical source-index update or production release has occurred."
-  ]
+  ],
+  "generalAwarenessSources": {
+    "questionCount": 25,
+    "officialLocators": 25,
+    "sourceGroups": [
+      "Constitution of India",
+      "Ministry of Panchayati Raj",
+      "Reserve Bank of India",
+      "NCERT",
+      "Sangeet Natak Akademi",
+      "UNESCO"
+    ],
+    "factReview": "Pending independent item-level verification"
+  }
 }

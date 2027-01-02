@@ -35,7 +35,7 @@
     "answerAndDistractorReview": "pending independent second pass",
     "hindiTranslationReview": "pending 75-row subject-aware language review",
     "semanticUniqueness": "pending repository-wide exact-head CI and held-corpus comparison",
-    "gaPrimarySources": "25 official/authoritative source locators supplied; factual verification pending",
+    "gaPrimarySources": "25 source locators attached; official Constitution, RBI, Ministry of Panchayati Raj, NCERT, Sangeet Natak Akademi and UNESCO references supplied. Independent fact verification remains pending.",
     "difficultyApproval": "pending reviewer",
     "sourceIndexAdmission": "not admitted",
     "production": "not published"
