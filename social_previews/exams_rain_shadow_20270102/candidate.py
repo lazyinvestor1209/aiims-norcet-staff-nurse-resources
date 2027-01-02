@@ -10,7 +10,8 @@ def canonical(x):return sha256(json.dumps(x,ensure_ascii=False,sort_keys=True,se
 def manifest():
     m=json.loads((ROOT/"manifest.json").read_text())
     if not (m["account"]=="exams" and m["category"]=="exam_concept" and m["identity"]==IDENTITY and m["source_id"]==SOURCE_ID
-      and m["source_reviewed"] is True and m["official_url"]=="https://www.ncert.nic.in/textbook/pdf/kegy104.pdf#page=9"
+      and m["source_reviewed"] is True and m["source_review"]["prior_receipt_sha256"]=="9aca874f4c866496760eab9ea37a37d6fe285656088fb95d4c1cd353731f9c3e"
+      and m["source_review"]["ncert_pdf_full_hash_claimed"] is False and m["source_review"]["imd_pdf_byte_receipt"]["sha256"]=="c428db99043a5605a4a739a3bc321478440c7b48f6dc2367f25f4e1decb9bdd3" and m["official_url"]=="https://www.ncert.nic.in/textbook/pdf/kegy104.pdf#page=9"
       and m["transcript_sha256"]=="36f360624ef2d8718fb58895e2da39203ab381a1f101d1ec9d64acc0ee65ffde"==sha256(m["transcript"].encode()).hexdigest()
       and m["normalized_content_sha256"]=="4f99811a620c7dd46f2e9fcd1f2fe49bc411a0eb5dfd4524d0a81f7232f70636"==canonical(m["facts"])
       and m["scene_plan_sha256"]=="db2a28196f4b3f94f0868fd0713201efb02cb0c21c0b05e3f71926c599ea6795"==canonical(m["sections"])

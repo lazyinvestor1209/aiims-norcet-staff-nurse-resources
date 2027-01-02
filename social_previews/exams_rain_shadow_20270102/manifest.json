@@ -16,7 +16,25 @@
       "https://www.ncert.nic.in/textbook/pdf/kegy104.pdf#page=9",
       "https://mausamjournal.imd.gov.in/Vol13spl.pdf#page=73"
     ],
-    "material": "primary fact review performed earlier Jan2; stable evergreen principle; not a current official news fetch"
+    "material": "primary fact review performed earlier Jan2; stable evergreen principle; not a current official news fetch",
+    "prior_receipt_sha256": "9aca874f4c866496760eab9ea37a37d6fe285656088fb95d4c1cd353731f9c3e",
+    "prior_receipt": "Earlier authorized Western Ghats physical-terrain source review, exact private receipt available to owner; stable reviewed education facts only.",
+    "current_ncert_http_status_observed": 503,
+    "current_unavailable_is_not_no_news": true,
+    "additional_official_fact_corroboration": [
+      "https://mausam.imd.gov.in/met-oly/Met-Olympiad-Study-Material-Junior.pdf#page=34",
+      "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=39118"
+    ],
+    "imd_pdf_byte_receipt": {
+      "url": "https://mausamjournal.imd.gov.in/Vol13spl.pdf",
+      "page": 73,
+      "status": 200,
+      "content_length": 47042690,
+      "sha256": "c428db99043a5605a4a739a3bc321478440c7b48f6dc2367f25f4e1decb9bdd3",
+      "observed_utc": "2027-01-02",
+      "full_download": true
+    },
+    "ncert_pdf_full_hash_claimed": false
   },
   "sections": [
     {
@@ -67,5 +85,14 @@
   "transcript_sha256": "36f360624ef2d8718fb58895e2da39203ab381a1f101d1ec9d64acc0ee65ffde",
   "normalized_content_sha256": "4f99811a620c7dd46f2e9fcd1f2fe49bc411a0eb5dfd4524d0a81f7232f70636",
   "scene_plan_sha256": "db2a28196f4b3f94f0868fd0713201efb02cb0c21c0b05e3f71926c599ea6795",
-  "caption_sha256": "08c7b438e144dd5dae5a9720a1cb99043a2438787e52e6fd486560c668001860"
+  "caption_sha256": "08c7b438e144dd5dae5a9720a1cb99043a2438787e52e6fd486560c668001860",
+  "canonical_topic": "western-ghats-rain-shadow",
+  "topic_aliases": [
+    "western ghats rain shadow",
+    "orographic rainfall western ghats",
+    "western ghats orographic rain",
+    "rain shadow mechanism western ghats",
+    "western ghats windward leeward rainfall",
+    "पश्चिमी घाट वर्षा छाया"
+  ]
 }

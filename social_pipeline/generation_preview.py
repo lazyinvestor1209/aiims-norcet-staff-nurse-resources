@@ -25,13 +25,13 @@ FALLBACKS={"exams":"social_previews.exams_rain_shadow_20270102.candidate",
 # Distinguish official-source outage from no news, stale facts, new corrections,
 # malformed content, missing review, duplicate identity or unauthorized scope.
 def source_availability_error(reason):
-    return bool(re.fullmatch(r"(?:IBPS_SOURCE|CRPF_(?:LISTING|PDF|SOURCE))_(?:UNAVAILABLE|NETWORK_UNAVAILABLE|TIMEOUT|DNS_TEMPORARY|TLS_UNVERIFIED|TLS_OR_PROTOCOL_INVALID|HTTP_(?:403|429|500|502|503|504))",reason))
+    return bool(re.fullmatch(r"(?:IBPS_SOURCE|CRPF_(?:LISTING|PDF|SOURCE))_(?:UNAVAILABLE|NETWORK_UNAVAILABLE|TIMEOUT|DNS_TEMPORARY|TLS_UNVERIFIED|TLS_OR_PROTOCOL_INVALID|HTTP_(?:403|429|500|502|503|504)|DNS|TLS|NETWORK)",reason))
 def select_runtime_candidate(account,now,used):
     try:mod=importlib.import_module(ADAPTERS[account])
     except ImportError:raise Held("SOURCE_ADAPTER_NOT_MERGED") from None
     attempts=[]
     try:source=mod.current_eligible(now,tuple(used),correction_review_passed=True)
-    except Exception as exc:
+    except mod.CandidateError as exc:
         reason=str(exc)
         if not source_availability_error(reason):raise
         attempts.append({"adapter":ADAPTERS[account],"result":"source_unavailable","reason":reason})
@@ -100,6 +100,31 @@ def require_unchanged_ledger(account,token,commit,used):
     fresh_commit,fresh_used,_=read_ledger(account,token)
     req(fresh_commit==commit and fresh_used==used,"ACCOUNT_LEDGER_DRIFT_AFTER_RENDER")
 
+def _topic_norm(x):
+    return " ".join(re.findall(r"[^\W_]+",str(x).casefold(),flags=re.UNICODE))
+def assert_topic_unused(m,ledger,used):
+    # Exact canonical content, topic and source aliases are different from
+    # broad subject labels. Unknown historical aliases for this topic hold.
+    aliases=tuple(m.get("topic_aliases",()))
+    identifiers=(m["identity"],m["source_id"],m.get("canonical_topic"),m.get("normalized_content_sha256"),m.get("transcript_sha256"))
+    target={_topic_norm(x) for x in identifiers+aliases if x}
+    req(not set(identifiers).intersection(used),"SOURCE_ALREADY_USED")
+    for k,row in ledger.get("slots",{}).items():
+        fields=("identity","source_id","content_id","concept_id","concept_reel_id","topic","title","canonical_topic","normalized_content_sha256","transcript_sha256","source","topics","questions")
+        observed=[]
+        for fld in fields:
+            v=row.get(fld)
+            if isinstance(v,str):observed.append(v)
+            elif isinstance(v,list):observed.extend(x for x in v if isinstance(x,str))
+        normalized={_topic_norm(x) for x in observed}
+        req(not any(a==b or (len(a.split())>=2 and (" "+a+" ") in (" "+b+" ")) for a in target for b in normalized),"TOPIC_ALREADY_USED")
+        if m.get("canonical_topic")=="western-ghats-rain-shadow" and "indian geography" in normalized:
+            # Exact historical Dec29 carousel questions independently read:
+            # Khasi Hills, Peninsular Plateau, Shipki La; none teaches the
+            # rain-shadow mechanism. Any other broad historical geography
+            # alias with unresolved objective requires separate review.
+            req(k=="2026-12-29-0001" and set(row.get("questions",()))=={"gk-geography-7","gk-geography-8","gk-geography-9"},
+                "HISTORICAL_TOPIC_ALIAS_REVIEW_REQUIRED")
 def source_preview(account,now,out,token,*,correction_review_passed=False):
     req(account in ADAPTERS and out.is_dir(),"ACCOUNT_SCOPE")
     req(correction_review_passed is True,"CORRECTION_REVIEW_REQUIRED")
@@ -107,6 +132,7 @@ def source_preview(account,now,out,token,*,correction_review_passed=False):
     commit,used,ledger=read_ledger(account,token)
     mod,source,attempts=select_runtime_candidate(account,now,used)
     m,frame,renderer=mod.frame_source(720)
+    assert_topic_unused(m,ledger,used)
     req(m["identity"] not in used and m["source_id"] not in used and source["identity"]==m["identity"],
         "SOURCE_ALREADY_USED")
     facts=m["facts"];facts=tuple(facts if isinstance(facts,list) else [k+": "+json.dumps(v,ensure_ascii=False,sort_keys=True) for k,v in sorted(facts.items())])
