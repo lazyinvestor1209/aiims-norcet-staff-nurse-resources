@@ -24,23 +24,7 @@ jobs:
         run: |
           git fetch --depth=1 origin "$BASE_SHA"
           mapfile -t files < <(git diff --name-only --diff-filter=AMR "$BASE_SHA" HEAD -- ':(glob)content/railway/mocks/**/*.json' ':(exclude,glob)content/railway/mocks/**/manifest.json')
-          if [ "${#files[@]}" -eq 0 ]; then
-            if [ "$HEAD_REF" != "railway/dedup-provenance-20270102" ]; then
-              echo "No question files changed"; exit 0
-            fi
-            # Draft-only audit, remove this special case before final merge.
-            # Copy exact held paper to an untracked temporary candidate path,
-            # without registering or publishing any questions.
-            pin=3d5ead22c8aa4e13cf6e908aad86f06c3a8c9bfb
-            git fetch --depth=1 origin "$pin"
-            archive=Drafts/Exam-Intake/Railway/rrb-level1-cbt-m02-reviewed-candidate-20270102
-            dest=content/railway/mocks/rrb-level1-cen09-2025-cbt-mock-02
-            mkdir -p "$dest"
-            for section in science quant reasoning general-awareness; do
-              git show "$pin:$archive/$section.json" > "$dest/$section.json"
-              files+=("$dest/$section.json")
-            done
-          fi
+          if [ "${#files[@]}" -eq 0 ]; then echo "No question files changed"; exit 0; fi
           git fetch --depth=1 origin '+refs/heads/*:refs/remotes/origin/*' '+refs/pull/*/head:refs/remotes/pr/*'
           python3 deployment/railway/dedup_gate.py "${files[@]}" --own-ref "origin/$HEAD_REF" --own-ref "pr/$PR" --own-ref "origin/$BASE_REF" --report "$RUNNER_TEMP/railway-dedup-report.json"
       - name: Preserve duplicate gate report
