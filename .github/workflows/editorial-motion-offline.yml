@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - 'social_motion/editorial_motion.py'
+      - 'social_motion/scene_keywords.py'
       - 'social_motion/editorial_motion_smoke.py'
       - 'social_motion/test_editorial_motion.py'
       - 'social_motion/EDITORIAL_MOTION_GUIDE.md'

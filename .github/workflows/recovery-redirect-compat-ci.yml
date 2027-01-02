@@ -1,0 +1,39 @@
+name: Recovery redirect compatibility (held proof)
+on:
+  pull_request:
+    paths:
+      - 'social_recovery_deploy/redirect_compat/**'
+      - '.github/workflows/recovery-redirect-compat-ci.yml'
+permissions:
+  contents: read
+jobs:
+  native-compat:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 2d35d1fe0d164ee6d0bf615fefc46342c7b43c0c
+          path: audit-source
+          persist-credentials: false
+      - name: Pin immutable audit source and change exactly one redirect mode
+        shell: bash
+        run: |
+          set -euo pipefail
+          node social_recovery_deploy/redirect_compat/prepare.mjs audit-source "$RUNNER_TEMP/audit-redirect-runtime"
+          node --test audit-source/social_recovery_worker/worker.test.mjs
+      - name: Install pinned open-source workerd runtime (no lifecycle scripts)
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/workerd-redirect-test"
+          npm install --prefix "$RUNNER_TEMP/workerd-redirect-test" --ignore-scripts --no-audit --no-fund --no-save --package-lock=false --registry=https://registry.npmjs.org/ @cloudflare/workerd-linux-64@1.20261223.1
+          "$RUNNER_TEMP/workerd-redirect-test/node_modules/@cloudflare/workerd-linux-64/bin/workerd" --version
+      - name: Real native old-date runtime (all outbound requests locally intercepted)
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/workerd-redirect-test/node_modules/@cloudflare/workerd-linux-64/bin/workerd" test "$RUNNER_TEMP/audit-redirect-runtime/runtime.capnp"

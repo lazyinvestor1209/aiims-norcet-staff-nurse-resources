@@ -2,6 +2,7 @@ import unittest,hashlib
 from dataclasses import replace
 from editorial_motion import *
 from cinematic_mix import mix, metrics
+from scene_keywords import BANK,EDITORIAL,author_scene_prompt
 
 def sample():
     items=(
@@ -12,7 +13,7 @@ def sample():
       ("document","Here is the clue",("Object nearer light","Larger screen shadow"),"shadow-size"),
       ("number","Try the idea next time",("3","things to check"),""),
     )
-    return tuple(Beat(role,kind,head,words,2.,"hold","original geometry demonstration",True,key,SEMANTIC_EFFECTS[role])
+    return tuple(Beat(role,kind,head,words,2.,"hold","original geometry demonstration",True,key,SEMANTIC_EFFECTS[role],"science",EDITORIAL[kind][:2])
                  for role,(kind,head,words,key) in zip(ROLES,items))
 class Tests(unittest.TestCase):
     def test_story_and_real_frames(self):
@@ -30,7 +31,7 @@ class Tests(unittest.TestCase):
         with self.assertRaises(ValueError):camera_recipe("clinical","crash_zoom")
         with self.assertRaises(ValueError):render_frame(replace(b[0],camera="orbit"),.5)
     def test_geography_and_critical_data(self):
-        b=sample();geo=(replace(b[0],format="map"),replace(b[1],format="map",items=("Source linework",)),*b[2:])
+        b=sample();geo=tuple(replace(x,keyword_topic="india_geography") for x in (replace(b[0],format="map",visual_keywords=EDITORIAL["map"][:2]),replace(b[1],format="map",items=("Source linework",),visual_keywords=EDITORIAL["map"][:2]),*b[2:]))
         m=MapGraphic(((.2,.4),(.7,.6)),(.2,.3,.5,.7),"a"*64,"original-owned",True,True)
         # Synthetic non-geographic shape tests the gate only; no actual India claim.
         self.assertTrue(validate_story("india_geography",geo,map_graphic=m))
@@ -47,6 +48,17 @@ class Tests(unittest.TestCase):
         track,gain=mix(12,c)
         self.assertLess(metrics(track)["sample_peak_dbfs"],-15)
         self.assertEqual(len(track),12*48000*2)
+    def test_scene_keywords_and_blank_footer(self):
+        b=sample();prompts=author_story_review("science",b)
+        self.assertEqual(len(prompts),6);self.assertIn(b[0].visual_keywords[0],prompts[0])
+        self.assertIn("No on-canvas",prompts[0]);self.assertIn("caption/platform metadata",prompts[0])
+        for topic in BANK:
+            p=author_scene_prompt(topic,"title",BANK[topic][:2],route="native_3d_review")
+            self.assertIn(BANK[topic][0],p)
+        with self.assertRaises(ValueError):author_scene_prompt("clinical","title",BANK["fictional_story"][:2],route="native_3d_review")
+        with self.assertRaises(ValueError):render_frame(replace(b[0],visual_keywords=BANK["science"][:2]),.5)
+        im=render_frame(b[0],1.5)
+        self.assertEqual(set(im.crop((0,560,360,640)).getdata()),{PALETTE["ink"]})
     def test_actual_caption_contract(self):
         base=render_frame(sample()[0],.6)
         args=dict(caption=Caption(.2,1.4,"A simple light test","light"),actual_audio_sha256="b"*64,

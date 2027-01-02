@@ -8,10 +8,11 @@ import hashlib
 import math
 from pathlib import Path
 from PIL import Image,ImageDraw,ImageFont
+from scene_keywords import select_keywords,author_scene_prompt
 
 ROLES=("hook","lead","body","gap","payoff","cta")
 FORMATS=("title","timeline","list","number","reveal","document","map")
-TOPICS=("india_geography","clinical","exam","science","history","fictional_story","software")
+TOPICS=("india_geography","clinical","exam","science","history","fictional_story","landscape_fictional","software","space")
 MOVES=("hold","push","pull","orbit","crane","tracking","crash_zoom","dolly_zoom","handheld","top_down","bullet_time")
 # Existing reviewed native Blender camera recipes, or explicitly held advanced
 # routes. No false claim that a 2D canvas push is a 3D dolly or orbit.
@@ -45,6 +46,8 @@ class Beat:
     # Gap/payoff use matching independently reviewed factual resolution key.
     resolution_key:str=""
     cue:str=""
+    keyword_topic:str=""
+    visual_keywords:tuple=()
 
 @dataclass(frozen=True)
 class MapGraphic:
@@ -78,6 +81,8 @@ def validate_story(topic,beats,*,map_graphic=None):
             and all(_text(x,42) for x in b.items) and _finite(b.seconds,1.5,10) and b.camera in MOVES
             and _text(b.source_ref,250) and b.source_checked is True and b.cue==SEMANTIC_EFFECTS[b.role],
             "EDITORIAL_BEAT_INVALID")
+        req(b.keyword_topic==topic,"EDITORIAL_KEYWORD_TOPIC")
+        select_keywords(topic,b.format,b.visual_keywords,route="editorial_2d")
         if topic in ("clinical","india_geography","exam"):
             req(b.camera not in ("crash_zoom","dolly_zoom","handheld","bullet_time"),"EDITORIAL_PROTECT_FACTUAL_VISIBILITY")
     req(beats[0].seconds<=2.0 and beats[3].resolution_key and beats[3].resolution_key==beats[4].resolution_key
@@ -88,6 +93,10 @@ def validate_story(topic,beats,*,map_graphic=None):
     if any(b.format=="map" for b in beats):check_map(map_graphic)
     elif map_graphic is not None:raise ValueError("EDITORIAL_UNNEEDED_MAP")
     return True
+
+def author_story_review(topic,beats,*,map_graphic=None):
+    validate_story(topic,beats,map_graphic=map_graphic)
+    return tuple(author_scene_prompt(topic,b.format,b.visual_keywords,route="editorial_2d") for b in beats)
 
 def camera_recipe(topic,move):
     req(topic in TOPICS and move in MOVES,"EDITORIAL_CAMERA_INVALID")
@@ -124,6 +133,7 @@ def render_frame(beat,t,size=(360,640),*,map_graphic=None):
     req(beat.camera in ("hold","push","pull","tracking"),"EDITORIAL_NATIVE_3D_CAMERA_NOT_RENDERED")
     req(beat.format in FORMATS and _text(beat.headline,48) and type(beat.items) is tuple and 1<=len(beat.items)<=_item_limit(beat.format) and all(_text(x,42) for x in beat.items),
         "EDITORIAL_FRAME_CONTENT")
+    select_keywords(beat.keyword_topic,beat.format,beat.visual_keywords,route="editorial_2d")
     if beat.format=="map":check_map(map_graphic)
     w,h=size; sc=w/360
     im=Image.new("RGB",size,PALETTE["ink"]);d=ImageDraw.Draw(im)
@@ -138,8 +148,7 @@ def render_frame(beat,t,size=(360,640),*,map_graphic=None):
     # Small motion on original cards only; entire text layer remains sharp and
     # never tracks a map/camera outside safe area.
     shift=round(8*(1-phase)) if beat.camera in ("push","tracking") else round(4*phase) if beat.camera=="pull" else 0
-    label("JUSTMOCKAI • EDITORIAL PREVIEW",24,36,10,PALETTE["soft"],True,310)
-    rounded(24,58,336,62,PALETTE["violet"],2)
+    # No technical, AI/3D/debug, preview badge or decorative footer on canvas.
     label(beat.headline,24,86,27,PALETTE["paper"],True,310)
     # Native 2D infographic, clean actions are semantic rather than arbitrary.
     if beat.format=="map":
@@ -174,7 +183,7 @@ def render_frame(beat,t,size=(360,640),*,map_graphic=None):
                 yy=190+i*82+shift;rounded(24,yy,336,yy+67,(48,41,76),12)
                 label(item,39,yy+15,20,PALETTE["accent"] if beat.role=="payoff" else PALETTE["paper"],True,280)
     # No long paragraph or time-estimated subtitle.
-    label("Original visual preview • No narration",24,576,10,PALETTE["soft"],False,310)
+    # SFX-only preview provenance goes in receipt/file description, not on canvas.
     return im
 
 def cue_plan(beats):
