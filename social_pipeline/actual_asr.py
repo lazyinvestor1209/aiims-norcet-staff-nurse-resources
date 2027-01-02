@@ -111,18 +111,19 @@ def numeric_normal(text):
 def spans(text):
     """Unicode words plus semantically significant numeric syntax; no fuzzy match."""
     req(type(text) is str,"SCRIPT_TEXT_INVALID")
+    req(not any(unicodedata.category(x)[0]=="N" and not x.isdecimal() for x in text),"UNSUPPORTED_NUMERIC_NOTATION")
     out=[];i=0
     while i<len(text):
         ch=text[i];n=_NUMERIC.match(text,i)
-        req(not (unicodedata.category(ch)[0]=="N" and not ch.isdecimal()),"UNSUPPORTED_NUMERIC_NOTATION")
         if n:
             out.append((numeric_normal(n.group()),i,n.end()));i=n.end();continue
         # Preserve standalone semantic symbols when they are part of a
         # numerical expression (even when spacing differs), not prose hyphens.
         left=text[:i].rstrip();right=text[i+1:].lstrip()
         left_num=bool(left) and left[-1].isdecimal();right_num=bool(right) and right[0].isdecimal()
-        if ch in "%％₹$±<≤>≥=≠×*÷^√~∼°" or (ch in "+-−–—" and (left_num or right_num)) or (ch in "./:" and left_num and right_num):
+        if ch in "%％₹$±∓<≤>≥=≠×*÷^√~∼°·→←↔" or unicodedata.category(ch)=="Sc" or (ch in "+-−–—" and (left_num or right_num)) or (ch in "./:" and left_num and right_num):
             out.append((numeric_normal(ch),i,i+1));i+=1;continue
+        req(unicodedata.category(ch)!="Sm","UNSUPPORTED_MATH_NOTATION")
         if unicodedata.category(ch)[0] in "LMN":
             j=i+1
             while j<len(text) and unicodedata.category(text[j])[0] in "LMN" and not text[j].isdecimal():j+=1
