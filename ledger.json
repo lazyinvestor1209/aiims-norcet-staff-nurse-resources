@@ -1041,6 +1041,7 @@
       "creation_id": "18136536895865054",
       "github_run_id": "53232044153",
       "local_date": "2027-01-02",
+      "media_id": "18349192693276550",
       "model": "gemini-3.8-flash-lite-tts",
       "nominal_ist": "06:00",
       "nominal_slot": true,
@@ -1055,7 +1056,7 @@
       "secondary_source": "https://www.nhlbi.nih.gov/news/2023/updating-pulse-oximeters",
       "source": "https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics",
       "source_id": "nursing-pulse-ox-fda-nih-original-v1",
-      "status": "publishing",
+      "status": "published",
       "transcript_sha256": "bc3073a93f4f3f13785eacfb76bfdb49770d2e989baec6e1a7ba503d1f74c5cd",
       "trigger": "owner_approved_prerendered_nominal",
       "voice": "Kore"
