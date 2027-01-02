@@ -2,15 +2,18 @@
 import argparse,json
 from hashlib import sha256
 from pathlib import Path
-from raw_git_seal import GitObjects,require,digest,question_rows
+from raw_git_seal import GitObjects,require,digest,question_rows,strict_json
 from historical_pair_clause import LocalePin,assess
 from m02_raw_diagnostic import FILES,HEAD,PAPER,PREFIX,ALIASES,HISTORICAL
 
 def pin(source,row,status):
     return LocalePin(source['ref'],source['commit'],source['path'],source['blob'],row['paper'],row['id'],row['lang'],status,row['fullRowSha256'],row['localeSha256'],tuple(row['options']),row['answer'])
 
+def parse_sealed_receipt(raw):
+    r=strict_json(raw);require(isinstance(r,dict),'malformed diagnostic receipt');saved=r.pop('receiptSha256',None);require(isinstance(saved,str) and digest(r)==saved,'diagnostic receipt content seal mismatch');return r,saved
+
 def summary(repo,receipt):
-    raw=Path(receipt).read_bytes();r=json.loads(raw);saved=r.pop('receiptSha256');require(digest(r)==saved,'diagnostic receipt content seal mismatch');require(r['candidate']['commit']==HEAD and r['candidate']['aliases']==sorted(ALIASES),'unexpected candidate scope');require(r['snapshotSha256']==digest(r['refMap']),'snapshot digest mismatch')
+    raw=Path(receipt).read_bytes();r,saved=parse_sealed_receipt(raw);require(r['candidate']['commit']==HEAD and r['candidate']['aliases']==sorted(ALIASES),'unexpected candidate scope');require(r['snapshotSha256']==digest(r['refMap']),'snapshot digest mismatch')
     g=GitObjects(repo);selected={};hist={}
     for f in r['candidate']['files']:
         name=f['path'][len(PREFIX):];require(FILES.get(name)==f['blob'],'selected pinned blob mismatch');oid,blob=g.blob(HEAD,f['path'],f['blob']);require(sha256(blob).hexdigest()==f['rawSha256'],'selected raw digest mismatch')

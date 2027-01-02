@@ -116,6 +116,11 @@ def question_rows(raw,expected_paper):
             out.append({'paper':expected_paper,'id':qid,'lang':lang,'section':q['section'],'fullRowSha256':full,'localeSha256':digest({'fullRowSha256':full,'locale':lang,'row':x,'answer':answer}),'text':x['text'],'options':options,'answer':answer,'reviewed':q['reviewed']})
     return out
 
+def section_rows(raw,expected_paper,section):
+    rows=question_rows(raw,expected_paper)
+    require(bool(rows) and all(r['section']==section for r in rows),'row section does not match exact batch filename')
+    return rows
+
 def seal_candidate(g,snapshot,commit,aliases,prefix,file_pins,paper):
     require(sha_ok(commit) and isinstance(aliases,list) and len(set(aliases))==len(aliases) and len(aliases)>=1,'invalid selected aliases')
     require(all(snapshot.get(r)==commit and ref_ok(r) for r in aliases),'selected alias does not resolve exact pinned commit')
@@ -127,7 +132,7 @@ def seal_candidate(g,snapshot,commit,aliases,prefix,file_pins,paper):
         if name=='manifest.json':manifest=strict_json(raw)
         elif name=='profile.json':profile=strict_json(raw)
         else:
-            rows=question_rows(raw,paper);qrows+=rows;count_by_section[name[:-5]]=len(rows)//2
+            rows=section_rows(raw,paper,name[:-5]);qrows+=rows;count_by_section[name[:-5]]=len(rows)//2
     require(isinstance(manifest,dict) and isinstance(profile,dict) and manifest.get('id')==paper and manifest.get('profileId')==profile.get('id'),'manifest/profile identity mismatch')
     require(manifest.get('questions')==100 and manifest.get('minutes')==90 and manifest.get('languages')==['en','hi'] and manifest.get('scoring')=={'correct':{'numerator':1,'denominator':1},'incorrect':{'numerator':-1,'denominator':3},'blank':{'numerator':0,'denominator':1}},'invalid selected examination contract')
     ids=manifest.get('questionIds');require(isinstance(ids,list) and len(ids)==100 and len(set(ids))==100,'incorrect manifest id inventory')
