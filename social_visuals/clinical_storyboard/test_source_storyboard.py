@@ -31,7 +31,7 @@ class Tests(unittest.TestCase):
    z=Path(td)/"fixture.zip";z.write_bytes(b"unverified")
    with self.assertRaisesRegex(RuntimeError,"PACK_PIN"):p.verify_pack(z)
  def test_scene_code_compiles_and_no_provider(self):
-  for name in ("room.py","prepare_assets.py","render_local.py","gltf_egl.py"):compile((ROOT/name).read_text(),name,"exec")
+  for name in ("room.py","prepare_assets.py","render_local.py","gltf_egl.py","pressure_injury_proof.py"):compile((ROOT/name).read_text(),name,"exec")
   r=(ROOT/"room.py").read_text()
   self.assertIn('HumanService.add_builtin_rig(body,"game_engine")',r)
   self.assertIn("pose_patient",r);self.assertIn("scene_pose",r)
@@ -44,4 +44,8 @@ class Tests(unittest.TestCase):
   self.assertIn("inverseBindMatrices",egl)
   self.assertIn("bounded offline proof settings",egl)
   self.assertIn("unique_frames",egl)
+  pressure=(ROOT/"pressure_injury_proof.py").read_text()
+  self.assertIn("pose_reclining",pressure);self.assertIn("Qualitative continuous vessel",pressure)
+  self.assertIn("sc.frame_end=360",pressure);self.assertIn("No exposed wounds",pressure)
+  self.assertIn("Unsupported held proof topic",(ROOT/"render_local.py").read_text())
 if __name__=="__main__":unittest.main()
