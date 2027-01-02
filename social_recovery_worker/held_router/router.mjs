@@ -3,8 +3,8 @@
  * or publisher. No actual command string, HTTP client, secrets, live adapter or
  * production admission exists. The provider/publisher owns internal stages.
  */
-import {ACCOUNTS,CUTOVER,REPO_ID,OWNER_ID,catchupSlots,slotFromKey,isDue,isSha,ownerWaiver,qualityHeld} from "../registry.mjs";
-import {slotStatus} from "../ledger.mjs";
+import {ACCOUNTS,ROUTES,CUTOVER,REPO_ID,OWNER_ID,SCHEDULE_CUTOVER_DAY,THREE_REELS_CUTOVER_DAY,catchupSlots,slotFromKey,isDue,isSha,ownerWaiver,qualityHeld} from "../registry.mjs";
+import {slotStatus,verified} from "../ledger.mjs";
 export const LIVE_ROUTER_ENABLED=false,MAX_ATTEMPTS=4,MAX_SUBREQUESTS=48;
 const MINS=60_000,MAX_RECORDS=4096;
 const obj=x=>x!==null&&typeof x==="object"&&!Array.isArray(x);
@@ -14,7 +14,13 @@ const integer=x=>Number.isSafeInteger(x)&&x>0;
 const phases=new Set(["pending","retry-wait","sending","accepted","uncertain","held","complete","waived"]);
 const highStates=new Set(["pending","retry","running","held","complete"]);
 const transient=new Set(["rate-limit","temporary-transport","server-unavailable","queue-active","read-timeout"]);
-const neverSend=new Set(["authorization","contract-drift","configuration","quality-hold","ambiguous-publish","unknown-history","provider-unverified"]);
+const neverSend=new Set(["authorization","contract-drift","configuration","route-drift","quality-hold","ambiguous-publish","unknown-history","provider-unverified"]);
+const permanent=new Set(["authorization","contract-drift","configuration","route-drift","owner-or-contract-held","read-retry-exhausted"]);
+const activeByStorage=new WeakMap();
+function activeSet(storage){let a=activeByStorage.get(storage);if(!a){a=new Set();activeByStorage.set(storage,a)}return a}
+function routeIdentity(c){return Object.fromEntries(ROUTES.map(r=>[r.id,{account:r.account,issueNumber:r.issue,issueId:c.issueIds[r.id]}]).sort(([a],[b])=>a.localeCompare(b)))}
+export async function routeIdentityDigest(c){const bytes=new TextEncoder().encode(JSON.stringify(routeIdentity(c)));return [...new Uint8Array(await crypto.subtle.digest("SHA-256",bytes))].map(x=>x.toString(16).padStart(2,"0")).join("");}
+const frozenReason=r=>permanent.has(r);
 const keyOf=account=>"held-router-v1:"+account;
 const copy=x=>structuredClone(x);
 const noSend=(status,extra={})=>({status,dispatched:false,...extra});
@@ -23,22 +29,22 @@ export function budget(){
 }
 function contractOk(c){
  return obj(c)&&c.mode==="offline-fixture"&&c.releaseReviewed===true&&c.generativeEntryReviewed===true&&
-  isSha(c.head)&&sha256(c.contractDigest)&&sha256(c.scheduleDigest)&&integer(c.releaseAt)&&c.releaseAt>=CUTOVER&&
-  obj(c.issueIds)&&ACCOUNTS.every(a=>integer(c.issueIds[a]))&&c.transport==="owner-comment";
+  isSha(c.head)&&sha256(c.contractDigest)&&sha256(c.scheduleDigest)&&sha256(c.routeMapDigest)&&integer(c.releaseAt)&&c.releaseAt>=CUTOVER&&
+  obj(c.issueIds)&&Object.keys(c.issueIds).length===ROUTES.length&&ROUTES.every(r=>integer(c.issueIds[r.id]))&&new Set(Object.values(c.issueIds)).size===ROUTES.length&&c.transport==="owner-comment";
 }
 function slotOk(key,account,contract){
  const s=slotFromKey(key);return s&&s.route.account===account&&s.nominal>=contract.releaseAt?s:null;
 }
 export function initState(account,contract){
  if(!ACCOUNTS.includes(account)||!contractOk(contract))throw Error("unadmitted-fixture");
- return {schema:1,account,releaseAt:contract.releaseAt,head:contract.head,contractDigest:contract.contractDigest,scheduleDigest:contract.scheduleDigest,cursor:contract.releaseAt,flight:null,records:{}};
+ return {schema:1,account,releaseAt:contract.releaseAt,head:contract.head,contractDigest:contract.contractDigest,scheduleDigest:contract.scheduleDigest,routeMapDigest:contract.routeMapDigest,cursor:contract.releaseAt,routeIdentity:routeIdentity(contract),flight:null,blocked:null,readBackoff:null,records:{}};
 }
 function boundState(s,account,c){
- if(!obj(s)||s.schema!==1||s.account!==account||s.releaseAt!==c.releaseAt||s.head!==c.head||s.contractDigest!==c.contractDigest||s.scheduleDigest!==c.scheduleDigest||!integer(s.cursor)||s.cursor<s.releaseAt||!obj(s.records)||Object.keys(s.records).length>MAX_RECORDS)return false;
+ if(!obj(s)||s.schema!==1||!(s.blocked===null||obj(s.blocked)&&frozenReason(s.blocked.reason)&&integer(s.blocked.at))||!(s.readBackoff===null||obj(s.readBackoff)&&transient.has(s.readBackoff.reason)&&integer(s.readBackoff.retryAt)&&integer(s.readBackoff.attempts)&&s.readBackoff.attempts<MAX_ATTEMPTS)||s.routeMapDigest!==c.routeMapDigest||JSON.stringify(s.routeIdentity)!==JSON.stringify(routeIdentity(c))||s.account!==account||s.releaseAt!==c.releaseAt||s.head!==c.head||s.contractDigest!==c.contractDigest||s.scheduleDigest!==c.scheduleDigest||!integer(s.cursor)||s.cursor<s.releaseAt||!obj(s.records)||Object.keys(s.records).length>MAX_RECORDS)return false;
  for(const [key,r] of Object.entries(s.records)){
   const slot=slotOk(key,account,c);
   if(!slot||slot.nominal>=s.cursor||!obj(r)||r.key!==key||!phases.has(r.phase)||!Number.isSafeInteger(r.attempts)||r.attempts<0||r.attempts>MAX_ATTEMPTS||!Array.isArray(r.history)||r.history.length!==Math.max(0,r.attempts-1)||r.history.some((x,i)=>!obj(x)||x.attempt!==i+1||!requestId(x.requestId)||x.provenNoSend!==true))return false;
-  if(r.attempts>0&&(!obj(r.intent)||r.intent.slotKey!==key||r.intent.account!==account||r.intent.issueNumber!==slot.route.issue||r.intent.issueId!==c.issueIds[account]||r.intent.attempt!==r.attempts||!requestId(r.intent.requestId)||r.intent.head!==c.head||r.intent.contractDigest!==c.contractDigest||r.intent.scheduleDigest!==c.scheduleDigest))return false;
+  if(r.attempts>0&&(!obj(r.intent)||r.intent.slotKey!==key||r.intent.account!==account||r.intent.routeId!==slot.route.id||r.intent.issueNumber!==slot.route.issue||r.intent.issueId!==c.issueIds[slot.route.id]||r.intent.attempt!==r.attempts||!requestId(r.intent.requestId)||r.intent.head!==c.head||r.intent.contractDigest!==c.contractDigest||r.intent.scheduleDigest!==c.scheduleDigest))return false;
   if(r.attempts===0&&r.intent!==undefined)return false;
   if(["sending","accepted","uncertain","retry-wait"].includes(r.phase)&&r.attempts===0)return false;
   if(r.phase==="accepted"&&!receiptOk(r.receipt,r.intent,c))return false;
@@ -47,19 +53,19 @@ function boundState(s,account,c){
  const ids=Object.values(s.records).flatMap(r=>[...r.history.map(x=>x.requestId),...(r.intent?[r.intent.requestId]:[])]);if(new Set(ids).size!==ids.length)return false;
  if(s.flight!==null){
   const f=s.flight, r=obj(f)&&s.records[f.key];
-  if(!r||r.phase!=="sending"||r.intent.requestId!==f.requestId)return false;
+  if(!r||r.phase!=="sending"||r.intent.requestId!==f.requestId||!(f.cancel===undefined||["verified-ledger","occupancy-or-unsafe"].includes(f.cancel)))return false;
  }else if(Object.values(s.records).some(r=>r.phase==="sending"))return false;
  return true;
 }
 function receiptOk(receipt,intent,c){
- return obj(receipt)&&receipt.status==="accepted"&&receipt.repoId===REPO_ID&&receipt.ownerId===OWNER_ID&&receipt.issueId===c.issueIds[intent.account]&&receipt.issueId===intent.issueId&&receipt.issueNumber===intent.issueNumber&&receipt.slotKey===intent.slotKey&&receipt.account===intent.account&&receipt.head===c.head&&receipt.contractDigest===c.contractDigest&&receipt.scheduleDigest===c.scheduleDigest&&receipt.requestId===intent.requestId&&integer(receipt.commentId)&&(!Object.hasOwn(receipt,"runId")||integer(receipt.runId));
+ return obj(receipt)&&receipt.status==="accepted"&&receipt.repoId===REPO_ID&&receipt.ownerId===OWNER_ID&&receipt.issueId===c.issueIds[intent.routeId]&&receipt.issueId===intent.issueId&&receipt.routeId===intent.routeId&&receipt.issueNumber===intent.issueNumber&&receipt.slotKey===intent.slotKey&&receipt.account===intent.account&&receipt.head===c.head&&receipt.contractDigest===c.contractDigest&&receipt.scheduleDigest===c.scheduleDigest&&receipt.requestId===intent.requestId&&integer(receipt.commentId)&&(!Object.hasOwn(receipt,"runId")||integer(receipt.runId));
 }
 function evidenceOk(e,slot,c){
- return obj(e)&&e.complete===true&&e.authoritativeLedger===true&&e.repoId===REPO_ID&&e.ownerId===OWNER_ID&&e.issueId===c.issueIds[slot.route.account]&&e.issueNumber===slot.route.issue&&e.account===slot.route.account&&e.slotKey===slot.recoveryKey&&e.head===c.head&&e.contractDigest===c.contractDigest&&e.scheduleDigest===c.scheduleDigest&&typeof e.queueIdle==="boolean"&&typeof e.accountClean==="boolean"&&obj(e.ledger)&&Number.isSafeInteger(e.exactCommandCount)&&e.exactCommandCount>=0;
+ return obj(e)&&e.complete===true&&e.authoritativeLedger===true&&e.repoId===REPO_ID&&e.ownerId===OWNER_ID&&e.issueId===c.issueIds[slot.route.id]&&e.routeId===slot.route.id&&e.issueNumber===slot.route.issue&&e.account===slot.route.account&&e.slotKey===slot.recoveryKey&&e.head===c.head&&e.contractDigest===c.contractDigest&&e.scheduleDigest===c.scheduleDigest&&typeof e.queueIdle==="boolean"&&typeof e.accountClean==="boolean"&&obj(e.ledger)&&Number.isSafeInteger(e.exactCommandCount)&&e.exactCommandCount>=0;
 }
 function intentFor(slot,contract,attempt,id){
  if(!requestId(id)||!integer(attempt)||attempt>MAX_ATTEMPTS)throw Error("fixture-intent-invalid");
- return {slotKey:slot.recoveryKey,account:slot.route.account,issueNumber:slot.route.issue,issueId:contract.issueIds[slot.route.account],head:contract.head,contractDigest:contract.contractDigest,scheduleDigest:contract.scheduleDigest,attempt,requestId:id};
+ return {slotKey:slot.recoveryKey,account:slot.route.account,routeId:slot.route.id,issueNumber:slot.route.issue,issueId:contract.issueIds[slot.route.id],head:contract.head,contractDigest:contract.contractDigest,scheduleDigest:contract.scheduleDigest,attempt,requestId:id};
 }
 function terminalRetry(now,attempt,hint,jitter){
  // Retry only a definitely pre-send transient failure. A server Retry-After
@@ -86,6 +92,7 @@ async function stateRead(storage,account,c){
 }
 async function discover(storage,account,c,now){
  return mutate(storage,account,c,s=>{
+  if(s.blocked)return {state:s,value:false};
   const found=catchupSlots(account,s.cursor,now,32);
   for(const slot of found){
    if(!Object.hasOwn(s.records,slot.recoveryKey))s.records[slot.recoveryKey]={key:slot.recoveryKey,phase:"pending",attempts:0,history:[]};
@@ -95,11 +102,11 @@ async function discover(storage,account,c,now){
   return {state:s,value:true};
  });
 }
-async function finishFlight(storage,account,c,intent,phase,add={}){
+async function finishFlight(storage,account,c,intent,phase,add={},block=null){
  return mutate(storage,account,c,s=>{
   const r=s.records[intent.slotKey];
   if(r?.phase!=="sending"||r.intent.requestId!==intent.requestId||s.flight?.key!==intent.slotKey||s.flight.requestId!==intent.requestId)throw Error("flight-cas-failed");
-  s.records[intent.slotKey]={...r,phase,...add};s.flight=null;
+  s.records[intent.slotKey]={...r,phase,...add};s.flight=null;if(block){if(!s.blocked)s.blocked=block;}
   return {state:s,value:true};
  });
 }
@@ -112,6 +119,13 @@ async function updateRecord(storage,account,c,key,old,update,releaseFlight=false
   return {state:s,value:true};
  });
 }
+async function recordReadBackoff(storage,account,c,reason,now,hint,jitter){
+ return mutate(storage,account,c,s=>{if(s.blocked)return {state:s,value:false};if(s.readBackoff&&now<s.readBackoff.retryAt)return {state:s,value:true};const attempts=(s.readBackoff?.attempts??0)+1;const retryAt=terminalRetry(now,attempts,hint,jitter);if(retryAt===null){s.blocked={reason:"read-retry-exhausted",at:now};s.readBackoff=null;return {state:s,value:false}}s.readBackoff={reason,retryAt,attempts};return {state:s,value:true};});
+}
+async function clearReadBackoff(storage,account,c,expected){return mutate(storage,account,c,s=>{if(JSON.stringify(s.readBackoff)!==JSON.stringify(expected))throw Error("read-backoff-cas");s.readBackoff=null;return {state:s,value:true}})}
+async function freeze(storage,account,c,reason,now){
+ return mutate(storage,account,c,s=>{if(!s.blocked)s.blocked={reason,at:now};return {state:s,value:true};});
+}
 function safePreflight(e,slot,c){
  if(!evidenceOk(e,slot,c))return "contract-drift";
  if(e.checked!==true)return transient.has(e.reason)||neverSend.has(e.reason)?e.reason:"unknown-history";
@@ -120,6 +134,11 @@ function safePreflight(e,slot,c){
  if(e.exactCommandCount!==0)return "unknown-history";
  const ledger=slotStatus(e.ledger,slot);
  return ledger==="missing"?null:ledger==="already-published"?"already-published":ledger==="slot-known-preintent-failure"||ledger==="voice-attempt-pending"?"provider-unverified":"ambiguous-publish";
+}
+function expectedFormat(slot){if(slot.route.kind!=="mixed")return slot.route.kind;return (slot.day<SCHEDULE_CUTOVER_DAY?[6,14]:slot.day<THREE_REELS_CUTOVER_DAY?[10,14]:[10]).includes(slot.hour)?"carousel":"reel"}
+function exactPublished(e,slot,c){
+ const p=e.publicationProof,row=e.ledger.slots?.[slot.nominalKey],format=expectedFormat(slot),actual=slot.route.account==="exams"?(row?.kind==="carousel"?"carousel":["mcq_reel","concept_reel"].includes(row?.kind)?"reel":null):slot.nominalKey.startsWith("reel-")?"reel":"carousel";
+ return obj(p)&&p.slotKey===slot.recoveryKey&&p.nominalKey===slot.nominalKey&&p.routeId===slot.route.id&&p.account===slot.route.account&&p.format===format&&actual===format&&p.contractDigest===c.contractDigest&&p.actualArtifactVerified===true&&p.mediaId===row?.media_id&&p.permalink===row?.permalink&&verified(slot.nominalKey,row,slot.route.account);
 }
 function exactRuntimeProof(e,record,c){
  const r=e.runtime;
@@ -130,10 +149,13 @@ export async function tick({account,contract,storage,adapter,clock=Date.now,make
  // This prototype intentionally runs only the test adapter contract.
  // No enabling setting or production default can authorize live transport.
  if(!contractOk(contract)||!ACCOUNTS.includes(account)||!obj(adapter)||typeof adapter.read!=="function"||typeof adapter.sendFixture!=="function"||typeof makeId!=="function")return noSend("held-no-production-admission");
+ try{if(await routeIdentityDigest(contract)!==contract.routeMapDigest)return noSend("held-no-production-admission")}catch{return noSend("held-no-production-admission")}
  const now=clock();if(!integer(now)||now<contract.releaseAt)return noSend("not-due");
  const shared=budget();
- try{await discover(storage,account,contract,now);}catch{return noSend("durable-state-held")}
+ try{if(await discover(storage,account,contract,now)===false)return noSend("account-permanent-held");}catch{return noSend("durable-state-held")}
  let s;try{s=await stateRead(storage,account,contract)}catch{return noSend("durable-state-held")}
+ if(s.readBackoff&&clock()<s.readBackoff.retryAt)return noSend("account-read-backoff");
+ const active=activeSet(storage);
  const ordered=Object.keys(s.records).map(k=>slotOk(k,account,contract)).filter(Boolean).sort((a,b)=>a.nominal-b.nominal);
  let parked=false;
  for(const slot of ordered){
@@ -145,10 +167,26 @@ export async function tick({account,contract,storage,adapter,clock=Date.now,make
   if(!isDue(slot,clock()))continue;
   let e;
   try{shared.take();e=await adapter.read({slotKey:key,account,head:contract.head,contractDigest:contract.contractDigest,requestId:r.intent?.requestId??null},shared)}
-  catch{parked=true;continue;}
-  if(!evidenceOk(e,slot,contract))return noSend("owner-or-contract-held",{slot:key});
+  catch{try{const retry=await recordReadBackoff(storage,account,contract,"temporary-transport",clock(),undefined,jitter);return noSend(retry?"account-read-backoff":"account-permanent-held",{slot:key});}catch{return noSend("durable-state-held")}}
+  if(!evidenceOk(e,slot,contract)){try{await freeze(storage,account,contract,"owner-or-contract-held",clock());}catch{return noSend("durable-state-held")}return noSend("owner-or-contract-held",{slot:key});}
+  if(e.checked!==true){const why=transient.has(e.reason)||neverSend.has(e.reason)?e.reason:"contract-drift";if(permanent.has(why)){try{await freeze(storage,account,contract,why,clock());}catch{return noSend("durable-state-held")}return noSend("account-permanent-held",{slot:key});}if(transient.has(why)){try{const retry=await recordReadBackoff(storage,account,contract,why,clock(),e.retryAfter,jitter);return noSend(retry?"account-read-backoff":"account-permanent-held",{slot:key});}catch{return noSend("durable-state-held")}}return noSend("account-reconciliation-held",{slot:key});}
+  if(s.readBackoff){try{await clearReadBackoff(storage,account,contract,s.readBackoff);s=await stateRead(storage,account,contract);}catch{return noSend("durable-state-held")}}
   const ledger=slotStatus(e.ledger,slot);
+  // Observe the current state after I/O, not the pre-read state. An active
+  // sender keeps the lease but receives a durable cancellation fence if
+  // another authenticated read sees publication/occupancy/unsafe state.
+  let live;try{live=await stateRead(storage,account,contract)}catch{return noSend("durable-state-held")}
+  if(live.blocked)return noSend("account-permanent-held",{slot:key});
+  if(live.flight&&active.has(live.flight.requestId)){
+   if(live.flight.key===key){
+    const cancel=ledger==="already-published"&&exactPublished(e,slot,contract)?"verified-ledger":ledger!=="missing"||!e.queueIdle||!e.accountClean||e.exactCommandCount!==0?"occupancy-or-unsafe":null;
+    if(cancel)try{await mutate(storage,account,contract,current=>{if(current.flight?.key!==key||current.flight.requestId!==live.flight.requestId)throw Error("flight-cas-failed");if(current.flight.cancel!=="verified-ledger")current.flight.cancel=cancel;return {state:current,value:true};});}catch{return noSend("durable-state-held")}
+   }
+   return noSend("account-flight-active",{slot:key});
+  }
+  if(JSON.stringify(live.records[key])!==JSON.stringify(r))return noSend("record-changed-reconcile",{slot:key});
   if(ledger==="already-published"){
+   if(!exactPublished(e,slot,contract))return noSend("publication-format-or-nominal-held",{slot:key});
    try{await updateRecord(storage,account,contract,key,r,{...r,phase:"complete",verifiedLedger:true},s.flight?.key===key);}catch{return noSend("durable-state-held")}
    s=await stateRead(storage,account,contract);continue;
   }
@@ -181,24 +219,29 @@ export async function tick({account,contract,storage,adapter,clock=Date.now,make
    try{await updateRecord(storage,account,contract,key,r,{...r,phase:"held",reason:why});}catch{return noSend("durable-state-held")}
    s=await stateRead(storage,account,contract);parked=true;continue;
   }
-  let intent;
-  try{intent=intentFor(slot,contract,r.attempts+1,makeId());if(intent.requestId===r.intent?.requestId)throw Error("reused-request");
+  let intent,owned=false;
+  try{intent=intentFor(slot,contract,r.attempts+1,makeId());if(intent.requestId===r.intent?.requestId||active.has(intent.requestId))throw Error("reused-request");
+   active.add(intent.requestId);owned=true;
    await mutate(storage,account,contract,current=>{
-    if(current.flight||JSON.stringify(current.records[key])!==JSON.stringify(r))throw Error("claim-race");
+    if(current.blocked||current.flight||JSON.stringify(current.records[key])!==JSON.stringify(r))throw Error("claim-race");
     const history=r.intent?[...r.history,{attempt:r.intent.attempt,requestId:r.intent.requestId,provenNoSend:r.provenNoSend===true,reason:r.reason}]:r.history;
     current.records[key]={...r,phase:"sending",intent,attempts:intent.attempt,history,provenNoSend:false};
     current.flight={key,requestId:intent.requestId};return {state:current,value:true};
    });
-  }catch{return noSend("durable-claim-held",{slot:key})}
+  }catch{if(owned)active.delete(intent.requestId);return noSend("durable-claim-held",{slot:key})}
+  try{
   // Second complete evidence read after persisted/synced write-ahead lease.
   let pre,reason;
   try{shared.take();pre=await adapter.read({slotKey:key,account,head:contract.head,contractDigest:contract.contractDigest,requestId:intent.requestId},shared);reason=safePreflight(pre,slot,contract)}catch{reason="temporary-transport"}
   if(reason===null&&(!isDue(slot,clock())||qualityHeld(slot,clock())))reason="quality-hold";
   if(reason!==null){
    let delay=transient.has(reason)?terminalRetry(clock(),intent.attempt,pre?.retryAfter,jitter):null;
-   try{await finishFlight(storage,account,contract,intent,delay===null?"held":"retry-wait",{reason,provenNoSend:true,...(delay===null?{}:{retryAt:delay})});}catch{return noSend("durable-state-held")}
+   try{await finishFlight(storage,account,contract,intent,delay===null?"held":"retry-wait",{reason,provenNoSend:true,...(delay===null?{}:{retryAt:delay})},permanent.has(reason)?{reason,at:clock()}:null);}catch{return noSend("durable-state-held")}
    return noSend(delay===null?"pre-send-held":"safe-pre-send-retry-wait",{slot:key});
   }
+  // Re-read the durable global block after second preflight; a concurrent
+  // permanent auth/contract hold must forbid the impending send.
+  try{const current=await stateRead(storage,account,contract),cr=current.records[key];if(current.blocked){await finishFlight(storage,account,contract,intent,"held",{reason:"account-permanent-held",provenNoSend:true});return noSend("account-permanent-held",{slot:key});}if(!active.has(intent.requestId)||cr?.phase!=="sending"||cr.intent.requestId!==intent.requestId||current.flight?.key!==key||current.flight.requestId!==intent.requestId)return noSend("send-fence-lost",{slot:key});if(current.flight.cancel){await finishFlight(storage,account,contract,intent,current.flight.cancel==="verified-ledger"?"complete":"held",{reason:"concurrent-reconciliation-before-send",provenNoSend:true,...(current.flight.cancel==="verified-ledger"?{verifiedLedger:true}:{})});return noSend("send-fence-cancelled",{slot:key});}if(current.readBackoff&&clock()<current.readBackoff.retryAt){const next=terminalRetry(clock(),intent.attempt,current.readBackoff.retryAt,jitter);await finishFlight(storage,account,contract,intent,next===null?"held":"retry-wait",{reason:"account-read-backoff",provenNoSend:true,...(next===null?{}:{retryAt:next})});return noSend("account-read-backoff",{slot:key});}}catch{return noSend("durable-state-held",{slot:key})}
   // Budget exhaustion prior to transport is a known no-send stop.
   try{shared.take()}catch{
    try{await finishFlight(storage,account,contract,intent,"held",{reason:"request-budget",provenNoSend:true});}catch{}
@@ -213,6 +256,7 @@ export async function tick({account,contract,storage,adapter,clock=Date.now,make
    try{await finishFlight(storage,account,contract,intent,"uncertain",{reason:"transport-outcome-unresolved"});}catch{}
    return {status:"dispatch-outcome-uncertain",dispatched:true,slot:key};
   }
+  }finally{active.delete(intent.requestId)}
  }
  return noSend(parked||s.flight?"pending-reconciliation":"no-due-slot");
 }
