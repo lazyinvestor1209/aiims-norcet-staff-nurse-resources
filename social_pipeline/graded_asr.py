@@ -151,7 +151,7 @@ def grade_measured(reviewed_script,section_texts,measured,*,aliases=(),expected_
         and " ".join(sections)==reviewed_script,"SECTION_SCRIPT_MISMATCH")
     duration=measured.get("duration_seconds");peak=measured.get("pcm_peak");rms=measured.get("pcm_rms");vad=measured.get("vad_speech_seconds")
     req(all(type(x) in (int,float) and math.isfinite(x) for x in (duration,peak,rms,vad)) and 0<duration<=120
-        and .015<=peak<=1.0 and .0025<=rms<=peak and min(1.0,duration*.2)<=vad<=duration+.10,
+        and .015<=peak<=1.0 and .0025<=rms<=peak and duration*.20<=vad<=duration+.10,
         "AUDIBLE_SPEECH_VAD_REQUIRED")
     words=measured.get("words");req(type(words) is list and len(words)<=800,"ASR_WORDS_INVALID")
     allowed,alias_sha=prepare_aliases(aliases,expected_aliases_sha256)
