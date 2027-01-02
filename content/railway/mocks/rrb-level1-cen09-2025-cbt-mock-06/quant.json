@@ -53,20 +53,20 @@
   {
     "id": "rrb:level1-cbt-m06-q02",
     "difficulty": "medium",
-    "text": "A worker gets ₹80 per hour for the first 8 hours and 25% extra per hour for overtime. On a day with 11 hours of work, what is the total pay?",
+    "text": "A depot worker earns ₹720 for six regular hours plus two overtime hours. The regular hourly rate is ₹80. What percentage above the regular rate is the overtime rate?",
     "options": [
-      "₹940",
-      "₹880",
-      "₹1,100",
-      "₹920"
+      "50%",
+      "25%",
+      "100%",
+      "150%"
     ],
     "answer": 0,
-    "rationale": "A. Correct. Regular pay 8×80=640; overtime 3×100=300; total ₹940.\n\nB. Incorrect. 880 uses the regular rate for all 11 hours.\n\nC. Incorrect. 1100 uses the overtime rate for every hour.\n\nD. Incorrect. 920 undercounts the overtime pay by ₹20.",
+    "rationale": "A. Correct. Regular pay is ₹480; overtime is ₹240 for two hours, ₹120/h. The excess ₹40 is 50% of ₹80.\n\nB. Incorrect. 25% would give ₹100/h, not ₹120.\n\nC. Incorrect. 100% would give ₹160/h.\n\nD. Incorrect. 150% is the overtime rate as a percentage of regular pay, not the excess.",
     "optionRationales": [
-      "Regular pay 8×80=640; overtime 3×100=300; total ₹940.",
-      "880 uses the regular rate for all 11 hours.",
-      "1100 uses the overtime rate for every hour.",
-      "920 undercounts the overtime pay by ₹20."
+      "Regular pay is ₹480; overtime is ₹240 for two hours, ₹120/h. The excess ₹40 is 50% of ₹80.",
+      "25% would give ₹100/h, not ₹120.",
+      "100% would give ₹160/h.",
+      "150% is the overtime rate as a percentage of regular pay, not the excess."
     ],
     "section": "quant",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
@@ -76,7 +76,7 @@
     "purpose": "mock",
     "chapterId": "quant-percentages",
     "topicId": "percentages",
-    "objective": "Compare net pay for regular and overtime shifts using different hourly rates",
+    "objective": "Calculate effective overtime rate from total wage and base rate",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -84,20 +84,20 @@
     },
     "translations": {
       "hi": {
-        "text": "एक कर्मचारी को पहले 8 घंटे ₹80 प्रति घंटा तथा अतिरिक्त समय के लिए प्रति घंटा 25% अधिक मिलते हैं। 11 घंटे काम करने वाले दिन का कुल वेतन कितना है?",
+        "text": "एक डिपो कर्मचारी को छह सामान्य घंटे और दो ओवरटाइम घंटे के लिए ₹720 मिलते हैं। सामान्य दर ₹80 प्रति घंटा है। ओवरटाइम दर सामान्य दर से कितने प्रतिशत अधिक है?",
         "options": [
-          "₹940",
-          "₹880",
-          "₹1,100",
-          "₹920"
+          "50%",
+          "25%",
+          "100%",
+          "150%"
         ],
         "optionRationales": [
-          "सामान्य वेतन 8×80=640; अतिरिक्त समय का 3×100=300; कुल ₹940।",
-          "880 में सभी 11 घंटों पर सामान्य दर है।",
-          "1100 में हर घंटे अतिरिक्त समय की दर है।",
-          "920 में अतिरिक्त समय का वेतन ₹20 कम है।"
+          "सामान्य वेतन ₹480, ओवरटाइम ₹240 अर्थात ₹120 प्रति घंटा है। ₹40 की वृद्धि ₹80 का 50% है।",
+          "25% पर दर ₹100 होती।",
+          "100% पर दर ₹160 होती।",
+          "150% कुल दर का प्रतिशत है, वृद्धि का नहीं।"
         ],
-        "rationale": "A. सही। सामान्य वेतन 8×80=640; अतिरिक्त समय का 3×100=300; कुल ₹940।\n\nB. गलत। 880 में सभी 11 घंटों पर सामान्य दर है।\n\nC. गलत। 1100 में हर घंटे अतिरिक्त समय की दर है।\n\nD. गलत। 920 में अतिरिक्त समय का वेतन ₹20 कम है।"
+        "rationale": "A. सही। सामान्य वेतन ₹480, ओवरटाइम ₹240 अर्थात ₹120 प्रति घंटा है। ₹40 की वृद्धि ₹80 का 50% है।\n\nB. गलत। 25% पर दर ₹100 होती।\n\nC. गलत। 100% पर दर ₹160 होती।\n\nD. गलत। 150% कुल दर का प्रतिशत है, वृद्धि का नहीं।"
       }
     }
   },
@@ -155,20 +155,20 @@
   {
     "id": "rrb:level1-cbt-m06-q04",
     "difficulty": "medium",
-    "text": "A bus travels 96 km at 48 km/h, stops for 20 minutes, then travels 84 km at 42 km/h. What is its average speed for the whole trip including the stop?",
+    "text": "A van must cover the last 60 km of its route. If its speed rises from 40 km/h to 50 km/h throughout that stretch, how many minutes earlier will it finish?",
     "options": [
-      "540/13 km/h",
-      "45 km/h",
-      "42 km/h",
-      "60 km/h"
+      "18 min",
+      "12 min",
+      "24 min",
+      "30 min"
     ],
     "answer": 0,
-    "rationale": "A. Correct. Distance=180 km. Time=2+1/3+2=13/3 h. Average=540/13 km/h.\n\nB. Incorrect. 45 ignores the stop.\n\nC. Incorrect. 42 is the second travel speed, not whole-trip average.\n\nD. Incorrect. 60 uses an incorrect three-hour total.",
+    "rationale": "A. Correct. Times are 90 and 72 minutes, saving 18 minutes.\n\nB. Incorrect. 12 is not the difference between 90 and 72.\n\nC. Incorrect. 24 overstates the saving.\n\nD. Incorrect. 30 wrongly subtracts a half hour from the original time.",
     "optionRationales": [
-      "Distance=180 km. Time=2+1/3+2=13/3 h. Average=540/13 km/h.",
-      "45 ignores the stop.",
-      "42 is the second travel speed, not whole-trip average.",
-      "60 uses an incorrect three-hour total."
+      "Times are 90 and 72 minutes, saving 18 minutes.",
+      "12 is not the difference between 90 and 72.",
+      "24 overstates the saving.",
+      "30 wrongly subtracts a half hour from the original time."
     ],
     "section": "quant",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
@@ -178,7 +178,7 @@
     "purpose": "mock",
     "chapterId": "quant-speed-distance",
     "topicId": "speed-distance",
-    "objective": "Infer effective journey time when distance speed and rest period are combined",
+    "objective": "Compare two speed plans using a fixed remaining distance and elapsed time difference",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -186,40 +186,40 @@
     },
     "translations": {
       "hi": {
-        "text": "एक बस 96 किमी 48 किमी/घंटा से चलती है, 20 मिनट रुकती है, फिर 84 किमी 42 किमी/घंटा से चलती है। रुकने सहित पूरी यात्रा की औसत गति क्या है?",
+        "text": "एक वैन को मार्ग के अंतिम 60 किमी तय करने हैं। उस पूरे खंड में गति 40 किमी/घंटा से 50 किमी/घंटा हो जाए तो वह कितने मिनट पहले पहुँचेगी?",
         "options": [
-          "540/13 किमी/घंटा",
-          "45 किमी/घंटा",
-          "42 किमी/घंटा",
-          "60 किमी/घंटा"
+          "18 मिनट",
+          "12 मिनट",
+          "24 मिनट",
+          "30 मिनट"
         ],
         "optionRationales": [
-          "दूरी=180 किमी। समय=2+1/3+2=13/3 घंटे। औसत=540/13 किमी/घंटा।",
-          "45 में विराम नहीं गिना गया है।",
-          "42 दूसरी यात्रा की गति है, पूरी यात्रा का औसत नहीं।",
-          "60 में गलत तीन घंटे का कुल समय लिया गया है।"
+          "समय 90 और 72 मिनट है; अंतर 18 मिनट।",
+          "90 और 72 का अंतर 12 नहीं है।",
+          "24 बचत से अधिक है।",
+          "30 मिनट मानना गलत है।"
         ],
-        "rationale": "A. सही। दूरी=180 किमी। समय=2+1/3+2=13/3 घंटे। औसत=540/13 किमी/घंटा।\n\nB. गलत। 45 में विराम नहीं गिना गया है।\n\nC. गलत। 42 दूसरी यात्रा की गति है, पूरी यात्रा का औसत नहीं।\n\nD. गलत। 60 में गलत तीन घंटे का कुल समय लिया गया है।"
+        "rationale": "A. सही। समय 90 और 72 मिनट है; अंतर 18 मिनट।\n\nB. गलत। 90 और 72 का अंतर 12 नहीं है।\n\nC. गलत। 24 बचत से अधिक है।\n\nD. गलत। 30 मिनट मानना गलत है।"
       }
     }
   },
   {
     "id": "rrb:level1-cbt-m06-q05",
-    "difficulty": "easy",
-    "text": "12 painters can paint a hall in 15 days. How many days will 20 painters of equal skill take?",
+    "difficulty": "medium",
+    "text": "A crew of 8 identical workers completes one-third of a task in 4 days. The remaining task must finish in the next 4 days. How many additional workers of the same efficiency must join for those 4 days?",
     "options": [
-      "9",
-      "25",
+      "8",
+      "4",
       "12",
-      "10"
+      "16"
     ],
     "answer": 0,
-    "rationale": "A. Correct. The job is 12 x 15 = 180 painter-days. 180 / 20 = 9 days.\n\nB. Incorrect. This assumes more painters need more days.\n\nC. Incorrect. 20 painters for 12 days is 240 painter-days, which is more than needed.\n\nD. Incorrect. 20 painters for 10 days is 200 painter-days, not 180.",
+    "rationale": "A. Correct. The remaining two-thirds requires 64 worker-days; 16 total workers for 4 days, 8 additional.\n\nB. Incorrect. 4 more gives only 48 worker-days.\n\nC. Incorrect. 12 more gives 80 worker-days, more than needed.\n\nD. Incorrect. 16 is the total crew required, not the additional crew.",
     "optionRationales": [
-      "The job is 12 x 15 = 180 painter-days. 180 / 20 = 9 days.",
-      "This assumes more painters need more days.",
-      "20 painters for 12 days is 240 painter-days, which is more than needed.",
-      "20 painters for 10 days is 200 painter-days, not 180."
+      "The remaining two-thirds requires 64 worker-days; 16 total workers for 4 days, 8 additional.",
+      "4 more gives only 48 worker-days.",
+      "12 more gives 80 worker-days, more than needed.",
+      "16 is the total crew required, not the additional crew."
     ],
     "section": "quant",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
@@ -229,7 +229,7 @@
     "purpose": "mock",
     "chapterId": "quant-time-work",
     "topicId": "time-work",
-    "objective": "More painters need fewer days.",
+    "objective": "Infer missing worker count from completed fraction and remaining time",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -237,40 +237,40 @@
     },
     "translations": {
       "hi": {
-        "text": "12 रंगरेज एक हॉल को 15 दिनों में रंग सकते हैं। समान कार्यक्षमता वाले 20 रंगरेज कितने दिन लेंगे?",
+        "text": "8 समान दक्षता वाले कर्मचारी किसी काम का एक-तिहाई भाग 4 दिन में करते हैं। शेष काम अगले 4 दिन में पूरा करना है। उन 4 दिनों के लिए कितने और समान दक्षता वाले कर्मचारी जोड़ने होंगे?",
         "options": [
-          "9",
-          "25",
+          "8",
+          "4",
           "12",
-          "10"
+          "16"
         ],
         "optionRationales": [
-          "कुल कार्य 12×15=180 श्रमिक-दिन है। 180/20=9 दिन।",
-          "यह अधिक श्रमिक होने पर अधिक समय लगने की गलत धारणा है।",
-          "20×12=240 श्रमिक-दिन है, जो जरूरत से अधिक है।",
-          "20×10=200 श्रमिक-दिन है, 180 नहीं।"
+          "शेष दो-तिहाई के लिए 64 कर्मचारी-दिन चाहिए; 4 दिन में कुल 16, अर्थात 8 अतिरिक्त कर्मचारी।",
+          "4 अतिरिक्त से केवल 48 कर्मचारी-दिन होंगे।",
+          "12 अतिरिक्त से 80 कर्मचारी-दिन होंगे, जरूरत से अधिक।",
+          "16 कुल कर्मचारी हैं, अतिरिक्त नहीं।"
         ],
-        "rationale": "A. सही। कुल कार्य 12×15=180 श्रमिक-दिन है। 180/20=9 दिन।\n\nB. गलत। यह अधिक श्रमिक होने पर अधिक समय लगने की गलत धारणा है।\n\nC. गलत। 20×12=240 श्रमिक-दिन है, जो जरूरत से अधिक है।\n\nD. गलत। 20×10=200 श्रमिक-दिन है, 180 नहीं।"
+        "rationale": "A. सही। शेष दो-तिहाई के लिए 64 कर्मचारी-दिन चाहिए; 4 दिन में कुल 16, अर्थात 8 अतिरिक्त कर्मचारी।\n\nB. गलत। 4 अतिरिक्त से केवल 48 कर्मचारी-दिन होंगे।\n\nC. गलत। 12 अतिरिक्त से 80 कर्मचारी-दिन होंगे, जरूरत से अधिक।\n\nD. गलत। 16 कुल कर्मचारी हैं, अतिरिक्त नहीं।"
       }
     }
   },
   {
     "id": "rrb:level1-cbt-m06-q06",
     "difficulty": "medium",
-    "text": "A sum of Rs 12,500 is lent at 12% a year compounded annually. What is the amount after 2 years?",
+    "text": "₹10,000 is deposited at 10% annual compound interest. At the end of year one, ₹600 is withdrawn from the balance. No other withdrawal is made. What will be the balance at the end of year two?",
     "options": [
-      "Rs 15,500",
-      "Rs 14,000",
-      "Rs 16,000",
-      "Rs 15,680"
+      "₹11,500",
+      "₹12,100",
+      "₹11,000",
+      "₹11,440"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. This is the simple interest answer.\n\nB. Incorrect. This adds interest for only one year.\n\nC. Incorrect. This is more than 12% a year would give.\n\nD. Correct. After year 1 it is 14,000. Adding 12% of 14,000 gives 15,680.",
+    "rationale": "A. Incorrect. This subtracts the withdrawal only after both years have compounded.\n\nB. Incorrect. This ignores the withdrawal.\n\nC. Incorrect. This does not apply the second year's compound growth.\n\nD. Correct. After year one and withdrawal: ₹11,000−₹600=₹10,400. Multiplying by 1.10 gives ₹11,440.",
     "optionRationales": [
-      "This is the simple interest answer.",
-      "This adds interest for only one year.",
-      "This is more than 12% a year would give.",
-      "After year 1 it is 14,000. Adding 12% of 14,000 gives 15,680."
+      "This subtracts the withdrawal only after both years have compounded.",
+      "This ignores the withdrawal.",
+      "This does not apply the second year's compound growth.",
+      "After year one and withdrawal: ₹11,000−₹600=₹10,400. Multiplying by 1.10 gives ₹11,440."
     ],
     "section": "quant",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
@@ -280,7 +280,7 @@
     "purpose": "mock",
     "chapterId": "quant-compound-interest",
     "topicId": "compound-interest",
-    "objective": "In compound interest, the second year earns interest on the first year's interest too.",
+    "objective": "Distinguish principal from compound growth when interest is withdrawn after first year",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -288,20 +288,20 @@
     },
     "translations": {
       "hi": {
-        "text": "₹12,500 की राशि 12% वार्षिक चक्रवृद्धि ब्याज (वार्षिक संयोजन) पर उधार दी जाती है। 2 वर्ष बाद मिश्रधन क्या होगा?",
+        "text": "₹10,000 को 10% वार्षिक चक्रवृद्धि ब्याज पर जमा किया जाता है। पहले वर्ष के अंत में शेष राशि से ₹600 निकाले जाते हैं। और कोई निकासी नहीं होती। दूसरे वर्ष के अंत में शेष राशि कितनी होगी?",
         "options": [
-          "₹15,500",
-          "₹14,000",
-          "₹16,000",
-          "₹15,680"
+          "₹11,500",
+          "₹12,100",
+          "₹11,000",
+          "₹11,440"
         ],
         "optionRationales": [
-          "यह साधारण ब्याज का परिणाम है।",
-          "इसमें केवल पहले वर्ष का ब्याज जोड़ा गया है।",
-          "यह 12% वार्षिक चक्रवृद्धि ब्याज से मिलने वाली राशि से अधिक है।",
-          "पहले वर्ष के बाद 14,000 रुपये हैं। दूसरे वर्ष 14,000 का 12% जोड़ने पर 15,680 रुपये।"
+          "इसमें निकासी दोनों वर्षों के ब्याज के बाद घटाई गई है।",
+          "इसमें निकासी नहीं घटाई गई है।",
+          "इसमें दूसरे वर्ष का चक्रवृद्धि ब्याज नहीं लगाया गया है।",
+          "पहले वर्ष और निकासी के बाद ₹11,000−₹600=₹10,400। 1.10 से गुणा करने पर ₹11,440।"
         ],
-        "rationale": "A. गलत। यह साधारण ब्याज का परिणाम है।\n\nB. गलत। इसमें केवल पहले वर्ष का ब्याज जोड़ा गया है।\n\nC. गलत। यह 12% वार्षिक चक्रवृद्धि ब्याज से मिलने वाली राशि से अधिक है।\n\nD. सही। पहले वर्ष के बाद 14,000 रुपये हैं। दूसरे वर्ष 14,000 का 12% जोड़ने पर 15,680 रुपये।"
+        "rationale": "A. गलत। इसमें निकासी दोनों वर्षों के ब्याज के बाद घटाई गई है।\n\nB. गलत। इसमें निकासी नहीं घटाई गई है।\n\nC. गलत। इसमें दूसरे वर्ष का चक्रवृद्धि ब्याज नहीं लगाया गया है।\n\nD. सही। पहले वर्ष और निकासी के बाद ₹11,000−₹600=₹10,400। 1.10 से गुणा करने पर ₹11,440।"
       }
     }
   },
@@ -512,20 +512,20 @@
   {
     "id": "rrb:level1-cbt-m06-q11",
     "difficulty": "medium",
-    "text": "A regular polygon has each interior angle equal to 156°. How many sides does it have?",
+    "text": "Four interior angles of a convex pentagon measure 95°, 130°, 105° and 110°. What is the fifth interior angle?",
     "options": [
-      "12",
-      "18",
-      "24",
-      "15"
+      "80°",
+      "90°",
+      "120°",
+      "100°"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. A regular 12-sided polygon has exterior angle 30°.\n\nB. Incorrect. 18 sides give exterior angle 20°.\n\nC. Incorrect. 24 is the exterior angle in degrees, not side count.\n\nD. Correct. Exterior angle=180−156=24°. Number of sides=360/24=15.",
+    "rationale": "A. Incorrect. 80° would give a total of 520°.\n\nB. Incorrect. 90° would give only 530°.\n\nC. Incorrect. 120° would give 560°.\n\nD. Correct. The interior sum is 540°; the four known angles sum to 440°, leaving 100°.",
     "optionRationales": [
-      "A regular 12-sided polygon has exterior angle 30°.",
-      "18 sides give exterior angle 20°.",
-      "24 is the exterior angle in degrees, not side count.",
-      "Exterior angle=180−156=24°. Number of sides=360/24=15."
+      "80° would give a total of 520°.",
+      "90° would give only 530°.",
+      "120° would give 560°.",
+      "The interior sum is 540°; the four known angles sum to 440°, leaving 100°."
     ],
     "section": "quant",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
@@ -535,7 +535,7 @@
     "purpose": "mock",
     "chapterId": "quant-geometry",
     "topicId": "geometry",
-    "objective": "Apply exterior angles of regular polygon to find number of sides",
+    "objective": "Find missing angle of irregular pentagon using total interior sum",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -543,20 +543,20 @@
     },
     "translations": {
       "hi": {
-        "text": "एक सम बहुभुज का प्रत्येक आंतरिक कोण 156° है। उसकी कितनी भुजाएँ हैं?",
+        "text": "एक उत्तल पंचभुज के चार अंतःकोण 95°, 130°, 105° और 110° हैं। पाँचवाँ अंतःकोण कितना है?",
         "options": [
-          "12",
-          "18",
-          "24",
-          "15"
+          "80°",
+          "90°",
+          "120°",
+          "100°"
         ],
         "optionRationales": [
-          "12 भुजाओं वाले सम बहुभुज का बाह्य कोण 30° है।",
-          "18 भुजाओं का बाह्य कोण 20° है।",
-          "24 बाह्य कोण का डिग्री मान है, भुजाओं की संख्या नहीं।",
-          "बाह्य कोण=180−156=24°। भुजाएँ=360/24=15।"
+          "80° से कुल 520° होगा।",
+          "90° से केवल 530° होगा।",
+          "120° से कुल 560° होगा।",
+          "अंतःकोणों का योग 540° है; ज्ञात कोणों का योग 440° है, अतः शेष 100°।"
         ],
-        "rationale": "A. गलत। 12 भुजाओं वाले सम बहुभुज का बाह्य कोण 30° है।\n\nB. गलत। 18 भुजाओं का बाह्य कोण 20° है।\n\nC. गलत। 24 बाह्य कोण का डिग्री मान है, भुजाओं की संख्या नहीं।\n\nD. सही। बाह्य कोण=180−156=24°। भुजाएँ=360/24=15।"
+        "rationale": "A. गलत। 80° से कुल 520° होगा।\n\nB. गलत। 90° से केवल 530° होगा।\n\nC. गलत। 120° से कुल 560° होगा।\n\nD. सही। अंतःकोणों का योग 540° है; ज्ञात कोणों का योग 440° है, अतः शेष 100°।"
       }
     }
   },
@@ -715,21 +715,21 @@
   },
   {
     "id": "rrb:level1-cbt-m06-q15",
-    "difficulty": "easy",
-    "text": "The mean of five readings is 46. Four of them are 39, 52, 41 and 55. What is the fifth?",
+    "difficulty": "medium",
+    "text": "Six meter readings have a mean of 28. The smallest and largest readings are 12 and 44. After deleting both, what is the mean of the four remaining readings?",
     "options": [
-      "43",
-      "46",
-      "47",
-      "41"
+      "28",
+      "21",
+      "32",
+      "24"
     ],
     "answer": 0,
-    "rationale": "A. Correct. The total is 230. The four readings add to 187, so the fifth is 43.\n\nB. Incorrect. The missing reading does not have to equal the mean.\n\nC. Incorrect. This would make the total 234.\n\nD. Incorrect. This would make the total 228.",
+    "rationale": "A. Correct. Total 168; removing 56 leaves 112 for four readings, so 28.\n\nB. Incorrect. 21 incorrectly divides by more than four.\n\nC. Incorrect. 32 would require a remaining sum of 128.\n\nD. Incorrect. 24 would require a remaining sum of 96.",
     "optionRationales": [
-      "The total is 230. The four readings add to 187, so the fifth is 43.",
-      "The missing reading does not have to equal the mean.",
-      "This would make the total 234.",
-      "This would make the total 228."
+      "Total 168; removing 56 leaves 112 for four readings, so 28.",
+      "21 incorrectly divides by more than four.",
+      "32 would require a remaining sum of 128.",
+      "24 would require a remaining sum of 96."
     ],
     "section": "quant",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
@@ -739,7 +739,7 @@
     "purpose": "mock",
     "chapterId": "quant-average",
     "topicId": "average",
-    "objective": "Mean times count gives the total.",
+    "objective": "Update the arithmetic mean after removing two readings",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -747,20 +747,20 @@
     },
     "translations": {
       "hi": {
-        "text": "पाँच प्रेक्षणों का माध्य 46 है। चार प्रेक्षण 39, 52, 41 और 55 हैं। पाँचवाँ कितना है?",
+        "text": "छह मीटर रीडिंग का औसत 28 है। सबसे छोटी और सबसे बड़ी रीडिंग 12 और 44 है। दोनों हटाने पर शेष चार रीडिंग का औसत क्या होगा?",
         "options": [
-          "43",
-          "46",
-          "47",
-          "41"
+          "28",
+          "21",
+          "32",
+          "24"
         ],
         "optionRationales": [
-          "कुल योग 230 है। चार का योग 187 है, अतः पाँचवाँ 43।",
-          "पाँचवाँ प्रेक्षण माध्य के बराबर होना आवश्यक नहीं।",
-          "इससे योग 234 हो जाएगा।",
-          "इससे योग 228 हो जाएगा।"
+          "कुल 168 है; 56 हटाने से 112 बचता है। चार से भाग देने पर 28।",
+          "21 के लिए चार से अधिक से भाग दिया गया है।",
+          "32 के लिए शेष योग 128 होना चाहिए।",
+          "24 के लिए शेष योग 96 होना चाहिए।"
         ],
-        "rationale": "A. सही। कुल योग 230 है। चार का योग 187 है, अतः पाँचवाँ 43।\n\nB. गलत। पाँचवाँ प्रेक्षण माध्य के बराबर होना आवश्यक नहीं।\n\nC. गलत। इससे योग 234 हो जाएगा।\n\nD. गलत। इससे योग 228 हो जाएगा।"
+        "rationale": "A. सही। कुल 168 है; 56 हटाने से 112 बचता है। चार से भाग देने पर 28।\n\nB. गलत। 21 के लिए चार से अधिक से भाग दिया गया है।\n\nC. गलत। 32 के लिए शेष योग 128 होना चाहिए।\n\nD. गलत। 24 के लिए शेष योग 96 होना चाहिए।"
       }
     }
   },
@@ -1022,20 +1022,20 @@
   {
     "id": "rrb:level1-cbt-m06-q21",
     "difficulty": "medium",
-    "text": "A train moving at an unchanged speed takes 24 seconds to completely cross a 300 m platform and 33 seconds to completely cross a 480 m platform. What is the train's length?",
+    "text": "The front of a 150 m train has just entered a tunnel 450 m long. The train moves uniformly at 54 km/h. How many seconds now remain until the whole train leaves the tunnel?",
     "options": [
-      "180 m",
-      "300 m",
-      "480 m",
-      "120 m"
+      "40",
+      "30",
+      "10",
+      "45"
     ],
     "answer": 0,
-    "rationale": "A. Correct. Extra distance=480−300=180 m in 9 s, so speed=20 m/s. Train length=24×20−300=180 m.\n\nB. Incorrect. 300 m is the shorter platform's length.\n\nC. Incorrect. 480 m is the total distance traversed in 24 s, not the train length.\n\nD. Incorrect. 120 m does not fit both crossing times.",
+    "rationale": "A. Correct. 54 km/h = 15 m/s; the front travels 450+150=600 m, requiring 40 s.\n\nB. Incorrect. 30 s is only the time for the front to exit.\n\nC. Incorrect. 10 s accounts only for the train length.\n\nD. Incorrect. 45 s would require 675 m of travel.",
     "optionRationales": [
-      "Extra distance=480−300=180 m in 9 s, so speed=20 m/s. Train length=24×20−300=180 m.",
-      "300 m is the shorter platform's length.",
-      "480 m is the total distance traversed in 24 s, not the train length.",
-      "120 m does not fit both crossing times."
+      "54 km/h = 15 m/s; the front travels 450+150=600 m, requiring 40 s.",
+      "30 s is only the time for the front to exit.",
+      "10 s accounts only for the train length.",
+      "45 s would require 675 m of travel."
     ],
     "section": "quant",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
@@ -1045,7 +1045,7 @@
     "purpose": "mock",
     "chapterId": "quant-speed-distance",
     "topicId": "speed-distance",
-    "objective": "Infer train length using difference in crossing durations across two platforms",
+    "objective": "Find clearance time for rear of train after front reaches station reference",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -1053,20 +1053,20 @@
     },
     "translations": {
       "hi": {
-        "text": "एक ट्रेन समान चाल से 300 मी लंबा प्लेटफॉर्म पूरा पार करने में 24 सेकंड और 480 मी लंबा प्लेटफॉर्म पूरा पार करने में 33 सेकंड लेती है। ट्रेन की लंबाई कितनी है?",
+        "text": "150 मीटर लंबी रेलगाड़ी का अगला सिरा अभी 450 मीटर लंबी सुरंग में प्रवेश करता है। गति 54 किमी/घंटा स्थिर है। पूरी गाड़ी के सुरंग से बाहर निकलने तक कितने सेकंड बाकी हैं?",
         "options": [
-          "180 मी",
-          "300 मी",
-          "480 मी",
-          "120 मी"
+          "40",
+          "30",
+          "10",
+          "45"
         ],
         "optionRationales": [
-          "अतिरिक्त दूरी=480−300=180 मी, 9 सेकंड में; चाल=20 मी/से। ट्रेन की लंबाई=24×20−300=180 मी।",
-          "300 मी छोटे प्लेटफॉर्म की लंबाई है।",
-          "480 मी 24 सेकंड में तय कुल दूरी है, ट्रेन की लंबाई नहीं।",
-          "120 मी दोनों पार करने के समयों से मेल नहीं खाती।"
+          "54 किमी/घंटा = 15 मी/से; अगला सिरा 450+150=600 मीटर चलता है, समय 40 सेकंड।",
+          "30 सेकंड केवल अगले सिरे के बाहर आने का समय है।",
+          "10 सेकंड केवल गाड़ी की लंबाई का समय है।",
+          "45 सेकंड के लिए 675 मीटर चलना होगा।"
         ],
-        "rationale": "A. सही। अतिरिक्त दूरी=480−300=180 मी, 9 सेकंड में; चाल=20 मी/से। ट्रेन की लंबाई=24×20−300=180 मी।\n\nB. गलत। 300 मी छोटे प्लेटफॉर्म की लंबाई है।\n\nC. गलत। 480 मी 24 सेकंड में तय कुल दूरी है, ट्रेन की लंबाई नहीं।\n\nD. गलत। 120 मी दोनों पार करने के समयों से मेल नहीं खाती।"
+        "rationale": "A. सही। 54 किमी/घंटा = 15 मी/से; अगला सिरा 450+150=600 मीटर चलता है, समय 40 सेकंड।\n\nB. गलत। 30 सेकंड केवल अगले सिरे के बाहर आने का समय है।\n\nC. गलत। 10 सेकंड केवल गाड़ी की लंबाई का समय है।\n\nD. गलत। 45 सेकंड के लिए 675 मीटर चलना होगा।"
       }
     }
   },
@@ -1174,21 +1174,21 @@
   },
   {
     "id": "rrb:level1-cbt-m06-q24",
-    "difficulty": "easy",
-    "text": "A and B invest Rs 36,000 and Rs 48,000 for a year. Of a profit of Rs 14,700, what is B's share?",
+    "difficulty": "medium",
+    "text": "Two partners receive equal shares of profit. P invests ₹30,000 for 12 months, while Q's capital stays invested for only 9 months. What capital did Q invest, assuming profit is proportional to capital multiplied by time?",
     "options": [
-      "Rs 6,300",
-      "Rs 7,350",
-      "Rs 8,400",
-      "Rs 9,800"
+      "₹22,500",
+      "₹30,000",
+      "₹40,000",
+      "₹45,000"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. This is A's share.\n\nB. Incorrect. This splits the profit equally.\n\nC. Correct. The ratio is 3 : 4, so B gets 4/7 of 14,700, which is Rs 8,400.\n\nD. Incorrect. This gives B two thirds, which does not match the ratio.",
+    "rationale": "A. Incorrect. ₹22,500 takes the inverse ratio.\n\nB. Incorrect. Equal capital for shorter time would earn less.\n\nC. Correct. Equal capital-months: 30,000×12=Q×9, giving ₹40,000.\n\nD. Incorrect. ₹45,000 would give Q more capital-months.",
     "optionRationales": [
-      "This is A's share.",
-      "This splits the profit equally.",
-      "The ratio is 3 : 4, so B gets 4/7 of 14,700, which is Rs 8,400.",
-      "This gives B two thirds, which does not match the ratio."
+      "₹22,500 takes the inverse ratio.",
+      "Equal capital for shorter time would earn less.",
+      "Equal capital-months: 30,000×12=Q×9, giving ₹40,000.",
+      "₹45,000 would give Q more capital-months."
     ],
     "section": "quant",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
@@ -1198,7 +1198,7 @@
     "purpose": "mock",
     "chapterId": "quant-partnership",
     "topicId": "partnership",
-    "objective": "Share profit in the ratio of the money invested.",
+    "objective": "Determine capital ratio from unequal time and equal partnership profit",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -1206,20 +1206,20 @@
     },
     "translations": {
       "hi": {
-        "text": "A और B एक वर्ष के लिए ₹36,000 और ₹48,000 निवेश करते हैं। ₹14,700 के लाभ में B का हिस्सा कितना है?",
+        "text": "दो साझेदारों को लाभ के बराबर हिस्से मिलते हैं। P ₹30,000 को 12 महीने के लिए लगाता है, जबकि Q की पूँजी केवल 9 महीने लगी रहती है। पूँजी और समय के गुणनफल के अनुपात में लाभ मिलने पर Q की पूँजी कितनी थी?",
         "options": [
-          "₹6,300",
-          "₹7,350",
-          "₹8,400",
-          "₹9,800"
+          "₹22,500",
+          "₹30,000",
+          "₹40,000",
+          "₹45,000"
         ],
         "optionRationales": [
-          "यह A का हिस्सा है।",
-          "यह लाभ बराबर-बराबर बाँटता है।",
-          "अनुपात 3:4 है। B को 14,700 का 4/7=₹8,400 मिलेगा।",
-          "इसमें B को दो-तिहाई हिस्सा दिया गया है, जो अनुपात से मेल नहीं खाता।"
+          "₹22,500 में अनुपात उलट गया है।",
+          "कम समय के लिए बराबर पूँजी से कम लाभ होगा।",
+          "बराबर पूँजी-महीने: 30,000×12=Q×9, अर्थात ₹40,000।",
+          "₹45,000 पर Q के पूँजी-महीने अधिक होंगे।"
         ],
-        "rationale": "A. गलत। यह A का हिस्सा है।\n\nB. गलत। यह लाभ बराबर-बराबर बाँटता है।\n\nC. सही। अनुपात 3:4 है। B को 14,700 का 4/7=₹8,400 मिलेगा।\n\nD. गलत। इसमें B को दो-तिहाई हिस्सा दिया गया है, जो अनुपात से मेल नहीं खाता।"
+        "rationale": "A. गलत। ₹22,500 में अनुपात उलट गया है।\n\nB. गलत। कम समय के लिए बराबर पूँजी से कम लाभ होगा।\n\nC. सही। बराबर पूँजी-महीने: 30,000×12=Q×9, अर्थात ₹40,000।\n\nD. गलत। ₹45,000 पर Q के पूँजी-महीने अधिक होंगे।"
       }
     }
   },

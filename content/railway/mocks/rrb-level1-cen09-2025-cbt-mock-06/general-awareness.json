@@ -1,19 +1,19 @@
 [
   {
     "id": "rrb:level1-cbt-m06-g01",
-    "text": "Article 350A of the Constitution asks states and local authorities to endeavour to provide which educational facility?",
+    "text": "A civil court in one Indian state passes a final judgment. Under Article 261(3), where may it be executed in accordance with law?",
     "options": [
-      "Free university education for everyone",
-      "Compulsory English instruction in all schools",
-      "Military training for all children",
-      "Primary-stage mother-tongue instruction for children from linguistic minorities"
+      "Only in the same district",
+      "Only in the same state",
+      "Only in the national capital",
+      "Anywhere in India"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. It does not mandate free university education.\n\nB. Incorrect. It concerns mother tongues, not compulsory English.\n\nC. Incorrect. Military training is not covered by this directive.\n\nD. Correct. Article 350A concerns facilities for instruction in the mother tongue at primary stage for linguistic minorities.",
+    "rationale": "A. Incorrect. The provision does not restrict execution to the district.\n\nB. Incorrect. It expressly permits execution beyond the state.\n\nC. Incorrect. There is no restriction to the national capital.\n\nD. Correct. Article 261(3) permits execution throughout India according to law.",
     "section": "general-awareness",
     "chapterId": "general-awareness",
     "topicId": "polity",
-    "objective": "Identify constitutional directive on mother tongue primary instruction for minority children",
+    "objective": "Apply Article 261 recognition of civil judgments across states",
     "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
@@ -23,30 +23,30 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Constitution of India, Article 350A: https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf#page=467."
+      "reference": "Constitution of India, Art. 261(3), Legislative Department, https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=182."
     },
     "optionRationales": [
-      "It does not mandate free university education.",
-      "It concerns mother tongues, not compulsory English.",
-      "Military training is not covered by this directive.",
-      "Article 350A concerns facilities for instruction in the mother tongue at primary stage for linguistic minorities."
+      "The provision does not restrict execution to the district.",
+      "It expressly permits execution beyond the state.",
+      "There is no restriction to the national capital.",
+      "Article 261(3) permits execution throughout India according to law."
     ],
     "translations": {
       "hi": {
-        "text": "संविधान का अनुच्छेद 350A राज्यों और स्थानीय प्राधिकारियों से किस शैक्षिक सुविधा का प्रयास करने को कहता है?",
+        "text": "एक भारतीय राज्य का सिविल न्यायालय अंतिम निर्णय देता है। अनुच्छेद 261(3) के अनुसार विधि के अधीन उसे कहाँ निष्पादित किया जा सकता है?",
         "options": [
-          "सभी को निःशुल्क विश्वविद्यालय शिक्षा",
-          "सभी विद्यालयों में अनिवार्य अंग्रेजी शिक्षा",
-          "सभी बच्चों को सैन्य प्रशिक्षण",
-          "भाषायी अल्पसंख्यक बच्चों को प्राथमिक स्तर पर मातृभाषा में शिक्षा"
+          "केवल उसी जिले में",
+          "केवल उसी राज्य में",
+          "केवल राष्ट्रीय राजधानी में",
+          "भारत में कहीं भी"
         ],
         "optionRationales": [
-          "यह निःशुल्क विश्वविद्यालय शिक्षा अनिवार्य नहीं करता।",
-          "यह मातृभाषाओं से संबंधित है, अनिवार्य अंग्रेजी से नहीं।",
-          "इस निर्देश में सैन्य प्रशिक्षण नहीं है।",
-          "अनुच्छेद 350A भाषायी अल्पसंख्यकों के बच्चों को प्राथमिक स्तर पर मातृभाषा में शिक्षा की सुविधा से संबंधित है।"
+          "यह उपबंध निष्पादन को जिले तक सीमित नहीं करता।",
+          "यह राज्य के बाहर भी निष्पादन की अनुमति देता है।",
+          "राष्ट्रीय राजधानी तक कोई सीमा नहीं है।",
+          "अनुच्छेद 261(3) विधि के अनुसार पूरे भारत में निष्पादन की अनुमति देता है।"
         ],
-        "rationale": "A. गलत। यह निःशुल्क विश्वविद्यालय शिक्षा अनिवार्य नहीं करता।\n\nB. गलत। यह मातृभाषाओं से संबंधित है, अनिवार्य अंग्रेजी से नहीं।\n\nC. गलत। इस निर्देश में सैन्य प्रशिक्षण नहीं है।\n\nD. सही। अनुच्छेद 350A भाषायी अल्पसंख्यकों के बच्चों को प्राथमिक स्तर पर मातृभाषा में शिक्षा की सुविधा से संबंधित है।"
+        "rationale": "A. गलत। यह उपबंध निष्पादन को जिले तक सीमित नहीं करता।\n\nB. गलत। यह राज्य के बाहर भी निष्पादन की अनुमति देता है।\n\nC. गलत। राष्ट्रीय राजधानी तक कोई सीमा नहीं है।\n\nD. सही। अनुच्छेद 261(3) विधि के अनुसार पूरे भारत में निष्पादन की अनुमति देता है।"
       }
     }
   },
@@ -890,7 +890,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "NCERT atmospheric composition exact source pending; draft; final source and all-ref uniqueness review pending."
+      "reference": "NOAA NESDIS, Peeling Back the Layers of the Atmosphere, dry air composition, https://www.nesdis.noaa.gov/news/peeling-back-the-layers-of-the-atmosphere."
     },
     "optionRationales": [
       "Approximately 21% of dry air.",
@@ -919,19 +919,19 @@
   },
   {
     "id": "rrb:level1-cbt-m06-g19",
-    "text": "At the 46th FIDE Chess Olympiad in Samarkand in 2026, what medal did India win in the women's team event according to the year-end sports review?",
+    "text": "In the sixth Khelo India Winter Games (2026), the ice sports leg was held in Leh. Which place hosted the separate snow sports leg?",
     "options": [
-      "Gold",
-      "Bronze",
-      "Silver",
-      "No medal"
+      "Auli",
+      "Gulmarg",
+      "Manali",
+      "Shimla"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. Gold was not the reported women's result.\n\nB. Correct. The review records a bronze in the women's event.\n\nC. Incorrect. Silver was the reported open section result.\n\nD. Incorrect. India did earn a women's team medal.",
+    "rationale": "A. Incorrect. Auli is a winter sports destination but not this edition's snow leg.\n\nB. Correct. The Department of Sports year-end review identifies Gulmarg as the snow sports venue.\n\nC. Incorrect. Manali was not the reported venue.\n\nD. Incorrect. Shimla was not the reported venue.",
     "section": "general-awareness",
     "chapterId": "general-awareness",
     "topicId": "current-affairs-sports",
-    "objective": "Identify Indian women's section medal at 2026 FIDE Chess Olympiad",
+    "objective": "Identify snow sports venue at sixth Khelo India Winter Games",
     "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
@@ -941,30 +941,30 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "PIB Youth and Sports 2026 Review, international events: https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=161183&id=161183&lang=1&reg=1."
+      "reference": "PIB, Department of Sports Year-End Review 2026, Khelo India Winter Games, https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350528&lang=1&reg=1."
     },
     "optionRationales": [
-      "Gold was not the reported women's result.",
-      "The review records a bronze in the women's event.",
-      "Silver was the reported open section result.",
-      "India did earn a women's team medal."
+      "Auli is a winter sports destination but not this edition's snow leg.",
+      "The Department of Sports year-end review identifies Gulmarg as the snow sports venue.",
+      "Manali was not the reported venue.",
+      "Shimla was not the reported venue."
     ],
     "translations": {
       "hi": {
-        "text": "2026 में समरकंद के 46वें FIDE शतरंज ओलंपियाड में वर्षांत खेल समीक्षा के अनुसार भारत ने महिला टीम वर्ग में कौन-सा पदक जीता?",
+        "text": "छठे खेलो इंडिया शीतकालीन खेलों (2026) में बर्फ पर खेले जाने वाले आइस खेल लेह में हुए। हिम पर खेले जाने वाले स्नो खेलों का अलग चरण कहाँ हुआ?",
         "options": [
-          "स्वर्ण",
-          "कांस्य",
-          "रजत",
-          "कोई पदक नहीं"
+          "औली",
+          "गुलमर्ग",
+          "मनाली",
+          "शिमला"
         ],
         "optionRationales": [
-          "महिला वर्ग में स्वर्ण सूचित नहीं है।",
-          "समीक्षा में महिला वर्ग में कांस्य दर्ज है।",
-          "रजत ओपन वर्ग का सूचित परिणाम था।",
-          "भारत ने महिला टीम पदक जीता था।"
+          "औली शीतकालीन खेलों का स्थल है, लेकिन इस संस्करण का नहीं।",
+          "खेल विभाग की वर्षांत समीक्षा में गुलमर्ग को स्नो खेलों का स्थल बताया गया है।",
+          "मनाली इस चरण का सूचित स्थल नहीं था।",
+          "शिमला इस चरण का सूचित स्थल नहीं था।"
         ],
-        "rationale": "A. गलत। महिला वर्ग में स्वर्ण सूचित नहीं है।\n\nB. सही। समीक्षा में महिला वर्ग में कांस्य दर्ज है।\n\nC. गलत। रजत ओपन वर्ग का सूचित परिणाम था।\n\nD. गलत। भारत ने महिला टीम पदक जीता था।"
+        "rationale": "A. गलत। औली शीतकालीन खेलों का स्थल है, लेकिन इस संस्करण का नहीं।\n\nB. सही। खेल विभाग की वर्षांत समीक्षा में गुलमर्ग को स्नो खेलों का स्थल बताया गया है।\n\nC. गलत। मनाली इस चरण का सूचित स्थल नहीं था।\n\nD. गलत। शिमला इस चरण का सूचित स्थल नहीं था।"
       }
     }
   },

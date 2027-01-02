@@ -29,7 +29,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+      "reference": "NCERT Class IX Science exemplar, Work and Energy, mgh/t, https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/science/ieep1an.pdf#page=48."
     },
     "translations": {
       "hi": {
@@ -80,7 +80,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+      "reference": "NCERT Class IX Science Force and Laws of Motion, impulse and momentum, https://ncert.nic.in/textbook/pdf/iesc106.pdf#page=11."
     },
     "translations": {
       "hi": {
@@ -131,7 +131,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+      "reference": "NCERT Class IX Science Force and Laws of Motion, catching a ball, https://ncert.nic.in/textbook/pdf/iesc106.pdf#page=11."
     },
     "translations": {
       "hi": {
@@ -182,7 +182,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+      "reference": "NCERT Class VIII Science Light, plane mirror, https://ncert.nic.in/textbook/pdf/hesc113.pdf#page=3."
     },
     "translations": {
       "hi": {
@@ -233,7 +233,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+      "reference": "NCERT Human Eye teacher activity guide, correction of myopia, https://www.ncert.nic.in/pdf/publication/otherpublications/HUSTAG2.pdf#page=59."
     },
     "translations": {
       "hi": {
@@ -284,7 +284,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+      "reference": "NCERT Class X Electricity, Ohm's law, https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=6."
     },
     "translations": {
       "hi": {
@@ -308,25 +308,25 @@
   {
     "id": "rrb:level1-cbt-m06-s07",
     "difficulty": "medium",
-    "text": "Two wires A and B have equal electrical resistance and the same cross-sectional area at a fixed temperature. B is three times as long as A. What is B's resistivity compared with A's?",
+    "text": "A uniform metallic wire is stretched so that its length doubles, its volume stays constant, and its resistivity is unchanged. By what factor does its resistance change?",
     "options": [
-      "Three times",
-      "Equal",
-      "One-third",
-      "Nine times"
+      "2 times",
+      "Half",
+      "4 times",
+      "Unchanged"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. Three times would make B's resistance nine times A's.\n\nB. Incorrect. Equal resistivity with three times length would make B's resistance three times A's.\n\nC. Correct. From R=ρL/A, equal R and area mean ρ is inversely proportional to length. Thus ρB=ρA/3.\n\nD. Incorrect. Nine times is not consistent with equal resistance.",
+    "rationale": "A. Incorrect. This accounts only for the increase in length.\n\nB. Incorrect. A smaller area increases resistance, not decreases it.\n\nC. Correct. Constant volume halves the area. R=ρL/A therefore grows by 2÷(1/2)=4.\n\nD. Incorrect. Both length and cross-section change.",
     "optionRationales": [
-      "Three times would make B's resistance nine times A's.",
-      "Equal resistivity with three times length would make B's resistance three times A's.",
-      "From R=ρL/A, equal R and area mean ρ is inversely proportional to length. Thus ρB=ρA/3.",
-      "Nine times is not consistent with equal resistance."
+      "This accounts only for the increase in length.",
+      "A smaller area increases resistance, not decreases it.",
+      "Constant volume halves the area. R=ρL/A therefore grows by 2÷(1/2)=4.",
+      "Both length and cross-section change."
     ],
     "section": "science",
     "chapterId": "ga-science",
     "topicId": "resistance",
-    "objective": "Compare resistivity of equal-resistance wires with different lengths and identical cross sections",
+    "objective": "Infer wire-resistance change from constant material volume and changed length",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -335,24 +335,24 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original NCERT concept application, Class X Electricity Eq. (11.10), https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=8."
+      "reference": "NCERT Class X Electricity Eq. (11.10), https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=8."
     },
     "translations": {
       "hi": {
-        "text": "निश्चित तापमान पर दो तारों A और B का विद्युत प्रतिरोध और अनुप्रस्थ काट का क्षेत्रफल बराबर हैं। B की लंबाई A की तीन गुनी है। B की प्रतिरोधकता A की तुलना में कितनी है?",
+        "text": "एक समान धातु के तार को इस प्रकार खींचा जाता है कि लंबाई दोगुनी हो जाती है, आयतन स्थिर रहता है और प्रतिरोधकता नहीं बदलती। उसका प्रतिरोध कितने गुना हो जाता है?",
         "options": [
-          "तीन गुनी",
-          "बराबर",
-          "एक-तिहाई",
-          "नौ गुनी"
+          "2 गुना",
+          "आधा",
+          "4 गुना",
+          "अपरिवर्तित"
         ],
         "optionRationales": [
-          "तीन गुनी होने से B का प्रतिरोध A का नौ गुना हो जाएगा।",
-          "समान प्रतिरोधकता और तीन गुनी लंबाई से B का प्रतिरोध तीन गुना होगा।",
-          "R=ρL/A के अनुसार समान R और क्षेत्रफल पर ρ लंबाई के व्युत्क्रमानुपाती है। इसलिए ρB=ρA/3।",
-          "नौ गुनी प्रतिरोधकता समान प्रतिरोध के अनुरूप नहीं है।"
+          "इसमें केवल लंबाई की वृद्धि ली गई है।",
+          "छोटा क्षेत्रफल प्रतिरोध बढ़ाता है, घटाता नहीं।",
+          "स्थिर आयतन पर अनुप्रस्थ क्षेत्रफल आधा है। R=ρL/A से 2÷(1/2)=4 गुना।",
+          "लंबाई और क्षेत्रफल दोनों बदलते हैं।"
         ],
-        "rationale": "A. गलत। तीन गुनी होने से B का प्रतिरोध A का नौ गुना हो जाएगा।\n\nB. गलत। समान प्रतिरोधकता और तीन गुनी लंबाई से B का प्रतिरोध तीन गुना होगा।\n\nC. सही। R=ρL/A के अनुसार समान R और क्षेत्रफल पर ρ लंबाई के व्युत्क्रमानुपाती है। इसलिए ρB=ρA/3।\n\nD. गलत। नौ गुनी प्रतिरोधकता समान प्रतिरोध के अनुरूप नहीं है।"
+        "rationale": "A. गलत। इसमें केवल लंबाई की वृद्धि ली गई है।\n\nB. गलत। छोटा क्षेत्रफल प्रतिरोध बढ़ाता है, घटाता नहीं।\n\nC. सही। स्थिर आयतन पर अनुप्रस्थ क्षेत्रफल आधा है। R=ρL/A से 2÷(1/2)=4 गुना।\n\nD. गलत। लंबाई और क्षेत्रफल दोनों बदलते हैं।"
       }
     }
   },
@@ -386,7 +386,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+      "reference": "NCERT Class X Electricity, electric fuse, https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=20."
     },
     "translations": {
       "hi": {
@@ -437,7 +437,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+      "reference": "NCERT science teacher activity guide, atmospheric refraction, https://www.ncert.nic.in/pdf/publication/otherpublications/HUSTAG.pdf#page=26."
     },
     "translations": {
       "hi": {
@@ -488,7 +488,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+      "reference": "NCERT Class IX Science Gravitation, free fall, 2025–26 edition, https://www.ncert.nic.in/textbook/pdf/iesc109.pdf#page=5."
     },
     "translations": {
       "hi": {
@@ -539,7 +539,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+      "reference": "NCERT Class X Acids, Bases and Salts, acidic food and copper, https://www.ncert.nic.in/textbook/pdf/jesc102.pdf#page=6."
     },
     "translations": {
       "hi": {
@@ -590,7 +590,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+      "reference": "NCERT Class XI Chemistry, storage of sodium in kerosene, https://www.ncert.nic.in/textbook/pdf/gecu104.pdf#page=12."
     },
     "translations": {
       "hi": {
@@ -614,25 +614,25 @@
   {
     "id": "rrb:level1-cbt-m06-s13",
     "difficulty": "medium",
-    "text": "An aluminium component is deliberately given a thicker surface layer of its own oxide by anodising. What advantage is sought?",
+    "text": "In laboratory tests aluminium oxide reacts both with hydrochloric acid and with sodium hydroxide to form salts and water. Which property does this demonstrate?",
     "options": [
-      "Conversion of aluminium into iron",
-      "Removal of all oxygen from the surface",
-      "Improved resistance to corrosion",
-      "Making the entire metal soluble in water"
+      "Only acidic nature",
+      "Only basic nature",
+      "Amphoteric nature",
+      "Neutral nature"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. Anodising does not transform elements.\n\nB. Incorrect. The process forms oxide rather than removing oxygen.\n\nC. Correct. A thicker protective aluminium oxide coating helps resist further corrosion.\n\nD. Incorrect. It protects the metal; it does not make all of it water-soluble.",
+    "rationale": "A. Incorrect. An exclusively acidic oxide would not show both reactions.\n\nB. Incorrect. An exclusively basic oxide would not show both reactions.\n\nC. Correct. An amphoteric oxide reacts with both acids and bases.\n\nD. Incorrect. A neutral oxide does not show these acid/base salt-forming reactions.",
     "optionRationales": [
-      "Anodising does not transform elements.",
-      "The process forms oxide rather than removing oxygen.",
-      "A thicker protective aluminium oxide coating helps resist further corrosion.",
-      "It protects the metal; it does not make all of it water-soluble."
+      "An exclusively acidic oxide would not show both reactions.",
+      "An exclusively basic oxide would not show both reactions.",
+      "An amphoteric oxide reacts with both acids and bases.",
+      "A neutral oxide does not show these acid/base salt-forming reactions."
     ],
     "section": "science",
     "chapterId": "ga-science",
     "topicId": "corrosion",
-    "objective": "Identify purpose of strengthening aluminium oxide coating by anodising",
+    "objective": "Explain amphoteric behaviour of aluminium oxide",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -641,24 +641,24 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept; NCERT Class X Science Hindi, Metals and Non-metals, anodising: https://ncert.nic.in/textbook/pdf/jhsc103.pdf#page=7."
+      "reference": "School science study material, chapter 3 Metals and Non-metals, government-hosted PDF https://cdnbbsr.s3waas.gov.in/s3kv03489cc216331c87e4ab7dcace3fb2/uploads/2024/06/2024061349.pdf#page=41; NCERT Class X Metals and Non-metals, amphoteric oxides."
     },
     "translations": {
       "hi": {
-        "text": "एल्युमिनियम के एक घटक पर ऐनोडीकरण द्वारा उसके अपने ऑक्साइड की अधिक मोटी परत बनाई जाती है। इससे कौन-सा लाभ प्राप्त करना है?",
+        "text": "प्रयोगशाला परीक्षणों में ऐलुमिनियम ऑक्साइड हाइड्रोक्लोरिक अम्ल और सोडियम हाइड्रॉक्साइड दोनों से अभिक्रिया कर लवण और जल बनाता है। इससे कौन-सा गुण प्रदर्शित होता है?",
         "options": [
-          "एल्युमिनियम का लोहे में बदलना",
-          "सतह से सारी ऑक्सीजन हटाना",
-          "संक्षारण के प्रति बेहतर प्रतिरोध",
-          "पूरी धातु को पानी में घुलनशील बनाना"
+          "केवल अम्लीय प्रकृति",
+          "केवल क्षारीय प्रकृति",
+          "उभयधर्मी प्रकृति",
+          "उदासीन प्रकृति"
         ],
         "optionRationales": [
-          "ऐनोडीकरण तत्वों को नहीं बदलता।",
-          "प्रक्रिया ऑक्साइड बनाती है, ऑक्सीजन हटाती नहीं।",
-          "एल्युमिनियम ऑक्साइड की मोटी सुरक्षात्मक परत आगे के संक्षारण को रोकने में सहायता करती है।",
-          "यह धातु की रक्षा करता है, उसे पूरा जल में घुलनशील नहीं बनाता।"
+          "केवल अम्लीय ऑक्साइड दोनों अभिक्रियाएँ नहीं दर्शाता।",
+          "केवल क्षारीय ऑक्साइड दोनों अभिक्रियाएँ नहीं दर्शाता।",
+          "उभयधर्मी ऑक्साइड अम्ल और क्षार दोनों से अभिक्रिया करता है।",
+          "उदासीन ऑक्साइड ऐसी लवण बनाने वाली अभिक्रियाएँ नहीं दर्शाता।"
         ],
-        "rationale": "A. गलत। ऐनोडीकरण तत्वों को नहीं बदलता।\n\nB. गलत। प्रक्रिया ऑक्साइड बनाती है, ऑक्सीजन हटाती नहीं।\n\nC. सही। एल्युमिनियम ऑक्साइड की मोटी सुरक्षात्मक परत आगे के संक्षारण को रोकने में सहायता करती है।\n\nD. गलत। यह धातु की रक्षा करता है, उसे पूरा जल में घुलनशील नहीं बनाता।"
+        "rationale": "A. गलत। केवल अम्लीय ऑक्साइड दोनों अभिक्रियाएँ नहीं दर्शाता।\n\nB. गलत। केवल क्षारीय ऑक्साइड दोनों अभिक्रियाएँ नहीं दर्शाता।\n\nC. सही। उभयधर्मी ऑक्साइड अम्ल और क्षार दोनों से अभिक्रिया करता है।\n\nD. गलत। उदासीन ऑक्साइड ऐसी लवण बनाने वाली अभिक्रियाएँ नहीं दर्शाता।"
       }
     }
   },
@@ -692,7 +692,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+      "reference": "NCERT Class XI Chemistry Exemplar Redox Reactions, https://ncert.nic.in/pdf/publication/exemplarproblem/classXI/chemistry/keep508.pdf#page=1."
     },
     "translations": {
       "hi": {
@@ -743,7 +743,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+      "reference": "NCERT Class X Acids, Bases and Salts, natural acids table, https://www.ncert.nic.in/textbook/pdf/jesc102.pdf#page=12."
     },
     "translations": {
       "hi": {
@@ -794,7 +794,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+      "reference": "NCERT Class XI Chemistry, combustion of propane, formula C3H8, https://ncert.nic.in/textbook/pdf/kech101.pdf#page=21."
     },
     "translations": {
       "hi": {
@@ -845,7 +845,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+      "reference": "NCERT Class X Acids, Bases and Salts, plaster of Paris, https://www.ncert.nic.in/textbook/pdf/jesc102.pdf#page=16."
     },
     "translations": {
       "hi": {
@@ -896,7 +896,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+      "reference": "Royal Society of Chemistry, Magnesium element data, https://periodic-table.rsc.org/element/12/magnesium."
     },
     "translations": {
       "hi": {
@@ -971,25 +971,25 @@
   {
     "id": "rrb:level1-cbt-m06-s20",
     "difficulty": "medium",
-    "text": "Carbon dioxide is more soluble in water than oxygen. Which statement best follows for human blood transport of carbon dioxide?",
+    "text": "The walls of alveoli and the surrounding blood capillaries are extremely thin. What is the main benefit of this structure for respiration?",
     "options": [
-      "It can only be transported as solid particles.",
-      "Much is carried through aqueous blood in dissolved or converted forms such as bicarbonate.",
-      "It cannot enter the blood from tissue cells.",
-      "All is carried as oxygen bound to haemoglobin."
+      "Faster transport of solid food",
+      "Short diffusion distance for respiratory gases",
+      "Prevention of all water loss",
+      "Production of haemoglobin in alveoli"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. CO₂ is not transported as solid particles.\n\nB. Correct. CO₂ interacts with aqueous blood and is predominantly transported as bicarbonate, with some dissolved and protein-bound CO₂.\n\nC. Incorrect. CO₂ moves from tissues into blood for transport to the lungs.\n\nD. Incorrect. Oxygen and carbon dioxide have distinct transport mechanisms.",
+    "rationale": "A. Incorrect. Food solids are not transported through alveoli.\n\nB. Correct. Thin walls shorten the diffusion path for gases between alveolar air and blood.\n\nC. Incorrect. Respiration involves water vapour loss.\n\nD. Incorrect. Haemoglobin is not produced by alveoli.",
     "optionRationales": [
-      "CO₂ is not transported as solid particles.",
-      "CO₂ interacts with aqueous blood and is predominantly transported as bicarbonate, with some dissolved and protein-bound CO₂.",
-      "CO₂ moves from tissues into blood for transport to the lungs.",
-      "Oxygen and carbon dioxide have distinct transport mechanisms."
+      "Food solids are not transported through alveoli.",
+      "Thin walls shorten the diffusion path for gases between alveolar air and blood.",
+      "Respiration involves water vapour loss.",
+      "Haemoglobin is not produced by alveoli."
     ],
     "section": "science",
     "chapterId": "ga-science",
     "topicId": "blood",
-    "objective": "Explain physiological basis of different transport forms for respiratory gases",
+    "objective": "Explain adaptations supporting alveolar exchange in human lungs",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -998,24 +998,24 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "NCERT Class X Life Processes, p.90 gases, https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=12; bicarbonate corroboration, NCBI Bookshelf, Physiology Carbon Dioxide Transport, https://www.ncbi.nlm.nih.gov/books/NBK532988/?report=printable."
+      "reference": "NCERT Class X Life Processes, alveoli and blood supply, https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=12."
     },
     "translations": {
       "hi": {
-        "text": "कार्बन डाइऑक्साइड, ऑक्सीजन की अपेक्षा पानी में अधिक घुलनशील है। मानव रक्त में कार्बन डाइऑक्साइड के परिवहन के संबंध में कौन-सा कथन सबसे उपयुक्त है?",
+        "text": "वायुकोष्ठिकाओं और उनके चारों ओर की रक्त केशिकाओं की दीवारें अत्यंत पतली होती हैं। श्वसन के लिए इस बनावट का मुख्य लाभ क्या है?",
         "options": [
-          "यह केवल ठोस कणों के रूप में जा सकती है।",
-          "इसका बड़ा भाग रक्त के जलीय माध्यम में घुलित या बाइकार्बोनेट जैसे परिवर्तित रूपों में जाता है।",
-          "यह ऊतक कोशिकाओं से रक्त में नहीं जा सकती।",
-          "इसका पूरा परिवहन हीमोग्लोबिन से जुड़ी ऑक्सीजन के रूप में होता है।"
+          "ठोस भोजन का तेज परिवहन",
+          "श्वसन गैसों के विसरण की कम दूरी",
+          "सभी जल हानि की रोकथाम",
+          "वायुकोष्ठिकाओं में हीमोग्लोबिन का निर्माण"
         ],
         "optionRationales": [
-          "CO₂ ठोस कण के रूप में नहीं जाती।",
-          "CO₂ रक्त के जलीय माध्यम में क्रिया करती है; मुख्यतः बाइकार्बोनेट के रूप में तथा कुछ घुलित और प्रोटीन से जुड़े रूप में जाती है।",
-          "CO₂ फेफड़ों तक पहुँचने के लिए ऊतकों से रक्त में जाती है।",
-          "ऑक्सीजन और कार्बन डाइऑक्साइड के परिवहन तंत्र भिन्न हैं।"
+          "ठोस भोजन वायुकोष्ठिकाओं से नहीं जाता।",
+          "पतली दीवारें वायुकोष्ठिका की वायु और रक्त के बीच गैसों के विसरण की दूरी घटाती हैं।",
+          "श्वसन में जलवाष्प की हानि होती है।",
+          "हीमोग्लोबिन वायुकोष्ठिकाओं में नहीं बनता।"
         ],
-        "rationale": "A. गलत। CO₂ ठोस कण के रूप में नहीं जाती।\n\nB. सही। CO₂ रक्त के जलीय माध्यम में क्रिया करती है; मुख्यतः बाइकार्बोनेट के रूप में तथा कुछ घुलित और प्रोटीन से जुड़े रूप में जाती है।\n\nC. गलत। CO₂ फेफड़ों तक पहुँचने के लिए ऊतकों से रक्त में जाती है।\n\nD. गलत। ऑक्सीजन और कार्बन डाइऑक्साइड के परिवहन तंत्र भिन्न हैं।"
+        "rationale": "A. गलत। ठोस भोजन वायुकोष्ठिकाओं से नहीं जाता।\n\nB. सही। पतली दीवारें वायुकोष्ठिका की वायु और रक्त के बीच गैसों के विसरण की दूरी घटाती हैं।\n\nC. गलत। श्वसन में जलवाष्प की हानि होती है।\n\nD. गलत। हीमोग्लोबिन वायुकोष्ठिकाओं में नहीं बनता।"
       }
     }
   },
@@ -1049,7 +1049,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+      "reference": "NCERT Class X Life Processes, stomata, https://ncert.nic.in/textbook/pdf/jesc105.pdf#page=5."
     },
     "translations": {
       "hi": {
@@ -1100,7 +1100,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+      "reference": "NCERT Class X Control and Coordination, synapses, https://www.ncert.nic.in/textbook/pdf/jesc106.pdf#page=2."
     },
     "translations": {
       "hi": {
@@ -1151,7 +1151,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+      "reference": "NCERT Class VIII Light, vitamin A deficiency, https://ncert.nic.in/textbook/pdf/hesc113.pdf#page=10."
     },
     "translations": {
       "hi": {
@@ -1175,25 +1175,25 @@
   {
     "id": "rrb:level1-cbt-m06-s24",
     "difficulty": "medium",
-    "text": "In a field ecosystem, nutrients from decaying organisms may enter the soil and be used again by plants. Why is the energy in food not recycled to sunlight in the same way?",
+    "text": "Suppose decomposers in a small closed soil ecosystem become inactive for a long period while plant litter keeps accumulating. Which consequence is most directly expected?",
     "options": [
-      "All food energy remains stored indefinitely in producers.",
-      "Consumers generate new solar energy.",
-      "Usable energy passes onward and much is dispersed as heat at successive levels.",
-      "Decomposers reverse energy transfer completely."
+      "More sunlight entering the system",
+      "Immediate creation of new minerals by plants",
+      "Slower return of mineral nutrients to soil",
+      "Increase in energy available at every trophic level"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. Energy is transferred and dissipated.\n\nB. Incorrect. Consumers cannot replenish solar energy.\n\nC. Correct. Energy transfer is one-way with losses of usable energy to the environment, while matter can cycle.\n\nD. Incorrect. Decomposition recycles matter but does not restore usable energy at the previous level.",
+    "rationale": "A. Incorrect. Decomposer activity does not control incident sunlight.\n\nB. Incorrect. Plants absorb rather than create mineral elements.\n\nC. Correct. Decomposition releases nutrients from dead organic material; reduced decomposition slows their return.\n\nD. Incorrect. Blocking decomposition does not increase energy across trophic levels.",
     "optionRationales": [
-      "Energy is transferred and dissipated.",
-      "Consumers cannot replenish solar energy.",
-      "Energy transfer is one-way with losses of usable energy to the environment, while matter can cycle.",
-      "Decomposition recycles matter but does not restore usable energy at the previous level."
+      "Decomposer activity does not control incident sunlight.",
+      "Plants absorb rather than create mineral elements.",
+      "Decomposition releases nutrients from dead organic material; reduced decomposition slows their return.",
+      "Blocking decomposition does not increase energy across trophic levels."
     ],
     "section": "science",
     "chapterId": "ga-science",
     "topicId": "food-chain",
-    "objective": "Distinguish unidirectional ecological energy flow from recycled matter",
+    "objective": "Predict ecosystem effect of interrupted decomposition on mineral nutrients",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -1202,49 +1202,49 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "NCERT Class X Our Environment, unidirectional energy flow, https://www.ncert.nic.in/textbook/pdf/jesc113.pdf#page=4."
+      "reference": "NCERT Class X Our Environment, decomposers, https://www.ncert.nic.in/textbook/pdf/jesc113.pdf#page=2."
     },
     "translations": {
       "hi": {
-        "text": "खेत के पारितंत्र में मृत जीवों के पोषक तत्व मिट्टी में जाकर पौधों द्वारा फिर से उपयोग हो सकते हैं। भोजन की ऊर्जा इसी तरह सूर्यप्रकाश में पुनर्चक्रित क्यों नहीं होती?",
+        "text": "मान लें कि मिट्टी के एक छोटे बंद पारितंत्र में अपघटक लंबे समय तक निष्क्रिय हो जाते हैं, जबकि पौधों के अवशेष जमा होते रहते हैं। सबसे प्रत्यक्ष अपेक्षित परिणाम क्या होगा?",
         "options": [
-          "भोजन की सारी ऊर्जा उत्पादकों में अनिश्चितकाल तक संग्रहित रहती है।",
-          "उपभोक्ता नई सौर ऊर्जा बनाते हैं।",
-          "उपयोगी ऊर्जा आगे जाती है और क्रमिक स्तरों पर उसका बड़ा भाग ऊष्मा के रूप में बिखरता है।",
-          "अपघटक ऊर्जा स्थानांतरण पूरी तरह उलट देते हैं।"
+          "पारितंत्र में अधिक सूर्य का प्रकाश आना",
+          "पौधों द्वारा तुरंत नए खनिजों का उत्पादन",
+          "मिट्टी में खनिज पोषक तत्त्वों की धीमी वापसी",
+          "हर पोषण स्तर पर उपलब्ध ऊर्जा में वृद्धि"
         ],
         "optionRationales": [
-          "ऊर्जा स्थानांतरित होती है और बिखरती है।",
-          "उपभोक्ता सौर ऊर्जा की पूर्ति नहीं करते।",
-          "ऊर्जा का स्थानांतरण एकदिश है और उपयोगी ऊर्जा पर्यावरण में बिखरती है, जबकि पदार्थ चक्रित हो सकते हैं।",
-          "अपघटन पदार्थ पुनर्चक्रित करता है, पिछले स्तर की उपयोगी ऊर्जा वापस नहीं देता।"
+          "अपघटकों की सक्रियता आने वाले सूर्यप्रकाश को नियंत्रित नहीं करती।",
+          "पौधे खनिज तत्त्वों का अवशोषण करते हैं, निर्माण नहीं।",
+          "अपघटन मृत जैविक पदार्थ से पोषक तत्त्व मुक्त करता है; यह प्रक्रिया धीमी होने से वापसी घटती है।",
+          "अपघटन रुकने से प्रत्येक पोषण स्तर की ऊर्जा नहीं बढ़ती।"
         ],
-        "rationale": "A. गलत। ऊर्जा स्थानांतरित होती है और बिखरती है।\n\nB. गलत। उपभोक्ता सौर ऊर्जा की पूर्ति नहीं करते।\n\nC. सही। ऊर्जा का स्थानांतरण एकदिश है और उपयोगी ऊर्जा पर्यावरण में बिखरती है, जबकि पदार्थ चक्रित हो सकते हैं।\n\nD. गलत। अपघटन पदार्थ पुनर्चक्रित करता है, पिछले स्तर की उपयोगी ऊर्जा वापस नहीं देता।"
+        "rationale": "A. गलत। अपघटकों की सक्रियता आने वाले सूर्यप्रकाश को नियंत्रित नहीं करती।\n\nB. गलत। पौधे खनिज तत्त्वों का अवशोषण करते हैं, निर्माण नहीं।\n\nC. सही। अपघटन मृत जैविक पदार्थ से पोषक तत्त्व मुक्त करता है; यह प्रक्रिया धीमी होने से वापसी घटती है।\n\nD. गलत। अपघटन रुकने से प्रत्येक पोषण स्तर की ऊर्जा नहीं बढ़ती।"
       }
     }
   },
   {
     "id": "rrb:level1-cbt-m06-s25",
     "difficulty": "medium",
-    "text": "A bacterial population contains a small inherited heat-tolerant variant before its environment becomes warmer. Why might this variation help the population persist?",
+    "text": "A single-celled organism divides asexually. A small DNA copying error appears in one daughter cell and is copied in its descendants. Which description is most accurate?",
     "options": [
-      "Every individual must immediately acquire the same inherited trait.",
-      "Heat-tolerant individuals may survive and reproduce when others cannot.",
-      "Temperature will remain unchanged because the variants exist.",
-      "Inherited variations always make all organisms equally successful."
+      "A temporary change in external surroundings",
+      "An inherited genetic variation",
+      "Variation possible only during sexual reproduction",
+      "A non-inherited injury to a body part"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. Individuals do not necessarily gain a new inherited trait because it is needed.\n\nB. Correct. Pre-existing heritable differences can increase survival of some individuals when conditions change.\n\nC. Incorrect. The presence of a variant does not stop temperature changing.\n\nD. Incorrect. Different variations may have different survival effects.",
+    "rationale": "A. Incorrect. The change is in genetic material, not the surroundings.\n\nB. Correct. A change in copied DNA that passes to descendants is heritable genetic variation.\n\nC. Incorrect. DNA copying errors can occur during asexual reproduction too.\n\nD. Incorrect. A transient injury does not describe a passed-on DNA change.",
     "optionRationales": [
-      "Individuals do not necessarily gain a new inherited trait because it is needed.",
-      "Pre-existing heritable differences can increase survival of some individuals when conditions change.",
-      "The presence of a variant does not stop temperature changing.",
-      "Different variations may have different survival effects."
+      "The change is in genetic material, not the surroundings.",
+      "A change in copied DNA that passes to descendants is heritable genetic variation.",
+      "DNA copying errors can occur during asexual reproduction too.",
+      "A transient injury does not describe a passed-on DNA change."
     ],
     "section": "science",
     "chapterId": "ga-science",
     "topicId": "heredity",
-    "objective": "Explain why pre-existing inherited variation improves persistence under environmental shift",
+    "objective": "Distinguish copied genetic variation from temporary acquired changes",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -1253,24 +1253,24 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original NCERT Class X Heredity/How do Organisms Reproduce concept application, https://ncert.nic.in/textbook/pdf/jesc108.pdf#page=1 and https://www.ncert.nic.in/textbook/pdf/jesc107.pdf#page=2."
+      "reference": "NCERT Class X How do Organisms Reproduce?, DNA copying and variations, https://www.ncert.nic.in/textbook/pdf/jesc107.pdf#page=2."
     },
     "translations": {
       "hi": {
-        "text": "एक जीवाणु आबादी में वातावरण गर्म होने से पहले ही एक छोटा आनुवंशिक रूप से ऊष्मा-सहिष्णु प्रकार मौजूद है। यह विविधता आबादी को बने रहने में कैसे मदद कर सकती है?",
+        "text": "एक एककोशिकीय जीव अलैंगिक रूप से विभाजित होता है। एक संतति कोशिका में DNA की प्रतिलिपि बनने की छोटी त्रुटि होती है और उसकी आगे की संततियों में भी उसकी प्रतिलिपि बनती है। सबसे सही वर्णन क्या है?",
         "options": [
-          "हर जीव को तुरंत वही आनुवंशिक गुण प्राप्त होना अनिवार्य है।",
-          "ऊष्मा-सहिष्णु जीव अन्य जीवों के न बच पाने पर भी जीवित रहकर प्रजनन कर सकते हैं।",
-          "विविध प्रकारों के मौजूद होने से तापमान नहीं बदलेगा।",
-          "आनुवंशिक विविधताएँ हमेशा सभी जीवों को समान रूप से सफल बनाती हैं।"
+          "बाहरी परिवेश में अस्थायी बदलाव",
+          "एक वंशागत आनुवंशिक विविधता",
+          "केवल लैंगिक जनन में संभव विविधता",
+          "शरीर के किसी भाग की अवंशागत चोट"
         ],
         "optionRationales": [
-          "आवश्यकता होने मात्र से हर जीव को नया वंशानुगत गुण नहीं मिलता।",
-          "परिस्थिति बदलने पर पहले से मौजूद वंशानुगत अंतर कुछ जीवों की उत्तरजीविता बढ़ा सकते हैं।",
-          "किसी प्रकार की मौजूदगी तापमान बदलना नहीं रोकती।",
-          "अलग विविधताओं के उत्तरजीविता प्रभाव भिन्न हो सकते हैं।"
+          "बदलाव आनुवंशिक पदार्थ में है, परिवेश में नहीं।",
+          "प्रतिलिपित DNA में संततियों तक पहुँचा परिवर्तन वंशागत आनुवंशिक विविधता है।",
+          "अलैंगिक जनन में भी DNA प्रतिलिपि की त्रुटियाँ हो सकती हैं।",
+          "अस्थायी चोट संततियों में पहुँचे DNA बदलाव का वर्णन नहीं है।"
         ],
-        "rationale": "A. गलत। आवश्यकता होने मात्र से हर जीव को नया वंशानुगत गुण नहीं मिलता।\n\nB. सही। परिस्थिति बदलने पर पहले से मौजूद वंशानुगत अंतर कुछ जीवों की उत्तरजीविता बढ़ा सकते हैं।\n\nC. गलत। किसी प्रकार की मौजूदगी तापमान बदलना नहीं रोकती।\n\nD. गलत। अलग विविधताओं के उत्तरजीविता प्रभाव भिन्न हो सकते हैं।"
+        "rationale": "A. गलत। बदलाव आनुवंशिक पदार्थ में है, परिवेश में नहीं।\n\nB. सही। प्रतिलिपित DNA में संततियों तक पहुँचा परिवर्तन वंशागत आनुवंशिक विविधता है।\n\nC. गलत। अलैंगिक जनन में भी DNA प्रतिलिपि की त्रुटियाँ हो सकती हैं।\n\nD. गलत। अस्थायी चोट संततियों में पहुँचे DNA बदलाव का वर्णन नहीं है।"
       }
     }
   }

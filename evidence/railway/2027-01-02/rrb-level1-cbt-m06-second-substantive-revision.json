@@ -1,0 +1,41 @@
+{
+  "paper": "rrb-level1-cen09-2025-cbt-mock-06",
+  "status": "held-unreviewed",
+  "previousHead": "7eba6cdaac11004a0f6b3e68d9d7a52fa43b1170",
+  "previousExactCheck": 165032344628,
+  "previousSemanticCheck": 165032344589,
+  "changedObjectives": [
+    "g01",
+    "g19",
+    "q02",
+    "q04",
+    "q05",
+    "q06",
+    "q11",
+    "q15",
+    "q21",
+    "q24",
+    "r11",
+    "r12",
+    "r23",
+    "r30",
+    "s07",
+    "s13",
+    "s20",
+    "s24",
+    "s25"
+  ],
+  "reason": "Substantive review of closest ranked candidates found repeated facts, calculations or closely related templates even where the exact gate passed. Changed objectives and option-level English/Hindi explanations. Added source-specific locators to retained science items and GA g18. These are draft revisions and require a new repository-wide scan and editorial review, not publication.",
+  "counts": {
+    "general-awareness": 20,
+    "quant": 25,
+    "reasoning": 30,
+    "science": 25
+  },
+  "answerPositions": [
+    25,
+    25,
+    25,
+    25
+  ]
+}

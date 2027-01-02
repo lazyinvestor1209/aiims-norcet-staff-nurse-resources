@@ -511,19 +511,19 @@
   },
   {
     "id": "rrb:level1-cbt-m06-r11",
-    "text": "Meena and Kavita are sisters. Meena's son is Uday. Kavita's daughter is Tara. Uday and Tara are distinct people. How is Uday related to Tara?",
+    "text": "Rita is married to Dev. Dev's only sister is Leela, whose husband is Neeraj. How is Neeraj related to Dev?",
     "options": [
+      "Father-in-law",
+      "Son-in-law",
       "Maternal uncle",
-      "Brother",
-      "Paternal uncle",
-      "Maternal aunt's son"
+      "Brother-in-law (sister's husband)"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. A maternal uncle is her mother's brother.\n\nB. Incorrect. Their mothers are different; the given relationship is through sisters.\n\nC. Incorrect. A paternal uncle is her father's brother.\n\nD. Correct. Meena is Tara's mother's sister; her son is Tara's maternal aunt's son.",
+    "rationale": "A. Incorrect. A father-in-law is a spouse's father.\n\nB. Incorrect. A son-in-law is a child's husband.\n\nC. Incorrect. A maternal uncle is the mother's brother.\n\nD. Correct. Neeraj is married to Dev's sister and is therefore Dev's brother-in-law.",
     "section": "reasoning",
     "chapterId": "reasoning",
     "topicId": "family",
-    "objective": "Determine family relationship across two siblings married into another family",
+    "objective": "Trace a relationship through marriage and sibling ties",
     "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
@@ -536,45 +536,45 @@
       "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
     },
     "optionRationales": [
-      "A maternal uncle is her mother's brother.",
-      "Their mothers are different; the given relationship is through sisters.",
-      "A paternal uncle is her father's brother.",
-      "Meena is Tara's mother's sister; her son is Tara's maternal aunt's son."
+      "A father-in-law is a spouse's father.",
+      "A son-in-law is a child's husband.",
+      "A maternal uncle is the mother's brother.",
+      "Neeraj is married to Dev's sister and is therefore Dev's brother-in-law."
     ],
     "translations": {
       "hi": {
-        "text": "मीना और कविता बहनें हैं। मीना का बेटा उदय है और कविता की बेटी तारा है। उदय और तारा अलग-अलग व्यक्ति हैं। उदय, तारा का क्या लगता है?",
+        "text": "रीटा का विवाह देव से हुआ है। देव की इकलौती बहन लीला है, जिसका पति नीरज है। नीरज का देव से क्या संबंध है?",
         "options": [
+          "ससुर",
+          "दामाद",
           "मामा",
-          "सगा भाई",
-          "चाचा या ताऊ",
-          "मौसेरा भाई"
+          "बहनोई"
         ],
         "optionRationales": [
-          "मामा उसकी माँ का भाई होता है।",
-          "दोनों की माताएँ अलग हैं; संबंध बहनों के माध्यम से है।",
-          "चाचा या ताऊ पिता का भाई होता है।",
-          "मीना तारा की माँ की बहन है; उसका बेटा तारा का मौसेरा भाई है।"
+          "ससुर जीवनसाथी के पिता होते हैं।",
+          "दामाद पुत्री का पति होता है।",
+          "मामा माता का भाई होता है।",
+          "नीरज का विवाह देव की बहन से हुआ है, अतः वह देव का बहनोई है।"
         ],
-        "rationale": "A. गलत। मामा उसकी माँ का भाई होता है।\n\nB. गलत। दोनों की माताएँ अलग हैं; संबंध बहनों के माध्यम से है।\n\nC. गलत। चाचा या ताऊ पिता का भाई होता है।\n\nD. सही। मीना तारा की माँ की बहन है; उसका बेटा तारा का मौसेरा भाई है।"
+        "rationale": "A. गलत। ससुर जीवनसाथी के पिता होते हैं।\n\nB. गलत। दामाद पुत्री का पति होता है।\n\nC. गलत। मामा माता का भाई होता है।\n\nD. सही। नीरज का विवाह देव की बहन से हुआ है, अतः वह देव का बहनोई है।"
       }
     }
   },
   {
     "id": "rrb:level1-cbt-m06-r12",
-    "text": "Four parcels L, M, N and P all have different weights. L is heavier than M. N is lighter than M. P is heavier than N but lighter than M. Which parcel is second-lightest?",
+    "text": "Exactly 10 folders lie on a table. Six have a blue label and seven have a signed form. A folder can have both. At least how many folders must have both a blue label and a signed form?",
     "options": [
-      "N",
-      "M",
-      "L",
-      "P"
+      "1",
+      "6",
+      "7",
+      "3"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. N is lightest.\n\nB. Incorrect. M is second-heaviest.\n\nC. Incorrect. L is heaviest.\n\nD. Correct. The ordering from lightest is N<P<M<L; P is second-lightest.",
+    "rationale": "A. Incorrect. One overlap would require 12 distinct folders.\n\nB. Incorrect. Six may overlap but is not the minimum.\n\nC. Incorrect. Seven cannot overlap because only six have blue labels.\n\nD. Correct. There are 13 label/form memberships across 10 folders. At least 3 must overlap; this is achievable.",
     "section": "reasoning",
     "chapterId": "reasoning",
-    "topicId": "family",
-    "objective": "Infer definite ordering when two independent comparisons intersect",
+    "topicId": "syllogism",
+    "objective": "Infer guaranteed overlap from limited capacity of disjoint categories",
     "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
@@ -587,27 +587,27 @@
       "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
     },
     "optionRationales": [
-      "N is lightest.",
-      "M is second-heaviest.",
-      "L is heaviest.",
-      "The ordering from lightest is N<P<M<L; P is second-lightest."
+      "One overlap would require 12 distinct folders.",
+      "Six may overlap but is not the minimum.",
+      "Seven cannot overlap because only six have blue labels.",
+      "There are 13 label/form memberships across 10 folders. At least 3 must overlap; this is achievable."
     ],
     "translations": {
       "hi": {
-        "text": "चार पार्सल L, M, N और P के वजन अलग हैं। L, M से भारी है। N, M से हल्का है। P, N से भारी लेकिन M से हल्का है। दूसरा सबसे हल्का पार्सल कौन-सा है?",
+        "text": "मेज पर ठीक 10 फोल्डर हैं। छह पर नीला लेबल है और सात में हस्ताक्षरित प्रपत्र है। एक फोल्डर में दोनों हो सकते हैं। कम-से-कम कितने फोल्डरों में दोनों होंगे?",
         "options": [
-          "N",
-          "M",
-          "L",
-          "P"
+          "1",
+          "6",
+          "7",
+          "3"
         ],
         "optionRationales": [
-          "N सबसे हल्का है।",
-          "M दूसरा सबसे भारी है।",
-          "L सबसे भारी है।",
-          "हल्के से भारी का क्रम N<P<M<L है; P दूसरा सबसे हल्का है।"
+          "एक साझा फोल्डर पर 12 अलग फोल्डर चाहिए होंगे।",
+          "छह में दोनों हो सकते हैं, लेकिन यह न्यूनतम नहीं है।",
+          "सात में दोनों नहीं हो सकते क्योंकि नीले लेबल वाले केवल छह हैं।",
+          "10 फोल्डरों में दोनों वर्गों की कुल सदस्यता 13 है। कम-से-कम 3 में दोनों होंगे, और यह संभव है।"
         ],
-        "rationale": "A. गलत। N सबसे हल्का है।\n\nB. गलत। M दूसरा सबसे भारी है।\n\nC. गलत। L सबसे भारी है।\n\nD. सही। हल्के से भारी का क्रम N<P<M<L है; P दूसरा सबसे हल्का है।"
+        "rationale": "A. गलत। एक साझा फोल्डर पर 12 अलग फोल्डर चाहिए होंगे।\n\nB. गलत। छह में दोनों हो सकते हैं, लेकिन यह न्यूनतम नहीं है।\n\nC. गलत। सात में दोनों नहीं हो सकते क्योंकि नीले लेबल वाले केवल छह हैं।\n\nD. सही। 10 फोल्डरों में दोनों वर्गों की कुल सदस्यता 13 है। कम-से-कम 3 में दोनों होंगे, और यह संभव है।"
       }
     }
   },
@@ -1123,19 +1123,19 @@
   },
   {
     "id": "rrb:level1-cbt-m06-r23",
-    "text": "In a leap year, 27 February is a Monday. What weekday is 2 March of the same year?",
+    "text": "A 30-day month begins on a Friday. In that month, which pair of consecutive weekdays occurs five times each?",
     "options": [
-      "Wednesday",
-      "Thursday",
-      "Friday",
-      "Tuesday"
+      "Thursday and Friday",
+      "Saturday and Sunday",
+      "Friday and Saturday",
+      "Sunday and Monday"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. Wednesday falls on 29 February.\n\nB. Incorrect. Thursday falls on 1 March.\n\nC. Correct. 28 Feb is Tuesday, 29 Feb Wednesday, 1 Mar Thursday and 2 Mar Friday.\n\nD. Incorrect. Tuesday falls on 28 February.",
+    "rationale": "A. Incorrect. Thursday has only four occurrences.\n\nB. Incorrect. Sunday has only four occurrences.\n\nC. Correct. Four full weeks use 28 days; days 29 and 30 are Friday and Saturday, giving them five occurrences.\n\nD. Incorrect. Both Sunday and Monday occur only four times.",
     "section": "reasoning",
     "chapterId": "reasoning",
     "topicId": "calendar",
-    "objective": "Determine weekday displacement when crossing a leap-year February boundary",
+    "objective": "Use consecutive weekday occurrence to infer maximum frequency in a month",
     "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
@@ -1148,27 +1148,27 @@
       "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
     },
     "optionRationales": [
-      "Wednesday falls on 29 February.",
-      "Thursday falls on 1 March.",
-      "28 Feb is Tuesday, 29 Feb Wednesday, 1 Mar Thursday and 2 Mar Friday.",
-      "Tuesday falls on 28 February."
+      "Thursday has only four occurrences.",
+      "Sunday has only four occurrences.",
+      "Four full weeks use 28 days; days 29 and 30 are Friday and Saturday, giving them five occurrences.",
+      "Both Sunday and Monday occur only four times."
     ],
     "translations": {
       "hi": {
-        "text": "एक अधिवर्ष में 27 फरवरी सोमवार है। उसी वर्ष 2 मार्च को कौन-सा वार होगा?",
+        "text": "30 दिन का एक महीना शुक्रवार से शुरू होता है। उस महीने में लगातार कौन-से दो वार पाँच-पाँच बार आते हैं?",
         "options": [
-          "बुधवार",
-          "गुरुवार",
-          "शुक्रवार",
-          "मंगलवार"
+          "गुरुवार और शुक्रवार",
+          "शनिवार और रविवार",
+          "शुक्रवार और शनिवार",
+          "रविवार और सोमवार"
         ],
         "optionRationales": [
-          "बुधवार 29 फरवरी को है।",
-          "गुरुवार 1 मार्च को है।",
-          "28 फरवरी मंगलवार, 29 फरवरी बुधवार, 1 मार्च गुरुवार और 2 मार्च शुक्रवार है।",
-          "मंगलवार 28 फरवरी को है।"
+          "गुरुवार केवल चार बार है।",
+          "रविवार केवल चार बार है।",
+          "चार पूरे सप्ताह 28 दिन लेते हैं; 29वाँ और 30वाँ दिन शुक्रवार और शनिवार हैं, अतः दोनों पाँच बार आते हैं।",
+          "रविवार और सोमवार दोनों चार बार हैं।"
         ],
-        "rationale": "A. गलत। बुधवार 29 फरवरी को है।\n\nB. गलत। गुरुवार 1 मार्च को है।\n\nC. सही। 28 फरवरी मंगलवार, 29 फरवरी बुधवार, 1 मार्च गुरुवार और 2 मार्च शुक्रवार है।\n\nD. गलत। मंगलवार 28 फरवरी को है।"
+        "rationale": "A. गलत। गुरुवार केवल चार बार है।\n\nB. गलत। रविवार केवल चार बार है।\n\nC. सही। चार पूरे सप्ताह 28 दिन लेते हैं; 29वाँ और 30वाँ दिन शुक्रवार और शनिवार हैं, अतः दोनों पाँच बार आते हैं।\n\nD. गलत। रविवार और सोमवार दोनों चार बार हैं।"
       }
     }
   },
@@ -1480,20 +1480,20 @@
   },
   {
     "id": "rrb:level1-cbt-m06-r30",
-    "text": "Find the group that does not follow the pattern: BDF, KMO, PRT, UWZ.",
+    "text": "Consider the pairs AZ, BY, CX and DV. Three pairs consist of letters whose positions from A add to 27. Which pair fails this rule?",
     "options": [
-      "BDF",
-      "UWZ",
-      "KMO",
-      "PRT"
+      "AZ",
+      "DV",
+      "BY",
+      "CX"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. B,D,F advance by two each.\n\nB. Correct. U→W advances two, W→Z advances three.\n\nC. Incorrect. K,M,O advance by two each.\n\nD. Incorrect. P,R,T advance by two each.",
+    "rationale": "A. Incorrect. A=1 and Z=26; sum 27.\n\nB. Correct. D is 4 and V is 22; their sum is 26, not 27.\n\nC. Incorrect. B=2 and Y=25; sum 27.\n\nD. Incorrect. C=3 and X=24; sum 27.",
     "section": "reasoning",
     "chapterId": "reasoning",
     "topicId": "classification",
-    "objective": "Gaps should be two.",
-    "difficulty": "easy",
+    "objective": "Find inconsistency in paired mirror letter positions",
+    "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -1505,27 +1505,27 @@
       "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
     },
     "optionRationales": [
-      "B,D,F advance by two each.",
-      "U→W advances two, W→Z advances three.",
-      "K,M,O advance by two each.",
-      "P,R,T advance by two each."
+      "A=1 and Z=26; sum 27.",
+      "D is 4 and V is 22; their sum is 26, not 27.",
+      "B=2 and Y=25; sum 27.",
+      "C=3 and X=24; sum 27."
     ],
     "translations": {
       "hi": {
-        "text": "कौन-सा अक्षर समूह अन्य तीन का नियम नहीं मानता: BDF, KMO, PRT, UWZ?",
+        "text": "AZ, BY, CX और DV युग्मों पर विचार करें। तीन युग्मों के अक्षरों के A से स्थानों का योग 27 है। कौन-सा युग्म इस नियम का पालन नहीं करता?",
         "options": [
-          "BDF",
-          "UWZ",
-          "KMO",
-          "PRT"
+          "AZ",
+          "DV",
+          "BY",
+          "CX"
         ],
         "optionRationales": [
-          "B,D,F में लगातार +2 का अंतर है।",
-          "U→W में +2 लेकिन W→Z में +3 है।",
-          "K,M,O में दोनों अंतर +2 हैं।",
-          "P,R,T में दोनों अंतर +2 हैं।"
+          "A=1 और Z=26; योग 27।",
+          "D का स्थान 4 और V का 22 है; योग 26 है, 27 नहीं।",
+          "B=2 और Y=25; योग 27।",
+          "C=3 और X=24; योग 27।"
         ],
-        "rationale": "A. गलत। B,D,F में लगातार +2 का अंतर है।\n\nB. सही। U→W में +2 लेकिन W→Z में +3 है।\n\nC. गलत। K,M,O में दोनों अंतर +2 हैं।\n\nD. गलत। P,R,T में दोनों अंतर +2 हैं।"
+        "rationale": "A. गलत। A=1 और Z=26; योग 27।\n\nB. सही। D का स्थान 4 और V का 22 है; योग 26 है, 27 नहीं।\n\nC. गलत। B=2 और Y=25; योग 27।\n\nD. गलत। C=3 और X=24; योग 27।"
       }
     }
   }
