@@ -1,0 +1,42 @@
+name: Prospective dispatch clock and smoke offline
+on:
+  pull_request:
+    paths:
+      - 'social_recovery_worker/prospective-*'
+      - 'social_pipeline/prospective_dispatch_admission.json'
+      - '.github/workflows/prospective-dispatch-*'
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: node --test social_recovery_worker/prospective-worker.test.mjs
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 2d35d1fe0d164ee6d0bf615fefc46342c7b43c0c
+          path: audit-source
+          persist-credentials: false
+      - name: Package exact audit compatibility candidate and test real scheduled entrypoint with synthetic API
+        run: |
+          python3 - <<'PY'
+          import pathlib,hashlib,os
+          root=pathlib.Path(".")
+          old=root/"audit-source/social_recovery_worker";current=root/"social_recovery_worker"
+          out=pathlib.Path(os.environ["RUNNER_TEMP"])/"prospective-audit-candidate";out.mkdir()
+          def blob(b):return hashlib.sha1(b"blob "+str(len(b)).encode()+b"\0"+b).hexdigest()
+          pins={"audit.mjs":"c5a6788bd401e17e1b0a5a8112893f55c5a6b376","ledger.mjs":"a14739662969c096f9c41e66fffc671b98d14592","github.mjs":"8119f763da812a88557b4e43d0914d9e379292e5","registry.mjs":"de7f8d922434e5bd3910c362e8adf333e8cf2e4a","contract.mjs":"b59cb1663b1c664adf3c2bbe353a9f1f72320c96"}
+          for name,expected in pins.items():
+              raw=((current if name in {"registry.mjs","contract.mjs"} else old)/name).read_bytes()
+              if name=="github.mjs":raw=raw.replace(b'method,redirect:"error",signal:',b'method,redirect:"manual",signal:')
+              assert blob(raw)==expected
+              (out/name).write_bytes(raw)
+          (out/"worker.mjs").write_bytes((current/"prospective-audit-entry.mjs").read_bytes())
+          (out/"prospective-worker.mjs").write_bytes((current/"prospective-worker.mjs").read_bytes())
+          PY
+          node social_recovery_worker/prospective-audit-entry.test-fixture.mjs "$RUNNER_TEMP/prospective-audit-candidate" "$GITHUB_WORKSPACE"
+      - run: python3 -c 'import json; assert json.load(open("social_pipeline/prospective_dispatch_admission.json"))["release"] is None'
