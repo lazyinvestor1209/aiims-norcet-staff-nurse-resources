@@ -1,5 +1,101 @@
 {
-  "manifest": {
+  "formatVersion": 1,
+  "intakeStatus": "held_incomplete_source_upload",
+  "approved": false,
+  "published": false,
+  "reviewed": false,
+  "origin": {
+    "pullRequest": 1210,
+    "commit": "a1165be820c216626f5211ea3beae8a30507f360",
+    "path": "content/nursing/full-mocks/draftjsonmock2",
+    "blobSha": "5370fa9df73fe177f2e0d1f9e8f0ce75fec605b5"
+  },
+  "intake": {
+    "mockId": "norcet-preliminary-mock-02",
+    "expectedQuestionCount": 100,
+    "recoveredQuestionCount": 58,
+    "missingQuestionCount": 42,
+    "missingQuestionIds": [
+      "norcet-pre-m02-q059",
+      "norcet-pre-m02-q060",
+      "norcet-pre-m02-q061",
+      "norcet-pre-m02-q062",
+      "norcet-pre-m02-q063",
+      "norcet-pre-m02-q064",
+      "norcet-pre-m02-q065",
+      "norcet-pre-m02-q066",
+      "norcet-pre-m02-q067",
+      "norcet-pre-m02-q068",
+      "norcet-pre-m02-q069",
+      "norcet-pre-m02-q070",
+      "norcet-pre-m02-q071",
+      "norcet-pre-m02-q072",
+      "norcet-pre-m02-q073",
+      "norcet-pre-m02-q074",
+      "norcet-pre-m02-q075",
+      "norcet-pre-m02-q076",
+      "norcet-pre-m02-q077",
+      "norcet-pre-m02-q078",
+      "norcet-pre-m02-q079",
+      "norcet-pre-m02-q080",
+      "norcet-pre-m02-q081",
+      "norcet-pre-m02-q082",
+      "norcet-pre-m02-q083",
+      "norcet-pre-m02-q084",
+      "norcet-pre-m02-q085",
+      "norcet-pre-m02-q086",
+      "norcet-pre-m02-q087",
+      "norcet-pre-m02-q088",
+      "norcet-pre-m02-q089",
+      "norcet-pre-m02-q090",
+      "norcet-pre-m02-q091",
+      "norcet-pre-m02-q092",
+      "norcet-pre-m02-q093",
+      "norcet-pre-m02-q094",
+      "norcet-pre-m02-q095",
+      "norcet-pre-m02-q096",
+      "norcet-pre-m02-q097",
+      "norcet-pre-m02-q098",
+      "norcet-pre-m02-q099",
+      "norcet-pre-m02-q100"
+    ],
+    "sectionCoverage": [
+      {
+        "sectionId": "sec-1-gk-aptitude",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 20
+      },
+      {
+        "sectionId": "sec-2-fon-anat-micro-nutr",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 20
+      },
+      {
+        "sectionId": "sec-3-msn-pharmacology",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 18
+      },
+      {
+        "sectionId": "sec-4-obg-pediatrics",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 0
+      },
+      {
+        "sectionId": "sec-5-chn-psych-mgmt-emerg",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 0
+      }
+    ],
+    "note": "Recovered complete JSON objects only; missing and truncated questions have not been reconstructed. Submitted difficulty and source claims are unverified. Not an active paper or countable published inventory.",
+    "remainingReviewGates": [
+      "Recover complete original source or author independently reviewed replacement questions",
+      "Verify every answer and rationale with authoritative evidence",
+      "Review all normalized and semantic duplicates across repository and concurrent drafts",
+      "Calibrate item-level and six-level whole-mock difficulty",
+      "Validate canonical source schema, official current pattern and current-base CI before release"
+    ]
+  },
+  "submittedManifest": {
     "mockId": "norcet-preliminary-mock-02",
     "mockNumber": 2,
     "examName": "AIIMS NORCET Preliminary (Stage I)",
@@ -2203,41 +2299,6 @@
       ],
       "purpose": "mock",
       "mockId": "norcet-preliminary-mock-02"
-    },
-    {
-      "id": "norcet-pre-m02-q059",
-      "sectionId": "sec-3-msn-pharmacology",
-      "chapterId": "msn-oncology",
-      "topicId": "febrile-neutropenia",
-      "objective": "Recognize the emergency threshold defining febrile neutropenia.",
-      "difficulty": "difficult",
-      "text": "A chemotherapy patient presents with a single oral temperature of 38.5°C and an absolute neutrophil count (ANC) of 300 cells/mm³. What is the priority emergency intervention?",
-      "options": [
-        "Delay antibiotics until a rash appears",
-        "Administer intramuscular vaccines to boost immunity",
-        "Obtain blood cultures and initiate empiric broad-spectrum IV antipseudomonal antibiotics immediately",
-        "Discharge home with oral paracetamol and follow up in 1 week"
-      ],
-      "answer": 2,
-      "rationale": "Febrile neutropenia (single temp ≥38.3°C or ≥38.0°C sustained ≥1 hr with ANC <500/mm³) is an oncologic emergency requiring rapid blood cultures and empiric IV antipseudomonal beta-lactam therapy within 1 hour.",
-      "optionRationales": [
-        "Neutropenic patients often lack classic pus or rashes due to absent neutrophils.",
-        "Live vaccines are strictly contraindicated in neutropenic patients.",
-        "Correct. Cultures followed immediately by empiric IV broad-spectrum antibiotics save lives.",
-        "Outpatient observation without rapid antibiotics carries high sepsis mortality."
-      ],
-      "reviewed": false,
-      "source": {
-        "kind": "original",
-        "reference": "IDSA / ASCO Clinical Practice Guidelines for Febrile Neutropenia"
-      },
-      "examProfiles": [
-        "norcet-preliminary"
-      ],
-      "purpose": "m
- Preview shows the beginning of the file. Download it to see the rest. 
-For the next 10 full mock tests (Mocks 3–12 = 1,000 additional original questions), there are two practical steps needed to meet your strict originality and quality rules:
-
-Deduplication against your repository: I cannot access the GitHub repository URL directly, so I can only guarantee zero duplication against Mocks 1 and 2 (already saved in this workspace) right now. To guarantee zero overlap with your existing repository questions, upload the existing question JSON file(s) (or a .txt/.csv list of existing question stems and IDs) so I can run automated deduplication checks against them.
-
-Batching to preve
+    }
+  ]
+}
