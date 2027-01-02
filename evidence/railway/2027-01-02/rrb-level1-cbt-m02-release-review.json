@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "paperId": "rrb-level1-cen09-2025-cbt-mock-02",
-  "status": "release-candidate-held",
+  "status": "release-candidate-reviewed-awaiting-final-audit-and-ci",
   "sourceCommit": "3d5ead22c8aa4e13cf6e908aad86f06c3a8c9bfb",
   "sourcePR": 1140,
   "sourceOriginal": true,
-  "reviewedQuestionCount": 97,
+  "reviewedQuestionCount": 100,
   "reviewedLocales": [
     "en",
     "hi"
@@ -24,8 +24,8 @@
     "sameRowLocaleMatches": 5
   },
   "limitations": [
-    "Exact duplicate audit does not prove substantive uniqueness; expanded ranked overlap review is pending.",
-    "Publication requires current-head full CI, editorial adjudication of flagged overlaps and production verification. This evidence is not publication clearance."
+    "Ranked lexical and objective similarity is a review aid, not mathematical proof of all paraphrase or translation uniqueness. Dynamic source formats not exhaustively scanned.",
+    "No live release yet; final current-head CI, exact/semantic rerun and production verification required."
   ],
   "expandedReview": {
     "firstRun": 53250678305,
@@ -51,9 +51,53 @@
         "id": "rrb:level1-cbt-m02-g13",
         "path": "Drafts/Nursing/DSSSB/2026-70-26/mock-001/general-awareness.json",
         "decision": "Replace close ECI/SEC jurisdiction comparison with Article 243D(1) reservation population basis."
+      },
+      {
+        "id": "rrb:level1-cbt-m02-q16",
+        "existingId": "ssc:mts-2025-ny2027-q14",
+        "path": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/locales/hi/quant.json",
+        "decision": "Replace structurally close point-angle ratio difference with angle bisector + linear pair."
+      },
+      {
+        "id": "rrb:level1-cbt-m02-r07",
+        "decision": "Replace three-premise particular negative syllogism isomorphic to multiple held questions with cardinality of constrained nonempty subset."
       }
     ],
-    "status": "three newly authored replacements pending separate review, all-ref rerun and complete shortlist adjudication"
+    "status": "Final 5 replacement items reviewed; final scan/CI pending.",
+    "secondRun": {
+      "exactWorkflow": 53251847678,
+      "semanticWorkflow": 53251847698,
+      "head": "713d12f3b91ac75b21b19c2bd64afbd9055a290a",
+      "refs": 2667,
+      "uniqueCorpusRecords": 94821,
+      "distinctStems": 94677,
+      "localeCandidates": 200,
+      "unresolvedExactHits": 0,
+      "archivalLineageMatches": 1295,
+      "manualAdjudication": "Reviewed five English closest results per question, two closest Hindi results per question, plus additional Hindi results with score >= .4 or objective signal >= .5. Topic-shared but different concrete fact, skill or calculation retained. Two additional structurally close items Q16/R07 replaced. S02 retained: natural oxide protection vs induced anodising/thickening. Prior S13 retained: role of carbon in an oxygen-transfer reaction vs identification of zinc in a different displacement. G13 retained: local ST direct-election seat population vs women's minimum share (different clause)."
+    },
+    "reviewerMethod": "Separate editorial verification pass and source/algorithm checks; not a third-party human or measured candidate assessment. Remaining final-head duplicate rerun and CI required.",
+    "fiveReplacementsCheck": {
+      "sources": [
+        "NIOS Chemistry Lesson19 p5",
+        "NCERT Class X Chemical Reactions §1.2.5 Eq.1.31; CBSE standards p57",
+        "Legislative Department Constitution Article243D(1) PDF p297"
+      ],
+      "quant": "180 - 2*34 = 112",
+      "reasoning": "32 valid finite set models over 4 elements; all contain exactly one R entry; direct subset proof",
+      "keys": [
+        25,
+        25,
+        25,
+        25
+      ],
+      "itemMix": {
+        "easy": 51,
+        "medium": 42,
+        "difficult": 7
+      },
+      "structuralErrors": 0
+    }
   },
-  "newReplacementCount": 3
+  "newReplacementCount": 5
 }

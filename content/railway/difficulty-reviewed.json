@@ -74,19 +74,19 @@
         },
         {
           "path": "content/railway/mocks/rrb-level1-cen09-2025-cbt-mock-02/science.json",
-          "sha256": "635b93a2ea57ef96d430fbb93f546211aab97e28b3f502ea223ccdef11a1da90"
+          "sha256": "f7bfac6ceb4cfe35be10a002faffa29a4ed7716ceea39fae2a7e4b9407319de6"
         },
         {
           "path": "content/railway/mocks/rrb-level1-cen09-2025-cbt-mock-02/quant.json",
-          "sha256": "799e9b29d80e0eed5e0691cbf659fa83332611787cf6a66f8aa4cd716dc683b4"
+          "sha256": "88d41e2ddaf609614f3f7f8bf3b215ddee5cac6b537a5ff1ac3cdf42c4a87603"
         },
         {
           "path": "content/railway/mocks/rrb-level1-cen09-2025-cbt-mock-02/reasoning.json",
-          "sha256": "bf5eaed1e3f5efdd2dadf1277decd28bb2a44ad17a93692adf41e3c1c1d420dc"
+          "sha256": "ba0dfeb14a08042d729eae8becfcff83d29d3a2d803dea15903dac43be8c5b8d"
         },
         {
           "path": "content/railway/mocks/rrb-level1-cen09-2025-cbt-mock-02/general-awareness.json",
-          "sha256": "5d418c046200887cb7a940e5f539a1805509e7575566da7b16424168049081c1"
+          "sha256": "3fd2c257d7ac92f23160df7fa71a7e014b25f66a4786010c3fca80ef5cc286ef"
         },
         {
           "path": "content/railway/profile.json",
@@ -118,7 +118,7 @@
           "Q11–Q23 include separate rounding and aggregation, interest, profit, concentration, shifts, geometry, meter cost and trigonometry; Q24–Q25 need multiple conditions.",
           "R14 combines two folds; R16 decodes a regrouping rule; R29–R30 require truth constraints and worst-case pair reasoning. Most remaining reasoning is short.",
           "GA has direct static recall, source-linked 2026 events and governance/economic distinctions. 54 seconds per item is moderate time demand but many direct items ease the paper.",
-          "Three replacement questions S02/S13/G13 preserve mix and key positions; author source/key/Hindi checks done, independent review and semantic rerun pending. Draft only: do not admit until reviewed."
+          "Five targeted replacements S02/S13/G13/Q16/R07 retain difficulty bins and option-key positions. Separate factual, constitutional, geometric and set-model verification with bilingual editorial review completed; final all-ref rerun and exact-head CI required. Editorial, not measured student difficulty."
         ]
       }
     }

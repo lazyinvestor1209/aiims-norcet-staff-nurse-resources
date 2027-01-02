@@ -309,27 +309,27 @@
     "id": "rrb:level1-cbt-m02-r07",
     "chapterId": "reasoning-logical",
     "topicId": "syllogism",
-    "objective": "Derive particular negative through nested sets",
+    "objective": "Infer count of a nonempty disjoint subset of a set with exactly one element outside another subset",
     "difficulty": "medium",
-    "text": "All torque gauges are measuring instruments. No measuring instrument is disposable. Some calibration tools are torque gauges. Which conclusion must follow?",
+    "text": "Three checklists P, Q and R contain no repeated entries within any list. Every entry in P is in Q, and exactly one entry in Q is not in P. R is nonempty; every entry in R is in Q but no entry in R is in P. How many entries must R contain?",
     "options": [
-      "Some calibration tools are not disposable.",
-      "All calibration tools are torque gauges.",
-      "Some torque gauges are disposable.",
-      "No calibration tool is a measuring instrument."
+      "Exactly one",
+      "Exactly two",
+      "Any positive number",
+      "Cannot be determined without knowing the size of P"
     ],
     "optionRationales": [
-      "Some calibration tools are torque gauges, hence measuring instruments and not disposable.",
-      "Only some calibration tools are known to be torque gauges.",
-      "Torque gauges are measuring instruments, none disposable.",
-      "Some calibration tools are measuring instruments."
+      "All entries of R must lie in Q outside P. Exactly one entry is available, and R is nonempty, so it contains that entry only.",
+      "There is only one entry in Q outside P; two distinct entries cannot be selected.",
+      "R is restricted to the one available entry, so its size cannot vary over all positive integers.",
+      "The difference Q outside P is known to have size one; the total size of P is irrelevant."
     ],
-    "rationale": "A. Correct. Some calibration tools are torque gauges, hence measuring instruments and not disposable.\n\nB. Incorrect. Only some calibration tools are known to be torque gauges.\n\nC. Incorrect. Torque gauges are measuring instruments, none disposable.\n\nD. Incorrect. Some calibration tools are measuring instruments.",
+    "rationale": "A. Correct. All entries of R must lie in Q outside P. Exactly one entry is available, and R is nonempty, so it contains that entry only.\n\nB. Incorrect. There is only one entry in Q outside P; two distinct entries cannot be selected.\n\nC. Incorrect. R is restricted to the one available entry, so its size cannot vary over all positive integers.\n\nD. Incorrect. The difference Q outside P is known to have size one; the total size of P is irrelevant.",
     "answer": 0,
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original RRB Level 1 practice, not PYQ. Independent reasoning under official syllabus. CEN 09/2025 §14.1 p28; publication pending. Official syllabus: https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=28."
+      "reference": "Original RRB Level 1 practice, not PYQ; CEN 09/2025 §14.1 Venn diagrams/logical reasoning syllabus https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. Independent finite-set enumeration and direct subset proof; bilingual key/distractors checked. Replaces isomorphic three-premise particular-negative syllogism."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -339,20 +339,20 @@
     "section": "reasoning",
     "translations": {
       "hi": {
-        "text": "सभी टॉर्क गेज मापने वाले उपकरण हैं। कोई भी मापने वाला उपकरण एक बार उपयोग करके फेंकने वाला नहीं है। कुछ कैलिब्रेशन उपकरण टॉर्क गेज हैं। कौन-सा निष्कर्ष निश्चित है?",
+        "text": "तीन जाँच सूचियों P, Q और R में किसी भी सूची के अंदर कोई प्रविष्टि दोहराई नहीं गई है। P की हर प्रविष्टि Q में है और Q की ठीक एक प्रविष्टि P में नहीं है। R खाली नहीं है; उसकी हर प्रविष्टि Q में है लेकिन उसकी कोई प्रविष्टि P में नहीं है। R में कितनी प्रविष्टियाँ होना अनिवार्य है?",
         "options": [
-          "कुछ कैलिब्रेशन उपकरण एक बार उपयोग करके फेंकने वाले नहीं हैं।",
-          "सभी कैलिब्रेशन उपकरण टॉर्क गेज हैं।",
-          "कुछ टॉर्क गेज एक बार उपयोग करके फेंकने वाले हैं।",
-          "कोई कैलिब्रेशन उपकरण मापने वाला नहीं है।"
+          "ठीक एक",
+          "ठीक दो",
+          "कोई भी धनात्मक संख्या",
+          "P का आकार जाने बिना निर्धारित नहीं किया जा सकता"
         ],
         "optionRationales": [
-          "कुछ कैलिब्रेशन उपकरण टॉर्क गेज हैं, इसलिए मापने वाले और फेंकने वाले नहीं हैं।",
-          "केवल कुछ के बारे में जानकारी दी है।",
-          "टॉर्क गेज मापने वाले हैं, इनमें कोई फेंकने वाला नहीं है।",
-          "कुछ कैलिब्रेशन उपकरण मापने वाले हैं।"
+          "R की सभी प्रविष्टियाँ Q में लेकिन P से बाहर होनी चाहिए। ऐसी ठीक एक प्रविष्टि उपलब्ध है और R खाली नहीं है, इसलिए उसमें केवल वही एक प्रविष्टि है।",
+          "Q में P से बाहर केवल एक प्रविष्टि है; दो अलग प्रविष्टियाँ नहीं चुनी जा सकतीं।",
+          "R केवल उपलब्ध एक प्रविष्टि तक सीमित है; उसका आकार कोई भी धनात्मक संख्या नहीं हो सकता।",
+          "Q में P से बाहर की प्रविष्टियों की संख्या ठीक एक ज्ञात है; P का कुल आकार आवश्यक नहीं है।"
         ],
-        "rationale": "A. सही। कुछ कैलिब्रेशन उपकरण टॉर्क गेज हैं, इसलिए मापने वाले और फेंकने वाले नहीं हैं।\n\nB. गलत। केवल कुछ के बारे में जानकारी दी है।\n\nC. गलत। टॉर्क गेज मापने वाले हैं, इनमें कोई फेंकने वाला नहीं है।\n\nD. गलत। कुछ कैलिब्रेशन उपकरण मापने वाले हैं।"
+        "rationale": "A. सही। R की सभी प्रविष्टियाँ Q में लेकिन P से बाहर होनी चाहिए। ऐसी ठीक एक प्रविष्टि उपलब्ध है और R खाली नहीं है, इसलिए उसमें केवल वही एक प्रविष्टि है।\n\nB. गलत। Q में P से बाहर केवल एक प्रविष्टि है; दो अलग प्रविष्टियाँ नहीं चुनी जा सकतीं।\n\nC. गलत। R केवल उपलब्ध एक प्रविष्टि तक सीमित है; उसका आकार कोई भी धनात्मक संख्या नहीं हो सकता।\n\nD. गलत। Q में P से बाहर की प्रविष्टियों की संख्या ठीक एक ज्ञात है; P का कुल आकार आवश्यक नहीं है।"
       }
     }
   },

@@ -1,0 +1,18 @@
+name: Held expressive Kore payload unit test
+on:
+  pull_request:
+    paths:
+      - 'social_voice/expressive_kore.py'
+      - 'social_voice/test_expressive_kore.py'
+      - '.github/workflows/expressive-kore-held.yml'
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest social_voice.test_expressive_kore -v

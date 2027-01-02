@@ -71,10 +71,10 @@
     ],
     "rationale": "A. Incorrect. Aluminium remains aluminium; exposure to air does not form silver.\n\nB. Incorrect. Air still contains oxygen; a surface film limits further contact.\n\nC. Incorrect. Continuous dissolution would promote corrosion rather than inhibit it.\n\nD. Correct. Aluminium forms a thin oxide film in air; it reduces further attack by separating the underlying metal from the environment.",
     "answer": 3,
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original RRB Level 1 practice, not PYQ. NCERT Class X Hindi Science, Metals and Non-metals, p46-47: https://ncert.nic.in/textbook/pdf/jhsc103.pdf#page=6 and https://ncert.nic.in/textbook/pdf/jhsc103.pdf#page=7. Author source, key and Hindi parity checked; second editorial review pending."
+      "reference": "Original RRB Level 1 practice. NCERT Class X Hindi Science Metals and Non-metals, pp46–47 https://ncert.nic.in/textbook/pdf/jhsc103.pdf#page=7; NIOS Chemistry Lesson 19, p5 https://digital.nios.ac.in/content/313en/313_Chemistry_Eng_Lesson19.pdf#page=5 corroborates natural protective oxide film in air. Separate source, answer, distractor and Hindi parity verification completed 2027-01-02. Distinct from engineered anodising/thickening."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -632,10 +632,10 @@
     ],
     "rationale": "A. Incorrect. Carbon has no oxygen in the reactant and gains oxygen to form CO.\n\nB. Incorrect. Carbon is consumed and forms carbon monoxide, rather than remaining unchanged.\n\nC. Correct. Carbon gains oxygen from ZnO; it is oxidised while ZnO loses oxygen and is reduced.\n\nD. Incorrect. This is an oxygen-transfer redox reaction, not acid-base neutralisation.",
     "answer": 2,
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original RRB Level 1 practice, not PYQ. NCERT Class X Science Chemical Reactions and Equations, section 1.2.5 Eq. 1.31 (2026–27 NCERT scanned chapter mirror): https://books.edusaint.in/ncert/class-10/science/chapter-1.pdf#page=12. Author source, key and Hindi parity checked; second editorial review pending."
+      "reference": "Original RRB Level 1 practice. NCERT Class X Science Chemical Reactions and Equations §1.2.5, Eq. 1.31, p12, 2026–27 scanned chapter mirror https://padhlebeta.live/ncert/ncert-class-10-science-chapter-1-chemical-reactions-and-equations.pdf#page=12; CBSE Science Learning Standards Class X p57 https://cbseacademic.nic.in/cbe/documents/Learning_Standards_Science.pdf#page=57. Separate atom balance, carbon oxidation-state 0→+2, Zn +2→0, option rationales and Hindi parity verification completed 2027-01-02."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"

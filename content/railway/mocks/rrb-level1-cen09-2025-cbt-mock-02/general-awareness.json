@@ -651,10 +651,10 @@
         "rationale": "A. गलत। अनुच्छेद 243D(1) पंचायत क्षेत्र को आधार बनाता है, पूरे देश को नहीं।\n\nB. गलत। पंचायत में सीधे निर्वाचित सीटों के लिए स्थानीय पंचायत क्षेत्र की जनसंख्या आधार है, पूरे राज्य की नहीं।\n\nC. सही। खंड (1) आरक्षित सीटों का अनुपात यथासंभव पंचायत क्षेत्र की कुल जनसंख्या में संबंधित समुदाय के अनुपात के अनुसार निर्धारित करता है।\n\nD. गलत। आरक्षण का आधार जनसंख्या का अनुपात है, नामांकित उम्मीदवारों की संख्या नहीं।"
       }
     },
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original RRB Level 1 practice, not PYQ. Legislative Department, Constitution of India, Article 243D(1), PDF p297: https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf#page=297. Author source, key and Hindi parity checked; second editorial review pending."
+      "reference": "Original RRB Level 1 practice. Legislative Department, Constitution of India (11 November 2025 edition), Article 243D(1), PDF p297 https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf#page=297; separate clause-specific verification 2027-01-02, distinguishing local direct-election ST seats under (1) from women's minimum under (3) and chairperson reservation under (4). Bilingual options/rationales reviewed."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"

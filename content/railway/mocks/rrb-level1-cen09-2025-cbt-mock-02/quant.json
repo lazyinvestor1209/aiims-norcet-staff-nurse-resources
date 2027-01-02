@@ -769,45 +769,45 @@
     "section": "quant",
     "chapterId": "quant-geometry",
     "topicId": "line-angles",
-    "objective": "Determine the difference of largest and smallest angles around a point using their full-turn ratio",
+    "objective": "Find adjacent supplementary angle after bisecting a specified angle",
     "difficulty": "medium",
-    "text": "Three angles around a point are in the ratio 3:4:5. What is the difference between the largest and smallest angles?",
+    "text": "A and B lie on opposite sides of O on the same straight line. Ray OC lies above that line, and ray OD bisects ∠AOC. If ∠DOC = 34°, what is ∠COB?",
     "options": [
-      "60°",
-      "90°",
-      "30°",
-      "40°"
+      "112°",
+      "146°",
+      "68°",
+      "34°"
     ],
     "answer": 0,
-    "rationale": "A. Correct. Angles at a point total 360°. Parts=3+4+5=12. Each part=360/12=30°. Difference=(5−3)×30°=60°.\n\nB. Incorrect. 90° is the smallest angle itself.\n\nC. Incorrect. 30° is one ratio part, not the difference of two parts.\n\nD. Incorrect. 40° uses the wrong total ratio parts.",
+    "rationale": "A. Correct. The bisector gives ∠AOC = 2 × 34° = 68°. It forms a linear pair with ∠COB, so ∠COB = 180° − 68° = 112°.\n\nB. Incorrect. 146° subtracts only one half-angle from 180°, not the full ∠AOC.\n\nC. Incorrect. 68° is ∠AOC, the angle adjacent to the requested one.\n\nD. Incorrect. 34° is the given half-angle ∠DOC.",
     "optionRationales": [
-      "Angles at a point total 360°. Parts=3+4+5=12. Each part=360/12=30°. Difference=(5−3)×30°=60°.",
-      "90° is the smallest angle itself.",
-      "30° is one ratio part, not the difference of two parts.",
-      "40° uses the wrong total ratio parts."
+      "The bisector gives ∠AOC = 2 × 34° = 68°. It forms a linear pair with ∠COB, so ∠COB = 180° − 68° = 112°.",
+      "146° subtracts only one half-angle from 180°, not the full ∠AOC.",
+      "68° is ∠AOC, the angle adjacent to the requested one.",
+      "34° is the given half-angle ∠DOC."
     ],
     "translations": {
       "hi": {
-        "text": "एक बिंदु के चारों ओर तीन कोणों का अनुपात 3:4:5 है। सबसे बड़े और छोटे कोण का अंतर क्या है?",
+        "text": "A और B एक ही सीधी रेखा पर O के विपरीत ओर हैं। किरण OC इस रेखा के ऊपर है और किरण OD, ∠AOC का समद्विभाजक है। यदि ∠DOC = 34° हो, तो ∠COB कितना है?",
         "options": [
-          "60°",
-          "90°",
-          "30°",
-          "40°"
+          "112°",
+          "146°",
+          "68°",
+          "34°"
         ],
         "optionRationales": [
-          "बिंदु पर कोणों का योग 360° है। भाग=3+4+5=12। एक भाग=360/12=30°। अंतर=(5−3)×30°=60°।",
-          "90° सबसे छोटा कोण खुद है।",
-          "30° एक अनुपात भाग है, दो भागों का अंतर नहीं।",
-          "40° में कुल अनुपात भाग गलत लिए गए।"
+          "समद्विभाजक से ∠AOC = 2 × 34° = 68°। ∠AOC और ∠COB रैखिक युग्म हैं, इसलिए ∠COB = 180° − 68° = 112°।",
+          "146° में 180° से केवल आधा कोण घटाया गया है, पूरा ∠AOC नहीं।",
+          "68° पूछा गया कोण नहीं, उसके संलग्न ∠AOC का मान है।",
+          "34° दिया हुआ आधा कोण ∠DOC है।"
         ],
-        "rationale": "A. सही। बिंदु पर कोणों का योग 360° है। भाग=3+4+5=12। एक भाग=360/12=30°। अंतर=(5−3)×30°=60°।\n\nB. गलत। 90° सबसे छोटा कोण खुद है।\n\nC. गलत। 30° एक अनुपात भाग है, दो भागों का अंतर नहीं।\n\nD. गलत। 40° में कुल अनुपात भाग गलत लिए गए।"
+        "rationale": "A. सही। समद्विभाजक से ∠AOC = 2 × 34° = 68°। ∠AOC और ∠COB रैखिक युग्म हैं, इसलिए ∠COB = 180° − 68° = 112°।\n\nB. गलत। 146° में 180° से केवल आधा कोण घटाया गया है, पूरा ∠AOC नहीं।\n\nC. गलत। 68° पूछा गया कोण नहीं, उसके संलग्न ∠AOC का मान है।\n\nD. गलत। 34° दिया हुआ आधा कोण ∠DOC है।"
       }
     },
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original bilingual RRB Level 1 CBT practice based on officially published CEN 09/2025, not a previous-year question or a confirmed 2027/CEN 10/2026 pattern. CEN 09/2025 §14.1 p28 (indicative distribution and Math syllabus) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 ; §16.3(d) p31 (permitted medium) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31 ; official corroborating mirrors https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28 and https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31. Author calculation and Hindi parity check completed; independent bilingual content review passed; aggregate evidence only, publication pending."
+      "reference": "Original RRB Level 1 practice, not PYQ; official CEN 09/2025 §14.1 geometry syllabus https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. Separate geometric construction and arithmetic check; bilingual key and distractor audit. Replaces around-point ratio template duplicated in held MTS paper."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
