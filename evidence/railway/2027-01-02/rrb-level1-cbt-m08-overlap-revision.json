@@ -1,0 +1,77 @@
+{
+  "status": "held-revision-not-release",
+  "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+  "priorHead": "e9fd4dd8da559c36c71efd7f1825a7e5b158ffc1",
+  "priorExactAudit": {
+    "job": 165018993613,
+    "refs": 2690,
+    "existingStems": 94645,
+    "localeQuestions": 200,
+    "hits": 17,
+    "affectedIds": [
+      "q18",
+      "r01",
+      "r03"
+    ]
+  },
+  "priorSubstantiveAudit": {
+    "job": 165018994524,
+    "localeRankedRecords": 200
+  },
+  "revisedIds": {
+    "science": [
+      "s05",
+      "s11",
+      "s15",
+      "s17",
+      "s18",
+      "s19",
+      "s20",
+      "s22",
+      "s25"
+    ],
+    "quant": [
+      "q01",
+      "q06",
+      "q09",
+      "q10",
+      "q13",
+      "q14",
+      "q18",
+      "q21",
+      "q22",
+      "q24"
+    ],
+    "reasoning": [
+      "r01",
+      "r03",
+      "r06",
+      "r08",
+      "r13",
+      "r16",
+      "r17",
+      "r20",
+      "r21",
+      "r24",
+      "r26"
+    ],
+    "generalAwareness": [
+      "g02",
+      "g10",
+      "g12",
+      "g15",
+      "g17",
+      "g18"
+    ]
+  },
+  "questionCount": 100,
+  "hindiCount": 100,
+  "keyDistribution": [
+    25,
+    25,
+    25,
+    25
+  ],
+  "reviewNotes": "Replaced 36 exact or substantive-overlap candidates with new objectives, bilingual options and four rationale entries; source-specific references for factual replacements. No items admitted or marked reviewed; requires fresh all-ref strict and substantive review, independent key/Hindi/source/difficulty review and exact-head CI before indexing.",
+  "publication": false
+}

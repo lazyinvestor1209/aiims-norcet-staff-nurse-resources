@@ -1,0 +1,29 @@
+{
+  "status": "held-draft",
+  "previousHead": "e1f79bbc36816d44a0136d83ee489dfc18f61dfb",
+  "exactScan": {
+    "job": 165024435242,
+    "refs": 2690,
+    "existingStems": 94669,
+    "candidates": 200,
+    "hits": 0,
+    "unreadable": 0
+  },
+  "substantiveReview": {
+    "job": 165024435297,
+    "records": 200,
+    "additionalReplacements": [
+      "q10",
+      "q13",
+      "q18",
+      "q21",
+      "q24",
+      "r16",
+      "s17",
+      "s18",
+      "s25"
+    ]
+  },
+  "admission": false,
+  "notes": "Second pass identified further substantive candidates even after a clean exact scan. Replacement objectives not yet scanned."
+}

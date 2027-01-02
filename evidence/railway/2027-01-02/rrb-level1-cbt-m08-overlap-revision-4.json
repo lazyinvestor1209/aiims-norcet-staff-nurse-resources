@@ -1,0 +1,18 @@
+{
+  "status": "held",
+  "previousHead": "f4b51671cfc8b8388c72eb078080c45a7a283513",
+  "exactScan": {
+    "job": 165029155813,
+    "status": "success"
+  },
+  "substantiveReview": {
+    "job": 165029155685,
+    "records": 200,
+    "additionalReplacements": [
+      "q06",
+      "q10"
+    ]
+  },
+  "admission": false,
+  "notes": "The third revised bank passed exact screening but the loan instalment template and a rate-reduction template had close matches. Replaced them with labour-hours and rounding bounds; no publication."
+}

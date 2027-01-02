@@ -1,0 +1,1277 @@
+[
+  {
+    "id": "rrb:level1-cbt-m08-q01",
+    "section": "quant",
+    "chapterId": "quant-number-system",
+    "topicId": "number-system",
+    "objective": "Determine integer count between consecutive squares",
+    "difficulty": "medium",
+    "text": "How many integers strictly between 19² and 20² are divisible by 4?",
+    "options": [
+      "10",
+      "8",
+      "9",
+      "19"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 10 includes 400, an excluded endpoint.\n\nB. Incorrect. 8 omits one valid multiple.\n\nC. Correct. 361<n<400; the multiples of 4 are 364,368,…,396, giving (396−364)/4+1=9.\n\nD. Incorrect. 19 is not the count of multiples of 4.",
+    "optionRationales": [
+      "10 includes 400, an excluded endpoint.",
+      "8 omits one valid multiple.",
+      "361<n<400; the multiples of 4 are 364,368,…,396, giving (396−364)/4+1=9.",
+      "19 is not the count of multiples of 4."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "19² और 20² के ठीक बीच की कितनी पूर्णांक संख्याएँ 4 से विभाज्य हैं?",
+        "options": [
+          "10",
+          "8",
+          "9",
+          "19"
+        ],
+        "optionRationales": [
+          "10 में वर्जित अंतिम बिंदु 400 शामिल हो जाता है।",
+          "8 में एक मान्य गुणज छूटता है।",
+          "361<n<400; 4 के गुणज 364,368,…,396 हैं, अतः (396−364)/4+1=9।",
+          "19, 4 के गुणजों की संख्या नहीं है।"
+        ],
+        "rationale": "A. गलत। 10 में वर्जित अंतिम बिंदु 400 शामिल हो जाता है।\n\nB. गलत। 8 में एक मान्य गुणज छूटता है।\n\nC. सही। 361<n<400; 4 के गुणज 364,368,…,396 हैं, अतः (396−364)/4+1=9।\n\nD. गलत। 19, 4 के गुणजों की संख्या नहीं है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-q02",
+    "section": "quant",
+    "chapterId": "quant-percentages",
+    "topicId": "percentages",
+    "objective": "Recover initial number from percentage of remainder and absolute transfer",
+    "difficulty": "medium",
+    "text": "A depot had some crates. After dispatching 30% of them, it transferred 21 crates out and had 49 left. How many crates were initially there?",
+    "options": [
+      "120",
+      "70",
+      "100",
+      "91"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 120 would leave 63 after both removals.\n\nB. Incorrect. 70 was the count before transferring 21.\n\nC. Correct. 0.7×initial=49+21=70, so initial=100.\n\nD. Incorrect. 91 would leave 42.7 after the two removals, not 49.",
+    "optionRationales": [
+      "120 would leave 63 after both removals.",
+      "70 was the count before transferring 21.",
+      "0.7×initial=49+21=70, so initial=100.",
+      "91 would leave 42.7 after the two removals, not 49."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "एक डिपो में कुछ पेटियाँ थीं। 30% पेटियाँ भेजने के बाद 21 पेटियाँ और बाहर भेजी गईं तथा 49 बचीं। आरंभ में कितनी पेटियाँ थीं?",
+        "options": [
+          "120",
+          "70",
+          "100",
+          "91"
+        ],
+        "optionRationales": [
+          "120 में से दोनों बार पेटियाँ निकालने पर 63 बचेंगी।",
+          "70 पेटियाँ, 21 पेटियाँ निकालने से पहले की संख्या है।",
+          "0.7×प्रारंभिक संख्या=49+21=70, अतः प्रारंभिक संख्या=100।",
+          "91 से दोनों कटौतियों के बाद 42.7 बचेंगे, 49 नहीं।"
+        ],
+        "rationale": "A. गलत। 120 में से दोनों बार पेटियाँ निकालने पर 63 बचेंगी।\n\nB. गलत। 70 पेटियाँ, 21 पेटियाँ निकालने से पहले की संख्या है।\n\nC. सही। 0.7×प्रारंभिक संख्या=49+21=70, अतः प्रारंभिक संख्या=100।\n\nD. गलत। 91 से दोनों कटौतियों के बाद 42.7 बचेंगे, 49 नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-q03",
+    "section": "quant",
+    "chapterId": "quant-ratio",
+    "topicId": "ratio",
+    "objective": "Recover initial group sizes after two transfers from changed ratios",
+    "difficulty": "difficult",
+    "text": "Two groups of workers are in the ratio 5:3. Six workers move from the first group to the second, making the ratio 3:2. Six more then move from the first to the second. What is the final ratio?",
+    "options": [
+      "9:11",
+      "23:17",
+      "5:3",
+      "3:2"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 9:11 is not the computed final ratio.\n\nB. Correct. Let groups be 5k and 3k. After transfer, 2(5k−6)=3(3k+6), so k=30. After total transfer of 12, groups are 138:102=23:17.\n\nC. Incorrect. 5:3 is initial ratio.\n\nD. Incorrect. 3:2 is ratio after the first transfer.",
+    "optionRationales": [
+      "9:11 is not the computed final ratio.",
+      "Let groups be 5k and 3k. After transfer, 2(5k−6)=3(3k+6), so k=30. After total transfer of 12, groups are 138:102=23:17.",
+      "5:3 is initial ratio.",
+      "3:2 is ratio after the first transfer."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "दो समूहों में श्रमिकों की संख्या का अनुपात 5:3 है। पहले से दूसरे समूह में 6 श्रमिक जाने पर अनुपात 3:2 हो जाता है। फिर पहले से दूसरे में 6 और श्रमिक जाते हैं। अंतिम अनुपात क्या है?",
+        "options": [
+          "9:11",
+          "23:17",
+          "5:3",
+          "3:2"
+        ],
+        "optionRationales": [
+          "9:11 गणना से प्राप्त अंतिम अनुपात नहीं है।",
+          "समूह 5k और 3k मानें। पहले स्थानांतरण के बाद 2(5k−6)=3(3k+6), अतः k=30। कुल 12 के स्थानांतरण के बाद अनुपात 138:102=23:17 है।",
+          "5:3 प्रारंभिक अनुपात है।",
+          "3:2 पहले स्थानांतरण के बाद का अनुपात है।"
+        ],
+        "rationale": "A. गलत। 9:11 गणना से प्राप्त अंतिम अनुपात नहीं है।\n\nB. सही। समूह 5k और 3k मानें। पहले स्थानांतरण के बाद 2(5k−6)=3(3k+6), अतः k=30। कुल 12 के स्थानांतरण के बाद अनुपात 138:102=23:17 है।\n\nC. गलत। 5:3 प्रारंभिक अनुपात है।\n\nD. गलत। 3:2 पहले स्थानांतरण के बाद का अनुपात है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-q04",
+    "section": "quant",
+    "chapterId": "quant-profit-loss",
+    "topicId": "profit-loss",
+    "objective": "Compute net loss or gain across discounted sale with packing cost",
+    "difficulty": "medium",
+    "text": "A craft item costs ₹450 to make. The seller spends ₹50 on packaging and offers 10% off a ₹600 marked price. What is the profit percentage on total cost?",
+    "options": [
+      "10%",
+      "20%",
+      "12%",
+      "8%"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 10% is the discount, not the profit.\n\nB. Incorrect. 20% uses production cost alone.\n\nC. Incorrect. 12% is not the ratio of ₹40 to ₹500.\n\nD. Correct. Sale=₹540, total cost=₹500, so profit=40/500×100=8%.",
+    "optionRationales": [
+      "10% is the discount, not the profit.",
+      "20% uses production cost alone.",
+      "12% is not the ratio of ₹40 to ₹500.",
+      "Sale=₹540, total cost=₹500, so profit=40/500×100=8%."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "एक वस्तु बनाने में ₹450 और पैकिंग में ₹50 खर्च होते हैं। ₹600 अंकित मूल्य पर 10% की छूट दी जाती है। कुल लागत पर लाभ प्रतिशत क्या है?",
+        "options": [
+          "10%",
+          "20%",
+          "12%",
+          "8%"
+        ],
+        "optionRationales": [
+          "10% छूट है, लाभ नहीं।",
+          "20% में केवल निर्माण लागत ली गई है।",
+          "₹500 पर ₹40 का लाभ 12% नहीं है।",
+          "विक्रय मूल्य=₹540, कुल लागत=₹500, इसलिए लाभ=40/500×100=8%।"
+        ],
+        "rationale": "A. गलत। 10% छूट है, लाभ नहीं।\n\nB. गलत। 20% में केवल निर्माण लागत ली गई है।\n\nC. गलत। ₹500 पर ₹40 का लाभ 12% नहीं है।\n\nD. सही। विक्रय मूल्य=₹540, कुल लागत=₹500, इसलिए लाभ=40/500×100=8%।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-q05",
+    "section": "quant",
+    "chapterId": "quant-discount",
+    "topicId": "discount",
+    "objective": "Compare two offer formats with threshold",
+    "difficulty": "medium",
+    "text": "A buyer needs four identical bulbs marked ₹150 each. A shop offers the fourth bulb free. Another offers 20% off every bulb. How much cheaper is the first shop?",
+    "options": [
+      "₹30",
+      "₹120",
+      "₹150",
+      "₹450"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. First offer costs ₹450, second ₹480. Difference ₹30.\n\nB. Incorrect. ₹120 is the second shop's discount.\n\nC. Incorrect. ₹150 is the first shop's discount.\n\nD. Incorrect. ₹450 is the first shop's bill.",
+    "optionRationales": [
+      "First offer costs ₹450, second ₹480. Difference ₹30.",
+      "₹120 is the second shop's discount.",
+      "₹150 is the first shop's discount.",
+      "₹450 is the first shop's bill."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "एक खरीदार को ₹150 अंकित मूल्य वाले चार समान बल्ब चाहिए। पहली दुकान चौथा बल्ब मुफ्त देती है। दूसरी हर बल्ब पर 20% छूट देती है। पहली दुकान कितनी सस्ती है?",
+        "options": [
+          "₹30",
+          "₹120",
+          "₹150",
+          "₹450"
+        ],
+        "optionRationales": [
+          "पहली दुकान का बिल ₹450, दूसरी का ₹480 है। अंतर ₹30 है।",
+          "₹120 दूसरी दुकान की छूट है।",
+          "₹150 पहली दुकान की छूट है।",
+          "₹450 पहली दुकान का बिल है।"
+        ],
+        "rationale": "A. सही। पहली दुकान का बिल ₹450, दूसरी का ₹480 है। अंतर ₹30 है।\n\nB. गलत। ₹120 दूसरी दुकान की छूट है।\n\nC. गलत। ₹150 पहली दुकान की छूट है।\n\nD. गलत। ₹450 पहली दुकान का बिल है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-q06",
+    "section": "quant",
+    "chapterId": "quant-time-work",
+    "topicId": "time-work",
+    "objective": "Compare labour-hours using per-worker output rather than wall-clock time",
+    "difficulty": "medium",
+    "text": "Two teams separately produce 120 identical brackets. Each worker in team P makes 5 brackets per worker-hour; each worker in team Q makes 4. How many more total worker-hours does team Q use to complete its 120 brackets?",
+    "options": [
+      "1",
+      "24",
+      "6",
+      "30"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 1 is the per-worker hourly output difference, not worker-hours.\n\nB. Incorrect. 24 is P's total worker-hours.\n\nC. Correct. P uses 120/5=24 worker-hours; Q uses 120/4=30. Difference=6.\n\nD. Incorrect. 30 is Q's total worker-hours.",
+    "optionRationales": [
+      "1 is the per-worker hourly output difference, not worker-hours.",
+      "24 is P's total worker-hours.",
+      "P uses 120/5=24 worker-hours; Q uses 120/4=30. Difference=6.",
+      "30 is Q's total worker-hours."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "दो दल अलग-अलग 120 समान ब्रैकेट बनाते हैं। दल P का हर कर्मचारी प्रति श्रमिक-घंटा 5 ब्रैकेट और दल Q का हर कर्मचारी 4 ब्रैकेट बनाता है। 120 ब्रैकेट बनाने में दल Q कुल कितने अधिक श्रमिक-घंटे उपयोग करता है?",
+        "options": [
+          "1",
+          "24",
+          "6",
+          "30"
+        ],
+        "optionRationales": [
+          "1 प्रति श्रमिक प्रति घंटा उत्पादन का अंतर है, श्रमिक-घंटों का नहीं।",
+          "24 P के कुल श्रमिक-घंटे हैं।",
+          "P को 120/5=24 श्रमिक-घंटे; Q को 120/4=30 श्रमिक-घंटे लगते हैं। अंतर=6।",
+          "30 Q के कुल श्रमिक-घंटे हैं।"
+        ],
+        "rationale": "A. गलत। 1 प्रति श्रमिक प्रति घंटा उत्पादन का अंतर है, श्रमिक-घंटों का नहीं।\n\nB. गलत। 24 P के कुल श्रमिक-घंटे हैं।\n\nC. सही। P को 120/5=24 श्रमिक-घंटे; Q को 120/4=30 श्रमिक-घंटे लगते हैं। अंतर=6।\n\nD. गलत। 30 Q के कुल श्रमिक-घंटे हैं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-q07",
+    "section": "quant",
+    "chapterId": "quant-pipes",
+    "topicId": "pipes",
+    "objective": "Compute a two-stage fill using tank fraction and time-varying rates",
+    "difficulty": "difficult",
+    "text": "An empty tank is filled by tap A in 18 min. Tap B can empty a full tank in 30 min. A is opened alone for 6 min, then B is opened too. How many more minutes are needed to fill the tank?",
+    "options": [
+      "36",
+      "45",
+      "30",
+      "18"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 36 includes the first 6 minutes.\n\nB. Incorrect. 45 is time to fill from empty with both taps.\n\nC. Correct. First stage fills 1/3. Remaining 2/3 at net rate 1/18−1/30=1/45 per min takes 30 min.\n\nD. Incorrect. 18 minutes would fill the entire empty tank with A alone; this ignores both the first stage and the outlet.",
+    "optionRationales": [
+      "36 includes the first 6 minutes.",
+      "45 is time to fill from empty with both taps.",
+      "First stage fills 1/3. Remaining 2/3 at net rate 1/18−1/30=1/45 per min takes 30 min.",
+      "18 minutes would fill the entire empty tank with A alone; this ignores both the first stage and the outlet."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "नल A खाली टंकी को 18 मिनट में भरता है। नल B भरी टंकी को 30 मिनट में खाली करता है। A को 6 मिनट अकेला खोलने के बाद B भी खोला जाता है। टंकी भरने में और कितने मिनट लगेंगे?",
+        "options": [
+          "36",
+          "45",
+          "30",
+          "18"
+        ],
+        "optionRationales": [
+          "36 में पहले के 6 मिनट भी शामिल हैं।",
+          "45 मिनट दोनों नलों से शुरू से खाली टंकी भरने का समय है।",
+          "पहले चरण में 1/3 भरा है। शेष 2/3 को 1/18−1/30=1/45 प्रति मिनट की दर से भरने में 30 मिनट लगेंगे।",
+          "18 मिनट अकेले A से पूरी खाली टंकी भरने का समय है; इसमें पहले चरण और निकासी, दोनों का ध्यान नहीं रखा गया।"
+        ],
+        "rationale": "A. गलत। 36 में पहले के 6 मिनट भी शामिल हैं।\n\nB. गलत। 45 मिनट दोनों नलों से शुरू से खाली टंकी भरने का समय है।\n\nC. सही। पहले चरण में 1/3 भरा है। शेष 2/3 को 1/18−1/30=1/45 प्रति मिनट की दर से भरने में 30 मिनट लगेंगे।\n\nD. गलत। 18 मिनट अकेले A से पूरी खाली टंकी भरने का समय है; इसमें पहले चरण और निकासी, दोनों का ध्यान नहीं रखा गया।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-q08",
+    "section": "quant",
+    "chapterId": "quant-speed-distance",
+    "topicId": "speed-distance",
+    "objective": "Calculate speed required for remaining distance with total average target",
+    "difficulty": "medium",
+    "text": "A bus travels 60 km at 30 km/h. It must finish a total trip of 150 km at an average of 50 km/h without stops. What speed is needed for the remaining distance?",
+    "options": [
+      "50 km/h",
+      "75 km/h",
+      "60 km/h",
+      "90 km/h"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 50 km/h is target average only.\n\nB. Incorrect. 75 would take 1.2 h for the remainder.\n\nC. Incorrect. 60 would take 1.5 h.\n\nD. Correct. Total allowed time=3 h. The first 60 km takes 2 h. Remaining 90 km in 1 h requires 90 km/h.",
+    "optionRationales": [
+      "50 km/h is target average only.",
+      "75 would take 1.2 h for the remainder.",
+      "60 would take 1.5 h.",
+      "Total allowed time=3 h. The first 60 km takes 2 h. Remaining 90 km in 1 h requires 90 km/h."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "एक बस 60 किमी की दूरी 30 किमी/घंटा से तय करती है। बिना रुके पूरी 150 किमी यात्रा की औसत गति 50 किमी/घंटा होनी चाहिए। शेष दूरी के लिए कितनी गति आवश्यक है?",
+        "options": [
+          "50 km/h",
+          "75 km/h",
+          "60 km/h",
+          "90 km/h"
+        ],
+        "optionRationales": [
+          "50 किमी/घंटा लक्षित औसत मात्र है।",
+          "75 किमी/घंटा से बची यात्रा में 1.2 घंटे लगेंगे।",
+          "60 किमी/घंटा से 1.5 घंटे लगेंगे।",
+          "कुल अनुमत समय=3 घंटे। पहले 60 किमी में 2 घंटे लगे। शेष 90 किमी 1 घंटे में तय करने के लिए 90 किमी/घंटा चाहिए।"
+        ],
+        "rationale": "A. गलत। 50 किमी/घंटा लक्षित औसत मात्र है।\n\nB. गलत। 75 किमी/घंटा से बची यात्रा में 1.2 घंटे लगेंगे।\n\nC. गलत। 60 किमी/घंटा से 1.5 घंटे लगेंगे।\n\nD. सही। कुल अनुमत समय=3 घंटे। पहले 60 किमी में 2 घंटे लगे। शेष 90 किमी 1 घंटे में तय करने के लिए 90 किमी/घंटा चाहिए।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-q09",
+    "section": "quant",
+    "chapterId": "quant-simple-interest",
+    "topicId": "simple-interest",
+    "objective": "Compare simple interest earned over unequal deposit periods",
+    "difficulty": "medium",
+    "text": "Two deposits earn simple interest at the same annual rate. One is ₹3,600 for 15 months; the other is ₹5,000 for 9 months. What is the ratio of interest earned by the first to the second?",
+    "options": [
+      "6:5",
+      "18:25",
+      "3:2",
+      "5:6"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. With rate common, interests are proportional to 3600×15 and 5000×9, i.e. 54000:45000=6:5.\n\nB. Incorrect. 18:25 compares principals only.\n\nC. Incorrect. 3:2 does not account for both the principal and time.\n\nD. Incorrect. 5:6 reverses the requested ratio.",
+    "optionRationales": [
+      "With rate common, interests are proportional to 3600×15 and 5000×9, i.e. 54000:45000=6:5.",
+      "18:25 compares principals only.",
+      "3:2 does not account for both the principal and time.",
+      "5:6 reverses the requested ratio."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "दो जमाओं पर समान वार्षिक दर से साधारण ब्याज मिलता है। पहली ₹3,600 की 15 माह के लिए और दूसरी ₹5,000 की 9 माह के लिए है। पहली और दूसरी के ब्याज का अनुपात क्या है?",
+        "options": [
+          "6:5",
+          "18:25",
+          "3:2",
+          "5:6"
+        ],
+        "optionRationales": [
+          "दर समान है, इसलिए ब्याज 3600×15 और 5000×9 के समानुपाती है; 54000:45000=6:5।",
+          "18:25 केवल मूलधन का अनुपात है।",
+          "3:2 में मूलधन और समय दोनों का सही हिसाब नहीं है।",
+          "5:6 माँगे गए अनुपात का उलटा है।"
+        ],
+        "rationale": "A. सही। दर समान है, इसलिए ब्याज 3600×15 और 5000×9 के समानुपाती है; 54000:45000=6:5।\n\nB. गलत। 18:25 केवल मूलधन का अनुपात है।\n\nC. गलत। 3:2 में मूलधन और समय दोनों का सही हिसाब नहीं है।\n\nD. गलत। 5:6 माँगे गए अनुपात का उलटा है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-q10",
+    "section": "quant",
+    "chapterId": "quant-decimal",
+    "topicId": "decimal",
+    "objective": "Bound maximum possible total from individually rounded decimal measurements",
+    "difficulty": "medium",
+    "text": "A display rounds each of three distances to the nearest whole metre (half a metre is rounded up). The displayed readings are 7 m, 12 m and 19 m. Which of these could be their actual total distance before rounding?",
+    "options": [
+      "40 m",
+      "39.2 m",
+      "36 m",
+      "35.5 m"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 40 exceeds the upper bound.\n\nB. Correct. The readings' true values total at least 36.5 m but less than 39.5 m. For example 7.4+12.4+19.4=39.2 m.\n\nC. Incorrect. 36 is less than the lower bound of 36.5.\n\nD. Incorrect. 35.5 is also below the possible range.",
+    "optionRationales": [
+      "40 exceeds the upper bound.",
+      "The readings' true values total at least 36.5 m but less than 39.5 m. For example 7.4+12.4+19.4=39.2 m.",
+      "36 is less than the lower bound of 36.5.",
+      "35.5 is also below the possible range."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "एक डिस्प्ले तीन दूरियों में से हर दूरी को निकटतम पूर्ण मीटर तक गोल करता है (आधा मीटर होने पर ऊपर गोल करता है)। प्रदर्शित मान 7 मी, 12 मी और 19 मी हैं। गोल करने से पहले वास्तविक कुल दूरी इनमें से कितनी हो सकती है?",
+        "options": [
+          "40 मी",
+          "39.2 मी",
+          "36 मी",
+          "35.5 मी"
+        ],
+        "optionRationales": [
+          "40 ऊपरी सीमा से अधिक है।",
+          "तीनों वास्तविक मानों का योग कम-से-कम 36.5 मी और 39.5 मी से कम है। जैसे 7.4+12.4+19.4=39.2 मी।",
+          "36, 36.5 की निचली सीमा से कम है।",
+          "35.5 भी संभव सीमा से नीचे है।"
+        ],
+        "rationale": "A. गलत। 40 ऊपरी सीमा से अधिक है।\n\nB. सही। तीनों वास्तविक मानों का योग कम-से-कम 36.5 मी और 39.5 मी से कम है। जैसे 7.4+12.4+19.4=39.2 मी।\n\nC. गलत। 36, 36.5 की निचली सीमा से कम है।\n\nD. गलत। 35.5 भी संभव सीमा से नीचे है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-q11",
+    "section": "quant",
+    "chapterId": "quant-average",
+    "topicId": "average",
+    "objective": "Track replacement of one reading through change in average",
+    "difficulty": "medium",
+    "text": "The average load of 12 crates is 18 kg. Replacing one 15 kg crate raises the average to 19 kg. How heavy is the new crate?",
+    "options": [
+      "19 kg",
+      "33 kg",
+      "12 kg",
+      "27 kg"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 19 is the new mean.\n\nB. Incorrect. 33 adds 18 instead of the change.\n\nC. Incorrect. 12 is the total increase.\n\nD. Correct. The total rises 12×1=12 kg. New crate=15+12=27 kg.",
+    "optionRationales": [
+      "19 is the new mean.",
+      "33 adds 18 instead of the change.",
+      "12 is the total increase.",
+      "The total rises 12×1=12 kg. New crate=15+12=27 kg."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "12 पेटियों का औसत भार 18 किग्रा है। 15 किग्रा की एक पेटी के स्थान पर नई पेटी रखने से औसत 19 किग्रा हो जाता है। नई पेटी का भार कितना है?",
+        "options": [
+          "19 kg",
+          "33 kg",
+          "12 kg",
+          "27 kg"
+        ],
+        "optionRationales": [
+          "19 नया औसत है।",
+          "33 में वास्तविक वृद्धि के बजाय 18 जोड़ा गया है।",
+          "12 कुल भार की वृद्धि है।",
+          "कुल भार 12×1=12 किग्रा बढ़ा। नई पेटी=15+12=27 किग्रा।"
+        ],
+        "rationale": "A. गलत। 19 नया औसत है।\n\nB. गलत। 33 में वास्तविक वृद्धि के बजाय 18 जोड़ा गया है।\n\nC. गलत। 12 कुल भार की वृद्धि है।\n\nD. सही। कुल भार 12×1=12 किग्रा बढ़ा। नई पेटी=15+12=27 किग्रा।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-q12",
+    "section": "quant",
+    "chapterId": "quant-median",
+    "topicId": "median",
+    "objective": "Identify median when ordered data receives two extreme values",
+    "difficulty": "easy",
+    "text": "The ordered readings are 5, 9, 12, 17, 20. A reading of 2 and a reading of 50 are added. What is the new median?",
+    "options": [
+      "20",
+      "12",
+      "9",
+      "17"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 20 is sixth.\n\nB. Correct. The fourth of seven readings is 12.\n\nC. Incorrect. 9 is third.\n\nD. Incorrect. 17 is fifth.",
+    "optionRationales": [
+      "20 is sixth.",
+      "The fourth of seven readings is 12.",
+      "9 is third.",
+      "17 is fifth."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "क्रमबद्ध रीडिंग 5, 9, 12, 17, 20 हैं। इनमें 2 और 50 जोड़े जाते हैं। नया माध्यक क्या है?",
+        "options": [
+          "20",
+          "12",
+          "9",
+          "17"
+        ],
+        "optionRationales": [
+          "20 छठी रीडिंग है।",
+          "सात रीडिंग में चौथी 12 है।",
+          "9 तीसरी रीडिंग है।",
+          "17 पाँचवीं रीडिंग है।"
+        ],
+        "rationale": "A. गलत। 20 छठी रीडिंग है।\n\nB. सही। सात रीडिंग में चौथी 12 है।\n\nC. गलत। 9 तीसरी रीडिंग है।\n\nD. गलत। 17 पाँचवीं रीडिंग है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-q13",
+    "section": "quant",
+    "chapterId": "quant-algebra",
+    "topicId": "algebra",
+    "objective": "Derive parameter from identity holding for every input",
+    "difficulty": "medium",
+    "text": "For every real number t, the expression 3(t+k)−2(t−1) equals t+14. What is the value of the constant k?",
+    "options": [
+      "5",
+      "12",
+      "6",
+      "4"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. k=5 gives t+17.\n\nB. Incorrect. k=12 gives t+38.\n\nC. Incorrect. k=6 gives t+20.\n\nD. Correct. Expand: 3t+3k−2t+2=t+3k+2. Thus 3k+2=14, k=4.",
+    "optionRationales": [
+      "k=5 gives t+17.",
+      "k=12 gives t+38.",
+      "k=6 gives t+20.",
+      "Expand: 3t+3k−2t+2=t+3k+2. Thus 3k+2=14, k=4."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "प्रत्येक वास्तविक संख्या t के लिए व्यंजक 3(t+k)−2(t−1), t+14 के बराबर है। स्थिरांक k का मान क्या है?",
+        "options": [
+          "5",
+          "12",
+          "6",
+          "4"
+        ],
+        "optionRationales": [
+          "k=5 से t+17 मिलता है।",
+          "k=12 से t+38 मिलता है।",
+          "k=6 से t+20 मिलता है।",
+          "विस्तार करें: 3t+3k−2t+2=t+3k+2। इसलिए 3k+2=14, k=4।"
+        ],
+        "rationale": "A. गलत। k=5 से t+17 मिलता है।\n\nB. गलत। k=12 से t+38 मिलता है।\n\nC. गलत। k=6 से t+20 मिलता है।\n\nD. सही। विस्तार करें: 3t+3k−2t+2=t+3k+2। इसलिए 3k+2=14, k=4।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-q14",
+    "section": "quant",
+    "chapterId": "quant-geometry",
+    "topicId": "geometry",
+    "objective": "Find remaining angle from cyclic quadrilateral opposite-angle property",
+    "difficulty": "medium",
+    "text": "Four points A, B, C, D lie in that order on a circle. Angle ABC is twice angle ADC. What is angle ADC?",
+    "options": [
+      "90°",
+      "120°",
+      "60°",
+      "45°"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 90° would make ABC 180°, impossible.\n\nB. Incorrect. 120° is ABC, not ADC.\n\nC. Correct. Opposite angles of a cyclic quadrilateral sum to 180°. So 3×ADC=180°, hence ADC=60°.\n\nD. Incorrect. 45° would give an opposite-angle sum of 135°.",
+    "optionRationales": [
+      "90° would make ABC 180°, impossible.",
+      "120° is ABC, not ADC.",
+      "Opposite angles of a cyclic quadrilateral sum to 180°. So 3×ADC=180°, hence ADC=60°.",
+      "45° would give an opposite-angle sum of 135°."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "चार बिंदु A, B, C, D इसी क्रम में वृत्त पर हैं। कोण ABC, कोण ADC का दोगुना है। कोण ADC कितना है?",
+        "options": [
+          "90°",
+          "120°",
+          "60°",
+          "45°"
+        ],
+        "optionRationales": [
+          "90° पर ABC 180° होगा, जो असंभव है।",
+          "120° कोण ABC है, ADC नहीं।",
+          "चक्रीय चतुर्भुज के विपरीत कोणों का योग 180° है। इसलिए 3×ADC=180°, अतः ADC=60°।",
+          "45° पर विपरीत कोणों का योग 135° होगा।"
+        ],
+        "rationale": "A. गलत। 90° पर ABC 180° होगा, जो असंभव है।\n\nB. गलत। 120° कोण ABC है, ADC नहीं।\n\nC. सही। चक्रीय चतुर्भुज के विपरीत कोणों का योग 180° है। इसलिए 3×ADC=180°, अतः ADC=60°।\n\nD. गलत। 45° पर विपरीत कोणों का योग 135° होगा।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-q15",
+    "section": "quant",
+    "chapterId": "quant-mensuration",
+    "topicId": "mensuration",
+    "objective": "Find material area for open cuboid excluding lid",
+    "difficulty": "medium",
+    "text": "A rectangular storage box is open at the top. Its length, width and height are 8, 5 and 3 cm. How much sheet area is used, ignoring overlap?",
+    "options": [
+      "78 cm²",
+      "118 cm²",
+      "158 cm²",
+      "120 cm²"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 78 omits the base.\n\nB. Correct. Base=40 and side faces=2×24+2×15=78, total=118.\n\nC. Incorrect. 158 includes a lid.\n\nD. Incorrect. 120 is volume, not area.",
+    "optionRationales": [
+      "78 omits the base.",
+      "Base=40 and side faces=2×24+2×15=78, total=118.",
+      "158 includes a lid.",
+      "120 is volume, not area."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "एक आयताकार डिब्बा ऊपर से खुला है। लंबाई, चौड़ाई और ऊँचाई क्रमशः 8, 5 और 3 सेमी हैं। जोड़ के लिए अतिरिक्त क्षेत्रफल न गिनें। कितनी चादर लगेगी?",
+        "options": [
+          "78 cm²",
+          "118 cm²",
+          "158 cm²",
+          "120 cm²"
+        ],
+        "optionRationales": [
+          "78 में आधार का क्षेत्रफल शामिल नहीं है।",
+          "आधार=40 और पार्श्व फलकों का क्षेत्रफल=2×24+2×15=78; कुल=118।",
+          "158 में ढक्कन भी शामिल है।",
+          "120 आयतन है, क्षेत्रफल नहीं।"
+        ],
+        "rationale": "A. गलत। 78 में आधार का क्षेत्रफल शामिल नहीं है।\n\nB. सही। आधार=40 और पार्श्व फलकों का क्षेत्रफल=2×24+2×15=78; कुल=118।\n\nC. गलत। 158 में ढक्कन भी शामिल है।\n\nD. गलत। 120 आयतन है, क्षेत्रफल नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-q16",
+    "section": "quant",
+    "chapterId": "quant-mensuration",
+    "topicId": "mensuration",
+    "objective": "Compute area of a sector from proportional central angle",
+    "difficulty": "medium",
+    "text": "A circular plate has radius 21 cm. A 60° sector is removed. What is the area left? Use π=22/7.",
+    "options": [
+      "231 cm²",
+      "1155 cm²",
+      "924 cm²",
+      "1386 cm²"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 231 is removed area.\n\nB. Correct. Full area=1386. Removed sector=1386/6=231. Remaining=1155.\n\nC. Incorrect. 924 removes one-third, not one-sixth.\n\nD. Incorrect. 1386 includes removed sector.",
+    "optionRationales": [
+      "231 is removed area.",
+      "Full area=1386. Removed sector=1386/6=231. Remaining=1155.",
+      "924 removes one-third, not one-sixth.",
+      "1386 includes removed sector."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "21 सेमी त्रिज्या वाली वृत्ताकार प्लेट से 60° का त्रिज्यखंड निकाला जाता है। शेष क्षेत्रफल कितना है? π=22/7 लें।",
+        "options": [
+          "231 cm²",
+          "1155 cm²",
+          "924 cm²",
+          "1386 cm²"
+        ],
+        "optionRationales": [
+          "231 हटाए गए त्रिज्यखंड का क्षेत्रफल है।",
+          "पूरा क्षेत्रफल=1386। हटाया गया भाग=1386/6=231। अवशेष=1155।",
+          "924 में एक-तिहाई हटाया गया है, एक-छठा नहीं।",
+          "1386 में हटाया गया भाग भी है।"
+        ],
+        "rationale": "A. गलत। 231 हटाए गए त्रिज्यखंड का क्षेत्रफल है।\n\nB. सही। पूरा क्षेत्रफल=1386। हटाया गया भाग=1386/6=231। अवशेष=1155।\n\nC. गलत। 924 में एक-तिहाई हटाया गया है, एक-छठा नहीं।\n\nD. गलत। 1386 में हटाया गया भाग भी है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-q17",
+    "section": "quant",
+    "chapterId": "quant-trigonometry",
+    "topicId": "trigonometry",
+    "objective": "Use complementary relation between cosine and sine",
+    "difficulty": "easy",
+    "text": "Which expression equals cos 28°?",
+    "options": [
+      "sin 28°",
+      "sin 62°",
+      "cos 62°",
+      "tan 28°"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. sin 28° is not equal here.\n\nB. Correct. cos θ=sin(90°−θ), so cos 28°=sin 62°.\n\nC. Incorrect. cos 62° equals sin 28°.\n\nD. Incorrect. tan 28° is a different ratio.",
+    "optionRationales": [
+      "sin 28° is not equal here.",
+      "cos θ=sin(90°−θ), so cos 28°=sin 62°.",
+      "cos 62° equals sin 28°.",
+      "tan 28° is a different ratio."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "कौन-सा व्यंजक cos 28° के बराबर है?",
+        "options": [
+          "sin 28°",
+          "sin 62°",
+          "cos 62°",
+          "tan 28°"
+        ],
+        "optionRationales": [
+          "यहाँ sin 28° बराबर नहीं है।",
+          "cos θ=sin(90°−θ), इसलिए cos 28°=sin 62°।",
+          "cos 62° का मान sin 28° है।",
+          "tan 28° अलग अनुपात है।"
+        ],
+        "rationale": "A. गलत। यहाँ sin 28° बराबर नहीं है।\n\nB. सही। cos θ=sin(90°−θ), इसलिए cos 28°=sin 62°।\n\nC. गलत। cos 62° का मान sin 28° है।\n\nD. गलत। tan 28° अलग अनुपात है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-q18",
+    "section": "quant",
+    "chapterId": "quant-number-system",
+    "topicId": "number-system",
+    "objective": "Identify smallest three-digit product of exactly three distinct primes",
+    "difficulty": "medium",
+    "text": "What is the smallest three-digit positive integer expressible as a product of exactly three different primes, each appearing once?",
+    "options": [
+      "102",
+      "100",
+      "105",
+      "110"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 100=2²×5² fails; 101 is prime; 102=2×3×17 is valid.\n\nB. Incorrect. 100 has two different prime factors and both repeat.\n\nC. Incorrect. 105=3×5×7 qualifies but is larger than 102.\n\nD. Incorrect. 110=2×5×11 qualifies but is larger than 102.",
+    "optionRationales": [
+      "100=2²×5² fails; 101 is prime; 102=2×3×17 is valid.",
+      "100 has two different prime factors and both repeat.",
+      "105=3×5×7 qualifies but is larger than 102.",
+      "110=2×5×11 qualifies but is larger than 102."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "कौन-सा न्यूनतम तीन अंकों का धनात्मक पूर्णांक ठीक तीन अलग-अलग अभाज्य संख्याओं के गुणनफल के रूप में लिखा जा सकता है, जिनमें प्रत्येक केवल एक बार आए?",
+        "options": [
+          "102",
+          "100",
+          "105",
+          "110"
+        ],
+        "optionRationales": [
+          "100=2²×5² मान्य नहीं है; 101 अभाज्य है; 102=2×3×17 मान्य है।",
+          "100 में दो भिन्न अभाज्य गुणनखंड हैं और दोनों दोहरते हैं।",
+          "105=3×5×7 मान्य है, पर 102 से बड़ा है।",
+          "110=2×5×11 मान्य है, पर 102 से बड़ा है।"
+        ],
+        "rationale": "A. सही। 100=2²×5² मान्य नहीं है; 101 अभाज्य है; 102=2×3×17 मान्य है।\n\nB. गलत। 100 में दो भिन्न अभाज्य गुणनखंड हैं और दोनों दोहरते हैं।\n\nC. गलत। 105=3×5×7 मान्य है, पर 102 से बड़ा है।\n\nD. गलत। 110=2×5×11 मान्य है, पर 102 से बड़ा है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-q19",
+    "section": "quant",
+    "chapterId": "quant-decimal",
+    "topicId": "decimal",
+    "objective": "Compare decimal place values",
+    "difficulty": "easy",
+    "text": "Which number is exactly one hundredth of 43.5?",
+    "options": [
+      "0.435",
+      "4.35",
+      "435",
+      "0.0435"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Divide 43.5 by 100, moving the decimal two places left.\n\nB. Incorrect. 4.35 is one tenth.\n\nC. Incorrect. 435 is ten times the number.\n\nD. Incorrect. 0.0435 is one thousandth.",
+    "optionRationales": [
+      "Divide 43.5 by 100, moving the decimal two places left.",
+      "4.35 is one tenth.",
+      "435 is ten times the number.",
+      "0.0435 is one thousandth."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "कौन-सी संख्या 43.5 का ठीक सौवाँ भाग है?",
+        "options": [
+          "0.435",
+          "4.35",
+          "435",
+          "0.0435"
+        ],
+        "optionRationales": [
+          "43.5 को 100 से भाग दें; दशमलव दो स्थान बाईं ओर जाएगा।",
+          "4.35 दसवाँ भाग है।",
+          "435 संख्या का दस गुना है।",
+          "0.0435 हजारवाँ भाग है।"
+        ],
+        "rationale": "A. सही। 43.5 को 100 से भाग दें; दशमलव दो स्थान बाईं ओर जाएगा।\n\nB. गलत। 4.35 दसवाँ भाग है।\n\nC. गलत। 435 संख्या का दस गुना है।\n\nD. गलत। 0.0435 हजारवाँ भाग है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-q20",
+    "section": "quant",
+    "chapterId": "quant-lcm-hcf",
+    "topicId": "lcm-hcf",
+    "objective": "Determine minimum identical bundles with two item counts each distributed equally",
+    "difficulty": "medium",
+    "text": "A shop has 84 pens and 126 pencils. It makes the greatest possible number of identical packs using every item. How many items are in each pack?",
+    "options": [
+      "42",
+      "2",
+      "5",
+      "3"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 42 is number of packs.\n\nB. Incorrect. 2 counts pens only.\n\nC. Correct. HCF(84,126)=42 packs. Each has 2 pens and 3 pencils, totaling 5.\n\nD. Incorrect. 3 counts pencils only.",
+    "optionRationales": [
+      "42 is number of packs.",
+      "2 counts pens only.",
+      "HCF(84,126)=42 packs. Each has 2 pens and 3 pencils, totaling 5.",
+      "3 counts pencils only."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "दुकान में 84 पेन और 126 पेंसिल हैं। सभी का उपयोग करके अधिकतम समान पैकेट बनाए जाते हैं। प्रत्येक पैकेट में कुल कितनी वस्तुएँ होंगी?",
+        "options": [
+          "42",
+          "2",
+          "5",
+          "3"
+        ],
+        "optionRationales": [
+          "42 पैकेटों की संख्या है।",
+          "2 केवल पेन की संख्या है।",
+          "म.स. (84,126)=42 पैकेट। हर पैकेट में 2 पेन और 3 पेंसिल, कुल 5 वस्तुएँ हैं।",
+          "3 केवल पेंसिल की संख्या है।"
+        ],
+        "rationale": "A. गलत। 42 पैकेटों की संख्या है।\n\nB. गलत। 2 केवल पेन की संख्या है।\n\nC. सही। म.स. (84,126)=42 पैकेट। हर पैकेट में 2 पेन और 3 पेंसिल, कुल 5 वस्तुएँ हैं।\n\nD. गलत। 3 केवल पेंसिल की संख्या है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-q21",
+    "section": "quant",
+    "chapterId": "quant-proportion",
+    "topicId": "proportion",
+    "objective": "Infer proportional supply under fixed per-person consumption and buffer",
+    "difficulty": "easy",
+    "text": "A canteen has enough rice for 48 people for 5 meals, allowing the same rice quantity per person per meal. Six additional people arrive for all the meals. How many additional person-meal portions of rice are needed to cover all five meals?",
+    "options": [
+      "6",
+      "24",
+      "30",
+      "54"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 6 covers only one meal.\n\nB. Incorrect. 24 covers four meals.\n\nC. Correct. Six extra people each need five portions: 6×5=30.\n\nD. Incorrect. 54 is the new number of people, not portions added.",
+    "optionRationales": [
+      "6 covers only one meal.",
+      "24 covers four meals.",
+      "Six extra people each need five portions: 6×5=30.",
+      "54 is the new number of people, not portions added."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "एक भोजनालय में 48 लोगों के 5 भोजन के लिए पर्याप्त चावल है; प्रति व्यक्ति प्रति भोजन समान मात्रा है। पूरे पाँचों भोजन के लिए छह अतिरिक्त लोग आते हैं। कितने अतिरिक्त व्यक्ति-भोजन हिस्सों का चावल चाहिए?",
+        "options": [
+          "6",
+          "24",
+          "30",
+          "54"
+        ],
+        "optionRationales": [
+          "6 केवल एक भोजन के लिए पर्याप्त है।",
+          "24 चार भोजन के लिए है।",
+          "छह अतिरिक्त लोगों को पाँच-पाँच हिस्से चाहिए: 6×5=30।",
+          "54 लोगों की नई संख्या है, अतिरिक्त हिस्से नहीं।"
+        ],
+        "rationale": "A. गलत। 6 केवल एक भोजन के लिए पर्याप्त है।\n\nB. गलत। 24 चार भोजन के लिए है।\n\nC. सही। छह अतिरिक्त लोगों को पाँच-पाँच हिस्से चाहिए: 6×5=30।\n\nD. गलत। 54 लोगों की नई संख्या है, अतिरिक्त हिस्से नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-q22",
+    "section": "quant",
+    "chapterId": "quant-ratio",
+    "topicId": "ratio",
+    "objective": "Infer separate component quantities from ratio of unequal contributions",
+    "difficulty": "medium",
+    "text": "Three workers contribute to a common fund in the ratio 2:3:5. The third contributes ₹240 more than the first. If the second increases her contribution by ₹80, what fraction of the new total does she contribute?",
+    "options": [
+      "3/10",
+      "4/10",
+      "4/11",
+      "3/11"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 3/10 is her original share.\n\nB. Incorrect. 4/10 fails to increase the total.\n\nC. Correct. 3 ratio units=₹240, each unit ₹80. Initially 10 units; new total 11 units and second gives 4.\n\nD. Incorrect. 3/11 fails to increase her contribution.",
+    "optionRationales": [
+      "3/10 is her original share.",
+      "4/10 fails to increase the total.",
+      "3 ratio units=₹240, each unit ₹80. Initially 10 units; new total 11 units and second gives 4.",
+      "3/11 fails to increase her contribution."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "तीन कर्मचारी एक साझा कोष में 2:3:5 के अनुपात में योगदान देते हैं। तीसरा पहले से ₹240 अधिक देता है। यदि दूसरा अपना योगदान ₹80 बढ़ाता है, तो नए कुल का कितना भाग उसका योगदान है?",
+        "options": [
+          "3/10",
+          "4/10",
+          "4/11",
+          "3/11"
+        ],
+        "optionRationales": [
+          "3/10 उसका मूल अंश है।",
+          "4/10 में कुल बढ़ाया नहीं गया है।",
+          "अनुपात की 3 इकाइयाँ=₹240, एक इकाई ₹80। आरंभ में 10 इकाइयाँ; नया कुल 11 और दूसरे का योगदान 4 है।",
+          "3/11 में उसका योगदान बढ़ाया नहीं गया है।"
+        ],
+        "rationale": "A. गलत। 3/10 उसका मूल अंश है।\n\nB. गलत। 4/10 में कुल बढ़ाया नहीं गया है।\n\nC. सही। अनुपात की 3 इकाइयाँ=₹240, एक इकाई ₹80। आरंभ में 10 इकाइयाँ; नया कुल 11 और दूसरे का योगदान 4 है।\n\nD. गलत। 3/11 में उसका योगदान बढ़ाया नहीं गया है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-q23",
+    "section": "quant",
+    "chapterId": "quant-time",
+    "topicId": "time",
+    "objective": "Calculate total minutes in time interval crossing midnight",
+    "difficulty": "easy",
+    "text": "A night maintenance shift begins at 22:45 and ends at 01:20 the next day. How many minutes does it last?",
+    "options": [
+      "165",
+      "145",
+      "215",
+      "155"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 165 overcounts by 10.\n\nB. Incorrect. 145 undercounts by 10.\n\nC. Incorrect. 215 adds an unnecessary hour.\n\nD. Correct. 75 minutes to midnight plus 80 after midnight =155.",
+    "optionRationales": [
+      "165 overcounts by 10.",
+      "145 undercounts by 10.",
+      "215 adds an unnecessary hour.",
+      "75 minutes to midnight plus 80 after midnight =155."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "रात्रि रखरखाव पाली 22:45 से अगले दिन 01:20 तक चलती है। यह कितने मिनट की है?",
+        "options": [
+          "165",
+          "145",
+          "215",
+          "155"
+        ],
+        "optionRationales": [
+          "165 में 10 मिनट अधिक गिने गए हैं।",
+          "145 में 10 मिनट कम गिने गए हैं।",
+          "215 में एक अनावश्यक घंटा जुड़ा है।",
+          "मध्यरात्रि तक 75 मिनट और उसके बाद 80 मिनट, कुल 155।"
+        ],
+        "rationale": "A. गलत। 165 में 10 मिनट अधिक गिने गए हैं।\n\nB. गलत। 145 में 10 मिनट कम गिने गए हैं।\n\nC. गलत। 215 में एक अनावश्यक घंटा जुड़ा है।\n\nD. सही। मध्यरात्रि तक 75 मिनट और उसके बाद 80 मिनट, कुल 155।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-q24",
+    "section": "quant",
+    "chapterId": "quant-statistics",
+    "topicId": "statistics",
+    "objective": "Use a missing frequency to infer the mode after correcting data",
+    "difficulty": "medium",
+    "text": "A tally of inspection times (in minutes) has frequencies 5→3, 6→7, 7→x, 8→2. There are 18 inspections in total. One record of 6 minutes is then corrected to 7 minutes. What is the mode of the corrected data?",
+    "options": [
+      "6",
+      "7",
+      "5",
+      "8"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 6 was the original mode but its frequency drops to 6.\n\nB. Correct. x=18−3−7−2=6. After correction, frequencies at 6 and 7 become 6 and 7. Mode=7.\n\nC. Incorrect. 5 occurs only three times.\n\nD. Incorrect. 8 occurs only twice.",
+    "optionRationales": [
+      "6 was the original mode but its frequency drops to 6.",
+      "x=18−3−7−2=6. After correction, frequencies at 6 and 7 become 6 and 7. Mode=7.",
+      "5 occurs only three times.",
+      "8 occurs only twice."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "निरीक्षण के समय (मिनट में) की आवृत्तियाँ 5→3, 6→7, 7→x, 8→2 हैं। कुल 18 निरीक्षण हैं। बाद में 6 मिनट का एक अभिलेख ठीक करके 7 मिनट किया जाता है। सही किए गए आँकड़ों का बहुलक क्या है?",
+        "options": [
+          "6",
+          "7",
+          "5",
+          "8"
+        ],
+        "optionRationales": [
+          "6 मूल बहुलक था पर उसकी आवृत्ति 6 हो जाती है।",
+          "x=18−3−7−2=6। सुधार के बाद 6 और 7 की आवृत्तियाँ क्रमशः 6 और 7 हैं। बहुलक=7।",
+          "5 केवल तीन बार आता है।",
+          "8 केवल दो बार आता है।"
+        ],
+        "rationale": "A. गलत। 6 मूल बहुलक था पर उसकी आवृत्ति 6 हो जाती है।\n\nB. सही। x=18−3−7−2=6। सुधार के बाद 6 और 7 की आवृत्तियाँ क्रमशः 6 और 7 हैं। बहुलक=7।\n\nC. गलत। 5 केवल तीन बार आता है।\n\nD. गलत। 8 केवल दो बार आता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-q25",
+    "section": "quant",
+    "chapterId": "quant-simplification",
+    "topicId": "simplification",
+    "objective": "Simplify fractions with a common denominator",
+    "difficulty": "easy",
+    "text": "Evaluate 7/12 − 1/8 + 5/24.",
+    "options": [
+      "3/4",
+      "5/6",
+      "1/2",
+      "2/3"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 3/4 equals 18/24.\n\nB. Incorrect. 5/6 equals 20/24.\n\nC. Incorrect. 1/2 equals 12/24.\n\nD. Correct. With denominator 24: (14−3+5)/24=16/24=2/3.",
+    "optionRationales": [
+      "3/4 equals 18/24.",
+      "5/6 equals 20/24.",
+      "1/2 equals 12/24.",
+      "With denominator 24: (14−3+5)/24=16/24=2/3."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original self-contained reasoning or calculation; CEN 09/2025 CBT syllabus basis https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "7/12 − 1/8 + 5/24 का मान ज्ञात कीजिए।",
+        "options": [
+          "3/4",
+          "5/6",
+          "1/2",
+          "2/3"
+        ],
+        "optionRationales": [
+          "3/4=18/24।",
+          "5/6=20/24।",
+          "1/2=12/24।",
+          "हर 24 लेने पर (14−3+5)/24=16/24=2/3।"
+        ],
+        "rationale": "A. गलत। 3/4=18/24।\n\nB. गलत। 5/6=20/24।\n\nC. गलत। 1/2=12/24।\n\nD. सही। हर 24 लेने पर (14−3+5)/24=16/24=2/3।"
+      }
+    }
+  }
+]

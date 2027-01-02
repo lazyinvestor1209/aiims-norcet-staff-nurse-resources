@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "rubric": "weighted-five-factor-v1",
-  "sourceCommit": "3d5ead22c8aa4e13cf6e908aad86f06c3a8c9bfb",
+  "sourceCommit": "806f413ba4f6cf741c101dd239e82e986952cf61",
   "reviews": [
     {
       "family": "railway",
@@ -119,6 +119,65 @@
           "R14 combines two folds; R16 decodes a regrouping rule; R29–R30 require truth constraints and worst-case pair reasoning. Most remaining reasoning is short.",
           "GA has direct static recall, source-linked 2026 events and governance/economic distinctions. 54 seconds per item is moderate time demand but many direct items ease the paper.",
           "Five targeted replacements S02/S13/G13/Q16/R07 retain difficulty bins and option-key positions. Separate factual, constitutional, geometric and set-model verification with bilingual editorial review completed; final all-ref rerun and exact-head CI required. Editorial, not measured student difficulty."
+        ]
+      }
+    },
+    {
+      "family": "railway",
+      "sourceId": "rrb-level1-cen09-2025-cbt-mock-08",
+      "sourcePath": "content/railway/mocks/rrb-level1-cen09-2025-cbt-mock-08/manifest.json",
+      "sourceDigest": "e6ca2a967ebdf9b7be965aeba6b021373f9a7ca2eb1bd117f914af0c6c98c84b",
+      "sourceFiles": [
+        {
+          "path": "content/railway/mocks/rrb-level1-cen09-2025-cbt-mock-08/manifest.json",
+          "sha256": "e6ca2a967ebdf9b7be965aeba6b021373f9a7ca2eb1bd117f914af0c6c98c84b"
+        },
+        {
+          "path": "content/railway/mocks/rrb-level1-cen09-2025-cbt-mock-08/science.json",
+          "sha256": "0469f9d2ee8125d0a2668dfc09464070df17de0b207c172281a2646351795a74"
+        },
+        {
+          "path": "content/railway/mocks/rrb-level1-cen09-2025-cbt-mock-08/quant.json",
+          "sha256": "8101fc07e4aff5bccdeb9c7d6323447893aee2df5ba11e331b876618ae64dd24"
+        },
+        {
+          "path": "content/railway/mocks/rrb-level1-cen09-2025-cbt-mock-08/reasoning.json",
+          "sha256": "1ce13e3fd25fd6917abe580ba8c844c98d521fa50ea02747a91033091a4c19ec"
+        },
+        {
+          "path": "content/railway/mocks/rrb-level1-cen09-2025-cbt-mock-08/general-awareness.json",
+          "sha256": "0a25df2008bd10b0ca4f21fe091de112c8e0a4011c4cb4b3dedb91eebd1c8e53"
+        },
+        {
+          "path": "content/railway/profile.json",
+          "sha256": "04c699c08ca0d29895a0d1caaf861b20bc0723753221f7af7ecddbb1bde4db41"
+        }
+      ],
+      "level": "L3",
+      "confidence": "medium",
+      "dimensions": {
+        "conceptualComplexity": 3,
+        "itemDifficulty": 3,
+        "timeDemand": 3,
+        "multiStepReasoning": 3,
+        "distractorComplexity": 2
+      },
+      "weightedScore": 2.9,
+      "evidence": {
+        "items": 100,
+        "itemMix": {
+          "easy": 32,
+          "medium": 62,
+          "difficult": 6
+        },
+        "pattern": "Earlier CEN 09/2025 Level-1 CBT: 100 questions in 90 minutes, +1/-1/3/0; indicative 25/25/30/20.",
+        "reviewNotes": [
+          "AI editorial assessment against the official earlier Level-1 pattern, not observed student performance.",
+          "Moderate overall: many one-step questions but multi-stage percentages, work, rate, geometry and rounding bounds lengthen the quant section.",
+          "Science combines secondary-school conceptual understanding and calculations, including circuit heat and work/energy. Reasoning combines direction, ranking, coding, arrangements and data sufficiency.",
+          "GA balances static history, economy and polity with source-linked 2026 current affairs.",
+          "90 minutes for 100 questions is 54 seconds per question with a single overall window; distractor complexity is generally modest.",
+          "Final exact-head regression, duplicate gate, substantive ranking and Cloudflare preview required before release."
         ]
       }
     }

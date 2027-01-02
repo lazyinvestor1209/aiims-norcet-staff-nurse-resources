@@ -1,1 +1,802 @@
-[{"id":"rrb:level1-cbt-m07-g01","section":"general-awareness","topicId":"polity","difficulty":"easy","text":"The Constitution of India came into force on:","options":["26 January 1950","15 August 1947","26 November 1949","2 October 1950"],"answer":0,"rationale":"It was adopted in November 1949 and commenced on 26 January 1950."},{"id":"rrb:level1-cbt-m07-g02","section":"general-awareness","topicId":"polity","difficulty":"easy","text":"Who appoints the Prime Minister of India?","options":["Chief Justice","President","Speaker","Vice-President"],"answer":1,"rationale":"The President appoints the Prime Minister."},{"id":"rrb:level1-cbt-m07-g03","section":"general-awareness","topicId":"polity","difficulty":"medium","text":"Fundamental Duties were added to the Constitution by which amendment?","options":["44th","52nd","42nd","61st"],"answer":2,"rationale":"The 42nd Amendment of 1976 added them."},{"id":"rrb:level1-cbt-m07-g04","section":"general-awareness","topicId":"history","difficulty":"easy","text":"In which year did the Dandi March take place?","options":["1919","1920","1942","1930"],"answer":3,"rationale":"Gandhi led the Salt March in 1930."},{"id":"rrb:level1-cbt-m07-g05","section":"general-awareness","topicId":"history","difficulty":"medium","text":"The Battle of Plassey was fought in:","options":["1757","1764","1857","1526"],"answer":0,"rationale":"Plassey was fought in 1757."},{"id":"rrb:level1-cbt-m07-g06","section":"general-awareness","topicId":"history","difficulty":"easy","text":"Who founded the Maurya Empire?","options":["Ashoka","Chandragupta Maurya","Bindusara","Harsha"],"answer":1,"rationale":"Chandragupta Maurya founded it."},{"id":"rrb:level1-cbt-m07-g07","section":"general-awareness","topicId":"geography","difficulty":"easy","text":"Which is the longest river flowing entirely within India among these?","options":["Narmada","Krishna","Godavari","Mahanadi"],"answer":2,"rationale":"The Godavari is the longest of these."},{"id":"rrb:level1-cbt-m07-g08","section":"general-awareness","topicId":"geography","difficulty":"medium","text":"The Tropic of Cancer does not pass through which state?","options":["Gujarat","Rajasthan","Tripura","Odisha"],"answer":3,"rationale":"Odisha lies south of the Tropic of Cancer."},{"id":"rrb:level1-cbt-m07-g09","section":"general-awareness","topicId":"geography","difficulty":"easy","text":"Which is the largest ocean?","options":["Pacific","Atlantic","Indian","Arctic"],"answer":0,"rationale":"The Pacific is the largest."},{"id":"rrb:level1-cbt-m07-g10","section":"general-awareness","topicId":"economy","difficulty":"easy","text":"Which institution issues most Indian currency notes?","options":["State Bank of India","Reserve Bank of India","SEBI","NABARD"],"answer":1,"rationale":"The Reserve Bank issues banknotes; the one rupee note is issued by the Government."},{"id":"rrb:level1-cbt-m07-g11","section":"general-awareness","topicId":"economy","difficulty":"medium","text":"GST was introduced in India on:","options":["1 April 2016","8 November 2016","1 July 2017","1 April 2018"],"answer":2,"rationale":"GST began on 1 July 2017."},{"id":"rrb:level1-cbt-m07-g12","section":"general-awareness","topicId":"railways","difficulty":"medium","text":"India's first passenger train ran between:","options":["Howrah and Hooghly","Madras and Arcot","Delhi and Agra","Bombay and Thane"],"answer":3,"rationale":"It ran from Bori Bunder, Bombay, to Thane in 1853."},{"id":"rrb:level1-cbt-m07-g13","section":"general-awareness","topicId":"culture","difficulty":"easy","text":"Bharatanatyam is a classical dance form of:","options":["Tamil Nadu","Kerala","Odisha","Manipur"],"answer":0,"rationale":"It originated in Tamil Nadu."},{"id":"rrb:level1-cbt-m07-g14","section":"general-awareness","topicId":"culture","difficulty":"easy","text":"Bihu is a major festival of:","options":["Punjab","Assam","Goa","Gujarat"],"answer":1,"rationale":"Bihu is celebrated in Assam."},{"id":"rrb:level1-cbt-m07-g15","section":"general-awareness","topicId":"sports","difficulty":"easy","text":"How many players of one team are on the field in a hockey match?","options":["7","9","11","12"],"answer":2,"rationale":"Field hockey teams field 11 players."},{"id":"rrb:level1-cbt-m07-g16","section":"general-awareness","topicId":"awards","difficulty":"easy","text":"Which is India's highest civilian award?","options":["Padma Vibhushan","Padma Bhushan","Padma Shri","Bharat Ratna"],"answer":3,"rationale":"The Bharat Ratna is the highest civilian award."},{"id":"rrb:level1-cbt-m07-g17","section":"general-awareness","topicId":"science-institutions","difficulty":"easy","text":"ISRO has its headquarters in:","options":["Bengaluru","Hyderabad","Thiruvananthapuram","Ahmedabad"],"answer":0,"rationale":"ISRO headquarters is in Bengaluru."},{"id":"rrb:level1-cbt-m07-g18","section":"general-awareness","topicId":"days","difficulty":"easy","text":"International Yoga Day is observed on:","options":["5 June","21 June","11 July","1 December"],"answer":1,"rationale":"It is observed on 21 June."},{"id":"rrb:level1-cbt-m07-g19","section":"general-awareness","topicId":"computer","difficulty":"easy","text":"Which of these is an input device?","options":["Monitor","Printer","Keyboard","Speaker"],"answer":2,"rationale":"A keyboard sends data into the computer."},{"id":"rrb:level1-cbt-m07-g20","section":"general-awareness","topicId":"organisations","difficulty":"medium","text":"The headquarters of the World Health Organization is in:","options":["New York","Paris","Vienna","Geneva"],"answer":3,"rationale":"WHO is based in Geneva."}]
+[
+  {
+    "id": "rrb:level1-cbt-m07-g01",
+    "section": "general-awareness",
+    "topicId": "polity",
+    "difficulty": "easy",
+    "text": "The Constitution of India came into force on:",
+    "options": [
+      "26 January 1950",
+      "15 August 1947",
+      "26 November 1949",
+      "2 October 1950"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The Constitution commenced generally on 26 January 1950.\n\nB. Incorrect. 15 August 1947 is Independence Day.\n\nC. Incorrect. 26 November 1949 is the adoption date, not the general commencement date.\n\nD. Incorrect. 2 October 1950 is not the commencement date.",
+    "optionRationales": [
+      "The Constitution commenced generally on 26 January 1950.",
+      "15 August 1947 is Independence Day.",
+      "26 November 1949 is the adoption date, not the general commencement date.",
+      "2 October 1950 is not the commencement date."
+    ],
+    "translations": {
+      "hi": {
+        "text": "भारत का संविधान कब लागू हुआ?",
+        "options": [
+          "26 जनवरी 1950",
+          "15 अगस्त 1947",
+          "26 नवंबर 1949",
+          "2 अक्टूबर 1950"
+        ],
+        "optionRationales": [
+          "संविधान सामान्य रूप से 26 जनवरी 1950 को लागू हुआ।",
+          "15 अगस्त 1947 स्वतंत्रता दिवस है।",
+          "26 नवंबर 1949 अंगीकरण की तारीख है, सामान्य प्रवर्तन की नहीं।",
+          "2 अक्टूबर 1950 प्रवर्तन की तारीख नहीं है।"
+        ],
+        "rationale": "A. सही। संविधान सामान्य रूप से 26 जनवरी 1950 को लागू हुआ।\n\nB. गलत। 15 अगस्त 1947 स्वतंत्रता दिवस है।\n\nC. गलत। 26 नवंबर 1949 अंगीकरण की तारीख है, सामान्य प्रवर्तन की नहीं।\n\nD. गलत। 2 अक्टूबर 1950 प्रवर्तन की तारीख नहीं है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g02",
+    "section": "general-awareness",
+    "topicId": "polity",
+    "difficulty": "easy",
+    "text": "Who appoints the Prime Minister of India?",
+    "options": [
+      "Chief Justice",
+      "President",
+      "Speaker",
+      "Vice-President"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The Chief Justice does not appoint the Prime Minister.\n\nB. Correct. Article 75 provides for appointment by the President.\n\nC. Incorrect. The Speaker presides over the Lok Sabha.\n\nD. Incorrect. The Vice-President is not the appointing authority under Article 75.",
+    "optionRationales": [
+      "The Chief Justice does not appoint the Prime Minister.",
+      "Article 75 provides for appointment by the President.",
+      "The Speaker presides over the Lok Sabha.",
+      "The Vice-President is not the appointing authority under Article 75."
+    ],
+    "translations": {
+      "hi": {
+        "text": "भारत के प्रधानमंत्री की नियुक्ति कौन करता है?",
+        "options": [
+          "मुख्य न्यायाधीश",
+          "राष्ट्रपति",
+          "लोकसभा अध्यक्ष",
+          "उपराष्ट्रपति"
+        ],
+        "optionRationales": [
+          "मुख्य न्यायाधीश प्रधानमंत्री की नियुक्ति नहीं करते।",
+          "अनुच्छेद 75 में राष्ट्रपति द्वारा नियुक्ति का प्रावधान है।",
+          "लोकसभा अध्यक्ष लोकसभा की अध्यक्षता करते हैं।",
+          "अनुच्छेद 75 के तहत उपराष्ट्रपति नियुक्ति प्राधिकारी नहीं हैं।"
+        ],
+        "rationale": "A. गलत। मुख्य न्यायाधीश प्रधानमंत्री की नियुक्ति नहीं करते।\n\nB. सही। अनुच्छेद 75 में राष्ट्रपति द्वारा नियुक्ति का प्रावधान है।\n\nC. गलत। लोकसभा अध्यक्ष लोकसभा की अध्यक्षता करते हैं।\n\nD. गलत। अनुच्छेद 75 के तहत उपराष्ट्रपति नियुक्ति प्राधिकारी नहीं हैं।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g03",
+    "section": "general-awareness",
+    "topicId": "polity",
+    "difficulty": "medium",
+    "text": "Fundamental Duties were added to the Constitution by which amendment?",
+    "options": [
+      "44th",
+      "52nd",
+      "42nd",
+      "61st"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The 44th Amendment did not introduce Fundamental Duties.\n\nB. Incorrect. The 52nd Amendment concerns anti-defection provisions.\n\nC. Correct. The 42nd Amendment in 1976 introduced Fundamental Duties.\n\nD. Incorrect. The 61st Amendment lowered the voting age.",
+    "optionRationales": [
+      "The 44th Amendment did not introduce Fundamental Duties.",
+      "The 52nd Amendment concerns anti-defection provisions.",
+      "The 42nd Amendment in 1976 introduced Fundamental Duties.",
+      "The 61st Amendment lowered the voting age."
+    ],
+    "translations": {
+      "hi": {
+        "text": "मौलिक कर्तव्यों को संविधान में किस संशोधन द्वारा जोड़ा गया?",
+        "options": [
+          "44वाँ",
+          "52वाँ",
+          "42वाँ",
+          "61वाँ"
+        ],
+        "optionRationales": [
+          "44वें संशोधन द्वारा मौलिक कर्तव्य पहली बार नहीं जोड़े गए।",
+          "52वाँ संशोधन दल-बदल विरोधी प्रावधानों से संबंधित है।",
+          "1976 के 42वें संशोधन ने मौलिक कर्तव्य जोड़े।",
+          "61वें संशोधन ने मतदान की आयु घटाई।"
+        ],
+        "rationale": "A. गलत। 44वें संशोधन द्वारा मौलिक कर्तव्य पहली बार नहीं जोड़े गए।\n\nB. गलत। 52वाँ संशोधन दल-बदल विरोधी प्रावधानों से संबंधित है।\n\nC. सही। 1976 के 42वें संशोधन ने मौलिक कर्तव्य जोड़े।\n\nD. गलत। 61वें संशोधन ने मतदान की आयु घटाई।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g04",
+    "section": "general-awareness",
+    "topicId": "history",
+    "difficulty": "easy",
+    "text": "In which year did the Dandi March take place?",
+    "options": [
+      "1919",
+      "1920",
+      "1942",
+      "1930"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 1919 is not the Salt March year.\n\nB. Incorrect. 1920 is associated with the launch of the Non-Cooperation Movement.\n\nC. Incorrect. 1942 is the Quit India Movement year.\n\nD. Correct. Gandhi led the Salt March in 1930.",
+    "optionRationales": [
+      "1919 is not the Salt March year.",
+      "1920 is associated with the launch of the Non-Cooperation Movement.",
+      "1942 is the Quit India Movement year.",
+      "Gandhi led the Salt March in 1930."
+    ],
+    "translations": {
+      "hi": {
+        "text": "दांडी यात्रा किस वर्ष हुई?",
+        "options": [
+          "1919",
+          "1920",
+          "1942",
+          "1930"
+        ],
+        "optionRationales": [
+          "1919 नमक यात्रा का वर्ष नहीं है।",
+          "1920 असहयोग आंदोलन के आरंभ से संबंधित है।",
+          "1942 भारत छोड़ो आंदोलन का वर्ष है।",
+          "गांधी ने 1930 में नमक यात्रा का नेतृत्व किया।"
+        ],
+        "rationale": "A. गलत। 1919 नमक यात्रा का वर्ष नहीं है।\n\nB. गलत। 1920 असहयोग आंदोलन के आरंभ से संबंधित है।\n\nC. गलत। 1942 भारत छोड़ो आंदोलन का वर्ष है।\n\nD. सही। गांधी ने 1930 में नमक यात्रा का नेतृत्व किया।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g05",
+    "section": "general-awareness",
+    "topicId": "history",
+    "difficulty": "medium",
+    "text": "The Battle of Plassey was fought in:",
+    "options": [
+      "1757",
+      "1764",
+      "1857",
+      "1526"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The Battle of Plassey occurred in 1757.\n\nB. Incorrect. 1764 is associated with the Battle of Buxar.\n\nC. Incorrect. 1857 is associated with the Indian rebellion.\n\nD. Incorrect. 1526 is associated with the First Battle of Panipat.",
+    "optionRationales": [
+      "The Battle of Plassey occurred in 1757.",
+      "1764 is associated with the Battle of Buxar.",
+      "1857 is associated with the Indian rebellion.",
+      "1526 is associated with the First Battle of Panipat."
+    ],
+    "translations": {
+      "hi": {
+        "text": "प्लासी का युद्ध किस वर्ष लड़ा गया?",
+        "options": [
+          "1757",
+          "1764",
+          "1857",
+          "1526"
+        ],
+        "optionRationales": [
+          "प्लासी का युद्ध 1757 में हुआ।",
+          "1764 बक्सर युद्ध से संबंधित है।",
+          "1857 भारतीय विद्रोह से संबंधित है।",
+          "1526 पानीपत के प्रथम युद्ध से संबंधित है।"
+        ],
+        "rationale": "A. सही। प्लासी का युद्ध 1757 में हुआ।\n\nB. गलत। 1764 बक्सर युद्ध से संबंधित है।\n\nC. गलत। 1857 भारतीय विद्रोह से संबंधित है।\n\nD. गलत। 1526 पानीपत के प्रथम युद्ध से संबंधित है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g06",
+    "section": "general-awareness",
+    "topicId": "history",
+    "difficulty": "easy",
+    "text": "Who founded the Maurya Empire?",
+    "options": [
+      "Ashoka",
+      "Chandragupta Maurya",
+      "Bindusara",
+      "Harsha"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Ashoka was a later Mauryan ruler.\n\nB. Correct. Chandragupta Maurya founded the Mauryan Empire.\n\nC. Incorrect. Bindusara succeeded Chandragupta Maurya.\n\nD. Incorrect. Harsha ruled much later and was not Mauryan.",
+    "optionRationales": [
+      "Ashoka was a later Mauryan ruler.",
+      "Chandragupta Maurya founded the Mauryan Empire.",
+      "Bindusara succeeded Chandragupta Maurya.",
+      "Harsha ruled much later and was not Mauryan."
+    ],
+    "translations": {
+      "hi": {
+        "text": "मौर्य साम्राज्य की स्थापना किसने की?",
+        "options": [
+          "अशोक",
+          "चंद्रगुप्त मौर्य",
+          "बिंदुसार",
+          "हर्ष"
+        ],
+        "optionRationales": [
+          "अशोक बाद के मौर्य शासक थे।",
+          "चंद्रगुप्त मौर्य ने मौर्य साम्राज्य स्थापित किया।",
+          "बिंदुसार चंद्रगुप्त मौर्य के उत्तराधिकारी थे।",
+          "हर्ष बहुत बाद में शासन करते थे और मौर्य नहीं थे।"
+        ],
+        "rationale": "A. गलत। अशोक बाद के मौर्य शासक थे।\n\nB. सही। चंद्रगुप्त मौर्य ने मौर्य साम्राज्य स्थापित किया।\n\nC. गलत। बिंदुसार चंद्रगुप्त मौर्य के उत्तराधिकारी थे।\n\nD. गलत। हर्ष बहुत बाद में शासन करते थे और मौर्य नहीं थे।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g07",
+    "section": "general-awareness",
+    "topicId": "geography",
+    "difficulty": "easy",
+    "text": "Which is the longest river flowing entirely within India among these?",
+    "options": [
+      "Narmada",
+      "Krishna",
+      "Godavari",
+      "Mahanadi"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Narmada is shorter than the Godavari.\n\nB. Incorrect. Krishna is shorter than the Godavari.\n\nC. Correct. Godavari is the longest of the listed rivers.\n\nD. Incorrect. Mahanadi is shorter than the Godavari.",
+    "optionRationales": [
+      "Narmada is shorter than the Godavari.",
+      "Krishna is shorter than the Godavari.",
+      "Godavari is the longest of the listed rivers.",
+      "Mahanadi is shorter than the Godavari."
+    ],
+    "translations": {
+      "hi": {
+        "text": "इनमें भारत के भीतर ही बहने वाली सबसे लंबी नदी कौन-सी है?",
+        "options": [
+          "नर्मदा",
+          "कृष्णा",
+          "गोदावरी",
+          "महानदी"
+        ],
+        "optionRationales": [
+          "नर्मदा गोदावरी से छोटी है।",
+          "कृष्णा गोदावरी से छोटी है।",
+          "दिए गए विकल्पों में गोदावरी सबसे लंबी है।",
+          "महानदी गोदावरी से छोटी है।"
+        ],
+        "rationale": "A. गलत। नर्मदा गोदावरी से छोटी है।\n\nB. गलत। कृष्णा गोदावरी से छोटी है।\n\nC. सही। दिए गए विकल्पों में गोदावरी सबसे लंबी है।\n\nD. गलत। महानदी गोदावरी से छोटी है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g08",
+    "section": "general-awareness",
+    "topicId": "geography",
+    "difficulty": "medium",
+    "text": "The Tropic of Cancer does not pass through which state?",
+    "options": [
+      "Gujarat",
+      "Rajasthan",
+      "Tripura",
+      "Odisha"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The Tropic of Cancer passes through Gujarat.\n\nB. Incorrect. It passes through Rajasthan.\n\nC. Incorrect. It passes through Tripura.\n\nD. Correct. Odisha lies south of the Tropic of Cancer.",
+    "optionRationales": [
+      "The Tropic of Cancer passes through Gujarat.",
+      "It passes through Rajasthan.",
+      "It passes through Tripura.",
+      "Odisha lies south of the Tropic of Cancer."
+    ],
+    "translations": {
+      "hi": {
+        "text": "कर्क रेखा किस राज्य से होकर नहीं गुजरती?",
+        "options": [
+          "गुजरात",
+          "राजस्थान",
+          "त्रिपुरा",
+          "ओडिशा"
+        ],
+        "optionRationales": [
+          "कर्क रेखा गुजरात से गुजरती है।",
+          "यह राजस्थान से गुजरती है।",
+          "यह त्रिपुरा से गुजरती है।",
+          "ओडिशा कर्क रेखा के दक्षिण में है।"
+        ],
+        "rationale": "A. गलत। कर्क रेखा गुजरात से गुजरती है।\n\nB. गलत। यह राजस्थान से गुजरती है।\n\nC. गलत। यह त्रिपुरा से गुजरती है।\n\nD. सही। ओडिशा कर्क रेखा के दक्षिण में है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g09",
+    "section": "general-awareness",
+    "topicId": "geography",
+    "difficulty": "easy",
+    "text": "Which is the largest ocean?",
+    "options": [
+      "Pacific",
+      "Atlantic",
+      "Indian",
+      "Arctic"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The Pacific has the largest ocean area.\n\nB. Incorrect. The Atlantic is smaller than the Pacific.\n\nC. Incorrect. The Indian Ocean is smaller than the Pacific.\n\nD. Incorrect. The Arctic is the smallest ocean.",
+    "optionRationales": [
+      "The Pacific has the largest ocean area.",
+      "The Atlantic is smaller than the Pacific.",
+      "The Indian Ocean is smaller than the Pacific.",
+      "The Arctic is the smallest ocean."
+    ],
+    "translations": {
+      "hi": {
+        "text": "सबसे बड़ा महासागर कौन-सा है?",
+        "options": [
+          "प्रशांत",
+          "अटलांटिक",
+          "हिंद",
+          "आर्कटिक"
+        ],
+        "optionRationales": [
+          "प्रशांत का महासागरीय क्षेत्रफल सबसे बड़ा है।",
+          "अटलांटिक प्रशांत से छोटा है।",
+          "हिंद महासागर प्रशांत से छोटा है।",
+          "आर्कटिक सबसे छोटा महासागर है।"
+        ],
+        "rationale": "A. सही। प्रशांत का महासागरीय क्षेत्रफल सबसे बड़ा है।\n\nB. गलत। अटलांटिक प्रशांत से छोटा है।\n\nC. गलत। हिंद महासागर प्रशांत से छोटा है।\n\nD. गलत। आर्कटिक सबसे छोटा महासागर है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g10",
+    "section": "general-awareness",
+    "topicId": "economy",
+    "difficulty": "easy",
+    "text": "Which institution issues most Indian currency notes?",
+    "options": [
+      "State Bank of India",
+      "Reserve Bank of India",
+      "SEBI",
+      "NABARD"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. SBI is a commercial bank and does not issue national banknotes.\n\nB. Correct. RBI issues banknotes, subject to the one-rupee note exception issued by the Government of India.\n\nC. Incorrect. SEBI regulates securities markets.\n\nD. Incorrect. NABARD focuses on agricultural and rural development finance.",
+    "optionRationales": [
+      "SBI is a commercial bank and does not issue national banknotes.",
+      "RBI issues banknotes, subject to the one-rupee note exception issued by the Government of India.",
+      "SEBI regulates securities markets.",
+      "NABARD focuses on agricultural and rural development finance."
+    ],
+    "translations": {
+      "hi": {
+        "text": "अधिकांश भारतीय मुद्रा नोट कौन-सी संस्था जारी करती है?",
+        "options": [
+          "भारतीय स्टेट बैंक",
+          "भारतीय रिजर्व बैंक",
+          "सेबी",
+          "नाबार्ड"
+        ],
+        "optionRationales": [
+          "SBI वाणिज्यिक बैंक है, राष्ट्रीय बैंक नोट जारी नहीं करता।",
+          "RBI बैंक नोट जारी करता है; एक रुपये का नोट भारत सरकार जारी करती है।",
+          "सेबी प्रतिभूति बाजारों का नियामक है।",
+          "नाबार्ड कृषि और ग्रामीण विकास वित्त पर केंद्रित है।"
+        ],
+        "rationale": "A. गलत। SBI वाणिज्यिक बैंक है, राष्ट्रीय बैंक नोट जारी नहीं करता।\n\nB. सही। RBI बैंक नोट जारी करता है; एक रुपये का नोट भारत सरकार जारी करती है।\n\nC. गलत। सेबी प्रतिभूति बाजारों का नियामक है।\n\nD. गलत। नाबार्ड कृषि और ग्रामीण विकास वित्त पर केंद्रित है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g11",
+    "section": "general-awareness",
+    "topicId": "economy",
+    "difficulty": "medium",
+    "text": "GST was introduced in India on:",
+    "options": [
+      "1 April 2016",
+      "8 November 2016",
+      "1 July 2017",
+      "1 April 2018"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. GST was not launched on this date.\n\nB. Incorrect. 8 November 2016 is associated with the demonetisation announcement.\n\nC. Correct. GST was rolled out on 1 July 2017.\n\nD. Incorrect. This date is after the GST rollout.",
+    "optionRationales": [
+      "GST was not launched on this date.",
+      "8 November 2016 is associated with the demonetisation announcement.",
+      "GST was rolled out on 1 July 2017.",
+      "This date is after the GST rollout."
+    ],
+    "translations": {
+      "hi": {
+        "text": "भारत में वस्तु एवं सेवा कर (GST) कब लागू किया गया?",
+        "options": [
+          "1 अप्रैल 2016",
+          "8 नवंबर 2016",
+          "1 जुलाई 2017",
+          "1 अप्रैल 2018"
+        ],
+        "optionRationales": [
+          "GST इस तारीख को आरंभ नहीं हुआ।",
+          "8 नवंबर 2016 नोटबंदी की घोषणा से संबंधित है।",
+          "GST 1 जुलाई 2017 को लागू हुआ।",
+          "यह तारीख GST लागू होने के बाद की है।"
+        ],
+        "rationale": "A. गलत। GST इस तारीख को आरंभ नहीं हुआ।\n\nB. गलत। 8 नवंबर 2016 नोटबंदी की घोषणा से संबंधित है।\n\nC. सही। GST 1 जुलाई 2017 को लागू हुआ।\n\nD. गलत। यह तारीख GST लागू होने के बाद की है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g12",
+    "section": "general-awareness",
+    "topicId": "railways",
+    "difficulty": "medium",
+    "text": "India's first passenger train ran between:",
+    "options": [
+      "Howrah and Hooghly",
+      "Madras and Arcot",
+      "Delhi and Agra",
+      "Bombay and Thane"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Howrah–Hooghly is associated with early eastern railway services, not the first service in India.\n\nB. Incorrect. Madras–Arcot was not the first passenger train route in India.\n\nC. Incorrect. Delhi–Agra was not the first passenger train route.\n\nD. Correct. The first passenger train ran from Bori Bunder, Bombay, to Thane in 1853.",
+    "optionRationales": [
+      "Howrah–Hooghly is associated with early eastern railway services, not the first service in India.",
+      "Madras–Arcot was not the first passenger train route in India.",
+      "Delhi–Agra was not the first passenger train route.",
+      "The first passenger train ran from Bori Bunder, Bombay, to Thane in 1853."
+    ],
+    "translations": {
+      "hi": {
+        "text": "भारत की पहली यात्री रेलगाड़ी किन स्थानों के बीच चली?",
+        "options": [
+          "हावड़ा और हुगली",
+          "मद्रास और आर्काट",
+          "दिल्ली और आगरा",
+          "बंबई और ठाणे"
+        ],
+        "optionRationales": [
+          "हावड़ा–हुगली पूर्वी क्षेत्र की आरंभिक रेल सेवा से जुड़ा है, भारत की पहली सेवा से नहीं।",
+          "मद्रास–आर्काट भारत की पहली यात्री रेल नहीं थी।",
+          "दिल्ली–आगरा पहली यात्री रेल का मार्ग नहीं था।",
+          "1853 में पहली यात्री रेल बोरी बंदर, बंबई से ठाणे तक चली।"
+        ],
+        "rationale": "A. गलत। हावड़ा–हुगली पूर्वी क्षेत्र की आरंभिक रेल सेवा से जुड़ा है, भारत की पहली सेवा से नहीं।\n\nB. गलत। मद्रास–आर्काट भारत की पहली यात्री रेल नहीं थी।\n\nC. गलत। दिल्ली–आगरा पहली यात्री रेल का मार्ग नहीं था।\n\nD. सही। 1853 में पहली यात्री रेल बोरी बंदर, बंबई से ठाणे तक चली।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g13",
+    "section": "general-awareness",
+    "topicId": "culture",
+    "difficulty": "easy",
+    "text": "Bharatanatyam is a classical dance form of:",
+    "options": [
+      "Tamil Nadu",
+      "Kerala",
+      "Odisha",
+      "Manipur"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Bharatanatyam developed in Tamil Nadu.\n\nB. Incorrect. Kerala is associated with forms including Kathakali and Mohiniyattam.\n\nC. Incorrect. Odisha is associated with Odissi.\n\nD. Incorrect. Manipur is associated with Manipuri dance.",
+    "optionRationales": [
+      "Bharatanatyam developed in Tamil Nadu.",
+      "Kerala is associated with forms including Kathakali and Mohiniyattam.",
+      "Odisha is associated with Odissi.",
+      "Manipur is associated with Manipuri dance."
+    ],
+    "translations": {
+      "hi": {
+        "text": "भरतनाट्यम किस राज्य की शास्त्रीय नृत्य शैली है?",
+        "options": [
+          "तमिलनाडु",
+          "केरल",
+          "ओडिशा",
+          "मणिपुर"
+        ],
+        "optionRationales": [
+          "भरतनाट्यम का विकास तमिलनाडु में हुआ।",
+          "केरल कथकली और मोहिनीअट्टम जैसी शैलियों से संबंधित है।",
+          "ओडिशा ओडिसी से संबंधित है।",
+          "मणिपुर मणिपुरी नृत्य से संबंधित है।"
+        ],
+        "rationale": "A. सही। भरतनाट्यम का विकास तमिलनाडु में हुआ।\n\nB. गलत। केरल कथकली और मोहिनीअट्टम जैसी शैलियों से संबंधित है।\n\nC. गलत। ओडिशा ओडिसी से संबंधित है।\n\nD. गलत। मणिपुर मणिपुरी नृत्य से संबंधित है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g14",
+    "section": "general-awareness",
+    "topicId": "culture",
+    "difficulty": "easy",
+    "text": "Bihu is a major festival of:",
+    "options": [
+      "Punjab",
+      "Assam",
+      "Goa",
+      "Gujarat"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Bihu is primarily associated with Assam, not Punjab.\n\nB. Correct. Bihu is a major festival of Assam.\n\nC. Incorrect. Goa is not the state primarily associated with Bihu.\n\nD. Incorrect. Gujarat is not primarily associated with Bihu.",
+    "optionRationales": [
+      "Bihu is primarily associated with Assam, not Punjab.",
+      "Bihu is a major festival of Assam.",
+      "Goa is not the state primarily associated with Bihu.",
+      "Gujarat is not primarily associated with Bihu."
+    ],
+    "translations": {
+      "hi": {
+        "text": "बिहू किस राज्य का प्रमुख त्योहार है?",
+        "options": [
+          "पंजाब",
+          "असम",
+          "गोवा",
+          "गुजरात"
+        ],
+        "optionRationales": [
+          "बिहू मुख्यतः असम से संबंधित है, पंजाब से नहीं।",
+          "बिहू असम का प्रमुख त्योहार है।",
+          "गोवा मुख्यतः बिहू से संबंधित राज्य नहीं है।",
+          "गुजरात मुख्यतः बिहू से संबंधित नहीं है।"
+        ],
+        "rationale": "A. गलत। बिहू मुख्यतः असम से संबंधित है, पंजाब से नहीं।\n\nB. सही। बिहू असम का प्रमुख त्योहार है।\n\nC. गलत। गोवा मुख्यतः बिहू से संबंधित राज्य नहीं है।\n\nD. गलत। गुजरात मुख्यतः बिहू से संबंधित नहीं है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g15",
+    "section": "general-awareness",
+    "topicId": "sports",
+    "difficulty": "easy",
+    "text": "What is the maximum number of players of one team on the field in a standard field hockey match?",
+    "options": [
+      "7",
+      "9",
+      "11",
+      "12"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 7 is below the standard maximum.\n\nB. Incorrect. 9 is below the standard maximum.\n\nC. Correct. The standard maximum is 11 players per team on the field.\n\nD. Incorrect. 12 exceeds the standard maximum.",
+    "optionRationales": [
+      "7 is below the standard maximum.",
+      "9 is below the standard maximum.",
+      "The standard maximum is 11 players per team on the field.",
+      "12 exceeds the standard maximum."
+    ],
+    "translations": {
+      "hi": {
+        "text": "मैदानी हॉकी मैच में एक टीम के अधिकतम कितने खिलाड़ी मैदान पर हो सकते हैं?",
+        "options": [
+          "7",
+          "9",
+          "11",
+          "12"
+        ],
+        "optionRationales": [
+          "7 मानक अधिकतम संख्या से कम है।",
+          "9 मानक अधिकतम संख्या से कम है।",
+          "मैदान पर प्रति टीम मानक अधिकतम 11 खिलाड़ी हैं।",
+          "12 मानक अधिकतम संख्या से अधिक है।"
+        ],
+        "rationale": "A. गलत। 7 मानक अधिकतम संख्या से कम है।\n\nB. गलत। 9 मानक अधिकतम संख्या से कम है।\n\nC. सही। मैदान पर प्रति टीम मानक अधिकतम 11 खिलाड़ी हैं।\n\nD. गलत। 12 मानक अधिकतम संख्या से अधिक है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g16",
+    "section": "general-awareness",
+    "topicId": "awards",
+    "difficulty": "easy",
+    "text": "Which is India's highest civilian award?",
+    "options": [
+      "Padma Vibhushan",
+      "Padma Bhushan",
+      "Padma Shri",
+      "Bharat Ratna"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Padma Vibhushan ranks below Bharat Ratna.\n\nB. Incorrect. Padma Bhushan ranks below Padma Vibhushan.\n\nC. Incorrect. Padma Shri is another Padma award, not the highest civilian award.\n\nD. Correct. Bharat Ratna is India's highest civilian award.",
+    "optionRationales": [
+      "Padma Vibhushan ranks below Bharat Ratna.",
+      "Padma Bhushan ranks below Padma Vibhushan.",
+      "Padma Shri is another Padma award, not the highest civilian award.",
+      "Bharat Ratna is India's highest civilian award."
+    ],
+    "translations": {
+      "hi": {
+        "text": "भारत का सर्वोच्च नागरिक सम्मान कौन-सा है?",
+        "options": [
+          "पद्म विभूषण",
+          "पद्म भूषण",
+          "पद्म श्री",
+          "भारत रत्न"
+        ],
+        "optionRationales": [
+          "पद्म विभूषण का स्थान भारत रत्न से नीचे है।",
+          "पद्म भूषण का स्थान पद्म विभूषण से नीचे है।",
+          "पद्म श्री एक अन्य पद्म पुरस्कार है, सर्वोच्च नागरिक सम्मान नहीं।",
+          "भारत रत्न भारत का सर्वोच्च नागरिक सम्मान है।"
+        ],
+        "rationale": "A. गलत। पद्म विभूषण का स्थान भारत रत्न से नीचे है।\n\nB. गलत। पद्म भूषण का स्थान पद्म विभूषण से नीचे है।\n\nC. गलत। पद्म श्री एक अन्य पद्म पुरस्कार है, सर्वोच्च नागरिक सम्मान नहीं।\n\nD. सही। भारत रत्न भारत का सर्वोच्च नागरिक सम्मान है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g17",
+    "section": "general-awareness",
+    "topicId": "science-institutions",
+    "difficulty": "easy",
+    "text": "ISRO has its headquarters in:",
+    "options": [
+      "Bengaluru",
+      "Hyderabad",
+      "Thiruvananthapuram",
+      "Ahmedabad"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. ISRO headquarters is in Bengaluru.\n\nB. Incorrect. Hyderabad hosts space-related facilities but not ISRO headquarters.\n\nC. Incorrect. Thiruvananthapuram hosts space research facilities but not the headquarters.\n\nD. Incorrect. Ahmedabad hosts space research facilities but not the headquarters.",
+    "optionRationales": [
+      "ISRO headquarters is in Bengaluru.",
+      "Hyderabad hosts space-related facilities but not ISRO headquarters.",
+      "Thiruvananthapuram hosts space research facilities but not the headquarters.",
+      "Ahmedabad hosts space research facilities but not the headquarters."
+    ],
+    "translations": {
+      "hi": {
+        "text": "इसरो (ISRO) का मुख्यालय कहाँ है?",
+        "options": [
+          "बेंगलुरु",
+          "हैदराबाद",
+          "तिरुवनंतपुरम",
+          "अहमदाबाद"
+        ],
+        "optionRationales": [
+          "इसरो का मुख्यालय बेंगलुरु में है।",
+          "हैदराबाद में अंतरिक्ष-संबंधी सुविधाएँ हैं, मुख्यालय नहीं।",
+          "तिरुवनंतपुरम में अंतरिक्ष अनुसंधान सुविधाएँ हैं, मुख्यालय नहीं।",
+          "अहमदाबाद में अंतरिक्ष अनुसंधान सुविधाएँ हैं, मुख्यालय नहीं।"
+        ],
+        "rationale": "A. सही। इसरो का मुख्यालय बेंगलुरु में है।\n\nB. गलत। हैदराबाद में अंतरिक्ष-संबंधी सुविधाएँ हैं, मुख्यालय नहीं।\n\nC. गलत। तिरुवनंतपुरम में अंतरिक्ष अनुसंधान सुविधाएँ हैं, मुख्यालय नहीं।\n\nD. गलत। अहमदाबाद में अंतरिक्ष अनुसंधान सुविधाएँ हैं, मुख्यालय नहीं।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g18",
+    "section": "general-awareness",
+    "topicId": "days",
+    "difficulty": "easy",
+    "text": "International Yoga Day is observed on:",
+    "options": [
+      "5 June",
+      "21 June",
+      "11 July",
+      "1 December"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 5 June is World Environment Day.\n\nB. Correct. International Day of Yoga is observed on 21 June.\n\nC. Incorrect. 11 July is World Population Day.\n\nD. Incorrect. 1 December is World AIDS Day.",
+    "optionRationales": [
+      "5 June is World Environment Day.",
+      "International Day of Yoga is observed on 21 June.",
+      "11 July is World Population Day.",
+      "1 December is World AIDS Day."
+    ],
+    "translations": {
+      "hi": {
+        "text": "अंतरराष्ट्रीय योग दिवस कब मनाया जाता है?",
+        "options": [
+          "5 जून",
+          "21 जून",
+          "11 जुलाई",
+          "1 दिसंबर"
+        ],
+        "optionRationales": [
+          "5 जून विश्व पर्यावरण दिवस है।",
+          "अंतरराष्ट्रीय योग दिवस 21 जून को मनाया जाता है।",
+          "11 जुलाई विश्व जनसंख्या दिवस है।",
+          "1 दिसंबर विश्व एड्स दिवस है।"
+        ],
+        "rationale": "A. गलत। 5 जून विश्व पर्यावरण दिवस है।\n\nB. सही। अंतरराष्ट्रीय योग दिवस 21 जून को मनाया जाता है।\n\nC. गलत। 11 जुलाई विश्व जनसंख्या दिवस है।\n\nD. गलत। 1 दिसंबर विश्व एड्स दिवस है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g19",
+    "section": "general-awareness",
+    "topicId": "computer",
+    "difficulty": "easy",
+    "text": "Which of these is an input device?",
+    "options": [
+      "Monitor",
+      "Printer",
+      "Keyboard",
+      "Speaker"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. A standard monitor displays output.\n\nB. Incorrect. A printer produces output on physical media.\n\nC. Correct. A keyboard sends input into the computer.\n\nD. Incorrect. A speaker produces audio output.",
+    "optionRationales": [
+      "A standard monitor displays output.",
+      "A printer produces output on physical media.",
+      "A keyboard sends input into the computer.",
+      "A speaker produces audio output."
+    ],
+    "translations": {
+      "hi": {
+        "text": "इनमें से कौन-सा इनपुट उपकरण है?",
+        "options": [
+          "मॉनिटर",
+          "प्रिंटर",
+          "कीबोर्ड",
+          "स्पीकर"
+        ],
+        "optionRationales": [
+          "सामान्य मॉनिटर आउटपुट दिखाता है।",
+          "प्रिंटर भौतिक माध्यम पर आउटपुट देता है।",
+          "कीबोर्ड कंप्यूटर में इनपुट भेजता है।",
+          "स्पीकर ध्वनि आउटपुट देता है।"
+        ],
+        "rationale": "A. गलत। सामान्य मॉनिटर आउटपुट दिखाता है।\n\nB. गलत। प्रिंटर भौतिक माध्यम पर आउटपुट देता है।\n\nC. सही। कीबोर्ड कंप्यूटर में इनपुट भेजता है।\n\nD. गलत। स्पीकर ध्वनि आउटपुट देता है।"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g20",
+    "section": "general-awareness",
+    "topicId": "organisations",
+    "difficulty": "medium",
+    "text": "The headquarters of the World Health Organization is in:",
+    "options": [
+      "New York",
+      "Paris",
+      "Vienna",
+      "Geneva"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. New York hosts UN headquarters, not WHO headquarters.\n\nB. Incorrect. Paris is not WHO headquarters.\n\nC. Incorrect. Vienna is not WHO headquarters.\n\nD. Correct. WHO headquarters is in Geneva, Switzerland.",
+    "optionRationales": [
+      "New York hosts UN headquarters, not WHO headquarters.",
+      "Paris is not WHO headquarters.",
+      "Vienna is not WHO headquarters.",
+      "WHO headquarters is in Geneva, Switzerland."
+    ],
+    "translations": {
+      "hi": {
+        "text": "विश्व स्वास्थ्य संगठन (WHO) का मुख्यालय कहाँ है?",
+        "options": [
+          "न्यूयॉर्क",
+          "पेरिस",
+          "वियना",
+          "जिनेवा"
+        ],
+        "optionRationales": [
+          "न्यूयॉर्क में संयुक्त राष्ट्र का मुख्यालय है, WHO का नहीं।",
+          "पेरिस WHO का मुख्यालय नहीं है।",
+          "वियना WHO का मुख्यालय नहीं है।",
+          "WHO का मुख्यालय जिनेवा, स्विट्ज़रलैंड में है।"
+        ],
+        "rationale": "A. गलत। न्यूयॉर्क में संयुक्त राष्ट्र का मुख्यालय है, WHO का नहीं।\n\nB. गलत। पेरिस WHO का मुख्यालय नहीं है।\n\nC. गलत। वियना WHO का मुख्यालय नहीं है।\n\nD. सही। WHO का मुख्यालय जिनेवा, स्विट्ज़रलैंड में है।"
+      }
+    },
+    "reviewed": false
+  }
+]

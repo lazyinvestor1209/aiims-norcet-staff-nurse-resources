@@ -1,0 +1,1022 @@
+[
+  {
+    "id": "rrb:level1-cbt-m08-g01",
+    "section": "general-awareness",
+    "chapterId": "current-affairs-sports",
+    "topicId": "current-affairs-sports",
+    "objective": "Identify host state of first Khelo India Tribal Games",
+    "difficulty": "medium",
+    "text": "The inaugural Khelo India Tribal Games began in March 2026 across Raipur, Jagdalpur and Sarguja. Which state hosted them?",
+    "options": [
+      "Madhya Pradesh",
+      "Odisha",
+      "Chhattisgarh",
+      "Jharkhand"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Madhya Pradesh was not the host.\n\nB. Incorrect. Odisha was not the host.\n\nC. Correct. The 2026 PIB youth and sports review identifies Chhattisgarh as the host state.\n\nD. Incorrect. Jharkhand was not the host of this inaugural event.",
+    "optionRationales": [
+      "Madhya Pradesh was not the host.",
+      "Odisha was not the host.",
+      "The 2026 PIB youth and sports review identifies Chhattisgarh as the host state.",
+      "Jharkhand was not the host of this inaugural event."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "PIB youth/sports year-end review 2026, Khelo India Games: https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=161183&id=161183&lang=1&reg=1"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "पहले खेलो इंडिया जनजातीय खेल मार्च 2026 में रायपुर, जगदलपुर और सरगुजा में शुरू हुए। इनकी मेजबानी किस राज्य ने की?",
+        "options": [
+          "मध्य प्रदेश",
+          "ओडिशा",
+          "छत्तीसगढ़",
+          "झारखंड"
+        ],
+        "optionRationales": [
+          "मध्य प्रदेश मेजबान नहीं था।",
+          "ओडिशा मेजबान नहीं था।",
+          "युवा एवं खेल मामलों की 2026 की पीआईबी समीक्षा छत्तीसगढ़ को मेजबान बताती है।",
+          "झारखंड इस प्रारंभिक आयोजन का मेजबान नहीं था।"
+        ],
+        "rationale": "A. गलत। मध्य प्रदेश मेजबान नहीं था।\n\nB. गलत। ओडिशा मेजबान नहीं था।\n\nC. सही। युवा एवं खेल मामलों की 2026 की पीआईबी समीक्षा छत्तीसगढ़ को मेजबान बताती है।\n\nD. गलत। झारखंड इस प्रारंभिक आयोजन का मेजबान नहीं था।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-g02",
+    "section": "general-awareness",
+    "chapterId": "current-affairs-health",
+    "topicId": "current-affairs-health",
+    "objective": "Identify composition of JOSH youth teams announced in October 2026",
+    "difficulty": "medium",
+    "text": "Under the JOSH youth initiative against tuberculosis launched in October 2026, the teams draw their ten young participants from which two groups?",
+    "options": [
+      "Scouts and Guides only",
+      "MY Bharat volunteers and NCC cadets",
+      "National Sports Federations and railway trainees",
+      "ASHA workers and district judges"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Scouts and Guides are not the stated constituent groups.\n\nB. Correct. PIB reports five MY Bharat volunteers and five National Cadet Corps cadets per team.\n\nC. Incorrect. Sports federations and railway trainees are unrelated to this team composition.\n\nD. Incorrect. These are not the two youth groups in the stated design.",
+    "optionRationales": [
+      "Scouts and Guides are not the stated constituent groups.",
+      "PIB reports five MY Bharat volunteers and five National Cadet Corps cadets per team.",
+      "Sports federations and railway trainees are unrelated to this team composition.",
+      "These are not the two youth groups in the stated design."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "PIB 2026 youth and sports review, Youth Action against Tuberculosis, JOSH team composition: https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=161183&id=161183&lang=1&reg=5."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "अक्टूबर 2026 में शुरू हुई तपेदिक विरुद्ध युवा पहल JOSH की टीमों के दस युवा सदस्य किन दो समूहों से आते हैं?",
+        "options": [
+          "केवल स्काउट और गाइड",
+          "MY Bharat स्वयंसेवक और NCC कैडेट",
+          "राष्ट्रीय खेल महासंघ और रेलवे प्रशिक्षु",
+          "आशा कार्यकर्ता और जिला न्यायाधीश"
+        ],
+        "optionRationales": [
+          "स्काउट और गाइड बताए गए घटक समूह नहीं हैं।",
+          "PIB के अनुसार हर टीम में पाँच MY Bharat स्वयंसेवक और पाँच राष्ट्रीय कैडेट कोर कैडेट हैं।",
+          "खेल महासंघ और रेलवे प्रशिक्षु इस टीम गठन से संबंधित नहीं हैं।",
+          "ये बताए गए दोनों युवा समूह नहीं हैं।"
+        ],
+        "rationale": "A. गलत। स्काउट और गाइड बताए गए घटक समूह नहीं हैं।\n\nB. सही। PIB के अनुसार हर टीम में पाँच MY Bharat स्वयंसेवक और पाँच राष्ट्रीय कैडेट कोर कैडेट हैं।\n\nC. गलत। खेल महासंघ और रेलवे प्रशिक्षु इस टीम गठन से संबंधित नहीं हैं।\n\nD. गलत। ये बताए गए दोनों युवा समूह नहीं हैं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-g03",
+    "section": "general-awareness",
+    "chapterId": "current-affairs-rail",
+    "topicId": "current-affairs-rail",
+    "objective": "Identify university named in railway Technical Entry Scheme",
+    "difficulty": "medium",
+    "text": "Under the Railway Technical Entry Scheme announced in November 2026, selected students were to undertake a four-year course at which university?",
+    "options": [
+      "Indian Maritime University",
+      "IGNOU",
+      "Nalanda University",
+      "Gati Shakti Vishwavidyalaya"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Indian Maritime University is maritime-focused and not named for this scheme.\n\nB. Incorrect. IGNOU is not the designated university for this scheme.\n\nC. Incorrect. Nalanda University is not the named institution.\n\nD. Correct. The Ministry of Railways' 2026 review identifies Gati Shakti Vishwavidyalaya in Vadodara.",
+    "optionRationales": [
+      "Indian Maritime University is maritime-focused and not named for this scheme.",
+      "IGNOU is not the designated university for this scheme.",
+      "Nalanda University is not the named institution.",
+      "The Ministry of Railways' 2026 review identifies Gati Shakti Vishwavidyalaya in Vadodara."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Ministry of Railways year-end review, Technical Entry Scheme: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355519&lang=1&reg=1"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "नवंबर 2026 में घोषित रेलवे तकनीकी प्रवेश योजना के तहत चुने गए विद्यार्थियों को किस विश्वविद्यालय में चार वर्षीय पाठ्यक्रम करना था?",
+        "options": [
+          "भारतीय समुद्री विश्वविद्यालय",
+          "इग्नू",
+          "नालंदा विश्वविद्यालय",
+          "गति शक्ति विश्वविद्यालय"
+        ],
+        "optionRationales": [
+          "भारतीय समुद्री विश्वविद्यालय समुद्री शिक्षा पर केंद्रित है और इस योजना के लिए नामित नहीं है।",
+          "इग्नू इस योजना का निर्दिष्ट विश्वविद्यालय नहीं है।",
+          "नालंदा विश्वविद्यालय नामित संस्थान नहीं है।",
+          "रेल मंत्रालय की 2026 की समीक्षा वडोदरा के गति शक्ति विश्वविद्यालय को निर्दिष्ट करती है।"
+        ],
+        "rationale": "A. गलत। भारतीय समुद्री विश्वविद्यालय समुद्री शिक्षा पर केंद्रित है और इस योजना के लिए नामित नहीं है।\n\nB. गलत। इग्नू इस योजना का निर्दिष्ट विश्वविद्यालय नहीं है।\n\nC. गलत। नालंदा विश्वविद्यालय नामित संस्थान नहीं है।\n\nD. सही। रेल मंत्रालय की 2026 की समीक्षा वडोदरा के गति शक्ति विश्वविद्यालय को निर्दिष्ट करती है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-g04",
+    "section": "general-awareness",
+    "chapterId": "current-affairs-rail",
+    "topicId": "current-affairs-rail",
+    "objective": "Identify purpose of Rail Jan Samvaad initiative",
+    "difficulty": "medium",
+    "text": "What was the main purpose of Rail Jan Samvaad organised at railway stations in October 2026?",
+    "options": [
+      "Conducting railway recruitment examinations",
+      "Selling railway manufacturing shares",
+      "Allocating university seats",
+      "Direct passenger feedback on railway services"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. It was a public feedback initiative, not a recruitment CBT.\n\nB. Incorrect. It was not an equity sale.\n\nC. Incorrect. It did not allocate educational seats.\n\nD. Correct. The initiative invited direct feedback on cleanliness, passenger facilities and service quality.",
+    "optionRationales": [
+      "It was a public feedback initiative, not a recruitment CBT.",
+      "It was not an equity sale.",
+      "It did not allocate educational seats.",
+      "The initiative invited direct feedback on cleanliness, passenger facilities and service quality."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Ministry of Railways year-end review, Railway Healthcare and Passenger Engagement: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355519&lang=1&reg=1"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "अक्टूबर 2026 में रेलवे स्टेशनों पर आयोजित रेल जन संवाद का मुख्य उद्देश्य क्या था?",
+        "options": [
+          "रेलवे भर्ती परीक्षाएँ कराना",
+          "रेलवे विनिर्माण के शेयर बेचना",
+          "विश्वविद्यालय की सीटें आवंटित करना",
+          "रेलवे सेवाओं पर यात्रियों से सीधे प्रतिक्रिया लेना"
+        ],
+        "optionRationales": [
+          "यह जन प्रतिक्रिया पहल थी, भर्ती सीबीटी नहीं।",
+          "यह शेयरों की बिक्री नहीं थी।",
+          "इसमें शैक्षिक सीटें आवंटित नहीं हुईं।",
+          "इस पहल में स्वच्छता, यात्री सुविधाओं और सेवा गुणवत्ता पर सीधी प्रतिक्रिया ली गई।"
+        ],
+        "rationale": "A. गलत। यह जन प्रतिक्रिया पहल थी, भर्ती सीबीटी नहीं।\n\nB. गलत। यह शेयरों की बिक्री नहीं थी।\n\nC. गलत। इसमें शैक्षिक सीटें आवंटित नहीं हुईं।\n\nD. सही। इस पहल में स्वच्छता, यात्री सुविधाओं और सेवा गुणवत्ता पर सीधी प्रतिक्रिया ली गई।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-g05",
+    "section": "general-awareness",
+    "chapterId": "current-affairs-space",
+    "topicId": "current-affairs-space",
+    "objective": "Differentiate 2026 private orbital launch vehicle from public launchers",
+    "difficulty": "medium",
+    "text": "Which launch vehicle developed by Skyroot Aerospace marked a private orbital launch from Indian soil in July 2026, according to the Department of Space review?",
+    "options": [
+      "PSLV-C1",
+      "Vikram-I",
+      "LVM3-M1",
+      "GSLV-F18"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. PSLV-C1 is an ISRO launch designation.\n\nB. Correct. The Department of Space identifies Vikram-I as the Skyroot launch vehicle for that event.\n\nC. Incorrect. LVM3 is an ISRO rocket family.\n\nD. Incorrect. GSLV-F18 was an ISRO launch mentioned in the review for a navigation satellite.",
+    "optionRationales": [
+      "PSLV-C1 is an ISRO launch designation.",
+      "The Department of Space identifies Vikram-I as the Skyroot launch vehicle for that event.",
+      "LVM3 is an ISRO rocket family.",
+      "GSLV-F18 was an ISRO launch mentioned in the review for a navigation satellite."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Department of Space year-end review 2026, Private Missions: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350944&lang=1&reg=3"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "अंतरिक्ष विभाग की समीक्षा के अनुसार जुलाई 2026 में भारत की धरती से निजी कक्षीय प्रक्षेपण में स्काईरूट एयरोस्पेस का कौन-सा प्रक्षेपण यान इस्तेमाल हुआ?",
+        "options": [
+          "PSLV-C1",
+          "विक्रम-I",
+          "LVM3-M1",
+          "GSLV-F18"
+        ],
+        "optionRationales": [
+          "PSLV-C1 इसरो प्रक्षेपण का नाम है।",
+          "अंतरिक्ष विभाग उस अवसर के यान के रूप में स्काईरूट के विक्रम-I का उल्लेख करता है।",
+          "LVM3 इसरो की रॉकेट शृंखला है।",
+          "GSLV-F18 का उल्लेख समीक्षा में इसरो के नौवहन उपग्रह प्रक्षेपण के रूप में हुआ।"
+        ],
+        "rationale": "A. गलत। PSLV-C1 इसरो प्रक्षेपण का नाम है।\n\nB. सही। अंतरिक्ष विभाग उस अवसर के यान के रूप में स्काईरूट के विक्रम-I का उल्लेख करता है।\n\nC. गलत। LVM3 इसरो की रॉकेट शृंखला है।\n\nD. गलत। GSLV-F18 का उल्लेख समीक्षा में इसरो के नौवहन उपग्रह प्रक्षेपण के रूप में हुआ।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-g06",
+    "section": "general-awareness",
+    "chapterId": "current-affairs-space",
+    "topicId": "current-affairs-space",
+    "objective": "Recognise 2026 geosynchronous imaging satellite from Department of Space review",
+    "difficulty": "medium",
+    "text": "Which satellite was described by India's Department of Space in its 2026 year-end review as India's first imaging satellite designed for geosynchronous orbit?",
+    "options": [
+      "NVS-03",
+      "Aditya-L1",
+      "Chandrayaan-3",
+      "EOS-05"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. NVS-03 was associated with navigation.\n\nB. Incorrect. Aditya-L1 is a solar-observation mission.\n\nC. Incorrect. Chandrayaan-3 was a lunar mission.\n\nD. Correct. EOS-05 was described as that imaging satellite.",
+    "optionRationales": [
+      "NVS-03 was associated with navigation.",
+      "Aditya-L1 is a solar-observation mission.",
+      "Chandrayaan-3 was a lunar mission.",
+      "EOS-05 was described as that imaging satellite."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Department of Space year-end review 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350944&lang=1&reg=3"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "अंतरिक्ष विभाग की 2026 की वर्षांत समीक्षा में किस उपग्रह को भू-समकालिक कक्षा के लिए बनाया गया भारत का पहला चित्रण उपग्रह बताया गया?",
+        "options": [
+          "NVS-03",
+          "आदित्य-L1",
+          "चंद्रयान-3",
+          "EOS-05"
+        ],
+        "optionRationales": [
+          "NVS-03 नौवहन से जुड़ा था।",
+          "आदित्य-L1 सूर्य के अवलोकन का मिशन है।",
+          "चंद्रयान-3 चंद्र मिशन था।",
+          "EOS-05 को वह चित्रण उपग्रह बताया गया।"
+        ],
+        "rationale": "A. गलत। NVS-03 नौवहन से जुड़ा था।\n\nB. गलत। आदित्य-L1 सूर्य के अवलोकन का मिशन है।\n\nC. गलत। चंद्रयान-3 चंद्र मिशन था।\n\nD. सही। EOS-05 को वह चित्रण उपग्रह बताया गया।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-g07",
+    "section": "general-awareness",
+    "chapterId": "current-affairs-environment",
+    "topicId": "current-affairs-environment",
+    "objective": "Identify conservation sanctuary mentioned in 2026 expansion",
+    "difficulty": "medium",
+    "text": "The 2026 environment ministry review reported the expansion of Project Cheetah to which sanctuary?",
+    "options": [
+      "Bhadra Wildlife Sanctuary",
+      "Wayanad Wildlife Sanctuary",
+      "Bhimashankar Wildlife Sanctuary",
+      "Nauradehi Wildlife Sanctuary"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Bhadra in Karnataka was not the site named.\n\nB. Incorrect. Wayanad in Kerala was not the site named.\n\nC. Incorrect. Bhimashankar in Maharashtra was not the site named.\n\nD. Correct. The review specifically identifies Nauradehi in Madhya Pradesh.",
+    "optionRationales": [
+      "Bhadra in Karnataka was not the site named.",
+      "Wayanad in Kerala was not the site named.",
+      "Bhimashankar in Maharashtra was not the site named.",
+      "The review specifically identifies Nauradehi in Madhya Pradesh."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "MoEFCC year-end review 2026, Project Cheetah: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2354870&lang=1&reg=3"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "पर्यावरण मंत्रालय की 2026 की समीक्षा में प्रोजेक्ट चीता का विस्तार किस अभयारण्य तक किए जाने की सूचना दी गई?",
+        "options": [
+          "भद्रा वन्यजीव अभयारण्य",
+          "वायनाड वन्यजीव अभयारण्य",
+          "भीमाशंकर वन्यजीव अभयारण्य",
+          "नौरादेही वन्यजीव अभयारण्य"
+        ],
+        "optionRationales": [
+          "कर्नाटक का भद्रा नामित स्थल नहीं था।",
+          "केरल का वायनाड नामित स्थल नहीं था।",
+          "महाराष्ट्र का भीमाशंकर नामित स्थल नहीं था।",
+          "समीक्षा विशेष रूप से मध्य प्रदेश के नौरादेही का उल्लेख करती है।"
+        ],
+        "rationale": "A. गलत। कर्नाटक का भद्रा नामित स्थल नहीं था।\n\nB. गलत। केरल का वायनाड नामित स्थल नहीं था।\n\nC. गलत। महाराष्ट्र का भीमाशंकर नामित स्थल नहीं था।\n\nD. सही। समीक्षा विशेष रूप से मध्य प्रदेश के नौरादेही का उल्लेख करती है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-g08",
+    "section": "general-awareness",
+    "chapterId": "current-affairs-environment",
+    "topicId": "current-affairs-environment",
+    "objective": "Identify portal receiving land bank for compensatory afforestation",
+    "difficulty": "medium",
+    "text": "Which environment portal received a Land Bank module to facilitate access to land for compensatory afforestation, as reported in December 2026?",
+    "options": [
+      "DigiLocker",
+      "UMANG",
+      "SWAYAM",
+      "PARIVESH"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. DigiLocker provides digital document services.\n\nB. Incorrect. UMANG aggregates digital government services.\n\nC. Incorrect. SWAYAM is a learning platform.\n\nD. Correct. The ministry review identifies the Land Bank module on PARIVESH.",
+    "optionRationales": [
+      "DigiLocker provides digital document services.",
+      "UMANG aggregates digital government services.",
+      "SWAYAM is a learning platform.",
+      "The ministry review identifies the Land Bank module on PARIVESH."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "MoEFCC year-end review 2026: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2354870&lang=1&reg=3"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "दिसंबर 2026 की सूचना के अनुसार प्रतिपूरक वनीकरण के लिए भूमि उपलब्ध कराने में सुविधा हेतु किस पर्यावरण पोर्टल में लैंड बैंक मॉड्यूल जोड़ा गया?",
+        "options": [
+          "डिजिलॉकर",
+          "उमंग",
+          "स्वयं",
+          "परिवेश"
+        ],
+        "optionRationales": [
+          "डिजिलॉकर डिजिटल दस्तावेज सेवाएँ देता है।",
+          "उमंग डिजिटल सरकारी सेवाओं को एकत्र करता है।",
+          "स्वयं शिक्षण मंच है।",
+          "मंत्रालय की समीक्षा परिवेश (PARIVESH) पर लैंड बैंक मॉड्यूल बताती है।"
+        ],
+        "rationale": "A. गलत। डिजिलॉकर डिजिटल दस्तावेज सेवाएँ देता है।\n\nB. गलत। उमंग डिजिटल सरकारी सेवाओं को एकत्र करता है।\n\nC. गलत। स्वयं शिक्षण मंच है।\n\nD. सही। मंत्रालय की समीक्षा परिवेश (PARIVESH) पर लैंड बैंक मॉड्यूल बताती है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-g09",
+    "section": "general-awareness",
+    "chapterId": "current-affairs-agriculture",
+    "topicId": "current-affairs-agriculture",
+    "objective": "Identify purpose of Bharat-VISTAAR from agriculture review",
+    "difficulty": "medium",
+    "text": "In the agriculture ministry's 2026 year-end review, Bharat-VISTAAR was associated with which activity?",
+    "options": [
+      "Conducting chess tournaments",
+      "Resolving farmer queries",
+      "Providing passport renewals",
+      "Operating passenger trains"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. It is not a sports tournament platform.\n\nB. Correct. The review reports farmer questions handled through Bharat-VISTAAR.\n\nC. Incorrect. It is not a passport service.\n\nD. Incorrect. It does not operate trains.",
+    "optionRationales": [
+      "It is not a sports tournament platform.",
+      "The review reports farmer questions handled through Bharat-VISTAAR.",
+      "It is not a passport service.",
+      "It does not operate trains."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Department of Agriculture year-end review 2026: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357872&lang=1&reg=1"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "कृषि मंत्रालय की 2026 की वर्षांत समीक्षा में भारत-विस्तार (Bharat-VISTAAR) किस गतिविधि से जुड़ा था?",
+        "options": [
+          "शतरंज प्रतियोगिताएँ आयोजित करना",
+          "किसानों के प्रश्नों का समाधान",
+          "पासपोर्ट नवीनीकरण देना",
+          "यात्री ट्रेनें चलाना"
+        ],
+        "optionRationales": [
+          "यह खेल प्रतियोगिता मंच नहीं है।",
+          "समीक्षा भारत-विस्तार के जरिए किसानों के प्रश्नों के समाधान की सूचना देती है।",
+          "यह पासपोर्ट सेवा नहीं है।",
+          "यह ट्रेनें नहीं चलाता।"
+        ],
+        "rationale": "A. गलत। यह खेल प्रतियोगिता मंच नहीं है।\n\nB. सही। समीक्षा भारत-विस्तार के जरिए किसानों के प्रश्नों के समाधान की सूचना देती है।\n\nC. गलत। यह पासपोर्ट सेवा नहीं है।\n\nD. गलत। यह ट्रेनें नहीं चलाता।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-g10",
+    "section": "general-awareness",
+    "chapterId": "polity",
+    "topicId": "polity",
+    "objective": "Identify destination of Finance Commission recommendations under Article 281",
+    "difficulty": "medium",
+    "text": "Under Article 281 of the Indian Constitution, before whom must the President cause the Finance Commission's recommendations and an explanatory memorandum on action taken to be laid?",
+    "options": [
+      "Each House of Parliament",
+      "Only the Lok Sabha",
+      "Only the Supreme Court",
+      "The Election Commission"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Article 281 requires presentation to both Houses of Parliament.\n\nB. Incorrect. The requirement is not limited to Lok Sabha.\n\nC. Incorrect. The Supreme Court is not the specified recipient.\n\nD. Incorrect. The Election Commission does not receive these recommendations under Article 281.",
+    "optionRationales": [
+      "Article 281 requires presentation to both Houses of Parliament.",
+      "The requirement is not limited to Lok Sabha.",
+      "The Supreme Court is not the specified recipient.",
+      "The Election Commission does not receive these recommendations under Article 281."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Constitution of India, Article 281, Part XII, p.163 (PDF p.193): https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=193."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "भारतीय संविधान के अनुच्छेद 281 के अनुसार राष्ट्रपति वित्त आयोग की सिफारिशें और उन पर की गई कार्रवाई का स्पष्टीकरण ज्ञापन किसके समक्ष रखवाते हैं?",
+        "options": [
+          "संसद के प्रत्येक सदन",
+          "केवल लोकसभा",
+          "केवल उच्चतम न्यायालय",
+          "निर्वाचन आयोग"
+        ],
+        "optionRationales": [
+          "अनुच्छेद 281 के अनुसार यह संसद के दोनों सदनों में रखा जाना आवश्यक है।",
+          "आवश्यकता केवल लोकसभा तक सीमित नहीं है।",
+          "उच्चतम न्यायालय निर्दिष्ट प्राप्तकर्ता नहीं है।",
+          "अनुच्छेद 281 के अनुसार निर्वाचन आयोग को ये सिफारिशें नहीं भेजी जातीं।"
+        ],
+        "rationale": "A. सही। अनुच्छेद 281 के अनुसार यह संसद के दोनों सदनों में रखा जाना आवश्यक है।\n\nB. गलत। आवश्यकता केवल लोकसभा तक सीमित नहीं है।\n\nC. गलत। उच्चतम न्यायालय निर्दिष्ट प्राप्तकर्ता नहीं है।\n\nD. गलत। अनुच्छेद 281 के अनुसार निर्वाचन आयोग को ये सिफारिशें नहीं भेजी जातीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-g11",
+    "section": "general-awareness",
+    "chapterId": "polity",
+    "topicId": "polity",
+    "objective": "Apply RTI provision on reasons for requesting information",
+    "difficulty": "medium",
+    "text": "Under Section 6(2) of the Right to Information Act, 2005, what must an applicant provide about their reason for seeking information?",
+    "options": [
+      "A letter explaining personal motives",
+      "No reason is required",
+      "A police verification report",
+      "A certificate from a court"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. A personal justification is not generally required.\n\nB. Correct. Section 6(2) does not require a reason; contact information may be needed.\n\nC. Incorrect. Police verification is not a requirement of this subsection.\n\nD. Incorrect. Court certification is not a requirement of this subsection.",
+    "optionRationales": [
+      "A personal justification is not generally required.",
+      "Section 6(2) does not require a reason; contact information may be needed.",
+      "Police verification is not a requirement of this subsection.",
+      "Court certification is not a requirement of this subsection."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Right to Information Act, 2005, §6(2), official CDSCO bilingual copy, PDF p.10 https://www.cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2024/Acts_Rules/RTI%20Act%20and%20Rules_English_Hindi%20version.pdf#page=10; IAHE Ministry of Road Transport copy p.7 https://iahe.morth.gov.in/sites/default/files/2025-02/RTI-Act-2005.pdf#page=7."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "सूचना का अधिकार अधिनियम, 2005 की धारा 6(2) के अनुसार आवेदक को सूचना माँगने के कारण के संबंध में क्या देना होता है?",
+        "options": [
+          "व्यक्तिगत उद्देश्यों का पत्र",
+          "कोई कारण देना जरूरी नहीं",
+          "पुलिस सत्यापन रिपोर्ट",
+          "न्यायालय का प्रमाणपत्र"
+        ],
+        "optionRationales": [
+          "व्यक्तिगत औचित्य सामान्यतः आवश्यक नहीं है।",
+          "धारा 6(2) में कारण देना जरूरी नहीं है; संपर्क हेतु विवरण जरूरी हो सकता है।",
+          "इस उपधारा में पुलिस सत्यापन की आवश्यकता नहीं है।",
+          "इस उपधारा में न्यायालय के प्रमाणन की आवश्यकता नहीं है।"
+        ],
+        "rationale": "A. गलत। व्यक्तिगत औचित्य सामान्यतः आवश्यक नहीं है।\n\nB. सही। धारा 6(2) में कारण देना जरूरी नहीं है; संपर्क हेतु विवरण जरूरी हो सकता है।\n\nC. गलत। इस उपधारा में पुलिस सत्यापन की आवश्यकता नहीं है।\n\nD. गलत। इस उपधारा में न्यायालय के प्रमाणन की आवश्यकता नहीं है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-g12",
+    "section": "general-awareness",
+    "chapterId": "history",
+    "topicId": "history",
+    "objective": "Identify Sultan associated with Champaner as a capital",
+    "difficulty": "medium",
+    "text": "Which Gujarat Sultan made Champaner his capital after the conquest of the Pavagadh hill-fort in 1484?",
+    "options": [
+      "Mahmud Begada",
+      "Iltutmish",
+      "Muhammad bin Tughlaq",
+      "Alauddin Khalji"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. UNESCO's description identifies Sultan Mahmud Begada's decision to establish the capital there.\n\nB. Incorrect. Iltutmish ruled Delhi in the thirteenth century.\n\nC. Incorrect. Muhammad bin Tughlaq ruled Delhi in the fourteenth century.\n\nD. Incorrect. Alauddin Khalji preceded the 1484 event.",
+    "optionRationales": [
+      "UNESCO's description identifies Sultan Mahmud Begada's decision to establish the capital there.",
+      "Iltutmish ruled Delhi in the thirteenth century.",
+      "Muhammad bin Tughlaq ruled Delhi in the fourteenth century.",
+      "Alauddin Khalji preceded the 1484 event."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "UNESCO World Heritage Centre, Champaner-Pavagadh Archaeological Park, historical description: https://whc.unesco.org/en/list/1101/."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "1484 में पावागढ़ पहाड़ी किले की विजय के बाद किस गुजरात सुल्तान ने चंपानेर को अपनी राजधानी बनाया?",
+        "options": [
+          "महमूद बेगड़ा",
+          "इल्तुतमिश",
+          "मुहम्मद बिन तुगलक",
+          "अलाउद्दीन खिलजी"
+        ],
+        "optionRationales": [
+          "UNESCO का विवरण सुल्तान महमूद बेगड़ा द्वारा वहाँ राजधानी स्थापित करने के निर्णय का उल्लेख करता है।",
+          "इल्तुतमिश तेरहवीं शताब्दी में दिल्ली के शासक थे।",
+          "मुहम्मद बिन तुगलक चौदहवीं शताब्दी में दिल्ली के शासक थे।",
+          "अलाउद्दीन खिलजी 1484 की घटना से पहले के शासक थे।"
+        ],
+        "rationale": "A. सही। UNESCO का विवरण सुल्तान महमूद बेगड़ा द्वारा वहाँ राजधानी स्थापित करने के निर्णय का उल्लेख करता है।\n\nB. गलत। इल्तुतमिश तेरहवीं शताब्दी में दिल्ली के शासक थे।\n\nC. गलत। मुहम्मद बिन तुगलक चौदहवीं शताब्दी में दिल्ली के शासक थे।\n\nD. गलत। अलाउद्दीन खिलजी 1484 की घटना से पहले के शासक थे।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-g13",
+    "section": "general-awareness",
+    "chapterId": "history",
+    "topicId": "history",
+    "objective": "Associate Gangaikondacholapuram temple with its builder",
+    "difficulty": "medium",
+    "text": "Which Chola ruler built the Gangaikondacholisvaram temple completed in the eleventh century?",
+    "options": [
+      "Krishnadevaraya",
+      "Rajendra I",
+      "Rajaraja II",
+      "Pulakeshin II"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Krishnadevaraya was a Vijayanagara ruler.\n\nB. Correct. UNESCO attributes this temple to Rajendra I.\n\nC. Incorrect. Rajaraja II is associated with the Airavatesvara temple.\n\nD. Incorrect. Pulakeshin II was a Chalukya ruler.",
+    "optionRationales": [
+      "Krishnadevaraya was a Vijayanagara ruler.",
+      "UNESCO attributes this temple to Rajendra I.",
+      "Rajaraja II is associated with the Airavatesvara temple.",
+      "Pulakeshin II was a Chalukya ruler."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "UNESCO Great Living Chola Temples: https://whc.unesco.org/en/list/250/"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "ग्यारहवीं शताब्दी में पूर्ण हुए गंगैकोंडचोलीश्वरम मंदिर का निर्माण किस चोल शासक ने कराया?",
+        "options": [
+          "कृष्णदेवराय",
+          "राजेंद्र प्रथम",
+          "राजराज द्वितीय",
+          "पुलकेशिन द्वितीय"
+        ],
+        "optionRationales": [
+          "कृष्णदेवराय विजयनगर के शासक थे।",
+          "यूनेस्को इस मंदिर को राजेंद्र प्रथम से जोड़ता है।",
+          "राजराज द्वितीय ऐरावतेश्वर मंदिर से जुड़े हैं।",
+          "पुलकेशिन द्वितीय चालुक्य शासक थे।"
+        ],
+        "rationale": "A. गलत। कृष्णदेवराय विजयनगर के शासक थे।\n\nB. सही। यूनेस्को इस मंदिर को राजेंद्र प्रथम से जोड़ता है।\n\nC. गलत। राजराज द्वितीय ऐरावतेश्वर मंदिर से जुड़े हैं।\n\nD. गलत। पुलकेशिन द्वितीय चालुक्य शासक थे।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-g14",
+    "section": "general-awareness",
+    "chapterId": "culture",
+    "topicId": "culture",
+    "objective": "Identify stepwell associated with Patan",
+    "difficulty": "easy",
+    "text": "Which monument in Patan, Gujarat, is designed as an elaborate stepwell with the form of a temple extending downward?",
+    "options": [
+      "Rani-ki-Vav",
+      "Charminar",
+      "Sanchi Stupa",
+      "Gol Gumbaz"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Rani-ki-Vav is the elaborately sculpted stepwell at Patan.\n\nB. Incorrect. Charminar is a monument in Hyderabad.\n\nC. Incorrect. Sanchi Stupa is a Buddhist monument in Madhya Pradesh.\n\nD. Incorrect. Gol Gumbaz is a mausoleum in Karnataka.",
+    "optionRationales": [
+      "Rani-ki-Vav is the elaborately sculpted stepwell at Patan.",
+      "Charminar is a monument in Hyderabad.",
+      "Sanchi Stupa is a Buddhist monument in Madhya Pradesh.",
+      "Gol Gumbaz is a mausoleum in Karnataka."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "UNESCO Rani-ki-Vav: https://whc.unesco.org/en/list/922"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "गुजरात के पाटन में कौन-सी भव्य बावड़ी उलटे मंदिर के रूप में बनाई गई है?",
+        "options": [
+          "रानी की वाव",
+          "चारमीनार",
+          "साँची स्तूप",
+          "गोल गुम्बज"
+        ],
+        "optionRationales": [
+          "रानी की वाव पाटन की विस्तृत शिल्पकारी वाली बावड़ी है।",
+          "चारमीनार हैदराबाद का स्मारक है।",
+          "साँची स्तूप मध्य प्रदेश का बौद्ध स्मारक है।",
+          "गोल गुम्बज कर्नाटक का मकबरा है।"
+        ],
+        "rationale": "A. सही। रानी की वाव पाटन की विस्तृत शिल्पकारी वाली बावड़ी है।\n\nB. गलत। चारमीनार हैदराबाद का स्मारक है।\n\nC. गलत। साँची स्तूप मध्य प्रदेश का बौद्ध स्मारक है।\n\nD. गलत। गोल गुम्बज कर्नाटक का मकबरा है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-g15",
+    "section": "general-awareness",
+    "chapterId": "current-affairs-culture",
+    "topicId": "current-affairs-culture",
+    "objective": "Identify purpose of the Gyan Bharatam National Digital Repository",
+    "difficulty": "easy",
+    "text": "The Ministry of Culture's 2026 review describes the National Digital Repository under Gyan Bharatam Mission. What type of cultural material is central to this repository?",
+    "options": [
+      "Railway reservation records",
+      "Digitised manuscripts",
+      "Satellite weather images",
+      "Sports equipment catalogues"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Train booking records are not its cultural focus.\n\nB. Correct. The mission surveys, conserves and digitises manuscripts for the repository.\n\nC. Incorrect. Weather images are not the purpose of this repository.\n\nD. Incorrect. Sports equipment catalogues are unrelated to manuscript preservation.",
+    "optionRationales": [
+      "Train booking records are not its cultural focus.",
+      "The mission surveys, conserves and digitises manuscripts for the repository.",
+      "Weather images are not the purpose of this repository.",
+      "Sports equipment catalogues are unrelated to manuscript preservation."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "PIB Ministry of Culture Year End Review 2026, Gyan Bharatam Mission National Digital Repository: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351088&lang=1&reg=48."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "संस्कृति मंत्रालय की 2026 समीक्षा ज्ञान भारतम् मिशन के अंतर्गत राष्ट्रीय डिजिटल भंडार का वर्णन करती है। इस भंडार में मुख्यतः किस प्रकार की सांस्कृतिक सामग्री रखी जाती है?",
+        "options": [
+          "रेलवे आरक्षण अभिलेख",
+          "डिजिटीकृत पांडुलिपियाँ",
+          "उपग्रह मौसम चित्र",
+          "खेल उपकरण सूचियाँ"
+        ],
+        "optionRationales": [
+          "रेल आरक्षण अभिलेख इसका सांस्कृतिक केंद्र नहीं हैं।",
+          "मिशन पांडुलिपियों का सर्वेक्षण, संरक्षण और भंडार के लिए डिजिटलीकरण करता है।",
+          "मौसम चित्र इस भंडार का उद्देश्य नहीं हैं।",
+          "खेल उपकरण सूचियाँ पांडुलिपि संरक्षण से संबंधित नहीं हैं।"
+        ],
+        "rationale": "A. गलत। रेल आरक्षण अभिलेख इसका सांस्कृतिक केंद्र नहीं हैं।\n\nB. सही। मिशन पांडुलिपियों का सर्वेक्षण, संरक्षण और भंडार के लिए डिजिटलीकरण करता है।\n\nC. गलत। मौसम चित्र इस भंडार का उद्देश्य नहीं हैं।\n\nD. गलत। खेल उपकरण सूचियाँ पांडुलिपि संरक्षण से संबंधित नहीं हैं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-g16",
+    "section": "general-awareness",
+    "chapterId": "geography",
+    "topicId": "geography",
+    "objective": "Identify river affecting alluvial landscape of Kaziranga",
+    "difficulty": "easy",
+    "text": "Which river's fluctuations help shape the alluvial landscape of Kaziranga National Park?",
+    "options": [
+      "Brahmaputra",
+      "Sabarmati",
+      "Narmada",
+      "Kaveri"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Kaziranga lies in the Brahmaputra floodplain in Assam.\n\nB. Incorrect. Sabarmati flows through western India.\n\nC. Incorrect. Narmada flows through central-western India.\n\nD. Incorrect. Kaveri is in southern India.",
+    "optionRationales": [
+      "Kaziranga lies in the Brahmaputra floodplain in Assam.",
+      "Sabarmati flows through western India.",
+      "Narmada flows through central-western India.",
+      "Kaveri is in southern India."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "UNESCO Kaziranga: https://whc.unesco.org/en/list/337/"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "किस नदी के जलस्तर में उतार-चढ़ाव से काजीरंगा राष्ट्रीय उद्यान की जलोढ़ भूमि का निर्माण प्रभावित होता है?",
+        "options": [
+          "ब्रह्मपुत्र",
+          "साबरमती",
+          "नर्मदा",
+          "कावेरी"
+        ],
+        "optionRationales": [
+          "काजीरंगा असम के ब्रह्मपुत्र बाढ़ मैदान में है।",
+          "साबरमती पश्चिमी भारत से बहती है।",
+          "नर्मदा मध्य-पश्चिमी भारत से बहती है।",
+          "कावेरी दक्षिणी भारत में है।"
+        ],
+        "rationale": "A. सही। काजीरंगा असम के ब्रह्मपुत्र बाढ़ मैदान में है।\n\nB. गलत। साबरमती पश्चिमी भारत से बहती है।\n\nC. गलत। नर्मदा मध्य-पश्चिमी भारत से बहती है।\n\nD. गलत। कावेरी दक्षिणी भारत में है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-g17",
+    "section": "general-awareness",
+    "chapterId": "geography",
+    "topicId": "geography",
+    "objective": "Recognise Keoladeo wetland management in semi-arid landscape",
+    "difficulty": "medium",
+    "text": "According to UNESCO monitoring documentation, which feature helps sustain Keoladeo National Park's freshwater wetland ecosystem in a semi-arid setting?",
+    "options": [
+      "Permanent ocean tides",
+      "Glacial ice throughout the year",
+      "Managed seasonal water regime",
+      "Coastal coral reef growth"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. It is not a tidal ocean wetland.\n\nB. Incorrect. It is not sustained by year-round glacier ice.\n\nC. Correct. The park is a managed seasonal freshwater wetland, supported by hydrological processes.\n\nD. Incorrect. Coral reef growth is a marine process.",
+    "optionRationales": [
+      "It is not a tidal ocean wetland.",
+      "It is not sustained by year-round glacier ice.",
+      "The park is a managed seasonal freshwater wetland, supported by hydrological processes.",
+      "Coral reef growth is a marine process."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "UNESCO Keoladeo National Park conservation documentation, para 6(a) attributes of Outstanding Universal Value, PDF page 5: https://whc.unesco.org/document/228192#page=5."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "UNESCO की निगरानी संबंधी जानकारी के अनुसार अर्ध-शुष्क परिवेश में केवलादेव राष्ट्रीय उद्यान की मीठे पानी की आर्द्रभूमि को बनाए रखने में क्या सहायक है?",
+        "options": [
+          "स्थायी समुद्री ज्वार",
+          "पूरे वर्ष हिमानी बर्फ",
+          "प्रबंधित मौसमी जल व्यवस्था",
+          "तटीय प्रवाल भित्ति की वृद्धि"
+        ],
+        "optionRationales": [
+          "यह समुद्री ज्वारीय आर्द्रभूमि नहीं है।",
+          "यह सालभर हिमानी बर्फ से संचालित नहीं होता।",
+          "उद्यान एक प्रबंधित मौसमी मीठे पानी की आर्द्रभूमि है, जिसे जल संबंधी प्रक्रियाएँ सहारा देती हैं।",
+          "प्रवाल भित्ति की वृद्धि समुद्री प्रक्रिया है।"
+        ],
+        "rationale": "A. गलत। यह समुद्री ज्वारीय आर्द्रभूमि नहीं है।\n\nB. गलत। यह सालभर हिमानी बर्फ से संचालित नहीं होता।\n\nC. सही। उद्यान एक प्रबंधित मौसमी मीठे पानी की आर्द्रभूमि है, जिसे जल संबंधी प्रक्रियाएँ सहारा देती हैं।\n\nD. गलत। प्रवाल भित्ति की वृद्धि समुद्री प्रक्रिया है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-g18",
+    "section": "general-awareness",
+    "chapterId": "economy",
+    "topicId": "economy",
+    "objective": "Distinguish CBDC value storage and UPI payment mechanism",
+    "difficulty": "medium",
+    "text": "As explained in the Reserve Bank of India's October 2026 Digital Rupee FAQ, what distinguishes e₹ from UPI?",
+    "options": [
+      "UPI issues legal-tender notes; e₹ is only a banking message.",
+      "e₹ is digital currency that can itself be held; UPI is a payment mechanism.",
+      "e₹ is a private cryptocurrency; UPI is legal tender.",
+      "Both are privately issued digital currencies."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. UPI is not the issuer of currency notes.\n\nB. Correct. RBI explains e₹ can serve as a store of value, while UPI is a means of payment.\n\nC. Incorrect. e₹ is central-bank money and UPI is not itself legal tender.\n\nD. Incorrect. e₹ is issued by RBI, and UPI is a payment mechanism.",
+    "optionRationales": [
+      "UPI is not the issuer of currency notes.",
+      "RBI explains e₹ can serve as a store of value, while UPI is a means of payment.",
+      "e₹ is central-bank money and UPI is not itself legal tender.",
+      "e₹ is issued by RBI, and UPI is a payment mechanism."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Reserve Bank of India, Digital Rupee (e₹) FAQ updated October 1, 2026, Q18–19: https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/DIGITALRUPEE09012025.pdf#page=4."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "भारतीय रिज़र्व बैंक के अक्टूबर 2026 के डिजिटल रुपया FAQ के अनुसार e₹, UPI से किस प्रकार अलग है?",
+        "options": [
+          "UPI वैध मुद्रा नोट जारी करता है; e₹ केवल बैंकिंग संदेश है।",
+          "e₹ स्वयं धारित की जा सकने वाली डिजिटल मुद्रा है; UPI भुगतान का माध्यम है।",
+          "e₹ निजी क्रिप्टोकरेंसी है; UPI वैध मुद्रा है।",
+          "दोनों निजी रूप से जारी डिजिटल मुद्राएँ हैं।"
+        ],
+        "optionRationales": [
+          "UPI मुद्रा नोट जारी करने वाला निकाय नहीं है।",
+          "RBI के अनुसार e₹ मूल्य संचय का साधन हो सकता है, जबकि UPI भुगतान का माध्यम है।",
+          "e₹ केंद्रीय बैंक की मुद्रा है और UPI स्वयं वैध मुद्रा नहीं है।",
+          "e₹ RBI जारी करता है और UPI भुगतान का माध्यम है।"
+        ],
+        "rationale": "A. गलत। UPI मुद्रा नोट जारी करने वाला निकाय नहीं है।\n\nB. सही। RBI के अनुसार e₹ मूल्य संचय का साधन हो सकता है, जबकि UPI भुगतान का माध्यम है।\n\nC. गलत। e₹ केंद्रीय बैंक की मुद्रा है और UPI स्वयं वैध मुद्रा नहीं है।\n\nD. गलत। e₹ RBI जारी करता है और UPI भुगतान का माध्यम है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-g19",
+    "section": "general-awareness",
+    "chapterId": "economy",
+    "topicId": "economy",
+    "objective": "Differentiate final and intermediate output in GDP",
+    "difficulty": "medium",
+    "text": "When calculating GDP by the final-output approach, which transaction illustrates a final good rather than an intermediate input?",
+    "options": [
+      "Steel bought to make new railway coaches",
+      "Flour bought by a bakery for bread production",
+      "A new table sold to a household for its own use",
+      "Timber bought by a furniture maker"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Steel is an input into coach manufacture.\n\nB. Incorrect. Flour is an input to bread.\n\nC. Correct. A household consumes the finished table, so it is a final good in this example.\n\nD. Incorrect. Timber is used as an input to furniture.",
+    "optionRationales": [
+      "Steel is an input into coach manufacture.",
+      "Flour is an input to bread.",
+      "A household consumes the finished table, so it is a final good in this example.",
+      "Timber is used as an input to furniture."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "NCERT Introductory Macroeconomics, Class XII, 2026–27 edition, Chapter 2, consumer and capital goods, PDF p.2 https://ncert.nic.in/textbook/pdf/leec102.pdf#page=2; Class X Economics, Sectors of Indian Economy, PDF p.18 https://www.ncert.nic.in/textbook/pdf/jess202.pdf#page=18 corroborates final output GDP concept. Original scenario."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "अंतिम उत्पादन पद्धति से GDP की गणना में कौन-सा लेनदेन मध्यवर्ती आगत की बजाय अंतिम वस्तु का उदाहरण है?",
+        "options": [
+          "नए रेल डिब्बे बनाने के लिए खरीदा इस्पात",
+          "ब्रेड बनाने के लिए बेकरी द्वारा खरीदा आटा",
+          "अपने उपयोग के लिए परिवार द्वारा खरीदी नई मेज",
+          "फर्नीचर बनाने वाले द्वारा खरीदी लकड़ी"
+        ],
+        "optionRationales": [
+          "इस्पात रेल डिब्बे बनाने का आगत है।",
+          "आटा ब्रेड बनाने का आगत है।",
+          "परिवार तैयार मेज का उपभोग करता है, इसलिए इस उदाहरण में यह अंतिम वस्तु है।",
+          "लकड़ी फर्नीचर के निर्माण में आगत है।"
+        ],
+        "rationale": "A. गलत। इस्पात रेल डिब्बे बनाने का आगत है।\n\nB. गलत। आटा ब्रेड बनाने का आगत है।\n\nC. सही। परिवार तैयार मेज का उपभोग करता है, इसलिए इस उदाहरण में यह अंतिम वस्तु है।\n\nD. गलत। लकड़ी फर्नीचर के निर्माण में आगत है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m08-g20",
+    "section": "general-awareness",
+    "chapterId": "railway-static",
+    "topicId": "railway-static",
+    "objective": "Identify UNESCO mountain railway connecting Kalka with Shimla",
+    "difficulty": "easy",
+    "text": "Which railway in the UNESCO Mountain Railways of India property serves the highland town of Shimla?",
+    "options": [
+      "Nilgiri Mountain Railway",
+      "Darjeeling Himalayan Railway",
+      "Mumbai suburban railway",
+      "Kalka-Shimla Railway"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Nilgiri Mountain Railway serves the Nilgiri hills.\n\nB. Incorrect. Darjeeling Himalayan Railway serves the Darjeeling area.\n\nC. Incorrect. Mumbai suburban railway serves the metropolitan region.\n\nD. Correct. Kalka-Shimla links the plains with Shimla.",
+    "optionRationales": [
+      "Nilgiri Mountain Railway serves the Nilgiri hills.",
+      "Darjeeling Himalayan Railway serves the Darjeeling area.",
+      "Mumbai suburban railway serves the metropolitan region.",
+      "Kalka-Shimla links the plains with Shimla."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "UNESCO Mountain Railways of India: https://whc.unesco.org/en/list/944"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
+    "translations": {
+      "hi": {
+        "text": "यूनेस्को की भारत की पर्वतीय रेलों की धरोहर में शामिल कौन-सी रेल शिमला पर्वतीय नगर तक जाती है?",
+        "options": [
+          "नीलगिरि माउंटेन रेलवे",
+          "दार्जिलिंग हिमालयन रेलवे",
+          "मुंबई उपनगरीय रेलवे",
+          "कालका-शिमला रेलवे"
+        ],
+        "optionRationales": [
+          "नीलगिरि माउंटेन रेलवे नीलगिरि पहाड़ियों में है।",
+          "दार्जिलिंग हिमालयन रेलवे दार्जिलिंग क्षेत्र में है।",
+          "मुंबई उपनगरीय रेलवे महानगरीय क्षेत्र में है।",
+          "कालका-शिमला रेलवे मैदानी क्षेत्र को शिमला से जोड़ती है।"
+        ],
+        "rationale": "A. गलत। नीलगिरि माउंटेन रेलवे नीलगिरि पहाड़ियों में है।\n\nB. गलत। दार्जिलिंग हिमालयन रेलवे दार्जिलिंग क्षेत्र में है।\n\nC. गलत। मुंबई उपनगरीय रेलवे महानगरीय क्षेत्र में है।\n\nD. सही। कालका-शिमला रेलवे मैदानी क्षेत्र को शिमला से जोड़ती है।"
+      }
+    }
+  }
+]
