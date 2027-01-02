@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m15-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Apply a repeating forward-two, backward-one letter shift",
+    "text": "In a code, each successive letter is moved 2 places forward, 1 place backward, then 2 places forward, and the pattern repeats. How is CABLE coded?",
+    "options": [
+      "EADKG",
+      "EZDLG",
+      "EZDKG",
+      "EBDKG"
+    ],
+    "answer": 2,
+    "difficulty": "medium",
+    "rationale": "A. Incorrect.  C→E, A→Z, B→D, L→K and E→G, giving EZDKG.\n\nB. Incorrect.  The second letter must move one place backward from A to Z, not remain A.\n\nC. Correct. Every letter follows the stated +2, −1, +2 pattern; the resulting code is EZDKG.\n\nD. Incorrect.  The fourth letter L moves one place backward to K, not one place forward.",
+    "optionRationales": [
+      "C→E, A→Z, B→D, L→K and E→G, giving EZDKG.",
+      "The second letter must move one place backward from A to Z, not remain A.",
+      "Every letter follows the stated +2, −1, +2 pattern; the resulting code is EZDKG.",
+      "The fourth letter L moves one place backward to K, not one place forward."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Resolve a five-person linear arrangement with an end-position restriction",
+    "text": "Five people Asha, Bharat, Charu, Deepak and Esha sit in a row. Bharat is immediately to the right of Asha. Deepak is immediately to the left of Esha, who is at the far right. Charu is not at either end. Who sits in the middle?",
+    "options": [
+      "Charu",
+      "Asha",
+      "Bharat",
+      "Deepak"
+    ],
+    "answer": 0,
+    "difficulty": "medium",
+    "rationale": "A. Correct. Asha and Bharat must occupy positions 1 and 2; otherwise Charu would be at an end. Charu is therefore in position 3.\n\nB. Incorrect.  Asha is in position 1, not the middle.\n\nC. Incorrect.  Bharat is in position 2, immediately right of Asha.\n\nD. Incorrect.  Deepak is in position 4, immediately left of Esha.",
+    "optionRationales": [
+      "Asha and Bharat must occupy positions 1 and 2; otherwise Charu would be at an end. Charu is therefore in position 3.",
+      "Asha is in position 1, not the middle.",
+      "Bharat is in position 2, immediately right of Asha.",
+      "Deepak is in position 4, immediately left of Esha."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "blood-relations",
+    "objective": "Infer a direct parent-child relationship from a family statement",
+    "text": "N is a man. Pointing to a woman, he says, “She is the daughter of my mother’s only son.” How is the woman related to N?",
+    "options": [
+      "Sister",
+      "Niece",
+      "Wife",
+      "Daughter"
+    ],
+    "answer": 3,
+    "difficulty": "easy",
+    "rationale": "A. Incorrect.  The statement identifies the woman as the daughter of N’s mother’s only son. Since N is that son, she is his daughter.\n\nB. Incorrect.  A sister would be a daughter of N’s parent, not of N.\n\nC. Incorrect.  A niece would be the daughter of N’s sibling.\n\nD. Correct. The statement does not describe a spouse.",
+    "optionRationales": [
+      "The statement identifies the woman as the daughter of N’s mother’s only son. Since N is that son, she is his daughter.",
+      "A sister would be a daughter of N’s parent, not of N.",
+      "A niece would be the daughter of N’s sibling.",
+      "The statement does not describe a spouse."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "syllogism",
+    "objective": "Test whether a negative class relation supports a universal conclusion",
+    "text": "Statements: All copper wires are conductors. Some conductors are insulated. No insulated object is exposed. Conclusions: I. Some copper wires are insulated. II. No exposed object is insulated. Which conclusion follows?",
+    "options": [
+      "Only I",
+      "Only II",
+      "Both I and II",
+      "Neither I nor II"
+    ],
+    "answer": 1,
+    "difficulty": "medium",
+    "rationale": "A. Incorrect.  The statements do not establish that any copper wire belongs to the insulated group.\n\nB. Correct. “No insulated object is exposed” also means no exposed object is insulated. Conclusion II follows.\n\nC. Incorrect.  Conclusion I is not guaranteed; the insulated conductors need not be copper wires.\n\nD. Incorrect.  Conclusion II follows, so “neither” is incorrect.",
+    "optionRationales": [
+      "The statements do not establish that any copper wire belongs to the insulated group.",
+      "“No insulated object is exposed” also means no exposed object is insulated. Conclusion II follows.",
+      "Conclusion I is not guaranteed; the insulated conductors need not be copper wires.",
+      "Conclusion II follows, so “neither” is incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-classification",
+    "objective": "Identify the only non-square in a list of consecutive square numbers",
+    "text": "Which number does not belong to the group 121, 144, 169, 196, 225, 250?",
+    "options": [
+      "225",
+      "196",
+      "250",
+      "169"
+    ],
+    "answer": 2,
+    "difficulty": "easy",
+    "rationale": "A. Incorrect.  225 is 15², so it is a perfect square.\n\nB. Incorrect.  196 is 14², so it is a perfect square.\n\nC. Correct. 121, 144, 169, 196 and 225 are 11² through 15². 250 is not a perfect square.\n\nD. Incorrect.  169 is 13², so it is a perfect square.",
+    "optionRationales": [
+      "225 is 15², so it is a perfect square.",
+      "196 is 14², so it is a perfect square.",
+      "121, 144, 169, 196 and 225 are 11² through 15². 250 is not a perfect square.",
+      "169 is 13², so it is a perfect square."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "spatial-orientation",
+    "objective": "Track net displacement after perpendicular turns",
+    "text": "A person walks 7 km north, turns right and walks 4 km, turns right and walks 7 km, then turns left and walks 3 km. Where is the person relative to the starting point?",
+    "options": [
+      "7 km east",
+      "4 km east",
+      "7 km west",
+      "3 km east"
+    ],
+    "answer": 0,
+    "difficulty": "easy",
+    "rationale": "A. Correct. The 7 km north and 7 km south movements cancel. The person travels 4+3=7 km east.\n\nB. Incorrect.  The final eastward displacement is 7 km, not 4 km.\n\nC. Incorrect.  No westward movement occurs.\n\nD. Incorrect.  The two eastward movements total 7 km, not 3 km.",
+    "optionRationales": [
+      "The 7 km north and 7 km south movements cancel. The person travels 4+3=7 km east.",
+      "The final eastward displacement is 7 km, not 4 km.",
+      "No westward movement occurs.",
+      "The two eastward movements total 7 km, not 3 km."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Infer a fixed position from an immediate-right condition",
+    "text": "Five files A, B, C, D and E are arranged from left to right. D is in position 2. A is immediately to the right of D. Which file is in position 3?",
+    "options": [
+      "B",
+      "C",
+      "D",
+      "A"
+    ],
+    "answer": 3,
+    "difficulty": "easy",
+    "rationale": "A. Incorrect.  B is not fixed in position 3 by the conditions.\n\nB. Incorrect.  C is not fixed in position 3 by the conditions.\n\nC. Incorrect.  D is fixed in position 2.\n\nD. Correct. A is immediately to the right of D, so A is in position 3.",
+    "optionRationales": [
+      "B is not fixed in position 3 by the conditions.",
+      "C is not fixed in position 3 by the conditions.",
+      "D is fixed in position 2.",
+      "A is immediately to the right of D, so A is in position 3."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Calculate a date offset across two months",
+    "text": "If 1 January 2025 was a Wednesday, what day of the week was 1 March 2025?",
+    "options": [
+      "Friday",
+      "Saturday",
+      "Sunday",
+      "Monday"
+    ],
+    "answer": 1,
+    "difficulty": "easy",
+    "rationale": "A. Incorrect.  January and February together contain 59 days. 59 leaves a remainder of 3 when divided by 7, so Wednesday advances to Saturday.\n\nB. Correct. A two-day shift would give Friday, but the offset is three days.\n\nC. Incorrect.  A four-day shift would give Sunday.\n\nD. Incorrect.  A five-day shift would give Monday.",
+    "optionRationales": [
+      "January and February together contain 59 days. 59 leaves a remainder of 3 when divided by 7, so Wednesday advances to Saturday.",
+      "A two-day shift would give Friday, but the offset is three days.",
+      "A four-day shift would give Sunday.",
+      "A five-day shift would give Monday."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "objective": "Count distinct arrangements when letters repeat",
+    "text": "How many distinct arrangements can be made using all the letters of CIVIC?",
+    "options": [
+      "20",
+      "60",
+      "30",
+      "120"
+    ],
+    "answer": 2,
+    "difficulty": "medium",
+    "rationale": "A. Incorrect.  The five letters have two Cs and two Is, so the count is 5! ÷ (2! × 2!) = 30.\n\nB. Incorrect.  20 does not account for all distinct permutations of the five letters.\n\nC. Correct. 60 divides by only one repeated pair; both C and I repeat.\n\nD. Incorrect.  120 treats all five letters as different.",
+    "optionRationales": [
+      "The five letters have two Cs and two Is, so the count is 5! ÷ (2! × 2!) = 30.",
+      "20 does not account for all distinct permutations of the five letters.",
+      "60 divides by only one repeated pair; both C and I repeat.",
+      "120 treats all five letters as different."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "ranking",
+    "objective": "Find total participants from ranks at opposite ends",
+    "text": "In a queue, P is 18th from the left and 23rd from the right. How many people are in the queue?",
+    "options": [
+      "40",
+      "39",
+      "41",
+      "42"
+    ],
+    "answer": 0,
+    "difficulty": "easy",
+    "rationale": "A. Correct. Total = 18 + 23 − 1 = 40; P is counted from both ends, so subtract one.\n\nB. Incorrect.  39 omits one of the two rank counts.\n\nC. Incorrect.  41 adds one instead of subtracting the duplicated person.\n\nD. Incorrect.  42 adds two extra positions.",
+    "optionRationales": [
+      "Total = 18 + 23 − 1 = 40; P is counted from both ends, so subtract one.",
+      "39 omits one of the two rank counts.",
+      "41 adds one instead of subtracting the duplicated person.",
+      "42 adds two extra positions."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Identify the youngest person from overlapping age comparisons",
+    "text": "A is older than B. B is older than C. D is younger than A but older than C. Who is definitely the youngest?",
+    "options": [
+      "A",
+      "B",
+      "D",
+      "C"
+    ],
+    "answer": 3,
+    "difficulty": "medium",
+    "rationale": "A. Incorrect.  A is older than B and D, so A cannot be the youngest.\n\nB. Incorrect.  B is older than C.\n\nC. Incorrect.  D is explicitly older than C.\n\nD. Correct. Both B and D are older than C; therefore C is youngest.",
+    "optionRationales": [
+      "A is older than B and D, so A cannot be the youngest.",
+      "B is older than C.",
+      "D is explicitly older than C.",
+      "Both B and D are older than C; therefore C is youngest."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "spatial-orientation",
+    "objective": "Solve a six-person circular seating arrangement facing the centre",
+    "text": "Six people A, B, C, D, E and F sit around a circle facing the centre. C sits opposite A. D sits immediately to the left of C. B sits second to the left of A. E sits opposite B. Who sits opposite D?",
+    "options": [
+      "E",
+      "F",
+      "A",
+      "B"
+    ],
+    "answer": 1,
+    "difficulty": "difficult",
+    "rationale": "A. Incorrect.  E is opposite B, not D.\n\nB. Correct. Fix A at one seat and move left clockwise: B is two seats from A, C is opposite A, D is immediately left of C, and E is opposite B. F occupies the seat opposite D.\n\nC. Incorrect.  A is opposite C.\n\nD. Incorrect.  B is opposite E.",
+    "optionRationales": [
+      "E is opposite B, not D.",
+      "Fix A at one seat and move left clockwise: B is two seats from A, C is opposite A, D is immediately left of C, and E is opposite B. F occupies the seat opposite D.",
+      "A is opposite C.",
+      "B is opposite E."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "analogy",
+    "objective": "Match a scientific instrument to the quantity it measures",
+    "text": "A seismograph records ground movement. Which instrument measures atmospheric pressure?",
+    "options": [
+      "Anemometer",
+      "Hygrometer",
+      "Barometer",
+      "Altimeter"
+    ],
+    "answer": 2,
+    "difficulty": "easy",
+    "rationale": "A. Incorrect.  An anemometer measures wind speed.\n\nB. Incorrect.  A hygrometer measures humidity.\n\nC. Correct. A barometer measures atmospheric pressure.\n\nD. Incorrect.  An altimeter estimates altitude, commonly from atmospheric pressure.",
+    "optionRationales": [
+      "An anemometer measures wind speed.",
+      "A hygrometer measures humidity.",
+      "A barometer measures atmospheric pressure.",
+      "An altimeter estimates altitude, commonly from atmospheric pressure."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "symbolic-operations",
+    "objective": "Evaluate an expression after replacing four operation symbols",
+    "text": "In a code, “+” means multiplication, “−” means addition, “×” means division and “÷” means subtraction. What is 18 × 3 + 4 ÷ 2 − 5 after applying the code and normal order of operations?",
+    "options": [
+      "27",
+      "25",
+      "29",
+      "31"
+    ],
+    "answer": 0,
+    "difficulty": "medium",
+    "rationale": "A. Correct. The expression becomes 18 ÷ 3 × 4 − 2 + 5 = 6 × 4 − 2 + 5 = 27.\n\nB. Incorrect.  25 results from an incorrect order or substitution.\n\nC. Incorrect.  29 does not follow the substituted operations.\n\nD. Incorrect.  31 does not follow the substituted operations.",
+    "optionRationales": [
+      "The expression becomes 18 ÷ 3 × 4 − 2 + 5 = 6 × 4 − 2 + 5 = 27.",
+      "25 results from an incorrect order or substitution.",
+      "29 does not follow the substituted operations.",
+      "31 does not follow the substituted operations."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-classification",
+    "objective": "Identify the non-cube among perfect cubes",
+    "text": "Which number is not a perfect cube?",
+    "options": [
+      "8",
+      "27",
+      "64",
+      "100"
+    ],
+    "answer": 3,
+    "difficulty": "easy",
+    "rationale": "A. Incorrect.  8 = 2³.\n\nB. Incorrect.  27 = 3³.\n\nC. Incorrect.  64 = 4³.\n\nD. Correct. 100 lies between 4³ = 64 and 5³ = 125; it is not a perfect cube.",
+    "optionRationales": [
+      "8 = 2³.",
+      "27 = 3³.",
+      "64 = 4³.",
+      "100 lies between 4³ = 64 and 5³ = 125; it is not a perfect cube."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "statement-inference",
+    "objective": "Identify the assumption behind a traffic-management decision",
+    "text": "A city council introduces odd-even parking on two congested roads. Which assumption is most directly implicit? I. The measure may reduce traffic congestion. II. Every resident owns a car.",
+    "options": [
+      "Only II",
+      "Only I",
+      "Both I and II",
+      "Neither I nor II"
+    ],
+    "answer": 1,
+    "difficulty": "medium",
+    "rationale": "A. Incorrect.  Universal car ownership is not required for the measure to be introduced.\n\nB. Correct. The decision assumes the restriction may help reduce congestion, which is the stated problem.\n\nC. Incorrect.  The second assumption is not supported or necessary.\n\nD. Incorrect.  Assumption I is necessary, so “neither” is incorrect.",
+    "optionRationales": [
+      "Universal car ownership is not required for the measure to be introduced.",
+      "The decision assumes the restriction may help reduce congestion, which is the stated problem.",
+      "The second assumption is not supported or necessary.",
+      "Assumption I is necessary, so “neither” is incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Count edge-centre cubes with exactly two painted faces",
+    "text": "A cube is painted on all six outer faces and cut into 27 equal smaller cubes. How many smaller cubes have exactly two painted faces?",
+    "options": [
+      "8",
+      "9",
+      "12",
+      "16"
+    ],
+    "answer": 2,
+    "difficulty": "difficult",
+    "rationale": "A. Incorrect.  Eight corner cubes have three painted faces, not two.\n\nB. Incorrect.  Face-centre cubes have one painted face.\n\nC. Correct. Each of the 12 edges has one non-corner cube when the cube is divided 3 × 3 × 3. Each has exactly two painted faces, giving 12.\n\nD. Incorrect.  16 includes cubes that do not have exactly two painted faces.",
+    "optionRationales": [
+      "Eight corner cubes have three painted faces, not two.",
+      "Face-centre cubes have one painted face.",
+      "Each of the 12 edges has one non-corner cube when the cube is divided 3 × 3 × 3. Each has exactly two painted faces, giving 12.",
+      "16 includes cubes that do not have exactly two painted faces."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "clock-reasoning",
+    "objective": "Account for a clock losing time at a constant rate",
+    "text": "At 8:00 a.m. a clock is 4 minutes slow. It loses a further 2 minutes for every actual hour. What time will it show at 2:00 p.m. the same day?",
+    "options": [
+      "1:44 p.m.",
+      "1:48 p.m.",
+      "1:56 p.m.",
+      "2:00 p.m."
+    ],
+    "answer": 0,
+    "difficulty": "medium",
+    "rationale": "A. Correct. Six actual hours pass, so the clock loses another 12 minutes. Its total error is 4 + 12 = 16 minutes; it shows 1:44 p.m.\n\nB. Incorrect.  1:48 p.m. allows only 12 minutes of total error.\n\nC. Incorrect.  1:56 p.m. allows only four minutes of error.\n\nD. Incorrect.  The clock is still slow and cannot show the exact time.",
+    "optionRationales": [
+      "Six actual hours pass, so the clock loses another 12 minutes. Its total error is 4 + 12 = 16 minutes; it shows 1:44 p.m.",
+      "1:48 p.m. allows only 12 minutes of total error.",
+      "1:56 p.m. allows only four minutes of error.",
+      "The clock is still slow and cannot show the exact time."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "arithmetical-reasoning",
+    "objective": "Arrange distinct digits to maximise a number ending in five",
+    "text": "Using each of the digits 2, 4, 5 and 7 exactly once, what is the greatest four-digit number divisible by 5?",
+    "options": [
+      "7542",
+      "7245",
+      "7452",
+      "7425"
+    ],
+    "answer": 3,
+    "difficulty": "medium",
+    "rationale": "A. Incorrect.  A number divisible by 5 must end in 0 or 5. With the available digits it must end in 5; the remaining digits in descending order give 7425.\n\nB. Incorrect.  7542 ends in 2 and is not divisible by 5.\n\nC. Incorrect.  7245 is divisible by 5 but is smaller than 7425.\n\nD. Correct. 7452 ends in 2 and is not divisible by 5.",
+    "optionRationales": [
+      "A number divisible by 5 must end in 0 or 5. With the available digits it must end in 5; the remaining digits in descending order give 7425.",
+      "7542 ends in 2 and is not divisible by 5.",
+      "7245 is divisible by 5 but is smaller than 7425.",
+      "7452 ends in 2 and is not divisible by 5."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Use fixed positions in a seven-house colour arrangement",
+    "text": "Seven houses are in a row. Green is at the far left, yellow is two places to the right of green, and blue is at the far right. Red is not next to blue. Which colour is in position 3?",
+    "options": [
+      "Red",
+      "Yellow",
+      "Blue",
+      "Green"
+    ],
+    "answer": 1,
+    "difficulty": "medium",
+    "rationale": "A. Incorrect.  Red is not specified as position 1, and green already occupies that position.\n\nB. Correct. Two places to the right of green in position 1 is position 3, so yellow is there.\n\nC. Incorrect.  Blue is at position 7.\n\nD. Incorrect.  Green is at position 1.",
+    "optionRationales": [
+      "Red is not specified as position 1, and green already occupies that position.",
+      "Two places to the right of green in position 1 is position 3, so yellow is there.",
+      "Blue is at position 7.",
+      "Green is at position 1."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-r21",
+    "chapterId": "reasoning-logical",
+    "topicId": "blood-relations",
+    "objective": "Interpret a chain of coded parent relationships",
+    "text": "In a family code, “P > Q” means P is the brother of Q, “P < Q” means P is the mother of Q, and “P = Q” means P is the father of Q. What is M to O in M = N < O?",
+    "options": [
+      "Paternal grandfather",
+      "Maternal uncle",
+      "Maternal grandfather",
+      "Father"
+    ],
+    "answer": 2,
+    "difficulty": "medium",
+    "rationale": "A. Incorrect.  M is N’s father, and N is O’s mother. Therefore M is O’s maternal grandfather.\n\nB. Incorrect.  M is not O’s paternal grandfather because the link is through O’s mother.\n\nC. Correct. M is not O’s maternal uncle; he is the mother’s father.\n\nD. Incorrect.  M is one generation above O’s mother, not O’s father.",
+    "optionRationales": [
+      "M is N’s father, and N is O’s mother. Therefore M is O’s maternal grandfather.",
+      "M is not O’s paternal grandfather because the link is through O’s mother.",
+      "M is not O’s maternal uncle; he is the mother’s father.",
+      "M is one generation above O’s mother, not O’s father."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-r22",
+    "chapterId": "reasoning-logical",
+    "topicId": "venn",
+    "objective": "Calculate the intersection of two overlapping subject groups",
+    "text": "In a class of 60 students, 35 study Hindi, 28 study English and 12 study neither subject. How many study both Hindi and English?",
+    "options": [
+      "15",
+      "12",
+      "17",
+      "20"
+    ],
+    "answer": 0,
+    "difficulty": "medium",
+    "rationale": "A. Correct. At least one subject is studied by 60 − 12 = 48 students. By inclusion-exclusion, both = 35 + 28 − 48 = 15.\n\nB. Incorrect.  12 is the number studying neither subject.\n\nC. Incorrect.  17 does not satisfy the inclusion-exclusion equation.\n\nD. Incorrect.  20 overcounts the overlap.",
+    "optionRationales": [
+      "At least one subject is studied by 60 − 12 = 48 students. By inclusion-exclusion, both = 35 + 28 − 48 = 15.",
+      "12 is the number studying neither subject.",
+      "17 does not satisfy the inclusion-exclusion equation.",
+      "20 overcounts the overlap."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-r23",
+    "chapterId": "reasoning-logical",
+    "topicId": "paper-folding",
+    "objective": "Count holes after two perpendicular folds",
+    "text": "A square sheet is folded in half vertically and then in half horizontally. One hole is punched exactly at the folded corner where the two folds meet. How many holes appear when the sheet is fully unfolded?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 3,
+    "difficulty": "difficult",
+    "rationale": "A. Incorrect.  The first fold doubles the layers and the second doubles them again.\n\nB. Incorrect.  Two holes would account for only one fold.\n\nC. Incorrect.  Three is not possible when both folds double the layers at the punch point.\n\nD. Correct. The two folds create four layers at that corner, so four holes appear.",
+    "optionRationales": [
+      "The first fold doubles the layers and the second doubles them again.",
+      "Two holes would account for only one fold.",
+      "Three is not possible when both folds double the layers at the punch point.",
+      "The two folds create four layers at that corner, so four holes appear."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-r24",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Solve a four-day schedule from precedence and exclusion rules",
+    "text": "Four meetings P, Q, R and S are held from Monday to Thursday, one per day. S is on Monday. P is before Q, Q is not on Thursday, and R is after S. P is not on Monday. On which day is R held?",
+    "options": [
+      "Tuesday",
+      "Thursday",
+      "Wednesday",
+      "Monday"
+    ],
+    "answer": 1,
+    "difficulty": "medium",
+    "rationale": "A. Incorrect.  S is on Monday. P cannot be Monday, and Q cannot be Thursday. Therefore P must be Tuesday, Q Wednesday and R Thursday.\n\nB. Correct. With S on Monday and P before Q, P must be Tuesday and Q Wednesday; R is Thursday.\n\nC. Incorrect.  Wednesday is assigned to Q in the only valid order.\n\nD. Incorrect.  Monday is assigned to S.",
+    "optionRationales": [
+      "S is on Monday. P cannot be Monday, and Q cannot be Thursday. Therefore P must be Tuesday, Q Wednesday and R Thursday.",
+      "With S on Monday and P before Q, P must be Tuesday and Q Wednesday; R is Thursday.",
+      "Wednesday is assigned to Q in the only valid order.",
+      "Monday is assigned to S."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-r25",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "objective": "Extract and alphabetise terminal letters from a phrase",
+    "text": "Take the last letter of each word in “Rapid Logical Analysis” and arrange those three letters alphabetically. Which letter is in the middle?",
+    "options": [
+      "D",
+      "S",
+      "L",
+      "A"
+    ],
+    "answer": 2,
+    "difficulty": "easy",
+    "rationale": "A. Incorrect.  D is first alphabetically.\n\nB. Incorrect.  S is last alphabetically.\n\nC. Correct. The final letters are D, L and S. In alphabetical order, L is the middle letter.\n\nD. Incorrect.  A is not one of the three extracted letters.",
+    "optionRationales": [
+      "D is first alphabetically.",
+      "S is last alphabetically.",
+      "The final letters are D, L and S. In alphabetical order, L is the middle letter.",
+      "A is not one of the three extracted letters."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  }
+]

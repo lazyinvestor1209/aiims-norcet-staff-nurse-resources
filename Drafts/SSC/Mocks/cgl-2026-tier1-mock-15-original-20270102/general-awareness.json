@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m15-g01",
+    "chapterId": "ga-polity",
+    "topicId": "rights",
+    "objective": "Which Article of the Constitution guarantees the right to move the Supreme Court for enforcement of Fundamental Rights?",
+    "difficulty": "easy",
+    "text": "Which Article of the Constitution guarantees the right to move the Supreme Court for enforcement of Fundamental Rights?",
+    "options": [
+      "Article 32",
+      "Article 19",
+      "Article 21",
+      "Article 14"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Article 32 provides the constitutional remedy of approaching the Supreme Court to enforce Fundamental Rights.\n\nB. Incorrect.  Article 19 lists specified freedoms; it is not the general remedy provision.\n\nC. Incorrect.  Article 21 protects life and personal liberty.\n\nD. Incorrect.  Article 14 guarantees equality before law and equal protection of laws.",
+    "optionRationales": [
+      "Article 32 provides the constitutional remedy of approaching the Supreme Court to enforce Fundamental Rights.",
+      "Article 19 lists specified freedoms; it is not the general remedy provision.",
+      "Article 21 protects life and personal liberty.",
+      "Article 14 guarantees equality before law and equal protection of laws."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern: SSC CGL 2026 notification. Fact evidence: The Constitution of India, Article 32; official text: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-g02",
+    "chapterId": "ga-polity",
+    "topicId": "directive-principles",
+    "objective": "Which statement about the Directive Principles of State Policy is correct under Article 37?",
+    "difficulty": "easy",
+    "text": "Which statement about the Directive Principles of State Policy is correct under Article 37?",
+    "options": [
+      "They can always be enforced directly by a court.",
+      "They are not enforceable by courts but are fundamental in governance.",
+      "They apply only during a national emergency.",
+      "They replace Fundamental Rights."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect.  Article 37 says they are not enforceable by any court; this option incorrectly says they are.\n\nB. Correct. Article 37 makes them non-justiciable while declaring them fundamental in the governance of the country.\n\nC. Incorrect.  Their status is not limited to emergencies.\n\nD. Incorrect.  Directive Principles do not replace Fundamental Rights.",
+    "optionRationales": [
+      "Article 37 says they are not enforceable by any court; this option incorrectly says they are.",
+      "Article 37 makes them non-justiciable while declaring them fundamental in the governance of the country.",
+      "Their status is not limited to emergencies.",
+      "Directive Principles do not replace Fundamental Rights."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern: SSC CGL 2026 notification. Fact evidence: The Constitution of India, Article 37; official text: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-g03",
+    "chapterId": "ga-polity",
+    "topicId": "finance-commission",
+    "objective": "The Finance Commission of India is constituted under which Article of the Constitution?",
+    "difficulty": "easy",
+    "text": "The Finance Commission of India is constituted under which Article of the Constitution?",
+    "options": [
+      "Article 263",
+      "Article 324",
+      "Article 280",
+      "Article 356"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect.  Article 263 concerns the Inter-State Council.\n\nB. Incorrect.  Article 324 concerns the Election Commission.\n\nC. Correct. Article 280 provides for the Finance Commission.\n\nD. Incorrect.  Article 356 concerns failure of constitutional machinery in a State.",
+    "optionRationales": [
+      "Article 263 concerns the Inter-State Council.",
+      "Article 324 concerns the Election Commission.",
+      "Article 280 provides for the Finance Commission.",
+      "Article 356 concerns failure of constitutional machinery in a State."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern: SSC CGL 2026 notification. Fact evidence: The Constitution of India, Article 280; official text: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-g04",
+    "chapterId": "ga-polity",
+    "topicId": "legislative-procedure",
+    "objective": "Which Article defines a Money Bill for the purposes of Parliament?",
+    "difficulty": "easy",
+    "text": "Which Article defines a Money Bill for the purposes of Parliament?",
+    "options": [
+      "Article 108",
+      "Article 109",
+      "Article 111",
+      "Article 110"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect.  Article 108 deals with a joint sitting of both Houses.\n\nB. Incorrect.  Article 109 deals with the special procedure for Money Bills.\n\nC. Incorrect.  Article 111 concerns the President’s assent to Bills.\n\nD. Correct. Article 110 defines a Money Bill.",
+    "optionRationales": [
+      "Article 108 deals with a joint sitting of both Houses.",
+      "Article 109 deals with the special procedure for Money Bills.",
+      "Article 111 concerns the President’s assent to Bills.",
+      "Article 110 defines a Money Bill."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern: SSC CGL 2026 notification. Fact evidence: The Constitution of India, Article 110; official text: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-g05",
+    "chapterId": "ga-polity",
+    "topicId": "constitutional-offices",
+    "objective": "The office of the Comptroller and Auditor General of India is provided for under which Article?",
+    "difficulty": "easy",
+    "text": "The office of the Comptroller and Auditor General of India is provided for under which Article?",
+    "options": [
+      "Article 148",
+      "Article 124",
+      "Article 280",
+      "Article 315"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Article 148 provides for the Comptroller and Auditor General of India.\n\nB. Incorrect.  Article 124 concerns the Supreme Court.\n\nC. Incorrect.  Article 280 concerns the Finance Commission.\n\nD. Incorrect.  Article 315 provides for Public Service Commissions.",
+    "optionRationales": [
+      "Article 148 provides for the Comptroller and Auditor General of India.",
+      "Article 124 concerns the Supreme Court.",
+      "Article 280 concerns the Finance Commission.",
+      "Article 315 provides for Public Service Commissions."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern: SSC CGL 2026 notification. Fact evidence: The Constitution of India, Article 148; official text: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-g06",
+    "chapterId": "ga-polity",
+    "topicId": "local-government",
+    "objective": "Which Constitutional Amendment gave constitutional status to Panchayati Raj institutions?",
+    "difficulty": "easy",
+    "text": "Which Constitutional Amendment gave constitutional status to Panchayati Raj institutions?",
+    "options": [
+      "74th Amendment",
+      "73rd Amendment",
+      "42nd Amendment",
+      "86th Amendment"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect.  The 74th Amendment deals with urban local bodies.\n\nB. Correct. The 73rd Amendment inserted Part IX and gave constitutional status to Panchayats.\n\nC. Incorrect.  The 42nd Amendment made several wide-ranging constitutional changes but did not confer this status on Panchayats.\n\nD. Incorrect.  The 86th Amendment concerns the right to education.",
+    "optionRationales": [
+      "The 74th Amendment deals with urban local bodies.",
+      "The 73rd Amendment inserted Part IX and gave constitutional status to Panchayats.",
+      "The 42nd Amendment made several wide-ranging constitutional changes but did not confer this status on Panchayats.",
+      "The 86th Amendment concerns the right to education."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern: SSC CGL 2026 notification. Fact evidence: Ministry of Panchayati Raj; constitutional framework for Panchayats and the 73rd Amendment: https://panchayat.gov.in/."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-g07",
+    "chapterId": "ga-polity",
+    "topicId": "emergency-provisions",
+    "objective": "A National Emergency on the grounds specified in the Constitution is proclaimed under which Article?",
+    "difficulty": "easy",
+    "text": "A National Emergency on the grounds specified in the Constitution is proclaimed under which Article?",
+    "options": [
+      "Article 356",
+      "Article 360",
+      "Article 352",
+      "Article 368"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect.  Article 356 concerns failure of constitutional machinery in a State.\n\nB. Incorrect.  Article 360 concerns a Financial Emergency.\n\nC. Correct. Article 352 provides for a National Emergency.\n\nD. Incorrect.  Article 368 concerns the procedure for constitutional amendment.",
+    "optionRationales": [
+      "Article 356 concerns failure of constitutional machinery in a State.",
+      "Article 360 concerns a Financial Emergency.",
+      "Article 352 provides for a National Emergency.",
+      "Article 368 concerns the procedure for constitutional amendment."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern: SSC CGL 2026 notification. Fact evidence: The Constitution of India, Article 352; official text: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-g08",
+    "chapterId": "ga-polity",
+    "topicId": "legislature",
+    "objective": "The disqualification of legislators on the ground of defection is principally governed by which part of the Constitution?",
+    "difficulty": "medium",
+    "text": "The disqualification of legislators on the ground of defection is principally governed by which part of the Constitution?",
+    "options": [
+      "Fifth Schedule",
+      "Eleventh Schedule",
+      "Ninth Schedule",
+      "Tenth Schedule"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect.  The Fifth Schedule deals with administration of Scheduled Areas and Scheduled Tribes.\n\nB. Incorrect.  The Eleventh Schedule lists subjects for Panchayats.\n\nC. Incorrect.  The Ninth Schedule contains laws placed under its protection, subject to constitutional review.\n\nD. Correct. The Tenth Schedule contains the anti-defection provisions.",
+    "optionRationales": [
+      "The Fifth Schedule deals with administration of Scheduled Areas and Scheduled Tribes.",
+      "The Eleventh Schedule lists subjects for Panchayats.",
+      "The Ninth Schedule contains laws placed under its protection, subject to constitutional review.",
+      "The Tenth Schedule contains the anti-defection provisions."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern: SSC CGL 2026 notification. Fact evidence: The Constitution of India, Tenth Schedule; official text: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-g09",
+    "chapterId": "ga-polity",
+    "topicId": "government-budget-procedure",
+    "objective": "The Constitution refers to the Union Government’s Annual Financial Statement in which Article?",
+    "difficulty": "easy",
+    "text": "The Constitution refers to the Union Government’s Annual Financial Statement in which Article?",
+    "options": [
+      "Article 112",
+      "Article 110",
+      "Article 123",
+      "Article 148"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Article 112 provides for the Annual Financial Statement to be laid before Parliament.\n\nB. Incorrect.  Article 110 defines a Money Bill.\n\nC. Incorrect.  Article 123 concerns the President’s ordinance power.\n\nD. Incorrect.  Article 148 provides for the CAG.",
+    "optionRationales": [
+      "Article 112 provides for the Annual Financial Statement to be laid before Parliament.",
+      "Article 110 defines a Money Bill.",
+      "Article 123 concerns the President’s ordinance power.",
+      "Article 148 provides for the CAG."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern: SSC CGL 2026 notification. Fact evidence: The Constitution of India, Article 112; official text: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-g10",
+    "chapterId": "ga-economy",
+    "topicId": "monetary-policy",
+    "objective": "How many members are there in the Monetary Policy Committee constituted under the Reserve Bank of India Act?",
+    "difficulty": "medium",
+    "text": "How many members are there in the Monetary Policy Committee constituted under the Reserve Bank of India Act?",
+    "options": [
+      "Four",
+      "Six",
+      "Seven",
+      "Eight"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect.  The Committee has six members, not four.\n\nB. Correct. The Monetary Policy Committee has six members: three from the RBI and three appointed by the Central Government.\n\nC. Incorrect.  Seven is not the statutory membership.\n\nD. Incorrect.  Eight is not the statutory membership.",
+    "optionRationales": [
+      "The Committee has six members, not four.",
+      "The Monetary Policy Committee has six members: three from the RBI and three appointed by the Central Government.",
+      "Seven is not the statutory membership.",
+      "Eight is not the statutory membership."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern: SSC CGL 2026 notification. Fact evidence: Reserve Bank of India, Monetary Policy Department overview; Section 45ZB and the six-member MPC: https://rbi.org.in/functions/monetary-policy/overview."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-g11",
+    "chapterId": "ga-polity",
+    "topicId": "legislative-procedure",
+    "objective": "The Goods and Services Tax Council is provided for under which Article of the Constitution?",
+    "difficulty": "medium",
+    "text": "The Goods and Services Tax Council is provided for under which Article of the Constitution?",
+    "options": [
+      "Article 246",
+      "Article 280",
+      "Article 279A",
+      "Article 300A"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect.  Article 246 concerns the distribution of legislative powers.\n\nB. Incorrect.  Article 280 provides for the Finance Commission.\n\nC. Correct. Article 279A provides for the GST Council.\n\nD. Incorrect.  Article 300A protects the right to property as a constitutional right.",
+    "optionRationales": [
+      "Article 246 concerns the distribution of legislative powers.",
+      "Article 280 provides for the Finance Commission.",
+      "Article 279A provides for the GST Council.",
+      "Article 300A protects the right to property as a constitutional right."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern: SSC CGL 2026 notification. Fact evidence: The Constitution of India, Article 279A; official text: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-g12",
+    "chapterId": "ga-economy",
+    "topicId": "banking",
+    "objective": "Which institution acts as banker to the Government of India and manages the government’s banking transactions?",
+    "difficulty": "medium",
+    "text": "Which institution acts as banker to the Government of India and manages the government’s banking transactions?",
+    "options": [
+      "Securities and Exchange Board of India",
+      "NABARD",
+      "NITI Aayog",
+      "Reserve Bank of India"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect.  SEBI regulates the securities market; it is not the government’s banker.\n\nB. Incorrect.  NABARD focuses on agriculture and rural development finance.\n\nC. Incorrect.  NITI Aayog is a policy think tank, not a central bank.\n\nD. Correct. The RBI acts as banker to the Central and State Governments and manages their banking transactions.",
+    "optionRationales": [
+      "SEBI regulates the securities market; it is not the government’s banker.",
+      "NABARD focuses on agriculture and rural development finance.",
+      "NITI Aayog is a policy think tank, not a central bank.",
+      "The RBI acts as banker to the Central and State Governments and manages their banking transactions."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern: SSC CGL 2026 notification. Fact evidence: Reserve Bank of India, Department of Government and Bank Accounts; banker to governments: https://rbi.org.in/functions/banker-to-governments-and-banks/overview."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-g13",
+    "chapterId": "ga-geography",
+    "topicId": "indian-climate",
+    "objective": "Western disturbances are mainly associated with which weather feature in north-western India?",
+    "difficulty": "easy",
+    "text": "Western disturbances are mainly associated with which weather feature in north-western India?",
+    "options": [
+      "Winter rainfall",
+      "Summer loo winds",
+      "Retreating monsoon over Tamil Nadu",
+      "Tropical cyclones in the Bay of Bengal"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Western disturbances bring winter precipitation to parts of north-western India.\n\nB. Incorrect.  Loo winds are hot, dry summer winds over northern India.\n\nC. Incorrect.  The retreating monsoon is a different seasonal process.\n\nD. Incorrect.  Bay of Bengal cyclones are not the defining feature of western disturbances.",
+    "optionRationales": [
+      "Western disturbances bring winter precipitation to parts of north-western India.",
+      "Loo winds are hot, dry summer winds over northern India.",
+      "The retreating monsoon is a different seasonal process.",
+      "Bay of Bengal cyclones are not the defining feature of western disturbances."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern: SSC CGL 2026 notification. Fact evidence: NCERT official textbook portal; Class 9 Geography, Climate chapter, western disturbances: https://ncert.nic.in/textbook.php."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-g14",
+    "chapterId": "ga-geography",
+    "topicId": "indian-rivers",
+    "objective": "Which statement correctly describes the Narmada River?",
+    "difficulty": "medium",
+    "text": "Which statement correctly describes the Narmada River?",
+    "options": [
+      "It flows east into the Bay of Bengal.",
+      "It flows west through a rift valley and reaches the Arabian Sea.",
+      "It rises in the Himalayas and flows through the northern plains.",
+      "It is a tributary of the Ganga."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect.  The Narmada does not flow east into the Bay of Bengal.\n\nB. Correct. The Narmada flows west through a rift valley and drains into the Arabian Sea.\n\nC. Incorrect.  It originates in the Amarkantak region, not the Himalayas.\n\nD. Incorrect.  It is not a tributary of the Ganga.",
+    "optionRationales": [
+      "The Narmada does not flow east into the Bay of Bengal.",
+      "The Narmada flows west through a rift valley and drains into the Arabian Sea.",
+      "It originates in the Amarkantak region, not the Himalayas.",
+      "It is not a tributary of the Ganga."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern: SSC CGL 2026 notification. Fact evidence: NCERT official textbook portal; Indian Geography, river systems and the Narmada rift valley: https://ncert.nic.in/textbook.php."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-g15",
+    "chapterId": "ga-geography",
+    "topicId": "indian-soils",
+    "objective": "The formation of laterite soil is most closely associated with which process?",
+    "difficulty": "medium",
+    "text": "The formation of laterite soil is most closely associated with which process?",
+    "options": [
+      "Deposition by glacier ice",
+      "Accumulation of wind-blown sand",
+      "Intense leaching under high temperature and heavy rainfall",
+      "Deposition of fresh river alluvium"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect.  Glacial deposition forms different types of glacial deposits.\n\nB. Incorrect.  Wind-blown sand contributes to desert soils and landforms.\n\nC. Correct. High temperature and heavy rainfall promote intense leaching, a key process in laterite soil formation.\n\nD. Incorrect.  Fresh alluvium is deposited by rivers and forms alluvial soils.",
+    "optionRationales": [
+      "Glacial deposition forms different types of glacial deposits.",
+      "Wind-blown sand contributes to desert soils and landforms.",
+      "High temperature and heavy rainfall promote intense leaching, a key process in laterite soil formation.",
+      "Fresh alluvium is deposited by rivers and forms alluvial soils."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern: SSC CGL 2026 notification. Fact evidence: NCERT official textbook portal; Class 10 Geography, Resources and Development, laterite soils: https://ncert.nic.in/textbook.php."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-g16",
+    "chapterId": "ga-geography",
+    "topicId": "indian-soils",
+    "objective": "Why can black soil retain moisture for a relatively long period?",
+    "difficulty": "medium",
+    "text": "Why can black soil retain moisture for a relatively long period?",
+    "options": [
+      "It contains no clay particles.",
+      "It is formed only from river deposits.",
+      "It is always covered by dense forest.",
+      "Its clay-rich texture gives it high moisture-retention capacity."
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect.  Black soil does contain fine clay particles.\n\nB. Incorrect.  It is not formed only from river deposits.\n\nC. Incorrect.  Dense forest cover is not the reason for its moisture retention.\n\nD. Correct. Its clay-rich composition helps it retain moisture.",
+    "optionRationales": [
+      "Black soil does contain fine clay particles.",
+      "It is not formed only from river deposits.",
+      "Dense forest cover is not the reason for its moisture retention.",
+      "Its clay-rich composition helps it retain moisture."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern: SSC CGL 2026 notification. Fact evidence: NCERT official textbook portal; Class 10 Geography, Resources and Development, black soil: https://ncert.nic.in/textbook.php."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-g17",
+    "chapterId": "ga-science",
+    "topicId": "atmospheric-processes",
+    "objective": "The ozone layer that absorbs much of the Sun’s harmful ultraviolet radiation is concentrated in which atmospheric layer?",
+    "difficulty": "easy",
+    "text": "The ozone layer that absorbs much of the Sun’s harmful ultraviolet radiation is concentrated in which atmospheric layer?",
+    "options": [
+      "Stratosphere",
+      "Troposphere",
+      "Mesosphere",
+      "Thermosphere"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Most atmospheric ozone is concentrated in the stratosphere.\n\nB. Incorrect.  The troposphere is the lowest atmospheric layer where most weather occurs.\n\nC. Incorrect.  The mesosphere lies above the stratosphere.\n\nD. Incorrect.  The thermosphere is much higher in the atmosphere.",
+    "optionRationales": [
+      "Most atmospheric ozone is concentrated in the stratosphere.",
+      "The troposphere is the lowest atmospheric layer where most weather occurs.",
+      "The mesosphere lies above the stratosphere.",
+      "The thermosphere is much higher in the atmosphere."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern: SSC CGL 2026 notification. Fact evidence: NCERT official textbook portal; Science, atmospheric composition and ozone layer: https://ncert.nic.in/textbook.php."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-g18",
+    "chapterId": "ga-science",
+    "topicId": "physics-sound",
+    "objective": "Why can sound not travel through a perfect vacuum?",
+    "difficulty": "easy",
+    "text": "Why can sound not travel through a perfect vacuum?",
+    "options": [
+      "Sound waves travel only as light waves.",
+      "Sound requires a material medium to transmit vibrations.",
+      "Vacuum reflects every sound wave.",
+      "Sound travels only through metals."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect.  Sound is a mechanical wave, not an electromagnetic light wave.\n\nB. Correct. Sound needs particles in a medium to pass on vibrations; a perfect vacuum has no such particles.\n\nC. Incorrect.  A vacuum does not reflect sound; it cannot transmit it.\n\nD. Incorrect.  Sound can travel through gases, liquids and solids, not only metals.",
+    "optionRationales": [
+      "Sound is a mechanical wave, not an electromagnetic light wave.",
+      "Sound needs particles in a medium to pass on vibrations; a perfect vacuum has no such particles.",
+      "A vacuum does not reflect sound; it cannot transmit it.",
+      "Sound can travel through gases, liquids and solids, not only metals."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern: SSC CGL 2026 notification. Fact evidence: NCERT official textbook portal; Class 9 Science, Sound chapter: https://ncert.nic.in/textbook.php."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-g19",
+    "chapterId": "ga-science",
+    "topicId": "physics-electricity",
+    "objective": "What is the SI unit of electrical resistivity?",
+    "difficulty": "medium",
+    "text": "What is the SI unit of electrical resistivity?",
+    "options": [
+      "Ohm",
+      "Ampere",
+      "Ohm metre",
+      "Volt"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect.  Ohm is the SI unit of resistance, not resistivity.\n\nB. Incorrect.  Ampere is the SI unit of electric current.\n\nC. Correct. Resistivity is measured in ohm metre (Ω m).\n\nD. Incorrect.  Volt is the SI unit of potential difference.",
+    "optionRationales": [
+      "Ohm is the SI unit of resistance, not resistivity.",
+      "Ampere is the SI unit of electric current.",
+      "Resistivity is measured in ohm metre (Ω m).",
+      "Volt is the SI unit of potential difference."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern: SSC CGL 2026 notification. Fact evidence: NCERT official textbook portal; Class 10 Science, Electricity chapter and resistivity: https://ncert.nic.in/textbook.php."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-g20",
+    "chapterId": "ga-science",
+    "topicId": "human-physiology",
+    "objective": "What is the basic structural and functional unit of the human kidney?",
+    "difficulty": "easy",
+    "text": "What is the basic structural and functional unit of the human kidney?",
+    "options": [
+      "Alveolus",
+      "Neuron",
+      "Villus",
+      "Nephron"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect.  An alveolus is an air sac in the lungs.\n\nB. Incorrect.  A neuron is a nerve cell.\n\nC. Incorrect.  A villus is a small projection in the intestine.\n\nD. Correct. The nephron filters blood and forms urine; it is the kidney’s functional unit.",
+    "optionRationales": [
+      "An alveolus is an air sac in the lungs.",
+      "A neuron is a nerve cell.",
+      "A villus is a small projection in the intestine.",
+      "The nephron filters blood and forms urine; it is the kidney’s functional unit."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern: SSC CGL 2026 notification. Fact evidence: NCERT official textbook portal; Class 10 Science, Life Processes chapter, nephron: https://ncert.nic.in/textbook.php."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-g21",
+    "chapterId": "ga-science",
+    "topicId": "plant-physiology",
+    "objective": "Which pigment in green plants absorbs light energy for photosynthesis?",
+    "difficulty": "easy",
+    "text": "Which pigment in green plants absorbs light energy for photosynthesis?",
+    "options": [
+      "Chlorophyll",
+      "Haemoglobin",
+      "Melanin",
+      "Keratin"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Chlorophyll absorbs light energy used in photosynthesis.\n\nB. Incorrect.  Haemoglobin transports oxygen in blood.\n\nC. Incorrect.  Melanin is a pigment found in skin, hair and eyes.\n\nD. Incorrect.  Keratin is a structural protein, not the photosynthetic pigment.",
+    "optionRationales": [
+      "Chlorophyll absorbs light energy used in photosynthesis.",
+      "Haemoglobin transports oxygen in blood.",
+      "Melanin is a pigment found in skin, hair and eyes.",
+      "Keratin is a structural protein, not the photosynthetic pigment."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern: SSC CGL 2026 notification. Fact evidence: NCERT official textbook portal; Class 10 Science, Life Processes chapter, photosynthesis: https://ncert.nic.in/textbook.php."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-g22",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-ph",
+    "objective": "At 25°C, what is the pH value of a neutral aqueous solution?",
+    "difficulty": "medium",
+    "text": "At 25°C, what is the pH value of a neutral aqueous solution?",
+    "options": [
+      "0",
+      "7",
+      "10",
+      "14"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect.  A pH of 0 is strongly acidic, not neutral.\n\nB. Correct. At 25°C, a neutral aqueous solution has pH 7.\n\nC. Incorrect.  A pH of 10 is alkaline.\n\nD. Incorrect.  A pH of 14 is strongly alkaline.",
+    "optionRationales": [
+      "A pH of 0 is strongly acidic, not neutral.",
+      "At 25°C, a neutral aqueous solution has pH 7.",
+      "A pH of 10 is alkaline.",
+      "A pH of 14 is strongly alkaline."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern: SSC CGL 2026 notification. Fact evidence: NCERT official textbook portal; Class 10 Science, Acids, Bases and Salts chapter, pH: https://ncert.nic.in/textbook.php."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-g23",
+    "chapterId": "ga-science",
+    "topicId": "chemical-reactions",
+    "objective": "Which two conditions are essential for ordinary rusting of iron?",
+    "difficulty": "medium",
+    "text": "Which two conditions are essential for ordinary rusting of iron?",
+    "options": [
+      "Carbon dioxide and sunlight",
+      "Salt and heat",
+      "Oxygen and moisture",
+      "Nitrogen and dry air"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect.  Carbon dioxide and sunlight are not the two essential conditions for ordinary rusting.\n\nB. Incorrect.  Salt and heat may affect the rate, but neither is essential.\n\nC. Correct. Iron rusts in the presence of both oxygen and moisture.\n\nD. Incorrect.  Dry air without moisture does not support ordinary rusting.",
+    "optionRationales": [
+      "Carbon dioxide and sunlight are not the two essential conditions for ordinary rusting.",
+      "Salt and heat may affect the rate, but neither is essential.",
+      "Iron rusts in the presence of both oxygen and moisture.",
+      "Dry air without moisture does not support ordinary rusting."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern: SSC CGL 2026 notification. Fact evidence: NCERT official textbook portal; Class 10 Science, Metals and Non-metals chapter, corrosion: https://ncert.nic.in/textbook.php."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-g24",
+    "chapterId": "ga-culture",
+    "topicId": "classical-dance",
+    "objective": "Sattriya, recognised as one of India’s classical dance forms, originated in which State?",
+    "difficulty": "difficult",
+    "text": "Sattriya, recognised as one of India’s classical dance forms, originated in which State?",
+    "options": [
+      "Kerala",
+      "Odisha",
+      "Manipur",
+      "Assam"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect.  Kerala is associated with forms such as Kathakali and Mohiniyattam.\n\nB. Incorrect.  Odisha is associated with Odissi.\n\nC. Incorrect.  Manipur is associated with Manipuri.\n\nD. Correct. Sattriya developed in Assam in the Vaishnavite monastic tradition.",
+    "optionRationales": [
+      "Kerala is associated with forms such as Kathakali and Mohiniyattam.",
+      "Odisha is associated with Odissi.",
+      "Manipur is associated with Manipuri.",
+      "Sattriya developed in Assam in the Vaishnavite monastic tradition."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern: SSC CGL 2026 notification. Fact evidence: Sangeet Natak Akademi, Ministry of Culture; Sattriya traditions of Assam: https://sangeetnatak.gov.in/sections/dance."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-g25",
+    "chapterId": "ga-culture",
+    "topicId": "buddhist-architecture",
+    "objective": "The Ajanta Caves are especially renowned for their ancient rock-cut monuments and paintings associated mainly with which tradition?",
+    "difficulty": "difficult",
+    "text": "The Ajanta Caves are especially renowned for their ancient rock-cut monuments and paintings associated mainly with which tradition?",
+    "options": [
+      "Buddhism",
+      "Jainism",
+      "Shaivism",
+      "Zoroastrianism"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The Ajanta complex is renowned for Buddhist cave monuments, monasteries and paintings.\n\nB. Incorrect.  Ajanta is not principally a Jain cave complex.\n\nC. Incorrect.  The caves are not principally Shaivite temples.\n\nD. Incorrect.  The site is not associated with Zoroastrian religious architecture.",
+    "optionRationales": [
+      "The Ajanta complex is renowned for Buddhist cave monuments, monasteries and paintings.",
+      "Ajanta is not principally a Jain cave complex.",
+      "The caves are not principally Shaivite temples.",
+      "The site is not associated with Zoroastrian religious architecture."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern: SSC CGL 2026 notification. Fact evidence: UNESCO World Heritage Centre, Ajanta Caves; Buddhist cave monuments, monasteries and paintings: https://whc.unesco.org/en/list/242/."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  }
+]
