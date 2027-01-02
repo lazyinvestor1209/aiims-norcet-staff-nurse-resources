@@ -16,8 +16,16 @@ const highStates=new Set(["pending","retry","running","held","complete"]);
 const transient=new Set(["rate-limit","temporary-transport","server-unavailable","queue-active","read-timeout"]);
 const neverSend=new Set(["authorization","contract-drift","configuration","route-drift","quality-hold","ambiguous-publish","unknown-history","provider-unverified"]);
 const permanent=new Set(["authorization","contract-drift","configuration","route-drift","owner-or-contract-held","read-retry-exhausted"]);
-const activeByStorage=new WeakMap();
-function activeSet(storage){let a=activeByStorage.get(storage);if(!a){a=new Set();activeByStorage.set(storage,a)}return a}
+const coordinators=new WeakMap();
+// One actual account-DO instance must own this coordinator. Offline fixture
+// binds to a single storage identity; this is not a distributed lock.
+export function createAccountCoordinator(storage,account){
+ let byAccount=coordinators.get(storage);if(!byAccount){byAccount=new Map();coordinators.set(storage,byAccount)}
+ if(byAccount.has(account))return byAccount.get(account);
+ let tail=Promise.resolve();const owners=new Map(),signals=new Map();
+ const c=Object.freeze({account,storage,serial(fn){const run=tail.then(fn);tail=run.catch(()=>{});return run},begin(intent){if(owners.size||owners.has(intent.requestId))return false;owners.set(intent.requestId,intent.slotKey);return true},owns(id,key){return owners.get(id)===key},active(id){return owners.has(id)},finish(id){owners.delete(id);signals.delete(id)},signal(key,reason){for(const [id,k] of owners){if(key!==null&&k!==key)continue;if(signals.get(id)!=="verified-ledger")signals.set(id,reason);}},cancellation(id){return signals.get(id)??null}});
+ byAccount.set(account,c);return c;
+}
 function routeIdentity(c){return Object.fromEntries(ROUTES.map(r=>[r.id,{account:r.account,issueNumber:r.issue,issueId:c.issueIds[r.id]}]).sort(([a],[b])=>a.localeCompare(b)))}
 export async function routeIdentityDigest(c){const bytes=new TextEncoder().encode(JSON.stringify(routeIdentity(c)));return [...new Uint8Array(await crypto.subtle.digest("SHA-256",bytes))].map(x=>x.toString(16).padStart(2,"0")).join("");}
 const frozenReason=r=>permanent.has(r);
@@ -28,7 +36,7 @@ export function budget(){
  let n=0;return Object.freeze({take(){if(n>=MAX_SUBREQUESTS)throw Error("request-budget");return ++n},used(){return n}});
 }
 function contractOk(c){
- return obj(c)&&c.mode==="offline-fixture"&&c.releaseReviewed===true&&c.generativeEntryReviewed===true&&
+ return obj(c)&&c.mode==="offline-fixture"&&c.releaseReviewed===true&&c.generativeEntryReviewed===true&&c.downstreamIdempotencyReviewed===true&&c.idempotencyScope==="account-slot-contract"&&
   isSha(c.head)&&sha256(c.contractDigest)&&sha256(c.scheduleDigest)&&sha256(c.routeMapDigest)&&integer(c.releaseAt)&&c.releaseAt>=CUTOVER&&
   obj(c.issueIds)&&Object.keys(c.issueIds).length===ROUTES.length&&ROUTES.every(r=>integer(c.issueIds[r.id]))&&new Set(Object.values(c.issueIds)).size===ROUTES.length&&c.transport==="owner-comment";
 }
@@ -44,7 +52,7 @@ function boundState(s,account,c){
  for(const [key,r] of Object.entries(s.records)){
   const slot=slotOk(key,account,c);
   if(!slot||slot.nominal>=s.cursor||!obj(r)||r.key!==key||!phases.has(r.phase)||!Number.isSafeInteger(r.attempts)||r.attempts<0||r.attempts>MAX_ATTEMPTS||!Array.isArray(r.history)||r.history.length!==Math.max(0,r.attempts-1)||r.history.some((x,i)=>!obj(x)||x.attempt!==i+1||!requestId(x.requestId)||x.provenNoSend!==true))return false;
-  if(r.attempts>0&&(!obj(r.intent)||r.intent.slotKey!==key||r.intent.account!==account||r.intent.routeId!==slot.route.id||r.intent.issueNumber!==slot.route.issue||r.intent.issueId!==c.issueIds[slot.route.id]||r.intent.attempt!==r.attempts||!requestId(r.intent.requestId)||r.intent.head!==c.head||r.intent.contractDigest!==c.contractDigest||r.intent.scheduleDigest!==c.scheduleDigest))return false;
+  if(r.attempts>0&&(!obj(r.intent)||r.intent.slotKey!==key||r.intent.account!==account||r.intent.routeId!==slot.route.id||r.intent.issueNumber!==slot.route.issue||r.intent.issueId!==c.issueIds[slot.route.id]||r.intent.attempt!==r.attempts||!requestId(r.intent.requestId)||r.intent.head!==c.head||r.intent.contractDigest!==c.contractDigest||r.intent.scheduleDigest!==c.scheduleDigest||r.intent.routeMapDigest!==c.routeMapDigest||r.intent.idempotencyKey!==stableKey(slot,c)))return false;
   if(r.attempts===0&&r.intent!==undefined)return false;
   if(["sending","accepted","uncertain","retry-wait"].includes(r.phase)&&r.attempts===0)return false;
   if(r.phase==="accepted"&&!receiptOk(r.receipt,r.intent,c))return false;
@@ -53,19 +61,20 @@ function boundState(s,account,c){
  const ids=Object.values(s.records).flatMap(r=>[...r.history.map(x=>x.requestId),...(r.intent?[r.intent.requestId]:[])]);if(new Set(ids).size!==ids.length)return false;
  if(s.flight!==null){
   const f=s.flight, r=obj(f)&&s.records[f.key];
-  if(!r||r.phase!=="sending"||r.intent.requestId!==f.requestId||!(f.cancel===undefined||["verified-ledger","occupancy-or-unsafe"].includes(f.cancel)))return false;
+  if(!r||r.phase!=="sending"||r.intent.requestId!==f.requestId||!(f.cancel===undefined||["verified-ledger","occupancy-or-unsafe"].includes(f.cancel))||!(f.sendReady===undefined||f.sendReady===true))return false;
  }else if(Object.values(s.records).some(r=>r.phase==="sending"))return false;
  return true;
 }
 function receiptOk(receipt,intent,c){
- return obj(receipt)&&receipt.status==="accepted"&&receipt.repoId===REPO_ID&&receipt.ownerId===OWNER_ID&&receipt.issueId===c.issueIds[intent.routeId]&&receipt.issueId===intent.issueId&&receipt.routeId===intent.routeId&&receipt.issueNumber===intent.issueNumber&&receipt.slotKey===intent.slotKey&&receipt.account===intent.account&&receipt.head===c.head&&receipt.contractDigest===c.contractDigest&&receipt.scheduleDigest===c.scheduleDigest&&receipt.requestId===intent.requestId&&integer(receipt.commentId)&&(!Object.hasOwn(receipt,"runId")||integer(receipt.runId));
+ return obj(receipt)&&receipt.status==="accepted"&&receipt.repoId===REPO_ID&&receipt.ownerId===OWNER_ID&&receipt.issueId===c.issueIds[intent.routeId]&&receipt.issueId===intent.issueId&&receipt.routeId===intent.routeId&&receipt.issueNumber===intent.issueNumber&&receipt.slotKey===intent.slotKey&&receipt.account===intent.account&&receipt.head===c.head&&receipt.contractDigest===c.contractDigest&&receipt.scheduleDigest===c.scheduleDigest&&receipt.routeMapDigest===c.routeMapDigest&&receipt.idempotencyKey===intent.idempotencyKey&&receipt.requestId===intent.requestId&&integer(receipt.commentId)&&(!Object.hasOwn(receipt,"runId")||integer(receipt.runId));
 }
 function evidenceOk(e,slot,c){
  return obj(e)&&e.complete===true&&e.authoritativeLedger===true&&e.repoId===REPO_ID&&e.ownerId===OWNER_ID&&e.issueId===c.issueIds[slot.route.id]&&e.routeId===slot.route.id&&e.issueNumber===slot.route.issue&&e.account===slot.route.account&&e.slotKey===slot.recoveryKey&&e.head===c.head&&e.contractDigest===c.contractDigest&&e.scheduleDigest===c.scheduleDigest&&typeof e.queueIdle==="boolean"&&typeof e.accountClean==="boolean"&&obj(e.ledger)&&Number.isSafeInteger(e.exactCommandCount)&&e.exactCommandCount>=0;
 }
+function stableKey(slot,c){return [slot.route.account,slot.recoveryKey,c.contractDigest,c.routeMapDigest].join("|")}
 function intentFor(slot,contract,attempt,id){
  if(!requestId(id)||!integer(attempt)||attempt>MAX_ATTEMPTS)throw Error("fixture-intent-invalid");
- return {slotKey:slot.recoveryKey,account:slot.route.account,routeId:slot.route.id,issueNumber:slot.route.issue,issueId:contract.issueIds[slot.route.id],head:contract.head,contractDigest:contract.contractDigest,scheduleDigest:contract.scheduleDigest,attempt,requestId:id};
+ return {slotKey:slot.recoveryKey,account:slot.route.account,routeId:slot.route.id,issueNumber:slot.route.issue,issueId:contract.issueIds[slot.route.id],head:contract.head,contractDigest:contract.contractDigest,scheduleDigest:contract.scheduleDigest,routeMapDigest:contract.routeMapDigest,idempotencyKey:stableKey(slot,contract),attempt,requestId:id};
 }
 function terminalRetry(now,attempt,hint,jitter){
  // Retry only a definitely pre-send transient failure. A server Retry-After
@@ -102,11 +111,11 @@ async function discover(storage,account,c,now){
   return {state:s,value:true};
  });
 }
-async function finishFlight(storage,account,c,intent,phase,add={},block=null){
+async function finishFlight(storage,account,c,intent,phase,add={},block=null,throttle=null){
  return mutate(storage,account,c,s=>{
   const r=s.records[intent.slotKey];
   if(r?.phase!=="sending"||r.intent.requestId!==intent.requestId||s.flight?.key!==intent.slotKey||s.flight.requestId!==intent.requestId)throw Error("flight-cas-failed");
-  s.records[intent.slotKey]={...r,phase,...add};s.flight=null;if(block){if(!s.blocked)s.blocked=block;}
+  s.records[intent.slotKey]={...r,phase,...add};s.flight=null;if(block){if(!s.blocked)s.blocked=block;}if(throttle&&(!s.readBackoff||s.readBackoff.retryAt<throttle.retryAt))s.readBackoff=throttle;
   return {state:s,value:true};
  });
 }
@@ -115,7 +124,7 @@ async function updateRecord(storage,account,c,key,old,update,releaseFlight=false
   const cur=s.records[key];
   if(JSON.stringify(cur)!==JSON.stringify(old))throw Error("record-cas-failed");
   s.records[key]=update;
-  if(releaseFlight){if(s.flight?.key!==key||s.flight?.requestId!==old.intent?.requestId)throw Error("flight-cas-failed");s.flight=null;}
+  if(releaseFlight){if(createAccountCoordinator(storage,account).active(old.intent?.requestId)||s.flight?.key!==key||s.flight?.requestId!==old.intent?.requestId)throw Error("flight-cas-failed");s.flight=null;}
   return {state:s,value:true};
  });
 }
@@ -145,17 +154,16 @@ function exactRuntimeProof(e,record,c){
  return obj(r)&&highStates.has(r.state)&&receiptOk(r.receipt,record.intent,c)&&
   (!record.receipt||record.receipt.commentId===r.receipt.commentId&&(!Object.hasOwn(record.receipt,"runId")||r.receipt.runId===record.receipt.runId))&&e.exactCommandCount===1?r:null;
 }
-export async function tick({account,contract,storage,adapter,clock=Date.now,makeId,jitter=()=>0}){
+export async function tick({account,contract,storage,adapter,coordinator,clock=Date.now,makeId,jitter=()=>0}){
  // This prototype intentionally runs only the test adapter contract.
  // No enabling setting or production default can authorize live transport.
- if(!contractOk(contract)||!ACCOUNTS.includes(account)||!obj(adapter)||typeof adapter.read!=="function"||typeof adapter.sendFixture!=="function"||typeof makeId!=="function")return noSend("held-no-production-admission");
+ if(!contractOk(contract)||!ACCOUNTS.includes(account)||!obj(storage)||coordinator!==createAccountCoordinator(storage,account)||!obj(adapter)||typeof adapter.read!=="function"||typeof adapter.sendFixture!=="function"||typeof makeId!=="function")return noSend("held-no-production-admission");
  try{if(await routeIdentityDigest(contract)!==contract.routeMapDigest)return noSend("held-no-production-admission")}catch{return noSend("held-no-production-admission")}
  const now=clock();if(!integer(now)||now<contract.releaseAt)return noSend("not-due");
  const shared=budget();
  try{if(await discover(storage,account,contract,now)===false)return noSend("account-permanent-held");}catch{return noSend("durable-state-held")}
  let s;try{s=await stateRead(storage,account,contract)}catch{return noSend("durable-state-held")}
  if(s.readBackoff&&clock()<s.readBackoff.retryAt)return noSend("account-read-backoff");
- const active=activeSet(storage);
  const ordered=Object.keys(s.records).map(k=>slotOk(k,account,contract)).filter(Boolean).sort((a,b)=>a.nominal-b.nominal);
  let parked=false;
  for(const slot of ordered){
@@ -167,27 +175,31 @@ export async function tick({account,contract,storage,adapter,clock=Date.now,make
   if(!isDue(slot,clock()))continue;
   let e;
   try{shared.take();e=await adapter.read({slotKey:key,account,head:contract.head,contractDigest:contract.contractDigest,requestId:r.intent?.requestId??null},shared)}
-  catch{try{const retry=await recordReadBackoff(storage,account,contract,"temporary-transport",clock(),undefined,jitter);return noSend(retry?"account-read-backoff":"account-permanent-held",{slot:key});}catch{return noSend("durable-state-held")}}
-  if(!evidenceOk(e,slot,contract)){try{await freeze(storage,account,contract,"owner-or-contract-held",clock());}catch{return noSend("durable-state-held")}return noSend("owner-or-contract-held",{slot:key});}
-  if(e.checked!==true){const why=transient.has(e.reason)||neverSend.has(e.reason)?e.reason:"contract-drift";if(permanent.has(why)){try{await freeze(storage,account,contract,why,clock());}catch{return noSend("durable-state-held")}return noSend("account-permanent-held",{slot:key});}if(transient.has(why)){try{const retry=await recordReadBackoff(storage,account,contract,why,clock(),e.retryAfter,jitter);return noSend(retry?"account-read-backoff":"account-permanent-held",{slot:key});}catch{return noSend("durable-state-held")}}return noSend("account-reconciliation-held",{slot:key});}
+  catch{coordinator.signal(null,"occupancy-or-unsafe");try{const retry=await recordReadBackoff(storage,account,contract,"temporary-transport",clock(),undefined,jitter);return noSend(retry?"account-read-backoff":"account-permanent-held",{slot:key});}catch{return noSend("durable-state-held")}}
+  if(!evidenceOk(e,slot,contract)){coordinator.signal(null,"occupancy-or-unsafe");try{await coordinator.serial(()=>freeze(storage,account,contract,"owner-or-contract-held",clock()));}catch{return noSend("durable-state-held")}return noSend("owner-or-contract-held",{slot:key});}
+  if(e.checked!==true){const why=transient.has(e.reason)||neverSend.has(e.reason)?e.reason:"contract-drift";if(permanent.has(why)){coordinator.signal(null,"occupancy-or-unsafe");try{await coordinator.serial(()=>freeze(storage,account,contract,why,clock()));}catch{return noSend("durable-state-held")}return noSend("account-permanent-held",{slot:key});}if(transient.has(why)){coordinator.signal(null,"occupancy-or-unsafe");try{const retry=await recordReadBackoff(storage,account,contract,why,clock(),e.retryAfter,jitter);return noSend(retry?"account-read-backoff":"account-permanent-held",{slot:key});}catch{return noSend("durable-state-held")}}return noSend("account-reconciliation-held",{slot:key});}
   if(s.readBackoff){try{await clearReadBackoff(storage,account,contract,s.readBackoff);s=await stateRead(storage,account,contract);}catch{return noSend("durable-state-held")}}
   const ledger=slotStatus(e.ledger,slot);
+  // Synchronously signal the active local owner before any awaited state
+  // read, including while that owner waits for send-ready durable sync.
+  const observedCancel=ledger==="already-published"&&exactPublished(e,slot,contract)?"verified-ledger":ledger!=="missing"||!e.queueIdle||!e.accountClean||e.exactCommandCount!==0?"occupancy-or-unsafe":null;
+  if(observedCancel)coordinator.signal(key,observedCancel);
   // Observe the current state after I/O, not the pre-read state. An active
   // sender keeps the lease but receives a durable cancellation fence if
   // another authenticated read sees publication/occupancy/unsafe state.
   let live;try{live=await stateRead(storage,account,contract)}catch{return noSend("durable-state-held")}
   if(live.blocked)return noSend("account-permanent-held",{slot:key});
-  if(live.flight&&active.has(live.flight.requestId)){
+  if(live.flight&&coordinator.active(live.flight.requestId)){
    if(live.flight.key===key){
-    const cancel=ledger==="already-published"&&exactPublished(e,slot,contract)?"verified-ledger":ledger!=="missing"||!e.queueIdle||!e.accountClean||e.exactCommandCount!==0?"occupancy-or-unsafe":null;
-    if(cancel)try{await mutate(storage,account,contract,current=>{if(current.flight?.key!==key||current.flight.requestId!==live.flight.requestId)throw Error("flight-cas-failed");if(current.flight.cancel!=="verified-ledger")current.flight.cancel=cancel;return {state:current,value:true};});}catch{return noSend("durable-state-held")}
+    const cancel=observedCancel;
+    if(cancel)try{await coordinator.serial(()=>mutate(storage,account,contract,current=>{if(current.flight?.key!==key||current.flight.requestId!==live.flight.requestId)return {state:current,value:false};if(current.flight.cancel!=="verified-ledger")current.flight.cancel=cancel;return {state:current,value:true};}));}catch{return noSend("durable-state-held")}
    }
    return noSend("account-flight-active",{slot:key});
   }
   if(JSON.stringify(live.records[key])!==JSON.stringify(r))return noSend("record-changed-reconcile",{slot:key});
   if(ledger==="already-published"){
    if(!exactPublished(e,slot,contract))return noSend("publication-format-or-nominal-held",{slot:key});
-   try{await updateRecord(storage,account,contract,key,r,{...r,phase:"complete",verifiedLedger:true},s.flight?.key===key);}catch{return noSend("durable-state-held")}
+   try{await coordinator.serial(()=>updateRecord(storage,account,contract,key,r,{...r,phase:"complete",verifiedLedger:true},s.flight?.key===key));}catch{return noSend("durable-state-held")}
    s=await stateRead(storage,account,contract);continue;
   }
   if(ownerWaiver(slot)){
@@ -200,7 +212,7 @@ export async function tick({account,contract,storage,adapter,clock=Date.now,make
   if(["sending","accepted","uncertain"].includes(r.phase)){
    const p=exactRuntimeProof(e,r,contract);
    if(p&&(r.phase!=="accepted"||r.receipt.runId!==p.receipt.runId||r.runtimeState!==p.state)){
-    try{await updateRecord(storage,account,contract,key,r,{...r,phase:"accepted",receipt:p.receipt,runtimeState:p.state},r.phase==="sending");}catch{return noSend("durable-state-held")}
+    try{await coordinator.serial(()=>updateRecord(storage,account,contract,key,r,{...r,phase:"accepted",receipt:p.receipt,runtimeState:p.state},r.phase==="sending"));}catch{return noSend("durable-state-held")}
     s=await stateRead(storage,account,contract);
    }
    // Even terminal generation failure/retry/complete cannot launch another
@@ -220,15 +232,15 @@ export async function tick({account,contract,storage,adapter,clock=Date.now,make
    s=await stateRead(storage,account,contract);parked=true;continue;
   }
   let intent,owned=false;
-  try{intent=intentFor(slot,contract,r.attempts+1,makeId());if(intent.requestId===r.intent?.requestId||active.has(intent.requestId))throw Error("reused-request");
-   active.add(intent.requestId);owned=true;
+  try{intent=intentFor(slot,contract,r.attempts+1,makeId());if(intent.requestId===r.intent?.requestId||coordinator.active(intent.requestId))throw Error("reused-request");
+   if(!coordinator.begin(intent))throw Error("account-owner-active");owned=true;
    await mutate(storage,account,contract,current=>{
     if(current.blocked||current.flight||JSON.stringify(current.records[key])!==JSON.stringify(r))throw Error("claim-race");
     const history=r.intent?[...r.history,{attempt:r.intent.attempt,requestId:r.intent.requestId,provenNoSend:r.provenNoSend===true,reason:r.reason}]:r.history;
     current.records[key]={...r,phase:"sending",intent,attempts:intent.attempt,history,provenNoSend:false};
     current.flight={key,requestId:intent.requestId};return {state:current,value:true};
    });
-  }catch{if(owned)active.delete(intent.requestId);return noSend("durable-claim-held",{slot:key})}
+  }catch{if(owned)coordinator.finish(intent.requestId);return noSend("durable-claim-held",{slot:key})}
   try{
   // Second complete evidence read after persisted/synced write-ahead lease.
   let pre,reason;
@@ -236,27 +248,50 @@ export async function tick({account,contract,storage,adapter,clock=Date.now,make
   if(reason===null&&(!isDue(slot,clock())||qualityHeld(slot,clock())))reason="quality-hold";
   if(reason!==null){
    let delay=transient.has(reason)?terminalRetry(clock(),intent.attempt,pre?.retryAfter,jitter):null;
-   try{await finishFlight(storage,account,contract,intent,delay===null?"held":"retry-wait",{reason,provenNoSend:true,...(delay===null?{}:{retryAt:delay})},permanent.has(reason)?{reason,at:clock()}:null);}catch{return noSend("durable-state-held")}
+   try{await coordinator.serial(()=>finishFlight(storage,account,contract,intent,delay===null?"held":"retry-wait",{reason,provenNoSend:true,...(delay===null?{}:{retryAt:delay})},permanent.has(reason)?{reason,at:clock()}:transient.has(reason)&&delay===null?{reason:"read-retry-exhausted",at:clock()}:null,delay===null?null:{reason,retryAt:delay,attempts:intent.attempt}));}catch{return noSend("durable-state-held")}
    return noSend(delay===null?"pre-send-held":"safe-pre-send-retry-wait",{slot:key});
   }
-  // Re-read the durable global block after second preflight; a concurrent
-  // permanent auth/contract hold must forbid the impending send.
-  try{const current=await stateRead(storage,account,contract),cr=current.records[key];if(current.blocked){await finishFlight(storage,account,contract,intent,"held",{reason:"account-permanent-held",provenNoSend:true});return noSend("account-permanent-held",{slot:key});}if(!active.has(intent.requestId)||cr?.phase!=="sending"||cr.intent.requestId!==intent.requestId||current.flight?.key!==key||current.flight.requestId!==intent.requestId)return noSend("send-fence-lost",{slot:key});if(current.flight.cancel){await finishFlight(storage,account,contract,intent,current.flight.cancel==="verified-ledger"?"complete":"held",{reason:"concurrent-reconciliation-before-send",provenNoSend:true,...(current.flight.cancel==="verified-ledger"?{verifiedLedger:true}:{})});return noSend("send-fence-cancelled",{slot:key});}if(current.readBackoff&&clock()<current.readBackoff.retryAt){const next=terminalRetry(clock(),intent.attempt,current.readBackoff.retryAt,jitter);await finishFlight(storage,account,contract,intent,next===null?"held":"retry-wait",{reason:"account-read-backoff",provenNoSend:true,...(next===null?{}:{retryAt:next})});return noSend("account-read-backoff",{slot:key});}}catch{return noSend("durable-state-held",{slot:key})}
-  // Budget exhaustion prior to transport is a known no-send stop.
-  try{shared.take()}catch{
-   try{await finishFlight(storage,account,contract,intent,"held",{reason:"request-budget",provenNoSend:true});}catch{}
-   return noSend("pre-send-budget-held",{slot:key});
-  }
-  try{
-   const receipt=await adapter.sendFixture(copy(intent),shared);
-   if(!receiptOk(receipt,intent,contract))throw Error("unconfirmed-receipt");
-   await finishFlight(storage,account,contract,intent,"accepted",{receipt,runtimeState:"pending"});
-   return {status:"accepted-not-published",dispatched:true,slot:key,commentId:receipt.commentId};
-  }catch{
-   try{await finishFlight(storage,account,contract,intent,"uncertain",{reason:"transport-outcome-unresolved"});}catch{}
-   return {status:"dispatch-outcome-uncertain",dispatched:true,slot:key};
-  }
-  }finally{active.delete(intent.requestId)}
+  // Final authorization is a serializable transaction, not a generic
+  // (potentially stale) storage.get snapshot. Single account coordinator
+  // serializes the sender and reconciliation writes; synchronous cancellation
+  // signals cover the interval while the durable send-ready CAS sync awaits.
+  return await coordinator.serial(async()=>{
+   let decision;
+   try{
+    decision=await mutate(storage,account,contract,current=>{
+     const cr=current.records[key],f=current.flight;
+     if(!coordinator.owns(intent.requestId,key)||cr?.phase!=="sending"||cr.intent.requestId!==intent.requestId||f?.key!==key||f.requestId!==intent.requestId||f.sendReady===true)throw Error("send-ready-cas-failed");
+     const cancel=f.cancel??coordinator.cancellation(intent.requestId);
+     if(current.blocked||cancel||current.readBackoff&&clock()<current.readBackoff.retryAt)return {state:current,value:{stop:true,cancel,blocked:!!current.blocked,throttle:current.readBackoff?.retryAt}};
+     f.sendReady=true; // persisted atomic one-shot readiness; crash remains uncertain
+     return {state:current,value:{stop:false}};
+    });
+   }catch{return noSend("send-fence-held",{slot:key})}
+   // mutate's sync finished. No await between signal check, budget reservation
+   // and invoking the single downstream idempotent transport.
+   const signaled=coordinator.cancellation(intent.requestId);
+   if(decision.stop||signaled){
+    const cancel=signaled==="verified-ledger"?"verified-ledger":decision.cancel??signaled;
+    const next=!cancel&&!decision.blocked&&decision.throttle?terminalRetry(clock(),intent.attempt,decision.throttle,jitter):null;
+    const phase=cancel==="verified-ledger"?"complete":next!==null?"retry-wait":"held";
+    try{await finishFlight(storage,account,contract,intent,phase,{reason:"concurrent-reconciliation-before-send",provenNoSend:true,...(phase==="complete"?{verifiedLedger:true}:next!==null?{retryAt:next}:{})});}catch{return noSend("durable-state-held")}
+    return noSend("send-fence-cancelled",{slot:key});
+   }
+   try{shared.take()}catch{
+    try{await finishFlight(storage,account,contract,intent,"held",{reason:"request-budget",provenNoSend:true});}catch{}
+    return noSend("pre-send-budget-held",{slot:key});
+   }
+   try{
+    const receipt=await adapter.sendFixture(copy(intent),shared);
+    if(!receiptOk(receipt,intent,contract))throw Error("unconfirmed-receipt");
+    await finishFlight(storage,account,contract,intent,"accepted",{receipt,runtimeState:"pending"});
+    return {status:"accepted-not-published",dispatched:true,slot:key,commentId:receipt.commentId};
+   }catch{
+    try{await finishFlight(storage,account,contract,intent,"uncertain",{reason:"transport-outcome-unresolved"});}catch{}
+    return {status:"dispatch-outcome-uncertain",dispatched:true,slot:key};
+   }
+  });
+  }finally{coordinator.finish(intent.requestId)}
  }
  return noSend(parked||s.flight?"pending-reconciliation":"no-due-slot");
 }

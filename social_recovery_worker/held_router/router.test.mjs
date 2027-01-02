@@ -1,25 +1,25 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import {tick,initState,LIVE_ROUTER_ENABLED,MAX_ATTEMPTS,routeIdentityDigest} from "./router.mjs";
+import {tick,initState,LIVE_ROUTER_ENABLED,MAX_ATTEMPTS,routeIdentityDigest,createAccountCoordinator} from "./router.mjs";
 import {slotFromKey,REPO_ID,OWNER_ID} from "../registry.mjs";
 const day="2027-01-01",at=(h,m=0)=>Date.parse(day+"T"+String(h).padStart(2,"0")+":"+String(m).padStart(2,"0")+":00+05:30");
 const FIRST=REPO_ID+":exams:"+day+"-0600",SECOND=REPO_ID+":exams:"+day+"-1000";
-const C={mode:"offline-fixture",releaseReviewed:true,generativeEntryReviewed:true,head:"a".repeat(40),contractDigest:"b".repeat(64),scheduleDigest:"c".repeat(64),releaseAt:at(6),issueIds:{"nursing-carousel":101,"nursing-reel":103,exams:102},transport:"owner-comment"};
+const C={mode:"offline-fixture",releaseReviewed:true,generativeEntryReviewed:true,downstreamIdempotencyReviewed:true,idempotencyScope:"account-slot-contract",head:"a".repeat(40),contractDigest:"b".repeat(64),scheduleDigest:"c".repeat(64),releaseAt:at(6),issueIds:{"nursing-carousel":101,"nursing-reel":103,exams:102},transport:"owner-comment"};
 C.routeMapDigest=await routeIdentityDigest(C);
 const key="held-router-v1:exams";
 const empty=()=>({version:1,account:"sarkaripe.exams",slots:{},used_ids:[],used_stems:[]});
 const published=k=>({status:"published",media_id:"12345",kind:k,permalink_verified:true,permalink:"https://www.instagram.com/"+(k==="carousel"?"p":"reel")+"/Example/"});
 function store(){
  let data={},tail=Promise.resolve(),syncs=0;
- const self={failSyncAt:null,get:async k=>structuredClone(data[k]),put:async(k,v)=>{data[k]=structuredClone(v)},
+ const self={failSyncAt:null,syncHook:null,get:async k=>structuredClone(data[k]),put:async(k,v)=>{data[k]=structuredClone(v)},
   transaction(fn){const next=tail.then(async()=>{let tmp=structuredClone(data);let out=await fn({get:async k=>structuredClone(tmp[k]),put:async(k,v)=>{tmp[k]=structuredClone(v)}});data=tmp;return out});tail=next.catch(()=>{});return next},
-  async sync(){if(++syncs===self.failSyncAt)throw Error("storage-sync-fixture-failure")}
+  async sync(){if(++syncs===self.failSyncAt)throw Error("storage-sync-fixture-failure");if(self.syncHook)await self.syncHook(syncs,structuredClone(data))}
  };return self;
 }
 function fixture(){
  let now=at(6,12),counter=0;
- const storage=store(),calls=[],accepted=new Map(),readCounts=new Map(),ctx={ledger:empty(),queueIdle:true,accountClean:true,readHook:null,sendHook:null,runtimeState:"pending",ownerId:OWNER_ID,exactCount:null};
- function receipt(i){return {status:"accepted",repoId:REPO_ID,ownerId:OWNER_ID,issueId:i.issueId,issueNumber:i.issueNumber,routeId:i.routeId,slotKey:i.slotKey,account:i.account,head:i.head,contractDigest:i.contractDigest,scheduleDigest:i.scheduleDigest,requestId:i.requestId,commentId:123+calls.length,runId:456+calls.length}}
+ const storage=store(),coordinator=createAccountCoordinator(storage,"exams"),calls=[],accepted=new Map(),readCounts=new Map(),ctx={ledger:empty(),queueIdle:true,accountClean:true,readHook:null,sendHook:null,runtimeState:"pending",ownerId:OWNER_ID,exactCount:null};
+ function receipt(i){return {status:"accepted",repoId:REPO_ID,ownerId:OWNER_ID,issueId:i.issueId,issueNumber:i.issueNumber,routeId:i.routeId,slotKey:i.slotKey,account:i.account,head:i.head,contractDigest:i.contractDigest,scheduleDigest:i.scheduleDigest,routeMapDigest:i.routeMapDigest,idempotencyKey:i.idempotencyKey,requestId:i.requestId,commentId:123+calls.length,runId:456+calls.length}}
  const adapter={
   async read(query,b){
    const n=(readCounts.get(query.slotKey)??0)+1;readCounts.set(query.slotKey,n);
@@ -31,7 +31,7 @@ function fixture(){
   },
   async sendFixture(i,b){calls.push(i);const r=receipt(i);return ctx.sendHook?ctx.sendHook(i,r,b): (accepted.set(i.slotKey,r),r)}
  };
- return {ctx,storage,calls,accepted,adapter,readCounts,clock:()=>now,setNow:v=>{now=v},run:(extra={})=>tick({account:"exams",contract:C,storage,adapter,clock:()=>now,makeId:()=> (++counter).toString(16).padStart(32,"0"),jitter:()=>0,...extra}),state:()=>storage.get(key)};
+ return {ctx,storage,coordinator,calls,accepted,adapter,readCounts,clock:()=>now,setNow:v=>{now=v},run:(extra={})=>tick({account:"exams",contract:C,storage,adapter,coordinator,clock:()=>now,makeId:()=> (++counter).toString(16).padStart(32,"0"),jitter:()=>0,...extra}),state:()=>storage.get(key)};
 }
 test("production impossible and no idle external read or dispatch",async()=>{
  assert.equal(LIVE_ROUTER_ENABLED,false);let f=fixture();f.setNow(at(6,5));
@@ -155,4 +155,35 @@ test("read retry exhaustion freezes entire account without later send",async()=>
 test("occupied +30 alias or wrong format not nominal completion",async()=>{
  for(const aliasOrWrong of ["alias","wrong"]){let f=fixture();f.ctx.ledger.slots[day+(aliasOrWrong==="alias"?"-0630":"-0600")]=published(aliasOrWrong==="alias"?"mcq_reel":"carousel");
  assert.equal((await f.run()).status,"publication-format-or-nominal-held");assert.equal((await f.state()).records[FIRST].phase,"pending");assert.equal(f.calls.length,0)}
+});
+test("final send-ready durable sync barrier: authenticated concurrent publication signals before POST",async()=>{
+ const f=fixture();let release,reached;const barrier=new Promise(r=>{release=r}),ready=new Promise(r=>{reached=r});
+ f.storage.syncHook=async(_n,data)=>{if(data[key]?.flight?.sendReady===true){f.storage.syncHook=null;reached();await barrier}};
+ const a=f.run();await ready;
+ const flight=(await f.state()).flight;assert.equal(flight.sendReady,true);assert.equal(f.calls.length,0);
+ f.ctx.ledger={...empty(),slots:{[day+"-0600"]:published("mcq_reel")}};
+ const b=f.run();
+ // B has exact authenticated publication and signals before its serialized
+ // durable cancellation can enter A's mutex. A still owns the lease.
+ for(let i=0;i<100&&f.coordinator.cancellation(flight.requestId)!=="verified-ledger";i++)await new Promise(r=>setImmediate(r));
+ assert.equal(f.coordinator.cancellation(flight.requestId),"verified-ledger");assert.equal((await f.state()).flight.sendReady,true);
+ release();const [aa]=await Promise.all([a,b]);
+ assert.equal(aa.status,"send-fence-cancelled");assert.equal(f.calls.length,0);assert.equal((await f.state()).records[FIRST].phase,"complete");
+});
+test("send-ready sync crash leaves durable sending claim and never retries",async()=>{
+ let f=fixture();f.storage.failSyncAt=3;
+ assert.equal((await f.run()).status,"send-fence-held");const s=await f.state();assert.equal(s.flight.sendReady,true);assert.equal(f.calls.length,0);
+ f.storage.failSyncAt=null;f.setNow(at(10,20));assert.equal((await f.run()).status,"account-reconciliation-held");assert.equal(f.calls.length,0);
+});
+test("second preflight Retry-After applies to entire account and every later due read",async()=>{
+ let f=fixture();f.setNow(at(10,20));f.ctx.readHook=(e,n)=>e.slotKey===FIRST&&n===2?{...e,checked:false,reason:"rate-limit",retryAfter:at(10,45)}:e;
+ assert.equal((await f.run()).status,"safe-pre-send-retry-wait");assert.equal((await f.state()).readBackoff.retryAt,at(10,45));
+ f.setNow(at(10,30));assert.equal((await f.run()).status,"account-read-backoff");assert.equal(f.readCounts.get(FIRST),2);assert.equal(f.readCounts.get(SECOND),undefined);assert.equal(f.calls.length,0);
+ f.setNow(at(10,45));assert.equal((await f.run()).status,"accepted-not-published");assert.equal(f.calls[0].slotKey,FIRST);
+});
+test("downstream idempotency key stable across proven no-send retry, exact receipt binding required",async()=>{
+ let f=fixture();f.ctx.readHook=(e,n)=>n===2?{...e,checked:false,reason:"temporary-transport"}:e;
+ await f.run();let prior=(await f.state()).records[FIRST].intent;f.setNow((await f.state()).records[FIRST].retryAt);await f.run();
+ assert.notEqual(prior.requestId,f.calls[0].requestId);assert.equal(prior.idempotencyKey,f.calls[0].idempotencyKey);
+ let g=fixture();g.ctx.sendHook=(i,r)=>({...r,idempotencyKey:"wrong"});assert.equal((await g.run()).status,"dispatch-outcome-uncertain");await g.run();assert.equal(g.calls.length,1);
 });
