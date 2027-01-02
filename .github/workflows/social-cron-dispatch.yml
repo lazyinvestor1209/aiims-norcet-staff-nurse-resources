@@ -1,0 +1,40 @@
+name: Social external clock (Nursing and Exams)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: social-external-clock-${{ github.repository_id }}
+  queue: max
+jobs:
+  receipt:
+    if: github.repository_id == '1471139370' && github.repository_owner_id == '360935507' && github.actor_id == '360935507' && github.ref == 'refs/heads/main' && github.run_attempt == '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    outputs:
+      ready: ${{ steps.receipt.outputs.ready }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - id: receipt
+        run: node social_pipeline/direct_cron.mjs
+  dispatch:
+    needs: receipt
+    if: needs.receipt.outputs.ready == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Dispatch approved due slots
+        env:
+          DIRECT_CRON_MODE: dispatch
+          GITHUB_TOKEN: ${{ github.token }}
+          GH_SOCIAL_DISPATCH_TOKEN: ${{ secrets.GH_SOCIAL_DISPATCH_TOKEN }}
+        run: node social_pipeline/direct_cron.mjs
