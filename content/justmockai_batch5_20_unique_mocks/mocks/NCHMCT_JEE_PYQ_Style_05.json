@@ -1,0 +1,328 @@
+{
+  "test_id": "NCHMCT_JEE_PYQ_Style_05",
+  "exam": "NCHMCT JEE",
+  "type": "Previous Year Style",
+  "total_questions": 21,
+  "duration_minutes": 120,
+  "sections": [
+    {
+      "section_name": "English Language",
+      "questions": [
+        {
+          "q_no": 1,
+          "question": "One-word substitution: One who cannot read or write.",
+          "options": {
+            "A": "Literate",
+            "B": "Illiterate",
+            "C": "Scholar",
+            "D": "Orator"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "One-Word Substitution",
+          "explanation": "Option B (Illiterate) is correct. The prefix 'il-' flips 'literate' (able to read and write) into its exact opposite."
+        }
+      ]
+    },
+    {
+      "section_name": "Aptitude for the Service Sector",
+      "questions": [
+        {
+          "q_no": 2,
+          "question": "What does the hospitality term 'No-Show' mean?",
+          "options": {
+            "A": "A guest who orders too much room service",
+            "B": "A guest with a confirmed booking who neither arrives nor cancels",
+            "C": "A staff member arriving early",
+            "D": "A complimentary breakfast"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Hospitality Terminology",
+          "explanation": "Option B is correct. In hotel management, a 'No-Show' tracks lost room revenue from confirmed guests who fail to turn up without prior cancellation notice."
+        },
+        {
+          "q_no": 3,
+          "question": "Why is personal grooming and clean uniform especially important in the hospitality industry?",
+          "options": {
+            "A": "Only to impress coworkers",
+            "B": "It projects hygiene, professionalism, and builds instant guest confidence",
+            "C": "It replaces the need for polite speech",
+            "D": "Only for managers"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Professional Etiquette",
+          "explanation": "Option B is correct. Guests judge food safety and hotel standards subconsciously within seconds of meeting staff — crisp grooming builds immediate trust."
+        },
+        {
+          "q_no": 4,
+          "question": "During a banquet dinner, you notice the water glasses on a VIP table are half empty. What should you do?",
+          "options": {
+            "A": "Wait until a guest shouts for water",
+            "B": "Quietly and politely refill the glasses without interrupting conversation",
+            "C": "Remove all glasses from the table",
+            "D": "Tell the guests to fetch water from the buffet"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "F&B Service",
+          "explanation": "Option B is correct. Proactive, silent service (anticipating needs before guests ask) is the gold standard in fine dining and banquets."
+        }
+      ]
+    },
+    {
+      "section_name": "Numerical Ability & Analytical Aptitude",
+      "questions": [
+        {
+          "q_no": 5,
+          "question": "Deepak invests ₹8000 at 5% per annum compound interest, compounded annually. What is the compound interest earned at the end of 2 years?",
+          "options": {
+            "A": "₹820",
+            "B": "₹800",
+            "C": "₹620",
+            "D": "₹860"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Compound Interest",
+          "explanation": "Option A (₹820) is correct. Think of compound interest as 'interest on interest': Year 1 interest = 5% of ₹8000 = ₹400, making the balance ₹8400. Year 2 interest = 5% of ₹8400 = ₹420. Total CI = ₹400 + ₹420 = ₹820. Note that ₹800 would be Simple Interest (missing the extra ₹20 earned on Year 1's interest). Option B (₹800) is incorrect as it does not match the result of the calculation. Option C (₹620) is incorrect as it does not match the result of the calculation. Option D (₹860) is incorrect as it does not match the result of the calculation. Shortcut for 2 years: effective CI% = 2R + R²/100."
+        },
+        {
+          "q_no": 6,
+          "question": "What is the cost of fencing a rectangular garden of length 14 m and breadth 15 m at the rate of ₹10 per metre?",
+          "options": {
+            "A": "₹680",
+            "B": "₹290",
+            "C": "₹2100",
+            "D": "₹580"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Mensuration 2D",
+          "explanation": "Option D (₹580) is correct. Fencing goes around the OUTSIDE boundary, so you need the Perimeter — NOT the area! Perimeter = 2 × (length + breadth) = 2 × (14 + 15) = 58 m. Total cost = 58 × ₹10 = ₹580. Option A (₹680) is incorrect as it does not match the result of the calculation. Option B (₹290) is incorrect as it does not match the result of the calculation. Option C (₹2100) is incorrect as it does not match the result of the calculation. Exam trap reminder: fencing = perimeter (m); painting/tiling/flooring = area (m²)."
+        },
+        {
+          "q_no": 7,
+          "question": "A shopkeeper sells a wrist watch for ₹1416 and earns a profit of 18%. At what price should the shopkeeper sell it to earn a profit of 30%?",
+          "options": {
+            "A": "₹1680",
+            "B": "₹1610",
+            "C": "₹1510",
+            "D": "₹1560"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Profit & Loss",
+          "explanation": "Option D (₹1560) is correct. Step 1: Find the Cost Price (CP). Since selling at ₹1416 gives 18% profit, ₹1416 equals 118% of CP. So CP = (1416 × 100) ÷ 118 = ₹1200. Step 2: For a 30% profit, new SP = ₹1200 × 130% = ₹1560. Option A (₹1680) is incorrect as it does not match the result of the calculation. Option B (₹1610) is incorrect as it does not match the result of the calculation. Option C (₹1510) is incorrect as it does not match the result of the calculation. Key shortcut: New SP = Old SP × (130 ÷ 118). Always calculate profit on Cost Price, never on Selling Price!"
+        },
+        {
+          "q_no": 8,
+          "question": "When the price of wheat flour drops by 20%, by what percentage can a family increase its consumption without changing its monthly budget?",
+          "options": {
+            "A": "25% (Alt 1)",
+            "B": "20%",
+            "C": "25%",
+            "D": "31%"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Percentage",
+          "explanation": "Option C (25%) is correct. Suppose you spend ₹100 on wheat flour. After a 20% price drop, the same amount now costs ₹80. You save ₹20, which buys (20 ÷ 80) × 100 = 25% more wheat flour on the same ₹100 budget! Option A (25% (Alt 1)) is incorrect as it does not match the result of the calculation. Option B (20%) is incorrect as it does not match the result of the calculation. Option D (31%) is incorrect as it does not match the result of the calculation. Key formula: Increase % = [R ÷ (100 − R)] × 100. Memory tip: when prices go DOWN, the extra quantity % is always BIGGER than the drop %."
+        },
+        {
+          "q_no": 9,
+          "question": "Sneha invests ₹10000 at 20% per annum compound interest, compounded annually. What is the compound interest earned at the end of 2 years?",
+          "options": {
+            "A": "₹4600",
+            "B": "₹4000",
+            "C": "₹4400",
+            "D": "₹3400"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Compound Interest",
+          "explanation": "Option C (₹4400) is correct. Think of compound interest as 'interest on interest': Year 1 interest = 20% of ₹10000 = ₹2000, making the balance ₹12000. Year 2 interest = 20% of ₹12000 = ₹2400. Total CI = ₹2000 + ₹2400 = ₹4400. Note that ₹4000 would be Simple Interest (missing the extra ₹400 earned on Year 1's interest). Option A (₹4600) is incorrect as it does not match the result of the calculation. Option B (₹4000) is incorrect as it does not match the result of the calculation. Option D (₹3400) is incorrect as it does not match the result of the calculation. Shortcut for 2 years: effective CI% = 2R + R²/100."
+        },
+        {
+          "q_no": 10,
+          "question": "Gauri can complete a task in 20 days and Farhan can complete the same task in 30 days. Working together, in how many days will they finish the task?",
+          "options": {
+            "A": "14 days",
+            "B": "10 days",
+            "C": "25 days",
+            "D": "12 days"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Time & Work",
+          "explanation": "Option D (12 days) is correct. Use the easy LCM trick to avoid fractions! Let total work = LCM(20, 30) = 60 units. Gauri does 60÷20 = 3 units/day, and Farhan does 60÷30 = 2 units/day. Together they complete 3 + 2 = 5 units/day. So time needed = 60 ÷ 5 = 12 days. Option A (14 days) is incorrect as it does not match the result of the calculation. Option B (10 days) is incorrect as it does not match the result of the calculation. Option C (25 days) is incorrect as it does not match the result of the calculation. Memory tip: never average the two days — teamwork is always faster than even the quicker worker!"
+        },
+        {
+          "q_no": 11,
+          "question": "Ananya deposits ₹2500 in a savings scheme that pays simple interest at 5% per annum. How much total interest will Ananya earn after 3 years?",
+          "options": {
+            "A": "₹575",
+            "B": "₹250",
+            "C": "₹375",
+            "D": "₹500"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Simple Interest",
+          "explanation": "Option C (₹375) is correct. Simple Interest stays the exact same every year! In 1 year, 5% of ₹2500 is ₹125. Over 3 years, total interest = ₹125 × 3 = ₹375. Option A (₹575) is incorrect as it does not match the result of the calculation. Option B (₹250) is incorrect as it does not match the result of the calculation. Option D (₹500) is incorrect as it does not match the result of the calculation. Formula: SI = (P × R × T) ÷ 100 = (2500 × 5 × 3) ÷ 100 = ₹375. This is a frequent Tier-1 / CBT-1 scoring question."
+        },
+        {
+          "q_no": 12,
+          "question": "A shopkeeper sells a ceiling fan for ₹1416 and earns a profit of 18%. At what price should the shopkeeper sell it to earn a profit of 20%?",
+          "options": {
+            "A": "₹1440",
+            "B": "₹1390",
+            "C": "₹1560",
+            "D": "₹1490"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Profit & Loss",
+          "explanation": "Option A (₹1440) is correct. Step 1: Find the Cost Price (CP). Since selling at ₹1416 gives 18% profit, ₹1416 equals 118% of CP. So CP = (1416 × 100) ÷ 118 = ₹1200. Step 2: For a 20% profit, new SP = ₹1200 × 120% = ₹1440. Option B (₹1390) is incorrect as it does not match the result of the calculation. Option C (₹1560) is incorrect as it does not match the result of the calculation. Option D (₹1490) is incorrect as it does not match the result of the calculation. Key shortcut: New SP = Old SP × (120 ÷ 118). Always calculate profit on Cost Price, never on Selling Price!"
+        }
+      ]
+    },
+    {
+      "section_name": "Reasoning & Logical Deduction",
+      "questions": [
+        {
+          "q_no": 13,
+          "question": "What should come in place of the question mark (?) in the following number series? 14, 17, 23, 32, 44, ?",
+          "options": {
+            "A": "56",
+            "B": "62",
+            "C": "59",
+            "D": "61"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Number Series",
+          "explanation": "Option C (59) is correct. Look at the pattern: the gap between neighbours grows by +3 each time (+3, +6, +9, +12, +15). Applying that exact step to 44 gives 59. Option A (56) is incorrect as it does not match the result of the calculation. Option B (62) is incorrect as it does not match the result of the calculation. Option D (61) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 14,
+          "question": "In a certain code language, 'GRADE' is written as 'JUDGH'. Following the same rule, how will 'BRAIN' be written in that code?",
+          "options": {
+            "A": "EUDLR",
+            "B": "ETDLQ",
+            "C": "FUDLQ",
+            "D": "EUDLQ"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option D (EUDLQ) is correct. Compare 'GRADE' with 'JUDGH' letter by letter: every letter shifts 3 place(s) forward in the English alphabet. Applying the same +3 shift to 'BRAIN': B→E, R→U, A→D, I→L, N→Q, which gives 'EUDLQ'. Option A (EUDLR) is incorrect as it does not match the result of the calculation. Option B (ETDLQ) is incorrect as it does not match the result of the calculation. Option C (FUDLQ) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 15,
+          "question": "In a certain code language, 'WORLD' is written as 'VNQKC'. Following the same rule, how will 'FRAME' be written in that code?",
+          "options": {
+            "A": "EPZLD",
+            "B": "EQZLE",
+            "C": "EQZLD",
+            "D": "FQZLD"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option C (EQZLD) is correct. Compare 'WORLD' with 'VNQKC' letter by letter: every letter shifts 1 place(s) backward in the English alphabet. Applying the same -1 shift to 'FRAME': F→E, R→Q, A→Z, M→L, E→D, which gives 'EQZLD'. Option A (EPZLD) is incorrect as it does not match the result of the calculation. Option B (EQZLE) is incorrect as it does not match the result of the calculation. Option D (FQZLD) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 16,
+          "question": "What should come in place of the question mark (?) in the following number series? 5, 9, 17, 33, 65, ?",
+          "options": {
+            "A": "129",
+            "B": "127",
+            "C": "131",
+            "D": "130"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Number Series",
+          "explanation": "Option A (129) is correct. Look at the pattern: each term is obtained by multiplying the previous term by 2 and subtracting 1. Applying that exact step to 65 gives 129. Option B (127) is incorrect as it does not match the result of the calculation. Option C (131) is incorrect as it does not match the result of the calculation. Option D (130) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 17,
+          "question": "What should come in place of the question mark (?) in the following number series? 14, 18, 24, 32, 42, ?",
+          "options": {
+            "A": "58",
+            "B": "54",
+            "C": "56",
+            "D": "52"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Number Series",
+          "explanation": "Option B (54) is correct. Look at the pattern: the gap between neighbours grows by +2 each time (+4, +6, +8, +10, +12). Applying that exact step to 42 gives 54. Option A (58) is incorrect as it does not match the result of the calculation. Option C (56) is incorrect as it does not match the result of the calculation. Option D (52) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 18,
+          "question": "In a row of 42 students facing north, Riya is ranked 21th from the left end. What is Riya's position from the right end?",
+          "options": {
+            "A": "23th",
+            "B": "22th",
+            "C": "21th",
+            "D": "20th"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Ranking & Order",
+          "explanation": "Option B (22th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 21 removes Riya along with everyone to the left! So (42 − 21) + 1 = 22th. Option A (23th) is incorrect as it does not match the result of the calculation. Option C (21th) is incorrect as it does not match the result of the calculation. Option D (20th) is incorrect as it does not match the result of the calculation. Double-check: 21 + 22 − 1 = 42."
+        },
+        {
+          "q_no": 19,
+          "question": "In a certain code language, 'GUIDE' is written as 'FTHCD'. Following the same rule, how will 'GRADE' be written in that code?",
+          "options": {
+            "A": "FQZCE",
+            "B": "FQZCD",
+            "C": "FPZCD",
+            "D": "GQZCD"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Coding-Decoding",
+          "explanation": "Option B (FQZCD) is correct. Compare 'GUIDE' with 'FTHCD' letter by letter: every letter shifts 1 place(s) backward in the English alphabet. Applying the same -1 shift to 'GRADE': G→F, R→Q, A→Z, D→C, E→D, which gives 'FQZCD'. Option A (FQZCE) is incorrect as it does not match the result of the calculation. Option C (FPZCD) is incorrect as it does not match the result of the calculation. Option D (GQZCD) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 20,
+          "question": "What should come in place of the question mark (?) in the following number series? 40, 53, 66, 79, 92, ?",
+          "options": {
+            "A": "109",
+            "B": "103",
+            "C": "105",
+            "D": "118"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Number Series",
+          "explanation": "Option C (105) is correct. Look at the pattern: every next number increases by a steady +13. Applying that exact step to 92 gives 105. Option A (109) is incorrect as it does not match the result of the calculation. Option B (103) is incorrect as it does not match the result of the calculation. Option D (118) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        }
+      ]
+    },
+    {
+      "section_name": "General Knowledge & Current Affairs",
+      "questions": [
+        {
+          "q_no": 21,
+          "question": "Who wrote the famous Indian novel 'Godan'?",
+          "options": {
+            "A": "Munshi Premchand",
+            "B": "Sarat Chandra Chattopadhyay",
+            "C": "R.K. Narayan",
+            "D": "Mulk Raj Anand"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Books & Authors",
+          "explanation": "Option A (Munshi Premchand) is correct. Published in 1936, Godan ('The Gift of a Cow') is considered one of the greatest Hindi novels depicting rural Indian life."
+        }
+      ]
+    }
+  ]
+}

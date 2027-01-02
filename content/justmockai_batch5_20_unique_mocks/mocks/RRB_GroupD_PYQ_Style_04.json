@@ -1,0 +1,421 @@
+{
+  "test_id": "RRB_GroupD_PYQ_Style_04",
+  "exam": "RRB Group D",
+  "type": "Previous Year Style",
+  "total_questions": 28,
+  "duration_minutes": 90,
+  "sections": [
+    {
+      "section_name": "General Science",
+      "questions": [
+        {
+          "q_no": 1,
+          "question": "Which gas is most commonly called 'laughing gas'?",
+          "options": {
+            "A": "Nitric oxide",
+            "B": "Nitrous oxide",
+            "C": "Nitrogen dioxide",
+            "D": "Ammonia"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Chemistry",
+          "explanation": "Option B (Nitrous oxide, N₂O) is correct. Dentists sometimes use it as a mild anaesthetic because it can trigger euphoria or giggling. Don't confuse it with nitric oxide (NO) or toxic nitrogen dioxide (NO₂)!"
+        },
+        {
+          "q_no": 2,
+          "question": "What is the acceleration due to gravity (g) near the surface of the Earth?",
+          "options": {
+            "A": "4.9 m/s²",
+            "B": "9.8 m/s²",
+            "C": "14.2 m/s²",
+            "D": "19.6 m/s²"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Physics - Gravitation",
+          "explanation": "Option B (9.8 m/s²) is correct. Every second a freely falling object drops (ignoring air drag), its downward speed increases by roughly 9.8 m/s (often rounded to 10 m/s² in quick exams)."
+        },
+        {
+          "q_no": 3,
+          "question": "A fuse wire in a household circuit must have:",
+          "options": {
+            "A": "High resistance and high melting point",
+            "B": "Low resistance and high melting point",
+            "C": "High resistance and low melting point",
+            "D": "Very low resistance and infinite melting point"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Physics - Electricity",
+          "explanation": "Option C is correct. If dangerous excess current flows, the fuse wire heats up quickly (high resistance) and melts safely (low melting point) to break the circuit before appliances catch fire!"
+        }
+      ]
+    },
+    {
+      "section_name": "Mathematics",
+      "questions": [
+        {
+          "q_no": 4,
+          "question": "Priya deposits ₹2500 in a savings scheme that pays simple interest at 6% per annum. How much total interest will Priya earn after 4 years?",
+          "options": {
+            "A": "₹750",
+            "B": "₹600",
+            "C": "₹450",
+            "D": "₹800"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Simple Interest",
+          "explanation": "Option B (₹600) is correct. Simple Interest stays the exact same every year! In 1 year, 6% of ₹2500 is ₹150. Over 4 years, total interest = ₹150 × 4 = ₹600. Option A (₹750) is incorrect as it does not match the result of the calculation. Option C (₹450) is incorrect as it does not match the result of the calculation. Option D (₹800) is incorrect as it does not match the result of the calculation. Formula: SI = (P × R × T) ÷ 100 = (2500 × 6 × 4) ÷ 100 = ₹600. This is a frequent Tier-1 / CBT-1 scoring question."
+        },
+        {
+          "q_no": 5,
+          "question": "A sum of ₹5600 is divided among P, Q, and R in the ratio 2 : 5 : 7. What is the share of R?",
+          "options": {
+            "A": "₹2800",
+            "B": "₹2400",
+            "C": "₹3200",
+            "D": "₹800"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Ratio & Proportion",
+          "explanation": "Option A (₹2800) is correct. Think of ratios as equal slices of a pie: total slices = 2 + 5 + 7 = 14. Value of 1 slice = ₹5600 ÷ 14 = ₹400. R gets 7 slices = 7 × ₹400 = ₹2800. Option B (₹2400) is incorrect as it does not match the result of the calculation. Option C (₹3200) is incorrect as it does not match the result of the calculation. Option D (₹800) is incorrect as it does not match the result of the calculation. Quick check: add all three shares back to confirm they equal ₹5600!"
+        },
+        {
+          "q_no": 6,
+          "question": "The HCF and LCM of two numbers are 8 and 48, respectively. If one of the numbers is 16, find the other number.",
+          "options": {
+            "A": "26",
+            "B": "32",
+            "C": "16",
+            "D": "24"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "HCF & LCM",
+          "explanation": "Option D (24) is correct. Remember the golden rule for any two numbers: First Number × Second Number = HCF × LCM. So Second Number = (8 × 48) ÷ 16 = 24. Option A (26) is incorrect as it does not match the result of the calculation. Option B (32) is incorrect as it does not match the result of the calculation. Option C (16) is incorrect as it does not match the result of the calculation. Sanity check: HCF(16, 24) = 8 and LCM(16, 24) = 48. Note: this product rule only works for TWO numbers, not three!"
+        },
+        {
+          "q_no": 7,
+          "question": "The present ages of Sonia and Ritu are in the ratio 3 : 5. After 5 years, the ratio of their ages becomes 2 : 3. What is the sum of their present ages?",
+          "options": {
+            "A": "50 years",
+            "B": "36 years",
+            "C": "44 years",
+            "D": "40 years"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Problems on Ages",
+          "explanation": "Option D (40 years) is correct. Let their present ages be 3x and 5x. After 5 years, (3x + 5) ÷ (5x + 5) = 2 ÷ 3. Solving gives x = 5, so their present ages are 15 and 25. Sum = 15 + 25 = 40 years. Option A (50 years) is incorrect as it does not match the result of the calculation. Option B (36 years) is incorrect as it does not match the result of the calculation. Option C (44 years) is incorrect as it does not match the result of the calculation. Shortcut: the age gap between two people never changes over time!"
+        },
+        {
+          "q_no": 8,
+          "question": "Kavya invests ₹5000 at 5% per annum compound interest, compounded annually. What is the compound interest earned at the end of 2 years?",
+          "options": {
+            "A": "₹537",
+            "B": "₹500",
+            "C": "₹387",
+            "D": "₹512"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Compound Interest",
+          "explanation": "Option D (₹512) is correct. Think of compound interest as 'interest on interest': Year 1 interest = 5% of ₹5000 = ₹250, making the balance ₹5250. Year 2 interest = 5% of ₹5250 = ₹262. Total CI = ₹250 + ₹262 = ₹512. Note that ₹500 would be Simple Interest (missing the extra ₹12 earned on Year 1's interest). Option A (₹537) is incorrect as it does not match the result of the calculation. Option B (₹500) is incorrect as it does not match the result of the calculation. Option C (₹387) is incorrect as it does not match the result of the calculation. Shortcut for 2 years: effective CI% = 2R + R²/100."
+        },
+        {
+          "q_no": 9,
+          "question": "The present ages of Ritu and Sumit are in the ratio 3 : 4. After 6 years, the ratio of their ages becomes 5 : 6. What is the sum of their present ages?",
+          "options": {
+            "A": "27 years",
+            "B": "17 years",
+            "C": "25 years",
+            "D": "21 years"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Problems on Ages",
+          "explanation": "Option D (21 years) is correct. Let their present ages be 3x and 4x. After 6 years, (3x + 6) ÷ (4x + 6) = 5 ÷ 6. Solving gives x = 3, so their present ages are 9 and 12. Sum = 9 + 12 = 21 years. Option A (27 years) is incorrect as it does not match the result of the calculation. Option B (17 years) is incorrect as it does not match the result of the calculation. Option C (25 years) is incorrect as it does not match the result of the calculation. Shortcut: the age gap between two people never changes over time!"
+        },
+        {
+          "q_no": 10,
+          "question": "Ananya deposits ₹4000 in a savings scheme that pays simple interest at 8% per annum. How much total interest will Ananya earn after 4 years?",
+          "options": {
+            "A": "₹1480",
+            "B": "₹960",
+            "C": "₹1600",
+            "D": "₹1280"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Simple Interest",
+          "explanation": "Option D (₹1280) is correct. Simple Interest stays the exact same every year! In 1 year, 8% of ₹4000 is ₹320. Over 4 years, total interest = ₹320 × 4 = ₹1280. Option A (₹1480) is incorrect as it does not match the result of the calculation. Option B (₹960) is incorrect as it does not match the result of the calculation. Option C (₹1600) is incorrect as it does not match the result of the calculation. Formula: SI = (P × R × T) ÷ 100 = (4000 × 8 × 4) ÷ 100 = ₹1280. This is a frequent Tier-1 / CBT-1 scoring question."
+        },
+        {
+          "q_no": 11,
+          "question": "A shopkeeper sells a kitchen mixer for ₹840 and earns a profit of 12%. At what price should the shopkeeper sell it to earn a profit of 40%?",
+          "options": {
+            "A": "₹1050",
+            "B": "₹1000",
+            "C": "₹1170",
+            "D": "₹1100"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Profit & Loss",
+          "explanation": "Option A (₹1050) is correct. Step 1: Find the Cost Price (CP). Since selling at ₹840 gives 12% profit, ₹840 equals 112% of CP. So CP = (840 × 100) ÷ 112 = ₹750. Step 2: For a 40% profit, new SP = ₹750 × 140% = ₹1050. Option B (₹1000) is incorrect as it does not match the result of the calculation. Option C (₹1170) is incorrect as it does not match the result of the calculation. Option D (₹1100) is incorrect as it does not match the result of the calculation. Key shortcut: New SP = Old SP × (140 ÷ 112). Always calculate profit on Cost Price, never on Selling Price!"
+        },
+        {
+          "q_no": 12,
+          "question": "The present ages of Rajesh and Ritu are in the ratio 3 : 5. After 7 years, the ratio of their ages becomes 2 : 3. What is the sum of their present ages?",
+          "options": {
+            "A": "56 years",
+            "B": "70 years",
+            "C": "60 years",
+            "D": "52 years"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Problems on Ages",
+          "explanation": "Option A (56 years) is correct. Let their present ages be 3x and 5x. After 7 years, (3x + 7) ÷ (5x + 7) = 2 ÷ 3. Solving gives x = 7, so their present ages are 21 and 35. Sum = 21 + 35 = 56 years. Option B (70 years) is incorrect as it does not match the result of the calculation. Option C (60 years) is incorrect as it does not match the result of the calculation. Option D (52 years) is incorrect as it does not match the result of the calculation. Shortcut: the age gap between two people never changes over time!"
+        },
+        {
+          "q_no": 13,
+          "question": "A sum of ₹1500 is divided among P, Q, and R in the ratio 2 : 3 : 5. What is the share of P?",
+          "options": {
+            "A": "₹300",
+            "B": "₹150",
+            "C": "₹450",
+            "D": "₹302"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Ratio & Proportion",
+          "explanation": "Option A (₹300) is correct. Think of ratios as equal slices of a pie: total slices = 2 + 3 + 5 = 10. Value of 1 slice = ₹1500 ÷ 10 = ₹150. P gets 2 slices = 2 × ₹150 = ₹300. Option B (₹150) is incorrect as it does not match the result of the calculation. Option C (₹450) is incorrect as it does not match the result of the calculation. Option D (₹302) is incorrect as it does not match the result of the calculation. Quick check: add all three shares back to confirm they equal ₹1500!"
+        },
+        {
+          "q_no": 14,
+          "question": "A shopkeeper sells a running shoe pair for ₹1950 and earns a profit of 30%. At what price should the shopkeeper sell it to earn a profit of 15%?",
+          "options": {
+            "A": "₹1675",
+            "B": "₹1775",
+            "C": "₹1725",
+            "D": "₹1845"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Profit & Loss",
+          "explanation": "Option C (₹1725) is correct. Step 1: Find the Cost Price (CP). Since selling at ₹1950 gives 30% profit, ₹1950 equals 130% of CP. So CP = (1950 × 100) ÷ 130 = ₹1500. Step 2: For a 15% profit, new SP = ₹1500 × 115% = ₹1725. Option A (₹1675) is incorrect as it does not match the result of the calculation. Option B (₹1775) is incorrect as it does not match the result of the calculation. Option D (₹1845) is incorrect as it does not match the result of the calculation. Key shortcut: New SP = Old SP × (115 ÷ 130). Always calculate profit on Cost Price, never on Selling Price!"
+        },
+        {
+          "q_no": 15,
+          "question": "Harsh invests ₹12000 at 20% per annum compound interest, compounded annually. What is the compound interest earned at the end of 2 years?",
+          "options": {
+            "A": "₹5520",
+            "B": "₹4800",
+            "C": "₹4080",
+            "D": "₹5280"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Compound Interest",
+          "explanation": "Option D (₹5280) is correct. Think of compound interest as 'interest on interest': Year 1 interest = 20% of ₹12000 = ₹2400, making the balance ₹14400. Year 2 interest = 20% of ₹14400 = ₹2880. Total CI = ₹2400 + ₹2880 = ₹5280. Note that ₹4800 would be Simple Interest (missing the extra ₹480 earned on Year 1's interest). Option A (₹5520) is incorrect as it does not match the result of the calculation. Option B (₹4800) is incorrect as it does not match the result of the calculation. Option C (₹4080) is incorrect as it does not match the result of the calculation. Shortcut for 2 years: effective CI% = 2R + R²/100."
+        }
+      ]
+    },
+    {
+      "section_name": "General Intelligence & Reasoning",
+      "questions": [
+        {
+          "q_no": 16,
+          "question": "In a row of 39 students facing north, Riya is ranked 17th from the left end. What is Riya's position from the right end?",
+          "options": {
+            "A": "23th",
+            "B": "22th",
+            "C": "21th",
+            "D": "24th"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Ranking & Order",
+          "explanation": "Option A (23th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 17 removes Riya along with everyone to the left! So (39 − 17) + 1 = 23th. Option B (22th) is incorrect as it does not match the result of the calculation. Option C (21th) is incorrect as it does not match the result of the calculation. Option D (24th) is incorrect as it does not match the result of the calculation. Double-check: 17 + 23 − 1 = 39."
+        },
+        {
+          "q_no": 17,
+          "question": "What should come in place of the question mark (?) in the following number series? 56, 74, 92, 110, 128, ?",
+          "options": {
+            "A": "144",
+            "B": "150",
+            "C": "164",
+            "D": "146"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Number Series",
+          "explanation": "Option D (146) is correct. Look at the pattern: every next number increases by a steady +18. Applying that exact step to 128 gives 146. Option A (144) is incorrect as it does not match the result of the calculation. Option B (150) is incorrect as it does not match the result of the calculation. Option C (164) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 18,
+          "question": "What should come in place of the question mark (?) in the following number series? 4, 7, 13, 25, 49, ?",
+          "options": {
+            "A": "95",
+            "B": "98",
+            "C": "97",
+            "D": "99"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Number Series",
+          "explanation": "Option C (97) is correct. Look at the pattern: each term is obtained by multiplying the previous term by 2 and subtracting 1. Applying that exact step to 49 gives 97. Option A (95) is incorrect as it does not match the result of the calculation. Option B (98) is incorrect as it does not match the result of the calculation. Option D (99) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 19,
+          "question": "In a certain code language, 'HEART' is written as 'GDZQS'. Following the same rule, how will 'GRADE' be written in that code?",
+          "options": {
+            "A": "FQZCD",
+            "B": "GQZCD",
+            "C": "FQZCE",
+            "D": "FPZCD"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option A (FQZCD) is correct. Compare 'HEART' with 'GDZQS' letter by letter: every letter shifts 1 place(s) backward in the English alphabet. Applying the same -1 shift to 'GRADE': G→F, R→Q, A→Z, D→C, E→D, which gives 'FQZCD'. Option B (GQZCD) is incorrect as it does not match the result of the calculation. Option C (FQZCE) is incorrect as it does not match the result of the calculation. Option D (FPZCD) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 20,
+          "question": "In a certain code language, 'SPARK' is written as 'QNYPI'. Following the same rule, how will 'LIGHT' be written in that code?",
+          "options": {
+            "A": "JGEFS",
+            "B": "JFEFR",
+            "C": "JGEFR",
+            "D": "KGEFR"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option C (JGEFR) is correct. Compare 'SPARK' with 'QNYPI' letter by letter: every letter shifts 2 place(s) backward in the English alphabet. Applying the same -2 shift to 'LIGHT': L→J, I→G, G→E, H→F, T→R, which gives 'JGEFR'. Option A (JGEFS) is incorrect as it does not match the result of the calculation. Option B (JFEFR) is incorrect as it does not match the result of the calculation. Option D (KGEFR) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 21,
+          "question": "If today is Monday, what day of the week will it be after 65 days?",
+          "options": {
+            "A": "Friday",
+            "B": "Tuesday",
+            "C": "Thursday",
+            "D": "Wednesday"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Calendar",
+          "explanation": "Option D (Wednesday) is correct. Divide 65 by 7 (days in a week): 65 = 9 full weeks + 2 leftover ('odd') days. Full weeks bring you right back to Monday, so simply count 2 day(s) forward to reach Wednesday. Option A (Friday) is incorrect as it does not match the result of the calculation. Option B (Tuesday) is incorrect as it does not match the result of the calculation. Option C (Thursday) is incorrect as it does not match the result of the calculation. Calendar shortcut: ignore full multiples of 7 and focus only on the remainder!"
+        },
+        {
+          "q_no": 22,
+          "question": "In a row of 66 students facing north, Aditi is ranked 9th from the left end. What is Aditi's position from the right end?",
+          "options": {
+            "A": "57th",
+            "B": "56th",
+            "C": "58th",
+            "D": "59th"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Ranking & Order",
+          "explanation": "Option C (58th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 9 removes Aditi along with everyone to the left! So (66 − 9) + 1 = 58th. Option A (57th) is incorrect as it does not match the result of the calculation. Option B (56th) is incorrect as it does not match the result of the calculation. Option D (59th) is incorrect as it does not match the result of the calculation. Double-check: 9 + 58 − 1 = 66."
+        },
+        {
+          "q_no": 23,
+          "question": "Kiran walks 7 km east from home, then turns left and walks 12 km north, and finally turns left again and walks 2 km west. How far (shortest straight-line distance) is Kiran from home now?",
+          "options": {
+            "A": "15 km",
+            "B": "11 km",
+            "C": "13 km",
+            "D": "17 km"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Direction & Distance",
+          "explanation": "Option C (13 km) is correct. East and West cancel each other out! Net East distance = (7 − 2) = 5 km. Net North distance = 12 km. By Pythagoras' theorem, shortest straight-line distance = √(5² + 12²) = √(25 + 144) = √169 = 13 km. Option A (15 km) is incorrect as it does not match the result of the calculation. Option B (11 km) is incorrect as it does not match the result of the calculation. Option D (17 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 24,
+          "question": "In a certain code language, 'WORLD' is written as 'YQTNF'. Following the same rule, how will 'GRADE' be written in that code?",
+          "options": {
+            "A": "ITCFH",
+            "B": "ITCFG",
+            "C": "JTCFG",
+            "D": "ISCFG"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Coding-Decoding",
+          "explanation": "Option B (ITCFG) is correct. Compare 'WORLD' with 'YQTNF' letter by letter: every letter shifts 2 place(s) forward in the English alphabet. Applying the same +2 shift to 'GRADE': G→I, R→T, A→C, D→F, E→G, which gives 'ITCFG'. Option A (ITCFH) is incorrect as it does not match the result of the calculation. Option C (JTCFG) is incorrect as it does not match the result of the calculation. Option D (ISCFG) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 25,
+          "question": "In a row of 40 students facing north, Aditi is ranked 15th from the left end. What is Aditi's position from the right end?",
+          "options": {
+            "A": "25th",
+            "B": "27th",
+            "C": "24th",
+            "D": "26th"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Ranking & Order",
+          "explanation": "Option D (26th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 15 removes Aditi along with everyone to the left! So (40 − 15) + 1 = 26th. Option A (25th) is incorrect as it does not match the result of the calculation. Option B (27th) is incorrect as it does not match the result of the calculation. Option C (24th) is incorrect as it does not match the result of the calculation. Double-check: 15 + 26 − 1 = 40."
+        },
+        {
+          "q_no": 26,
+          "question": "What should come in place of the question mark (?) in the following number series? 27, 41, 55, 69, 83, ?",
+          "options": {
+            "A": "111",
+            "B": "97",
+            "C": "95",
+            "D": "101"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Number Series",
+          "explanation": "Option B (97) is correct. Look at the pattern: every next number increases by a steady +14. Applying that exact step to 83 gives 97. Option A (111) is incorrect as it does not match the result of the calculation. Option C (95) is incorrect as it does not match the result of the calculation. Option D (101) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 27,
+          "question": "In a certain code language, 'LIGHT' is written as 'OLJKW'. Following the same rule, how will 'CLOCK' be written in that code?",
+          "options": {
+            "A": "FORFO",
+            "B": "FNRFN",
+            "C": "FORFN",
+            "D": "GORFN"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option C (FORFN) is correct. Compare 'LIGHT' with 'OLJKW' letter by letter: every letter shifts 3 place(s) forward in the English alphabet. Applying the same +3 shift to 'CLOCK': C→F, L→O, O→R, C→F, K→N, which gives 'FORFN'. Option A (FORFO) is incorrect as it does not match the result of the calculation. Option B (FNRFN) is incorrect as it does not match the result of the calculation. Option D (GORFN) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        }
+      ]
+    },
+    {
+      "section_name": "General Awareness",
+      "questions": [
+        {
+          "q_no": 28,
+          "question": "What is the term of office for a member of the Lok Sabha under normal circumstances?",
+          "options": {
+            "A": "4 years",
+            "B": "5 years",
+            "C": "6 years",
+            "D": "3 years"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Indian Constitution",
+          "explanation": "Option B (5 years) is correct. Lok Sabha members serve a 5-year term from the first sitting unless dissolved earlier. By contrast, Rajya Sabha members serve 6-year terms (with one-third retiring every 2 years)."
+        }
+      ]
+    }
+  ]
+}

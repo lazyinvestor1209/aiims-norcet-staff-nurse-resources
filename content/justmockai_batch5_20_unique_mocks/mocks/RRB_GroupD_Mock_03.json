@@ -1,0 +1,421 @@
+{
+  "test_id": "RRB_GroupD_Mock_03",
+  "exam": "RRB Group D",
+  "type": "Full Mock",
+  "total_questions": 28,
+  "duration_minutes": 90,
+  "sections": [
+    {
+      "section_name": "General Science",
+      "questions": [
+        {
+          "q_no": 1,
+          "question": "Red blood cells get their red colour from which iron-containing protein?",
+          "options": {
+            "A": "Chlorophyll",
+            "B": "Haemoglobin",
+            "C": "Insulin",
+            "D": "Melanin"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Biology",
+          "explanation": "Option B (Haemoglobin) is correct. Haemoglobin binds oxygen in the lungs and drops it off to tissues across the body. Option A (Chlorophyll) makes plants green; Option D (Melanin) colours skin and hair."
+        },
+        {
+          "q_no": 2,
+          "question": "Which mirror is used as a rear-view (side) mirror in cars and motorcycles?",
+          "options": {
+            "A": "Concave mirror",
+            "B": "Convex mirror",
+            "C": "Plane mirror",
+            "D": "Parabolic mirror"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Physics - Optics",
+          "explanation": "Option B (Convex mirror) is correct. A convex mirror curves outward and always forms a smaller, upright image giving drivers a much wider field of view of traffic behind them."
+        },
+        {
+          "q_no": 3,
+          "question": "Which acid is present in the sting of an ant?",
+          "options": {
+            "A": "Acetic acid",
+            "B": "Formic acid (Methanoic acid)",
+            "C": "Oxalic acid",
+            "D": "Malic acid"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Chemistry - Acids",
+          "explanation": "Option B (Formic / methanoic acid, HCOOH) is correct. Rubbing a mild base like baking soda paste neutralises the sting! Memory hook: 'Formica' is Latin for ant."
+        }
+      ]
+    },
+    {
+      "section_name": "Mathematics",
+      "questions": [
+        {
+          "q_no": 4,
+          "question": "What is the cost of fencing a rectangular garden of length 18 m and breadth 16 m at the rate of ₹20 per metre?",
+          "options": {
+            "A": "₹680",
+            "B": "₹5760",
+            "C": "₹1560",
+            "D": "₹1360"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Mensuration 2D",
+          "explanation": "Option D (₹1360) is correct. Fencing goes around the OUTSIDE boundary, so you need the Perimeter — NOT the area! Perimeter = 2 × (length + breadth) = 2 × (18 + 16) = 68 m. Total cost = 68 × ₹20 = ₹1360. Option A (₹680) is incorrect as it does not match the result of the calculation. Option B (₹5760) is incorrect as it does not match the result of the calculation. Option C (₹1560) is incorrect as it does not match the result of the calculation. Exam trap reminder: fencing = perimeter (m); painting/tiling/flooring = area (m²)."
+        },
+        {
+          "q_no": 5,
+          "question": "Priya deposits ₹4000 in a savings scheme that pays simple interest at 6% per annum. How much total interest will Priya earn after 3 years?",
+          "options": {
+            "A": "₹480",
+            "B": "₹960",
+            "C": "₹720",
+            "D": "₹920"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Simple Interest",
+          "explanation": "Option C (₹720) is correct. Simple Interest stays the exact same every year! In 1 year, 6% of ₹4000 is ₹240. Over 3 years, total interest = ₹240 × 3 = ₹720. Option A (₹480) is incorrect as it does not match the result of the calculation. Option B (₹960) is incorrect as it does not match the result of the calculation. Option D (₹920) is incorrect as it does not match the result of the calculation. Formula: SI = (P × R × T) ÷ 100 = (4000 × 6 × 3) ÷ 100 = ₹720. This is a frequent Tier-1 / CBT-1 scoring question."
+        },
+        {
+          "q_no": 6,
+          "question": "The HCF and LCM of two numbers are 14 and 84, respectively. If one of the numbers is 28, find the other number.",
+          "options": {
+            "A": "42",
+            "B": "28",
+            "C": "56",
+            "D": "44"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "HCF & LCM",
+          "explanation": "Option A (42) is correct. Remember the golden rule for any two numbers: First Number × Second Number = HCF × LCM. So Second Number = (14 × 84) ÷ 28 = 42. Option B (28) is incorrect as it does not match the result of the calculation. Option C (56) is incorrect as it does not match the result of the calculation. Option D (44) is incorrect as it does not match the result of the calculation. Sanity check: HCF(28, 42) = 14 and LCM(28, 42) = 84. Note: this product rule only works for TWO numbers, not three!"
+        },
+        {
+          "q_no": 7,
+          "question": "A shopkeeper sells a wrist watch for ₹1888 and earns a profit of 18%. At what price should the shopkeeper sell it to earn a profit of 30%?",
+          "options": {
+            "A": "₹2080",
+            "B": "₹2200",
+            "C": "₹2130",
+            "D": "₹2030"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Profit & Loss",
+          "explanation": "Option A (₹2080) is correct. Step 1: Find the Cost Price (CP). Since selling at ₹1888 gives 18% profit, ₹1888 equals 118% of CP. So CP = (1888 × 100) ÷ 118 = ₹1600. Step 2: For a 30% profit, new SP = ₹1600 × 130% = ₹2080. Option B (₹2200) is incorrect as it does not match the result of the calculation. Option C (₹2130) is incorrect as it does not match the result of the calculation. Option D (₹2030) is incorrect as it does not match the result of the calculation. Key shortcut: New SP = Old SP × (130 ÷ 118). Always calculate profit on Cost Price, never on Selling Price!"
+        },
+        {
+          "q_no": 8,
+          "question": "A shopkeeper sells a bluetooth speaker for ₹500 and earns a profit of 25%. At what price should the shopkeeper sell it to earn a profit of 30%?",
+          "options": {
+            "A": "₹470",
+            "B": "₹640",
+            "C": "₹520",
+            "D": "₹570"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Profit & Loss",
+          "explanation": "Option C (₹520) is correct. Step 1: Find the Cost Price (CP). Since selling at ₹500 gives 25% profit, ₹500 equals 125% of CP. So CP = (500 × 100) ÷ 125 = ₹400. Step 2: For a 30% profit, new SP = ₹400 × 130% = ₹520. Option A (₹470) is incorrect as it does not match the result of the calculation. Option B (₹640) is incorrect as it does not match the result of the calculation. Option D (₹570) is incorrect as it does not match the result of the calculation. Key shortcut: New SP = Old SP × (130 ÷ 125). Always calculate profit on Cost Price, never on Selling Price!"
+        },
+        {
+          "q_no": 9,
+          "question": "A shopkeeper sells a bluetooth speaker for ₹690 and earns a profit of 15%. At what price should the shopkeeper sell it to earn a profit of 25%?",
+          "options": {
+            "A": "₹700",
+            "B": "₹870",
+            "C": "₹750",
+            "D": "₹800"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Profit & Loss",
+          "explanation": "Option C (₹750) is correct. Step 1: Find the Cost Price (CP). Since selling at ₹690 gives 15% profit, ₹690 equals 115% of CP. So CP = (690 × 100) ÷ 115 = ₹600. Step 2: For a 25% profit, new SP = ₹600 × 125% = ₹750. Option A (₹700) is incorrect as it does not match the result of the calculation. Option B (₹870) is incorrect as it does not match the result of the calculation. Option D (₹800) is incorrect as it does not match the result of the calculation. Key shortcut: New SP = Old SP × (125 ÷ 115). Always calculate profit on Cost Price, never on Selling Price!"
+        },
+        {
+          "q_no": 10,
+          "question": "Nikhil invests ₹4000 at 20% per annum compound interest, compounded annually. What is the compound interest earned at the end of 2 years?",
+          "options": {
+            "A": "₹1600",
+            "B": "₹1360",
+            "C": "₹1840",
+            "D": "₹1760"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Compound Interest",
+          "explanation": "Option D (₹1760) is correct. Think of compound interest as 'interest on interest': Year 1 interest = 20% of ₹4000 = ₹800, making the balance ₹4800. Year 2 interest = 20% of ₹4800 = ₹960. Total CI = ₹800 + ₹960 = ₹1760. Note that ₹1600 would be Simple Interest (missing the extra ₹160 earned on Year 1's interest). Option A (₹1600) is incorrect as it does not match the result of the calculation. Option B (₹1360) is incorrect as it does not match the result of the calculation. Option C (₹1840) is incorrect as it does not match the result of the calculation. Shortcut for 2 years: effective CI% = 2R + R²/100."
+        },
+        {
+          "q_no": 11,
+          "question": "A train travelling at a steady speed of 54 km/h completely passes a signal pole in 15 seconds. What is the length of the train?",
+          "options": {
+            "A": "285 m",
+            "B": "255 m",
+            "C": "225 m",
+            "D": "195 m"
+          },
+          "correct_answer": "C",
+          "difficulty": "Hard",
+          "topic": "Time, Speed & Distance",
+          "explanation": "Option C (225 m) is correct. First convert speed from km/h to m/s by multiplying by 5/18: 54 × 5/18 = 15 m/s. Since a pole has negligible width, the train travels its own length: Length = Speed × Time = 15 × 15 = 225 m. Option A (285 m) is incorrect as it does not match the result of the calculation. Option B (255 m) is incorrect as it does not match the result of the calculation. Option D (195 m) is incorrect as it does not match the result of the calculation. Memory tip: 5/18 is smaller than 1, so use it to go DOWN from km/h to m/s; use 18/5 to go UP."
+        },
+        {
+          "q_no": 12,
+          "question": "A sum of ₹4800 is divided among P, Q, and R in the ratio 3 : 4 : 5. What is the share of P?",
+          "options": {
+            "A": "₹1202",
+            "B": "₹1600",
+            "C": "₹1200",
+            "D": "₹800"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Ratio & Proportion",
+          "explanation": "Option C (₹1200) is correct. Think of ratios as equal slices of a pie: total slices = 3 + 4 + 5 = 12. Value of 1 slice = ₹4800 ÷ 12 = ₹400. P gets 3 slices = 3 × ₹400 = ₹1200. Option A (₹1202) is incorrect as it does not match the result of the calculation. Option B (₹1600) is incorrect as it does not match the result of the calculation. Option D (₹800) is incorrect as it does not match the result of the calculation. Quick check: add all three shares back to confirm they equal ₹4800!"
+        },
+        {
+          "q_no": 13,
+          "question": "Karthik deposits ₹2500 in a savings scheme that pays simple interest at 6% per annum. How much total interest will Karthik earn after 3 years?",
+          "options": {
+            "A": "₹300",
+            "B": "₹450",
+            "C": "₹650",
+            "D": "₹600"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Simple Interest",
+          "explanation": "Option B (₹450) is correct. Simple Interest stays the exact same every year! In 1 year, 6% of ₹2500 is ₹150. Over 3 years, total interest = ₹150 × 3 = ₹450. Option A (₹300) is incorrect as it does not match the result of the calculation. Option C (₹650) is incorrect as it does not match the result of the calculation. Option D (₹600) is incorrect as it does not match the result of the calculation. Formula: SI = (P × R × T) ÷ 100 = (2500 × 6 × 3) ÷ 100 = ₹450. This is a frequent Tier-1 / CBT-1 scoring question."
+        },
+        {
+          "q_no": 14,
+          "question": "The average age of 7 members in a study group is 26 years. When a mentor joins the group, the average age rises to 29 years. What is the mentor's age?",
+          "options": {
+            "A": "55 years",
+            "B": "50 years",
+            "C": "43 years",
+            "D": "54 years"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Average",
+          "explanation": "Option B (50 years) is correct. Step 1: Total age before mentor = 7 × 26 = 182 years. Step 2: Total age after mentor joins (8 people) = 8 × 29 = 232 years. Step 3: Mentor's age = 232 − 182 = 50 years. Option A (55 years) is incorrect as it does not match the result of the calculation. Option C (43 years) is incorrect as it does not match the result of the calculation. Option D (54 years) is incorrect as it does not match the result of the calculation. Mental shortcut: Mentor brings the old average (26) plus +3 extra for all 8 people = 26 + 24 = 50!"
+        },
+        {
+          "q_no": 15,
+          "question": "Pooja invests ₹8000 at 5% per annum compound interest, compounded annually. What is the compound interest earned at the end of 2 years?",
+          "options": {
+            "A": "₹820",
+            "B": "₹800",
+            "C": "₹620",
+            "D": "₹860"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Compound Interest",
+          "explanation": "Option A (₹820) is correct. Think of compound interest as 'interest on interest': Year 1 interest = 5% of ₹8000 = ₹400, making the balance ₹8400. Year 2 interest = 5% of ₹8400 = ₹420. Total CI = ₹400 + ₹420 = ₹820. Note that ₹800 would be Simple Interest (missing the extra ₹20 earned on Year 1's interest). Option B (₹800) is incorrect as it does not match the result of the calculation. Option C (₹620) is incorrect as it does not match the result of the calculation. Option D (₹860) is incorrect as it does not match the result of the calculation. Shortcut for 2 years: effective CI% = 2R + R²/100."
+        }
+      ]
+    },
+    {
+      "section_name": "General Intelligence & Reasoning",
+      "questions": [
+        {
+          "q_no": 16,
+          "question": "Sonal walks 7 km east from home, then turns left and walks 4 km north, and finally turns left again and walks 4 km west. How far (shortest straight-line distance) is Sonal from home now?",
+          "options": {
+            "A": "5 km",
+            "B": "3 km",
+            "C": "7 km",
+            "D": "9 km"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Direction & Distance",
+          "explanation": "Option A (5 km) is correct. East and West cancel each other out! Net East distance = (7 − 4) = 3 km. Net North distance = 4 km. By Pythagoras' theorem, shortest straight-line distance = √(3² + 4²) = √(9 + 16) = √25 = 5 km. Option B (3 km) is incorrect as it does not match the result of the calculation. Option C (7 km) is incorrect as it does not match the result of the calculation. Option D (9 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 17,
+          "question": "What should come in place of the question mark (?) in the following number series? 62, 75, 88, 101, 114, ?",
+          "options": {
+            "A": "140",
+            "B": "131",
+            "C": "127",
+            "D": "125"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Number Series",
+          "explanation": "Option C (127) is correct. Look at the pattern: every next number increases by a steady +13. Applying that exact step to 114 gives 127. Option A (140) is incorrect as it does not match the result of the calculation. Option B (131) is incorrect as it does not match the result of the calculation. Option D (125) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 18,
+          "question": "In a certain code language, 'SPARK' is written as 'VSDUN'. Following the same rule, how will 'CLOUD' be written in that code?",
+          "options": {
+            "A": "FORXG",
+            "B": "GORXG",
+            "C": "FORXH",
+            "D": "FNRXG"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Coding-Decoding",
+          "explanation": "Option A (FORXG) is correct. Compare 'SPARK' with 'VSDUN' letter by letter: every letter shifts 3 place(s) forward in the English alphabet. Applying the same +3 shift to 'CLOUD': C→F, L→O, O→R, U→X, D→G, which gives 'FORXG'. Option B (GORXG) is incorrect as it does not match the result of the calculation. Option C (FORXH) is incorrect as it does not match the result of the calculation. Option D (FNRXG) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 19,
+          "question": "Varun walks 10 km east from home, then turns left and walks 15 km north, and finally turns left again and walks 2 km west. How far (shortest straight-line distance) is Varun from home now?",
+          "options": {
+            "A": "19 km",
+            "B": "17 km",
+            "C": "23 km",
+            "D": "15 km"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Direction & Distance",
+          "explanation": "Option B (17 km) is correct. East and West cancel each other out! Net East distance = (10 − 2) = 8 km. Net North distance = 15 km. By Pythagoras' theorem, shortest straight-line distance = √(8² + 15²) = √(64 + 225) = √289 = 17 km. Option A (19 km) is incorrect as it does not match the result of the calculation. Option C (23 km) is incorrect as it does not match the result of the calculation. Option D (15 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 20,
+          "question": "Nitin walks 10 km east from home, then turns left and walks 12 km north, and finally turns left again and walks 5 km west. How far (shortest straight-line distance) is Nitin from home now?",
+          "options": {
+            "A": "15 km",
+            "B": "11 km",
+            "C": "13 km",
+            "D": "17 km"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Direction & Distance",
+          "explanation": "Option C (13 km) is correct. East and West cancel each other out! Net East distance = (10 − 5) = 5 km. Net North distance = 12 km. By Pythagoras' theorem, shortest straight-line distance = √(5² + 12²) = √(25 + 144) = √169 = 13 km. Option A (15 km) is incorrect as it does not match the result of the calculation. Option B (11 km) is incorrect as it does not match the result of the calculation. Option D (17 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 21,
+          "question": "Kiran walks 10 km east from home, then turns left and walks 8 km north, and finally turns left again and walks 4 km west. How far (shortest straight-line distance) is Kiran from home now?",
+          "options": {
+            "A": "12 km",
+            "B": "14 km",
+            "C": "10 km",
+            "D": "8 km"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Direction & Distance",
+          "explanation": "Option C (10 km) is correct. East and West cancel each other out! Net East distance = (10 − 4) = 6 km. Net North distance = 8 km. By Pythagoras' theorem, shortest straight-line distance = √(6² + 8²) = √(36 + 64) = √100 = 10 km. Option A (12 km) is incorrect as it does not match the result of the calculation. Option B (14 km) is incorrect as it does not match the result of the calculation. Option D (8 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 22,
+          "question": "What should come in place of the question mark (?) in the following number series? 5, 9, 17, 29, 45, ?",
+          "options": {
+            "A": "65",
+            "B": "61",
+            "C": "69",
+            "D": "67"
+          },
+          "correct_answer": "A",
+          "difficulty": "Hard",
+          "topic": "Number Series",
+          "explanation": "Option A (65) is correct. Look at the pattern: the gap between neighbours grows by +4 each time (+4, +8, +12, +16, +20). Applying that exact step to 45 gives 65. Option B (61) is incorrect as it does not match the result of the calculation. Option C (69) is incorrect as it does not match the result of the calculation. Option D (67) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 23,
+          "question": "What should come in place of the question mark (?) in the following number series? 31, 47, 63, 79, 95, ?",
+          "options": {
+            "A": "111",
+            "B": "127",
+            "C": "109",
+            "D": "115"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Number Series",
+          "explanation": "Option A (111) is correct. Look at the pattern: every next number increases by a steady +16. Applying that exact step to 95 gives 111. Option B (127) is incorrect as it does not match the result of the calculation. Option C (109) is incorrect as it does not match the result of the calculation. Option D (115) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 24,
+          "question": "In a certain code language, 'CROWN' is written as 'ETQYP'. Following the same rule, how will 'SCALE' be written in that code?",
+          "options": {
+            "A": "UECNH",
+            "B": "UECNG",
+            "C": "VECNG",
+            "D": "UDCNG"
+          },
+          "correct_answer": "B",
+          "difficulty": "Hard",
+          "topic": "Coding-Decoding",
+          "explanation": "Option B (UECNG) is correct. Compare 'CROWN' with 'ETQYP' letter by letter: every letter shifts 2 place(s) forward in the English alphabet. Applying the same +2 shift to 'SCALE': S→U, C→E, A→C, L→N, E→G, which gives 'UECNG'. Option A (UECNH) is incorrect as it does not match the result of the calculation. Option C (VECNG) is incorrect as it does not match the result of the calculation. Option D (UDCNG) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 25,
+          "question": "What should come in place of the question mark (?) in the following number series? 25, 27, 33, 43, 57, ?",
+          "options": {
+            "A": "75",
+            "B": "71",
+            "C": "79",
+            "D": "77"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Number Series",
+          "explanation": "Option A (75) is correct. Look at the pattern: the gap between neighbours grows by +4 each time (+2, +6, +10, +14, +18). Applying that exact step to 57 gives 75. Option B (71) is incorrect as it does not match the result of the calculation. Option C (79) is incorrect as it does not match the result of the calculation. Option D (77) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 26,
+          "question": "What should come in place of the question mark (?) in the following number series? 24, 27, 32, 39, 48, ?",
+          "options": {
+            "A": "63",
+            "B": "61",
+            "C": "57",
+            "D": "59"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Number Series",
+          "explanation": "Option D (59) is correct. Look at the pattern: the gap between neighbours grows by +2 each time (+3, +5, +7, +9, +11). Applying that exact step to 48 gives 59. Option A (63) is incorrect as it does not match the result of the calculation. Option B (61) is incorrect as it does not match the result of the calculation. Option C (57) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 27,
+          "question": "What should come in place of the question mark (?) in the following number series? 25, 27, 31, 37, 45, ?",
+          "options": {
+            "A": "57",
+            "B": "59",
+            "C": "55",
+            "D": "53"
+          },
+          "correct_answer": "C",
+          "difficulty": "Hard",
+          "topic": "Number Series",
+          "explanation": "Option C (55) is correct. Look at the pattern: the gap between neighbours grows by +2 each time (+2, +4, +6, +8, +10). Applying that exact step to 45 gives 55. Option A (57) is incorrect as it does not match the result of the calculation. Option B (59) is incorrect as it does not match the result of the calculation. Option D (53) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        }
+      ]
+    },
+    {
+      "section_name": "General Awareness",
+      "questions": [
+        {
+          "q_no": 28,
+          "question": "Which city hosted the 2024 Summer Olympic Games?",
+          "options": {
+            "A": "Tokyo",
+            "B": "Paris",
+            "C": "Los Angeles",
+            "D": "London"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Sports",
+          "explanation": "Option B (Paris) is correct. Paris hosted the 2024 Summer Olympics (its third time after 1900 and 1924). Option A (Tokyo) hosted 2020 (held in 2021). Option C (Los Angeles) will host 2028."
+        }
+      ]
+    }
+  ]
+}

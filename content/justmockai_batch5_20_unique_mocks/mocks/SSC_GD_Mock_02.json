@@ -1,0 +1,393 @@
+{
+  "test_id": "SSC_GD_Mock_02",
+  "exam": "SSC GD Constable",
+  "type": "Full Mock",
+  "total_questions": 26,
+  "duration_minutes": 60,
+  "sections": [
+    {
+      "section_name": "General Intelligence & Reasoning",
+      "questions": [
+        {
+          "q_no": 1,
+          "question": "Tara walks 11 km east from home, then turns left and walks 15 km north, and finally turns left again and walks 3 km west. How far (shortest straight-line distance) is Tara from home now?",
+          "options": {
+            "A": "15 km",
+            "B": "19 km",
+            "C": "23 km",
+            "D": "17 km"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Direction & Distance",
+          "explanation": "Option D (17 km) is correct. East and West cancel each other out! Net East distance = (11 − 3) = 8 km. Net North distance = 15 km. By Pythagoras' theorem, shortest straight-line distance = √(8² + 15²) = √(64 + 225) = √289 = 17 km. Option A (15 km) is incorrect as it does not match the result of the calculation. Option B (19 km) is incorrect as it does not match the result of the calculation. Option C (23 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 2,
+          "question": "In a row of 43 students facing north, Aditi is ranked 13th from the left end. What is Aditi's position from the right end?",
+          "options": {
+            "A": "32th",
+            "B": "31th",
+            "C": "29th",
+            "D": "30th"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Ranking & Order",
+          "explanation": "Option B (31th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 13 removes Aditi along with everyone to the left! So (43 − 13) + 1 = 31th. Option A (32th) is incorrect as it does not match the result of the calculation. Option C (29th) is incorrect as it does not match the result of the calculation. Option D (30th) is incorrect as it does not match the result of the calculation. Double-check: 13 + 31 − 1 = 43."
+        },
+        {
+          "q_no": 3,
+          "question": "Tara walks 10 km east from home, then turns left and walks 12 km north, and finally turns left again and walks 5 km west. How far (shortest straight-line distance) is Tara from home now?",
+          "options": {
+            "A": "17 km",
+            "B": "15 km",
+            "C": "11 km",
+            "D": "13 km"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Direction & Distance",
+          "explanation": "Option D (13 km) is correct. East and West cancel each other out! Net East distance = (10 − 5) = 5 km. Net North distance = 12 km. By Pythagoras' theorem, shortest straight-line distance = √(5² + 12²) = √(25 + 144) = √169 = 13 km. Option A (17 km) is incorrect as it does not match the result of the calculation. Option B (15 km) is incorrect as it does not match the result of the calculation. Option C (11 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 4,
+          "question": "In a certain code language, 'WORLD' is written as 'ZRUOG'. Following the same rule, how will 'SPARK' be written in that code?",
+          "options": {
+            "A": "WSDUN",
+            "B": "VSDUO",
+            "C": "VSDUN",
+            "D": "VRDUN"
+          },
+          "correct_answer": "C",
+          "difficulty": "Hard",
+          "topic": "Coding-Decoding",
+          "explanation": "Option C (VSDUN) is correct. Compare 'WORLD' with 'ZRUOG' letter by letter: every letter shifts 3 place(s) forward in the English alphabet. Applying the same +3 shift to 'SPARK': S→V, P→S, A→D, R→U, K→N, which gives 'VSDUN'. Option A (WSDUN) is incorrect as it does not match the result of the calculation. Option B (VSDUO) is incorrect as it does not match the result of the calculation. Option D (VRDUN) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 5,
+          "question": "In a certain code language, 'GUIDE' is written as 'IWKFG'. Following the same rule, how will 'STONE' be written in that code?",
+          "options": {
+            "A": "UVQPG",
+            "B": "UVQPH",
+            "C": "VVQPG",
+            "D": "UUQPG"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option A (UVQPG) is correct. Compare 'GUIDE' with 'IWKFG' letter by letter: every letter shifts 2 place(s) forward in the English alphabet. Applying the same +2 shift to 'STONE': S→U, T→V, O→Q, N→P, E→G, which gives 'UVQPG'. Option B (UVQPH) is incorrect as it does not match the result of the calculation. Option C (VVQPG) is incorrect as it does not match the result of the calculation. Option D (UUQPG) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 6,
+          "question": "In a certain code language, 'STONE' is written as 'QRMLC'. Following the same rule, how will 'SPARK' be written in that code?",
+          "options": {
+            "A": "QMYPI",
+            "B": "QNYPI",
+            "C": "QNYPJ",
+            "D": "RNYPI"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Coding-Decoding",
+          "explanation": "Option B (QNYPI) is correct. Compare 'STONE' with 'QRMLC' letter by letter: every letter shifts 2 place(s) backward in the English alphabet. Applying the same -2 shift to 'SPARK': S→Q, P→N, A→Y, R→P, K→I, which gives 'QNYPI'. Option A (QMYPI) is incorrect as it does not match the result of the calculation. Option C (QNYPJ) is incorrect as it does not match the result of the calculation. Option D (RNYPI) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 7,
+          "question": "In a certain code language, 'CROWN' is written as 'ETQYP'. Following the same rule, how will 'CLOUD' be written in that code?",
+          "options": {
+            "A": "FNQWF",
+            "B": "ENQWF",
+            "C": "EMQWF",
+            "D": "ENQWG"
+          },
+          "correct_answer": "B",
+          "difficulty": "Hard",
+          "topic": "Coding-Decoding",
+          "explanation": "Option B (ENQWF) is correct. Compare 'CROWN' with 'ETQYP' letter by letter: every letter shifts 2 place(s) forward in the English alphabet. Applying the same +2 shift to 'CLOUD': C→E, L→N, O→Q, U→W, D→F, which gives 'ENQWF'. Option A (FNQWF) is incorrect as it does not match the result of the calculation. Option C (EMQWF) is incorrect as it does not match the result of the calculation. Option D (ENQWG) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 8,
+          "question": "In a certain code language, 'FLAME' is written as 'EKZLD'. Following the same rule, how will 'SPARK' be written in that code?",
+          "options": {
+            "A": "RNZQJ",
+            "B": "ROZQK",
+            "C": "SOZQJ",
+            "D": "ROZQJ"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Coding-Decoding",
+          "explanation": "Option D (ROZQJ) is correct. Compare 'FLAME' with 'EKZLD' letter by letter: every letter shifts 1 place(s) backward in the English alphabet. Applying the same -1 shift to 'SPARK': S→R, P→O, A→Z, R→Q, K→J, which gives 'ROZQJ'. Option A (RNZQJ) is incorrect as it does not match the result of the calculation. Option B (ROZQK) is incorrect as it does not match the result of the calculation. Option C (SOZQJ) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 9,
+          "question": "If today is Monday, what day of the week will it be after 80 days?",
+          "options": {
+            "A": "Wednesday",
+            "B": "Saturday",
+            "C": "Friday",
+            "D": "Thursday"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Calendar",
+          "explanation": "Option D (Thursday) is correct. Divide 80 by 7 (days in a week): 80 = 11 full weeks + 3 leftover ('odd') days. Full weeks bring you right back to Monday, so simply count 3 day(s) forward to reach Thursday. Option A (Wednesday) is incorrect as it does not match the result of the calculation. Option B (Saturday) is incorrect as it does not match the result of the calculation. Option C (Friday) is incorrect as it does not match the result of the calculation. Calendar shortcut: ignore full multiples of 7 and focus only on the remainder!"
+        },
+        {
+          "q_no": 10,
+          "question": "In a certain code language, 'WORLD' is written as 'ZRUOG'. Following the same rule, how will 'HEART' be written in that code?",
+          "options": {
+            "A": "KHDUW",
+            "B": "LHDUW",
+            "C": "KGDUW",
+            "D": "KHDUX"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Coding-Decoding",
+          "explanation": "Option A (KHDUW) is correct. Compare 'WORLD' with 'ZRUOG' letter by letter: every letter shifts 3 place(s) forward in the English alphabet. Applying the same +3 shift to 'HEART': H→K, E→H, A→D, R→U, T→W, which gives 'KHDUW'. Option B (LHDUW) is incorrect as it does not match the result of the calculation. Option C (KGDUW) is incorrect as it does not match the result of the calculation. Option D (KHDUX) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        }
+      ]
+    },
+    {
+      "section_name": "Elementary Mathematics",
+      "questions": [
+        {
+          "q_no": 11,
+          "question": "Karthik deposits ₹10000 in a savings scheme that pays simple interest at 12% per annum. How much total interest will Karthik earn after 2 years?",
+          "options": {
+            "A": "₹2400",
+            "B": "₹3600",
+            "C": "₹1200",
+            "D": "₹2600"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Simple Interest",
+          "explanation": "Option A (₹2400) is correct. Simple Interest stays the exact same every year! In 1 year, 12% of ₹10000 is ₹1200. Over 2 years, total interest = ₹1200 × 2 = ₹2400. Option B (₹3600) is incorrect as it does not match the result of the calculation. Option C (₹1200) is incorrect as it does not match the result of the calculation. Option D (₹2600) is incorrect as it does not match the result of the calculation. Formula: SI = (P × R × T) ÷ 100 = (10000 × 12 × 2) ÷ 100 = ₹2400. This is a frequent Tier-1 / CBT-1 scoring question."
+        },
+        {
+          "q_no": 12,
+          "question": "The present ages of Komal and Nisha are in the ratio 3 : 4. After 5 years, the ratio of their ages becomes 4 : 5. What is the sum of their present ages?",
+          "options": {
+            "A": "39 years",
+            "B": "31 years",
+            "C": "45 years",
+            "D": "35 years"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Problems on Ages",
+          "explanation": "Option D (35 years) is correct. Let their present ages be 3x and 4x. After 5 years, (3x + 5) ÷ (4x + 5) = 4 ÷ 5. Solving gives x = 5, so their present ages are 15 and 20. Sum = 15 + 20 = 35 years. Option A (39 years) is incorrect as it does not match the result of the calculation. Option B (31 years) is incorrect as it does not match the result of the calculation. Option C (45 years) is incorrect as it does not match the result of the calculation. Shortcut: the age gap between two people never changes over time!"
+        },
+        {
+          "q_no": 13,
+          "question": "A train travelling at a steady speed of 45 km/h completely passes a signal pole in 16 seconds. What is the length of the train?",
+          "options": {
+            "A": "200 m",
+            "B": "170 m",
+            "C": "260 m",
+            "D": "230 m"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Time, Speed & Distance",
+          "explanation": "Option A (200 m) is correct. First convert speed from km/h to m/s by multiplying by 5/18: 45 × 5/18 = 12.5 m/s. Since a pole has negligible width, the train travels its own length: Length = Speed × Time = 12.5 × 16 = 200 m. Option B (170 m) is incorrect as it does not match the result of the calculation. Option C (260 m) is incorrect as it does not match the result of the calculation. Option D (230 m) is incorrect as it does not match the result of the calculation. Memory tip: 5/18 is smaller than 1, so use it to go DOWN from km/h to m/s; use 18/5 to go UP."
+        },
+        {
+          "q_no": 14,
+          "question": "A sum of ₹4200 is divided among P, Q, and R in the ratio 2 : 5 : 7. What is the share of Q?",
+          "options": {
+            "A": "₹1200",
+            "B": "₹1800",
+            "C": "₹1500",
+            "D": "₹2100"
+          },
+          "correct_answer": "C",
+          "difficulty": "Hard",
+          "topic": "Ratio & Proportion",
+          "explanation": "Option C (₹1500) is correct. Think of ratios as equal slices of a pie: total slices = 2 + 5 + 7 = 14. Value of 1 slice = ₹4200 ÷ 14 = ₹300. Q gets 5 slices = 5 × ₹300 = ₹1500. Option A (₹1200) is incorrect as it does not match the result of the calculation. Option B (₹1800) is incorrect as it does not match the result of the calculation. Option D (₹2100) is incorrect as it does not match the result of the calculation. Quick check: add all three shares back to confirm they equal ₹4200!"
+        },
+        {
+          "q_no": 15,
+          "question": "Divya can complete a task in 14 days and Jaya can complete the same task in 21 days. Working together, in how many days will they finish the task?",
+          "options": {
+            "A": "8.4 days",
+            "B": "17 days",
+            "C": "9.9 days",
+            "D": "7.2 days"
+          },
+          "correct_answer": "A",
+          "difficulty": "Hard",
+          "topic": "Time & Work",
+          "explanation": "Option A (8.4 days) is correct. Use the easy LCM trick to avoid fractions! Let total work = LCM(14, 21) = 42 units. Divya does 42÷14 = 3 units/day, and Jaya does 42÷21 = 2 units/day. Together they complete 3 + 2 = 5 units/day. So time needed = 42 ÷ 5 = 8.4 days. Option B (17 days) is incorrect as it does not match the result of the calculation. Option C (9.9 days) is incorrect as it does not match the result of the calculation. Option D (7.2 days) is incorrect as it does not match the result of the calculation. Memory tip: never average the two days — teamwork is always faster than even the quicker worker!"
+        },
+        {
+          "q_no": 16,
+          "question": "Karthik deposits ₹7500 in a savings scheme that pays simple interest at 10% per annum. How much total interest will Karthik earn after 4 years?",
+          "options": {
+            "A": "₹2250",
+            "B": "₹3000",
+            "C": "₹3750",
+            "D": "₹3200"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Simple Interest",
+          "explanation": "Option B (₹3000) is correct. Simple Interest stays the exact same every year! In 1 year, 10% of ₹7500 is ₹750. Over 4 years, total interest = ₹750 × 4 = ₹3000. Option A (₹2250) is incorrect as it does not match the result of the calculation. Option C (₹3750) is incorrect as it does not match the result of the calculation. Option D (₹3200) is incorrect as it does not match the result of the calculation. Formula: SI = (P × R × T) ÷ 100 = (7500 × 10 × 4) ÷ 100 = ₹3000. This is a frequent Tier-1 / CBT-1 scoring question."
+        },
+        {
+          "q_no": 17,
+          "question": "A shopkeeper sells a travel bag for ₹1840 and earns a profit of 15%. At what price should the shopkeeper sell it to earn a profit of 20%?",
+          "options": {
+            "A": "₹2040",
+            "B": "₹1970",
+            "C": "₹1870",
+            "D": "₹1920"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Profit & Loss",
+          "explanation": "Option D (₹1920) is correct. Step 1: Find the Cost Price (CP). Since selling at ₹1840 gives 15% profit, ₹1840 equals 115% of CP. So CP = (1840 × 100) ÷ 115 = ₹1600. Step 2: For a 20% profit, new SP = ₹1600 × 120% = ₹1920. Option A (₹2040) is incorrect as it does not match the result of the calculation. Option B (₹1970) is incorrect as it does not match the result of the calculation. Option C (₹1870) is incorrect as it does not match the result of the calculation. Key shortcut: New SP = Old SP × (120 ÷ 115). Always calculate profit on Cost Price, never on Selling Price!"
+        },
+        {
+          "q_no": 18,
+          "question": "A sum of ₹1800 is divided among P, Q, and R in the ratio 4 : 5 : 6. What is the share of Q?",
+          "options": {
+            "A": "₹600",
+            "B": "₹602",
+            "C": "₹480",
+            "D": "₹720"
+          },
+          "correct_answer": "A",
+          "difficulty": "Hard",
+          "topic": "Ratio & Proportion",
+          "explanation": "Option A (₹600) is correct. Think of ratios as equal slices of a pie: total slices = 4 + 5 + 6 = 15. Value of 1 slice = ₹1800 ÷ 15 = ₹120. Q gets 5 slices = 5 × ₹120 = ₹600. Option B (₹602) is incorrect as it does not match the result of the calculation. Option C (₹480) is incorrect as it does not match the result of the calculation. Option D (₹720) is incorrect as it does not match the result of the calculation. Quick check: add all three shares back to confirm they equal ₹1800!"
+        },
+        {
+          "q_no": 19,
+          "question": "What is the cost of fencing a rectangular garden of length 16 m and breadth 8 m at the rate of ₹25 per metre?",
+          "options": {
+            "A": "₹600",
+            "B": "₹1200",
+            "C": "₹3200",
+            "D": "₹1450"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Mensuration 2D",
+          "explanation": "Option B (₹1200) is correct. Fencing goes around the OUTSIDE boundary, so you need the Perimeter — NOT the area! Perimeter = 2 × (length + breadth) = 2 × (16 + 8) = 48 m. Total cost = 48 × ₹25 = ₹1200. Option A (₹600) is incorrect as it does not match the result of the calculation. Option C (₹3200) is incorrect as it does not match the result of the calculation. Option D (₹1450) is incorrect as it does not match the result of the calculation. Exam trap reminder: fencing = perimeter (m); painting/tiling/flooring = area (m²)."
+        },
+        {
+          "q_no": 20,
+          "question": "A shopkeeper sells a kitchen mixer for ₹1840 and earns a profit of 15%. At what price should the shopkeeper sell it to earn a profit of 10%?",
+          "options": {
+            "A": "₹1810",
+            "B": "₹1760",
+            "C": "₹1880",
+            "D": "₹1710"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Profit & Loss",
+          "explanation": "Option B (₹1760) is correct. Step 1: Find the Cost Price (CP). Since selling at ₹1840 gives 15% profit, ₹1840 equals 115% of CP. So CP = (1840 × 100) ÷ 115 = ₹1600. Step 2: For a 10% profit, new SP = ₹1600 × 110% = ₹1760. Option A (₹1810) is incorrect as it does not match the result of the calculation. Option C (₹1880) is incorrect as it does not match the result of the calculation. Option D (₹1710) is incorrect as it does not match the result of the calculation. Key shortcut: New SP = Old SP × (110 ÷ 115). Always calculate profit on Cost Price, never on Selling Price!"
+        }
+      ]
+    },
+    {
+      "section_name": "General Knowledge & General Awareness",
+      "questions": [
+        {
+          "q_no": 21,
+          "question": "Which latitude line passes roughly through the middle of India, covering 8 states?",
+          "options": {
+            "A": "Equator",
+            "B": "Tropic of Cancer",
+            "C": "Tropic of Capricorn",
+            "D": "Arctic Circle"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Indian Geography",
+          "explanation": "Option B (Tropic of Cancer, 23.5° N) is correct. Memory trick for the 8 states: 'Garam ChhaJha PatRa MiTrip' — Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram."
+        }
+      ]
+    },
+    {
+      "section_name": "Hindi Language",
+      "questions": [
+        {
+          "q_no": 22,
+          "question": "'साक्षर' शब्द का विलोम क्या होगा?",
+          "options": {
+            "A": "शिक्षित",
+            "B": "निरक्षर",
+            "C": "विद्वान",
+            "D": "ज्ञानी"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "विलोम शब्द",
+          "explanation": "विकल्प B (निरक्षर) सही है। 'साक्षर' (पढ़ा-लिखा) का ठीक उल्टा 'निरक्षर' (अशिक्षित) होता है।"
+        },
+        {
+          "q_no": 23,
+          "question": "जिसका कोई अंत न हो — के लिए एक शब्द है:",
+          "options": {
+            "A": "अनंत",
+            "B": "सीमित",
+            "C": "नश्वर",
+            "D": "क्षणिक"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "वाक्यांश के लिए एक शब्द",
+          "explanation": "विकल्प A (अनंत) सही है। 'अ' (नहीं) + 'अंत' = जिसका अंत न हो।"
+        },
+        {
+          "q_no": 24,
+          "question": "'हाथ-पाँव फूलना' मुहावरे का सही अर्थ है:",
+          "options": {
+            "A": "थक जाना",
+            "B": "बहुत घबरा जाना",
+            "C": "खुश होना",
+            "D": "बीमार पड़ना"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "मुहावरे",
+          "explanation": "विकल्प B (बहुत घबरा जाना) सही है। अचानक बड़ी मुसीबत सामने आने पर जब डर से कुछ सूझे नहीं, तो इसे 'हाथ-पाँव फूलना' कहते हैं।"
+        },
+        {
+          "q_no": 25,
+          "question": "'आग' शब्द का पर्यायवाची नहीं है:",
+          "options": {
+            "A": "अनल",
+            "B": "पावक",
+            "C": "ज्वाला",
+            "D": "अनिल"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "पर्यायवाची शब्द",
+          "explanation": "विकल्प D (अनिल) सही उत्तर है क्योंकि 'अनिल' का अर्थ हवा/वायु होता है। 'अनल', 'पावक' और 'ज्वाला' तीनों आग के पर्यायवाची हैं। याद रखें: अनल = आग, अनिल = हवा!"
+        },
+        {
+          "q_no": 26,
+          "question": "'अमृत' शब्द का विलोम क्या है?",
+          "options": {
+            "A": "सुधा",
+            "B": "विष",
+            "C": "पीयूष",
+            "D": "जल"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "विलोम शब्द",
+          "explanation": "विकल्प B (विष) सही है। 'सुधा' और 'पीयूष' तो अमृत के पर्यायवाची हैं।"
+        }
+      ]
+    }
+  ]
+}

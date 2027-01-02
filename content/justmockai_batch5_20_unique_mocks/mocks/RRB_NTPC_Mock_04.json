@@ -1,0 +1,374 @@
+{
+  "test_id": "RRB_NTPC_Mock_04",
+  "exam": "RRB NTPC",
+  "type": "Full Mock",
+  "total_questions": 25,
+  "duration_minutes": 90,
+  "sections": [
+    {
+      "section_name": "Mathematics",
+      "questions": [
+        {
+          "q_no": 1,
+          "question": "The average age of 8 members in a study group is 32 years. When a mentor joins the group, the average age rises to 33 years. What is the mentor's age?",
+          "options": {
+            "A": "65 years",
+            "B": "41 years",
+            "C": "33 years",
+            "D": "45 years"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Average",
+          "explanation": "Option B (41 years) is correct. Step 1: Total age before mentor = 8 × 32 = 256 years. Step 2: Total age after mentor joins (9 people) = 9 × 33 = 297 years. Step 3: Mentor's age = 297 − 256 = 41 years. Option A (65 years) is incorrect as it does not match the result of the calculation. Option C (33 years) is incorrect as it does not match the result of the calculation. Option D (45 years) is incorrect as it does not match the result of the calculation. Mental shortcut: Mentor brings the old average (32) plus +1 extra for all 9 people = 32 + 9 = 41!"
+        },
+        {
+          "q_no": 2,
+          "question": "Neha deposits ₹6000 in a savings scheme that pays simple interest at 5% per annum. How much total interest will Neha earn after 5 years?",
+          "options": {
+            "A": "₹1200",
+            "B": "₹1500",
+            "C": "₹1700",
+            "D": "₹1800"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Simple Interest",
+          "explanation": "Option B (₹1500) is correct. Simple Interest stays the exact same every year! In 1 year, 5% of ₹6000 is ₹300. Over 5 years, total interest = ₹300 × 5 = ₹1500. Option A (₹1200) is incorrect as it does not match the result of the calculation. Option C (₹1700) is incorrect as it does not match the result of the calculation. Option D (₹1800) is incorrect as it does not match the result of the calculation. Formula: SI = (P × R × T) ÷ 100 = (6000 × 5 × 5) ÷ 100 = ₹1500. This is a frequent Tier-1 / CBT-1 scoring question."
+        },
+        {
+          "q_no": 3,
+          "question": "The present ages of Rajesh and Nisha are in the ratio 4 : 5. After 8 years, the ratio of their ages becomes 6 : 7. What is the sum of their present ages?",
+          "options": {
+            "A": "32 years",
+            "B": "44 years",
+            "C": "36 years",
+            "D": "40 years"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Problems on Ages",
+          "explanation": "Option C (36 years) is correct. Let their present ages be 4x and 5x. After 8 years, (4x + 8) ÷ (5x + 8) = 6 ÷ 7. Solving gives x = 4, so their present ages are 16 and 20. Sum = 16 + 20 = 36 years. Option A (32 years) is incorrect as it does not match the result of the calculation. Option B (44 years) is incorrect as it does not match the result of the calculation. Option D (40 years) is incorrect as it does not match the result of the calculation. Shortcut: the age gap between two people never changes over time!"
+        },
+        {
+          "q_no": 4,
+          "question": "A sum of ₹2000 is divided among P, Q, and R in the ratio 1 : 3 : 4. What is the share of P?",
+          "options": {
+            "A": "₹252",
+            "B": "₹750",
+            "C": "₹500",
+            "D": "₹250"
+          },
+          "correct_answer": "D",
+          "difficulty": "Hard",
+          "topic": "Ratio & Proportion",
+          "explanation": "Option D (₹250) is correct. Think of ratios as equal slices of a pie: total slices = 1 + 3 + 4 = 8. Value of 1 slice = ₹2000 ÷ 8 = ₹250. P gets 1 slices = 1 × ₹250 = ₹250. Option A (₹252) is incorrect as it does not match the result of the calculation. Option B (₹750) is incorrect as it does not match the result of the calculation. Option C (₹500) is incorrect as it does not match the result of the calculation. Quick check: add all three shares back to confirm they equal ₹2000!"
+        },
+        {
+          "q_no": 5,
+          "question": "When the price of wheat flour drops by 25%, by what percentage can a family increase its consumption without changing its monthly budget?",
+          "options": {
+            "A": "28.33%",
+            "B": "25%",
+            "C": "39.33%",
+            "D": "33.33%"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Percentage",
+          "explanation": "Option D (33.33%) is correct. Suppose you spend ₹100 on wheat flour. After a 25% price drop, the same amount now costs ₹75. You save ₹25, which buys (25 ÷ 75) × 100 = 33.33% more wheat flour on the same ₹100 budget! Option A (28.33%) is incorrect as it does not match the result of the calculation. Option B (25%) is incorrect as it does not match the result of the calculation. Option C (39.33%) is incorrect as it does not match the result of the calculation. Key formula: Increase % = [R ÷ (100 − R)] × 100. Memory tip: when prices go DOWN, the extra quantity % is always BIGGER than the drop %."
+        },
+        {
+          "q_no": 6,
+          "question": "Ishaan can complete a task in 18 days and Divya can complete the same task in 36 days. Working together, in how many days will they finish the task?",
+          "options": {
+            "A": "10 days",
+            "B": "27 days",
+            "C": "12 days",
+            "D": "14 days"
+          },
+          "correct_answer": "C",
+          "difficulty": "Hard",
+          "topic": "Time & Work",
+          "explanation": "Option C (12 days) is correct. Use the easy LCM trick to avoid fractions! Let total work = LCM(18, 36) = 36 units. Ishaan does 36÷18 = 2 units/day, and Divya does 36÷36 = 1 units/day. Together they complete 2 + 1 = 3 units/day. So time needed = 36 ÷ 3 = 12 days. Option A (10 days) is incorrect as it does not match the result of the calculation. Option B (27 days) is incorrect as it does not match the result of the calculation. Option D (14 days) is incorrect as it does not match the result of the calculation. Memory tip: never average the two days — teamwork is always faster than even the quicker worker!"
+        },
+        {
+          "q_no": 7,
+          "question": "Pooja invests ₹10000 at 5% per annum compound interest, compounded annually. What is the compound interest earned at the end of 2 years?",
+          "options": {
+            "A": "₹1000",
+            "B": "₹1075",
+            "C": "₹775",
+            "D": "₹1025"
+          },
+          "correct_answer": "D",
+          "difficulty": "Hard",
+          "topic": "Compound Interest",
+          "explanation": "Option D (₹1025) is correct. Think of compound interest as 'interest on interest': Year 1 interest = 5% of ₹10000 = ₹500, making the balance ₹10500. Year 2 interest = 5% of ₹10500 = ₹525. Total CI = ₹500 + ₹525 = ₹1025. Note that ₹1000 would be Simple Interest (missing the extra ₹25 earned on Year 1's interest). Option A (₹1000) is incorrect as it does not match the result of the calculation. Option B (₹1075) is incorrect as it does not match the result of the calculation. Option C (₹775) is incorrect as it does not match the result of the calculation. Shortcut for 2 years: effective CI% = 2R + R²/100."
+        },
+        {
+          "q_no": 8,
+          "question": "Kavya invests ₹12000 at 10% per annum compound interest, compounded annually. What is the compound interest earned at the end of 2 years?",
+          "options": {
+            "A": "₹2520",
+            "B": "₹2640",
+            "C": "₹2400",
+            "D": "₹1920"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Compound Interest",
+          "explanation": "Option A (₹2520) is correct. Think of compound interest as 'interest on interest': Year 1 interest = 10% of ₹12000 = ₹1200, making the balance ₹13200. Year 2 interest = 10% of ₹13200 = ₹1320. Total CI = ₹1200 + ₹1320 = ₹2520. Note that ₹2400 would be Simple Interest (missing the extra ₹120 earned on Year 1's interest). Option B (₹2640) is incorrect as it does not match the result of the calculation. Option C (₹2400) is incorrect as it does not match the result of the calculation. Option D (₹1920) is incorrect as it does not match the result of the calculation. Shortcut for 2 years: effective CI% = 2R + R²/100."
+        },
+        {
+          "q_no": 9,
+          "question": "A train travelling at a steady speed of 63 km/h completely passes a signal pole in 20 seconds. What is the length of the train?",
+          "options": {
+            "A": "380 m",
+            "B": "320 m",
+            "C": "410 m",
+            "D": "350 m"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Time, Speed & Distance",
+          "explanation": "Option D (350 m) is correct. First convert speed from km/h to m/s by multiplying by 5/18: 63 × 5/18 = 17.5 m/s. Since a pole has negligible width, the train travels its own length: Length = Speed × Time = 17.5 × 20 = 350 m. Option A (380 m) is incorrect as it does not match the result of the calculation. Option B (320 m) is incorrect as it does not match the result of the calculation. Option C (410 m) is incorrect as it does not match the result of the calculation. Memory tip: 5/18 is smaller than 1, so use it to go DOWN from km/h to m/s; use 18/5 to go UP."
+        },
+        {
+          "q_no": 10,
+          "question": "Kavya invests ₹2000 at 20% per annum compound interest, compounded annually. What is the compound interest earned at the end of 2 years?",
+          "options": {
+            "A": "₹800",
+            "B": "₹680",
+            "C": "₹880",
+            "D": "₹920"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Compound Interest",
+          "explanation": "Option C (₹880) is correct. Think of compound interest as 'interest on interest': Year 1 interest = 20% of ₹2000 = ₹400, making the balance ₹2400. Year 2 interest = 20% of ₹2400 = ₹480. Total CI = ₹400 + ₹480 = ₹880. Note that ₹800 would be Simple Interest (missing the extra ₹80 earned on Year 1's interest). Option A (₹800) is incorrect as it does not match the result of the calculation. Option B (₹680) is incorrect as it does not match the result of the calculation. Option D (₹920) is incorrect as it does not match the result of the calculation. Shortcut for 2 years: effective CI% = 2R + R²/100."
+        },
+        {
+          "q_no": 11,
+          "question": "The present ages of Komal and Rajesh are in the ratio 5 : 7. After 4 years, the ratio of their ages becomes 3 : 4. What is the sum of their present ages?",
+          "options": {
+            "A": "48 years",
+            "B": "56 years",
+            "C": "44 years",
+            "D": "52 years"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Problems on Ages",
+          "explanation": "Option A (48 years) is correct. Let their present ages be 5x and 7x. After 4 years, (5x + 4) ÷ (7x + 4) = 3 ÷ 4. Solving gives x = 4, so their present ages are 20 and 28. Sum = 20 + 28 = 48 years. Option B (56 years) is incorrect as it does not match the result of the calculation. Option C (44 years) is incorrect as it does not match the result of the calculation. Option D (52 years) is incorrect as it does not match the result of the calculation. Shortcut: the age gap between two people never changes over time!"
+        },
+        {
+          "q_no": 12,
+          "question": "The present ages of Komal and Sonia are in the ratio 4 : 5. After 10 years, the ratio of their ages becomes 6 : 7. What is the sum of their present ages?",
+          "options": {
+            "A": "49 years",
+            "B": "55 years",
+            "C": "41 years",
+            "D": "45 years"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Problems on Ages",
+          "explanation": "Option D (45 years) is correct. Let their present ages be 4x and 5x. After 10 years, (4x + 10) ÷ (5x + 10) = 6 ÷ 7. Solving gives x = 5, so their present ages are 20 and 25. Sum = 20 + 25 = 45 years. Option A (49 years) is incorrect as it does not match the result of the calculation. Option B (55 years) is incorrect as it does not match the result of the calculation. Option C (41 years) is incorrect as it does not match the result of the calculation. Shortcut: the age gap between two people never changes over time!"
+        }
+      ]
+    },
+    {
+      "section_name": "General Intelligence & Reasoning",
+      "questions": [
+        {
+          "q_no": 13,
+          "question": "Kiran walks 9 km east from home, then turns left and walks 12 km north, and finally turns left again and walks 4 km west. How far (shortest straight-line distance) is Kiran from home now?",
+          "options": {
+            "A": "15 km",
+            "B": "17 km",
+            "C": "13 km",
+            "D": "11 km"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Direction & Distance",
+          "explanation": "Option C (13 km) is correct. East and West cancel each other out! Net East distance = (9 − 4) = 5 km. Net North distance = 12 km. By Pythagoras' theorem, shortest straight-line distance = √(5² + 12²) = √(25 + 144) = √169 = 13 km. Option A (15 km) is incorrect as it does not match the result of the calculation. Option B (17 km) is incorrect as it does not match the result of the calculation. Option D (11 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 14,
+          "question": "In a certain code language, 'CLOUD' is written as 'FORXG'. Following the same rule, how will 'TRACK' be written in that code?",
+          "options": {
+            "A": "WUDFO",
+            "B": "WUDFN",
+            "C": "WTDFN",
+            "D": "XUDFN"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Coding-Decoding",
+          "explanation": "Option B (WUDFN) is correct. Compare 'CLOUD' with 'FORXG' letter by letter: every letter shifts 3 place(s) forward in the English alphabet. Applying the same +3 shift to 'TRACK': T→W, R→U, A→D, C→F, K→N, which gives 'WUDFN'. Option A (WUDFO) is incorrect as it does not match the result of the calculation. Option C (WTDFN) is incorrect as it does not match the result of the calculation. Option D (XUDFN) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 15,
+          "question": "In a row of 53 students facing north, Sanya is ranked 41th from the left end. What is Sanya's position from the right end?",
+          "options": {
+            "A": "13th",
+            "B": "14th",
+            "C": "11th",
+            "D": "12th"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Ranking & Order",
+          "explanation": "Option A (13th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 41 removes Sanya along with everyone to the left! So (53 − 41) + 1 = 13th. Option B (14th) is incorrect as it does not match the result of the calculation. Option C (11th) is incorrect as it does not match the result of the calculation. Option D (12th) is incorrect as it does not match the result of the calculation. Double-check: 41 + 13 − 1 = 53."
+        },
+        {
+          "q_no": 16,
+          "question": "In a row of 68 students facing north, Sanya is ranked 55th from the left end. What is Sanya's position from the right end?",
+          "options": {
+            "A": "13th",
+            "B": "15th",
+            "C": "14th",
+            "D": "12th"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Ranking & Order",
+          "explanation": "Option C (14th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 55 removes Sanya along with everyone to the left! So (68 − 55) + 1 = 14th. Option A (13th) is incorrect as it does not match the result of the calculation. Option B (15th) is incorrect as it does not match the result of the calculation. Option D (12th) is incorrect as it does not match the result of the calculation. Double-check: 55 + 14 − 1 = 68."
+        },
+        {
+          "q_no": 17,
+          "question": "In a certain code language, 'SMART' is written as 'QKYPR'. Following the same rule, how will 'GRADE' be written in that code?",
+          "options": {
+            "A": "EOYBC",
+            "B": "EPYBD",
+            "C": "EPYBC",
+            "D": "FPYBC"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Coding-Decoding",
+          "explanation": "Option C (EPYBC) is correct. Compare 'SMART' with 'QKYPR' letter by letter: every letter shifts 2 place(s) backward in the English alphabet. Applying the same -2 shift to 'GRADE': G→E, R→P, A→Y, D→B, E→C, which gives 'EPYBC'. Option A (EOYBC) is incorrect as it does not match the result of the calculation. Option B (EPYBD) is incorrect as it does not match the result of the calculation. Option D (FPYBC) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 18,
+          "question": "Nitin walks 6 km east from home, then turns left and walks 4 km north, and finally turns left again and walks 3 km west. How far (shortest straight-line distance) is Nitin from home now?",
+          "options": {
+            "A": "5 km",
+            "B": "9 km",
+            "C": "7 km",
+            "D": "3 km"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Direction & Distance",
+          "explanation": "Option A (5 km) is correct. East and West cancel each other out! Net East distance = (6 − 3) = 3 km. Net North distance = 4 km. By Pythagoras' theorem, shortest straight-line distance = √(3² + 4²) = √(9 + 16) = √25 = 5 km. Option B (9 km) is incorrect as it does not match the result of the calculation. Option C (7 km) is incorrect as it does not match the result of the calculation. Option D (3 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 19,
+          "question": "In a certain code language, 'TRAIN' is written as 'USBJO'. Following the same rule, how will 'LIGHT' be written in that code?",
+          "options": {
+            "A": "NJHIU",
+            "B": "MJHIU",
+            "C": "MJHIV",
+            "D": "MIHIU"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option B (MJHIU) is correct. Compare 'TRAIN' with 'USBJO' letter by letter: every letter shifts 1 place(s) forward in the English alphabet. Applying the same +1 shift to 'LIGHT': L→M, I→J, G→H, H→I, T→U, which gives 'MJHIU'. Option A (NJHIU) is incorrect as it does not match the result of the calculation. Option C (MJHIV) is incorrect as it does not match the result of the calculation. Option D (MIHIU) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 20,
+          "question": "Sonal walks 6 km east from home, then turns left and walks 4 km north, and finally turns left again and walks 3 km west. How far (shortest straight-line distance) is Sonal from home now?",
+          "options": {
+            "A": "9 km",
+            "B": "3 km",
+            "C": "5 km",
+            "D": "7 km"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Direction & Distance",
+          "explanation": "Option C (5 km) is correct. East and West cancel each other out! Net East distance = (6 − 3) = 3 km. Net North distance = 4 km. By Pythagoras' theorem, shortest straight-line distance = √(3² + 4²) = √(9 + 16) = √25 = 5 km. Option A (9 km) is incorrect as it does not match the result of the calculation. Option B (3 km) is incorrect as it does not match the result of the calculation. Option D (7 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 21,
+          "question": "In a certain code language, 'FRAME' is written as 'HTCOG'. Following the same rule, how will 'SPARK' be written in that code?",
+          "options": {
+            "A": "VRCTM",
+            "B": "URCTM",
+            "C": "UQCTM",
+            "D": "URCTN"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option B (URCTM) is correct. Compare 'FRAME' with 'HTCOG' letter by letter: every letter shifts 2 place(s) forward in the English alphabet. Applying the same +2 shift to 'SPARK': S→U, P→R, A→C, R→T, K→M, which gives 'URCTM'. Option A (VRCTM) is incorrect as it does not match the result of the calculation. Option C (UQCTM) is incorrect as it does not match the result of the calculation. Option D (URCTN) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 22,
+          "question": "What should come in place of the question mark (?) in the following number series? 7, 9, 13, 19, 27, ?",
+          "options": {
+            "A": "39",
+            "B": "41",
+            "C": "35",
+            "D": "37"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Number Series",
+          "explanation": "Option D (37) is correct. Look at the pattern: the gap between neighbours grows by +2 each time (+2, +4, +6, +8, +10). Applying that exact step to 27 gives 37. Option A (39) is incorrect as it does not match the result of the calculation. Option B (41) is incorrect as it does not match the result of the calculation. Option C (35) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 23,
+          "question": "What should come in place of the question mark (?) in the following number series? 19, 21, 27, 37, 51, ?",
+          "options": {
+            "A": "69",
+            "B": "71",
+            "C": "73",
+            "D": "65"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Number Series",
+          "explanation": "Option A (69) is correct. Look at the pattern: the gap between neighbours grows by +4 each time (+2, +6, +10, +14, +18). Applying that exact step to 51 gives 69. Option B (71) is incorrect as it does not match the result of the calculation. Option C (73) is incorrect as it does not match the result of the calculation. Option D (65) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 24,
+          "question": "In a row of 34 students facing north, Manish is ranked 19th from the left end. What is Manish's position from the right end?",
+          "options": {
+            "A": "15th",
+            "B": "17th",
+            "C": "16th",
+            "D": "14th"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Ranking & Order",
+          "explanation": "Option C (16th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 19 removes Manish along with everyone to the left! So (34 − 19) + 1 = 16th. Option A (15th) is incorrect as it does not match the result of the calculation. Option B (17th) is incorrect as it does not match the result of the calculation. Option D (14th) is incorrect as it does not match the result of the calculation. Double-check: 19 + 16 − 1 = 34."
+        }
+      ]
+    },
+    {
+      "section_name": "General Awareness",
+      "questions": [
+        {
+          "q_no": 25,
+          "question": "Which Indian freedom fighter founded the 'Forward Bloc' political party in 1939?",
+          "options": {
+            "A": "Bhagat Singh",
+            "B": "Subhas Chandra Bose",
+            "C": "Lala Lajpat Rai",
+            "D": "Chandra Shekhar Azad"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Modern History",
+          "explanation": "Option B (Subhas Chandra Bose) is correct. After stepping down as Congress President in 1939, Netaji formed the All India Forward Bloc to unite radical anti-colonial forces."
+        }
+      ]
+    }
+  ]
+}

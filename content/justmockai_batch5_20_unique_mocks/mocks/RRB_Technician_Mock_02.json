@@ -1,0 +1,337 @@
+{
+  "test_id": "RRB_Technician_Mock_02",
+  "exam": "RRB Technician",
+  "type": "Full Mock",
+  "total_questions": 22,
+  "duration_minutes": 90,
+  "sections": [
+    {
+      "section_name": "Mathematics",
+      "questions": [
+        {
+          "q_no": 1,
+          "question": "The present ages of Pranav and Komal are in the ratio 3 : 5. After 6 years, the ratio of their ages becomes 5 : 7. What is the sum of their present ages?",
+          "options": {
+            "A": "24 years",
+            "B": "28 years",
+            "C": "20 years",
+            "D": "30 years"
+          },
+          "correct_answer": "A",
+          "difficulty": "Hard",
+          "topic": "Problems on Ages",
+          "explanation": "Option A (24 years) is correct. Let their present ages be 3x and 5x. After 6 years, (3x + 6) ÷ (5x + 6) = 5 ÷ 7. Solving gives x = 3, so their present ages are 9 and 15. Sum = 9 + 15 = 24 years. Option B (28 years) is incorrect as it does not match the result of the calculation. Option C (20 years) is incorrect as it does not match the result of the calculation. Option D (30 years) is incorrect as it does not match the result of the calculation. Shortcut: the age gap between two people never changes over time!"
+        },
+        {
+          "q_no": 2,
+          "question": "The present ages of Sonia and Komal are in the ratio 3 : 5. After 6 years, the ratio of their ages becomes 5 : 7. What is the sum of their present ages?",
+          "options": {
+            "A": "28 years",
+            "B": "20 years",
+            "C": "30 years",
+            "D": "24 years"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Problems on Ages",
+          "explanation": "Option D (24 years) is correct. Let their present ages be 3x and 5x. After 6 years, (3x + 6) ÷ (5x + 6) = 5 ÷ 7. Solving gives x = 3, so their present ages are 9 and 15. Sum = 9 + 15 = 24 years. Option A (28 years) is incorrect as it does not match the result of the calculation. Option B (20 years) is incorrect as it does not match the result of the calculation. Option C (30 years) is incorrect as it does not match the result of the calculation. Shortcut: the age gap between two people never changes over time!"
+        },
+        {
+          "q_no": 3,
+          "question": "Priya deposits ₹6000 in a savings scheme that pays simple interest at 5% per annum. How much total interest will Priya earn after 4 years?",
+          "options": {
+            "A": "₹1400",
+            "B": "₹1500",
+            "C": "₹1200",
+            "D": "₹900"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Simple Interest",
+          "explanation": "Option C (₹1200) is correct. Simple Interest stays the exact same every year! In 1 year, 5% of ₹6000 is ₹300. Over 4 years, total interest = ₹300 × 4 = ₹1200. Option A (₹1400) is incorrect as it does not match the result of the calculation. Option B (₹1500) is incorrect as it does not match the result of the calculation. Option D (₹900) is incorrect as it does not match the result of the calculation. Formula: SI = (P × R × T) ÷ 100 = (6000 × 5 × 4) ÷ 100 = ₹1200. This is a frequent Tier-1 / CBT-1 scoring question."
+        },
+        {
+          "q_no": 4,
+          "question": "Rohan deposits ₹4000 in a savings scheme that pays simple interest at 6% per annum. How much total interest will Rohan earn after 4 years?",
+          "options": {
+            "A": "₹720",
+            "B": "₹1200",
+            "C": "₹1160",
+            "D": "₹960"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Simple Interest",
+          "explanation": "Option D (₹960) is correct. Simple Interest stays the exact same every year! In 1 year, 6% of ₹4000 is ₹240. Over 4 years, total interest = ₹240 × 4 = ₹960. Option A (₹720) is incorrect as it does not match the result of the calculation. Option B (₹1200) is incorrect as it does not match the result of the calculation. Option C (₹1160) is incorrect as it does not match the result of the calculation. Formula: SI = (P × R × T) ÷ 100 = (4000 × 6 × 4) ÷ 100 = ₹960. This is a frequent Tier-1 / CBT-1 scoring question."
+        },
+        {
+          "q_no": 5,
+          "question": "The present ages of Vikas and Ritu are in the ratio 2 : 3. After 6 years, the ratio of their ages becomes 4 : 5. What is the sum of their present ages?",
+          "options": {
+            "A": "21 years",
+            "B": "15 years",
+            "C": "19 years",
+            "D": "11 years"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Problems on Ages",
+          "explanation": "Option B (15 years) is correct. Let their present ages be 2x and 3x. After 6 years, (2x + 6) ÷ (3x + 6) = 4 ÷ 5. Solving gives x = 3, so their present ages are 6 and 9. Sum = 6 + 9 = 15 years. Option A (21 years) is incorrect as it does not match the result of the calculation. Option C (19 years) is incorrect as it does not match the result of the calculation. Option D (11 years) is incorrect as it does not match the result of the calculation. Shortcut: the age gap between two people never changes over time!"
+        },
+        {
+          "q_no": 6,
+          "question": "What is the cost of fencing a rectangular garden of length 25 m and breadth 12 m at the rate of ₹10 per metre?",
+          "options": {
+            "A": "₹3000",
+            "B": "₹840",
+            "C": "₹370",
+            "D": "₹740"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Mensuration 2D",
+          "explanation": "Option D (₹740) is correct. Fencing goes around the OUTSIDE boundary, so you need the Perimeter — NOT the area! Perimeter = 2 × (length + breadth) = 2 × (25 + 12) = 74 m. Total cost = 74 × ₹10 = ₹740. Option A (₹3000) is incorrect as it does not match the result of the calculation. Option B (₹840) is incorrect as it does not match the result of the calculation. Option C (₹370) is incorrect as it does not match the result of the calculation. Exam trap reminder: fencing = perimeter (m); painting/tiling/flooring = area (m²)."
+        },
+        {
+          "q_no": 7,
+          "question": "If the price of petrol increases by 25%, by what percentage should a household reduce its consumption so that total spending stays the same?",
+          "options": {
+            "A": "20%",
+            "B": "20% (Alt 1)",
+            "C": "16%",
+            "D": "25%"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Percentage",
+          "explanation": "Option A (20%) is correct. Think of it with a ₹100 budget: before the hike, you bought ₹100 worth of petrol. After a 25% hike, the exact same quantity costs ₹125. To keep spending only ₹100, you must cut ₹25 out of ₹125, which is (25 ÷ 125) × 100 = 20%. Option B (20% (Alt 1)) is incorrect as it does not match the result of the calculation. Option C (16%) is incorrect as it does not match the result of the calculation. Option D (25%) is incorrect as it does not match the result of the calculation. Key formula: Reduction % = [R ÷ (100 + R)] × 100. Memory tip: when prices go UP, the cut % is always SMALLER than the hike %."
+        },
+        {
+          "q_no": 8,
+          "question": "A sum of ₹7000 is divided among P, Q, and R in the ratio 2 : 5 : 7. What is the share of Q?",
+          "options": {
+            "A": "₹2500",
+            "B": "₹3500",
+            "C": "₹2000",
+            "D": "₹3000"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Ratio & Proportion",
+          "explanation": "Option A (₹2500) is correct. Think of ratios as equal slices of a pie: total slices = 2 + 5 + 7 = 14. Value of 1 slice = ₹7000 ÷ 14 = ₹500. Q gets 5 slices = 5 × ₹500 = ₹2500. Option B (₹3500) is incorrect as it does not match the result of the calculation. Option C (₹2000) is incorrect as it does not match the result of the calculation. Option D (₹3000) is incorrect as it does not match the result of the calculation. Quick check: add all three shares back to confirm they equal ₹7000!"
+        },
+        {
+          "q_no": 9,
+          "question": "A train travelling at a steady speed of 108 km/h completely passes a signal pole in 16 seconds. What is the length of the train?",
+          "options": {
+            "A": "540 m",
+            "B": "510 m",
+            "C": "480 m",
+            "D": "450 m"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Time, Speed & Distance",
+          "explanation": "Option C (480 m) is correct. First convert speed from km/h to m/s by multiplying by 5/18: 108 × 5/18 = 30 m/s. Since a pole has negligible width, the train travels its own length: Length = Speed × Time = 30 × 16 = 480 m. Option A (540 m) is incorrect as it does not match the result of the calculation. Option B (510 m) is incorrect as it does not match the result of the calculation. Option D (450 m) is incorrect as it does not match the result of the calculation. Memory tip: 5/18 is smaller than 1, so use it to go DOWN from km/h to m/s; use 18/5 to go UP."
+        },
+        {
+          "q_no": 10,
+          "question": "Ananya deposits ₹10000 in a savings scheme that pays simple interest at 12% per annum. How much total interest will Ananya earn after 3 years?",
+          "options": {
+            "A": "₹3800",
+            "B": "₹3600",
+            "C": "₹4800",
+            "D": "₹2400"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Simple Interest",
+          "explanation": "Option B (₹3600) is correct. Simple Interest stays the exact same every year! In 1 year, 12% of ₹10000 is ₹1200. Over 3 years, total interest = ₹1200 × 3 = ₹3600. Option A (₹3800) is incorrect as it does not match the result of the calculation. Option C (₹4800) is incorrect as it does not match the result of the calculation. Option D (₹2400) is incorrect as it does not match the result of the calculation. Formula: SI = (P × R × T) ÷ 100 = (10000 × 12 × 3) ÷ 100 = ₹3600. This is a frequent Tier-1 / CBT-1 scoring question."
+        }
+      ]
+    },
+    {
+      "section_name": "General Intelligence & Reasoning",
+      "questions": [
+        {
+          "q_no": 11,
+          "question": "In a certain code language, 'TRAIN' is written as 'WUDLQ'. Following the same rule, how will 'PLANT' be written in that code?",
+          "options": {
+            "A": "SODQW",
+            "B": "SNDQW",
+            "C": "TODQW",
+            "D": "SODQX"
+          },
+          "correct_answer": "A",
+          "difficulty": "Hard",
+          "topic": "Coding-Decoding",
+          "explanation": "Option A (SODQW) is correct. Compare 'TRAIN' with 'WUDLQ' letter by letter: every letter shifts 3 place(s) forward in the English alphabet. Applying the same +3 shift to 'PLANT': P→S, L→O, A→D, N→Q, T→W, which gives 'SODQW'. Option B (SNDQW) is incorrect as it does not match the result of the calculation. Option C (TODQW) is incorrect as it does not match the result of the calculation. Option D (SODQX) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 12,
+          "question": "In a row of 38 students facing north, Gaurav is ranked 17th from the left end. What is Gaurav's position from the right end?",
+          "options": {
+            "A": "23th",
+            "B": "22th",
+            "C": "21th",
+            "D": "20th"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Ranking & Order",
+          "explanation": "Option B (22th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 17 removes Gaurav along with everyone to the left! So (38 − 17) + 1 = 22th. Option A (23th) is incorrect as it does not match the result of the calculation. Option C (21th) is incorrect as it does not match the result of the calculation. Option D (20th) is incorrect as it does not match the result of the calculation. Double-check: 17 + 22 − 1 = 38."
+        },
+        {
+          "q_no": 13,
+          "question": "What should come in place of the question mark (?) in the following number series? 27, 36, 45, 54, 63, ?",
+          "options": {
+            "A": "76",
+            "B": "81",
+            "C": "72",
+            "D": "70"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Number Series",
+          "explanation": "Option C (72) is correct. Look at the pattern: every next number increases by a steady +9. Applying that exact step to 63 gives 72. Option A (76) is incorrect as it does not match the result of the calculation. Option B (81) is incorrect as it does not match the result of the calculation. Option D (70) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 14,
+          "question": "In a certain code language, 'SMART' is written as 'VPDUW'. Following the same rule, how will 'HEART' be written in that code?",
+          "options": {
+            "A": "KGDUW",
+            "B": "KHDUX",
+            "C": "LHDUW",
+            "D": "KHDUW"
+          },
+          "correct_answer": "D",
+          "difficulty": "Hard",
+          "topic": "Coding-Decoding",
+          "explanation": "Option D (KHDUW) is correct. Compare 'SMART' with 'VPDUW' letter by letter: every letter shifts 3 place(s) forward in the English alphabet. Applying the same +3 shift to 'HEART': H→K, E→H, A→D, R→U, T→W, which gives 'KHDUW'. Option A (KGDUW) is incorrect as it does not match the result of the calculation. Option B (KHDUX) is incorrect as it does not match the result of the calculation. Option C (LHDUW) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 15,
+          "question": "Tara walks 12 km east from home, then turns left and walks 15 km north, and finally turns left again and walks 4 km west. How far (shortest straight-line distance) is Tara from home now?",
+          "options": {
+            "A": "19 km",
+            "B": "15 km",
+            "C": "23 km",
+            "D": "17 km"
+          },
+          "correct_answer": "D",
+          "difficulty": "Hard",
+          "topic": "Direction & Distance",
+          "explanation": "Option D (17 km) is correct. East and West cancel each other out! Net East distance = (12 − 4) = 8 km. Net North distance = 15 km. By Pythagoras' theorem, shortest straight-line distance = √(8² + 15²) = √(64 + 225) = √289 = 17 km. Option A (19 km) is incorrect as it does not match the result of the calculation. Option B (15 km) is incorrect as it does not match the result of the calculation. Option C (23 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 16,
+          "question": "In a certain code language, 'SPARK' is written as 'ROZQJ'. Following the same rule, how will 'WORLD' be written in that code?",
+          "options": {
+            "A": "VMQKC",
+            "B": "VNQKD",
+            "C": "WNQKC",
+            "D": "VNQKC"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Coding-Decoding",
+          "explanation": "Option D (VNQKC) is correct. Compare 'SPARK' with 'ROZQJ' letter by letter: every letter shifts 1 place(s) backward in the English alphabet. Applying the same -1 shift to 'WORLD': W→V, O→N, R→Q, L→K, D→C, which gives 'VNQKC'. Option A (VMQKC) is incorrect as it does not match the result of the calculation. Option B (VNQKD) is incorrect as it does not match the result of the calculation. Option C (WNQKC) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 17,
+          "question": "Ravi walks 8 km east from home, then turns left and walks 8 km north, and finally turns left again and walks 2 km west. How far (shortest straight-line distance) is Ravi from home now?",
+          "options": {
+            "A": "12 km",
+            "B": "10 km",
+            "C": "8 km",
+            "D": "14 km"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Direction & Distance",
+          "explanation": "Option B (10 km) is correct. East and West cancel each other out! Net East distance = (8 − 2) = 6 km. Net North distance = 8 km. By Pythagoras' theorem, shortest straight-line distance = √(6² + 8²) = √(36 + 64) = √100 = 10 km. Option A (12 km) is incorrect as it does not match the result of the calculation. Option C (8 km) is incorrect as it does not match the result of the calculation. Option D (14 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 18,
+          "question": "In a certain code language, 'STONE' is written as 'RSNMD'. Following the same rule, how will 'GUIDE' be written in that code?",
+          "options": {
+            "A": "FTHCD",
+            "B": "GTHCD",
+            "C": "FSHCD",
+            "D": "FTHCE"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option A (FTHCD) is correct. Compare 'STONE' with 'RSNMD' letter by letter: every letter shifts 1 place(s) backward in the English alphabet. Applying the same -1 shift to 'GUIDE': G→F, U→T, I→H, D→C, E→D, which gives 'FTHCD'. Option B (GTHCD) is incorrect as it does not match the result of the calculation. Option C (FSHCD) is incorrect as it does not match the result of the calculation. Option D (FTHCE) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 19,
+          "question": "In a certain code language, 'SPARK' is written as 'URCTM'. Following the same rule, how will 'FRAME' be written in that code?",
+          "options": {
+            "A": "HTCOH",
+            "B": "ITCOG",
+            "C": "HTCOG",
+            "D": "HSCOG"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Coding-Decoding",
+          "explanation": "Option C (HTCOG) is correct. Compare 'SPARK' with 'URCTM' letter by letter: every letter shifts 2 place(s) forward in the English alphabet. Applying the same +2 shift to 'FRAME': F→H, R→T, A→C, M→O, E→G, which gives 'HTCOG'. Option A (HTCOH) is incorrect as it does not match the result of the calculation. Option B (ITCOG) is incorrect as it does not match the result of the calculation. Option D (HSCOG) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 20,
+          "question": "In a row of 63 students facing north, Kabir is ranked 43th from the left end. What is Kabir's position from the right end?",
+          "options": {
+            "A": "20th",
+            "B": "22th",
+            "C": "19th",
+            "D": "21th"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Ranking & Order",
+          "explanation": "Option D (21th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 43 removes Kabir along with everyone to the left! So (63 − 43) + 1 = 21th. Option A (20th) is incorrect as it does not match the result of the calculation. Option B (22th) is incorrect as it does not match the result of the calculation. Option C (19th) is incorrect as it does not match the result of the calculation. Double-check: 43 + 21 − 1 = 63."
+        }
+      ]
+    },
+    {
+      "section_name": "General Science",
+      "questions": [
+        {
+          "q_no": 21,
+          "question": "Which part of a plant carries out the majority of photosynthesis?",
+          "options": {
+            "A": "Roots",
+            "B": "Leaves",
+            "C": "Bark",
+            "D": "Flowers"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Biology - Plants",
+          "explanation": "Option B (Leaves) is correct. Think of leaves as the plant's solar-powered kitchen — packed with chlorophyll inside chloroplasts to trap sunlight and make glucose."
+        }
+      ]
+    },
+    {
+      "section_name": "General Awareness",
+      "questions": [
+        {
+          "q_no": 22,
+          "question": "Which Indian state is famous for the Hornbill Festival held every December?",
+          "options": {
+            "A": "Manipur",
+            "B": "Nagaland",
+            "C": "Meghalaya",
+            "D": "Mizoram"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Art & Culture",
+          "explanation": "Option B (Nagaland) is correct. Known as the 'Festival of Festivals', the Hornbill Festival takes place at Kisama Heritage Village near Kohima to showcase Naga culture."
+        }
+      ]
+    }
+  ]
+}

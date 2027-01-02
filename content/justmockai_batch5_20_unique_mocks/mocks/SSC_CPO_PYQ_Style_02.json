@@ -1,0 +1,337 @@
+{
+  "test_id": "SSC_CPO_PYQ_Style_02",
+  "exam": "SSC CPO",
+  "type": "Previous Year Style",
+  "total_questions": 22,
+  "duration_minutes": 120,
+  "sections": [
+    {
+      "section_name": "General Intelligence & Reasoning",
+      "questions": [
+        {
+          "q_no": 1,
+          "question": "In a certain code language, 'PLANT' is written as 'QMBOU'. Following the same rule, how will 'BRAIN' be written in that code?",
+          "options": {
+            "A": "CSBJO",
+            "B": "CSBJP",
+            "C": "DSBJO",
+            "D": "CRBJO"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option A (CSBJO) is correct. Compare 'PLANT' with 'QMBOU' letter by letter: every letter shifts 1 place(s) forward in the English alphabet. Applying the same +1 shift to 'BRAIN': B→C, R→S, A→B, I→J, N→O, which gives 'CSBJO'. Option B (CSBJP) is incorrect as it does not match the result of the calculation. Option C (DSBJO) is incorrect as it does not match the result of the calculation. Option D (CRBJO) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 2,
+          "question": "If today is Saturday, what day of the week will it be after 65 days?",
+          "options": {
+            "A": "Monday",
+            "B": "Tuesday",
+            "C": "Wednesday",
+            "D": "Sunday"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Calendar",
+          "explanation": "Option A (Monday) is correct. Divide 65 by 7 (days in a week): 65 = 9 full weeks + 2 leftover ('odd') days. Full weeks bring you right back to Saturday, so simply count 2 day(s) forward to reach Monday. Option B (Tuesday) is incorrect as it does not match the result of the calculation. Option C (Wednesday) is incorrect as it does not match the result of the calculation. Option D (Sunday) is incorrect as it does not match the result of the calculation. Calendar shortcut: ignore full multiples of 7 and focus only on the remainder!"
+        },
+        {
+          "q_no": 3,
+          "question": "In a row of 57 students facing north, Kabir is ranked 27th from the left end. What is Kabir's position from the right end?",
+          "options": {
+            "A": "32th",
+            "B": "31th",
+            "C": "29th",
+            "D": "30th"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Ranking & Order",
+          "explanation": "Option B (31th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 27 removes Kabir along with everyone to the left! So (57 − 27) + 1 = 31th. Option A (32th) is incorrect as it does not match the result of the calculation. Option C (29th) is incorrect as it does not match the result of the calculation. Option D (30th) is incorrect as it does not match the result of the calculation. Double-check: 27 + 31 − 1 = 57."
+        },
+        {
+          "q_no": 4,
+          "question": "If today is Friday, what day of the week will it be after 72 days?",
+          "options": {
+            "A": "Saturday",
+            "B": "Monday",
+            "C": "Tuesday",
+            "D": "Sunday"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Calendar",
+          "explanation": "Option D (Sunday) is correct. Divide 72 by 7 (days in a week): 72 = 10 full weeks + 2 leftover ('odd') days. Full weeks bring you right back to Friday, so simply count 2 day(s) forward to reach Sunday. Option A (Saturday) is incorrect as it does not match the result of the calculation. Option B (Monday) is incorrect as it does not match the result of the calculation. Option C (Tuesday) is incorrect as it does not match the result of the calculation. Calendar shortcut: ignore full multiples of 7 and focus only on the remainder!"
+        },
+        {
+          "q_no": 5,
+          "question": "What should come in place of the question mark (?) in the following number series? 3, 7, 15, 31, 63, ?",
+          "options": {
+            "A": "129",
+            "B": "127",
+            "C": "126",
+            "D": "125"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Number Series",
+          "explanation": "Option B (127) is correct. Look at the pattern: each term is obtained by multiplying the previous term by 2 and adding 1. Applying that exact step to 63 gives 127. Option A (129) is incorrect as it does not match the result of the calculation. Option C (126) is incorrect as it does not match the result of the calculation. Option D (125) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 6,
+          "question": "In a row of 58 students facing north, Sanya is ranked 26th from the left end. What is Sanya's position from the right end?",
+          "options": {
+            "A": "32th",
+            "B": "33th",
+            "C": "31th",
+            "D": "34th"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Ranking & Order",
+          "explanation": "Option B (33th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 26 removes Sanya along with everyone to the left! So (58 − 26) + 1 = 33th. Option A (32th) is incorrect as it does not match the result of the calculation. Option C (31th) is incorrect as it does not match the result of the calculation. Option D (34th) is incorrect as it does not match the result of the calculation. Double-check: 26 + 33 − 1 = 58."
+        },
+        {
+          "q_no": 7,
+          "question": "In a certain code language, 'BRAIN' is written as 'EUDLQ'. Following the same rule, how will 'SMART' be written in that code?",
+          "options": {
+            "A": "WPDUW",
+            "B": "VPDUX",
+            "C": "VPDUW",
+            "D": "VODUW"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Coding-Decoding",
+          "explanation": "Option C (VPDUW) is correct. Compare 'BRAIN' with 'EUDLQ' letter by letter: every letter shifts 3 place(s) forward in the English alphabet. Applying the same +3 shift to 'SMART': S→V, M→P, A→D, R→U, T→W, which gives 'VPDUW'. Option A (WPDUW) is incorrect as it does not match the result of the calculation. Option B (VPDUX) is incorrect as it does not match the result of the calculation. Option D (VODUW) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 8,
+          "question": "In a row of 45 students facing north, Aditi is ranked 22th from the left end. What is Aditi's position from the right end?",
+          "options": {
+            "A": "22th",
+            "B": "24th",
+            "C": "25th",
+            "D": "23th"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Ranking & Order",
+          "explanation": "Option B (24th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 22 removes Aditi along with everyone to the left! So (45 − 22) + 1 = 24th. Option A (22th) is incorrect as it does not match the result of the calculation. Option C (25th) is incorrect as it does not match the result of the calculation. Option D (23th) is incorrect as it does not match the result of the calculation. Double-check: 22 + 24 − 1 = 45."
+        },
+        {
+          "q_no": 9,
+          "question": "In a row of 32 students facing north, Riya is ranked 20th from the left end. What is Riya's position from the right end?",
+          "options": {
+            "A": "14th",
+            "B": "12th",
+            "C": "11th",
+            "D": "13th"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Ranking & Order",
+          "explanation": "Option D (13th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 20 removes Riya along with everyone to the left! So (32 − 20) + 1 = 13th. Option A (14th) is incorrect as it does not match the result of the calculation. Option B (12th) is incorrect as it does not match the result of the calculation. Option C (11th) is incorrect as it does not match the result of the calculation. Double-check: 20 + 13 − 1 = 32."
+        },
+        {
+          "q_no": 10,
+          "question": "Tara walks 9 km east from home, then turns left and walks 12 km north, and finally turns left again and walks 4 km west. How far (shortest straight-line distance) is Tara from home now?",
+          "options": {
+            "A": "15 km",
+            "B": "17 km",
+            "C": "11 km",
+            "D": "13 km"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Direction & Distance",
+          "explanation": "Option D (13 km) is correct. East and West cancel each other out! Net East distance = (9 − 4) = 5 km. Net North distance = 12 km. By Pythagoras' theorem, shortest straight-line distance = √(5² + 12²) = √(25 + 144) = √169 = 13 km. Option A (15 km) is incorrect as it does not match the result of the calculation. Option B (17 km) is incorrect as it does not match the result of the calculation. Option C (11 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        }
+      ]
+    },
+    {
+      "section_name": "Quantitative Aptitude",
+      "questions": [
+        {
+          "q_no": 11,
+          "question": "The average age of 5 members in a study group is 28 years. When a mentor joins the group, the average age rises to 31 years. What is the mentor's age?",
+          "options": {
+            "A": "50 years",
+            "B": "59 years",
+            "C": "41 years",
+            "D": "46 years"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Average",
+          "explanation": "Option D (46 years) is correct. Step 1: Total age before mentor = 5 × 28 = 140 years. Step 2: Total age after mentor joins (6 people) = 6 × 31 = 186 years. Step 3: Mentor's age = 186 − 140 = 46 years. Option A (50 years) is incorrect as it does not match the result of the calculation. Option B (59 years) is incorrect as it does not match the result of the calculation. Option C (41 years) is incorrect as it does not match the result of the calculation. Mental shortcut: Mentor brings the old average (28) plus +3 extra for all 6 people = 28 + 18 = 46!"
+        },
+        {
+          "q_no": 12,
+          "question": "Deepak invests ₹5000 at 10% per annum compound interest, compounded annually. What is the compound interest earned at the end of 2 years?",
+          "options": {
+            "A": "₹1100",
+            "B": "₹1050",
+            "C": "₹1000",
+            "D": "₹800"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Compound Interest",
+          "explanation": "Option B (₹1050) is correct. Think of compound interest as 'interest on interest': Year 1 interest = 10% of ₹5000 = ₹500, making the balance ₹5500. Year 2 interest = 10% of ₹5500 = ₹550. Total CI = ₹500 + ₹550 = ₹1050. Note that ₹1000 would be Simple Interest (missing the extra ₹50 earned on Year 1's interest). Option A (₹1100) is incorrect as it does not match the result of the calculation. Option C (₹1000) is incorrect as it does not match the result of the calculation. Option D (₹800) is incorrect as it does not match the result of the calculation. Shortcut for 2 years: effective CI% = 2R + R²/100."
+        },
+        {
+          "q_no": 13,
+          "question": "A train travelling at a steady speed of 54 km/h completely passes a signal pole in 20 seconds. What is the length of the train?",
+          "options": {
+            "A": "300 m",
+            "B": "330 m",
+            "C": "270 m",
+            "D": "360 m"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Time, Speed & Distance",
+          "explanation": "Option A (300 m) is correct. First convert speed from km/h to m/s by multiplying by 5/18: 54 × 5/18 = 15 m/s. Since a pole has negligible width, the train travels its own length: Length = Speed × Time = 15 × 20 = 300 m. Option B (330 m) is incorrect as it does not match the result of the calculation. Option C (270 m) is incorrect as it does not match the result of the calculation. Option D (360 m) is incorrect as it does not match the result of the calculation. Memory tip: 5/18 is smaller than 1, so use it to go DOWN from km/h to m/s; use 18/5 to go UP."
+        },
+        {
+          "q_no": 14,
+          "question": "Nikhil invests ₹5000 at 20% per annum compound interest, compounded annually. What is the compound interest earned at the end of 2 years?",
+          "options": {
+            "A": "₹2000",
+            "B": "₹2200",
+            "C": "₹2300",
+            "D": "₹1700"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Compound Interest",
+          "explanation": "Option B (₹2200) is correct. Think of compound interest as 'interest on interest': Year 1 interest = 20% of ₹5000 = ₹1000, making the balance ₹6000. Year 2 interest = 20% of ₹6000 = ₹1200. Total CI = ₹1000 + ₹1200 = ₹2200. Note that ₹2000 would be Simple Interest (missing the extra ₹200 earned on Year 1's interest). Option A (₹2000) is incorrect as it does not match the result of the calculation. Option C (₹2300) is incorrect as it does not match the result of the calculation. Option D (₹1700) is incorrect as it does not match the result of the calculation. Shortcut for 2 years: effective CI% = 2R + R²/100."
+        },
+        {
+          "q_no": 15,
+          "question": "The average age of 10 members in a study group is 22 years. When a mentor joins the group, the average age rises to 23 years. What is the mentor's age?",
+          "options": {
+            "A": "23 years",
+            "B": "45 years",
+            "C": "37 years",
+            "D": "33 years"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Average",
+          "explanation": "Option D (33 years) is correct. Step 1: Total age before mentor = 10 × 22 = 220 years. Step 2: Total age after mentor joins (11 people) = 11 × 23 = 253 years. Step 3: Mentor's age = 253 − 220 = 33 years. Option A (23 years) is incorrect as it does not match the result of the calculation. Option B (45 years) is incorrect as it does not match the result of the calculation. Option C (37 years) is incorrect as it does not match the result of the calculation. Mental shortcut: Mentor brings the old average (22) plus +1 extra for all 11 people = 22 + 11 = 33!"
+        },
+        {
+          "q_no": 16,
+          "question": "Aarav invests ₹8000 at 20% per annum compound interest, compounded annually. What is the compound interest earned at the end of 2 years?",
+          "options": {
+            "A": "₹3200",
+            "B": "₹3680",
+            "C": "₹3520",
+            "D": "₹2720"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Compound Interest",
+          "explanation": "Option C (₹3520) is correct. Think of compound interest as 'interest on interest': Year 1 interest = 20% of ₹8000 = ₹1600, making the balance ₹9600. Year 2 interest = 20% of ₹9600 = ₹1920. Total CI = ₹1600 + ₹1920 = ₹3520. Note that ₹3200 would be Simple Interest (missing the extra ₹320 earned on Year 1's interest). Option A (₹3200) is incorrect as it does not match the result of the calculation. Option B (₹3680) is incorrect as it does not match the result of the calculation. Option D (₹2720) is incorrect as it does not match the result of the calculation. Shortcut for 2 years: effective CI% = 2R + R²/100."
+        },
+        {
+          "q_no": 17,
+          "question": "If the price of sugar increases by 50%, by what percentage should a household reduce its consumption so that total spending stays the same?",
+          "options": {
+            "A": "50%",
+            "B": "29.33%",
+            "C": "33.33%",
+            "D": "38.33%"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Percentage",
+          "explanation": "Option C (33.33%) is correct. Think of it with a ₹100 budget: before the hike, you bought ₹100 worth of sugar. After a 50% hike, the exact same quantity costs ₹150. To keep spending only ₹100, you must cut ₹50 out of ₹150, which is (50 ÷ 150) × 100 = 33.33%. Option A (50%) is incorrect as it does not match the result of the calculation. Option B (29.33%) is incorrect as it does not match the result of the calculation. Option D (38.33%) is incorrect as it does not match the result of the calculation. Key formula: Reduction % = [R ÷ (100 + R)] × 100. Memory tip: when prices go UP, the cut % is always SMALLER than the hike %."
+        },
+        {
+          "q_no": 18,
+          "question": "Priya deposits ₹7500 in a savings scheme that pays simple interest at 6% per annum. How much total interest will Priya earn after 3 years?",
+          "options": {
+            "A": "₹900",
+            "B": "₹1800",
+            "C": "₹1350",
+            "D": "₹1550"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Simple Interest",
+          "explanation": "Option C (₹1350) is correct. Simple Interest stays the exact same every year! In 1 year, 6% of ₹7500 is ₹450. Over 3 years, total interest = ₹450 × 3 = ₹1350. Option A (₹900) is incorrect as it does not match the result of the calculation. Option B (₹1800) is incorrect as it does not match the result of the calculation. Option D (₹1550) is incorrect as it does not match the result of the calculation. Formula: SI = (P × R × T) ÷ 100 = (7500 × 6 × 3) ÷ 100 = ₹1350. This is a frequent Tier-1 / CBT-1 scoring question."
+        },
+        {
+          "q_no": 19,
+          "question": "A train travelling at a steady speed of 54 km/h completely passes a signal pole in 12 seconds. What is the length of the train?",
+          "options": {
+            "A": "210 m",
+            "B": "150 m",
+            "C": "240 m",
+            "D": "180 m"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Time, Speed & Distance",
+          "explanation": "Option D (180 m) is correct. First convert speed from km/h to m/s by multiplying by 5/18: 54 × 5/18 = 15 m/s. Since a pole has negligible width, the train travels its own length: Length = Speed × Time = 15 × 12 = 180 m. Option A (210 m) is incorrect as it does not match the result of the calculation. Option B (150 m) is incorrect as it does not match the result of the calculation. Option C (240 m) is incorrect as it does not match the result of the calculation. Memory tip: 5/18 is smaller than 1, so use it to go DOWN from km/h to m/s; use 18/5 to go UP."
+        },
+        {
+          "q_no": 20,
+          "question": "Vikram deposits ₹6000 in a savings scheme that pays simple interest at 12% per annum. How much total interest will Vikram earn after 2 years?",
+          "options": {
+            "A": "₹2160",
+            "B": "₹720",
+            "C": "₹1440",
+            "D": "₹1640"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Simple Interest",
+          "explanation": "Option C (₹1440) is correct. Simple Interest stays the exact same every year! In 1 year, 12% of ₹6000 is ₹720. Over 2 years, total interest = ₹720 × 2 = ₹1440. Option A (₹2160) is incorrect as it does not match the result of the calculation. Option B (₹720) is incorrect as it does not match the result of the calculation. Option D (₹1640) is incorrect as it does not match the result of the calculation. Formula: SI = (P × R × T) ÷ 100 = (6000 × 12 × 2) ÷ 100 = ₹1440. This is a frequent Tier-1 / CBT-1 scoring question."
+        }
+      ]
+    },
+    {
+      "section_name": "General Knowledge & General Awareness",
+      "questions": [
+        {
+          "q_no": 21,
+          "question": "Which gas is used inside ordinary electric bulbs to prevent the tungsten filament from burning up?",
+          "options": {
+            "A": "Oxygen",
+            "B": "Argon",
+            "C": "Hydrogen",
+            "D": "Carbon dioxide"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Static GK & Science",
+          "explanation": "Option B (Argon) is correct. Argon is an inert (noble) gas that doesn't react with the glowing hot tungsten wire (often paired with nitrogen). Oxygen would burn the filament out instantly!"
+        }
+      ]
+    },
+    {
+      "section_name": "English Comprehension",
+      "questions": [
+        {
+          "q_no": 22,
+          "question": "Choose the synonym of 'Reluctant'.",
+          "options": {
+            "A": "Eager",
+            "B": "Unwilling",
+            "C": "Excited",
+            "D": "Ready"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Synonyms",
+          "explanation": "Option B (Unwilling) is correct. If you feel reluctant to wake up early in winter, you're hesitant or unwilling. The other three are antonyms."
+        }
+      ]
+    }
+  ]
+}

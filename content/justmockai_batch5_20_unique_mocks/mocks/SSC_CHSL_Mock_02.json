@@ -1,0 +1,337 @@
+{
+  "test_id": "SSC_CHSL_Mock_02",
+  "exam": "SSC CHSL",
+  "type": "Full Mock",
+  "total_questions": 22,
+  "duration_minutes": 60,
+  "sections": [
+    {
+      "section_name": "General Intelligence & Reasoning",
+      "questions": [
+        {
+          "q_no": 1,
+          "question": "If today is Wednesday, what day of the week will it be after 45 days?",
+          "options": {
+            "A": "Sunday",
+            "B": "Saturday",
+            "C": "Friday",
+            "D": "Monday"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Calendar",
+          "explanation": "Option B (Saturday) is correct. Divide 45 by 7 (days in a week): 45 = 6 full weeks + 3 leftover ('odd') days. Full weeks bring you right back to Wednesday, so simply count 3 day(s) forward to reach Saturday. Option A (Sunday) is incorrect as it does not match the result of the calculation. Option C (Friday) is incorrect as it does not match the result of the calculation. Option D (Monday) is incorrect as it does not match the result of the calculation. Calendar shortcut: ignore full multiples of 7 and focus only on the remainder!"
+        },
+        {
+          "q_no": 2,
+          "question": "In a certain code language, 'CROWN' is written as 'FURZQ'. Following the same rule, how will 'CLOUD' be written in that code?",
+          "options": {
+            "A": "FORXH",
+            "B": "GORXG",
+            "C": "FNRXG",
+            "D": "FORXG"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option D (FORXG) is correct. Compare 'CROWN' with 'FURZQ' letter by letter: every letter shifts 3 place(s) forward in the English alphabet. Applying the same +3 shift to 'CLOUD': C→F, L→O, O→R, U→X, D→G, which gives 'FORXG'. Option A (FORXH) is incorrect as it does not match the result of the calculation. Option B (GORXG) is incorrect as it does not match the result of the calculation. Option C (FNRXG) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 3,
+          "question": "In a row of 68 students facing north, Tanvi is ranked 25th from the left end. What is Tanvi's position from the right end?",
+          "options": {
+            "A": "43th",
+            "B": "44th",
+            "C": "42th",
+            "D": "45th"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Ranking & Order",
+          "explanation": "Option B (44th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 25 removes Tanvi along with everyone to the left! So (68 − 25) + 1 = 44th. Option A (43th) is incorrect as it does not match the result of the calculation. Option C (42th) is incorrect as it does not match the result of the calculation. Option D (45th) is incorrect as it does not match the result of the calculation. Double-check: 25 + 44 − 1 = 68."
+        },
+        {
+          "q_no": 4,
+          "question": "In a row of 57 students facing north, Kabir is ranked 11th from the left end. What is Kabir's position from the right end?",
+          "options": {
+            "A": "45th",
+            "B": "47th",
+            "C": "48th",
+            "D": "46th"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Ranking & Order",
+          "explanation": "Option B (47th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 11 removes Kabir along with everyone to the left! So (57 − 11) + 1 = 47th. Option A (45th) is incorrect as it does not match the result of the calculation. Option C (48th) is incorrect as it does not match the result of the calculation. Option D (46th) is incorrect as it does not match the result of the calculation. Double-check: 11 + 47 − 1 = 57."
+        },
+        {
+          "q_no": 5,
+          "question": "In a row of 55 students facing north, Tanvi is ranked 43th from the left end. What is Tanvi's position from the right end?",
+          "options": {
+            "A": "11th",
+            "B": "14th",
+            "C": "13th",
+            "D": "12th"
+          },
+          "correct_answer": "C",
+          "difficulty": "Hard",
+          "topic": "Ranking & Order",
+          "explanation": "Option C (13th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 43 removes Tanvi along with everyone to the left! So (55 − 43) + 1 = 13th. Option A (11th) is incorrect as it does not match the result of the calculation. Option B (14th) is incorrect as it does not match the result of the calculation. Option D (12th) is incorrect as it does not match the result of the calculation. Double-check: 43 + 13 − 1 = 55."
+        },
+        {
+          "q_no": 6,
+          "question": "What should come in place of the question mark (?) in the following number series? 45, 63, 81, 99, 117, ?",
+          "options": {
+            "A": "139",
+            "B": "153",
+            "C": "133",
+            "D": "135"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Number Series",
+          "explanation": "Option D (135) is correct. Look at the pattern: every next number increases by a steady +18. Applying that exact step to 117 gives 135. Option A (139) is incorrect as it does not match the result of the calculation. Option B (153) is incorrect as it does not match the result of the calculation. Option C (133) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 7,
+          "question": "Tara walks 11 km east from home, then turns left and walks 12 km north, and finally turns left again and walks 2 km west. How far (shortest straight-line distance) is Tara from home now?",
+          "options": {
+            "A": "21 km",
+            "B": "17 km",
+            "C": "13 km",
+            "D": "15 km"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Direction & Distance",
+          "explanation": "Option D (15 km) is correct. East and West cancel each other out! Net East distance = (11 − 2) = 9 km. Net North distance = 12 km. By Pythagoras' theorem, shortest straight-line distance = √(9² + 12²) = √(81 + 144) = √225 = 15 km. Option A (21 km) is incorrect as it does not match the result of the calculation. Option B (17 km) is incorrect as it does not match the result of the calculation. Option C (13 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 8,
+          "question": "In a certain code language, 'GRADE' is written as 'FQZCD'. Following the same rule, how will 'GUIDE' be written in that code?",
+          "options": {
+            "A": "FTHCE",
+            "B": "FSHCD",
+            "C": "GTHCD",
+            "D": "FTHCD"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option D (FTHCD) is correct. Compare 'GRADE' with 'FQZCD' letter by letter: every letter shifts 1 place(s) backward in the English alphabet. Applying the same -1 shift to 'GUIDE': G→F, U→T, I→H, D→C, E→D, which gives 'FTHCD'. Option A (FTHCE) is incorrect as it does not match the result of the calculation. Option B (FSHCD) is incorrect as it does not match the result of the calculation. Option C (GTHCD) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 9,
+          "question": "In a row of 42 students facing north, Kabir is ranked 26th from the left end. What is Kabir's position from the right end?",
+          "options": {
+            "A": "17th",
+            "B": "16th",
+            "C": "15th",
+            "D": "18th"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Ranking & Order",
+          "explanation": "Option A (17th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 26 removes Kabir along with everyone to the left! So (42 − 26) + 1 = 17th. Option B (16th) is incorrect as it does not match the result of the calculation. Option C (15th) is incorrect as it does not match the result of the calculation. Option D (18th) is incorrect as it does not match the result of the calculation. Double-check: 26 + 17 − 1 = 42."
+        },
+        {
+          "q_no": 10,
+          "question": "Sonal walks 5 km east from home, then turns left and walks 4 km north, and finally turns left again and walks 2 km west. How far (shortest straight-line distance) is Sonal from home now?",
+          "options": {
+            "A": "3 km",
+            "B": "5 km",
+            "C": "9 km",
+            "D": "7 km"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Direction & Distance",
+          "explanation": "Option B (5 km) is correct. East and West cancel each other out! Net East distance = (5 − 2) = 3 km. Net North distance = 4 km. By Pythagoras' theorem, shortest straight-line distance = √(3² + 4²) = √(9 + 16) = √25 = 5 km. Option A (3 km) is incorrect as it does not match the result of the calculation. Option C (9 km) is incorrect as it does not match the result of the calculation. Option D (7 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        }
+      ]
+    },
+    {
+      "section_name": "Quantitative Aptitude",
+      "questions": [
+        {
+          "q_no": 11,
+          "question": "Farhan can complete a task in 20 days and Divya can complete the same task in 30 days. Working together, in how many days will they finish the task?",
+          "options": {
+            "A": "14 days",
+            "B": "10 days",
+            "C": "25 days",
+            "D": "12 days"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Time & Work",
+          "explanation": "Option D (12 days) is correct. Use the easy LCM trick to avoid fractions! Let total work = LCM(20, 30) = 60 units. Farhan does 60÷20 = 3 units/day, and Divya does 60÷30 = 2 units/day. Together they complete 3 + 2 = 5 units/day. So time needed = 60 ÷ 5 = 12 days. Option A (14 days) is incorrect as it does not match the result of the calculation. Option B (10 days) is incorrect as it does not match the result of the calculation. Option C (25 days) is incorrect as it does not match the result of the calculation. Memory tip: never average the two days — teamwork is always faster than even the quicker worker!"
+        },
+        {
+          "q_no": 12,
+          "question": "What is the cost of fencing a rectangular garden of length 25 m and breadth 14 m at the rate of ₹10 per metre?",
+          "options": {
+            "A": "₹880",
+            "B": "₹390",
+            "C": "₹780",
+            "D": "₹3500"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Mensuration 2D",
+          "explanation": "Option C (₹780) is correct. Fencing goes around the OUTSIDE boundary, so you need the Perimeter — NOT the area! Perimeter = 2 × (length + breadth) = 2 × (25 + 14) = 78 m. Total cost = 78 × ₹10 = ₹780. Option A (₹880) is incorrect as it does not match the result of the calculation. Option B (₹390) is incorrect as it does not match the result of the calculation. Option D (₹3500) is incorrect as it does not match the result of the calculation. Exam trap reminder: fencing = perimeter (m); painting/tiling/flooring = area (m²)."
+        },
+        {
+          "q_no": 13,
+          "question": "When the price of tea leaves drops by 15%, by what percentage can a family increase its consumption without changing its monthly budget?",
+          "options": {
+            "A": "23.65%",
+            "B": "15%",
+            "C": "17.65%",
+            "D": "12.65%"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Percentage",
+          "explanation": "Option C (17.65%) is correct. Suppose you spend ₹100 on tea leaves. After a 15% price drop, the same amount now costs ₹85. You save ₹15, which buys (15 ÷ 85) × 100 = 17.65% more tea leaves on the same ₹100 budget! Option A (23.65%) is incorrect as it does not match the result of the calculation. Option B (15%) is incorrect as it does not match the result of the calculation. Option D (12.65%) is incorrect as it does not match the result of the calculation. Key formula: Increase % = [R ÷ (100 − R)] × 100. Memory tip: when prices go DOWN, the extra quantity % is always BIGGER than the drop %."
+        },
+        {
+          "q_no": 14,
+          "question": "A train travelling at a steady speed of 54 km/h completely passes a signal pole in 18 seconds. What is the length of the train?",
+          "options": {
+            "A": "330 m",
+            "B": "270 m",
+            "C": "300 m",
+            "D": "240 m"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Time, Speed & Distance",
+          "explanation": "Option B (270 m) is correct. First convert speed from km/h to m/s by multiplying by 5/18: 54 × 5/18 = 15 m/s. Since a pole has negligible width, the train travels its own length: Length = Speed × Time = 15 × 18 = 270 m. Option A (330 m) is incorrect as it does not match the result of the calculation. Option C (300 m) is incorrect as it does not match the result of the calculation. Option D (240 m) is incorrect as it does not match the result of the calculation. Memory tip: 5/18 is smaller than 1, so use it to go DOWN from km/h to m/s; use 18/5 to go UP."
+        },
+        {
+          "q_no": 15,
+          "question": "The average age of 5 members in a study group is 30 years. When a mentor joins the group, the average age rises to 33 years. What is the mentor's age?",
+          "options": {
+            "A": "52 years",
+            "B": "48 years",
+            "C": "63 years",
+            "D": "43 years"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Average",
+          "explanation": "Option B (48 years) is correct. Step 1: Total age before mentor = 5 × 30 = 150 years. Step 2: Total age after mentor joins (6 people) = 6 × 33 = 198 years. Step 3: Mentor's age = 198 − 150 = 48 years. Option A (52 years) is incorrect as it does not match the result of the calculation. Option C (63 years) is incorrect as it does not match the result of the calculation. Option D (43 years) is incorrect as it does not match the result of the calculation. Mental shortcut: Mentor brings the old average (30) plus +3 extra for all 6 people = 30 + 18 = 48!"
+        },
+        {
+          "q_no": 16,
+          "question": "Karthik deposits ₹8000 in a savings scheme that pays simple interest at 8% per annum. How much total interest will Karthik earn after 3 years?",
+          "options": {
+            "A": "₹2560",
+            "B": "₹1920",
+            "C": "₹1280",
+            "D": "₹2120"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Simple Interest",
+          "explanation": "Option B (₹1920) is correct. Simple Interest stays the exact same every year! In 1 year, 8% of ₹8000 is ₹640. Over 3 years, total interest = ₹640 × 3 = ₹1920. Option A (₹2560) is incorrect as it does not match the result of the calculation. Option C (₹1280) is incorrect as it does not match the result of the calculation. Option D (₹2120) is incorrect as it does not match the result of the calculation. Formula: SI = (P × R × T) ÷ 100 = (8000 × 8 × 3) ÷ 100 = ₹1920. This is a frequent Tier-1 / CBT-1 scoring question."
+        },
+        {
+          "q_no": 17,
+          "question": "A sum of ₹4800 is divided among P, Q, and R in the ratio 3 : 4 : 5. What is the share of Q?",
+          "options": {
+            "A": "₹2000",
+            "B": "₹1602",
+            "C": "₹1200",
+            "D": "₹1600"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Ratio & Proportion",
+          "explanation": "Option D (₹1600) is correct. Think of ratios as equal slices of a pie: total slices = 3 + 4 + 5 = 12. Value of 1 slice = ₹4800 ÷ 12 = ₹400. Q gets 4 slices = 4 × ₹400 = ₹1600. Option A (₹2000) is incorrect as it does not match the result of the calculation. Option B (₹1602) is incorrect as it does not match the result of the calculation. Option C (₹1200) is incorrect as it does not match the result of the calculation. Quick check: add all three shares back to confirm they equal ₹4800!"
+        },
+        {
+          "q_no": 18,
+          "question": "If the price of rice increases by 25%, by what percentage should a household reduce its consumption so that total spending stays the same?",
+          "options": {
+            "A": "20% (Alt 1)",
+            "B": "25%",
+            "C": "16%",
+            "D": "20%"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Percentage",
+          "explanation": "Option D (20%) is correct. Think of it with a ₹100 budget: before the hike, you bought ₹100 worth of rice. After a 25% hike, the exact same quantity costs ₹125. To keep spending only ₹100, you must cut ₹25 out of ₹125, which is (25 ÷ 125) × 100 = 20%. Option A (20% (Alt 1)) is incorrect as it does not match the result of the calculation. Option B (25%) is incorrect as it does not match the result of the calculation. Option C (16%) is incorrect as it does not match the result of the calculation. Key formula: Reduction % = [R ÷ (100 + R)] × 100. Memory tip: when prices go UP, the cut % is always SMALLER than the hike %."
+        },
+        {
+          "q_no": 19,
+          "question": "The HCF and LCM of two numbers are 12 and 144, respectively. If one of the numbers is 36, find the other number.",
+          "options": {
+            "A": "48",
+            "B": "50",
+            "C": "36",
+            "D": "60"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "HCF & LCM",
+          "explanation": "Option A (48) is correct. Remember the golden rule for any two numbers: First Number × Second Number = HCF × LCM. So Second Number = (12 × 144) ÷ 36 = 48. Option B (50) is incorrect as it does not match the result of the calculation. Option C (36) is incorrect as it does not match the result of the calculation. Option D (60) is incorrect as it does not match the result of the calculation. Sanity check: HCF(36, 48) = 12 and LCM(36, 48) = 144. Note: this product rule only works for TWO numbers, not three!"
+        },
+        {
+          "q_no": 20,
+          "question": "Neha deposits ₹12000 in a savings scheme that pays simple interest at 8% per annum. How much total interest will Neha earn after 5 years?",
+          "options": {
+            "A": "₹5000",
+            "B": "₹3840",
+            "C": "₹5760",
+            "D": "₹4800"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Simple Interest",
+          "explanation": "Option D (₹4800) is correct. Simple Interest stays the exact same every year! In 1 year, 8% of ₹12000 is ₹960. Over 5 years, total interest = ₹960 × 5 = ₹4800. Option A (₹5000) is incorrect as it does not match the result of the calculation. Option B (₹3840) is incorrect as it does not match the result of the calculation. Option C (₹5760) is incorrect as it does not match the result of the calculation. Formula: SI = (P × R × T) ÷ 100 = (12000 × 8 × 5) ÷ 100 = ₹4800. This is a frequent Tier-1 / CBT-1 scoring question."
+        }
+      ]
+    },
+    {
+      "section_name": "General Awareness",
+      "questions": [
+        {
+          "q_no": 21,
+          "question": "Which Indian state has the longest coastline on the mainland?",
+          "options": {
+            "A": "Maharashtra",
+            "B": "Tamil Nadu",
+            "C": "Gujarat",
+            "D": "Andhra Pradesh"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Indian Geography",
+          "explanation": "Option C (Gujarat) is correct. Because of its deep gulfs (Kutch and Khambhat), Gujarat stretches roughly 1,600 km of coastline — longer than Andhra Pradesh (second) and Tamil Nadu (third)."
+        }
+      ]
+    },
+    {
+      "section_name": "English Language",
+      "questions": [
+        {
+          "q_no": 22,
+          "question": "Identify the error: 'The cattle / is grazing / in the green / meadow.'",
+          "options": {
+            "A": "The cattle",
+            "B": "is grazing",
+            "C": "in the green",
+            "D": "meadow"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Subject-Verb Agreement",
+          "explanation": "Option B ('is grazing') is wrong. Nouns like 'cattle', 'police', and 'people' look singular (no -s) but are ALWAYS plural — so use 'are grazing'!"
+        }
+      ]
+    }
+  ]
+}

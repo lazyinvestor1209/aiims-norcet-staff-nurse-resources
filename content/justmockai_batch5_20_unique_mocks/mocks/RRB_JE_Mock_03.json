@@ -1,0 +1,379 @@
+{
+  "test_id": "RRB_JE_Mock_03",
+  "exam": "RRB JE",
+  "type": "Full Mock",
+  "total_questions": 25,
+  "duration_minutes": 90,
+  "sections": [
+    {
+      "section_name": "Mathematics",
+      "questions": [
+        {
+          "q_no": 1,
+          "question": "A shopkeeper sells a running shoe pair for ₹2160 and earns a profit of 35%. At what price should the shopkeeper sell it to earn a profit of 30%?",
+          "options": {
+            "A": "₹2130",
+            "B": "₹2200",
+            "C": "₹2030",
+            "D": "₹2080"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Profit & Loss",
+          "explanation": "Option D (₹2080) is correct. Step 1: Find the Cost Price (CP). Since selling at ₹2160 gives 35% profit, ₹2160 equals 135% of CP. So CP = (2160 × 100) ÷ 135 = ₹1600. Step 2: For a 30% profit, new SP = ₹1600 × 130% = ₹2080. Option A (₹2130) is incorrect as it does not match the result of the calculation. Option B (₹2200) is incorrect as it does not match the result of the calculation. Option C (₹2030) is incorrect as it does not match the result of the calculation. Key shortcut: New SP = Old SP × (130 ÷ 135). Always calculate profit on Cost Price, never on Selling Price!"
+        },
+        {
+          "q_no": 2,
+          "question": "What is the cost of fencing a rectangular garden of length 20 m and breadth 16 m at the rate of ₹15 per metre?",
+          "options": {
+            "A": "₹1080",
+            "B": "₹540",
+            "C": "₹1230",
+            "D": "₹4800"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Mensuration 2D",
+          "explanation": "Option A (₹1080) is correct. Fencing goes around the OUTSIDE boundary, so you need the Perimeter — NOT the area! Perimeter = 2 × (length + breadth) = 2 × (20 + 16) = 72 m. Total cost = 72 × ₹15 = ₹1080. Option B (₹540) is incorrect as it does not match the result of the calculation. Option C (₹1230) is incorrect as it does not match the result of the calculation. Option D (₹4800) is incorrect as it does not match the result of the calculation. Exam trap reminder: fencing = perimeter (m); painting/tiling/flooring = area (m²)."
+        },
+        {
+          "q_no": 3,
+          "question": "A shopkeeper sells a travel bag for ₹920 and earns a profit of 15%. At what price should the shopkeeper sell it to earn a profit of 25%?",
+          "options": {
+            "A": "₹1120",
+            "B": "₹1000",
+            "C": "₹950",
+            "D": "₹1050"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Profit & Loss",
+          "explanation": "Option B (₹1000) is correct. Step 1: Find the Cost Price (CP). Since selling at ₹920 gives 15% profit, ₹920 equals 115% of CP. So CP = (920 × 100) ÷ 115 = ₹800. Step 2: For a 25% profit, new SP = ₹800 × 125% = ₹1000. Option A (₹1120) is incorrect as it does not match the result of the calculation. Option C (₹950) is incorrect as it does not match the result of the calculation. Option D (₹1050) is incorrect as it does not match the result of the calculation. Key shortcut: New SP = Old SP × (125 ÷ 115). Always calculate profit on Cost Price, never on Selling Price!"
+        },
+        {
+          "q_no": 4,
+          "question": "Harsh invests ₹10000 at 20% per annum compound interest, compounded annually. What is the compound interest earned at the end of 2 years?",
+          "options": {
+            "A": "₹3400",
+            "B": "₹4000",
+            "C": "₹4400",
+            "D": "₹4600"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Compound Interest",
+          "explanation": "Option C (₹4400) is correct. Think of compound interest as 'interest on interest': Year 1 interest = 20% of ₹10000 = ₹2000, making the balance ₹12000. Year 2 interest = 20% of ₹12000 = ₹2400. Total CI = ₹2000 + ₹2400 = ₹4400. Note that ₹4000 would be Simple Interest (missing the extra ₹400 earned on Year 1's interest). Option A (₹3400) is incorrect as it does not match the result of the calculation. Option B (₹4000) is incorrect as it does not match the result of the calculation. Option D (₹4600) is incorrect as it does not match the result of the calculation. Shortcut for 2 years: effective CI% = 2R + R²/100."
+        },
+        {
+          "q_no": 5,
+          "question": "A shopkeeper sells a study table for ₹862 and earns a profit of 15%. At what price should the shopkeeper sell it to earn a profit of 20%?",
+          "options": {
+            "A": "₹1019",
+            "B": "₹900",
+            "C": "₹850",
+            "D": "₹950"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Profit & Loss",
+          "explanation": "Option B (₹900) is correct. Step 1: Find the Cost Price (CP). Since selling at ₹862 gives 15% profit, ₹862 equals 115% of CP. So CP = (862 × 100) ÷ 115 = ₹750. Step 2: For a 20% profit, new SP = ₹750 × 120% = ₹900. Option A (₹1019) is incorrect as it does not match the result of the calculation. Option C (₹850) is incorrect as it does not match the result of the calculation. Option D (₹950) is incorrect as it does not match the result of the calculation. Key shortcut: New SP = Old SP × (120 ÷ 115). Always calculate profit on Cost Price, never on Selling Price!"
+        },
+        {
+          "q_no": 6,
+          "question": "The HCF and LCM of two numbers are 6 and 180, respectively. If one of the numbers is 30, find the other number.",
+          "options": {
+            "A": "38",
+            "B": "36",
+            "C": "42",
+            "D": "30"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "HCF & LCM",
+          "explanation": "Option B (36) is correct. Remember the golden rule for any two numbers: First Number × Second Number = HCF × LCM. So Second Number = (6 × 180) ÷ 30 = 36. Option A (38) is incorrect as it does not match the result of the calculation. Option C (42) is incorrect as it does not match the result of the calculation. Option D (30) is incorrect as it does not match the result of the calculation. Sanity check: HCF(30, 36) = 6 and LCM(30, 36) = 180. Note: this product rule only works for TWO numbers, not three!"
+        },
+        {
+          "q_no": 7,
+          "question": "A sum of ₹2400 is divided among P, Q, and R in the ratio 1 : 3 : 4. What is the share of R?",
+          "options": {
+            "A": "₹1500",
+            "B": "₹1200",
+            "C": "₹300",
+            "D": "₹900"
+          },
+          "correct_answer": "B",
+          "difficulty": "Hard",
+          "topic": "Ratio & Proportion",
+          "explanation": "Option B (₹1200) is correct. Think of ratios as equal slices of a pie: total slices = 1 + 3 + 4 = 8. Value of 1 slice = ₹2400 ÷ 8 = ₹300. R gets 4 slices = 4 × ₹300 = ₹1200. Option A (₹1500) is incorrect as it does not match the result of the calculation. Option C (₹300) is incorrect as it does not match the result of the calculation. Option D (₹900) is incorrect as it does not match the result of the calculation. Quick check: add all three shares back to confirm they equal ₹2400!"
+        },
+        {
+          "q_no": 8,
+          "question": "A train travelling at a steady speed of 90 km/h completely passes a signal pole in 8 seconds. What is the length of the train?",
+          "options": {
+            "A": "200 m",
+            "B": "170 m",
+            "C": "260 m",
+            "D": "230 m"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Time, Speed & Distance",
+          "explanation": "Option A (200 m) is correct. First convert speed from km/h to m/s by multiplying by 5/18: 90 × 5/18 = 25 m/s. Since a pole has negligible width, the train travels its own length: Length = Speed × Time = 25 × 8 = 200 m. Option B (170 m) is incorrect as it does not match the result of the calculation. Option C (260 m) is incorrect as it does not match the result of the calculation. Option D (230 m) is incorrect as it does not match the result of the calculation. Memory tip: 5/18 is smaller than 1, so use it to go DOWN from km/h to m/s; use 18/5 to go UP."
+        },
+        {
+          "q_no": 9,
+          "question": "The average age of 9 members in a study group is 35 years. When a mentor joins the group, the average age rises to 38 years. What is the mentor's age?",
+          "options": {
+            "A": "65 years",
+            "B": "73 years",
+            "C": "69 years",
+            "D": "56 years"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Average",
+          "explanation": "Option A (65 years) is correct. Step 1: Total age before mentor = 9 × 35 = 315 years. Step 2: Total age after mentor joins (10 people) = 10 × 38 = 380 years. Step 3: Mentor's age = 380 − 315 = 65 years. Option B (73 years) is incorrect as it does not match the result of the calculation. Option C (69 years) is incorrect as it does not match the result of the calculation. Option D (56 years) is incorrect as it does not match the result of the calculation. Mental shortcut: Mentor brings the old average (35) plus +3 extra for all 10 people = 35 + 30 = 65!"
+        },
+        {
+          "q_no": 10,
+          "question": "The average age of 9 members in a study group is 24 years. When a mentor joins the group, the average age rises to 27 years. What is the mentor's age?",
+          "options": {
+            "A": "51 years",
+            "B": "45 years",
+            "C": "54 years",
+            "D": "58 years"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Average",
+          "explanation": "Option C (54 years) is correct. Step 1: Total age before mentor = 9 × 24 = 216 years. Step 2: Total age after mentor joins (10 people) = 10 × 27 = 270 years. Step 3: Mentor's age = 270 − 216 = 54 years. Option A (51 years) is incorrect as it does not match the result of the calculation. Option B (45 years) is incorrect as it does not match the result of the calculation. Option D (58 years) is incorrect as it does not match the result of the calculation. Mental shortcut: Mentor brings the old average (24) plus +3 extra for all 10 people = 24 + 30 = 54!"
+        },
+        {
+          "q_no": 11,
+          "question": "Jaya can complete a task in 16 days and Ishaan can complete the same task in 48 days. Working together, in how many days will they finish the task?",
+          "options": {
+            "A": "32 days",
+            "B": "10 days",
+            "C": "14 days",
+            "D": "12 days"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Time & Work",
+          "explanation": "Option D (12 days) is correct. Use the easy LCM trick to avoid fractions! Let total work = LCM(16, 48) = 48 units. Jaya does 48÷16 = 3 units/day, and Ishaan does 48÷48 = 1 units/day. Together they complete 3 + 1 = 4 units/day. So time needed = 48 ÷ 4 = 12 days. Option A (32 days) is incorrect as it does not match the result of the calculation. Option B (10 days) is incorrect as it does not match the result of the calculation. Option C (14 days) is incorrect as it does not match the result of the calculation. Memory tip: never average the two days — teamwork is always faster than even the quicker worker!"
+        },
+        {
+          "q_no": 12,
+          "question": "The average age of 5 members in a study group is 32 years. When a mentor joins the group, the average age rises to 33 years. What is the mentor's age?",
+          "options": {
+            "A": "38 years",
+            "B": "42 years",
+            "C": "65 years",
+            "D": "33 years"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Average",
+          "explanation": "Option A (38 years) is correct. Step 1: Total age before mentor = 5 × 32 = 160 years. Step 2: Total age after mentor joins (6 people) = 6 × 33 = 198 years. Step 3: Mentor's age = 198 − 160 = 38 years. Option B (42 years) is incorrect as it does not match the result of the calculation. Option C (65 years) is incorrect as it does not match the result of the calculation. Option D (33 years) is incorrect as it does not match the result of the calculation. Mental shortcut: Mentor brings the old average (32) plus +1 extra for all 6 people = 32 + 6 = 38!"
+        }
+      ]
+    },
+    {
+      "section_name": "General Intelligence & Reasoning",
+      "questions": [
+        {
+          "q_no": 13,
+          "question": "In a certain code language, 'FRAME' is written as 'HTCOG'. Following the same rule, how will 'WORLD' be written in that code?",
+          "options": {
+            "A": "ZQTNF",
+            "B": "YQTNG",
+            "C": "YQTNF",
+            "D": "YPTNF"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Coding-Decoding",
+          "explanation": "Option C (YQTNF) is correct. Compare 'FRAME' with 'HTCOG' letter by letter: every letter shifts 2 place(s) forward in the English alphabet. Applying the same +2 shift to 'WORLD': W→Y, O→Q, R→T, L→N, D→F, which gives 'YQTNF'. Option A (ZQTNF) is incorrect as it does not match the result of the calculation. Option B (YQTNG) is incorrect as it does not match the result of the calculation. Option D (YPTNF) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 14,
+          "question": "What should come in place of the question mark (?) in the following number series? 43, 54, 65, 76, 87, ?",
+          "options": {
+            "A": "96",
+            "B": "98",
+            "C": "109",
+            "D": "102"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Number Series",
+          "explanation": "Option B (98) is correct. Look at the pattern: every next number increases by a steady +11. Applying that exact step to 87 gives 98. Option A (96) is incorrect as it does not match the result of the calculation. Option C (109) is incorrect as it does not match the result of the calculation. Option D (102) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 15,
+          "question": "In a certain code language, 'TRAIN' is written as 'WUDLQ'. Following the same rule, how will 'WORLD' be written in that code?",
+          "options": {
+            "A": "ZQUOG",
+            "B": "ARUOG",
+            "C": "ZRUOH",
+            "D": "ZRUOG"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option D (ZRUOG) is correct. Compare 'TRAIN' with 'WUDLQ' letter by letter: every letter shifts 3 place(s) forward in the English alphabet. Applying the same +3 shift to 'WORLD': W→Z, O→R, R→U, L→O, D→G, which gives 'ZRUOG'. Option A (ZQUOG) is incorrect as it does not match the result of the calculation. Option B (ARUOG) is incorrect as it does not match the result of the calculation. Option C (ZRUOH) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 16,
+          "question": "In a row of 60 students facing north, Manish is ranked 22th from the left end. What is Manish's position from the right end?",
+          "options": {
+            "A": "40th",
+            "B": "37th",
+            "C": "38th",
+            "D": "39th"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Ranking & Order",
+          "explanation": "Option D (39th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 22 removes Manish along with everyone to the left! So (60 − 22) + 1 = 39th. Option A (40th) is incorrect as it does not match the result of the calculation. Option B (37th) is incorrect as it does not match the result of the calculation. Option C (38th) is incorrect as it does not match the result of the calculation. Double-check: 22 + 39 − 1 = 60."
+        },
+        {
+          "q_no": 17,
+          "question": "In a row of 39 students facing north, Tanvi is ranked 10th from the left end. What is Tanvi's position from the right end?",
+          "options": {
+            "A": "31th",
+            "B": "30th",
+            "C": "29th",
+            "D": "28th"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Ranking & Order",
+          "explanation": "Option B (30th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 10 removes Tanvi along with everyone to the left! So (39 − 10) + 1 = 30th. Option A (31th) is incorrect as it does not match the result of the calculation. Option C (29th) is incorrect as it does not match the result of the calculation. Option D (28th) is incorrect as it does not match the result of the calculation. Double-check: 10 + 30 − 1 = 39."
+        },
+        {
+          "q_no": 18,
+          "question": "What should come in place of the question mark (?) in the following number series? 24, 27, 33, 42, 54, ?",
+          "options": {
+            "A": "71",
+            "B": "72",
+            "C": "69",
+            "D": "66"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Number Series",
+          "explanation": "Option C (69) is correct. Look at the pattern: the gap between neighbours grows by +3 each time (+3, +6, +9, +12, +15). Applying that exact step to 54 gives 69. Option A (71) is incorrect as it does not match the result of the calculation. Option B (72) is incorrect as it does not match the result of the calculation. Option D (66) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 19,
+          "question": "In a row of 65 students facing north, Riya is ranked 26th from the left end. What is Riya's position from the right end?",
+          "options": {
+            "A": "41th",
+            "B": "40th",
+            "C": "38th",
+            "D": "39th"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Ranking & Order",
+          "explanation": "Option B (40th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 26 removes Riya along with everyone to the left! So (65 − 26) + 1 = 40th. Option A (41th) is incorrect as it does not match the result of the calculation. Option C (38th) is incorrect as it does not match the result of the calculation. Option D (39th) is incorrect as it does not match the result of the calculation. Double-check: 26 + 40 − 1 = 65."
+        },
+        {
+          "q_no": 20,
+          "question": "In a certain code language, 'SMART' is written as 'RLZQS'. Following the same rule, how will 'WORLD' be written in that code?",
+          "options": {
+            "A": "VMQKC",
+            "B": "VNQKC",
+            "C": "WNQKC",
+            "D": "VNQKD"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option B (VNQKC) is correct. Compare 'SMART' with 'RLZQS' letter by letter: every letter shifts 1 place(s) backward in the English alphabet. Applying the same -1 shift to 'WORLD': W→V, O→N, R→Q, L→K, D→C, which gives 'VNQKC'. Option A (VMQKC) is incorrect as it does not match the result of the calculation. Option C (WNQKC) is incorrect as it does not match the result of the calculation. Option D (VNQKD) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 21,
+          "question": "What should come in place of the question mark (?) in the following number series? 6, 13, 27, 55, 111, ?",
+          "options": {
+            "A": "225",
+            "B": "222",
+            "C": "223",
+            "D": "221"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Number Series",
+          "explanation": "Option C (223) is correct. Look at the pattern: each term is obtained by multiplying the previous term by 2 and adding 1. Applying that exact step to 111 gives 223. Option A (225) is incorrect as it does not match the result of the calculation. Option B (222) is incorrect as it does not match the result of the calculation. Option D (221) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 22,
+          "question": "In a row of 62 students facing north, Kabir is ranked 10th from the left end. What is Kabir's position from the right end?",
+          "options": {
+            "A": "54th",
+            "B": "51th",
+            "C": "52th",
+            "D": "53th"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Ranking & Order",
+          "explanation": "Option D (53th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 10 removes Kabir along with everyone to the left! So (62 − 10) + 1 = 53th. Option A (54th) is incorrect as it does not match the result of the calculation. Option B (51th) is incorrect as it does not match the result of the calculation. Option C (52th) is incorrect as it does not match the result of the calculation. Double-check: 10 + 53 − 1 = 62."
+        }
+      ]
+    },
+    {
+      "section_name": "General Science",
+      "questions": [
+        {
+          "q_no": 23,
+          "question": "What is the normal resting heart rate range for a healthy adult human?",
+          "options": {
+            "A": "40–55 beats per minute",
+            "B": "60–100 beats per minute",
+            "C": "110–130 beats per minute",
+            "D": "135–160 beats per minute"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Biology",
+          "explanation": "Option B (60–100 bpm) is correct. Athletes can have slightly lower resting rates because their hearts pump more efficiently with each beat."
+        },
+        {
+          "q_no": 24,
+          "question": "In humans, which chamber of the heart pumps oxygenated blood to the entire body via the aorta?",
+          "options": {
+            "A": "Right atrium",
+            "B": "Right ventricle",
+            "C": "Left atrium",
+            "D": "Left ventricle"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Biology - Circulation",
+          "explanation": "Option D (Left ventricle) is correct. Because it has to push blood all the way from your head to your toes, the left ventricle has the thickest muscular wall in the entire heart!"
+        }
+      ]
+    },
+    {
+      "section_name": "General Awareness",
+      "questions": [
+        {
+          "q_no": 25,
+          "question": "The famous Ajanta and Ellora caves are located in which Indian state?",
+          "options": {
+            "A": "Madhya Pradesh",
+            "B": "Maharashtra",
+            "C": "Karnataka",
+            "D": "Gujarat"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Art & Culture",
+          "explanation": "Option B (Maharashtra) is correct. Both UNESCO World Heritage sites sit near Chhatrapati Sambhajinagar (Aurangabad) in Maharashtra and feature ancient rock-cut Buddhist, Hindu, and Jain monuments."
+        }
+      ]
+    }
+  ]
+}

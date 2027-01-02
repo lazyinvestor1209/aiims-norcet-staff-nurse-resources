@@ -1,0 +1,239 @@
+{
+  "test_id": "NCHMCT_JEE_Sectional_06",
+  "exam": "NCHMCT JEE",
+  "type": "Sectional",
+  "total_questions": 15,
+  "duration_minutes": 60,
+  "sections": [
+    {
+      "section_name": "Aptitude for the Service Sector",
+      "questions": [
+        {
+          "q_no": 1,
+          "question": "A hotel guest requests a late check-out because their flight was delayed by 3 hours. What is the BEST response?",
+          "options": {
+            "A": "Flatly refuse and charge a full extra night immediately",
+            "B": "Check room availability first, accommodate politely if possible, or offer luggage storage + lounge access",
+            "C": "Tell them to sit outside on the sidewalk",
+            "D": "Blame the airline"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Front Office Handling",
+          "explanation": "Option B is correct. Hospitality shines when guests face travel stress! Always check occupancy first — if you can grant extra time gracefully, do it; if the room is booked, offer free luggage hold and lounge comfort."
+        },
+        {
+          "q_no": 2,
+          "question": "What does 'American Plan (AP)' generally include in hotel room tariff terminology?",
+          "options": {
+            "A": "Room only",
+            "B": "Room plus breakfast only",
+            "C": "Room plus breakfast, lunch, and dinner (all three meals)",
+            "D": "Airport pickup only"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Hospitality Terminology",
+          "explanation": "Option C is correct. Quick NCHMCT meal-plan ladder: EP (European) = Room only; CP (Continental) = Room + Breakfast; MAP (Modified American) = Room + Breakfast + 1 major meal; AP (American) = Room + All 3 meals!"
+        }
+      ]
+    },
+    {
+      "section_name": "Numerical Ability & Analytical Aptitude",
+      "questions": [
+        {
+          "q_no": 3,
+          "question": "What is the cost of fencing a rectangular garden of length 18 m and breadth 8 m at the rate of ₹20 per metre?",
+          "options": {
+            "A": "₹520",
+            "B": "₹1240",
+            "C": "₹2880",
+            "D": "₹1040"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Mensuration 2D",
+          "explanation": "Option D (₹1040) is correct. Fencing goes around the OUTSIDE boundary, so you need the Perimeter — NOT the area! Perimeter = 2 × (length + breadth) = 2 × (18 + 8) = 52 m. Total cost = 52 × ₹20 = ₹1040. Option A (₹520) is incorrect as it does not match the result of the calculation. Option B (₹1240) is incorrect as it does not match the result of the calculation. Option C (₹2880) is incorrect as it does not match the result of the calculation. Exam trap reminder: fencing = perimeter (m); painting/tiling/flooring = area (m²)."
+        },
+        {
+          "q_no": 4,
+          "question": "A sum of ₹2250 is divided among P, Q, and R in the ratio 3 : 5 : 7. What is the share of P?",
+          "options": {
+            "A": "₹600",
+            "B": "₹300",
+            "C": "₹750",
+            "D": "₹450"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Ratio & Proportion",
+          "explanation": "Option D (₹450) is correct. Think of ratios as equal slices of a pie: total slices = 3 + 5 + 7 = 15. Value of 1 slice = ₹2250 ÷ 15 = ₹150. P gets 3 slices = 3 × ₹150 = ₹450. Option A (₹600) is incorrect as it does not match the result of the calculation. Option B (₹300) is incorrect as it does not match the result of the calculation. Option C (₹750) is incorrect as it does not match the result of the calculation. Quick check: add all three shares back to confirm they equal ₹2250!"
+        },
+        {
+          "q_no": 5,
+          "question": "Bina can complete a task in 12 days and Amit can complete the same task in 24 days. Working together, in how many days will they finish the task?",
+          "options": {
+            "A": "8 days",
+            "B": "6 days",
+            "C": "18 days",
+            "D": "10 days"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Time & Work",
+          "explanation": "Option A (8 days) is correct. Use the easy LCM trick to avoid fractions! Let total work = LCM(12, 24) = 24 units. Bina does 24÷12 = 2 units/day, and Amit does 24÷24 = 1 units/day. Together they complete 2 + 1 = 3 units/day. So time needed = 24 ÷ 3 = 8 days. Option B (6 days) is incorrect as it does not match the result of the calculation. Option C (18 days) is incorrect as it does not match the result of the calculation. Option D (10 days) is incorrect as it does not match the result of the calculation. Memory tip: never average the two days — teamwork is always faster than even the quicker worker!"
+        },
+        {
+          "q_no": 6,
+          "question": "The HCF and LCM of two numbers are 12 and 360, respectively. If one of the numbers is 60, find the other number.",
+          "options": {
+            "A": "74",
+            "B": "84",
+            "C": "72",
+            "D": "60"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "HCF & LCM",
+          "explanation": "Option C (72) is correct. Remember the golden rule for any two numbers: First Number × Second Number = HCF × LCM. So Second Number = (12 × 360) ÷ 60 = 72. Option A (74) is incorrect as it does not match the result of the calculation. Option B (84) is incorrect as it does not match the result of the calculation. Option D (60) is incorrect as it does not match the result of the calculation. Sanity check: HCF(60, 72) = 12 and LCM(60, 72) = 360. Note: this product rule only works for TWO numbers, not three!"
+        },
+        {
+          "q_no": 7,
+          "question": "A sum of ₹1600 is divided among P, Q, and R in the ratio 1 : 3 : 4. What is the share of P?",
+          "options": {
+            "A": "₹400",
+            "B": "₹200",
+            "C": "₹600",
+            "D": "₹202"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Ratio & Proportion",
+          "explanation": "Option B (₹200) is correct. Think of ratios as equal slices of a pie: total slices = 1 + 3 + 4 = 8. Value of 1 slice = ₹1600 ÷ 8 = ₹200. P gets 1 slices = 1 × ₹200 = ₹200. Option A (₹400) is incorrect as it does not match the result of the calculation. Option C (₹600) is incorrect as it does not match the result of the calculation. Option D (₹202) is incorrect as it does not match the result of the calculation. Quick check: add all three shares back to confirm they equal ₹1600!"
+        },
+        {
+          "q_no": 8,
+          "question": "A shopkeeper sells a wrist watch for ₹810 and earns a profit of 35%. At what price should the shopkeeper sell it to earn a profit of 40%?",
+          "options": {
+            "A": "₹790",
+            "B": "₹840",
+            "C": "₹960",
+            "D": "₹890"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Profit & Loss",
+          "explanation": "Option B (₹840) is correct. Step 1: Find the Cost Price (CP). Since selling at ₹810 gives 35% profit, ₹810 equals 135% of CP. So CP = (810 × 100) ÷ 135 = ₹600. Step 2: For a 40% profit, new SP = ₹600 × 140% = ₹840. Option A (₹790) is incorrect as it does not match the result of the calculation. Option C (₹960) is incorrect as it does not match the result of the calculation. Option D (₹890) is incorrect as it does not match the result of the calculation. Key shortcut: New SP = Old SP × (140 ÷ 135). Always calculate profit on Cost Price, never on Selling Price!"
+        }
+      ]
+    },
+    {
+      "section_name": "Reasoning & Logical Deduction",
+      "questions": [
+        {
+          "q_no": 9,
+          "question": "In a certain code language, 'HEART' is written as 'FCYPR'. Following the same rule, how will 'FLAME' be written in that code?",
+          "options": {
+            "A": "EJYKC",
+            "B": "DIYKC",
+            "C": "DJYKC",
+            "D": "DJYKD"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Coding-Decoding",
+          "explanation": "Option C (DJYKC) is correct. Compare 'HEART' with 'FCYPR' letter by letter: every letter shifts 2 place(s) backward in the English alphabet. Applying the same -2 shift to 'FLAME': F→D, L→J, A→Y, M→K, E→C, which gives 'DJYKC'. Option A (EJYKC) is incorrect as it does not match the result of the calculation. Option B (DIYKC) is incorrect as it does not match the result of the calculation. Option D (DJYKD) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 10,
+          "question": "If today is Tuesday, what day of the week will it be after 100 days?",
+          "options": {
+            "A": "Saturday",
+            "B": "Friday",
+            "C": "Thursday",
+            "D": "Wednesday"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Calendar",
+          "explanation": "Option C (Thursday) is correct. Divide 100 by 7 (days in a week): 100 = 14 full weeks + 2 leftover ('odd') days. Full weeks bring you right back to Tuesday, so simply count 2 day(s) forward to reach Thursday. Option A (Saturday) is incorrect as it does not match the result of the calculation. Option B (Friday) is incorrect as it does not match the result of the calculation. Option D (Wednesday) is incorrect as it does not match the result of the calculation. Calendar shortcut: ignore full multiples of 7 and focus only on the remainder!"
+        },
+        {
+          "q_no": 11,
+          "question": "Kiran walks 13 km east from home, then turns left and walks 12 km north, and finally turns left again and walks 4 km west. How far (shortest straight-line distance) is Kiran from home now?",
+          "options": {
+            "A": "21 km",
+            "B": "15 km",
+            "C": "17 km",
+            "D": "13 km"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Direction & Distance",
+          "explanation": "Option B (15 km) is correct. East and West cancel each other out! Net East distance = (13 − 4) = 9 km. Net North distance = 12 km. By Pythagoras' theorem, shortest straight-line distance = √(9² + 12²) = √(81 + 144) = √225 = 15 km. Option A (21 km) is incorrect as it does not match the result of the calculation. Option C (17 km) is incorrect as it does not match the result of the calculation. Option D (13 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 12,
+          "question": "In a row of 36 students facing north, Kabir is ranked 21th from the left end. What is Kabir's position from the right end?",
+          "options": {
+            "A": "15th",
+            "B": "17th",
+            "C": "16th",
+            "D": "14th"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Ranking & Order",
+          "explanation": "Option C (16th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 21 removes Kabir along with everyone to the left! So (36 − 21) + 1 = 16th. Option A (15th) is incorrect as it does not match the result of the calculation. Option B (17th) is incorrect as it does not match the result of the calculation. Option D (14th) is incorrect as it does not match the result of the calculation. Double-check: 21 + 16 − 1 = 36."
+        },
+        {
+          "q_no": 13,
+          "question": "Asha walks 10 km east from home, then turns left and walks 12 km north, and finally turns left again and walks 5 km west. How far (shortest straight-line distance) is Asha from home now?",
+          "options": {
+            "A": "17 km",
+            "B": "13 km",
+            "C": "11 km",
+            "D": "15 km"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Direction & Distance",
+          "explanation": "Option B (13 km) is correct. East and West cancel each other out! Net East distance = (10 − 5) = 5 km. Net North distance = 12 km. By Pythagoras' theorem, shortest straight-line distance = √(5² + 12²) = √(25 + 144) = √169 = 13 km. Option A (17 km) is incorrect as it does not match the result of the calculation. Option C (11 km) is incorrect as it does not match the result of the calculation. Option D (15 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 14,
+          "question": "In a certain code language, 'LIGHT' is written as 'OLJKW'. Following the same rule, how will 'TRAIN' be written in that code?",
+          "options": {
+            "A": "XUDLQ",
+            "B": "WUDLQ",
+            "C": "WTDLQ",
+            "D": "WUDLR"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option B (WUDLQ) is correct. Compare 'LIGHT' with 'OLJKW' letter by letter: every letter shifts 3 place(s) forward in the English alphabet. Applying the same +3 shift to 'TRAIN': T→W, R→U, A→D, I→L, N→Q, which gives 'WUDLQ'. Option A (XUDLQ) is incorrect as it does not match the result of the calculation. Option C (WTDLQ) is incorrect as it does not match the result of the calculation. Option D (WUDLR) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        }
+      ]
+    },
+    {
+      "section_name": "General Knowledge & Current Affairs",
+      "questions": [
+        {
+          "q_no": 15,
+          "question": "Which river is known as the 'Sorrow of Bihar' because of frequent shifting floods?",
+          "options": {
+            "A": "Son",
+            "B": "Gandak",
+            "C": "Kosi",
+            "D": "Damodar"
+          },
+          "correct_answer": "C",
+          "difficulty": "Easy",
+          "topic": "Indian Geography",
+          "explanation": "Option C (Kosi) is correct. Carrying heavy Himalayan silt, the Kosi frequently changes course across northern Bihar. Option D (Damodar) is historically called the 'Sorrow of Bengal'."
+        }
+      ]
+    }
+  ]
+}

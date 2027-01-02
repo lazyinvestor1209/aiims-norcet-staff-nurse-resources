@@ -1,0 +1,374 @@
+{
+  "test_id": "RRB_NTPC_PYQ_Style_06",
+  "exam": "RRB NTPC",
+  "type": "Previous Year Style",
+  "total_questions": 25,
+  "duration_minutes": 90,
+  "sections": [
+    {
+      "section_name": "Mathematics",
+      "questions": [
+        {
+          "q_no": 1,
+          "question": "Aarav invests ₹10000 at 5% per annum compound interest, compounded annually. What is the compound interest earned at the end of 2 years?",
+          "options": {
+            "A": "₹1025",
+            "B": "₹1075",
+            "C": "₹775",
+            "D": "₹1000"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Compound Interest",
+          "explanation": "Option A (₹1025) is correct. Think of compound interest as 'interest on interest': Year 1 interest = 5% of ₹10000 = ₹500, making the balance ₹10500. Year 2 interest = 5% of ₹10500 = ₹525. Total CI = ₹500 + ₹525 = ₹1025. Note that ₹1000 would be Simple Interest (missing the extra ₹25 earned on Year 1's interest). Option B (₹1075) is incorrect as it does not match the result of the calculation. Option C (₹775) is incorrect as it does not match the result of the calculation. Option D (₹1000) is incorrect as it does not match the result of the calculation. Shortcut for 2 years: effective CI% = 2R + R²/100."
+        },
+        {
+          "q_no": 2,
+          "question": "The HCF and LCM of two numbers are 8 and 80, respectively. If one of the numbers is 16, find the other number.",
+          "options": {
+            "A": "48",
+            "B": "16",
+            "C": "40",
+            "D": "32"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "HCF & LCM",
+          "explanation": "Option C (40) is correct. Remember the golden rule for any two numbers: First Number × Second Number = HCF × LCM. So Second Number = (8 × 80) ÷ 16 = 40. Option A (48) is incorrect as it does not match the result of the calculation. Option B (16) is incorrect as it does not match the result of the calculation. Option D (32) is incorrect as it does not match the result of the calculation. Sanity check: HCF(16, 40) = 8 and LCM(16, 40) = 80. Note: this product rule only works for TWO numbers, not three!"
+        },
+        {
+          "q_no": 3,
+          "question": "The present ages of Nisha and Sonia are in the ratio 3 : 5. After 7 years, the ratio of their ages becomes 2 : 3. What is the sum of their present ages?",
+          "options": {
+            "A": "60 years",
+            "B": "52 years",
+            "C": "56 years",
+            "D": "70 years"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Problems on Ages",
+          "explanation": "Option C (56 years) is correct. Let their present ages be 3x and 5x. After 7 years, (3x + 7) ÷ (5x + 7) = 2 ÷ 3. Solving gives x = 7, so their present ages are 21 and 35. Sum = 21 + 35 = 56 years. Option A (60 years) is incorrect as it does not match the result of the calculation. Option B (52 years) is incorrect as it does not match the result of the calculation. Option D (70 years) is incorrect as it does not match the result of the calculation. Shortcut: the age gap between two people never changes over time!"
+        },
+        {
+          "q_no": 4,
+          "question": "The present ages of Pranav and Rajesh are in the ratio 4 : 5. After 8 years, the ratio of their ages becomes 6 : 7. What is the sum of their present ages?",
+          "options": {
+            "A": "40 years",
+            "B": "36 years",
+            "C": "32 years",
+            "D": "44 years"
+          },
+          "correct_answer": "B",
+          "difficulty": "Moderate",
+          "topic": "Problems on Ages",
+          "explanation": "Option B (36 years) is correct. Let their present ages be 4x and 5x. After 8 years, (4x + 8) ÷ (5x + 8) = 6 ÷ 7. Solving gives x = 4, so their present ages are 16 and 20. Sum = 16 + 20 = 36 years. Option A (40 years) is incorrect as it does not match the result of the calculation. Option C (32 years) is incorrect as it does not match the result of the calculation. Option D (44 years) is incorrect as it does not match the result of the calculation. Shortcut: the age gap between two people never changes over time!"
+        },
+        {
+          "q_no": 5,
+          "question": "The present ages of Pranav and Rajesh are in the ratio 5 : 7. After 6 years, the ratio of their ages becomes 3 : 4. What is the sum of their present ages?",
+          "options": {
+            "A": "76 years",
+            "B": "84 years",
+            "C": "68 years",
+            "D": "72 years"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Problems on Ages",
+          "explanation": "Option D (72 years) is correct. Let their present ages be 5x and 7x. After 6 years, (5x + 6) ÷ (7x + 6) = 3 ÷ 4. Solving gives x = 6, so their present ages are 30 and 42. Sum = 30 + 42 = 72 years. Option A (76 years) is incorrect as it does not match the result of the calculation. Option B (84 years) is incorrect as it does not match the result of the calculation. Option C (68 years) is incorrect as it does not match the result of the calculation. Shortcut: the age gap between two people never changes over time!"
+        },
+        {
+          "q_no": 6,
+          "question": "Amit can complete a task in 10 days and Bina can complete the same task in 15 days. Working together, in how many days will they finish the task?",
+          "options": {
+            "A": "12 days",
+            "B": "6 days",
+            "C": "8 days",
+            "D": "4 days"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Time & Work",
+          "explanation": "Option B (6 days) is correct. Use the easy LCM trick to avoid fractions! Let total work = LCM(10, 15) = 30 units. Amit does 30÷10 = 3 units/day, and Bina does 30÷15 = 2 units/day. Together they complete 3 + 2 = 5 units/day. So time needed = 30 ÷ 5 = 6 days. Option A (12 days) is incorrect as it does not match the result of the calculation. Option C (8 days) is incorrect as it does not match the result of the calculation. Option D (4 days) is incorrect as it does not match the result of the calculation. Memory tip: never average the two days — teamwork is always faster than even the quicker worker!"
+        },
+        {
+          "q_no": 7,
+          "question": "What is the cost of fencing a rectangular garden of length 20 m and breadth 10 m at the rate of ₹12 per metre?",
+          "options": {
+            "A": "₹840",
+            "B": "₹2400",
+            "C": "₹360",
+            "D": "₹720"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Mensuration 2D",
+          "explanation": "Option D (₹720) is correct. Fencing goes around the OUTSIDE boundary, so you need the Perimeter — NOT the area! Perimeter = 2 × (length + breadth) = 2 × (20 + 10) = 60 m. Total cost = 60 × ₹12 = ₹720. Option A (₹840) is incorrect as it does not match the result of the calculation. Option B (₹2400) is incorrect as it does not match the result of the calculation. Option C (₹360) is incorrect as it does not match the result of the calculation. Exam trap reminder: fencing = perimeter (m); painting/tiling/flooring = area (m²)."
+        },
+        {
+          "q_no": 8,
+          "question": "Sneha invests ₹8000 at 10% per annum compound interest, compounded annually. What is the compound interest earned at the end of 2 years?",
+          "options": {
+            "A": "₹1680",
+            "B": "₹1600",
+            "C": "₹1760",
+            "D": "₹1280"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Compound Interest",
+          "explanation": "Option A (₹1680) is correct. Think of compound interest as 'interest on interest': Year 1 interest = 10% of ₹8000 = ₹800, making the balance ₹8800. Year 2 interest = 10% of ₹8800 = ₹880. Total CI = ₹800 + ₹880 = ₹1680. Note that ₹1600 would be Simple Interest (missing the extra ₹80 earned on Year 1's interest). Option B (₹1600) is incorrect as it does not match the result of the calculation. Option C (₹1760) is incorrect as it does not match the result of the calculation. Option D (₹1280) is incorrect as it does not match the result of the calculation. Shortcut for 2 years: effective CI% = 2R + R²/100."
+        },
+        {
+          "q_no": 9,
+          "question": "If the price of cooking oil increases by 20%, by what percentage should a household reduce its consumption so that total spending stays the same?",
+          "options": {
+            "A": "16.67%",
+            "B": "21.67%",
+            "C": "12.67%",
+            "D": "20%"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Percentage",
+          "explanation": "Option A (16.67%) is correct. Think of it with a ₹100 budget: before the hike, you bought ₹100 worth of cooking oil. After a 20% hike, the exact same quantity costs ₹120. To keep spending only ₹100, you must cut ₹20 out of ₹120, which is (20 ÷ 120) × 100 = 16.67%. Option B (21.67%) is incorrect as it does not match the result of the calculation. Option C (12.67%) is incorrect as it does not match the result of the calculation. Option D (20%) is incorrect as it does not match the result of the calculation. Key formula: Reduction % = [R ÷ (100 + R)] × 100. Memory tip: when prices go UP, the cut % is always SMALLER than the hike %."
+        },
+        {
+          "q_no": 10,
+          "question": "The HCF and LCM of two numbers are 15 and 90, respectively. If one of the numbers is 30, find the other number.",
+          "options": {
+            "A": "45",
+            "B": "47",
+            "C": "60",
+            "D": "30"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "HCF & LCM",
+          "explanation": "Option A (45) is correct. Remember the golden rule for any two numbers: First Number × Second Number = HCF × LCM. So Second Number = (15 × 90) ÷ 30 = 45. Option B (47) is incorrect as it does not match the result of the calculation. Option C (60) is incorrect as it does not match the result of the calculation. Option D (30) is incorrect as it does not match the result of the calculation. Sanity check: HCF(30, 45) = 15 and LCM(30, 45) = 90. Note: this product rule only works for TWO numbers, not three!"
+        },
+        {
+          "q_no": 11,
+          "question": "A shopkeeper sells a kitchen mixer for ₹1012 and earns a profit of 35%. At what price should the shopkeeper sell it to earn a profit of 10%?",
+          "options": {
+            "A": "₹825",
+            "B": "₹945",
+            "C": "₹775",
+            "D": "₹875"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Profit & Loss",
+          "explanation": "Option A (₹825) is correct. Step 1: Find the Cost Price (CP). Since selling at ₹1012 gives 35% profit, ₹1012 equals 135% of CP. So CP = (1012 × 100) ÷ 135 = ₹750. Step 2: For a 10% profit, new SP = ₹750 × 110% = ₹825. Option B (₹945) is incorrect as it does not match the result of the calculation. Option C (₹775) is incorrect as it does not match the result of the calculation. Option D (₹875) is incorrect as it does not match the result of the calculation. Key shortcut: New SP = Old SP × (110 ÷ 135). Always calculate profit on Cost Price, never on Selling Price!"
+        },
+        {
+          "q_no": 12,
+          "question": "What is the cost of fencing a rectangular garden of length 12 m and breadth 16 m at the rate of ₹12 per metre?",
+          "options": {
+            "A": "₹672",
+            "B": "₹2304",
+            "C": "₹792",
+            "D": "₹336"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Mensuration 2D",
+          "explanation": "Option A (₹672) is correct. Fencing goes around the OUTSIDE boundary, so you need the Perimeter — NOT the area! Perimeter = 2 × (length + breadth) = 2 × (12 + 16) = 56 m. Total cost = 56 × ₹12 = ₹672. Option B (₹2304) is incorrect as it does not match the result of the calculation. Option C (₹792) is incorrect as it does not match the result of the calculation. Option D (₹336) is incorrect as it does not match the result of the calculation. Exam trap reminder: fencing = perimeter (m); painting/tiling/flooring = area (m²)."
+        }
+      ]
+    },
+    {
+      "section_name": "General Intelligence & Reasoning",
+      "questions": [
+        {
+          "q_no": 13,
+          "question": "In a row of 49 students facing north, Riya is ranked 10th from the left end. What is Riya's position from the right end?",
+          "options": {
+            "A": "41th",
+            "B": "39th",
+            "C": "38th",
+            "D": "40th"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Ranking & Order",
+          "explanation": "Option D (40th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 10 removes Riya along with everyone to the left! So (49 − 10) + 1 = 40th. Option A (41th) is incorrect as it does not match the result of the calculation. Option B (39th) is incorrect as it does not match the result of the calculation. Option C (38th) is incorrect as it does not match the result of the calculation. Double-check: 10 + 40 − 1 = 49."
+        },
+        {
+          "q_no": 14,
+          "question": "Varun walks 9 km east from home, then turns left and walks 8 km north, and finally turns left again and walks 3 km west. How far (shortest straight-line distance) is Varun from home now?",
+          "options": {
+            "A": "10 km",
+            "B": "12 km",
+            "C": "8 km",
+            "D": "14 km"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Direction & Distance",
+          "explanation": "Option A (10 km) is correct. East and West cancel each other out! Net East distance = (9 − 3) = 6 km. Net North distance = 8 km. By Pythagoras' theorem, shortest straight-line distance = √(6² + 8²) = √(36 + 64) = √100 = 10 km. Option B (12 km) is incorrect as it does not match the result of the calculation. Option C (8 km) is incorrect as it does not match the result of the calculation. Option D (14 km) is incorrect as it does not match the result of the calculation. Shortcut: memorize common Pythagorean triples (3-4-5, 5-12-13, 6-8-10, 8-15-17) to skip square-root math!"
+        },
+        {
+          "q_no": 15,
+          "question": "What should come in place of the question mark (?) in the following number series? 8, 11, 18, 29, 44, ?",
+          "options": {
+            "A": "65",
+            "B": "59",
+            "C": "63",
+            "D": "67"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Number Series",
+          "explanation": "Option C (63) is correct. Look at the pattern: the gap between neighbours grows by +4 each time (+3, +7, +11, +15, +19). Applying that exact step to 44 gives 63. Option A (65) is incorrect as it does not match the result of the calculation. Option B (59) is incorrect as it does not match the result of the calculation. Option D (67) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 16,
+          "question": "In a certain code language, 'HEART' is written as 'IFBSU'. Following the same rule, how will 'BRAIN' be written in that code?",
+          "options": {
+            "A": "CSBJP",
+            "B": "CRBJO",
+            "C": "DSBJO",
+            "D": "CSBJO"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option D (CSBJO) is correct. Compare 'HEART' with 'IFBSU' letter by letter: every letter shifts 1 place(s) forward in the English alphabet. Applying the same +1 shift to 'BRAIN': B→C, R→S, A→B, I→J, N→O, which gives 'CSBJO'. Option A (CSBJP) is incorrect as it does not match the result of the calculation. Option B (CRBJO) is incorrect as it does not match the result of the calculation. Option C (DSBJO) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 17,
+          "question": "In a row of 65 students facing north, Riya is ranked 23th from the left end. What is Riya's position from the right end?",
+          "options": {
+            "A": "43th",
+            "B": "42th",
+            "C": "41th",
+            "D": "44th"
+          },
+          "correct_answer": "A",
+          "difficulty": "Moderate",
+          "topic": "Ranking & Order",
+          "explanation": "Option A (43th) is correct. Simple rule: Position from Right = (Total − Position from Left) + 1. We add +1 because subtracting 23 removes Riya along with everyone to the left! So (65 − 23) + 1 = 43th. Option B (42th) is incorrect as it does not match the result of the calculation. Option C (41th) is incorrect as it does not match the result of the calculation. Option D (44th) is incorrect as it does not match the result of the calculation. Double-check: 23 + 43 − 1 = 65."
+        },
+        {
+          "q_no": 18,
+          "question": "In a certain code language, 'HEART' is written as 'GDZQS'. Following the same rule, how will 'FRAME' be written in that code?",
+          "options": {
+            "A": "EQZLE",
+            "B": "EPZLD",
+            "C": "FQZLD",
+            "D": "EQZLD"
+          },
+          "correct_answer": "D",
+          "difficulty": "Moderate",
+          "topic": "Coding-Decoding",
+          "explanation": "Option D (EQZLD) is correct. Compare 'HEART' with 'GDZQS' letter by letter: every letter shifts 1 place(s) backward in the English alphabet. Applying the same -1 shift to 'FRAME': F→E, R→Q, A→Z, M→L, E→D, which gives 'EQZLD'. Option A (EQZLE) is incorrect as it does not match the result of the calculation. Option B (EPZLD) is incorrect as it does not match the result of the calculation. Option C (FQZLD) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 19,
+          "question": "What should come in place of the question mark (?) in the following number series? 6, 17, 50, 149, 446, ?",
+          "options": {
+            "A": "1337",
+            "B": "1335",
+            "C": "1338",
+            "D": "1340"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Number Series",
+          "explanation": "Option A (1337) is correct. Look at the pattern: each term is obtained by multiplying the previous term by 3 and subtracting 1. Applying that exact step to 446 gives 1337. Option B (1335) is incorrect as it does not match the result of the calculation. Option C (1338) is incorrect as it does not match the result of the calculation. Option D (1340) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 20,
+          "question": "In a certain code language, 'SPARK' is written as 'ROZQJ'. Following the same rule, how will 'FRAME' be written in that code?",
+          "options": {
+            "A": "FQZLD",
+            "B": "EQZLE",
+            "C": "EQZLD",
+            "D": "EPZLD"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Coding-Decoding",
+          "explanation": "Option C (EQZLD) is correct. Compare 'SPARK' with 'ROZQJ' letter by letter: every letter shifts 1 place(s) backward in the English alphabet. Applying the same -1 shift to 'FRAME': F→E, R→Q, A→Z, M→L, E→D, which gives 'EQZLD'. Option A (FQZLD) is incorrect as it does not match the result of the calculation. Option B (EQZLE) is incorrect as it does not match the result of the calculation. Option D (EPZLD) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 21,
+          "question": "What should come in place of the question mark (?) in the following number series? 19, 26, 33, 40, 47, ?",
+          "options": {
+            "A": "58",
+            "B": "61",
+            "C": "54",
+            "D": "52"
+          },
+          "correct_answer": "C",
+          "difficulty": "Moderate",
+          "topic": "Number Series",
+          "explanation": "Option C (54) is correct. Look at the pattern: every next number increases by a steady +7. Applying that exact step to 47 gives 54. Option A (58) is incorrect as it does not match the result of the calculation. Option B (61) is incorrect as it does not match the result of the calculation. Option D (52) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 22,
+          "question": "In a certain code language, 'PLANT' is written as 'RNCPV'. Following the same rule, how will 'TRACK' be written in that code?",
+          "options": {
+            "A": "VTCEM",
+            "B": "VTCEN",
+            "C": "WTCEM",
+            "D": "VSCEM"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option A (VTCEM) is correct. Compare 'PLANT' with 'RNCPV' letter by letter: every letter shifts 2 place(s) forward in the English alphabet. Applying the same +2 shift to 'TRACK': T→V, R→T, A→C, C→E, K→M, which gives 'VTCEM'. Option B (VTCEN) is incorrect as it does not match the result of the calculation. Option C (WTCEM) is incorrect as it does not match the result of the calculation. Option D (VSCEM) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        },
+        {
+          "q_no": 23,
+          "question": "What should come in place of the question mark (?) in the following number series? 55, 71, 87, 103, 119, ?",
+          "options": {
+            "A": "135",
+            "B": "151",
+            "C": "139",
+            "D": "133"
+          },
+          "correct_answer": "A",
+          "difficulty": "Easy",
+          "topic": "Number Series",
+          "explanation": "Option A (135) is correct. Look at the pattern: every next number increases by a steady +16. Applying that exact step to 119 gives 135. Option B (151) is incorrect as it does not match the result of the calculation. Option C (139) is incorrect as it does not match the result of the calculation. Option D (133) is incorrect as it does not match the result of the calculation. Exam tip: always write the difference between side-by-side numbers first — 80% of SSC/RRB series crack right there!"
+        },
+        {
+          "q_no": 24,
+          "question": "In a certain code language, 'SCALE' is written as 'TDBMF'. Following the same rule, how will 'PLANT' be written in that code?",
+          "options": {
+            "A": "QLBOU",
+            "B": "RMBOU",
+            "C": "QMBOV",
+            "D": "QMBOU"
+          },
+          "correct_answer": "D",
+          "difficulty": "Easy",
+          "topic": "Coding-Decoding",
+          "explanation": "Option D (QMBOU) is correct. Compare 'SCALE' with 'TDBMF' letter by letter: every letter shifts 1 place(s) forward in the English alphabet. Applying the same +1 shift to 'PLANT': P→Q, L→M, A→B, N→O, T→U, which gives 'QMBOU'. Option A (QLBOU) is incorrect as it does not match the result of the calculation. Option B (RMBOU) is incorrect as it does not match the result of the calculation. Option C (QMBOV) is incorrect as it does not match the result of the calculation. Memory tip: quickly jot down A–Z with positions 1–26 on rough paper at the start of the exam."
+        }
+      ]
+    },
+    {
+      "section_name": "General Awareness",
+      "questions": [
+        {
+          "q_no": 25,
+          "question": "Which Schedule of the Indian Constitution lists the 22 officially recognised languages?",
+          "options": {
+            "A": "Seventh Schedule",
+            "B": "Eighth Schedule",
+            "C": "Ninth Schedule",
+            "D": "Tenth Schedule"
+          },
+          "correct_answer": "B",
+          "difficulty": "Easy",
+          "topic": "Indian Constitution",
+          "explanation": "Option B (Eighth Schedule) is correct. It began with 14 languages and now recognises 22 Indian languages (like Hindi, Kannada, Tamil, Telugu, Bengali, etc.). Option A (Seventh) divides powers between Union and States. Option C (Ninth) covers land reforms. Option D (Tenth) contains the anti-defection law."
+        }
+      ]
+    }
+  ]
+}
