@@ -68,6 +68,20 @@ class RuntimeTests(unittest.TestCase):
     with patch("social_pipeline.generation_preview.importlib.import_module",return_value=primary) as imp:
         with self.assertRaisesRegex(RuntimeError,"IBPS_SOURCE_HTTP_403"):select_runtime_candidate("exams",now,set())
         imp.assert_called_once()
+ def test_nursing_outage_exact_enum_handoff(self):
+    from types import SimpleNamespace
+    from unittest.mock import Mock
+    class CandidateError(RuntimeError):pass
+    reason="CRPF_LISTING_HTTP_503"
+    primary=SimpleNamespace(CandidateError=CandidateError,current_eligible=Mock(side_effect=CandidateError(reason)))
+    evergreen=SimpleNamespace(FRESH_UNAVAILABLE={reason},current_eligible=Mock(return_value={"category":"nursing_concept"}))
+    now=dt.datetime(2027,1,2,4,tzinfo=UTC)
+    with patch("social_pipeline.generation_preview.importlib.import_module",side_effect=[primary,evergreen]):
+        select_runtime_candidate("nursing",now,set())
+    evergreen.current_eligible.assert_called_once_with(now,(),correction_review_passed=True,fresh_research_failure=reason)
+    evergreen.FRESH_UNAVAILABLE=set()
+    with patch("social_pipeline.generation_preview.importlib.import_module",side_effect=[primary,evergreen]):
+        with self.assertRaisesRegex(Held,"EVERGREEN_OUTAGE_REASON_NOT_ADMITTED"):select_runtime_candidate("nursing",now,set())
  def test_topic_alias_holds_and_known_distinct_geography(self):
     m={"identity":"rain","source_id":"r1","canonical_topic":"western-ghats-rain-shadow","topic_aliases":["western ghats rain shadow"]}
     with self.assertRaisesRegex(Held,"TOPIC_ALREADY_USED"):

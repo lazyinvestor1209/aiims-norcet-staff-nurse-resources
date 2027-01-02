@@ -37,7 +37,10 @@ def select_runtime_candidate(account,now,used):
         attempts.append({"adapter":ADAPTERS[account],"result":"source_unavailable","reason":reason})
         try:mod=importlib.import_module(FALLBACKS[account])
         except ImportError:raise Held("EVERGREEN_ADAPTER_NOT_MERGED") from None
-        source=mod.current_eligible(now,tuple(used),correction_review_passed=True)
+        if account=="nursing":
+            req(reason in mod.FRESH_UNAVAILABLE,"EVERGREEN_OUTAGE_REASON_NOT_ADMITTED")
+            source=mod.current_eligible(now,tuple(used),correction_review_passed=True,fresh_research_failure=reason)
+        else:source=mod.current_eligible(now,tuple(used),correction_review_passed=True)
         req(source.get("category")==("exam_concept" if account=="exams" else "nursing_concept"),"EVERGREEN_WRONG_SCOPE")
         attempts.append({"adapter":FALLBACKS[account],"result":"evergreen_due_to_unavailable","no_news_absence_claim":True})
     else:attempts.append({"adapter":ADAPTERS[account],"result":"verified_fresh_candidate"})
