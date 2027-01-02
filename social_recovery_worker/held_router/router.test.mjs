@@ -187,3 +187,19 @@ test("downstream idempotency key stable across proven no-send retry, exact recei
  assert.notEqual(prior.requestId,f.calls[0].requestId);assert.equal(prior.idempotencyKey,f.calls[0].idempotencyKey);
  let g=fixture();g.ctx.sendHook=(i,r)=>({...r,idempotencyKey:"wrong"});assert.equal((await g.run()).status,"dispatch-outcome-uncertain");await g.run();assert.equal(g.calls.length,1);
 });
+test("earlier-slot unsafe evidence during distinct later send-ready sync cancels account-wide",async()=>{
+ const f=fixture();await f.run();f.ctx.runtimeState="complete";f.setNow(at(10,20));
+ let releaseOld,enteredOld,releaseReady,enteredReady;
+ const oldBarrier=new Promise(r=>releaseOld=r),oldEntered=new Promise(r=>enteredOld=r),readyBarrier=new Promise(r=>releaseReady=r),readyEntered=new Promise(r=>enteredReady=r);
+ let first=true;
+ f.ctx.readHook=async e=>{if(e.slotKey===FIRST&&first){first=false;enteredOld();await oldBarrier;return {...e,accountClean:false}}return e};
+ const b=f.run();await oldEntered;
+ f.storage.syncHook=async(_n,data)=>{if(data[key]?.flight?.key===SECOND&&data[key]?.flight?.sendReady===true){f.storage.syncHook=null;enteredReady();await readyBarrier}};
+ const a=f.run();await readyEntered;const flight=(await f.state()).flight;
+ assert.equal(flight.key,SECOND);assert.equal(f.calls.length,1);
+ releaseOld();
+ for(let i=0;i<100&&f.coordinator.cancellation(flight.requestId)!=="occupancy-or-unsafe";i++)await new Promise(r=>setImmediate(r));
+ assert.equal(f.coordinator.cancellation(flight.requestId),"occupancy-or-unsafe");
+ releaseReady();const [aa]=await Promise.all([a,b]);
+ assert.equal(aa.status,"send-fence-cancelled");assert.equal(f.calls.length,1);assert.equal((await f.state()).records[SECOND].phase,"held");
+});

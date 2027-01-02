@@ -182,17 +182,22 @@ export async function tick({account,contract,storage,adapter,coordinator,clock=D
   const ledger=slotStatus(e.ledger,slot);
   // Synchronously signal the active local owner before any awaited state
   // read, including while that owner waits for send-ready durable sync.
-  const observedCancel=ledger==="already-published"&&exactPublished(e,slot,contract)?"verified-ledger":ledger!=="missing"||!e.queueIdle||!e.accountClean||e.exactCommandCount!==0?"occupancy-or-unsafe":null;
-  if(observedCancel)coordinator.signal(key,observedCancel);
+  const exactProof=ledger==="already-published"&&exactPublished(e,slot,contract);
+  const unsafeAccount=!e.queueIdle||!e.accountClean||["slot-occupied","unresolved-ledger","ledger-invalid","bootstrap-missing"].includes(ledger)||(ledger==="already-published"&&!exactProof)||e.exactCommandCount>1;
+  const observedCancel=unsafeAccount?"occupancy-or-unsafe":exactProof?"verified-ledger":ledger!=="missing"||e.exactCommandCount!==0?"occupancy-or-unsafe":null;
+  // A clean proof of one nominal is slot-scoped; account-wide unsafe evidence
+  // cancels any active lease on this account, including a distinct later slot.
+  if(observedCancel)coordinator.signal(unsafeAccount?null:key,observedCancel);
   // Observe the current state after I/O, not the pre-read state. An active
   // sender keeps the lease but receives a durable cancellation fence if
   // another authenticated read sees publication/occupancy/unsafe state.
   let live;try{live=await stateRead(storage,account,contract)}catch{return noSend("durable-state-held")}
   if(live.blocked)return noSend("account-permanent-held",{slot:key});
   if(live.flight&&coordinator.active(live.flight.requestId)){
-   if(live.flight.key===key){
+   if(live.flight.key===key||unsafeAccount){
+    const activeKey=live.flight.key;
     const cancel=observedCancel;
-    if(cancel)try{await coordinator.serial(()=>mutate(storage,account,contract,current=>{if(current.flight?.key!==key||current.flight.requestId!==live.flight.requestId)return {state:current,value:false};if(current.flight.cancel!=="verified-ledger")current.flight.cancel=cancel;return {state:current,value:true};}));}catch{return noSend("durable-state-held")}
+    if(cancel)try{await coordinator.serial(()=>mutate(storage,account,contract,current=>{if(current.flight?.key!==activeKey||current.flight.requestId!==live.flight.requestId)return {state:current,value:false};if(current.flight.cancel!=="verified-ledger")current.flight.cancel=cancel;return {state:current,value:true};}));}catch{return noSend("durable-state-held")}
    }
    return noSend("account-flight-active",{slot:key});
   }
