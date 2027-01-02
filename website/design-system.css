@@ -1434,7 +1434,7 @@ html.studio-react body main :is(.ts-catalog>.ts-heading,.mock-series-premium .se
   border:1px solid var(--line);
   border-radius:var(--ds-radius-panel);
   box-shadow:var(--ds-elevation-1);
-  background:linear-gradient(115deg,color-mix(in srgb,var(--ds-action) 8%,var(--paper)),var(--paper) 68%) !important;
+  background:var(--paper) linear-gradient(115deg,color-mix(in srgb,var(--ds-action) 8%,var(--paper)),var(--paper) 68%) !important;
 }
 html.studio-react body main :is(#progress-page,#metrics,#saved-page,#resume-page,#library) > :is(.personal-heading,.progress-heading,.metrics-heading,.library-toolbar) :is(h1,h2) {
   margin:0;
