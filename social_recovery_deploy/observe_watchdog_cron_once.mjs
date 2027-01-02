@@ -113,6 +113,9 @@ export function projectEvent(message,start,end){
  for(const item of (Array.isArray(event)?event:[event])){
   const it=obj(item);
   if(it.scriptName!==undefined&&it.scriptName!==WORKER)continue;
+  if(Object.hasOwn(it,"scriptVersion")){const v=typeof it.scriptVersion==="string"?it.scriptVersion:obj(it.scriptVersion).id;if(v!==VERSION)continue;}
+  if(Object.hasOwn(it,"scriptVersionId")&&it.scriptVersionId!==VERSION)continue;
+  if(Object.hasOwn(it,"versionId")&&it.versionId!==VERSION)continue;
   const e=obj(it.event),isCron=e.cron===CRON&&plausibleTime(e.scheduledTime,start,end),isInternal=obj(e.request).method==="POST"&&obj(e.request).url==="https://recovery.internal/scan";
   if(isCron)result.cron.push({time:e.scheduledTime,outcome:it.outcome==="ok"?"ok":"not-ok-or-unconfirmed"});
   if(!isCron&&!isInternal)continue;

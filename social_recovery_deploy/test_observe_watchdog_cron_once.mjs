@@ -56,6 +56,8 @@ test("natural same-cycle cron and two safe private coordinator events",()=>{
  assert.equal(paired(cron.cron,[...n.rows,{...e.rows[0],time:NOW+300000}]),null);
  assert.equal(projectEvent(make("exams",NOW+2000).replace("recovery.internal","untrusted.invalid"),NOW-1000,NOW+300000).rows.length,0);
  assert.equal(projectEvent(make("exams",NOW+2000).replace(WORKER,"other-worker"),NOW-1000,NOW+300000).rows.length,0);
+ for(const version of [{scriptVersion:"other"},{scriptVersion:{id:"other"}},{scriptVersionId:"other"},{versionId:"other"}])assert.equal(projectEvent(JSON.stringify({...JSON.parse(make("exams",NOW+2000)),...version}),NOW-1000,NOW+300000).rows.length,0);
+ assert.equal(projectEvent(JSON.stringify({...JSON.parse(make("exams",NOW+2000)),scriptVersion:{id:VERSION}}),NOW-1000,NOW+300000).rows.length,1);
 });
 test("exact CF runtime preflight only GET and no-arm check",async()=>{
  const methods=[];const fake=async(url,opt)=>{methods.push(opt.method);let result;
