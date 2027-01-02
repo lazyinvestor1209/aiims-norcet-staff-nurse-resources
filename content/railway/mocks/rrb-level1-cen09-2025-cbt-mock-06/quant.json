@@ -1,0 +1,1277 @@
+[
+  {
+    "id": "rrb:level1-cbt-m06-q01",
+    "difficulty": "medium",
+    "text": "A shopkeeper mixes 8 kg of tea costing Rs 240 per kg with 12 kg costing Rs 290 per kg. What is the cost per kg of the mixture?",
+    "options": [
+      "Rs 265",
+      "Rs 260",
+      "Rs 275",
+      "Rs 270"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This is the simple middle of 240 and 290. There is more of the costlier tea.\n\nB. Incorrect. This is what you get if the weights are swapped.\n\nC. Incorrect. This gives too much weight to the costlier tea.\n\nD. Correct. The cost is 1,920 + 3,480 = 5,400 for 20 kg, which is Rs 270 per kg.",
+    "optionRationales": [
+      "This is the simple middle of 240 and 290. There is more of the costlier tea.",
+      "This is what you get if the weights are swapped.",
+      "This gives too much weight to the costlier tea.",
+      "The cost is 1,920 + 3,480 = 5,400 for 20 kg, which is Rs 270 per kg."
+    ],
+    "section": "quant",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "chapterId": "quant-mixtures",
+    "topicId": "mixtures",
+    "objective": "Total cost divided by total weight.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held Mock 06 original arithmetic item; CEN 09/2025 mathematics syllabus. Hindi draft and arithmetic editorial check, repository-wide substantive screen and final review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "एक दुकानदार ₹240 प्रति किग्रा की 8 किग्रा चाय और ₹290 प्रति किग्रा की 12 किग्रा चाय मिलाता है। मिश्रण की प्रति किग्रा लागत क्या है?",
+        "options": [
+          "₹265",
+          "₹260",
+          "₹275",
+          "₹270"
+        ],
+        "optionRationales": [
+          "यह 240 और 290 का साधारण औसत है; महँगी चाय की मात्रा अधिक है।",
+          "यह दोनों मात्राएँ उलट देने पर प्राप्त होता है।",
+          "इसमें महँगी चाय को जरूरत से अधिक महत्व दिया गया है।",
+          "कुल लागत 1,920+3,480=5,400 रुपये है। 20 किग्रा पर प्रति किग्रा ₹270।"
+        ],
+        "rationale": "A. गलत। यह 240 और 290 का साधारण औसत है; महँगी चाय की मात्रा अधिक है।\n\nB. गलत। यह दोनों मात्राएँ उलट देने पर प्राप्त होता है।\n\nC. गलत। इसमें महँगी चाय को जरूरत से अधिक महत्व दिया गया है।\n\nD. सही। कुल लागत 1,920+3,480=5,400 रुपये है। 20 किग्रा पर प्रति किग्रा ₹270।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-q02",
+    "difficulty": "medium",
+    "text": "A depot worker earns ₹720 for six regular hours plus two overtime hours. The regular hourly rate is ₹80. What percentage above the regular rate is the overtime rate?",
+    "options": [
+      "50%",
+      "25%",
+      "100%",
+      "150%"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Regular pay is ₹480; overtime is ₹240 for two hours, ₹120/h. The excess ₹40 is 50% of ₹80.\n\nB. Incorrect. 25% would give ₹100/h, not ₹120.\n\nC. Incorrect. 100% would give ₹160/h.\n\nD. Incorrect. 150% is the overtime rate as a percentage of regular pay, not the excess.",
+    "optionRationales": [
+      "Regular pay is ₹480; overtime is ₹240 for two hours, ₹120/h. The excess ₹40 is 50% of ₹80.",
+      "25% would give ₹100/h, not ₹120.",
+      "100% would give ₹160/h.",
+      "150% is the overtime rate as a percentage of regular pay, not the excess."
+    ],
+    "section": "quant",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "chapterId": "quant-percentages",
+    "topicId": "percentages",
+    "objective": "Calculate effective overtime rate from total wage and base rate",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held Mock 06 original arithmetic item; CEN 09/2025 mathematics syllabus. Hindi draft and arithmetic editorial check, repository-wide substantive screen and final review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "एक डिपो कर्मचारी को छह सामान्य घंटे और दो ओवरटाइम घंटे के लिए ₹720 मिलते हैं। सामान्य दर ₹80 प्रति घंटा है। ओवरटाइम दर सामान्य दर से कितने प्रतिशत अधिक है?",
+        "options": [
+          "50%",
+          "25%",
+          "100%",
+          "150%"
+        ],
+        "optionRationales": [
+          "सामान्य वेतन ₹480, ओवरटाइम ₹240 अर्थात ₹120 प्रति घंटा है। ₹40 की वृद्धि ₹80 का 50% है।",
+          "25% पर दर ₹100 होती।",
+          "100% पर दर ₹160 होती।",
+          "150% कुल दर का प्रतिशत है, वृद्धि का नहीं।"
+        ],
+        "rationale": "A. सही। सामान्य वेतन ₹480, ओवरटाइम ₹240 अर्थात ₹120 प्रति घंटा है। ₹40 की वृद्धि ₹80 का 50% है।\n\nB. गलत। 25% पर दर ₹100 होती।\n\nC. गलत। 100% पर दर ₹160 होती।\n\nD. गलत। 150% कुल दर का प्रतिशत है, वृद्धि का नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-q03",
+    "difficulty": "medium",
+    "text": "A rectangular floor is 132 cm long and 90 cm wide. A maintenance strip 6 cm wide along one full 132 cm side must remain uncovered. What is the side length of the largest square tiles that exactly cover the rest without cutting?",
+    "options": [
+      "12 cm",
+      "6 cm",
+      "18 cm",
+      "24 cm"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The remaining rectangle is 132×84 cm. HCF(132,84)=12.\n\nB. Incorrect. 6 divides the dimensions but is not greatest.\n\nC. Incorrect. 18 does not divide 132 or 84 evenly.\n\nD. Incorrect. 24 does not divide 132 or 84 evenly.",
+    "optionRationales": [
+      "The remaining rectangle is 132×84 cm. HCF(132,84)=12.",
+      "6 divides the dimensions but is not greatest.",
+      "18 does not divide 132 or 84 evenly.",
+      "24 does not divide 132 or 84 evenly."
+    ],
+    "section": "quant",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "chapterId": "quant-hcf",
+    "topicId": "hcf",
+    "objective": "Infer maximum equal rectangular tiles using two dimensions with leftover strip excluded",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held Mock 06 original arithmetic item; CEN 09/2025 mathematics syllabus. Hindi draft and arithmetic editorial check, repository-wide substantive screen and final review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "एक आयताकार फर्श 132 सेमी लंबा और 90 सेमी चौड़ा है। पूरी 132 सेमी भुजा के साथ 6 सेमी चौड़ी रखरखाव पट्टी बिना ढकी रहनी है। बाकी फर्श पर बिना काटे ठीक बैठने वाली सबसे बड़ी वर्गाकार टाइल की भुजा कितनी होगी?",
+        "options": [
+          "12 सेमी",
+          "6 सेमी",
+          "18 सेमी",
+          "24 सेमी"
+        ],
+        "optionRationales": [
+          "शेष आयत 132×84 सेमी है। म.स.प.(132,84)=12।",
+          "6 विमाओं को विभाजित करता है, लेकिन सबसे बड़ा नहीं।",
+          "18, 132 या 84 को पूरा नहीं विभाजित करता।",
+          "24, 132 या 84 को पूरा नहीं विभाजित करता।"
+        ],
+        "rationale": "A. सही। शेष आयत 132×84 सेमी है। म.स.प.(132,84)=12।\n\nB. गलत। 6 विमाओं को विभाजित करता है, लेकिन सबसे बड़ा नहीं।\n\nC. गलत। 18, 132 या 84 को पूरा नहीं विभाजित करता।\n\nD. गलत। 24, 132 या 84 को पूरा नहीं विभाजित करता।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-q04",
+    "difficulty": "medium",
+    "text": "A van must cover the last 60 km of its route. If its speed rises from 40 km/h to 50 km/h throughout that stretch, how many minutes earlier will it finish?",
+    "options": [
+      "18 min",
+      "12 min",
+      "24 min",
+      "30 min"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Times are 90 and 72 minutes, saving 18 minutes.\n\nB. Incorrect. 12 is not the difference between 90 and 72.\n\nC. Incorrect. 24 overstates the saving.\n\nD. Incorrect. 30 wrongly subtracts a half hour from the original time.",
+    "optionRationales": [
+      "Times are 90 and 72 minutes, saving 18 minutes.",
+      "12 is not the difference between 90 and 72.",
+      "24 overstates the saving.",
+      "30 wrongly subtracts a half hour from the original time."
+    ],
+    "section": "quant",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "chapterId": "quant-speed-distance",
+    "topicId": "speed-distance",
+    "objective": "Compare two speed plans using a fixed remaining distance and elapsed time difference",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held Mock 06 original arithmetic item; CEN 09/2025 mathematics syllabus. Hindi draft and arithmetic editorial check, repository-wide substantive screen and final review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "एक वैन को मार्ग के अंतिम 60 किमी तय करने हैं। उस पूरे खंड में गति 40 किमी/घंटा से 50 किमी/घंटा हो जाए तो वह कितने मिनट पहले पहुँचेगी?",
+        "options": [
+          "18 मिनट",
+          "12 मिनट",
+          "24 मिनट",
+          "30 मिनट"
+        ],
+        "optionRationales": [
+          "समय 90 और 72 मिनट है; अंतर 18 मिनट।",
+          "90 और 72 का अंतर 12 नहीं है।",
+          "24 बचत से अधिक है।",
+          "30 मिनट मानना गलत है।"
+        ],
+        "rationale": "A. सही। समय 90 और 72 मिनट है; अंतर 18 मिनट।\n\nB. गलत। 90 और 72 का अंतर 12 नहीं है।\n\nC. गलत। 24 बचत से अधिक है।\n\nD. गलत। 30 मिनट मानना गलत है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-q05",
+    "difficulty": "medium",
+    "text": "A crew of 8 identical workers completes one-third of a task in 4 days. The remaining task must finish in the next 4 days. How many additional workers of the same efficiency must join for those 4 days?",
+    "options": [
+      "8",
+      "4",
+      "12",
+      "16"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The remaining two-thirds requires 64 worker-days; 16 total workers for 4 days, 8 additional.\n\nB. Incorrect. 4 more gives only 48 worker-days.\n\nC. Incorrect. 12 more gives 80 worker-days, more than needed.\n\nD. Incorrect. 16 is the total crew required, not the additional crew.",
+    "optionRationales": [
+      "The remaining two-thirds requires 64 worker-days; 16 total workers for 4 days, 8 additional.",
+      "4 more gives only 48 worker-days.",
+      "12 more gives 80 worker-days, more than needed.",
+      "16 is the total crew required, not the additional crew."
+    ],
+    "section": "quant",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "chapterId": "quant-time-work",
+    "topicId": "time-work",
+    "objective": "Infer missing worker count from completed fraction and remaining time",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held Mock 06 original arithmetic item; CEN 09/2025 mathematics syllabus. Hindi draft and arithmetic editorial check, repository-wide substantive screen and final review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "8 समान दक्षता वाले कर्मचारी किसी काम का एक-तिहाई भाग 4 दिन में करते हैं। शेष काम अगले 4 दिन में पूरा करना है। उन 4 दिनों के लिए कितने और समान दक्षता वाले कर्मचारी जोड़ने होंगे?",
+        "options": [
+          "8",
+          "4",
+          "12",
+          "16"
+        ],
+        "optionRationales": [
+          "शेष दो-तिहाई के लिए 64 कर्मचारी-दिन चाहिए; 4 दिन में कुल 16, अर्थात 8 अतिरिक्त कर्मचारी।",
+          "4 अतिरिक्त से केवल 48 कर्मचारी-दिन होंगे।",
+          "12 अतिरिक्त से 80 कर्मचारी-दिन होंगे, जरूरत से अधिक।",
+          "16 कुल कर्मचारी हैं, अतिरिक्त नहीं।"
+        ],
+        "rationale": "A. सही। शेष दो-तिहाई के लिए 64 कर्मचारी-दिन चाहिए; 4 दिन में कुल 16, अर्थात 8 अतिरिक्त कर्मचारी।\n\nB. गलत। 4 अतिरिक्त से केवल 48 कर्मचारी-दिन होंगे।\n\nC. गलत। 12 अतिरिक्त से 80 कर्मचारी-दिन होंगे, जरूरत से अधिक।\n\nD. गलत। 16 कुल कर्मचारी हैं, अतिरिक्त नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-q06",
+    "difficulty": "medium",
+    "text": "₹10,000 is deposited at 10% annual compound interest. At the end of year one, ₹600 is withdrawn from the balance. No other withdrawal is made. What will be the balance at the end of year two?",
+    "options": [
+      "₹11,500",
+      "₹12,100",
+      "₹11,000",
+      "₹11,440"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This subtracts the withdrawal only after both years have compounded.\n\nB. Incorrect. This ignores the withdrawal.\n\nC. Incorrect. This does not apply the second year's compound growth.\n\nD. Correct. After year one and withdrawal: ₹11,000−₹600=₹10,400. Multiplying by 1.10 gives ₹11,440.",
+    "optionRationales": [
+      "This subtracts the withdrawal only after both years have compounded.",
+      "This ignores the withdrawal.",
+      "This does not apply the second year's compound growth.",
+      "After year one and withdrawal: ₹11,000−₹600=₹10,400. Multiplying by 1.10 gives ₹11,440."
+    ],
+    "section": "quant",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "chapterId": "quant-compound-interest",
+    "topicId": "compound-interest",
+    "objective": "Distinguish principal from compound growth when interest is withdrawn after first year",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held Mock 06 original arithmetic item; CEN 09/2025 mathematics syllabus. Hindi draft and arithmetic editorial check, repository-wide substantive screen and final review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "₹10,000 को 10% वार्षिक चक्रवृद्धि ब्याज पर जमा किया जाता है। पहले वर्ष के अंत में शेष राशि से ₹600 निकाले जाते हैं। और कोई निकासी नहीं होती। दूसरे वर्ष के अंत में शेष राशि कितनी होगी?",
+        "options": [
+          "₹11,500",
+          "₹12,100",
+          "₹11,000",
+          "₹11,440"
+        ],
+        "optionRationales": [
+          "इसमें निकासी दोनों वर्षों के ब्याज के बाद घटाई गई है।",
+          "इसमें निकासी नहीं घटाई गई है।",
+          "इसमें दूसरे वर्ष का चक्रवृद्धि ब्याज नहीं लगाया गया है।",
+          "पहले वर्ष और निकासी के बाद ₹11,000−₹600=₹10,400। 1.10 से गुणा करने पर ₹11,440।"
+        ],
+        "rationale": "A. गलत। इसमें निकासी दोनों वर्षों के ब्याज के बाद घटाई गई है।\n\nB. गलत। इसमें निकासी नहीं घटाई गई है।\n\nC. गलत। इसमें दूसरे वर्ष का चक्रवृद्धि ब्याज नहीं लगाया गया है।\n\nD. सही। पहले वर्ष और निकासी के बाद ₹11,000−₹600=₹10,400। 1.10 से गुणा करने पर ₹11,440।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-q07",
+    "difficulty": "easy",
+    "text": "The ratio of boys to girls in a school of 840 pupils is 8 : 7. How many girls are there?",
+    "options": [
+      "392",
+      "420",
+      "448",
+      "360"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. One part is 840 / 15 = 56. Girls are 7 x 56 = 392.\n\nB. Incorrect. This assumes equal numbers of boys and girls.\n\nC. Incorrect. 448 is the number of boys.\n\nD. Incorrect. 360 and 480 would be a ratio of 3 : 4, not 8 : 7.",
+    "optionRationales": [
+      "One part is 840 / 15 = 56. Girls are 7 x 56 = 392.",
+      "This assumes equal numbers of boys and girls.",
+      "448 is the number of boys.",
+      "360 and 480 would be a ratio of 3 : 4, not 8 : 7."
+    ],
+    "section": "quant",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "chapterId": "quant-ratio",
+    "topicId": "ratio",
+    "objective": "Split the total into 15 equal parts.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held Mock 06 original arithmetic item; CEN 09/2025 mathematics syllabus. Hindi draft and arithmetic editorial check, repository-wide substantive screen and final review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "840 विद्यार्थियों के विद्यालय में लड़कों और लड़कियों का अनुपात 8:7 है। लड़कियाँ कितनी हैं?",
+        "options": [
+          "392",
+          "420",
+          "448",
+          "360"
+        ],
+        "optionRationales": [
+          "एक भाग 840/15=56 है। लड़कियाँ 7×56=392।",
+          "यह लड़के और लड़कियाँ बराबर मानता है।",
+          "448 लड़कों की संख्या है।",
+          "360 लड़कियाँ और 480 लड़के होने पर अनुपात 4:3 होगा, 8:7 नहीं।"
+        ],
+        "rationale": "A. सही। एक भाग 840/15=56 है। लड़कियाँ 7×56=392।\n\nB. गलत। यह लड़के और लड़कियाँ बराबर मानता है।\n\nC. गलत। 448 लड़कों की संख्या है।\n\nD. गलत। 360 लड़कियाँ और 480 लड़के होने पर अनुपात 4:3 होगा, 8:7 नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-q08",
+    "difficulty": "medium",
+    "text": "A seller buys 50 identical mugs for ₹2,000. Five are broken before sale and cannot be sold. If all remaining mugs sell at the same price, what is the minimum price per mug, rounded up to the next whole rupee, to avoid a loss?",
+    "options": [
+      "₹40",
+      "₹44",
+      "₹45",
+      "₹50"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 40 assumes all 50 mugs are saleable.\n\nB. Incorrect. 44×45=1980, still a loss.\n\nC. Correct. 45 saleable mugs must recover ₹2000, so 2000/45≈44.44. The minimum whole rupee is 45.\n\nD. Incorrect. 50 avoids loss but is not the minimum.",
+    "optionRationales": [
+      "40 assumes all 50 mugs are saleable.",
+      "44×45=1980, still a loss.",
+      "45 saleable mugs must recover ₹2000, so 2000/45≈44.44. The minimum whole rupee is 45.",
+      "50 avoids loss but is not the minimum."
+    ],
+    "section": "quant",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "chapterId": "quant-profit-loss",
+    "topicId": "profit-loss",
+    "objective": "Compute break-even price for saleable stock after some damaged units",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held Mock 06 original arithmetic item; CEN 09/2025 mathematics syllabus. Hindi draft and arithmetic editorial check, repository-wide substantive screen and final review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "एक विक्रेता ₹2,000 में 50 समान मग खरीदता है। बिक्री से पहले पाँच टूट जाते हैं और बेचे नहीं जा सकते। यदि शेष सभी एक ही मूल्य पर बिकते हैं तो हानि न हो, इसके लिए अगले पूर्ण रुपये तक ऊपर गोल करने पर प्रति मग न्यूनतम मूल्य क्या होगा?",
+        "options": [
+          "₹40",
+          "₹44",
+          "₹45",
+          "₹50"
+        ],
+        "optionRationales": [
+          "40 में सभी 50 मग बिक्री योग्य माने गए हैं।",
+          "44×45=1980, अब भी हानि है।",
+          "45 बिक्री योग्य मग से ₹2000 प्राप्त करने हैं; 2000/45≈44.44। न्यूनतम पूर्ण रुपया 45 है।",
+          "50 से हानि नहीं होगी, लेकिन न्यूनतम नहीं है।"
+        ],
+        "rationale": "A. गलत। 40 में सभी 50 मग बिक्री योग्य माने गए हैं।\n\nB. गलत। 44×45=1980, अब भी हानि है।\n\nC. सही। 45 बिक्री योग्य मग से ₹2000 प्राप्त करने हैं; 2000/45≈44.44। न्यूनतम पूर्ण रुपया 45 है।\n\nD. गलत। 50 से हानि नहीं होगी, लेकिन न्यूनतम नहीं है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-q09",
+    "difficulty": "medium",
+    "text": "The positive integer 3□5 is divisible by 15 but not by 9. Which of these digits can fill the blank?",
+    "options": [
+      "4",
+      "1",
+      "5",
+      "2"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 345 ends in 5 and its digit sum 12 is divisible by 3 but not 9.\n\nB. Incorrect. 315 has digit sum 9, so it is divisible by 9.\n\nC. Incorrect. 355 has digit sum 13 and is not divisible by 3.\n\nD. Incorrect. 325 has digit sum 10 and is not divisible by 3.",
+    "optionRationales": [
+      "345 ends in 5 and its digit sum 12 is divisible by 3 but not 9.",
+      "315 has digit sum 9, so it is divisible by 9.",
+      "355 has digit sum 13 and is not divisible by 3.",
+      "325 has digit sum 10 and is not divisible by 3."
+    ],
+    "section": "quant",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "chapterId": "quant-number-system",
+    "topicId": "number-system",
+    "objective": "Find missing digit using simultaneous divisibility and nondivisibility",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held Mock 06 original arithmetic item; CEN 09/2025 mathematics syllabus. Hindi draft and arithmetic editorial check, repository-wide substantive screen and final review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "धनात्मक पूर्णांक 3□5, 15 से विभाज्य है लेकिन 9 से नहीं। रिक्त स्थान में कौन-सा अंक आ सकता है?",
+        "options": [
+          "4",
+          "1",
+          "5",
+          "2"
+        ],
+        "optionRationales": [
+          "345 का अंतिम अंक 5 और अंकयोग 12 है, जो 3 से विभाज्य पर 9 से नहीं है।",
+          "315 का अंकयोग 9 है, इसलिए यह 9 से विभाज्य है।",
+          "355 का अंकयोग 13 है और यह 3 से विभाज्य नहीं है।",
+          "325 का अंकयोग 10 है और यह 3 से विभाज्य नहीं है।"
+        ],
+        "rationale": "A. सही। 345 का अंतिम अंक 5 और अंकयोग 12 है, जो 3 से विभाज्य पर 9 से नहीं है।\n\nB. गलत। 315 का अंकयोग 9 है, इसलिए यह 9 से विभाज्य है।\n\nC. गलत। 355 का अंकयोग 13 है और यह 3 से विभाज्य नहीं है।\n\nD. गलत। 325 का अंकयोग 10 है और यह 3 से विभाज्य नहीं है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-q10",
+    "difficulty": "easy",
+    "text": "If 3x - 7 = 2x + 9, what is the value of x squared minus 100?",
+    "options": [
+      "156",
+      "144",
+      "96",
+      "164"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. x = 16. Then 256 - 100 = 156.\n\nB. Incorrect. 144 is 12 squared and does not answer the question.\n\nC. Incorrect. This comes from taking x as 14.\n\nD. Incorrect. This is 8 more than the correct value, from a subtraction slip.",
+    "optionRationales": [
+      "x = 16. Then 256 - 100 = 156.",
+      "144 is 12 squared and does not answer the question.",
+      "This comes from taking x as 14.",
+      "This is 8 more than the correct value, from a subtraction slip."
+    ],
+    "section": "quant",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "chapterId": "quant-algebra",
+    "topicId": "algebra",
+    "objective": "Find x first, then square it.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held Mock 06 original arithmetic item; CEN 09/2025 mathematics syllabus. Hindi draft and arithmetic editorial check, repository-wide substantive screen and final review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "यदि 3x−7=2x+9, तो x²−100 का मान कितना है?",
+        "options": [
+          "156",
+          "144",
+          "96",
+          "164"
+        ],
+        "optionRationales": [
+          "x=16 है। अतः 256−100=156।",
+          "144, 12 का वर्ग है और प्रश्न का उत्तर नहीं है।",
+          "यह x को 14 मानने पर मिलता है।",
+          "यह सही उत्तर से 8 अधिक है।"
+        ],
+        "rationale": "A. सही। x=16 है। अतः 256−100=156।\n\nB. गलत। 144, 12 का वर्ग है और प्रश्न का उत्तर नहीं है।\n\nC. गलत। यह x को 14 मानने पर मिलता है।\n\nD. गलत। यह सही उत्तर से 8 अधिक है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-q11",
+    "difficulty": "medium",
+    "text": "Four interior angles of a convex pentagon measure 95°, 130°, 105° and 110°. What is the fifth interior angle?",
+    "options": [
+      "80°",
+      "90°",
+      "120°",
+      "100°"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 80° would give a total of 520°.\n\nB. Incorrect. 90° would give only 530°.\n\nC. Incorrect. 120° would give 560°.\n\nD. Correct. The interior sum is 540°; the four known angles sum to 440°, leaving 100°.",
+    "optionRationales": [
+      "80° would give a total of 520°.",
+      "90° would give only 530°.",
+      "120° would give 560°.",
+      "The interior sum is 540°; the four known angles sum to 440°, leaving 100°."
+    ],
+    "section": "quant",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "chapterId": "quant-geometry",
+    "topicId": "geometry",
+    "objective": "Find missing angle of irregular pentagon using total interior sum",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held Mock 06 original arithmetic item; CEN 09/2025 mathematics syllabus. Hindi draft and arithmetic editorial check, repository-wide substantive screen and final review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "एक उत्तल पंचभुज के चार अंतःकोण 95°, 130°, 105° और 110° हैं। पाँचवाँ अंतःकोण कितना है?",
+        "options": [
+          "80°",
+          "90°",
+          "120°",
+          "100°"
+        ],
+        "optionRationales": [
+          "80° से कुल 520° होगा।",
+          "90° से केवल 530° होगा।",
+          "120° से कुल 560° होगा।",
+          "अंतःकोणों का योग 540° है; ज्ञात कोणों का योग 440° है, अतः शेष 100°।"
+        ],
+        "rationale": "A. गलत। 80° से कुल 520° होगा।\n\nB. गलत। 90° से केवल 530° होगा।\n\nC. गलत। 120° से कुल 560° होगा।\n\nD. सही। अंतःकोणों का योग 540° है; ज्ञात कोणों का योग 440° है, अतः शेष 100°।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-q12",
+    "difficulty": "medium",
+    "text": "A circular park has radius 21 m. Using pi = 22/7, what is the cost of fencing it at Rs 15 per metre?",
+    "options": [
+      "Rs 990",
+      "Rs 1,386",
+      "Rs 2,079",
+      "Rs 1,980"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This fences only half the circle.\n\nB. Incorrect. 1,386 is the area of the park, not a fencing cost.\n\nC. Incorrect. This uses the wrong length.\n\nD. Correct. The edge is 2 x 22/7 x 21 = 132 m. The cost is 132 x 15 = Rs 1,980.",
+    "optionRationales": [
+      "This fences only half the circle.",
+      "1,386 is the area of the park, not a fencing cost.",
+      "This uses the wrong length.",
+      "The edge is 2 x 22/7 x 21 = 132 m. The cost is 132 x 15 = Rs 1,980."
+    ],
+    "section": "quant",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "chapterId": "quant-mensuration",
+    "topicId": "mensuration",
+    "objective": "Fencing goes around the edge, so use the circumference.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held Mock 06 original arithmetic item; CEN 09/2025 mathematics syllabus. Hindi draft and arithmetic editorial check, repository-wide substantive screen and final review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "एक वृत्ताकार पार्क की त्रिज्या 21 मी है। π=22/7 लेकर ₹15 प्रति मीटर की दर से बाड़ लगाने की लागत ज्ञात करें।",
+        "options": [
+          "₹990",
+          "₹1,386",
+          "₹2,079",
+          "₹1,980"
+        ],
+        "optionRationales": [
+          "इससे केवल आधी परिधि की बाड़ लगेगी।",
+          "1,386 पार्क का क्षेत्रफल है, बाड़ की लागत नहीं।",
+          "इसमें गलत लंबाई ली गई है।",
+          "परिधि=2×22/7×21=132 मी। लागत 132×15=₹1,980।"
+        ],
+        "rationale": "A. गलत। इससे केवल आधी परिधि की बाड़ लगेगी।\n\nB. गलत। 1,386 पार्क का क्षेत्रफल है, बाड़ की लागत नहीं।\n\nC. गलत। इसमें गलत लंबाई ली गई है।\n\nD. सही। परिधि=2×22/7×21=132 मी। लागत 132×15=₹1,980।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-q13",
+    "difficulty": "medium",
+    "text": "The diagonals of a rhombus are 18 cm and 24 cm. What is its perimeter?",
+    "options": [
+      "84 cm",
+      "42 cm",
+      "60 cm",
+      "120 cm"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This just adds the diagonals twice.\n\nB. Incorrect. This is only the sum of the two diagonals.\n\nC. Correct. The side is the square root of 81 + 144, which is 15. Four sides make 60 cm.\n\nD. Incorrect. This uses full diagonals instead of half diagonals.",
+    "optionRationales": [
+      "This just adds the diagonals twice.",
+      "This is only the sum of the two diagonals.",
+      "The side is the square root of 81 + 144, which is 15. Four sides make 60 cm.",
+      "This uses full diagonals instead of half diagonals."
+    ],
+    "section": "quant",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "chapterId": "quant-geometry",
+    "topicId": "geometry",
+    "objective": "Half diagonals and a side make a right triangle.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held Mock 06 original arithmetic item; CEN 09/2025 mathematics syllabus. Hindi draft and arithmetic editorial check, repository-wide substantive screen and final review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "एक समचतुर्भुज के विकर्ण 18 सेमी और 24 सेमी हैं। उसका परिमाप कितना है?",
+        "options": [
+          "84 सेमी",
+          "42 सेमी",
+          "60 सेमी",
+          "120 सेमी"
+        ],
+        "optionRationales": [
+          "इसमें दोनों विकर्णों के योग को दोगुना किया गया है।",
+          "यह केवल दोनों विकर्णों का योग है।",
+          "भुजा=√(81+144)=15 सेमी। चारों भुजाओं का योग 60 सेमी।",
+          "इसमें आधे विकर्णों की जगह पूरे विकर्ण लिए गए हैं।"
+        ],
+        "rationale": "A. गलत। इसमें दोनों विकर्णों के योग को दोगुना किया गया है।\n\nB. गलत। यह केवल दोनों विकर्णों का योग है।\n\nC. सही। भुजा=√(81+144)=15 सेमी। चारों भुजाओं का योग 60 सेमी।\n\nD. गलत। इसमें आधे विकर्णों की जगह पूरे विकर्ण लिए गए हैं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-q14",
+    "difficulty": "medium",
+    "text": "Two conical paper caps have the same shape. The larger cap's base radius is twice the smaller cap's, so its slant height is also twice as large. Ignoring the base and overlap, how many times as much paper does the larger cap require?",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "6"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 2 accounts for only one scaled length.\n\nB. Correct. Curved area πrl multiplies by 2×2=4.\n\nC. Incorrect. 8 is the volume scale factor.\n\nD. Incorrect. 6 is not the product of the two length factors.",
+    "optionRationales": [
+      "2 accounts for only one scaled length.",
+      "Curved area πrl multiplies by 2×2=4.",
+      "8 is the volume scale factor.",
+      "6 is not the product of the two length factors."
+    ],
+    "section": "quant",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "chapterId": "quant-mensuration",
+    "topicId": "mensuration",
+    "objective": "Compare cone material needed after scaling all linear dimensions",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held Mock 06 original arithmetic item; CEN 09/2025 mathematics syllabus. Hindi draft and arithmetic editorial check, repository-wide substantive screen and final review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "दो शंक्वाकार कागज की टोपियों का आकार समान है। बड़ी टोपी की आधार त्रिज्या छोटी की दोगुनी है, इसलिए तिर्यक ऊँचाई भी दोगुनी है। आधार और जोड़ को छोड़कर बड़ी टोपी में कितने गुना कागज लगेगा?",
+        "options": [
+          "2",
+          "4",
+          "8",
+          "6"
+        ],
+        "optionRationales": [
+          "2 केवल एक बढ़ी हुई लंबाई को गिनता है।",
+          "वक्र पृष्ठफल πrl में गुणक 2×2=4 है।",
+          "8 आयतन का गुणक है।",
+          "6 दोनों लंबाई गुणकों का गुणनफल नहीं है।"
+        ],
+        "rationale": "A. गलत। 2 केवल एक बढ़ी हुई लंबाई को गिनता है।\n\nB. सही। वक्र पृष्ठफल πrl में गुणक 2×2=4 है।\n\nC. गलत। 8 आयतन का गुणक है।\n\nD. गलत। 6 दोनों लंबाई गुणकों का गुणनफल नहीं है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-q15",
+    "difficulty": "medium",
+    "text": "Six meter readings have a mean of 28. The smallest and largest readings are 12 and 44. After deleting both, what is the mean of the four remaining readings?",
+    "options": [
+      "28",
+      "21",
+      "32",
+      "24"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Total 168; removing 56 leaves 112 for four readings, so 28.\n\nB. Incorrect. 21 incorrectly divides by more than four.\n\nC. Incorrect. 32 would require a remaining sum of 128.\n\nD. Incorrect. 24 would require a remaining sum of 96.",
+    "optionRationales": [
+      "Total 168; removing 56 leaves 112 for four readings, so 28.",
+      "21 incorrectly divides by more than four.",
+      "32 would require a remaining sum of 128.",
+      "24 would require a remaining sum of 96."
+    ],
+    "section": "quant",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "chapterId": "quant-average",
+    "topicId": "average",
+    "objective": "Update the arithmetic mean after removing two readings",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held Mock 06 original arithmetic item; CEN 09/2025 mathematics syllabus. Hindi draft and arithmetic editorial check, repository-wide substantive screen and final review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "छह मीटर रीडिंग का औसत 28 है। सबसे छोटी और सबसे बड़ी रीडिंग 12 और 44 है। दोनों हटाने पर शेष चार रीडिंग का औसत क्या होगा?",
+        "options": [
+          "28",
+          "21",
+          "32",
+          "24"
+        ],
+        "optionRationales": [
+          "कुल 168 है; 56 हटाने से 112 बचता है। चार से भाग देने पर 28।",
+          "21 के लिए चार से अधिक से भाग दिया गया है।",
+          "32 के लिए शेष योग 128 होना चाहिए।",
+          "24 के लिए शेष योग 96 होना चाहिए।"
+        ],
+        "rationale": "A. सही। कुल 168 है; 56 हटाने से 112 बचता है। चार से भाग देने पर 28।\n\nB. गलत। 21 के लिए चार से अधिक से भाग दिया गया है।\n\nC. गलत। 32 के लिए शेष योग 128 होना चाहिए।\n\nD. गलत। 24 के लिए शेष योग 96 होना चाहिए।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-q16",
+    "difficulty": "medium",
+    "text": "Two inspection alarms ring together at 8:00. The first rings every 14 minutes and the second every 21 minutes. How many further times do both ring together up to and including 10:00?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. LCM(14,21)=42 minutes. Further coincidences at 8:42 and 9:24; 10:06 is outside the window.\n\nB. Incorrect. 3 includes the initial 8:00 or 10:06.\n\nC. Incorrect. 4 overcounts coincidences.\n\nD. Incorrect. 5 confuses individual rings with shared rings.",
+    "optionRationales": [
+      "LCM(14,21)=42 minutes. Further coincidences at 8:42 and 9:24; 10:06 is outside the window.",
+      "3 includes the initial 8:00 or 10:06.",
+      "4 overcounts coincidences.",
+      "5 confuses individual rings with shared rings."
+    ],
+    "section": "quant",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "chapterId": "quant-lcm-hcf",
+    "topicId": "lcm-hcf",
+    "objective": "Infer relative event count from common periodic schedule and window",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held Mock 06 original arithmetic item; CEN 09/2025 mathematics syllabus. Hindi draft and arithmetic editorial check, repository-wide substantive screen and final review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "दो निरीक्षण अलार्म 8:00 बजे साथ बजते हैं। पहला हर 14 मिनट और दूसरा हर 21 मिनट में बजता है। 10:00 बजे तक (10:00 सहित) दोनों फिर कितनी बार साथ बजेंगे?",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "optionRationales": [
+          "ल.स.प.(14,21)=42 मिनट। आगे 8:42 और 9:24 पर साथ बजेंगे; 10:06 समय सीमा से बाहर है।",
+          "3 में आरंभिक 8:00 या 10:06 शामिल है।",
+          "4 में साथ बजने की संख्या अधिक गिनी गई है।",
+          "5 व्यक्तिगत घंटियों को समान समय की घंटियों से मिलाता है।"
+        ],
+        "rationale": "A. सही। ल.स.प.(14,21)=42 मिनट। आगे 8:42 और 9:24 पर साथ बजेंगे; 10:06 समय सीमा से बाहर है।\n\nB. गलत। 3 में आरंभिक 8:00 या 10:06 शामिल है।\n\nC. गलत। 4 में साथ बजने की संख्या अधिक गिनी गई है।\n\nD. गलत। 5 व्यक्तिगत घंटियों को समान समय की घंटियों से मिलाता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-q17",
+    "difficulty": "easy",
+    "text": "What is the value of the expression 48 divided by 6, multiplied by 3, minus 5 multiplied by 4?",
+    "options": [
+      "76",
+      "12",
+      "-4",
+      "4"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This subtracts 5 from 24 and then multiplies by 4.\n\nB. Incorrect. This does not follow the order of operations.\n\nC. Incorrect. The sign is reversed. 24 is bigger than 20.\n\nD. Correct. 48 / 6 x 3 = 24 and 5 x 4 = 20. 24 - 20 = 4.",
+    "optionRationales": [
+      "This subtracts 5 from 24 and then multiplies by 4.",
+      "This does not follow the order of operations.",
+      "The sign is reversed. 24 is bigger than 20.",
+      "48 / 6 x 3 = 24 and 5 x 4 = 20. 24 - 20 = 4."
+    ],
+    "section": "quant",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "chapterId": "quant-simplification",
+    "topicId": "simplification",
+    "objective": "Divide and multiply before subtracting.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held Mock 06 original arithmetic item; CEN 09/2025 mathematics syllabus. Hindi draft and arithmetic editorial check, repository-wide substantive screen and final review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "48÷6×3−5×4 का मान क्या है?",
+        "options": [
+          "76",
+          "12",
+          "-4",
+          "4"
+        ],
+        "optionRationales": [
+          "इसमें 24 से 5 घटाकर फिर 4 से गुणा किया गया है।",
+          "यह संक्रियाओं के सही क्रम का पालन नहीं करता।",
+          "चिह्न उलट गया है; 24, 20 से बड़ा है।",
+          "48÷6×3=24 और 5×4=20। 24−20=4।"
+        ],
+        "rationale": "A. गलत। इसमें 24 से 5 घटाकर फिर 4 से गुणा किया गया है।\n\nB. गलत। यह संक्रियाओं के सही क्रम का पालन नहीं करता।\n\nC. गलत। चिह्न उलट गया है; 24, 20 से बड़ा है।\n\nD. सही। 48÷6×3=24 और 5×4=20। 24−20=4।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-q18",
+    "difficulty": "easy",
+    "text": "A discount of 18% on a fan saves Rs 396. What is its marked price?",
+    "options": [
+      "Rs 1,800",
+      "Rs 2,400",
+      "Rs 2,200",
+      "Rs 2,000"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 18% of 1,800 is only 324.\n\nB. Incorrect. 18% of 2,400 is 432.\n\nC. Correct. 396 / 18 x 100 = Rs 2,200.\n\nD. Incorrect. 18% of 2,000 is 360.",
+    "optionRationales": [
+      "18% of 1,800 is only 324.",
+      "18% of 2,400 is 432.",
+      "396 / 18 x 100 = Rs 2,200.",
+      "18% of 2,000 is 360."
+    ],
+    "section": "quant",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "chapterId": "quant-discount",
+    "topicId": "discount",
+    "objective": "Rs 396 is 18% of the marked price.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held Mock 06 original arithmetic item; CEN 09/2025 mathematics syllabus. Hindi draft and arithmetic editorial check, repository-wide substantive screen and final review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "पंखे पर 18% छूट से ₹396 बचते हैं। अंकित मूल्य क्या है?",
+        "options": [
+          "₹1,800",
+          "₹2,400",
+          "₹2,200",
+          "₹2,000"
+        ],
+        "optionRationales": [
+          "1,800 का 18% केवल 324 है।",
+          "2,400 का 18% 432 है।",
+          "396/18×100=₹2,200।",
+          "2,000 का 18% 360 है।"
+        ],
+        "rationale": "A. गलत। 1,800 का 18% केवल 324 है।\n\nB. गलत। 2,400 का 18% 432 है।\n\nC. सही। 396/18×100=₹2,200।\n\nD. गलत। 2,000 का 18% 360 है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-q19",
+    "difficulty": "easy",
+    "text": "A tank is 2.5 m long, 1.6 m wide and 1.2 m deep. How many litres can it hold?",
+    "options": [
+      "480",
+      "4,800",
+      "48,000",
+      "4,000"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This uses 100 litres for a cubic metre.\n\nB. Correct. The volume is 4.8 cubic metres, which is 4,800 litres.\n\nC. Incorrect. This is ten times too large.\n\nD. Incorrect. This leaves out part of the depth. 2.5 x 1.6 is 4, and it must still be multiplied by 1.2.",
+    "optionRationales": [
+      "This uses 100 litres for a cubic metre.",
+      "The volume is 4.8 cubic metres, which is 4,800 litres.",
+      "This is ten times too large.",
+      "This leaves out part of the depth. 2.5 x 1.6 is 4, and it must still be multiplied by 1.2."
+    ],
+    "section": "quant",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "chapterId": "quant-mensuration",
+    "topicId": "mensuration",
+    "objective": "One cubic metre holds 1,000 litres.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held Mock 06 original arithmetic item; CEN 09/2025 mathematics syllabus. Hindi draft and arithmetic editorial check, repository-wide substantive screen and final review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "एक टंकी 2.5 मी लंबी, 1.6 मी चौड़ी और 1.2 मी गहरी है। इसमें कितने लीटर जल आ सकता है?",
+        "options": [
+          "480",
+          "4,800",
+          "48,000",
+          "4,000"
+        ],
+        "optionRationales": [
+          "इसमें एक घन मीटर को 100 लीटर माना गया है।",
+          "आयतन 4.8 घन मीटर है, यानी 4,800 लीटर।",
+          "यह दस गुना अधिक है।",
+          "2.5×1.6=4 है, लेकिन अभी 1.2 से गुणा करना बाकी है।"
+        ],
+        "rationale": "A. गलत। इसमें एक घन मीटर को 100 लीटर माना गया है।\n\nB. सही। आयतन 4.8 घन मीटर है, यानी 4,800 लीटर।\n\nC. गलत। यह दस गुना अधिक है।\n\nD. गलत। 2.5×1.6=4 है, लेकिन अभी 1.2 से गुणा करना बाकी है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-q20",
+    "difficulty": "medium",
+    "text": "Two vertical poles cast shadows on level ground at the same instant. A 9 m pole casts a 12 m shadow. If the other shadow is 20 m, how tall is the other pole?",
+    "options": [
+      "16 m",
+      "15 m",
+      "12 m",
+      "20 m"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 16 does not use the ratio 3:4.\n\nB. Correct. The sun's angle is the same, so height/shadow=9/12=3/4. Other height=20×3/4=15 m.\n\nC. Incorrect. 12 is the first shadow length.\n\nD. Incorrect. 20 assumes a 45° angle, inconsistent with the first pole.",
+    "optionRationales": [
+      "16 does not use the ratio 3:4.",
+      "The sun's angle is the same, so height/shadow=9/12=3/4. Other height=20×3/4=15 m.",
+      "12 is the first shadow length.",
+      "20 assumes a 45° angle, inconsistent with the first pole."
+    ],
+    "section": "quant",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "chapterId": "quant-trigonometry",
+    "topicId": "trigonometry",
+    "objective": "Use tan and similar triangles to compare heights given shadow lengths",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held Mock 06 original arithmetic item; CEN 09/2025 mathematics syllabus. Hindi draft and arithmetic editorial check, repository-wide substantive screen and final review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "एक समतल जमीन पर दो ऊर्ध्वाधर खंभों की छाया एक ही समय पड़ती है। 9 मी के खंभे की छाया 12 मी है। दूसरे की छाया 20 मी है तो दूसरा खंभा कितना ऊँचा है?",
+        "options": [
+          "16 मी",
+          "15 मी",
+          "12 मी",
+          "20 मी"
+        ],
+        "optionRationales": [
+          "16 में 3:4 अनुपात नहीं लगाया गया है।",
+          "सूर्य का कोण समान है, इसलिए ऊँचाई/छाया=9/12=3/4। दूसरी ऊँचाई=20×3/4=15 मी।",
+          "12 पहली छाया की लंबाई है।",
+          "20 में 45° मान लिया गया है, जो पहले खंभे से मेल नहीं खाता।"
+        ],
+        "rationale": "A. गलत। 16 में 3:4 अनुपात नहीं लगाया गया है।\n\nB. सही। सूर्य का कोण समान है, इसलिए ऊँचाई/छाया=9/12=3/4। दूसरी ऊँचाई=20×3/4=15 मी।\n\nC. गलत। 12 पहली छाया की लंबाई है।\n\nD. गलत। 20 में 45° मान लिया गया है, जो पहले खंभे से मेल नहीं खाता।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-q21",
+    "difficulty": "medium",
+    "text": "The front of a 150 m train has just entered a tunnel 450 m long. The train moves uniformly at 54 km/h. How many seconds now remain until the whole train leaves the tunnel?",
+    "options": [
+      "40",
+      "30",
+      "10",
+      "45"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 54 km/h = 15 m/s; the front travels 450+150=600 m, requiring 40 s.\n\nB. Incorrect. 30 s is only the time for the front to exit.\n\nC. Incorrect. 10 s accounts only for the train length.\n\nD. Incorrect. 45 s would require 675 m of travel.",
+    "optionRationales": [
+      "54 km/h = 15 m/s; the front travels 450+150=600 m, requiring 40 s.",
+      "30 s is only the time for the front to exit.",
+      "10 s accounts only for the train length.",
+      "45 s would require 675 m of travel."
+    ],
+    "section": "quant",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "chapterId": "quant-speed-distance",
+    "topicId": "speed-distance",
+    "objective": "Find clearance time for rear of train after front reaches station reference",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held Mock 06 original arithmetic item; CEN 09/2025 mathematics syllabus. Hindi draft and arithmetic editorial check, repository-wide substantive screen and final review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "150 मीटर लंबी रेलगाड़ी का अगला सिरा अभी 450 मीटर लंबी सुरंग में प्रवेश करता है। गति 54 किमी/घंटा स्थिर है। पूरी गाड़ी के सुरंग से बाहर निकलने तक कितने सेकंड बाकी हैं?",
+        "options": [
+          "40",
+          "30",
+          "10",
+          "45"
+        ],
+        "optionRationales": [
+          "54 किमी/घंटा = 15 मी/से; अगला सिरा 450+150=600 मीटर चलता है, समय 40 सेकंड।",
+          "30 सेकंड केवल अगले सिरे के बाहर आने का समय है।",
+          "10 सेकंड केवल गाड़ी की लंबाई का समय है।",
+          "45 सेकंड के लिए 675 मीटर चलना होगा।"
+        ],
+        "rationale": "A. सही। 54 किमी/घंटा = 15 मी/से; अगला सिरा 450+150=600 मीटर चलता है, समय 40 सेकंड।\n\nB. गलत। 30 सेकंड केवल अगले सिरे के बाहर आने का समय है।\n\nC. गलत। 10 सेकंड केवल गाड़ी की लंबाई का समय है।\n\nD. गलत। 45 सेकंड के लिए 675 मीटर चलना होगा।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-q22",
+    "difficulty": "medium",
+    "text": "Which number can be written as the difference between squares of two consecutive positive integers?",
+    "options": [
+      "36",
+      "38",
+      "40",
+      "35"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 36 is even and cannot be such a difference.\n\nB. Incorrect. 38 is even.\n\nC. Incorrect. 40 is even.\n\nD. Correct. (n+1)²−n²=2n+1 is odd; 35=18²−17².",
+    "optionRationales": [
+      "36 is even and cannot be such a difference.",
+      "38 is even.",
+      "40 is even.",
+      "(n+1)²−n²=2n+1 is odd; 35=18²−17²."
+    ],
+    "section": "quant",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "chapterId": "quant-number-system",
+    "topicId": "number-system",
+    "objective": "Identify which listed integer can be expressed as difference of two squares of consecutive integers",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held Mock 06 original arithmetic item; CEN 09/2025 mathematics syllabus. Hindi draft and arithmetic editorial check, repository-wide substantive screen and final review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "कौन-सी संख्या दो लगातार धनात्मक पूर्णांकों के वर्गों के अंतर के रूप में लिखी जा सकती है?",
+        "options": [
+          "36",
+          "38",
+          "40",
+          "35"
+        ],
+        "optionRationales": [
+          "36 सम है, इसलिए ऐसा अंतर नहीं हो सकता।",
+          "38 सम है।",
+          "40 सम है।",
+          "(n+1)²−n²=2n+1 विषम है; 35=18²−17²।"
+        ],
+        "rationale": "A. गलत। 36 सम है, इसलिए ऐसा अंतर नहीं हो सकता।\n\nB. गलत। 38 सम है।\n\nC. गलत। 40 सम है।\n\nD. सही। (n+1)²−n²=2n+1 विषम है; 35=18²−17²।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-q23",
+    "difficulty": "easy",
+    "text": "Ravi spends 65% of his salary and saves Rs 8,750. What is his salary?",
+    "options": [
+      "Rs 22,500",
+      "Rs 24,000",
+      "Rs 25,000",
+      "Rs 26,250"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 35% of 22,500 is 7,875.\n\nB. Incorrect. 35% of 24,000 is 8,400.\n\nC. Correct. 8,750 / 35 x 100 = Rs 25,000.\n\nD. Incorrect. This is three times the savings, which assumes one third is saved.",
+    "optionRationales": [
+      "35% of 22,500 is 7,875.",
+      "35% of 24,000 is 8,400.",
+      "8,750 / 35 x 100 = Rs 25,000.",
+      "This is three times the savings, which assumes one third is saved."
+    ],
+    "section": "quant",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "chapterId": "quant-percentages",
+    "topicId": "percentages",
+    "objective": "The savings are the remaining 35%.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held Mock 06 original arithmetic item; CEN 09/2025 mathematics syllabus. Hindi draft and arithmetic editorial check, repository-wide substantive screen and final review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "रवि अपने वेतन का 65% खर्च करता है और ₹8,750 बचाता है। उसका वेतन क्या है?",
+        "options": [
+          "₹22,500",
+          "₹24,000",
+          "₹25,000",
+          "₹26,250"
+        ],
+        "optionRationales": [
+          "22,500 का 35% 7,875 है।",
+          "24,000 का 35% 8,400 है।",
+          "8,750/35×100=₹25,000।",
+          "इसमें बचत का तीन गुना लिया गया है, अर्थात बचत एक-तिहाई मानी गई है।"
+        ],
+        "rationale": "A. गलत। 22,500 का 35% 7,875 है।\n\nB. गलत। 24,000 का 35% 8,400 है।\n\nC. सही। 8,750/35×100=₹25,000।\n\nD. गलत। इसमें बचत का तीन गुना लिया गया है, अर्थात बचत एक-तिहाई मानी गई है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-q24",
+    "difficulty": "medium",
+    "text": "Two partners receive equal shares of profit. P invests ₹30,000 for 12 months, while Q's capital stays invested for only 9 months. What capital did Q invest, assuming profit is proportional to capital multiplied by time?",
+    "options": [
+      "₹22,500",
+      "₹30,000",
+      "₹40,000",
+      "₹45,000"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. ₹22,500 takes the inverse ratio.\n\nB. Incorrect. Equal capital for shorter time would earn less.\n\nC. Correct. Equal capital-months: 30,000×12=Q×9, giving ₹40,000.\n\nD. Incorrect. ₹45,000 would give Q more capital-months.",
+    "optionRationales": [
+      "₹22,500 takes the inverse ratio.",
+      "Equal capital for shorter time would earn less.",
+      "Equal capital-months: 30,000×12=Q×9, giving ₹40,000.",
+      "₹45,000 would give Q more capital-months."
+    ],
+    "section": "quant",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "chapterId": "quant-partnership",
+    "topicId": "partnership",
+    "objective": "Determine capital ratio from unequal time and equal partnership profit",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held Mock 06 original arithmetic item; CEN 09/2025 mathematics syllabus. Hindi draft and arithmetic editorial check, repository-wide substantive screen and final review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "दो साझेदारों को लाभ के बराबर हिस्से मिलते हैं। P ₹30,000 को 12 महीने के लिए लगाता है, जबकि Q की पूँजी केवल 9 महीने लगी रहती है। पूँजी और समय के गुणनफल के अनुपात में लाभ मिलने पर Q की पूँजी कितनी थी?",
+        "options": [
+          "₹22,500",
+          "₹30,000",
+          "₹40,000",
+          "₹45,000"
+        ],
+        "optionRationales": [
+          "₹22,500 में अनुपात उलट गया है।",
+          "कम समय के लिए बराबर पूँजी से कम लाभ होगा।",
+          "बराबर पूँजी-महीने: 30,000×12=Q×9, अर्थात ₹40,000।",
+          "₹45,000 पर Q के पूँजी-महीने अधिक होंगे।"
+        ],
+        "rationale": "A. गलत। ₹22,500 में अनुपात उलट गया है।\n\nB. गलत। कम समय के लिए बराबर पूँजी से कम लाभ होगा।\n\nC. सही। बराबर पूँजी-महीने: 30,000×12=Q×9, अर्थात ₹40,000।\n\nD. गलत। ₹45,000 पर Q के पूँजी-महीने अधिक होंगे।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-q25",
+    "difficulty": "easy",
+    "text": "What is the value of 2 to the power 7 divided by 2 to the power 4, plus 5 to the power 0?",
+    "options": [
+      "8",
+      "9",
+      "13",
+      "7"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This forgets to add 5 to the power 0.\n\nB. Correct. 2 to the power 3 is 8, and 8 + 1 = 9.\n\nC. Incorrect. This treats 5 to the power 0 as 5.\n\nD. Incorrect. This subtracts 1 instead of adding it.",
+    "optionRationales": [
+      "This forgets to add 5 to the power 0.",
+      "2 to the power 3 is 8, and 8 + 1 = 9.",
+      "This treats 5 to the power 0 as 5.",
+      "This subtracts 1 instead of adding it."
+    ],
+    "section": "quant",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "chapterId": "quant-simplification",
+    "topicId": "simplification",
+    "objective": "Any non-zero number to the power 0 is 1.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held Mock 06 original arithmetic item; CEN 09/2025 mathematics syllabus. Hindi draft and arithmetic editorial check, repository-wide substantive screen and final review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "2⁷÷2⁴+5⁰ का मान क्या है?",
+        "options": [
+          "8",
+          "9",
+          "13",
+          "7"
+        ],
+        "optionRationales": [
+          "इसमें 5⁰ जोड़ना छूट गया है।",
+          "2³=8 और 8+1=9।",
+          "इसमें 5⁰ को 5 माना गया है।",
+          "इसमें 1 जोड़ने की बजाय घटाया गया है।"
+        ],
+        "rationale": "A. गलत। इसमें 5⁰ जोड़ना छूट गया है।\n\nB. सही। 2³=8 और 8+1=9।\n\nC. गलत। इसमें 5⁰ को 5 माना गया है।\n\nD. गलत। इसमें 1 जोड़ने की बजाय घटाया गया है।"
+      }
+    }
+  }
+]

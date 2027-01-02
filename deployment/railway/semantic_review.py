@@ -172,7 +172,7 @@ def main():
                     .55*sim[1]+.45*sim[3] if sim[1]>=.2 else 0)
             if len(heaps[idx]) >= args.top and s <= heaps[idx][0][0]:
                 continue
-            external = next((loc for loc in locs if not g.same_archived_m02(path,identity,loc[0],loc[3],loc[2])),None)
+            external = next((loc for loc in locs if not g.same_paper_archive(path,identity,loc[0],loc[3],loc[2])),None)
             if not external:
                 continue
             p,r,sha,ident = external

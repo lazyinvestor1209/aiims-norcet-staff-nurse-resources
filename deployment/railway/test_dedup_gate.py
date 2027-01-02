@@ -21,6 +21,20 @@ class Normalise(unittest.TestCase):
         self.assertEqual(g.mask('Find HCF of 18 and 54.'), g.mask('Find HCF of 24 and 72'))
         self.assertEqual(g.norm('A well-known fact?'), g.norm('a well known fact'))
 
+    def test_m06_legacy_archive_exact_identity_only(self):
+        archive = 'Drafts/Exam-Intake/Railway/' + g.MOCK06 + '/science.json'
+        candidate = 'content/railway/mocks/' + g.MOCK06 + '/science.json'
+        ident = ('rrb:level1-cbt-m06-s01', g.MOCK06, 'science')
+        legacy = (ident[0], None, None)
+        pin = g.M06_ARCHIVE_BLOBS[archive]
+        self.assertTrue(g.same_paper_archive(candidate, ident, archive, legacy, pin))
+        self.assertFalse(g.same_paper_archive(candidate, ident, archive, legacy, 'wrongblob'))
+        self.assertFalse(g.same_paper_archive(candidate, ident, archive, ('rrb:level1-cbt-m06-s02', None, None), pin))
+        self.assertFalse(g.same_paper_archive(candidate, ident, 'other.json', legacy, pin))
+        self.assertFalse(g.same_paper_archive(candidate, ident, archive, (ident[0], g.MOCK06, 'science'), pin))
+        self.assertFalse(g.same_paper_archive(candidate, (ident[0], 'other-mock', 'science'), archive, legacy, pin))
+        self.assertFalse(g.same_paper_archive(candidate, (ident[0], g.MOCK06, 'quant'), archive, legacy, pin))
+
     def test_language_maps(self):
         rows = list(g.from_json({'question': {'en': 'One?', 'hi': 'एक?'}, 'options': {'en': ['a', 'b'], 'hi': ['क', 'ख']}}))
         self.assertEqual(rows, [('One?', ['a', 'b']), ('एक?', ['क', 'ख'])])

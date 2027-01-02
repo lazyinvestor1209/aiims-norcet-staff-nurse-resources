@@ -9,7 +9,7 @@ Fetch every ref first:
 Exit 0: no match found. Exit 1: a match, or no candidate question. Exit 2: the scan was incomplete.
 Derived from the nursing gate proposed in PR #1087. Changes: Hindi vowel signs and maths operators are
 kept, a candidate's path is skipped only on --own-ref, and unreadable JSON fails the run.
-Same-row locale representations and explicitly mapped Mock 02 archival lineage are logged separately.
+Same-row locale representations and explicitly mapped Mock 02 and Mock 06 archival lineage are logged separately.
 Exit 0 is NOT proof of uniqueness. Paraphrases, translations and questions held in JS/TS/Python/SQL
 source are not detected.
 """
@@ -145,6 +145,39 @@ def same_archived_m02(candidate_path, candidate_identity, other_path, other_iden
     return (M02_ARCHIVE_BLOBS.get(other_path) == blob and oid == cid and omock == MOCK02)
 
 
+
+# Original held Mock 06 was archived before mockId and section were added.
+# Only the exact old path, blob, and identical section-coded logical ID qualify.
+# Distinct question IDs, active copies and any modified/reformatted archive fail closed.
+MOCK06 = 'rrb-level1-cen09-2025-cbt-mock-06'
+M06_ARCHIVE_BLOBS = {
+    'Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-06/science.json': 'cd1f404d0dbf8e294b3d886b6f530a1a2a9abe45',
+    'Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-06/quant.json': '38b89c9e2d9d9a831f01688d8d9045994c326217',
+    'Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-06/reasoning.json': 'c04edaa209dfd6a26ba2a94b4a8280d309fcd906',
+    'Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-06/general-awareness.json': 'd086f83a4ab1421657dc8cb4687aae46f26b3ea1',
+}
+
+
+def same_archived_m06(candidate_path, candidate_identity, other_path, other_identity, blob):
+    cid, mock, section = candidate_identity
+    oid, omock, osection = other_identity
+    if not isinstance(section, str) or section not in SECTION_CODES or mock != MOCK06:
+        return False
+    if candidate_path != f'content/railway/mocks/{MOCK06}/{section}.json':
+        return False
+    if other_path != f'Drafts/Exam-Intake/Railway/{MOCK06}/{section}.json':
+        return False
+    prefix = f'rrb:level1-cbt-m06-{SECTION_CODES[section]}'
+    return (isinstance(cid, str) and bool(re.fullmatch(re.escape(prefix) + r'[0-9]{2}', cid))
+            and oid == cid and omock is None and osection is None
+            and M06_ARCHIVE_BLOBS.get(other_path) == blob)
+
+
+def same_paper_archive(candidate_path, candidate_identity, other_path, other_identity, blob):
+    return (same_archived_m02(candidate_path, candidate_identity, other_path, other_identity, blob)
+            or same_archived_m06(candidate_path, candidate_identity, other_path, other_identity, blob))
+
+
 def remote_snapshot():
     return dict((ref, sha) for sha, ref in (l.split('\t') for l in git(
         'ls-remote', 'origin', 'refs/heads/*', 'refs/pull/*/head').splitlines()))
@@ -238,7 +271,7 @@ def main():
                                 h = {'candidate': cid, 'kind': kind, 'path': path, 'ref': ref,
                                      'blob': sha, 'refCount': ref_count, 'existingId': identity[0],
                                      'candidateId': cidentity[0]}
-                                if same_archived_m02(cpath, cidentity, path, identity, sha):
+                                if same_paper_archive(cpath, cidentity, path, identity, sha):
                                     lineage.append(h)
                                 else:
                                     hits.append(h)

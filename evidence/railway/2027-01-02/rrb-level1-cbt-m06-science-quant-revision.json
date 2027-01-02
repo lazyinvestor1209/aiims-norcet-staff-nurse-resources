@@ -1,0 +1,29 @@
+{
+  "status": "held",
+  "priorHead": "e98a0ef568fd6ee18b0391e213c6117ef65ea484",
+  "substantiveJob": 165025384015,
+  "revisedIds": {
+    "science": [
+      "s07",
+      "s13",
+      "s19",
+      "s20",
+      "s24",
+      "s25"
+    ],
+    "quant": [
+      "q02",
+      "q03",
+      "q04",
+      "q08",
+      "q09",
+      "q11",
+      "q14",
+      "q16",
+      "q20",
+      "q21",
+      "q22"
+    ]
+  },
+  "notes": "17 further bilingual replacements. Source-specific science references. More substantive screening incl. reasoning, source pins and review still pending. No public index admission."
+}

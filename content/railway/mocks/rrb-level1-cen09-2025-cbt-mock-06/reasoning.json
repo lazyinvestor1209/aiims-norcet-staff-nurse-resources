@@ -1,0 +1,1532 @@
+[
+  {
+    "id": "rrb:level1-cbt-m06-r01",
+    "text": "A list starts with 30. To form the next four terms, add 3, subtract 6, add 9, then subtract 12. Continue the same rule for two more operations. What is the resulting sixth new term?",
+    "options": [
+      "24",
+      "39",
+      "18",
+      "21"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 24 is the result after four operations.\n\nB. Incorrect. 39 is the result after five operations.\n\nC. Incorrect. 18 is the final amount subtracted, not final term.\n\nD. Correct. Continue +15, −18. Then 30+3−6+9−12+15−18=21.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "series",
+    "objective": "Track cumulative sequence with alternating increments tied to term positions",
+    "difficulty": "medium",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "24 is the result after four operations.",
+      "39 is the result after five operations.",
+      "18 is the final amount subtracted, not final term.",
+      "Continue +15, −18. Then 30+3−6+9−12+15−18=21."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक सूची 30 से शुरू होती है। अगले चार पद बनाने के लिए 3 जोड़ें, 6 घटाएँ, 9 जोड़ें और 12 घटाएँ। इसी नियम से दो और संक्रियाएँ करें। प्राप्त छठा नया पद क्या है?",
+        "options": [
+          "24",
+          "39",
+          "18",
+          "21"
+        ],
+        "optionRationales": [
+          "24 चार संक्रियाओं बाद का परिणाम है।",
+          "39 पाँच संक्रियाओं बाद का परिणाम है।",
+          "18 अंतिम घटाई गई राशि है, अंतिम पद नहीं।",
+          "आगे +15, −18 होंगे। तब 30+3−6+9−12+15−18=21।"
+        ],
+        "rationale": "A. गलत। 24 चार संक्रियाओं बाद का परिणाम है।\n\nB. गलत। 39 पाँच संक्रियाओं बाद का परिणाम है।\n\nC. गलत। 18 अंतिम घटाई गई राशि है, अंतिम पद नहीं।\n\nD. सही। आगे +15, −18 होंगे। तब 30+3−6+9−12+15−18=21।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r02",
+    "text": "A list of factorial values reads 1, 2, 6, 24, 120. Which value belongs next?",
+    "options": [
+      "600",
+      "240",
+      "720",
+      "840"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 600 repeats the factor 5.\n\nB. Incorrect. 240 uses factor 2.\n\nC. Correct. The next factor is 6, giving 120×6=720.\n\nD. Incorrect. 840 uses factor 7 instead of 6.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "series",
+    "objective": "Multiply by 6.",
+    "difficulty": "easy",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "600 repeats the factor 5.",
+      "240 uses factor 2.",
+      "The next factor is 6, giving 120×6=720.",
+      "840 uses factor 7 instead of 6."
+    ],
+    "translations": {
+      "hi": {
+        "text": "क्रमिक फैक्टोरियल के मान 1, 2, 6, 24, 120 हैं। अगला मान क्या है?",
+        "options": [
+          "600",
+          "240",
+          "720",
+          "840"
+        ],
+        "optionRationales": [
+          "600=120×5 है, जो पिछला गुणक दोहराता है।",
+          "240=120×2 है।",
+          "अगला गुणक 6 है; 120×6=720।",
+          "840 में अगला गुणक 7 लिया गया है।"
+        ],
+        "rationale": "A. गलत। 600=120×5 है, जो पिछला गुणक दोहराता है।\n\nB. गलत। 240=120×2 है।\n\nC. सही। अगला गुणक 6 है; 120×6=720।\n\nD. गलत। 840 में अगला गुणक 7 लिया गया है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r03",
+    "text": "Each drop in 81, 72, 64, 57, 51 is one smaller than the last. What comes after 51?",
+    "options": [
+      "45",
+      "46",
+      "44",
+      "47"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 45 subtracts 6 again.\n\nB. Correct. The successive decreases are 9,8,7,6; the next is 5, so 46.\n\nC. Incorrect. 44 subtracts 7.\n\nD. Incorrect. 47 subtracts 4.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "series",
+    "objective": "Subtract 5.",
+    "difficulty": "easy",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "45 subtracts 6 again.",
+      "The successive decreases are 9,8,7,6; the next is 5, so 46.",
+      "44 subtracts 7.",
+      "47 subtracts 4."
+    ],
+    "translations": {
+      "hi": {
+        "text": "81, 72, 64, 57, 51 में हर अगली कमी पिछली कमी से 1 कम है। अगला पद क्या है?",
+        "options": [
+          "45",
+          "46",
+          "44",
+          "47"
+        ],
+        "optionRationales": [
+          "45 के लिए फिर 6 घटाना पड़ेगा।",
+          "अंतर 9,8,7,6 हैं; अगला अंतर 5 है। 51−5=46।",
+          "44 के लिए 7 घटाया गया है।",
+          "47 के लिए 4 घटाया गया है।"
+        ],
+        "rationale": "A. गलत। 45 के लिए फिर 6 घटाना पड़ेगा।\n\nB. सही। अंतर 9,8,7,6 हैं; अगला अंतर 5 है। 51−5=46।\n\nC. गलत। 44 के लिए 7 घटाया गया है।\n\nD. गलत। 47 के लिए 4 घटाया गया है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r04",
+    "text": "Which group continues the pattern B3Y, D6W, F9U, ?",
+    "options": [
+      "H12T",
+      "H12S",
+      "G12S",
+      "H15S"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. T moves back only one from U.\n\nB. Correct. First letters advance 2, middle numbers add 3, last letters move back 2: H12S.\n\nC. Incorrect. G advances only one from F.\n\nD. Incorrect. 15 increases by 6 instead of 3.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "letters",
+    "objective": "Complete coordinated letter-number group with three independent progressions",
+    "difficulty": "medium",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "T moves back only one from U.",
+      "First letters advance 2, middle numbers add 3, last letters move back 2: H12S.",
+      "G advances only one from F.",
+      "15 increases by 6 instead of 3."
+    ],
+    "translations": {
+      "hi": {
+        "text": "B3Y, D6W, F9U, ? के क्रम में कौन-सा समूह आगे आएगा?",
+        "options": [
+          "H12T",
+          "H12S",
+          "G12S",
+          "H15S"
+        ],
+        "optionRationales": [
+          "T, U से केवल एक पीछे है।",
+          "पहला अक्षर 2 आगे, बीच की संख्या 3 अधिक और अंतिम अक्षर 2 पीछे जाता है: H12S।",
+          "G, F से केवल एक आगे है।",
+          "15 में 3 के बजाय 6 की वृद्धि है।"
+        ],
+        "rationale": "A. गलत। T, U से केवल एक पीछे है।\n\nB. सही। पहला अक्षर 2 आगे, बीच की संख्या 3 अधिक और अंतिम अक्षर 2 पीछे जाता है: H12S।\n\nC. गलत। G, F से केवल एक आगे है।\n\nD. गलत। 15 में 3 के बजाय 6 की वृद्धि है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r05",
+    "text": "In a code, each letter of MANGO moves two places forward. What is the result?",
+    "options": [
+      "OCPIQ",
+      "NBOHP",
+      "OCPHQ",
+      "KYLEM"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. M→O, A→C, N→P, G→I, O→Q.\n\nB. Incorrect. These are one-place forward shifts.\n\nC. Incorrect. G should map to I, not H.\n\nD. Incorrect. This does not follow the prescribed forward shift.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "coding",
+    "objective": "Shift of two.",
+    "difficulty": "easy",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "M→O, A→C, N→P, G→I, O→Q.",
+      "These are one-place forward shifts.",
+      "G should map to I, not H.",
+      "This does not follow the prescribed forward shift."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक कूट में MANGO के हर अक्षर को अंग्रेजी वर्णमाला में दो स्थान आगे बढ़ाया जाता है। कूट क्या होगा?",
+        "options": [
+          "OCPIQ",
+          "NBOHP",
+          "OCPHQ",
+          "KYLEM"
+        ],
+        "optionRationales": [
+          "M→O, A→C, N→P, G→I, O→Q।",
+          "इसमें हर अक्षर केवल एक स्थान आगे गया है।",
+          "G का सही कूट I है, H नहीं।",
+          "यह निर्धारित आगे बढ़ाने का नियम नहीं मानता।"
+        ],
+        "rationale": "A. सही। M→O, A→C, N→P, G→I, O→Q।\n\nB. गलत। इसमें हर अक्षर केवल एक स्थान आगे गया है।\n\nC. गलत। G का सही कूट I है, H नहीं।\n\nD. गलत। यह निर्धारित आगे बढ़ाने का नियम नहीं मानता।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r06",
+    "text": "In a code SUN is written as 54, using the sum of letter positions. How is MOON written?",
+    "options": [
+      "55",
+      "59",
+      "52",
+      "57"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 55 is two below the required sum.\n\nB. Incorrect. 59 is two above.\n\nC. Incorrect. 52 is five below.\n\nD. Correct. 13+15+15+14=57.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "coding",
+    "objective": "13+15+15+14.",
+    "difficulty": "easy",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "55 is two below the required sum.",
+      "59 is two above.",
+      "52 is five below.",
+      "13+15+15+14=57."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक कूट में अक्षरों के अंग्रेजी वर्णमाला स्थानों के योग से SUN=54 लिखा जाता है। MOON का कूट क्या होगा?",
+        "options": [
+          "55",
+          "59",
+          "52",
+          "57"
+        ],
+        "optionRationales": [
+          "यह सही योग से 2 कम है।",
+          "यह सही योग से 2 अधिक है।",
+          "यह सही योग से 5 कम है।",
+          "M=13, O=15, O=15 और N=14; योग 57।"
+        ],
+        "rationale": "A. गलत। यह सही योग से 2 कम है।\n\nB. गलत। यह सही योग से 2 अधिक है।\n\nC. गलत। यह सही योग से 5 कम है।\n\nD. सही। M=13, O=15, O=15 और N=14; योग 57।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r07",
+    "text": "Nurse is to Hospital as Teacher is to",
+    "options": [
+      "Book",
+      "Student",
+      "School",
+      "Lesson"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. A book is a teaching tool, not the workplace.\n\nB. Incorrect. A student is a learner, not the workplace.\n\nC. Correct. The relation is a typical workplace; school fits.\n\nD. Incorrect. A lesson is content, not a workplace.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "analogy",
+    "objective": "Place of work.",
+    "difficulty": "easy",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "A book is a teaching tool, not the workplace.",
+      "A student is a learner, not the workplace.",
+      "The relation is a typical workplace; school fits.",
+      "A lesson is content, not a workplace."
+    ],
+    "translations": {
+      "hi": {
+        "text": "नर्स का संबंध अस्पताल से है, उसी तरह शिक्षक का संबंध किससे है?",
+        "options": [
+          "पुस्तक",
+          "विद्यार्थी",
+          "विद्यालय",
+          "पाठ"
+        ],
+        "optionRationales": [
+          "पुस्तक कार्य का साधन है, सामान्य कार्यस्थल नहीं।",
+          "विद्यार्थी को पढ़ाया जाता है; वह कार्यस्थल नहीं है।",
+          "संबंध सामान्य कार्यस्थल का है; शिक्षक विद्यालय में कार्य करते हैं।",
+          "पाठ पढ़ाई की सामग्री है, कार्यस्थल नहीं।"
+        ],
+        "rationale": "A. गलत। पुस्तक कार्य का साधन है, सामान्य कार्यस्थल नहीं।\n\nB. गलत। विद्यार्थी को पढ़ाया जाता है; वह कार्यस्थल नहीं है।\n\nC. सही। संबंध सामान्य कार्यस्थल का है; शिक्षक विद्यालय में कार्य करते हैं।\n\nD. गलत। पाठ पढ़ाई की सामग्री है, कार्यस्थल नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r08",
+    "text": "Which of these does not belong with the others: Copper, Silver, Brass, Gold?",
+    "options": [
+      "Copper",
+      "Silver",
+      "Brass",
+      "Gold"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Copper is an element.\n\nB. Incorrect. Silver is an element.\n\nC. Correct. Brass is an alloy of copper and zinc; the others are elements.\n\nD. Incorrect. Gold is an element.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "classification",
+    "objective": "Brass is an alloy.",
+    "difficulty": "easy",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "Copper is an element.",
+      "Silver is an element.",
+      "Brass is an alloy of copper and zinc; the others are elements.",
+      "Gold is an element."
+    ],
+    "translations": {
+      "hi": {
+        "text": "ताँबा, चाँदी, पीतल और सोना में से कौन-सा अन्य तीन से अलग है?",
+        "options": [
+          "ताँबा",
+          "चाँदी",
+          "पीतल",
+          "सोना"
+        ],
+        "optionRationales": [
+          "ताँबा एक तत्व है।",
+          "चाँदी एक तत्व है।",
+          "पीतल ताँबे और जिंक की मिश्रधातु है, जबकि बाकी तत्व हैं।",
+          "सोना एक तत्व है।"
+        ],
+        "rationale": "A. गलत। ताँबा एक तत्व है।\n\nB. गलत। चाँदी एक तत्व है।\n\nC. सही। पीतल ताँबे और जिंक की मिश्रधातु है, जबकि बाकी तत्व हैं।\n\nD. गलत। सोना एक तत्व है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r09",
+    "text": "Two people start at a common marker. P walks 7 m east then 4 m north. Q walks 3 m west then 4 m north. How far apart are P and Q at the end?",
+    "options": [
+      "4 m",
+      "10 m",
+      "8 m",
+      "14 m"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 4 m is their common northward movement.\n\nB. Correct. Both finish at the same north coordinate, with east-west separation 7+3=10 m.\n\nC. Incorrect. 8 m adds the northward movements, which do not separate them.\n\nD. Incorrect. 14 m adds the common northward distance to the east-west separation.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "directions",
+    "objective": "Find relative east-west separation of two travellers moving from common origin",
+    "difficulty": "medium",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "4 m is their common northward movement.",
+      "Both finish at the same north coordinate, with east-west separation 7+3=10 m.",
+      "8 m adds the northward movements, which do not separate them.",
+      "14 m adds the common northward distance to the east-west separation."
+    ],
+    "translations": {
+      "hi": {
+        "text": "दो लोग एक ही चिह्न से चलते हैं। P 7 मी पूर्व और फिर 4 मी उत्तर जाता है। Q 3 मी पश्चिम और फिर 4 मी उत्तर जाता है। अंत में P और Q कितनी दूरी पर हैं?",
+        "options": [
+          "4 मी",
+          "10 मी",
+          "8 मी",
+          "14 मी"
+        ],
+        "optionRationales": [
+          "4 मी दोनों का समान उत्तर की ओर चलना है।",
+          "दोनों समान उत्तरी निर्देशांक पर पहुँचते हैं, पूर्व-पश्चिम दूरी 7+3=10 मी।",
+          "8 मी में उत्तर की दोनों दूरियाँ जुड़ी हैं, जो उन्हें अलग नहीं करतीं।",
+          "14 मी में समान उत्तर की दूरी भी जोड़ दी गई है।"
+        ],
+        "rationale": "A. गलत। 4 मी दोनों का समान उत्तर की ओर चलना है।\n\nB. सही। दोनों समान उत्तरी निर्देशांक पर पहुँचते हैं, पूर्व-पश्चिम दूरी 7+3=10 मी।\n\nC. गलत। 8 मी में उत्तर की दोनों दूरियाँ जुड़ी हैं, जो उन्हें अलग नहीं करतीं।\n\nD. गलत। 14 मी में समान उत्तर की दूरी भी जोड़ दी गई है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r10",
+    "text": "At sunrise Arun stands facing his own shadow. Which direction is he facing?",
+    "options": [
+      "West",
+      "East",
+      "North",
+      "South"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. In the standard eastward sunrise model, the shadow points west.\n\nB. Incorrect. East is the direction of the Sun.\n\nC. Incorrect. North does not follow the east-west model.\n\nD. Incorrect. South does not follow the east-west model.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "directions",
+    "objective": "Morning shadows point west.",
+    "difficulty": "easy",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "In the standard eastward sunrise model, the shadow points west.",
+      "East is the direction of the Sun.",
+      "North does not follow the east-west model.",
+      "South does not follow the east-west model."
+    ],
+    "translations": {
+      "hi": {
+        "text": "सूर्योदय के समय अरुण अपनी छाया की ओर मुख करके खड़ा है। उसका मुख किस दिशा में है?",
+        "options": [
+          "पश्चिम",
+          "पूर्व",
+          "उत्तर",
+          "दक्षिण"
+        ],
+        "optionRationales": [
+          "पूर्व में सूर्य होने पर छाया पश्चिम की ओर पड़ती है।",
+          "पूर्व सूर्य की दिशा है, छाया की नहीं।",
+          "सुबह की आदर्श पूर्व-पश्चिम दिशा में छाया उत्तर की ओर नहीं है।",
+          "छाया दक्षिण की ओर नहीं मानी जाती।"
+        ],
+        "rationale": "A. सही। पूर्व में सूर्य होने पर छाया पश्चिम की ओर पड़ती है।\n\nB. गलत। पूर्व सूर्य की दिशा है, छाया की नहीं।\n\nC. गलत। सुबह की आदर्श पूर्व-पश्चिम दिशा में छाया उत्तर की ओर नहीं है।\n\nD. गलत। छाया दक्षिण की ओर नहीं मानी जाती।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r11",
+    "text": "Rita is married to Dev. Dev's only sister is Leela, whose husband is Neeraj. How is Neeraj related to Dev?",
+    "options": [
+      "Father-in-law",
+      "Son-in-law",
+      "Maternal uncle",
+      "Brother-in-law (sister's husband)"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. A father-in-law is a spouse's father.\n\nB. Incorrect. A son-in-law is a child's husband.\n\nC. Incorrect. A maternal uncle is the mother's brother.\n\nD. Correct. Neeraj is married to Dev's sister and is therefore Dev's brother-in-law.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "family",
+    "objective": "Trace a relationship through marriage and sibling ties",
+    "difficulty": "medium",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "A father-in-law is a spouse's father.",
+      "A son-in-law is a child's husband.",
+      "A maternal uncle is the mother's brother.",
+      "Neeraj is married to Dev's sister and is therefore Dev's brother-in-law."
+    ],
+    "translations": {
+      "hi": {
+        "text": "रीटा का विवाह देव से हुआ है। देव की इकलौती बहन लीला है, जिसका पति नीरज है। नीरज का देव से क्या संबंध है?",
+        "options": [
+          "ससुर",
+          "दामाद",
+          "मामा",
+          "बहनोई"
+        ],
+        "optionRationales": [
+          "ससुर जीवनसाथी के पिता होते हैं।",
+          "दामाद पुत्री का पति होता है।",
+          "मामा माता का भाई होता है।",
+          "नीरज का विवाह देव की बहन से हुआ है, अतः वह देव का बहनोई है।"
+        ],
+        "rationale": "A. गलत। ससुर जीवनसाथी के पिता होते हैं।\n\nB. गलत। दामाद पुत्री का पति होता है।\n\nC. गलत। मामा माता का भाई होता है।\n\nD. सही। नीरज का विवाह देव की बहन से हुआ है, अतः वह देव का बहनोई है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r12",
+    "text": "Exactly 10 folders lie on a table. Six have a blue label and seven have a signed form. A folder can have both. At least how many folders must have both a blue label and a signed form?",
+    "options": [
+      "1",
+      "6",
+      "7",
+      "3"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. One overlap would require 12 distinct folders.\n\nB. Incorrect. Six may overlap but is not the minimum.\n\nC. Incorrect. Seven cannot overlap because only six have blue labels.\n\nD. Correct. There are 13 label/form memberships across 10 folders. At least 3 must overlap; this is achievable.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "syllogism",
+    "objective": "Infer guaranteed overlap from limited capacity of disjoint categories",
+    "difficulty": "medium",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "One overlap would require 12 distinct folders.",
+      "Six may overlap but is not the minimum.",
+      "Seven cannot overlap because only six have blue labels.",
+      "There are 13 label/form memberships across 10 folders. At least 3 must overlap; this is achievable."
+    ],
+    "translations": {
+      "hi": {
+        "text": "मेज पर ठीक 10 फोल्डर हैं। छह पर नीला लेबल है और सात में हस्ताक्षरित प्रपत्र है। एक फोल्डर में दोनों हो सकते हैं। कम-से-कम कितने फोल्डरों में दोनों होंगे?",
+        "options": [
+          "1",
+          "6",
+          "7",
+          "3"
+        ],
+        "optionRationales": [
+          "एक साझा फोल्डर पर 12 अलग फोल्डर चाहिए होंगे।",
+          "छह में दोनों हो सकते हैं, लेकिन यह न्यूनतम नहीं है।",
+          "सात में दोनों नहीं हो सकते क्योंकि नीले लेबल वाले केवल छह हैं।",
+          "10 फोल्डरों में दोनों वर्गों की कुल सदस्यता 13 है। कम-से-कम 3 में दोनों होंगे, और यह संभव है।"
+        ],
+        "rationale": "A. गलत। एक साझा फोल्डर पर 12 अलग फोल्डर चाहिए होंगे।\n\nB. गलत। छह में दोनों हो सकते हैं, लेकिन यह न्यूनतम नहीं है।\n\nC. गलत। सात में दोनों नहीं हो सकते क्योंकि नीले लेबल वाले केवल छह हैं।\n\nD. सही। 10 फोल्डरों में दोनों वर्गों की कुल सदस्यता 13 है। कम-से-कम 3 में दोनों होंगे, और यह संभव है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r13",
+    "text": "In a queue of 48, Latha is 19th from the front. How many people stand behind her?",
+    "options": [
+      "28",
+      "30",
+      "29",
+      "27"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 28 undercounts by one.\n\nB. Incorrect. 30 overcounts by one.\n\nC. Correct. 48−19=29.\n\nD. Incorrect. 27 undercounts by two.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "ranking",
+    "objective": "48 - 19.",
+    "difficulty": "easy",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "28 undercounts by one.",
+      "30 overcounts by one.",
+      "48−19=29.",
+      "27 undercounts by two."
+    ],
+    "translations": {
+      "hi": {
+        "text": "48 लोगों की कतार में लता आगे से 19वें स्थान पर है। उसके पीछे कितने लोग हैं?",
+        "options": [
+          "28",
+          "30",
+          "29",
+          "27"
+        ],
+        "optionRationales": [
+          "28 में एक व्यक्ति कम गिना गया है।",
+          "30 में एक व्यक्ति अधिक गिना गया है।",
+          "48−19=29।",
+          "27 में दो व्यक्ति कम गिने गए हैं।"
+        ],
+        "rationale": "A. गलत। 28 में एक व्यक्ति कम गिना गया है।\n\nB. गलत। 30 में एक व्यक्ति अधिक गिना गया है।\n\nC. सही। 48−19=29।\n\nD. गलत। 27 में दो व्यक्ति कम गिने गए हैं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r14",
+    "text": "Mohan is 7th from the left and Sohan 9th from the right in a row. After they swap, Mohan is 15th from the left. How many are in the row?",
+    "options": [
+      "22",
+      "23",
+      "24",
+      "21"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 22 subtracts the shared position twice.\n\nB. Correct. Sohan's original position was 15th from left and 9th from right; 15+9−1=23.\n\nC. Incorrect. 24 counts the same person twice.\n\nD. Incorrect. 21 is two below the correct total.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "ranking",
+    "objective": "15 + 9 - 1.",
+    "difficulty": "medium",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "22 subtracts the shared position twice.",
+      "Sohan's original position was 15th from left and 9th from right; 15+9−1=23.",
+      "24 counts the same person twice.",
+      "21 is two below the correct total."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक पंक्ति में मोहन बाएँ से 7वाँ है और सोहन दाएँ से 9वाँ है। स्थान बदलने के बाद मोहन बाएँ से 15वाँ हो जाता है। कुल कितने लोग हैं?",
+        "options": [
+          "22",
+          "23",
+          "24",
+          "21"
+        ],
+        "optionRationales": [
+          "इसमें साझा स्थान को दो बार घटाया गया है।",
+          "सोहन का मूल स्थान दोनों ओर से 15वाँ और 9वाँ था; 15+9−1=23।",
+          "इसमें साझा स्थान दो बार गिना गया है।",
+          "यह सही योग से 2 कम है।"
+        ],
+        "rationale": "A. गलत। इसमें साझा स्थान को दो बार घटाया गया है।\n\nB. सही। सोहन का मूल स्थान दोनों ओर से 15वाँ और 9वाँ था; 15+9−1=23।\n\nC. गलत। इसमें साझा स्थान दो बार गिना गया है।\n\nD. गलत। यह सही योग से 2 कम है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r15",
+    "text": "If 15 August falls on a Sunday, on which day does 5 September of that year fall?",
+    "options": [
+      "Sunday",
+      "Saturday",
+      "Monday",
+      "Tuesday"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The interval is 21 days, exactly three weeks, so Sunday.\n\nB. Incorrect. Saturday would require a six-day remainder.\n\nC. Incorrect. Monday would require a one-day remainder.\n\nD. Incorrect. Tuesday would require a two-day remainder.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "calendar",
+    "objective": "21 days later.",
+    "difficulty": "easy",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "The interval is 21 days, exactly three weeks, so Sunday.",
+      "Saturday would require a six-day remainder.",
+      "Monday would require a one-day remainder.",
+      "Tuesday would require a two-day remainder."
+    ],
+    "translations": {
+      "hi": {
+        "text": "यदि 15 अगस्त रविवार है, तो उसी वर्ष 5 सितंबर किस वार को होगा?",
+        "options": [
+          "रविवार",
+          "शनिवार",
+          "सोमवार",
+          "मंगलवार"
+        ],
+        "optionRationales": [
+          "21 दिन=3 पूरे सप्ताह हैं, इसलिए रविवार।",
+          "शनिवार के लिए शेष 6 दिन चाहिए।",
+          "सोमवार के लिए शेष 1 दिन चाहिए।",
+          "मंगलवार के लिए शेष 2 दिन चाहिए।"
+        ],
+        "rationale": "A. सही। 21 दिन=3 पूरे सप्ताह हैं, इसलिए रविवार।\n\nB. गलत। शनिवार के लिए शेष 6 दिन चाहिए।\n\nC. गलत। सोमवार के लिए शेष 1 दिन चाहिए।\n\nD. गलत। मंगलवार के लिए शेष 2 दिन चाहिए।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r16",
+    "text": "A correctly set clock shows 2:40 p.m. at the moment it stops. It remains stopped for 18 minutes, then resumes running normally without its hands being reset. When it subsequently shows 3:15 p.m., what is the actual time?",
+    "options": [
+      "3:33 p.m.",
+      "3:15 p.m.",
+      "2:57 p.m.",
+      "3:40 p.m."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. After restarting, the clock stays 18 minutes behind; actual time is 3:15+18=3:33.\n\nB. Incorrect. 3:15 ignores the stopped interval.\n\nC. Incorrect. 2:57 subtracts rather than adds the lost interval.\n\nD. Incorrect. 3:40 adds 25 minutes rather than 18.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "clock",
+    "objective": "Infer actual elapsed time when clock was temporarily stopped",
+    "difficulty": "medium",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "After restarting, the clock stays 18 minutes behind; actual time is 3:15+18=3:33.",
+      "3:15 ignores the stopped interval.",
+      "2:57 subtracts rather than adds the lost interval.",
+      "3:40 adds 25 minutes rather than 18."
+    ],
+    "translations": {
+      "hi": {
+        "text": "सही समय पर सेट घड़ी रुकने के समय दोपहर 2:40 दिखाती है। वह 18 मिनट बंद रहती है, फिर सुइयाँ दोबारा सेट किए बिना सामान्य रूप से चलती है। बाद में वह 3:15 दिखाए तो वास्तविक समय क्या है?",
+        "options": [
+          "दोपहर 3:33",
+          "दोपहर 3:15",
+          "दोपहर 2:57",
+          "दोपहर 3:40"
+        ],
+        "optionRationales": [
+          "दोबारा चलने पर घड़ी 18 मिनट पीछे रहती है; वास्तविक समय 3:15+18=3:33।",
+          "3:15 में बंद रहने का समय नहीं गिना गया है।",
+          "2:57 में खोया समय जोड़ने के बजाय घटाया गया है।",
+          "3:40 में 18 के बजाय 25 मिनट जोड़े गए हैं।"
+        ],
+        "rationale": "A. सही। दोबारा चलने पर घड़ी 18 मिनट पीछे रहती है; वास्तविक समय 3:15+18=3:33।\n\nB. गलत। 3:15 में बंद रहने का समय नहीं गिना गया है।\n\nC. गलत। 2:57 में खोया समय जोड़ने के बजाय घटाया गया है।\n\nD. गलत। 3:40 में 18 के बजाय 25 मिनट जोड़े गए हैं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r17",
+    "text": "All mangoes in a basket are ripe. Some items in the basket are not ripe. What must be true?",
+    "options": [
+      "No item in the basket is a mango",
+      "All ripe items are mangoes",
+      "Some mangoes are not ripe",
+      "Some items in the basket are not mangoes"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Ripe mangoes may still be present.\n\nB. Incorrect. Other ripe items are not excluded.\n\nC. Incorrect. This contradicts the first premise.\n\nD. Correct. Any unripe item must be outside the set of mangoes.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "syllogism",
+    "objective": "An unripe item cannot be a mango.",
+    "difficulty": "medium",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "Ripe mangoes may still be present.",
+      "Other ripe items are not excluded.",
+      "This contradicts the first premise.",
+      "Any unripe item must be outside the set of mangoes."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक टोकरी में सभी आम पके हैं। टोकरी की कुछ वस्तुएँ पकी नहीं हैं। क्या अनिवार्य रूप से सही है?",
+        "options": [
+          "टोकरी में कोई आम नहीं है",
+          "सभी पकी वस्तुएँ आम हैं",
+          "कुछ आम कच्चे हैं",
+          "टोकरी की कुछ वस्तुएँ आम नहीं हैं"
+        ],
+        "optionRationales": [
+          "पके आम मौजूद हो सकते हैं।",
+          "किसी अन्य पके फल के होने पर रोक नहीं है।",
+          "यह पहली शर्त के विरुद्ध है।",
+          "जो वस्तुएँ पकी नहीं हैं, वे आम नहीं हो सकतीं।"
+        ],
+        "rationale": "A. गलत। पके आम मौजूद हो सकते हैं।\n\nB. गलत। किसी अन्य पके फल के होने पर रोक नहीं है।\n\nC. गलत। यह पहली शर्त के विरुद्ध है।\n\nD. सही। जो वस्तुएँ पकी नहीं हैं, वे आम नहीं हो सकतीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r18",
+    "text": "If M > N, N > O and P > M, which of the four is the greatest?",
+    "options": [
+      "M",
+      "N",
+      "P",
+      "O"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. P exceeds M.\n\nB. Incorrect. Both M and P exceed N.\n\nC. Correct. P>M>N>O.\n\nD. Incorrect. O is smallest.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "inequalities",
+    "objective": "P > M > N > O.",
+    "difficulty": "easy",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "P exceeds M.",
+      "Both M and P exceed N.",
+      "P>M>N>O.",
+      "O is smallest."
+    ],
+    "translations": {
+      "hi": {
+        "text": "यदि M>N, N>O और P>M हो, तो चारों में सबसे बड़ा कौन है?",
+        "options": [
+          "M",
+          "N",
+          "P",
+          "O"
+        ],
+        "optionRationales": [
+          "P, M से बड़ा है।",
+          "M और P दोनों N से बड़े हैं।",
+          "क्रम P>M>N>O है।",
+          "O सबसे छोटा है।"
+        ],
+        "rationale": "A. गलत। P, M से बड़ा है।\n\nB. गलत। M और P दोनों N से बड़े हैं।\n\nC. सही। क्रम P>M>N>O है।\n\nD. गलत। O सबसे छोटा है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r19",
+    "text": "If @ means add and # means multiply, evaluate 7 @ 5 # 6 with the usual order of operations.",
+    "options": [
+      "72",
+      "37",
+      "47",
+      "210"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 72 evaluates the addition before the multiplication.\n\nB. Correct. 5×6=30 first; add 7 to get 37.\n\nC. Incorrect. 47 is ten above the correct result.\n\nD. Incorrect. 210 multiplies all three values.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "mathematical-operations",
+    "objective": "5 x 6 first.",
+    "difficulty": "easy",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "72 evaluates the addition before the multiplication.",
+      "5×6=30 first; add 7 to get 37.",
+      "47 is ten above the correct result.",
+      "210 multiplies all three values."
+    ],
+    "translations": {
+      "hi": {
+        "text": "यदि @ का अर्थ जोड़ना और # का अर्थ गुणा है, तो सामान्य संक्रिया क्रम से 7 @ 5 # 6 का मान क्या है?",
+        "options": [
+          "72",
+          "37",
+          "47",
+          "210"
+        ],
+        "optionRationales": [
+          "यह पहले 7+5 करके 6 से गुणा करता है।",
+          "पहले 5×6=30, फिर 7 जोड़ें: 37।",
+          "47 सही गणना से 10 अधिक है।",
+          "यह तीनों का गुणनफल है।"
+        ],
+        "rationale": "A. गलत। यह पहले 7+5 करके 6 से गुणा करता है।\n\nB. सही। पहले 5×6=30, फिर 7 जोड़ें: 37।\n\nC. गलत। 47 सही गणना से 10 अधिक है।\n\nD. गलत। यह तीनों का गुणनफल है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r20",
+    "text": "In the set (2, 8), (3, 27), (4, 64), what pairs with 6?",
+    "options": [
+      "36",
+      "216",
+      "196",
+      "256"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 36 is the square.\n\nB. Correct. The second member is the cube: 6³=216.\n\nC. Incorrect. 196 is not 6 cubed.\n\nD. Incorrect. 256 is not 6 cubed.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "analogy",
+    "objective": "Cubes.",
+    "difficulty": "easy",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "36 is the square.",
+      "The second member is the cube: 6³=216.",
+      "196 is not 6 cubed.",
+      "256 is not 6 cubed."
+    ],
+    "translations": {
+      "hi": {
+        "text": "युग्म (2,8), (3,27), (4,64) में समान नियम है। 6 का युग्म क्या होगा?",
+        "options": [
+          "36",
+          "216",
+          "196",
+          "256"
+        ],
+        "optionRationales": [
+          "36, 6 का वर्ग है।",
+          "दूसरी संख्या पहली का घन है। 6³=216।",
+          "196, 6 का घन नहीं है।",
+          "256, 6 का घन नहीं है।"
+        ],
+        "rationale": "A. गलत। 36, 6 का वर्ग है।\n\nB. सही। दूसरी संख्या पहली का घन है। 6³=216।\n\nC. गलत। 196, 6 का घन नहीं है।\n\nD. गलत। 256, 6 का घन नहीं है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r21",
+    "text": "Five boxes are stacked. Red is at the bottom. Blue is just above Red. Green is at the top. White is just below Green. Where is Black?",
+    "options": [
+      "In the middle",
+      "At the top",
+      "Second from the bottom",
+      "Second from the top"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Bottom to top: red, blue, black, white, green; black is in the middle.\n\nB. Incorrect. Green is on top.\n\nC. Incorrect. Blue is second from bottom.\n\nD. Incorrect. White is second from top.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "arrangement",
+    "objective": "Only the third place remains.",
+    "difficulty": "medium",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "Bottom to top: red, blue, black, white, green; black is in the middle.",
+      "Green is on top.",
+      "Blue is second from bottom.",
+      "White is second from top."
+    ],
+    "translations": {
+      "hi": {
+        "text": "पाँच डिब्बे एक के ऊपर एक रखे हैं। लाल सबसे नीचे है, नीला उसके ठीक ऊपर। हरा सबसे ऊपर है, सफेद उसके ठीक नीचे। काला कहाँ है?",
+        "options": [
+          "बीच में",
+          "सबसे ऊपर",
+          "नीचे से दूसरा",
+          "ऊपर से दूसरा"
+        ],
+        "optionRationales": [
+          "नीचे से लाल, नीला, काला, सफेद, हरा; काला बीच में है।",
+          "हरा सबसे ऊपर है।",
+          "नीला नीचे से दूसरा है।",
+          "सफेद ऊपर से दूसरा है।"
+        ],
+        "rationale": "A. सही। नीचे से लाल, नीला, काला, सफेद, हरा; काला बीच में है।\n\nB. गलत। हरा सबसे ऊपर है।\n\nC. गलत। नीला नीचे से दूसरा है।\n\nD. गलत। सफेद ऊपर से दूसरा है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r22",
+    "text": "A man is twice as old as his daughter and their ages add to 63. How old is the daughter?",
+    "options": [
+      "42",
+      "18",
+      "24",
+      "21"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 42 is the father's age.\n\nB. Incorrect. 18+36=54.\n\nC. Incorrect. 24+48=72.\n\nD. Correct. x+2x=63, so x=21.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "ages",
+    "objective": "63/3.",
+    "difficulty": "easy",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "42 is the father's age.",
+      "18+36=54.",
+      "24+48=72.",
+      "x+2x=63, so x=21."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक व्यक्ति अपनी बेटी से दोगुनी उम्र का है। दोनों की उम्र का योग 63 वर्ष है। बेटी की उम्र क्या है?",
+        "options": [
+          "42",
+          "18",
+          "24",
+          "21"
+        ],
+        "optionRationales": [
+          "42 पिता की उम्र है।",
+          "18 और उसका दोगुना 36 जोड़कर 54 होता है।",
+          "24 और 48 का योग 72 है।",
+          "बेटी की उम्र x हो, तो x+2x=63; x=21।"
+        ],
+        "rationale": "A. गलत। 42 पिता की उम्र है।\n\nB. गलत। 18 और उसका दोगुना 36 जोड़कर 54 होता है।\n\nC. गलत। 24 और 48 का योग 72 है।\n\nD. सही। बेटी की उम्र x हो, तो x+2x=63; x=21।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r23",
+    "text": "An inspection takes place on the first day of a month and then at intervals of exactly four days. The month's first day is Wednesday. On which date does an inspection first fall on Monday?",
+    "options": [
+      "9th",
+      "17th",
+      "13th",
+      "21st"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The 9th is Thursday.\n\nB. Incorrect. The 17th is Friday.\n\nC. Correct. The dates 1, 5, 9 and 13 are Wednesday, Sunday, Thursday and Monday respectively.\n\nD. Incorrect. The 21st is Tuesday.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "calendar",
+    "objective": "Combine a four-day repeating inspection roster with weekday cycle",
+    "difficulty": "medium",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Group D calendar reasoning problem; substantive and exact screening pending."
+    },
+    "optionRationales": [
+      "The 9th is Thursday.",
+      "The 17th is Friday.",
+      "The dates 1, 5, 9 and 13 are Wednesday, Sunday, Thursday and Monday respectively.",
+      "The 21st is Tuesday."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक निरीक्षण महीने की पहली तारीख को होता है और फिर ठीक चार-चार दिन के अंतराल पर होता है। महीने की पहली तारीख बुधवार है। पहला सोमवार वाला निरीक्षण किस तारीख को होगा?",
+        "options": [
+          "9वीं",
+          "17वीं",
+          "13वीं",
+          "21वीं"
+        ],
+        "optionRationales": [
+          "9 तारीख गुरुवार है।",
+          "17 तारीख शुक्रवार है।",
+          "1, 5, 9 और 13 तारीख क्रमशः बुधवार, रविवार, गुरुवार और सोमवार हैं।",
+          "21 तारीख मंगलवार है।"
+        ],
+        "rationale": "A. गलत। 9 तारीख गुरुवार है।\n\nB. गलत। 17 तारीख शुक्रवार है।\n\nC. सही। 1, 5, 9 और 13 तारीख क्रमशः बुधवार, रविवार, गुरुवार और सोमवार हैं।\n\nD. गलत। 21 तारीख मंगलवार है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r24",
+    "text": "Which number is missing in the grid row pattern 6, 7, 43; 8, 9, 73; 5, 11, blank?",
+    "options": [
+      "55",
+      "66",
+      "56",
+      "54"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 55 is only the product.\n\nB. Incorrect. 66 is incompatible with the rule.\n\nC. Correct. Third number equals product plus one: 5×11+1=56.\n\nD. Incorrect. 54 subtracts one rather than adding.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "number-pattern",
+    "objective": "Product plus 1.",
+    "difficulty": "easy",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "55 is only the product.",
+      "66 is incompatible with the rule.",
+      "Third number equals product plus one: 5×11+1=56.",
+      "54 subtracts one rather than adding."
+    ],
+    "translations": {
+      "hi": {
+        "text": "समान पंक्ति नियम से खाली जगह भरें: 6,7,43; 8,9,73; 5,11,?",
+        "options": [
+          "55",
+          "66",
+          "56",
+          "54"
+        ],
+        "optionRationales": [
+          "55 केवल 5×11 है।",
+          "66 इस नियम से नहीं आता।",
+          "तीसरी संख्या=पहली×दूसरी+1; 5×11+1=56।",
+          "54 गुणनफल में से 1 घटाता है।"
+        ],
+        "rationale": "A. गलत। 55 केवल 5×11 है।\n\nB. गलत। 66 इस नियम से नहीं आता।\n\nC. सही। तीसरी संख्या=पहली×दूसरी+1; 5×11+1=56।\n\nD. गलत। 54 गुणनफल में से 1 घटाता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r25",
+    "text": "Write the letters of EXAMINATION from left to right. Take letters at positions 2, 4, 6, 8 and 10 in that order. Which string is obtained?",
+    "options": [
+      "XMNAO",
+      "XMNTO",
+      "EAIIN",
+      "XMITO"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The eighth letter is T, not A.\n\nB. Correct. E(1) X(2) A(3) M(4) I(5) N(6) A(7) T(8) I(9) O(10) N(11), giving XMNTO.\n\nC. Incorrect. E begins at position 1; these are not the requested even positions.\n\nD. Incorrect. The sixth letter is N, not I.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "word-formation",
+    "objective": "Select character subsequence satisfying fixed alternating positions",
+    "difficulty": "medium",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "The eighth letter is T, not A.",
+      "E(1) X(2) A(3) M(4) I(5) N(6) A(7) T(8) I(9) O(10) N(11), giving XMNTO.",
+      "E begins at position 1; these are not the requested even positions.",
+      "The sixth letter is N, not I."
+    ],
+    "translations": {
+      "hi": {
+        "text": "EXAMINATION के अक्षर बाएँ से दाएँ लिखें। स्थान 2, 4, 6, 8 और 10 के अक्षर इसी क्रम में लें। कौन-सा अक्षर-समूह मिलेगा?",
+        "options": [
+          "XMNAO",
+          "XMNTO",
+          "EAIIN",
+          "XMITO"
+        ],
+        "optionRationales": [
+          "आठवाँ अक्षर T है, A नहीं।",
+          "E(1) X(2) A(3) M(4) I(5) N(6) A(7) T(8) I(9) O(10) N(11), अतः XMNTO।",
+          "E पहले स्थान पर है; ये माँगे गए सम स्थान नहीं हैं।",
+          "छठा अक्षर N है, I नहीं।"
+        ],
+        "rationale": "A. गलत। आठवाँ अक्षर T है, A नहीं।\n\nB. सही। E(1) X(2) A(3) M(4) I(5) N(6) A(7) T(8) I(9) O(10) N(11), अतः XMNTO।\n\nC. गलत। E पहले स्थान पर है; ये माँगे गए सम स्थान नहीं हैं।\n\nD. गलत। छठा अक्षर N है, I नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r26",
+    "text": "Arrange as they occur in life: adult, infant, adolescent, child. Which comes third?",
+    "options": [
+      "Adolescent",
+      "Child",
+      "Adult",
+      "Infant"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Infant, child, adolescent, adult.\n\nB. Incorrect. Child is second.\n\nC. Incorrect. Adult is fourth.\n\nD. Incorrect. Infant is first.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "logical-sequence",
+    "objective": "Infant, child, adolescent, adult.",
+    "difficulty": "easy",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "Infant, child, adolescent, adult.",
+      "Child is second.",
+      "Adult is fourth.",
+      "Infant is first."
+    ],
+    "translations": {
+      "hi": {
+        "text": "इन सामान्य जीवन अवस्थाओं को क्रम में रखें: वयस्क, शिशु, किशोर, बच्चा। तीसरी अवस्था कौन-सी है?",
+        "options": [
+          "किशोर",
+          "बच्चा",
+          "वयस्क",
+          "शिशु"
+        ],
+        "optionRationales": [
+          "क्रम शिशु, बच्चा, किशोर, वयस्क है।",
+          "बच्चा दूसरे स्थान पर है।",
+          "वयस्क चौथे स्थान पर है।",
+          "शिशु पहला है।"
+        ],
+        "rationale": "A. सही। क्रम शिशु, बच्चा, किशोर, वयस्क है।\n\nB. गलत। बच्चा दूसरे स्थान पर है।\n\nC. गलत। वयस्क चौथे स्थान पर है।\n\nD. गलत। शिशु पहला है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r27",
+    "text": "A square sheet's corners clockwise from the upper left are A, B, C and D. It is folded exactly along diagonal AC so that B lies on D. Which corners stay on the fold line?",
+    "options": [
+      "B and D",
+      "A and B",
+      "C and D",
+      "A and C"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. B and D map onto each other away from the crease.\n\nB. Incorrect. B is not on diagonal AC.\n\nC. Incorrect. D is not on diagonal AC.\n\nD. Correct. The fold line is the diagonal joining A and C; these points remain on the crease.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "paper-folding",
+    "objective": "Identify fixed corners during a single diagonal fold",
+    "difficulty": "medium",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "B and D map onto each other away from the crease.",
+      "B is not on diagonal AC.",
+      "D is not on diagonal AC.",
+      "The fold line is the diagonal joining A and C; these points remain on the crease."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक वर्गाकार शीट के ऊपर-बाएँ से दक्षिणावर्त कोने A, B, C और D हैं। इसे ठीक विकर्ण AC पर इस प्रकार मोड़ा जाता है कि B, D पर आए। कौन-से कोने तह की रेखा पर बने रहते हैं?",
+        "options": [
+          "B और D",
+          "A और B",
+          "C और D",
+          "A और C"
+        ],
+        "optionRationales": [
+          "B और D तह से दूर एक-दूसरे पर आते हैं।",
+          "B विकर्ण AC पर नहीं है।",
+          "D विकर्ण AC पर नहीं है।",
+          "तह की रेखा A और C को जोड़ने वाला विकर्ण है; ये बिंदु तह पर रहते हैं।"
+        ],
+        "rationale": "A. गलत। B और D तह से दूर एक-दूसरे पर आते हैं।\n\nB. गलत। B विकर्ण AC पर नहीं है।\n\nC. गलत। D विकर्ण AC पर नहीं है।\n\nD. सही। तह की रेखा A और C को जोड़ने वाला विकर्ण है; ये बिंदु तह पर रहते हैं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r28",
+    "text": "Is Ramesh taller than Dinesh? I. Ramesh is taller than Suresh. II. Suresh is taller than Dinesh.",
+    "options": [
+      "I alone is sufficient",
+      "II alone is sufficient",
+      "Even both are not sufficient",
+      "Both statements together are needed"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. I provides no comparison to Dinesh.\n\nB. Incorrect. II provides no comparison to Ramesh.\n\nC. Incorrect. Together they determine the order.\n\nD. Correct. Both establish Ramesh>Suresh>Dinesh; neither alone suffices.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "data-sufficiency",
+    "objective": "Chaining gives the answer.",
+    "difficulty": "medium",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "I provides no comparison to Dinesh.",
+      "II provides no comparison to Ramesh.",
+      "Together they determine the order.",
+      "Both establish Ramesh>Suresh>Dinesh; neither alone suffices."
+    ],
+    "translations": {
+      "hi": {
+        "text": "क्या रमेश दिनेश से लंबा है? I. रमेश सुरेश से लंबा है। II. सुरेश दिनेश से लंबा है। कौन-से कथन पर्याप्त हैं?",
+        "options": [
+          "केवल I पर्याप्त",
+          "केवल II पर्याप्त",
+          "दोनों मिलकर भी पर्याप्त नहीं",
+          "दोनों कथन साथ जरूरी हैं"
+        ],
+        "optionRationales": [
+          "I में दिनेश से तुलना नहीं है।",
+          "II में रमेश से तुलना नहीं है।",
+          "दोनों मिलकर क्रम निश्चित करते हैं।",
+          "रमेश>सुरेश>दिनेश, अतः दोनों की आवश्यकता है।"
+        ],
+        "rationale": "A. गलत। I में दिनेश से तुलना नहीं है।\n\nB. गलत। II में रमेश से तुलना नहीं है।\n\nC. गलत। दोनों मिलकर क्रम निश्चित करते हैं।\n\nD. सही। रमेश>सुरेश>दिनेश, अतः दोनों की आवश्यकता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r29",
+    "text": "A rectangular grid has four rows and five columns of unit squares. How many different axis-aligned rectangles of area 6 unit squares have their upper-left corner exactly at the upper-left corner of the grid?",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "6"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Both 2×3 and 3×2 fit, not just one.\n\nB. Incorrect. A third factor pair cannot fit within 4×5.\n\nC. Correct. Possible row×column sizes are 2×3 and 3×2. 1×6 and 6×1 exceed grid dimensions.\n\nD. Incorrect. 6 counts units of area rather than possible rectangles.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "visual-spatial",
+    "objective": "Count grid rectangles constrained by fixed corner and area",
+    "difficulty": "medium",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "Both 2×3 and 3×2 fit, not just one.",
+      "A third factor pair cannot fit within 4×5.",
+      "Possible row×column sizes are 2×3 and 3×2. 1×6 and 6×1 exceed grid dimensions.",
+      "6 counts units of area rather than possible rectangles."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक आयताकार ग्रिड में इकाई वर्गों की चार पंक्तियाँ और पाँच स्तंभ हैं। 6 इकाई वर्ग क्षेत्रफल वाले कितने अलग-अलग आयत (भुजाएँ ग्रिड के समानांतर) हैं जिनका ऊपरी-बायाँ कोना ठीक ग्रिड के ऊपरी-बाएँ कोने पर हो?",
+        "options": [
+          "1",
+          "3",
+          "2",
+          "6"
+        ],
+        "optionRationales": [
+          "2×3 और 3×2 दोनों बैठते हैं, केवल एक नहीं।",
+          "तीसरा गुणनखंड युग्म 4×5 में नहीं बैठता।",
+          "संभव पंक्ति×स्तंभ आकार 2×3 और 3×2 हैं। 1×6 और 6×1 ग्रिड की विमाओं से बड़े हैं।",
+          "6 क्षेत्रफल की इकाइयाँ गिनता है, संभावित आयत नहीं।"
+        ],
+        "rationale": "A. गलत। 2×3 और 3×2 दोनों बैठते हैं, केवल एक नहीं।\n\nB. गलत। तीसरा गुणनखंड युग्म 4×5 में नहीं बैठता।\n\nC. सही। संभव पंक्ति×स्तंभ आकार 2×3 और 3×2 हैं। 1×6 और 6×1 ग्रिड की विमाओं से बड़े हैं।\n\nD. गलत। 6 क्षेत्रफल की इकाइयाँ गिनता है, संभावित आयत नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-r30",
+    "text": "Consider the pairs AZ, BY, CX and DV. Three pairs consist of letters whose positions from A add to 27. Which pair fails this rule?",
+    "options": [
+      "AZ",
+      "DV",
+      "BY",
+      "CX"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. A=1 and Z=26; sum 27.\n\nB. Correct. D is 4 and V is 22; their sum is 26, not 27.\n\nC. Incorrect. B=2 and Y=25; sum 27.\n\nD. Incorrect. C=3 and X=24; sum 27.",
+    "section": "reasoning",
+    "chapterId": "reasoning",
+    "topicId": "classification",
+    "objective": "Find inconsistency in paired mirror letter positions",
+    "difficulty": "medium",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
+    },
+    "optionRationales": [
+      "A=1 and Z=26; sum 27.",
+      "D is 4 and V is 22; their sum is 26, not 27.",
+      "B=2 and Y=25; sum 27.",
+      "C=3 and X=24; sum 27."
+    ],
+    "translations": {
+      "hi": {
+        "text": "AZ, BY, CX और DV युग्मों पर विचार करें। तीन युग्मों के अक्षरों के A से स्थानों का योग 27 है। कौन-सा युग्म इस नियम का पालन नहीं करता?",
+        "options": [
+          "AZ",
+          "DV",
+          "BY",
+          "CX"
+        ],
+        "optionRationales": [
+          "A=1 और Z=26; योग 27।",
+          "D का स्थान 4 और V का 22 है; योग 26 है, 27 नहीं।",
+          "B=2 और Y=25; योग 27।",
+          "C=3 और X=24; योग 27।"
+        ],
+        "rationale": "A. गलत। A=1 और Z=26; योग 27।\n\nB. सही। D का स्थान 4 और V का 22 है; योग 26 है, 27 नहीं।\n\nC. गलत। B=2 और Y=25; योग 27।\n\nD. गलत। C=3 और X=24; योग 27।"
+      }
+    }
+  }
+]
