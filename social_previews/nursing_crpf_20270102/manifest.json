@@ -37,7 +37,7 @@
     "scope": "Group B combatised, nonministerial, nongazetted SI Staff Nurse, temporary likely permanent; no guarantee"
   },
   "source_review": "Both exact signed primary official PDFs verified by direct public GET and pdftotext: application link notice 31 Dec 2026 p1; advertisement signed 17 Dec 2026 pp1–2 vacancy/pay/age/education; p7 stages, p12 fee, p13 CBT, p14 trade test. No exact publish hour inferred; event itself opened 1 Jan and is fresh now. Prior state ledger current lacked CRPF identity. Recheck current notice/corrigenda and state at runtime.",
-  "transcript": "GNM किया है? सुनो! CRPF में Staff Nurse के form खुल गए हैं। पाँच सौ दो paramedical पदों में एक सौ अठारह SI Staff Nurse के हैं। Level Six की basic pay पैंतीस हजार चार सौ से एक लाख बारह हजार चार सौ रुपये। बारहवीं, साढ़े तीन साल का GNM diploma और Nursing Council registration चाहिए। महिला और पुरुष दोनों apply कर सकते हैं। तीस जनवरी को उम्र तीस साल से ज्यादा नहीं होनी चाहिए। Category की छूट notice में देखो। Physical test, CBT और trade test होंगे। Last date तीस जनवरी, रात ग्यारह बजकर उनसठ मिनट। Apply recruitment dot crpf dot gov dot in पर करो। Official notice में पूरी eligibility देखना। अपने GNM वाले दोस्त को भेज दो!",
+  "transcript": "GNM किया है? सुनो! CRPF में Staff Nurse के form खुल गए हैं। पाँच सौ दो paramedical पदों में एक सौ अठारह SI Staff Nurse के हैं। Level Six की basic pay पैंतीस हजार चार सौ से एक लाख बारह हजार चार सौ रुपये। बारहवीं, मान्यता प्राप्त साढ़े तीन साल का GNM diploma और Nursing Council registration चाहिए। महिला और पुरुष दोनों apply कर सकते हैं। तीस जनवरी को उम्र तीस साल से ज्यादा नहीं होनी चाहिए। Category की छूट notice में देखो। Physical test, CBT और trade test होंगे। Last date तीस जनवरी, रात ग्यारह बजकर उनसठ मिनट। Apply recruitment dot crpf dot gov dot in पर करो। Official notice में eligibility देखना। GNM वाले दोस्त को भेज दो!",
   "sections": [
     {
       "title": "118 SI Staff Nurse posts",
@@ -47,19 +47,19 @@
         "118 nursing posts",
         "502 paramedical total"
       ],
-      "visual": "Original unbranded stethoscope, clinical desk and floating printed '118' raised numerals; no official logo or uniform.",
+      "visual": "Original unbranded native 3D stethoscope and layered document sheets on clinical desk, plus 2D essential 118 and 502 labels. No official logo or uniform.",
       "words": 27
     },
     {
       "title": "Pay + eligibility",
-      "script": "Level Six की basic pay पैंतीस हजार चार सौ से एक लाख बारह हजार चार सौ रुपये। बारहवीं, साढ़े तीन साल का GNM diploma और Nursing Council registration चाहिए।",
+      "script": "Level Six की basic pay पैंतीस हजार चार सौ से एक लाख बारह हजार चार सौ रुपये। बारहवीं, मान्यता प्राप्त साढ़े तीन साल का GNM diploma और Nursing Council registration चाहिए।",
       "labels": [
         "Level 6 • ₹35,400–1,12,400",
         "12th + GNM (3y 6m)",
         "Nursing Council registration"
       ],
-      "visual": "Original stethoscope, pay scale raised numeral and qualification document cards; no actual certificates or claims of in-hand salary.",
-      "words": 29
+      "visual": "Original native 3D stethoscope and layered sheets, with 2D basic pay and qualification labels; no certificates or in-hand salary claim.",
+      "words": 31
     },
     {
       "title": "Age and physical tests",
@@ -69,7 +69,7 @@
         "Relaxation: official notice",
         "PET / PST • CBT • Trade test"
       ],
-      "visual": "Original calendar with Jan30 marker, stopwatch and simple checklist; no weapons or combat demonstration.",
+      "visual": "Original native 3D generic desktop calendar with highlighted cell and moving stopwatch hand, plus 2D age and selection labels. No weapons or combat demonstration.",
       "words": 25
     },
     {
@@ -80,17 +80,17 @@
         "recruitment.crpf.gov.in",
         "Read official notification"
       ],
-      "visual": "Original calendar deadline page and stylized browser panel with plain official domain, no credential field.",
+      "visual": "Original native 3D generic calendar with highlighted cell, plus 2D exact deadline and official domain labels. No browser panel or credential field.",
       "words": 26
     },
     {
       "title": "Friendly close",
-      "script": "Official notice में पूरी eligibility देखना। अपने GNM वाले दोस्त को भेज दो!",
+      "script": "Official notice में eligibility देखना। GNM वाले दोस्त को भेज दो!",
       "labels": [
         "Save the deadline"
       ],
       "visual": "Original calendar prop with highlighted deadline plus tiny JustMockAI signature, no visual overlap or promotional clutter.",
-      "words": 13
+      "words": 11
     }
   ],
   "voice": {
@@ -110,7 +110,9 @@
     "original_advertisement": "d62eb822fb12e8f62bcffccfc422578c00b47e0f65beb7db99546e0e9b59395f"
   },
   "source_reviewed": true,
-  "transcript_sha256": "85383aef33bf5ec5575c46cd0b552f335f5835b0142808f381f52497650fe0d1",
+  "transcript_sha256": "2d554a37b7f2bfa02e0793f45834b5ac1e83e11d66effba2ca093a1f77ab38cf",
   "normalized_content_sha256": "862b2e81cac2425e3c9293b9ef60cae116e939550fdfd50f8bdc07113bdcc337",
-  "scene_plan_sha256": "e493c3835e5310e4ae068589aa6ad807b96c7efc6b1de8b87df777ff69277836"
+  "scene_plan_sha256": "6a2bb9901316ad98dd76293fb8a3f381a21b4660b38f7483cd95ff3dd00784c0",
+  "caption": "GNM किया है? CRPF में SI Staff Nurse के 118 पदों के लिए applications खुल गए हैं (502 कुल paramedical पद)।\n\nBasic pay Level 6: ₹35,400–1,12,400. 12वीं + notice में बताई मान्यता प्राप्त 3 साल 6 महीने की GNM diploma + Central/State Nursing Council registration. Age limit 30 years as on 30 Jan 2027; category relaxation and physical standards official notice में देखें।\nLast date: 30 Jan 2027, 11:59 PM IST. Apply: https://recruitment.crpf.gov.in/\nOfficial advertisement: https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf\nApplication-link notice: https://rect.crpf.gov.in/Upload/Recruitment/Notice_PARAMEDICAL_STAFF_2027-599.pdf\nIndependent educational update; AI-generated narration and original stylized 3D prop illustrations. No government affiliation. Check official notice for details and changes.\n#NORCET #StaffNurse #NursingOfficer #GNM #CRPF #JustMockAI",
+  "caption_sha256": "4c46b3633f3b6ba6f902c5da517e5c0aa7bef4e042fba7e5a74a579edf91ffbd"
 }
