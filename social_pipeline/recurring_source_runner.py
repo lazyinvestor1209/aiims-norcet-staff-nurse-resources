@@ -20,11 +20,18 @@ def native_motion(candidate,out):
     streams=probe["streams"];need(len(streams)==1 and streams[0]["codec_type"]=="video" and streams[0]["codec_name"]=="h264" and streams[0]["width"]==720 and streams[0]["height"]==1280 and int(streams[0]["nb_read_frames"])==count,"NATIVE_VIDEO_PROBE")
     subprocess.run(["ffmpeg","-v","error","-xerror","-i",str(video),"-f","null","-"],check=True,timeout=120)
     g.write_json(out/"native-preview-receipt.json",{"actual_native_frames":count,"fps":fps,"dimensions":[720,1280],"seconds":count/fps,"decoded_full":True,"video_sha256":hash_file(video),"actual_audio":False,"mode":"actual-source-only-short-motion-proof","publication_authorized":False})
+def source_read_admitted(account,now,token,admission,reader=bridge.actual_source_read):
+    # Both possible dynamic import targets must be admitted and byte-pinned
+    # before source selector sees authenticated read-only token. A post-call
+    # catalog check alone would be too late for fallback import execution.
+    possible={g.ADAPTERS.get(account),g.FALLBACKS.get(account)}
+    need(None not in possible and possible.issubset(set(admission["candidate_modules"])),"SOURCE_SELECTOR_TARGET_NOT_ADMITTED")
+    return reader(account,now,token)
 def main():
     i,a,slot=load_gate();env=os.environ;event=strict_json(Path(env["GITHUB_EVENT_PATH"]).read_bytes());now=dt.datetime.now(UTC)
     release=r.Release(i["account"],dt.datetime.fromisoformat(a["release_at"]),i["head"],i["contract_sha256"],i["schedule_sha256"],i["route_map_sha256"],i["issue_id"])
     intent,verified_slot,_,_=bridge.authorize_event(env,event,release,now);need(verified_slot==slot,"RUNTIME_GATE_DRIFT")
-    token=env.pop("SOURCE_READ_TOKEN","");candidate,receipt=bridge.actual_source_read(intent.account,now,token)
+    token=env.pop("SOURCE_READ_TOKEN","");candidate,receipt=source_read_admitted(intent.account,now,token,a)
     need(candidate.receipt["catalog"] in a["candidate_modules"],"CANDIDATE_NOT_IN_RELEASE")
     commit,used,ledger=g.read_ledger(intent.account,token);need(commit==receipt["ledger_commit"],"SOURCE_LEDGER_DRIFT")
     root=Path(sys.argv[1]);root.mkdir(exist_ok=False);work=root/"work";work.mkdir();out=root/"bundle";out.mkdir()

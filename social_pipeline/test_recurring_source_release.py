@@ -31,6 +31,15 @@ class Test(unittest.TestCase):
             with self.assertRaises(Held):x.gate(self.env,self.event,cfg,self.now-dt.timedelta(minutes=10),root,"a"*40)
             (root/"social_previews/nursing_fixture/network.py").write_text("new")
             with self.assertRaisesRegex(Held,"CANDIDATE_TRANSITIVE_PIN"):x.gate(self.env,self.event,cfg,self.now,root,"a"*40)
+    def test_unapproved_fallback_cannot_run(self):
+        from unittest.mock import Mock,patch
+        reader=Mock(return_value=("candidate","receipt"))
+        with patch.dict(n.g.ADAPTERS,{"nursing":"social_previews.approved.candidate"}),patch.dict(n.g.FALLBACKS,{"nursing":"social_previews.unapproved.candidate"}):
+            with self.assertRaisesRegex(Held,"SOURCE_SELECTOR_TARGET_NOT_ADMITTED"):
+                n.source_read_admitted("nursing",self.now,"fixture-only",{"candidate_modules":["social_previews.approved.candidate"]},reader)
+            reader.assert_not_called()
+            self.assertEqual(n.source_read_admitted("nursing",self.now,"fixture-only",{"candidate_modules":["social_previews.approved.candidate","social_previews.unapproved.candidate"]},reader),("candidate","receipt"))
+            reader.assert_called_once()
     def test_real_native_fixture_and_verified_bundle_prefix(self):
         with tempfile.TemporaryDirectory() as d:
             root=Path(d);cfg=self.config(root)
