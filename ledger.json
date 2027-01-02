@@ -559,7 +559,8 @@
       "nominal": "2027-01-02-06",
       "nominal_slot": true,
       "owner_comment_id": 8296158836,
-      "permalink_verified": false,
+      "permalink": "https://www.instagram.com/reel/DhrPbKkuSQN/",
+      "permalink_verified": true,
       "preview_reservation_commit": "ae7490c5c72af003043d46f8a519053cf9b5352b",
       "preview_reservation_sha256": "f60ef378c82eec24b3f4478b625a1c610028a3fd73b87958d859027cbe3a9292",
       "publishing_source": "owner_approved_prerendered_nominal",
@@ -568,6 +569,7 @@
       "status": "published",
       "transcript_sha256": "e7bd4b6434131b0b26df97d508b730428d055fa649d244f3e9f3f04fa73835ac",
       "trigger": "owner_approved_prerendered_nominal",
+      "verified_at": "2027-01-02T01:53:47.760158+00:00",
       "voice": "Kore",
       "workflow_run": "53232045043"
     }
