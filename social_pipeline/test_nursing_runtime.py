@@ -40,6 +40,21 @@ class RuntimeTests(unittest.TestCase):
    with self.assertRaises(n.Held):n.validate_voice_admission(bad,key,NOW,script)
   with self.assertRaises(n.Held):n.validate_voice_admission(good,key+"bad",NOW,script)
   with self.assertRaises(n.Held):n.validate_voice_admission(good,"y"*27+"TEST",NOW,script)
+ def test_normalize_synthetic_wav_hash_bridge(self):
+  # Pure laboratory tone used only to test real WAV decode/resample and hash binding.
+  import io,wave,numpy as np
+  f=io.BytesIO();rate=24000
+  t=np.arange(rate*55)/rate
+  pcm=np.round(.04*np.sin(2*np.pi*220*t)*32767).astype("<i2").tobytes()
+  with wave.open(f,"wb") as w:w.setnchannels(1);w.setsampwidth(2);w.setframerate(rate);w.writeframes(pcm)
+  raw=f.getvalue();digest=sha256(raw).hexdigest()
+  with tempfile.TemporaryDirectory() as td:
+   bridge=n.normalize_voice(raw,digest,Path(td));v=n.read_voice(bridge)
+   self.assertEqual(bridge.raw_audio_sha256,digest);self.assertEqual(bridge.sample_count,48000*55);self.assertEqual(len(v),bridge.sample_count)
+   self.assertEqual(bridge.wav_sha256,n.filehash(bridge.normalized_wav))
+   with self.assertRaises(n.Held):n.normalize_voice(raw,"a"*64,Path(td))
+   bridge.normalized_wav.write_bytes(b"not the reviewed WAV")
+   with self.assertRaises(n.Held):n.read_voice(bridge)
  def test_fake_asr_never_claims_actual(self):
   a=n.ASR((("test",0.,1.),),(),"a"*64,"b"*64,"c"*64,"d"*64,False)
   with self.assertRaisesRegex(n.Held,"ACTUAL_ASR_REVIEW_REQUIRED"):n.measured_timing(a,None,None,audio_review_artifact=None,audio_review_sha256=None)
