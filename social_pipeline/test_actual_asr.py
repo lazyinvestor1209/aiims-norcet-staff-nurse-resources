@@ -27,9 +27,11 @@ class AlignmentTests(unittest.TestCase):
  def test_numeric_punctuation_and_mixed_unicode(self):
   self.assertEqual(tokens("₹1,12,400, हिंदी ३५०"),("₹112400","हिंदी","350"))
  def test_numeric_semantics_fail_closed(self):
-  for expected,actual in (("92%","92"),("−5","5"),("+5","5"),("1.2","1 2"),("1.2","12"),("1/2","1 2"),("3:2","3 2"),("₹350","350"),("1,2","12"),("1–5","1 5")):
+  for expected,actual in (("92%","92"),("−5","5"),("+5","5"),("1.2","1 2"),("1.2","12"),("1/2","1 2"),("3:2","3 2"),("₹350","350"),("1,2","12"),("1–5","1 5"),(".5","5"),("<5",">5"),("5×2","5 2"),("5=2","5 2"),("5·2","5 2")):
    self.assertNotEqual(tokens(expected),tokens(actual))
    with self.assertRaisesRegex(Held,"ASR_TRANSCRIPT"):align_measured_words(expected,None,words(actual),2)
+  for expr in ("m²","½","5⊕2"):
+   with self.assertRaisesRegex(Held,"UNSUPPORTED"):tokens(expr)
   self.assertEqual(tokens("−5"),tokens("-5"))
   self.assertEqual(tokens("1,12,400"),tokens("112400"))
   self.assertEqual(tokens("1,234,500"),tokens("1234500"))
@@ -45,6 +47,9 @@ class AlignmentTests(unittest.TestCase):
   w=[{"text":"hello there","start":0.1,"end":0.8,"probability":.95}]
   r=align_measured_words("hello there",None,w,1.1)
   self.assertEqual(r["phrases"],[{"text":"hello there","start":.1,"end":.8}])
+ def test_exact_observed_model_lock_pin(self):
+  with patch("social_pipeline.actual_asr.verified_version",return_value="1.2.1"):
+   with self.assertRaisesRegex(Held,"REVIEWED_MODEL_LOCK_SHA_REQUIRED"):preflight_model("/not-used","a"*64)
  def test_source_file_pin_rejects_before_model(self):
   with tempfile.TemporaryDirectory() as td:
    p=Path(td)/"x.wav"
