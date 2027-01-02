@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "account": "exams",
+  "category": "exam_concept",
+  "identity": "western-ghats-rain-shadow-orographic-rain-v1",
+  "source_id": "exams.geo.western-ghats-rain-shadow.ncert.v1",
+  "official_url": "https://www.ncert.nic.in/textbook/pdf/kegy104.pdf#page=9",
+  "facts": [
+    "NCERT India Physical Environment, Ch4 p35: moisture-bearing southwest monsoon winds rise over Western Ghats and cool, yielding greater rain on windward western slope and less on eastern rain-shadow side.",
+    "IMD MAUSAM corroborates rainfall contrast across western face and lee in Maharashtra; no quantitative rain, true elevation or geological mechanism inferred.",
+    "Cross-section is an original educational explanatory model, not measured terrain, boundary map or meteorological simulation."
+  ],
+  "source_reviewed": true,
+  "source_review": {
+    "verified_2027_01_02": [
+      "https://www.ncert.nic.in/textbook/pdf/kegy104.pdf#page=9",
+      "https://mausamjournal.imd.gov.in/Vol13spl.pdf#page=73"
+    ],
+    "material": "primary fact review performed earlier Jan2; stable evergreen principle; not a current official news fetch",
+    "prior_receipt_sha256": "9aca874f4c866496760eab9ea37a37d6fe285656088fb95d4c1cd353731f9c3e",
+    "prior_receipt": "Earlier authorized Western Ghats physical-terrain source review, exact private receipt available to owner; stable reviewed education facts only.",
+    "current_ncert_http_status_observed": 503,
+    "current_unavailable_is_not_no_news": true,
+    "additional_official_fact_corroboration": [
+      "https://mausam.imd.gov.in/met-oly/Met-Olympiad-Study-Material-Junior.pdf#page=34",
+      "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=39118"
+    ],
+    "imd_pdf_byte_receipt": {
+      "url": "https://mausamjournal.imd.gov.in/Vol13spl.pdf",
+      "page": 73,
+      "status": 200,
+      "content_length": 47042690,
+      "sha256": "c428db99043a5605a4a739a3bc321478440c7b48f6dc2367f25f4e1decb9bdd3",
+      "observed_utc": "2027-01-02",
+      "full_download": true
+    },
+    "ncert_pdf_full_hash_claimed": false
+  },
+  "sections": [
+    {
+      "title": "Arabian Sea to Western Ghats",
+      "script": "सोचो, पहाड़ के एक तरफ खूब बारिश, लेकिन दूसरी तरफ कम! ऐसा Western Ghats में क्यों होता है? देखो, अरब सागर से आने वाली मानसून की हवा में काफी नमी होती है।",
+      "labels": [
+        "Arabian Sea",
+        "Moist wind"
+      ],
+      "visual": "Original native cross-section: moist arrows travel west to east towards ridge."
+    },
+    {
+      "title": "Air rises and cools",
+      "script": "जब ये हवा पहाड़ से टकराती है, तो ऊपर उठती है। ऊपर जाते-जाते हवा ठंडी होती है। उसमें मौजूद water vapour से बादल बनने लगते हैं।",
+      "labels": [
+        "Cooling",
+        "Windward slope"
+      ],
+      "visual": "Animated rising arrows and modeled cloud particles, illustrative not atmospheric simulation."
+    },
+    {
+      "title": "More rain on western slope",
+      "script": "इसी वजह से पश्चिम वाली ढलान पर ज्यादा बारिश होती है। इस तरफ को windward side कहते हैं। अब देखो, बारिश होने के बाद हवा दूसरी तरफ पहुँचती है।",
+      "labels": [
+        "More rain",
+        "Windward"
+      ],
+      "visual": "Meaningful particle rain on western side, no quantitative rainfall scale."
+    },
+    {
+      "title": "Drier air descends",
+      "script": "नीचे उतरते हुए हवा गर्म होती है, और पूर्व वाली तरफ बारिश कम होती है। इसे rain shadow कहते हैं। Exam में याद रखना, windward पर ज्यादा, leeward पर कम।",
+      "labels": [
+        "Rain shadow",
+        "Leeward"
+      ],
+      "visual": "Drier descending arrows east of ridge; no claim whole east is arid."
+    }
+  ],
+  "transcript": "सोचो, पहाड़ के एक तरफ खूब बारिश, लेकिन दूसरी तरफ कम! ऐसा Western Ghats में क्यों होता है? देखो, अरब सागर से आने वाली मानसून की हवा में काफी नमी होती है। जब ये हवा पहाड़ से टकराती है, तो ऊपर उठती है। ऊपर जाते-जाते हवा ठंडी होती है। उसमें मौजूद water vapour से बादल बनने लगते हैं। इसी वजह से पश्चिम वाली ढलान पर ज्यादा बारिश होती है। इस तरफ को windward side कहते हैं। अब देखो, बारिश होने के बाद हवा दूसरी तरफ पहुँचती है। नीचे उतरते हुए हवा गर्म होती है, और पूर्व वाली तरफ बारिश कम होती है। इसे rain shadow कहते हैं। Exam में याद रखना, windward पर ज्यादा, leeward पर कम।",
+  "voice": {
+    "name": "Kore",
+    "language": "en_hi"
+  },
+  "caption": "Western Ghats में बारिश का फर्क क्यों? ☔ Windward पर ज्यादा, leeward पर कम। Original illustrative cross-section (not a measured map). Sources: NCERT India Physical Environment Chapter 4 p35 and IMD MAUSAM Poona study. AI-assisted narration and original animation. #SSC #RRB #Geography #JustMockAI",
+  "rights": "Original procedural explanatory geometry; no third-party image, music or actual map.",
+  "status": "reviewed-source candidate; actual audio and publication not admitted",
+  "transcript_sha256": "36f360624ef2d8718fb58895e2da39203ab381a1f101d1ec9d64acc0ee65ffde",
+  "normalized_content_sha256": "4f99811a620c7dd46f2e9fcd1f2fe49bc411a0eb5dfd4524d0a81f7232f70636",
+  "scene_plan_sha256": "db2a28196f4b3f94f0868fd0713201efb02cb0c21c0b05e3f71926c599ea6795",
+  "caption_sha256": "08c7b438e144dd5dae5a9720a1cb99043a2438787e52e6fd486560c668001860",
+  "canonical_topic": "western-ghats-rain-shadow",
+  "topic_aliases": [
+    "western ghats rain shadow",
+    "orographic rainfall western ghats",
+    "western ghats orographic rain",
+    "rain shadow mechanism western ghats",
+    "western ghats windward leeward rainfall",
+    "पश्चिमी घाट वर्षा छाया"
+  ]
+}
