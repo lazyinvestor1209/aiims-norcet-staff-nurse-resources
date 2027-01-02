@@ -16,11 +16,13 @@ jobs:
       LIBGL_ALWAYS_SOFTWARE: '1'
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           sudo apt-get update
           sudo apt-get install -y libegl1 libgles2 libgl1-mesa-dri fonts-dejavu-core
-          python -m pip install numpy pillow
+          python -m pip install numpy==2.2.6 pillow==11.3.0
       - run: python -m unittest social_previews.nursing_crpf_20270102.test_candidate social_previews.nursing_glove_hygiene_evergreen.test_candidate -v
