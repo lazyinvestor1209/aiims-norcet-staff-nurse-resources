@@ -1,5 +1,98 @@
 {
-  "manifest": {
+  "formatVersion": 1,
+  "intakeStatus": "held_incomplete_source_upload",
+  "approved": false,
+  "published": false,
+  "reviewed": false,
+  "origin": {
+    "pullRequest": 1211,
+    "commit": "1284aed7fe4bec36884620c3e1d1db00b8cd4ab6",
+    "path": "content/nursing/full-mocks/draft mock 4",
+    "blobSha": "084ef40d3eb36f469eb46802074a118ba5e8828b"
+  },
+  "intake": {
+    "mockId": "norcet-preliminary-mock-04",
+    "expectedQuestionCount": 100,
+    "recoveredQuestionCount": 61,
+    "missingQuestionCount": 39,
+    "missingQuestionIds": [
+      "norcet-pre-m04-q062",
+      "norcet-pre-m04-q063",
+      "norcet-pre-m04-q064",
+      "norcet-pre-m04-q065",
+      "norcet-pre-m04-q066",
+      "norcet-pre-m04-q067",
+      "norcet-pre-m04-q068",
+      "norcet-pre-m04-q069",
+      "norcet-pre-m04-q070",
+      "norcet-pre-m04-q071",
+      "norcet-pre-m04-q072",
+      "norcet-pre-m04-q073",
+      "norcet-pre-m04-q074",
+      "norcet-pre-m04-q075",
+      "norcet-pre-m04-q076",
+      "norcet-pre-m04-q077",
+      "norcet-pre-m04-q078",
+      "norcet-pre-m04-q079",
+      "norcet-pre-m04-q080",
+      "norcet-pre-m04-q081",
+      "norcet-pre-m04-q082",
+      "norcet-pre-m04-q083",
+      "norcet-pre-m04-q084",
+      "norcet-pre-m04-q085",
+      "norcet-pre-m04-q086",
+      "norcet-pre-m04-q087",
+      "norcet-pre-m04-q088",
+      "norcet-pre-m04-q089",
+      "norcet-pre-m04-q090",
+      "norcet-pre-m04-q091",
+      "norcet-pre-m04-q092",
+      "norcet-pre-m04-q093",
+      "norcet-pre-m04-q094",
+      "norcet-pre-m04-q095",
+      "norcet-pre-m04-q096",
+      "norcet-pre-m04-q097",
+      "norcet-pre-m04-q098",
+      "norcet-pre-m04-q099",
+      "norcet-pre-m04-q100"
+    ],
+    "sectionCoverage": [
+      {
+        "sectionId": "sec-1-gk-aptitude",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 20
+      },
+      {
+        "sectionId": "sec-2-fon-anat-micro-nutr",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 20
+      },
+      {
+        "sectionId": "sec-3-msn-pharmacology",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 20
+      },
+      {
+        "sectionId": "sec-4-obg-pediatrics",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 1
+      },
+      {
+        "sectionId": "sec-5-chn-psych-mgmt-emerg",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 0
+      }
+    ],
+    "note": "Recovered complete JSON objects only; missing and truncated questions have not been reconstructed. Submitted difficulty and source claims are unverified. Not an active paper or countable published inventory.",
+    "remainingReviewGates": [
+      "Recover complete original source or author independently reviewed replacement questions",
+      "Verify every answer and rationale with authoritative evidence",
+      "Review all normalized and semantic duplicates across repository and concurrent drafts",
+      "Calibrate item-level and six-level whole-mock difficulty",
+      "Validate canonical source schema, official current pattern and current-base CI before release"
+    ]
+  },
+  "submittedManifest": {
     "mockId": "norcet-preliminary-mock-04",
     "mockNumber": 4,
     "examName": "AIIMS NORCET Preliminary (Stage I)",
@@ -2301,32 +2394,6 @@
       ],
       "purpose": "mock",
       "mockId": "norcet-preliminary-mock-04"
-    },
-    {
-      "id": "norcet-pre-m04-q062",
-      "sectionId": "sec-4-obg-pediatrics",
-      "chapterId": "obg-high-risk",
-      "topicId": "placental-abruption-dic",
-      "objective": "Identify the classic maternal coagulopathy complicating severe placental abruption.",
-      "difficulty": "difficult",
-      "text": "A 34-week 
- Preview shows the beginning of the file. Download it to see the rest. 
-Difficulty mix: 1 easy, 40 medium, 59 difficult (Winter's formula, FENa, corrected Na⁺, norepinephrine mcg/kg/min, HIT, Torsades, AFE, CCHD, ODS, PPHN, SBP, PPV, NNT, OR 95% CI, Mann–Whitney U).
-
-Deduplication check (Mocks 1–4 = 400 total questions): 400 / 400 unique IDs and 400 / 400 unique stems (Mocks 1 & 2 excluded from reuse). Only 3 aptitude questions shared generic prompt templates (number series q017 and compound interest vs CI−SI m02-q012 / m04-q011), each with different numbers and answers. All math/dosage calculations—including the PULSE → QVMTF cipher on Q19—were verified programmatically.
-
-JustMockAI 6-Level Difficulty Coverage (so far):
-
-L1: Very Easy — remaining (Mock 5)
-
-L2: Easy — remaining (Mock 6)
-
-L3: Moderate — completed (Mock 1, Mock 3)
-
-L4: Hard — completed (Mock 2)
-
-L5: Very Hard — completed (Mock 4)
-
-L6: Expert — remaining (Mock 7)
-
-Reply to generate Mock 5 (L1: Very Easy), Mock 6 (L2: Easy), and Mock 7 (L6: Expert) next to complete the full 6-level suite.
+    }
+  ]
+}
