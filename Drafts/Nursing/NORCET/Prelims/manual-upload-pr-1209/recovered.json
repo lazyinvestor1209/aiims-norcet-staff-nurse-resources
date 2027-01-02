@@ -1,5 +1,99 @@
 {
-  "manifest": {
+  "formatVersion": 1,
+  "intakeStatus": "held_incomplete_source_upload",
+  "approved": false,
+  "published": false,
+  "reviewed": false,
+  "origin": {
+    "pullRequest": 1209,
+    "commit": "ba976027459e7a24680c26c025dc2c6979a7fed5",
+    "path": "content/nursing/full-mocks/draftmockonlyjson",
+    "blobSha": "a85cc0ef143bb2c3725b7cfc7674817823a1c8a1"
+  },
+  "intake": {
+    "mockId": "norcet-preliminary-mock-01",
+    "expectedQuestionCount": 100,
+    "recoveredQuestionCount": 60,
+    "missingQuestionCount": 40,
+    "missingQuestionIds": [
+      "norcet-pre-m01-q061",
+      "norcet-pre-m01-q062",
+      "norcet-pre-m01-q063",
+      "norcet-pre-m01-q064",
+      "norcet-pre-m01-q065",
+      "norcet-pre-m01-q066",
+      "norcet-pre-m01-q067",
+      "norcet-pre-m01-q068",
+      "norcet-pre-m01-q069",
+      "norcet-pre-m01-q070",
+      "norcet-pre-m01-q071",
+      "norcet-pre-m01-q072",
+      "norcet-pre-m01-q073",
+      "norcet-pre-m01-q074",
+      "norcet-pre-m01-q075",
+      "norcet-pre-m01-q076",
+      "norcet-pre-m01-q077",
+      "norcet-pre-m01-q078",
+      "norcet-pre-m01-q079",
+      "norcet-pre-m01-q080",
+      "norcet-pre-m01-q081",
+      "norcet-pre-m01-q082",
+      "norcet-pre-m01-q083",
+      "norcet-pre-m01-q084",
+      "norcet-pre-m01-q085",
+      "norcet-pre-m01-q086",
+      "norcet-pre-m01-q087",
+      "norcet-pre-m01-q088",
+      "norcet-pre-m01-q089",
+      "norcet-pre-m01-q090",
+      "norcet-pre-m01-q091",
+      "norcet-pre-m01-q092",
+      "norcet-pre-m01-q093",
+      "norcet-pre-m01-q094",
+      "norcet-pre-m01-q095",
+      "norcet-pre-m01-q096",
+      "norcet-pre-m01-q097",
+      "norcet-pre-m01-q098",
+      "norcet-pre-m01-q099",
+      "norcet-pre-m01-q100"
+    ],
+    "sectionCoverage": [
+      {
+        "sectionId": "sec-1-gk-aptitude",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 20
+      },
+      {
+        "sectionId": "sec-2-fon-anat-micro-nutr",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 20
+      },
+      {
+        "sectionId": "sec-3-msn-pharmacology",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 20
+      },
+      {
+        "sectionId": "sec-4-obg-pediatrics",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 0
+      },
+      {
+        "sectionId": "sec-5-chn-psych-mgmt-emerg",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 0
+      }
+    ],
+    "note": "Recovered complete JSON objects only; missing and truncated questions have not been reconstructed. Submitted difficulty and source claims are unverified. Not an active paper or countable published inventory.",
+    "remainingReviewGates": [
+      "Recover complete original source or author independently reviewed replacement questions",
+      "Verify every answer and rationale with authoritative evidence",
+      "Review all normalized and semantic duplicates across repository and concurrent drafts",
+      "Calibrate item-level and six-level whole-mock difficulty",
+      "Validate canonical source schema, official current pattern and current-base CI before release"
+    ]
+  },
+  "submittedManifest": {
     "mockId": "norcet-preliminary-mock-01",
     "mockNumber": 1,
     "examName": "AIIMS NORCET Preliminary (Stage I)",
@@ -2268,25 +2362,6 @@
       ],
       "purpose": "mock",
       "mockId": "norcet-preliminary-mock-01"
-    },
-    {
-      "id": "norcet-pre-m01-q061",
-      "sectionId": "sec-4-obg-pediatrics",
-      "chapterId": "obg-high-risk",
-      "topicId": "eclampsia-mgso4",
-      "objective": "Identify the early clinical sign of magnesium sulphate toxicity during eclampsia management.",
-      "difficulty": "medium",
-      "text": "A pregnant woman receiving IV magnesium sulphate (MgSO4) for severe pre-eclampsia develops loss of patellar (deep tendon) reflexes. What is the nurse's immediate priority action?",
-      "options": [
-        "Administer IV oxytocin",
-        "Stop the MgSO4 infusion and prepare IV calcium gluconate",
-        "Place the patient in knee-chest position",
-        "Increase the MgSO4 maintenance dose"
-      ],
-      "answer": 1,
-      "rationale": "Loss of deep tendon reflexes (DTRs) is one of the earliest clinical signs of MgSO4 toxicity (usually around 7–10 mEq/L), preceding respiratory depression and cardiac arrest. Stop the infusion immediately and keep calcium gluconate ready.",
-      "optionRationales": [
-        "Oxytocin is used for labor induction/PPH, not MgSO4 toxicity.",
-        "Correct. Halt MgSO4 immediately, assess respirations/urine output, and administer calcium gluconate if indicated.",
-        "Kn
-Preview shows the beginning of the file. Download it to see the rest.
+    }
+  ]
+}
