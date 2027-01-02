@@ -36,7 +36,41 @@ Native 1280×720 landscape, 24 independent poses/frames per second, exactly 1,44
 |original Foley plan JSON|2bc1313e16b21a08443f5fb0d59e3e5e7255b6aafc7c6cb8de10d61f30ddae45|
 |original Foley WAV|027c89879c35e17d8f701c7aba02af6f1a085797aac6c27795e3c39af0dc5712|
 
-Hashes prove exact visual-source identity but are not themselves source code. The verified silent render and Foley are preserved privately. Full exact source geometry/exporter/renderer archive retrieval is pending; do not claim reproducible full geometry until those files are retrieved and hashes match. Do not infer numeric lens/model settings from rendered pixels or use an earlier proof renderer and name it the original.
+**Exact source recovery completed**: eight verified original Library files are preserved in the private `village-approved-native-render-source-private.zip`, SHA256 `b89ac09b20675c92e443a1fe491d48a38aeee3aa1cddf161bb80110c871b0fdb` (32,756 bytes). The member manifest checks every SHA. This contains the original algorithmic source, not the original binary geometry or logs. Original `.blend`, exported `.f32` geometry/pose files and export/render log bytes were not retained. The original .blend SHA is recorded above; a regenerated Blender file is not claimed byte-identical. The actual original native render remains safe privately. A full rerender has not been executed since source recovery. Never overwrite frozen source, or use an earlier proof renderer and identify it as the approved original.
+
+| Additional exact recovered source | SHA256 |
+|---|---|
+| Blender base generator `village.py` | 91152874f8449cf9013c49bd63232c9ae41feb6658ada1732e7cc6326e3988d7 |
+| original silent/Foley composition `make_review.py` | 6d2f0a71e53d58d67f4ebee8c7969b895c5c01a58efbe27ac07ecce42b8de2f5 |
+| QA code `qa_receipt.py` | 363b0febab2a2c2a3d473eea18af61684f1e279d3b3522406244fdd9274d30c0 |
+
+Exact recovered exporter `scene.json`: 97,224 static vertices, 67,440 dynamic vertices, 3,816 continuous articulated leg vertices, stride 13; 1,440 exported world-matrix poses/leg geometry/lantern positions. Base generator uses Blender bpy/mathutils (original Blender geometry/lighting and procedural materials), native renderer uses Python ctypes EGL/GLESv2, NumPy and Pillow, Mesa llvmpipe CPU six threads (surfaceless), **not ModernGL**. True shadow-depth pass: 2048×2048 map with 5×5 percentage-closer filtering, native 4× MSAA resolve; original silent export H264, libx264 CRF18, preset fast, threads2, yuv420p, +faststart.
+
+### Exact recovered fixed camera coordinates
+
+|Shot time (s)|Camera position (x,y,z)|Look target (x,y,z)|Lens mm|
+|---|---|---|---:|
+|0–5|(.85,3.24,2.12)|(0,5.8,1.43)|18|
+|5–13|(2.95,-4.5,2.55)|(0,1.8,1.2)|29|
+|13–21|(1.15,4.90,1.83)|(0,2.65,1.28)|24|
+|21–29|(.85,3.24,2.12)|(0,5.8,1.43)|18|
+|29–37|(2.12,3.8,1.67)|(0,2.7,1.25)|24|
+|37–45|(.85,3.24,2.12)|(0,5.8,1.43)|18|
+|45–53|(2.0,3.75,1.84)|(0,1.65,1.24)|22|
+|53–60|(1.95,-.18,2.75)|(0,3.6,1.0)|19|
+
+The archived layout preserves `village_sample/village.py` and `village_sample/story60/{export_scene.py,raster.py,make_review.py,qa_receipt.py,scene.json,story60-foley-plan.json,story60-qa-receipt.json}`. Check the member SHA manifest, copy archive contents to a **fresh candidate** directory before running (the scripts overwrite scene and geometry files). The renderer code itself is the exact source of material/light parameters and seeded randomness. The actual prior native visual pipeline was:
+
+```sh
+cd village_sample
+BUILD_ONLY=1 ENGINE=CYCLES WIDTH=1280 blender -b --python village.py
+blender -b village.blend --python story60/export_scene.py
+LP_NUM_THREADS=6 FULL_RENDER=1 python story60/raster.py
+ffprobe -v error -show_streams -show_format -of json story60/story60-visual.mp4
+ffmpeg -v error -i story60/story60-visual.mp4 -f null -
+```
+
+Require Blender with bpy NumPy support, Mesa EGL/GLESv2 CPU llvmpipe and FFmpeg libx264, Python NumPy/Pillow. The source-generation step writes a new `.blend`, and exporter writes `static.f32,dynamic.f32,poses.f32,legs.f32,light.f32,scene.json` in story60. Compare regenerated geometry counts, camera and reveal manifest; verify actual 1,440 native frames. The original Foley already exists in the separate private mix archive. The recovered `make_review.py` expects the earlier offline `audio-mix-review/final-prototype/cinematic_mix.py`; that dependency is not included in the recovered eight files, so use the existing original Foley from the verified archive for exact approved post-processing rather than pretending the Foley generator was recovered. Do not run or overwrite the original QA receipt; generate a separate new receipt after a candidate render and compare, never assert byte identity from algorithmic regeneration alone.
 
 ## Approved narrator and exact provider prompt
 
