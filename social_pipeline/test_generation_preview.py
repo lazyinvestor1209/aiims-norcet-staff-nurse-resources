@@ -31,6 +31,8 @@ class RuntimeTests(unittest.TestCase):
  def test_pre_due_holds_before_import_or_fetch(self):
     now=dt.datetime(2027,1,2,3,49,59,tzinfo=UTC)
     with tempfile.TemporaryDirectory() as d,patch("social_pipeline.generation_preview.importlib.import_module") as imp,patch("social_pipeline.generation_preview.read_ledger") as ledger:
+        # patch resolution itself imports modules before this assertion.
+        imp.reset_mock()
         with self.assertRaisesRegex(Held,"SOURCE_PREVIEW_NOT_DUE_OR_EXPIRED"):
             source_preview("exams",now,Path(d),"synthetic",correction_review_passed=True)
         imp.assert_not_called();ledger.assert_not_called()
