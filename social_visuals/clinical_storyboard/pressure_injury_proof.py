@@ -123,46 +123,58 @@ def apply_gloves(gloved):
  for j in glove_indices:nurse_body.data.polygons[j].material_index=glove_index if gloved else 0
 def cam_view(pos,target,lens):
  cam.location=pos;cam.rotation_euler=(Vector(target)-cam.location).to_track_quat("-Z","Y").to_euler();cam.data.lens=lens
-def pose_reclining(r):
+def soften_hand(r,side,amount,curl):
+ # Work in rig-controlled world directions; preserve natural thumb separation.
+ hb=r.pose.bones["hand_"+side];hand=(hb.tail-hb.head).normalized()
+ for digit in ("index","middle","ring","pinky"):
+  b=r.pose.bones[f"{digit}_01_{side}"];current=(b.tail-b.head).normalized()
+  aim(r,b.name,(current*(1-amount)+hand*amount))
+  for joint in ("02","03"):
+   b=r.pose.bones.get(f"{digit}_{joint}_{side}")
+   if b:
+    b.rotation_mode="QUATERNION"
+    # Small local flex only, never full fist or clinical contact.
+    b.rotation_quaternion=Quaternion((1,0,0),curl*(1.0 if side=="l" else -1.0))
+ bpy.context.view_layer.update()
+def pose_reclining(r,u):
  reset(r)
- # Limbs relaxed beside torso, fully clothed fictional patient; no handling demonstration.
- for n,d in [("thigh_l",(.04,0,-1)),("calf_l",(.015,0,-1)),("thigh_r",(-.04,0,-1)),("calf_r",(-.015,0,-1)),("upperarm_l",(.15,.025,-.98)),("lowerarm_l",(-.025,.01,-.99)),("upperarm_r",(-.15,.025,-.98)),("lowerarm_r",(.025,.01,-.99))]:aim(r,n,d)
- # Reduce finger splay toward the current hand axis, avoiding arbitrary extreme joint bends.
- for side in ("l","r"):
-  hb=r.pose.bones["hand_"+side];hand=(hb.tail-hb.head).normalized()
-  for digit in ("index","middle","ring","pinky"):
-   b=r.pose.bones[f"{digit}_01_{side}"];current=(b.tail-b.head).normalized()
-   aim(r,b.name,(current*.83+hand*.17))
+ # Limbs beside torso, fully clothed fictional patient; not a repositioning demonstration.
+ for n,d in [("thigh_l",(.04,.055,-1)),("calf_l",(.015,.075,-1)),("thigh_r",(-.04,.055,-1)),("calf_r",(-.015,.075,-1)),("upperarm_l",(.15,.025,-.98)),("lowerarm_l",(-.025,.01,-.99)),("upperarm_r",(-.15,.025,-.98)),("lowerarm_r",(.025,.01,-.99))]:aim(r,n,d)
+ for side in ("l","r"):soften_hand(r,side,.22,.11)
+ # Tiny head response to the nurse; no unsupported facial or lip-sync claim.
+ r.pose.bones["head"].rotation_quaternion=Quaternion((0,0,1),.035+.025*u)
  bpy.context.view_layer.update()
 def scene_pose(i,t):
  u=t*t*(3-2*t)
- nurse_rig.location=(-.47,.43,0);nurse_rig.rotation_euler=(0,0,math.pi*.35)
- if i==4:nurse_rig.location=(-.65,.35,0);nurse_rig.rotation_euler=(0,0,math.pi*.25)
+ # An establishing conversational gesture, heel observation, quiet cutaway, mobility-risk overview, chart review.
+ poses=[
+  ((-.47,.43,0),.35,(.22,-.18,-.84),(-.23,-.44,-.60+.12*u),(.025,-.38,-.65),(.05,-.73,.07+.11*u)),
+  ((-.55,.10,0),.28,(.17,-.15,-.91),(-.25,-.28,-.75),(.035,-.30,-.88),(.02,-.50,-.47+.08*u)),
+  ((-.47,.43,0),.35,(.16,-.13,-.94),(-.16,-.13,-.94),(.01,-.10,-.96),(.01,-.10,-.96)),
+  ((-.51,.43,0),.35,(.22,-.18,-.84),(-.24,-.34,-.72),(.025,-.38,-.65),(.035,-.58,-.25+.09*u)),
+  ((-.65,.35,0),.25,(.22,-.18,-.84),(-.24,-.40,-.55),(.05,-.38,-.72),(.10,-.65,-.37+.08*u))]
+ loc,yaw,da,db,fa,fb=poses[i]
+ nurse_rig.location=loc;nurse_rig.rotation_euler=(0,0,math.pi*yaw)
  reset(nurse_rig)
- # Conversational open palm / attentive gaze / generic chart review.
- da=(.22,-.18,-.84);db=(-.23,-.44,-.55+.10*u)
- fa=(.025,-.38,-.65);fb=(.05,-.73,.10+.10*u)
- if i==4:
-  da=(.22,-.18,-.84);fa=(.05,-.38,-.72);db=(-.24,-.40,-.55);fb=(.10,-.65,-.32)
  for n,d in [("upperarm_l",da),("lowerarm_l",fa),("upperarm_r",db),("lowerarm_r",fb)]:aim(nurse_rig,n,d)
- for side in ("l","r"):
-  hb=nurse_rig.pose.bones["hand_"+side];hand=(hb.tail-hb.head).normalized()
-  for digit in ("index","middle","ring","pinky"):
-   bone=nurse_rig.pose.bones[f"{digit}_01_{side}"];current=(bone.tail-bone.head).normalized()
-   aim(nurse_rig,bone.name,(current*.78+hand*.22))
- nurse_rig.pose.bones["head"].rotation_quaternion=Quaternion((1,0,0),(.22 if i==4 else .10)+.035*u)
+ for side in ("l","r"):soften_hand(nurse_rig,side,.30,.16)
+ # Attention shifts gently toward the patient or the chart, no eye animation unsupported by this rig.
+ nurse_rig.pose.bones["head"].rotation_quaternion=Quaternion((1,0,0),(.25 if i in (1,4) else .10)+.04*u)@Quaternion((0,0,1),-.025*u)
  apply_gloves(False)
- patient_rig.rotation_euler=(0,0,0);pose_reclining(patient_rig)
- patient_rig.rotation_euler=(-math.pi/2,0,0);patient_rig.location=(.40,-.83,.99)
+ patient_rig.rotation_euler=(0,0,0);pose_reclining(patient_rig,u)
+ patient_rig.rotation_euler=(-math.pi/2,0,0);patient_rig.location=(.40,-.83,.96)
  bpy.context.view_layer.update()
- # Framing intentionally varies from bedside conversation to heel contact, conceptual tissue cutaway and care-plan review.
+ # Camera choices are role-specific: establish -> heel contact -> isolated mechanism -> whole patient -> care-plan payoff.
  cameras=[
  ((1.68,-1.49,2.24),(-.05,.43,1.10),40),
- ((1.82,-1.92,1.14),(.36,-.72,.94),48),
- ((7.4,-3.2,2.25),(5.2,0,1.05),45),
- ((1.48,-1.52,2.78),(.40,.02,.94),36),
+ ((1.36,-1.24,1.67),(.38,-.66,.89),48),
+ ((5.75,-3.5,2.25),(5.2,0,1.05),45),
+ ((1.62,-1.66,3.14),(.40,-.05,.94),36),
  ((-.98,-1.60,1.78),(-.37,.30,1.12),40)]
- pos,target,lens=cameras[i];pos=(pos[0]-.12*u,pos[1]+.10*u,pos[2]+.018*u)
+ pos,target,lens=cameras[i]
+ # One eased, deliberately small movement per beat. Isolated cutaway pushes forward instead of orbiting.
+ if i==2:pos=(pos[0],pos[1]+.13*u,pos[2])
+ else:pos=(pos[0]-.09*u,pos[1]+.075*u,pos[2]+.012*u)
  cam_view(pos,target,lens)
  bpy.context.view_layer.update()
 def build_room():
@@ -232,7 +244,9 @@ def build_room():
  cap=curve("Qualitative continuous vessel",[(4.60,-.446,.98),(4.86,-.446,.98),(5.08,-.446,.95),(5.22,-.446,.91),(5.42,-.446,.91),(5.64,-.446,.95),(5.80,-.446,.98)],.038,vessel)
  for point, radius in zip(cap.data.splines[0].bezier_points, (1,1,.77,.43,.43,.77,1)):point.radius=radius
  box("Qualitative pressure load", (5.48,0,1.32),(.35,.32,.13),neutral,.04)
- box("Model backdrop",(5.2,1.4,1.45),(1.3,.10,1.45),wall,0)
+ box("Model backdrop",(5.2,1.4,1.45),(1.65,.10,1.45),wall,0)
+ text3d("Pressure load label","PRESSURE",(5.48,-.329,1.32),.047,dark,(math.pi/2,0,0))
+ text3d("Qualitative diagram label","BLOOD VESSEL",(5.2,-.58,.66),.050,white,(math.pi/2,0,0))
  add_light("Model key",(5,-2,3.1),340,2.2,(1,.88,.78),(5.2,0,1.05));add_light("Model fill",(7.2,0,2.6),130,1.8,(.82,.93,1),(5.2,0,1.05))
  # Scene light balanced, no exaggerated vignette.
  # Upstream 3d-lighting: dominant warm directional key, restrained cool window and low fill; receiving planes checked in actual render.

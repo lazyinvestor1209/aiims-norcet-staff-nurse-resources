@@ -75,3 +75,24 @@ ffmpeg -framerate 24 -i /tmp/pressure-art-frames/frame-%04d.png -c:v libx264 -pr
 ```
 
 Measured on Blender 4.3.2 and CPU EGL llvmpipe LLVM 19.1.7: two 53-bone rigs, 97 mesh primitives (13 skinned); source export 43.743s; GLB SHA256 e4f277814eaef3e4268b8910632a56105923b790706f38d4e32cf17ffe5fd643; raster loader 3.871s, mean 0.37948s/frame (36.43s). Real native 720×1280, 24fps, 96 frames / 95 unique (one held frame), H264 4.000s, 701341 bytes, fully decoded. MP4 SHA256 9d93a0198f3ffaaf74e707fee21bf96619d191ba17f80cb934a736a20bf24281. Actual before/after contact sheet SHA256 11d71a148f480e40ce951e79b7ceb261e36389566cfa47a505b56354f618fe13. The five offline source tests pass. This subset is a deliberately silent visual check of shots 0 and 4 only, not a medically complete pressure-injury lesson or a publishable reel. The full five-shot source remains the default; the pressure model still needs independent visual validation after the room change; native rendering still shows stylized hair/fabric, stiff facial performance and hands needing additional articulation. Keep draft held; no live changes, no claims of photorealism or verified virality.
+
+
+## Complete five-shot clinical source and held narration assembler
+
+The second art-direction pass uses distinct gestures and camera composition for establishing bedside view, heel observation, isolated qualitative mechanism, whole-patient overview, and chart review. More relaxed finger posture, slight head response, slow single camera movement per shot and meaningful mechanism labels are implemented. Exact source text and terms remain tied to the independently source-reviewed pressure injury proposal in #1194 (head 8c2aa843fecb24973c232300ba14fc916a1107d6). No eye/lip sync, photorealism, or procedural instruction is claimed.
+
+An intermediate five-shot native GLB bake took 134.274s (240 frames, 24fps, two 53-bone rigs, SHA256 faefe511daa28a72aa998d5c9f9b375ec9c63c5892700361fc9c55bfa3b7a801). 120 independently rasterized 720×1280 frames at 12fps / 120 unique, mean .4679s/frame, load 3.401s. Actual visual inspection revealed a clinically meaningful heel/mattress gap; final source adjusts thighs/calves and camera to correct the apparent gap, open framing and keep feet visible. The final corrected bake was interrupted by cloud storage loss before it could be inspected. **The final corrected source must be tested visually, and the gap/rail visibility must be verified before completing a narrated draft.** Do not use an earlier visual where heel contact is floating to illustrate pressure on the mattress. All local assets from that transient workspace are unavailable. Neither the native source nor intermediate visual QA is a final user-facing voice Reel.
+
+Reproduce in a stable recovered workspace with the previously verified asset pack:
+```sh
+python -m social_visuals.clinical_storyboard.prepare_assets /tmp/clinical-room-workspace
+python -m social_visuals.clinical_storyboard.render_local /tmp/clinical-room-workspace /tmp/pressure-full-glb --width 720 --mode gltf-bench --topic pressure-injury-proof --shots 0 1 2 3 4
+```
+
+Held local composer `compose_pressure_preview.py` takes the exact 240-frame GLB with provenance receipt, actual WAV (one approved source-specific Kore narration only), exact actual-ASR receipt and reviewed measured five beat start times JSON (`source_identity`, `transcript_sha256`, `audio_sha256`, `timing_reviewed`, `section_starts` array). It streams new native frames at 12 or 24fps into FFmpeg based on exact section timing, overlays only verified measured phrases in a mobile safe area using Noto Sans Devanagari, mixes original scene-coded pop/swish/clap/tap Foley, and decodes final draft. Existing dependency: source-only `social_motion.scene_cue_mix`. It never calls a provider, writes a ledger, dispatches a schedule or publishes. Mismatched source/audio/ASR and fabricated timing are rejected. It uses natural exact narration duration; any editorial hold or additional runtime must be implemented and reviewed explicitly, never padded blindly.
+
+```sh
+python -m social_visuals.clinical_storyboard.compose_pressure_preview --glb /tmp/pressure-full-glb/clinical-shot.glb --audio /tmp/actual-kore.wav --asr /tmp/actual-asr.json --timing /tmp/reviewed-timing.json --out /tmp/pressure-final --width 720 --fps 24
+```
+
+Six source/timeline checks passed before storage reset, then source-only reconstructed from the reviewed edits. Independent exact-head rerun required. Actual new Kore Hindi narration generation succeeded separately according to verified provider workflow (duration 37.060s; SHA256 c064d040316722f5c1367467fbd29f8842ee956b8476552153362eec9d3a84d8), but the encrypted artifact cannot currently be decrypted because the same storage reset lost the authorized ephemeral key. No clear voice artifact, no measured caption receipt, no completed narrated output. Do not retry silently or publish. Remains held.

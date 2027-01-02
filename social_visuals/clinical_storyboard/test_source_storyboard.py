@@ -53,12 +53,24 @@ class Tests(unittest.TestCase):
   for unwanted in ('box("Room ceiling"', 'box("Used closed tray"', 'box("Sealed clean dressing"', 'box("Generic nurse badge"'):
    self.assertNotIn(unwanted,pressure)
   self.assertIn('Risk assessment clipboard',pressure)
-  self.assertIn('current*.83+hand*.17',pressure)
+  self.assertIn('def soften_hand',pressure);self.assertIn('current*(1-amount)+hand*amount',pressure)
   self.assertIn('u=t*t*(3-2*t)',pressure)
   self.assertIn('CLINICAL_SHOTS',pressure)
   self.assertIn('"publication_allowed":False',pressure)
   launcher=(ROOT/"render_local.py").read_text()
   self.assertIn('48*len(shots)',launcher)
   self.assertIn('Hand hygiene GLB benchmark supports its pinned hook shot only',launcher)
+ def test_exact_pressure_timeline_not_guessed(self):
+  from .compose_pressure_preview import sample_baked_seconds,validate_timing,verified_caption_ass,EXPECTED_SOURCE,EXPECTED_SCRIPT
+  actual={"actual_asr_executed":True,"speech_presence_verified":True,"critical_fact_mismatch":False,"script_sha256":EXPECTED_SCRIPT,"audio_sha256":"example","word_timestamps_measured":True,"verified_phrases":[{"start":.5,"end":1.5,"text":"याद रखो"}]}
+  m={"source_identity":EXPECTED_SOURCE,"transcript_sha256":EXPECTED_SCRIPT,"audio_sha256":"example","timing_reviewed":True,"section_starts":[.1,10,20,30,40]}
+  bounds=validate_timing(m,actual,50,"example")
+  self.assertAlmostEqual(sample_baked_seconds(0,bounds),1/24)
+  self.assertAlmostEqual(sample_baked_seconds(10,bounds),49/24)
+  self.assertAlmostEqual(sample_baked_seconds(50,bounds),240/24)
+  self.assertIn("याद रखो",verified_caption_ass(actual,50)[0])
+  self.assertEqual(verified_caption_ass(actual,50)[1],1)
+  with self.assertRaises(ValueError):validate_timing(m,actual,50,"wrong_hash")
+  with self.assertRaises(ValueError):validate_timing({**m,"timing_reviewed":False},actual,50,"example")
 if __name__=="__main__":unittest.main()
 
