@@ -14,12 +14,18 @@ class SourceTests(unittest.TestCase):
   with self.assertRaisesRegex(c.CandidateError,"SOURCE_CHANGED"):c.verify_current_sources(lambda _:b"%PDF-fake")
  def test_event_and_ledger_fail_closed(self):
   now=dt.datetime(2027,1,2,3,50,tzinfo=dt.timezone.utc)
-  with patch.object(c,"verify_current_sources",return_value={"ok":"yes"}) as f:
+  with patch.object(c,"verify_current_sources",return_value={"ok":"yes"}) as f, patch.object(c,"verify_current_listing",return_value={"ok":"yes"}):
    self.assertEqual(c.current_eligible(now,[],correction_review_passed=True)["identity"],c.IDENTITY)
    with self.assertRaises(c.CandidateError):c.current_eligible(now,[c.IDENTITY],correction_review_passed=True)
    with self.assertRaises(c.CandidateError):c.current_eligible(now,[],correction_review_passed=False)
    with self.assertRaises(c.CandidateError):c.current_eligible(now+dt.timedelta(days=2),[],correction_review_passed=True)
    f.assert_called_once()
+ def test_current_correction_listing_guard(self):
+  links="".join('<a href="'+u+'">document</a>' for u,_ in c.PDF.values())
+  raw=("<h3>1 ) Recruitment of Paramedical Staff-2027</h3>"+links+"<h3>2 ) Other</h3>").encode()
+  self.assertEqual(len(c.verify_current_listing(lambda:raw)["reviewed_pdf_links"]),3)
+  changed=raw.replace(b"<h3>2",b'<a href="/Upload/Recruitment/unknown-amendment.pdf">amendment</a><h3>2')
+  with self.assertRaisesRegex(c.CandidateError,"LISTING_CHANGED"):c.verify_current_listing(lambda:changed)
  def test_deterministic_original_foley(self):
   a=cue("paper-slide");b=cue("paper-slide");self.assertTrue(np.array_equal(a,b))
   raw=np.zeros(48000*6);mixed=mix_voice(raw,[0,24,48,72,96],24,c.FOLEY_CUE_PLAN)
