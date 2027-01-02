@@ -1,0 +1,2527 @@
+{
+  "formatVersion": 1,
+  "intakeStatus": "held_incomplete_source_upload",
+  "approved": false,
+  "published": false,
+  "reviewed": false,
+  "origin": {
+    "pullRequest": 1215,
+    "commit": "5c3aadf2b81585c7f5af46f011e7e7287a9d755d",
+    "path": "content/nursing/draftmocktest",
+    "blobSha": "a48337e64de1a21a875ca4da362b47aae01d63c4"
+  },
+  "intake": {
+    "mockId": "norcet-preliminary-mock-03",
+    "expectedQuestionCount": 100,
+    "recoveredQuestionCount": 65,
+    "missingQuestionCount": 35,
+    "missingQuestionIds": [
+      "norcet-pre-m03-q066",
+      "norcet-pre-m03-q067",
+      "norcet-pre-m03-q068",
+      "norcet-pre-m03-q069",
+      "norcet-pre-m03-q070",
+      "norcet-pre-m03-q071",
+      "norcet-pre-m03-q072",
+      "norcet-pre-m03-q073",
+      "norcet-pre-m03-q074",
+      "norcet-pre-m03-q075",
+      "norcet-pre-m03-q076",
+      "norcet-pre-m03-q077",
+      "norcet-pre-m03-q078",
+      "norcet-pre-m03-q079",
+      "norcet-pre-m03-q080",
+      "norcet-pre-m03-q081",
+      "norcet-pre-m03-q082",
+      "norcet-pre-m03-q083",
+      "norcet-pre-m03-q084",
+      "norcet-pre-m03-q085",
+      "norcet-pre-m03-q086",
+      "norcet-pre-m03-q087",
+      "norcet-pre-m03-q088",
+      "norcet-pre-m03-q089",
+      "norcet-pre-m03-q090",
+      "norcet-pre-m03-q091",
+      "norcet-pre-m03-q092",
+      "norcet-pre-m03-q093",
+      "norcet-pre-m03-q094",
+      "norcet-pre-m03-q095",
+      "norcet-pre-m03-q096",
+      "norcet-pre-m03-q097",
+      "norcet-pre-m03-q098",
+      "norcet-pre-m03-q099",
+      "norcet-pre-m03-q100"
+    ],
+    "sectionCoverage": [
+      {
+        "sectionId": "sec-1-gk-aptitude",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 20
+      },
+      {
+        "sectionId": "sec-2-fon-anat-micro-nutr",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 20
+      },
+      {
+        "sectionId": "sec-3-msn-pharmacology",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 20
+      },
+      {
+        "sectionId": "sec-4-obg-pediatrics",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 5
+      },
+      {
+        "sectionId": "sec-5-chn-psych-mgmt-emerg",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 0
+      }
+    ],
+    "note": "Recovered complete JSON objects only; missing and truncated questions have not been reconstructed. Submitted difficulty and source claims are unverified. Not an active paper or countable published inventory.",
+    "remainingReviewGates": [
+      "Recover complete original source or author independently reviewed replacement questions",
+      "Verify every answer and rationale with authoritative evidence",
+      "Review all normalized and semantic duplicates across repository and concurrent drafts",
+      "Calibrate item-level and six-level whole-mock difficulty",
+      "Validate canonical source schema, official current pattern and current-base CI before release"
+    ]
+  },
+  "submittedManifest": {
+    "mockId": "norcet-preliminary-mock-03",
+    "mockNumber": 3,
+    "examName": "AIIMS NORCET Preliminary (Stage I)",
+    "examProfileId": "norcet-preliminary",
+    "purpose": "mock",
+    "officialPatternSource": "All India Institute of Medical Sciences (AIIMS), New Delhi — NORCET-11 Notice No. 103/2026 dated 24 July 2026 (pattern carried forward from NORCET 6–11)",
+    "mode": "Computer-Based Test (CBT)",
+    "nature": "Qualifying only (not counted for final merit list)",
+    "language": "en",
+    "languageNote": "English only as requested and conducted in AIIMS NORCET.",
+    "totalQuestions": 100,
+    "totalMarks": 100,
+    "durationMinutes": 90,
+    "markingScheme": {
+      "correct": 1,
+      "incorrect": -0.3333,
+      "incorrectFraction": "-1/3",
+      "unattempted": 0
+    },
+    "qualifyingCriteria": {
+      "UR_EWS_percentile": 50,
+      "OBC_percentile": 45,
+      "SC_ST_percentile": 40,
+      "PwBD_relaxation_percentile": 5
+    },
+    "sectionalLocking": true,
+    "sections": [
+      {
+        "sectionId": "sec-1-gk-aptitude",
+        "title": "Section 1: General Knowledge & Aptitude",
+        "durationMinutes": 18,
+        "questionCount": 20,
+        "questionIds": [
+          "norcet-pre-m03-q001",
+          "norcet-pre-m03-q002",
+          "norcet-pre-m03-q003",
+          "norcet-pre-m03-q004",
+          "norcet-pre-m03-q005",
+          "norcet-pre-m03-q006",
+          "norcet-pre-m03-q007",
+          "norcet-pre-m03-q008",
+          "norcet-pre-m03-q009",
+          "norcet-pre-m03-q010",
+          "norcet-pre-m03-q011",
+          "norcet-pre-m03-q012",
+          "norcet-pre-m03-q013",
+          "norcet-pre-m03-q014",
+          "norcet-pre-m03-q015",
+          "norcet-pre-m03-q016",
+          "norcet-pre-m03-q017",
+          "norcet-pre-m03-q018",
+          "norcet-pre-m03-q019",
+          "norcet-pre-m03-q020"
+        ]
+      },
+      {
+        "sectionId": "sec-2-fon-anat-micro-nutr",
+        "title": "Section 2: Nursing Subjects I (Fundamentals, Anatomy & Physiology, Microbiology & Nutrition)",
+        "durationMinutes": 18,
+        "questionCount": 20,
+        "questionIds": [
+          "norcet-pre-m03-q021",
+          "norcet-pre-m03-q022",
+          "norcet-pre-m03-q023",
+          "norcet-pre-m03-q024",
+          "norcet-pre-m03-q025",
+          "norcet-pre-m03-q026",
+          "norcet-pre-m03-q027",
+          "norcet-pre-m03-q028",
+          "norcet-pre-m03-q029",
+          "norcet-pre-m03-q030",
+          "norcet-pre-m03-q031",
+          "norcet-pre-m03-q032",
+          "norcet-pre-m03-q033",
+          "norcet-pre-m03-q034",
+          "norcet-pre-m03-q035",
+          "norcet-pre-m03-q036",
+          "norcet-pre-m03-q037",
+          "norcet-pre-m03-q038",
+          "norcet-pre-m03-q039",
+          "norcet-pre-m03-q040"
+        ]
+      },
+      {
+        "sectionId": "sec-3-msn-pharmacology",
+        "title": "Section 3: Nursing Subjects II (Medical-Surgical Nursing & Pharmacology)",
+        "durationMinutes": 18,
+        "questionCount": 20,
+        "questionIds": [
+          "norcet-pre-m03-q041",
+          "norcet-pre-m03-q042",
+          "norcet-pre-m03-q043",
+          "norcet-pre-m03-q044",
+          "norcet-pre-m03-q045",
+          "norcet-pre-m03-q046",
+          "norcet-pre-m03-q047",
+          "norcet-pre-m03-q048",
+          "norcet-pre-m03-q049",
+          "norcet-pre-m03-q050",
+          "norcet-pre-m03-q051",
+          "norcet-pre-m03-q052",
+          "norcet-pre-m03-q053",
+          "norcet-pre-m03-q054",
+          "norcet-pre-m03-q055",
+          "norcet-pre-m03-q056",
+          "norcet-pre-m03-q057",
+          "norcet-pre-m03-q058",
+          "norcet-pre-m03-q059",
+          "norcet-pre-m03-q060"
+        ]
+      },
+      {
+        "sectionId": "sec-4-obg-pediatrics",
+        "title": "Section 4: Nursing Subjects III (Obstetrics & Gynaecological Nursing & Pediatric Nursing)",
+        "durationMinutes": 18,
+        "questionCount": 20,
+        "questionIds": [
+          "norcet-pre-m03-q061",
+          "norcet-pre-m03-q062",
+          "norcet-pre-m03-q063",
+          "norcet-pre-m03-q064",
+          "norcet-pre-m03-q065",
+          "norcet-pre-m03-q066",
+          "norcet-pre-m03-q067",
+          "norcet-pre-m03-q068",
+          "norcet-pre-m03-q069",
+          "norcet-pre-m03-q070",
+          "norcet-pre-m03-q071",
+          "norcet-pre-m03-q072",
+          "norcet-pre-m03-q073",
+          "norcet-pre-m03-q074",
+          "norcet-pre-m03-q075",
+          "norcet-pre-m03-q076",
+          "norcet-pre-m03-q077",
+          "norcet-pre-m03-q078",
+          "norcet-pre-m03-q079",
+          "norcet-pre-m03-q080"
+        ]
+      },
+      {
+        "sectionId": "sec-5-chn-psych-mgmt-emerg",
+        "title": "Section 5: Nursing Subjects IV (Community Health, Psychiatric Nursing, Management/Research & Emergency Nursing)",
+        "durationMinutes": 18,
+        "questionCount": 20,
+        "questionIds": [
+          "norcet-pre-m03-q081",
+          "norcet-pre-m03-q082",
+          "norcet-pre-m03-q083",
+          "norcet-pre-m03-q084",
+          "norcet-pre-m03-q085",
+          "norcet-pre-m03-q086",
+          "norcet-pre-m03-q087",
+          "norcet-pre-m03-q088",
+          "norcet-pre-m03-q089",
+          "norcet-pre-m03-q090",
+          "norcet-pre-m03-q091",
+          "norcet-pre-m03-q092",
+          "norcet-pre-m03-q093",
+          "norcet-pre-m03-q094",
+          "norcet-pre-m03-q095",
+          "norcet-pre-m03-q096",
+          "norcet-pre-m03-q097",
+          "norcet-pre-m03-q098",
+          "norcet-pre-m03-q099",
+          "norcet-pre-m03-q100"
+        ]
+      }
+    ],
+    "difficultyEvaluation": {
+      "scale": "JustMockAI Six-Level Standard (L1 Very Easy to L6 Expert)",
+      "overallLevel": "L3",
+      "overallLabel": "Moderate",
+      "questionLevelDistribution": {
+        "easy": 70,
+        "medium": 29,
+        "difficult": 1
+      },
+      "rationale": "Standard NORCET Preliminary screening difficulty emphasizing core clinical fundamentals, patient safety, national health programmes, and foundational aptitude."
+    },
+    "reviewStatus": {
+      "reviewed": false,
+      "approved": false,
+      "published": false,
+      "note": "Pending independent academic, editorial, originality, and CI schema validation before integration."
+    },
+    "questionIds": [
+      "norcet-pre-m03-q001",
+      "norcet-pre-m03-q002",
+      "norcet-pre-m03-q003",
+      "norcet-pre-m03-q004",
+      "norcet-pre-m03-q005",
+      "norcet-pre-m03-q006",
+      "norcet-pre-m03-q007",
+      "norcet-pre-m03-q008",
+      "norcet-pre-m03-q009",
+      "norcet-pre-m03-q010",
+      "norcet-pre-m03-q011",
+      "norcet-pre-m03-q012",
+      "norcet-pre-m03-q013",
+      "norcet-pre-m03-q014",
+      "norcet-pre-m03-q015",
+      "norcet-pre-m03-q016",
+      "norcet-pre-m03-q017",
+      "norcet-pre-m03-q018",
+      "norcet-pre-m03-q019",
+      "norcet-pre-m03-q020",
+      "norcet-pre-m03-q021",
+      "norcet-pre-m03-q022",
+      "norcet-pre-m03-q023",
+      "norcet-pre-m03-q024",
+      "norcet-pre-m03-q025",
+      "norcet-pre-m03-q026",
+      "norcet-pre-m03-q027",
+      "norcet-pre-m03-q028",
+      "norcet-pre-m03-q029",
+      "norcet-pre-m03-q030",
+      "norcet-pre-m03-q031",
+      "norcet-pre-m03-q032",
+      "norcet-pre-m03-q033",
+      "norcet-pre-m03-q034",
+      "norcet-pre-m03-q035",
+      "norcet-pre-m03-q036",
+      "norcet-pre-m03-q037",
+      "norcet-pre-m03-q038",
+      "norcet-pre-m03-q039",
+      "norcet-pre-m03-q040",
+      "norcet-pre-m03-q041",
+      "norcet-pre-m03-q042",
+      "norcet-pre-m03-q043",
+      "norcet-pre-m03-q044",
+      "norcet-pre-m03-q045",
+      "norcet-pre-m03-q046",
+      "norcet-pre-m03-q047",
+      "norcet-pre-m03-q048",
+      "norcet-pre-m03-q049",
+      "norcet-pre-m03-q050",
+      "norcet-pre-m03-q051",
+      "norcet-pre-m03-q052",
+      "norcet-pre-m03-q053",
+      "norcet-pre-m03-q054",
+      "norcet-pre-m03-q055",
+      "norcet-pre-m03-q056",
+      "norcet-pre-m03-q057",
+      "norcet-pre-m03-q058",
+      "norcet-pre-m03-q059",
+      "norcet-pre-m03-q060",
+      "norcet-pre-m03-q061",
+      "norcet-pre-m03-q062",
+      "norcet-pre-m03-q063",
+      "norcet-pre-m03-q064",
+      "norcet-pre-m03-q065",
+      "norcet-pre-m03-q066",
+      "norcet-pre-m03-q067",
+      "norcet-pre-m03-q068",
+      "norcet-pre-m03-q069",
+      "norcet-pre-m03-q070",
+      "norcet-pre-m03-q071",
+      "norcet-pre-m03-q072",
+      "norcet-pre-m03-q073",
+      "norcet-pre-m03-q074",
+      "norcet-pre-m03-q075",
+      "norcet-pre-m03-q076",
+      "norcet-pre-m03-q077",
+      "norcet-pre-m03-q078",
+      "norcet-pre-m03-q079",
+      "norcet-pre-m03-q080",
+      "norcet-pre-m03-q081",
+      "norcet-pre-m03-q082",
+      "norcet-pre-m03-q083",
+      "norcet-pre-m03-q084",
+      "norcet-pre-m03-q085",
+      "norcet-pre-m03-q086",
+      "norcet-pre-m03-q087",
+      "norcet-pre-m03-q088",
+      "norcet-pre-m03-q089",
+      "norcet-pre-m03-q090",
+      "norcet-pre-m03-q091",
+      "norcet-pre-m03-q092",
+      "norcet-pre-m03-q093",
+      "norcet-pre-m03-q094",
+      "norcet-pre-m03-q095",
+      "norcet-pre-m03-q096",
+      "norcet-pre-m03-q097",
+      "norcet-pre-m03-q098",
+      "norcet-pre-m03-q099",
+      "norcet-pre-m03-q100"
+    ]
+  },
+  "questions": [
+    {
+      "id": "norcet-pre-m03-q001",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-indian-polity",
+      "topicId": "executive-president",
+      "objective": "Recall the constitutional article empowering the President of India to declare a National Emergency.",
+      "difficulty": "easy",
+      "text": "Under which Article of the Constitution of India can the President proclaim a National Emergency on the ground of war, external aggression, or armed rebellion?",
+      "options": [
+        "Article 356",
+        "Article 352",
+        "Article 368",
+        "Article 360"
+      ],
+      "answer": 1,
+      "rationale": "Article 352 empowers the President to proclaim a National Emergency on the written advice of the Union Cabinet.",
+      "optionRationales": [
+        "Article 356 covers President's Rule (failure of constitutional machinery in a State).",
+        "Correct. Article 352 governs National Emergency proclamations.",
+        "Article 368 sets out the procedure for Constitutional Amendments.",
+        "Article 360 addresses Financial Emergency."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Constitution of India, Part XVIII (Emergency Provisions)"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q002",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-health-schemes",
+      "topicId": "maternal-schemes",
+      "objective": "Identify the objective of Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA).",
+      "difficulty": "easy",
+      "text": "Under India's Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA), assured comprehensive antenatal check-ups by a specialist/medical officer are provided to pregnant women on which fixed day of every month?",
+      "options": [
+        "9th of every month",
+        "1st of every month",
+        "25th of every month",
+        "15th of every month"
+      ],
+      "answer": 0,
+      "rationale": "PMSMA guarantees a minimum package of antenatal care services free of cost to pregnant women in their 2nd and 3rd trimesters on the 9th day of every month.",
+      "optionRationales": [
+        "Correct. The 9th of every month is the nationwide PMSMA antenatal care day.",
+        "The 1st is not the designated PMSMA clinic day.",
+        "The 25th is not the PMSMA date.",
+        "The 15th is not the PMSMA date."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "MoHFW India – PMSMA Guidelines"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q003",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-geography",
+      "topicId": "indian-states-capitals",
+      "objective": "Recall the geographic distinction of India's longest river flowing entirely within India.",
+      "difficulty": "easy",
+      "text": "Which plateau is commonly referred to as the 'Roof of the World'?",
+      "options": [
+        "Malwa Plateau",
+        "Deccan Plateau",
+        "Tibetan Plateau",
+        "Chota Nagpur Plateau"
+      ],
+      "answer": 2,
+      "rationale": "The Tibetan Plateau is the highest and largest plateau on Earth (average elevation >4,500 m), popularly known as the 'Roof of the World'.",
+      "optionRationales": [
+        "Malwa Plateau lies in central India.",
+        "The Deccan Plateau lies in peninsular India at ~600 m elevation.",
+        "Correct. The Tibetan Plateau holds the title 'Roof of the World'.",
+        "Chota Nagpur Plateau is a mineral-rich plateau in eastern India."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "NCERT Geography – Major Landforms of the Earth"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q004",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-history",
+      "topicId": "indian-freedom-movement",
+      "objective": "Recall key public-health and social reform milestones in modern India.",
+      "difficulty": "easy",
+      "text": "Who founded the Servants of India Society in Pune in 1905 to promote social welfare, education, and public health initiatives?",
+      "options": [
+        "Bal Gangadhar Tilak",
+        "Gopal Krishna Gokhale",
+        "Lala Lajpat Rai",
+        "Bipin Chandra Pal"
+      ],
+      "answer": 1,
+      "rationale": "Gopal Krishna Gokhale established the Servants of India Society in 1905 to train dedicated citizens for social, educational, and humanitarian service.",
+      "optionRationales": [
+        "Tilak founded the newspapers Kesari and Mahratta and led the Home Rule League.",
+        "Correct. Gopal Krishna Gokhale founded the Servants of India Society.",
+        "Lala Lajpat Rai founded the Servants of the People Society in 1921.",
+        "Bipin Chandra Pal was a prominent leader of the extremist wing of Congress."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "NCERT Modern Indian History"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q005",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-science",
+      "topicId": "human-blood-groups",
+      "objective": "Identify the universal donor red blood cell group in the ABO/Rh system.",
+      "difficulty": "easy",
+      "text": "Which ABO/Rh blood group is considered the universal red blood cell donor in emergency transfusions when cross-matching is not yet completed?",
+      "options": [
+        "A negative",
+        "AB positive",
+        "O positive",
+        "O negative"
+      ],
+      "answer": 3,
+      "rationale": "Group O negative red blood cells lack A, B, and Rh(D) surface antigens, minimizing immediate hemolytic risk in emergency uncrossmatched transfusions.",
+      "optionRationales": [
+        "A negative carries the A antigen.",
+        "AB positive is the universal RBC recipient, not donor.",
+        "O positive carries the Rh(D) antigen and can sensitize Rh-negative recipients.",
+        "Correct. O negative RBCs lack A, B, and D antigens."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "WHO / Standard Hematology & Blood Transfusion Safety"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q006",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-science",
+      "topicId": "si-units",
+      "objective": "Recall the SI unit of ionizing radiation absorbed dose.",
+      "difficulty": "medium",
+      "text": "What is the standard SI unit used to measure the absorbed dose of ionizing radiation in radiology and radiotherapy?",
+      "options": [
+        "Lumen (lm)",
+        "Becquerel (Bq)",
+        "Tesla (T)",
+        "Gray (Gy)"
+      ],
+      "answer": 3,
+      "rationale": "The Gray (Gy) equals 1 joule of radiation energy absorbed per kilogram of tissue; Sievert (Sv) measures equivalent/effective dose.",
+      "optionRationales": [
+        "Lumen measures luminous flux.",
+        "Becquerel measures radioactivity (disintegrations per second).",
+        "Tesla measures magnetic flux density (used in MRI).",
+        "Correct. Gray (Gy) is the SI unit of absorbed radiation dose."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Bureau International des Poids et Mesures (BIPM) SI Units"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q007",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-important-days",
+      "topicId": "world-health-day",
+      "objective": "Match major global health observances with their calendar dates.",
+      "difficulty": "easy",
+      "text": "World Health Day is celebrated annually on 7 April to mark the founding of which international organization?",
+      "options": [
+        "UNICEF",
+        "Red Cross Society",
+        "World Health Organization (WHO)",
+        "World Bank"
+      ],
+      "answer": 2,
+      "rationale": "WHO's constitution came into force on 7 April 1948, commemorated every year as World Health Day.",
+      "optionRationales": [
+        "UNICEF was founded on 11 December 1946.",
+        "World Red Cross Day is 8 May.",
+        "Correct. 7 April commemorates WHO's founding in 1948.",
+        "The World Bank was established in July 1944 at Bretton Woods."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "WHO Official Observances Calendar"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q008",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-science",
+      "topicId": "microbiology-history",
+      "objective": "Identify the scientist credited with discovering penicillin.",
+      "difficulty": "easy",
+      "text": "Who discovered the first true antibiotic, penicillin, in 1928 from the mould Penicillium notatum?",
+      "options": [
+        "Robert Koch",
+        "Louis Pasteur",
+        "Alexander Fleming",
+        "Edward Jenner"
+      ],
+      "answer": 2,
+      "rationale": "Sir Alexander Fleming observed in 1928 that Penicillium mould inhibited Staphylococcus growth on an agar plate.",
+      "optionRationales": [
+        "Robert Koch identified the causative agents of tuberculosis, cholera, and anthrax.",
+        "Louis Pasteur pioneered pasteurization and vaccines for rabies and anthrax.",
+        "Correct. Alexander Fleming discovered penicillin in 1928.",
+        "Edward Jenner developed the smallpox vaccine in 1796."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard History of Medicine & Microbiology"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q009",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-current-awareness",
+      "topicId": "digital-health-india",
+      "objective": "Identify the core component of India's Ayushman Bharat Digital Mission (ABDM).",
+      "difficulty": "easy",
+      "text": "Under India's Ayushman Bharat Digital Mission (ABDM), what is the 14-digit unique digital health identifier assigned to citizens to link longitudinal medical records securely with consent?",
+      "options": [
+        "EPIC",
+        "PAN",
+        "IFSC",
+        "ABHA (Ayushman Bharat Health Account)"
+      ],
+      "answer": 3,
+      "rationale": "ABHA (formerly Health ID) is a 14-digit randomly generated number allowing consent-based sharing of health records across participating hospitals and clinics.",
+      "optionRationales": [
+        "EPIC is the Election Photo Identity Card number.",
+        "PAN is a tax identification number issued by the Income Tax Department.",
+        "IFSC identifies bank branches for electronic fund transfers.",
+        "Correct. ABHA is the 14-digit digital health account number under ABDM."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "National Health Authority (NHA), ABDM Official Framework"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q010",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-geography",
+      "topicId": "indian-rivers-dams",
+      "objective": "Recall the river on which the Hirakud Dam is constructed.",
+      "difficulty": "easy",
+      "text": "The Hirakud Dam, one of the longest earthen dams in the world located in Odisha, is built across which river?",
+      "options": [
+        "Narmada",
+        "Tungabhadra",
+        "Sutlej",
+        "Mahanadi"
+      ],
+      "answer": 3,
+      "rationale": "Hirakud Dam is constructed across the Mahanadi River near Sambalpur, Odisha.",
+      "optionRationales": [
+        "Sardar Sarovar Dam is built on the Narmada River.",
+        "Tungabhadra Dam lies on the Tungabhadra River in Karnataka.",
+        "Bhakra Dam is built on the Sutlej River.",
+        "Correct. Hirakud Dam spans the Mahanadi River in Odisha."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "NCERT Geography Class X – Water Resources"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q011",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-quant",
+      "topicId": "percentages",
+      "objective": "Compute the sum of two independent percentages accurately.",
+      "difficulty": "easy",
+      "text": "What is the value of (20% of 450) + (35% of 200)?",
+      "options": [
+        "155",
+        "145",
+        "175",
+        "160"
+      ],
+      "answer": 3,
+      "rationale": "20% of 450 = 90. 35% of 200 = 70. Sum = 90 + 70 = 160.",
+      "optionRationales": [
+        "155 is off by 5.",
+        "145 underestimates the sum by 15.",
+        "175 overestimates the total.",
+        "Correct. 90 + 70 = 160."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original quantitative calculation verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q012",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-quant",
+      "topicId": "mensuration",
+      "objective": "Calculate the area of a rectangular ward given length and breadth.",
+      "difficulty": "easy",
+      "text": "A rectangular isolation ward measures 18 metres in length and 12 metres in width. What is its floor area and perimeter respectively?",
+      "options": [
+        "180 sq m and 54 m",
+        "216 sq m and 30 m",
+        "224 sq m and 60 m",
+        "216 sq m and 60 m"
+      ],
+      "answer": 3,
+      "rationale": "Area = L × B = 18 × 12 = 216 sq m. Perimeter = 2(L + B) = 2(18 + 12) = 60 m.",
+      "optionRationales": [
+        "180 sq m miscalculates 18 × 12.",
+        "30 m is the semi-perimeter (L + B), not the full perimeter.",
+        "224 sq m is incorrect.",
+        "Correct. Area = 216 sq m and perimeter = 60 m."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original quantitative calculation verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q013",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-quant",
+      "topicId": "lcm-application",
+      "objective": "Apply LCM to determine the next simultaneous recurrence time of three periodic alarms.",
+      "difficulty": "medium",
+      "text": "Three ICU infusion monitors beep every 12 minutes, 18 minutes, and 24 minutes respectively. If they all beep together at 8:00 AM, when will they next beep simultaneously?",
+      "options": [
+        "9:36 AM",
+        "9:12 AM",
+        "9:24 AM",
+        "9:00 AM"
+      ],
+      "answer": 1,
+      "rationale": "LCM(12, 18, 24) = 72 minutes = 1 hour 12 minutes. 8:00 AM + 1 hr 12 min = 9:12 AM.",
+      "optionRationales": [
+        "96 min is not divisible by 18.",
+        "Correct. LCM(12, 18, 24) = 72 min → 9:12 AM.",
+        "84 min is not divisible by 12? Actually 84/12=7, but 84 is not divisible by 18 or 24.",
+        "60 min is not divisible by 18 or 24."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original quantitative calculation verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q014",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-quant",
+      "topicId": "unitary-method",
+      "objective": "Solve a direct-proportion cost problem using the unitary method.",
+      "difficulty": "easy",
+      "text": "If 15 boxes of sterile surgical gloves cost INR 2,250, what will 22 boxes cost at the same rate?",
+      "options": [
+        "INR 3,250",
+        "INR 3,150",
+        "INR 3,450",
+        "INR 3,300"
+      ],
+      "answer": 3,
+      "rationale": "Cost per box = 2,250 ÷ 15 = INR 150. Cost of 22 boxes = 22 × 150 = INR 3,300.",
+      "optionRationales": [
+        "INR 3,250 is incorrect.",
+        "INR 3,150 is the cost of 21 boxes.",
+        "INR 3,450 is the cost of 23 boxes.",
+        "Correct. 22 × INR 150 = INR 3,300."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original quantitative calculation verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q015",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-quant",
+      "topicId": "speed-conversion",
+      "objective": "Convert a moving train's speed from m/s to km/h.",
+      "difficulty": "easy",
+      "text": "A train 120 metres long passes a stationary signal pole in 6 seconds. What is its speed in km/h?",
+      "options": [
+        "80 km/h",
+        "64 km/h",
+        "72 km/h",
+        "60 km/h"
+      ],
+      "answer": 2,
+      "rationale": "Speed = 120 m ÷ 6 s = 20 m/s. Converting to km/h: 20 × (18/5) = 72 km/h.",
+      "optionRationales": [
+        "80 km/h equals 22.22 m/s.",
+        "64 km/h is incorrect.",
+        "Correct. 20 m/s × 18/5 = 72 km/h.",
+        "60 km/h equals 16.67 m/s."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original quantitative calculation verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q016",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-quant",
+      "topicId": "basic-probability",
+      "objective": "Calculate simple probability of drawing one colored item at random.",
+      "difficulty": "easy",
+      "text": "A triage kit contains 5 red, 4 blue, and 3 green wristbands. If one wristband is drawn at random, what is the probability that it is red?",
+      "options": [
+        "5/12",
+        "5/7",
+        "1/3",
+        "1/4"
+      ],
+      "answer": 0,
+      "rationale": "Total wristbands = 5 + 4 + 3 = 12. Favorable outcomes (red) = 5. Probability = 5/12.",
+      "optionRationales": [
+        "Correct. 5 red out of 12 total = 5/12.",
+        "5/7 represents odds rather than probability.",
+        "1/3 (4/12) is the probability of drawing a blue wristband.",
+        "1/4 (3/12) is the probability of drawing a green wristband."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original quantitative calculation verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q017",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-reasoning",
+      "topicId": "geometric-series",
+      "objective": "Complete a doubling geometric progression.",
+      "difficulty": "easy",
+      "text": "Find the next term in the series: 3, 6, 12, 24, 48, ?",
+      "options": [
+        "96",
+        "108",
+        "84",
+        "72"
+      ],
+      "answer": 0,
+      "rationale": "Each term doubles the previous one (common ratio r = 2): 48 × 2 = 96.",
+      "optionRationales": [
+        "Correct. 48 × 2 = 96.",
+        "108 is incorrect.",
+        "84 is incorrect.",
+        "72 adds 24 instead of doubling."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original logical reasoning item verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q018",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-reasoning",
+      "topicId": "odd-one-out",
+      "objective": "Identify the conceptually unrelated organ in a classification set.",
+      "difficulty": "easy",
+      "text": "Identify the odd one out among the following anatomical structures:",
+      "options": [
+        "Pancreas",
+        "Humerus",
+        "Femur",
+        "Tibia"
+      ],
+      "answer": 0,
+      "rationale": "Femur, tibia, and humerus are long bones of the skeletal system; the pancreas is a soft visceral gland (digestive/endocrine organ).",
+      "optionRationales": [
+        "Correct. Pancreas is a gland, not a skeletal bone.",
+        "Humerus is a long bone of the upper arm.",
+        "Femur is a long bone of the thigh.",
+        "Tibia is a long bone of the lower leg."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original logical reasoning item"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q019",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-reasoning",
+      "topicId": "clock-angle",
+      "objective": "Calculate the smaller angle between hour and minute hands of a clock.",
+      "difficulty": "medium",
+      "text": "At exactly 3:00 PM, what is the measure of the smaller angle formed between the hour hand and the minute hand of a standard analog clock?",
+      "options": [
+        "60°",
+        "90°",
+        "120°",
+        "75°"
+      ],
+      "answer": 1,
+      "rationale": "The clock face spans 360° across 12 hours, so each hour mark is 30°. At 3:00 PM, the minute hand is on 12 and hour hand is on 3: 3 × 30° = 90°.",
+      "optionRationales": [
+        "60° corresponds to 2:00 PM or 10:00 PM.",
+        "Correct. 3 hour divisions × 30° = 90°.",
+        "120° corresponds to 4:00 PM or 8:00 PM.",
+        "75° occurs at a non-exact-hour time such as 3:30."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original logical reasoning item"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q020",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-reasoning",
+      "topicId": "ranking-order",
+      "objective": "Calculate total group size from a person's rank from both ends.",
+      "difficulty": "easy",
+      "text": "In a list of nursing applicants ranked by score, Ananya is 14th from the top and 27th from the bottom. How many total applicants are on the list?",
+      "options": [
+        "42",
+        "39",
+        "40",
+        "41"
+      ],
+      "answer": 2,
+      "rationale": "Total = Rank from top + Rank from bottom − 1 = 14 + 27 − 1 = 40.",
+      "optionRationales": [
+        "42 overcounts by 2.",
+        "39 subtracts 2 instead of 1.",
+        "Correct. 14 + 27 − 1 = 40 (subtract 1 so Ananya isn't counted twice).",
+        "41 counts Ananya twice."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original logical reasoning item"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q021",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "fon-documentation",
+      "topicId": "sbar-communication",
+      "objective": "Structure interprofessional clinical handoff using SBAR.",
+      "difficulty": "easy",
+      "text": "In the SBAR clinical communication tool used during shift handoffs and physician escalations, what does the letter 'R' stand for?",
+      "options": [
+        "Review",
+        "Recommendation",
+        "Record",
+        "Reassurance"
+      ],
+      "answer": 1,
+      "rationale": "SBAR stands for Situation, Background, Assessment, and Recommendation—standardizing clear, actionable escalation communication.",
+      "optionRationales": [
+        "Review is not the 'R' component of SBAR.",
+        "Correct. 'R' stands for Recommendation (what action you request).",
+        "Record is not the 'R' component of SBAR.",
+        "Reassurance is not part of SBAR."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "WHO Patient Safety – SBAR Communication Framework"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q022",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "fon-patient-safety",
+      "topicId": "surgical-safety-checklist",
+      "objective": "Identify the three phases of the WHO Surgical Safety Checklist.",
+      "difficulty": "medium",
+      "text": "Which phase of the WHO Surgical Safety Checklist occurs immediately BEFORE the skin incision, with the entire team pausing to confirm patient identity, site, procedure, and prophylactic antibiotics?",
+      "options": [
+        "Time Out",
+        "Post-Discharge Audit",
+        "Sign In",
+        "Sign Out"
+      ],
+      "answer": 0,
+      "rationale": "Time Out happens right before skin incision with all team members pausing to verbally verify critical safety checks.",
+      "optionRationales": [
+        "Correct. Time Out occurs right before skin incision.",
+        "Post-Discharge Audit is not a WHO Surgical Safety Checklist phase.",
+        "Sign In occurs before induction of anesthesia.",
+        "Sign Out occurs before the patient leaves the operating room."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "WHO Surgical Safety Checklist Implementation Manual"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q023",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "fon-vital-signs",
+      "topicId": "orthostatic-hypotension",
+      "objective": "Define the blood pressure threshold confirming orthostatic hypotension.",
+      "difficulty": "medium",
+      "text": "A patient standing up from a supine position experiences dizziness. Which blood pressure drop within 3 minutes of standing confirms orthostatic (postural) hypotension?",
+      "options": [
+        "Drop of ≥10 mmHg systolic or ≥5 mmHg diastolic",
+        "Drop of ≥40 mmHg systolic only",
+        "Any rise in heart rate by 2 beats/min",
+        "Drop of ≥20 mmHg systolic or ≥10 mmHg diastolic"
+      ],
+      "answer": 3,
+      "rationale": "Orthostatic hypotension is defined as a sustained reduction of ≥20 mmHg in systolic BP or ≥10 mmHg in diastolic BP within 3 minutes of standing.",
+      "optionRationales": [
+        "This threshold is too small to meet standard diagnostic criteria.",
+        "40 mmHg is double the diagnostic cutoff.",
+        "A 2 bpm heart-rate change is clinically insignificant.",
+        "Correct. ≥20 mmHg systolic or ≥10 mmHg diastolic drop defines orthostatic hypotension."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Clinical Nursing & Internal Medicine Guidelines"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q024",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "fon-positioning",
+      "topicId": "lumbar-puncture",
+      "objective": "Select the proper position to widen intervertebral spaces for lumbar puncture.",
+      "difficulty": "easy",
+      "text": "How should the nurse position an adult patient during a lumbar puncture (LP) to maximize widening of the lumbar intervertebral spaces?",
+      "options": [
+        "Prone flat with arms extended",
+        "Lateral decubitus ('fetal' C-shaped curl with knees drawn to chest and chin tucked)",
+        "Trendelenburg position",
+        "High-Fowler's with neck hyperextended"
+      ],
+      "answer": 1,
+      "rationale": "Flexing the lumbar spine in a lateral C-shaped fetal position (or leaning forward seated over a bedside table) separates the spinous processes for safe needle entry at L3–L4 or L4–L5.",
+      "optionRationales": [
+        "Prone flat compresses lumbar intervertebral spacing.",
+        "Correct. Lateral recumbent fetal curl widens intervertebral spaces.",
+        "Trendelenburg does not flex the spine.",
+        "Neck hyperextension does not flex the lumbar spine."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Fundamentals of Nursing – Diagnostic Procedures"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q025",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "fon-enema",
+      "topicId": "enema-height",
+      "objective": "Recall the safe maximum elevation height for administering a cleansing enema.",
+      "difficulty": "easy",
+      "text": "When administering a cleansing soap-suds or tap-water enema to an adult, what is the recommended maximum height to hang the enema bag above the patient's anus?",
+      "options": [
+        "120 cm (48 inches)",
+        "30 to 45 cm (12 to 18 inches)",
+        "90 cm (36 inches)",
+        "15 cm (6 inches)"
+      ],
+      "answer": 1,
+      "rationale": "Hanging the bag 30–45 cm (12–18 inches) above the rectum ensures gentle hydrostatic pressure, minimizing cramping and mucosal injury.",
+      "optionRationales": [
+        "120 cm risks bowel cramping or perforation.",
+        "Correct. 30–45 cm (12–18 inches) provides safe, gentle gravity flow.",
+        "90 cm creates excessive pressure causing pain and rapid expulsion.",
+        "15 cm may provide insufficient flow for a cleansing enema."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "INC Fundamentals of Nursing Procedure Standards"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q026",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "fon-medication",
+      "topicId": "iv-pump-rate",
+      "objective": "Calculate an intravenous infusion pump rate in mL/hr.",
+      "difficulty": "easy",
+      "text": "An order calls for 500 mL of D5NS to infuse over 6 hours via an electronic infusion pump. At what rate (rounded to the nearest whole number in mL/hr) should the pump be set?",
+      "options": [
+        "100 mL/hr",
+        "63 mL/hr",
+        "75 mL/hr",
+        "83 mL/hr"
+      ],
+      "answer": 3,
+      "rationale": "Rate (mL/hr) = Total volume ÷ Hours = 500 ÷ 6 = 83.33 mL/hr, rounded to 83 mL/hr.",
+      "optionRationales": [
+        "100 mL/hr completes the bag in 5 hours.",
+        "63 mL/hr infuses over roughly 8 hours.",
+        "75 mL/hr delivers 450 mL over 6 hours.",
+        "Correct. 500 ÷ 6 = 83.33 ≈ 83 mL/hr."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original nursing calculation verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q027",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "fon-rights",
+      "topicId": "medication-safety",
+      "objective": "Identify the priority nursing step when discovering a medication error.",
+      "difficulty": "medium",
+      "text": "A nurse realizes immediately after administering oral metoprolol 50 mg to the wrong patient. What is the FIRST priority action?",
+      "options": [
+        "Hide the empty blister pack in a red waste bag",
+        "Immediately assess the patient's vital signs and condition, then notify the prescriber and charge nurse",
+        "Quietly skip documenting the error to avoid disciplinary action",
+        "Wait until the end of the shift to mention it casually"
+      ],
+      "answer": 1,
+      "rationale": "Patient safety always comes first: immediately assess the patient (BP, HR, symptoms), inform the physician for prompt mitigation, then complete transparent incident documentation per hospital policy.",
+      "optionRationales": [
+        "Hiding evidence violates ethical and legal safety standards.",
+        "Correct. Assess the patient immediately first, then escalate and document transparently.",
+        "Concealing medication errors endangers life and breaches nursing ethics.",
+        "Waiting hours delays potentially urgent interventions for hypotension or bradycardia."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "WHO Medication Without Harm & Patient Safety Guidelines"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q028",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "fon-comfort",
+      "topicId": "heat-cold-therapy",
+      "objective": "Select cold versus heat therapy in the acute phase of soft-tissue sprain.",
+      "difficulty": "easy",
+      "text": "During the first 24–48 hours following an acute ankle sprain with swelling and ecchymosis, which local thermal therapy is indicated to reduce edema and pain?",
+      "options": [
+        "Dry heat pad for 45 minutes continuously",
+        "Hot water immersion bath",
+        "Warm paraffin wax dip",
+        "Intermittent cold pack application (15–20 minutes wrapped in cloth)"
+      ],
+      "answer": 3,
+      "rationale": "Cold therapy causes local vasoconstriction, slowing blood flow, edema formation, and nerve conduction velocity during the acute inflammatory phase.",
+      "optionRationales": [
+        "Heat during the acute phase increases vasodilation and swelling.",
+        "Hot water worsens bleeding and edema initially.",
+        "Warm paraffin is used for chronic joint stiffness, not acute sprains.",
+        "Correct. Intermittent cloth-wrapped cold packs limit acute edema and pain."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Fundamentals of Nursing – Comfort & Injury Care"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q029",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "anat-skeletal",
+      "topicId": "longest-strongest-bone",
+      "objective": "Identify the primary pacemaker of the human heart.",
+      "difficulty": "easy",
+      "text": "Which structure initiates the normal cardiac electrical impulse at an intrinsic rate of 60–100 beats/min in a healthy adult?",
+      "options": [
+        "Bundle of His",
+        "Atrioventricular (AV) node",
+        "Sinoatrial (SA) node",
+        "Purkinje fibers"
+      ],
+      "answer": 2,
+      "rationale": "The sinoatrial (SA) node, located in the upper posterior wall of the right atrium, has the fastest intrinsic firing rate (60–100 bpm) and acts as the heart's natural pacemaker.",
+      "optionRationales": [
+        "The Bundle of His conducts impulses from the AV node to the bundle branches.",
+        "The AV node is a backup pacemaker firing at 40–60 bpm.",
+        "Correct. The SA node sets the normal sinus rhythm.",
+        "Purkinje fibers fire intrinsically at only 20–40 bpm."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Human Anatomy & Physiology – Cardiac Conduction"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q030",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "anat-respiratory",
+      "topicId": "surfactant-cells",
+      "objective": "Identify the alveolar cell type responsible for secreting pulmonary surfactant.",
+      "difficulty": "medium",
+      "text": "Which lung alveolar cells secrete pulmonary surfactant to reduce surface tension and prevent alveolar collapse (atelectasis)?",
+      "options": [
+        "Type II pneumocytes",
+        "Type I pneumocytes",
+        "Alveolar macrophages",
+        "Goblet cells"
+      ],
+      "answer": 0,
+      "rationale": "Type II alveolar epithelial cells synthesize and secrete dipalmitoylphosphatidylcholine-rich surfactant, lowering alveolar surface tension.",
+      "optionRationales": [
+        "Correct. Type II pneumocytes produce pulmonary surfactant.",
+        "Type I pneumocytes are thin squamous cells forming the gas-exchange membrane.",
+        "Alveolar macrophages ('dust cells') phagocytose inhaled debris and microbes.",
+        "Goblet cells secrete mucus in the conducting airways, not alveoli."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Human Anatomy & Physiology – Respiratory System"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q031",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "anat-nervous",
+      "topicId": "brocas-area",
+      "objective": "Correlate expressive aphasia with the affected cerebral cortical region.",
+      "difficulty": "medium",
+      "text": "A patient recovering from a left-hemisphere stroke understands spoken commands clearly but speaks in slow, fragmented, effortful phrases. Which cortical area is most likely affected?",
+      "options": [
+        "Broca's area (inferior frontal gyrus)",
+        "Primary visual cortex (occipital lobe)",
+        "Cerebellar vermis",
+        "Wernicke's area (temporal lobe)"
+      ],
+      "answer": 0,
+      "rationale": "Broca's area in the dominant (usually left) frontal lobe controls motor speech production; damage causes non-fluent, expressive aphasia with relatively intact comprehension.",
+      "optionRationales": [
+        "Correct. Broca's area injury causes expressive (non-fluent) aphasia.",
+        "Occipital cortex lesions cause visual field defects.",
+        "Cerebellar vermis lesions cause truncal ataxia.",
+        "Wernicke's area damage produces fluent yet nonsensical speech with poor comprehension."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Human Neuroanatomy & Stroke Localization"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q032",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "anat-endocrine",
+      "topicId": "pituitary-posterior",
+      "objective": "Identify the two hormones stored and released by the posterior pituitary.",
+      "difficulty": "easy",
+      "text": "Which pair of hormones is synthesized in the hypothalamus and stored/released by the posterior pituitary (neurohypophysis)?",
+      "options": [
+        "Oxytocin and Antidiuretic Hormone (ADH/vasopressin)",
+        "Insulin and Glucagon",
+        "TSH and ACTH",
+        "Prolactin and Growth Hormone"
+      ],
+      "answer": 0,
+      "rationale": "The hypothalamus produces oxytocin and ADH, transporting them down axons into the posterior pituitary for release into the bloodstream.",
+      "optionRationales": [
+        "Correct. Oxytocin and ADH are released by the posterior pituitary.",
+        "Insulin and glucagon come from pancreatic islets.",
+        "TSH and ACTH are anterior pituitary hormones.",
+        "Prolactin and GH come from the anterior pituitary."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Human Anatomy & Physiology – Endocrine System"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q033",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "anat-musculoskeletal",
+      "topicId": "neuromuscular-nt",
+      "objective": "Identify the neurotransmitter released at the skeletal neuromuscular junction.",
+      "difficulty": "easy",
+      "text": "Which neurotransmitter crosses the synaptic cleft at the somatic neuromuscular junction to trigger skeletal muscle contraction?",
+      "options": [
+        "GABA",
+        "Dopamine",
+        "Serotonin",
+        "Acetylcholine (ACh)"
+      ],
+      "answer": 3,
+      "rationale": "Motor neuron terminals release acetylcholine (ACh), which binds nicotinic receptors on the muscle motor end plate to initiate depolarization and contraction.",
+      "optionRationales": [
+        "GABA is the main inhibitory CNS neurotransmitter.",
+        "Dopamine acts primarily in the CNS (movement, reward).",
+        "Serotonin regulates mood, sleep, and GI motility.",
+        "Correct. Acetylcholine mediates skeletal muscle contraction."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Human Physiology – Neuromuscular System"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q034",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "anat-gi",
+      "topicId": "intrinsic-factor",
+      "objective": "Identify the gastric cell responsible for secreting hydrochloric acid and intrinsic factor.",
+      "difficulty": "easy",
+      "text": "Which specialized cells of the gastric mucosa secrete BOTH hydrochloric acid (HCl) and intrinsic factor required for Vitamin B12 absorption?",
+      "options": [
+        "Mucous neck cells",
+        "Chief (zymogenic) cells",
+        "Parietal (oxyntic) cells",
+        "G cells"
+      ],
+      "answer": 2,
+      "rationale": "Parietal cells secrete HCl (activating pepsinogen) and intrinsic factor (binding Vitamin B12 for ileal absorption).",
+      "optionRationales": [
+        "Mucous neck cells secrete protective alkaline mucus.",
+        "Chief cells secrete pepsinogen and gastric lipase.",
+        "Correct. Parietal cells secrete HCl and intrinsic factor.",
+        "G cells secrete the hormone gastrin."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Human Anatomy & Physiology – Digestive System"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q035",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "micro-immunology",
+      "topicId": "hypersensitivity-types",
+      "objective": "Classify anaphylaxis under the Gell and Coombs hypersensitivity framework.",
+      "difficulty": "easy",
+      "text": "Under the Gell and Coombs classification, IgE-mediated acute anaphylaxis and allergic asthma represent which type of hypersensitivity reaction?",
+      "options": [
+        "Type III (Immune complex)",
+        "Type II (Cytotoxic)",
+        "Type I (Immediate)",
+        "Type IV (Delayed cell-mediated)"
+      ],
+      "answer": 2,
+      "rationale": "Type I hypersensitivity involves IgE bound to mast cells and basophils, releasing histamine and leukotrienes immediately upon allergen re-exposure.",
+      "optionRationales": [
+        "Type III involves soluble antigen–antibody complexes (e.g., serum sickness, SLE).",
+        "Type II involves IgG/IgM antibodies targeting cell-surface antigens (e.g., hemolytic transfusion reaction).",
+        "Correct. IgE-mediated anaphylaxis is Type I immediate hypersensitivity.",
+        "Type IV is T-cell mediated delayed hypersensitivity (e.g., Mantoux/tuberculin test)."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Medical Microbiology & Immunology"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q036",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "micro-diagnostics",
+      "topicId": "mantoux-reading",
+      "objective": "Identify the correct reading window for a tuberculin skin test (Mantoux).",
+      "difficulty": "easy",
+      "text": "After administering an intradermal PPD (Mantoux) tuberculin skin test on the forearm, when should the nurse measure the transverse diameter of induration?",
+      "options": [
+        "48 to 72 hours",
+        "10 to 15 minutes",
+        "10 to 14 days",
+        "6 to 12 hours"
+      ],
+      "answer": 0,
+      "rationale": "The Mantoux test demonstrates Type IV delayed-type hypersensitivity; induration (NOT erythema) must be read between 48 and 72 hours post-injection.",
+      "optionRationales": [
+        "Correct. Measure induration at 48–72 hours.",
+        "10–15 minutes is for immediate IgE allergy skin testing.",
+        "10–14 days is too late; the reaction fades.",
+        "6–12 hours is too early for T-cell induration to peak."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "MoHFW India NTEP / CDC Tuberculin Skin Test Guidelines"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q037",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "micro-gram-stain",
+      "topicId": "acid-fast-stain",
+      "objective": "Select the classic staining technique used to visualize Mycobacterium tuberculosis.",
+      "difficulty": "easy",
+      "text": "Which differential staining technique is routinely used in sputum microscopy to identify acid-fast bacilli such as Mycobacterium tuberculosis?",
+      "options": [
+        "Leishman stain",
+        "India ink stain",
+        "Periodic acid–Schiff (PAS) stain",
+        "Ziehl–Neelsen (ZN) stain"
+      ],
+      "answer": 3,
+      "rationale": "Mycobacteria have a waxy mycolic-acid cell wall that resists standard Gram staining; Ziehl–Neelsen acid-fast staining highlights them as bright pink/red rods against a blue background.",
+      "optionRationales": [
+        "Leishman stain is used for peripheral blood smears and malaria parasites.",
+        "India ink highlights the polysaccharide capsule of Cryptococcus neoformans.",
+        "PAS stains glycogen and fungal cell walls.",
+        "Correct. Ziehl–Neelsen stain detects acid-fast Mycobacterium tuberculosis."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Medical Microbiology – Diagnostic Staining"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q038",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "nutr-vitamins",
+      "topicId": "fat-soluble-vitamins",
+      "objective": "Identify the fat-soluble vitamin group susceptible to malabsorption in steatorrhea.",
+      "difficulty": "easy",
+      "text": "Which group of vitamins requires dietary fat and bile salts for intestinal absorption and is therefore most prone to deficiency in chronic biliary obstruction?",
+      "options": [
+        "Folate, Niacin, Biotin, and Pantothenic acid",
+        "Vitamins A, D, E, and K",
+        "Vitamin B12 and Vitamin C only",
+        "Vitamins B1, B2, B6, and C"
+      ],
+      "answer": 1,
+      "rationale": "Vitamins A, D, E, and K are fat-soluble and depend on micelle formation with bile salts for absorption.",
+      "optionRationales": [
+        "All listed are water-soluble B-complex vitamins.",
+        "Correct. A, D, E, and K are fat-soluble vitamins.",
+        "B12 and C are water-soluble.",
+        "All listed vitamins are water-soluble."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Human Nutrition & Dietetics"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q039",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "nutr-deficiencies",
+      "topicId": "vitamin-c-scurvy",
+      "objective": "Link bleeding gums, corkscrew hairs, and poor wound healing to the deficient nutrient.",
+      "difficulty": "easy",
+      "text": "A patient with minimal fruit and vegetable intake presents with spongy bleeding gums, petechiae, perifollicular hemorrhage, and poor wound healing (scurvy). Which vitamin is deficient?",
+      "options": [
+        "Vitamin C (ascorbic acid)",
+        "Vitamin A",
+        "Vitamin D",
+        "Vitamin K"
+      ],
+      "answer": 0,
+      "rationale": "Vitamin C is an essential cofactor for collagen hydroxylation; deficiency weakens capillary walls and connective tissue, causing scurvy.",
+      "optionRationales": [
+        "Correct. Vitamin C deficiency causes scurvy.",
+        "Vitamin A deficiency causes night blindness and Bitot's spots.",
+        "Vitamin D deficiency causes rickets in children and osteomalacia in adults.",
+        "Vitamin K deficiency impairs clotting factor synthesis (II, VII, IX, X)."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Nutrition & Dietetics Reference"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q040",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "nutr-dietetics",
+      "topicId": "celiac-gluten-free",
+      "objective": "Identify grains strictly avoided on a gluten-free diet for celiac disease.",
+      "difficulty": "medium",
+      "text": "Which set of staple grains MUST be strictly eliminated from the diet of a patient diagnosed with celiac disease?",
+      "options": [
+        "Ragi, jowar, and bajra",
+        "Potatoes, quinoa, and lentils",
+        "Rice, maize (corn), and millets",
+        "Wheat, barley, and rye"
+      ],
+      "answer": 3,
+      "rationale": "Gluten proteins found in wheat, barley, and rye trigger autoimmune villous atrophy in the small intestine of patients with celiac disease.",
+      "optionRationales": [
+        "Indian millets (ragi, jowar, bajra) are gluten-free.",
+        "Potatoes, quinoa, and lentils are naturally gluten-free.",
+        "Rice, maize, and millets are naturally gluten-free.",
+        "Correct. Wheat, barley, and rye contain gluten and must be avoided."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Therapeutic Nutrition & Gastroenterology"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q041",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-cardiac",
+      "topicId": "heart-failure-left-vs-right",
+      "objective": "Differentiate hallmark signs of left-sided versus right-sided heart failure.",
+      "difficulty": "medium",
+      "text": "Which clinical finding is most characteristic of LEFT-sided heart failure due to pulmonary venous congestion?",
+      "options": [
+        "Isolated jugular venous distension",
+        "Crackles (rales), orthopnea, and pink frothy sputum",
+        "Hepatomegaly and ascites without dyspnea",
+        "Dependent bipedal pitting edema only"
+      ],
+      "answer": 1,
+      "rationale": "Left ventricular failure backs blood up into the left atrium and pulmonary capillaries, causing pulmonary edema (bibasilar crackles, dyspnea, orthopnea, pink frothy sputum).",
+      "optionRationales": [
+        "JVD reflects elevated right atrial pressure.",
+        "Correct. Pulmonary crackles, orthopnea, and pink frothy sputum signal left-sided failure.",
+        "Hepatomegaly and ascites represent systemic venous backup (right-sided failure).",
+        "Dependent ankle edema is classic for right-sided heart failure."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "AHA/ACC Heart Failure Guidelines; Standard MSN"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q042",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-respiratory",
+      "topicId": "tension-pneumothorax",
+      "objective": "Recognize emergent signs of tension pneumothorax and immediate intervention.",
+      "difficulty": "medium",
+      "text": "A trauma patient on positive-pressure ventilation suddenly develops severe hypoxia, hypotension, absent breath sounds on the left, hyperresonance to percussion on the left, and tracheal deviation to the RIGHT. What is the immediate life-saving procedure?",
+      "options": [
+        "Routine incentive spirometry",
+        "Chest physiotherapy",
+        "Endotracheal suctioning alone",
+        "Immediate needle decompression (thoracostomy) of the affected left hemithorax"
+      ],
+      "answer": 3,
+      "rationale": "Tension pneumothorax rapidly compresses the mediastinum and vena cava causing obstructive shock; immediate needle decompression relieves trapped pleural air prior to chest tube insertion.",
+      "optionRationales": [
+        "Incentive spirometry cannot treat a tension pneumothorax.",
+        "Chest physiotherapy does not remove trapped pleural air.",
+        "Suctioning addresses airway secretions, not pleural air trapping.",
+        "Correct. Immediate needle decompression of the left chest relieves fatal intrathoracic pressure."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "ATLS Trauma Guidelines – Thoracic Emergencies"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q043",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-gi",
+      "topicId": "acute-pancreatitis",
+      "objective": "Identify the primary initial nursing management pillars of acute pancreatitis.",
+      "difficulty": "medium",
+      "text": "A patient with acute pancreatitis reports severe epigastric pain radiating to the back, nausea, and elevated serum lipase. Which initial care bundle is standard?",
+      "options": [
+        "Immediate oral NSAIDs with spicy clear liquids",
+        "NPO (bowel rest), aggressive IV crystalloid hydration, and IV analgesia",
+        "Routine iron supplementation",
+        "High-fat oral diet and laxatives"
+      ],
+      "answer": 1,
+      "rationale": "Resting the pancreas (NPO initially until pain/nausea subside), vigorous IV crystalloid resuscitation (usually RL), and effective pain control are cornerstones of acute pancreatitis management.",
+      "optionRationales": [
+        "NSAIDs irritate mucosa and spicy liquids stimulate pancreatic secretion.",
+        "Correct. NPO status, IV fluid resuscitation, and analgesia form core initial management.",
+        "Iron has no role in acute pancreatitis.",
+        "High-fat food strongly stimulates CCK and worsens pancreatic autodigestion."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "ACG Clinical Guidelines – Acute Pancreatitis"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q044",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-gi",
+      "topicId": "appendicitis-safety",
+      "objective": "Identify nursing interventions contraindicated in suspected acute appendicitis.",
+      "difficulty": "easy",
+      "text": "A young adult awaits surgical evaluation for suspected acute appendicitis (right lower quadrant pain, McBurney's point tenderness, fever). Which action should the nurse AVOID?",
+      "options": [
+        "Applying a heating pad directly to the abdomen or giving laxatives",
+        "Keeping the patient NPO",
+        "Monitoring vital signs and pain trends",
+        "Establishing IV access"
+      ],
+      "answer": 0,
+      "rationale": "Local heat increases blood flow and laxatives stimulate peristalsis—both markedly increase the risk of appendiceal perforation and peritonitis.",
+      "optionRationales": [
+        "Correct. Heat and laxatives are strictly avoided due to perforation risk.",
+        "Keeping the patient NPO prepares safely for potential emergency appendectomy.",
+        "Frequent monitoring detects worsening peritoneal signs.",
+        "IV access prepares for fluids, antibiotics, and surgery."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Medical-Surgical Nursing – Abdominal Emergencies"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q045",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-endocrine",
+      "topicId": "thyroid-storm",
+      "objective": "Recognize classic manifestations of life-threatening thyroid storm.",
+      "difficulty": "medium",
+      "text": "A patient with untreated Graves' disease develops hyperthermia (40.5°C), extreme tachycardia (160/min), agitation, delirium, and vomiting after an infection. Which emergency should the nurse recognize?",
+      "options": [
+        "Myxedema coma",
+        "Hypoparathyroidism",
+        "Thyroid storm (thyrotoxic crisis)",
+        "Addison's disease"
+      ],
+      "answer": 2,
+      "rationale": "Thyroid storm is an acute hypermetabolic exaggeration of hyperthyroidism featuring fever, severe tachycardia/atrial fibrillation, CNS agitation/delirium, and GI distress.",
+      "optionRationales": [
+        "Myxedema coma presents with hypothermia, bradycardia, and lethargy.",
+        "Hypoparathyroidism presents with hypocalcemic tetany.",
+        "Correct. Severe hyperthermia, tachycardia, and delirium indicate thyroid storm.",
+        "Addison's disease presents with hypotension, hyponatremia, and hyperkalemia."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "American Thyroid Association Guidelines; Critical Care Nursing"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q046",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-renal",
+      "topicId": "nephrolithiasis-priority",
+      "objective": "Prioritize nursing care during an acute renal colic episode.",
+      "difficulty": "easy",
+      "text": "A patient with suspected ureteric stone presents with severe flank pain radiating to the groin. What is the nurse's key ongoing assessment besides analgesia and hydration?",
+      "options": [
+        "Restricting all oral fluids completely",
+        "Maintaining complete bedrest for 2 weeks",
+        "Measuring daily head circumference",
+        "Straining all urine to capture any passed calculus for chemical analysis"
+      ],
+      "answer": 3,
+      "rationale": "Straining urine confirms stone passage and allows laboratory composition analysis (e.g., calcium oxalate, uric acid) to guide future dietary and pharmacologic prevention.",
+      "optionRationales": [
+        "Adequate hydration helps flush small calculi downward.",
+        "Gentle ambulation actually assists stone passage.",
+        "Head circumference is a pediatric growth metric.",
+        "Correct. Straining all urine captures passed stones for analysis."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Urological & Medical-Surgical Nursing"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q047",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-neurology",
+      "topicId": "myasthenia-gravis",
+      "objective": "Identify the core clinical feature of myasthenia gravis.",
+      "difficulty": "medium",
+      "text": "Which clinical pattern is the hallmark presentation of myasthenia gravis (autoimmune destruction of postsynaptic acetylcholine receptors)?",
+      "options": [
+        "Unilateral cogwheel rigidity and resting pill-rolling tremor",
+        "Severe muscle spasms triggered by touch",
+        "Ascending symmetric paralysis following viral gastroenteritis",
+        "Fluctuating muscle weakness that worsens with activity and improves with rest"
+      ],
+      "answer": 3,
+      "rationale": "Myasthenia gravis classically produces fatigable voluntary muscle weakness (ptosis, diplopia, dysphagia) that worsens late in the day or with repetitive use and improves with rest.",
+      "optionRationales": [
+        "Cogwheel rigidity and resting tremor describe Parkinson's disease.",
+        "Hyperexcitable spasms suggest tetanus or hypocalcemia.",
+        "Ascending paralysis describes Guillain–Barré syndrome.",
+        "Correct. Fatigable weakness improving with rest defines myasthenia gravis."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Neurological Nursing Reference"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q048",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-hematology",
+      "topicId": "dic-manifestation",
+      "objective": "Identify the paradoxical hallmark laboratory profile of Disseminated Intravascular Coagulation (DIC).",
+      "difficulty": "difficult",
+      "text": "Which laboratory pattern strongly supports a diagnosis of acute Disseminated Intravascular Coagulation (DIC) in a septic trauma patient?",
+      "options": [
+        "Elevated platelets, elevated fibrinogen, normal PT/aPTT",
+        "Low platelets, low fibrinogen, prolonged PT/aPTT, and markedly elevated D-dimer",
+        "Isolated elevated hemoglobin with normal coagulation tests",
+        "Normal platelets with low D-dimer"
+      ],
+      "answer": 1,
+      "rationale": "Widespread microvascular clotting consumes platelets, fibrinogen, and clotting factors (causing low platelets/fibrinogen and prolonged PT/aPTT) while fibrinolysis spikes D-dimer levels.",
+      "optionRationales": [
+        "This describes a hypercoagulable/reactive state, not consumptive coagulopathy.",
+        "Correct. Thrombocytopenia, hypofibrinogenemia, prolonged PT/aPTT, and high D-dimer define DIC.",
+        "Not consistent with DIC.",
+        "Low D-dimer essentially rules out active DIC."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "ISTH Diagnostic Scoring Criteria for DIC"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q049",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "pharm-dosage",
+      "topicId": "iv-furosemide-calc",
+      "objective": "Calculate an intravenous loop diuretic injection volume accurately.",
+      "difficulty": "easy",
+      "text": "Order: Furosemide 40 mg IV stat. Available ampoule: Furosemide 20 mg per 2 mL. How many millilitres should the nurse draw up?",
+      "options": [
+        "6 mL",
+        "4 mL",
+        "3 mL",
+        "2 mL"
+      ],
+      "answer": 1,
+      "rationale": "Volume = (Desired ÷ Available) × mL = (40 ÷ 20) × 2 = 2 × 2 = 4 mL.",
+      "optionRationales": [
+        "6 mL provides 60 mg (overdose).",
+        "Correct. (40 / 20) × 2 mL = 4 mL.",
+        "3 mL provides 30 mg.",
+        "2 mL provides only 20 mg."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original nursing dosage calculation verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q050",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "pharm-dosage",
+      "topicId": "thyroxine-tablet-calc",
+      "objective": "Convert milligrams to micrograms accurately to calculate oral tablet count.",
+      "difficulty": "easy",
+      "text": "A patient is prescribed oral levothyroxine 0.1 mg daily. Available tablets are labelled 50 mcg each. How many tablets should the nurse administer?",
+      "options": [
+        "0.5 tablet",
+        "2 tablets",
+        "4 tablets",
+        "1 tablet"
+      ],
+      "answer": 1,
+      "rationale": "Convert mg to mcg: 0.1 mg = 100 mcg. Tablets = 100 mcg ÷ 50 mcg/tablet = 2 tablets.",
+      "optionRationales": [
+        "0.5 tablet provides 25 mcg.",
+        "Correct. 0.1 mg = 100 mcg = 2 tablets of 50 mcg.",
+        "4 tablets would give 200 mcg (double dose).",
+        "1 tablet provides 50 mcg (half the dose)."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original nursing dosage calculation verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q051",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "pharm-cardiovascular",
+      "topicId": "ace-inhibitor-side-effect",
+      "objective": "Identify the classic dry cough mechanism linked to ACE inhibitors.",
+      "difficulty": "easy",
+      "text": "A patient started on oral enalapril (an ACE inhibitor) for hypertension develops a persistent, dry, non-productive hacking cough. Accumulation of which endogenous mediator causes this adverse effect?",
+      "options": [
+        "Bradykinin",
+        "Aldosterone",
+        "Dopamine",
+        "Histamine"
+      ],
+      "answer": 0,
+      "rationale": "ACE normally breaks down bradykinin; inhibiting ACE elevates bradykinin levels in the respiratory tract, causing a dry cough (switching to an ARB avoids this).",
+      "optionRationales": [
+        "Correct. Bradykinin accumulation produces the classic ACE-inhibitor dry cough.",
+        "Aldosterone actually decreases with ACE inhibition.",
+        "Dopamine does not cause ACE-inhibitor cough.",
+        "Histamine mediates allergic bronchospasm."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Clinical Pharmacology – Antihypertensive Agents"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q052",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "pharm-respiratory",
+      "topicId": "albuterol-vs-ipratropium",
+      "objective": "Identify the priority teaching point when using both a bronchodilator and inhaled corticosteroid.",
+      "difficulty": "medium",
+      "text": "A patient with persistent asthma uses BOTH a short-acting beta-2 agonist inhaler (salbutamol) and an inhaled corticosteroid (budesonide). Which sequence and hygiene practice should the nurse teach?",
+      "options": [
+        "Mix both inhalers inside the mouth at the same second",
+        "Inhale salbutamol first (wait 1–5 min) to open airways, then inhale budesonide, and rinse mouth/spit afterward",
+        "Use budesonide exclusively for sudden acute wheezing attacks",
+        "Inhale steroid first, then salbutamol; never rinse mouth"
+      ],
+      "answer": 1,
+      "rationale": "Salbutamol dilates airways first so the steroid penetrates deeper; rinsing and spitting after inhaled corticosteroids prevents oropharyngeal candidiasis (thrush).",
+      "optionRationales": [
+        "Simultaneous actuation impairs correct inhalation technique.",
+        "Correct. Bronchodilator first, corticosteroid second, then rinse and spit.",
+        "Inhaled corticosteroids are maintenance controllers, not fast rescue drugs.",
+        "Reversing the order lowers steroid delivery; skipping rinsing risks oral thrush."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "GINA Asthma Management Guidelines"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q053",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "pharm-antidotes",
+      "topicId": "benzodiazepine-reversal",
+      "objective": "Match benzodiazepine overdose with its specific competitive antagonist.",
+      "difficulty": "easy",
+      "text": "Which intravenous reversal agent is the specific competitive antagonist for acute benzodiazepine (e.g., diazepam, midazolam) overdose?",
+      "options": [
+        "Protamine sulphate",
+        "Naloxone",
+        "Atropine",
+        "Flumazenil"
+      ],
+      "answer": 3,
+      "rationale": "Flumazenil competitively antagonizes the benzodiazepine binding site on GABA-A receptors (caution: can precipitate seizures in chronic benzodiazepine users or mixed TCA overdose).",
+      "optionRationales": [
+        "Protamine sulphate reverses heparin.",
+        "Naloxone reverses opioids.",
+        "Atropine treats bradycardia and organophosphate poisoning.",
+        "Correct. Flumazenil reverses benzodiazepines."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Clinical Toxicology & Pharmacology"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q054",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "pharm-gi",
+      "topicId": "ppi-timing",
+      "objective": "Advise optimal meal timing for proton pump inhibitor (PPI) administration.",
+      "difficulty": "easy",
+      "text": "To achieve maximal gastric acid suppression, when should a nurse advise a patient to take oral pantoprazole or omeprazole?",
+      "options": [
+        "Strictly after lunch",
+        "Along with a double dose of antacid",
+        "30 to 60 minutes before breakfast (first meal of the day)",
+        "Immediately at bedtime on a full stomach"
+      ],
+      "answer": 2,
+      "rationale": "PPIs irreversibly inhibit actively secreting H⁺/K⁺-ATPase proton pumps, which peak when food is ingested; dosing 30–60 minutes before breakfast ensures maximum drug presence at peak pump activation.",
+      "optionRationales": [
+        "Morning pre-meal dosing is superior to post-lunch dosing.",
+        "Antacids are unnecessary concurrently and do not activate proton pumps.",
+        "Correct. Take 30–60 minutes before the first meal of the day.",
+        "Bedtime dosing misses the morning peak of activated proton pumps."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Clinical Pharmacology – GI Agents"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q055",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-cardiac",
+      "topicId": "atrial-fibrillation-risk",
+      "objective": "Identify the primary thromboembolic complication of chronic atrial fibrillation.",
+      "difficulty": "easy",
+      "text": "Why are patients with persistent atrial fibrillation routinely evaluated for oral anticoagulation therapy?",
+      "options": [
+        "Correction of hyperkalemia",
+        "Prevention of acute appendicitis",
+        "Risk of pulmonary edema alone",
+        "Stasis of blood in the left atrium/appendage promotes thrombus formation and ischemic stroke"
+      ],
+      "answer": 3,
+      "rationale": "Unorganized atrial quivering causes blood stasis (especially in the left atrial appendage), risking mural thrombi that embolize to the brain causing ischemic stroke.",
+      "optionRationales": [
+        "Anticoagulants do not lower serum potassium.",
+        "Unrelated to appendicitis.",
+        "Anticoagulants prevent thromboembolism, not pulmonary edema.",
+        "Correct. Left atrial stasis dramatically raises embolic ischemic stroke risk."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "AHA/ACC/ESC Atrial Fibrillation Guidelines"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q056",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-orthopedics",
+      "topicId": "fat-embolism",
+      "objective": "Recognize classic triad features of fat embolism syndrome after long-bone fracture.",
+      "difficulty": "medium",
+      "text": "Forty-eight hours after an open femur shaft fracture, a patient develops sudden hypoxemia, confusion, and a petechial rash across the anterior chest, axillae, and conjunctivae. Which complication should the nurse suspect FIRST?",
+      "options": [
+        "Osteomyelitis",
+        "Fat embolism syndrome",
+        "Deep vein thrombosis without pulmonary signs",
+        "Simple contact dermatitis"
+      ],
+      "answer": 1,
+      "rationale": "The classic triad of fat embolism syndrome (24–72 hours post long-bone fracture) is hypoxemia/respiratory distress, neurologic alteration, and petechial rash on the upper trunk/neck/conjunctivae.",
+      "optionRationales": [
+        "Osteomyelitis is a subacute/chronic bone infection.",
+        "Correct. Hypoxemia + confusion + upper-body petechiae 48h post-femur fracture defines fat embolism syndrome.",
+        "DVT alone does not cause petechial upper-chest rash and acute confusion.",
+        "Contact dermatitis does not produce acute hypoxemia and encephalopathy."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Orthopedic & Trauma Nursing"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q057",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-ophthalmology",
+      "topicId": "angle-closure-glaucoma",
+      "objective": "Recognize the acute emergency presentation of narrow-angle closure glaucoma.",
+      "difficulty": "medium",
+      "text": "A patient presents with sudden excruciating unilateral eye pain, blurred vision with halos around lights, a firm 'rock-hard' eyeball, nausea/vomiting, and a mid-dilated fixed pupil. What is the diagnosis?",
+      "options": [
+        "Open-angle chronic glaucoma",
+        "Bacterial conjunctivitis",
+        "Acute angle-closure glaucoma",
+        "Senile cataract"
+      ],
+      "answer": 2,
+      "rationale": "Acute angle-closure glaucoma causes abrupt, sight-threatening elevation in intraocular pressure requiring immediate ophthalmic pressure-lowering therapy (e.g., acetazolamide, pilocarpine, mannitol).",
+      "optionRationales": [
+        "Open-angle glaucoma is painless and gradually reduces peripheral vision.",
+        "Conjunctivitis causes discharge/grittiness without severe IOP spike or vomiting.",
+        "Correct. Sudden painful eye, halos, fixed mid-dilated pupil, and nausea define acute angle-closure glaucoma.",
+        "Cataracts cause painless progressive lens clouding."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Ophthalmology Nursing Reference"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q058",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "pharm-endocrine",
+      "topicId": "corticosteroid-tapering",
+      "objective": "Explain why prolonged systemic corticosteroids must be tapered gradually rather than stopped abruptly.",
+      "difficulty": "easy",
+      "text": "A patient who has taken high-dose oral prednisolone daily for 6 months must NEVER stop the medication abruptly because doing so risks:",
+      "options": [
+        "Acute adrenal insufficiency (HPA-axis suppression crisis)",
+        "Immediate rebound hyperthyroidism",
+        "Acute severe hyperglycemia",
+        "Instant bone marrow hyperproliferation"
+      ],
+      "answer": 0,
+      "rationale": "Exogenous steroids suppress the hypothalamic–pituitary–adrenal (HPA) axis and atrophy the adrenal cortex; abrupt withdrawal precipitates life-threatening secondary adrenal insufficiency.",
+      "optionRationales": [
+        "Correct. Gradual tapering allows the suppressed HPA axis to recover safely.",
+        "Hyperthyroidism is unrelated to steroid withdrawal.",
+        "Hyperglycemia occurs during steroid use, not abrupt withdrawal.",
+        "Steroid withdrawal causes adrenal crisis, not marrow hyperproliferation."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Clinical Pharmacology – Endocrine Agents"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q059",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-dermatology",
+      "topicId": "anaphylactic-vs-stevens-johnson",
+      "objective": "Recognize mucocutaneous sloughing and blistering as a severe drug reaction.",
+      "difficulty": "medium",
+      "text": "Shortly after starting carbamazepine, a patient develops fever, painful oral/ocular mucosal erosions, dusky skin lesions, and positive Nikolsky sign (epidermal detachment with gentle pressure). Which severe reaction is suspected?",
+      "options": [
+        "Simple urticaria",
+        "Stevens–Johnson syndrome / Toxic Epidermal Necrolysis (SJS/TEN)",
+        "Psoriasis vulgaris",
+        "Tinea corporis"
+      ],
+      "answer": 1,
+      "rationale": "SJS/TEN is a life-threatening drug-induced mucocutaneous necrosis featuring mucosal involvement, epidermal sloughing, and positive Nikolsky sign; discontinue the offending drug immediately and manage like severe burns.",
+      "optionRationales": [
+        "Urticaria produces raised pruritic wheals without mucosal sloughing.",
+        "Correct. Mucosal erosions + epidermal detachment + Nikolsky sign define SJS/TEN.",
+        "Psoriasis produces chronic silvery plaques.",
+        "Tinea is a superficial fungal ringworm infection."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Dermatology & Clinical Pharmacology"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q060",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "pharm-hematology",
+      "topicId": "warfarin-monitoring",
+      "objective": "State the standard target INR range for routine non-valvular atrial fibrillation or DVT warfarin therapy.",
+      "difficulty": "easy",
+      "text": "For most patients taking oral warfarin for deep vein thrombosis (DVT) or non-valvular atrial fibrillation, what is the standard target International Normalized Ratio (INR) range?",
+      "options": [
+        "2.0 – 3.0",
+        "6.0 – 7.5",
+        "4.0 – 5.0",
+        "0.8 – 1.2"
+      ],
+      "answer": 0,
+      "rationale": "A therapeutic INR of 2.0–3.0 balances effective thromboembolism prevention with acceptable bleeding risk for most standard indications.",
+      "optionRationales": [
+        "Correct. Target INR for DVT/AF is 2.0–3.0.",
+        "6.0–7.5 represents dangerous supratherapeutic anticoagulation.",
+        "4.0–5.0 significantly elevates major hemorrhage risk.",
+        "0.8–1.2 is normal un-anticoagulated baseline."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "AHA/ACC/CHEST Antithrombotic Therapy Guidelines"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q061",
+      "sectionId": "sec-4-obg-pediatrics",
+      "chapterId": "obg-antenatal",
+      "topicId": "anc-visits-who",
+      "objective": "Recall the minimum recommended antenatal visits under India's national programme.",
+      "difficulty": "easy",
+      "text": "Under MoHFW India guidelines, at least how many structured antenatal care (ANC) visits are recommended for an uncomplicated pregnancy (minimum national baseline)?",
+      "options": [
+        "4 visits",
+        "10 visits",
+        "2 visits",
+        "15 visits"
+      ],
+      "answer": 0,
+      "rationale": "While WHO 2016 promotes 8 contacts globally, India's MoHFW standard baseline tracks a minimum of 4 structured ANC visits (1st: <12 wks, 2nd: 14–26 wks, 3rd: 28–34 wks, 4th: 36 wks–term).",
+      "optionRationales": [
+        "Correct. A minimum of 4 structured ANC visits is the MoHFW baseline standard.",
+        "10 visits exceed the minimum baseline.",
+        "2 visits are insufficient to detect high-risk complications.",
+        "15 visits are only for high-risk specialized monitoring."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "MoHFW India – Antenatal Care Guidelines (RMNCH+A)"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q062",
+      "sectionId": "sec-4-obg-pediatrics",
+      "chapterId": "obg-antenatal",
+      "topicId": "quickening",
+      "objective": "Identify the typical gestational age when a primigravida first perceives fetal movements.",
+      "difficulty": "easy",
+      "text": "At approximately what gestational age does a primigravida (first-time mother) typically first feel fetal movements (quickening)?",
+      "options": [
+        "8 to 10 weeks",
+        "12 to 14 weeks",
+        "18 to 20 weeks",
+        "28 to 30 weeks"
+      ],
+      "answer": 2,
+      "rationale": "Primigravidas usually perceive quickening around 18–20 weeks; multigravidas may notice it slightly earlier (16–18 weeks).",
+      "optionRationales": [
+        "At 8–10 weeks the fetus is too small for maternal perception.",
+        "12–14 weeks is generally too early to feel movements reliably.",
+        "Correct. Quickening typically occurs at 18–20 weeks in a primigravida.",
+        "28–30 weeks is well into the third trimester."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Midwifery & Obstetrical Nursing Reference"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q063",
+      "sectionId": "sec-4-obg-pediatrics",
+      "chapterId": "obg-labour",
+      "topicId": "active-management-3rd-stage",
+      "objective": "Identify the primary uterotonic drug recommended in Active Management of the Third Stage of Labour (AMTSL).",
+      "difficulty": "easy",
+      "text": "Under WHO and MoHFW India guidelines for Active Management of the Third Stage of Labour (AMTSL), which uterotonic is the drug of choice immediately after delivery of the baby?",
+      "options": [
+        "Oxytocin 10 IU IM",
+        "Magnesium sulphate 4 g IV",
+        "Diazepam 10 mg IV",
+        "Atropine 0.6 mg IM"
+      ],
+      "answer": 0,
+      "rationale": "Oxytocin 10 IU IM within 1 minute of birth (plus controlled cord traction by skilled staff and assessment of uterine tone) is the cornerstone of AMTSL to prevent PPH.",
+      "optionRationales": [
+        "Correct. Oxytocin 10 IU IM is the recommended first-line uterotonic in AMTSL.",
+        "Magnesium sulphate prevents/treats eclamptic seizures, not PPH.",
+        "Diazepam is a sedative/anticonvulsant, not a uterotonic.",
+        "Atropine is an anticholinergic."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "WHO Recommendations for PPH Prevention; MoHFW Dakshata"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q064",
+      "sectionId": "sec-4-obg-pediatrics",
+      "chapterId": "obg-postnatal",
+      "topicId": "exclusive-breastfeeding",
+      "objective": "Recall the recommended duration of exclusive breastfeeding.",
+      "difficulty": "easy",
+      "text": "According to WHO and Ministry of Health and Family Welfare (India) guidelines, healthy infants should be exclusively breastfed for the first:",
+      "options": [
+        "2 months",
+        "6 months",
+        "4 months",
+        "12 months"
+      ],
+      "answer": 1,
+      "rationale": "Exclusive breastfeeding (breast milk only—no water, honey, or formula; only prescribed medicines/vitamins/ORS) is recommended for the first 6 months, with continued breastfeeding up to 2 years and beyond.",
+      "optionRationales": [
+        "2 months is far too short.",
+        "Correct. Exclusive breastfeeding is recommended for the first 6 months of life.",
+        "4 months precedes the WHO 6-month recommendation.",
+        "Complementary foods must begin at 6 months; breast milk alone is inadequate at 12 months."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "WHO / MoHFW Infant and Young Child Feeding (IYCF) Guidelines"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    },
+    {
+      "id": "norcet-pre-m03-q065",
+      "sectionId": "sec-4-obg-pediatrics",
+      "chapterId": "obg-anatomy",
+      "topicId": "fundal-height-20-weeks",
+      "objective": "Estimate uterine fundal height landmarks during abdominal palpation.",
+      "difficulty": "easy",
+      "text": "During an abdominal examination of a normal singleton pregnancy, at approximately what gestational age does the uterine fundus reach the level of the maternal umbilicus?",
+      "options": [
+        "12 weeks",
+        "16 weeks",
+        "36 weeks",
+        "20 to 24 weeks"
+      ],
+      "answer": 3,
+      "rationale": "Symphyseal–fundal landmarks: 12 wks = symphysis pubis; 16 wks = midway to umbilicus; 20–24 wks = level of umbilicus; 36 wks = xiphoid process/costal margin.",
+      "optionRationales": [
+        "At 12 weeks the fundus is just palpable above the symphysis pubis.",
+        "At 16 weeks it sits halfway between symphysis and umbilicus.",
+        "At 36 weeks it reaches the xiphoid sternum.",
+        "Correct. The fundus reaches the umbilicus around 20–24 weeks."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Midwifery & Obstetrical Nursing Reference"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-03"
+    }
+  ]
+}
