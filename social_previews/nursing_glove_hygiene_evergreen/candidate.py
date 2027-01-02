@@ -13,12 +13,16 @@ SOURCE_ID="nursing.gloves.hand-hygiene.moment2.v1"
 IDENTITY="nursing-gloves-hand-hygiene-moment2-v1"
 WHO="https://www.who.int/campaigns/world-hand-hygiene-day/2025/frequently-asked-questions"
 CDC="https://www.cdc.gov/clean-hands/hcp/clinical-safety/index.html"
+TRANSCRIPT_SHA="4e869fdb3838c37ed918b27dec5cb766def46db3fae3f1340cec7171fc0683d2"
+FACTS_SHA="98698934e86243788704b8de11e35f32bf27e5cc376597d7f443512b556fd7e7"
+SCENE_SHA="f4fd9323321a4cac5630ea4eafbe9720dd4ef8d56047f4fa505687465a94801e"
+CAPTION_SHA="2d2a271fb43a9b149bd8d311ec56b75383457c35ecec5475f8dd24368507cc66"
 MAX_HTML=2*1024*1024
 class CandidateError(RuntimeError):pass
 def canonical_sha(x):return sha256(json.dumps(x,sort_keys=True,separators=(",",":"),ensure_ascii=False).encode()).hexdigest()
 def manifest():
  m=json.loads((ROOT/"manifest.json").read_text(encoding="utf-8"))
- if m.get("account")!="nursing" or m.get("category")!="nursing_concept" or m.get("source_id")!=SOURCE_ID or m.get("identity")!=IDENTITY or m.get("official_url")!=WHO or m.get("supporting_url")!=CDC or m.get("source_reviewed") is not True or m.get("published_at") is not None or m.get("event_at") is not None or len(m.get("sections",[]))!=5 or " ".join(x["script"] for x in m["sections"])!=m["transcript"] or sha256(m["transcript"].encode()).hexdigest()!=m["transcript_sha256"] or canonical_sha(m["sections"])!=m["scene_plan_sha256"] or canonical_sha(m["facts"])!=m["normalized_content_sha256"] or sha256(m["caption"].encode()).hexdigest()!=m["caption_sha256"] or m["voice"]["name"]!="Kore":raise CandidateError("GLOVE_MANIFEST_PIN_MISMATCH")
+ if m.get("account")!="nursing" or m.get("category")!="nursing_concept" or m.get("source_id")!=SOURCE_ID or m.get("identity")!=IDENTITY or m.get("official_url")!=WHO or m.get("supporting_url")!=CDC or m.get("source_reviewed") is not True or m.get("published_at") is not None or m.get("event_at") is not None or len(m.get("sections",[]))!=5 or " ".join(x["script"] for x in m["sections"])!=m["transcript"] or m["transcript_sha256"]!=TRANSCRIPT_SHA or sha256(m["transcript"].encode()).hexdigest()!=TRANSCRIPT_SHA or m["scene_plan_sha256"]!=SCENE_SHA or canonical_sha(m["sections"])!=SCENE_SHA or m["normalized_content_sha256"]!=FACTS_SHA or canonical_sha(m["facts"])!=FACTS_SHA or m["caption_sha256"]!=CAPTION_SHA or sha256(m["caption"].encode()).hexdigest()!=CAPTION_SHA or m["voice"]["name"]!="Kore":raise CandidateError("GLOVE_MANIFEST_PIN_MISMATCH")
  return m
 class Visible(HTMLParser):
  def __init__(self):super().__init__(convert_charrefs=True);self.hidden=0;self.parts=[]
@@ -33,7 +37,7 @@ def norm(text):return " ".join(text.casefold().split())
 ANCHORS={
 WHO:("medical gloves can get contaminated","glove use does not modify","replace the need for hand hygiene","same patient","reuse of gloves"),
 CDC:("gloves are not a substitute for hand hygiene","before donning gloves","after removing gloves","soiled body site to a clean body site","before performing an aseptic task","when hands are visibly soiled")}
-FRESH_UNAVAILABLE=frozenset("CRPF_"+part+"_"+reason for part in ("LISTING","SOURCE") for reason in ("HTTP_403","HTTP_429","HTTP_5XX","TLS","DNS","TIMEOUT","NETWORK"))
+FRESH_UNAVAILABLE=frozenset("CRPF_"+part+"_"+reason for part in ("LISTING","SOURCE") for reason in ("HTTP_403","HTTP_429","HTTP_500","HTTP_502","HTTP_503","HTTP_504","TLS_UNVERIFIED","TLS_OR_PROTOCOL_INVALID","DNS_TEMPORARY","TIMEOUT","NETWORK_UNAVAILABLE"))
 def fetch_html(url):
  try:return bounded_get(url,set(ANCHORS),"text/html",MAX_HTML)
  except SourceUnavailable as e:raise CandidateError("GLOVE_SOURCE_"+str(e)) from None
