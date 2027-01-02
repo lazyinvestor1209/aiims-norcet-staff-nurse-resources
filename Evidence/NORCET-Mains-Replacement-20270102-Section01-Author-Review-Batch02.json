@@ -14,9 +14,9 @@
   "section": 1,
   "plannedSectionSize": 40,
   "plannedFullPaperSize": 160,
-  "authoredCandidates": 6,
+  "authoredCandidates": 5,
   "language": "en",
-  "sourceReview": "Exact source sections checked; no clinical or publication admission. Independent content/semantic review and five-provider question-level coaching evidence pending.",
+  "sourceReview": "Initial independent review of f2b586d4423e17ecf605cd2ecab7e88812aecb41 found five clinically defensible distinct candidates and one unresolved semantic overlap. Removed S1-29, clarified S1-28 per primary sources and reviewer; exact amended head pending recheck. Entire batch held; full paper and all-bank/open-candidate semantic clearance and five-provider question-level coaching evidence pending.",
   "comparison": {
     "nursingSnapshot": "5226d792691b57c14a58ff180bd25a32548862fd",
     "currentMainAtCheck": "182d91e536529768d75105771961476c460df850",
@@ -43,6 +43,10 @@
       {
         "objectiveId": "S1-32",
         "reason": "Existing Mental Health Topic-Wise Starter Q1 asks interpretation of threatening voices and assessment of content/immediate safety; same core safety action."
+      },
+      {
+        "objectiveId": "S1-29",
+        "reason": "Conservative semantic hold after independent review: Neonatal 01D-Neonatal-Breastfeeding-Assessment-and-Feeding-Support Q06 tests actual milk transfer using audible swallowing; our conflicting good-attachment/long-duration/suckling cue case requires closely related core transfer judgment. Distinguishability was not independently resolved, so removed rather than force quota. Q04 asks attachment sign; Q15 calculates weight loss; Neonatal Mock05 Q025 asks bottle introduction timing."
       }
     ],
     "independentReviewRequired": true
@@ -126,7 +130,7 @@
           }
         ],
         "authorDistinction": "Prior orthostatic questions evaluate pressure fall, symptomatic assessment/safety and generic hypertension. No targeted match for exaggerated upright systolic rise versus orthostatic hypertension consensus definition.",
-        "status": "author-reviewed lexical plus targeted clinical-objective screen; exact independent review pending"
+        "status": "author and prior-version independent clinical/nearest-comparator checks; exact amended head and full-bank semantic audit pending"
       }
     },
     {
@@ -207,7 +211,7 @@
           }
         ],
         "authorDistinction": "Existing orthopnea items ask symptom name or general LV failure pulmonary capillary pressure. This asks the immediate position-induced central venous volume redistribution without new intake, which is not identical to symptom naming or general congestive mechanism.",
-        "status": "author-reviewed lexical plus targeted clinical-objective screen; exact independent review pending"
+        "status": "author and prior-version independent clinical/nearest-comparator checks; exact amended head and full-bank semantic audit pending"
       }
     },
     {
@@ -288,30 +292,30 @@
           }
         ],
         "authorDistinction": "Existing nervous-system Mock01 v2 Q011 asks localization when forehead is spared and lower face weak. This explicitly assesses limitations of that heuristic when upper face is weak, supported by primary ischemic stroke study.",
-        "status": "author-reviewed lexical plus targeted clinical-objective screen; exact independent review pending"
+        "status": "author and prior-version independent clinical/nearest-comparator checks; exact amended head and full-bank semantic audit pending"
       }
     },
     {
       "objectiveId": "S1-28",
       "chapter": "Neonatal-Nursing",
       "topic": "Serious young-infant illness classification despite normal temperature",
-      "stem": "A 5-day-old infant has recently become unable to feed effectively and moves only when stimulated during assessment. Axillary temperature is within the reference range. Under the Indian 2023 IMNCI medical-officer chart for young infants, which classification is supported?",
+      "stem": "A 5-day-old infant has recently stopped feeding well. During assessment, the awake infant moves only briefly when stimulated and then stops moving. Axillary temperature is within the reference range. Under the Indian 2023 IMNCI medical-officer chart for young infants, which classification is supported?",
       "options": {
         "A": "Feeding problem without serious illness, since the temperature is normal.",
         "B": "Local bacterial infection, since feeding has changed but there is no reported convulsion.",
-        "C": "No serious bacterial infection, provided respiratory rate is not elevated.",
+        "C": "Infection unlikely, provided respiratory rate is not elevated.",
         "D": "Possible serious bacterial infection or very severe disease, requiring urgent attention and referral."
       },
       "answer": "D",
       "rationales": {
         "A": "Feeding difficulty needs assessment, but the accompanying markedly reduced spontaneous movement is an independent severe sign in the named chart.",
         "B": "The chart’s local infection classification relies on local signs, not reduced movement and inadequate feeding alone; systemic severe illness must be considered.",
-        "C": "Other severe signs are sufficient for urgent classification. A normal temperature or respiratory rate does not override them.",
+        "C": "The medical-officer chart reserves infection unlikely for infants with no signs of bacterial infection or very severe disease. The present severe findings prevent this classification even if temperature and breathing rate are normal.",
         "D": "Not feeding well and movement only after stimulation are severe young-infant criteria in the cited Indian chart; urgent assessment and referral should not wait for fever."
       },
       "source": {
         "url": "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/IMNCI-Module-2023-For-Medical-Officers/IMNCI-Chart-booklet-Medical-Officer-2023.pdf#page=5",
-        "sourceScope": "India NHM 2023 medical officer IMNCI chart p5, young infant severe criteria and classification. The infant is within the young-infant age band; no treatment dose or pre-referral procedure specified."
+        "sourceScope": "India NHM 2023 medical officer IMNCI chart p5, young infant severe criteria and classification. The infant is within the young-infant age band; no treatment dose or pre-referral procedure specified. Medical Officer Participant Module PDF pp38–39 verifies exact green category 'infection unlikely' and severe classification: https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/IMNCI-Module-2023-For-Medical-Officers/IMNCI-Participants-Module-Medical-Officer-2023.pdf#page=38. Health Worker Participant Module p31 corroborates observation technique distinguishing normal sleep from movement only briefly after stimulation: https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/IMNCI-Module-2023-For-health-worker/IMNCI-Participants-Module-Health-Workers-2023.pdf#page=31."
       },
       "scenario": true,
       "origin": "original-practice",
@@ -369,88 +373,7 @@
           }
         ],
         "authorDistinction": "Prior neonatal illness scenarios concern diagnosed infections, hypothermia or critical illness treatment; this item classifies severe signs under named Indian young-infant chart even in absence of abnormal temperature. Targeted movement-only-with-stimulation search found no exact existing stem/option.",
-        "status": "author-reviewed lexical plus targeted clinical-objective screen; exact independent review pending"
-      }
-    },
-    {
-      "objectiveId": "S1-29",
-      "chapter": "Neonatal-Nursing",
-      "topic": "Correct breast attachment does not itself establish effective milk transfer",
-      "stem": "A term infant at a routine breastfeeding assessment appears deeply attached, with the chin close to the breast and the lower lip turned outward. The mother reports long sessions. The nurse observes many rapid shallow sucking movements with little apparent swallowing. Which interpretation best guides further assessment?",
-      "options": {
-        "A": "Good attachment makes prolonged feeding a reliable indicator of milk intake, so no separate suckling assessment is needed.",
-        "B": "Long feeding sessions establish excess milk transfer, even though swallowing appears limited.",
-        "C": "Attachment may look appropriate while milk transfer remains inefficient; assess the sucking-and-swallowing pattern and feeding adequacy.",
-        "D": "The signs establish a failed attachment because effective attachment always requires the mother to report a short feeding duration."
-      },
-      "answer": "C",
-      "rationales": {
-        "A": "Attachment position is one assessment component. Feeding duration does not independently establish the quantity transferred.",
-        "B": "Long sessions may occur when transfer is inadequate; visible swallowing and feeding adequacy provide more relevant information.",
-        "C": "The Indian NSSK manual specifically separates attachment from assessment of effective sucking and swallowing. Further feeding assessment is appropriate when transfer signs are inadequate.",
-        "D": "The attachment signs described can be good. Duration is not a criterion that independently establishes failed attachment."
-      },
-      "source": {
-        "url": "https://www.nhm.gov.in/images/pdf/programmes/child-health/guidelines/NSSK/NSSK-Resource-Manual.pdf#page=56",
-        "sourceScope": "NHM NSSK Resource Manual p56, next step after good attachment is assessing effective suckling/swallowing. Corroborating 2023 IMNCI facilitator guide p52 https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/IMNCI-Module-2023-For-Medical-Officers/IMNCI-Facilitator-Guide-Medical-Officer-2023.pdf#page=52. No claim of low supply from single observation."
-      },
-      "scenario": true,
-      "origin": "original-practice",
-      "language": "en",
-      "difficulty": "unclassified-review-pending",
-      "releaseState": "held",
-      "duplicateScreen": {
-        "nearestCorpusMatches": [
-          {
-            "similarity": 0.228,
-            "path": "Chapters/Child-Health-Nursing/MCQs/03E-Cleft-Lip-and-Palate-20-MCQs.md",
-            "id": "3-2"
-          },
-          {
-            "similarity": 0.219,
-            "path": "Evidence/Integumentary-System-and-Burns/Cycle-03-Bank03-Benign-Skin-Lesions-and-Cutaneous-Tumors-24-Candidates.md",
-            "id": "63-14"
-          },
-          {
-            "similarity": 0.219,
-            "path": "Chapters/Integumentary-System-and-Burns/MCQs/11-Benign-Skin-Lesions-and-Cutaneous-Tumors-24-MCQs.md",
-            "id": "63-14"
-          },
-          {
-            "similarity": 0.219,
-            "path": "Chapters/Biochemistry-and-Pathology/Mock-Tests/Biochemistry-and-Pathology-Mock-02-120-Questions.md",
-            "id": "110-109"
-          },
-          {
-            "similarity": 0.204,
-            "path": "Chapters/Child-Health-Nursing/MCQs/03E-Cleft-Lip-and-Palate-20-MCQs.md",
-            "id": "2-1"
-          }
-        ],
-        "nearestHeld1083Matches": [
-          {
-            "id": "norcet-mains-021-q095",
-            "topic": "Sensitivity definition",
-            "similarity": 0.091
-          },
-          {
-            "id": "norcet-mains-024-q100",
-            "topic": "SBAR communication",
-            "similarity": 0.088
-          }
-        ],
-        "nearestFirstBatch": [
-          {
-            "id": "S1-34",
-            "similarity": 0.031
-          },
-          {
-            "id": "S1-10",
-            "similarity": 0.03
-          }
-        ],
-        "authorDistinction": "Existing neonatal Q04 tests attachment sign, Q06 identifies one milk-transfer sign, Q15 computes weight loss, Neonatal Mock05 Q025 concerns timing of bottle introduction. This asks whether good attachment and long duration can establish effective transfer when suck/swallow observations conflict. Independent reviewer should decide if overlap is substantive.",
-        "status": "author-reviewed lexical plus targeted clinical-objective screen; exact independent review pending"
+        "status": "author and prior-version independent clinical/nearest-comparator checks; exact amended head and full-bank semantic audit pending"
       }
     },
     {
@@ -531,23 +454,30 @@
           }
         ],
         "authorDistinction": "Existing research questions concern full withdrawal after enrollment or CIOMS biobank future-use permission. This is source-specific partial withdrawal of future collection/followup with continued existing material permission under ICMR, a distinct scope decision.",
-        "status": "author-reviewed lexical plus targeted clinical-objective screen; exact independent review pending"
+        "status": "author and prior-version independent clinical/nearest-comparator checks; exact amended head and full-bank semantic audit pending"
       }
     }
   ],
   "structuralAuthorChecks": {
-    "count": 6,
-    "uniqueObjectives": 6,
+    "count": 5,
+    "uniqueObjectives": 5,
     "priorOverlap": false,
     "allKeys": true,
     "allSources": true,
     "answerCounts": {
       "A": 2,
       "B": 2,
-      "D": 1,
-      "C": 1
+      "D": 1
     },
-    "rationaleCount": 24,
+    "rationaleCount": 20,
     "held": true
+  },
+  "independentReview": {
+    "priorHead": "f2b586d4423e17ecf605cd2ecab7e88812aecb41",
+    "status": "five prior-version independent clinical/source passes, exact amended head pending recheck, no admission",
+    "changes": [
+      "S1-28 added movement briefly after stimulus then stops; exact green category Infection unlikely; additional official NHM source sections.",
+      "S1-29 excluded after unresolved semantic overlap concern."
+    ]
   }
 }
