@@ -7,6 +7,7 @@ from pathlib import Path
 MODEL_REPO="Systran/faster-whisper-small"
 MODEL_REV="536b0662742c02347bc0e980a01041f333bce120"
 MODEL_BIN_SHA="3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671"
+MODEL_LOCK_SHA="1153ff1eba7b17345c2b8d2e4841f3aa0eb1a9927c3f7c5daef81b9a762993d0" # actual verified fixed snapshot run 53244539716
 MODEL_FILES=("config.json","model.bin","tokenizer.json","vocabulary.txt")
 FW_VERSION="1.2.1"
 MAX_AUDIO_SECONDS=120
@@ -71,7 +72,7 @@ def prepare_model(model_dir):
 def preflight_model(model_dir,expected_model_lock_sha256):
     """Verify all local file bytes against exact reviewed/current-job lock before TTS."""
     verified_version()
-    req(is_sha(expected_model_lock_sha256),"MODEL_LOCK_SHA_REQUIRED")
+    req(is_sha(expected_model_lock_sha256) and expected_model_lock_sha256==MODEL_LOCK_SHA,"REVIEWED_MODEL_LOCK_SHA_REQUIRED")
     root=Path(model_dir);req(root.is_dir() and not root.is_symlink(),"MODEL_DIRECTORY_REQUIRED")
     lp=regular(root/"model-lock.json")
     req(lp.stat().st_size<=8192,"MODEL_LOCK_TOO_LARGE")
