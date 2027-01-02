@@ -1,0 +1,22 @@
+# JustMockAI learner interface audit
+
+Baseline aaae7b0. The clean main checkout had 5,303 files. Reviewed the website, Studio sources, exam adapters, deployment code, CI, active PR list and the January 2 mobile production views of /, /ssc/, /railway/ and /norcet/mock-tests/. Content, social automation and held account work are outside this change.
+
+## Architecture and page inventory
+
+- Python and Node build native HTML, metrics, manifests and question indices. Browser scripts use DOM factories and native history, with React 19.3.1, Lucide and Motion in the esbuild Studio enhancement. No Next.js router, Tailwind pipeline or site-wide TS compiler. Keep static rendering and JSDoc for browser contracts. An App Router or Radix/shadcn migration would duplicate routing and client state without removing the requirement for offline HTML and exact historic URLs.
+- index/app and exam-nursing-shell own Nursing home, library, chapter folders, study documents, videos, practice, PYQs, metrics, saved and resume. study-routes translates legacy bookmarks. quiz, timing, progress, study-streak and learning-insights own answers, results and personal summaries. master-entry/master-series and weekly-competition cover full papers and events.
+- exams/exam-workspace owns the chooser and family surfaces. exam-registry owns preferences and links. exam-ssc-workspace, ssc-reader, SSC and Railway source adapters resolve reviewed catalogs and bilingual papers. test-series-catalog lists groups, exam-instructions owns individual paper frames, dialogs, simulator controls and difficulty. practice-schedule owns release windows. Preserve localStorage keys, guest and backup workflows. No generally available account/profile route to redesign.
+- about, contact, disclaimer, editorial, privacy, terms, study backup and the deployment 404 are separate documents. Python builders generate chapter, series, launch and progress paths. Cloudflare controls public allowlists, redirects, noindex, sitemap, Open Graph, Twitter and Organization/WebSite/page graphs. Check the final artifact, since source HTML alone is incomplete. Keep private results, aliases and unreleased papers out of search. No demonstrated need for pagination, Course, Article or FAQ markup.
+- styles, ambient, studio, design-system, theme presets and compact/feature sheets cascade over one another. System fonts avoid an external font request. Sized local illustrations are available. The tracked Studio bundle is about 361 KB raw. Keep the manifest loading path, lazy diagrams and asset fingerprints. Avoid new runtime dependencies or a second hydration pass.
+- PR gates include provenance, catalog generation, JS tests, Studio rebuild, native routes and browser regression. Cross-exam CI checks generated pages against base CSS. Cloudflare staging applies additional SEO and presentation checks. Release and live Lighthouse are independent of local validation.
+
+## Findings and order
+
+**P0** No confirmed broken production path in the sample. Treat saved-attempt identity, original question data, release locks, camera consent, timer, return links and scoring as release blockers if they regress. Shallow checkout failed the holiday proof. Fetch history before building.
+
+**P1** NORCET, SSC and Railway independently create sections, filter counts, empty states and jump controls around the same card. Railway puts its sole filter after the list. SSC nests paper h2 under section h2. NORCET can show a past-only empty message even with live matches. Preserve active-first ordering and use one configurable listing with optional schedule phases and adapter-owned actions. Label repeated cards and associate counts with visible headings.
+
+**P1** At 390px SSC has a tall track list above daily study, Railway uses a short banner and large repeated workspace links, and Nursing live cards have multiple competing red outlines. Chooser grammar breaks at one paper. Unify surface, spacing, typography, control, focus, motion and elevation tokens. Test wrapped titles, keyboard focus, narrow filter widths, fixed navigation, dialog scrolling, reduced motion and dark themes.
+
+**P2** Breadcrumb graphs cover selected catalogs but omit family roots. Reuse canonical destinations. Keep social metadata and existing eligibility policy. Verify mobile overflow and layout stability on actual generated pages. Local timings cannot establish field LCP, CLS or INP.
