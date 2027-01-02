@@ -1351,6 +1351,23 @@ html.studio-react #home>.hero{
   box-shadow:var(--ds-elevation-1);
 }
 html.studio-react #home>.hero h1{letter-spacing:-.035em;line-height:1.16;text-wrap:balance}
+html.studio-react #home .exam-chooser-hero .ts-home-entry{margin:0}
+html.studio-react #home .exam-chooser-hero .chooser-browse{
+  display:inline-flex;align-items:center;gap:var(--ds-space-2);
+  padding-inline:var(--ds-space-4);min-height:var(--ds-control);
+  color:var(--ds-action-ink);background:var(--ds-action-subtle);
+  border-radius:var(--ds-radius-control);text-decoration:none;font-weight:700;
+}
+html.studio-react #home .exam-chooser-hero .chooser-browse::before{
+  content:"";background:currentColor;mask:var(--sarkaripe-exam-icon) center/contain no-repeat;
+  width:1.2rem;height:1.2rem;
+}
+html.studio-react #home .exam-chooser-hero .chooser-browse:is(:hover,:focus-visible){text-decoration:underline}
+@media(min-width:701px){
+  html.studio-react .exam-workspace-page #home .hero.exam-chooser-hero{
+    grid-template-columns:minmax(0,1fr) auto;align-items:center;
+  }
+}
 html.studio-react .exam-workspace-page .exam-chooser-grid{
   grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr));
   gap:var(--ds-space-4);
@@ -1375,7 +1392,7 @@ html.studio-react .exam-chooser-grid .exam-family-action{padding-inline:var(--ds
 @media(min-width:701px){
   html.studio-react .exam-chooser-grid .exam-family-body{flex-direction:column;align-items:stretch}
   html.studio-react .exam-chooser-grid .exam-family-facts{flex-basis:auto}
-  html.studio-react .exam-chooser-grid .exam-family-action{margin:0;width:100%;justify-content:space-between}
+  html.studio-react #home .exam-chooser-grid a.exam-family-action{margin:0;width:100%;justify-content:space-between}
   html.studio-react .exam-chooser-grid .exam-family-count{font-size:1.25rem;letter-spacing:-.025em}
 }
 @media(max-width:700px){

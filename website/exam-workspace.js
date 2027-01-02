@@ -316,8 +316,15 @@
  }
  function homeHeading(){
   const hero=n('div','','hero exam-family-hero'),copy=n('div','','hero-copy');
-  copy.append(n('p',id==='all'?'JUSTMOCKAI EXAMS':selected.name.toUpperCase(),'eyebrow'),n('h1',id==='all'?'Choose your exam':selected.name+' preparation'),n('p',id==='all'?'Choose a workspace and pick up where you left off.':selected.subtitle+(selected.id==='railway'?' · Free 2027 preparation using the prior CEN 09/2025 pattern.':' · Study resources coming soon.')));
-  hero.append(copy);return hero
+  copy.append(n('p',id==='all'?'JUSTMOCKAI EXAMS':selected.name.toUpperCase(),'eyebrow'),n('h1',id==='all'?'Choose your exam':selected.name+' preparation'),n('p',id==='all'?'Explore practice questions, mock tests and your saved progress.':selected.subtitle+(selected.id==='railway'?' · Free 2027 preparation using the prior CEN 09/2025 pattern.':' · Study resources coming soon.')));
+  hero.append(copy);
+  if(id==='all'){
+   hero.classList.add('exam-chooser-hero');
+   const entry=n('div','','ts-home-entry');
+   entry.append(link('Browse test series ›',E.href('all','mocks'),'chooser-browse'));
+   hero.append(entry);
+  }
+  return hero
  }
  function railwayMockSeries(surface,row,R,D){
   const shared=window.SarkariPeExamInstructions,tests=row.catalog.mocks,p=D.profile;
@@ -392,9 +399,18 @@
   if(home){
    if(id==='all'){
     surface.append(familyCards(rows));
-    const catalogEntry=n('div','','ts-home-entry');catalogEntry.append(link('Browse test series ›',E.href('all','mocks'),'studio-action personal-preview-link'));if(rows.some(row=>row.f.id==='railway'&&row.upcoming)||!rows.some(row=>row.f.id==='railway'))catalogEntry.append(link('Railway · Group D coming soon ›',E.href('all','mocks')+'#railway','panel-text-link ts-railway-teaser'));surface.append(catalogEntry);
+    if(rows.some(row=>row.f.id==='railway'&&row.upcoming)||!rows.some(row=>row.f.id==='railway')){
+     surface.append(link('Railway · Group D coming soon ›',E.href('all','mocks')+'#railway','panel-text-link ts-railway-teaser'));
+    }
+   }else{
+    const grid=n('div','','chapter-grid exam-family-grid');
+    const descriptions={library:'Browse chapters and practice questions',mocks:'View full tests and exam rules',
+     progress:'Review your attempts and results',metrics:'See your study activity'};
+    for(const key of selected.workspaceLinks||Object.keys(descriptions)){
+     grid.append(card(labels[key],rows[0].upcoming?'Coming soon':descriptions[key],E.href(id,key),key));
+    }
+    surface.append(panel('Your workspace',grid));
    }
-   else{const grid=n('div','','chapter-grid exam-family-grid');for(const key of (id==='railway'?['mocks','progress','metrics']:['library','mocks','progress','metrics']))grid.append(card(labels[key],rows[0].upcoming?'Coming soon':'Study workspace',E.href(id,key),key));surface.append(panel('Your workspace',grid))}
    surface.append(panel('Daily study',studyActivity(rows)),panel('My performance',studyPerformance(rows)),panel('Recent study',historyList(rows,'resume',3)),panel('Saved questions',historyList(rows,'saved',3)));
    if(allExamGuide)surface.append(allExamGuide);
    if(id==='railway'&&rows[0]?.loaded)compactNativeGuide(surface);
