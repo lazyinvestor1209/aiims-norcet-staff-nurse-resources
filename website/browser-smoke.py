@@ -1377,6 +1377,7 @@ def verify_master_series(page, inventory):
             result=review.locator(f'.answer-review-card[data-question="{number}"]')
             expect(result).to_have_attribute("data-result",state)
             result.locator("summary").click()
+            expect(result.locator(".pace-note")).to_contain_text("target")
             expect(result.locator(".rationale")).to_be_visible()
             expect(result.locator(".rationale")).not_to_contain_text("[Source](")
             expect(result.locator('.review-option[data-correct="true"]')).to_contain_text("✓ Correct")
@@ -1566,6 +1567,12 @@ def verify_master_series(page, inventory):
                 expect(flex_page.locator("#exam .exam-header strong")).to_have_text("Section 1 of 4")
                 expect(flex_page.locator(".countdown-face")).to_contain_text(__import__("re").compile(r"^\d+:\d{2}$"))
                 expect(flex_page.locator(".section-countdown > .clock-caption")).to_have_text("Overall time")
+                assert flex_page.locator("#exam .exam-header").evaluate("""header=>{
+                    const boxes=[...header.querySelectorAll('button')].map(b=>b.getBoundingClientRect());
+                    const note=header.querySelector('#leave-note').getBoundingClientRect();
+                    return boxes.length>=3 && boxes.every(b=>b.height>=44 && b.left>=0 && b.right<=innerWidth+1 &&
+                        b.bottom<=note.top+1 && (innerWidth<=680 || Math.abs(b.top-boxes[0].top)<1));
+                }""")
                 visual=flex_page.locator(".question .master-image-prompt img")
                 expect(visual).to_be_visible()
                 expect(visual).to_have_attribute("alt","Simple circle with a diagonal line")

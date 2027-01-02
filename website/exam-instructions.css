@@ -177,7 +177,7 @@ html:is([data-exam=ssc],[data-exam=railway]) .ssc-mock-reader .ssc-practice-acti
 html.studio-react .master-series-page :is(#exam,#results) button.exam-action-accent{background:var(--exam-violet-action);border-color:var(--exam-violet-action);color:var(--exam-violet-on)}
 html.studio-react .master-series-page :is(#exam,#results) button.exam-action-accent::before{background:var(--exam-violet-action);border-color:var(--exam-violet-action)}
 .exam-result-surface .exam-result-kicker{font:750 13px/1.3 var(--ui-font,system-ui,sans-serif);color:var(--exam-violet-ink);margin:0;letter-spacing:.03em}
-html:is([data-exam=ssc],[data-exam=railway]) .exam-result-surface .ssc-mock-result-heading h2,.master-series-page .exam-result-surface .result-title{font-size:clamp(21px,3vw,30px);font-weight:780;line-height:1.25;color:var(--exam-violet-ink);margin:0}
+html:is([data-exam=ssc],[data-exam=railway]) .exam-result-surface .ssc-mock-result-heading :is(h1,h2),.master-series-page .exam-result-surface .result-title{font-size:clamp(21px,3vw,30px);font-weight:780;line-height:1.25;color:var(--exam-violet-ink);margin:0}
 .exam-result-surface .ssc-mock-pagination{background:var(--paper);padding:4px 0}
 @media(hover:hover) and (pointer:fine){
  .exam-action-buttons .exam-action-primary:hover,.exam-focus-controls button:hover,.exam-camera-toggle:hover,.exam-result-surface .exam-result-back:hover{background:var(--exam-violet-hover);border-color:var(--exam-violet-hover);color:var(--exam-violet-on)}

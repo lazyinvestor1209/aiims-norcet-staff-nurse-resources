@@ -163,6 +163,15 @@ try:
             response=page.goto(base+route,wait_until="domcontentloaded",timeout=30000)
             assert response and response.status==200,(label,route)
             check(page,label,variant,viewport,"entry",ready)
+            if variant=="after" and label in ("ssc-full-mock","railway-full-mock"):
+                expect(page.get_by_role("heading",level=1)).to_have_count(1)
+                expect(page.locator(".ssc-mock-landing-heading h1")).to_be_visible()
+                expect(page.locator("[data-paper-fallback]")).to_be_hidden()
+                assert page.locator(".ssc-practice-actions button").first.bounding_box()["height"]>=44
+            if variant=="after" and label=="nursing-chapter-mock":
+                expect(page.locator("#back-top")).to_be_hidden()
+                if viewport=="desktop":
+                    assert page.locator("#reader>.toolbar a:visible").evaluate_all("links=>links.length>0 && links.every(a=>a.getBoundingClientRect().height>=44)")
             if label=="nursing-chapter-progress":
                 expect(page.locator(".progress-dashboard-cards>a")).to_have_count(3)
                 assert "mock-tests-c82b7afd6600984d" in page.locator(".progress-dashboard-cards>a[data-progress-focus=mock]").get_attribute("href")

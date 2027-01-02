@@ -11,7 +11,7 @@ import threading
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parent
-SCRIPTS = ["celebration.js", "exam-registry.js", "practice-schedule.js", "ssc-catalog.js", "ssc-source-v2.js", "exam-instructions.js", "ssc-reader.js"]
+SCRIPTS = ["celebration.js", "result-share.js", "exam-registry.js", "practice-schedule.js", "ssc-catalog.js", "ssc-source-v2.js", "exam-instructions.js", "ssc-reader.js"]
 CSS = ["exam-instructions.css", "exam-ssc-workspace.css"]
 
 
@@ -116,7 +116,8 @@ def main():
                     high = mode == "flexible"
                     assert result.get_attribute("data-right") == ("100" if high else "1")
                     assert result.get_attribute("data-score") == ("200" if high else "2")
-                    assert page.locator(".petals > span").count() == (32 if high else 0)
+                    assert page.locator(".petals > span").count() == (90 if high else 0)
+                    assert result.locator(".pace-note").count() == 5
                     if high:
                         page.reload()
                         result.wait_for()

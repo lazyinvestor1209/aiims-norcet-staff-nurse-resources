@@ -213,7 +213,6 @@
   if(!entries.length)return;
   const toolbar=node('div',undefined,'series-filter-toolbar');
   const jump=Object.keys(buckets).length>1?seriesSectionNav(buckets):null;
-  if(jump)toolbar.append(jump.nav);
   const empty=node('p','No mock tests match this difficulty.','muted series-empty');
   empty.hidden=true;
   toolbar.append(mockDifficultyFilter(entries.map(entry=>entry.record),level=>{
@@ -231,9 +230,10 @@
    empty.hidden=total>0;
    jump?.update();
   }));
-  // Keep the current live action within reach even on short phones.
-  if(buckets.live)buckets.live.region.after(toolbar,empty);
-  else Object.values(buckets)[0].region.before(toolbar,empty);
+  // Filter every section from one stable position. Keep jumps below the live
+  // papers so the first launch action stays reachable on short screens.
+  Object.values(buckets)[0].region.before(toolbar,empty);
+  if(jump)(buckets.live?.region||empty).after(jump.nav);
  }
  function paletteDisclosure(label,className=''){const details=node('details',undefined,(className+' exam-simulator-palette-disclosure').trim());details.open=true;details.append(node('summary',label));return details}
  // Decorate the existing engine-owned nodes; no moving or serializing learner

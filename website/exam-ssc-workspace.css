@@ -174,3 +174,34 @@ html[data-exam=railway] .railway-mock-reader :is(.ssc-mock-stem,.ssc-option-text
 
 /* Language display is independent of scoring and question navigation. */
 .ssc-language-copy{white-space:pre-line;overflow-wrap:anywhere}.ssc-question-language{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-block:6px;color:var(--ink);font:inherit}.ssc-question-language select{min-height:38px;max-width:100%;padding:6px 9px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font:inherit}.ssc-language-only{display:block;margin-block:6px}
+
+/* Leave the static guide intact until the real paper or its result is ready. */
+#exam-main:has(#ssc-mock-reader :is(.ssc-mock-landing-heading,.ssc-mock-result,.ssc-mock-header))
+ > .ssc-native-guide:has([data-paper-fallback]) > :is(.ssc-native-guide-title,[data-paper-fallback]){display:none}
+#exam-main .ssc-mock-reader:has(>.ssc-mock-landing-heading){
+ display:grid;gap:14px;min-width:0;padding:clamp(14px,2.5vw,26px);
+ border:1px solid var(--line);border-radius:var(--ds-radius-panel,16px);
+ box-shadow:var(--ds-elevation-1);
+ background:var(--paper) linear-gradient(115deg,color-mix(in srgb,var(--ds-action) 8%,var(--paper)),var(--paper) 68%);
+}
+#exam-main .ssc-mock-landing-heading{gap:8px}
+#exam-main .ssc-mock-landing-heading :is(h1,h2){
+ margin:0;font-size:clamp(21px,2.5vw,29px);letter-spacing:-.025em;line-height:1.25;overflow-wrap:anywhere;
+}
+#exam-main .ssc-mock-landing-heading .ssc-mock-back{font-size:13px;min-height:44px}
+#exam-main .ssc-mock-landing-facts{display:flex;flex-wrap:wrap;gap:8px}
+#exam-main .ssc-mock-landing-facts span{
+ flex:1 1 calc(25% - 6px);min-width:0;display:grid;align-items:center;padding:10px 6px;font-size:13px;font-weight:650;
+ border-radius:12px;text-align:center;line-height:1.4;overflow-wrap:anywhere;
+}
+#exam-main .ssc-mock-reader:has(>.ssc-mock-landing-heading)>.ssc-practice-actions{margin:0;gap:10px;align-items:center}
+#exam-main .ssc-mock-reader:has(>.ssc-mock-landing-heading)>.ssc-practice-actions button{
+ min-height:46px;padding:10px 22px;border-radius:12px;font-size:14px;
+}
+#exam-main .ssc-mock-reader:has(>.ssc-mock-landing-heading)>p{margin:0}
+#exam-main .ssc-mock-reader>.practice-window-lock:empty{display:none}
+@media(max-width:700px){
+ #exam-main .ssc-mock-landing-facts span{flex-basis:calc(50% - 4px)}
+ #exam-main .ssc-mock-reader:has(>.ssc-mock-landing-heading)>.ssc-practice-actions>:is(button,a,label){width:100%;justify-content:center}
+}
+#exam-main>section:has(>.railway-mock-reader :is(.ssc-mock-landing-heading,.ssc-mock-result))>.personal-heading{display:none}

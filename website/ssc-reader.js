@@ -8,9 +8,18 @@ async function load(url){const u=new URL(url,location.href);if(u.origin!==locati
 function mountPractice(host,data,chapterId,topicId,difficulty='all'){
  S.validate(data);const reviewed=S.practiceQuestions?S.practiceQuestions(data):data.mocks.length===0&&!data.questions.some(q=>q.purpose==='mock')?data.questions:[];const qs=reviewed.filter(q=>q.chapterId===chapterId&&(!topicId||q.topicId===topicId)&&(difficulty==='all'||q.difficulty===difficulty));host.replaceChildren();host.classList.add('ssc-practice-reader');
  if(!qs.length){host.append(el('p','No reviewed questions available for this selection.','empty-state'));return}
+ let visitStart,activeMs;
+ function restartClock(){activeMs=0;visitStart=document.hidden?null:performance.now()}
+ function checkpoint(){
+  const now=performance.now();
+  if(visitStart!==null)activeMs+=now-visitStart;
+  visitStart=document.hidden?null:now;
+ }
+ function visibility(){if(!host.isConnected){document.removeEventListener('visibilitychange',visibility);return}checkpoint()}
+ document.addEventListener('visibilitychange',visibility);
  let index=0;const previous=new Map(S.practiceRecords(g.localStorage).map(r=>[r.id,r]));let selected=null;
  function render(focus=false){
-  const q=qs[index];selected=null;
+  const q=qs[index];selected=null;restartClock();
   const head=el('div','','ssc-practice-heading'),title=el('h2','Practice questions'),meta=el('div','','ssc-practice-meta');
   const badge=el('span','','difficulty-label'),icon=el('span','','difficulty-icon');icon.setAttribute('aria-hidden','true');for(let i=0;i<3;i++)icon.append(el('i'));badge.dataset.level=q.difficulty;badge.append(icon,el('span',q.difficulty[0].toUpperCase()+q.difficulty.slice(1)));
   meta.append(el('span','Question '+(index+1)+' / '+qs.length,'ssc-practice-count'),badge);head.append(title,meta);
@@ -26,11 +35,14 @@ function mountPractice(host,data,chapterId,topicId,difficulty='all'){
    options[q.answer].classList.add('correct-choice');outcomes[q.answer].textContent='✓ Correct answer';outcomes[q.answer].hidden=false;
    if(!saved.correct){options[selected].classList.add('wrong-choice');outcomes[selected].textContent='✕ Your answer';outcomes[selected].hidden=false}
    feedback.replaceChildren(el('strong',saved.correct?'Correct':'Incorrect. Correct answer: '+String.fromCharCode(65+q.answer)+'. '+q.options[q.answer]),el('p',q.rationale));
+   checkpoint();
+   const analysis=g.JustMockAIResultShare;
+   analysis?.mountPace?.(feedback,analysis.paceRows([{question:q,untimed:true,baseMs:60000,durationMs:activeMs,outcome:saved.correct?'correct':'incorrect'}])[0]);
    check.disabled=true;inputs.forEach(input=>input.disabled=true);retry.hidden=false;
    g.dispatchEvent(new CustomEvent('ssc-study-progress-change'))
   });check.className='ssc-practice-action';check.disabled=true;
   const retry=button('Try again',()=>{
-   selected=null;inputs.forEach(input=>{input.disabled=false;input.checked=false});options.forEach(option=>option.classList.remove('correct-choice','wrong-choice'));outcomes.forEach(outcome=>{outcome.hidden=true;outcome.textContent=''});feedback.replaceChildren();delete feedback.dataset.outcome;check.disabled=true;retry.hidden=true;inputs[0].focus()
+   restartClock();selected=null;inputs.forEach(input=>{input.disabled=false;input.checked=false});options.forEach(option=>option.classList.remove('correct-choice','wrong-choice'));outcomes.forEach(outcome=>{outcome.hidden=true;outcome.textContent=''});feedback.replaceChildren();delete feedback.dataset.outcome;check.disabled=true;retry.hidden=true;inputs[0].focus()
   });retry.className='ssc-practice-action ssc-practice-secondary';retry.hidden=true;
   q.options.forEach((option,i)=>{
    const label=el('label','','quiz-option'),input=el('input'),outcome=el('span','','ssc-answer-outcome');
@@ -131,7 +143,7 @@ function mountMock(host,data,mockId,storage,options={}){
  function renderResult(score,fresh=false){
   const box=el('section','','ssc-mock-result exam-result-surface');box.id='ssc-mock-result';const p=profileFor(attempt),grouped=Boolean(p.timedWindows),combined=grouped&&attempt.mode==='flexible',maximum=p.counts.reduce((n,c,i)=>n+(!combined&&p.qualifying.includes(p.subjects[i])?0:c*p.mark),0);
   if(fresh)g.JustMockAICelebrate?.(document.body,score.score,maximum);
-  const header=el('header','','ssc-mock-result-heading'),copy=el('div'),resultTitle=el('h2',railway?(attempt.mockTitle||attempt.title||m?.title||attempt.mockId):(g.SarkariPeExamInstructions?.sscMockTitle?.(attempt.profileId,attempt.mockId)||'SSC saved full mock'));resultTitle.tabIndex=-1;copy.append(el('p','Test Completed','exam-result-kicker'),resultTitle,el('p',modeName(attempt)+' · '+formatDate(attempt.completedAt),'muted'));const ratingUI=g.SarkariPeExamInstructions,difficulty=ratingUI?.mockDifficultyBadge?.(railway?(data&&m?m.mockDifficulty??null:null):ratingUI.mockDifficultyForSSCResult?.(data,m,profile,attempt)??null);if(difficulty)copy.append(difficulty);header.append(copy,backLink());box.append(header);
+  const header=el('header','','ssc-mock-result-heading'),copy=el('div'),resultTitle=el('h1',railway?(attempt.mockTitle||attempt.title||m?.title||attempt.mockId):(g.SarkariPeExamInstructions?.sscMockTitle?.(attempt.profileId,attempt.mockId)||'SSC saved full mock'));resultTitle.tabIndex=-1;copy.append(el('p','Test Completed','exam-result-kicker'),resultTitle,el('p',modeName(attempt)+' · '+formatDate(attempt.completedAt),'muted'));const ratingUI=g.SarkariPeExamInstructions,difficulty=ratingUI?.mockDifficultyBadge?.(railway?(data&&m?m.mockDifficulty??null:null):ratingUI.mockDifficultyForSSCResult?.(data,m,profile,attempt)??null);if(difficulty)copy.append(difficulty);header.append(copy,backLink());box.append(header);
   const totals=el('div','','ssc-mock-result-grid');
   const metric=(label,value,kind='')=>{const item=el('div','','ssc-mock-metric '+kind);item.append(el('span',label),el('strong',String(value)));return item};
   const right=score.right??score.sections.reduce((n,x)=>n+x.right,0),wrong=score.wrong??score.sections.reduce((n,x)=>n+x.wrong,0),blank=score.blank??score.sections.reduce((n,x)=>n+x.blank,0),elapsed=score.elapsedMs??attempt.elapsedMs??Math.max(0,attempt.completedAt-attempt.startedAt);
@@ -140,17 +152,23 @@ function mountMock(host,data,mockId,storage,options={}){
   box.append(el('p','Independent practice result. No official rank, percentile or qualification is calculated.','muted'));
   if(!railway)g.JustMockAIResultShare?.mount(box,{completed:Number.isFinite(attempt.completedAt)&&attempt.completedAt>0,title:g.SarkariPeExamInstructions?.sscMockTitle?.(attempt.profileId,attempt.mockId)||'SSC saved full mock',expectedQuestions:p.counts.reduce((n,c)=>n+c,0),mode:attempt.mode==='flexible'?'flexible':'strict',score:score.score,maximum,correct:right,wrong,unanswered:blank,durationMs:score.elapsedMs??attempt.elapsedMs,scoreLabel:grouped?(combined?'Combined practice score':'Session II merit practice score'):'Score'});
   const timing=attempt.questionTiming,windows=S.windows(p),pace=attempt.mode==='flexible'||railway?p.minutes*60000/attempt.questionOrder.length:null;
-  const rows=attempt.questionOrder.map((q,i)=>{let budgetMs=pace;if(budgetMs===null){let end=0;for(const w of windows){const n=S.windowCount(p,w);end+=n;if(i<end){budgetMs=w.minutes*60000/n;break}}}const answer=attempt.answers[q.id];return {number:i+1,outcome:answer===undefined?'unanswered':answer===q.answer?'correct':'incorrect',durationMs:timing?.questionMs?.[q.id],budgetMs}});
-  g.JustMockAIResultShare?.mountTimeWaste?.(box,rows,timing?.partial);
+  const rows=attempt.questionOrder.map((q,i)=>{let group=0,budgetMs=pace;if(budgetMs===null){let end=0;for(const w of windows){const n=S.windowCount(p,w);end+=n;if(i<end){group=end;budgetMs=w.minutes*60000/n;break}}}const answer=attempt.answers[q.id];return {number:i+1,outcome:answer===undefined?'unanswered':answer===q.answer?'correct':'incorrect',durationMs:timing?.questionMs?.[q.id],question:q,group,baseMs:budgetMs}});
+  const targets=g.JustMockAIResultShare?.paceRows?.(rows)||[];
+  g.JustMockAIResultShare?.mountTimeWaste?.(box,targets,timing?.partial,index=>{
+   reviewPage=Math.floor(index/pageSize);drawReview();
+   return list.children[index%pageSize];
+  });
   const sections=el('div','','ssc-mock-section-results');sections.append(el('h3','Subject performance'));
   if(grouped){const sessionMarks=S.windows(p).map(w=>({w,score:score.sections.filter(r=>w.subjects.includes(r.subject)).reduce((n,r)=>n+r.score,0),max:S.windowCount(p,w)*p.mark}));for(const x of sessionMarks)sections.append(el('p',x.w.label+' · '+x.score+' / '+x.max+(x.w.subjects.every(id=>p.qualifying.includes(id))?' · qualifying practice':' · merit practice'),'muted'));sections.append(el('p','Practice marks only; no official qualification, cutoff or national rank is calculated.','muted'));}
   for(const r of score.sections){const row=el('div','','ssc-mock-section-result'),copy=el('div');copy.append(el('strong',subject(r.subject)),el('small',r.right+' correct · '+r.wrong+' incorrect · '+r.blank+' unanswered'+(r.qualifying?' · Qualifying module':''),'muted'));row.append(copy,el('strong',formatScore(r.score)));sections.append(row)}box.append(sections);
   const review=el('section','','ssc-mock-review');review.append(el('h3','Review answers'));if(railway){const label=el('label','Review language '),select=languageSelector(attempt.language);label.append(select);select.addEventListener('change',()=>{attempt.language=select.value;drawReview()});review.append(label)}const list=el('div','','ssc-mock-review-list'),pager=el('div','','ssc-mock-pagination'),pageLabel=el('span','','muted');pageLabel.setAttribute('aria-live','polite');const prev=action('Previous review page',()=>{reviewPage--;drawReview()},true),next=action('Next review page',()=>{reviewPage++;drawReview()});pager.append(prev,pageLabel,next);review.append(pager,list);box.append(review);host.replaceChildren(box);
+  const pageSize=5;
   function drawReview(){
-   const pageSize=5,pageCount=Math.max(1,Math.ceil(attempt.questionOrder.length/pageSize));reviewPage=Math.min(pageCount-1,Math.max(0,reviewPage));list.replaceChildren();
+   const pageCount=Math.max(1,Math.ceil(attempt.questionOrder.length/pageSize));reviewPage=Math.min(pageCount-1,Math.max(0,reviewPage));list.replaceChildren();
    attempt.questionOrder.slice(reviewPage*pageSize,(reviewPage+1)*pageSize).forEach((q,i)=>{
     const answer=attempt.answers[q.id],card=el('article','','ssc-mock-review-card'),status=answer===undefined?'Unanswered':answer===q.answer?'Correct':'Incorrect',head=el('div','','ssc-mock-review-header');
     head.append(el('strong','Question '+(reviewPage*pageSize+i+1)),el('span',status,'ssc-mock-review-status'));head.dataset.outcome=answer===undefined?'blank':answer===q.answer?'correct':'incorrect';const localized=viewQuestion(q);card.append(head);const language=localeControl(q,drawReview);if(language)card.append(language);card.append(el('h4',localized.text,railway?'':'ssc-language-copy'));
+    g.JustMockAIResultShare?.mountPace?.(card,targets[reviewPage*pageSize+i],targets);
     const choices=el('ol','','ssc-mock-review-options');choices.type='A';
     localized.options.forEach((opt,j)=>{const row=el('li',String.fromCharCode(65+j)+'. '+opt,railway?'':'ssc-language-copy');if(j===q.answer){row.classList.add('correct-choice');row.append(el('strong',j===answer?'✓ Your answer · Correct':'✓ Correct answer','ssc-answer-outcome'))}else if(j===answer){row.classList.add('wrong-choice');row.append(el('strong','✕ Your answer','ssc-answer-outcome'))}choices.append(row)});card.append(choices);
     const details=el('details','','ssc-mock-explanation');details.append(el('summary','Show explanation'),el('p',localized.rationale,railway?'':'ssc-language-copy'));card.append(details);list.append(card)
@@ -277,7 +295,7 @@ function mountMock(host,data,mockId,storage,options={}){
  }
  if(!m||!profile){fail('This mock is not currently published. Open a saved attempt from Resume study if available.');return stop}
  const route=routes.paper(m.profileId,m.id);if(route)g.SarkariPeExams.writeRoute(route,null);
- const top=el('header','','ssc-mock-landing-heading');top.append(backLink(),el('h2',railway?m.title:(g.SarkariPeExamInstructions?.sscMockTitle?.(m.profileId,m.id)||'SSC full mock')),el('p','Free exam-style practice for 2027 · '+profile.questions+' questions · '+profile.minutes+' minutes','muted'));
+ const top=el('header','','ssc-mock-landing-heading');top.append(backLink(),el('h1',railway?m.title:(g.SarkariPeExamInstructions?.sscMockTitle?.(m.profileId,m.id)||'SSC full mock')),el('p','Free exam-style practice for 2027 · '+profile.questions+' questions · '+profile.minutes+' minutes','muted'));
  const difficultyBadge=g.SarkariPeExamInstructions?.mockDifficultyBadge?.(m.mockDifficulty??null);if(difficultyBadge)top.append(difficultyBadge);
  const facts=el('div','','ssc-mock-landing-facts');facts.append(el('span','+'+profile.mark+' correct'),el('span',railway?'−1/3 incorrect':profile.timedWindows?S.penaltySummary(profile):'−'+profile.penalty+' incorrect'),el('span','0 unanswered'),el('span',railway?'One timed window':profile.timedWindows?profile.timedWindows.length+' timed sessions':profile.counts.length+' sections'));
  const choices=el('div','','ssc-practice-actions'),historyStatus=historyState(),start=action('Open Mock Test',openInstructions);if(railway){const label=el('label','Choose test language '),select=languageSelector('');label.append(select);select.addEventListener('change',()=>{selectedLanguage=select.value;refreshLock()});choices.append(label)}choices.append(start);

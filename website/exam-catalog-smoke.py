@@ -46,10 +46,18 @@ def verify(page, name, path, selector):
         page.set_viewport_size({"width": width, "height": 844 if width < 600 else 940})
         page.evaluate("()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>resolve())))")
         assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1"), (name, width)
+        if name == "ssc":
+            expect(page.locator(".ssc-daily-study a[href*='library=1']")).to_have_count(0)
+            expect(page.locator(".ssc-hero a[href*='library=1']").first).to_be_visible()
         if name.endswith("-progress") or name.endswith("library"):
             heading = page.locator(".progress-heading,.personal-heading,.library-toolbar").filter(visible=True).first
             assert heading.evaluate("e=>parseFloat(getComputedStyle(e).paddingLeft)>=10"), (name, width)
         if name.endswith("-series"):
+            control = page.get_by_role("combobox", name="Mock difficulty", exact=True).bounding_box()
+            card = page.locator(".exam-series-card:visible").first.bounding_box()
+            assert control["height"] >= 44 and control["y"] + control["height"] <= card["y"] + 1
+            right = page.locator(".exam-series-card:visible").evaluate_all("cards=>Math.max(...cards.map(c=>c.getBoundingClientRect().right))")
+            assert abs(control["x"] + control["width"] - right) <= 2, (name, width, control, right)
             assert page.locator(".exam-series-card:visible").evaluate_all("""cards=>cards.length>0 && cards.every(card=>{
                 const box=card.getBoundingClientRect();
                 const style=getComputedStyle(card);
@@ -94,6 +102,16 @@ def verify(page, name, path, selector):
         expect(button).to_have_attribute("aria-pressed", "true")
         expect(page.locator(".petals")).to_have_count(0)
         button.click()
+    if name == "nursing":
+        page.evaluate("""()=>{const d=emptyRoutine();d.days[localDay()]={mcq:Array.from({length:20},(_,i)=>String(i)),
+            pyq:Array.from({length:10},(_,i)=>String(i)),mock:Array.from({length:20},(_,i)=>String(i))};saveRoutine(d)}""")
+        for motion in ("no-preference", "reduce"):
+            page.emulate_media(reduced_motion=motion)
+            page.reload()
+            expect(page.locator(".goal-toast")).to_contain_text("50 of 50")
+            expect(page.locator(".petals > .bloom")).to_have_count(24 if motion=="no-preference" else 0)
+            page.locator(".goal-toast button").click()
+            expect(page.locator(".goal-toast")).to_have_count(0)
     if name == "directory":
         expect(page.locator("[data-upcoming-family] .exam-free").first).to_have_text("Free")
     assert not errors, (name, errors)
