@@ -1025,6 +1025,40 @@
       "verified_at": "2027-01-01T17:44:11.093140+00:00",
       "voice": "Kore"
     },
+    "reel-2027-01-02-06": {
+      "ai_disclosure_requested": true,
+      "approved_asset_sha256": "255eacad45bde343583d34a8f49a3e60508c3bfe3da871479a61665ffa5bf5fc",
+      "approved_preview_video_sha256": "0ff31a9b20f580ec1d245e3b082bf3ff0d045c5eb0d791337a28ce6d7b58d815",
+      "asset_commit": "c8187035b37e9284ea29b5c257f058a8bb28ae06",
+      "asset_sha256": {
+        "reel.mp4": "255eacad45bde343583d34a8f49a3e60508c3bfe3da871479a61665ffa5bf5fc"
+      },
+      "attribution_sha256": "fd5f90749c040e8268131c1c78a6918e4ed958fdc64b3f3d3d02d9bb8cf07acf",
+      "caption": "Pulse oximeter oxygen \u0915\u093e \u0905\u0902\u0926\u093e\u091c\u093c\u093e \u0915\u0948\u0938\u0947 \u0932\u0917\u093e\u0924\u093e \u0939\u0948? \ud83d\udd0e\n\nExam tip: red \u0914\u0930 infrared light absorption. SpO\u2082 \u090f\u0915 \u0905\u0928\u0941\u092e\u093e\u0928 \u0939\u0948; \u0938\u093f\u0930\u094d\u092b reading \u0928\u0939\u0940\u0902, \u092e\u0930\u0940\u091c\u093c \u0915\u0947 \u0932\u0915\u094d\u0937\u0923 \u092d\u0940 \u0926\u0947\u0916\u0947\u0902\u0964 Revision \u0915\u0947 \u0932\u093f\u090f save \u0915\u0930\u094b!\n\nAI-generated narration; original educational 3D device illustration, not a real device or diagnostic demonstration.\nFDA: https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics\nNIH NHLBI: https://www.nhlbi.nih.gov/news/2023/updating-pulse-oximeters\n#NORCET #NursingOfficer #Nursing #JustMockAI",
+      "concept_id": "nursing-pulse-oximetry-light-absorption-20270102",
+      "concept_reel_id": "nursing-pulse-oximetry-light-absorption-20270102",
+      "content_mode": "concept_reel",
+      "github_run_id": "53232044153",
+      "local_date": "2027-01-02",
+      "model": "gemini-3.8-flash-lite-tts",
+      "nominal_ist": "06:00",
+      "nominal_slot": true,
+      "owner_comment_id": 8296158666,
+      "permalink_verified": false,
+      "preview_receipt_sha256": "b3670cf136df9de84363ef4713999202f5d5e087e1c19615c3d35293c28aa508",
+      "preview_reservation_commit": "979eab51ab9ad23ec176eba88f9a286579f13d43",
+      "preview_reservation_ref": "refs/heads/preview-voice-reservations/2027-01-02-06/nursing",
+      "preview_reservation_sha256": "c45c3c9457de886de13eefcb0c06aac9350170a4b27835506f46b618e6ad86f6",
+      "preview_run_id": "53230985765",
+      "qa_receipt_sha256": "138bce1b1a50eeddf2c14a2d9319a8e2da164a8d26d955cb248c4caf6cbc8e7e",
+      "secondary_source": "https://www.nhlbi.nih.gov/news/2023/updating-pulse-oximeters",
+      "source": "https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics",
+      "source_id": "nursing-pulse-ox-fda-nih-original-v1",
+      "status": "reserved",
+      "transcript_sha256": "bc3073a93f4f3f13785eacfb76bfdb49770d2e989baec6e1a7ba503d1f74c5cd",
+      "trigger": "owner_approved_prerendered_nominal",
+      "voice": "Kore"
+    },
     "reel-test-2026-12-28": {
       "asset_sha256": {
         "cover.jpg": "599a31b53f4ef0fdfeeed8bb82cba058872d230a92fa108e65331ae7a940d5ba",
