@@ -1,29 +1,29 @@
 [
   {
     "id": "ssc:cgl-t1-m15-q01",
-    "chapterId": "quant-mensuration",
-    "topicId": "rectangular-surfaces",
-    "objective": "Compute the curved surface area of a right circular cylinder given radius and height",
-    "difficulty": "easy",
-    "text": "A cylinder has radius 4 cm and height 7 cm. What is its curved surface area?",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Calculate the discounted selling price before finding profit.",
+    "text": "An article is marked 40% above its cost price and sold at a discount of 15% on the marked price. What is the seller’s profit percentage?",
     "options": [
-      "112π cm²",
-      "28π cm²",
-      "44π cm²",
-      "56π cm²"
+      "20%",
+      "19%",
+      "21%",
+      "18%"
     ],
-    "answer": 3,
-    "rationale": "A. Incorrect. 112π cm² equals the volume πr²h = π × 16 × 7 instead of the curved surface area.\n\nB. Incorrect. 28π cm² equals π × r × h, forgetting the factor of 2 in the circumference formula 2πr.\n\nC. Incorrect. 44π cm² mixes up the area or uses wrong arithmetic for 2 × 4 × 7.\n\nD. Correct. Curved surface area = 2πrh = 2 × π × 4 × 7 = 56π cm².",
+    "answer": 1,
+    "difficulty": "easy",
+    "rationale": "A. Incorrect.  A 20% profit would require a selling price of 120 when the cost is 100; the actual selling price is 119.\n\nB. Correct. For a cost of 100, the marked price is 140 and the discounted selling price is 140 × 0.85 = 119. Profit is 19%.\n\nC. Incorrect.  A 21% profit would require a selling price of 121.\n\nD. Incorrect.  An 18% profit would require a selling price of 118.",
     "optionRationales": [
-      "112π cm² equals the volume πr²h = π × 16 × 7 instead of the curved surface area.",
-      "28π cm² equals π × r × h, forgetting the factor of 2 in the circumference formula 2πr.",
-      "44π cm² mixes up the area or uses wrong arithmetic for 2 × 4 × 7.",
-      "Curved surface area = 2πrh = 2 × π × 4 × 7 = 56π cm²."
+      "A 20% profit would require a selling price of 120 when the cost is 100; the actual selling price is 119.",
+      "For a cost of 100, the marked price is 140 and the discounted selling price is 140 × 0.85 = 119. Profit is 19%.",
+      "A 21% profit would require a selling price of 121.",
+      "An 18% profit would require a selling price of 118."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-quant-05 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Cylinder CSA verified: 2*4*7 = 56."
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -33,29 +33,29 @@
   },
   {
     "id": "ssc:cgl-t1-m15-q02",
-    "chapterId": "quant-mensuration",
-    "topicId": "cones",
-    "objective": "Compare the volume ratio of a cone to a cylinder sharing equal base and height",
-    "difficulty": "easy",
-    "text": "A cone and a cylinder have equal bases and equal heights. What is the ratio of their volumes, cone to cylinder?",
+    "chapterId": "quant-arithmetic",
+    "topicId": "averages",
+    "objective": "Use the average as the middle of five consecutive even integers.",
+    "text": "The sum of five consecutive even integers is 170. What is the largest integer?",
     "options": [
-      "3:1",
-      "1:3",
-      "1:2",
-      "2:3"
+      "34",
+      "36",
+      "38",
+      "40"
     ],
-    "answer": 1,
-    "rationale": "A. Incorrect. 3:1 reverses the requested order and gives cylinder-to-cone instead of cone-to-cylinder.\n\nB. Correct. A cone's volume is (1/3)πr²h while a cylinder's volume is πr²h, so the cone-to-cylinder volume ratio is 1:3.\n\nC. Incorrect. 1:2 confuses the cone's factor of 1/3 with 1/2.\n\nD. Incorrect. 2:3 represents the ratio of a sphere to its circumscribed cylinder rather than a cone to a cylinder.",
+    "answer": 2,
+    "difficulty": "easy",
+    "rationale": "A. Incorrect.  The five numbers are 30, 32, 34, 36 and 38; 34 is not the largest.\n\nB. Incorrect.  36 is the fourth number, not the fifth.\n\nC. Correct. The average is 170 ÷ 5 = 34. The five consecutive even numbers are 30, 32, 34, 36 and 38, so the largest is 38.\n\nD. Incorrect.  40 would make the five-number sum 180.",
     "optionRationales": [
-      "3:1 reverses the requested order and gives cylinder-to-cone instead of cone-to-cylinder.",
-      "A cone's volume is (1/3)πr²h while a cylinder's volume is πr²h, so the cone-to-cylinder volume ratio is 1:3.",
-      "1:2 confuses the cone's factor of 1/3 with 1/2.",
-      "2:3 represents the ratio of a sphere to its circumscribed cylinder rather than a cone to a cylinder."
+      "The five numbers are 30, 32, 34, 36 and 38; 34 is not the largest.",
+      "36 is the fourth number, not the fifth.",
+      "The average is 170 ÷ 5 = 34. The five consecutive even numbers are 30, 32, 34, 36 and 38, so the largest is 38.",
+      "40 would make the five-number sum 180."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MA-QUANT-03 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Volume ratio verified."
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -65,29 +65,29 @@
   },
   {
     "id": "ssc:cgl-t1-m15-q03",
-    "chapterId": "quant-geometry",
-    "topicId": "triangle-properties",
-    "objective": "Apply the triangle exterior angle theorem to compute a remote interior angle",
-    "difficulty": "easy",
-    "text": "At A in triangle ABC, the exterior angle formed by extending BA beyond A is 126°. If angle B is 51°, find angle C.",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Use the difference of the ratio parts to find one part.",
+    "text": "Two quantities are in the ratio 5:7 and differ by 36. What is the smaller quantity?",
     "options": [
-      "54°",
-      "65°",
-      "75°",
-      "71°"
+      "126",
+      "108",
+      "72",
+      "90"
     ],
-    "answer": 2,
-    "rationale": "A. Incorrect. 54° is the interior angle adjacent to A (180° − 126°), not the remote interior angle C.\n\nB. Incorrect. 65° results from an arithmetic subtraction mistake on 126° − 51°.\n\nC. Correct. By the exterior angle theorem, exterior angle at A equals the sum of opposite interior angles B and C. Thus C = 126° − 51° = 75°.\n\nD. Incorrect. 71° subtracts 55° instead of 51° from 126°.",
+    "answer": 3,
+    "difficulty": "easy",
+    "rationale": "A. Incorrect.  126 is the larger quantity, not the smaller one.\n\nB. Incorrect.  108 does not preserve both the stated ratio and difference.\n\nC. Incorrect.  72 would make the paired quantity 100, which is not in the ratio 5:7.\n\nD. Correct. Two ratio parts equal 36, so one part is 18. The smaller quantity is 5 × 18 = 90.",
     "optionRationales": [
-      "54° is the interior angle adjacent to A (180° − 126°), not the remote interior angle C.",
-      "65° results from an arithmetic subtraction mistake on 126° − 51°.",
-      "By the exterior angle theorem, exterior angle at A equals the sum of opposite interior angles B and C. Thus C = 126° − 51° = 75°.",
-      "71° subtracts 55° instead of 51° from 126°."
+      "126 is the larger quantity, not the smaller one.",
+      "108 does not preserve both the stated ratio and difference.",
+      "72 would make the paired quantity 100, which is not in the ratio 5:7.",
+      "Two ratio parts equal 36, so one part is 18. The smaller quantity is 5 × 18 = 90."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MB-QUANT-06 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Triangle angle verified: 126-51=75."
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -97,29 +97,29 @@
   },
   {
     "id": "ssc:cgl-t1-m15-q04",
-    "chapterId": "quant-data-interpretation",
-    "topicId": "bar-diagrams",
-    "objective": "Compare the combined value of two bar-chart categories against double a third category",
-    "difficulty": "easy",
-    "text": "A bar chart shows exports of 40, 55 and 65 tonnes in April, May and June. By how many tonnes do May and June combined exceed twice April’s exports?",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Keep total work constant in worker-days.",
+    "text": "Twelve workers can complete a job in 15 days. At the same rate, how many days will 5 workers take to complete the same job?",
     "options": [
-      "40",
-      "80",
-      "25",
-      "65"
+      "36 days",
+      "30 days",
+      "40 days",
+      "45 days"
     ],
     "answer": 0,
-    "rationale": "A. Correct. May and June combined total 55 + 65 = 120 tonnes. Twice April is 2 × 40 = 80 tonnes. The excess is 120 − 80 = 40 tonnes.\n\nB. Incorrect. Eighty tonnes is twice April's exports rather than the difference above it.\n\nC. Incorrect. Twenty-five equals June minus April (65 − 40), ignoring May's exports.\n\nD. Incorrect. Sixty-five is simply June's export total alone.",
+    "difficulty": "medium",
+    "rationale": "A. Correct. The work is 12 × 15 = 180 worker-days. With 5 workers, time = 180 ÷ 5 = 36 days.\n\nB. Incorrect.  30 days would require 6 workers at the same total workload.\n\nC. Incorrect.  40 days would require 4.5 workers.\n\nD. Incorrect.  45 days would require 4 workers.",
     "optionRationales": [
-      "May and June combined total 55 + 65 = 120 tonnes. Twice April is 2 × 40 = 80 tonnes. The excess is 120 − 80 = 40 tonnes.",
-      "Eighty tonnes is twice April's exports rather than the difference above it.",
-      "Twenty-five equals June minus April (65 − 40), ignoring May's exports.",
-      "Sixty-five is simply June's export total alone."
+      "The work is 12 × 15 = 180 worker-days. With 5 workers, time = 180 ÷ 5 = 36 days.",
+      "30 days would require 6 workers at the same total workload.",
+      "40 days would require 4.5 workers.",
+      "45 days would require 4 workers."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MB-QUANT-08 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Bar chart arithmetic verified: 120-80=40."
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -130,28 +130,28 @@
   {
     "id": "ssc:cgl-t1-m15-q05",
     "chapterId": "quant-arithmetic",
-    "topicId": "ratio-proportion",
-    "objective": "Divide a fixed currency sum between two recipients in a simple whole-number ratio",
-    "difficulty": "easy",
-    "text": "₹960 is divided between Ravi and Meera in the ratio 3:5. How much money does Meera receive?",
+    "topicId": "pipes-cisterns",
+    "objective": "Add the two filling rates and subtract the leak rate.",
+    "text": "Pipe A fills a tank in 12 hours, Pipe B fills it in 18 hours, and a leak empties a full tank in 36 hours. If all three operate together, how long will the empty tank take to fill?",
     "options": [
-      "₹480",
-      "₹540",
-      "₹600",
-      "₹360"
+      "8 hours",
+      "9 hours",
+      "10 hours",
+      "12 hours"
     ],
-    "answer": 2,
-    "rationale": "A. Incorrect. ₹480 splits ₹960 equally in a 1:1 ratio rather than 3:5.\n\nB. Incorrect. ₹540 corresponds to an incorrect unit value of ₹108 instead of ₹120.\n\nC. Correct. The sum of ratio parts is 3 + 5 = 8. One part equals ₹960 ÷ 8 = ₹120. Meera receives 5 parts, which equals 5 × ₹120 = ₹600.\n\nD. Incorrect. ₹360 is Ravi's share (3/8 of ₹960), not Meera's share.",
+    "answer": 1,
+    "difficulty": "medium",
+    "rationale": "A. Incorrect.  The combined net rate is 1/12 + 1/18 − 1/36 = 1/9 tank per hour, not 1/8.\n\nB. Correct. The net rate is (3 + 2 − 1)/36 = 1/9 tank per hour, so the tank fills in 9 hours.\n\nC. Incorrect.  A 10-hour result would imply a net rate of 1/10, which is not the combined rate.\n\nD. Incorrect.  Twelve hours ignores part of the filling contribution from Pipe B.",
     "optionRationales": [
-      "₹480 splits ₹960 equally in a 1:1 ratio rather than 3:5.",
-      "₹540 corresponds to an incorrect unit value of ₹108 instead of ₹120.",
-      "The sum of ratio parts is 3 + 5 = 8. One part equals ₹960 ÷ 8 = ₹120. Meera receives 5 parts, which equals 5 × ₹120 = ₹600.",
-      "₹360 is Ravi's share (3/8 of ₹960), not Meera's share."
+      "The combined net rate is 1/12 + 1/18 − 1/36 = 1/9 tank per hour, not 1/8.",
+      "The net rate is (3 + 2 − 1)/36 = 1/9 tank per hour, so the tank fills in 9 hours.",
+      "A 10-hour result would imply a net rate of 1/10, which is not the combined rate.",
+      "Twelve hours ignores part of the filling contribution from Pipe B."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Arithmetic verified: 960*5/8=600."
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -162,28 +162,28 @@
   {
     "id": "ssc:cgl-t1-m15-q06",
     "chapterId": "quant-arithmetic",
-    "topicId": "percentages",
-    "objective": "Calculate a direct percentage increase on an integer base amount",
-    "difficulty": "easy",
-    "text": "A monthly library pass costs ₹400. If the fee is raised by 15%, what is the new monthly fee?",
+    "topicId": "time-distance",
+    "objective": "Distance divided by time gives metres per second; multiply by 3.6.",
+    "text": "A train 180 metres long passes a stationary pole in 12 seconds. What is its speed in kilometres per hour?",
     "options": [
-      "₹480",
-      "₹415",
-      "₹445",
-      "₹460"
+      "45 km/h",
+      "50 km/h",
+      "54 km/h",
+      "60 km/h"
     ],
-    "answer": 3,
-    "rationale": "A. Incorrect. ₹480 corresponds to a 20% increase rather than 15%.\n\nB. Incorrect. ₹415 adds a flat ₹15 instead of 15% of ₹400.\n\nC. Incorrect. ₹445 reflects an arithmetic error while calculating 15% of 400 (which is 60, not 45).\n\nD. Correct. 15% of ₹400 equals (15/100) × 400 = ₹60. Adding ₹60 to ₹400 gives a new fee of ₹460.",
+    "answer": 2,
+    "difficulty": "easy",
+    "rationale": "A. Incorrect.  45 km/h is 12.5 m/s, not the train’s 15 m/s speed.\n\nB. Incorrect.  50 km/h is not the conversion of 15 m/s.\n\nC. Correct. Speed = 180 ÷ 12 = 15 m/s. Multiplying by 3.6 gives 54 km/h.\n\nD. Incorrect.  60 km/h is 16⅔ m/s, which is too fast.",
     "optionRationales": [
-      "₹480 corresponds to a 20% increase rather than 15%.",
-      "₹415 adds a flat ₹15 instead of 15% of ₹400.",
-      "₹445 reflects an arithmetic error while calculating 15% of 400 (which is 60, not 45).",
-      "15% of ₹400 equals (15/100) × 400 = ₹60. Adding ₹60 to ₹400 gives a new fee of ₹460."
+      "45 km/h is 12.5 m/s, not the train’s 15 m/s speed.",
+      "50 km/h is not the conversion of 15 m/s.",
+      "Speed = 180 ÷ 12 = 15 m/s. Multiplying by 3.6 gives 54 km/h.",
+      "60 km/h is 16⅔ m/s, which is too fast."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Percentage verified: 400*1.15=460."
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -193,29 +193,29 @@
   },
   {
     "id": "ssc:cgl-t1-m15-q07",
-    "chapterId": "quant-mensuration",
-    "topicId": "quadrilaterals",
-    "objective": "Compute the perimeter of a rhombus from its two perpendicular diagonal lengths",
-    "difficulty": "easy",
-    "text": "The two diagonals of a rhombus measure 12 cm and 16 cm. What is the perimeter of the rhombus?",
+    "chapterId": "quant-arithmetic",
+    "topicId": "averages",
+    "objective": "Adjust the total by the replacement difference, then divide by eight.",
+    "text": "The average of 8 numbers is 24. If one number 18 is replaced by 30, what is the new average?",
     "options": [
-      "40 cm",
-      "56 cm",
-      "96 cm",
-      "28 cm"
+      "24.5",
+      "25",
+      "26",
+      "25.5"
     ],
-    "answer": 0,
-    "rationale": "A. Correct. The diagonals of a rhombus bisect each other at right angles into half-diagonals of 6 cm and 8 cm. Each side equals sqrt(6² + 8²) = 10 cm, so perimeter = 4 × 10 = 40 cm.\n\nB. Incorrect. 56 cm doubles the sum of the diagonals instead of applying Pythagoras to the half-diagonals.\n\nC. Incorrect. 96 cm² is the area (1/2 × 12 × 16), not the perimeter.\n\nD. Incorrect. 28 cm is the sum of the two diagonals (12 + 16), not the perimeter.",
+    "answer": 3,
+    "difficulty": "medium",
+    "rationale": "A. Incorrect.  The total increases by 12, so the average increases by 12/8 = 1.5.\n\nB. Incorrect.  An increase of 1 in the average would require the total to increase by 8, not 12.\n\nC. Incorrect.  An increase of 2 would require the total to increase by 16.\n\nD. Correct. The original total is 8 × 24 = 192. The new total is 192 − 18 + 30 = 204, and 204 ÷ 8 = 25.5.",
     "optionRationales": [
-      "The diagonals of a rhombus bisect each other at right angles into half-diagonals of 6 cm and 8 cm. Each side equals sqrt(6² + 8²) = 10 cm, so perimeter = 4 × 10 = 40 cm.",
-      "56 cm doubles the sum of the diagonals instead of applying Pythagoras to the half-diagonals.",
-      "96 cm² is the area (1/2 × 12 × 16), not the perimeter.",
-      "28 cm is the sum of the two diagonals (12 + 16), not the perimeter."
+      "The total increases by 12, so the average increases by 12/8 = 1.5.",
+      "An increase of 1 in the average would require the total to increase by 8, not 12.",
+      "An increase of 2 would require the total to increase by 16.",
+      "The original total is 8 × 24 = 192. The new total is 192 − 18 + 30 = 204, and 204 ÷ 8 = 25.5."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Rhombus perimeter verified: 4*10=40."
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -226,28 +226,28 @@
   {
     "id": "ssc:cgl-t1-m15-q08",
     "chapterId": "quant-arithmetic",
-    "topicId": "partnership",
-    "objective": "Split business profit proportionally to capital-multiplied-by-time investments",
-    "difficulty": "easy",
-    "text": "Kiran invests ₹18,000 for 4 months and Leela invests ₹12,000 for 8 months in a small venture. Out of a total profit of ₹2,800, how much does Leela receive?",
+    "topicId": "mixture-alligation",
+    "objective": "Find the original milk and water quantities before adding water.",
+    "text": "A 60-litre mixture contains milk and water in the ratio 7:3. How much water must be added to make the ratio 7:5?",
     "options": [
-      "₹1,400",
-      "₹1,600",
-      "₹1,800",
-      "₹1,200"
+      "12 litres",
+      "10 litres",
+      "14 litres",
+      "15 litres"
     ],
-    "answer": 1,
-    "rationale": "A. Incorrect. ₹1,400 divides the profit equally and ignores the unequal capital-time products.\n\nB. Correct. Investment-time products are 18,000 × 4 = 72,000 and 12,000 × 8 = 96,000, simplifying to ratio 3:4. Leela's share is (4/7) × ₹2,800 = ₹1,600.\n\nC. Incorrect. ₹1,800 overstates Leela's share by inverting an incorrect time-weighted ratio.\n\nD. Incorrect. ₹1,200 is Kiran's share (3/7 of ₹2,800), not Leela's share.",
+    "answer": 0,
+    "difficulty": "medium",
+    "rationale": "A. Correct. Milk is 42 L and water is 18 L. Solving 42:(18+x)=7:5 gives x=12 L.\n\nB. Incorrect.  Adding 10 L gives a ratio of 42:28, not 7:5.\n\nC. Incorrect.  Adding 14 L gives a ratio of 42:32, not 7:5.\n\nD. Incorrect.  Adding 15 L gives a ratio of 42:33, not 7:5.",
     "optionRationales": [
-      "₹1,400 divides the profit equally and ignores the unequal capital-time products.",
-      "Investment-time products are 18,000 × 4 = 72,000 and 12,000 × 8 = 96,000, simplifying to ratio 3:4. Leela's share is (4/7) × ₹2,800 = ₹1,600.",
-      "₹1,800 overstates Leela's share by inverting an incorrect time-weighted ratio.",
-      "₹1,200 is Kiran's share (3/7 of ₹2,800), not Leela's share."
+      "Milk is 42 L and water is 18 L. Solving 42:(18+x)=7:5 gives x=12 L.",
+      "Adding 10 L gives a ratio of 42:28, not 7:5.",
+      "Adding 14 L gives a ratio of 42:32, not 7:5.",
+      "Adding 15 L gives a ratio of 42:33, not 7:5."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Partnership ratio verified: 2800*4/7=1600."
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -257,29 +257,29 @@
   },
   {
     "id": "ssc:cgl-t1-m15-q09",
-    "chapterId": "quant-number-system",
-    "topicId": "factors",
-    "objective": "Compute the least common multiple of two small two-digit integers sharing a factor",
-    "difficulty": "easy",
-    "text": "What is the least common multiple (LCM) of 18 and 24?",
+    "chapterId": "quant-arithmetic",
+    "topicId": "partnership",
+    "objective": "Distribute profit according to capital multiplied by time invested.",
+    "text": "A invests ₹50,000 for 12 months, B invests ₹60,000 for 10 months and C invests ₹40,000 for 6 months. If the total profit is ₹31,000, what is C’s share?",
     "options": [
-      "6",
-      "48",
-      "72",
-      "432"
+      "₹6,200",
+      "₹5,166.67",
+      "₹7,750",
+      "₹5,000"
     ],
-    "answer": 2,
-    "rationale": "A. Incorrect. Six is the highest common factor (HCF) of 18 and 24, not their LCM.\n\nB. Incorrect. Forty-eight is divisible by 24 but leaves a remainder of 12 when divided by 18.\n\nC. Correct. Prime factorising gives 18 = 2 × 3² and 24 = 2³ × 3. Taking the highest power of each prime gives LCM = 2³ × 3² = 8 × 9 = 72.\n\nD. Incorrect. 432 is the raw product 18 × 24, which overcounts by the common factor HCF = 6.",
+    "answer": 1,
+    "difficulty": "difficult",
+    "rationale": "A. Incorrect.  The capital-time products are 6,00,000 : 6,00,000 : 2,40,000, or 5:5:2. C receives 2/12 of ₹31,000 = ₹5,166.67 (approximately).\n\nB. Correct. The profit ratio is 5:5:2, so C receives 2/12 × 31,000 = ₹5,166.67, approximately.\n\nC. Incorrect.  ₹7,750 is one quarter of the profit and does not match C’s 2/12 share.\n\nD. Incorrect.  ₹5,000 is below the share calculated from the capital-time ratio.",
     "optionRationales": [
-      "Six is the highest common factor (HCF) of 18 and 24, not their LCM.",
-      "Forty-eight is divisible by 24 but leaves a remainder of 12 when divided by 18.",
-      "Prime factorising gives 18 = 2 × 3² and 24 = 2³ × 3. Taking the highest power of each prime gives LCM = 2³ × 3² = 8 × 9 = 72.",
-      "432 is the raw product 18 × 24, which overcounts by the common factor HCF = 6."
+      "The capital-time products are 6,00,000 : 6,00,000 : 2,40,000, or 5:5:2. C receives 2/12 of ₹31,000 = ₹5,166.67 (approximately).",
+      "The profit ratio is 5:5:2, so C receives 2/12 × 31,000 = ₹5,166.67, approximately.",
+      "₹7,750 is one quarter of the profit and does not match C’s 2/12 share.",
+      "₹5,000 is below the share calculated from the capital-time ratio."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. LCM verified: lcm(18,24)=72."
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -289,29 +289,29 @@
   },
   {
     "id": "ssc:cgl-t1-m15-q10",
-    "chapterId": "quant-mensuration",
-    "topicId": "regular-polygons",
-    "objective": "Compute each interior angle of a regular nine-sided polygon from its exterior angle",
-    "difficulty": "easy",
-    "text": "What is the measure of each interior angle of a regular nonagon (a 9-sided regular polygon)?",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "For simple interest, doubling means total interest equals the principal.",
+    "text": "At what annual rate of simple interest will a principal double itself in 8 years?",
     "options": [
-      "135°",
-      "120°",
-      "150°",
-      "140°"
+      "10%",
+      "11%",
+      "12.5%",
+      "15%"
     ],
-    "answer": 3,
-    "rationale": "A. Incorrect. 135° is the interior angle of a regular octagon (8 sides), not a nonagon.\n\nB. Incorrect. 120° is the interior angle of a regular hexagon (6 sides).\n\nC. Incorrect. 150° is the interior angle of a regular dodecagon (12 sides).\n\nD. Correct. Sum of exterior angles of any convex polygon is 360°. Each exterior angle of a regular nonagon is 360° ÷ 9 = 40°, so each interior angle is 180° − 40° = 140°.",
+    "answer": 2,
+    "difficulty": "easy",
+    "rationale": "A. Incorrect.  At 10%, simple interest in 8 years is 80% of the principal.\n\nB. Incorrect.  At 11%, it is 88% of the principal.\n\nC. Correct. To double, interest must equal the principal: rate = 100 ÷ 8 = 12.5% per year.\n\nD. Incorrect.  At 15%, interest in 8 years would be 120% of the principal.",
     "optionRationales": [
-      "135° is the interior angle of a regular octagon (8 sides), not a nonagon.",
-      "120° is the interior angle of a regular hexagon (6 sides).",
-      "150° is the interior angle of a regular dodecagon (12 sides).",
-      "Sum of exterior angles of any convex polygon is 360°. Each exterior angle of a regular nonagon is 360° ÷ 9 = 40°, so each interior angle is 180° − 40° = 140°."
+      "At 10%, simple interest in 8 years is 80% of the principal.",
+      "At 11%, it is 88% of the principal.",
+      "To double, interest must equal the principal: rate = 100 ÷ 8 = 12.5% per year.",
+      "At 15%, interest in 8 years would be 120% of the principal."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Regular polygon verified: (9-2)*180/9=140."
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -322,28 +322,28 @@
   {
     "id": "ssc:cgl-t1-m15-q11",
     "chapterId": "quant-arithmetic",
-    "topicId": "percentages",
-    "objective": "Compute net successive percentage change for equal percentage increase and decrease",
-    "difficulty": "medium",
-    "text": "A salary is increased by 20% and the new salary is then reduced by 20%. What is the net change?",
+    "topicId": "compound-interest",
+    "objective": "Calculate the amount after two annual compounding periods.",
+    "text": "What compound interest is earned on ₹20,000 at 10% per annum for 2 years, compounded annually?",
     "options": [
-      "2% decrease",
-      "4% decrease",
-      "4% increase",
-      "No change"
+      "₹4,000",
+      "₹4,100",
+      "₹4,400",
+      "₹4,200"
     ],
-    "answer": 1,
-    "rationale": "A. Incorrect. Two percent understates the multiplicative loss of 20% of 20%.\n\nB. Correct. Start with 100. After +20%, it becomes 120. After −20% of 120 (which is 24), it becomes 96, which is a net 4% decrease.\n\nC. Incorrect. Successive equal-magnitude increase and decrease always produces a net loss (−x²/100 %), never an increase.\n\nD. Incorrect. The 20% decrease applies to the larger 120% salary rather than the original 100%, so it does not cancel back to zero change.",
+    "answer": 3,
+    "difficulty": "medium",
+    "rationale": "A. Incorrect.  ₹4,000 is the simple interest, not the compound interest.\n\nB. Incorrect.  ₹4,100 does not include the full second-year interest on the increased amount.\n\nC. Incorrect.  ₹4,400 is the result of applying an incorrect rate or period.\n\nD. Correct. Amount = 20,000 × 1.1² = ₹24,200; compound interest = ₹4,200.",
     "optionRationales": [
-      "Two percent understates the multiplicative loss of 20% of 20%.",
-      "Start with 100. After +20%, it becomes 120. After −20% of 120 (which is 24), it becomes 96, which is a net 4% decrease.",
-      "Successive equal-magnitude increase and decrease always produces a net loss (−x²/100 %), never an increase.",
-      "The 20% decrease applies to the larger 120% salary rather than the original 100%, so it does not cancel back to zero change."
+      "₹4,000 is the simple interest, not the compound interest.",
+      "₹4,100 does not include the full second-year interest on the increased amount.",
+      "₹4,400 is the result of applying an incorrect rate or period.",
+      "Amount = 20,000 × 1.1² = ₹24,200; compound interest = ₹4,200."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m1-quant-01 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Successive % verified: 1.2*0.8=0.96."
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -353,29 +353,29 @@
   },
   {
     "id": "ssc:cgl-t1-m15-q12",
-    "chapterId": "quant-arithmetic",
-    "topicId": "time-work",
-    "objective": "Combine two constant individual work rates to find joint completion time",
-    "difficulty": "medium",
-    "text": "A completes a job in 10 days and B in 15 days. How many days do they take working together at constant rates?",
+    "chapterId": "quant-number-system",
+    "topicId": "remainders",
+    "objective": "Work with the given remainder instead of the full number.",
+    "text": "A number leaves remainder 5 when divided by 7. What remainder will 3 times that number plus 4 leave when divided by 7?",
     "options": [
-      "6",
-      "8",
-      "12.5",
-      "5"
+      "5",
+      "3",
+      "4",
+      "6"
     ],
     "answer": 0,
-    "rationale": "A. Correct. Combined rate = 1/10 + 1/15 = 3/30 + 2/30 = 5/30 = 1/6 job per day, so together they finish in 6 days.\n\nB. Incorrect. Eight days results from summing rates incorrectly instead of taking the reciprocal of 1/10 + 1/15.\n\nC. Incorrect. 12.5 days is the simple average of 10 and 15, which is always slower than either person working alone at 10 days.\n\nD. Incorrect. Five days would require both workers to finish in 10 days each.",
+    "difficulty": "medium",
+    "rationale": "A. Correct. If N ≡ 5 (mod 7), then 3N + 4 ≡ 15 + 4 = 19 ≡ 5 (mod 7).\n\nB. Incorrect.  The remainder is not 3 because 19 divided by 7 leaves 5.\n\nC. Incorrect.  The remainder is not 4 because 19 divided by 7 leaves 5.\n\nD. Incorrect.  The remainder is not 6 because 19 divided by 7 leaves 5.",
     "optionRationales": [
-      "Combined rate = 1/10 + 1/15 = 3/30 + 2/30 = 5/30 = 1/6 job per day, so together they finish in 6 days.",
-      "Eight days results from summing rates incorrectly instead of taking the reciprocal of 1/10 + 1/15.",
-      "12.5 days is the simple average of 10 and 15, which is always slower than either person working alone at 10 days.",
-      "Five days would require both workers to finish in 10 days each."
+      "If N ≡ 5 (mod 7), then 3N + 4 ≡ 15 + 4 = 19 ≡ 5 (mod 7).",
+      "The remainder is not 3 because 19 divided by 7 leaves 5.",
+      "The remainder is not 4 because 19 divided by 7 leaves 5.",
+      "The remainder is not 6 because 19 divided by 7 leaves 5."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m1-quant-02 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Work rate verified: 1/(1/10+1/15)=6."
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -385,29 +385,29 @@
   },
   {
     "id": "ssc:cgl-t1-m15-q13",
-    "chapterId": "quant-arithmetic",
-    "topicId": "averages",
-    "objective": "Recover an added observation from the change in arithmetic mean across group size",
-    "difficulty": "medium",
-    "text": "The average of five scores is 18. After a sixth score is added the average is 20. What is the sixth score?",
+    "chapterId": "quant-number-system",
+    "topicId": "fractions",
+    "objective": "Subtract 1/6 from 1/2, then verify the numerator-denominator difference.",
+    "text": "A fraction has a denominator 2 greater than its numerator. If 1/6 is added to the fraction, the result is 1/2. What is the original fraction?",
     "options": [
-      "24",
-      "28",
-      "30",
-      "20"
+      "1/2",
+      "1/3",
+      "2/5",
+      "3/5"
     ],
-    "answer": 2,
-    "rationale": "A. Incorrect. Twenty-four adds only 4 above the new average instead of 2 × 5 = 10 above it.\n\nB. Incorrect. Twenty-eight misses 2 points of the total sum difference (120 − 90 = 30).\n\nC. Correct. Total of 5 scores = 5 × 18 = 90. Total of 6 scores = 6 × 20 = 120. Therefore the sixth score is 120 − 90 = 30.\n\nD. Incorrect. Twenty is the new average itself, not the sixth score needed to lift the prior five scores from 18 to 20.",
+    "answer": 1,
+    "difficulty": "medium",
+    "rationale": "A. Incorrect.  The original fraction is 1/2 − 1/6 = 1/3, not 1/2.\n\nB. Correct. The original fraction is 1/3; its numerator and denominator differ by 2 when written as 2/6? Check: 1/3 is 1/3 and the difference is 2, so it satisfies the condition.\n\nC. Incorrect.  2/5 plus 1/6 is not 1/2.\n\nD. Incorrect.  3/5 plus 1/6 is not 1/2.",
     "optionRationales": [
-      "Twenty-four adds only 4 above the new average instead of 2 × 5 = 10 above it.",
-      "Twenty-eight misses 2 points of the total sum difference (120 − 90 = 30).",
-      "Total of 5 scores = 5 × 18 = 90. Total of 6 scores = 6 × 20 = 120. Therefore the sixth score is 120 − 90 = 30.",
-      "Twenty is the new average itself, not the sixth score needed to lift the prior five scores from 18 to 20."
+      "The original fraction is 1/2 − 1/6 = 1/3, not 1/2.",
+      "The original fraction is 1/3; its numerator and denominator differ by 2 when written as 2/6? Check: 1/3 is 1/3 and the difference is 2, so it satisfies the condition.",
+      "2/5 plus 1/6 is not 1/2.",
+      "3/5 plus 1/6 is not 1/2."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m1-quant-03 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Average check verified: 120-90=30."
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -417,29 +417,29 @@
   },
   {
     "id": "ssc:cgl-t1-m15-q14",
-    "chapterId": "quant-arithmetic",
-    "topicId": "time-distance",
-    "objective": "Convert metres-per-second train speed past a point post into kilometres per hour",
-    "difficulty": "medium",
-    "text": "A train 180 m long passes a stationary post in 12 seconds. What is its speed?",
+    "chapterId": "quant-algebra",
+    "topicId": "linear-equations",
+    "objective": "Expand both brackets and collect the x-terms.",
+    "text": "Solve the equation 3(2x − 5) − 2(x + 4) = 7.",
     "options": [
-      "60 km/h",
-      "45 km/h",
-      "48 km/h",
-      "54 km/h"
+      "7.5",
+      "7",
+      "8",
+      "6.5"
     ],
-    "answer": 3,
-    "rationale": "A. Incorrect. 60 km/h corresponds to 16.67 m/s rather than 15 m/s.\n\nB. Incorrect. 45 km/h corresponds to 12.5 m/s instead of 15 m/s.\n\nC. Incorrect. 48 km/h results from multiplying 15 m/s by an inaccurate conversion factor.\n\nD. Correct. Speed = 180 m ÷ 12 s = 15 m/s. Multiplying by 18/5 converts to 15 × 18 / 5 = 54 km/h.",
+    "answer": 0,
+    "difficulty": "medium",
+    "rationale": "A. Correct. Expanding gives 6x − 15 − 2x − 8 = 7, so 4x = 30 and x = 7.5.\n\nB. Incorrect.  7 does not satisfy the expanded equation.\n\nC. Incorrect.  8 does not satisfy the expanded equation.\n\nD. Incorrect.  6.5 does not satisfy the expanded equation.",
     "optionRationales": [
-      "60 km/h corresponds to 16.67 m/s rather than 15 m/s.",
-      "45 km/h corresponds to 12.5 m/s instead of 15 m/s.",
-      "48 km/h results from multiplying 15 m/s by an inaccurate conversion factor.",
-      "Speed = 180 m ÷ 12 s = 15 m/s. Multiplying by 18/5 converts to 15 × 18 / 5 = 54 km/h."
+      "Expanding gives 6x − 15 − 2x − 8 = 7, so 4x = 30 and x = 7.5.",
+      "7 does not satisfy the expanded equation.",
+      "8 does not satisfy the expanded equation.",
+      "6.5 does not satisfy the expanded equation."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m1-quant-04 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Speed conversion verified: 15*3.6=54."
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -449,29 +449,29 @@
   },
   {
     "id": "ssc:cgl-t1-m15-q15",
-    "chapterId": "quant-arithmetic",
-    "topicId": "simple-interest",
-    "objective": "Solve for time period when simple interest equals a specified percentage of principal",
-    "difficulty": "medium",
-    "text": "At simple interest of 8% per annum, how long does an investment take to earn interest equal to 24% of its principal?",
+    "chapterId": "quant-algebra",
+    "topicId": "elementary-surds",
+    "objective": "Express both radicals using √2 before subtracting.",
+    "text": "Simplify √50 − √8.",
     "options": [
-      "3 years",
-      "4 years",
-      "2 years",
-      "2.5 years"
+      "2√2",
+      "4√2",
+      "5√2",
+      "3√2"
     ],
-    "answer": 0,
-    "rationale": "A. Correct. Simple interest = R × T percent of principal. Solving 8 × T = 24 yields T = 3 years.\n\nB. Incorrect. In 4 years at 8% per annum, simple interest grows to 32% of principal.\n\nC. Incorrect. In 2 years at 8% per annum, simple interest reaches only 16% of principal.\n\nD. Incorrect. In 2.5 years at 8% per annum, simple interest reaches 20% of principal.",
+    "answer": 3,
+    "difficulty": "easy",
+    "rationale": "A. Incorrect.  √50 is 5√2 and √8 is 2√2; their difference is not 2√2.\n\nB. Incorrect.  The expression is not 4√2.\n\nC. Incorrect.  5√2 is the first term before subtracting √8.\n\nD. Correct. 5√2 − 2√2 = 3√2.",
     "optionRationales": [
-      "Simple interest = R × T percent of principal. Solving 8 × T = 24 yields T = 3 years.",
-      "In 4 years at 8% per annum, simple interest grows to 32% of principal.",
-      "In 2 years at 8% per annum, simple interest reaches only 16% of principal.",
-      "In 2.5 years at 8% per annum, simple interest reaches 20% of principal."
+      "√50 is 5√2 and √8 is 2√2; their difference is not 2√2.",
+      "The expression is not 4√2.",
+      "5√2 is the first term before subtracting √8.",
+      "5√2 − 2√2 = 3√2."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-quant-01 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. SI time verified: 24/8=3."
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -481,29 +481,29 @@
   },
   {
     "id": "ssc:cgl-t1-m15-q16",
-    "chapterId": "quant-arithmetic",
-    "topicId": "profit-loss",
-    "objective": "Work backward from marked price, discount rate and absolute profit to find cost price",
-    "difficulty": "medium",
-    "text": "A shirt has a marked price of ₹750. After a discount of 12%, it still earns a profit of ₹60. What was the cost price?",
+    "chapterId": "quant-number-system",
+    "topicId": "factors",
+    "objective": "Use the product of two numbers equals their HCF multiplied by their LCM.",
+    "text": "The HCF of two positive integers is 12 and their LCM is 180. If one integer is 36, what is the other integer?",
     "options": [
-      "₹570",
-      "₹600",
-      "₹630",
-      "₹660"
+      "60",
+      "48",
+      "72",
+      "90"
     ],
-    "answer": 1,
-    "rationale": "A. Incorrect. ₹570 subtracts ₹90 profit instead of ₹60 profit from ₹660.\n\nB. Correct. Selling price = 750 × (1 − 0.12) = 750 − 90 = ₹660. Subtracting profit of ₹60 yields cost price = ₹600.\n\nC. Incorrect. ₹630 subtracts only ₹30 from ₹660 instead of the stated ₹60 profit.\n\nD. Incorrect. ₹660 is the selling price after the 12% discount, before removing the ₹60 profit.",
+    "answer": 0,
+    "difficulty": "medium",
+    "rationale": "A. Correct. For two integers, product = HCF × LCM. The other integer is (12 × 180) ÷ 36 = 60.\n\nB. Incorrect.  48 gives a product of 1,728, not 2,160.\n\nC. Incorrect.  72 gives a product of 2,592.\n\nD. Incorrect.  90 gives a product of 3,240.",
     "optionRationales": [
-      "₹570 subtracts ₹90 profit instead of ₹60 profit from ₹660.",
-      "Selling price = 750 × (1 − 0.12) = 750 − 90 = ₹660. Subtracting profit of ₹60 yields cost price = ₹600.",
-      "₹630 subtracts only ₹30 from ₹660 instead of the stated ₹60 profit.",
-      "₹660 is the selling price after the 12% discount, before removing the ₹60 profit."
+      "For two integers, product = HCF × LCM. The other integer is (12 × 180) ÷ 36 = 60.",
+      "48 gives a product of 1,728, not 2,160.",
+      "72 gives a product of 2,592.",
+      "90 gives a product of 3,240."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-quant-02 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Cost price verified: 750*0.88-60=600."
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -514,28 +514,28 @@
   {
     "id": "ssc:cgl-t1-m15-q17",
     "chapterId": "quant-arithmetic",
-    "topicId": "mixture-alligation",
-    "objective": "Compute the volume of water added to change a fixed-juice mixture ratio from 5:2 to 3:2",
-    "difficulty": "medium",
-    "text": "A mixture contains juice and water in the ratio 5:2. If it contains 15 litres of juice, how much water must be added to make the ratio 3:2?",
+    "topicId": "percentages",
+    "objective": "Calculate the increase relative to the reduced price, not the original price.",
+    "text": "The price of an item is reduced by 20%. By what percentage must the reduced price be increased to return to the original price?",
     "options": [
-      "2 L",
-      "3 L",
-      "4 L",
-      "6 L"
+      "20%",
+      "25%",
+      "30%",
+      "40%"
     ],
-    "answer": 2,
-    "rationale": "A. Incorrect. Adding 2 L gives 8 L of water, yielding a ratio of 15:8 rather than 3:2.\n\nB. Incorrect. Adding 3 L gives 9 L of water, yielding a ratio of 15:9 = 5:3 rather than 3:2.\n\nC. Correct. With 15 L of juice in ratio 5:2, initial water is (2/5) × 15 = 6 L. For ratio 3:2 with juice unchanged at 15 L, water must be (2/3) × 15 = 10 L. Water added = 10 − 6 = 4 L.\n\nD. Incorrect. Adding 6 L gives 12 L of water, producing a ratio of 15:12 = 5:4.",
+    "answer": 1,
+    "difficulty": "medium",
+    "rationale": "A. Incorrect.  A 20% increase on the reduced price of 80 gives 96, not 100.\n\nB. Correct. After a fall from 100 to 80, the required increase is 20/80 × 100 = 25%.\n\nC. Incorrect.  A 30% increase gives 104.\n\nD. Incorrect.  A 40% increase gives 112.",
     "optionRationales": [
-      "Adding 2 L gives 8 L of water, yielding a ratio of 15:8 rather than 3:2.",
-      "Adding 3 L gives 9 L of water, yielding a ratio of 15:9 = 5:3 rather than 3:2.",
-      "With 15 L of juice in ratio 5:2, initial water is (2/5) × 15 = 6 L. For ratio 3:2 with juice unchanged at 15 L, water must be (2/3) × 15 = 10 L. Water added = 10 − 6 = 4 L.",
-      "Adding 6 L gives 12 L of water, producing a ratio of 15:12 = 5:4."
+      "A 20% increase on the reduced price of 80 gives 96, not 100.",
+      "After a fall from 100 to 80, the required increase is 20/80 × 100 = 25%.",
+      "A 30% increase gives 104.",
+      "A 40% increase gives 112."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-quant-03 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Mixture verified: 10-6=4."
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -545,29 +545,29 @@
   },
   {
     "id": "ssc:cgl-t1-m15-q18",
-    "chapterId": "quant-arithmetic",
-    "topicId": "time-distance",
-    "objective": "Compute harmonic-mean average speed for equal outward and return distances",
-    "difficulty": "medium",
-    "text": "A rider covers the same distance at 30 km/h outward and 60 km/h on the return. What is the average speed for the whole trip?",
+    "chapterId": "quant-geometry",
+    "topicId": "triangle-properties",
+    "objective": "Use the exterior-angle property of a triangle.",
+    "text": "Two interior angles of a triangle are 42° and 68°. What is the exterior angle at the third vertex?",
     "options": [
-      "45 km/h",
-      "50 km/h",
-      "35 km/h",
-      "40 km/h"
+      "100°",
+      "105°",
+      "110°",
+      "115°"
     ],
-    "answer": 3,
-    "rationale": "A. Incorrect. 45 km/h is the arithmetic mean (30 + 60)/2, which ignores that more time is spent travelling at the slower 30 km/h speed.\n\nB. Incorrect. 50 km/h exceeds even the arithmetic mean of the two leg speeds.\n\nC. Incorrect. 35 km/h understates the true harmonic mean of 30 and 60 km/h.\n\nD. Correct. For equal distances, average speed = 2ab / (a + b) = (2 × 30 × 60) / (30 + 60) = 3600 / 90 = 40 km/h.",
+    "answer": 2,
+    "difficulty": "medium",
+    "rationale": "A. Incorrect.  The exterior angle is the sum of the two opposite interior angles, 42° + 68°.\n\nB. Incorrect.  105° is not the sum of the two opposite interior angles.\n\nC. Correct. 42° + 68° = 110°, so the exterior angle is 110°.\n\nD. Incorrect.  115° is not supported by the given angles.",
     "optionRationales": [
-      "45 km/h is the arithmetic mean (30 + 60)/2, which ignores that more time is spent travelling at the slower 30 km/h speed.",
-      "50 km/h exceeds even the arithmetic mean of the two leg speeds.",
-      "35 km/h understates the true harmonic mean of 30 and 60 km/h.",
-      "For equal distances, average speed = 2ab / (a + b) = (2 × 30 × 60) / (30 + 60) = 3600 / 90 = 40 km/h."
+      "The exterior angle is the sum of the two opposite interior angles, 42° + 68°.",
+      "105° is not the sum of the two opposite interior angles.",
+      "42° + 68° = 110°, so the exterior angle is 110°.",
+      "115° is not supported by the given angles."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-quant-04 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Average speed verified: 3600/90=40."
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -578,28 +578,28 @@
   {
     "id": "ssc:cgl-t1-m15-q19",
     "chapterId": "quant-geometry",
-    "topicId": "circle-chords",
-    "objective": "Apply the inscribed-angle theorem linking central and circumference arc angles",
-    "difficulty": "medium",
-    "text": "An arc subtends 132° at the centre of a circle. What angle does the same arc subtend at a point on the remaining circumference?",
+    "topicId": "circle-tangents",
+    "objective": "Use the right triangle formed by the radius, tangent and centre-to-point line.",
+    "text": "A circle has radius 5 cm. From an external point P, the distance to the centre O is 13 cm. What is the length of a tangent from P to the circle?",
     "options": [
-      "48°",
-      "66°",
-      "132°",
-      "33°"
+      "10 cm",
+      "11 cm",
+      "13 cm",
+      "12 cm"
     ],
-    "answer": 1,
-    "rationale": "A. Incorrect. 48° subtracts 84° erroneously rather than halving 132°.\n\nB. Correct. The angle subtended by an arc at the centre is twice the angle it subtends at any point on the remaining circumference. Thus the inscribed angle is 132° ÷ 2 = 66°.\n\nC. Incorrect. 132° equals the central angle itself rather than the angle at the circumference.\n\nD. Incorrect. 33° divides the central angle by 4 instead of 2.",
+    "answer": 3,
+    "difficulty": "medium",
+    "rationale": "A. Incorrect.  The tangent length is √(13² − 5²) = 12 cm, not 10 cm.\n\nB. Incorrect.  11 cm does not satisfy the right-triangle relation.\n\nC. Incorrect.  13 cm is OP, not the tangent length.\n\nD. Correct. The radius meets the tangent at 90°, so tangent length = √(169 − 25) = 12 cm.",
     "optionRationales": [
-      "48° subtracts 84° erroneously rather than halving 132°.",
-      "The angle subtended by an arc at the centre is twice the angle it subtends at any point on the remaining circumference. Thus the inscribed angle is 132° ÷ 2 = 66°.",
-      "132° equals the central angle itself rather than the angle at the circumference.",
-      "33° divides the central angle by 4 instead of 2."
+      "The tangent length is √(13² − 5²) = 12 cm, not 10 cm.",
+      "11 cm does not satisfy the right-triangle relation.",
+      "13 cm is OP, not the tangent length.",
+      "The radius meets the tangent at 90°, so tangent length = √(169 − 25) = 12 cm."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MA-QUANT-01 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Inscribed angle verified: 132/2=66."
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -609,29 +609,29 @@
   },
   {
     "id": "ssc:cgl-t1-m15-q20",
-    "chapterId": "quant-arithmetic",
-    "topicId": "profit-loss",
-    "objective": "Calculate profit percentage after adding incidental transport cost to purchase outlay",
-    "difficulty": "medium",
-    "text": "A trader pays ₹1,400 for 20 lamps and ₹100 for transport. What is the profit percentage if every lamp sells for ₹90?",
+    "chapterId": "quant-geometry",
+    "topicId": "trapezium-midsegment",
+    "objective": "The trapezium mid-segment is half the sum of its parallel sides.",
+    "text": "The parallel sides of a trapezium are 14 cm and 22 cm. What is the length of the segment joining the midpoints of its non-parallel sides?",
     "options": [
-      "20%",
-      "15%",
-      "25%",
-      "30%"
+      "18 cm",
+      "16 cm",
+      "20 cm",
+      "22 cm"
     ],
     "answer": 0,
-    "rationale": "A. Correct. Total cost price = ₹1,400 + ₹100 = ₹1,500. Total selling price = 20 × ₹90 = ₹1,800. Profit = ₹300, so profit percentage = (300 / 1500) × 100 = 20%.\n\nB. Incorrect. 15% miscalculates the net profit over total outlay.\n\nC. Incorrect. 25% forgets to include ₹100 transport inside the total cost price (using 300/1400 ≈ 21% or 400/1400).\n\nD. Incorrect. 30% overestimates the markup because it ignores the transport expense.",
+    "difficulty": "medium",
+    "rationale": "A. Correct. The mid-segment equals the average of the parallel sides: (14 + 22) ÷ 2 = 18 cm.\n\nB. Incorrect.  16 cm is not the average of 14 and 22.\n\nC. Incorrect.  20 cm is greater than the correct average.\n\nD. Incorrect.  22 cm is the longer parallel side, not the mid-segment.",
     "optionRationales": [
-      "Total cost price = ₹1,400 + ₹100 = ₹1,500. Total selling price = 20 × ₹90 = ₹1,800. Profit = ₹300, so profit percentage = (300 / 1500) × 100 = 20%.",
-      "15% miscalculates the net profit over total outlay.",
-      "25% forgets to include ₹100 transport inside the total cost price (using 300/1400 ≈ 21% or 400/1400).",
-      "30% overestimates the markup because it ignores the transport expense."
+      "The mid-segment equals the average of the parallel sides: (14 + 22) ÷ 2 = 18 cm.",
+      "16 cm is not the average of 14 and 22.",
+      "20 cm is greater than the correct average.",
+      "22 cm is the longer parallel side, not the mid-segment."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MA-QUANT-05 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Profit % verified: 300/1500=20%."
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -641,29 +641,29 @@
   },
   {
     "id": "ssc:cgl-t1-m15-q21",
-    "chapterId": "quant-arithmetic",
-    "topicId": "time-distance",
-    "objective": "Apply the square-root inverse relation between speeds and post-meeting travel times",
-    "difficulty": "difficult",
-    "text": "Two couriers depart simultaneously from towns X and Y towards each other at uniform speeds. After passing each other on the road, the first takes 4 hours to reach Y and the second takes 9 hours to reach X. If the first courier travels at 54 km/h, what is the speed of the second courier?",
+    "chapterId": "quant-mensuration",
+    "topicId": "cones",
+    "objective": "Use the cone’s curved surface area formula πrl.",
+    "text": "A right circular cone has radius 7 cm and slant height 25 cm. Using π = 22/7, what is its curved surface area?",
     "options": [
-      "24 km/h",
-      "32 km/h",
-      "36 km/h",
-      "45 km/h"
+      "500 cm²",
+      "550 cm²",
+      "575 cm²",
+      "600 cm²"
     ],
-    "answer": 2,
-    "rationale": "A. Incorrect. 24 km/h mistakenly uses the linear time ratio 4/9 instead of its square root 2/3.\n\nB. Incorrect. 32 km/h underestimates the second courier's speed after the meeting point.\n\nC. Correct. When two objects meet and then take t1 and t2 to finish opposite legs, v1 / v2 = sqrt(t2 / t1). Thus 54 / v2 = sqrt(9 / 4) = 3 / 2, giving v2 = 54 × 2 / 3 = 36 km/h.\n\nD. Incorrect. 45 km/h gives a speed ratio of 6:5 instead of 3:2.",
+    "answer": 1,
+    "difficulty": "difficult",
+    "rationale": "A. Incorrect.  Curved surface area is πrl = (22/7) × 7 × 25 = 550 cm².\n\nB. Correct. The correct calculation is πrl = 22 × 25 = 550 cm².\n\nC. Incorrect.  575 cm² does not follow from πrl.\n\nD. Incorrect.  600 cm² does not follow from πrl.",
     "optionRationales": [
-      "24 km/h mistakenly uses the linear time ratio 4/9 instead of its square root 2/3.",
-      "32 km/h underestimates the second courier's speed after the meeting point.",
-      "When two objects meet and then take t1 and t2 to finish opposite legs, v1 / v2 = sqrt(t2 / t1). Thus 54 / v2 = sqrt(9 / 4) = 3 / 2, giving v2 = 54 × 2 / 3 = 36 km/h.",
-      "45 km/h gives a speed ratio of 6:5 instead of 3:2."
+      "Curved surface area is πrl = (22/7) × 7 × 25 = 550 cm².",
+      "The correct calculation is πrl = 22 × 25 = 550 cm².",
+      "575 cm² does not follow from πrl.",
+      "600 cm² does not follow from πrl."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Post-meeting speed verified: 54*2/3=36."
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -673,29 +673,29 @@
   },
   {
     "id": "ssc:cgl-t1-m15-q22",
-    "chapterId": "quant-geometry",
-    "topicId": "triangle-centres",
-    "objective": "Compute the area between the circumcircle and incircle of a right-angled triangle",
-    "difficulty": "difficult",
-    "text": "A right-angled triangle has perpendicular legs measuring 10 cm and 24 cm (hypotenuse 26 cm). What is the area of the region lying inside its circumcircle but outside its incircle?",
+    "chapterId": "quant-trigonometry",
+    "topicId": "right-triangle-ratios",
+    "objective": "Use the Pythagorean relation to find the adjacent side before calculating tangent.",
+    "text": "For an acute angle θ, sin θ = 3/5. What is tan θ?",
     "options": [
-      "153π cm²",
-      "169π cm²",
-      "120π cm²",
-      "144π cm²"
+      "4/3",
+      "5/4",
+      "3/4",
+      "3/5"
     ],
-    "answer": 0,
-    "rationale": "A. Correct. For a right triangle, circumradius R = hypotenuse / 2 = 26 / 2 = 13 cm, and inradius r = (a + b − c) / 2 = (10 + 24 − 26) / 2 = 4 cm. The difference in circle areas is π(R² − r²) = π(169 − 16) = 153π cm².\n\nB. Incorrect. 169π cm² is the entire circumcircle area πR², forgetting to subtract the incircle area πr² = 16π.\n\nC. Incorrect. 120π cm² equals the numeric value of the triangle's area (1/2 × 10 × 24 = 120) multiplied by π, not π(R² − r²).\n\nD. Incorrect. 144π cm² subtracts 25 instead of r² = 16 from R² = 169.",
+    "answer": 2,
+    "difficulty": "difficult",
+    "rationale": "A. Incorrect.  For a 3-4-5 right triangle, tan θ = opposite/adjacent = 3/4, not 4/3.\n\nB. Incorrect.  5/4 is the hypotenuse-to-adjacent ratio, not tangent.\n\nC. Correct. The adjacent side is 4, so tan θ = 3/4.\n\nD. Incorrect.  3/5 is sine, not tangent.",
     "optionRationales": [
-      "For a right triangle, circumradius R = hypotenuse / 2 = 26 / 2 = 13 cm, and inradius r = (a + b − c) / 2 = (10 + 24 − 26) / 2 = 4 cm. The difference in circle areas is π(R² − r²) = π(169 − 16) = 153π cm².",
-      "169π cm² is the entire circumcircle area πR², forgetting to subtract the incircle area πr² = 16π.",
-      "120π cm² equals the numeric value of the triangle's area (1/2 × 10 × 24 = 120) multiplied by π, not π(R² − r²).",
-      "144π cm² subtracts 25 instead of r² = 16 from R² = 169."
+      "For a 3-4-5 right triangle, tan θ = opposite/adjacent = 3/4, not 4/3.",
+      "5/4 is the hypotenuse-to-adjacent ratio, not tangent.",
+      "The adjacent side is 4, so tan θ = 3/4.",
+      "3/5 is sine, not tangent."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Annulus verified: 13^2-4^2=153."
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -705,29 +705,29 @@
   },
   {
     "id": "ssc:cgl-t1-m15-q23",
-    "chapterId": "quant-arithmetic",
-    "topicId": "mixture-alligation",
-    "objective": "Apply repeated draw-and-replace decay formula across three sequential equal-volume replacements",
-    "difficulty": "difficult",
-    "text": "A cask contains 60 litres of pure milk. Twelve litres of milk are drawn out and replaced with water. This exact draw-and-replace procedure is carried out two more times (three operations in total). How much milk remains in the cask?",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "bar-diagrams",
+    "objective": "Add all four monthly values and divide by four.",
+    "text": "A shop records monthly sales of 120, 150, 180 and 210 units over four months. What is the average monthly sale?",
     "options": [
-      "38.40 L",
-      "48.00 L",
-      "24.00 L",
-      "30.72 L"
+      "150 units",
+      "160 units",
+      "170 units",
+      "165 units"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. 38.40 L equals 60 × (4/5)², which is the amount remaining after only two operations instead of three.\n\nB. Incorrect. 48.00 L is the amount remaining after just the very first replacement.\n\nC. Incorrect. 24.00 L mistakenly subtracts 12 L linearly three times (60 − 36), ignoring that later draws remove water as well as milk.\n\nD. Correct. Each operation multiplies the remaining milk by (60 − 12)/60 = 4/5. After 3 operations, remaining milk = 60 × (4/5)³ = 60 × 64/125 = 30.72 L.",
+    "difficulty": "medium",
+    "rationale": "A. Incorrect.  The total is 660, so the average is 660 ÷ 4 = 165 units.\n\nB. Incorrect.  160 units would give a total of 640.\n\nC. Incorrect.  170 units would give a total of 680.\n\nD. Correct. The four-month total is 120 + 150 + 180 + 210 = 660; the average is 165 units.",
     "optionRationales": [
-      "38.40 L equals 60 × (4/5)², which is the amount remaining after only two operations instead of three.",
-      "48.00 L is the amount remaining after just the very first replacement.",
-      "24.00 L mistakenly subtracts 12 L linearly three times (60 − 36), ignoring that later draws remove water as well as milk.",
-      "Each operation multiplies the remaining milk by (60 − 12)/60 = 4/5. After 3 operations, remaining milk = 60 × (4/5)³ = 60 × 64/125 = 30.72 L."
+      "The total is 660, so the average is 660 ÷ 4 = 165 units.",
+      "160 units would give a total of 640.",
+      "170 units would give a total of 680.",
+      "The four-month total is 120 + 150 + 180 + 210 = 660; the average is 165 units."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Repeated replacement verified: 60*(4/5)^3=30.72."
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -737,29 +737,29 @@
   },
   {
     "id": "ssc:cgl-t1-m15-q24",
-    "chapterId": "quant-trigonometry",
-    "topicId": "heights-distances",
-    "objective": "Sum horizontal distances on opposite sides of a vertical tower from two complementary angles of elevation",
-    "difficulty": "difficult",
-    "text": "Two observers A and B stand on level ground on opposite sides of a vertical tower of height 30√3 metres. They measure angles of elevation to the top of the tower as 30° and 60° respectively. What is the distance between A and B?",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "For equal distances at two speeds, use the harmonic mean, not the arithmetic mean.",
+    "text": "A vehicle travels equal distances at 40 km/h and 60 km/h. What is its average speed for the whole journey?",
     "options": [
-      "90 m",
-      "120 m",
-      "150 m",
-      "60 m"
+      "48 km/h",
+      "50 km/h",
+      "52 km/h",
+      "55 km/h"
     ],
-    "answer": 1,
-    "rationale": "A. Incorrect. 90 m is only the distance from observer A to the base of the tower, omitting observer B.\n\nB. Correct. Distance from A to tower = h / tan 30° = (30√3) × √3 = 90 m. Distance from B to tower = h / tan 60° = (30√3) / √3 = 30 m. Opposite sides add to 90 + 30 = 120 m.\n\nC. Incorrect. 150 m overcounts the horizontal span by adding an extra 30 m.\n\nD. Incorrect. 60 m equals 90 − 30, which is the distance when both observers stand on the SAME side of the tower rather than opposite sides.",
+    "answer": 0,
+    "difficulty": "difficult",
+    "rationale": "A. Correct. For equal distances, average speed is the harmonic mean: 2 × 40 × 60 ÷ (40 + 60) = 48 km/h.\n\nB. Incorrect.  50 km/h is the arithmetic mean, which is not correct for equal distances.\n\nC. Incorrect.  52 km/h is not the harmonic mean of 40 and 60.\n\nD. Incorrect.  55 km/h is not the harmonic mean of 40 and 60.",
     "optionRationales": [
-      "90 m is only the distance from observer A to the base of the tower, omitting observer B.",
-      "Distance from A to tower = h / tan 30° = (30√3) × √3 = 90 m. Distance from B to tower = h / tan 60° = (30√3) / √3 = 30 m. Opposite sides add to 90 + 30 = 120 m.",
-      "150 m overcounts the horizontal span by adding an extra 30 m.",
-      "60 m equals 90 − 30, which is the distance when both observers stand on the SAME side of the tower rather than opposite sides."
+      "For equal distances, average speed is the harmonic mean: 2 × 40 × 60 ÷ (40 + 60) = 48 km/h.",
+      "50 km/h is the arithmetic mean, which is not correct for equal distances.",
+      "52 km/h is not the harmonic mean of 40 and 60.",
+      "55 km/h is not the harmonic mean of 40 and 60."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Heights & distances verified: 90+30=120."
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -769,29 +769,29 @@
   },
   {
     "id": "ssc:cgl-t1-m15-q25",
-    "chapterId": "quant-mensuration",
-    "topicId": "spheres",
-    "objective": "Conserve solid volume when melting a hemisphere-and-cone composite into identical small spheres",
-    "difficulty": "difficult",
-    "text": "A solid metal hemisphere of radius 6 cm and a solid metal cone of base radius 6 cm and height 12 cm are melted together and recast without loss into identical small solid spheres, each of radius 3 cm. How many small spheres are formed?",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Convert each worker’s output into a daily work rate and add the rates.",
+    "text": "A completes two-thirds of a job in 8 days. B alone can complete the whole job in 18 days. How long will they take to complete the job working together at constant rates?",
     "options": [
-      "4",
-      "6",
-      "8",
-      "12"
+      "6.5 days",
+      "7.2 days",
+      "8 days",
+      "9 days"
     ],
-    "answer": 2,
-    "rationale": "A. Incorrect. Four spheres accounts for only the hemisphere (144π ÷ 36π = 4) and omits the melted cone.\n\nB. Incorrect. Six spheres underestimates the combined solid volume of 288π cm³.\n\nC. Correct. Hemisphere volume = (2/3)π(6³) = 144π cm³. Cone volume = (1/3)π(6²)(12) = 144π cm³. Total = 288π cm³. Each small sphere = (4/3)π(3³) = 36π cm³. Count = 288π ÷ 36π = 8.\n\nD. Incorrect. Twelve spheres uses an incorrect divisor of 24π instead of 36π for each small sphere.",
+    "answer": 1,
+    "difficulty": "difficult",
+    "rationale": "A. Incorrect.  A’s full-job time is 12 days, so the combined rate is 1/12 + 1/18 = 5/36. The time is 36/5 = 7.2 days.\n\nB. Correct. A’s rate is (2/3) ÷ 8 = 1/12 job per day. Together their rate is 1/12 + 1/18 = 5/36, so time = 36/5 = 7.2 days.\n\nC. Incorrect.  8 days would be slower than the combined rate allows.\n\nD. Incorrect.  9 days would be slower than the combined rate allows.",
     "optionRationales": [
-      "Four spheres accounts for only the hemisphere (144π ÷ 36π = 4) and omits the melted cone.",
-      "Six spheres underestimates the combined solid volume of 288π cm³.",
-      "Hemisphere volume = (2/3)π(6³) = 144π cm³. Cone volume = (1/3)π(6²)(12) = 144π cm³. Total = 288π cm³. Each small sphere = (4/3)π(3³) = 36π cm³. Count = 288π ÷ 36π = 8.",
-      "Twelve spheres uses an incorrect divisor of 24π instead of 36π for each small sphere."
+      "A’s full-job time is 12 days, so the combined rate is 1/12 + 1/18 = 5/36. The time is 36/5 = 7.2 days.",
+      "A’s rate is (2/3) ÷ 8 = 1/12 job per day. Together their rate is 1/12 + 1/18 = 5/36, so time = 36/5 = 7.2 days.",
+      "8 days would be slower than the combined rate allows.",
+      "9 days would be slower than the combined rate allows."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Solid volume conservation verified: 288/36=8."
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
     },
     "examProfiles": [
       "cgl-2026-tier1"
