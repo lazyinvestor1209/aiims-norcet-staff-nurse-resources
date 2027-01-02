@@ -7,26 +7,37 @@ import {ROUTES,HELPER_SHA,THREE_REELS_CUTOVER_DAY,dueSlots,slotFromKey,REPO,REPO
 import {MIDDLE_APPROVAL_KEYS} from "./github.mjs";
 const file=path=>readFileSync(new URL("../"+path,import.meta.url));
 const blob=bytes=>createHash("sha1").update(Buffer.from("blob "+bytes.length+"\0")).update(bytes).digest("hex");
-test("registry pins the exact existing workflow and event gate blobs, with schedule parity",()=>{
+test("registry pins the exact existing workflow and event gate blobs, with retired clock and historical slot parity",()=>{
   assert.equal(blob(file("social_carousel/manual_publish_event.py")),HELPER_SHA);
   for(const r of ROUTES){
     const workflow=file(".github/workflows/"+r.workflow),gate=file(r.gate);
     assert.equal(blob(workflow),r.workflowSha,r.id+" workflow drift");
     assert.equal(blob(gate),r.gateSha,r.id+" gate drift");
-    const crons=[...workflow.toString().matchAll(/^\s*- cron: '([^']+)'\s*$/gm)].map(m=>m[1]);
-    const hours=crons.map(cron=>{
-      const match=/^30 (\d{1,2}) \* \* \*$/.exec(cron);
-      assert.ok(match,"Unexpected primary cron "+cron);
-      return (Number(match[1])+6)%24;
-    });
-    assert.deepEqual(hours,r.hours);
+    assert.doesNotMatch(workflow.toString(),/^  schedule:/m);
+    assert.doesNotMatch(workflow.toString(),/^\s*-\s*cron\s*:/m);
+    assert.match(workflow.toString(),/^  issue_comment:/m);
+    assert.match(workflow.toString(),/^  workflow_dispatch:/m);
+  }
+  assert.deepEqual(ROUTES.map(r=>[r.id,r.hours]),[
+    ["nursing-carousel",[10]],["nursing-reel",[6,16,20]],["exams",[6,10,16,20]]
+  ]);
+});
+test("historical launch and preview workflows cannot run on a native schedule",()=>{
+  for(const [workflow,event] of [
+    ["morning-reel-preview.yml","workflow_dispatch"],
+    ["sarkaripe-exams-launch-test.yml","issue_comment"]
+  ]){
+    const source=file(".github/workflows/"+workflow).toString();
+    assert.doesNotMatch(source,/^  schedule:/m);
+    assert.doesNotMatch(source,/^\s*-\s*cron\s*:/m);
+    assert.match(source,new RegExp("^  "+event+":","m"));
   }
 });
-test("Worker configuration has one Cron, no public hostname, free SQLite object",()=>{
+test("Retired Worker configuration has zero Crons, no public hostname, free SQLite object",()=>{
   const toml=file("social_recovery_worker/wrangler.toml").toString();
   assert.match(toml,/workers_dev = false/);
   assert.match(toml,/preview_urls = false/);
-  assert.match(toml,/crons = \["\*\/5 \* \* \* \*"\]/);
+  assert.match(toml,/^crons\s*=\s*\[\]\s*$/m);
   assert.match(toml,/new_sqlite_classes = \["RecoveryCoordinator"\]/);
   assert.doesNotMatch(toml,/RECOVERY_ARMED\s*=/);
 });

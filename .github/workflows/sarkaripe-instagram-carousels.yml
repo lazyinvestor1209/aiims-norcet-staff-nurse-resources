@@ -2,15 +2,13 @@ name: SarkariPe Nursing Instagram carousels
 run-name: ${{ github.event_name == 'issue_comment' && format('Owner comment {0}', github.event.comment.id) || github.workflow }}
 
 # From 2027-01-01 IST: 10:00 concept only; historical 07:00/13:00 formats preserved.
-# Scheduled execution only occurs after this file is merged to the default branch.
+# Native GitHub scheduling is retired; the external clock uses a separate receiver.
 on:
   # The verified bootstrap is complete. Workflow edits run preview only.
   push:
     branches: [main]
     paths:
       - '.github/workflows/sarkaripe-instagram-carousels.yml'
-  schedule:
-    - cron: '30 4 * * *'
   issue_comment:
     types: [created]
   workflow_dispatch:

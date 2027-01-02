@@ -1,11 +1,8 @@
 name: SarkariPe Exams one-time launch and scheduled test
+# Native GitHub scheduling is retired; the external clock uses a separate receiver.
 on:
   issue_comment:
     types: [created]
-  schedule:
-    # Temporary date-bounded test. Only the first eligible tick ten minutes after
-    # the acknowledged first post can reserve the scheduled-test ledger slot.
-    - cron: '*/5 19-20 28 12 *'
   pull_request:
     paths:
       - 'social_exams/launch_event.py'

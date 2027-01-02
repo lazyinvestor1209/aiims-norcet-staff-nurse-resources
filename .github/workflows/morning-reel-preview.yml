@@ -1,11 +1,10 @@
 name: Held Jan 2 morning source-specific Reel review
+# Native GitHub scheduling is retired; the external clock uses a separate receiver.
 on:
   pull_request:
     paths:
       - 'social_previews/morning_20270102/**'
       - '.github/workflows/morning-reel-preview.yml'
-  schedule:
-    - cron: "30 0 * * *"
   workflow_dispatch:
     inputs:
       approval:
