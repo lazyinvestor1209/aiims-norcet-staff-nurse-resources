@@ -39,6 +39,7 @@ class RuntimeTests(unittest.TestCase):
   for bad in (replace(good,remaining=0),replace(good,free_tier=False),replace(good,provider_day="2027-01-02"),replace(good,account="exams")):
    with self.assertRaises(n.Held):n.validate_voice_admission(bad,key,NOW,script)
   with self.assertRaises(n.Held):n.validate_voice_admission(good,key+"bad",NOW,script)
+  with self.assertRaises(n.Held):n.validate_voice_admission(good,"y"*27+"TEST",NOW,script)
  def test_fake_asr_never_claims_actual(self):
   a=n.ASR((("test",0.,1.),),(),"a"*64,"b"*64,"c"*64,"d"*64,False)
   with self.assertRaisesRegex(n.Held,"ACTUAL_ASR_REVIEW_REQUIRED"):n.measured_timing(a,None,None,audio_review_artifact=None,audio_review_sha256=None)
