@@ -1096,6 +1096,7 @@
       "github_run_id": "53250260971",
       "kind": "concept_reel",
       "local_date": "2027-01-02",
+      "media_id": "17934047247185887",
       "model": "gemini-3.8-flash-lite-tts",
       "nominal_slot": false,
       "owner_comment_id": 8299164492,
@@ -1104,7 +1105,7 @@
       "source": "https://www.who.int/campaigns/world-hand-hygiene-day/2025/frequently-asked-questions",
       "source_id": "nursing.gloves.hand-hygiene.moment2.v1",
       "source_identity": "nursing-gloves-hand-hygiene-moment2-v1",
-      "status": "publishing",
+      "status": "published",
       "transcript_sha256": "4e869fdb3838c37ed918b27dec5cb766def46db3fae3f1340cec7171fc0683d2",
       "trigger": "owner_approved_actual_generation_extra",
       "voice": "Kore",
@@ -1168,7 +1169,9 @@
     "fact:cell-nucleus",
     "fact:digest-accessory",
     "fact:digest-ileum",
-    "fact:cell-cytoplasm"
+    "fact:cell-cytoplasm",
+    "nursing.gloves.hand-hygiene.moment2.v1",
+    "nursing-gloves-hand-hygiene-moment2-v1"
   ],
   "used_stem_texts": [
     "a cerebrospinal fluid tube is designated for bacterial culture in suspected acute meningococcal meningitis a porter may be delayed which handling plan should the nurse question immediately",
