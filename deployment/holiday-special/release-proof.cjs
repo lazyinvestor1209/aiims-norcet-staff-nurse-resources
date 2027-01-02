@@ -95,7 +95,9 @@ function verifyProof({release,sscIndex,nursingIndex,reviewEvidence,retired,read,
 // candidates may request public same-repository history. Never substitute host
 // environment metadata or skip reachability/source-byte checks.
 const HISTORY_URL='https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources.git';
-const HISTORY_DEPTH=64,HISTORY_TIMEOUT=90000;
+// The oldest active review was already 86 generations behind PR #1203.
+// Keep one bounded request and leave headroom for ongoing publication.
+const HISTORY_DEPTH=512,HISTORY_TIMEOUT=90000;
 function hydrateSourceHistory(root,commits,{git=execFileSync}={}){
  need(Array.isArray(commits)&&commits.length>0&&commits.length<=8&&commits.every(x=>hex(x,40)),'invalid bounded history requirements');
  const baseEnv={...process.env,GIT_NO_LAZY_FETCH:'1',GIT_NO_REPLACE_OBJECTS:'1'};
