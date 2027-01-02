@@ -3,6 +3,13 @@ on:
   pull_request:
     paths:
       - 'website/design-system.css'
+      - 'website/practice-schedule.css'
+      - 'website/exam-instructions.js'
+      - 'website/exam-registry.js'
+      - 'website/exam-workspace.js'
+      - 'website/exam-ssc-workspace.js'
+      - 'website/master-series.js'
+      - 'website/exam-catalog-smoke.py'
       - 'website/exam-instructions.css'
       - 'website/cross-exam-responsive-smoke.py'
       - '.github/workflows/cross-exam-responsive-ci.yml'
@@ -27,7 +34,9 @@ jobs:
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           CROSS_EXAM_SCREENSHOTS: ${{ runner.temp }}/cross-exam-preview
-        run: python website/cross-exam-responsive-smoke.py
+        run: |
+          python website/exam-catalog-smoke.py
+          python website/cross-exam-responsive-smoke.py
       - name: Retain before and after responsive audit
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02

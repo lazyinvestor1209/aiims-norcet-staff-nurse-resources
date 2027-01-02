@@ -4,6 +4,10 @@ on:
     paths:
       - 'social_pipeline/actual_asr.py'
       - 'social_pipeline/test_actual_asr.py'
+      - 'social_pipeline/graded_asr.py'
+      - 'social_pipeline/test_graded_asr.py'
+      - 'social_pipeline/asr_mixed_fixture.py'
+      - 'social_pipeline/test_asr_mixed_fixture.py'
       - 'social_pipeline/ACTUAL_ASR_GUIDE.md'
       - '.github/workflows/actual-local-asr.yml'
 permissions:
@@ -17,7 +21,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Pure strict alignment tests
-        run: /usr/bin/python3 -m unittest social_pipeline.test_actual_asr -v
+        run: /usr/bin/python3 -m unittest social_pipeline.test_actual_asr social_pipeline.test_asr_mixed_fixture social_pipeline.test_graded_asr -v
       - name: Isolated pinned public development dependencies
         run: |
           sudo apt-get update -qq
@@ -54,4 +58,31 @@ jobs:
           r["fixture_only"]=True;r["elapsed_seconds"]=round(time.monotonic()-start,3)
           (p/"asr-actual-proof.json").write_text(json.dumps(r,ensure_ascii=False,indent=2))
           print(json.dumps({"synthetic_fixture_only":True,"duration":r["duration_seconds"],"elapsed_seconds":r["elapsed_seconds"],"tokens":r["expected_tokens"],"publication_allowed":False}))
+          PY
+      - name: Actual mixed English to Hindi technical comparison (no production change)
+        env:
+          HF_HUB_OFFLINE: '1'
+          HF_HUB_DISABLE_TELEMETRY: '1'
+          HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+        run: |
+          "$RUNNER_TEMP/asr-venv/bin/python" -m social_pipeline.asr_mixed_fixture --model-dir "$RUNNER_TEMP/asr-model" --output "$RUNNER_TEMP/asr-mixed-proof"
+      - name: Actual mixed technical speech graded caption warning (no provider receipt simulated)
+        env:
+          HF_HUB_OFFLINE: '1'
+          HF_HUB_DISABLE_TELEMETRY: '1'
+          HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+        run: |
+          "$RUNNER_TEMP/asr-venv/bin/python" - <<'PY'
+          import json,os
+          from pathlib import Path
+          from social_pipeline.actual_asr import measure_actual_audio,MODEL_LOCK_SHA,file_hash,digest
+          from social_pipeline.graded_asr import grade_measured
+          from social_pipeline.asr_mixed_fixture import SCRIPT,SECTIONS,ALIASES,ALIAS_SHA
+          p=Path(os.environ["RUNNER_TEMP"]);a=p/"asr-mixed-proof"/"mixed.wav"
+          m=measure_actual_audio(a,file_hash(a),SCRIPT,digest(SCRIPT.encode()),p/"asr-model",expected_model_lock_sha256=MODEL_LOCK_SHA)
+          r=grade_measured(SCRIPT,SECTIONS,m,aliases=ALIASES,expected_aliases_sha256=ALIAS_SHA)
+          assert r["speech_presence_verified"] and r["actual_asr_executed"] and not r["publication_allowed"]
+          assert not r["human_listening_reviewed"] and r["caption_policy"]=="exact_measured_high_confidence_only"
+          # Synthetic technical measurement, not admitted provider receipt, no publication.
+          print(json.dumps({k:r[k] for k in ("alignment_passed","warning_reason","critical_fact_mismatch","observed_word_count","pcm_peak","pcm_rms","vad_speech_seconds","verified_phrases","publication_allowed")},ensure_ascii=False))
           PY

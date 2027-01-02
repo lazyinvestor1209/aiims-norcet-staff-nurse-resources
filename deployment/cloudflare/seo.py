@@ -99,36 +99,27 @@ def schema_for(key, title, url, description, heading):
             "description": description, "inLanguage": "en",
             "isPartOf": {"@id": website["@id"]}, "publisher": {"@id": org["@id"]}}
     graph = [org, website, page]
-    if key.startswith("/nursing/") and key != "/nursing/":
+    # Use only canonical pages in the published directory, never the
+    # preference-dependent root, a private attempt or a filtered query.
+    nursing = ("Nursing preparation", ORIGIN + "/?exam=nursing")
+    parents = []
+    if key in ("/ssc/", "/railway/"):
+        parents = [("All exams", ORIGIN + "/exams?exam=all")]
+    elif key == "/nursing/" or key == "/norcet/mock-tests/":
+        parents = [nursing]
+    elif key.startswith("/nursing/"):
+        parents = [nursing, ("Chapter library", ORIGIN + "/nursing/")]
+    elif key.startswith("/ssc/chapters/") or key == "/ssc/mock-tests/":
+        parents = [("SSC preparation", ORIGIN + "/ssc/")]
+    elif key == "/railway/mock-tests/":
+        parents = [("Railway preparation", ORIGIN + "/railway/")]
+    if parents:
+        current = "Free NORCET mock tests" if key == "/norcet/mock-tests/" else heading.strip() or title
+        trail = parents + [(current, url)]
         breadcrumb = {"@type": "BreadcrumbList", "@id": url + "#breadcrumb",
                       "itemListElement": [
-                          {"@type": "ListItem", "position": 1, "name": "Nursing", "item": ORIGIN + "/?exam=nursing"},
-                          {"@type": "ListItem", "position": 2, "name": "Chapter library", "item": ORIGIN + "/nursing/"},
-                          {"@type": "ListItem", "position": 3, "name": heading, "item": url},
-                      ]}
-        page["breadcrumb"] = {"@id": breadcrumb["@id"]}
-        graph.append(breadcrumb)
-    if key == "/norcet/mock-tests/":
-        breadcrumb = {"@type": "BreadcrumbList", "@id": url + "#breadcrumb",
-                      "itemListElement": [
-                          {"@type": "ListItem", "position": 1, "name": "Nursing preparation", "item": ORIGIN + "/?exam=nursing"},
-                          {"@type": "ListItem", "position": 2, "name": "Free NORCET mock tests", "item": url},
-                      ]}
-        page["breadcrumb"] = {"@id": breadcrumb["@id"]}
-        graph.append(breadcrumb)
-    if key.startswith("/ssc/chapters/") or key == "/ssc/mock-tests/":
-        breadcrumb = {"@type": "BreadcrumbList", "@id": url + "#breadcrumb",
-                      "itemListElement": [
-                          {"@type": "ListItem", "position": 1, "name": "SSC preparation", "item": ORIGIN + "/ssc/"},
-                          {"@type": "ListItem", "position": 2, "name": heading, "item": url},
-                      ]}
-        page["breadcrumb"] = {"@id": breadcrumb["@id"]}
-        graph.append(breadcrumb)
-    if key == "/railway/mock-tests/":
-        breadcrumb = {"@type": "BreadcrumbList", "@id": url + "#breadcrumb",
-                      "itemListElement": [
-                          {"@type": "ListItem", "position": 1, "name": "Railway preparation", "item": ORIGIN + "/railway/"},
-                          {"@type": "ListItem", "position": 2, "name": heading, "item": url},
+                          {"@type": "ListItem", "position": i, "name": name, "item": item}
+                          for i, (name, item) in enumerate(trail, 1)
                       ]}
         page["breadcrumb"] = {"@id": breadcrumb["@id"]}
         graph.append(breadcrumb)

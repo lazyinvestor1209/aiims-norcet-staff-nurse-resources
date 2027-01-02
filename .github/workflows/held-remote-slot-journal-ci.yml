@@ -1,0 +1,21 @@
+name: Held remote slot journal offline
+on:
+  pull_request:
+    paths:
+      - 'social_pipeline/remote_slot_journal.py'
+      - 'social_pipeline/git_slot_transport.py'
+      - 'social_pipeline/test_remote_slot_journal.py'
+      - 'social_recovery_worker/held_router/workflow_dispatch*.mjs'
+      - '.github/workflows/held-remote-slot-journal-ci.yml'
+permissions:
+  contents: read
+jobs:
+  offline-faults:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest social_pipeline.test_remote_slot_journal
+      - run: node --test social_recovery_worker/held_router/workflow_dispatch.test.mjs

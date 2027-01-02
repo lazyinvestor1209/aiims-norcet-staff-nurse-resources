@@ -63,7 +63,7 @@
     },
     "reason": "Science and reasoning contain direct conceptual and routine applications, quant includes multi-stage work, mixtures and algebra, 7 longer multi-step tasks. This is editorial, not official."
   },
-  "release": "No active index or public count changes.",
+  "release": "Candidate shards are intentionally not indexed. All item reviewed flags false until substantive gate and final review.",
   "structuralNote": "Option distinctness preserves case (genotypes) and arithmetic signs (signed values).",
   "translationCommitNote": "All Hindi drafts integrated into four section shards; remove superseded math intake to prevent a duplicate copy in the candidate tree. All reviewed flags remain false; no active registration.",
   "replacementAudit": {
@@ -99,5 +99,37 @@
       "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2354870&lang=1&reg=3",
       "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357872&lang=1&reg=1"
     ]
-  }
+  },
+  "sourcePR": 1179,
+  "originalHeldPaper": "rrb-level1-cen09-2025-cbt-mock-07",
+  "originalHead": "434b8e599ee194f49d32c0795f874a3bb29e3d23",
+  "releaseCandidate": "rrb-level1-cen09-2025-cbt-mock-08",
+  "reasonForNewIdentity": "Concurrent PR #1175 was merged into main with a different, held Mock 07 and 100 colliding draft IDs. Both papers were unpublished. This PR retains its content and reassigns only the draft IDs to Mock 08; main's Mock 07 and NTPC files stay untouched.",
+  "lineage": [
+    {
+      "originalPath": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-07/science.json",
+      "blob": "0a5ff65654d182cf82484c6ab4ac19723ca7d06b"
+    },
+    {
+      "originalPath": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-07/quant.json",
+      "blob": "ae74d1fd1057b5514f4db1c1db81d46b8b98ebb6"
+    },
+    {
+      "originalPath": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-07/reasoning.json",
+      "blob": "1c595a8648e185affc01b05ac83c5c539487efef"
+    },
+    {
+      "originalPath": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-07/general-awareness.json",
+      "blob": "72661b98cf70e130587f7ae646f4136c2167292d"
+    },
+    {
+      "originalPath": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-07/manifest.json",
+      "blob": "07e5544e2bcbd356be7851a4a13510a89c2cc72a"
+    },
+    {
+      "originalPath": "Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-07/review-status.json",
+      "blob": "2dfde6cc0dac5e84239d493ae7a3db67cbbc5f8d"
+    }
+  ],
+  "activeAdmission": false
 }

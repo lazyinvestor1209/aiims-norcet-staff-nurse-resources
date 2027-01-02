@@ -13,6 +13,7 @@ from urllib import request
 from urllib.parse import urljoin,urlparse
 from html.parser import HTMLParser
 from zoneinfo import ZoneInfo
+from social_previews.nursing_glove_hygiene_evergreen.network import bounded_get,SourceUnavailable
 
 ROOT=Path(__file__).resolve().parent
 IST=ZoneInfo("Asia/Kolkata")
@@ -57,15 +58,9 @@ class NoRedirect(request.HTTPRedirectHandler):
  def redirect_request(self,*a,**k):raise CandidateError("CRPF_SOURCE_REDIRECT_HELD")
 
 def fetch_pdf(url):
- if url not in [v[0] for v in PDF.values()]:raise CandidateError("CRPF_SOURCE_URL_REJECTED")
- try:
-  with request.build_opener(NoRedirect()).open(request.Request(url,headers={"User-Agent":"JustMockAI-source-review/1.0","Accept":"application/pdf"}),timeout=30) as r:
-   if r.status!=200 or r.geturl()!=url or r.headers.get("Content-Type","").split(";")[0].strip().lower()!="application/pdf":
-    raise CandidateError("CRPF_SOURCE_NOT_PDF")
-   raw=r.read(MAX_PDF+1)
- except CandidateError:raise
- except Exception:raise CandidateError("CRPF_SOURCE_UNAVAILABLE") from None
- if not raw.startswith(b"%PDF-") or len(raw)>MAX_PDF:raise CandidateError("CRPF_SOURCE_INVALID")
+ try:raw=bounded_get(url,{v[0] for v in PDF.values()},"application/pdf",MAX_PDF)
+ except SourceUnavailable as e:raise CandidateError("CRPF_SOURCE_"+str(e)) from None
+ if not raw.startswith(b"%PDF-"):raise CandidateError("CRPF_SOURCE_INVALID")
  return raw
 
 def verify_current_sources(fetch=fetch_pdf):
@@ -104,15 +99,8 @@ class ParamGroup(HTMLParser):
     self.groups+=1;self.in_group=True
 
 def fetch_listing():
- try:
-  with request.build_opener(NoRedirect()).open(request.Request(LISTING_URL,headers={"User-Agent":"JustMockAI-source-review/1.0","Accept":"text/html"}),timeout=25) as r:
-   if r.status!=200 or r.geturl()!=LISTING_URL or r.headers.get("Content-Type","").split(";")[0].strip().lower()!="text/html":
-    raise CandidateError("CRPF_LISTING_INVALID")
-   raw=r.read(MAX_LISTING+1)
- except CandidateError:raise
- except Exception:raise CandidateError("CRPF_LISTING_UNAVAILABLE") from None
- if len(raw)>MAX_LISTING:raise CandidateError("CRPF_LISTING_TOO_LARGE")
- return raw
+ try:return bounded_get(LISTING_URL,{LISTING_URL},"text/html",MAX_LISTING)
+ except SourceUnavailable as e:raise CandidateError("CRPF_LISTING_"+str(e)) from None
 
 def verify_current_listing(fetch=fetch_listing):
  raw=fetch()

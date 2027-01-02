@@ -19,7 +19,7 @@
  const families=Object.freeze([
   Object.freeze({id:'nursing',name:'Nursing',subtitle:'NORCET · Staff Nurse',adapter:'legacy-nursing',available:true,metrics:'./study-metrics.json',storagePrefix:'nursing-',chapterPrefix:'Chapters/'}),
   Object.freeze({id:'ssc',name:'SSC',subtitle:'Staff Selection Commission',adapter:'manifest',available:true,manifest:'./ssc-data/v2/manifest.json',storagePrefix:'sarkaripe-exam:ssc:'}),
-  Object.freeze({id:'railway',name:'Railway',subtitle:'RRB · Group D (Level 1)',adapter:'manifest',available:true,manifest:'./railway-manifest.json',storagePrefix:'justmockai-exam:railway:'})
+  Object.freeze({id:'railway',name:'Railway',workspaceLinks:Object.freeze(['mocks','progress','metrics']),subtitle:'RRB · Group D (Level 1)',adapter:'manifest',available:true,manifest:'./railway-manifest.json',storagePrefix:'justmockai-exam:railway:'})
  ]);
  // Presentation order is independent of learner history and default selection.
  const familyPriority=Object.freeze({ssc:0,railway:1,nursing:2});

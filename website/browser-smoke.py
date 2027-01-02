@@ -1833,8 +1833,8 @@ def verify_railway_native_mock(browser):
             expect(p.get_by_role("heading",name="RRB Group D · Level 1",exact=True)).to_be_visible(timeout=30000)
             assert p.url==base+"railway/mock-tests/"
             rail_series=p.locator(".railway-mock-series.mock-series-premium")
-            expect(rail_series.locator("[data-schedule-section=available] .exam-series-card")).to_have_count(1)
-            rail_card=rail_series.locator(".exam-series-card")
+            expect(rail_series.locator("[data-schedule-section=available] .exam-series-card")).to_have_count(len(data["mocks"]))
+            rail_card=rail_series.locator(".exam-series-card").filter(has=p.locator(f'a[href$="/{mock["id"]}/"]'))
             expect(rail_card.locator(".mock-difficulty-badge")).to_have_count(1)
             expect(rail_card.locator(".exam-series-card-meta")).to_contain_text("90 min")
             expect(rail_series.locator("[data-schedule-section=live],[data-schedule-section=upcoming],.practice-window-countdown")).to_have_count(0)
@@ -1842,7 +1842,7 @@ def verify_railway_native_mock(browser):
             expect(open_series).to_be_visible()
             assert open_series.bounding_box()["height"]>=44
             assert rail_card.evaluate("e=>parseFloat(getComputedStyle(e).borderRadius)>=14")
-            if width>=701:
+            if width>=701 and len(data["mocks"])==1:
                 assert abs(rail_card.bounding_box()["width"]-rail_card.locator("..").bounding_box()["width"])<=2
             assert open_series.evaluate("e=>e.href")==route
             if width<701:
@@ -1918,6 +1918,7 @@ def verify_railway_native_mock(browser):
 
 def verify_exam_switcher(browser):
     manifest=json.loads((site/'ssc-data/v2/manifest.json').read_bytes())
+    railway_manifest=json.loads((site/"railway-manifest.json").read_bytes())
     practice_chapters=[c for c in manifest['chapters'] if c['practiceCount']>0]
     expected_chapter_ids={c['id'] for c in practice_chapters}
     expected_study_areas=len({c['subject'] for c in practice_chapters})
@@ -1960,7 +1961,7 @@ def verify_exam_switcher(browser):
             expect(page.locator(".exam-family-count[data-family=ssc]")).to_have_text(f"{manifest['questionCount']:,} questions")
             # Railway is a separate validated family; discovery must not create an attempt.
             expect(page.get_by_role("link",name="Open Railway ›",exact=True)).to_be_visible()
-            expect(page.locator(".exam-family-count[data-family=railway]")).to_have_text("100 questions")
+            expect(page.locator(".exam-family-count[data-family=railway]")).to_have_text(f"{railway_manifest['questionCount']:,} questions")
             saved_before=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
             selector.select_option("railway")
             expect(page.locator("html")).to_have_attribute("data-exam","railway")
@@ -1971,8 +1972,9 @@ def verify_exam_switcher(browser):
             expect(page.locator("h1:visible")).to_have_count(1)
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Mock series",exact=True).click()
             expect(page.get_by_role("heading",name="RRB Group D · Level 1",exact=True)).to_be_visible()
-            expect(page.locator(".railway-mock-series .exam-series-card")).to_have_count(1)
-            expect(page.locator(".railway-mock-series .exam-series-card")).to_contain_text("90 min")
+            expect(page.locator(".railway-mock-series .exam-series-card")).to_have_count(len(railway_manifest["mocks"]))
+            for card in page.locator(".railway-mock-series .exam-series-card").all():
+                expect(card).to_contain_text("90 min")
             expect(page.locator("meta[name=robots][content*=noindex]")).to_have_count(0)
             expect(page.locator("link[rel=canonical]")).to_have_attribute("href","https://www.justmockai.com/railway/mock-tests/")
             expect(page.locator(".ssc-native-guide-disclosure")).to_be_visible()
@@ -1983,7 +1985,7 @@ def verify_exam_switcher(browser):
                 expect(page.locator("meta[name=robots]")).to_have_attribute("content","noindex, follow")
                 expect(page.locator("link[rel=canonical]")).to_have_attribute("href","https://www.justmockai.com/railway/mock-tests/")
                 page.goto(base+"railway/mock-tests/",wait_until="domcontentloaded")
-                expect(page.locator(".railway-mock-series .exam-series-card")).to_have_count(1)
+                expect(page.locator(".railway-mock-series .exam-series-card")).to_have_count(len(railway_manifest["mocks"]))
                 expect(page.locator(".ssc-native-guide-disclosure")).to_be_visible()
             assert page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")==dict(saved_before,**{"sarkaripe-exam-v1":"railway"})
             page.get_by_role("combobox",name="Switch exam").select_option("all")

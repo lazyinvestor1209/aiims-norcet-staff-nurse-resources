@@ -1,4 +1,4 @@
-import json, os, shutil, subprocess, sys, tempfile, unittest
+import hashlib, json, os, shutil, subprocess, sys, tempfile, unittest
 import dedup_gate as g
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -29,6 +29,7 @@ class Normalise(unittest.TestCase):
 class EndToEnd(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.mkdtemp()
+        self.test_archive_pins = {}
         self.addCleanup(shutil.rmtree, self.tmp)
         self.origin, self.repo = os.path.join(self.tmp, 'o'), os.path.join(self.tmp, 'r')
         self.git(self.tmp, 'init', '-q', '-b', 'main', 'o')
@@ -48,12 +49,16 @@ class EndToEnd(unittest.TestCase):
         self.git(cwd, 'commit', '-qm', 'x')
 
     def write(self, root, name, data):
+        os.makedirs(os.path.dirname(os.path.join(root, name)), exist_ok=True)
         with open(os.path.join(root, name), 'w', encoding='utf8') as fh:
             json.dump(data, fh)
 
     def gate(self, rows, name='new.json', extra=()):
         self.write(self.repo, name, rows)
-        return subprocess.run([sys.executable, os.path.join(HERE, 'dedup_gate.py'), name, *extra], cwd=self.repo, capture_output=True).returncode
+        # Patch only the in-process test fixture's archive pins (no runtime flag).
+        runner = ('import sys; sys.path.insert(0, '+repr(HERE)+'); import dedup_gate as g; '
+                  'g.M02_ARCHIVE_BLOBS.update('+repr(self.test_archive_pins)+'); sys.exit(g.main())')
+        return subprocess.run([sys.executable, '-c', runner, name, *extra], cwd=self.repo, capture_output=True).returncode
 
     def test_edited_file_is_skipped_only_on_own_refs(self):
         rows = [q('Which gas do plants absorb?')]
@@ -70,6 +75,72 @@ class EndToEnd(unittest.TestCase):
     def test_within_batch_fails(self):
         self.assertEqual(self.gate([q('Find 5 plus 2'), q('Find 9 plus 7')]), 1)
 
+    def m02(self, ordinal='01', text='Which package has the following long label?'):
+        obj = q(text, ('first sufficiently long option', 'second sufficiently long option',
+                       'third sufficiently long option', 'fourth sufficiently long option'))
+        obj.update(id='rrb:level1-cbt-m02-s'+ordinal, mockId=g.MOCK02, section='science')
+        obj['translations'] = {'hi': q('किस पैकेज पर यह लेबल है?', obj['options'])}
+        return obj
+
+    def archive_m02(self, row, path=None, pin=True):
+        path = path or ('Drafts/Exam-Intake/Railway/rrb-level1-cbt-m02-reviewed-candidate-20270102/science.json')
+        self.write(self.origin, path, [row])
+        if pin:
+            with open(os.path.join(self.origin, path), 'rb') as fh:
+                data = fh.read()
+            self.test_archive_pins[path] = hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+        self.commit(self.origin)
+        self.git(self.repo, 'fetch', '-q', 'origin')
+
+    def test_paired_locale_same_row_only(self):
+        row = self.m02()
+        name = f'content/railway/mocks/{g.MOCK02}/science.json'
+        self.assertEqual(self.gate([row], name), 0)
+        self.assertEqual(self.gate([row, self.m02('02')], name), 1)
+
+    def test_same_paper_lineage_only(self):
+        row = self.m02()
+        self.archive_m02(row)
+        name = f'content/railway/mocks/{g.MOCK02}/science.json'
+        self.assertEqual(self.gate([row], name), 0)
+        self.assertEqual(self.gate([self.m02('02')], name), 1)
+
+    def test_different_legacy_id_is_not_exempt(self):
+        row = self.m02()
+        old = dict(row, id='rrb:level1-cbt-m02-science-01')
+        del old['mockId']
+        self.archive_m02(old, 'Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-02/science.json')
+        name = f'content/railway/mocks/{g.MOCK02}/science.json'
+        self.assertEqual(self.gate([row], name), 1)
+
+    def test_hidden_other_copy_cannot_pass(self):
+        row = self.m02()
+        self.archive_m02(row)
+        # Same bytes as the allowed archive, copied to a different path.
+        self.archive_m02(row, 'unrelated-mock.json', pin=False)
+        name = f'content/railway/mocks/{g.MOCK02}/science.json'
+        self.assertEqual(self.gate([row], name), 1)
+
+    def test_real_active_copy_cannot_pass_as_archive(self):
+        row = self.m02()
+        self.archive_m02(row, 'content/railway/mocks/other-mock/science.json', pin=False)
+        name = f'content/railway/mocks/{g.MOCK02}/science.json'
+        self.assertEqual(self.gate([row], name), 1)
+
+    def test_modified_archive_blob_fails_closed(self):
+        row = self.m02()
+        self.archive_m02(row)
+        changed = dict(row, rationale='new bytes')
+        self.archive_m02(changed, pin=False)
+        name = f'content/railway/mocks/{g.MOCK02}/science.json'
+        self.assertEqual(self.gate([row], name), 1)
+
+    def test_stale_ref_fails_closed(self):
+        self.git(self.origin, 'checkout', '-q', 'draft')
+        self.write(self.origin, 'later.json', [q('New question?')])
+        self.commit(self.origin)
+        self.assertEqual(self.gate([q('What is the SI unit of force?')]), 2)
+
     def test_unfetched_branch_fails_closed(self):
         self.git(self.origin, 'branch', 'later')
         self.assertEqual(self.gate([q('What is the SI unit of force?')]), 2)
@@ -84,3 +155,4 @@ class EndToEnd(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+

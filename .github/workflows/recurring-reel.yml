@@ -1,0 +1,462 @@
+name: Recurring Reel source-only (held)
+run-name: Recurring Reel source-only review
+on:
+  workflow_dispatch:
+    inputs:
+      intent:
+        description: Exact reviewed nominal intent JSON
+        type: string
+        required: true
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: recurring-source-only-${{ github.repository_id }}
+  queue: max
+jobs:
+  release:
+    if: github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && github.actor_id == '360935507' && github.ref == 'refs/heads/main' && github.run_attempt == '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    outputs:
+      authorized: ${{ steps.gate.outputs.authorized }}
+      voice_enabled: ${{ steps.voice-gate.outputs.enabled }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          ref: ${{ github.sha }}
+      - id: gate
+        run: /usr/bin/python3 -m social_pipeline.recurring_source_release gate
+      - id: voice-gate
+        run: /usr/bin/python3 -m social_pipeline.recurring_voice_continuation enabled
+  source:
+    needs: release
+    if: needs.release.outputs.authorized == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: read
+    outputs:
+      bundle_sha: ${{ steps.native.outputs.bundle_sha }}
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      archive_digest: ${{ steps.upload.outputs.artifact-digest }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          ref: ${{ github.sha }}
+      - run: /usr/bin/python3 -m social_pipeline.recurring_source_release gate
+      - run: |
+          sudo apt-get -o Acquire::Retries=3 update -qq
+          sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends python3-pil python3-numpy fonts-dejavu-core fonts-noto-core libraqm0 libegl1 libgles2 libgl1-mesa-dri ffmpeg
+      - id: native
+        env:
+          SOURCE_READ_TOKEN: ${{ github.token }}
+          PYOPENGL_PLATFORM: egl
+          EGL_PLATFORM: surfaceless
+          LIBGL_ALWAYS_SOFTWARE: '1'
+        run: /usr/bin/python3 -m social_pipeline.recurring_source_runner "$RUNNER_TEMP/nominal-source"
+      - id: upload
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: nominal-source-${{ github.run_id }}
+          path: ${{ runner.temp }}/nominal-source/bundle/
+          if-no-files-found: error
+          retention-days: 3
+  verify:
+    if: needs.release.outputs.authorized == 'true'
+    needs: [release, source]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      bundle_b64: ${{ steps.verify.outputs.bundle_b64 }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          ref: ${{ github.sha }}
+      - run: /usr/bin/python3 -m social_pipeline.recurring_source_release gate
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          artifact-ids: ${{ needs.source.outputs.artifact_id }}
+          merge-multiple: true
+          run-id: ${{ github.run_id }}
+          repository: lazyinvestor1209/aiims-norcet-staff-nurse-resources
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/verified-source
+      - id: verify
+        env:
+          ARTIFACT_READ_TOKEN: ${{ github.token }}
+          ARTIFACT_ID: ${{ needs.source.outputs.artifact_id }}
+          ARTIFACT_DIGEST: ${{ needs.source.outputs.archive_digest }}
+          BUNDLE_SHA: ${{ needs.source.outputs.bundle_sha }}
+        run: /usr/bin/python3 -m social_pipeline.recurring_source_release verify "$RUNNER_TEMP/verified-source"
+  source-journal:
+    if: needs.release.outputs.authorized == 'true'
+    needs: [release,source,verify]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          ref: ${{ github.sha }}
+      - run: /usr/bin/python3 -m social_pipeline.recurring_source_release gate
+      - name: Commit only exact source journal prefix (no provider or Meta)
+        env:
+          JOURNAL_WRITE_TOKEN: ${{ github.token }}
+          ARTIFACT_ID: ${{ needs.source.outputs.artifact_id }}
+          ARTIFACT_DIGEST: ${{ needs.source.outputs.archive_digest }}
+          BUNDLE_SHA: ${{ needs.source.outputs.bundle_sha }}
+          VERIFIED_BUNDLE_B64: ${{ needs.verify.outputs.bundle_b64 }}
+        run: /usr/bin/python3 -m social_pipeline.recurring_source_release commit
+  voice-bind:
+    if: needs.release.outputs.voice_enabled == 'true'
+    needs: [release, source-journal]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 16
+    permissions:
+      contents: read
+    outputs:
+      commitment: ${{ steps.bind.outputs.commitment }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          ref: ${{ github.sha }}
+      - name: Pinned local ASR model preflight before reservation, no provider key
+        run: |
+          sudo apt-get -o Acquire::Retries=3 update -qq
+          sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends python3-venv
+          /usr/bin/python3 -m venv --system-site-packages "$RUNNER_TEMP/asr-preflight"
+          "$RUNNER_TEMP/asr-preflight/bin/python" -m pip install --disable-pip-version-check "faster-whisper==1.2.1" "huggingface-hub==0.36.0" "ctranslate2==4.6.0" "tokenizers==0.22.1" "av==15.1.0" "onnxruntime==1.23.2"
+          "$RUNNER_TEMP/asr-preflight/bin/python" -m pip check
+      - id: model
+        env:
+          HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+          HF_HUB_DISABLE_TELEMETRY: '1'
+        run: '"$RUNNER_TEMP/asr-preflight/bin/python" -m social_pipeline.recurring_voice_continuation model-preflight "$RUNNER_TEMP/model-preflight"'
+      - id: bind
+        env:
+          MODEL_PREFLIGHT_SHA: ${{ steps.model.outputs.model_lock_sha256 }}
+          ACCOUNT_GEMINI_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: /usr/bin/python3 -m social_pipeline.recurring_voice_continuation bind
+  voice-reserve:
+    if: needs.release.outputs.voice_enabled == 'true'
+    needs: [release,source,verify,source-journal,voice-bind]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    concurrency:
+      group: sarkaripe-instagram-publisher
+      queue: max
+      cancel-in-progress: false
+    permissions:
+      contents: write
+      actions: read
+    outputs:
+      reservation_id: ${{ steps.upload.outputs.artifact-id }}
+      reservation_digest: ${{ steps.upload.outputs.artifact-digest }}
+      reservation_sha: ${{ steps.reserve.outputs.reservation_sha }}
+      permit_b64: ${{ steps.promote.outputs.permit_b64 }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          ref: ${{ github.sha }}
+      - id: reserve
+        env:
+          JOURNAL_TOKEN: ${{ github.token }}
+          KEY_COMMITMENT: ${{ needs.voice-bind.outputs.commitment }}
+          SOURCE_ARTIFACT_ID: ${{ needs.source.outputs.artifact_id }}
+          SOURCE_ARTIFACT_DIGEST: ${{ needs.source.outputs.archive_digest }}
+          SOURCE_BUNDLE_SHA: ${{ needs.source.outputs.bundle_sha }}
+          SOURCE_BUNDLE_B64: ${{ needs.verify.outputs.bundle_b64 }}
+        run: /usr/bin/python3 -m social_pipeline.recurring_voice_continuation reserve "$RUNNER_TEMP/voice-reservation"
+      - id: upload
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: nominal-voice-reservation-${{ github.run_id }}
+          path: ${{ runner.temp }}/voice-reservation/
+          if-no-files-found: error
+          retention-days: 3
+      - id: promote
+        env:
+          JOURNAL_TOKEN: ${{ github.token }}
+          RESERVATION_ID: ${{ steps.upload.outputs.artifact-id }}
+          RESERVATION_DIGEST: ${{ steps.upload.outputs.artifact-digest }}
+          RESERVATION_SHA: ${{ steps.reserve.outputs.reservation_sha }}
+          SOURCE_ARTIFACT_ID: ${{ needs.source.outputs.artifact_id }}
+          SOURCE_ARTIFACT_DIGEST: ${{ needs.source.outputs.archive_digest }}
+          SOURCE_BUNDLE_SHA: ${{ needs.source.outputs.bundle_sha }}
+          SOURCE_BUNDLE_B64: ${{ needs.verify.outputs.bundle_b64 }}
+        run: /usr/bin/python3 -m social_pipeline.recurring_voice_continuation promote "$RUNNER_TEMP/voice-reservation"
+  voice-call:
+    if: needs.release.outputs.voice_enabled == 'true'
+    needs: [release,source,voice-reserve]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 7
+    concurrency:
+      group: sarkaripe-instagram-publisher
+      queue: max
+      cancel-in-progress: false
+    permissions:
+      contents: write
+      actions: read
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      archive_digest: ${{ steps.upload.outputs.artifact-digest }}
+      bundle_sha: ${{ steps.call.outputs.bundle_sha }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          ref: ${{ github.sha }}
+      - run: /usr/bin/python3 -m social_pipeline.recurring_voice_continuation enabled
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          artifact-ids: ${{ needs.source.outputs.artifact_id }}
+          merge-multiple: true
+          run-id: ${{ github.run_id }}
+          repository: lazyinvestor1209/aiims-norcet-staff-nurse-resources
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/voice-source
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          artifact-ids: ${{ needs.voice-reserve.outputs.reservation_id }}
+          merge-multiple: true
+          run-id: ${{ github.run_id }}
+          repository: lazyinvestor1209/aiims-norcet-staff-nurse-resources
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/voice-reservation
+      - run: |
+          sudo apt-get -o Acquire::Retries=3 update -qq
+          sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends python3-pil python3-numpy
+      - id: call
+        env:
+          CONSUMPTION_WRITE_TOKEN: ${{ github.token }}
+          ACCOUNT_GEMINI_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SOURCE_ARTIFACT_ID: ${{ needs.source.outputs.artifact_id }}
+          SOURCE_ARTIFACT_DIGEST: ${{ needs.source.outputs.archive_digest }}
+          SOURCE_BUNDLE_SHA: ${{ needs.source.outputs.bundle_sha }}
+          RESERVATION_ID: ${{ needs.voice-reserve.outputs.reservation_id }}
+          RESERVATION_DIGEST: ${{ needs.voice-reserve.outputs.reservation_digest }}
+          RESERVATION_SHA: ${{ needs.voice-reserve.outputs.reservation_sha }}
+          PERMIT_B64: ${{ needs.voice-reserve.outputs.permit_b64 }}
+        run: /usr/bin/python3 -m social_pipeline.recurring_voice_spend "$RUNNER_TEMP/voice-source" "$RUNNER_TEMP/voice-reservation" "$RUNNER_TEMP/actual-voice"
+      - id: upload
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: nominal-actual-voice-${{ github.run_id }}
+          path: ${{ runner.temp }}/actual-voice/
+          if-no-files-found: error
+          retention-days: 3
+  voice-verify:
+    if: needs.release.outputs.voice_enabled == 'true'
+    needs: [release,source,voice-reserve,voice-call]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      bundle_b64: ${{ steps.verify.outputs.bundle_b64 }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          artifact-ids: ${{ needs.source.outputs.artifact_id }}
+          merge-multiple: true
+          run-id: ${{ github.run_id }}
+          repository: lazyinvestor1209/aiims-norcet-staff-nurse-resources
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/voice-source
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          artifact-ids: ${{ needs.voice-call.outputs.artifact_id }}
+          merge-multiple: true
+          run-id: ${{ github.run_id }}
+          repository: lazyinvestor1209/aiims-norcet-staff-nurse-resources
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/actual-voice
+      - run: |
+          sudo apt-get -o Acquire::Retries=3 update -qq
+          sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends python3-pil python3-numpy
+      - id: verify
+        env:
+          CONTINUATION_READ_TOKEN: ${{ github.token }}
+          SOURCE_ARTIFACT_ID: ${{ needs.source.outputs.artifact_id }}
+          SOURCE_ARTIFACT_DIGEST: ${{ needs.source.outputs.archive_digest }}
+          SOURCE_BUNDLE_SHA: ${{ needs.source.outputs.bundle_sha }}
+          VOICE_ARTIFACT_ID: ${{ needs.voice-call.outputs.artifact_id }}
+          VOICE_ARTIFACT_DIGEST: ${{ needs.voice-call.outputs.archive_digest }}
+          VOICE_BUNDLE_SHA: ${{ needs.voice-call.outputs.bundle_sha }}
+          PERMIT_B64: ${{ needs.voice-reserve.outputs.permit_b64 }}
+        run: /usr/bin/python3 -m social_pipeline.recurring_voice_media verify-voice "$RUNNER_TEMP/voice-source" "$RUNNER_TEMP/actual-voice"
+  voice-journal:
+    if: needs.release.outputs.voice_enabled == 'true'
+    needs: [release,source,verify,voice-reserve,voice-call,voice-verify]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          ref: ${{ github.sha }}
+      - env:
+          JOURNAL_TOKEN: ${{ github.token }}
+          VOICE_BUNDLE_B64: ${{ needs.voice-verify.outputs.bundle_b64 }}
+          SOURCE_ARTIFACT_ID: ${{ needs.source.outputs.artifact_id }}
+          SOURCE_ARTIFACT_DIGEST: ${{ needs.source.outputs.archive_digest }}
+          SOURCE_BUNDLE_SHA: ${{ needs.source.outputs.bundle_sha }}
+          SOURCE_BUNDLE_B64: ${{ needs.verify.outputs.bundle_b64 }}
+          VOICE_ARTIFACT_ID: ${{ needs.voice-call.outputs.artifact_id }}
+          VOICE_ARTIFACT_DIGEST: ${{ needs.voice-call.outputs.archive_digest }}
+          VOICE_BUNDLE_SHA: ${{ needs.voice-call.outputs.bundle_sha }}
+          PERMIT_B64: ${{ needs.voice-reserve.outputs.permit_b64 }}
+        run: /usr/bin/python3 -m social_pipeline.recurring_voice_continuation adopt-voice
+  actual-review:
+    if: needs.release.outputs.voice_enabled == 'true'
+    needs: [release,source,voice-reserve,voice-call,voice-journal]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      archive_digest: ${{ steps.upload.outputs.artifact-digest }}
+      bundle_sha: ${{ steps.render.outputs.bundle_sha }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          artifact-ids: ${{ needs.source.outputs.artifact_id }}
+          merge-multiple: true
+          run-id: ${{ github.run_id }}
+          repository: lazyinvestor1209/aiims-norcet-staff-nurse-resources
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/voice-source
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          artifact-ids: ${{ needs.voice-call.outputs.artifact_id }}
+          merge-multiple: true
+          run-id: ${{ github.run_id }}
+          repository: lazyinvestor1209/aiims-norcet-staff-nurse-resources
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/actual-voice
+      - run: |
+          sudo apt-get -o Acquire::Retries=3 update -qq
+          sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends ffmpeg python3-pil python3-numpy python3-venv fonts-dejavu-core fonts-noto-core libraqm0 libegl1 libgles2 libgl1-mesa-dri
+          /usr/bin/python3 -m venv --system-site-packages "$RUNNER_TEMP/asr-venv"
+          "$RUNNER_TEMP/asr-venv/bin/python" -m pip install --disable-pip-version-check "faster-whisper==1.2.1" "huggingface-hub==0.36.0" "ctranslate2==4.6.0" "tokenizers==0.22.1" "av==15.1.0" "onnxruntime==1.23.2"
+          "$RUNNER_TEMP/asr-venv/bin/python" -m pip check
+      - name: Existing pinned local model, no provider key
+        env:
+          HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+          HF_HUB_DISABLE_TELEMETRY: '1'
+        run: '"$RUNNER_TEMP/asr-venv/bin/python" -m social_pipeline.actual_asr --prepare-model "$RUNNER_TEMP/asr-model"'
+      - id: render
+        env:
+          CONTINUATION_READ_TOKEN: ${{ github.token }}
+          PYOPENGL_PLATFORM: egl
+          EGL_PLATFORM: surfaceless
+          LIBGL_ALWAYS_SOFTWARE: '1'
+          SOURCE_ARTIFACT_ID: ${{ needs.source.outputs.artifact_id }}
+          SOURCE_ARTIFACT_DIGEST: ${{ needs.source.outputs.archive_digest }}
+          SOURCE_BUNDLE_SHA: ${{ needs.source.outputs.bundle_sha }}
+          VOICE_ARTIFACT_ID: ${{ needs.voice-call.outputs.artifact_id }}
+          VOICE_ARTIFACT_DIGEST: ${{ needs.voice-call.outputs.archive_digest }}
+          VOICE_BUNDLE_SHA: ${{ needs.voice-call.outputs.bundle_sha }}
+          PERMIT_B64: ${{ needs.voice-reserve.outputs.permit_b64 }}
+        run: '"$RUNNER_TEMP/asr-venv/bin/python" -m social_pipeline.recurring_voice_media render "$RUNNER_TEMP/voice-source" "$RUNNER_TEMP/actual-voice" "$RUNNER_TEMP/actual-review" "$RUNNER_TEMP/asr-model"'
+      - id: upload
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: nominal-actual-review-${{ github.run_id }}
+          path: ${{ runner.temp }}/actual-review/bundle/
+          if-no-files-found: error
+          retention-days: 3
+  media-verify:
+    if: needs.release.outputs.voice_enabled == 'true'
+    needs: [release,source,actual-review]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      bundle_b64: ${{ steps.verify.outputs.bundle_b64 }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          artifact-ids: ${{ needs.source.outputs.artifact_id }}
+          merge-multiple: true
+          run-id: ${{ github.run_id }}
+          repository: lazyinvestor1209/aiims-norcet-staff-nurse-resources
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/voice-source
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          artifact-ids: ${{ needs.actual-review.outputs.artifact_id }}
+          merge-multiple: true
+          run-id: ${{ github.run_id }}
+          repository: lazyinvestor1209/aiims-norcet-staff-nurse-resources
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/actual-review
+      - run: |
+          sudo apt-get -o Acquire::Retries=3 update -qq
+          sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends python3-pil python3-numpy
+      - id: verify
+        env:
+          CONTINUATION_READ_TOKEN: ${{ github.token }}
+          SOURCE_ARTIFACT_ID: ${{ needs.source.outputs.artifact_id }}
+          SOURCE_ARTIFACT_DIGEST: ${{ needs.source.outputs.archive_digest }}
+          SOURCE_BUNDLE_SHA: ${{ needs.source.outputs.bundle_sha }}
+          MEDIA_ARTIFACT_ID: ${{ needs.actual-review.outputs.artifact_id }}
+          MEDIA_ARTIFACT_DIGEST: ${{ needs.actual-review.outputs.archive_digest }}
+          MEDIA_BUNDLE_SHA: ${{ needs.actual-review.outputs.bundle_sha }}
+        run: /usr/bin/python3 -m social_pipeline.recurring_voice_media verify-media "$RUNNER_TEMP/voice-source" "$RUNNER_TEMP/actual-review"
+  media-journal:
+    if: needs.release.outputs.voice_enabled == 'true'
+    needs: [release,source,verify,actual-review,media-verify]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          ref: ${{ github.sha }}
+      - env:
+          JOURNAL_TOKEN: ${{ github.token }}
+          MEDIA_BUNDLE_B64: ${{ needs.media-verify.outputs.bundle_b64 }}
+          SOURCE_ARTIFACT_ID: ${{ needs.source.outputs.artifact_id }}
+          SOURCE_ARTIFACT_DIGEST: ${{ needs.source.outputs.archive_digest }}
+          SOURCE_BUNDLE_SHA: ${{ needs.source.outputs.bundle_sha }}
+          SOURCE_BUNDLE_B64: ${{ needs.verify.outputs.bundle_b64 }}
+          MEDIA_ARTIFACT_ID: ${{ needs.actual-review.outputs.artifact_id }}
+          MEDIA_ARTIFACT_DIGEST: ${{ needs.actual-review.outputs.archive_digest }}
+          MEDIA_BUNDLE_SHA: ${{ needs.actual-review.outputs.bundle_sha }}
+        run: /usr/bin/python3 -m social_pipeline.recurring_voice_continuation adopt-media

@@ -3,6 +3,7 @@
 No live learner data, storage migration, domain change, or external connection.
 """
 import os
+import json
 import re
 from pathlib import Path
 from html.parser import HTMLParser
@@ -12,6 +13,7 @@ from threading import Thread
 from playwright.sync_api import sync_playwright, expect
 
 SITE = Path(__file__).resolve().parent
+RAILWAY_MANIFEST = json.loads((SITE/"railway-manifest.json").read_bytes())
 PUBLIC_FILES = [
     "index.html", "exams.html", "master-series.html", "study-directory.html", "nursing/index.html",
     "study-backup.html", "weekly-competition.html", "about.html",
@@ -141,7 +143,7 @@ try:
                 expect(page.get_by_role("link",name="My Progress").first).to_be_visible()
                 assert guide.evaluate("e=>{const b=e.getBoundingClientRect();return b.left>=0&&b.right<=innerWidth+1}"), (page.url,width)
                 assert page.locator(".exam-chooser-grid .exam-family-count").evaluate_all("nodes=>nodes.map(n=>n.dataset.family)")==["ssc","railway","nursing"]
-                expect(page.locator(".exam-family-count[data-family=railway]")).to_have_text("100 questions")
+                expect(page.locator(".exam-family-count[data-family=railway]")).to_have_text(f"{RAILWAY_MANIFEST['questionCount']:,} questions")
                 for url,selector in [("about.html",".policy-brand"),("study-directory.html",".policy-brand"),("nursing/index.html",".brand"),("ssc/index.html",".brand"),("nursing/nursing-foundations/index.html",".brand"),("contact.html",".policy-brand"),("disclaimer.html",".policy-brand"),("study-backup.html",".utility-brand"),("weekly-competition.html",".utility-brand")]:
                     page.goto(base+url,wait_until="load")
                     check_brand(page,selector)

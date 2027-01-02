@@ -6,7 +6,7 @@ from unittest.mock import patch
 from pathlib import Path
 from build import package, REQUIRED
 from build_sarkaripe import add_search_console_verification, SEARCH_CONSOLE_TAG, brand, HTML_FILES
-from seo import add_seo_metadata, Head, ORIGIN
+from seo import add_seo_metadata, Head, ORIGIN, schema_for
 from public_index_policy import (PRIMARY_ORIGIN, PUBLIC_ORIGINS, RAILWAY_PUBLIC_ROUTES, public_rule,
                                  verify_header_config, validate_public_index_policy)
 from trust import add_trust_footer, NOTICE, LINK, apply_trust_footers
@@ -393,6 +393,15 @@ class SearchConsoleTest(unittest.TestCase):
 
 
 class SeoMetadataTest(unittest.TestCase):
+    def test_exam_hub_breadcrumbs(self):
+        for path, parent in (("/ssc/", "/exams?exam=all"), ("/railway/", "/exams?exam=all"),
+                             ("/nursing/", "/?exam=nursing")):
+            graph = schema_for(path, "Title", ORIGIN + path, "Description", "Exam")["@graph"]
+            self.assertEqual(graph[2]["breadcrumb"]["@id"], graph[3]["@id"])
+            self.assertEqual([item["item"] for item in graph[3]["itemListElement"]],
+                             [ORIGIN + parent, ORIGIN + path])
+            self.assertEqual([item["position"] for item in graph[3]["itemListElement"]], [1, 2])
+
     def test_canonical_social_schema_and_private_boundary(self):
         with tempfile.TemporaryDirectory() as temp:
             site = Path(temp)
@@ -732,7 +741,8 @@ class SscLandingTest(unittest.TestCase):
                 self.assertEqual(len(blocks), 1)
                 graph = json.loads(blocks[0])["@graph"]
                 self.assertEqual(graph[2]["@type"], "CollectionPage")
-                self.assertEqual("BreadcrumbList" in [row["@type"] for row in graph], path != "/ssc/")
+                self.assertEqual([row["@type"] for row in graph].count("BreadcrumbList"), 1)
+                self.assertEqual(graph[-1]["itemListElement"][-1]["item"], ORIGIN + path)
 
 
 if __name__ == "__main__":
