@@ -81,7 +81,7 @@ def pose_standing(r,scene,t):
   # Both hands in front of torso near a hand-hygiene dispenser, no exact technique claim.
   a=(.20,-.45,-.40);b=(-.20,-.45,-.40);fa=(-.28,-.6,.15);fb=(.28,-.6,.15)
  elif scene==0:
-  a=(.18,-.25,-.83);b=(-.25,-.55,-.35);fa=(.05,-.32,-.82);fb=(.10,-.8,-.25+.10*u)
+  a=(.18,-.25,-.83);b=(-.25,-.25-.28*u,-.68+.38*u);fa=(.05,-.32,-.82);fb=(.10,-.68,-.30+.65*u)
  elif scene==1:
   a=(.20,-.28,-.79);b=(-.35,-.5,-.32);fa=(.02,-.25,-.75);fb=(.08,-.86,-.22)
  elif scene==3:
@@ -112,19 +112,20 @@ def cam_view(pos,target,lens):
 def scene_pose(i,t):
  u=t*t*(3-2*t)
  # Bedside and station share the same fixed room and person, rather than a sequence of floating props.
- if i==2:
+ if i in (2,3):
   nurse_rig.location=(-1.32,.96,0);nurse_rig.rotation_euler=(0,0,-math.pi*.48)
  else:
   nurse_rig.location=(-.78,.27+.09*u,0);nurse_rig.rotation_euler=(0,0,math.pi*.25)
- pose_standing(nurse_rig,i,t);apply_gloves(i in (0,1,3))
+ pose_standing(nurse_rig,2 if i==3 else i,t);apply_gloves(i in (0,1))
  patient_rig.rotation_euler=(0,0,-.08);pose_patient(patient_rig);patient_rig.location=(.40,.57,.93-patient_rig.pose.bones["pelvis"].head.z)
+ if i==0:patient_rig.pose.bones["head"].rotation_quaternion=Quaternion(Vector((0,0,1)),-.16*u)
  # Distinct establishing, medium, detail, return and closing angles.
  cameras=[
- ((2.25,-3.0,2.30),(-.10,.38,1.18),44),
- ((2.0,-2.40,1.95),(-.18,.36,1.22),49),
- ((-2.67,-1.30,1.89),(-1.68,.99,1.12),40),
- ((2.50,-2.65,1.95),(-.10,.38,1.20),44),
- ((2.2,-2.85,2.00),(-.16,.40,1.24),44)]
+ ((2.05,-2.75,2.20),(-.10,.38,1.30),44),
+ ((.70,-2.40,1.80),(-.56,-.38,.94),46),
+ ((-2.30,-1.55,1.89),(-1.70,.99,1.15),39),
+ ((-.80,-1.25,1.75),(-1.72,.97,1.15),47),
+ ((2.05,-2.78,2.0),(-.16,.40,1.28),44)]
  pos,target,lens=cameras[i];pos=(pos[0]-.15*u,pos[1]+.12*u,pos[2]+.025*u)
  cam_view(pos,target,lens)
  bpy.context.view_layer.update()
@@ -164,6 +165,8 @@ def build_room():
  box("Used tray lid",(-.67,-.69,.947),(.12,.12,.012),amber,.015)
  box("Sealed clean dressing",(-.39,-.61,.912),(.11,.13,.016),white,.019)
  box("Clean package mark",(-.39,-.61,.932),(.072,.026,.002),teal,.002)
+ text3d("Used tray label","USED",(-.67,-.69,.961),.036,dark,(0,0,0))
+ text3d("Clean pack label","CLEAN",(-.39,-.61,.938),.026,white,(0,0,0))
  # Sink against left wall, dispenser near basin. No fake clinical instructions.
  box("Sink cabinet",(-2.05,.95,.43),(.36,.45,.43),teal,.045)
  box("Sink top",(-2.05,.95,.89),(.40,.50,.055),white,.045)
@@ -216,6 +219,21 @@ def run():
  sc.render.resolution_x=WIDTH;sc.render.resolution_y=HEIGHT;sc.render.resolution_percentage=100;sc.render.image_settings.file_format="PNG"
  sc.world.color=(.10,.11,.12);sc.view_settings.view_transform="AgX";sc.view_settings.exposure=-.35;sc.render.threads_mode="FIXED";sc.render.threads=6
  mode=os.environ.get("CLINICAL_MODE","sheet");start=time.monotonic();frames=[]
+ if mode=="gltf-bench":
+  # Actual continuous bone-pose and camera keyframes, baked by the Blender glTF
+  # exporter (not frame-panning or image interpolation). One original shot.
+  sc.render.fps=24;sc.frame_start=1;sc.frame_end=72
+  for f in (1,24,48,72):
+   sc.frame_set(f);scene_pose(0,(f-1)/71)
+   for rig in (nurse_rig,patient_rig):
+    rig.keyframe_insert(data_path="location",frame=f);rig.keyframe_insert(data_path="rotation_euler",frame=f)
+    for b in rig.pose.bones:b.keyframe_insert(data_path="rotation_quaternion",frame=f)
+   cam.keyframe_insert(data_path="location",frame=f);cam.keyframe_insert(data_path="rotation_euler",frame=f);cam.data.keyframe_insert(data_path="lens",frame=f)
+  sc.frame_set(1)
+  bpy.ops.export_scene.gltf(filepath=str(OUT/"clinical-shot.glb"),export_format="GLB",export_cameras=True,export_lights=False,export_animations=True,export_animation_mode="SCENE",export_force_sampling=True,export_apply=True)
+  receipt={"schema":1,"mode":"rigged_gltf_benchmark","seconds":time.monotonic()-start,"duration_frames":72,"fps":24,"nurse_rig_bones":len(nurse_rig.pose.bones),"patient_rig_bones":len(patient_rig.pose.bones),"actual_tts":False,"publication_allowed":False,"preview_only":True}
+  (OUT/"render-receipt.json").write_text(json.dumps(receipt,indent=2)+"\n")
+  print("CLINICAL_GLTF_PROOF",json.dumps(receipt),flush=True);return
  for i in (tuple(int(x) for x in os.environ["CLINICAL_SHOTS"].split(",")) if "CLINICAL_SHOTS" in os.environ else range(5)):
   for j,t in enumerate((.2,.8) if mode=="motion-sheet" else (.65,)):
    scene_pose(i,t);sc.render.filepath=str(OUT/f"shot-{i+1}-{j+1}.png")
