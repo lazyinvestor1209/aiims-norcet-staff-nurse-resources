@@ -143,7 +143,13 @@ def main():
         from social_voice.narration import SpeechPhase,VoiceClient
         phase=SpeechPhase(m["transcript"],stills,"en_hi",weights=base.WORDS[ACCOUNT])
         client=VoiceClient(os.environ[KEY_NAME],free_tier_confirmed=True,call_limit=1,reserve_calls=lambda n:reserve(n,auth))
-        raw,=client.generate_many((phase,))
+        try:raw,=client.generate_many((phase,))
+        except Exception as exc:
+            # Only fixed internal provider statuses may be reported. Never log
+            # a provider response, credential or arbitrary exception message.
+            detail=str(exc)
+            safe=detail if detail in ("VOICE_QUOTA_EXHAUSTED","VOICE_CONNECTION_FAILED","VOICE_BUDGET_RESERVATION_FAILED","VOICE_BUDGET_RESERVATION_DENIED") or re.fullmatch(r"VOICE_HTTP_[1-5][0-9]{2}",detail) else "VOICE_PREVIEW_CALL_STOPPED"
+            raise GateError(safe) from None
         out=base.ROOT/"nursing-pulseox-review-artifact"
         receipt=base.compose(ACCOUNT,m,frame,raw,out)
         receipt.update({"requests":client.attempted,"model":base.MODEL,"voice":base.VOICE,"run_id":auth[0][1],
