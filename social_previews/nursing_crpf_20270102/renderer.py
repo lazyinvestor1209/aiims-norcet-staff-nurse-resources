@@ -180,8 +180,8 @@ class Renderer:
    text('LAST DATE',64,145,42,mint);text('30 JAN',64,215,130,cream);text('2027 · 11:59 PM',64,367,54,gold)
    text('recruitment.crpf.gov.in',64,1360,42);text('Read the official notice',64,1430,35,dim,False)
   else:
-   text('APPLICATIONS OPEN',64,150,47,mint);text('Save the deadline',64,232,63)
-   text('Share with a GNM friend',64,1390,40,dim,False)
+   text('FORM PRIVACY',64,150,47,mint);text('Opt-out option',64,232,63)
+   text('Review before submitting',64,1390,40,dim,False)
   return im
 
 def main():
