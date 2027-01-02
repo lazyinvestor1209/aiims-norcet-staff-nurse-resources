@@ -1,0 +1,24 @@
+name: Held cinematic effects pure-Python review
+on:
+  pull_request:
+    paths:
+      - 'social_motion/cinematic_effects.py'
+      - 'social_motion/test_cinematic_effects.py'
+      - 'social_motion/cinematic_effects_smoke.py'
+      - 'social_motion/CINEMATIC_EFFECTS_GUIDE.md'
+      - '.github/workflows/cinematic-effects-offline-ci.yml'
+permissions:
+  contents: read
+jobs:
+  offline-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Validate deterministic profiles and fail-closed quality gates (no providers)
+        run: |
+          python3 -B -m unittest discover -s social_motion -p 'test_cinematic_effects.py' -v
+          python3 -B social_motion/cinematic_effects.py village_horror
+          python3 -B social_motion/cinematic_effects.py clinical_exam
