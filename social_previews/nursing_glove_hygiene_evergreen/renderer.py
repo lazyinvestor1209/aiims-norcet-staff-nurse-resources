@@ -19,14 +19,14 @@ def sphere(segments=32,rings=20):
 class Renderer(Base):
  def __init__(self,w=1080,h=1920):
   super().__init__(w,h);self.upload("sphere",sphere())
- def hand(self,x,y,z,gloved=True,angle=0,detached=False):
+ def hand(self,x,y,z,gloved=True,angle=0,detached=False,scale=1.):
   # Root rotations in worktop plane; recognizable palm, thumb and four
   # unequal rounded fingers. Qualitative model, not clinical anatomy.
   col=(.06,.40,.63) if gloved else (.54,.30,.20)
   def ob(p,s,a=0,c=col):
-   xx,yy,zz=p
+   xx,yy,zz=(k*scale for k in p)
    q=(x+xx*math.cos(angle)-yy*math.sin(angle),y+xx*math.sin(angle)+yy*math.cos(angle),z+zz)
-   self.object("sphere",q,s,c,angle+a,metal=.12 if gloved else 0)
+   self.object("sphere",q,tuple(k*scale for k in s),c,angle+a,metal=.12 if gloved else 0)
   ob((0,-.56,0),(.26,.42,.17));ob((0,-.05,0),(.40,.51,.19));ob((0,.31,0),(.40,.25,.17))
   for xx,ll,rr in [(-.30,.57,.092),(-.10,.78,.106),(.106,.74,.10),(.30,.53,.082)]:
    ob((xx,.35+ll*.48,0),(rr,ll*.54,.105))
@@ -73,7 +73,7 @@ class Renderer(Base):
    self.tray(-.65,.64,True);self.tray(.80,.69)
    self.hand(-.54,-.35-.45*u,.48+.09*u,True,.08)
   elif i==3:
-   self.bin(-.78,.65);self.pump(.81,.65);self.hand(-.78,.61,.58-.05*u,True,.2,detached=True)
+   self.bin(-.78,.65);self.pump(.81,.65);self.hand(-.78,.61,.82-.22*u,True,.2,detached=True,scale=.35)
   else:
    # Sink and faucet, soap dispenser, spare gloves; no technique demonstration.
    metal=(.57,.69,.75)
@@ -82,7 +82,7 @@ class Renderer(Base):
    self.object("cyl",(-.45,1.0,.55),(.072,.072,.35),metal,metal=.8)
    self.object("box",(-.45,.85,.91),(.072,.20,.068),metal,metal=.8)
    self.object("box",(-.45,.65,.85),(.068,.066,.078),metal,metal=.8)
-   self.pump(.72,.77);self.hand(.40,-.58,.35+.03*u,True,-.14,detached=True)
+   self.pump(.72,.77);self.hand(.40,-.58,.20+.03*u,True,-.14,detached=True,scale=.65)
   self.read(0,0,w,h,0x1908,0x1401,self.drawbuf.ctypes.data)
   if self.getErr()!=0:raise RuntimeError("GL_RENDER_FAILED")
   im=Image.fromarray(self.drawbuf[::-1,:,:3].copy(),"RGB")
