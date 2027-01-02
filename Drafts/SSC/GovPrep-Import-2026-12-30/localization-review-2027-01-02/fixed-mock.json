@@ -1,0 +1,3639 @@
+{
+  "schema": 1,
+  "sourceRepository": "lazyinvestor1209/govprep",
+  "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+  "sourceIntake": "Drafts/SSC/GovPrep-Import-2026-12-30/manifest.json",
+  "status": "held-not-active",
+  "authorization": "Legacy localization only; no standalone or chapter test publication",
+  "review": {
+    "semanticAndAnswerEquivalence": "authoring-agent-reviewed",
+    "independentEditorial": "pending",
+    "destinationDedup": "pending",
+    "fullFourOptionRationale": "pending",
+    "localizationStatusMeaning": "verified means authoring-agent checked equivalence; no independent review or runtime eligibility is claimed"
+  },
+  "counts": {
+    "chapterQuestions": 75,
+    "practiceQuestions": 45,
+    "total": 120,
+    "activeSourceLegacyPendingBefore": 622,
+    "activeSourceLegacyRemainingWithoutDraftTranslation": 502,
+    "heldIntakePendingBefore": 637,
+    "heldIntakeRemainingWithoutDraftTranslation": 517,
+    "liveAdded": 0,
+    "categoryRows": 75
+  },
+  "provenance": {
+    "cgl-ch-advanced-mathematics-6-1": {
+      "sourceShard": "fixed-mock/001.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "6b6cdfb",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-advanced-mathematics-6"
+      ],
+      "topic": "Algebra"
+    },
+    "cgl-ch-advanced-mathematics-6-2": {
+      "sourceShard": "fixed-mock/001.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "5a0d890e",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-advanced-mathematics-6"
+      ],
+      "topic": "Algebra"
+    },
+    "cgl-ch-advanced-mathematics-6-3": {
+      "sourceShard": "fixed-mock/001.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "e01db529",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-advanced-mathematics-6"
+      ],
+      "topic": "Algebra"
+    },
+    "cgl-ch-advanced-mathematics-6-4": {
+      "sourceShard": "fixed-mock/001.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "d10fa753",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-advanced-mathematics-6"
+      ],
+      "topic": "Geometry"
+    },
+    "cgl-ch-advanced-mathematics-6-5": {
+      "sourceShard": "fixed-mock/001.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "ac28cd5a",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-advanced-mathematics-6"
+      ],
+      "topic": "Geometry"
+    },
+    "cgl-ch-advanced-mathematics-6-6": {
+      "sourceShard": "fixed-mock/001.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "30e5bcb3",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-advanced-mathematics-6"
+      ],
+      "topic": "Geometry"
+    },
+    "cgl-ch-advanced-mathematics-6-7": {
+      "sourceShard": "fixed-mock/001.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "8e2b6708",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-advanced-mathematics-6"
+      ],
+      "topic": "Mensuration"
+    },
+    "cgl-ch-advanced-mathematics-6-8": {
+      "sourceShard": "fixed-mock/001.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "67845e59",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-advanced-mathematics-6"
+      ],
+      "topic": "Mensuration"
+    },
+    "cgl-ch-advanced-mathematics-6-9": {
+      "sourceShard": "fixed-mock/001.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "2c3d5f70",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-advanced-mathematics-6"
+      ],
+      "topic": "Mensuration"
+    },
+    "cgl-ch-advanced-mathematics-6-10": {
+      "sourceShard": "fixed-mock/001.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "3a98c79a",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-advanced-mathematics-6"
+      ],
+      "topic": "Trigonometry"
+    },
+    "cgl-ch-advanced-mathematics-6-11": {
+      "sourceShard": "fixed-mock/001.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "102f0f0",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-advanced-mathematics-6"
+      ],
+      "topic": "Trigonometry"
+    },
+    "cgl-ch-advanced-mathematics-6-12": {
+      "sourceShard": "fixed-mock/001.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "96295dc1",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-advanced-mathematics-6"
+      ],
+      "topic": "Trigonometry"
+    },
+    "cgl-ch-advanced-mathematics-6-13": {
+      "sourceShard": "fixed-mock/001.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "5e39f8bb",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-advanced-mathematics-6"
+      ],
+      "topic": "Data interpretation"
+    },
+    "cgl-ch-advanced-mathematics-6-14": {
+      "sourceShard": "fixed-mock/001.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "92bddd48",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-advanced-mathematics-6"
+      ],
+      "topic": "Data interpretation"
+    },
+    "cgl-ch-advanced-mathematics-6-15": {
+      "sourceShard": "fixed-mock/001.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "3ffbd4be",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-advanced-mathematics-6"
+      ],
+      "topic": "Data interpretation"
+    },
+    "cgl-ch-non-verbal-reasoning-6-1": {
+      "sourceShard": "fixed-mock/002.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "b6e59d39",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-non-verbal-reasoning-6"
+      ],
+      "topic": "Figure series"
+    },
+    "cgl-ch-non-verbal-reasoning-6-2": {
+      "sourceShard": "fixed-mock/002.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "96970708",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-non-verbal-reasoning-6"
+      ],
+      "topic": "Figure series"
+    },
+    "cgl-ch-non-verbal-reasoning-6-3": {
+      "sourceShard": "fixed-mock/002.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "4fb83c17",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-non-verbal-reasoning-6"
+      ],
+      "topic": "Figure series"
+    },
+    "cgl-ch-non-verbal-reasoning-6-4": {
+      "sourceShard": "fixed-mock/002.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "a85b2418",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-non-verbal-reasoning-6"
+      ],
+      "topic": "Mirror images"
+    },
+    "cgl-ch-non-verbal-reasoning-6-5": {
+      "sourceShard": "fixed-mock/002.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "f447bc58",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-non-verbal-reasoning-6"
+      ],
+      "topic": "Mirror images"
+    },
+    "cgl-ch-non-verbal-reasoning-6-6": {
+      "sourceShard": "fixed-mock/002.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "a0592b87",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-non-verbal-reasoning-6"
+      ],
+      "topic": "Mirror images"
+    },
+    "cgl-ch-non-verbal-reasoning-6-7": {
+      "sourceShard": "fixed-mock/002.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "c854dd1a",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-non-verbal-reasoning-6"
+      ],
+      "topic": "Paper folding"
+    },
+    "cgl-ch-non-verbal-reasoning-6-8": {
+      "sourceShard": "fixed-mock/002.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "4635991b",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-non-verbal-reasoning-6"
+      ],
+      "topic": "Paper folding"
+    },
+    "cgl-ch-non-verbal-reasoning-6-9": {
+      "sourceShard": "fixed-mock/002.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "906e45af",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-non-verbal-reasoning-6"
+      ],
+      "topic": "Paper folding"
+    },
+    "cgl-ch-non-verbal-reasoning-6-10": {
+      "sourceShard": "fixed-mock/002.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "b986998",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-non-verbal-reasoning-6"
+      ],
+      "topic": "Spatial orientation"
+    },
+    "cgl-ch-non-verbal-reasoning-6-11": {
+      "sourceShard": "fixed-mock/002.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "710c06a5",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-non-verbal-reasoning-6"
+      ],
+      "topic": "Spatial orientation"
+    },
+    "cgl-ch-non-verbal-reasoning-6-12": {
+      "sourceShard": "fixed-mock/002.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "ddd9facc",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-non-verbal-reasoning-6"
+      ],
+      "topic": "Spatial orientation"
+    },
+    "cgl-ch-non-verbal-reasoning-6-13": {
+      "sourceShard": "fixed-mock/002.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "22de70f3",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-non-verbal-reasoning-6"
+      ],
+      "topic": "Embedded figures"
+    },
+    "cgl-ch-non-verbal-reasoning-6-14": {
+      "sourceShard": "fixed-mock/002.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "3cbdf13a",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-non-verbal-reasoning-6"
+      ],
+      "topic": "Figural classification"
+    },
+    "cgl-ch-non-verbal-reasoning-6-15": {
+      "sourceShard": "fixed-mock/002.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "769d578b",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-non-verbal-reasoning-6"
+      ],
+      "topic": "Embedded figures"
+    },
+    "cgl-ch-general-science-6-1": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "4cfc23da",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-general-science-6"
+      ],
+      "topic": "Physics"
+    },
+    "cgl-ch-general-science-6-2": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "802c7bb8",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-general-science-6"
+      ],
+      "topic": "Physics"
+    },
+    "cgl-ch-general-science-6-3": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "4483a7cd",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-general-science-6"
+      ],
+      "topic": "Physics"
+    },
+    "cgl-ch-general-science-6-4": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "ad06048e",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-general-science-6"
+      ],
+      "topic": "Chemistry"
+    },
+    "cgl-ch-general-science-6-5": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "ac21796",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-general-science-6"
+      ],
+      "topic": "Chemistry"
+    },
+    "cgl-ch-general-science-6-6": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "2e4d8d25",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-general-science-6"
+      ],
+      "topic": "Chemistry"
+    },
+    "cgl-ch-general-science-6-7": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "2a5802a1",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-general-science-6"
+      ],
+      "topic": "Biology"
+    },
+    "cgl-ch-general-science-6-8": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "676d6448",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-general-science-6"
+      ],
+      "topic": "Biology"
+    },
+    "cgl-ch-general-science-6-9": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "47610d56",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-general-science-6"
+      ],
+      "topic": "Biology"
+    },
+    "cgl-ch-general-science-6-10": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "2da33ac9",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-general-science-6"
+      ],
+      "topic": "Science"
+    },
+    "cgl-ch-general-science-6-11": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "7099adda",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-general-science-6"
+      ],
+      "topic": "Science"
+    },
+    "cgl-ch-general-science-6-12": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "46d29f4e",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-general-science-6"
+      ],
+      "topic": "Science"
+    },
+    "cgl-ch-general-science-6-13": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "a0dc38a5",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-general-science-6"
+      ],
+      "topic": "Physics"
+    },
+    "cgl-ch-general-science-6-14": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "e4f42ab0",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-general-science-6"
+      ],
+      "topic": "Chemistry"
+    },
+    "cgl-ch-general-science-6-15": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "b95d11c9",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-general-science-6"
+      ],
+      "topic": "Biology"
+    },
+    "cgl-ch-social-studies-6-1": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "90d35cfa",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-social-studies-6"
+      ],
+      "topic": "Geography"
+    },
+    "cgl-ch-social-studies-6-2": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "6c805996",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-social-studies-6"
+      ],
+      "topic": "Geography"
+    },
+    "cgl-ch-social-studies-6-3": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "e2559435",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-social-studies-6"
+      ],
+      "topic": "Geography"
+    },
+    "cgl-ch-social-studies-6-4": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "8a8fefb7",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-social-studies-6"
+      ],
+      "topic": "Polity"
+    },
+    "cgl-ch-social-studies-6-5": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "da9c37f",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-social-studies-6"
+      ],
+      "topic": "Polity"
+    },
+    "cgl-ch-social-studies-6-6": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "80acb770",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-social-studies-6"
+      ],
+      "topic": "Polity"
+    },
+    "cgl-ch-social-studies-6-7": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "4cfe1d56",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-social-studies-6"
+      ],
+      "topic": "History"
+    },
+    "cgl-ch-social-studies-6-8": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "6355939e",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-social-studies-6"
+      ],
+      "topic": "History"
+    },
+    "cgl-ch-social-studies-6-9": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "841ca63a",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-social-studies-6"
+      ],
+      "topic": "History"
+    },
+    "cgl-ch-social-studies-6-10": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "e2838251",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-social-studies-6"
+      ],
+      "topic": "Economics"
+    },
+    "cgl-ch-social-studies-6-11": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "9a40a70c",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-social-studies-6"
+      ],
+      "topic": "Economics"
+    },
+    "cgl-ch-social-studies-6-12": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "917e0ebd",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-social-studies-6"
+      ],
+      "topic": "Economics"
+    },
+    "cgl-ch-social-studies-6-13": {
+      "sourceShard": "fixed-mock/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "4a7f588d",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-social-studies-6"
+      ],
+      "topic": "Neighbouring countries"
+    },
+    "cgl-ch-social-studies-6-14": {
+      "sourceShard": "fixed-mock/006.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "e0d5a3ca",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-social-studies-6"
+      ],
+      "topic": "Neighbouring countries"
+    },
+    "cgl-ch-social-studies-6-15": {
+      "sourceShard": "fixed-mock/006.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "239f85e7",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-social-studies-6"
+      ],
+      "topic": "Neighbouring countries"
+    },
+    "cgl-ch-current-and-static-gk-6-1": {
+      "sourceShard": "fixed-mock/006.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "7a8a9402",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-current-and-static-gk-6"
+      ],
+      "topic": "Static GK"
+    },
+    "cgl-ch-current-and-static-gk-6-2": {
+      "sourceShard": "fixed-mock/006.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "6d1875ab",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-current-and-static-gk-6"
+      ],
+      "topic": "Static GK"
+    },
+    "cgl-ch-current-and-static-gk-6-3": {
+      "sourceShard": "fixed-mock/006.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "7b1e230",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-current-and-static-gk-6"
+      ],
+      "topic": "Static GK"
+    },
+    "cgl-ch-current-and-static-gk-6-4": {
+      "sourceShard": "fixed-mock/006.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "1cd8cfec",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-current-and-static-gk-6"
+      ],
+      "topic": "Art and culture"
+    },
+    "cgl-ch-current-and-static-gk-6-5": {
+      "sourceShard": "fixed-mock/006.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "107c26db",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-current-and-static-gk-6"
+      ],
+      "topic": "Art and culture"
+    },
+    "cgl-ch-current-and-static-gk-6-6": {
+      "sourceShard": "fixed-mock/006.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "8d91da00",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-current-and-static-gk-6"
+      ],
+      "topic": "Art and culture"
+    },
+    "cgl-ch-current-and-static-gk-6-7": {
+      "sourceShard": "fixed-mock/006.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "8b0c24ab",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-current-and-static-gk-6"
+      ],
+      "topic": "Environment"
+    },
+    "cgl-ch-current-and-static-gk-6-8": {
+      "sourceShard": "fixed-mock/006.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "7b09295e",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-current-and-static-gk-6"
+      ],
+      "topic": "Environment"
+    },
+    "cgl-ch-current-and-static-gk-6-9": {
+      "sourceShard": "fixed-mock/006.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "35dccc5c",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-current-and-static-gk-6"
+      ],
+      "topic": "Environment"
+    },
+    "cgl-ch-current-and-static-gk-6-10": {
+      "sourceShard": "fixed-mock/006.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "e8b796d2",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-current-and-static-gk-6"
+      ],
+      "topic": "Static GK"
+    },
+    "cgl-ch-current-and-static-gk-6-11": {
+      "sourceShard": "fixed-mock/006.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "59600bb4",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-current-and-static-gk-6"
+      ],
+      "topic": "Art and culture"
+    },
+    "cgl-ch-current-and-static-gk-6-12": {
+      "sourceShard": "fixed-mock/006.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "818b7a3d",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-current-and-static-gk-6"
+      ],
+      "topic": "Environment"
+    },
+    "cgl-ch-current-and-static-gk-6-13": {
+      "sourceShard": "fixed-mock/006.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "be0bea49",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-current-and-static-gk-6"
+      ],
+      "topic": "Static GK"
+    },
+    "cgl-ch-current-and-static-gk-6-14": {
+      "sourceShard": "fixed-mock/006.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "f5a77d50",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-current-and-static-gk-6"
+      ],
+      "topic": "Art and culture"
+    },
+    "cgl-ch-current-and-static-gk-6-15": {
+      "sourceShard": "fixed-mock/006.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "2122857d",
+      "category": "fixed-mock",
+      "memberships": [
+        "cgl-ch-current-and-static-gk-6"
+      ],
+      "topic": "Environment"
+    }
+  },
+  "content": {
+    "session_config": {
+      "exam": "SSC CGL",
+      "mode": "practice",
+      "selected_language": "bilingual_en_hi",
+      "allow_per_question_toggle": true,
+      "language_gate_required": false
+    },
+    "questions": [
+      {
+        "id": "cgl-ch-advanced-mathematics-6-1",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Which expression equals (2a−b)² for all real a and b?",
+          "hi": "सभी वास्तविक a और b के लिए कौन-सा व्यंजक (2a−b)² के बराबर है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "2a²−4ab+b²",
+            "hi": "2a²−4ab+b²"
+          },
+          {
+            "key": "B",
+            "en": "4a²−4ab+b²",
+            "hi": "4a²−4ab+b²"
+          },
+          {
+            "key": "C",
+            "en": "4a²+4ab+b²",
+            "hi": "4a²+4ab+b²"
+          },
+          {
+            "key": "D",
+            "en": "4a²−b²",
+            "hi": "4a²−b²"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "Apply (u−v)²=u²−2uv+v² with u=2a and v=b.",
+          "hi": "(u−v)²=u²−2uv+v² में u=2a तथा v=b रखें। परिणाम 4a²−4ab+b² है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-advanced-mathematics-6-2",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "For x≠−3, simplify (x²−9)/(x+3).",
+          "hi": "x≠−3 के लिए (x²−9)/(x+3) को सरल कीजिए।"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "x+3",
+            "hi": "x+3"
+          },
+          {
+            "key": "B",
+            "en": "x−9",
+            "hi": "x−9"
+          },
+          {
+            "key": "C",
+            "en": "x−3",
+            "hi": "x−3"
+          },
+          {
+            "key": "D",
+            "en": "x²−3",
+            "hi": "x²−3"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "Factor the numerator as (x−3)(x+3), then cancel the nonzero factor x+3.",
+          "hi": "अंश का गुणनखंड (x−3)(x+3) है। अशून्य गुणनखंड x+3 को काटने पर x−3 बचता है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-advanced-mathematics-6-3",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "For positive x and y, x²+y²=58 and xy=21. Find (x+y)/(x−y) if x>y.",
+          "hi": "धनात्मक x और y के लिए x²+y²=58 तथा xy=21 हैं। यदि x>y, तो (x+y)/(x−y) ज्ञात कीजिए।"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "4/5",
+            "hi": "4/5"
+          },
+          {
+            "key": "B",
+            "en": "7/4",
+            "hi": "7/4"
+          },
+          {
+            "key": "C",
+            "en": "5/2",
+            "hi": "5/2"
+          },
+          {
+            "key": "D",
+            "en": "2/5",
+            "hi": "2/5"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "The square of the sum is 58+42=100 and the square of the difference is 58−42=16. Since both are positive, the ratio is 10/4=5/2.",
+          "hi": "योग का वर्ग 58+42=100 तथा अंतर का वर्ग 58−42=16 है। दोनों धनात्मक हैं, इसलिए अनुपात 10/4=5/2 है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-advanced-mathematics-6-4",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Two interior angles of a triangle measure 37° and 68°. Find the third interior angle.",
+          "hi": "एक त्रिभुज के दो अंतःकोण 37° और 68° हैं। तीसरा अंतःकोण ज्ञात कीजिए।"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "75°",
+            "hi": "75°"
+          },
+          {
+            "key": "B",
+            "en": "85°",
+            "hi": "85°"
+          },
+          {
+            "key": "C",
+            "en": "65°",
+            "hi": "65°"
+          },
+          {
+            "key": "D",
+            "en": "105°",
+            "hi": "105°"
+          }
+        ],
+        "correct_option": "A",
+        "explanation": {
+          "en": "The three interior angles total 180°, so the missing angle is 180−37−68=75°.",
+          "hi": "त्रिभुज के तीन अंतःकोणों का योग 180° है। अतः तीसरा कोण 180−37−68=75° है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-advanced-mathematics-6-5",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "The equal sides of an isosceles triangle measure 13 cm each and its base measures 10 cm. What is its area?",
+          "hi": "एक समद्विबाहु त्रिभुज की दोनों बराबर भुजाएँ 13 cm और आधार 10 cm है। उसका क्षेत्रफल क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "50 cm²",
+            "hi": "50 cm²"
+          },
+          {
+            "key": "B",
+            "en": "120 cm²",
+            "hi": "120 cm²"
+          },
+          {
+            "key": "C",
+            "en": "65 cm²",
+            "hi": "65 cm²"
+          },
+          {
+            "key": "D",
+            "en": "60 cm²",
+            "hi": "60 cm²"
+          }
+        ],
+        "correct_option": "D",
+        "explanation": {
+          "en": "The altitude bisects the base. Its height is √(13²−5²)=12 cm, giving area 10×12/2=60 cm².",
+          "hi": "शीर्ष से खींची गई ऊँचाई आधार को समद्विभाजित करती है। ऊँचाई √(13²−5²)=12 cm और क्षेत्रफल 10×12/2=60 cm² है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-advanced-mathematics-6-6",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "In a right triangle, the altitude from the right angle cuts the hypotenuse into segments of lengths 4 cm and 9 cm. What is the altitude length?",
+          "hi": "एक समकोण त्रिभुज में समकोण से कर्ण पर खींचा गया लंब कर्ण को 4 cm और 9 cm के दो खंडों में बाँटता है। लंब की लंबाई क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "12 cm",
+            "hi": "12 cm"
+          },
+          {
+            "key": "B",
+            "en": "6.5 cm",
+            "hi": "6.5 cm"
+          },
+          {
+            "key": "C",
+            "en": "6 cm",
+            "hi": "6 cm"
+          },
+          {
+            "key": "D",
+            "en": "√13 cm",
+            "hi": "√13 cm"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "By similarity, the altitude squared equals the product of the two segments: h²=4×9=36.",
+          "hi": "समरूप त्रिभुजों के अनुसार लंब का वर्ग दोनों खंडों का गुणनफल है: h²=4×9=36, अतः h=6 cm।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-advanced-mathematics-6-7",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A rectangular hall is 18 m long and 12 m wide. How many square metres of carpet cover the floor completely?",
+          "hi": "एक आयताकार हॉल 18 m लंबा और 12 m चौड़ा है। पूरे फर्श को ढकने के लिए कितने वर्ग मीटर कालीन चाहिए?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "240 m²",
+            "hi": "240 m²"
+          },
+          {
+            "key": "B",
+            "en": "216 m²",
+            "hi": "216 m²"
+          },
+          {
+            "key": "C",
+            "en": "108 m²",
+            "hi": "108 m²"
+          },
+          {
+            "key": "D",
+            "en": "60 m²",
+            "hi": "60 m²"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "Floor area is length times width, 18×12=216 m².",
+          "hi": "फर्श का क्षेत्रफल लंबाई × चौड़ाई = 18×12=216 m² है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-advanced-mathematics-6-8",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A trapezium has parallel sides of lengths 14 cm and 22 cm. Its area is 162 cm². What is its perpendicular height?",
+          "hi": "एक समलंब चतुर्भुज की समानांतर भुजाएँ 14 cm और 22 cm हैं। उसका क्षेत्रफल 162 cm² है। उसकी लंबवत ऊँचाई क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "12 cm",
+            "hi": "12 cm"
+          },
+          {
+            "key": "B",
+            "en": "6 cm",
+            "hi": "6 cm"
+          },
+          {
+            "key": "C",
+            "en": "9 cm",
+            "hi": "9 cm"
+          },
+          {
+            "key": "D",
+            "en": "18 cm",
+            "hi": "18 cm"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "Area=(14+22)×h/2=18h. Thus h=162/18=9 cm.",
+          "hi": "क्षेत्रफल=(14+22)×h/2=18h। अतः h=162/18=9 cm।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-advanced-mathematics-6-9",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A cylindrical road roller of radius 35 cm and length 1 m makes 20 complete revolutions without slipping. What total area of road does it cover, assuming no overlaps?",
+          "hi": "35 cm त्रिज्या और 1 m लंबाई वाला बेलनाकार रोड रोलर बिना फिसले 20 पूरे चक्कर लगाता है। यदि कोई भाग दोबारा नहीं ढका जाता, तो वह सड़क का कुल कितना क्षेत्रफल ढकता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "14π m²",
+            "hi": "14π m²"
+          },
+          {
+            "key": "B",
+            "en": "20π m²",
+            "hi": "20π m²"
+          },
+          {
+            "key": "C",
+            "en": "7π m²",
+            "hi": "7π m²"
+          },
+          {
+            "key": "D",
+            "en": "28π m²",
+            "hi": "28π m²"
+          }
+        ],
+        "correct_option": "A",
+        "explanation": {
+          "en": "One revolution advances one circumference, 2π×0.35=0.7π m. Multiply by width 1 m and by 20 revolutions.",
+          "hi": "एक चक्कर में वह एक परिधि 2π×0.35=0.7π m आगे बढ़ता है। इसे 1 m चौड़ाई और 20 चक्करों से गुणा करने पर 14π m² मिलता है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-advanced-mathematics-6-10",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Evaluate tan 45° divided by sin 30°.",
+          "hi": "tan 45° को sin 30° से भाग देने पर क्या मिलेगा?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "1",
+            "hi": "1"
+          },
+          {
+            "key": "B",
+            "en": "√3",
+            "hi": "√3"
+          },
+          {
+            "key": "C",
+            "en": "2",
+            "hi": "2"
+          },
+          {
+            "key": "D",
+            "en": "1/2",
+            "hi": "1/2"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "tan 45°=1 and sin 30°=1/2, giving 2.",
+          "hi": "tan 45°=1 और sin 30°=1/2, इसलिए भागफल 2 है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-advanced-mathematics-6-11",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "For an acute angle θ, cot θ=7/24. What is cos θ?",
+          "hi": "एक न्यून कोण θ के लिए cot θ=7/24 है। cos θ क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "24/7",
+            "hi": "24/7"
+          },
+          {
+            "key": "B",
+            "en": "24/25",
+            "hi": "24/25"
+          },
+          {
+            "key": "C",
+            "en": "7/25",
+            "hi": "7/25"
+          },
+          {
+            "key": "D",
+            "en": "7/24",
+            "hi": "7/24"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "Take adjacent side 7 and opposite side 24. The hypotenuse is 25, so cos θ=7/25.",
+          "hi": "आसन्न भुजा 7 और सम्मुख भुजा 24 मानें। कर्ण 25 है, अतः cos θ=7/25।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-advanced-mathematics-6-12",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "From the top of a 30 m lighthouse, the angles of depression of two boats lying on opposite sides along a straight horizontal line through its foot are 30° and 45°. Find their separation.",
+          "hi": "30 m ऊँचे प्रकाशस्तंभ के शीर्ष से, उसके पाद से गुजरने वाली एक सीधी क्षैतिज रेखा पर विपरीत ओर स्थित दो नावों के अवनमन कोण 30° और 45° हैं। नावों के बीच की दूरी ज्ञात कीजिए।"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "60√3 m",
+            "hi": "60√3 m"
+          },
+          {
+            "key": "B",
+            "en": "30(√3+1) m",
+            "hi": "30(√3+1) m"
+          },
+          {
+            "key": "C",
+            "en": "30(√3−1) m",
+            "hi": "30(√3−1) m"
+          },
+          {
+            "key": "D",
+            "en": "30/√3 m",
+            "hi": "30/√3 m"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "The horizontal distances to the foot are 30/tan30°=30√3 and 30/tan45°=30. Add them because the boats are on opposite sides.",
+          "hi": "पाद से क्षैतिज दूरियाँ 30/tan30°=30√3 और 30/tan45°=30 हैं। विपरीत ओर होने के कारण दोनों दूरियों का योग 30(√3+1) m है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-advanced-mathematics-6-13",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A canteen sold 48 vegetarian, 36 rice and 16 snack meals on Monday. How many meals were sold altogether?",
+          "hi": "एक कैंटीन ने सोमवार को 48 शाकाहारी भोजन, 36 चावल वाले भोजन और 16 नाश्ते के भोजन बेचे। कुल कितने भोजन बेचे गए?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "116",
+            "hi": "116"
+          },
+          {
+            "key": "B",
+            "en": "100",
+            "hi": "100"
+          },
+          {
+            "key": "C",
+            "en": "96",
+            "hi": "96"
+          },
+          {
+            "key": "D",
+            "en": "84",
+            "hi": "84"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "Add the three categories: 48+36+16=100.",
+          "hi": "तीनों श्रेणियों को जोड़ें: 48+36+16=100।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-advanced-mathematics-6-14",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A branch recorded 240 applications, of which 180 were approved. Another branch recorded 360 applications, of which 240 were approved. What was the combined approval percentage?",
+          "hi": "एक शाखा में 240 आवेदन दर्ज हुए, जिनमें से 180 स्वीकृत हुए। दूसरी शाखा में 360 आवेदन दर्ज हुए, जिनमें से 240 स्वीकृत हुए। दोनों का संयुक्त स्वीकृति प्रतिशत क्या था?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "66⅔%",
+            "hi": "66⅔%"
+          },
+          {
+            "key": "B",
+            "en": "75%",
+            "hi": "75%"
+          },
+          {
+            "key": "C",
+            "en": "70%",
+            "hi": "70%"
+          },
+          {
+            "key": "D",
+            "en": "72%",
+            "hi": "72%"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "Combined approvals are 420, and applications total 600. The rate is 420/600×100=70%.",
+          "hi": "संयुक्त स्वीकृतियाँ 420 तथा कुल आवेदन 600 हैं। प्रतिशत 420/600×100=70% है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-advanced-mathematics-6-15",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Three factories made 400, 500 and 600 units respectively. Their rejection rates were 5%, 4% and 3%. After excluding rejected units, what fraction of the combined output was accepted?",
+          "hi": "तीन कारखानों ने क्रमशः 400, 500 और 600 इकाइयाँ बनाईं। उनकी अस्वीकृति दरें 5%, 4% और 3% थीं। अस्वीकृत इकाइयाँ हटाने पर संयुक्त उत्पादन का कितना भाग स्वीकृत हुआ?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "29/30",
+            "hi": "29/30"
+          },
+          {
+            "key": "B",
+            "en": "24/25",
+            "hi": "24/25"
+          },
+          {
+            "key": "C",
+            "en": "19/20",
+            "hi": "19/20"
+          },
+          {
+            "key": "D",
+            "en": "721/750",
+            "hi": "721/750"
+          }
+        ],
+        "correct_option": "D",
+        "explanation": {
+          "en": "Rejected units are 20+20+18=58. Accepted units are 1,442 out of 1,500, simplifying to 721/750.",
+          "hi": "अस्वीकृत इकाइयाँ 20+20+18=58 हैं। 1,500 में से 1,442 स्वीकृत हुईं, अर्थात् 1442/1500=721/750।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-non-verbal-reasoning-6-1",
+        "subject": "Reasoning",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Choose the next symbol group: △□□, △△□□, △△△□□, ?",
+          "hi": "अगला प्रतीक समूह चुनिए: △□□, △△□□, △△△□□, ?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "△△△□□□",
+            "hi": "△△△□□□"
+          },
+          {
+            "key": "B",
+            "en": "△△□□□",
+            "hi": "△△□□□"
+          },
+          {
+            "key": "C",
+            "en": "△△△△□□",
+            "hi": "△△△△□□"
+          },
+          {
+            "key": "D",
+            "en": "□□△△△",
+            "hi": "□□△△△"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "The triangle count increases by one each step while the two squares remain unchanged.",
+          "hi": "हर चरण में त्रिभुजों की संख्या एक बढ़ती है और दोनों वर्ग अपरिवर्तित रहते हैं।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-non-verbal-reasoning-6-2",
+        "subject": "Reasoning",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A frame contains an arrow and a dot. The arrow alternates ↑, ↓, ↑, ↓; the dot cycles left, centre, right, left. What is frame five if frame one is ↑ with dot left?",
+          "hi": "एक फ्रेम में तीर और बिंदु हैं। तीर क्रमशः ↑, ↓, ↑, ↓ बदलता है। बिंदु बाएँ, मध्य, दाएँ, बाएँ के चक्र में चलता है। यदि पहले फ्रेम में ↑ और बिंदु बाएँ है, तो पाँचवाँ फ्रेम क्या होगा?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "↓ with dot left",
+            "hi": "↓, बिंदु बाएँ"
+          },
+          {
+            "key": "B",
+            "en": "↑ with dot right",
+            "hi": "↑, बिंदु दाएँ"
+          },
+          {
+            "key": "C",
+            "en": "↑ with dot centre",
+            "hi": "↑, बिंदु मध्य में"
+          },
+          {
+            "key": "D",
+            "en": "↓ with dot centre",
+            "hi": "↓, बिंदु मध्य में"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "Frame five is odd, so the arrow is up. The dot follows L,C,R,L,C.",
+          "hi": "पाँचवाँ फ्रेम विषम क्रमांक का है, अतः तीर ऊपर होगा। बिंदु का क्रम बाएँ, मध्य, दाएँ, बाएँ, मध्य है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-non-verbal-reasoning-6-3",
+        "subject": "Reasoning",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "The symbols ▲ and ○ transform simultaneously at each step: every ▲ becomes ▲○ and every ○ becomes ▲. Starting with ▲, what is the fourth group (count the starting group as first)?",
+          "hi": "प्रत्येक चरण में ▲ और ○ एक साथ बदलते हैं: प्रत्येक ▲ की जगह ▲○ और प्रत्येक ○ की जगह ▲ आता है। यदि प्रारंभिक समूह ▲ है और उसे पहला समूह माना जाए, तो चौथा समूह क्या होगा?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "▲▲○▲○",
+            "hi": "▲▲○▲○"
+          },
+          {
+            "key": "B",
+            "en": "▲▲▲○○",
+            "hi": "▲▲▲○○"
+          },
+          {
+            "key": "C",
+            "en": "▲○▲○▲",
+            "hi": "▲○▲○▲"
+          },
+          {
+            "key": "D",
+            "en": "▲○▲▲○",
+            "hi": "▲○▲▲○"
+          }
+        ],
+        "correct_option": "D",
+        "explanation": {
+          "en": "The first four groups are ▲, ▲○, ▲○▲, and ▲○▲▲○.",
+          "hi": "पहले चार समूह ▲, ▲○, ▲○▲ और ▲○▲▲○ हैं।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-non-verbal-reasoning-6-4",
+        "subject": "Reasoning",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A row of symbols is ○ △ □ ★. A vertical mirror stands to its right. Ignoring changes in the individual symmetric symbols, what is the left-to-right order in the mirror?",
+          "hi": "प्रतीकों की पंक्ति ○ △ □ ★ है। उसके दाईं ओर ऊर्ध्वाधर दर्पण है। अलग-अलग सममित प्रतीकों में बदलाव को अनदेखा करते हुए दर्पण में बाएँ से दाएँ क्रम क्या होगा?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "★ □ △ ○",
+            "hi": "★ □ △ ○"
+          },
+          {
+            "key": "B",
+            "en": "△ ○ ★ □",
+            "hi": "△ ○ ★ □"
+          },
+          {
+            "key": "C",
+            "en": "□ ★ ○ △",
+            "hi": "□ ★ ○ △"
+          },
+          {
+            "key": "D",
+            "en": "○ △ □ ★",
+            "hi": "○ △ □ ★"
+          }
+        ],
+        "correct_option": "A",
+        "explanation": {
+          "en": "A vertical mirror reverses the left-to-right order.",
+          "hi": "ऊर्ध्वाधर दर्पण बाएँ-दाएँ क्रम को उलट देता है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-non-verbal-reasoning-6-5",
+        "subject": "Reasoning",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A vertical mirror reflects a coordinate plane across the line x=3. What is the image of point (0,4)?",
+          "hi": "एक ऊर्ध्वाधर दर्पण निर्देशांक तल का रेखा x=3 के सापेक्ष प्रतिबिंब बनाता है। बिंदु (0,4) का प्रतिबिंब क्या होगा?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "(3,−4)",
+            "hi": "(3,−4)"
+          },
+          {
+            "key": "B",
+            "en": "(6,4)",
+            "hi": "(6,4)"
+          },
+          {
+            "key": "C",
+            "en": "(0,−4)",
+            "hi": "(0,−4)"
+          },
+          {
+            "key": "D",
+            "en": "(−6,4)",
+            "hi": "(−6,4)"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "The image is equally far on the other side of x=3. Its x-coordinate is 6 and y is unchanged.",
+          "hi": "प्रतिबिंब x=3 के दूसरी ओर समान दूरी पर होगा। x-निर्देशांक 6 और y अपरिवर्तित है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-non-verbal-reasoning-6-6",
+        "subject": "Reasoning",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A vertical mirror reflects an ordinary analogue clock. The reflected hands appear to show 8:20. What is the actual time on the clock?",
+          "hi": "एक ऊर्ध्वाधर दर्पण में सामान्य सुई वाली घड़ी का प्रतिबिंब दिखाई देता है। प्रतिबिंब में समय 8:20 है। घड़ी का वास्तविक समय क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "4:40",
+            "hi": "4:40"
+          },
+          {
+            "key": "B",
+            "en": "3:40",
+            "hi": "3:40"
+          },
+          {
+            "key": "C",
+            "en": "9:40",
+            "hi": "9:40"
+          },
+          {
+            "key": "D",
+            "en": "3:20",
+            "hi": "3:20"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "For a standard 12-hour clock, the mirrored reading is the complement to 12:00, so 12:00−8:20=3:40.",
+          "hi": "सामान्य 12 घंटे वाली घड़ी में प्रतिबिंबित समय को 12:00 से घटाएँ: 12:00−8:20=3:40।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-non-verbal-reasoning-6-7",
+        "subject": "Reasoning",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A sheet with marks A, B, C in a row folds along a vertical crease through B. A and C are equal distances from B on opposite sides. Which marks overlap?",
+          "hi": "एक कागज पर A, B, C निशान एक पंक्ति में हैं। कागज को B से गुजरने वाली ऊर्ध्वाधर मोड़-रेखा पर मोड़ा जाता है। A और C, B की विपरीत ओर समान दूरी पर हैं। कौन-से निशान एक-दूसरे पर आएँगे?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "A and B",
+            "hi": "A और B"
+          },
+          {
+            "key": "B",
+            "en": "B and C",
+            "hi": "B और C"
+          },
+          {
+            "key": "C",
+            "en": "All three",
+            "hi": "तीनों"
+          },
+          {
+            "key": "D",
+            "en": "A and C",
+            "hi": "A और C"
+          }
+        ],
+        "correct_option": "D",
+        "explanation": {
+          "en": "Reflection in the crease maps A to C while B remains on the crease.",
+          "hi": "मोड़-रेखा में प्रतिबिंब से A, C पर आता है, जबकि B मोड़-रेखा पर रहता है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-non-verbal-reasoning-6-8",
+        "subject": "Reasoning",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A rectangular strip is folded along two parallel creases, each dividing it at one-third intervals, so the three equal panels stack exactly. A hole is punched at the centre of the stack through all layers. How many holes are visible after unfolding?",
+          "hi": "एक आयताकार पट्टी को एक-तिहाई अंतराल पर स्थित दो समानांतर मोड़-रेखाओं पर इस तरह मोड़ा जाता है कि तीन समान भाग ठीक एक-दूसरे पर आ जाएँ। सभी परतों में बीच से एक छेद किया जाता है। खोलने पर कितने छेद दिखाई देंगे?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "3",
+            "hi": "3"
+          },
+          {
+            "key": "B",
+            "en": "6",
+            "hi": "6"
+          },
+          {
+            "key": "C",
+            "en": "2",
+            "hi": "2"
+          },
+          {
+            "key": "D",
+            "en": "4",
+            "hi": "4"
+          }
+        ],
+        "correct_option": "A",
+        "explanation": {
+          "en": "Each of the three stacked panels receives one hole at its centre. No hole falls on a crease.",
+          "hi": "तीनों परतों के मध्य में एक-एक छेद होगा। कोई छेद मोड़-रेखा पर नहीं है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-non-verbal-reasoning-6-9",
+        "subject": "Reasoning",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A 6×6 grid is folded left onto right along its vertical centre line. A punch is made through both layers at the centre of cell (2,5), and another at (5,4), with rows and columns counted from the top left starting at 1. Which two additional cells are pierced on unfolding?",
+          "hi": "6×6 ग्रिड को उसकी ऊर्ध्वाधर मध्य रेखा पर बाएँ से दाएँ मोड़ा जाता है। दोनों परतों में कोशिका (2,5) और (5,4) के केंद्र पर छेद किए जाते हैं। पंक्तियाँ और स्तंभ ऊपर बाईं ओर से 1 से गिने जाते हैं। खोलने पर किन दो अतिरिक्त कोशिकाओं में छेद होंगे?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "(2,2) and (5,3)",
+            "hi": "(2,2) और (5,3)"
+          },
+          {
+            "key": "B",
+            "en": "(5,5) and (2,4)",
+            "hi": "(5,5) और (2,4)"
+          },
+          {
+            "key": "C",
+            "en": "(2,6) and (5,1)",
+            "hi": "(2,6) और (5,1)"
+          },
+          {
+            "key": "D",
+            "en": "(2,3) and (5,2)",
+            "hi": "(2,3) और (5,2)"
+          }
+        ],
+        "correct_option": "A",
+        "explanation": {
+          "en": "Reflection maps column c to 7−c and preserves its row. Columns 5 and 4 map to 2 and 3.",
+          "hi": "प्रतिबिंब में स्तंभ c की जगह 7−c आता है और पंक्ति समान रहती है। इसलिए स्तंभ 5 और 4 क्रमशः 2 और 3 हो जाते हैं।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-non-verbal-reasoning-6-10",
+        "subject": "Reasoning",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A square card contains a dot at its upper right corner. It is turned 90° clockwise in its own plane. Where is the dot now?",
+          "hi": "एक वर्गाकार कार्ड के ऊपर दाएँ कोने में बिंदु है। उसे अपने ही तल में 90° दक्षिणावर्त घुमाया जाता है। बिंदु अब कहाँ है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Lower left",
+            "hi": "नीचे बाएँ"
+          },
+          {
+            "key": "B",
+            "en": "Upper left",
+            "hi": "ऊपर बाएँ"
+          },
+          {
+            "key": "C",
+            "en": "Upper right",
+            "hi": "ऊपर दाएँ"
+          },
+          {
+            "key": "D",
+            "en": "Lower right",
+            "hi": "नीचे दाएँ"
+          }
+        ],
+        "correct_option": "D",
+        "explanation": {
+          "en": "A clockwise quarter turn takes upper right into lower right.",
+          "hi": "दक्षिणावर्त चौथाई घुमाव ऊपर दाएँ को नीचे दाएँ ले जाता है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-non-verbal-reasoning-6-11",
+        "subject": "Reasoning",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A cube net has face C at the centre, U above C, D below C, L to its left and R to its right. Face X is immediately to the right of R. When the net folds into a cube, which face is opposite C?",
+          "hi": "एक घन के जाल में फलक C केंद्र में है, U उसके ऊपर, D नीचे, L बाएँ और R दाएँ है। फलक X, R के ठीक दाईं ओर है। जाल को घन में मोड़ने पर C के विपरीत कौन-सा फलक होगा?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "R",
+            "hi": "R"
+          },
+          {
+            "key": "B",
+            "en": "U",
+            "hi": "U"
+          },
+          {
+            "key": "C",
+            "en": "L",
+            "hi": "L"
+          },
+          {
+            "key": "D",
+            "en": "X",
+            "hi": "X"
+          }
+        ],
+        "correct_option": "D",
+        "explanation": {
+          "en": "The four neighbours of C fold at right angles to C. X folds from R to close the cube opposite C.",
+          "hi": "C के चार पड़ोसी फलक उससे समकोण पर मुड़ते हैं। X, R से मुड़कर C के विपरीत घन को बंद करता है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-non-verbal-reasoning-6-12",
+        "subject": "Reasoning",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A 4×4×4 wooden cube is painted on all six external faces before being cut into 64 unit cubes. How many unit cubes have exactly one painted face?",
+          "hi": "4×4×4 के लकड़ी के घन के सभी छह बाहरी फलकों को रंगने के बाद उसे 64 इकाई घनों में काटा जाता है। ठीक एक रंगा हुआ फलक वाले कितने इकाई घन हैं?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "24",
+            "hi": "24"
+          },
+          {
+            "key": "B",
+            "en": "32",
+            "hi": "32"
+          },
+          {
+            "key": "C",
+            "en": "8",
+            "hi": "8"
+          },
+          {
+            "key": "D",
+            "en": "48",
+            "hi": "48"
+          }
+        ],
+        "correct_option": "A",
+        "explanation": {
+          "en": "Each face has (4−2)²=4 interior face cubes that are not on an edge. Six faces give 24.",
+          "hi": "प्रत्येक फलक के किनारों से हटकर (4−2)²=4 घन हैं। छह फलकों पर कुल 24 हैं।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-non-verbal-reasoning-6-13",
+        "subject": "Reasoning",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "In a 2×2 arrangement of four equal unit squares with all grid edges drawn, how many squares of any size are visible?",
+          "hi": "चार समान इकाई वर्गों की 2×2 व्यवस्था में ग्रिड की सभी भुजाएँ खींची गई हैं। किसी भी आकार के कितने वर्ग दिखाई देते हैं?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "9",
+            "hi": "9"
+          },
+          {
+            "key": "B",
+            "en": "6",
+            "hi": "6"
+          },
+          {
+            "key": "C",
+            "en": "5",
+            "hi": "5"
+          },
+          {
+            "key": "D",
+            "en": "4",
+            "hi": "4"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "There are four unit squares and one square covering the whole grid.",
+          "hi": "चार इकाई वर्ग और पूरे ग्रिड का एक बड़ा वर्ग है, कुल 5 वर्ग।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-non-verbal-reasoning-6-14",
+        "subject": "Reasoning",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Which regular polygon has an odd number of lines of symmetry?",
+          "hi": "किस सम बहुभुज में सममिति रेखाओं की संख्या विषम है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Regular heptagon",
+            "hi": "सम सप्तभुज"
+          },
+          {
+            "key": "B",
+            "en": "Square",
+            "hi": "वर्ग"
+          },
+          {
+            "key": "C",
+            "en": "Regular octagon",
+            "hi": "सम अष्टभुज"
+          },
+          {
+            "key": "D",
+            "en": "Regular hexagon",
+            "hi": "सम षट्भुज"
+          }
+        ],
+        "correct_option": "A",
+        "explanation": {
+          "en": "A regular polygon has as many lines of symmetry as sides. Seven is odd, while 4, 6 and 8 are even.",
+          "hi": "सम बहुभुज में जितनी भुजाएँ होती हैं उतनी ही सममिति रेखाएँ होती हैं। सात विषम है, जबकि 4, 6 और 8 सम हैं।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-non-verbal-reasoning-6-15",
+        "subject": "Reasoning",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A rectangle is partitioned into a 2-row by 4-column grid of equal squares with every grid line drawn. How many non-square rectangles of any size can be formed using grid lines?",
+          "hi": "एक आयत को दो पंक्तियों और चार स्तंभों वाले समान वर्गों के ग्रिड में बाँटा गया है। सभी ग्रिड रेखाएँ खींची गई हैं। इन रेखाओं से किसी भी आकार के कितने ऐसे आयत बन सकते हैं जो वर्ग नहीं हैं?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "21",
+            "hi": "21"
+          },
+          {
+            "key": "B",
+            "en": "30",
+            "hi": "30"
+          },
+          {
+            "key": "C",
+            "en": "19",
+            "hi": "19"
+          },
+          {
+            "key": "D",
+            "en": "18",
+            "hi": "18"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "There are C(3,2)×C(5,2)=30 rectangles in total. Subtract 8 unit squares and 3 squares of side 2, leaving 19.",
+          "hi": "कुल आयत C(3,2)×C(5,2)=30 हैं। 8 इकाई वर्ग और 2 भुजा वाले 3 वर्ग हटाने पर 19 बचते हैं।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-general-science-6-1",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Which physical quantity equals mass multiplied by velocity?",
+          "hi": "कौन-सी भौतिक राशि द्रव्यमान और वेग के गुणनफल के बराबर है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Work",
+            "hi": "कार्य"
+          },
+          {
+            "key": "B",
+            "en": "Pressure",
+            "hi": "दाब"
+          },
+          {
+            "key": "C",
+            "en": "Power",
+            "hi": "शक्ति"
+          },
+          {
+            "key": "D",
+            "en": "Momentum",
+            "hi": "संवेग"
+          }
+        ],
+        "correct_option": "D",
+        "explanation": {
+          "en": "Linear momentum is p=mv.",
+          "hi": "रेखीय संवेग p=mv होता है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-general-science-6-2",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A car moves at constant speed 54 km/h. How far does it travel in 20 seconds?",
+          "hi": "एक कार 54 km/h की स्थिर चाल से चलती है। वह 20 सेकंड में कितनी दूरी तय करती है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "300 m",
+            "hi": "300 m"
+          },
+          {
+            "key": "B",
+            "en": "270 m",
+            "hi": "270 m"
+          },
+          {
+            "key": "C",
+            "en": "1,080 m",
+            "hi": "1,080 m"
+          },
+          {
+            "key": "D",
+            "en": "150 m",
+            "hi": "150 m"
+          }
+        ],
+        "correct_option": "A",
+        "explanation": {
+          "en": "54 km/h=15 m/s; distance is 15×20=300 m.",
+          "hi": "54 km/h=15 m/s। दूरी 15×20=300 m है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-general-science-6-3",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "An electric heater of 1.2 kW runs for 10 minutes and a fan of 0.3 kW runs for 40 minutes. What is their combined electricity consumption at these constant power ratings?",
+          "hi": "1.2 kW का विद्युत हीटर 10 मिनट तक और 0.3 kW का पंखा 40 मिनट तक चलता है। इन स्थिर शक्तियों पर दोनों की कुल विद्युत ऊर्जा खपत कितनी है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "1.5 kWh",
+            "hi": "1.5 kWh"
+          },
+          {
+            "key": "B",
+            "en": "0.4 kWh",
+            "hi": "0.4 kWh"
+          },
+          {
+            "key": "C",
+            "en": "0.2 kWh",
+            "hi": "0.2 kWh"
+          },
+          {
+            "key": "D",
+            "en": "0.9 kWh",
+            "hi": "0.9 kWh"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "Heater energy=1.2×10/60=0.2 kWh. Fan energy=0.3×40/60=0.2 kWh. Together they use 0.4 kWh.",
+          "hi": "हीटर 1.2×10/60=0.2 kWh तथा पंखा 0.3×40/60=0.2 kWh उपयोग करता है। कुल खपत 0.4 kWh है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-general-science-6-4",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Which of these is a chemical element rather than a compound?",
+          "hi": "इनमें से कौन-सा रासायनिक तत्व है, यौगिक नहीं?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Ammonia",
+            "hi": "अमोनिया"
+          },
+          {
+            "key": "B",
+            "en": "Sulfur",
+            "hi": "सल्फर (गंधक)"
+          },
+          {
+            "key": "C",
+            "en": "Water",
+            "hi": "जल"
+          },
+          {
+            "key": "D",
+            "en": "Sodium chloride",
+            "hi": "सोडियम क्लोराइड"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "Sulfur consists of one kind of chemical element; the others are compounds of two or more elements.",
+          "hi": "सल्फर एक ही प्रकार का रासायनिक तत्व है, जबकि अन्य दो या अधिक तत्वों के यौगिक हैं।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-general-science-6-5",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A neutral atom of magnesium has atomic number 12 and mass number 24. How many neutrons does it contain?",
+          "hi": "मैग्नीशियम के एक उदासीन परमाणु की परमाणु संख्या 12 तथा द्रव्यमान संख्या 24 है। उसमें कितने न्यूट्रॉन हैं?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "36",
+            "hi": "36"
+          },
+          {
+            "key": "B",
+            "en": "24",
+            "hi": "24"
+          },
+          {
+            "key": "C",
+            "en": "12",
+            "hi": "12"
+          },
+          {
+            "key": "D",
+            "en": "6",
+            "hi": "6"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "Neutrons=mass number−atomic number=24−12=12.",
+          "hi": "न्यूट्रॉन=द्रव्यमान संख्या−परमाणु संख्या=24−12=12।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-general-science-6-6",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Calcium carbonate thermally decomposes according to CaCO₃ → CaO + CO₂. Using molar masses 100, 56 and 44 g/mol respectively, how much CaO is obtained from 250 g of pure CaCO₃ if decomposition is complete?",
+          "hi": "कैल्शियम कार्बोनेट गर्म करने पर CaCO₃ → CaO + CO₂ के अनुसार विघटित होता है। क्रमशः 100, 56 और 44 g/mol मोलर द्रव्यमान मानकर, 250 g शुद्ध CaCO₃ के पूर्ण विघटन से कितना CaO प्राप्त होगा?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "110 g",
+            "hi": "110 g"
+          },
+          {
+            "key": "B",
+            "en": "56 g",
+            "hi": "56 g"
+          },
+          {
+            "key": "C",
+            "en": "140 g",
+            "hi": "140 g"
+          },
+          {
+            "key": "D",
+            "en": "250 g",
+            "hi": "250 g"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "250 g contains 2.5 mol CaCO₃ and gives 2.5 mol CaO. Its mass is 2.5×56=140 g.",
+          "hi": "250 g में 2.5 mol CaCO₃ है, जिससे 2.5 mol CaO बनता है। उसका द्रव्यमान 2.5×56=140 g है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-general-science-6-7",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Which liquid component of blood carries dissolved nutrients, hormones and many other substances?",
+          "hi": "रक्त का कौन-सा तरल घटक घुले पोषक तत्व, हार्मोन और कई अन्य पदार्थों का परिवहन करता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Haemoglobin",
+            "hi": "हीमोग्लोबिन"
+          },
+          {
+            "key": "B",
+            "en": "Plasma",
+            "hi": "प्लाज्मा"
+          },
+          {
+            "key": "C",
+            "en": "Platelets",
+            "hi": "प्लेटलेट्स"
+          },
+          {
+            "key": "D",
+            "en": "Bone marrow",
+            "hi": "अस्थि मज्जा"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "Blood plasma is the extracellular liquid in which blood cells are suspended and many substances are transported.",
+          "hi": "रक्त प्लाज्मा वह कोशिकाबाह्य तरल है जिसमें रक्त कोशिकाएँ निलंबित रहती हैं और अनेक पदार्थों का परिवहन होता है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-general-science-6-8",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "What is the primary function of platelets in the human blood-clotting process?",
+          "hi": "मानव शरीर में रक्त का थक्का बनने की प्रक्रिया में प्लेटलेट्स का मुख्य कार्य क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Carry most oxygen to the tissues",
+            "hi": "ऊतकों तक अधिकांश ऑक्सीजन पहुँचाना"
+          },
+          {
+            "key": "B",
+            "en": "Produce digestive enzymes in the intestine",
+            "hi": "आँत में पाचक एंजाइम बनाना"
+          },
+          {
+            "key": "C",
+            "en": "Transport nerve impulses",
+            "hi": "तंत्रिका आवेगों का संचार करना"
+          },
+          {
+            "key": "D",
+            "en": "Form a platelet plug at damaged blood vessels",
+            "hi": "क्षतिग्रस्त रक्त वाहिकाओं पर प्लेटलेट प्लग बनाना"
+          }
+        ],
+        "correct_option": "D",
+        "explanation": {
+          "en": "Platelets adhere and aggregate at damaged vessel walls, contributing to the first stages of blood clot formation.",
+          "hi": "प्लेटलेट्स क्षतिग्रस्त रक्त वाहिका की दीवार से चिपककर एकत्र होती हैं और थक्का बनने के शुरुआती चरण में योगदान देती हैं।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-general-science-6-9",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Why can damage to the myelin sheath around a nerve fibre disrupt normal nerve signalling?",
+          "hi": "तंत्रिका तंतु के चारों ओर की माइलिन आवरण को क्षति पहुँचने से सामान्य तंत्रिका संकेतों में बाधा क्यों आ सकती है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Myelin normally stores digestive enzymes.",
+            "hi": "माइलिन सामान्यतः पाचक एंजाइम संचित करती है।"
+          },
+          {
+            "key": "B",
+            "en": "Myelin is the main source of oxygen in blood.",
+            "hi": "माइलिन रक्त में ऑक्सीजन का मुख्य स्रोत है।"
+          },
+          {
+            "key": "C",
+            "en": "The sheath prevents all communication between neurons.",
+            "hi": "आवरण न्यूरॉनों के बीच सभी संचार को रोकता है।"
+          },
+          {
+            "key": "D",
+            "en": "The sheath helps impulses propagate rapidly along many axons.",
+            "hi": "आवरण कई अक्षतंतुओं में आवेगों के तीव्र संचरण में सहायता करता है।"
+          }
+        ],
+        "correct_option": "D",
+        "explanation": {
+          "en": "Myelin insulates axons and supports rapid saltatory conduction between nodes. Damage can slow or disrupt transmission.",
+          "hi": "माइलिन अक्षतंतुओं को विद्युतरोधी आवरण देती है और रैनवियर की संधियों के बीच आवेग के तीव्र छलांगी संचरण में सहायता करती है। क्षति इसे धीमा या बाधित कर सकती है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-general-science-6-10",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Which device converts chemical energy directly into electrical energy during discharge?",
+          "hi": "कौन-सा उपकरण डिस्चार्ज होते समय रासायनिक ऊर्जा को सीधे विद्युत ऊर्जा में बदलता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Microphone",
+            "hi": "माइक्रोफोन"
+          },
+          {
+            "key": "B",
+            "en": "Electric heater",
+            "hi": "विद्युत हीटर"
+          },
+          {
+            "key": "C",
+            "en": "Electric cell",
+            "hi": "विद्युत सेल"
+          },
+          {
+            "key": "D",
+            "en": "Solar cell",
+            "hi": "सौर सेल"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "A battery cell supplies electrical energy through chemical redox reactions during discharge.",
+          "hi": "विद्युत सेल डिस्चार्ज होते समय रासायनिक ऑक्सीकरण-अपचयन अभिक्रियाओं से विद्युत ऊर्जा देता है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-general-science-6-11",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Why is it easier to cut an object with a sharp knife than a blunt knife when equal force is applied?",
+          "hi": "समान बल लगाने पर कुंद चाकू की तुलना में धारदार चाकू से वस्तु काटना आसान क्यों होता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "A sharp knife creates energy from nothing.",
+            "hi": "धारदार चाकू शून्य से ऊर्जा बनाता है।"
+          },
+          {
+            "key": "B",
+            "en": "A blunt knife has no contact area.",
+            "hi": "कुंद चाकू का संपर्क क्षेत्रफल नहीं होता।"
+          },
+          {
+            "key": "C",
+            "en": "Pressure is unrelated to the contact area.",
+            "hi": "दाब का संपर्क क्षेत्रफल से कोई संबंध नहीं है।"
+          },
+          {
+            "key": "D",
+            "en": "A sharp edge exerts greater pressure over a smaller contact area.",
+            "hi": "धारदार किनारा कम संपर्क क्षेत्रफल पर अधिक दाब लगाता है।"
+          }
+        ],
+        "correct_option": "D",
+        "explanation": {
+          "en": "Pressure=force/area. A smaller contact area gives greater pressure at equal force.",
+          "hi": "दाब=बल/क्षेत्रफल। समान बल होने पर कम संपर्क क्षेत्रफल से अधिक दाब मिलता है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-general-science-6-12",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Two sealed containers hold equal masses of water at the same temperature. One is wrapped in insulating foam and the other is unwrapped. In a cooler room, what happens initially and why?",
+          "hi": "दो बंद पात्रों में समान तापमान पर समान द्रव्यमान का पानी है। एक पात्र पर ऊष्मारोधी फोम लिपटा है और दूसरे पर नहीं। अधिक ठंडे कमरे में प्रारंभ में क्या होगा और क्यों?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Neither cools because the lids prevent all energy transfer.",
+            "hi": "दोनों ठंडे नहीं होंगे क्योंकि ढक्कन ऊर्जा का सभी हस्तांतरण रोकते हैं।"
+          },
+          {
+            "key": "B",
+            "en": "The wrapped container cools faster because insulation creates cold.",
+            "hi": "फोम वाला पात्र अधिक जल्दी ठंडा होगा क्योंकि ऊष्मारोधन ठंड पैदा करता है।"
+          },
+          {
+            "key": "C",
+            "en": "They must cool at precisely the same rate.",
+            "hi": "दोनों बिल्कुल समान दर से ठंडे होंगे।"
+          },
+          {
+            "key": "D",
+            "en": "The unwrapped container cools faster because heat transfers more readily to the surroundings.",
+            "hi": "बिना फोम वाला पात्र जल्दी ठंडा होगा क्योंकि ऊष्मा परिवेश में अधिक आसानी से जाती है।"
+          }
+        ],
+        "correct_option": "D",
+        "explanation": {
+          "en": "Insulation reduces heat transfer; a seal does not prevent heat conduction or radiation.",
+          "hi": "ऊष्मारोधन ऊष्मा स्थानांतरण घटाता है। पात्र बंद करने से ऊष्मा चालन या विकिरण पूरी तरह नहीं रुकता।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-general-science-6-13",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A sound wave cannot travel through which of the following?",
+          "hi": "निम्नलिखित में से किसमें ध्वनि तरंग नहीं चल सकती?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "A perfect vacuum",
+            "hi": "पूर्ण निर्वात"
+          },
+          {
+            "key": "B",
+            "en": "Water",
+            "hi": "जल"
+          },
+          {
+            "key": "C",
+            "en": "Air",
+            "hi": "वायु"
+          },
+          {
+            "key": "D",
+            "en": "Steel",
+            "hi": "इस्पात"
+          }
+        ],
+        "correct_option": "A",
+        "explanation": {
+          "en": "Sound is a mechanical wave and needs a medium.",
+          "hi": "ध्वनि एक यांत्रिक तरंग है और उसके संचरण के लिए माध्यम आवश्यक है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-general-science-6-14",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Which pair contains an acid followed by a base?",
+          "hi": "किस युग्म में पहले अम्ल और फिर क्षार है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "NaOH and HCl",
+            "hi": "NaOH और HCl"
+          },
+          {
+            "key": "B",
+            "en": "HCl and NaOH",
+            "hi": "HCl और NaOH"
+          },
+          {
+            "key": "C",
+            "en": "NaCl and KCl",
+            "hi": "NaCl और KCl"
+          },
+          {
+            "key": "D",
+            "en": "H₂O and NaCl",
+            "hi": "H₂O और NaCl"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "Hydrochloric acid is an acid and sodium hydroxide is a base.",
+          "hi": "हाइड्रोक्लोरिक अम्ल अम्ल है तथा सोडियम हाइड्रॉक्साइड क्षार है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-general-science-6-15",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A single inherited trait shows complete dominance of allele A over allele a. Two heterozygous parents Aa are crossed. Among offspring expressing the dominant phenotype, what fraction is expected to be heterozygous?",
+          "hi": "एक वंशानुगत लक्षण में एलील A का एलील a पर पूर्ण प्रभाव है। दो विषमयुग्मजी Aa जनकों का संकरण किया जाता है। प्रभावी लक्षण (फीनोटाइप) व्यक्त करने वाली संतानों में कितना भाग विषमयुग्मजी होने की अपेक्षा है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "1/2",
+            "hi": "1/2"
+          },
+          {
+            "key": "B",
+            "en": "2/3",
+            "hi": "2/3"
+          },
+          {
+            "key": "C",
+            "en": "1/4",
+            "hi": "1/4"
+          },
+          {
+            "key": "D",
+            "en": "3/4",
+            "hi": "3/4"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "Genotypes occur in a 1 AA:2 Aa:1 aa ratio. Three express the dominant phenotype; two of those three are Aa.",
+          "hi": "जीनोटाइप का अनुपात 1 AA:2 Aa:1 aa है। तीन में प्रभावी लक्षण प्रकट होता है, और उनमें से दो Aa हैं। अतः 2/3।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-social-studies-6-1",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "What does an isobar on a weather map connect?",
+          "hi": "मौसम मानचित्र पर समदाब रेखा (isobar) किन स्थानों को जोड़ती है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Places of equal elevation",
+            "hi": "समान ऊँचाई के स्थान"
+          },
+          {
+            "key": "B",
+            "en": "Places of equal temperature",
+            "hi": "समान तापमान के स्थान"
+          },
+          {
+            "key": "C",
+            "en": "Places of equal atmospheric pressure",
+            "hi": "समान वायुमंडलीय दाब के स्थान"
+          },
+          {
+            "key": "D",
+            "en": "Places of equal rainfall",
+            "hi": "समान वर्षा के स्थान"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "Isobars join locations with equal atmospheric pressure. Isotherms show temperature and contours show elevation.",
+          "hi": "समदाब रेखाएँ समान वायुमंडलीय दाब वाले स्थानों को जोड़ती हैं। समताप रेखाएँ तापमान और समोच्च रेखाएँ ऊँचाई दर्शाती हैं।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-social-studies-6-2",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "What causes the Coriolis effect that deflects large-scale atmospheric motion relative to Earth's surface?",
+          "hi": "पृथ्वी की सतह के सापेक्ष बड़े पैमाने पर वायुमंडलीय गति को विक्षेपित करने वाले कोरिऑलिस प्रभाव का कारण क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Variation in ocean salinity",
+            "hi": "महासागरीय लवणता में परिवर्तन"
+          },
+          {
+            "key": "B",
+            "en": "Earth's rotation",
+            "hi": "पृथ्वी का घूर्णन"
+          },
+          {
+            "key": "C",
+            "en": "Earth's revolution alone",
+            "hi": "केवल पृथ्वी का परिक्रमण"
+          },
+          {
+            "key": "D",
+            "en": "The Moon's phases alone",
+            "hi": "केवल चंद्रमा की कलाएँ"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "Earth's rotating frame causes apparent deflection of moving air and water, right in the Northern Hemisphere and left in the Southern.",
+          "hi": "पृथ्वी का घूर्णन गतिशील वायु और जल का आभासी विक्षेप पैदा करता है, उत्तरी गोलार्ध में दाएँ और दक्षिणी गोलार्ध में बाएँ।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-social-studies-6-3",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "On a topographic survey the elevations of two points are 360 m and 540 m. Their horizontal distance is 900 m. What is the average gradient as vertical rise to horizontal distance?",
+          "hi": "स्थलाकृतिक सर्वेक्षण में दो बिंदुओं की ऊँचाई 360 m और 540 m है। उनके बीच क्षैतिज दूरी 900 m है। ऊर्ध्वाधर वृद्धि और क्षैतिज दूरी के अनुपात के रूप में औसत ढाल क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "1:3",
+            "hi": "1:3"
+          },
+          {
+            "key": "B",
+            "en": "1:9",
+            "hi": "1:9"
+          },
+          {
+            "key": "C",
+            "en": "1:5",
+            "hi": "1:5"
+          },
+          {
+            "key": "D",
+            "en": "5:1",
+            "hi": "5:1"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "The rise is 540−360=180 m. The ratio 180:900 simplifies to 1:5.",
+          "hi": "ऊँचाई में वृद्धि 540−360=180 m है। अनुपात 180:900=1:5 है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-social-studies-6-4",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Which body is responsible for conducting elections to Parliament and state legislatures under Article 324 of the Constitution?",
+          "hi": "संविधान के अनुच्छेद 324 के अनुसार संसद और राज्य विधानमंडलों के चुनाव कराने के लिए कौन-सी संस्था उत्तरदायी है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Comptroller and Auditor General",
+            "hi": "भारत के नियंत्रक एवं महालेखा परीक्षक"
+          },
+          {
+            "key": "B",
+            "en": "Union Public Service Commission",
+            "hi": "संघ लोक सेवा आयोग"
+          },
+          {
+            "key": "C",
+            "en": "Finance Commission",
+            "hi": "वित्त आयोग"
+          },
+          {
+            "key": "D",
+            "en": "Election Commission of India",
+            "hi": "भारत निर्वाचन आयोग"
+          }
+        ],
+        "correct_option": "D",
+        "explanation": {
+          "en": "Article 324 vests the superintendence, direction and control of these elections in the Election Commission.",
+          "hi": "अनुच्छेद 324 इन चुनावों का अधीक्षण, निर्देशन और नियंत्रण निर्वाचन आयोग को सौंपता है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-social-studies-6-5",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Which of these may introduce a Money Bill in the Parliament of India?",
+          "hi": "भारत की संसद में धन विधेयक (Money Bill) इनमें से कहाँ प्रस्तुत किया जा सकता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Lok Sabha only",
+            "hi": "केवल लोक सभा"
+          },
+          {
+            "key": "B",
+            "en": "Rajya Sabha only",
+            "hi": "केवल राज्य सभा"
+          },
+          {
+            "key": "C",
+            "en": "Either House independently",
+            "hi": "स्वतंत्र रूप से किसी भी सदन में"
+          },
+          {
+            "key": "D",
+            "en": "A joint sitting as the first stage",
+            "hi": "प्रथम चरण में संयुक्त बैठक में"
+          }
+        ],
+        "correct_option": "A",
+        "explanation": {
+          "en": "Under Article 109, a Money Bill cannot be introduced in the Council of States (Rajya Sabha).",
+          "hi": "अनुच्छेद 109 के अनुसार धन विधेयक राज्य सभा में प्रस्तुत नहीं किया जा सकता।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-social-studies-6-6",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "If a Bill is returned by the President to Parliament for reconsideration under Article 111 and both Houses pass it again, what must the President do?",
+          "hi": "यदि राष्ट्रपति अनुच्छेद 111 के अंतर्गत किसी विधेयक को संसद के पुनर्विचार के लिए वापस भेजते हैं और दोनों सदन उसे फिर पारित कर देते हैं, तो राष्ट्रपति को क्या करना होगा?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Return it repeatedly without limit",
+            "hi": "बिना सीमा के बार-बार वापस भेजना"
+          },
+          {
+            "key": "B",
+            "en": "Give assent to the Bill",
+            "hi": "विधेयक को स्वीकृति देना"
+          },
+          {
+            "key": "C",
+            "en": "Dissolve Parliament",
+            "hi": "संसद को भंग करना"
+          },
+          {
+            "key": "D",
+            "en": "Refer it automatically to the Supreme Court",
+            "hi": "स्वतः उच्चतम न्यायालय को भेजना"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "Article 111 says that when a returned Bill is passed again and presented, the President shall not withhold assent. The return power does not apply to Money Bills.",
+          "hi": "अनुच्छेद 111 के अनुसार लौटाया गया विधेयक फिर पारित कर प्रस्तुत होने पर राष्ट्रपति स्वीकृति नहीं रोक सकते। वापसी का यह अधिकार धन विधेयक पर लागू नहीं है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-social-studies-6-7",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Which ancient Indian empire was founded by Chandragupta Maurya?",
+          "hi": "चंद्रगुप्त मौर्य ने किस प्राचीन भारतीय साम्राज्य की स्थापना की थी?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Satavahana Empire",
+            "hi": "सातवाहन साम्राज्य"
+          },
+          {
+            "key": "B",
+            "en": "Gupta Empire",
+            "hi": "गुप्त साम्राज्य"
+          },
+          {
+            "key": "C",
+            "en": "Maurya Empire",
+            "hi": "मौर्य साम्राज्य"
+          },
+          {
+            "key": "D",
+            "en": "Kushan Empire",
+            "hi": "कुषाण साम्राज्य"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "Chandragupta established the Mauryan dynasty in the late fourth century BCE.",
+          "hi": "चंद्रगुप्त ने चौथी शताब्दी ईसा पूर्व के अंत में मौर्य वंश की स्थापना की।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-social-studies-6-8",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Which 1916 agreement brought the Indian National Congress and the Muslim League together on a common constitutional scheme?",
+          "hi": "1916 के किस समझौते ने भारतीय राष्ट्रीय कांग्रेस और मुस्लिम लीग को एक साझा संवैधानिक योजना पर एक साथ लाया?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Gandhi-Irwin Pact",
+            "hi": "गांधी-इरविन समझौता"
+          },
+          {
+            "key": "B",
+            "en": "Lucknow Pact",
+            "hi": "लखनऊ समझौता"
+          },
+          {
+            "key": "C",
+            "en": "Poona Pact",
+            "hi": "पूना समझौता"
+          },
+          {
+            "key": "D",
+            "en": "Simla Agreement",
+            "hi": "शिमला समझौता"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "The Lucknow Pact was reached in 1916 between the Congress and the Muslim League.",
+          "hi": "1916 में कांग्रेस और मुस्लिम लीग के बीच लखनऊ समझौता हुआ।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-social-studies-6-9",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Which pair of historical events is arranged in correct chronological order, earlier followed by later?",
+          "hi": "ऐतिहासिक घटनाओं का कौन-सा युग्म सही कालानुक्रम में पहले से बाद की ओर व्यवस्थित है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Formation of the Indian National Congress; launch of the Non-Cooperation Movement",
+            "hi": "भारतीय राष्ट्रीय कांग्रेस की स्थापना; असहयोग आंदोलन का आरंभ"
+          },
+          {
+            "key": "B",
+            "en": "Quit India Movement; Swadeshi Movement after Bengal partition",
+            "hi": "भारत छोड़ो आंदोलन; बंगाल विभाजन के बाद स्वदेशी आंदोलन"
+          },
+          {
+            "key": "C",
+            "en": "Civil Disobedience Movement; formation of the Indian National Congress",
+            "hi": "सविनय अवज्ञा आंदोलन; भारतीय राष्ट्रीय कांग्रेस की स्थापना"
+          },
+          {
+            "key": "D",
+            "en": "Non-Cooperation Movement; Revolt of 1857",
+            "hi": "असहयोग आंदोलन; 1857 का विद्रोह"
+          }
+        ],
+        "correct_option": "A",
+        "explanation": {
+          "en": "The Indian National Congress was formed in 1885; the Non-Cooperation Movement began in 1920.",
+          "hi": "भारतीय राष्ट्रीय कांग्रेस की स्थापना 1885 में हुई और असहयोग आंदोलन 1920 में शुरू हुआ।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-social-studies-6-10",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Which characteristic combination defines a pure public good in economics?",
+          "hi": "अर्थशास्त्र में शुद्ध सार्वजनिक वस्तु की पहचान किस विशेषता-युग्म से होती है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Always produced by private companies",
+            "hi": "हमेशा निजी कंपनियों द्वारा उत्पादित"
+          },
+          {
+            "key": "B",
+            "en": "Non-rival and non-excludable",
+            "hi": "गैर-प्रतिस्पर्धी उपभोग और गैर-बहिष्करणीय"
+          },
+          {
+            "key": "C",
+            "en": "Only available to one buyer at a time",
+            "hi": "एक समय में केवल एक खरीदार को उपलब्ध"
+          },
+          {
+            "key": "D",
+            "en": "Rival and always excludable",
+            "hi": "प्रतिस्पर्धी उपभोग और हमेशा बहिष्करणीय"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "A pure public good can be consumed by additional people without reducing others' benefit, and it is difficult to exclude non-payers.",
+          "hi": "शुद्ध सार्वजनिक वस्तु का अतिरिक्त लोग उपभोग करें तो दूसरों का लाभ कम नहीं होता और भुगतान न करने वालों को इससे वंचित करना कठिन है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-social-studies-6-11",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "If a firm's sales revenue is ₹90,000 and its total cost is ₹72,000, what is its profit margin as a percentage of sales revenue?",
+          "hi": "एक फर्म की बिक्री प्राप्ति ₹90,000 और कुल लागत ₹72,000 है। बिक्री प्राप्ति के प्रतिशत के रूप में उसका लाभ मार्जिन क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "20%",
+            "hi": "20%"
+          },
+          {
+            "key": "B",
+            "en": "25%",
+            "hi": "25%"
+          },
+          {
+            "key": "C",
+            "en": "18%",
+            "hi": "18%"
+          },
+          {
+            "key": "D",
+            "en": "80%",
+            "hi": "80%"
+          }
+        ],
+        "correct_option": "A",
+        "explanation": {
+          "en": "Profit=90,000−72,000=18,000. Profit margin=18,000/90,000×100=20%.",
+          "hi": "लाभ=90000−72000=₹18,000। लाभ मार्जिन=18000/90000×100=20%।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-social-studies-6-12",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "In a basket with only two products, the base-year expenditure weights are 60% for grain and 40% for fuel. Their prices rise by 10% and 25% respectively, with base quantities unchanged. What is the resulting basket price increase?",
+          "hi": "केवल दो उत्पादों वाली एक वस्तु-टोकरी में आधार वर्ष के व्यय भार अनाज के लिए 60% और ईंधन के लिए 40% हैं। आधार वर्ष की मात्राएँ अपरिवर्तित हैं और उनकी कीमतें क्रमशः 10% और 25% बढ़ जाती हैं। पूरी टोकरी की कीमत में कितनी वृद्धि होगी?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "35%",
+            "hi": "35%"
+          },
+          {
+            "key": "B",
+            "en": "14%",
+            "hi": "14%"
+          },
+          {
+            "key": "C",
+            "en": "16%",
+            "hi": "16%"
+          },
+          {
+            "key": "D",
+            "en": "17.5%",
+            "hi": "17.5%"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "Weighted price increase=0.6×10%+0.4×25%=6%+10%=16%.",
+          "hi": "भारित मूल्य वृद्धि=0.6×10%+0.4×25%=6%+10%=16%।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-social-studies-6-13",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Which group of islands forms a neighbouring country of India southwest of Sri Lanka?",
+          "hi": "श्रीलंका के दक्षिण-पश्चिम में स्थित कौन-सा द्वीप समूह भारत का पड़ोसी देश है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Bhutan",
+            "hi": "भूटान"
+          },
+          {
+            "key": "B",
+            "en": "Nepal",
+            "hi": "नेपाल"
+          },
+          {
+            "key": "C",
+            "en": "Maldives",
+            "hi": "मालदीव"
+          },
+          {
+            "key": "D",
+            "en": "Laos",
+            "hi": "लाओस"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "The Maldives is an archipelagic country in the Indian Ocean southwest of Sri Lanka and India.",
+          "hi": "मालदीव हिंद महासागर में स्थित द्वीपसमूह देश है, जो श्रीलंका और भारत के दक्षिण-पश्चिम में है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-social-studies-6-14",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Which country is bordered by Bangladesh to its west, China to its northeast, and Thailand to its southeast, among other neighbours?",
+          "hi": "किस देश की सीमा पश्चिम में बांग्लादेश, उत्तर-पूर्व में चीन और दक्षिण-पूर्व में थाईलैंड से लगती है, अन्य पड़ोसियों के अलावा?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Pakistan",
+            "hi": "पाकिस्तान"
+          },
+          {
+            "key": "B",
+            "en": "Myanmar",
+            "hi": "म्यांमार"
+          },
+          {
+            "key": "C",
+            "en": "Nepal",
+            "hi": "नेपाल"
+          },
+          {
+            "key": "D",
+            "en": "Bhutan",
+            "hi": "भूटान"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "Myanmar shares these land borders, as well as borders with India and Laos.",
+          "hi": "म्यांमार की इन तीन देशों तथा भारत और लाओस से स्थल सीमाएँ लगती हैं।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-social-studies-6-15",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "The Indian states of Assam, Tripura, Meghalaya, Mizoram and West Bengal share an international land boundary with which same country?",
+          "hi": "भारत के असम, त्रिपुरा, मेघालय, मिजोरम और पश्चिम बंगाल राज्य किस एक ही देश के साथ अंतरराष्ट्रीय स्थल सीमा साझा करते हैं?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Bangladesh",
+            "hi": "बांग्लादेश"
+          },
+          {
+            "key": "B",
+            "en": "Myanmar",
+            "hi": "म्यांमार"
+          },
+          {
+            "key": "C",
+            "en": "Nepal",
+            "hi": "नेपाल"
+          },
+          {
+            "key": "D",
+            "en": "Bhutan",
+            "hi": "भूटान"
+          }
+        ],
+        "correct_option": "A",
+        "explanation": {
+          "en": "All five listed Indian states border Bangladesh.",
+          "hi": "दिए गए सभी पाँच भारतीय राज्यों की सीमा बांग्लादेश से लगती है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-current-and-static-gk-6-1",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Which international organisation has its principal headquarters in New York City?",
+          "hi": "किस अंतरराष्ट्रीय संगठन का प्रधान मुख्यालय न्यूयॉर्क शहर में है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "World Health Organization",
+            "hi": "विश्व स्वास्थ्य संगठन"
+          },
+          {
+            "key": "B",
+            "en": "UNESCO",
+            "hi": "यूनेस्को"
+          },
+          {
+            "key": "C",
+            "en": "International Olympic Committee",
+            "hi": "अंतरराष्ट्रीय ओलंपिक समिति"
+          },
+          {
+            "key": "D",
+            "en": "United Nations",
+            "hi": "संयुक्त राष्ट्र"
+          }
+        ],
+        "correct_option": "D",
+        "explanation": {
+          "en": "The principal UN headquarters is in New York; the alternatives have headquarters in Lausanne, Paris and Geneva respectively.",
+          "hi": "संयुक्त राष्ट्र का प्रधान मुख्यालय न्यूयॉर्क में है। IOC, UNESCO और WHO के मुख्यालय क्रमशः लॉज़ान, पेरिस और जिनेवा में हैं।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-current-and-static-gk-6-2",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "In a standard cricket scorecard, what does the abbreviation LBW stand for?",
+          "hi": "क्रिकेट के मानक स्कोरकार्ड में संक्षिप्त रूप LBW का पूरा नाम क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Long boundary win",
+            "hi": "Long boundary win"
+          },
+          {
+            "key": "B",
+            "en": "Last ball wicket",
+            "hi": "Last ball wicket"
+          },
+          {
+            "key": "C",
+            "en": "Leg behind wicket",
+            "hi": "Leg behind wicket"
+          },
+          {
+            "key": "D",
+            "en": "Leg before wicket",
+            "hi": "Leg before wicket"
+          }
+        ],
+        "correct_option": "D",
+        "explanation": {
+          "en": "LBW is the abbreviation for the dismissal known as leg before wicket.",
+          "hi": "LBW, Leg before wicket (पगबाधा) के लिए प्रयुक्त संक्षिप्त रूप है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-current-and-static-gk-6-3",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Which list arranges these Indian civilian honours in ascending order of distinction?",
+          "hi": "कौन-सी सूची इन भारतीय नागरिक सम्मानों को आरोही प्रतिष्ठा क्रम में व्यवस्थित करती है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Bharat Ratna, Padma Shri, Padma Bhushan, Padma Vibhushan",
+            "hi": "भारत रत्न, पद्म श्री, पद्म भूषण, पद्म विभूषण"
+          },
+          {
+            "key": "B",
+            "en": "Padma Shri, Padma Bhushan, Padma Vibhushan, Bharat Ratna",
+            "hi": "पद्म श्री, पद्म भूषण, पद्म विभूषण, भारत रत्न"
+          },
+          {
+            "key": "C",
+            "en": "Padma Bhushan, Padma Shri, Bharat Ratna, Padma Vibhushan",
+            "hi": "पद्म भूषण, पद्म श्री, भारत रत्न, पद्म विभूषण"
+          },
+          {
+            "key": "D",
+            "en": "Padma Vibhushan, Padma Bhushan, Padma Shri, Bharat Ratna",
+            "hi": "पद्म विभूषण, पद्म भूषण, पद्म श्री, भारत रत्न"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "The Padma Shri, Padma Bhushan, and Padma Vibhushan are awarded in ascending tiers; Bharat Ratna is the highest civilian honour.",
+          "hi": "पद्म श्री, पद्म भूषण और पद्म विभूषण आरोही श्रेणियों में दिए जाते हैं। भारत रत्न सर्वोच्च नागरिक सम्मान है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-current-and-static-gk-6-4",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Which Indian classical dance form is traditionally associated with the state of Manipur?",
+          "hi": "कौन-सा भारतीय शास्त्रीय नृत्य परंपरागत रूप से मणिपुर राज्य से जुड़ा है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Manipuri",
+            "hi": "मणिपुरी"
+          },
+          {
+            "key": "B",
+            "en": "Odissi",
+            "hi": "ओडिसी"
+          },
+          {
+            "key": "C",
+            "en": "Kuchipudi",
+            "hi": "कुचिपुड़ी"
+          },
+          {
+            "key": "D",
+            "en": "Kathakali",
+            "hi": "कथकली"
+          }
+        ],
+        "correct_option": "A",
+        "explanation": {
+          "en": "Manipuri is a classical dance tradition originating in Manipur.",
+          "hi": "मणिपुरी शास्त्रीय नृत्य परंपरा की उत्पत्ति मणिपुर में हुई है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-current-and-static-gk-6-5",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "In traditional Indian architecture, a jali commonly refers to which feature?",
+          "hi": "पारंपरिक भारतीय वास्तुकला में जाली सामान्यतः किस विशेषता को कहते हैं?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "A solid dome with no opening",
+            "hi": "बिना किसी छिद्र का ठोस गुंबद"
+          },
+          {
+            "key": "B",
+            "en": "A ceremonial drum",
+            "hi": "औपचारिक समारोह का ढोल"
+          },
+          {
+            "key": "C",
+            "en": "A wooden string instrument",
+            "hi": "लकड़ी का तारयुक्त वाद्य यंत्र"
+          },
+          {
+            "key": "D",
+            "en": "A perforated screen, often carved in stone",
+            "hi": "छिद्रयुक्त परदा, जो अक्सर पत्थर पर तराशा जाता है"
+          }
+        ],
+        "correct_option": "D",
+        "explanation": {
+          "en": "A jali is a perforated lattice screen that allows light and air to pass while providing enclosure.",
+          "hi": "जाली एक छिद्रयुक्त संरचना है जो आड़ प्रदान करते हुए प्रकाश और वायु को गुजरने देती है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-current-and-static-gk-6-6",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Which of these monument complexes is associated with the architectural remains of the Vijayanagara Empire?",
+          "hi": "इनमें से कौन-सा स्मारक परिसर विजयनगर साम्राज्य के वास्तु अवशेषों से जुड़ा है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Hampi",
+            "hi": "हम्पी"
+          },
+          {
+            "key": "B",
+            "en": "Sarnath",
+            "hi": "सारनाथ"
+          },
+          {
+            "key": "C",
+            "en": "Elephanta Caves",
+            "hi": "एलिफेंटा गुफाएँ"
+          },
+          {
+            "key": "D",
+            "en": "Fatehpur Sikri",
+            "hi": "फतेहपुर सीकरी"
+          }
+        ],
+        "correct_option": "A",
+        "explanation": {
+          "en": "Hampi preserves extensive ruins of the Vijayanagara capital in Karnataka.",
+          "hi": "कर्नाटक स्थित हम्पी में विजयनगर राजधानी के व्यापक अवशेष संरक्षित हैं।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-current-and-static-gk-6-7",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Which source of electricity is renewable on human timescales?",
+          "hi": "मानव जीवन के समयमान पर विद्युत उत्पादन का कौन-सा स्रोत नवीकरणीय है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Diesel combustion",
+            "hi": "डीजल का दहन"
+          },
+          {
+            "key": "B",
+            "en": "Natural gas combustion",
+            "hi": "प्राकृतिक गैस का दहन"
+          },
+          {
+            "key": "C",
+            "en": "Wind power",
+            "hi": "पवन ऊर्जा"
+          },
+          {
+            "key": "D",
+            "en": "Coal combustion",
+            "hi": "कोयले का दहन"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "Wind is continually replenished by atmospheric processes; the other sources depend on finite fossil fuels.",
+          "hi": "वायुमंडलीय प्रक्रियाएँ पवन को लगातार पुनः उत्पन्न करती हैं, जबकि अन्य स्रोत सीमित जीवाश्म ईंधनों पर निर्भर हैं।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-current-and-static-gk-6-8",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "When invasive weeds establish in a freshwater wetland, why can native plant diversity decline?",
+          "hi": "मीठे पानी की आर्द्रभूमि में आक्रामक खरपतवार स्थापित हो जाएँ तो स्थानीय पादप विविधता क्यों घट सकती है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "All plants stop requiring sunlight.",
+            "hi": "सभी पौधों को सूर्यप्रकाश की आवश्यकता समाप्त हो जाती है।"
+          },
+          {
+            "key": "B",
+            "en": "The invaders may compete with native plants for space, nutrients and light.",
+            "hi": "आक्रामक पौधे स्थान, पोषक तत्व और प्रकाश के लिए स्थानीय पौधों से प्रतिस्पर्धा कर सकते हैं।"
+          },
+          {
+            "key": "C",
+            "en": "The invaders always create new native species instantly.",
+            "hi": "आक्रामक पौधे हमेशा तुरंत नई स्थानीय प्रजातियाँ बना देते हैं।"
+          },
+          {
+            "key": "D",
+            "en": "The invaders remove all oxygen from the atmosphere.",
+            "hi": "आक्रामक पौधे वायुमंडल से पूरी ऑक्सीजन हटा देते हैं।"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "Invasive species can displace native species by competing for limited resources and altering habitat.",
+          "hi": "आक्रामक प्रजातियाँ सीमित संसाधनों की प्रतिस्पर्धा और आवास में बदलाव करके स्थानीय प्रजातियों को विस्थापित कर सकती हैं।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-current-and-static-gk-6-9",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A city introduces permeable paving in place of some impermeable concrete surfaces. Which effect is expected during rainfall?",
+          "hi": "एक शहर कुछ अपारगम्य कंक्रीट सतहों के स्थान पर जल-पारगम्य पथ बनाता है। वर्षा के समय कौन-सा प्रभाव अपेक्षित है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Water will no longer evaporate from the city.",
+            "hi": "शहर से पानी का वाष्पीकरण समाप्त हो जाएगा।"
+          },
+          {
+            "key": "B",
+            "en": "All groundwater will become saline.",
+            "hi": "सारा भूमिगत जल लवणीय हो जाएगा।"
+          },
+          {
+            "key": "C",
+            "en": "More water can infiltrate the ground, potentially reducing surface runoff.",
+            "hi": "भूमि में अधिक पानी प्रवेश कर सकता है, जिससे सतही बहाव कम हो सकता है।"
+          },
+          {
+            "key": "D",
+            "en": "Rainfall will become more frequent everywhere.",
+            "hi": "हर जगह वर्षा अधिक बार होने लगेगी।"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "Permeable surfaces allow water to infiltrate and can reduce rapid runoff, depending on site conditions.",
+          "hi": "पारगम्य सतहें पानी को मिट्टी में प्रवेश करने देती हैं और स्थान की परिस्थितियों के अनुसार तीव्र बहाव को घटा सकती हैं।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-current-and-static-gk-6-10",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Which day is observed annually as National Science Day in India?",
+          "hi": "भारत में प्रतिवर्ष राष्ट्रीय विज्ञान दिवस कब मनाया जाता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "5 June",
+            "hi": "5 जून"
+          },
+          {
+            "key": "B",
+            "en": "28 February",
+            "hi": "28 फरवरी"
+          },
+          {
+            "key": "C",
+            "en": "14 November",
+            "hi": "14 नवंबर"
+          },
+          {
+            "key": "D",
+            "en": "15 August",
+            "hi": "15 अगस्त"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "National Science Day commemorates the discovery of the Raman effect and is observed on 28 February.",
+          "hi": "राष्ट्रीय विज्ञान दिवस रमन प्रभाव की खोज की स्मृति में 28 फरवरी को मनाया जाता है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-current-and-static-gk-6-11",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Which textile technique creates patterns by tying or binding selected parts of cloth before dyeing?",
+          "hi": "किस वस्त्र तकनीक में रंगाई से पहले कपड़े के चुने हुए भागों को बाँधकर आकृतियाँ बनाई जाती हैं?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Stone inlay",
+            "hi": "पत्थर की जड़ाई"
+          },
+          {
+            "key": "B",
+            "en": "Fresco painting",
+            "hi": "भित्तिचित्र (फ्रेस्को) चित्रकला"
+          },
+          {
+            "key": "C",
+            "en": "Bandhani",
+            "hi": "बंधनी"
+          },
+          {
+            "key": "D",
+            "en": "Filigree",
+            "hi": "महीन धातु की तारकारी (फिलिग्री)"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "Bandhani is a resist-dyeing technique in which tied sections resist dye penetration, creating patterns.",
+          "hi": "बंधनी प्रतिरोधक रंगाई तकनीक है। बँधे हुए भागों में रंग प्रवेश नहीं करता, जिससे आकृतियाँ बनती हैं।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-current-and-static-gk-6-12",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A wood-burning stove releases the carbon stored in the wood. Why is it incorrect to assume all wood burning is automatically carbon-neutral?",
+          "hi": "लकड़ी जलाने वाला चूल्हा लकड़ी में संचित कार्बन छोड़ता है। यह मानना गलत क्यों है कि लकड़ी जलाना हमेशा अपने आप कार्बन-तटस्थ होता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Wood contains no carbon.",
+            "hi": "लकड़ी में कार्बन नहीं होता।"
+          },
+          {
+            "key": "B",
+            "en": "Burning wood stops all forest growth globally.",
+            "hi": "लकड़ी जलाने से विश्वभर में सभी वनों की वृद्धि रुक जाती है।"
+          },
+          {
+            "key": "C",
+            "en": "The net effect depends on forest regrowth, land-use change, supply-chain emissions and the time horizon.",
+            "hi": "शुद्ध प्रभाव वन पुनर्वृद्धि, भूमि-उपयोग में बदलाव, आपूर्ति-शृंखला उत्सर्जन और समयावधि पर निर्भर करता है।"
+          },
+          {
+            "key": "D",
+            "en": "Wood combustion never releases carbon dioxide.",
+            "hi": "लकड़ी के दहन से कभी कार्बन डाइऑक्साइड नहीं निकलती।"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "Combustion releases carbon; whether regrowth offsets it and when depends on how the wood is sourced and managed.",
+          "hi": "दहन कार्बन छोड़ता है। पुनर्वृद्धि इसकी भरपाई करेगी या नहीं और कब करेगी, यह लकड़ी के स्रोत और प्रबंधन पर निर्भर है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-current-and-static-gk-6-13",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "How long is the standard long-course pool used for competitive swimming at the Olympic Games?",
+          "hi": "ओलंपिक खेलों में प्रतिस्पर्धी तैराकी के लिए उपयोग किए जाने वाले मानक लॉन्ग-कोर्स पूल की लंबाई कितनी होती है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "50 m",
+            "hi": "50 m"
+          },
+          {
+            "key": "B",
+            "en": "25 m",
+            "hi": "25 m"
+          },
+          {
+            "key": "C",
+            "en": "100 m",
+            "hi": "100 m"
+          },
+          {
+            "key": "D",
+            "en": "75 m",
+            "hi": "75 m"
+          }
+        ],
+        "correct_option": "A",
+        "explanation": {
+          "en": "Long-course swimming uses a 50-metre pool, whereas short-course competitions use a 25-metre pool.",
+          "hi": "लॉन्ग-कोर्स तैराकी में 50 m का पूल होता है, जबकि शॉर्ट-कोर्स प्रतियोगिताओं में 25 m का पूल होता है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-current-and-static-gk-6-14",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A bronze figure of dancing Shiva with a circular ring of flames is commonly identified by which iconographic name?",
+          "hi": "अग्नि की गोलाकार वलय से घिरे नृत्य करते शिव की कांस्य प्रतिमा को प्रायः किस प्रतिमात्मक नाम से पहचाना जाता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Yakshi",
+            "hi": "यक्षी"
+          },
+          {
+            "key": "B",
+            "en": "Nataraja",
+            "hi": "नटराज"
+          },
+          {
+            "key": "C",
+            "en": "Bodhisattva Avalokiteshvara",
+            "hi": "बोधिसत्व अवलोकितेश्वर"
+          },
+          {
+            "key": "D",
+            "en": "Garuda",
+            "hi": "गरुड़"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "Nataraja represents Shiva as lord of the dance, often shown within a ring of flames.",
+          "hi": "नटराज नृत्य के स्वामी शिव का रूप है, जिसे अक्सर अग्नि वलय के भीतर दिखाया जाता है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "cgl-ch-current-and-static-gk-6-15",
+        "subject": "General Awareness",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A grassland recovers after a fire, with the original soil and some seed bank still present. What ecological process does this recovery exemplify?",
+          "hi": "आग लगने के बाद एक घासभूमि फिर विकसित होती है, जहाँ मूल मिट्टी और कुछ बीज भंडार अभी भी मौजूद हैं। यह पुनर्प्राप्ति किस पारिस्थितिक प्रक्रिया का उदाहरण है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "Biomagnification",
+            "hi": "जैव आवर्धन"
+          },
+          {
+            "key": "B",
+            "en": "Artificial selection",
+            "hi": "कृत्रिम चयन"
+          },
+          {
+            "key": "C",
+            "en": "Primary succession on bare rock",
+            "hi": "नंगी चट्टान पर प्राथमिक अनुक्रमण"
+          },
+          {
+            "key": "D",
+            "en": "Secondary succession",
+            "hi": "द्वितीयक अनुक्रमण"
+          }
+        ],
+        "correct_option": "D",
+        "explanation": {
+          "en": "Secondary succession occurs after disturbance where soil remains, enabling surviving organisms and incoming species to recolonise.",
+          "hi": "द्वितीयक अनुक्रमण उस व्यवधान के बाद होता है जहाँ मिट्टी बची रहती है। इससे बचे जीव और बाहर से आने वाली प्रजातियाँ फिर बस सकती हैं।"
+        },
+        "localization_status": "verified"
+      }
+    ]
+  }
+}
