@@ -281,6 +281,9 @@ test("missing owner, disabled, changed workflow, locked issue and pause all fail
   for(const [change,wanted] of [
     [c=>c.owner={id:1,login:"other"},"owner-or-repository-mismatch"],
     [c=>c.repo.disabled=true,"owner-or-repository-mismatch"],
+    [c=>c.repo.id=1,"owner-or-repository-mismatch"],
+    [c=>c.repo.owner={id:1,login:OWNER},"owner-or-repository-mismatch"],
+    [c=>c.repo.full_name="lazyinvestor1209/aiims-norcet-staff-nurse-resources","owner-or-repository-mismatch"],
     [c=>c.pinMismatch=true,"reviewed-interface-drift"],
     [c=>c.contractDrift=true,"reviewed-contract-drift"],
     [c=>c.issueLocked=false,"locked-issue-unavailable"],

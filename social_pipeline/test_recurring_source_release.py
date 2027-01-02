@@ -8,8 +8,8 @@ class Test(unittest.TestCase):
     def setUp(self):
         f=Fixture();f.setUp();self.c=f.c
         self.now=dt.datetime(2027,1,3,13,45,tzinfo=x.UTC)
-        self.env={"GITHUB_EVENT_NAME":"workflow_dispatch","GITHUB_REPOSITORY":x.REPO,"GITHUB_REF":"refs/heads/main","GITHUB_WORKFLOW_REF":x.REPO+"/.github/workflows/recurring-reel.yml@refs/heads/main","GITHUB_RUN_ATTEMPT":"1","GITHUB_RUN_ID":"100","GITHUB_SHA":"a"*40}
-        self.event={"repository":{"id":x.REPO_ID,"full_name":x.REPO},"sender":{"id":x.OWNER_ID},"ref":"main","inputs":{}}
+        self.env={"GITHUB_EVENT_NAME":"workflow_dispatch","GITHUB_REPOSITORY_ID":str(x.REPO_ID),"GITHUB_REPOSITORY_OWNER_ID":str(x.OWNER_ID),"GITHUB_REPOSITORY":x.REPO,"GITHUB_REF":"refs/heads/main","GITHUB_WORKFLOW_REF":x.REPO+"/.github/workflows/recurring-reel.yml@refs/heads/main","GITHUB_RUN_ATTEMPT":"1","GITHUB_RUN_ID":"100","GITHUB_SHA":"a"*40}
+        self.event={"repository":{"id":x.REPO_ID,"owner":{"id":x.OWNER_ID},"full_name":x.REPO},"sender":{"id":x.OWNER_ID},"ref":"main","inputs":{}}
     def config(self,root):
         files={}
         for p in x.REQUIRED_FILES|{"social_previews/nursing_fixture/candidate.py"}:

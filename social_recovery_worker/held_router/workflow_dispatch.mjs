@@ -1,6 +1,6 @@
 // Held portable single-dispatch adapter, never called by deployed Worker.
 export const LIVE_DISPATCH = false;
-const REPO = "lazyinvestor1209/aiims-norcet-staff-nurse-resources";
+import {REPO} from "../registry.mjs";
 const WORKFLOW = "recurring-reel.yml"; // future reviewed workflow, absent today
 const sha = (s,n=64) => typeof s==="string" && new RegExp("^[a-f0-9]{"+n+"}$").test(s);
 function need(v,code){if(!v)throw Error(code);}

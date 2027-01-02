@@ -11,13 +11,13 @@ from social_pipeline.remote_slot_journal import Journal,Slot,STAGES,artifact,sha
 from social_pipeline.stage_machine import digest as stage_digest
 LIVE_RUNTIME=False
 WORKFLOW=".github/workflows/recurring-reel.yml"
-REPOSITORY="lazyinvestor1209/aiims-norcet-staff-nurse-resources"
+REPOSITORY="lazyinvestor1209/test-ai-platform"
 def authorize_event(env,event,release,now):
     """Exact reviewed release supplied by trusted config, never input."""
     need(not LIVE_RUNTIME and env.get("GITHUB_EVENT_NAME")=="workflow_dispatch" and env.get("GITHUB_REPOSITORY")==REPOSITORY and env.get("GITHUB_REF")=="refs/heads/main"
       and env.get("GITHUB_RUN_ATTEMPT")=="1" and re.fullmatch("[1-9][0-9]*",env.get("GITHUB_RUN_ID","")) is not None
       and env.get("GITHUB_WORKFLOW_REF")==REPOSITORY+"/"+WORKFLOW+"@refs/heads/main"
-      and event.get("repository",{}).get("id")==r.REPO_ID and event.get("repository",{}).get("full_name")==REPOSITORY
+      and env.get("GITHUB_REPOSITORY_ID")==str(r.REPO_ID) and env.get("GITHUB_REPOSITORY_OWNER_ID")==str(r.OWNER_ID) and event.get("repository",{}).get("owner",{}).get("id")==r.OWNER_ID and event.get("repository",{}).get("id")==r.REPO_ID and event.get("repository",{}).get("full_name")==REPOSITORY
       and event.get("sender",{}).get("id")==r.OWNER_ID and event.get("ref") in ("main","refs/heads/main"),"DISPATCH_RUN_SCOPE")
     raw=event.get("inputs",{});need(type(raw) is dict and set(raw)=={"intent"} and isinstance(raw["intent"],str) and len(raw["intent"])<4096,"DISPATCH_INPUT_SCOPE")
     def no_duplicates(pairs):

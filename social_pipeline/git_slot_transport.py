@@ -1,7 +1,7 @@
 """GitHub Git-data transport; injected authenticated request, never token storage."""
 import base64,json
 from social_pipeline.remote_slot_journal import Held,need,sha,encode
-REPO="lazyinvestor1209/aiims-norcet-staff-nurse-resources"
+REPO="lazyinvestor1209/test-ai-platform"
 class GitRefTransport:
     def __init__(self,request):self.request=request
     def api(self,method,path,data=None,allow404=False):

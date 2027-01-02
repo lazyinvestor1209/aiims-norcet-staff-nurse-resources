@@ -658,7 +658,7 @@ def check_carousel_checkout(root):
 
 def authorized_carousel(now,*,initial=True):
     if (os.environ.get("GITHUB_REF")!="refs/heads/main" or os.environ.get("GITHUB_RUN_ATTEMPT")!="1"
-            or os.environ.get("GITHUB_REPOSITORY")!="lazyinvestor1209/aiims-norcet-staff-nurse-resources"
+            or os.environ.get("GITHUB_REPOSITORY")!="lazyinvestor1209/test-ai-platform"
             or os.environ.get("GITHUB_REPOSITORY_ID")!="1471139370"):
         raise RuntimeError("Unexpected carousel runner context.")
     if os.environ.get("IG_PUBLISH_ENABLED","") not in ("","true"):
@@ -694,7 +694,7 @@ def main():
     if opts.publish_test: raise RuntimeError("Historical bootstrap already completed; new tests are disabled.")
     if opts.verify_account:
         if (os.environ.get("GITHUB_EVENT_NAME")!="workflow_dispatch" or os.environ.get("GITHUB_REF")!="refs/heads/main"
-                or os.environ.get("GITHUB_REPOSITORY")!="lazyinvestor1209/aiims-norcet-staff-nurse-resources"):
+                or os.environ.get("GITHUB_REPOSITORY")!="lazyinvestor1209/test-ai-platform"):
             raise RuntimeError("Account verification requires manual dispatch on main.")
         meta=connected_meta(); verify_nursing_account(meta)
         print("Read-only Meta authorization verified for "+nursing.handle()+"; no post created."); return
@@ -704,7 +704,7 @@ def main():
     if opts.dry_run or opts.verify_gemini:
         if opts.verify_gemini and (os.environ.get("GITHUB_EVENT_NAME")!="workflow_dispatch"
                 or os.environ.get("GITHUB_REF")!="refs/heads/main"
-                or os.environ.get("GITHUB_REPOSITORY")!="lazyinvestor1209/aiims-norcet-staff-nurse-resources"):
+                or os.environ.get("GITHUB_REPOSITORY")!="lazyinvestor1209/test-ai-platform"):
             raise RuntimeError("Gemini verification requires manual dispatch on main.")
         day=opts.date or now.date()
         hour=opts.slot if opts.slot is not None else carousel_hours(day)[0]
