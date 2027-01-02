@@ -52,21 +52,21 @@
   },
   {
     "id": "rrb:level1-cbt-m06-q02",
-    "difficulty": "easy",
-    "text": "A worker's wage rises from Rs 640 to Rs 736 a day. What is the percentage increase?",
+    "difficulty": "medium",
+    "text": "A worker gets ₹80 per hour for the first 8 hours and 25% extra per hour for overtime. On a day with 11 hours of work, what is the total pay?",
     "options": [
-      "15%",
-      "12%",
-      "13%",
-      "16%"
+      "₹940",
+      "₹880",
+      "₹1,100",
+      "₹920"
     ],
     "answer": 0,
-    "rationale": "A. Correct. The rise is 96. 96 / 640 x 100 = 15%.\n\nB. Incorrect. 12% of 640 is only 76.80.\n\nC. Incorrect. This is close to dividing the rise by the new wage, which is the wrong base.\n\nD. Incorrect. 16% of 640 is 102.40, which is too high.",
+    "rationale": "A. Correct. Regular pay 8×80=640; overtime 3×100=300; total ₹940.\n\nB. Incorrect. 880 uses the regular rate for all 11 hours.\n\nC. Incorrect. 1100 uses the overtime rate for every hour.\n\nD. Incorrect. 920 undercounts the overtime pay by ₹20.",
     "optionRationales": [
-      "The rise is 96. 96 / 640 x 100 = 15%.",
-      "12% of 640 is only 76.80.",
-      "This is close to dividing the rise by the new wage, which is the wrong base.",
-      "16% of 640 is 102.40, which is too high."
+      "Regular pay 8×80=640; overtime 3×100=300; total ₹940.",
+      "880 uses the regular rate for all 11 hours.",
+      "1100 uses the overtime rate for every hour.",
+      "920 undercounts the overtime pay by ₹20."
     ],
     "section": "quant",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
@@ -76,7 +76,7 @@
     "purpose": "mock",
     "chapterId": "quant-percentages",
     "topicId": "percentages",
-    "objective": "Compare the rise with the old wage.",
+    "objective": "Compare net pay for regular and overtime shifts using different hourly rates",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -84,40 +84,40 @@
     },
     "translations": {
       "hi": {
-        "text": "एक श्रमिक की दैनिक मजदूरी ₹640 से बढ़कर ₹736 हो जाती है। प्रतिशत वृद्धि कितनी है?",
+        "text": "एक कर्मचारी को पहले 8 घंटे ₹80 प्रति घंटा तथा अतिरिक्त समय के लिए प्रति घंटा 25% अधिक मिलते हैं। 11 घंटे काम करने वाले दिन का कुल वेतन कितना है?",
         "options": [
-          "15%",
-          "12%",
-          "13%",
-          "16%"
+          "₹940",
+          "₹880",
+          "₹1,100",
+          "₹920"
         ],
         "optionRationales": [
-          "वृद्धि 96 है। 96/640×100=15%।",
-          "640 का 12% केवल 76.80 है।",
-          "यह वृद्धि को नई मजदूरी से भाग देने पर प्राप्त मान के करीब है; सही आधार पुरानी मजदूरी है।",
-          "640 का 16% 102.40 है, जो अधिक है।"
+          "सामान्य वेतन 8×80=640; अतिरिक्त समय का 3×100=300; कुल ₹940।",
+          "880 में सभी 11 घंटों पर सामान्य दर है।",
+          "1100 में हर घंटे अतिरिक्त समय की दर है।",
+          "920 में अतिरिक्त समय का वेतन ₹20 कम है।"
         ],
-        "rationale": "A. सही। वृद्धि 96 है। 96/640×100=15%।\n\nB. गलत। 640 का 12% केवल 76.80 है।\n\nC. गलत। यह वृद्धि को नई मजदूरी से भाग देने पर प्राप्त मान के करीब है; सही आधार पुरानी मजदूरी है।\n\nD. गलत। 640 का 16% 102.40 है, जो अधिक है।"
+        "rationale": "A. सही। सामान्य वेतन 8×80=640; अतिरिक्त समय का 3×100=300; कुल ₹940।\n\nB. गलत। 880 में सभी 11 घंटों पर सामान्य दर है।\n\nC. गलत। 1100 में हर घंटे अतिरिक्त समय की दर है।\n\nD. गलत। 920 में अतिरिक्त समय का वेतन ₹20 कम है।"
       }
     }
   },
   {
     "id": "rrb:level1-cbt-m06-q03",
     "difficulty": "medium",
-    "text": "Find the greatest number that divides 245 and 1,029 leaving remainder 5 in each case.",
+    "text": "A rectangular floor is 132 cm long and 90 cm wide. A maintenance strip 6 cm wide along one full 132 cm side must remain uncovered. What is the side length of the largest square tiles that exactly cover the rest without cutting?",
     "options": [
-      "16",
-      "8",
-      "32",
-      "64"
+      "12 cm",
+      "6 cm",
+      "18 cm",
+      "24 cm"
     ],
     "answer": 0,
-    "rationale": "A. Correct. We need the HCF of 240 and 1,024, which is 16.\n\nB. Incorrect. 8 works, but it is not the greatest such number.\n\nC. Incorrect. 32 does not divide 240 exactly.\n\nD. Incorrect. 64 does not divide 240 exactly.",
+    "rationale": "A. Correct. The remaining rectangle is 132×84 cm. HCF(132,84)=12.\n\nB. Incorrect. 6 divides the dimensions but is not greatest.\n\nC. Incorrect. 18 does not divide 132 or 84 evenly.\n\nD. Incorrect. 24 does not divide 132 or 84 evenly.",
     "optionRationales": [
-      "We need the HCF of 240 and 1,024, which is 16.",
-      "8 works, but it is not the greatest such number.",
-      "32 does not divide 240 exactly.",
-      "64 does not divide 240 exactly."
+      "The remaining rectangle is 132×84 cm. HCF(132,84)=12.",
+      "6 divides the dimensions but is not greatest.",
+      "18 does not divide 132 or 84 evenly.",
+      "24 does not divide 132 or 84 evenly."
     ],
     "section": "quant",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
@@ -127,7 +127,7 @@
     "purpose": "mock",
     "chapterId": "quant-hcf",
     "topicId": "hcf",
-    "objective": "Take away the remainder first, then find the HCF.",
+    "objective": "Infer maximum equal rectangular tiles using two dimensions with leftover strip excluded",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -135,40 +135,40 @@
     },
     "translations": {
       "hi": {
-        "text": "वह सबसे बड़ी संख्या ज्ञात करें जिससे 245 और 1,029 को भाग देने पर हर बार शेष 5 बचे।",
+        "text": "एक आयताकार फर्श 132 सेमी लंबा और 90 सेमी चौड़ा है। पूरी 132 सेमी भुजा के साथ 6 सेमी चौड़ी रखरखाव पट्टी बिना ढकी रहनी है। बाकी फर्श पर बिना काटे ठीक बैठने वाली सबसे बड़ी वर्गाकार टाइल की भुजा कितनी होगी?",
         "options": [
-          "16",
-          "8",
-          "32",
-          "64"
+          "12 सेमी",
+          "6 सेमी",
+          "18 सेमी",
+          "24 सेमी"
         ],
         "optionRationales": [
-          "240 और 1,024 का महत्तम समापवर्तक 16 है।",
-          "8 से शेष 5 मिलता है, लेकिन यह सबसे बड़ी संख्या नहीं है।",
-          "32 से 240 पूरा विभाजित नहीं होता।",
-          "64 से 240 पूरा विभाजित नहीं होता।"
+          "शेष आयत 132×84 सेमी है। म.स.प.(132,84)=12।",
+          "6 विमाओं को विभाजित करता है, लेकिन सबसे बड़ा नहीं।",
+          "18, 132 या 84 को पूरा नहीं विभाजित करता।",
+          "24, 132 या 84 को पूरा नहीं विभाजित करता।"
         ],
-        "rationale": "A. सही। 240 और 1,024 का महत्तम समापवर्तक 16 है।\n\nB. गलत। 8 से शेष 5 मिलता है, लेकिन यह सबसे बड़ी संख्या नहीं है।\n\nC. गलत। 32 से 240 पूरा विभाजित नहीं होता।\n\nD. गलत। 64 से 240 पूरा विभाजित नहीं होता।"
+        "rationale": "A. सही। शेष आयत 132×84 सेमी है। म.स.प.(132,84)=12।\n\nB. गलत। 6 विमाओं को विभाजित करता है, लेकिन सबसे बड़ा नहीं।\n\nC. गलत। 18, 132 या 84 को पूरा नहीं विभाजित करता।\n\nD. गलत। 24, 132 या 84 को पूरा नहीं विभाजित करता।"
       }
     }
   },
   {
     "id": "rrb:level1-cbt-m06-q04",
     "difficulty": "medium",
-    "text": "A cyclist rides 24 km at 12 km/h and returns at 8 km/h. What is the average speed for the whole trip?",
+    "text": "A bus travels 96 km at 48 km/h, stops for 20 minutes, then travels 84 km at 42 km/h. What is its average speed for the whole trip including the stop?",
     "options": [
-      "9.6 km/h",
-      "10 km/h",
-      "9 km/h",
-      "10.4 km/h"
+      "540/13 km/h",
+      "45 km/h",
+      "42 km/h",
+      "60 km/h"
     ],
     "answer": 0,
-    "rationale": "A. Correct. The trip is 48 km in 2 + 3 = 5 hours, which is 9.6 km/h.\n\nB. Incorrect. This just averages 12 and 8. More time is spent at the slower speed.\n\nC. Incorrect. At 9 km/h the trip would take 5 hours 20 minutes.\n\nD. Incorrect. At 10.4 km/h the trip would take less than 5 hours.",
+    "rationale": "A. Correct. Distance=180 km. Time=2+1/3+2=13/3 h. Average=540/13 km/h.\n\nB. Incorrect. 45 ignores the stop.\n\nC. Incorrect. 42 is the second travel speed, not whole-trip average.\n\nD. Incorrect. 60 uses an incorrect three-hour total.",
     "optionRationales": [
-      "The trip is 48 km in 2 + 3 = 5 hours, which is 9.6 km/h.",
-      "This just averages 12 and 8. More time is spent at the slower speed.",
-      "At 9 km/h the trip would take 5 hours 20 minutes.",
-      "At 10.4 km/h the trip would take less than 5 hours."
+      "Distance=180 km. Time=2+1/3+2=13/3 h. Average=540/13 km/h.",
+      "45 ignores the stop.",
+      "42 is the second travel speed, not whole-trip average.",
+      "60 uses an incorrect three-hour total."
     ],
     "section": "quant",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
@@ -178,7 +178,7 @@
     "purpose": "mock",
     "chapterId": "quant-speed-distance",
     "topicId": "speed-distance",
-    "objective": "Average speed is total distance divided by total time.",
+    "objective": "Infer effective journey time when distance speed and rest period are combined",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -186,20 +186,20 @@
     },
     "translations": {
       "hi": {
-        "text": "एक साइकिल चालक 24 किमी की दूरी 12 किमी/घंटा से तय करता है और 8 किमी/घंटा से वापस आता है। पूरी यात्रा की औसत चाल क्या है?",
+        "text": "एक बस 96 किमी 48 किमी/घंटा से चलती है, 20 मिनट रुकती है, फिर 84 किमी 42 किमी/घंटा से चलती है। रुकने सहित पूरी यात्रा की औसत गति क्या है?",
         "options": [
-          "9.6 किमी/घंटा",
-          "10 किमी/घंटा",
-          "9 किमी/घंटा",
-          "10.4 किमी/घंटा"
+          "540/13 किमी/घंटा",
+          "45 किमी/घंटा",
+          "42 किमी/घंटा",
+          "60 किमी/घंटा"
         ],
         "optionRationales": [
-          "कुल 48 किमी दूरी 2+3=5 घंटे में तय हुई। औसत चाल 9.6 किमी/घंटा है।",
-          "यह 12 और 8 का साधारण औसत है; धीमी चाल में अधिक समय लगता है।",
-          "9 किमी/घंटा से पूरी दूरी में 5 घंटे 20 मिनट लगते।",
-          "10.4 किमी/घंटा से 5 घंटे से कम लगते।"
+          "दूरी=180 किमी। समय=2+1/3+2=13/3 घंटे। औसत=540/13 किमी/घंटा।",
+          "45 में विराम नहीं गिना गया है।",
+          "42 दूसरी यात्रा की गति है, पूरी यात्रा का औसत नहीं।",
+          "60 में गलत तीन घंटे का कुल समय लिया गया है।"
         ],
-        "rationale": "A. सही। कुल 48 किमी दूरी 2+3=5 घंटे में तय हुई। औसत चाल 9.6 किमी/घंटा है।\n\nB. गलत। यह 12 और 8 का साधारण औसत है; धीमी चाल में अधिक समय लगता है।\n\nC. गलत। 9 किमी/घंटा से पूरी दूरी में 5 घंटे 20 मिनट लगते।\n\nD. गलत। 10.4 किमी/घंटा से 5 घंटे से कम लगते।"
+        "rationale": "A. सही। दूरी=180 किमी। समय=2+1/3+2=13/3 घंटे। औसत=540/13 किमी/घंटा।\n\nB. गलत। 45 में विराम नहीं गिना गया है।\n\nC. गलत। 42 दूसरी यात्रा की गति है, पूरी यात्रा का औसत नहीं।\n\nD. गलत। 60 में गलत तीन घंटे का कुल समय लिया गया है।"
       }
     }
   },
@@ -358,21 +358,21 @@
   },
   {
     "id": "rrb:level1-cbt-m06-q08",
-    "difficulty": "difficult",
-    "text": "A dealer uses a 900 g weight for 1 kg and sells at the cost price per kg. What is his gain percentage?",
+    "difficulty": "medium",
+    "text": "A seller buys 50 identical mugs for ₹2,000. Five are broken before sale and cannot be sold. If all remaining mugs sell at the same price, what is the minimum price per mug, rounded up to the next whole rupee, to avoid a loss?",
     "options": [
-      "10%",
-      "9 1/11%",
-      "11 1/9%",
-      "12%"
+      "₹40",
+      "₹44",
+      "₹45",
+      "₹50"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. This divides the 100 g saved by 1,000 g. The real cost is only for 900 g.\n\nB. Incorrect. This divides by 1,100, which does not appear in the deal.\n\nC. Correct. He gains 100 g on every 900 g given. 100 / 900 x 100 = 11 1/9%.\n\nD. Incorrect. This does not match the 100 g on 900 g.",
+    "rationale": "A. Incorrect. 40 assumes all 50 mugs are saleable.\n\nB. Incorrect. 44×45=1980, still a loss.\n\nC. Correct. 45 saleable mugs must recover ₹2000, so 2000/45≈44.44. The minimum whole rupee is 45.\n\nD. Incorrect. 50 avoids loss but is not the minimum.",
     "optionRationales": [
-      "This divides the 100 g saved by 1,000 g. The real cost is only for 900 g.",
-      "This divides by 1,100, which does not appear in the deal.",
-      "He gains 100 g on every 900 g given. 100 / 900 x 100 = 11 1/9%.",
-      "This does not match the 100 g on 900 g."
+      "40 assumes all 50 mugs are saleable.",
+      "44×45=1980, still a loss.",
+      "45 saleable mugs must recover ₹2000, so 2000/45≈44.44. The minimum whole rupee is 45.",
+      "50 avoids loss but is not the minimum."
     ],
     "section": "quant",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
@@ -382,7 +382,7 @@
     "purpose": "mock",
     "chapterId": "quant-profit-loss",
     "topicId": "profit-loss",
-    "objective": "The gain is measured on what the dealer actually gives.",
+    "objective": "Compute break-even price for saleable stock after some damaged units",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -390,40 +390,40 @@
     },
     "translations": {
       "hi": {
-        "text": "एक व्यापारी 1 किग्रा की जगह 900 ग्राम का बाट इस्तेमाल करता है और प्रति किग्रा लागत मूल्य पर बेचता है। लाभ प्रतिशत कितना है?",
+        "text": "एक विक्रेता ₹2,000 में 50 समान मग खरीदता है। बिक्री से पहले पाँच टूट जाते हैं और बेचे नहीं जा सकते। यदि शेष सभी एक ही मूल्य पर बिकते हैं तो हानि न हो, इसके लिए अगले पूर्ण रुपये तक ऊपर गोल करने पर प्रति मग न्यूनतम मूल्य क्या होगा?",
         "options": [
-          "10%",
-          "9 1/11%",
-          "11 1/9%",
-          "12%"
+          "₹40",
+          "₹44",
+          "₹45",
+          "₹50"
         ],
         "optionRationales": [
-          "इसमें बचाए 100 ग्राम को 1,000 से भाग दिया गया है; वास्तविक लागत 900 ग्राम की है।",
-          "यह 1,100 से भाग देता है, जो आधार नहीं है।",
-          "प्रत्येक 900 ग्राम की लागत पर 100 ग्राम के मूल्य का लाभ है। 100/900×100=11 1/9%।",
-          "यह 900 ग्राम पर 100 ग्राम के लाभ के बराबर नहीं है।"
+          "40 में सभी 50 मग बिक्री योग्य माने गए हैं।",
+          "44×45=1980, अब भी हानि है।",
+          "45 बिक्री योग्य मग से ₹2000 प्राप्त करने हैं; 2000/45≈44.44। न्यूनतम पूर्ण रुपया 45 है।",
+          "50 से हानि नहीं होगी, लेकिन न्यूनतम नहीं है।"
         ],
-        "rationale": "A. गलत। इसमें बचाए 100 ग्राम को 1,000 से भाग दिया गया है; वास्तविक लागत 900 ग्राम की है।\n\nB. गलत। यह 1,100 से भाग देता है, जो आधार नहीं है।\n\nC. सही। प्रत्येक 900 ग्राम की लागत पर 100 ग्राम के मूल्य का लाभ है। 100/900×100=11 1/9%।\n\nD. गलत। यह 900 ग्राम पर 100 ग्राम के लाभ के बराबर नहीं है।"
+        "rationale": "A. गलत। 40 में सभी 50 मग बिक्री योग्य माने गए हैं।\n\nB. गलत। 44×45=1980, अब भी हानि है।\n\nC. सही। 45 बिक्री योग्य मग से ₹2000 प्राप्त करने हैं; 2000/45≈44.44। न्यूनतम पूर्ण रुपया 45 है।\n\nD. गलत। 50 से हानि नहीं होगी, लेकिन न्यूनतम नहीं है।"
       }
     }
   },
   {
     "id": "rrb:level1-cbt-m06-q09",
-    "difficulty": "easy",
-    "text": "What is the smallest number to add to 2,497 to make a perfect square?",
+    "difficulty": "medium",
+    "text": "The positive integer 3□5 is divisible by 15 but not by 9. Which of these digits can fill the blank?",
     "options": [
-      "3",
       "4",
-      "7",
+      "1",
+      "5",
       "2"
     ],
     "answer": 0,
-    "rationale": "A. Correct. 2,497 + 3 = 2,500, which is 50 x 50.\n\nB. Incorrect. 2,501 is not a perfect square.\n\nC. Incorrect. 2,504 is not a perfect square.\n\nD. Incorrect. 2,499 is not a perfect square.",
+    "rationale": "A. Correct. 345 ends in 5 and its digit sum 12 is divisible by 3 but not 9.\n\nB. Incorrect. 315 has digit sum 9, so it is divisible by 9.\n\nC. Incorrect. 355 has digit sum 13 and is not divisible by 3.\n\nD. Incorrect. 325 has digit sum 10 and is not divisible by 3.",
     "optionRationales": [
-      "2,497 + 3 = 2,500, which is 50 x 50.",
-      "2,501 is not a perfect square.",
-      "2,504 is not a perfect square.",
-      "2,499 is not a perfect square."
+      "345 ends in 5 and its digit sum 12 is divisible by 3 but not 9.",
+      "315 has digit sum 9, so it is divisible by 9.",
+      "355 has digit sum 13 and is not divisible by 3.",
+      "325 has digit sum 10 and is not divisible by 3."
     ],
     "section": "quant",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
@@ -433,7 +433,7 @@
     "purpose": "mock",
     "chapterId": "quant-number-system",
     "topicId": "number-system",
-    "objective": "Look for the next square above the number.",
+    "objective": "Find missing digit using simultaneous divisibility and nondivisibility",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -441,20 +441,20 @@
     },
     "translations": {
       "hi": {
-        "text": "2,497 में कौन-सी सबसे छोटी संख्या जोड़ने पर पूर्ण वर्ग मिलेगा?",
+        "text": "धनात्मक पूर्णांक 3□5, 15 से विभाज्य है लेकिन 9 से नहीं। रिक्त स्थान में कौन-सा अंक आ सकता है?",
         "options": [
-          "3",
           "4",
-          "7",
+          "1",
+          "5",
           "2"
         ],
         "optionRationales": [
-          "2,497+3=2,500=50×50।",
-          "2,501 पूर्ण वर्ग नहीं है।",
-          "2,504 पूर्ण वर्ग नहीं है।",
-          "2,499 पूर्ण वर्ग नहीं है।"
+          "345 का अंतिम अंक 5 और अंकयोग 12 है, जो 3 से विभाज्य पर 9 से नहीं है।",
+          "315 का अंकयोग 9 है, इसलिए यह 9 से विभाज्य है।",
+          "355 का अंकयोग 13 है और यह 3 से विभाज्य नहीं है।",
+          "325 का अंकयोग 10 है और यह 3 से विभाज्य नहीं है।"
         ],
-        "rationale": "A. सही। 2,497+3=2,500=50×50।\n\nB. गलत। 2,501 पूर्ण वर्ग नहीं है।\n\nC. गलत। 2,504 पूर्ण वर्ग नहीं है।\n\nD. गलत। 2,499 पूर्ण वर्ग नहीं है।"
+        "rationale": "A. सही। 345 का अंतिम अंक 5 और अंकयोग 12 है, जो 3 से विभाज्य पर 9 से नहीं है।\n\nB. गलत। 315 का अंकयोग 9 है, इसलिए यह 9 से विभाज्य है।\n\nC. गलत। 355 का अंकयोग 13 है और यह 3 से विभाज्य नहीं है।\n\nD. गलत। 325 का अंकयोग 10 है और यह 3 से विभाज्य नहीं है।"
       }
     }
   },
@@ -511,21 +511,21 @@
   },
   {
     "id": "rrb:level1-cbt-m06-q11",
-    "difficulty": "easy",
-    "text": "The angles of a triangle are in the ratio 2 : 3 : 4. What is the largest angle?",
+    "difficulty": "medium",
+    "text": "A regular polygon has each interior angle equal to 156°. How many sides does it have?",
     "options": [
-      "90 degrees",
-      "60 degrees",
-      "72 degrees",
-      "80 degrees"
+      "12",
+      "18",
+      "24",
+      "15"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. A 90 degree angle would need a different ratio.\n\nB. Incorrect. 60 degrees is the middle angle.\n\nC. Incorrect. This does not come from nine equal parts.\n\nD. Correct. There are 9 parts of 20 degrees. The largest is 4 x 20 = 80 degrees.",
+    "rationale": "A. Incorrect. A regular 12-sided polygon has exterior angle 30°.\n\nB. Incorrect. 18 sides give exterior angle 20°.\n\nC. Incorrect. 24 is the exterior angle in degrees, not side count.\n\nD. Correct. Exterior angle=180−156=24°. Number of sides=360/24=15.",
     "optionRationales": [
-      "A 90 degree angle would need a different ratio.",
-      "60 degrees is the middle angle.",
-      "This does not come from nine equal parts.",
-      "There are 9 parts of 20 degrees. The largest is 4 x 20 = 80 degrees."
+      "A regular 12-sided polygon has exterior angle 30°.",
+      "18 sides give exterior angle 20°.",
+      "24 is the exterior angle in degrees, not side count.",
+      "Exterior angle=180−156=24°. Number of sides=360/24=15."
     ],
     "section": "quant",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
@@ -535,7 +535,7 @@
     "purpose": "mock",
     "chapterId": "quant-geometry",
     "topicId": "geometry",
-    "objective": "The three angles add up to 180 degrees.",
+    "objective": "Apply exterior angles of regular polygon to find number of sides",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -543,20 +543,20 @@
     },
     "translations": {
       "hi": {
-        "text": "एक त्रिभुज के कोणों का अनुपात 2:3:4 है। सबसे बड़ा कोण कितना है?",
+        "text": "एक सम बहुभुज का प्रत्येक आंतरिक कोण 156° है। उसकी कितनी भुजाएँ हैं?",
         "options": [
-          "90°",
-          "60°",
-          "72°",
-          "80°"
+          "12",
+          "18",
+          "24",
+          "15"
         ],
         "optionRationales": [
-          "90° होने पर अलग अनुपात चाहिए।",
-          "60° बीच का कोण है।",
-          "यह नौ समान भागों से प्राप्त नहीं होता।",
-          "कुल 9 भाग, एक भाग 20°। सबसे बड़ा 4×20=80°।"
+          "12 भुजाओं वाले सम बहुभुज का बाह्य कोण 30° है।",
+          "18 भुजाओं का बाह्य कोण 20° है।",
+          "24 बाह्य कोण का डिग्री मान है, भुजाओं की संख्या नहीं।",
+          "बाह्य कोण=180−156=24°। भुजाएँ=360/24=15।"
         ],
-        "rationale": "A. गलत। 90° होने पर अलग अनुपात चाहिए।\n\nB. गलत। 60° बीच का कोण है।\n\nC. गलत। यह नौ समान भागों से प्राप्त नहीं होता।\n\nD. सही। कुल 9 भाग, एक भाग 20°। सबसे बड़ा 4×20=80°।"
+        "rationale": "A. गलत। 12 भुजाओं वाले सम बहुभुज का बाह्य कोण 30° है।\n\nB. गलत। 18 भुजाओं का बाह्य कोण 20° है।\n\nC. गलत। 24 बाह्य कोण का डिग्री मान है, भुजाओं की संख्या नहीं।\n\nD. सही। बाह्य कोण=180−156=24°। भुजाएँ=360/24=15।"
       }
     }
   },
@@ -664,21 +664,21 @@
   },
   {
     "id": "rrb:level1-cbt-m06-q14",
-    "difficulty": "easy",
-    "text": "A cone has base radius 6 cm and height 8 cm. What is its slant height?",
+    "difficulty": "medium",
+    "text": "Two conical paper caps have the same shape. The larger cap's base radius is twice the smaller cap's, so its slant height is also twice as large. Ignoring the base and overlap, how many times as much paper does the larger cap require?",
     "options": [
-      "14 cm",
-      "10 cm",
-      "12 cm",
-      "9 cm"
+      "2",
+      "4",
+      "8",
+      "6"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. This just adds 6 and 8.\n\nB. Correct. The square root of 36 + 64 is 10 cm.\n\nC. Incorrect. 12 is the diameter of the base.\n\nD. Incorrect. 9 squared is 81, but we need 100.",
+    "rationale": "A. Incorrect. 2 accounts for only one scaled length.\n\nB. Correct. Curved area πrl multiplies by 2×2=4.\n\nC. Incorrect. 8 is the volume scale factor.\n\nD. Incorrect. 6 is not the product of the two length factors.",
     "optionRationales": [
-      "This just adds 6 and 8.",
-      "The square root of 36 + 64 is 10 cm.",
-      "12 is the diameter of the base.",
-      "9 squared is 81, but we need 100."
+      "2 accounts for only one scaled length.",
+      "Curved area πrl multiplies by 2×2=4.",
+      "8 is the volume scale factor.",
+      "6 is not the product of the two length factors."
     ],
     "section": "quant",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
@@ -688,7 +688,7 @@
     "purpose": "mock",
     "chapterId": "quant-mensuration",
     "topicId": "mensuration",
-    "objective": "Radius, height and slant height make a right triangle.",
+    "objective": "Compare cone material needed after scaling all linear dimensions",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -696,20 +696,20 @@
     },
     "translations": {
       "hi": {
-        "text": "एक शंकु के आधार की त्रिज्या 6 सेमी और ऊँचाई 8 सेमी है। उसकी तिर्यक ऊँचाई कितनी है?",
+        "text": "दो शंक्वाकार कागज की टोपियों का आकार समान है। बड़ी टोपी की आधार त्रिज्या छोटी की दोगुनी है, इसलिए तिर्यक ऊँचाई भी दोगुनी है। आधार और जोड़ को छोड़कर बड़ी टोपी में कितने गुना कागज लगेगा?",
         "options": [
-          "14 सेमी",
-          "10 सेमी",
-          "12 सेमी",
-          "9 सेमी"
+          "2",
+          "4",
+          "8",
+          "6"
         ],
         "optionRationales": [
-          "यह केवल 6 और 8 को जोड़ता है।",
-          "√(36+64)=10 सेमी।",
-          "12 आधार का व्यास है।",
-          "9²=81 है जबकि यहाँ 100 का वर्गमूल चाहिए।"
+          "2 केवल एक बढ़ी हुई लंबाई को गिनता है।",
+          "वक्र पृष्ठफल πrl में गुणक 2×2=4 है।",
+          "8 आयतन का गुणक है।",
+          "6 दोनों लंबाई गुणकों का गुणनफल नहीं है।"
         ],
-        "rationale": "A. गलत। यह केवल 6 और 8 को जोड़ता है।\n\nB. सही। √(36+64)=10 सेमी।\n\nC. गलत। 12 आधार का व्यास है।\n\nD. गलत। 9²=81 है जबकि यहाँ 100 का वर्गमूल चाहिए।"
+        "rationale": "A. गलत। 2 केवल एक बढ़ी हुई लंबाई को गिनता है।\n\nB. सही। वक्र पृष्ठफल πrl में गुणक 2×2=4 है।\n\nC. गलत। 8 आयतन का गुणक है।\n\nD. गलत। 6 दोनों लंबाई गुणकों का गुणनफल नहीं है।"
       }
     }
   },
@@ -767,20 +767,20 @@
   {
     "id": "rrb:level1-cbt-m06-q16",
     "difficulty": "medium",
-    "text": "Two numbers have HCF 14 and LCM 420. If one number is 70, what is the other?",
+    "text": "Two inspection alarms ring together at 8:00. The first rings every 14 minutes and the second every 21 minutes. How many further times do both ring together up to and including 10:00?",
     "options": [
-      "84",
-      "60",
-      "98",
-      "140"
+      "2",
+      "3",
+      "4",
+      "5"
     ],
     "answer": 0,
-    "rationale": "A. Correct. 14 x 420 / 70 = 84.\n\nB. Incorrect. 60 is not a multiple of the HCF 14.\n\nC. Incorrect. 420 cannot be divided exactly by 98.\n\nD. Incorrect. The HCF of 70 and 140 would be 70.",
+    "rationale": "A. Correct. LCM(14,21)=42 minutes. Further coincidences at 8:42 and 9:24; 10:06 is outside the window.\n\nB. Incorrect. 3 includes the initial 8:00 or 10:06.\n\nC. Incorrect. 4 overcounts coincidences.\n\nD. Incorrect. 5 confuses individual rings with shared rings.",
     "optionRationales": [
-      "14 x 420 / 70 = 84.",
-      "60 is not a multiple of the HCF 14.",
-      "420 cannot be divided exactly by 98.",
-      "The HCF of 70 and 140 would be 70."
+      "LCM(14,21)=42 minutes. Further coincidences at 8:42 and 9:24; 10:06 is outside the window.",
+      "3 includes the initial 8:00 or 10:06.",
+      "4 overcounts coincidences.",
+      "5 confuses individual rings with shared rings."
     ],
     "section": "quant",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
@@ -790,7 +790,7 @@
     "purpose": "mock",
     "chapterId": "quant-lcm-hcf",
     "topicId": "lcm-hcf",
-    "objective": "HCF times LCM equals the product of the two numbers.",
+    "objective": "Infer relative event count from common periodic schedule and window",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -798,20 +798,20 @@
     },
     "translations": {
       "hi": {
-        "text": "दो संख्याओं का म.स. 14 और ल.स. 420 है। एक संख्या 70 है। दूसरी क्या है?",
+        "text": "दो निरीक्षण अलार्म 8:00 बजे साथ बजते हैं। पहला हर 14 मिनट और दूसरा हर 21 मिनट में बजता है। 10:00 बजे तक (10:00 सहित) दोनों फिर कितनी बार साथ बजेंगे?",
         "options": [
-          "84",
-          "60",
-          "98",
-          "140"
+          "2",
+          "3",
+          "4",
+          "5"
         ],
         "optionRationales": [
-          "14×420/70=84।",
-          "60 म.स. 14 का गुणज नहीं है।",
-          "420, 98 से पूरा विभाजित नहीं होता।",
-          "70 और 140 का म.स. 70 होगा।"
+          "ल.स.प.(14,21)=42 मिनट। आगे 8:42 और 9:24 पर साथ बजेंगे; 10:06 समय सीमा से बाहर है।",
+          "3 में आरंभिक 8:00 या 10:06 शामिल है।",
+          "4 में साथ बजने की संख्या अधिक गिनी गई है।",
+          "5 व्यक्तिगत घंटियों को समान समय की घंटियों से मिलाता है।"
         ],
-        "rationale": "A. सही। 14×420/70=84।\n\nB. गलत। 60 म.स. 14 का गुणज नहीं है।\n\nC. गलत। 420, 98 से पूरा विभाजित नहीं होता।\n\nD. गलत। 70 और 140 का म.स. 70 होगा।"
+        "rationale": "A. सही। ल.स.प.(14,21)=42 मिनट। आगे 8:42 और 9:24 पर साथ बजेंगे; 10:06 समय सीमा से बाहर है।\n\nB. गलत। 3 में आरंभिक 8:00 या 10:06 शामिल है।\n\nC. गलत। 4 में साथ बजने की संख्या अधिक गिनी गई है।\n\nD. गलत। 5 व्यक्तिगत घंटियों को समान समय की घंटियों से मिलाता है।"
       }
     }
   },
@@ -971,20 +971,20 @@
   {
     "id": "rrb:level1-cbt-m06-q20",
     "difficulty": "medium",
-    "text": "If sin B = 5/13 for an acute angle B, what is cos B?",
+    "text": "Two vertical poles cast shadows on level ground at the same instant. A 9 m pole casts a 12 m shadow. If the other shadow is 20 m, how tall is the other pole?",
     "options": [
-      "5/12",
-      "12/13",
-      "13/12",
-      "8/13"
+      "16 m",
+      "15 m",
+      "12 m",
+      "20 m"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. 5/12 is tan B.\n\nB. Correct. The third side is 12, so cos B = 12/13.\n\nC. Incorrect. This is the upside down value, called sec B.\n\nD. Incorrect. You cannot get the third side by taking 13 - 5.",
+    "rationale": "A. Incorrect. 16 does not use the ratio 3:4.\n\nB. Correct. The sun's angle is the same, so height/shadow=9/12=3/4. Other height=20×3/4=15 m.\n\nC. Incorrect. 12 is the first shadow length.\n\nD. Incorrect. 20 assumes a 45° angle, inconsistent with the first pole.",
     "optionRationales": [
-      "5/12 is tan B.",
-      "The third side is 12, so cos B = 12/13.",
-      "This is the upside down value, called sec B.",
-      "You cannot get the third side by taking 13 - 5."
+      "16 does not use the ratio 3:4.",
+      "The sun's angle is the same, so height/shadow=9/12=3/4. Other height=20×3/4=15 m.",
+      "12 is the first shadow length.",
+      "20 assumes a 45° angle, inconsistent with the first pole."
     ],
     "section": "quant",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
@@ -994,7 +994,7 @@
     "purpose": "mock",
     "chapterId": "quant-trigonometry",
     "topicId": "trigonometry",
-    "objective": "A 5, 12, 13 right triangle.",
+    "objective": "Use tan and similar triangles to compare heights given shadow lengths",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -1002,40 +1002,40 @@
     },
     "translations": {
       "hi": {
-        "text": "न्यूनकोण B के लिए sin B=5/13 है। cos B कितना है?",
+        "text": "एक समतल जमीन पर दो ऊर्ध्वाधर खंभों की छाया एक ही समय पड़ती है। 9 मी के खंभे की छाया 12 मी है। दूसरे की छाया 20 मी है तो दूसरा खंभा कितना ऊँचा है?",
         "options": [
-          "5/12",
-          "12/13",
-          "13/12",
-          "8/13"
+          "16 मी",
+          "15 मी",
+          "12 मी",
+          "20 मी"
         ],
         "optionRationales": [
-          "5/12, tan B है।",
-          "तीसरी भुजा 12 है, इसलिए cos B=12/13।",
-          "यह उलटा अनुपात sec B है।",
-          "तीसरी भुजा केवल 13−5 से नहीं मिलती।"
+          "16 में 3:4 अनुपात नहीं लगाया गया है।",
+          "सूर्य का कोण समान है, इसलिए ऊँचाई/छाया=9/12=3/4। दूसरी ऊँचाई=20×3/4=15 मी।",
+          "12 पहली छाया की लंबाई है।",
+          "20 में 45° मान लिया गया है, जो पहले खंभे से मेल नहीं खाता।"
         ],
-        "rationale": "A. गलत। 5/12, tan B है।\n\nB. सही। तीसरी भुजा 12 है, इसलिए cos B=12/13।\n\nC. गलत। यह उलटा अनुपात sec B है।\n\nD. गलत। तीसरी भुजा केवल 13−5 से नहीं मिलती।"
+        "rationale": "A. गलत। 16 में 3:4 अनुपात नहीं लगाया गया है।\n\nB. सही। सूर्य का कोण समान है, इसलिए ऊँचाई/छाया=9/12=3/4। दूसरी ऊँचाई=20×3/4=15 मी।\n\nC. गलत। 12 पहली छाया की लंबाई है।\n\nD. गलत। 20 में 45° मान लिया गया है, जो पहले खंभे से मेल नहीं खाता।"
       }
     }
   },
   {
     "id": "rrb:level1-cbt-m06-q21",
-    "difficulty": "easy",
-    "text": "A train 240 m long moving at 72 km/h passes a signal post in how many seconds?",
+    "difficulty": "medium",
+    "text": "A train moving at an unchanged speed takes 24 seconds to completely cross a 300 m platform and 33 seconds to completely cross a 480 m platform. What is the train's length?",
     "options": [
-      "12",
-      "10",
-      "15",
-      "18"
+      "180 m",
+      "300 m",
+      "480 m",
+      "120 m"
     ],
     "answer": 0,
-    "rationale": "A. Correct. 72 km/h is 20 m/s. 240 / 20 = 12 seconds.\n\nB. Incorrect. In 10 seconds the train covers only 200 m.\n\nC. Incorrect. In 15 seconds it covers 300 m.\n\nD. Incorrect. In 18 seconds it covers 360 m.",
+    "rationale": "A. Correct. Extra distance=480−300=180 m in 9 s, so speed=20 m/s. Train length=24×20−300=180 m.\n\nB. Incorrect. 300 m is the shorter platform's length.\n\nC. Incorrect. 480 m is the total distance traversed in 24 s, not the train length.\n\nD. Incorrect. 120 m does not fit both crossing times.",
     "optionRationales": [
-      "72 km/h is 20 m/s. 240 / 20 = 12 seconds.",
-      "In 10 seconds the train covers only 200 m.",
-      "In 15 seconds it covers 300 m.",
-      "In 18 seconds it covers 360 m."
+      "Extra distance=480−300=180 m in 9 s, so speed=20 m/s. Train length=24×20−300=180 m.",
+      "300 m is the shorter platform's length.",
+      "480 m is the total distance traversed in 24 s, not the train length.",
+      "120 m does not fit both crossing times."
     ],
     "section": "quant",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
@@ -1045,7 +1045,7 @@
     "purpose": "mock",
     "chapterId": "quant-speed-distance",
     "topicId": "speed-distance",
-    "objective": "The train must travel its own length.",
+    "objective": "Infer train length using difference in crossing durations across two platforms",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -1053,40 +1053,40 @@
     },
     "translations": {
       "hi": {
-        "text": "240 मीटर लंबी रेलगाड़ी 72 किमी/घंटा की चाल से एक सिग्नल खंभे को कितने सेकंड में पार करेगी?",
+        "text": "एक ट्रेन समान चाल से 300 मी लंबा प्लेटफॉर्म पूरा पार करने में 24 सेकंड और 480 मी लंबा प्लेटफॉर्म पूरा पार करने में 33 सेकंड लेती है। ट्रेन की लंबाई कितनी है?",
         "options": [
-          "12",
-          "10",
-          "15",
-          "18"
+          "180 मी",
+          "300 मी",
+          "480 मी",
+          "120 मी"
         ],
         "optionRationales": [
-          "72 किमी/घंटा=20 मी/से। 240/20=12 सेकंड।",
-          "10 सेकंड में 200 मीटर ही तय होंगे।",
-          "15 सेकंड में 300 मीटर तय होंगे।",
-          "18 सेकंड में 360 मीटर तय होंगे।"
+          "अतिरिक्त दूरी=480−300=180 मी, 9 सेकंड में; चाल=20 मी/से। ट्रेन की लंबाई=24×20−300=180 मी।",
+          "300 मी छोटे प्लेटफॉर्म की लंबाई है।",
+          "480 मी 24 सेकंड में तय कुल दूरी है, ट्रेन की लंबाई नहीं।",
+          "120 मी दोनों पार करने के समयों से मेल नहीं खाती।"
         ],
-        "rationale": "A. सही। 72 किमी/घंटा=20 मी/से। 240/20=12 सेकंड।\n\nB. गलत। 10 सेकंड में 200 मीटर ही तय होंगे।\n\nC. गलत। 15 सेकंड में 300 मीटर तय होंगे।\n\nD. गलत। 18 सेकंड में 360 मीटर तय होंगे।"
+        "rationale": "A. सही। अतिरिक्त दूरी=480−300=180 मी, 9 सेकंड में; चाल=20 मी/से। ट्रेन की लंबाई=24×20−300=180 मी।\n\nB. गलत। 300 मी छोटे प्लेटफॉर्म की लंबाई है।\n\nC. गलत। 480 मी 24 सेकंड में तय कुल दूरी है, ट्रेन की लंबाई नहीं।\n\nD. गलत। 120 मी दोनों पार करने के समयों से मेल नहीं खाती।"
       }
     }
   },
   {
     "id": "rrb:level1-cbt-m06-q22",
-    "difficulty": "easy",
-    "text": "The sum of three consecutive odd numbers is 147. What is the largest?",
+    "difficulty": "medium",
+    "text": "Which number can be written as the difference between squares of two consecutive positive integers?",
     "options": [
-      "49",
-      "53",
-      "47",
-      "51"
+      "36",
+      "38",
+      "40",
+      "35"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. 49 is the middle number.\n\nB. Incorrect. This would make the three numbers add to 153.\n\nC. Incorrect. 47 is the smallest number.\n\nD. Correct. The middle is 147 / 3 = 49, so the numbers are 47, 49 and 51.",
+    "rationale": "A. Incorrect. 36 is even and cannot be such a difference.\n\nB. Incorrect. 38 is even.\n\nC. Incorrect. 40 is even.\n\nD. Correct. (n+1)²−n²=2n+1 is odd; 35=18²−17².",
     "optionRationales": [
-      "49 is the middle number.",
-      "This would make the three numbers add to 153.",
-      "47 is the smallest number.",
-      "The middle is 147 / 3 = 49, so the numbers are 47, 49 and 51."
+      "36 is even and cannot be such a difference.",
+      "38 is even.",
+      "40 is even.",
+      "(n+1)²−n²=2n+1 is odd; 35=18²−17²."
     ],
     "section": "quant",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
@@ -1096,7 +1096,7 @@
     "purpose": "mock",
     "chapterId": "quant-number-system",
     "topicId": "number-system",
-    "objective": "The middle number is the average.",
+    "objective": "Identify which listed integer can be expressed as difference of two squares of consecutive integers",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -1104,20 +1104,20 @@
     },
     "translations": {
       "hi": {
-        "text": "तीन क्रमागत विषम संख्याओं का योग 147 है। सबसे बड़ी संख्या क्या है?",
+        "text": "कौन-सी संख्या दो लगातार धनात्मक पूर्णांकों के वर्गों के अंतर के रूप में लिखी जा सकती है?",
         "options": [
-          "49",
-          "53",
-          "47",
-          "51"
+          "36",
+          "38",
+          "40",
+          "35"
         ],
         "optionRationales": [
-          "49 बीच की संख्या है।",
-          "सबसे बड़ी 53 होने पर तीनों का योग 153 होगा।",
-          "47 सबसे छोटी संख्या है।",
-          "बीच की संख्या 147/3=49 है। संख्याएँ 47,49,51 हैं।"
+          "36 सम है, इसलिए ऐसा अंतर नहीं हो सकता।",
+          "38 सम है।",
+          "40 सम है।",
+          "(n+1)²−n²=2n+1 विषम है; 35=18²−17²।"
         ],
-        "rationale": "A. गलत। 49 बीच की संख्या है।\n\nB. गलत। सबसे बड़ी 53 होने पर तीनों का योग 153 होगा।\n\nC. गलत। 47 सबसे छोटी संख्या है।\n\nD. सही। बीच की संख्या 147/3=49 है। संख्याएँ 47,49,51 हैं।"
+        "rationale": "A. गलत। 36 सम है, इसलिए ऐसा अंतर नहीं हो सकता।\n\nB. गलत। 38 सम है।\n\nC. गलत। 40 सम है।\n\nD. सही। (n+1)²−n²=2n+1 विषम है; 35=18²−17²।"
       }
     }
   },

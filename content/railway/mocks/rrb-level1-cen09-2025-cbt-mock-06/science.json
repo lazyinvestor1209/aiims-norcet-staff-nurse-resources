@@ -307,26 +307,26 @@
   },
   {
     "id": "rrb:level1-cbt-m06-s07",
-    "difficulty": "difficult",
-    "text": "A wire of resistance R is stretched uniformly to twice its length without changing its volume. Its new resistance is",
+    "difficulty": "medium",
+    "text": "Two wires A and B have equal electrical resistance and the same cross-sectional area at a fixed temperature. B is three times as long as A. What is B's resistivity compared with A's?",
     "options": [
-      "2R",
-      "R/2",
-      "4R",
-      "R"
+      "Three times",
+      "Equal",
+      "One-third",
+      "Nine times"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. This counts the longer length but forgets that the wire also gets thinner.\n\nB. Incorrect. A longer and thinner wire resists more, not less.\n\nC. Correct. Length becomes 2 times and the cross-section becomes half. Resistance therefore becomes 2 x 2 = 4 times.\n\nD. Incorrect. The volume stays the same, but the shape changes, so resistance changes.",
+    "rationale": "A. Incorrect. Three times would make B's resistance nine times A's.\n\nB. Incorrect. Equal resistivity with three times length would make B's resistance three times A's.\n\nC. Correct. From R=ρL/A, equal R and area mean ρ is inversely proportional to length. Thus ρB=ρA/3.\n\nD. Incorrect. Nine times is not consistent with equal resistance.",
     "optionRationales": [
-      "This counts the longer length but forgets that the wire also gets thinner.",
-      "A longer and thinner wire resists more, not less.",
-      "Length becomes 2 times and the cross-section becomes half. Resistance therefore becomes 2 x 2 = 4 times.",
-      "The volume stays the same, but the shape changes, so resistance changes."
+      "Three times would make B's resistance nine times A's.",
+      "Equal resistivity with three times length would make B's resistance three times A's.",
+      "From R=ρL/A, equal R and area mean ρ is inversely proportional to length. Thus ρB=ρA/3.",
+      "Nine times is not consistent with equal resistance."
     ],
     "section": "science",
     "chapterId": "ga-science",
     "topicId": "resistance",
-    "objective": "Stretching makes the wire both longer and thinner.",
+    "objective": "Compare resistivity of equal-resistance wires with different lengths and identical cross sections",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -335,24 +335,24 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+      "reference": "Original NCERT concept application, Class X Electricity Eq. (11.10), https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=8."
     },
     "translations": {
       "hi": {
-        "text": "R प्रतिरोध वाले तार का आयतन बदले बिना उसे समान रूप से खींचकर उसकी लंबाई दोगुनी की जाती है। नया प्रतिरोध कितना होगा?",
+        "text": "निश्चित तापमान पर दो तारों A और B का विद्युत प्रतिरोध और अनुप्रस्थ काट का क्षेत्रफल बराबर हैं। B की लंबाई A की तीन गुनी है। B की प्रतिरोधकता A की तुलना में कितनी है?",
         "options": [
-          "2R",
-          "R/2",
-          "4R",
-          "R"
+          "तीन गुनी",
+          "बराबर",
+          "एक-तिहाई",
+          "नौ गुनी"
         ],
         "optionRationales": [
-          "इसमें लंबाई बढ़ना गिना गया है, लेकिन अनुप्रस्थ क्षेत्रफल घटना नहीं।",
-          "लंबे और पतले तार का प्रतिरोध बढ़ता है।",
-          "लंबाई दोगुनी और क्षेत्रफल आधा हो जाता है। प्रतिरोध 2×2=4 गुना होता है।",
-          "आयतन समान है लेकिन आकार बदलने से प्रतिरोध बदल जाता है।"
+          "तीन गुनी होने से B का प्रतिरोध A का नौ गुना हो जाएगा।",
+          "समान प्रतिरोधकता और तीन गुनी लंबाई से B का प्रतिरोध तीन गुना होगा।",
+          "R=ρL/A के अनुसार समान R और क्षेत्रफल पर ρ लंबाई के व्युत्क्रमानुपाती है। इसलिए ρB=ρA/3।",
+          "नौ गुनी प्रतिरोधकता समान प्रतिरोध के अनुरूप नहीं है।"
         ],
-        "rationale": "A. गलत। इसमें लंबाई बढ़ना गिना गया है, लेकिन अनुप्रस्थ क्षेत्रफल घटना नहीं।\n\nB. गलत। लंबे और पतले तार का प्रतिरोध बढ़ता है।\n\nC. सही। लंबाई दोगुनी और क्षेत्रफल आधा हो जाता है। प्रतिरोध 2×2=4 गुना होता है।\n\nD. गलत। आयतन समान है लेकिन आकार बदलने से प्रतिरोध बदल जाता है।"
+        "rationale": "A. गलत। तीन गुनी होने से B का प्रतिरोध A का नौ गुना हो जाएगा।\n\nB. गलत। समान प्रतिरोधकता और तीन गुनी लंबाई से B का प्रतिरोध तीन गुना होगा।\n\nC. सही। R=ρL/A के अनुसार समान R और क्षेत्रफल पर ρ लंबाई के व्युत्क्रमानुपाती है। इसलिए ρB=ρA/3।\n\nD. गलत। नौ गुनी प्रतिरोधकता समान प्रतिरोध के अनुरूप नहीं है।"
       }
     }
   },
@@ -613,26 +613,26 @@
   },
   {
     "id": "rrb:level1-cbt-m06-s13",
-    "difficulty": "easy",
-    "text": "Coating iron sheets with a layer of zinc is called",
+    "difficulty": "medium",
+    "text": "An aluminium component is deliberately given a thicker surface layer of its own oxide by anodising. What advantage is sought?",
     "options": [
-      "anodising",
-      "smelting",
-      "galvanisation",
-      "calcination"
+      "Conversion of aluminium into iron",
+      "Removal of all oxygen from the surface",
+      "Improved resistance to corrosion",
+      "Making the entire metal soluble in water"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. Anodising thickens the oxide layer on aluminium.\n\nB. Incorrect. Smelting is taking a metal out of its ore using heat.\n\nC. Correct. Galvanisation covers iron with zinc, which keeps air and water away from the iron.\n\nD. Incorrect. Calcination is strongly heating an ore with little air.",
+    "rationale": "A. Incorrect. Anodising does not transform elements.\n\nB. Incorrect. The process forms oxide rather than removing oxygen.\n\nC. Correct. A thicker protective aluminium oxide coating helps resist further corrosion.\n\nD. Incorrect. It protects the metal; it does not make all of it water-soluble.",
     "optionRationales": [
-      "Anodising thickens the oxide layer on aluminium.",
-      "Smelting is taking a metal out of its ore using heat.",
-      "Galvanisation covers iron with zinc, which keeps air and water away from the iron.",
-      "Calcination is strongly heating an ore with little air."
+      "Anodising does not transform elements.",
+      "The process forms oxide rather than removing oxygen.",
+      "A thicker protective aluminium oxide coating helps resist further corrosion.",
+      "It protects the metal; it does not make all of it water-soluble."
     ],
     "section": "science",
     "chapterId": "ga-science",
     "topicId": "corrosion",
-    "objective": "A zinc coat protects iron from rust.",
+    "objective": "Identify purpose of strengthening aluminium oxide coating by anodising",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -641,24 +641,24 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+      "reference": "Original concept; NCERT Class X Science Hindi, Metals and Non-metals, anodising: https://ncert.nic.in/textbook/pdf/jhsc103.pdf#page=7."
     },
     "translations": {
       "hi": {
-        "text": "लोहे की चादर पर जिंक की परत चढ़ाने को क्या कहते हैं?",
+        "text": "एल्युमिनियम के एक घटक पर ऐनोडीकरण द्वारा उसके अपने ऑक्साइड की अधिक मोटी परत बनाई जाती है। इससे कौन-सा लाभ प्राप्त करना है?",
         "options": [
-          "ऐनोडीकरण",
-          "प्रगलन",
-          "जस्तीकरण (गैल्वनीकरण)",
-          "निस्तापन"
+          "एल्युमिनियम का लोहे में बदलना",
+          "सतह से सारी ऑक्सीजन हटाना",
+          "संक्षारण के प्रति बेहतर प्रतिरोध",
+          "पूरी धातु को पानी में घुलनशील बनाना"
         ],
         "optionRationales": [
-          "ऐनोडीकरण में एल्युमिनियम पर ऑक्साइड परत मोटी की जाती है।",
-          "प्रगलन में ताप द्वारा अयस्क से धातु निकाली जाती है।",
-          "जस्तीकरण में जिंक की परत लोहे को वायु और जल से बचाती है तथा जंग कम करती है।",
-          "निस्तापन में अयस्क को कम या बिना वायु के प्रबल ताप दिया जाता है।"
+          "ऐनोडीकरण तत्वों को नहीं बदलता।",
+          "प्रक्रिया ऑक्साइड बनाती है, ऑक्सीजन हटाती नहीं।",
+          "एल्युमिनियम ऑक्साइड की मोटी सुरक्षात्मक परत आगे के संक्षारण को रोकने में सहायता करती है।",
+          "यह धातु की रक्षा करता है, उसे पूरा जल में घुलनशील नहीं बनाता।"
         ],
-        "rationale": "A. गलत। ऐनोडीकरण में एल्युमिनियम पर ऑक्साइड परत मोटी की जाती है।\n\nB. गलत। प्रगलन में ताप द्वारा अयस्क से धातु निकाली जाती है।\n\nC. सही। जस्तीकरण में जिंक की परत लोहे को वायु और जल से बचाती है तथा जंग कम करती है।\n\nD. गलत। निस्तापन में अयस्क को कम या बिना वायु के प्रबल ताप दिया जाता है।"
+        "rationale": "A. गलत। ऐनोडीकरण तत्वों को नहीं बदलता।\n\nB. गलत। प्रक्रिया ऑक्साइड बनाती है, ऑक्सीजन हटाती नहीं।\n\nC. सही। एल्युमिनियम ऑक्साइड की मोटी सुरक्षात्मक परत आगे के संक्षारण को रोकने में सहायता करती है।\n\nD. गलत। यह धातु की रक्षा करता है, उसे पूरा जल में घुलनशील नहीं बनाता।"
       }
     }
   },
@@ -919,26 +919,26 @@
   },
   {
     "id": "rrb:level1-cbt-m06-s19",
-    "difficulty": "easy",
-    "text": "Which blood component is chiefly involved in initiating clot formation at a cut?",
+    "difficulty": "medium",
+    "text": "A tissue fluid is collected in tiny lymphatic capillaries and then passes into larger lymphatic vessels. Where does this fluid ultimately return under normal conditions?",
     "options": [
-      "Red blood cells",
-      "Platelets",
-      "Lymphocytes only",
-      "Plasma cells"
+      "Into the stomach lumen",
+      "Into larger veins and back to the blood",
+      "Into the trachea",
+      "Directly into the renal pelvis as urine"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. Red blood cells mainly carry oxygen.\n\nB. Correct. Platelets stick together at the cut and start the process that forms a clot.\n\nC. Incorrect. Lymphocytes help the body fight infection.\n\nD. Incorrect. Plasma cells make antibodies.",
+    "rationale": "A. Incorrect. The stomach lumen is not the normal lymph return route.\n\nB. Correct. Lymphatic vessels ultimately drain into larger veins, returning fluid to the bloodstream.\n\nC. Incorrect. The trachea conducts air.\n\nD. Incorrect. The renal pelvis collects urine; it is not where lymphatic vessels return tissue fluid.",
     "optionRationales": [
-      "Red blood cells mainly carry oxygen.",
-      "Platelets stick together at the cut and start the process that forms a clot.",
-      "Lymphocytes help the body fight infection.",
-      "Plasma cells make antibodies."
+      "The stomach lumen is not the normal lymph return route.",
+      "Lymphatic vessels ultimately drain into larger veins, returning fluid to the bloodstream.",
+      "The trachea conducts air.",
+      "The renal pelvis collects urine; it is not where lymphatic vessels return tissue fluid."
     ],
     "section": "science",
     "chapterId": "ga-science",
     "topicId": "blood",
-    "objective": "Platelets start the clot.",
+    "objective": "Identify lymph's route of returning tissue fluid to circulation",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -947,49 +947,49 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+      "reference": "NCERT Class X Life Processes, lymph, https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=16."
     },
     "translations": {
       "hi": {
-        "text": "कटने पर रक्त का थक्का बनने में मुख्यतः कौन-से रक्त घटक सहायक होते हैं?",
+        "text": "ऊतक द्रव छोटी लसीका केशिकाओं में इकट्ठा होता है और फिर बड़ी लसीका वाहिकाओं में जाता है। सामान्य परिस्थितियों में यह द्रव अंततः कहाँ लौटता है?",
         "options": [
-          "लाल रक्त कोशिकाएँ",
-          "प्लेटलेट्स (बिंबाणु)",
-          "केवल लिम्फोसाइट्स",
-          "प्लाज्मा कोशिकाएँ"
+          "पेट की गुहा में",
+          "बड़ी शिराओं में होकर वापस रक्त में",
+          "श्वासनली में",
+          "सीधे मूत्र के रूप में वृक्क श्रोणि में"
         ],
         "optionRationales": [
-          "लाल रक्त कोशिकाएँ मुख्य रूप से ऑक्सीजन ढोती हैं।",
-          "प्लेटलेट्स क्षतिग्रस्त स्थान पर जुड़कर थक्का बनने की प्रक्रिया शुरू करते हैं।",
-          "लिम्फोसाइट्स प्रतिरक्षा में सहायक होते हैं।",
-          "प्लाज्मा कोशिकाएँ प्रतिरक्षी बनाती हैं।"
+          "पेट की गुहा लसीका लौटने का सामान्य मार्ग नहीं है।",
+          "लसीका वाहिकाएँ अंततः बड़ी शिराओं में खुलती हैं और द्रव वापस रक्त में जाता है।",
+          "श्वासनली वायु ले जाती है।",
+          "वृक्क श्रोणि मूत्र एकत्र करती है; वहाँ लसीका वाहिकाएँ ऊतक द्रव नहीं लौटातीं।"
         ],
-        "rationale": "A. गलत। लाल रक्त कोशिकाएँ मुख्य रूप से ऑक्सीजन ढोती हैं।\n\nB. सही। प्लेटलेट्स क्षतिग्रस्त स्थान पर जुड़कर थक्का बनने की प्रक्रिया शुरू करते हैं।\n\nC. गलत। लिम्फोसाइट्स प्रतिरक्षा में सहायक होते हैं।\n\nD. गलत। प्लाज्मा कोशिकाएँ प्रतिरक्षी बनाती हैं।"
+        "rationale": "A. गलत। पेट की गुहा लसीका लौटने का सामान्य मार्ग नहीं है।\n\nB. सही। लसीका वाहिकाएँ अंततः बड़ी शिराओं में खुलती हैं और द्रव वापस रक्त में जाता है।\n\nC. गलत। श्वासनली वायु ले जाती है।\n\nD. गलत। वृक्क श्रोणि मूत्र एकत्र करती है; वहाँ लसीका वाहिकाएँ ऊतक द्रव नहीं लौटातीं।"
       }
     }
   },
   {
     "id": "rrb:level1-cbt-m06-s20",
-    "difficulty": "easy",
-    "text": "Which pigment in red blood cells carries oxygen?",
+    "difficulty": "medium",
+    "text": "Carbon dioxide is more soluble in water than oxygen. Which statement best follows for human blood transport of carbon dioxide?",
     "options": [
-      "Melanin",
-      "Haemoglobin",
-      "Chlorophyll",
-      "Bilirubin"
+      "It can only be transported as solid particles.",
+      "Much is carried through aqueous blood in dissolved or converted forms such as bicarbonate.",
+      "It cannot enter the blood from tissue cells.",
+      "All is carried as oxygen bound to haemoglobin."
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. Melanin gives colour to skin and hair.\n\nB. Correct. Haemoglobin picks up oxygen in the lungs and releases it in the tissues.\n\nC. Incorrect. Chlorophyll is the green pigment of plants.\n\nD. Incorrect. Bilirubin is a yellow waste made when old red cells break down.",
+    "rationale": "A. Incorrect. CO₂ is not transported as solid particles.\n\nB. Correct. CO₂ interacts with aqueous blood and is predominantly transported as bicarbonate, with some dissolved and protein-bound CO₂.\n\nC. Incorrect. CO₂ moves from tissues into blood for transport to the lungs.\n\nD. Incorrect. Oxygen and carbon dioxide have distinct transport mechanisms.",
     "optionRationales": [
-      "Melanin gives colour to skin and hair.",
-      "Haemoglobin picks up oxygen in the lungs and releases it in the tissues.",
-      "Chlorophyll is the green pigment of plants.",
-      "Bilirubin is a yellow waste made when old red cells break down."
+      "CO₂ is not transported as solid particles.",
+      "CO₂ interacts with aqueous blood and is predominantly transported as bicarbonate, with some dissolved and protein-bound CO₂.",
+      "CO₂ moves from tissues into blood for transport to the lungs.",
+      "Oxygen and carbon dioxide have distinct transport mechanisms."
     ],
     "section": "science",
     "chapterId": "ga-science",
     "topicId": "blood",
-    "objective": "Haemoglobin carries oxygen around the body.",
+    "objective": "Explain physiological basis of different transport forms for respiratory gases",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -998,24 +998,24 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+      "reference": "NCERT Class X Life Processes, p.90 gases, https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=12; bicarbonate corroboration, NCBI Bookshelf, Physiology Carbon Dioxide Transport, https://www.ncbi.nlm.nih.gov/books/NBK532988/?report=printable."
     },
     "translations": {
       "hi": {
-        "text": "लाल रक्त कोशिकाओं में कौन-सा वर्णक ऑक्सीजन ले जाता है?",
+        "text": "कार्बन डाइऑक्साइड, ऑक्सीजन की अपेक्षा पानी में अधिक घुलनशील है। मानव रक्त में कार्बन डाइऑक्साइड के परिवहन के संबंध में कौन-सा कथन सबसे उपयुक्त है?",
         "options": [
-          "मेलेनिन",
-          "हीमोग्लोबिन",
-          "क्लोरोफिल",
-          "बिलीरुबिन"
+          "यह केवल ठोस कणों के रूप में जा सकती है।",
+          "इसका बड़ा भाग रक्त के जलीय माध्यम में घुलित या बाइकार्बोनेट जैसे परिवर्तित रूपों में जाता है।",
+          "यह ऊतक कोशिकाओं से रक्त में नहीं जा सकती।",
+          "इसका पूरा परिवहन हीमोग्लोबिन से जुड़ी ऑक्सीजन के रूप में होता है।"
         ],
         "optionRationales": [
-          "मेलेनिन त्वचा और बालों के रंग में योगदान देता है।",
-          "हीमोग्लोबिन फेफड़ों में ऑक्सीजन ग्रहण कर ऊतकों तक पहुँचाता है।",
-          "क्लोरोफिल पौधों का हरा वर्णक है।",
-          "बिलीरुबिन लाल रक्त कोशिकाओं के विघटन से बना पीला अपशिष्ट वर्णक है।"
+          "CO₂ ठोस कण के रूप में नहीं जाती।",
+          "CO₂ रक्त के जलीय माध्यम में क्रिया करती है; मुख्यतः बाइकार्बोनेट के रूप में तथा कुछ घुलित और प्रोटीन से जुड़े रूप में जाती है।",
+          "CO₂ फेफड़ों तक पहुँचने के लिए ऊतकों से रक्त में जाती है।",
+          "ऑक्सीजन और कार्बन डाइऑक्साइड के परिवहन तंत्र भिन्न हैं।"
         ],
-        "rationale": "A. गलत। मेलेनिन त्वचा और बालों के रंग में योगदान देता है।\n\nB. सही। हीमोग्लोबिन फेफड़ों में ऑक्सीजन ग्रहण कर ऊतकों तक पहुँचाता है।\n\nC. गलत। क्लोरोफिल पौधों का हरा वर्णक है।\n\nD. गलत। बिलीरुबिन लाल रक्त कोशिकाओं के विघटन से बना पीला अपशिष्ट वर्णक है।"
+        "rationale": "A. गलत। CO₂ ठोस कण के रूप में नहीं जाती।\n\nB. सही। CO₂ रक्त के जलीय माध्यम में क्रिया करती है; मुख्यतः बाइकार्बोनेट के रूप में तथा कुछ घुलित और प्रोटीन से जुड़े रूप में जाती है।\n\nC. गलत। CO₂ फेफड़ों तक पहुँचने के लिए ऊतकों से रक्त में जाती है।\n\nD. गलत। ऑक्सीजन और कार्बन डाइऑक्साइड के परिवहन तंत्र भिन्न हैं।"
       }
     }
   },
@@ -1175,25 +1175,25 @@
   {
     "id": "rrb:level1-cbt-m06-s24",
     "difficulty": "medium",
-    "text": "In a food chain of grass, grasshopper, frog and snake, which organism is the secondary consumer?",
+    "text": "In a field ecosystem, nutrients from decaying organisms may enter the soil and be used again by plants. Why is the energy in food not recycled to sunlight in the same way?",
     "options": [
-      "Grass",
-      "Grasshopper",
-      "Frog",
-      "Snake"
+      "All food energy remains stored indefinitely in producers.",
+      "Consumers generate new solar energy.",
+      "Usable energy passes onward and much is dispersed as heat at successive levels.",
+      "Decomposers reverse energy transfer completely."
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. Grass makes its own food, so it is the producer.\n\nB. Incorrect. The grasshopper eats grass, so it is the primary consumer.\n\nC. Correct. The frog eats the grasshopper, which makes it the secondary consumer.\n\nD. Incorrect. The snake eats the frog, so it is the tertiary consumer.",
+    "rationale": "A. Incorrect. Energy is transferred and dissipated.\n\nB. Incorrect. Consumers cannot replenish solar energy.\n\nC. Correct. Energy transfer is one-way with losses of usable energy to the environment, while matter can cycle.\n\nD. Incorrect. Decomposition recycles matter but does not restore usable energy at the previous level.",
     "optionRationales": [
-      "Grass makes its own food, so it is the producer.",
-      "The grasshopper eats grass, so it is the primary consumer.",
-      "The frog eats the grasshopper, which makes it the secondary consumer.",
-      "The snake eats the frog, so it is the tertiary consumer."
+      "Energy is transferred and dissipated.",
+      "Consumers cannot replenish solar energy.",
+      "Energy transfer is one-way with losses of usable energy to the environment, while matter can cycle.",
+      "Decomposition recycles matter but does not restore usable energy at the previous level."
     ],
     "section": "science",
     "chapterId": "ga-science",
     "topicId": "food-chain",
-    "objective": "The secondary consumer eats the first plant eater.",
+    "objective": "Distinguish unidirectional ecological energy flow from recycled matter",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -1202,49 +1202,49 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+      "reference": "NCERT Class X Our Environment, unidirectional energy flow, https://www.ncert.nic.in/textbook/pdf/jesc113.pdf#page=4."
     },
     "translations": {
       "hi": {
-        "text": "घास → टिड्डा → मेंढक → साँप खाद्य शृंखला में द्वितीयक उपभोक्ता कौन है?",
+        "text": "खेत के पारितंत्र में मृत जीवों के पोषक तत्व मिट्टी में जाकर पौधों द्वारा फिर से उपयोग हो सकते हैं। भोजन की ऊर्जा इसी तरह सूर्यप्रकाश में पुनर्चक्रित क्यों नहीं होती?",
         "options": [
-          "घास",
-          "टिड्डा",
-          "मेंढक",
-          "साँप"
+          "भोजन की सारी ऊर्जा उत्पादकों में अनिश्चितकाल तक संग्रहित रहती है।",
+          "उपभोक्ता नई सौर ऊर्जा बनाते हैं।",
+          "उपयोगी ऊर्जा आगे जाती है और क्रमिक स्तरों पर उसका बड़ा भाग ऊष्मा के रूप में बिखरता है।",
+          "अपघटक ऊर्जा स्थानांतरण पूरी तरह उलट देते हैं।"
         ],
         "optionRationales": [
-          "घास अपना भोजन बनाती है, इसलिए उत्पादक है।",
-          "टिड्डा घास खाता है, इसलिए प्राथमिक उपभोक्ता है।",
-          "मेंढक टिड्डा खाता है, इसलिए द्वितीयक उपभोक्ता है।",
-          "साँप मेंढक खाता है, इसलिए तृतीयक उपभोक्ता है।"
+          "ऊर्जा स्थानांतरित होती है और बिखरती है।",
+          "उपभोक्ता सौर ऊर्जा की पूर्ति नहीं करते।",
+          "ऊर्जा का स्थानांतरण एकदिश है और उपयोगी ऊर्जा पर्यावरण में बिखरती है, जबकि पदार्थ चक्रित हो सकते हैं।",
+          "अपघटन पदार्थ पुनर्चक्रित करता है, पिछले स्तर की उपयोगी ऊर्जा वापस नहीं देता।"
         ],
-        "rationale": "A. गलत। घास अपना भोजन बनाती है, इसलिए उत्पादक है।\n\nB. गलत। टिड्डा घास खाता है, इसलिए प्राथमिक उपभोक्ता है।\n\nC. सही। मेंढक टिड्डा खाता है, इसलिए द्वितीयक उपभोक्ता है।\n\nD. गलत। साँप मेंढक खाता है, इसलिए तृतीयक उपभोक्ता है।"
+        "rationale": "A. गलत। ऊर्जा स्थानांतरित होती है और बिखरती है।\n\nB. गलत। उपभोक्ता सौर ऊर्जा की पूर्ति नहीं करते।\n\nC. सही। ऊर्जा का स्थानांतरण एकदिश है और उपयोगी ऊर्जा पर्यावरण में बिखरती है, जबकि पदार्थ चक्रित हो सकते हैं।\n\nD. गलत। अपघटन पदार्थ पुनर्चक्रित करता है, पिछले स्तर की उपयोगी ऊर्जा वापस नहीं देता।"
       }
     }
   },
   {
     "id": "rrb:level1-cbt-m06-s25",
-    "difficulty": "easy",
-    "text": "Which sex chromosomes are normally present in a human male?",
+    "difficulty": "medium",
+    "text": "A bacterial population contains a small inherited heat-tolerant variant before its environment becomes warmer. Why might this variation help the population persist?",
     "options": [
-      "XX",
-      "XY",
-      "YY",
-      "XO"
+      "Every individual must immediately acquire the same inherited trait.",
+      "Heat-tolerant individuals may survive and reproduce when others cannot.",
+      "Temperature will remain unchanged because the variants exist.",
+      "Inherited variations always make all organisms equally successful."
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. XX is the usual pair in females.\n\nB. Correct. A male usually gets an X from his mother and a Y from his father.\n\nC. Incorrect. A person needs at least one X to survive.\n\nD. Incorrect. XO means one sex chromosome is missing, which is not the normal male pattern.",
+    "rationale": "A. Incorrect. Individuals do not necessarily gain a new inherited trait because it is needed.\n\nB. Correct. Pre-existing heritable differences can increase survival of some individuals when conditions change.\n\nC. Incorrect. The presence of a variant does not stop temperature changing.\n\nD. Incorrect. Different variations may have different survival effects.",
     "optionRationales": [
-      "XX is the usual pair in females.",
-      "A male usually gets an X from his mother and a Y from his father.",
-      "A person needs at least one X to survive.",
-      "XO means one sex chromosome is missing, which is not the normal male pattern."
+      "Individuals do not necessarily gain a new inherited trait because it is needed.",
+      "Pre-existing heritable differences can increase survival of some individuals when conditions change.",
+      "The presence of a variant does not stop temperature changing.",
+      "Different variations may have different survival effects."
     ],
     "section": "science",
     "chapterId": "ga-science",
     "topicId": "heredity",
-    "objective": "Males usually have one X and one Y.",
+    "objective": "Explain why pre-existing inherited variation improves persistence under environmental shift",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -1253,24 +1253,24 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+      "reference": "Original NCERT Class X Heredity/How do Organisms Reproduce concept application, https://ncert.nic.in/textbook/pdf/jesc108.pdf#page=1 and https://www.ncert.nic.in/textbook/pdf/jesc107.pdf#page=2."
     },
     "translations": {
       "hi": {
-        "text": "मानव पुरुष में सामान्यतः कौन-से लिंग गुणसूत्र होते हैं?",
+        "text": "एक जीवाणु आबादी में वातावरण गर्म होने से पहले ही एक छोटा आनुवंशिक रूप से ऊष्मा-सहिष्णु प्रकार मौजूद है। यह विविधता आबादी को बने रहने में कैसे मदद कर सकती है?",
         "options": [
-          "XX",
-          "XY",
-          "YY",
-          "XO"
+          "हर जीव को तुरंत वही आनुवंशिक गुण प्राप्त होना अनिवार्य है।",
+          "ऊष्मा-सहिष्णु जीव अन्य जीवों के न बच पाने पर भी जीवित रहकर प्रजनन कर सकते हैं।",
+          "विविध प्रकारों के मौजूद होने से तापमान नहीं बदलेगा।",
+          "आनुवंशिक विविधताएँ हमेशा सभी जीवों को समान रूप से सफल बनाती हैं।"
         ],
         "optionRationales": [
-          "XX सामान्यतः स्त्रियों में पाए जाते हैं।",
-          "पुरुष की सामान्य गुणसूत्र संरचना में माता से X और पिता से Y मिलता है।",
-          "जीवित मानव में कम-से-कम एक X आवश्यक है।",
-          "XO सामान्य पुरुष लिंग गुणसूत्र विन्यास नहीं है।"
+          "आवश्यकता होने मात्र से हर जीव को नया वंशानुगत गुण नहीं मिलता।",
+          "परिस्थिति बदलने पर पहले से मौजूद वंशानुगत अंतर कुछ जीवों की उत्तरजीविता बढ़ा सकते हैं।",
+          "किसी प्रकार की मौजूदगी तापमान बदलना नहीं रोकती।",
+          "अलग विविधताओं के उत्तरजीविता प्रभाव भिन्न हो सकते हैं।"
         ],
-        "rationale": "A. गलत। XX सामान्यतः स्त्रियों में पाए जाते हैं।\n\nB. सही। पुरुष की सामान्य गुणसूत्र संरचना में माता से X और पिता से Y मिलता है।\n\nC. गलत। जीवित मानव में कम-से-कम एक X आवश्यक है।\n\nD. गलत। XO सामान्य पुरुष लिंग गुणसूत्र विन्यास नहीं है।"
+        "rationale": "A. गलत। आवश्यकता होने मात्र से हर जीव को नया वंशानुगत गुण नहीं मिलता।\n\nB. सही। परिस्थिति बदलने पर पहले से मौजूद वंशानुगत अंतर कुछ जीवों की उत्तरजीविता बढ़ा सकते हैं।\n\nC. गलत। किसी प्रकार की मौजूदगी तापमान बदलना नहीं रोकती।\n\nD. गलत। अलग विविधताओं के उत्तरजीविता प्रभाव भिन्न हो सकते हैं।"
       }
     }
   }
