@@ -6,7 +6,7 @@ from __future__ import annotations
 from dataclasses import dataclass,asdict
 from hashlib import sha256
 import datetime as dt
-import io,json,math,re,subprocess,tempfile,unicodedata,wave
+import hmac,io,json,math,re,subprocess,tempfile,unicodedata,wave
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib import request
@@ -182,7 +182,7 @@ def validate_voice_admission(ad,key,now,script):
  if reset-now<=dt.timedelta(minutes=3):raise Held("VOICE_RESET_BOUNDARY")
  if not all(issha(x) for x in (ad.project_sha256,ad.key_sha256,ad.owner_review_sha256,ad.contract_sha256,ad.transcript_sha256)) or ad.transcript_sha256!=script.transcript_sha256 or ad.template_sha256!=script.template_sha256 or ad.source_sha256!=script.source_sha256:
   raise Held("VOICE_REVIEW_PIN_MISMATCH")
- if not isinstance(key,str) or len(key)<20 or key.strip()!=key or any(c.isspace() for c in key) or sha256(key[-4:].encode()).hexdigest()!=ad.key_hint_sha256:
+ if not isinstance(key,str) or len(key)<20 or key.strip()!=key or any(c.isspace() for c in key) or not hmac.compare_digest(sha256(key.encode()).hexdigest(),ad.key_sha256):
   raise Held("VOICE_KEY_MAPPING_MISMATCH")
  if not ad.durable_slot.startswith("nursing:"):raise Held("VOICE_SLOT_SCOPE")
  m=crpf.manifest()
