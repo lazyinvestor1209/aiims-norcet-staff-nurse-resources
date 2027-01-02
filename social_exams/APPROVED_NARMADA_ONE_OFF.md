@@ -1,0 +1,9 @@
+# Held one-off Narmada Exams Reel (Jan 2 IST)
+
+No actual asset admitted. Do not merge or activate while held. No Gemini, Meta, or upload call made by this change. Existing Moon one-off, scheduled publications, media history and other accounts remain untouched.
+
+Only a fresh locked-issue #886 owner comment `approved-narmada-reel-2027-01-02` may initiate once reviewed. Add final 1080x1920 or valid 9:16 H264/AAC, real Kore narration, source/scene alignment, SFX and caption QA, byte length, SHA256, immutable public media commit path, preview run and QA receipt hash to this exact new publisher, after owner approves final asset. No placeholders admitted. Media must live in dedicated public media branch (not site tree), immutable raw URL and verified full content before Meta. Keep exact owner/date/attempt/issue restrictions; no fallback and no reruns. Existing shared Exams publisher queue/account identity and immutable ledger key remain mandatory. Graph v27.0 is_ai_generated true at creation and visible caption disclosure; if unsupported fail closed. Verify published permalink before claiming live. No billing or provider calls from this route.
+
+This draft has offline tests only. Once review is complete, set constants in publisher and require exact-head fresh CI and independent reviewer. No workflow command should be issued before root approves this exact release. Do not use existing Jan1 command or overwrite prior state.
+
+Held source candidate: `exams.geo.narmada-rift-westflow-concept-20270102-v1`; manifest SHA256 f78e31bedd55480189ee2f902936b6a9da93080b65f907c6806d6dd316fe6aa6 and transcript SHA256 e7bd4b6434131b0b26df97d508b730428d055fa649d244f3e9f3f04fa73835ac are pinned to the preview agent's exact source. [CWC source](https://cwc.gov.in/sites/default/files/volume-3.pdf#page=118). Label the animation as projected terrain schematic, not a geographic map.
