@@ -1,0 +1,19 @@
+name: Held recurring runtime bridge proof
+on:
+  pull_request:
+    paths:
+      - 'social_pipeline/recurring_runtime_bridge.py'
+      - 'social_pipeline/test_recurring_runtime_bridge.py'
+      - '.github/workflows/recurring-runtime-bridge-ci.yml'
+permissions:
+  contents: read
+jobs:
+  offline-bridge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: sudo apt-get update -qq && sudo apt-get install -y python3-pil
+      - run: /usr/bin/python3 -m unittest social_pipeline.test_recurring_runtime_bridge
