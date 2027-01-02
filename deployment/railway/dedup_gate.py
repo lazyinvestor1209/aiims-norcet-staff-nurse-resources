@@ -112,16 +112,27 @@ def from_json(o):
 
 
 SECTION_CODES = {'science': 's', 'quant': 'q', 'reasoning': 'r', 'general-awareness': 'g'}
-# Narrow, explicit archival lineage for the existing Mock 02 migration.
-# No pattern-based blanket exemption for Drafts, arbitrary IDs or active paths.
-M02_ARCHIVE = {
-    'Drafts/Exam-Intake/Railway/rrb-level1-cen09-2025-cbt-mock-02': 'legacy',
-    'Drafts/Exam-Intake/Railway/rrb-level1-cbt-m02-reviewed-candidate-20270102': 'current',
+# Exact path/blob pairs from the audited reference snapshot dated 2027-01-02.
+# No blanket bypass: a modified archive, copied blob at another path, another
+# paper or differing logical ID is still a blocking match.
+M02_ARCHIVE_BLOBS = {
+    'Drafts/Exam-Intake/Railway/rrb-level1-cbt-m02-reviewed-candidate-20270102/general-awareness.json': 'eec62d7f0628e4aa642e70a3019011bb77bfb71e',
+    'Drafts/Exam-Intake/Railway/rrb-level1-cbt-m02-reviewed-candidate-20270102/quant.json': '9d90ff474a640e72b60cfe8ca47a47cfb87f4401',
+    'Drafts/Exam-Intake/Railway/rrb-level1-cbt-m02-reviewed-candidate-20270102/reasoning.json': '3c7f9ca969fe592b71caaa03c544512ccd290394',
+    'Drafts/Exam-Intake/Railway/rrb-level1-cbt-m02-reviewed-candidate-20270102/science.json': 'db069991a8cfdff99beec68e52b7b599044baee0',
+    'evidence/railway/2026-12-30/rrb-level1-cbt-m02-quant.json': 'abb2d310c304114e8de7b677ce4cb2bfd6a4c131',
+    'evidence/railway/2026-12-30/rrb-level1-cbt-m02-reviewed/general-awareness.json': 'e636c3df6152b17bbb8f393981686563296f9902',
+    'evidence/railway/2026-12-30/rrb-level1-cbt-m02-reviewed/quant.json': '64d912d31d0ebcf79eb162420af71bb39eacd658',
+    'evidence/railway/2026-12-30/rrb-level1-cbt-m02-reviewed/reasoning.json': '5c3aaf6a2e64536782283b130875c216c0dd87c9',
+    'evidence/railway/2026-12-30/rrb-level1-cbt-m02-reviewed/science.json': '93c443716c801820fa2a4f4aa7e9bdf2507c8325',
+    'evidence/railway/2026-12-30/rrb-level1-cbt-mock02-general-awareness.json': '6a3242b7da8e71dd9cf769def845ac4868c9c48d',
+    'evidence/railway/2026-12-30/rrb-level1-cbt-mock02-reasoning.json': '31c5727bc40d8d905849c02c3c4c1974d1020b62',
+    'evidence/railway/2026-12-30/rrb-level1-cbt-mock02-science.json': 'eb6e1f847fa84522a956ec578b72f7aa8841e956',
 }
 MOCK02 = 'rrb-level1-cen09-2025-cbt-mock-02'
 
 
-def same_archived_m02(candidate_path, candidate_identity, other_path, other_identity):
+def same_archived_m02(candidate_path, candidate_identity, other_path, other_identity, blob):
     cid, mock, section = candidate_identity
     oid, omock, osection = other_identity
     if not isinstance(section, str) or section not in SECTION_CODES or section != osection or mock != MOCK02:
@@ -131,14 +142,7 @@ def same_archived_m02(candidate_path, candidate_identity, other_path, other_iden
     prefix = f'rrb:level1-cbt-m02-{SECTION_CODES[section]}'
     if not isinstance(cid, str) or not re.fullmatch(re.escape(prefix) + r'[0-9]{2}', cid):
         return False
-    archive, _, filename = other_path.rpartition('/')
-    if filename != section + '.json' or archive not in M02_ARCHIVE:
-        return False
-    if M02_ARCHIVE[archive] == 'current':
-        return oid == cid and omock == MOCK02
-    # Old intake predated the short ID and mockId schema, but the exact
-    # archived path, section, and ordinal identify the same logical slot.
-    return oid == f'rrb:level1-cbt-m02-{section}-{cid[-2:]}' and omock in (None, MOCK02)
+    return (M02_ARCHIVE_BLOBS.get(other_path) == blob and oid == cid and omock == MOCK02)
 
 
 def remote_snapshot():
@@ -234,7 +238,7 @@ def main():
                                 h = {'candidate': cid, 'kind': kind, 'path': path, 'ref': ref,
                                      'blob': sha, 'refCount': ref_count, 'existingId': identity[0],
                                      'candidateId': cidentity[0]}
-                                if same_archived_m02(cpath, cidentity, path, identity):
+                                if same_archived_m02(cpath, cidentity, path, identity, sha):
                                     lineage.append(h)
                                 else:
                                     hits.append(h)
