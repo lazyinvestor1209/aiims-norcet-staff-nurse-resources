@@ -23,7 +23,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m1-ga-01 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class X Science Ch 10 Human Eye."
+      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m1-ga-01 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class X Science Ch 10 Human Eye. Source corroboration: NCBI Bookshelf, How Does the Eye Work, accommodation: https://www.ncbi.nlm.nih.gov/books/NBK279248/?report=printable ."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -55,7 +55,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m1-ga-02 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class VII Science Heat."
+      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m1-ga-02 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class VII Science Heat. Direct answer corroboration: NASA Cosmicopia: heat transfer through space by radiation, https://cosmicopia.gsfc.nasa.gov/qa_sp_ht.html ."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -87,7 +87,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m1-ga-03 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class IX Science Ch 2."
+      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m1-ga-03 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class IX Science Ch 2. Direct answer corroboration: Michigan State University, Chemistry 151 chapter 1 lecture p37, salt-water distillation apparatus and liquid collection: https://www2.chemistry.msu.edu/courses/cem151/chap1lect_2026.pdf#page=37 ."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -119,7 +119,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m1-ga-05 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class VI Geography Ch 2."
+      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m1-ga-05 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class VI Geography Ch 2. Direct answer corroboration: NOAA NESDIS, What Is a Solstice?, Tropic of Capricorn at −23.5° latitude: https://www.nesdis.noaa.gov/about/k-12-education/optical-phenomena/what-solstice ."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -130,28 +130,28 @@
   {
     "id": "ssc:cgl-t1-m15-g05",
     "chapterId": "ga-science",
-    "topicId": "human-digestion",
-    "objective": "Identify the primary gastrointestinal site for absorption of digested nutrients",
-    "difficulty": "easy",
-    "text": "Which part of the human digestive tract absorbs most digested nutrients?",
+    "topicId": "space-research",
+    "objective": "Explain civilian earth-observation radar night capability as its own illumination rather than reflected sunlight",
+    "difficulty": "medium",
+    "text": "During a night-time flood survey, a visible-light camera that relies on reflected sunlight cannot provide a clear land image. An active microwave radar on an Earth-observation satellite can still collect data. Why?",
     "options": [
-      "Oesophagus",
-      "Small intestine",
-      "Large intestine",
-      "Stomach"
+      "It photographs sunlight reflected from the Moon only",
+      "It sends its own microwave signal and measures the returning echoes",
+      "It needs a visible streetlight source on the ground",
+      "It works by reading the satellite's GPS position alone"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. The oesophagus is a muscular tube that moves swallowed food to the stomach without performing nutrient absorption.\n\nB. Correct. The small intestine has a vast surface area lined with villi and microvilli where most digested carbohydrates, proteins and fats enter the bloodstream.\n\nC. Incorrect. The large intestine mainly absorbs water and electrolytes and forms stool rather than absorbing most nutrients.\n\nD. Incorrect. The stomach initiates protein digestion and churns food into chyme but absorbs very few nutrients overall.",
+    "rationale": "A. Incorrect. Night imaging by active radar does not depend on lunar illumination.\n\nB. Correct. An active microwave radar transmits electromagnetic signals toward the surface and detects their returns. This does not require reflected sunlight, so it supports night-time Earth observation.\n\nC. Incorrect. Visible street lighting is not required; the instrument provides its own microwave illumination.\n\nD. Incorrect. Navigation data locates the satellite but does not produce the reflected-signal image of flooded land.",
     "optionRationales": [
-      "The oesophagus is a muscular tube that moves swallowed food to the stomach without performing nutrient absorption.",
-      "The small intestine has a vast surface area lined with villi and microvilli where most digested carbohydrates, proteins and fats enter the bloodstream.",
-      "The large intestine mainly absorbs water and electrolytes and forms stool rather than absorbing most nutrients.",
-      "The stomach initiates protein digestion and churns food into chyme but absorbs very few nutrients overall."
+      "Night imaging by active radar does not depend on lunar illumination.",
+      "An active microwave radar transmits electromagnetic signals toward the surface and detects their returns. This does not require reflected sunlight, so it supports night-time Earth observation.",
+      "Visible street lighting is not required; the instrument provides its own microwave illumination.",
+      "Navigation data locates the satellite but does not produce the reflected-signal image of flooded land."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-ga-01 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class X Science Life Processes."
+      "reference": "Original full-mock-exclusive replacement following 2027-01-02 exact/all-ref screening. Not a PYQ; held for independent review. SSC CGL 2026 Tier I syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 . Historical exact Hindi match cgl-2026-01-m2-ga-01 in held GovPrep intake; replace nursing-overlapping digestion recall. ISRO RISAT-1 civilian mission description: https://www.isro.gov.in/RISAT_1.html ; ISRO SpaceIndia Jan–March publication viewer p22 on emitted radar pulses and imaging without sunlight: https://www.isro.gov.in/media_isro/pdf/ResourcesPdf/SpaceIndia/publication%282%29.pdf#page=22 ."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -183,7 +183,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-ga-03 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class X Science Carbon Compounds."
+      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-ga-03 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class X Science Carbon Compounds. Direct answer corroboration: USGS Professional Paper 1802-J Graphite, lubricity: https://pubs.usgs.gov/publication/pp1802J ; primary materials research, graphite planes and weak interlayer shear: https://pmc.ncbi.nlm.nih.gov/articles/PMC11277786/ ."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -194,28 +194,28 @@
   {
     "id": "ssc:cgl-t1-m15-g07",
     "chapterId": "ga-economy",
-    "topicId": "economic-sectors",
-    "objective": "Classify passenger transport services inside the tertiary sector of an economy",
-    "difficulty": "easy",
-    "text": "Which of these occupations belongs to the tertiary sector?",
+    "topicId": "national-income",
+    "objective": "Infer the change in market-price GDP caused solely by an increase in product subsidies when basic-price GVA and product taxes are fixed",
+    "difficulty": "medium",
+    "text": "In a hypothetical economy, gross value added at basic prices and the amount of taxes on products remain unchanged. Subsidies on products increase by ₹12 crore. Holding everything specified constant, what happens to GDP measured at market prices?",
     "options": [
-      "Growing wheat",
-      "Mining iron ore",
-      "Manufacturing steel",
-      "Providing bus transport"
+      "It rises by ₹12 crore.",
+      "It stays unchanged.",
+      "It falls by ₹24 crore.",
+      "It falls by ₹12 crore."
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. Growing wheat is agricultural extraction from nature and therefore belongs to the primary sector.\n\nB. Incorrect. Mining iron ore extracts raw mineral resources and also belongs to the primary sector.\n\nC. Incorrect. Manufacturing steel processes raw materials into finished goods, making it part of the secondary sector.\n\nD. Correct. Providing bus transport delivers a service rather than producing or extracting a physical commodity, so it belongs to the tertiary sector.",
+    "rationale": "A. Incorrect. Product subsidies are subtracted when moving from basic-price GVA to market-price GDP, not added.\n\nB. Incorrect. Unchanged basic-price GVA and product taxes do not keep GDP constant if product subsidies change.\n\nC. Incorrect. The subsidy increase is deducted once, not twice, so the decrease is not ₹24 crore.\n\nD. Correct. Market-price GDP equals basic-price GVA plus product taxes minus product subsidies. With the first two quantities fixed, a ₹12 crore rise in subsidies lowers calculated GDP at market prices by ₹12 crore.",
     "optionRationales": [
-      "Growing wheat is agricultural extraction from nature and therefore belongs to the primary sector.",
-      "Mining iron ore extracts raw mineral resources and also belongs to the primary sector.",
-      "Manufacturing steel processes raw materials into finished goods, making it part of the secondary sector.",
-      "Providing bus transport delivers a service rather than producing or extracting a physical commodity, so it belongs to the tertiary sector."
+      "Product subsidies are subtracted when moving from basic-price GVA to market-price GDP, not added.",
+      "Unchanged basic-price GVA and product taxes do not keep GDP constant if product subsidies change.",
+      "The subsidy increase is deducted once, not twice, so the decrease is not ₹24 crore.",
+      "Market-price GDP equals basic-price GVA plus product taxes minus product subsidies. With the first two quantities fixed, a ₹12 crore rise in subsidies lowers calculated GDP at market prices by ₹12 crore."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-ga-05 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class X Economics Ch 2."
+      "reference": "Original hypothetical application, not PYQ. SSC CGL 2026 notice §13.10.2. MoSPI production-approach report §3.1 printed p14, PDF viewer p17, formula directly verified: https://www.mospi.gov.in/uploads/publications_reports/publications_reports1771937193643_89330e05-7e38-45f1-88f7-04ac65bd26ae_report.pdf#page=17 . Also MoSPI GDP/GVA FAQ https://mospi.gov.in/faq (indexed FAQ); quantities hypothetical, not economic forecast."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -225,29 +225,29 @@
   },
   {
     "id": "ssc:cgl-t1-m15-g08",
-    "chapterId": "ga-science",
-    "topicId": "human-physiology",
-    "objective": "Identify platelets as the blood element initiating the primary haemostatic plug",
+    "chapterId": "ga-culture",
+    "topicId": "traditional-textiles",
+    "objective": "Identify the resist substance in batik textile dyeing",
     "difficulty": "easy",
-    "text": "Which blood component forms the initial plug at a cut in a small blood vessel?",
+    "text": "In traditional batik printing, what is applied to selected areas of fabric to keep dye from colouring those areas?",
     "options": [
-      "Red blood cells",
-      "Plasma water",
-      "Platelets",
-      "Lymphocytes"
+      "Iron filings",
+      "Fine sand",
+      "Wax",
+      "Oil paint"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. Red blood cells primarily transport oxygen bound to haemoglobin rather than sealing vessel injuries.\n\nB. Incorrect. Plasma water serves as the liquid medium carrying solutes and blood cells, not the solid cellular plug.\n\nC. Correct. Platelets (thrombocytes) adhere to exposed damaged vessel walls and clump together to form the initial plug that slows bleeding.\n\nD. Incorrect. Lymphocytes are white blood cells responsible for adaptive immune defence rather than acute clotting.",
+    "rationale": "A. Incorrect. Iron filings are not the traditional masking substance in batik printing.\n\nB. Incorrect. Fine sand does not create the protective patterned coating used in this method.\n\nC. Correct. Batik uses a wax coating to resist the dye on selected fabric areas. Removing the wax reveals the reserved pattern.\n\nD. Incorrect. Oil paint directly adds colour rather than acting as the typical wax resist in batik.",
     "optionRationales": [
-      "Red blood cells primarily transport oxygen bound to haemoglobin rather than sealing vessel injuries.",
-      "Plasma water serves as the liquid medium carrying solutes and blood cells, not the solid cellular plug.",
-      "Platelets (thrombocytes) adhere to exposed damaged vessel walls and clump together to form the initial plug that slows bleeding.",
-      "Lymphocytes are white blood cells responsible for adaptive immune defence rather than acute clotting."
+      "Iron filings are not the traditional masking substance in batik printing.",
+      "Fine sand does not create the protective patterned coating used in this method.",
+      "Batik uses a wax coating to resist the dye on selected fabric areas. Removing the wax reveals the reserved pattern.",
+      "Oil paint directly adds colour rather than acting as the typical wax resist in batik."
     ],
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MA-GA-02 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class XI Biology Body Fluids."
+      "reference": "Original mock-exclusive replacement after 2027-01-02 held-content duplicate audit, not PYQ. Pending independent peer review and eligible Hindi localization. SSC CGL 2026 Tier I syllabus (notice §13.10): https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Factual source: National Portal of India, Batik print: https://www.india.gov.in/explore-india/odop/details/batik-print ; Puducherry District Industries Centre https://dic.py.gov.in/bathik-printing-hand-printing-clothes . Replaces platelet recall duplicated in CPO M01 G05. Additional government craft evidence: State Institute for Development of Arts and Crafts, Odisha, https://sidac.odisha.gov.in/en/crafts-of-odisha ; CBSE textile processing textbook https://www.cbse.gov.in/publications/vocational/Textile%20Design/CBSE%20CIT%20Textile%20Chemical%20Processing-XII%20text.pdf#page=44."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -279,7 +279,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MA-GA-03 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class IX Geography Ch 2."
+      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MA-GA-03 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class IX Geography Ch 2. Direct NCERT Contemporary India I, Peninsular Plateau section: https://www.ncert.nic.in/textbook/pdf/iess102.pdf#page=6 ."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -311,7 +311,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MB-GA-07 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class XII Physics Optics."
+      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MB-GA-07 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class XII Physics Optics. Direct answer corroboration: NASA Science, Visible Light, red and violet wavelength ends: https://science.nasa.gov/ems/09_visiblelight/ ."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -322,28 +322,28 @@
   {
     "id": "ssc:cgl-t1-m15-g11",
     "chapterId": "ga-history",
-    "topicId": "mauryan-empire",
-    "objective": "Attribute the founding of the Mauryan Empire to Chandragupta Maurya",
+    "topicId": "mauryan-monuments",
+    "objective": "Associate the inscribed Karna Chaupar cave in the Barabar Hills with the Ajivika sect",
     "difficulty": "medium",
-    "text": "Who founded the Mauryan Empire?",
+    "text": "The Karna Chaupar rock-cut cave in Bihar's Barabar Hills dates to the Mauryan period. According to archaeological records, it was excavated as shelter for members of which sect?",
     "options": [
-      "Chandragupta Maurya",
-      "Kanishka",
-      "Bindusara",
-      "Ashoka"
+      "Ajivikas",
+      "Lingayats",
+      "Nath yogis",
+      "Sufis"
     ],
     "answer": 0,
-    "rationale": "A. Correct. Chandragupta Maurya overthrew the Nanda dynasty around 321 BCE with Kautilya's guidance and founded the Mauryan Empire.\n\nB. Incorrect. Kanishka belonged to the Kushana dynasty centuries after the Mauryan period.\n\nC. Incorrect. Bindusara was the second Mauryan ruler and son of Chandragupta Maurya rather than the dynasty's founder.\n\nD. Incorrect. Ashoka was the grandson of Chandragupta Maurya who ruled later during the empire's peak expansion.",
+    "rationale": "A. Correct. The Archaeological Survey of India describes Karna Chaupar at Barabar as a shelter for the Ajivika sect, including an inscription from Ashoka's reign.\n\nB. Incorrect. Lingayatism developed much later and is not the sect identified in the Mauryan cave record.\n\nC. Incorrect. The Nath tradition is not identified as the intended community in the cited Mauryan inscription.\n\nD. Incorrect. Sufi orders belong to a later historical context and are not recorded as this Mauryan cave's intended users.",
     "optionRationales": [
-      "Chandragupta Maurya overthrew the Nanda dynasty around 321 BCE with Kautilya's guidance and founded the Mauryan Empire.",
-      "Kanishka belonged to the Kushana dynasty centuries after the Mauryan period.",
-      "Bindusara was the second Mauryan ruler and son of Chandragupta Maurya rather than the dynasty's founder.",
-      "Ashoka was the grandson of Chandragupta Maurya who ruled later during the empire's peak expansion."
+      "The Archaeological Survey of India describes Karna Chaupar at Barabar as a shelter for the Ajivika sect, including an inscription from Ashoka's reign.",
+      "Lingayatism developed much later and is not the sect identified in the Mauryan cave record.",
+      "The Nath tradition is not identified as the intended community in the cited Mauryan inscription.",
+      "Sufi orders belong to a later historical context and are not recorded as this Mauryan cave's intended users."
     ],
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m1-ga-04 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class VI History From a Kingdom to an Empire."
+      "reference": "Original mock-exclusive replacement after 2027-01-02 held-content duplicate audit, not PYQ. Pending independent peer review and eligible Hindi localization. SSC CGL 2026 Tier I syllabus (notice §13.10): https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Factual source: Archaeological Survey of India Patna Circle monument details, item 17: https://www.asipatnacircle.gov.in/public/monuments-details . Replaces founder recall duplicated in CGL M11 G02."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -375,7 +375,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-ga-02 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class IX Science Gravitation."
+      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-ga-02 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class IX Science Gravitation. Direct answer corroboration: US Coast Guard Navigation Center, flotation equilibrium and Archimedes principle: https://www.navcen.uscg.gov/how-much-of-an-iceberg-below-the-water ."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -386,28 +386,28 @@
   {
     "id": "ssc:cgl-t1-m15-g13",
     "chapterId": "ga-polity",
-    "topicId": "presidential-ordinance",
-    "objective": "Cite Article 123 as the constitutional authority for Presidential ordinance promulgation",
+    "topicId": "parliamentary-procedure",
+    "objective": "Apply the minimum constitutional notice requirement for removing the Deputy Chairman of Rajya Sabha",
     "difficulty": "medium",
-    "text": "Under which article may the President promulgate an ordinance when Lok Sabha is in session but Rajya Sabha is in recess and immediate action is necessary?",
+    "text": "Rajya Sabha members give notice of their intention to move a resolution to remove the Deputy Chairman. They plan to move it ten days later. Which statement about the notice requirement is correct under Article 90 of the Constitution?",
     "options": [
-      "Article 72",
-      "Article 280",
-      "Article 356",
-      "Article 123"
+      "Ten days is sufficient if the resolution has majority support.",
+      "The Chairman may reduce the notice period to ten days.",
+      "Only seven days' notice is needed for a resolution of this kind.",
+      "At least fourteen days' notice must be given before the resolution is moved."
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. Article 72 empowers the President to grant pardons, reprieves, respites or remissions of punishment, not ordinances.\n\nB. Incorrect. Article 280 mandates the constitution of the Finance Commission every five years.\n\nC. Incorrect. Article 356 deals with provisions in case of failure of constitutional machinery in States (President's Rule).\n\nD. Correct. Article 123 authorises the President to promulgate ordinances whenever either House of Parliament is not in session and immediate legislative action is needed.",
+    "rationale": "A. Incorrect. The voting threshold and the minimum notice are separate conditions. Majority support does not remove the notice requirement.\n\nB. Incorrect. Article 90 does not give the Chairman discretion in this clause to shorten the stipulated period.\n\nC. Incorrect. The specified minimum is not seven days.\n\nD. Correct. Article 90(c) and its proviso require advance notice of at least fourteen days before moving the removal resolution. Ten days is therefore insufficient.",
     "optionRationales": [
-      "Article 72 empowers the President to grant pardons, reprieves, respites or remissions of punishment, not ordinances.",
-      "Article 280 mandates the constitution of the Finance Commission every five years.",
-      "Article 356 deals with provisions in case of failure of constitutional machinery in States (President's Rule).",
-      "Article 123 authorises the President to promulgate ordinances whenever either House of Parliament is not in session and immediate legislative action is needed."
+      "The voting threshold and the minimum notice are separate conditions. Majority support does not remove the notice requirement.",
+      "Article 90 does not give the Chairman discretion in this clause to shorten the stipulated period.",
+      "The specified minimum is not seven days.",
+      "Article 90(c) and its proviso require advance notice of at least fourteen days before moving the removal resolution. Ten days is therefore insufficient."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MA-GA-04 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. Constitution of India https://legislative.gov.in/constitution-of-india/ Article 123."
+      "reference": "Original application, not PYQ. SSC CGL 2026 notice §13.10.2. Legislative Department official Constitution Article 90(c) proviso, PDF viewer page71: https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=71 . Direct text reviewed."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -418,28 +418,28 @@
   {
     "id": "ssc:cgl-t1-m15-g14",
     "chapterId": "ga-history",
-    "topicId": "company-expansion",
-    "objective": "Link the 1765 Treaty of Allahabad to the grant of Diwani rights in Bengal, Bihar and Orissa",
+    "topicId": "colonial-economy",
+    "objective": "Explain the seasonal labour and plough-resource bottleneck restricting expansion of planter-controlled nij indigo cultivation",
     "difficulty": "medium",
-    "text": "Which treaty, signed in 1765, is associated with the East India Company obtaining the Diwani of Bengal, Bihar and Orissa?",
+    "text": "A nineteenth-century Bengal planter who directly controls land wants to expand nij indigo cultivation. Even if he obtains enough fertile land, which major obstacle could still limit expansion during the rice cultivation season?",
     "options": [
-      "Treaty of Salbai",
-      "Treaty of Allahabad",
-      "Treaty of Bassein",
-      "Treaty of Seringapatam"
+      "His ryoti contracts require each tenant to grow indigo on a share of that tenant's holding.",
+      "Labour, ploughs and bullocks are already needed by peasants tending their rice fields.",
+      "His land-revenue assessment permanently prohibits the employment of hired labour.",
+      "European cloth dyers generally refuse to use indigo as a blue dye."
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. The Treaty of Salbai was signed in 1782 to end the First Anglo-Maratha War, not in 1765.\n\nB. Correct. Following the Battle of Buxar, the Treaty of Allahabad in 1765 secured the Diwani (revenue-collection rights) of Bengal, Bihar and Orissa for the East India Company.\n\nC. Incorrect. The Treaty of Bassein (1802) was a subsidiary alliance agreement signed with Peshwa Baji Rao II.\n\nD. Incorrect. The Treaty of Seringapatam (1792) ended the Third Anglo-Mysore War against Tipu Sultan.",
+    "rationale": "A. Incorrect. Ryoti contracts concern indigo grown on the cultivator's own holding; they do not explain the seasonal resource shortage on land directly controlled by a nij planter.\n\nB. Correct. Nij cultivation required considerable labour and equipment. At the relevant season local peasants and their ploughs and bullocks were occupied with rice cultivation, restricting access even when land was available.\n\nC. Incorrect. The land-revenue arrangements described for this period do not impose such a prohibition. Nij cultivation used hired labour.\n\nD. Incorrect. European textile dyers valued indigo; the growth in demand helped encourage planters to expand production, rather than preventing expansion through rejection of the dye.",
     "optionRationales": [
-      "The Treaty of Salbai was signed in 1782 to end the First Anglo-Maratha War, not in 1765.",
-      "Following the Battle of Buxar, the Treaty of Allahabad in 1765 secured the Diwani (revenue-collection rights) of Bengal, Bihar and Orissa for the East India Company.",
-      "The Treaty of Bassein (1802) was a subsidiary alliance agreement signed with Peshwa Baji Rao II.",
-      "The Treaty of Seringapatam (1792) ended the Third Anglo-Mysore War against Tipu Sultan."
+      "Ryoti contracts concern indigo grown on the cultivator's own holding; they do not explain the seasonal resource shortage on land directly controlled by a nij planter.",
+      "Nij cultivation required considerable labour and equipment. At the relevant season local peasants and their ploughs and bullocks were occupied with rice cultivation, restricting access even when land was available.",
+      "The land-revenue arrangements described for this period do not impose such a prohibition. Nij cultivation used hired labour.",
+      "European textile dyers valued indigo; the growth in demand helped encourage planters to expand production, rather than preventing expansion through rejection of the dye."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MA-GA-05 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class VIII History From Trade to Territory."
+      "reference": "Original cause-and-effect question about colonial indigo cultivation, not PYQ. SSC CGL 2026 notice §13.10.2. NCERT Class VIII Our Pasts III, Ruling the Countryside, printed pp31–33, PDF viewer pp6–8, nij labour scarcity and plough/bullock demand at rice season, rising European demand. https://www.ncert.nic.in/textbook/pdf/hess203.pdf#page=7 . Direct source text reviewed, especially lines117–135."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -471,7 +471,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MB-GA-10 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class XI Physical Geography Ch 11."
+      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MB-GA-10 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class XI Physical Geography Ch 11. Direct answer corroboration: National Weather Service, glossary entry Orographic Precipitation: https://forecast.weather.gov/glossary.php?word=OROGRAPHIC+PRECIPITATION ."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -503,7 +503,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-FULL-16 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class VIII Science Force and Pressure."
+      "reference": "Migrated and enriched from GovPrep staging ID CGL26-FULL-16 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class VIII Science Force and Pressure. Direct answer corroboration: BIPM SI Brochure 9th ed., table of derived SI units, PDF p23, pressure/stress Pa = N/m²: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf/2d2b50bf-f2b4-9661-f402-5f9d66e4b507?version=7.0#page=23 ."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -535,7 +535,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-FULL-17 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class IX Science Ch 2."
+      "reference": "Migrated and enriched from GovPrep staging ID CGL26-FULL-17 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class IX Science Ch 2. Direct answer corroboration: US FEMA National Fire Academy Chemical Hazard Analysis, PDF p51, uniform air mixture: https://apps.usfa.fema.gov/ax/sm/sm_0233.pdf#page=51 ; NASA air composition: https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/air-properties-definitions/ ."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -546,28 +546,28 @@
   {
     "id": "ssc:cgl-t1-m15-g18",
     "chapterId": "ga-science",
-    "topicId": "human-physiology",
-    "objective": "Identify insulin as the pancreatic beta-cell hormone that lowers blood glucose",
+    "topicId": "plant-biology",
+    "objective": "Explain the purpose of controlled drying of orthodox seeds for genebank conservation",
     "difficulty": "medium",
-    "text": "Which hormone is secreted by pancreatic beta cells and helps lower blood glucose?",
+    "text": "A genebank dries newly collected orthodox seeds to a suitable moisture level before sealed cold storage. What is the main purpose of this step?",
     "options": [
-      "Insulin",
-      "Adrenaline",
-      "Thyroxine",
-      "Glucagon"
+      "Preserve seed viability for longer in storage",
+      "Make the seeds germinate immediately in storage",
+      "Increase water uptake while stored",
+      "Convert the seeds into a different plant variety"
     ],
     "answer": 0,
-    "rationale": "A. Correct. Insulin is secreted by beta cells of the islets of Langerhans and promotes glucose uptake into cells, lowering blood glucose levels.\n\nB. Incorrect. Adrenaline comes from the adrenal medulla during acute stress and raises blood glucose.\n\nC. Incorrect. Thyroxine is secreted by the thyroid gland and regulates overall basal metabolic rate.\n\nD. Incorrect. Glucagon is secreted by pancreatic alpha cells and acts to raise blood glucose by stimulating glycogen breakdown.",
+    "rationale": "A. Correct. Controlled drying of desiccation-tolerant (orthodox) seeds before cool storage helps prolong their viability. Drying must be to a suitable level, not unlimited.\n\nB. Incorrect. Germination during storage is not the conservation goal; controlled drying and cold storage help delay it.\n\nC. Incorrect. The goal is to maintain appropriate low moisture, not raise water uptake.\n\nD. Incorrect. Drying changes seed moisture, not its genetic variety.",
     "optionRationales": [
-      "Insulin is secreted by beta cells of the islets of Langerhans and promotes glucose uptake into cells, lowering blood glucose levels.",
-      "Adrenaline comes from the adrenal medulla during acute stress and raises blood glucose.",
-      "Thyroxine is secreted by the thyroid gland and regulates overall basal metabolic rate.",
-      "Glucagon is secreted by pancreatic alpha cells and acts to raise blood glucose by stimulating glycogen breakdown."
+      "Controlled drying of desiccation-tolerant (orthodox) seeds before cool storage helps prolong their viability. Drying must be to a suitable level, not unlimited.",
+      "Germination during storage is not the conservation goal; controlled drying and cold storage help delay it.",
+      "The goal is to maintain appropriate low moisture, not raise water uptake.",
+      "Drying changes seed moisture, not its genetic variety."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-FULL-18 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class XI Biology Chemical Coordination."
+      "reference": "Original mock-exclusive new problem after 2027-01-02 full-ref semantic review. Not PYQ. SSC CGL 2026 Tier I syllabus §13.10: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 . G18 insulin recall duplicated held SSC MTS M04 and nursing endocrine practice. New source FAO Genebank Standards p38: https://www.fao.org/4/i3704e/i3704e.pdf#page=38 ; USDA ARS operations manual p5: https://www.ars.usda.gov/ARSUserFiles/20721500/Operations%20Manual%202020/Chapter%203%20Seed%202020.pdf#page=5 . Held for independent review."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -578,28 +578,28 @@
   {
     "id": "ssc:cgl-t1-m15-g19",
     "chapterId": "ga-polity",
-    "topicId": "finance-commission",
-    "objective": "Identify the Finance Commission as the Article 280 fiscal federalism body",
+    "topicId": "public-service-commissions",
+    "objective": "Apply the State Public Service Commission annual-report accountability requirement when government does not accept its advice under Article 323(2)",
     "difficulty": "medium",
-    "text": "Which constitutional body recommends the distribution of net tax proceeds between the Union and the States under Article 280?",
+    "text": "A State Public Service Commission submits its annual report to the Governor. In certain cases, the State government did not accept the Commission's advice. Under Article 323(2), what should the Governor cause to be placed before the State Legislature?",
     "options": [
-      "National Development Council",
-      "Election Commission",
-      "Union Public Service Commission",
-      "Finance Commission"
+      "Only a list of the Commission's members.",
+      "Only the report, with the rejected advice omitted from further explanation.",
+      "The report along with a binding order to implement every recommendation.",
+      "The report together with a memorandum giving reasons for the cases in which the advice was not accepted."
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. The National Development Council was an extra-constitutional executive forum, not a body under Article 280.\n\nB. Incorrect. The Election Commission operates under Article 324 to conduct free and fair elections.\n\nC. Incorrect. The Union Public Service Commission operates under Article 315 for civil-service recruitment.\n\nD. Correct. Under Article 280 of the Constitution, the Finance Commission recommends how net proceeds of Union taxes are shared between the Union and the States.",
+    "rationale": "A. Incorrect. The constitutional reporting duty is more than communicating the membership list; it concerns the Commission's work and the treatment of its advice.\n\nB. Incorrect. Article 323(2) calls for an explanation of why the advice was not accepted in relevant cases, in addition to the report.\n\nC. Incorrect. The provision requires reporting and reasons for non-acceptance; it does not require a binding direction to adopt every recommendation.\n\nD. Correct. Article 323(2) requires the Governor to place the State Commission's report and a memorandum explaining the reasons for non-acceptance of its advice, where relevant, before the State Legislature.",
     "optionRationales": [
-      "The National Development Council was an extra-constitutional executive forum, not a body under Article 280.",
-      "The Election Commission operates under Article 324 to conduct free and fair elections.",
-      "The Union Public Service Commission operates under Article 315 for civil-service recruitment.",
-      "Under Article 280 of the Constitution, the Finance Commission recommends how net proceeds of Union taxes are shared between the Union and the States."
+      "The constitutional reporting duty is more than communicating the membership list; it concerns the Commission's work and the treatment of its advice.",
+      "Article 323(2) calls for an explanation of why the advice was not accepted in relevant cases, in addition to the report.",
+      "The provision requires reporting and reasons for non-acceptance; it does not require a binding direction to adopt every recommendation.",
+      "Article 323(2) requires the Governor to place the State Commission's report and a memorandum explaining the reasons for non-acceptance of its advice, where relevant, before the State Legislature."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-FULL-19 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. Constitution of India Article 280."
+      "reference": "Original constitutional application, not PYQ. SSC CGL 2026 notice §13.10.2. Legislative Department official Constitution Article 323(2), PDF viewer p388 printed p168: https://www.legislative.gov.in/static/uploads/2025/08/7af1daa22d65f9d04c00ae9b9aa5a799.pdf#page=388 . Direct provision checked."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -631,7 +631,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-FULL-20 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class VI History Ch 7."
+      "reference": "Migrated and enriched from GovPrep staging ID CGL26-FULL-20 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class VI History Ch 7. Direct answer corroboration: Government of India Economic Survey 2025–26, chapter 1 p6 economic statecraft: https://indiabudget.gov.in/economicsurvey/doc/eschapter/echap01.pdf#page=6 ; Income Tax Department historical taxation overview: https://www.incometaxindia.gov.in/history-of-direct-taxation ."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -663,7 +663,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. Constitution of India https://legislative.gov.in/constitution-of-india/ Article 368(2) proviso."
+      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice §13.10.2. Legislative Department official Constitution Article 368(2) proviso (d): https://www.legislative.gov.in/static/uploads/2025/08/7af1daa22d65f9d04c00ae9b9aa5a799.pdf#page=468 ."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -695,7 +695,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class XII Themes in Indian History Part III / Spectrum Modern India."
+      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice §13.10.2. Maharashtra State Gazetteer, Greater Bombay district history, records Lytton's March 1878 enactment: https://www.gazetteers.maharashtra.gov.in/cultural.maharashtra.gov.in/english/gazetteer/greater_bombay/history.html ; IGNCA-hosted British Viceroys in India p65 confirms repeal by Ripon in 1882: https://ignca.gov.in/Asi_data/46527.pdf#page=76 ."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -727,7 +727,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. Reserve Bank of India Monetary Policy Report https://www.rbi.org.in/."
+      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice §13.10.2. Reserve Bank of India, Statement on Developmental and Regulatory Policies, 8 Apr 2022, liquidity measures 1: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=53536 ; official Standing Deposit Facility scheme tenor: https://www.rbi.org.in/hindi1/Upload/content/PDFs/PR41_AN.pdf#page=1 . Overnight facility; RBI retains flexibility for longer tenors."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -759,7 +759,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class XI India Physical Environment Ch 4 Climate."
+      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice §13.10.2. NCERT Geography Manual for PGT, p34, Coriolis force and monsoon: https://www.ncert.nic.in/pdf/announcement/otherannouncements/teachersandresearchers/Geography%20Manual%20_PGT_.pdf#page=34 ."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -791,7 +791,7 @@
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class XII Biology Ch 5 Principles of Inheritance."
+      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class XII Biology Ch 5 Principles of Inheritance. NHGRI official genetics glossary, exact example of codominant AB blood type: https://www.genome.gov/genetics-glossary/Codominance ."
     },
     "examProfiles": [
       "cgl-2026-tier1"

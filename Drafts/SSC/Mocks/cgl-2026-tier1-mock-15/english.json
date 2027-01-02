@@ -99,27 +99,27 @@
     "id": "ssc:cgl-t1-m15-e04",
     "chapterId": "english-vocabulary",
     "topicId": "synonyms",
-    "objective": "Identify the contextual synonym for 'meticulous' as extreme attention to detail",
-    "difficulty": "easy",
-    "text": "Choose the closest meaning of meticulous.",
+    "objective": "Infer contextual meaning of dispassionate as not influenced by personal emotion",
+    "difficulty": "medium",
+    "text": "Although disappointed by the decision, the assessor gave a dispassionate account of the meeting. Choose the phrase closest in meaning to 'dispassionate' in this sentence.",
     "options": [
-      "Easily persuaded",
-      "Careless",
-      "Hasty",
-      "Very attentive to detail"
+      "Intended to flatter",
+      "Unwilling to state facts",
+      "Expressing intense anger",
+      "Objective and unemotional"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. 'Easily persuaded' describes someone gullible or malleable rather than thorough.\n\nB. Incorrect. 'Careless' is an antonym of meticulous because it denotes inattention to accuracy.\n\nC. Incorrect. 'Hasty' implies acting with excessive speed and skipping careful checks.\n\nD. Correct. 'Meticulous' means showing great care, precision and very close attention to small details.",
+    "rationale": "A. Incorrect. Flattering someone is a form of praise; it does not define a dispassionate account.\n\nB. Incorrect. A dispassionate speaker can state facts clearly; withholding them is not implied.\n\nC. Incorrect. Expressing strong anger is the opposite of a dispassionate tone.\n\nD. Correct. The assessor gives a factual account without allowing personal emotions to dominate; this is the meaning of dispassionate.",
     "optionRationales": [
-      "'Easily persuaded' describes someone gullible or malleable rather than thorough.",
-      "'Careless' is an antonym of meticulous because it denotes inattention to accuracy.",
-      "'Hasty' implies acting with excessive speed and skipping careful checks.",
-      "'Meticulous' means showing great care, precision and very close attention to small details."
+      "Flattering someone is a form of praise; it does not define a dispassionate account.",
+      "A dispassionate speaker can state facts clearly; withholding them is not implied.",
+      "Expressing strong anger is the opposite of a dispassionate tone.",
+      "The assessor gives a factual account without allowing personal emotions to dominate; this is the meaning of dispassionate."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-eng-02 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 §13.10.4 p31. Synonym check complete."
+      "reference": "Original full-mock-exclusive replacement following 2027-01-02 all-ref semantic screening. Not PYQ; held for independent review. Official SSC CGL 2026 Tier I syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 . E04 same target meticulous in held Mock13. Tenuous alternative rejected after explicit lexical target match in active CHSL M01. Dispassionate sense: Cambridge English Dictionary https://dictionary.cambridge.org/dictionary/english/dispassionate . Original sentence/distractors; target absent in 108,256-row corpus word scan."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -674,28 +674,28 @@
   {
     "id": "ssc:cgl-t1-m15-e22",
     "chapterId": "english-grammar",
-    "topicId": "subjunctive",
-    "objective": "Identify the missing base-form mandative subjunctive verb after a verb of insistence",
+    "topicId": "conjunctions",
+    "objective": "Identify the wrong conjunction in the no sooner ... than correlative construction",
     "difficulty": "difficult",
-    "text": "Identify the segment containing a grammatical error in: 'The safety committee insisted / that the contractor submits / an updated inspection certificate / prior to reopening the wing.'",
+    "text": "Identify the erroneous segment: 'No sooner had / the inspector signed the report / when the contractor reopened / the building.'",
     "options": [
-      "that the contractor submits",
-      "an updated inspection certificate",
-      "prior to reopening the wing",
-      "The safety committee insisted"
+      "when the contractor reopened",
+      "the inspector signed the report",
+      "the building",
+      "No sooner had"
     ],
     "answer": 0,
-    "rationale": "A. Correct. After mandative verbs such as 'insist', standard formal English requires the bare subjunctive verb ('submit'), not the inflected third-person form 'submits'.\n\nB. Incorrect. 'An updated inspection certificate' is a well-formed noun phrase functioning as direct object.\n\nC. Incorrect. 'Prior to reopening the wing' correctly uses the gerund 'reopening' after the compound preposition 'prior to'.\n\nD. Incorrect. The main clause 'The safety committee insisted' is grammatically accurate past tense reporting a formal demand.",
+    "rationale": "A. Correct. Standard correlative construction is 'no sooner ... than'. Replace 'when' with 'than' in this segment.\n\nB. Incorrect. The inspector is the grammatical subject, and 'had signed' is correctly formed with the introductory inversion.\n\nC. Incorrect. The building is a valid direct object of reopened.\n\nD. Incorrect. After initial 'No sooner' the auxiliary 'had' correctly precedes the subject in this past-perfect construction.",
     "optionRationales": [
-      "After mandative verbs such as 'insist', standard formal English requires the bare subjunctive verb ('submit'), not the inflected third-person form 'submits'.",
-      "'An updated inspection certificate' is a well-formed noun phrase functioning as direct object.",
-      "'Prior to reopening the wing' correctly uses the gerund 'reopening' after the compound preposition 'prior to'.",
-      "The main clause 'The safety committee insisted' is grammatically accurate past tense reporting a formal demand."
+      "Standard correlative construction is 'no sooner ... than'. Replace 'when' with 'than' in this segment.",
+      "The inspector is the grammatical subject, and 'had signed' is correctly formed with the introductory inversion.",
+      "The building is a valid direct object of reopened.",
+      "After initial 'No sooner' the auxiliary 'had' correctly precedes the subject in this past-perfect construction."
     ],
     "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 §13.10.4 p31. Mandative subjunctive check complete."
+      "reference": "Original mock-exclusive replacement after 2027-01-02 held-content duplicate audit, not PYQ. Pending independent peer review and eligible Hindi localization. SSC CGL 2026 Tier I syllabus (notice §13.10): https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original language item replaces ambiguous mandative indicative/subjunctive classification in prior E22."
     },
     "examProfiles": [
       "cgl-2026-tier1"
