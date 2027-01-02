@@ -162,28 +162,28 @@
   {
     "id": "ssc:cgl-t1-m15-r06",
     "chapterId": "reasoning-logical",
-    "topicId": "blood-relations",
-    "objective": "Count generational separation between a niece and her aunt across two sibling branches",
-    "difficulty": "easy",
-    "text": "Priya and Mohan are siblings. Priya’s son is Anuj and Mohan’s daughter is Gita. How many generations separate Gita from Anuj’s mother?",
+    "topicId": "arrangement",
+    "objective": "Infer scheduled time slot under relative order and exclusion constraints",
+    "difficulty": "medium",
+    "text": "Four jobs J, K, L and M occupy distinct half-hour starting slots at 10:00, 10:30, 11:00 and 11:30. K starts exactly one slot before M. J starts earlier than K. L does not start at 11:30. Which job starts at 11:00?",
     "options": [
-      "Zero",
-      "Two",
-      "Three",
-      "One"
+      "J",
+      "L",
+      "M",
+      "K"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. Zero generations would mean Gita and Anuj's mother Priya are peers, which is false because Gita is the daughter of Priya's brother Mohan.\n\nB. Incorrect. Two generations would put Gita at the grandchild level below Priya rather than the child level.\n\nC. Incorrect. Three generations would describe a great-grandchild gap, which does not fit sibling children.\n\nD. Correct. Priya and Mohan share one generation, and Mohan's daughter Gita sits one generation below both of them, so one generation separates Gita from Priya.",
+    "rationale": "A. Incorrect. J must start earlier than K. The only viable consecutive slots for K and M are 11:00 and 11:30, so J cannot start at 11:00.\n\nB. Incorrect. L cannot be at 11:00 because that slot is required for K in the only possible K–M arrangement.\n\nC. Incorrect. Putting M at 11:00 would put K at 10:30 and J at 10:00, forcing L into the prohibited 11:30 slot.\n\nD. Correct. K cannot start at 10:00 because J must be earlier. K at 10:30 would force L into 11:30. Hence K starts at 11:00 and M at 11:30.",
     "optionRationales": [
-      "Zero generations would mean Gita and Anuj's mother Priya are peers, which is false because Gita is the daughter of Priya's brother Mohan.",
-      "Two generations would put Gita at the grandchild level below Priya rather than the child level.",
-      "Three generations would describe a great-grandchild gap, which does not fit sibling children.",
-      "Priya and Mohan share one generation, and Mohan's daughter Gita sits one generation below both of them, so one generation separates Gita from Priya."
+      "J must start earlier than K. The only viable consecutive slots for K and M are 11:00 and 11:30, so J cannot start at 11:00.",
+      "L cannot be at 11:00 because that slot is required for K in the only possible K–M arrangement.",
+      "Putting M at 11:00 would put K at 10:30 and J at 10:00, forcing L into the prohibited 11:30 slot.",
+      "K cannot start at 10:00 because J must be earlier. K at 10:30 would force L into 11:30. Hence K starts at 11:00 and M at 11:30."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MA-REASON-02 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Generational count check complete."
+      "reference": "Original full-mock-exclusive replacement following 2027-01-02 exact/all-ref screening. Not a PYQ; held for independent review. SSC CGL 2026 Tier I syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 . Historical exact Hindi match CGL26-MA-REASON-02 in held GovPrep intake; retired old objective, new scheduling arrangement rather than generation count."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -259,27 +259,27 @@
     "id": "ssc:cgl-t1-m15-r09",
     "chapterId": "reasoning-logical",
     "topicId": "classification",
-    "objective": "Classify calendar months by distinguishing 30-day and 31-day lengths",
-    "difficulty": "easy",
-    "text": "Which month differs in number of days from the other three?",
+    "objective": "Identify one letter group violating a repeated equal-step signed alphabet interval pattern",
+    "difficulty": "medium",
+    "text": "Three of these four-letter groups follow the same sequence of alphabet-position changes. Which group does not follow that sequence?",
     "options": [
-      "March",
-      "May",
-      "July",
-      "April"
+      "BECF",
+      "PSQT",
+      "CFDG",
+      "MPOR"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. March contains 31 days, matching both May and July.\n\nB. Incorrect. May contains 31 days and belongs to the same group as March and July.\n\nC. Incorrect. July contains 31 days, just like March and May.\n\nD. Correct. April contains 30 days, making it the only month listed that differs from the three 31-day months.",
+    "rationale": "A. Incorrect. B→E is +3, E→C is −2, and C→F is +3.\n\nB. Incorrect. P→S is +3, S→Q is −2, and Q→T is +3.\n\nC. Incorrect. C→F is +3, F→D is −2, and D→G is +3.\n\nD. Correct. M→P is +3, P→O is −1, and O→R is +3. The middle change differs from the other three.",
     "optionRationales": [
-      "March contains 31 days, matching both May and July.",
-      "May contains 31 days and belongs to the same group as March and July.",
-      "July contains 31 days, just like March and May.",
-      "April contains 30 days, making it the only month listed that differs from the three 31-day months."
+      "B→E is +3, E→C is −2, and C→F is +3.",
+      "P→S is +3, S→Q is −2, and Q→T is +3.",
+      "C→F is +3, F→D is −2, and D→G is +3.",
+      "M→P is +3, P→O is −1, and O→R is +3. The middle change differs from the other three."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MB-REASON-07 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Calendar month check complete."
+      "reference": "Original full-mock-exclusive replacement following 2027-01-02 exact/all-ref screening. Not a PYQ; held for independent review. SSC CGL 2026 Tier I syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 . Historical exact Hindi match CGL26-MB-REASON-07 in held GovPrep intake; new signed letter-position classification."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -355,27 +355,27 @@
     "id": "ssc:cgl-t1-m15-r12",
     "chapterId": "reasoning-logical",
     "topicId": "coding",
-    "objective": "Combine full word reversal with a minus-one alphabet shift cipher",
+    "objective": "Encode a word from starting letter index followed by consecutive absolute alphabet-position differences",
     "difficulty": "medium",
-    "text": "A code reverses the letters of a word and then replaces each letter by its predecessor in the alphabet. What is the code for MINT?",
+    "text": "A code writes the ordinary English alphabet position of the first letter, then the absolute difference between positions of each consecutive pair of letters. For the four-letter group BDAF, what is its code in order?",
     "options": [
-      "SOHL",
-      "SMHL",
-      "LHMS",
-      "TNIM"
+      "2, 3, 4, 6",
+      "2, 2, 3, 5",
+      "2, 4, 1, 6",
+      "2, 2, 1, 4"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. SOHL leaves the second letter N shifted forward to O instead of backward to M.\n\nB. Correct. Reversing MINT gives TNIM. Shifting each letter back by one position maps T to S, N to M, I to H and M to L, giving SMHL.\n\nC. Incorrect. LHMS shifts the letters backward accurately but fails to place them in reversed order.\n\nD. Incorrect. TNIM reverses the word MINT but omits the minus-one letter shift.",
+    "rationale": "A. Incorrect. After B's position 2, the first difference is |4−2| = 2, not 3.\n\nB. Correct. B, D, A, F have positions 2, 4, 1, 6. Consecutive differences are 2, 3 and 5. Code = 2, 2, 3, 5.\n\nC. Incorrect. This lists the four ordinary alphabet positions rather than the required differences after the first.\n\nD. Incorrect. The D-to-A difference is 3, not 1; A-to-F is 5, not 4.",
     "optionRationales": [
-      "SOHL leaves the second letter N shifted forward to O instead of backward to M.",
-      "Reversing MINT gives TNIM. Shifting each letter back by one position maps T to S, N to M, I to H and M to L, giving SMHL.",
-      "LHMS shifts the letters backward accurately but fails to place them in reversed order.",
-      "TNIM reverses the word MINT but omits the minus-one letter shift."
+      "After B's position 2, the first difference is |4−2| = 2, not 3.",
+      "B, D, A, F have positions 2, 4, 1, 6. Consecutive differences are 2, 3 and 5. Code = 2, 2, 3, 5.",
+      "This lists the four ordinary alphabet positions rather than the required differences after the first.",
+      "The D-to-A difference is 3, not 1; A-to-F is 5, not 4."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m1-reason-05 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Cipher reversal check complete."
+      "reference": "Original full-mock-exclusive replacement following 2027-01-02 exact/all-ref screening. Not a PYQ; held for independent review. SSC CGL 2026 Tier I syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 . R12 reversing word plus predecessor is near duplicate Nursing coding chapter reversal plus successor; new differential sequence code."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -418,28 +418,28 @@
   {
     "id": "ssc:cgl-t1-m15-r14",
     "chapterId": "reasoning-logical",
-    "topicId": "syllogism",
-    "objective": "Deduce a valid particular-negative conclusion from universal negative and particular affirmative premises",
+    "topicId": "statement-inference",
+    "objective": "Use a capacity bound to establish the minimum number of completely filled containers",
     "difficulty": "medium",
-    "text": "No painters are divers. Some teachers are painters. Which conclusion follows?",
+    "text": "Seven envelopes contain nineteen forms in total. No envelope can hold more than three forms. What is the minimum possible number of envelopes containing exactly three forms?",
     "options": [
-      "Some divers are painters",
-      "No teachers are painters",
-      "Some teachers are not divers",
-      "All teachers are divers"
+      "3",
+      "4",
+      "5",
+      "6"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. Zero painters being divers means the two sets are disjoint, so some divers cannot be painters.\n\nB. Incorrect. The second premise explicitly states some teachers are painters, contradicting the claim that no teachers are painters.\n\nC. Correct. The teachers who are painters lie entirely outside divers because no painters are divers. Thus some teachers are not divers necessarily follows.\n\nD. Incorrect. Nothing connects all teachers to divers, and painters are completely excluded from divers.",
+    "rationale": "A. Incorrect. With three full envelopes, the other four can hold at most two forms each, so at most 3×3 + 4×2 = 17 forms fit.\n\nB. Incorrect. With four full envelopes, the remaining three can hold at most two each, for a maximum of 18 forms.\n\nC. Correct. If x envelopes have three forms, the rest have at most two. Total at most 3x+2(7−x)=14+x. To hold 19, x≥5. Five full and two holding two each achieve exactly 19.\n\nD. Incorrect. Six full envelopes are possible (with one form in the seventh), but not the minimum; five full envelopes already achieve 19.",
     "optionRationales": [
-      "Zero painters being divers means the two sets are disjoint, so some divers cannot be painters.",
-      "The second premise explicitly states some teachers are painters, contradicting the claim that no teachers are painters.",
-      "The teachers who are painters lie entirely outside divers because no painters are divers. Thus some teachers are not divers necessarily follows.",
-      "Nothing connects all teachers to divers, and painters are completely excluded from divers."
+      "With three full envelopes, the other four can hold at most two forms each, so at most 3×3 + 4×2 = 17 forms fit.",
+      "With four full envelopes, the remaining three can hold at most two each, for a maximum of 18 forms.",
+      "If x envelopes have three forms, the rest have at most two. Total at most 3x+2(7−x)=14+x. To hold 19, x≥5. Five full and two holding two each achieve exactly 19.",
+      "Six full envelopes are possible (with one form in the seventh), but not the minimum; five full envelopes already achieve 19."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-reason-02 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Syllogism Venn check complete."
+      "reference": "Original full-mock-exclusive replacement following 2027-01-02 exact/all-ref screening. Not PYQ; held for independent review. SSC CGL 2026 Tier I syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 . Historical exact Hindi match cgl-2026-01-m2-reason-02 in held GovPrep intake; retire categorical syllogism. First truth-count and card-check proposals rejected after similar reasoning neighbors; new capacity-bound minimum fullness."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -482,28 +482,28 @@
   {
     "id": "ssc:cgl-t1-m15-r16",
     "chapterId": "reasoning-logical",
-    "topicId": "coding",
-    "objective": "Sum reverse-alphabet numeric values for a symmetric pair of letters",
+    "topicId": "indexing",
+    "objective": "Validate a compact alphanumeric label using distinct forward-ordered letters and arithmetic checksum",
     "difficulty": "medium",
-    "text": "A code assigns each letter its reverse alphabet position, so A = 26 and Z = 1. What is the sum of the codes for B and Y?",
+    "text": "An archive accepts a label only if it has two different English letters in alphabetical order, followed by the sum of their ordinary alphabet positions (A=1, ..., Z=26). Which label is valid?",
     "options": [
-      "26",
-      "27",
-      "28",
-      "25"
+      "KM-25",
+      "DP-20",
+      "TB-22",
+      "HH-16"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. Twenty-six represents A alone under reverse numbering rather than the combined sum of B and Y.\n\nB. Correct. Reverse position equals 27 minus normal position. Thus B is 27 − 2 = 25 and Y is 27 − 25 = 2, giving 25 + 2 = 27.\n\nC. Incorrect. Twenty-eight overcounts by 1, a common off-by-one error when subtracting from 26.\n\nD. Incorrect. Twenty-five represents only the reverse code for B and forgets to add Y.",
+    "rationale": "A. Incorrect. K and M are correctly ordered, but 11+13=24, not 25.\n\nB. Correct. D=4 and P=16, the letters are different and ordered; 4+16=20.\n\nC. Incorrect. T=20 and B=2 sum to 22, but the letters are in reverse alphabetical order.\n\nD. Incorrect. H+H would make 16, but the two letters must be different.",
     "optionRationales": [
-      "Twenty-six represents A alone under reverse numbering rather than the combined sum of B and Y.",
-      "Reverse position equals 27 minus normal position. Thus B is 27 − 2 = 25 and Y is 27 − 25 = 2, giving 25 + 2 = 27.",
-      "Twenty-eight overcounts by 1, a common off-by-one error when subtracting from 26.",
-      "Twenty-five represents only the reverse code for B and forgets to add Y."
+      "K and M are correctly ordered, but 11+13=24, not 25.",
+      "D=4 and P=16, the letters are different and ordered; 4+16=20.",
+      "T=20 and B=2 sum to 22, but the letters are in reverse alphabetical order.",
+      "H+H would make 16, but the two letters must be different."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-reason-05 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Reverse coding check complete."
+      "reference": "Original full-mock-exclusive replacement following 2027-01-02 exact/all-ref screening. Not a PYQ; held for independent review. SSC CGL 2026 Tier I syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 . R16 reverse position sum shares symmetric reverse-index family with active CGL M11; new validation combines order, distinctness and checksum."
     },
     "examProfiles": [
       "cgl-2026-tier1"

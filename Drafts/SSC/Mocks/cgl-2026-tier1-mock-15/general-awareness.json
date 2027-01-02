@@ -130,28 +130,28 @@
   {
     "id": "ssc:cgl-t1-m15-g05",
     "chapterId": "ga-science",
-    "topicId": "human-digestion",
-    "objective": "Identify the primary gastrointestinal site for absorption of digested nutrients",
-    "difficulty": "easy",
-    "text": "Which part of the human digestive tract absorbs most digested nutrients?",
+    "topicId": "space-research",
+    "objective": "Explain civilian earth-observation radar night capability as its own illumination rather than reflected sunlight",
+    "difficulty": "medium",
+    "text": "During a night-time flood survey, a visible-light camera that relies on reflected sunlight cannot provide a clear land image. An active microwave radar on an Earth-observation satellite can still collect data. Why?",
     "options": [
-      "Oesophagus",
-      "Small intestine",
-      "Large intestine",
-      "Stomach"
+      "It photographs sunlight reflected from the Moon only",
+      "It sends its own microwave signal and measures the returning echoes",
+      "It needs a visible streetlight source on the ground",
+      "It works by reading the satellite's GPS position alone"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. The oesophagus is a muscular tube that moves swallowed food to the stomach without performing nutrient absorption.\n\nB. Correct. The small intestine has a large absorptive surface lined with villi and microvilli. Most digested carbohydrates and proteins enter blood, while most long-chain dietary fat enters lymph first.\n\nC. Incorrect. The large intestine mainly absorbs water and electrolytes and forms stool rather than absorbing most nutrients.\n\nD. Incorrect. The stomach initiates protein digestion and churns food into chyme but absorbs very few nutrients overall.",
+    "rationale": "A. Incorrect. Night imaging by active radar does not depend on lunar illumination.\n\nB. Correct. An active microwave radar transmits electromagnetic signals toward the surface and detects their returns. This does not require reflected sunlight, so it supports night-time Earth observation.\n\nC. Incorrect. Visible street lighting is not required; the instrument provides its own microwave illumination.\n\nD. Incorrect. Navigation data locates the satellite but does not produce the reflected-signal image of flooded land.",
     "optionRationales": [
-      "The oesophagus is a muscular tube that moves swallowed food to the stomach without performing nutrient absorption.",
-      "The small intestine has a large absorptive surface lined with villi and microvilli. Most digested carbohydrates and proteins enter blood, while most long-chain dietary fat enters lymph first.",
-      "The large intestine mainly absorbs water and electrolytes and forms stool rather than absorbing most nutrients.",
-      "The stomach initiates protein digestion and churns food into chyme but absorbs very few nutrients overall."
+      "Night imaging by active radar does not depend on lunar illumination.",
+      "An active microwave radar transmits electromagnetic signals toward the surface and detects their returns. This does not require reflected sunlight, so it supports night-time Earth observation.",
+      "Visible street lighting is not required; the instrument provides its own microwave illumination.",
+      "Navigation data locates the satellite but does not produce the reflected-signal image of flooded land."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-ga-01 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class X Science Life Processes. Direct NCERT Class X Science Life Processes, p86/ PDF p8: https://ncert.nic.in/textbook/pdf/jesc105.pdf#page=8 . Direct answer corroboration: Direct original research on dietary lipid transport via lacteals: https://pmc.ncbi.nlm.nih.gov/articles/PMC4639990/ ; physiology overview: https://www.ncbi.nlm.nih.gov/books/NBK597379/?report=printable ."
+      "reference": "Original full-mock-exclusive replacement following 2027-01-02 exact/all-ref screening. Not a PYQ; held for independent review. SSC CGL 2026 Tier I syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 . Historical exact Hindi match cgl-2026-01-m2-ga-01 in held GovPrep intake; replace nursing-overlapping digestion recall. ISRO RISAT-1 civilian mission description: https://www.isro.gov.in/RISAT_1.html ; ISRO SpaceIndia Jan–March publication viewer p22 on emitted radar pulses and imaging without sunlight: https://www.isro.gov.in/media_isro/pdf/ResourcesPdf/SpaceIndia/publication%282%29.pdf#page=22 ."
     },
     "examProfiles": [
       "cgl-2026-tier1"
