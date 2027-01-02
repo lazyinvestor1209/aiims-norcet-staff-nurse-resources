@@ -1,5 +1,5 @@
 """Synthetic fixtures test hold boundaries only; no network/post/provider."""
-import datetime as dt,json,tempfile,unittest
+import datetime as dt,json,os,tempfile,unittest
 from pathlib import Path
 from unittest.mock import patch
 from . import oneoff_generated_publish as p
@@ -40,6 +40,30 @@ class Tests(unittest.TestCase):
    ledger["slots"]={"old":{"source_identity":"test-fixture"}};self.assertTrue(p.duplicate(account,ledger,x,m))
    ledger["slots"]={key:{"status":"publishing"}};self.assertTrue(p.duplicate(account,ledger,x,m))
    ledger["slots"]={};ledger["used_ids"]=["PRIOR ALIAS"];self.assertTrue(p.duplicate(account,ledger,x,m))
+ def test_explicit_account_quota_and_used_identity(self):
+  class Fake:
+   def __init__(self):self.calls=[]
+   def verify(self):self.calls.append("identity");return "123"
+   def verify_quota(self,uid):self.calls.append(("quota",uid))
+  api=Fake();p.verify_account_and_quota(api,"123",lambda:"exact","exact")
+  self.assertEqual(api.calls,["identity",("quota","123")])
+  api=Fake()
+  with self.assertRaises(p.Held):p.verify_account_and_quota(api,"123",lambda:"wrong","exact")
+  self.assertEqual(api.calls,["identity"])
+  x=pins();ledger={"used_ids":["previous",x["source_id"]]}
+  p.add_used_source(ledger,x);p.add_used_source(ledger,x)
+  self.assertEqual(ledger["used_ids"],["previous",x["source_id"],x["source_identity"]])
+ def test_ephemeral_git_auth_restored(self):
+  names=("GIT_CONFIG_COUNT","GIT_CONFIG_KEY_0","GIT_CONFIG_VALUE_0")
+  original={k:os.environ.get(k) for k in names}
+  with patch.object(p,"git",return_value="https://github.com/"+p.REPO):
+   with self.assertRaises(RuntimeError):
+    with p.ephemeral_git_auth("synthetic-token"):
+     self.assertEqual(os.environ["GIT_CONFIG_COUNT"],"1")
+     self.assertEqual(os.environ["GIT_CONFIG_KEY_0"],"http.https://github.com/.extraheader")
+     self.assertNotIn("synthetic-token",os.environ["GIT_CONFIG_VALUE_0"])
+     raise RuntimeError("fixture")
+  self.assertEqual({k:os.environ.get(k) for k in names},original)
  def test_mismatched_bundle_never_probes(self):
   with tempfile.TemporaryDirectory() as d,patch.object(p,"probe_video",side_effect=AssertionError("Bad files")):
    with self.assertRaisesRegex(p.Held,"ARTIFACT_FILE_MISMATCH"):p.verify_bundle("nursing",pins(),Path(d))
