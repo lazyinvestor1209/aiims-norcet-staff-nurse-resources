@@ -1,0 +1,3005 @@
+{
+  "formatVersion": 1,
+  "intakeStatus": "held_incomplete_source_upload",
+  "approved": false,
+  "published": false,
+  "reviewed": false,
+  "origin": {
+    "pullRequest": 1214,
+    "commit": "0c914f2384cfaceea41e7522c76b5e649bd4be18",
+    "path": "content/nursing/drafgt 3",
+    "blobSha": "a153a602088944f75cf7cd2a5cc1a07b0da27e5f"
+  },
+  "intake": {
+    "mockId": "norcet-preliminary-mock-05",
+    "expectedQuestionCount": 100,
+    "recoveredQuestionCount": 80,
+    "missingQuestionCount": 20,
+    "missingQuestionIds": [
+      "norcet-pre-m05-q081",
+      "norcet-pre-m05-q082",
+      "norcet-pre-m05-q083",
+      "norcet-pre-m05-q084",
+      "norcet-pre-m05-q085",
+      "norcet-pre-m05-q086",
+      "norcet-pre-m05-q087",
+      "norcet-pre-m05-q088",
+      "norcet-pre-m05-q089",
+      "norcet-pre-m05-q090",
+      "norcet-pre-m05-q091",
+      "norcet-pre-m05-q092",
+      "norcet-pre-m05-q093",
+      "norcet-pre-m05-q094",
+      "norcet-pre-m05-q095",
+      "norcet-pre-m05-q096",
+      "norcet-pre-m05-q097",
+      "norcet-pre-m05-q098",
+      "norcet-pre-m05-q099",
+      "norcet-pre-m05-q100"
+    ],
+    "sectionCoverage": [
+      {
+        "sectionId": "sec-1-gk-aptitude",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 20
+      },
+      {
+        "sectionId": "sec-2-fon-anat-micro-nutr",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 20
+      },
+      {
+        "sectionId": "sec-3-msn-pharmacology",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 20
+      },
+      {
+        "sectionId": "sec-4-obg-pediatrics",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 20
+      },
+      {
+        "sectionId": "sec-5-chn-psych-mgmt-emerg",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 0
+      }
+    ],
+    "note": "Recovered complete JSON objects only; missing and truncated questions have not been reconstructed. Submitted difficulty and source claims are unverified. Not an active paper or countable published inventory.",
+    "remainingReviewGates": [
+      "Recover complete original source or author independently reviewed replacement questions",
+      "Verify every answer and rationale with authoritative evidence",
+      "Review all normalized and semantic duplicates across repository and concurrent drafts",
+      "Calibrate item-level and six-level whole-mock difficulty",
+      "Validate canonical source schema, official current pattern and current-base CI before release"
+    ]
+  },
+  "submittedManifest": {
+    "mockId": "norcet-preliminary-mock-05",
+    "mockNumber": 5,
+    "examName": "AIIMS NORCET Preliminary (Stage I)",
+    "examProfileId": "norcet-preliminary",
+    "purpose": "mock",
+    "officialPatternSource": "All India Institute of Medical Sciences (AIIMS), New Delhi — NORCET-11 Notice No. 103/2026 dated 24 July 2026 (pattern carried forward from NORCET 6–11)",
+    "mode": "Computer-Based Test (CBT)",
+    "nature": "Qualifying only (not counted for final merit list)",
+    "language": "en",
+    "languageNote": "English only as requested and conducted in AIIMS NORCET.",
+    "totalQuestions": 100,
+    "totalMarks": 100,
+    "durationMinutes": 90,
+    "markingScheme": {
+      "correct": 1,
+      "incorrect": -0.3333,
+      "incorrectFraction": "-1/3",
+      "unattempted": 0
+    },
+    "qualifyingCriteria": {
+      "UR_EWS_percentile": 50,
+      "OBC_percentile": 45,
+      "SC_ST_percentile": 40,
+      "PwBD_relaxation_percentile": 5
+    },
+    "sectionalLocking": true,
+    "sections": [
+      {
+        "sectionId": "sec-1-gk-aptitude",
+        "title": "Section 1: General Knowledge & Aptitude",
+        "durationMinutes": 18,
+        "questionCount": 20,
+        "questionIds": [
+          "norcet-pre-m05-q001",
+          "norcet-pre-m05-q002",
+          "norcet-pre-m05-q003",
+          "norcet-pre-m05-q004",
+          "norcet-pre-m05-q005",
+          "norcet-pre-m05-q006",
+          "norcet-pre-m05-q007",
+          "norcet-pre-m05-q008",
+          "norcet-pre-m05-q009",
+          "norcet-pre-m05-q010",
+          "norcet-pre-m05-q011",
+          "norcet-pre-m05-q012",
+          "norcet-pre-m05-q013",
+          "norcet-pre-m05-q014",
+          "norcet-pre-m05-q015",
+          "norcet-pre-m05-q016",
+          "norcet-pre-m05-q017",
+          "norcet-pre-m05-q018",
+          "norcet-pre-m05-q019",
+          "norcet-pre-m05-q020"
+        ]
+      },
+      {
+        "sectionId": "sec-2-fon-anat-micro-nutr",
+        "title": "Section 2: Nursing Subjects I (Fundamentals, Anatomy & Physiology, Microbiology & Nutrition)",
+        "durationMinutes": 18,
+        "questionCount": 20,
+        "questionIds": [
+          "norcet-pre-m05-q021",
+          "norcet-pre-m05-q022",
+          "norcet-pre-m05-q023",
+          "norcet-pre-m05-q024",
+          "norcet-pre-m05-q025",
+          "norcet-pre-m05-q026",
+          "norcet-pre-m05-q027",
+          "norcet-pre-m05-q028",
+          "norcet-pre-m05-q029",
+          "norcet-pre-m05-q030",
+          "norcet-pre-m05-q031",
+          "norcet-pre-m05-q032",
+          "norcet-pre-m05-q033",
+          "norcet-pre-m05-q034",
+          "norcet-pre-m05-q035",
+          "norcet-pre-m05-q036",
+          "norcet-pre-m05-q037",
+          "norcet-pre-m05-q038",
+          "norcet-pre-m05-q039",
+          "norcet-pre-m05-q040"
+        ]
+      },
+      {
+        "sectionId": "sec-3-msn-pharmacology",
+        "title": "Section 3: Nursing Subjects II (Medical-Surgical Nursing & Pharmacology)",
+        "durationMinutes": 18,
+        "questionCount": 20,
+        "questionIds": [
+          "norcet-pre-m05-q041",
+          "norcet-pre-m05-q042",
+          "norcet-pre-m05-q043",
+          "norcet-pre-m05-q044",
+          "norcet-pre-m05-q045",
+          "norcet-pre-m05-q046",
+          "norcet-pre-m05-q047",
+          "norcet-pre-m05-q048",
+          "norcet-pre-m05-q049",
+          "norcet-pre-m05-q050",
+          "norcet-pre-m05-q051",
+          "norcet-pre-m05-q052",
+          "norcet-pre-m05-q053",
+          "norcet-pre-m05-q054",
+          "norcet-pre-m05-q055",
+          "norcet-pre-m05-q056",
+          "norcet-pre-m05-q057",
+          "norcet-pre-m05-q058",
+          "norcet-pre-m05-q059",
+          "norcet-pre-m05-q060"
+        ]
+      },
+      {
+        "sectionId": "sec-4-obg-pediatrics",
+        "title": "Section 4: Nursing Subjects III (Obstetrics & Gynaecological Nursing & Pediatric Nursing)",
+        "durationMinutes": 18,
+        "questionCount": 20,
+        "questionIds": [
+          "norcet-pre-m05-q061",
+          "norcet-pre-m05-q062",
+          "norcet-pre-m05-q063",
+          "norcet-pre-m05-q064",
+          "norcet-pre-m05-q065",
+          "norcet-pre-m05-q066",
+          "norcet-pre-m05-q067",
+          "norcet-pre-m05-q068",
+          "norcet-pre-m05-q069",
+          "norcet-pre-m05-q070",
+          "norcet-pre-m05-q071",
+          "norcet-pre-m05-q072",
+          "norcet-pre-m05-q073",
+          "norcet-pre-m05-q074",
+          "norcet-pre-m05-q075",
+          "norcet-pre-m05-q076",
+          "norcet-pre-m05-q077",
+          "norcet-pre-m05-q078",
+          "norcet-pre-m05-q079",
+          "norcet-pre-m05-q080"
+        ]
+      },
+      {
+        "sectionId": "sec-5-chn-psych-mgmt-emerg",
+        "title": "Section 5: Nursing Subjects IV (Community Health, Psychiatric Nursing, Management/Research & Emergency Nursing)",
+        "durationMinutes": 18,
+        "questionCount": 20,
+        "questionIds": [
+          "norcet-pre-m05-q081",
+          "norcet-pre-m05-q082",
+          "norcet-pre-m05-q083",
+          "norcet-pre-m05-q084",
+          "norcet-pre-m05-q085",
+          "norcet-pre-m05-q086",
+          "norcet-pre-m05-q087",
+          "norcet-pre-m05-q088",
+          "norcet-pre-m05-q089",
+          "norcet-pre-m05-q090",
+          "norcet-pre-m05-q091",
+          "norcet-pre-m05-q092",
+          "norcet-pre-m05-q093",
+          "norcet-pre-m05-q094",
+          "norcet-pre-m05-q095",
+          "norcet-pre-m05-q096",
+          "norcet-pre-m05-q097",
+          "norcet-pre-m05-q098",
+          "norcet-pre-m05-q099",
+          "norcet-pre-m05-q100"
+        ]
+      }
+    ],
+    "difficultyEvaluation": {
+      "scale": "JustMockAI Six-Level Standard (L1 Very Easy to L6 Expert)",
+      "overallLevel": "L1",
+      "overallLabel": "Very Easy",
+      "questionLevelDistribution": {
+        "easy": 100
+      },
+      "rationale": "Entry-level foundational confidence-builder covering direct core facts, normal vital signs, basic terminology, unit conversions, safe nursing basics, and universal first-aid principles."
+    },
+    "reviewStatus": {
+      "reviewed": false,
+      "approved": false,
+      "published": false,
+      "note": "Pending independent academic, editorial, originality, and CI schema validation before integration."
+    },
+    "questionIds": [
+      "norcet-pre-m05-q001",
+      "norcet-pre-m05-q002",
+      "norcet-pre-m05-q003",
+      "norcet-pre-m05-q004",
+      "norcet-pre-m05-q005",
+      "norcet-pre-m05-q006",
+      "norcet-pre-m05-q007",
+      "norcet-pre-m05-q008",
+      "norcet-pre-m05-q009",
+      "norcet-pre-m05-q010",
+      "norcet-pre-m05-q011",
+      "norcet-pre-m05-q012",
+      "norcet-pre-m05-q013",
+      "norcet-pre-m05-q014",
+      "norcet-pre-m05-q015",
+      "norcet-pre-m05-q016",
+      "norcet-pre-m05-q017",
+      "norcet-pre-m05-q018",
+      "norcet-pre-m05-q019",
+      "norcet-pre-m05-q020",
+      "norcet-pre-m05-q021",
+      "norcet-pre-m05-q022",
+      "norcet-pre-m05-q023",
+      "norcet-pre-m05-q024",
+      "norcet-pre-m05-q025",
+      "norcet-pre-m05-q026",
+      "norcet-pre-m05-q027",
+      "norcet-pre-m05-q028",
+      "norcet-pre-m05-q029",
+      "norcet-pre-m05-q030",
+      "norcet-pre-m05-q031",
+      "norcet-pre-m05-q032",
+      "norcet-pre-m05-q033",
+      "norcet-pre-m05-q034",
+      "norcet-pre-m05-q035",
+      "norcet-pre-m05-q036",
+      "norcet-pre-m05-q037",
+      "norcet-pre-m05-q038",
+      "norcet-pre-m05-q039",
+      "norcet-pre-m05-q040",
+      "norcet-pre-m05-q041",
+      "norcet-pre-m05-q042",
+      "norcet-pre-m05-q043",
+      "norcet-pre-m05-q044",
+      "norcet-pre-m05-q045",
+      "norcet-pre-m05-q046",
+      "norcet-pre-m05-q047",
+      "norcet-pre-m05-q048",
+      "norcet-pre-m05-q049",
+      "norcet-pre-m05-q050",
+      "norcet-pre-m05-q051",
+      "norcet-pre-m05-q052",
+      "norcet-pre-m05-q053",
+      "norcet-pre-m05-q054",
+      "norcet-pre-m05-q055",
+      "norcet-pre-m05-q056",
+      "norcet-pre-m05-q057",
+      "norcet-pre-m05-q058",
+      "norcet-pre-m05-q059",
+      "norcet-pre-m05-q060",
+      "norcet-pre-m05-q061",
+      "norcet-pre-m05-q062",
+      "norcet-pre-m05-q063",
+      "norcet-pre-m05-q064",
+      "norcet-pre-m05-q065",
+      "norcet-pre-m05-q066",
+      "norcet-pre-m05-q067",
+      "norcet-pre-m05-q068",
+      "norcet-pre-m05-q069",
+      "norcet-pre-m05-q070",
+      "norcet-pre-m05-q071",
+      "norcet-pre-m05-q072",
+      "norcet-pre-m05-q073",
+      "norcet-pre-m05-q074",
+      "norcet-pre-m05-q075",
+      "norcet-pre-m05-q076",
+      "norcet-pre-m05-q077",
+      "norcet-pre-m05-q078",
+      "norcet-pre-m05-q079",
+      "norcet-pre-m05-q080",
+      "norcet-pre-m05-q081",
+      "norcet-pre-m05-q082",
+      "norcet-pre-m05-q083",
+      "norcet-pre-m05-q084",
+      "norcet-pre-m05-q085",
+      "norcet-pre-m05-q086",
+      "norcet-pre-m05-q087",
+      "norcet-pre-m05-q088",
+      "norcet-pre-m05-q089",
+      "norcet-pre-m05-q090",
+      "norcet-pre-m05-q091",
+      "norcet-pre-m05-q092",
+      "norcet-pre-m05-q093",
+      "norcet-pre-m05-q094",
+      "norcet-pre-m05-q095",
+      "norcet-pre-m05-q096",
+      "norcet-pre-m05-q097",
+      "norcet-pre-m05-q098",
+      "norcet-pre-m05-q099",
+      "norcet-pre-m05-q100"
+    ]
+  },
+  "questions": [
+    {
+      "id": "norcet-pre-m05-q001",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-india",
+      "topicId": "national-symbols",
+      "objective": "Identify the capital city of India.",
+      "difficulty": "easy",
+      "text": "Which city serves as the capital of India?",
+      "options": [
+        "Mumbai",
+        "New Delhi",
+        "Kolkata",
+        "Chennai"
+      ],
+      "answer": 1,
+      "rationale": "New Delhi is the official capital city of India and the seat of the Central Government and Parliament.",
+      "optionRationales": [
+        "Mumbai is the financial capital and capital of Maharashtra.",
+        "Correct. New Delhi is the capital of India.",
+        "Kolkata is the capital of West Bengal.",
+        "Chennai is the capital of Tamil Nadu."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Government of India – Official Portal"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q002",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-india",
+      "topicId": "currency",
+      "objective": "Recall the official national currency of India.",
+      "difficulty": "easy",
+      "text": "What is the official currency of India?",
+      "options": [
+        "Dollar",
+        "Yen",
+        "Euro",
+        "Indian Rupee"
+      ],
+      "answer": 3,
+      "rationale": "The Indian Rupee (INR, symbol ₹) issued by the Reserve Bank of India is India's official currency.",
+      "optionRationales": [
+        "Dollar is used in the USA, Canada, and Australia.",
+        "Yen is the currency of Japan.",
+        "Euro is used across the Eurozone.",
+        "Correct. The Indian Rupee is India's official currency."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Reserve Bank of India"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q003",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-health-basics",
+      "topicId": "aiims-full-form",
+      "objective": "Expand the acronym AIIMS accurately.",
+      "difficulty": "easy",
+      "text": "What does the acronym AIIMS stand for?",
+      "options": [
+        "Asian Institute of Internal Medical Studies",
+        "Academy of International Medicine and Surgery",
+        "Association of Indian Medical Schools",
+        "All India Institute of Medical Sciences"
+      ],
+      "answer": 3,
+      "rationale": "AIIMS stands for All India Institute of Medical Sciences.",
+      "optionRationales": [
+        "Incorrect expansion.",
+        "Incorrect expansion.",
+        "Incorrect expansion.",
+        "Correct. All India Institute of Medical Sciences."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "AIIMS New Delhi Official Charter"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q004",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-science",
+      "topicId": "human-body-basics",
+      "objective": "Identify the primary gas humans inhale for cellular respiration.",
+      "difficulty": "easy",
+      "text": "Which gas in Earth's atmosphere is essential for human aerobic respiration and survival?",
+      "options": [
+        "Nitrogen",
+        "Carbon dioxide",
+        "Helium",
+        "Oxygen"
+      ],
+      "answer": 3,
+      "rationale": "Oxygen (~21% of air) is required by cells for aerobic respiration to generate ATP.",
+      "optionRationales": [
+        "Nitrogen makes up ~78% of air but is inert during human breathing.",
+        "Carbon dioxide is a waste gas exhaled by the lungs.",
+        "Helium is an inert noble gas.",
+        "Correct. Oxygen is essential for human respiration."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "NCERT Science – Respiration in Organisms"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q005",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-science",
+      "topicId": "water-boiling-point",
+      "objective": "Recall the boiling point of pure water at standard atmospheric pressure.",
+      "difficulty": "easy",
+      "text": "At standard sea-level atmospheric pressure (1 atm), at what temperature does pure water boil?",
+      "options": [
+        "0°C",
+        "100°C",
+        "50°C",
+        "150°C"
+      ],
+      "answer": 1,
+      "rationale": "Pure water boils at 100°C (212°F) at 1 atmosphere pressure.",
+      "optionRationales": [
+        "0°C is the freezing point of water.",
+        "Correct. 100°C is the boiling point of pure water.",
+        "50°C is warm water, well below boiling.",
+        "150°C is well above boiling at sea level."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "NCERT Physics / Chemistry Basics"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q006",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-geography",
+      "topicId": "continents",
+      "objective": "Identify the largest continent on Earth by land area.",
+      "difficulty": "easy",
+      "text": "Which is the largest continent in the world by both land area and population?",
+      "options": [
+        "Africa",
+        "Australia",
+        "Asia",
+        "Europe"
+      ],
+      "answer": 2,
+      "rationale": "Asia is the world's largest and most populous continent, home to India and China.",
+      "optionRationales": [
+        "Africa is the second-largest continent.",
+        "Australia is the smallest continent.",
+        "Correct. Asia is the largest continent.",
+        "Europe is smaller than Asia and Africa."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "NCERT Geography Basics"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q007",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-health-orgs",
+      "topicId": "unicef-focus",
+      "objective": "Identify the United Nations agency dedicated primarily to children's health and welfare.",
+      "difficulty": "easy",
+      "text": "Which United Nations agency works globally specifically to protect the health, nutrition, and rights of children?",
+      "options": [
+        "UNICEF",
+        "WTO",
+        "Interpol",
+        "IMF"
+      ],
+      "answer": 0,
+      "rationale": "UNICEF (United Nations Children's Fund) leads global child health, immunization, and nutrition efforts.",
+      "optionRationales": [
+        "Correct. UNICEF focuses on children's health, nutrition, and education.",
+        "WTO regulates international trade.",
+        "Interpol coordinates international police cooperation.",
+        "IMF oversees global monetary stability."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "United Nations Official Agencies"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q008",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-science",
+      "topicId": "photosynthesis",
+      "objective": "Identify the green pigment in plant leaves that absorbs sunlight.",
+      "difficulty": "easy",
+      "text": "Which green pigment in plant chloroplasts absorbs sunlight energy for photosynthesis?",
+      "options": [
+        "Keratin",
+        "Melanin",
+        "Chlorophyll",
+        "Hemoglobin"
+      ],
+      "answer": 2,
+      "rationale": "Chlorophyll absorbs red and blue light wavelengths to drive photosynthesis.",
+      "optionRationales": [
+        "Keratin is a structural protein in hair and nails.",
+        "Melanin pigments human skin and hair.",
+        "Correct. Chlorophyll absorbs light for photosynthesis.",
+        "Hemoglobin carries oxygen in human red blood cells."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "NCERT Biology – Life Processes"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q009",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-india",
+      "topicId": "states-number",
+      "objective": "Identify the southern Indian state known as the 'Garden City' state capital hub.",
+      "difficulty": "easy",
+      "text": "Bengaluru (Bangalore) is the capital city of which Indian state?",
+      "options": [
+        "Kerala",
+        "Tamil Nadu",
+        "Karnataka",
+        "Telangana"
+      ],
+      "answer": 2,
+      "rationale": "Bengaluru is the capital of Karnataka.",
+      "optionRationales": [
+        "Thiruvananthapuram is the capital of Kerala.",
+        "Chennai is the capital of Tamil Nadu.",
+        "Correct. Bengaluru is the capital of Karnataka.",
+        "Hyderabad is the capital of Telangana."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Government of India – States and Capitals"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q010",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-health-basics",
+      "topicId": "ors-expansion",
+      "objective": "Expand the medical acronym ORS used in diarrhea management.",
+      "difficulty": "easy",
+      "text": "In basic healthcare, what does the abbreviation ORS stand for?",
+      "options": [
+        "Optic Retina Scan",
+        "Oxygen Recovery System",
+        "Organ Replacement Service",
+        "Oral Rehydration Solution (or Salts)"
+      ],
+      "answer": 3,
+      "rationale": "ORS stands for Oral Rehydration Solution/Salts, used worldwide to prevent and treat dehydration from diarrhea.",
+      "optionRationales": [
+        "Incorrect expansion.",
+        "Incorrect expansion.",
+        "Incorrect expansion.",
+        "Correct. ORS = Oral Rehydration Solution/Salts."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "WHO / MoHFW India Diarrhea Control Guidelines"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q011",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-quant",
+      "topicId": "addition",
+      "objective": "Add three whole numbers accurately.",
+      "difficulty": "easy",
+      "text": "What is the sum of 125 + 275 + 100?",
+      "options": [
+        "400",
+        "500",
+        "450",
+        "550"
+      ],
+      "answer": 1,
+      "rationale": "125 + 275 = 400; 400 + 100 = 500.",
+      "optionRationales": [
+        "400 omits adding 100.",
+        "Correct. 125 + 275 + 100 = 500.",
+        "450 is off by 50.",
+        "550 adds an extra 50."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original basic arithmetic verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q012",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-quant",
+      "topicId": "multiplication",
+      "objective": "Multiply two whole numbers accurately.",
+      "difficulty": "easy",
+      "text": "If one nursing shift lasts 8 hours, how many total hours are worked across 15 shifts?",
+      "options": [
+        "120 hours",
+        "100 hours",
+        "140 hours",
+        "110 hours"
+      ],
+      "answer": 0,
+      "rationale": "15 × 8 = 120 hours.",
+      "optionRationales": [
+        "Correct. 15 × 8 = 120 hours.",
+        "100 hours is 12.5 shifts.",
+        "140 hours is 17.5 shifts.",
+        "110 hours is incorrect."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original basic arithmetic verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q013",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-quant",
+      "topicId": "basic-percentage",
+      "objective": "Calculate 25% of a round number.",
+      "difficulty": "easy",
+      "text": "What is 25% of 400?",
+      "options": [
+        "150",
+        "100",
+        "50",
+        "75"
+      ],
+      "answer": 1,
+      "rationale": "25% equals one-fourth (1/4). 400 ÷ 4 = 100.",
+      "optionRationales": [
+        "150 is 37.5% of 400.",
+        "Correct. 25% of 400 = 100.",
+        "50 is 12.5% of 400.",
+        "75 is 18.75% of 400."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original basic arithmetic verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q014",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-quant",
+      "topicId": "division",
+      "objective": "Divide a total evenly across 12 units.",
+      "difficulty": "easy",
+      "text": "720 sterile gauze packs are divided equally among 12 hospital wards. How many packs does each ward receive?",
+      "options": [
+        "50",
+        "65",
+        "55",
+        "60"
+      ],
+      "answer": 3,
+      "rationale": "720 ÷ 12 = 60 packs per ward.",
+      "optionRationales": [
+        "50 × 12 = 600.",
+        "65 × 12 = 780.",
+        "55 × 12 = 660.",
+        "Correct. 720 ÷ 12 = 60."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original basic arithmetic verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q015",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-quant",
+      "topicId": "unit-conversion",
+      "objective": "Convert millilitres to litres.",
+      "difficulty": "easy",
+      "text": "How many millilitres (mL) are contained in 2.5 litres of normal saline?",
+      "options": [
+        "2,500 mL",
+        "2,000 mL",
+        "250 mL",
+        "500 mL"
+      ],
+      "answer": 0,
+      "rationale": "1 litre = 1,000 mL, so 2.5 × 1,000 = 2,500 mL.",
+      "optionRationales": [
+        "Correct. 2.5 litres = 2,500 mL.",
+        "2,000 mL is 2.0 litres.",
+        "250 mL is 0.25 litres.",
+        "500 mL is 0.5 litres."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original unit conversion verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q016",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-quant",
+      "topicId": "basic-average",
+      "objective": "Calculate the simple arithmetic mean of four numbers.",
+      "difficulty": "easy",
+      "text": "What is the average of 10, 20, 30, and 40?",
+      "options": [
+        "30",
+        "25",
+        "20",
+        "35"
+      ],
+      "answer": 1,
+      "rationale": "Sum = 10 + 20 + 30 + 40 = 100. Average = 100 ÷ 4 = 25.",
+      "optionRationales": [
+        "30 is too high.",
+        "Correct. 100 ÷ 4 = 25.",
+        "20 is too low.",
+        "35 is too high."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original basic arithmetic verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q017",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-quant",
+      "topicId": "subtraction",
+      "objective": "Subtract remaining stock from initial stock.",
+      "difficulty": "easy",
+      "text": "A clinic had 1,000 disposable masks and used 375 masks in a week. How many masks remain?",
+      "options": [
+        "725",
+        "625",
+        "525",
+        "600"
+      ],
+      "answer": 1,
+      "rationale": "1,000 − 375 = 625 masks.",
+      "optionRationales": [
+        "725 is 100 too high.",
+        "Correct. 1,000 − 375 = 625.",
+        "525 is 100 too low.",
+        "600 leaves 400 used."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original basic arithmetic verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q018",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-quant",
+      "topicId": "time-conversion",
+      "objective": "Convert hours into minutes.",
+      "difficulty": "easy",
+      "text": "How many total minutes are in 3 hours?",
+      "options": [
+        "180 minutes",
+        "150 minutes",
+        "120 minutes",
+        "240 minutes"
+      ],
+      "answer": 0,
+      "rationale": "1 hour = 60 minutes. 3 × 60 = 180 minutes.",
+      "optionRationales": [
+        "Correct. 3 × 60 = 180 minutes.",
+        "150 minutes equals 2.5 hours.",
+        "120 minutes equals 2 hours.",
+        "240 minutes equals 4 hours."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original basic arithmetic verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q019",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-reasoning",
+      "topicId": "calendar-days",
+      "objective": "Recall the number of days in a standard calendar week sequence.",
+      "difficulty": "easy",
+      "text": "If today is Monday, what day of the week will it be 3 days later?",
+      "options": [
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Wednesday"
+      ],
+      "answer": 0,
+      "rationale": "Monday + 1 = Tuesday, + 2 = Wednesday, + 3 = Thursday.",
+      "optionRationales": [
+        "Correct. Three days after Monday is Thursday.",
+        "Friday is 4 days after Monday.",
+        "Saturday is 5 days after Monday.",
+        "Wednesday is 2 days after Monday."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original basic reasoning item"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q020",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-reasoning",
+      "topicId": "basic-series",
+      "objective": "Identify the next even number in a simple skip-counting pattern.",
+      "difficulty": "easy",
+      "text": "Find the next number in the pattern: 10, 20, 30, 40, ?",
+      "options": [
+        "60",
+        "50",
+        "55",
+        "45"
+      ],
+      "answer": 1,
+      "rationale": "The sequence increases by +10 each step: 40 + 10 = 50.",
+      "optionRationales": [
+        "60 adds 20.",
+        "Correct. 40 + 10 = 50.",
+        "55 adds 15.",
+        "45 adds 5 instead of 10."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original basic reasoning item"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q021",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "fon-vitals",
+      "topicId": "normal-adult-temp",
+      "objective": "Recall normal adult oral body temperature.",
+      "difficulty": "easy",
+      "text": "What is the approximate normal adult oral body temperature in degrees Celsius?",
+      "options": [
+        "37.0°C",
+        "39.5°C",
+        "41.0°C",
+        "34.0°C"
+      ],
+      "answer": 0,
+      "rationale": "Normal adult body temperature averages ~37.0°C (98.6°F).",
+      "optionRationales": [
+        "Correct. ~37.0°C (98.6°F) is normal adult oral temperature.",
+        "39.5°C indicates high fever.",
+        "41.0°C indicates severe hyperpyrexia.",
+        "34.0°C indicates hypothermia."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "INC Fundamentals of Nursing – Vital Signs"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q022",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "fon-vitals",
+      "topicId": "normal-adult-hr",
+      "objective": "Recall normal adult resting heart rate.",
+      "difficulty": "easy",
+      "text": "What is the normal resting pulse (heart rate) range for a healthy adult?",
+      "options": [
+        "160–180 beats/min",
+        "60–100 beats/min",
+        "120–150 beats/min",
+        "20–40 beats/min"
+      ],
+      "answer": 1,
+      "rationale": "A normal resting adult heart rate is 60 to 100 beats per minute.",
+      "optionRationales": [
+        "160–180 bpm is severe tachycardia.",
+        "Correct. 60–100 bpm is normal adult resting pulse.",
+        "120–150 bpm is tachycardia.",
+        "20–40 bpm is severe bradycardia."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "INC Fundamentals of Nursing – Vital Signs"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q023",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "fon-vitals",
+      "topicId": "normal-adult-rr",
+      "objective": "Recall normal adult resting respiratory rate.",
+      "difficulty": "easy",
+      "text": "What is the normal resting respiratory rate for a healthy adult?",
+      "options": [
+        "50–60 breaths/min",
+        "12–20 breaths/min",
+        "30–40 breaths/min",
+        "4–8 breaths/min"
+      ],
+      "answer": 1,
+      "rationale": "Healthy adults normally breathe quietly at 12 to 20 breaths per minute.",
+      "optionRationales": [
+        "50–60/min is a newborn range, abnormal in adults.",
+        "Correct. 12–20 breaths/min is normal adult respiration.",
+        "30–40/min is severe adult tachypnea.",
+        "4–8/min is dangerous bradypnea."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "INC Fundamentals of Nursing – Vital Signs"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q024",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "fon-hygiene",
+      "topicId": "oral-hygiene",
+      "objective": "Identify the fundamental purpose of handwashing before patient contact.",
+      "difficulty": "easy",
+      "text": "Which single bedside action is the most effective and basic measure to prevent the spread of infection in hospitals?",
+      "options": [
+        "Proper hand hygiene (handwashing / alcohol rub)",
+        "Wearing extra jewelry",
+        "Leaving doors open continuously",
+        "Using shared towels"
+      ],
+      "answer": 0,
+      "rationale": "Proper hand hygiene is universally recognized by WHO as the single most effective measure to prevent healthcare-associated infections.",
+      "optionRationales": [
+        "Correct. Hand hygiene is the cornerstone of infection prevention.",
+        "Jewelry harbors microorganisms and interferes with hygiene.",
+        "Open doors do not substitute for hand hygiene.",
+        "Shared towels spread cross-contamination."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "WHO Guidelines on Hand Hygiene"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q025",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "fon-medication",
+      "topicId": "unit-mg-to-g",
+      "objective": "Convert milligrams to grams for routine medication dosing.",
+      "difficulty": "easy",
+      "text": "How many grams (g) are equivalent to 250 milligrams (mg)?",
+      "options": [
+        "0.25 g",
+        "2.5 g",
+        "25 g",
+        "0.025 g"
+      ],
+      "answer": 0,
+      "rationale": "1 g = 1,000 mg. 250 ÷ 1,000 = 0.25 g.",
+      "optionRationales": [
+        "Correct. 250 mg = 0.25 g.",
+        "2.5 g equals 2,500 mg.",
+        "25 g equals 25,000 mg.",
+        "0.025 g equals 25 mg."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original unit conversion verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q026",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "fon-medication",
+      "topicId": "simple-iv-hourly",
+      "objective": "Calculate basic hourly IV volume delivery.",
+      "difficulty": "easy",
+      "text": "A doctor orders 1,000 mL of Normal Saline to run evenly over 10 hours. How many mL should infuse per hour?",
+      "options": [
+        "50 mL/hr",
+        "125 mL/hr",
+        "100 mL/hr",
+        "75 mL/hr"
+      ],
+      "answer": 2,
+      "rationale": "1,000 mL ÷ 10 hours = 100 mL/hr.",
+      "optionRationales": [
+        "50 mL/hr would take 20 hours.",
+        "125 mL/hr takes 8 hours.",
+        "Correct. 1,000 ÷ 10 = 100 mL/hr.",
+        "75 mL/hr takes 13.3 hours."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original nursing calculation verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q027",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "fon-terminology",
+      "topicId": "fever-pyrexia",
+      "objective": "Define the medical term 'pyrexia'.",
+      "difficulty": "easy",
+      "text": "What does the medical term 'pyrexia' mean?",
+      "options": [
+        "Fever (elevated body temperature)",
+        "Slow heart rate",
+        "Low blood pressure",
+        "Low blood sugar"
+      ],
+      "answer": 0,
+      "rationale": "Pyrexia is the clinical term for fever (body temperature above the normal range).",
+      "optionRationales": [
+        "Correct. Pyrexia means fever.",
+        "Slow heart rate is bradycardia.",
+        "Low blood pressure is hypotension.",
+        "Low blood sugar is hypoglycemia."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Medical & Nursing Terminology"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q028",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "fon-terminology",
+      "topicId": "dyspnea",
+      "objective": "Define the clinical term 'dyspnea'.",
+      "difficulty": "easy",
+      "text": "A patient complains of 'dyspnea'. What symptom is the patient experiencing?",
+      "options": [
+        "Double vision",
+        "Shortness of breath / labored breathing",
+        "Difficulty swallowing",
+        "Ear pain"
+      ],
+      "answer": 1,
+      "rationale": "Dyspnea means subjective shortness of breath or difficult, labored breathing.",
+      "optionRationales": [
+        "Double vision is diplopia.",
+        "Correct. Dyspnea means shortness of breath.",
+        "Difficulty swallowing is dysphagia.",
+        "Ear pain is otalgia."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Medical & Nursing Terminology"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q029",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "anat-heart",
+      "topicId": "heart-chambers",
+      "objective": "Recall the number of anatomical chambers in the human heart.",
+      "difficulty": "easy",
+      "text": "How many chambers make up a normal human heart?",
+      "options": [
+        "Four",
+        "Five",
+        "Two",
+        "Three"
+      ],
+      "answer": 0,
+      "rationale": "The human heart has four chambers: right atrium, right ventricle, left atrium, and left ventricle.",
+      "optionRationales": [
+        "Correct. The human heart has four chambers.",
+        "Not five.",
+        "Two-chambered hearts occur in fish.",
+        "Three-chambered hearts occur in amphibians."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Human Anatomy & Physiology"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q030",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "anat-blood",
+      "topicId": "rbc-function",
+      "objective": "Identify the main physiological role of red blood cells.",
+      "difficulty": "easy",
+      "text": "What is the primary function of red blood cells (erythrocytes) in the human body?",
+      "options": [
+        "Digesting dietary fats",
+        "Forming blood clots directly",
+        "Transporting oxygen from lungs to tissues via hemoglobin",
+        "Producing antibodies"
+      ],
+      "answer": 2,
+      "rationale": "Red blood cells contain hemoglobin, which binds and transports oxygen throughout the body.",
+      "optionRationales": [
+        "Bile and lipase digest fats.",
+        "Platelets initiate clot plugs.",
+        "Correct. RBCs carry oxygen via hemoglobin.",
+        "Antibodies are produced by B-lymphocytes/plasma cells."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Human Anatomy & Physiology"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q031",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "anat-respiratory",
+      "topicId": "lungs-count",
+      "objective": "Identify the number of lobes in the normal human right lung.",
+      "difficulty": "easy",
+      "text": "How many anatomical lobes are present in the normal human RIGHT lung?",
+      "options": [
+        "One",
+        "Two",
+        "Four",
+        "Three"
+      ],
+      "answer": 3,
+      "rationale": "The right lung has three lobes (superior, middle, inferior); the left lung has two lobes to accommodate the heart.",
+      "optionRationales": [
+        "Lungs have multiple lobes.",
+        "Two lobes describe the left lung.",
+        "Not four.",
+        "Correct. The right lung has three lobes."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Human Anatomy & Physiology"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q032",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "anat-renal",
+      "topicId": "urine-production",
+      "objective": "Identify the organ responsible for filtering blood to form urine.",
+      "difficulty": "easy",
+      "text": "Which paired bean-shaped organs filter metabolic waste from blood to produce urine?",
+      "options": [
+        "Spleen",
+        "Pancreas",
+        "Kidneys",
+        "Lungs"
+      ],
+      "answer": 2,
+      "rationale": "The kidneys filter blood via millions of nephrons to excrete urea and maintain fluid-electrolyte balance.",
+      "optionRationales": [
+        "The spleen filters old red blood cells and stores lymphocytes.",
+        "The pancreas produces digestive enzymes and insulin/glucagon.",
+        "Correct. The kidneys form urine.",
+        "Lungs excrete CO2."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Human Anatomy & Physiology"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q033",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "anat-skin",
+      "topicId": "largest-organ",
+      "objective": "Identify the largest external organ of the human body.",
+      "difficulty": "easy",
+      "text": "Which organ is the largest organ of the human body by surface area and weight?",
+      "options": [
+        "Liver",
+        "Stomach",
+        "Heart",
+        "Skin (integument)"
+      ],
+      "answer": 3,
+      "rationale": "The skin is the body's largest organ, acting as a protective physical and immune barrier.",
+      "optionRationales": [
+        "The liver is the largest INTERNAL solid organ.",
+        "The stomach is smaller.",
+        "The heart is smaller.",
+        "Correct. The skin is the largest overall organ."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Human Anatomy & Physiology"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q034",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "anat-bones",
+      "topicId": "adult-bone-count",
+      "objective": "Recall the standard total number of bones in an adult human skeleton.",
+      "difficulty": "easy",
+      "text": "Approximately how many bones are present in a fully developed adult human skeleton?",
+      "options": [
+        "306",
+        "106",
+        "206",
+        "406"
+      ],
+      "answer": 2,
+      "rationale": "An adult human skeleton has 206 bones (infants are born with ~270–300 that fuse over time).",
+      "optionRationales": [
+        "306 is closer to a newborn before bone fusion.",
+        "106 is far too few.",
+        "Correct. Adults have 206 bones.",
+        "406 is incorrect."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Human Anatomy & Physiology"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q035",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "micro-basics",
+      "topicId": "bacteria-vs-virus",
+      "objective": "Identify the type of microorganism targeted by standard antibiotics.",
+      "difficulty": "easy",
+      "text": "Standard antibiotic medications (like amoxicillin or ceftriaxone) are effective strictly against infections caused by:",
+      "options": [
+        "Viruses",
+        "Physical fractures",
+        "Pure genetic mutations",
+        "Bacteria"
+      ],
+      "answer": 3,
+      "rationale": "Antibiotics target bacterial structures (such as cell walls or ribosomes) and do NOT kill viruses.",
+      "optionRationales": [
+        "Antivirals, not antibiotics, treat viral infections.",
+        "Physical trauma.",
+        "Not caused by bacteria.",
+        "Correct. Antibiotics treat bacterial infections."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "WHO Antimicrobial Resistance Public Awareness"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q036",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "micro-basics",
+      "topicId": "hiv-transmission",
+      "objective": "Identify which everyday contact does NOT transmit HIV.",
+      "difficulty": "easy",
+      "text": "Which of the following activities carries NO risk of transmitting HIV?",
+      "options": [
+        "Unprotected sexual contact",
+        "Transfusion of unscreened infected blood",
+        "Shaking hands or hugging an HIV-positive person",
+        "Sharing contaminated needles"
+      ],
+      "answer": 2,
+      "rationale": "HIV is transmitted via blood, semen, vaginal fluids, and breast milk—never through casual social contact like shaking hands, hugging, or sharing utensils.",
+      "optionRationales": [
+        "Unprotected sexual contact is a major transmission route.",
+        "Infected blood transfusion carries very high risk.",
+        "Correct. Casual touch like handshaking cannot transmit HIV.",
+        "Needle sharing transmits bloodborne HIV."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "NACO / WHO HIV Transmission Facts"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q037",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "micro-basics",
+      "topicId": "boiling-water",
+      "objective": "Identify a simple home method to make drinking water microbiologically safer.",
+      "difficulty": "easy",
+      "text": "Which simple household method destroys most waterborne bacteria and viruses before drinking during an outage?",
+      "options": [
+        "Bringing water to a rolling boil",
+        "Adding plain sugar",
+        "Adding food coloring",
+        "Leaving it in the sun for 1 minute"
+      ],
+      "answer": 0,
+      "rationale": "Bringing water to a rolling boil reliably inactivates most enteric bacteria, viruses, and protozoa.",
+      "optionRationales": [
+        "Correct. Boiling water disinfects it safely.",
+        "Sugar does not disinfect water.",
+        "Food coloring has no disinfecting action.",
+        "1 minute of sunlight is insufficient."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "WHO Safe Drinking Water Guidelines"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q038",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "nutr-basics",
+      "topicId": "energy-nutrient",
+      "objective": "Identify the main immediate dietary energy source for the body.",
+      "difficulty": "easy",
+      "text": "Which macronutrient provides the body's primary and quickest source of energy (4 kcal/g)?",
+      "options": [
+        "Vitamins",
+        "Plain water",
+        "Minerals",
+        "Carbohydrates"
+      ],
+      "answer": 3,
+      "rationale": "Carbohydrates break down into glucose, the body's primary quick energy fuel (~4 kcal/g).",
+      "optionRationales": [
+        "Vitamins supply zero calories.",
+        "Water supplies zero calories.",
+        "Minerals supply zero calories.",
+        "Correct. Carbohydrates provide ~4 kcal/g as the main fuel."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Human Nutrition"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q039",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "nutr-basics",
+      "topicId": "protein-function",
+      "objective": "Identify the macronutrient essential for tissue repair and growth.",
+      "difficulty": "easy",
+      "text": "Which nutrient group is primarily responsible for building and repairing body tissues, muscles, and healing wounds?",
+      "options": [
+        "Saturated fats only",
+        "Artificial sweeteners",
+        "Pure sodium chloride",
+        "Proteins"
+      ],
+      "answer": 3,
+      "rationale": "Proteins provide amino acids necessary for cellular growth, enzyme synthesis, and wound healing.",
+      "optionRationales": [
+        "Fats supply energy and cell membranes, not primary muscle repair.",
+        "Sweeteners provide no amino acids.",
+        "Salt regulates fluid balance, not tissue building.",
+        "Correct. Proteins build and repair body tissues."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Human Nutrition"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q040",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "nutr-basics",
+      "topicId": "calcium-bones",
+      "objective": "Identify the mineral essential for strong bones and teeth.",
+      "difficulty": "easy",
+      "text": "Which dietary mineral is found in greatest abundance in human bones and teeth?",
+      "options": [
+        "Mercury",
+        "Lead",
+        "Arsenic",
+        "Calcium"
+      ],
+      "answer": 3,
+      "rationale": "Calcium (along with phosphorus) provides rigid mineralization for bones and teeth.",
+      "optionRationales": [
+        "Mercury is a toxic heavy metal.",
+        "Lead is a toxic metal.",
+        "Arsenic is a toxic metalloid.",
+        "Correct. Calcium is essential for healthy bones and teeth."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Human Nutrition"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q041",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-diabetes",
+      "topicId": "hypoglycemia-signs",
+      "objective": "Recognize classic symptoms of low blood sugar (hypoglycemia).",
+      "difficulty": "easy",
+      "text": "A patient with diabetes on insulin suddenly starts sweating, trembling, and feeling dizzy with a blood glucose of 52 mg/dL. What is this condition?",
+      "options": [
+        "Hypoglycemia",
+        "Hypertension",
+        "Hyperthyroidism",
+        "Hyperglycemia"
+      ],
+      "answer": 0,
+      "rationale": "Sweating, shakiness, palpitations, and dizziness with glucose <70 mg/dL represent classic hypoglycemia requiring fast-acting sugar immediately if conscious.",
+      "optionRationales": [
+        "Correct. Blood glucose 52 mg/dL with sweating/tremor is hypoglycemia.",
+        "Hypertension means high blood pressure.",
+        "Hyperthyroidism is excess thyroid hormone.",
+        "Hyperglycemia means HIGH blood sugar."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "ADA / Standard Medical-Surgical Nursing"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q042",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-cardio",
+      "topicId": "bp-instrument",
+      "objective": "Identify the standard device used to measure arterial blood pressure.",
+      "difficulty": "easy",
+      "text": "Which clinical instrument is used together with a stethoscope to measure blood pressure manually?",
+      "options": [
+        "Glucometer",
+        "Otoscope",
+        "Sphygmomanometer",
+        "Thermometer"
+      ],
+      "answer": 2,
+      "rationale": "A sphygmomanometer measures arterial pressure via an inflatable arm cuff and pressure gauge.",
+      "optionRationales": [
+        "Glucometer measures capillary blood glucose.",
+        "Otoscope inspects the ear canal and eardrum.",
+        "Correct. A sphygmomanometer measures blood pressure.",
+        "Thermometer measures body temperature."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Nursing Equipment & Assessment"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q043",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-respiratory",
+      "topicId": "oxygen-cylinder-color",
+      "objective": "Identify the medical gas delivered via nasal cannula to treat hypoxemia.",
+      "difficulty": "easy",
+      "text": "Which medical gas is delivered via a nasal cannula to relieve low blood oxygen levels (hypoxemia)?",
+      "options": [
+        "Methane",
+        "Nitrogen",
+        "Oxygen",
+        "Carbon monoxide"
+      ],
+      "answer": 2,
+      "rationale": "Supplemental oxygen therapy raises inspired oxygen fraction (FiO2) to treat hypoxemia.",
+      "optionRationales": [
+        "Methane is a flammable gas.",
+        "Nitrogen is not used to treat hypoxemia.",
+        "Correct. Supplemental oxygen treats hypoxemia.",
+        "Carbon monoxide is a toxic gas."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "WHO Oxygen Therapy Basics"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q044",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-neuro",
+      "topicId": "seizure-safety",
+      "objective": "Identify the safe body part NOT to force open during a seizure.",
+      "difficulty": "easy",
+      "text": "During an adult's generalized tonic-clonic seizure, which action should a nurse NEVER take?",
+      "options": [
+        "Force a metal spoon or fingers into the patient's mouth",
+        "Protect the head with a soft pillow",
+        "Turn the patient on their side when safe",
+        "Call for medical help"
+      ],
+      "answer": 0,
+      "rationale": "Never place objects or fingers in a seizing patient's mouth; it can fracture teeth, cause choking, or injure the rescuer.",
+      "optionRationales": [
+        "Correct. Never force anything into the mouth during a seizure.",
+        "Cushioning the head prevents injury.",
+        "Side-lying helps clear saliva safely.",
+        "Calling for help ensures prompt medical care."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard First-Aid & Nursing Safety"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q045",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-gi",
+      "topicId": "diarrhea-risk",
+      "objective": "Identify the main immediate danger of severe persistent diarrhea.",
+      "difficulty": "easy",
+      "text": "What is the most immediate life-threatening complication of severe, untreated acute watery diarrhea?",
+      "options": [
+        "Fingernail breakage",
+        "Dehydration and electrolyte imbalance",
+        "Tooth decay",
+        "Hair loss"
+      ],
+      "answer": 1,
+      "rationale": "Heavy fluid and electrolyte losses from acute diarrhea rapidly cause hypovolemia, dehydration, and shock if not replaced.",
+      "optionRationales": [
+        "Not acute.",
+        "Correct. Dehydration is the primary acute threat.",
+        "Not acute.",
+        "Hair loss is unrelated."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "WHO Diarrhea Treatment Basics"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q046",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-renal",
+      "topicId": "urine-color-normal",
+      "objective": "Recall the normal visual color of freshly voided healthy urine.",
+      "difficulty": "easy",
+      "text": "What is the normal expected color of fresh urine from a well-hydrated healthy adult?",
+      "options": [
+        "Pale yellow to straw-colored",
+        "Bright red",
+        "Dark black",
+        "Thick green pus"
+      ],
+      "answer": 0,
+      "rationale": "Normal urine gets its light pale-yellow color from the pigment urochrome.",
+      "optionRationales": [
+        "Correct. Pale yellow/straw-colored urine is normal.",
+        "Bright red indicates hematuria (bleeding).",
+        "Dark black is abnormal (e.g., alkaptonuria/severe hemolysis).",
+        "Green purulent appearance signals infection."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Clinical Nursing Assessment"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q047",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-op",
+      "topicId": "pre-op-fasting",
+      "objective": "Understand the basic reason for keeping a surgical patient NPO before general anesthesia.",
+      "difficulty": "easy",
+      "text": "Why must patients remain NPO (nothing by mouth) before planned surgery under general anesthesia?",
+      "options": [
+        "To prevent vomiting and aspiration of stomach contents into the lungs",
+        "To raise body temperature",
+        "To make the operating room quieter",
+        "To reduce hospital electricity bills"
+      ],
+      "answer": 0,
+      "rationale": "Anesthetics suppress protective gag and cough reflexes; an empty stomach prevents lethal aspiration pneumonitis.",
+      "optionRationales": [
+        "Correct. NPO status prevents perioperative aspiration.",
+        "Unrelated.",
+        "Unrelated.",
+        "Unrelated."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Perioperative Nursing"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q048",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-wound",
+      "topicId": "sterile-gloves",
+      "objective": "Identify why sterile gloves are worn during open wound dressing changes.",
+      "difficulty": "easy",
+      "text": "Why does a nurse wear sterile gloves rather than bare hands when dressing an open surgical wound?",
+      "options": [
+        "To measure blood pressure faster",
+        "To keep fingernails painted",
+        "To warm the room",
+        "To prevent introducing pathogenic microbes into the open wound"
+      ],
+      "answer": 3,
+      "rationale": "Sterile gloves maintain asepsis and prevent surgical-site infection.",
+      "optionRationales": [
+        "Unrelated.",
+        "Unrelated.",
+        "Unrelated.",
+        "Correct. Sterile gloves prevent wound contamination and infection."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "INC Fundamentals of Nursing – Asepsis"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q049",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "pharm-basics",
+      "topicId": "paracetamol-use",
+      "objective": "Identify the primary clinical use of paracetamol (acetaminophen).",
+      "difficulty": "easy",
+      "text": "Paracetamol (acetaminophen) is most commonly prescribed to relieve:",
+      "options": [
+        "Heart valve stenosis",
+        "Fever and mild-to-moderate pain",
+        "Bacterial tuberculosis",
+        "Severe diabetes"
+      ],
+      "answer": 1,
+      "rationale": "Paracetamol is an analgesic and antipyretic used widely for pain and fever reduction.",
+      "optionRationales": [
+        "Valve stenosis requires cardiology/surgical management.",
+        "Correct. Paracetamol treats fever and mild-to-moderate pain.",
+        "TB requires anti-TB antibiotics.",
+        "Diabetes requires insulin/antihyperglycemics."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "WHO Essential Medicines List"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q050",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "pharm-basics",
+      "topicId": "insulin-route",
+      "objective": "Identify the standard routine home-injection route for insulin.",
+      "difficulty": "easy",
+      "text": "By which route is routine daily insulin self-injected by patients with diabetes?",
+      "options": [
+        "Subcutaneous",
+        "Ear drops",
+        "Topical skin cream",
+        "Intrathecal"
+      ],
+      "answer": 0,
+      "rationale": "Daily insulin is injected into the subcutaneous fat layer (abdomen, thigh, upper arm) for steady absorption.",
+      "optionRationales": [
+        "Correct. Subcutaneous injection is the routine insulin route.",
+        "Ear drops do not absorb insulin systemically.",
+        "Insulin is degraded on skin and cannot act as a cream.",
+        "Intrathecal is inside the spinal canal."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Clinical Pharmacology – Diabetes"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q051",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "pharm-basics",
+      "topicId": "sublingual-route",
+      "objective": "Explain how a patient takes a sublingual tablet properly.",
+      "difficulty": "easy",
+      "text": "When a nurse gives a sublingual tablet (such as nitroglycerin for chest pain), where should the patient place it?",
+      "options": [
+        "Place it inside the ear",
+        "Chew it with rice",
+        "Swallow it whole with hot tea",
+        "Place it under the tongue and let it dissolve completely"
+      ],
+      "answer": 3,
+      "rationale": "Sublingual tablets dissolve beneath the tongue and absorb rapidly through oral mucosa directly into systemic circulation.",
+      "optionRationales": [
+        "Incorrect route.",
+        "Chewing with food delays/reduces effect.",
+        "Swallowing subjects nitroglycerin to heavy first-pass liver inactivation.",
+        "Correct. Place under the tongue to dissolve rapidly."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Fundamentals of Nursing – Routes of Administration"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q052",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "pharm-basics",
+      "topicId": "expiry-check",
+      "objective": "Identify the mandatory safety check before opening any medication vial.",
+      "difficulty": "easy",
+      "text": "What essential date printed on every medicine strip or vial MUST a nurse check before administering any drug?",
+      "options": [
+        "Expiry date",
+        "Box color",
+        "Barcode width",
+        "Manufacture city postal code"
+      ],
+      "answer": 0,
+      "rationale": "Checking the expiry date guarantees the drug retains expected potency and safety.",
+      "optionRationales": [
+        "Correct. Always verify the expiry date before administration.",
+        "Unrelated.",
+        "Unrelated.",
+        "Not a safety-potency check."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "WHO Safe Medication Practices"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q053",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "pharm-basics",
+      "topicId": "allergy-check",
+      "objective": "Identify the essential question to ask before giving penicillin.",
+      "difficulty": "easy",
+      "text": "Before giving a patient their first dose of penicillin in the clinic, what crucial question must the nurse ALWAYS ask?",
+      "options": [
+        "'How many siblings do you have?'",
+        "'What is your favorite movie?'",
+        "'Do you have any known drug allergies?'",
+        "'Which bus did you take today?'"
+      ],
+      "answer": 2,
+      "rationale": "Screening for prior drug allergies prevents life-threatening anaphylaxis.",
+      "optionRationales": [
+        "Irrelevant.",
+        "Irrelevant.",
+        "Correct. Always verify drug allergy history before giving antibiotics.",
+        "Irrelevant."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Medication Safety"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q054",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "pharm-basics",
+      "topicId": "antacid-use",
+      "objective": "Identify the symptom commonly relieved by oral antacids.",
+      "difficulty": "easy",
+      "text": "Oral antacids are primarily used to provide quick symptomatic relief from:",
+      "options": [
+        "Bone fracture",
+        "Blurred vision",
+        "Earwax blockage",
+        "Heartburn / gastric acidity"
+      ],
+      "answer": 3,
+      "rationale": "Antacids neutralize existing stomach hydrochloric acid to relieve mild heartburn and indigestion.",
+      "optionRationales": [
+        "Fractures require immobilization.",
+        "Vision issues require ophthalmic care.",
+        "Earwax uses cerumenolytics.",
+        "Correct. Antacids neutralize stomach acid to relieve heartburn."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Pharmacology Basics"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q055",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-cardio",
+      "topicId": "pulse-site-wrist",
+      "objective": "Identify the common pulse site palpated at the thumb side of the wrist.",
+      "difficulty": "easy",
+      "text": "Which pulse is routinely palpated on the thumb side of an adult's inner wrist?",
+      "options": [
+        "Femoral pulse",
+        "Pedal pulse",
+        "Radial pulse",
+        "Popliteal pulse"
+      ],
+      "answer": 2,
+      "rationale": "The radial artery sits superficially on the lateral (thumb) side of the distal forearm/wrist.",
+      "optionRationales": [
+        "Femoral pulse is in the groin.",
+        "Pedal pulse is on the foot.",
+        "Correct. Radial pulse is located at the wrist.",
+        "Popliteal pulse is behind the knee."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "INC Fundamentals of Nursing – Vital Signs"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q056",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-gi",
+      "topicId": "constipation-prevention",
+      "objective": "Identify a simple lifestyle measure that helps prevent constipation.",
+      "difficulty": "easy",
+      "text": "Which everyday habit best helps prevent simple functional constipation?",
+      "options": [
+        "Staying completely motionless all day",
+        "Avoiding all vegetables and water",
+        "Skipping meals repeatedly",
+        "Drinking adequate water and eating dietary fiber"
+      ],
+      "answer": 3,
+      "rationale": "Fluid and fiber add soft bulk to stool and stimulate normal bowel motility.",
+      "optionRationales": [
+        "Inactivity slows gut motility.",
+        "Worsens hard stools.",
+        "Irregular intake worsens constipation.",
+        "Correct. Adequate fluids, fiber, and mobility prevent constipation."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Nursing Health Teaching"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q057",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-blood",
+      "topicId": "hemoglobin-function",
+      "objective": "Identify the condition defined by low hemoglobin levels.",
+      "difficulty": "easy",
+      "text": "A patient with low hemoglobin and low red blood cell count causing fatigue and pallor has which condition?",
+      "options": [
+        "Hypertension",
+        "Gout",
+        "Anemia",
+        "Asthma"
+      ],
+      "answer": 2,
+      "rationale": "Anemia is defined by reduced hemoglobin/RBC oxygen-carrying capacity.",
+      "optionRationales": [
+        "Hypertension is high BP.",
+        "Gout is uric acid arthritis.",
+        "Correct. Low hemoglobin/RBCs indicates anemia.",
+        "Asthma is airway hyperreactivity."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Hematology Basics"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q058",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-respiratory",
+      "topicId": "asthma-wheeze",
+      "objective": "Identify the classic musical lung sound heard during an asthma attack.",
+      "difficulty": "easy",
+      "text": "Which high-pitched musical lung sound is most commonly heard on expiration during an acute asthma flare?",
+      "options": [
+        "Normal quiet silence",
+        "Bowel gurgling",
+        "Joint crepitus",
+        "Wheezing"
+      ],
+      "answer": 3,
+      "rationale": "Narrowed, bronchoconstricted airways produce high-pitched whistling/musical wheezing.",
+      "optionRationales": [
+        "Silent chest is an ominous extreme emergency, not typical mild/moderate asthma.",
+        "Bowel sounds are abdominal.",
+        "Crepitus is joint/bone grating.",
+        "Correct. Wheezing characterizes airway narrowing in asthma."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Respiratory Nursing Assessment"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q059",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-musculo",
+      "topicId": "fracture-first-aid",
+      "objective": "Identify the basic first-aid principle for a suspected limb fracture.",
+      "difficulty": "easy",
+      "text": "What is the safest basic first-aid principle for a suspected closed arm fracture before transport to hospital?",
+      "options": [
+        "Ignore swelling and send the patient home",
+        "Ask the patient to lift heavy objects",
+        "Twist the bone vigorously",
+        "Immobilize/splint the injured limb in the position found"
+      ],
+      "answer": 3,
+      "rationale": "Splinting limits movement, pain, bleeding, and further neurovascular/soft-tissue damage.",
+      "optionRationales": [
+        "Requires radiographic assessment.",
+        "Loading a fractured limb worsens injury.",
+        "Never attempt forceful manipulation.",
+        "Correct. Immobilize the limb gently before moving."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard First-Aid Guidelines"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q060",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "pharm-basics",
+      "topicId": "sharps-safety",
+      "objective": "Recall the universal rule against recapping used needles.",
+      "difficulty": "easy",
+      "text": "To prevent needlestick injuries after giving an injection, a nurse should:",
+      "options": [
+        "Throw loose needles into a normal office dustbin",
+        "Recap the used needle carefully using both hands",
+        "Dispose of the needle immediately without recapping into a sharps container",
+        "Leave used needles on the patient's bedside table"
+      ],
+      "answer": 2,
+      "rationale": "Never recap used needles with two hands; drop them directly into a puncture-proof sharps container immediately at the point of use.",
+      "optionRationales": [
+        "Loose sharps in trash injure housekeeping staff.",
+        "Two-handed recapping is a leading cause of needlestick injuries.",
+        "Correct. Immediate non-recapped disposal in a sharps bin protects staff.",
+        "Unsafe for patients and visitors."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "WHO Safe Injection Practices"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q061",
+      "sectionId": "sec-4-obg-pediatrics",
+      "chapterId": "obg-basics",
+      "topicId": "pregnancy-duration",
+      "objective": "Recall the approximate total duration of a normal human pregnancy.",
+      "difficulty": "easy",
+      "text": "Approximately how many weeks does a normal full-term human pregnancy last from the first day of the last menstrual period (LMP)?",
+      "options": [
+        "20 weeks",
+        "30 weeks",
+        "52 weeks",
+        "40 weeks"
+      ],
+      "answer": 3,
+      "rationale": "Normal gestation lasts ~40 weeks (280 days / 9 calendar months + 7 days).",
+      "optionRationales": [
+        "20 weeks is pre-viable.",
+        "30 weeks is significantly preterm.",
+        "52 weeks is a full year.",
+        "Correct. ~40 weeks (280 days) is standard term gestation."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Midwifery & Obstetrics"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q062",
+      "sectionId": "sec-4-obg-pediatrics",
+      "chapterId": "obg-basics",
+      "topicId": "trimesters",
+      "objective": "Recall the number of trimesters dividing human pregnancy.",
+      "difficulty": "easy",
+      "text": "Into how many trimesters is a human pregnancy divided clinically?",
+      "options": [
+        "Six",
+        "Four",
+        "Three",
+        "Two"
+      ],
+      "answer": 2,
+      "rationale": "Pregnancy is divided into three trimesters: 1st (weeks 1–12), 2nd (weeks 13–26/27), and 3rd (weeks 27/28–term).",
+      "optionRationales": [
+        "Not six.",
+        "Not four.",
+        "Correct. Three trimesters.",
+        "Not two."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Midwifery & Obstetrics"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q063",
+      "sectionId": "sec-4-obg-pediatrics",
+      "chapterId": "obg-basics",
+      "topicId": "placenta-function",
+      "objective": "Identify the organ supplying oxygen and nutrients to the fetus.",
+      "difficulty": "easy",
+      "text": "Which temporary organ connects mother and fetus via the umbilical cord to exchange oxygen and nutrients?",
+      "options": [
+        "Appendix",
+        "Placenta",
+        "Thyroid",
+        "Gallbladder"
+      ],
+      "answer": 1,
+      "rationale": "The placenta facilitates nutrient/oxygen transfer and waste removal between maternal and fetal circulations.",
+      "optionRationales": [
+        "Appendix has no fetal exchange role.",
+        "Correct. The placenta exchanges oxygen, nutrients, and wastes.",
+        "Thyroid is an endocrine gland.",
+        "Gallbladder stores bile."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Midwifery & Obstetrics"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q064",
+      "sectionId": "sec-4-obg-pediatrics",
+      "chapterId": "obg-basics",
+      "topicId": "colostrum",
+      "objective": "Define colostrum produced in the first days after childbirth.",
+      "difficulty": "easy",
+      "text": "What is the thick, yellowish, antibody-rich first milk produced by a mother's breasts during the first 2–3 days after delivery?",
+      "options": [
+        "Cow's milk",
+        "Colostrum",
+        "Formula",
+        "Mature milk"
+      ],
+      "answer": 1,
+      "rationale": "Colostrum is packed with IgA antibodies, proteins, and growth factors, serving as the newborn's 'first immunization'.",
+      "optionRationales": [
+        "Unrelated.",
+        "Correct. Colostrum is the antibody-rich first milk.",
+        "Unrelated.",
+        "Mature milk comes in later (days 10–14)."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "WHO / MoHFW Infant and Young Child Feeding"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q065",
+      "sectionId": "sec-4-obg-pediatrics",
+      "chapterId": "obg-basics",
+      "topicId": "early-initiation-bf",
+      "objective": "Recall recommended timing for initiating breastfeeding after normal birth.",
+      "difficulty": "easy",
+      "text": "According to WHO guidelines, how soon after an uncomplicated normal vaginal delivery should breastfeeding be initiated?",
+      "options": [
+        "Within 1 hour of birth",
+        "After 1 month",
+        "After 1 week",
+        "After 3 days"
+      ],
+      "answer": 0,
+      "rationale": "Early initiation of breastfeeding within 1 hour of birth supports bonding, warmth, colostrum intake, and uterine contraction.",
+      "optionRationales": [
+        "Correct. Initiate breastfeeding within the first hour after birth.",
+        "Far too late.",
+        "Far too late.",
+        "Waiting 3 days wastes vital colostrum."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "WHO Essential Newborn Care / MoHFW"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q066",
+      "sectionId": "sec-4-obg-pediatrics",
+      "chapterId": "obg-basics",
+      "topicId": "normal-fhr",
+      "objective": "Recall the normal baseline fetal heart rate range.",
+      "difficulty": "easy",
+      "text": "What is the normal baseline fetal heart rate (FHR) range in a healthy fetus during late pregnancy?",
+      "options": [
+        "180–220 beats/min",
+        "110–160 beats/min",
+        "30–50 beats/min",
+        "60–100 beats/min"
+      ],
+      "answer": 1,
+      "rationale": "Normal baseline FHR is 110–160 beats per minute.",
+      "optionRationales": [
+        "180–220 bpm is fetal tachycardia.",
+        "Correct. 110–160 bpm is normal fetal heart rate.",
+        "Extreme bradycardia.",
+        "60–100 bpm is severe fetal bradycardia (normal adult range)."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "WHO / Standard Midwifery"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q067",
+      "sectionId": "sec-4-obg-pediatrics",
+      "chapterId": "obg-basics",
+      "topicId": "menopause-meaning",
+      "objective": "Define menopause clearly.",
+      "difficulty": "easy",
+      "text": "Menopause is clinically confirmed after a woman experiences absence of menstrual periods for:",
+      "options": [
+        "1 week",
+        "3 months",
+        "1 month",
+        "12 consecutive months"
+      ],
+      "answer": 3,
+      "rationale": "Menopause is retrospectively diagnosed after 12 consecutive months of amenorrhea without another pathological cause.",
+      "optionRationales": [
+        "1 week is too short.",
+        "3 months is secondary amenorrhea, not yet confirmed menopause.",
+        "1 month is common temporary irregularity.",
+        "Correct. 12 consecutive months without periods defines menopause."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "WHO / Standard Gynaecology"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q068",
+      "sectionId": "sec-4-obg-pediatrics",
+      "chapterId": "obg-basics",
+      "topicId": "umbilical-vessels",
+      "objective": "Recall the normal number of arteries and veins in a human umbilical cord.",
+      "difficulty": "easy",
+      "text": "A normal human umbilical cord contains:",
+      "options": [
+        "Only 1 vessel total",
+        "1 artery and 2 veins",
+        "3 arteries and 3 veins",
+        "2 arteries and 1 vein"
+      ],
+      "answer": 3,
+      "rationale": "Mnemonic: AVA (2 Arteries carry deoxygenated blood from fetus to placenta; 1 Vein carries oxygenated blood to fetus).",
+      "optionRationales": [
+        "A single umbilical artery is an anomaly.",
+        "Reversed counts.",
+        "Incorrect.",
+        "Correct. Two arteries and one vein."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Midwifery & Obstetrics"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q069",
+      "sectionId": "sec-4-obg-pediatrics",
+      "chapterId": "obg-basics",
+      "topicId": "normal-delivery-term",
+      "objective": "Identify the medical term for normal vaginal childbirth.",
+      "difficulty": "easy",
+      "text": "What is the clinical term for giving birth to a baby (the process of delivery)?",
+      "options": [
+        "Ovulation",
+        "Parturition",
+        "Fertilization",
+        "Menarche"
+      ],
+      "answer": 1,
+      "rationale": "Parturition is the physiological process of childbirth/delivery.",
+      "optionRationales": [
+        "Ovulation is egg release from the ovary.",
+        "Correct. Parturition means childbirth.",
+        "Fertilization is union of sperm and ovum.",
+        "Menarche is a girl's first menstrual period."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Midwifery Terminology"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q070",
+      "sectionId": "sec-4-obg-pediatrics",
+      "chapterId": "obg-basics",
+      "topicId": "cesarean-section",
+      "objective": "Define cesarean section clearly.",
+      "difficulty": "easy",
+      "text": "A cesarean section (C-section) refers to delivering a baby through:",
+      "options": [
+        "A surgical incision in the abdominal wall and uterus",
+        "No incision at all",
+        "The mouth",
+        "Normal vaginal canal"
+      ],
+      "answer": 0,
+      "rationale": "Cesarean delivery extracts the fetus via surgical laparotomy and hysterotomy.",
+      "optionRationales": [
+        "Correct. Surgical incision in the abdomen and uterus.",
+        "Incorrect.",
+        "Incorrect.",
+        "That describes vaginal delivery."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Obstetrics"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q071",
+      "sectionId": "sec-4-obg-pediatrics",
+      "chapterId": "peds-basics",
+      "topicId": "newborn-period",
+      "objective": "Define the neonatal period in pediatrics.",
+      "difficulty": "easy",
+      "text": "In pediatrics, the 'neonatal period' covers which exact age span?",
+      "options": [
+        "12 to 18 years",
+        "First 28 days of life",
+        "5 to 10 years",
+        "1 to 5 years"
+      ],
+      "answer": 1,
+      "rationale": "A neonate (newborn) is an infant during the first 28 days of life.",
+      "optionRationales": [
+        "Adolescence.",
+        "Correct. Birth through 28 days defines the neonatal period.",
+        "School-age child.",
+        "Preschool/toddler ages."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "WHO / Standard Pediatric Nursing"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q072",
+      "sectionId": "sec-4-obg-pediatrics",
+      "chapterId": "peds-basics",
+      "topicId": "low-birth-weight",
+      "objective": "Recall the WHO cutoff defining Low Birth Weight (LBW).",
+      "difficulty": "easy",
+      "text": "According to the World Health Organization (WHO), a newborn is classified as Low Birth Weight (LBW) if birth weight is less than:",
+      "options": [
+        "4,000 g",
+        "1,000 g",
+        "2,500 g (2.5 kg)",
+        "3,500 g"
+      ],
+      "answer": 2,
+      "rationale": "WHO defines LBW as any birth weight strictly below 2,500 g regardless of gestational age.",
+      "optionRationales": [
+        "4,000 g is macrosomia.",
+        "<1,000 g is Extremely Low Birth Weight (ELBW).",
+        "Correct. Birth weight < 2,500 g defines LBW.",
+        "3,500 g is healthy average weight."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "WHO Newborn Weight Classifications"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q073",
+      "sectionId": "sec-4-obg-pediatrics",
+      "chapterId": "peds-basics",
+      "topicId": "complementary-feeding",
+      "objective": "Recall the recommended age to start complementary solid foods.",
+      "difficulty": "easy",
+      "text": "At what age should safe, nutritious complementary foods be introduced alongside continued breastfeeding?",
+      "options": [
+        "1 month",
+        "18 months",
+        "2 months",
+        "6 months"
+      ],
+      "answer": 3,
+      "rationale": "WHO and MoHFW recommend introducing soft, age-appropriate complementary foods at 6 completed months while continuing breastfeeding.",
+      "optionRationales": [
+        "Too early; gut is immature.",
+        "Delaying to 18 months causes severe malnutrition.",
+        "Too early.",
+        "Correct. Start complementary foods at 6 months."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "WHO / MoHFW IYCF Guidelines"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q074",
+      "sectionId": "sec-4-obg-pediatrics",
+      "chapterId": "peds-basics",
+      "topicId": "first-tooth",
+      "objective": "Recall the approximate age when primary (milk) teeth begin erupting.",
+      "difficulty": "easy",
+      "text": "At approximately what age does a healthy infant's first primary (milk) tooth typically erupt?",
+      "options": [
+        "5 years",
+        "6 months",
+        "At birth",
+        "2 years"
+      ],
+      "answer": 1,
+      "rationale": "The lower central incisors usually erupt around 6 months of age.",
+      "optionRationales": [
+        "Permanent teeth begin around 6 years.",
+        "Correct. First primary tooth typically appears around 6 months.",
+        "Natal teeth are rare anomalies.",
+        "By 2–2.5 years most primary teeth have erupted."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Pediatric Growth & Development"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q075",
+      "sectionId": "sec-4-obg-pediatrics",
+      "chapterId": "peds-basics",
+      "topicId": "fontanelle-closure",
+      "objective": "Recall the typical closure age of the anterior fontanelle.",
+      "difficulty": "easy",
+      "text": "The diamond-shaped anterior fontanelle (bregma) of an infant's skull normally closes by what age?",
+      "options": [
+        "5 years",
+        "1 month",
+        "12 to 18 months",
+        "2 weeks"
+      ],
+      "answer": 2,
+      "rationale": "The anterior fontanelle normally closes between 12 and 18 months (posterior closes earlier by ~6–8 weeks).",
+      "optionRationales": [
+        "Far too late.",
+        "Too early.",
+        "Correct. Anterior fontanelle closes around 12–18 months.",
+        "Too early (risk of craniosynostosis)."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Pediatric Nursing Assessment"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q076",
+      "sectionId": "sec-4-obg-pediatrics",
+      "chapterId": "peds-basics",
+      "topicId": "opv-route",
+      "objective": "Identify the route of administration for Oral Polio Vaccine (OPV).",
+      "difficulty": "easy",
+      "text": "How is the Oral Polio Vaccine (OPV) administered to infants under India's immunization programme?",
+      "options": [
+        "Rectal suppository",
+        "Orally (2 drops directly into the mouth)",
+        "Deep intramuscular injection",
+        "Intravenous infusion"
+      ],
+      "answer": 1,
+      "rationale": "OPV is a live attenuated vaccine given as 2 oral drops.",
+      "optionRationales": [
+        "Incorrect route.",
+        "Correct. OPV is given as 2 oral drops.",
+        "IPV (inactivated polio) is injected, not OPV.",
+        "Never injected IV."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "MoHFW India – Universal Immunization Programme"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q077",
+      "sectionId": "sec-4-obg-pediatrics",
+      "chapterId": "peds-basics",
+      "topicId": "hand-washing-child",
+      "objective": "Identify the key vector causing malaria in children and adults.",
+      "difficulty": "easy",
+      "text": "Which insect transmits malaria to humans through its bite?",
+      "options": [
+        "Honeybee",
+        "Housefly",
+        "Ant",
+        "Female Anopheles mosquito"
+      ],
+      "answer": 3,
+      "rationale": "Only infected female Anopheles mosquitoes transmit Plasmodium malaria parasites.",
+      "optionRationales": [
+        "Bees do not transmit malaria.",
+        "Houseflies mechanically carry diarrheal germs.",
+        "Ants do not transmit malaria.",
+        "Correct. Female Anopheles mosquito transmits malaria."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "WHO / NCVBDC Malaria Facts"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q078",
+      "sectionId": "sec-4-obg-pediatrics",
+      "chapterId": "peds-basics",
+      "topicId": "peds-sleep-position",
+      "objective": "Identify the safest sleep position for healthy infants to prevent SIDS.",
+      "difficulty": "easy",
+      "text": "To reduce the risk of Sudden Infant Death Syndrome (SIDS), healthy infants should ALWAYS be placed to sleep on their:",
+      "options": [
+        "Standing position",
+        "Back (supine)",
+        "Face down on soft pillows",
+        "Stomach (prone)"
+      ],
+      "answer": 1,
+      "rationale": "Back-to-sleep (supine on a firm flat mattress free of loose bedding) dramatically reduces SIDS risk.",
+      "optionRationales": [
+        "Incorrect.",
+        "Correct. Always place healthy infants supine ('back to sleep').",
+        "Soft pillows pose suffocation hazards.",
+        "Prone sleeping increases SIDS risk."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "WHO / AAP Safe Infant Sleep Guidelines"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q079",
+      "sectionId": "sec-4-obg-pediatrics",
+      "chapterId": "peds-basics",
+      "topicId": "jaundice-color",
+      "objective": "Recognize the classic visible skin/eye sign of jaundice.",
+      "difficulty": "easy",
+      "text": "A yellowish discoloration of a newborn's skin and sclera (whites of the eyes) is known as:",
+      "options": [
+        "Jaundice (icterus)",
+        "Erythema",
+        "Pallor",
+        "Cyanosis"
+      ],
+      "answer": 0,
+      "rationale": "Elevated bilirubin pigments stain skin and sclera yellow, called jaundice.",
+      "optionRationales": [
+        "Correct. Yellowish discoloration is jaundice.",
+        "Erythema is redness.",
+        "Pallor is paleness (often anemia).",
+        "Cyanosis is bluish discoloration from low oxygen."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Clinical Assessment"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    },
+    {
+      "id": "norcet-pre-m05-q080",
+      "sectionId": "sec-4-obg-pediatrics",
+      "chapterId": "peds-basics",
+      "topicId": "vitamin-a-eye",
+      "objective": "Link Vitamin A deficiency with night blindness.",
+      "difficulty": "easy",
+      "text": "Deficiency of which vitamin in young children classically causes night blindness (difficulty seeing in dim light)?",
+      "options": [
+        "Vitamin B6",
+        "Vitamin A",
+        "Vitamin E",
+        "Vitamin K"
+      ],
+      "answer": 1,
+      "rationale": "Vitamin A forms rhodopsin in retinal rods; deficiency impairs dim-light vision.",
+      "optionRationales": [
+        "Vitamin B6 aids amino acid metabolism.",
+        "Correct. Vitamin A deficiency causes night blindness.",
+        "Vitamin E is an antioxidant.",
+        "Vitamin K aids clotting."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "WHO / MoHFW Vitamin A Prophylaxis"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-05"
+    }
+  ]
+}
