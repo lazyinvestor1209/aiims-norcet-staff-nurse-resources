@@ -1,0 +1,2109 @@
+{
+  "schema": 1,
+  "sourceRepository": "lazyinvestor1209/govprep",
+  "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+  "sourceIntake": "Drafts/SSC/GovPrep-Import-2026-12-30/manifest.json",
+  "status": "held-not-active",
+  "authorization": "Legacy localization only; no standalone or chapter test publication",
+  "review": {
+    "semanticAndAnswerEquivalence": "authoring-agent-reviewed",
+    "independentEditorial": "pending",
+    "destinationDedup": "pending",
+    "fullFourOptionRationale": "pending",
+    "localizationStatusMeaning": "verified means authoring-agent checked equivalence; no independent review or runtime eligibility is claimed"
+  },
+  "counts": {
+    "chapterQuestions": 75,
+    "practiceQuestions": 45,
+    "total": 120,
+    "activeSourceLegacyPendingBefore": 622,
+    "activeSourceLegacyRemainingWithoutDraftTranslation": 502,
+    "heldIntakePendingBefore": 637,
+    "heldIntakeRemainingWithoutDraftTranslation": 517,
+    "liveAdded": 0,
+    "categoryRows": 45
+  },
+  "provenance": {
+    "CGL26-B3-P-QUANT-03": {
+      "sourceShard": "practice/003.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "c9cdecde",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Average"
+    },
+    "CGL26-B3-P-QUANT-04": {
+      "sourceShard": "practice/003.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "1077b609",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Time and distance"
+    },
+    "CGL26-B3-P-QUANT-05": {
+      "sourceShard": "practice/003.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "8ab880af",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Algebra"
+    },
+    "CGL26-B4-P-01": {
+      "sourceShard": "practice/003.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "e2573916",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Profit and loss"
+    },
+    "CGL26-B4-P-02": {
+      "sourceShard": "practice/003.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "28764812",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Time and work"
+    },
+    "CGL26-B5-P-04": {
+      "sourceShard": "practice/003.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "977776ff",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Time and distance"
+    },
+    "CGL26-B6-P-01": {
+      "sourceShard": "practice/004.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "59e9c130",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Profit and loss"
+    },
+    "CGL26-B6-P-02": {
+      "sourceShard": "practice/004.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "4c670541",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Average"
+    },
+    "CGL26-B6-P-03": {
+      "sourceShard": "practice/004.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "dd81172e",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Algebra"
+    },
+    "CGL26-B7-P-02": {
+      "sourceShard": "practice/004.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "6ea1608f",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Time and work"
+    },
+    "CGL26-B8-P-02": {
+      "sourceShard": "practice/004.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "47bc8e5",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Time and work"
+    },
+    "CGL26-B8-P-04": {
+      "sourceShard": "practice/004.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "ee5b4811",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Profit and loss"
+    },
+    "CGL26-B8-P-05": {
+      "sourceShard": "practice/004.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "db14be81",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Average"
+    },
+    "CGL26-B8-P-06": {
+      "sourceShard": "practice/004.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "870d50d2",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Time and distance"
+    },
+    "CGL26-B8-P-07": {
+      "sourceShard": "practice/004.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "f90ee88a",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Algebra"
+    },
+    "CGL26-H-2": {
+      "sourceShard": "practice/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "c70b0cad",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Average"
+    },
+    "CGL26-H-3": {
+      "sourceShard": "practice/005.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "3f662259",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Time and work"
+    },
+    "CGL26-B9-P-16": {
+      "sourceShard": "practice/006.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "6dca7f5",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Algebra"
+    },
+    "CGL26-B9-P-17": {
+      "sourceShard": "practice/006.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "7b138fe1",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Algebra"
+    },
+    "CGL26-B9-P-18": {
+      "sourceShard": "practice/006.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "c73ce9ed",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Algebra"
+    },
+    "CGL26-B9-P-19": {
+      "sourceShard": "practice/006.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "381b906f",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Algebra"
+    },
+    "CGL26-B9-P-20": {
+      "sourceShard": "practice/006.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "9bba3f42",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Algebra"
+    },
+    "CGL26-B11-P-006": {
+      "sourceShard": "practice/010.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "95004dae",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Profit and loss"
+    },
+    "CGL26-B11-P-007": {
+      "sourceShard": "practice/010.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "4bb08de7",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Profit and loss"
+    },
+    "CGL26-B11-P-008": {
+      "sourceShard": "practice/010.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "b9f3a4a4",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Profit and loss"
+    },
+    "CGL26-B11-P-009": {
+      "sourceShard": "practice/010.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "2dc28c34",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Profit and loss"
+    },
+    "CGL26-B11-P-010": {
+      "sourceShard": "practice/010.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "3f296156",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Profit and loss"
+    },
+    "CGL26-B11-P-016": {
+      "sourceShard": "practice/010.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "8a789d4",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Time and distance"
+    },
+    "CGL26-B11-P-017": {
+      "sourceShard": "practice/010.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "31b03a98",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Time and distance"
+    },
+    "CGL26-B11-P-018": {
+      "sourceShard": "practice/010.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "f827ab53",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Time and distance"
+    },
+    "CGL26-B11-P-019": {
+      "sourceShard": "practice/010.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "49cc251c",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Time and distance"
+    },
+    "CGL26-B11-P-020": {
+      "sourceShard": "practice/010.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "99b1d71",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Time and distance"
+    },
+    "CGL26-B12-P-006": {
+      "sourceShard": "practice/011.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "b79b0ba7",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Average"
+    },
+    "CGL26-B12-P-007": {
+      "sourceShard": "practice/011.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "d2c9acb8",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Average"
+    },
+    "CGL26-B12-P-008": {
+      "sourceShard": "practice/011.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "6039c62e",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Average"
+    },
+    "CGL26-B12-P-009": {
+      "sourceShard": "practice/011.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "fe15667e",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Average"
+    },
+    "CGL26-B12-P-010": {
+      "sourceShard": "practice/011.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "180c1f7a",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Average"
+    },
+    "CGL26-B12-P-011": {
+      "sourceShard": "practice/011.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "7cef7223",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Time and work"
+    },
+    "CGL26-B12-P-012": {
+      "sourceShard": "practice/011.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "fdc3b122",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Time and work"
+    },
+    "CGL26-B12-P-013": {
+      "sourceShard": "practice/011.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "96bf98c7",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Time and work"
+    },
+    "CGL26-B12-P-014": {
+      "sourceShard": "practice/011.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "91711361",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Time and work"
+    },
+    "CGL26-B12-P-015": {
+      "sourceShard": "practice/011.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "5e88116d",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Time and work"
+    },
+    "CGL26-B13-P-099": {
+      "sourceShard": "practice/014.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "89b8e118",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Profit and loss"
+    },
+    "CGL26-B13-P-101": {
+      "sourceShard": "practice/015.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "35a29cf6",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Time and distance"
+    },
+    "CGL26-B13-P-102": {
+      "sourceShard": "practice/015.json",
+      "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+      "sourceSignature": "879cf47b",
+      "category": "practice",
+      "memberships": [],
+      "topic": "Algebra"
+    }
+  },
+  "content": {
+    "session_config": {
+      "exam": "SSC CGL",
+      "mode": "practice",
+      "selected_language": "bilingual_en_hi",
+      "allow_per_question_toggle": true,
+      "language_gate_required": false
+    },
+    "questions": [
+      {
+        "id": "CGL26-B3-P-QUANT-03",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "The mean of eight observations is 16. One observation of 23 was incorrectly entered as 32. If 16 is the mean calculated from the incorrect data, what is the corrected mean?",
+          "hi": "आठ प्रेक्षणों का माध्य 16 है। एक प्रेक्षण 23 के स्थान पर गलती से 32 दर्ज किया गया था। यदि 16 गलत आँकड़ों से निकाला गया माध्य है, तो सही माध्य क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "14.875",
+            "hi": "14.875"
+          },
+          {
+            "key": "B",
+            "en": "15",
+            "hi": "15"
+          },
+          {
+            "key": "C",
+            "en": "17.125",
+            "hi": "17.125"
+          },
+          {
+            "key": "D",
+            "en": "16.875",
+            "hi": "16.875"
+          }
+        ],
+        "correct_option": "A",
+        "explanation": {
+          "en": "The recorded total is 128. Replace 32 with 23 to get 119; divide by 8 to obtain 14.875.",
+          "hi": "दर्ज योग 128 है। 32 के स्थान पर 23 लेने से योग 119 होगा। 119/8=14.875।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B3-P-QUANT-04",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A cyclist covers the first half of a journey at 12 km/h and the second half at 18 km/h. What is the average speed for the whole journey?",
+          "hi": "एक साइकिल चालक यात्रा की पहली आधी दूरी 12 km/h और शेष आधी दूरी 18 km/h से तय करता है। पूरी यात्रा की औसत चाल क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "15 km/h",
+            "hi": "15 km/h"
+          },
+          {
+            "key": "B",
+            "en": "13.5 km/h",
+            "hi": "13.5 km/h"
+          },
+          {
+            "key": "C",
+            "en": "16 km/h",
+            "hi": "16 km/h"
+          },
+          {
+            "key": "D",
+            "en": "14.4 km/h",
+            "hi": "14.4 km/h"
+          }
+        ],
+        "correct_option": "D",
+        "explanation": {
+          "en": "For equal distances, average speed is 2ab/(a+b)=432/30=14.4 km/h.",
+          "hi": "समान दूरियों के लिए औसत चाल 2ab/(a+b)=432/30=14.4 km/h।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B3-P-QUANT-05",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "If x and y satisfy x+y=11 and xy=24, what is (x−y)²?",
+          "hi": "यदि x+y=11 और xy=24 हैं, तो (x−y)² का मान क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "25",
+            "hi": "25"
+          },
+          {
+            "key": "B",
+            "en": "49",
+            "hi": "49"
+          },
+          {
+            "key": "C",
+            "en": "73",
+            "hi": "73"
+          },
+          {
+            "key": "D",
+            "en": "97",
+            "hi": "97"
+          }
+        ],
+        "correct_option": "A",
+        "explanation": {
+          "en": "(x−y)²=(x+y)²−4xy=121−96=25.",
+          "hi": "(x−y)²=(x+y)²−4xy=121−96=25।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B4-P-01",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "An article is marked 40% above cost price and sold at a 25% discount on the marked price. What is the gain percentage?",
+          "hi": "एक वस्तु का अंकित मूल्य उसके क्रय मूल्य से 40% अधिक है। उसे अंकित मूल्य पर 25% की छूट देकर बेचा जाता है। लाभ प्रतिशत क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "5%",
+            "hi": "5%"
+          },
+          {
+            "key": "B",
+            "en": "10%",
+            "hi": "10%"
+          },
+          {
+            "key": "C",
+            "en": "15%",
+            "hi": "15%"
+          },
+          {
+            "key": "D",
+            "en": "20%",
+            "hi": "20%"
+          }
+        ],
+        "correct_option": "A",
+        "explanation": {
+          "en": "The selling price is 1.40×0.75=1.05 times cost price, yielding 5% gain.",
+          "hi": "विक्रय मूल्य क्रय मूल्य का 1.40×0.75=1.05 गुना है, इसलिए 5% लाभ होता है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B4-P-02",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A contractor planned 12 workers for 15 days. After 5 days, 4 workers leave. At equal productivity, how many additional days are needed beyond the original schedule?",
+          "hi": "एक ठेकेदार ने 12 श्रमिकों को 15 दिन के लिए नियोजित किया। 5 दिन बाद 4 श्रमिक काम छोड़ देते हैं। समान कार्यक्षमता होने पर मूल समय-सीमा से कितने अतिरिक्त दिन लगेंगे?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "3",
+            "hi": "3"
+          },
+          {
+            "key": "B",
+            "en": "4",
+            "hi": "4"
+          },
+          {
+            "key": "C",
+            "en": "5",
+            "hi": "5"
+          },
+          {
+            "key": "D",
+            "en": "6",
+            "hi": "6"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "Total work=180 worker-days; 60 completed. The remaining 120 take 15 days at 8 workers instead of 10, so the delay is 5 days.",
+          "hi": "कुल कार्य 180 श्रमिक-दिन है। 60 पूरे हो चुके हैं। बचे 120 श्रमिक-दिन का कार्य 8 श्रमिक 15 दिन में करेंगे, जबकि 10 दिन शेष थे। अतः 5 दिन की देरी होगी।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B5-P-04",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Two runners start together on a circular track of length 360 m and run in opposite directions at 4 m/s and 5 m/s. After how many seconds do they first meet again?",
+          "hi": "दो धावक 360 m लंबे वृत्ताकार ट्रैक पर एक साथ प्रारंभ करते हैं और विपरीत दिशाओं में क्रमशः 4 m/s तथा 5 m/s की चाल से दौड़ते हैं। वे पहली बार पुनः कितने सेकंड बाद मिलेंगे?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "36",
+            "hi": "36"
+          },
+          {
+            "key": "B",
+            "en": "40",
+            "hi": "40"
+          },
+          {
+            "key": "C",
+            "en": "45",
+            "hi": "45"
+          },
+          {
+            "key": "D",
+            "en": "90",
+            "hi": "90"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "Together they cover one circumference at a relative speed of 9 m/s, so 360/9=40 seconds.",
+          "hi": "दोनों की सापेक्ष चाल 9 m/s है। एक परिधि तय करने का समय 360/9=40 सेकंड है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B6-P-01",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A trader sells two lamps for ₹600 each. On one he gains 20% and on the other he loses 20%. What is his overall percentage loss?",
+          "hi": "एक व्यापारी दो लैम्प ₹600 प्रति लैम्प की दर से बेचता है। एक पर 20% लाभ और दूसरे पर 20% हानि होती है। कुल हानि प्रतिशत क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "4%",
+            "hi": "4%"
+          },
+          {
+            "key": "B",
+            "en": "0%",
+            "hi": "0%"
+          },
+          {
+            "key": "C",
+            "en": "5%",
+            "hi": "5%"
+          },
+          {
+            "key": "D",
+            "en": "8%",
+            "hi": "8%"
+          }
+        ],
+        "correct_option": "A",
+        "explanation": {
+          "en": "The costs are ₹500 and ₹750. Total cost ₹1,250, revenue ₹1,200; loss ₹50/1,250=4%.",
+          "hi": "क्रय मूल्य ₹500 और ₹750 हैं। कुल क्रय मूल्य ₹1,250, कुल प्राप्ति ₹1,200। हानि=50/1250×100=4%।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B6-P-02",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "The average age of four people is 26 years. What is their average age exactly five years later if the same four people are considered?",
+          "hi": "चार व्यक्तियों की औसत आयु 26 वर्ष है। उन्हीं चार व्यक्तियों की ठीक पाँच वर्ष बाद औसत आयु क्या होगी?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "26",
+            "hi": "26"
+          },
+          {
+            "key": "B",
+            "en": "29",
+            "hi": "29"
+          },
+          {
+            "key": "C",
+            "en": "31",
+            "hi": "31"
+          },
+          {
+            "key": "D",
+            "en": "36",
+            "hi": "36"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "Each age increases by five years, so the mean also increases by five: 31.",
+          "hi": "प्रत्येक की आयु पाँच वर्ष बढ़ती है, अतः औसत भी पाँच वर्ष बढ़कर 31 वर्ष होगा।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B6-P-03",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "If x²−5x−14=0, which pair gives its two roots?",
+          "hi": "यदि x²−5x−14=0 है, तो किस युग्म में इसके दोनों मूल हैं?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "7 and −2",
+            "hi": "7 और −2"
+          },
+          {
+            "key": "B",
+            "en": "−7 and 2",
+            "hi": "−7 और 2"
+          },
+          {
+            "key": "C",
+            "en": "7 and 2",
+            "hi": "7 और 2"
+          },
+          {
+            "key": "D",
+            "en": "−7 and −2",
+            "hi": "−7 और −2"
+          }
+        ],
+        "correct_option": "A",
+        "explanation": {
+          "en": "Factor x²−5x−14=(x−7)(x+2), giving roots 7 and −2.",
+          "hi": "x²−5x−14=(x−7)(x+2), इसलिए मूल 7 और −2 हैं।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B7-P-02",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A tank is filled by a pipe in 6 hours and emptied by a drain in 10 hours. Both are open in an initially empty tank. How long does filling take?",
+          "hi": "एक पाइप टंकी को 6 घंटे में भरता है और निकास पाइप उसे 10 घंटे में खाली करता है। शुरू में खाली टंकी में दोनों खुले हों, तो उसे भरने में कितना समय लगेगा?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "12 hours",
+            "hi": "12 घंटे"
+          },
+          {
+            "key": "B",
+            "en": "15 hours",
+            "hi": "15 घंटे"
+          },
+          {
+            "key": "C",
+            "en": "16 hours",
+            "hi": "16 घंटे"
+          },
+          {
+            "key": "D",
+            "en": "20 hours",
+            "hi": "20 घंटे"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "Net hourly rate is 1/6−1/10=1/15, so filling takes 15 hours.",
+          "hi": "प्रति घंटे शुद्ध दर 1/6−1/10=1/15 है। अतः 15 घंटे लगेंगे।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B8-P-02",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Six identical machines produce 270 parts in 5 hours. How many parts can four such machines produce in 8 hours?",
+          "hi": "छह समान मशीनें 5 घंटे में 270 पुर्जे बनाती हैं। ऐसी चार मशीनें 8 घंटे में कितने पुर्जे बनाएँगी?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "216",
+            "hi": "216"
+          },
+          {
+            "key": "B",
+            "en": "256",
+            "hi": "256"
+          },
+          {
+            "key": "C",
+            "en": "288",
+            "hi": "288"
+          },
+          {
+            "key": "D",
+            "en": "324",
+            "hi": "324"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "Rate per machine-hour is 270/30=9; 32 machine-hours produce 288 parts.",
+          "hi": "प्रति मशीन प्रति घंटे उत्पादन=270/30=9। कुल 32 मशीन-घंटों में 288 पुर्जे बनेंगे।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B8-P-04",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A merchant sells an article for ₹1,440 at a loss of 10%. At what selling price would the same article yield a profit of 15%?",
+          "hi": "एक व्यापारी ₹1,440 में वस्तु बेचकर 10% हानि उठाता है। उसी वस्तु पर 15% लाभ पाने के लिए विक्रय मूल्य क्या होना चाहिए?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "₹1,600",
+            "hi": "₹1,600"
+          },
+          {
+            "key": "B",
+            "en": "₹1,760",
+            "hi": "₹1,760"
+          },
+          {
+            "key": "C",
+            "en": "₹1,840",
+            "hi": "₹1,840"
+          },
+          {
+            "key": "D",
+            "en": "₹1,920",
+            "hi": "₹1,920"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "Cost price=1,440/0.9=1,600; target selling price=1,600×1.15=1,840.",
+          "hi": "क्रय मूल्य=1440/0.9=₹1,600। वांछित विक्रय मूल्य=1600×1.15=₹1,840।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B8-P-05",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "The mean monthly expenditure over the first four months is ₹8,500 and over the next eight months is ₹10,000. Find the mean over the whole year.",
+          "hi": "पहले चार महीनों का औसत मासिक व्यय ₹8,500 और अगले आठ महीनों का ₹10,000 है। पूरे वर्ष का औसत व्यय ज्ञात कीजिए।"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "₹9,000",
+            "hi": "₹9,000"
+          },
+          {
+            "key": "B",
+            "en": "₹9,250",
+            "hi": "₹9,250"
+          },
+          {
+            "key": "C",
+            "en": "₹9,500",
+            "hi": "₹9,500"
+          },
+          {
+            "key": "D",
+            "en": "₹9,750",
+            "hi": "₹9,750"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "Total is 4×8,500+8×10,000=114,000; divide by 12.",
+          "hi": "कुल व्यय=4×8500+8×10000=₹1,14,000। 12 से भाग देने पर ₹9,500 मिलता है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B8-P-06",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Two cyclists leave points 78 km apart at the same time and ride towards one another at 16 and 10 km/h. How far does the faster cyclist travel before meeting?",
+          "hi": "दो साइकिल चालक 78 km दूर स्थित बिंदुओं से एक साथ एक-दूसरे की ओर क्रमशः 16 और 10 km/h की चाल से चलते हैं। मिलने से पहले अधिक तेज चालक कितनी दूरी तय करेगा?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "30 km",
+            "hi": "30 km"
+          },
+          {
+            "key": "B",
+            "en": "39 km",
+            "hi": "39 km"
+          },
+          {
+            "key": "C",
+            "en": "48 km",
+            "hi": "48 km"
+          },
+          {
+            "key": "D",
+            "en": "52 km",
+            "hi": "52 km"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "Meeting time 78/(16+10)=3 h; faster distance=48 km.",
+          "hi": "मिलने का समय 78/(16+10)=3 घंटे। तेज चालक की दूरी=16×3=48 km।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B8-P-07",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "For real numbers a and b, a+b=9 and a²+b²=53. Find ab.",
+          "hi": "वास्तविक संख्याओं a और b के लिए a+b=9 तथा a²+b²=53 हैं। ab ज्ञात कीजिए।"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "12",
+            "hi": "12"
+          },
+          {
+            "key": "B",
+            "en": "14",
+            "hi": "14"
+          },
+          {
+            "key": "C",
+            "en": "18",
+            "hi": "18"
+          },
+          {
+            "key": "D",
+            "en": "28",
+            "hi": "28"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "(a+b)²=a²+b²+2ab, giving (81−53)/2=14.",
+          "hi": "(a+b)²=a²+b²+2ab, अतः ab=(81−53)/2=14।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-H-2",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "The average of 11 scores is 48. The first six average 45 and the last six average 52. What is the sixth score?",
+          "hi": "11 प्राप्तांकों का औसत 48 है। पहले छह का औसत 45 और अंतिम छह का औसत 52 है। छठा प्राप्तांक क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "49",
+            "hi": "49"
+          },
+          {
+            "key": "B",
+            "en": "52",
+            "hi": "52"
+          },
+          {
+            "key": "C",
+            "en": "54",
+            "hi": "54"
+          },
+          {
+            "key": "D",
+            "en": "56",
+            "hi": "56"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "The sixth score occurs in both partial sums. Subtract the total from 270 + 312 to get 54.",
+          "hi": "छठा प्राप्तांक दोनों आंशिक योगों में शामिल है। अतः 270+312−11×48=54।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-H-3",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A takes twice as long as B to finish a job. Together they work for 4 days, then B finishes the remaining job in 3 days. How many days would A take alone?",
+          "hi": "A किसी कार्य को पूरा करने में B से दोगुना समय लेता है। दोनों 4 दिन साथ काम करते हैं, फिर B बचा कार्य 3 दिन में पूरा करता है। A अकेले कितने दिन लेगा?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "18",
+            "hi": "18"
+          },
+          {
+            "key": "B",
+            "en": "21",
+            "hi": "21"
+          },
+          {
+            "key": "C",
+            "en": "15",
+            "hi": "15"
+          },
+          {
+            "key": "D",
+            "en": "12",
+            "hi": "12"
+          }
+        ],
+        "correct_option": "A",
+        "explanation": {
+          "en": "Four days of A are equivalent to two of B. In all, B needs 2 + 4 + 3 = 9 days alone, and A needs 18.",
+          "hi": "A के चार दिन का कार्य B के दो दिन के बराबर है। B अकेले कुल 2+4+3=9 दिन लेगा, इसलिए A को 18 दिन लगेंगे।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B9-P-16",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Which expression is equal to (x + 4)(x − 4) for every real x?",
+          "hi": "प्रत्येक वास्तविक x के लिए कौन-सा व्यंजक (x+4)(x−4) के बराबर है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "2x − 16",
+            "hi": "2x − 16"
+          },
+          {
+            "key": "B",
+            "en": "x² + 16",
+            "hi": "x² + 16"
+          },
+          {
+            "key": "C",
+            "en": "x² − 8x + 16",
+            "hi": "x² − 8x + 16"
+          },
+          {
+            "key": "D",
+            "en": "x² − 16",
+            "hi": "x² − 16"
+          }
+        ],
+        "correct_option": "D",
+        "explanation": {
+          "en": "Use the difference of squares identity (a+b)(a−b)=a²−b².",
+          "hi": "वर्गों के अंतर की सर्वसमिका है (a+b)(a−b)=a²−b²।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B9-P-17",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "If 5^x = 125 and 2^y = 16, find x+y.",
+          "hi": "यदि 5^x=125 और 2^y=16 है, तो x+y ज्ञात कीजिए।"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "7",
+            "hi": "7"
+          },
+          {
+            "key": "B",
+            "en": "9",
+            "hi": "9"
+          },
+          {
+            "key": "C",
+            "en": "6",
+            "hi": "6"
+          },
+          {
+            "key": "D",
+            "en": "8",
+            "hi": "8"
+          }
+        ],
+        "correct_option": "A",
+        "explanation": {
+          "en": "Since 125=5³, x=3. Since 16=2⁴, y=4. Their sum is 7.",
+          "hi": "125=5³ से x=3 तथा 16=2⁴ से y=4। योग 7 है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B9-P-18",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Simplify (√75−√12)/√3.",
+          "hi": "(√75−√12)/√3 को सरल कीजिए।"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "5",
+            "hi": "5"
+          },
+          {
+            "key": "B",
+            "en": "9",
+            "hi": "9"
+          },
+          {
+            "key": "C",
+            "en": "3",
+            "hi": "3"
+          },
+          {
+            "key": "D",
+            "en": "7",
+            "hi": "7"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "√75=5√3 and √12=2√3, so the numerator is 3√3.",
+          "hi": "√75=5√3 और √12=2√3, इसलिए अंश 3√3 है। भाग देने पर 3 मिलता है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B9-P-19",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "The lines 2x+y=9 and x−y=3 intersect at (x,y). Find xy.",
+          "hi": "रेखाएँ 2x+y=9 और x−y=3 बिंदु (x,y) पर प्रतिच्छेद करती हैं। xy ज्ञात कीजिए।"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "8",
+            "hi": "8"
+          },
+          {
+            "key": "B",
+            "en": "−4",
+            "hi": "−4"
+          },
+          {
+            "key": "C",
+            "en": "4",
+            "hi": "4"
+          },
+          {
+            "key": "D",
+            "en": "12",
+            "hi": "12"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "Adding the equations gives 3x=12, hence x=4 and y=1, so xy=4.",
+          "hi": "समीकरण जोड़ने पर 3x=12, अतः x=4, y=1 और xy=4।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B9-P-20",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "If p²+pq+q²=19 and p−q=2, what is p³−q³?",
+          "hi": "यदि p²+pq+q²=19 और p−q=2 है, तो p³−q³ क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "17",
+            "hi": "17"
+          },
+          {
+            "key": "B",
+            "en": "38",
+            "hi": "38"
+          },
+          {
+            "key": "C",
+            "en": "21",
+            "hi": "21"
+          },
+          {
+            "key": "D",
+            "en": "76",
+            "hi": "76"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "Factor the difference of cubes: (p−q)(p²+pq+q²)=2×19=38.",
+          "hi": "घनों के अंतर का गुणनखंड (p−q)(p²+pq+q²)=2×19=38 है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B11-P-006",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A vendor buys a basket for ₹480 and sells it at a loss of ₹36. What is the loss percentage?",
+          "hi": "एक विक्रेता ₹480 में टोकरी खरीदता है और ₹36 की हानि पर बेचता है। हानि प्रतिशत क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "8%",
+            "hi": "8%"
+          },
+          {
+            "key": "B",
+            "en": "7.5%",
+            "hi": "7.5%"
+          },
+          {
+            "key": "C",
+            "en": "6%",
+            "hi": "6%"
+          },
+          {
+            "key": "D",
+            "en": "12.5%",
+            "hi": "12.5%"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "Loss percentage is 36/480 × 100 = 7.5%.",
+          "hi": "हानि प्रतिशत=36/480×100=7.5%।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B11-P-007",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "The cost of making a desk is ₹2,400, including materials and labour. The seller wants a 15% profit on cost. What selling price is needed?",
+          "hi": "सामग्री और मजदूरी सहित एक मेज बनाने की लागत ₹2,400 है। विक्रेता लागत पर 15% लाभ चाहता है। आवश्यक विक्रय मूल्य क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "₹2,760",
+            "hi": "₹2,760"
+          },
+          {
+            "key": "B",
+            "en": "₹2,040",
+            "hi": "₹2,040"
+          },
+          {
+            "key": "C",
+            "en": "₹2,850",
+            "hi": "₹2,850"
+          },
+          {
+            "key": "D",
+            "en": "₹2,640",
+            "hi": "₹2,640"
+          }
+        ],
+        "correct_option": "A",
+        "explanation": {
+          "en": "Profit is 0.15 × 2,400 = ₹360; add it to cost.",
+          "hi": "लाभ=0.15×2400=₹360। इसे लागत में जोड़ें: ₹2,760।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B11-P-008",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A shopkeeper sells a damaged item for ₹828 at an 8% loss. What was its cost price?",
+          "hi": "एक दुकानदार क्षतिग्रस्त वस्तु को 8% हानि पर ₹828 में बेचता है। उसका क्रय मूल्य क्या था?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "₹850",
+            "hi": "₹850"
+          },
+          {
+            "key": "B",
+            "en": "₹900",
+            "hi": "₹900"
+          },
+          {
+            "key": "C",
+            "en": "₹920",
+            "hi": "₹920"
+          },
+          {
+            "key": "D",
+            "en": "₹894.24",
+            "hi": "₹894.24"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "Selling price is 92% of cost; 828/0.92 = ₹900.",
+          "hi": "विक्रय मूल्य लागत का 92% है। 828/0.92=₹900।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B11-P-009",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A merchant's marked price is 30% above cost. What discount on the marked price gives a profit of exactly 4% on cost?",
+          "hi": "एक व्यापारी का अंकित मूल्य क्रय मूल्य से 30% अधिक है। लागत पर ठीक 4% लाभ के लिए अंकित मूल्य पर कितनी छूट देनी होगी?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "20%",
+            "hi": "20%"
+          },
+          {
+            "key": "B",
+            "en": "15%",
+            "hi": "15%"
+          },
+          {
+            "key": "C",
+            "en": "26%",
+            "hi": "26%"
+          },
+          {
+            "key": "D",
+            "en": "24%",
+            "hi": "24%"
+          }
+        ],
+        "correct_option": "A",
+        "explanation": {
+          "en": "For cost 100, the marked price is 130 and required selling price is 104. Discount=(130−104)/130×100=20%.",
+          "hi": "क्रय मूल्य 100 मानें तो अंकित मूल्य 130 और आवश्यक विक्रय मूल्य 104 है। छूट=(130−104)/130×100=20%।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B11-P-010",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A dealer purchases 18 identical mugs at ₹75 each. Three break and have no resale value. At what price must each of the remaining mugs be sold to make a 20% overall profit?",
+          "hi": "एक विक्रेता ₹75 प्रति मग की दर से 18 समान मग खरीदता है। तीन टूट जाते हैं और उनका कोई पुनर्विक्रय मूल्य नहीं है। कुल 20% लाभ के लिए शेष प्रत्येक मग कितने में बेचना होगा?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "₹120",
+            "hi": "₹120"
+          },
+          {
+            "key": "B",
+            "en": "₹90",
+            "hi": "₹90"
+          },
+          {
+            "key": "C",
+            "en": "₹100",
+            "hi": "₹100"
+          },
+          {
+            "key": "D",
+            "en": "₹108",
+            "hi": "₹108"
+          }
+        ],
+        "correct_option": "D",
+        "explanation": {
+          "en": "Total cost is ₹1,350. Desired revenue is ₹1,620, collected from 15 mugs at ₹108 each.",
+          "hi": "कुल लागत ₹1,350 है। वांछित प्राप्ति ₹1,620 है, जो 15 मग ₹108 प्रति मग बेचने पर मिलेगी।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B11-P-016",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A van covers 54 km in 45 minutes at constant speed. Find its speed in kilometres per hour.",
+          "hi": "एक वैन समान चाल से 45 मिनट में 54 km तय करती है। उसकी चाल km/h में ज्ञात कीजिए।"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "81 km/h",
+            "hi": "81 km/h"
+          },
+          {
+            "key": "B",
+            "en": "72 km/h",
+            "hi": "72 km/h"
+          },
+          {
+            "key": "C",
+            "en": "60 km/h",
+            "hi": "60 km/h"
+          },
+          {
+            "key": "D",
+            "en": "40.5 km/h",
+            "hi": "40.5 km/h"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "45 minutes = 0.75 hours; 54/0.75=72.",
+          "hi": "45 मिनट=0.75 घंटे। चाल 54/0.75=72 km/h।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B11-P-017",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A runner completes 600 metres in 2 minutes 30 seconds. What is the average speed in metres per second?",
+          "hi": "एक धावक 2 मिनट 30 सेकंड में 600 m दौड़ता है। उसकी औसत चाल m/s में क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "3 m/s",
+            "hi": "3 m/s"
+          },
+          {
+            "key": "B",
+            "en": "4 m/s",
+            "hi": "4 m/s"
+          },
+          {
+            "key": "C",
+            "en": "4.8 m/s",
+            "hi": "4.8 m/s"
+          },
+          {
+            "key": "D",
+            "en": "5 m/s",
+            "hi": "5 m/s"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "The time is 150 seconds. 600/150=4.",
+          "hi": "समय 150 सेकंड है। 600/150=4 m/s।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B11-P-018",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A train travelling at 54 km/h passes a stationary signal post in 14 seconds. Find the length of the train.",
+          "hi": "54 km/h की चाल से चलती ट्रेन एक स्थिर सिग्नल खंभे को 14 सेकंड में पार करती है। ट्रेन की लंबाई ज्ञात कीजिए।"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "756 m",
+            "hi": "756 m"
+          },
+          {
+            "key": "B",
+            "en": "196 m",
+            "hi": "196 m"
+          },
+          {
+            "key": "C",
+            "en": "240 m",
+            "hi": "240 m"
+          },
+          {
+            "key": "D",
+            "en": "210 m",
+            "hi": "210 m"
+          }
+        ],
+        "correct_option": "D",
+        "explanation": {
+          "en": "54 km/h = 15 m/s. Length equals 15×14=210 m.",
+          "hi": "54 km/h=15 m/s। लंबाई=15×14=210 m।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B11-P-019",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A bus leaves a depot at 8 am moving at 45 km/h. A car leaves the same depot on the same road at 9 am at 75 km/h. When does the car catch the bus?",
+          "hi": "एक बस सुबह 8 बजे डिपो से 45 km/h की चाल पर निकलती है। उसी डिपो से उसी सड़क पर एक कार सुबह 9 बजे 75 km/h की चाल पर निकलती है। कार बस को कब पकड़ेगी?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "9:36 am",
+            "hi": "सुबह 9:36 बजे"
+          },
+          {
+            "key": "B",
+            "en": "11:00 am",
+            "hi": "सुबह 11:00 बजे"
+          },
+          {
+            "key": "C",
+            "en": "10:00 am",
+            "hi": "सुबह 10:00 बजे"
+          },
+          {
+            "key": "D",
+            "en": "10:30 am",
+            "hi": "सुबह 10:30 बजे"
+          }
+        ],
+        "correct_option": "D",
+        "explanation": {
+          "en": "The bus has a 45 km head start. Relative speed 30 km/h gives 1.5 hours after 9 am.",
+          "hi": "बस 45 km आगे है। सापेक्ष चाल 30 km/h है, इसलिए सुबह 9 बजे के 1.5 घंटे बाद कार बस को पकड़ेगी।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B11-P-020",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A vehicle travels 90 km at 60 km/h, stops for 30 minutes, then travels another 60 km at 40 km/h. What is its average speed for the entire journey including the stop?",
+          "hi": "एक वाहन 60 km/h से 90 km चलता है, 30 मिनट रुकता है, फिर 40 km/h से 60 km चलता है। ठहराव सहित पूरी यात्रा की औसत चाल क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "48 km/h",
+            "hi": "48 km/h"
+          },
+          {
+            "key": "B",
+            "en": "300/7 km/h",
+            "hi": "300/7 km/h"
+          },
+          {
+            "key": "C",
+            "en": "45 km/h",
+            "hi": "45 km/h"
+          },
+          {
+            "key": "D",
+            "en": "50 km/h",
+            "hi": "50 km/h"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "Total time is 1.5+0.5+1.5=3.5 hours. Average speed=150/3.5=300/7.",
+          "hi": "कुल समय 1.5+0.5+1.5=3.5 घंटे। औसत चाल=150/3.5=300/7 km/h।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B12-P-006",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "The mean of 17, 24, 31 and 36 is what number?",
+          "hi": "17, 24, 31 और 36 का माध्य क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "28",
+            "hi": "28"
+          },
+          {
+            "key": "B",
+            "en": "27",
+            "hi": "27"
+          },
+          {
+            "key": "C",
+            "en": "26",
+            "hi": "26"
+          },
+          {
+            "key": "D",
+            "en": "29",
+            "hi": "29"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "Their sum is 108; divide by four.",
+          "hi": "इनका योग 108 है। चार से भाग देने पर 27 मिलता है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B12-P-007",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A group of 7 values averages 18. If a value of 24 is added, what is the new average?",
+          "hi": "7 मानों का औसत 18 है। यदि 24 का एक मान और जोड़ा जाए, तो नया औसत क्या होगा?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "21",
+            "hi": "21"
+          },
+          {
+            "key": "B",
+            "en": "20",
+            "hi": "20"
+          },
+          {
+            "key": "C",
+            "en": "19",
+            "hi": "19"
+          },
+          {
+            "key": "D",
+            "en": "18.75",
+            "hi": "18.75"
+          }
+        ],
+        "correct_option": "D",
+        "explanation": {
+          "en": "New total=126+24=150; divide by eight.",
+          "hi": "नया योग=126+24=150। आठ से भाग देने पर 18.75 मिलता है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B12-P-008",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "The mean of five readings is 46. A reading of 39 was incorrectly entered as 59. What is the corrected mean?",
+          "hi": "पाँच रीडिंग का माध्य 46 है। एक रीडिंग 39 के स्थान पर गलती से 59 दर्ज हुई। सही माध्य क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "50",
+            "hi": "50"
+          },
+          {
+            "key": "B",
+            "en": "42",
+            "hi": "42"
+          },
+          {
+            "key": "C",
+            "en": "44",
+            "hi": "44"
+          },
+          {
+            "key": "D",
+            "en": "40",
+            "hi": "40"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "Subtract 20 from total 230; 210/5=42.",
+          "hi": "कुल 230 में से 20 घटाएँ। 210/5=42।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B12-P-009",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "The mean score in a class of 30 is 68. Twelve pupils average 75. What is the mean of the remaining pupils?",
+          "hi": "30 विद्यार्थियों की कक्षा का औसत प्राप्तांक 68 है। 12 विद्यार्थियों का औसत 75 है। शेष विद्यार्थियों का औसत क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "64 2/3",
+            "hi": "64 2/3"
+          },
+          {
+            "key": "B",
+            "en": "61",
+            "hi": "61"
+          },
+          {
+            "key": "C",
+            "en": "63 1/3",
+            "hi": "63 1/3"
+          },
+          {
+            "key": "D",
+            "en": "65",
+            "hi": "65"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "Remaining sum=2040−900=1140; 1140/18=63 1/3.",
+          "hi": "शेष योग=2040−900=1140। 1140/18=63 1/3।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B12-P-010",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Four successive even integers have mean 37. What is their largest member?",
+          "hi": "चार क्रमागत सम पूर्णांकों का माध्य 37 है। इनमें सबसे बड़ा कौन-सा है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "40",
+            "hi": "40"
+          },
+          {
+            "key": "B",
+            "en": "38",
+            "hi": "38"
+          },
+          {
+            "key": "C",
+            "en": "44",
+            "hi": "44"
+          },
+          {
+            "key": "D",
+            "en": "42",
+            "hi": "42"
+          }
+        ],
+        "correct_option": "A",
+        "explanation": {
+          "en": "The four are 34,36,38,40.",
+          "hi": "चार संख्याएँ 34, 36, 38, 40 हैं। सबसे बड़ी 40 है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B12-P-011",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A machine completes a task in 15 hours at a constant rate. What fraction of the task is done in 6 hours?",
+          "hi": "एक मशीन स्थिर दर से एक कार्य 15 घंटे में पूरा करती है। 6 घंटे में कार्य का कितना भाग पूरा होगा?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "5/2",
+            "hi": "5/2"
+          },
+          {
+            "key": "B",
+            "en": "2/5",
+            "hi": "2/5"
+          },
+          {
+            "key": "C",
+            "en": "1/3",
+            "hi": "1/3"
+          },
+          {
+            "key": "D",
+            "en": "3/5",
+            "hi": "3/5"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "6/15=2/5.",
+          "hi": "6/15=2/5।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B12-P-012",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A can paint a room in 10 days and B in 15 days. Working together at constant rates, how many days do they need?",
+          "hi": "A किसी कमरे को 10 दिन में और B 15 दिन में रंग सकता है। स्थिर कार्यदरों पर साथ काम करने में कितने दिन लगेंगे?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "5",
+            "hi": "5"
+          },
+          {
+            "key": "B",
+            "en": "12",
+            "hi": "12"
+          },
+          {
+            "key": "C",
+            "en": "6",
+            "hi": "6"
+          },
+          {
+            "key": "D",
+            "en": "8",
+            "hi": "8"
+          }
+        ],
+        "correct_option": "C",
+        "explanation": {
+          "en": "Combined rate=1/10+1/15=1/6.",
+          "hi": "संयुक्त दर 1/10+1/15=1/6 है, इसलिए 6 दिन लगेंगे।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B12-P-013",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Eight equally efficient workers finish a task in 21 days. How long would 14 workers take?",
+          "hi": "आठ समान कार्यक्षमता वाले श्रमिक एक कार्य 21 दिन में करते हैं। 14 श्रमिकों को कितना समय लगेगा?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "36.75 days",
+            "hi": "36.75 दिन"
+          },
+          {
+            "key": "B",
+            "en": "12 days",
+            "hi": "12 दिन"
+          },
+          {
+            "key": "C",
+            "en": "18 days",
+            "hi": "18 दिन"
+          },
+          {
+            "key": "D",
+            "en": "14 days",
+            "hi": "14 दिन"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "Work=168 worker-days; 168/14=12.",
+          "hi": "कुल कार्य=168 श्रमिक-दिन। 168/14=12 दिन।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B12-P-014",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A pipe fills a tank in 8 hours; a drain empties a full tank in 24 hours. With both open and tank empty, when will the tank fill?",
+          "hi": "एक पाइप टंकी को 8 घंटे में भरता है और एक निकास भरी टंकी को 24 घंटे में खाली करता है। खाली टंकी में दोनों खुले होने पर टंकी कब भरेगी?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "6 hours",
+            "hi": "6 घंटे"
+          },
+          {
+            "key": "B",
+            "en": "10 hours",
+            "hi": "10 घंटे"
+          },
+          {
+            "key": "C",
+            "en": "16 hours",
+            "hi": "16 घंटे"
+          },
+          {
+            "key": "D",
+            "en": "12 hours",
+            "hi": "12 घंटे"
+          }
+        ],
+        "correct_option": "D",
+        "explanation": {
+          "en": "Net rate=1/8−1/24=1/12 tank per hour.",
+          "hi": "शुद्ध दर=1/8−1/24=1/12 टंकी प्रति घंटा है।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B12-P-015",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A can complete work in 20 days and B in 30 days. A works alone for 5 days, then both finish the remainder. How long is the entire job?",
+          "hi": "A एक कार्य 20 दिन में और B 30 दिन में पूरा कर सकता है। A अकेले 5 दिन काम करता है, फिर दोनों शेष कार्य पूरा करते हैं। पूरे कार्य में कितना समय लगता है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "9 days",
+            "hi": "9 दिन"
+          },
+          {
+            "key": "B",
+            "en": "15 days",
+            "hi": "15 दिन"
+          },
+          {
+            "key": "C",
+            "en": "17 days",
+            "hi": "17 दिन"
+          },
+          {
+            "key": "D",
+            "en": "14 days",
+            "hi": "14 दिन"
+          }
+        ],
+        "correct_option": "D",
+        "explanation": {
+          "en": "A completes 1/4; joint rate=1/12, requiring 9 more days.",
+          "hi": "A 1/4 कार्य करता है। शेष 3/4 कार्य संयुक्त दर 1/12 पर 9 दिन में होगा। कुल समय 5+9=14 दिन।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B13-P-099",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "A seller pays ₹900 for an item and ₹100 for transport. After selling for ₹1,200, the seller refunds ₹60. What is profit percentage on total cost?",
+          "hi": "एक विक्रेता किसी वस्तु के लिए ₹900 और परिवहन के लिए ₹100 देता है। ₹1,200 में बेचने के बाद वह ₹60 वापस करता है। कुल लागत पर लाभ प्रतिशत क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "20%",
+            "hi": "20%"
+          },
+          {
+            "key": "B",
+            "en": "14%",
+            "hi": "14%"
+          },
+          {
+            "key": "C",
+            "en": "6%",
+            "hi": "6%"
+          },
+          {
+            "key": "D",
+            "en": "16%",
+            "hi": "16%"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "Total cost=1000 and net receipt=1140; profit=140/1000×100.",
+          "hi": "कुल लागत ₹1,000 और शुद्ध प्राप्ति ₹1,140 है। लाभ प्रतिशत=140/1000×100=14%।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B13-P-101",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "Two runners start simultaneously on a 420 m circular track in the same direction at speeds 8 m/s and 5 m/s. After how many seconds does the faster first lap the slower?",
+          "hi": "दो धावक 420 m के वृत्ताकार ट्रैक पर एक साथ एक ही दिशा में क्रमशः 8 m/s और 5 m/s से दौड़ते हैं। तेज धावक पहली बार धीमे धावक से एक चक्कर आगे कितने सेकंड में होगा?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "52.5",
+            "hi": "52.5"
+          },
+          {
+            "key": "B",
+            "en": "140",
+            "hi": "140"
+          },
+          {
+            "key": "C",
+            "en": "210",
+            "hi": "210"
+          },
+          {
+            "key": "D",
+            "en": "84",
+            "hi": "84"
+          }
+        ],
+        "correct_option": "B",
+        "explanation": {
+          "en": "Relative speed=3 m/s; one complete relative lap takes 420/3=140 s.",
+          "hi": "सापेक्ष चाल 3 m/s है। एक पूरा सापेक्ष चक्कर 420/3=140 सेकंड में होगा।"
+        },
+        "localization_status": "verified"
+      },
+      {
+        "id": "CGL26-B13-P-102",
+        "subject": "Quantitative Aptitude",
+        "section_language_policy": "bilingual_allowed",
+        "default_display_language": "en",
+        "question": {
+          "en": "If x+1/x=5 for nonzero x, what is x³+1/x³?",
+          "hi": "यदि अशून्य x के लिए x+1/x=5 है, तो x³+1/x³ क्या है?"
+        },
+        "options": [
+          {
+            "key": "A",
+            "en": "120",
+            "hi": "120"
+          },
+          {
+            "key": "B",
+            "en": "125",
+            "hi": "125"
+          },
+          {
+            "key": "C",
+            "en": "100",
+            "hi": "100"
+          },
+          {
+            "key": "D",
+            "en": "110",
+            "hi": "110"
+          }
+        ],
+        "correct_option": "D",
+        "explanation": {
+          "en": "(x+1/x)³−3(x+1/x)=125−15=110.",
+          "hi": "(x+1/x)³−3(x+1/x)=125−15=110।"
+        },
+        "localization_status": "verified"
+      }
+    ]
+  }
+}
