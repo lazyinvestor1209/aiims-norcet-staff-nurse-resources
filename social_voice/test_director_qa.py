@@ -43,5 +43,7 @@ class DirectorTests(unittest.TestCase):
         with self.assertRaises(ValueError):self.check(cues=())
         with self.assertRaises(ValueError):self.check(warning_windows=((3.9,4.5),))
         with self.assertRaises(ValueError):self.check(quiz=True,countdown_15s_verified=True)
-        self.assertTrue(self.check(proof=replace(self.proof,duration=20),quiz=True,countdown_15s_verified=True,countdown_windows=((4,19),),cues=(replace(self.cues[0],kind="timer_start"),))["accepted_receipt"])
+        with self.assertRaises(ValueError):self.check(proof=replace(self.proof,duration=20),quiz=True,countdown_15s_verified=True,countdown_windows=((4,19),),cues=(replace(self.cues[0],kind="timer_start"),))
+        self.assertTrue(self.check(proof=replace(self.proof,duration=20),quiz=True,countdown_15s_verified=True,single_question_preview=True,countdown_windows=((4,19),),cues=(replace(self.cues[0],kind="timer_start"),))["accepted_receipt"])
+        self.assertTrue(self.check(proof=replace(self.proof,duration=40),quiz=True,countdown_15s_verified=True,countdown_windows=((4,19),(22,37)),cues=(replace(self.cues[0],kind="timer_start"),replace(self.cues[0],kind="timer_start",at=22)))["accepted_receipt"])
 if __name__=="__main__":unittest.main()

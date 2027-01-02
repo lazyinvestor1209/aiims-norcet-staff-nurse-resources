@@ -106,7 +106,7 @@ class ActualTimeline:
 def _space(x):
     return " ".join(x.split())
 
-def review_actual_timeline(proof,transcript,subtitles,cues,*,speech_windows=(),warning_windows=(),quiz=False,countdown_15s_verified=False,countdown_windows=()):
+def review_actual_timeline(proof,transcript,subtitles,cues,*,speech_windows=(),warning_windows=(),quiz=False,countdown_15s_verified=False,countdown_windows=(),single_question_preview=False):
     """Check actual reviewed receipt and text/interval consistency, never infer quality.
 
     Receipt SHA and explicit actual-review flags must come from independent
@@ -152,7 +152,7 @@ def review_actual_timeline(proof,transcript,subtitles,cues,*,speech_windows=(),w
             require(c.under_voice_ducked is True,"DIRECTOR_SFX_VOICE_MASKING")
         previous_end=end
     if quiz is True:
-        require(countdown_15s_verified is True and type(countdown_windows) is tuple and 1<=len(countdown_windows)<=2,
+        require(countdown_15s_verified is True and type(countdown_windows) is tuple and type(single_question_preview) is bool and len(countdown_windows)==(1 if single_question_preview else 2),
                 "DIRECTOR_QUIZ_TIMER_REQUIRED")
         previous=0.
         for w in countdown_windows:
@@ -161,5 +161,5 @@ def review_actual_timeline(proof,transcript,subtitles,cues,*,speech_windows=(),w
                     and any(c.kind=="timer_start" and w[0]<=c.at<=w[0]+.25 for c in cues),"DIRECTOR_QUIZ_TIMER_REQUIRED")
             previous=w[1]
     else:
-        require(quiz is False and countdown_windows==(),"DIRECTOR_QUIZ_TIMER_REQUIRED")
+        require(quiz is False and countdown_windows==() and single_question_preview is False,"DIRECTOR_QUIZ_TIMER_REQUIRED")
     return {"accepted_receipt":True,"publish_authorized":False,"subtitle_count":len(subtitles),"sound_cue_count":len(cues)}
