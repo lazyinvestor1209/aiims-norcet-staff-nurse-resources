@@ -16,7 +16,7 @@ class Tests(unittest.TestCase):
    with self.assertRaisesRegex(c.CandidateError,"ALREADY_POSTED"):c.current_eligible(now,[id],correction_review_passed=True,fresh_research_failure="CRPF_LISTING_TIMEOUT",fetch=fixture)
   with self.assertRaisesRegex(c.CandidateError,"CHANGED_REVIEW"):c.current_eligible(now,[],correction_review_passed=True,fresh_research_failure="CRPF_LISTING_TIMEOUT",fetch=lambda u:b"<html>changed</html>")
  def test_network_bounds(self):
-  for exc,expected,count in [(error.HTTPError(c.WHO,403,"",{},None),"HTTP_403",1),(error.HTTPError(c.WHO,429,"",{},None),"HTTP_429",2),(error.HTTPError(c.WHO,503,"",{},None),"HTTP_5XX",2),(error.URLError(socket.gaierror()),"DNS",2),(TimeoutError(),"TIMEOUT",2),(error.URLError(ssl.SSLError()),"TLS",1)]:
+  for exc,expected,count in [(error.HTTPError(c.WHO,403,"",{},None),"HTTP_403",1),(error.HTTPError(c.WHO,429,"",{"Retry-After":"3"},None),"HTTP_429",2),(error.HTTPError(c.WHO,429,"",{},None),"RETRY_AFTER_HELD",1),(error.HTTPError(c.WHO,503,"",{"Retry-After":"60"},None),"RETRY_AFTER_HELD",1),(error.HTTPError(c.WHO,503,"",{},None),"HTTP_503",2),(error.URLError(socket.gaierror(socket.EAI_AGAIN,""),),"DNS_TEMPORARY",2),(TimeoutError(),"TIMEOUT",2),(error.URLError(ssl.SSLError()),"TLS_OR_PROTOCOL_INVALID",1)]:
    calls=[]
    def get(*a,**k):calls.append(1);raise exc
    with self.assertRaisesRegex(SourceUnavailable,expected):bounded_get(c.WHO,{c.WHO},"text/html",1024,opener=get,sleep=lambda x:None)
