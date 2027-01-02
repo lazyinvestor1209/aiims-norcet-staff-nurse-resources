@@ -19,7 +19,7 @@ def expected_files(account):
     candidates=("nursing_crpf_20270102","nursing_glove_hygiene_evergreen") if account=="nursing" else ("exams_ibps_20270102","exams_rain_shadow_20270102")
     files={"social_pipeline/actual_generation_gate.py","social_pipeline/actual_generation_preview.py",
        "social_pipeline/generation_preview.py","social_pipeline/stage_machine.py","social_pipeline/actual_asr.py","social_pipeline/graded_asr.py",
-       "social_voice/narration.py","social_voice/creator_style.py","social_voice/motion_admissions.py","social_visuals/concept_3d.py","social_motion/effects.py","social_motion/cinematic_mix.py",".github/workflows/actual-generation-preview.yml",
+       "social_voice/narration.py","social_voice/creator_style.py","social_voice/director_qa.py","social_voice/__init__.py","social_visuals/__init__.py","social_voice/motion_admissions.py","social_visuals/concept_3d.py","social_motion/effects.py","social_motion/cinematic_mix.py",".github/workflows/actual-generation-preview.yml",
        } | {"social_previews/"+candidate+"/"+name for candidate in candidates for name in ("candidate.py","renderer.py","manifest.json")}
     if account=="nursing":files.add("social_previews/nursing_glove_hygiene_evergreen/network.py")
     return files

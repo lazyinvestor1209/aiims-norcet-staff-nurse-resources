@@ -8,7 +8,7 @@ class Tests(unittest.TestCase):
     self.event={"action":"created","repository":{"id":1471139370,"full_name":r.REPO,"default_branch":"main","owner":{"id":int(r.OWNER)}},"issue":{"number":886,"locked":True,"state":"open"},"comment":{"id":99,"created_at":"2027-01-02T03:55:00Z","updated_at":"2027-01-02T03:55:00Z","body":r.COMMAND,"author_association":"OWNER","user":{"id":int(r.OWNER)}},"sender":{"id":int(r.OWNER)}}
     self.now=dt.datetime(2027,1,2,4,tzinfo=r.g.UTC)
  def test_empty_proof_stops_before_dependency_or_provider(self):
-    with patch.object(r.g,"source_preview") as source,patch.object(r,"VoiceClient") as voice,patch.object(r.gate,"_git") as git:
+    with patch.object(r.gate,"ADMISSIONS",{}),patch.object(r.g,"source_preview") as source,patch.object(r,"VoiceClient") as voice,patch.object(r.gate,"_git") as git:
         with self.assertRaisesRegex(r.g.Held,"CURRENT_FREE_PROJECT_PROOFS_REQUIRED"):r.auth("exams",self.env,self.event,self.now)
         source.assert_not_called();voice.assert_not_called();git.assert_not_called()
  def test_owner_retry_and_scope_rejected(self):
@@ -64,4 +64,16 @@ class Tests(unittest.TestCase):
         self.assertTrue(receipt["sound_cues"])
         with self.assertRaisesRegex(r.g.Held,"ACTUAL_AUDIO_OR_FACT_HOLD"):
             r.g._render_aligned(frame,m,{**asr,"critical_fact_mismatch":True},p,wav,width=180)
+ def test_exact_dated_admissions_executable_pins_no_provider(self):
+    a=r.gate.ADMISSIONS
+    self.assertEqual(set(a),{"nursing","exams"})
+    self.assertNotEqual(a["nursing"]["project_sha256"],a["exams"]["project_sha256"])
+    self.assertNotEqual(a["nursing"]["mapping_hint_sha256"],a["exams"]["mapping_hint_sha256"])
+    for account,proof in a.items():
+        self.assertTrue(proof["free_tier"]);self.assertEqual(proof["remaining"],"unknown")
+        self.assertTrue(proof["owner_one_attempt_unknown_quota"])
+        self.assertEqual(proof["provider_day"],"2027-01-01")
+        self.assertEqual(proof["durable_slot"],f"{account}:2027-01-02:0920:test")
+        self.assertEqual(set(proof["executable_sha256"]),r.gate.expected_files(account))
+        for path,digest in proof["executable_sha256"].items():self.assertEqual(r.gate.sha_file(r.gate.ROOT/path),digest,path)
 if __name__=="__main__":unittest.main()
