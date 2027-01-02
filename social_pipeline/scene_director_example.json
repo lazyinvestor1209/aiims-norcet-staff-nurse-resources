@@ -1,0 +1,37 @@
+{
+  "channel": "exams",
+  "topic": "Illustrative geography fixture",
+  "intent": "map",
+  "source_id": "fixture-only",
+  "duration_seconds": 55,
+  "facts": [
+    {
+      "id": "f1",
+      "text": "Synthetic route detail for offline demonstration; not publishable.",
+      "url": "https://example.test/reference"
+    }
+  ],
+  "beats": [
+    {
+      "text": "पहले पूरे इलाके को समझो।",
+      "fact_ids": []
+    },
+    {
+      "text": "Look at this example.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "अब इस हिस्से को ध्यान से देखो।",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "इस visual को याद रखो।",
+      "fact_ids": []
+    }
+  ],
+  "approved_transcript_sha256": "3a0688f622dfed825f609b448b289846e4187d7a1ac433f52ecd8379587ce675"
+}
