@@ -514,28 +514,28 @@
   {
     "id": "ssc:cgl-t1-m15-r17",
     "chapterId": "reasoning-logical",
-    "topicId": "spatial-orientation",
-    "objective": "Find intercardinal bearing between two landmarks positioned relative to a common origin",
+    "topicId": "figural-completion",
+    "objective": "Complete constrained square grid using each of three symbols exactly once in every row and column",
     "difficulty": "medium",
-    "text": "On a map, the station is due south of the market, and the park is due east of the market. Where is the station relative to the park?",
+    "text": "A 3×3 grid is filled with the symbols triangle, circle and square so that each symbol occurs exactly once in every row and every column. The rows so far are [triangle, ?, circle], [?, circle, ?], [circle, ?, ?]. Which ordered pair gives the symbols in row 2 column 3 and row 3 column 3, respectively?",
     "options": [
-      "Northwest",
-      "Northeast",
-      "Southwest",
-      "Southeast"
+      "Square, triangle",
+      "Circle, square",
+      "Triangle, square",
+      "Triangle, circle"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. Northwest implies moving north and west, whereas the station lies south of the market.\n\nB. Incorrect. Northeast implies moving north and east, which is opposite to the park-to-station direction.\n\nC. Correct. Putting the market at (0, 0), the station is at (0, −1) and the park is at (1, 0). The vector from park to station is (−1, −1), which points southwest.\n\nD. Incorrect. Southeast requires moving east and south, which contradicts the park lying east of the market.",
+    "rationale": "A. Incorrect. The bottom row already has circle and must have triangle in column 2, so its third cell is square, not triangle.\n\nB. Incorrect. Column 3 already has circle in row 1, so row 2 in that column cannot contain circle.\n\nC. Correct. Row 1 column 2 must be square. Column 2 then contains square and circle in rows 1 and 2, so row 3 column 2 is triangle. Row 3 column 3 is square; column 3 then contains circle and square, leaving triangle in row 2 column 3.\n\nD. Incorrect. Row 3 already contains circle in its first column, so its last cell cannot be circle.",
     "optionRationales": [
-      "Northwest implies moving north and west, whereas the station lies south of the market.",
-      "Northeast implies moving north and east, which is opposite to the park-to-station direction.",
-      "Putting the market at (0, 0), the station is at (0, −1) and the park is at (1, 0). The vector from park to station is (−1, −1), which points southwest.",
-      "Southeast requires moving east and south, which contradicts the park lying east of the market."
+      "The bottom row already has circle and must have triangle in column 2, so its third cell is square, not triangle.",
+      "Column 3 already has circle in row 1, so row 2 in that column cannot contain circle.",
+      "Row 1 column 2 must be square. Column 2 then contains square and circle in rows 1 and 2, so row 3 column 2 is triangle. Row 3 column 3 is square; column 3 then contains circle and square, leaving triangle in row 2 column 3.",
+      "Row 3 already contains circle in its first column, so its last cell cannot be circle."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MA-REASON-05 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Coordinate direction check complete."
+      "reference": "Original constructed nonverbal-reasoning text grid, not PYQ. SSC CGL 2026 notice §13.10.1, Figural Pattern/Classification and visual reasoning https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Solution is uniquely verified by row and column exclusions."
     },
     "examProfiles": [
       "cgl-2026-tier1"

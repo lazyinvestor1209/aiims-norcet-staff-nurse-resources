@@ -194,28 +194,28 @@
   {
     "id": "ssc:cgl-t1-m15-g07",
     "chapterId": "ga-economy",
-    "topicId": "economic-sectors",
-    "objective": "Classify passenger transport services inside the tertiary sector of an economy",
-    "difficulty": "easy",
-    "text": "Which of these occupations belongs to the tertiary sector?",
+    "topicId": "national-income",
+    "objective": "Infer the change in market-price GDP caused solely by an increase in product subsidies when basic-price GVA and product taxes are fixed",
+    "difficulty": "medium",
+    "text": "In a hypothetical economy, gross value added at basic prices and the amount of taxes on products remain unchanged. Subsidies on products increase by ₹12 crore. Holding everything specified constant, what happens to GDP measured at market prices?",
     "options": [
-      "Growing wheat",
-      "Mining iron ore",
-      "Manufacturing steel",
-      "Providing bus transport"
+      "It rises by ₹12 crore.",
+      "It stays unchanged.",
+      "It falls by ₹24 crore.",
+      "It falls by ₹12 crore."
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. Growing wheat is agricultural extraction from nature and therefore belongs to the primary sector.\n\nB. Incorrect. Mining iron ore extracts raw mineral resources and also belongs to the primary sector.\n\nC. Incorrect. Manufacturing steel processes raw materials into finished goods, making it part of the secondary sector.\n\nD. Correct. Providing bus transport delivers a service rather than producing or extracting a physical commodity, so it belongs to the tertiary sector.",
+    "rationale": "A. Incorrect. Product subsidies are subtracted when moving from basic-price GVA to market-price GDP, not added.\n\nB. Incorrect. Unchanged basic-price GVA and product taxes do not keep GDP constant if product subsidies change.\n\nC. Incorrect. The subsidy increase is deducted once, not twice, so the decrease is not ₹24 crore.\n\nD. Correct. Market-price GDP equals basic-price GVA plus product taxes minus product subsidies. With the first two quantities fixed, a ₹12 crore rise in subsidies lowers calculated GDP at market prices by ₹12 crore.",
     "optionRationales": [
-      "Growing wheat is agricultural extraction from nature and therefore belongs to the primary sector.",
-      "Mining iron ore extracts raw mineral resources and also belongs to the primary sector.",
-      "Manufacturing steel processes raw materials into finished goods, making it part of the secondary sector.",
-      "Providing bus transport delivers a service rather than producing or extracting a physical commodity, so it belongs to the tertiary sector."
+      "Product subsidies are subtracted when moving from basic-price GVA to market-price GDP, not added.",
+      "Unchanged basic-price GVA and product taxes do not keep GDP constant if product subsidies change.",
+      "The subsidy increase is deducted once, not twice, so the decrease is not ₹24 crore.",
+      "Market-price GDP equals basic-price GVA plus product taxes minus product subsidies. With the first two quantities fixed, a ₹12 crore rise in subsidies lowers calculated GDP at market prices by ₹12 crore."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-ga-05 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class X Economics Ch 2. Direct answer corroboration: NITI Aayog India's Services Sector, PDF p30 footnote 3 (MoSPI industry groups): https://www.niti.gov.in/sites/default/files/2025-10/Indias_Services_Sector_Insights_from_GVA_Trends_State_level_Dynamics.pdf#page=30 ."
+      "reference": "Original hypothetical application, not PYQ. SSC CGL 2026 notice §13.10.2. MoSPI production-approach report §3.1 printed p14, PDF viewer p17, formula directly verified: https://www.mospi.gov.in/uploads/publications_reports/publications_reports1771937193643_89330e05-7e38-45f1-88f7-04ac65bd26ae_report.pdf#page=17 . Also MoSPI GDP/GVA FAQ https://mospi.gov.in/faq (indexed FAQ); quantities hypothetical, not economic forecast."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -386,28 +386,28 @@
   {
     "id": "ssc:cgl-t1-m15-g13",
     "chapterId": "ga-polity",
-    "topicId": "presidential-ordinance",
-    "objective": "Cite Article 123 as the constitutional authority for Presidential ordinance promulgation",
+    "topicId": "parliamentary-procedure",
+    "objective": "Apply the minimum constitutional notice requirement for removing the Deputy Chairman of Rajya Sabha",
     "difficulty": "medium",
-    "text": "Under which article may the President promulgate an ordinance when Lok Sabha is in session but Rajya Sabha is in recess and immediate action is necessary?",
+    "text": "Rajya Sabha members give notice of their intention to move a resolution to remove the Deputy Chairman. They plan to move it ten days later. Which statement about the notice requirement is correct under Article 90 of the Constitution?",
     "options": [
-      "Article 72",
-      "Article 280",
-      "Article 356",
-      "Article 123"
+      "Ten days is sufficient if the resolution has majority support.",
+      "The Chairman may reduce the notice period to ten days.",
+      "Only seven days' notice is needed for a resolution of this kind.",
+      "At least fourteen days' notice must be given before the resolution is moved."
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. Article 72 empowers the President to grant pardons, reprieves, respites or remissions of punishment, not ordinances.\n\nB. Incorrect. Article 280 mandates the constitution of the Finance Commission every five years.\n\nC. Incorrect. Article 356 deals with provisions in case of failure of constitutional machinery in States (President's Rule).\n\nD. Correct. Article 123 authorises the President to promulgate ordinances whenever either House of Parliament is not in session and immediate legislative action is needed.",
+    "rationale": "A. Incorrect. The voting threshold and the minimum notice are separate conditions. Majority support does not remove the notice requirement.\n\nB. Incorrect. Article 90 does not give the Chairman discretion in this clause to shorten the stipulated period.\n\nC. Incorrect. The specified minimum is not seven days.\n\nD. Correct. Article 90(c) and its proviso require advance notice of at least fourteen days before moving the removal resolution. Ten days is therefore insufficient.",
     "optionRationales": [
-      "Article 72 empowers the President to grant pardons, reprieves, respites or remissions of punishment, not ordinances.",
-      "Article 280 mandates the constitution of the Finance Commission every five years.",
-      "Article 356 deals with provisions in case of failure of constitutional machinery in States (President's Rule).",
-      "Article 123 authorises the President to promulgate ordinances whenever either House of Parliament is not in session and immediate legislative action is needed."
+      "The voting threshold and the minimum notice are separate conditions. Majority support does not remove the notice requirement.",
+      "Article 90 does not give the Chairman discretion in this clause to shorten the stipulated period.",
+      "The specified minimum is not seven days.",
+      "Article 90(c) and its proviso require advance notice of at least fourteen days before moving the removal resolution. Ten days is therefore insufficient."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MA-GA-04 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice §13.10.2. Legislative Department official Constitution Article 123(1), p44: https://www.legislative.gov.in/static/uploads/2025/08/c78ce4e13be9942f8011d79b6044b875.pdf#page=139 . Text confirms exception only when both Houses are in session; immediate-action satisfaction required."
+      "reference": "Original application, not PYQ. SSC CGL 2026 notice §13.10.2. Legislative Department official Constitution Article 90(c) proviso, PDF viewer page71: https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=71 . Direct text reviewed."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -418,28 +418,28 @@
   {
     "id": "ssc:cgl-t1-m15-g14",
     "chapterId": "ga-history",
-    "topicId": "company-expansion",
-    "objective": "Link the 1765 Treaty of Allahabad to the grant of Diwani rights in Bengal, Bihar and Orissa",
+    "topicId": "colonial-economy",
+    "objective": "Explain the seasonal labour and plough-resource bottleneck restricting expansion of planter-controlled nij indigo cultivation",
     "difficulty": "medium",
-    "text": "Which treaty, signed in 1765, is associated with the East India Company obtaining the Diwani of Bengal, Bihar and Orissa?",
+    "text": "A nineteenth-century Bengal planter who directly controls land wants to expand nij indigo cultivation. Even if he obtains enough fertile land, which major obstacle could still limit expansion during the rice cultivation season?",
     "options": [
-      "Treaty of Salbai",
-      "Treaty of Allahabad",
-      "Treaty of Bassein",
-      "Treaty of Seringapatam"
+      "His ryoti contracts require each tenant to grow indigo on a share of that tenant's holding.",
+      "Labour, ploughs and bullocks are already needed by peasants tending their rice fields.",
+      "His land-revenue assessment permanently prohibits the employment of hired labour.",
+      "European cloth dyers generally refuse to use indigo as a blue dye."
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. The Treaty of Salbai was signed in 1782 to end the First Anglo-Maratha War, not in 1765.\n\nB. Correct. Following the Battle of Buxar, the Treaty of Allahabad in 1765 secured the Diwani (revenue-collection rights) of Bengal, Bihar and Orissa for the East India Company.\n\nC. Incorrect. The Treaty of Bassein (1802) was a subsidiary alliance agreement signed with Peshwa Baji Rao II.\n\nD. Incorrect. The Treaty of Seringapatam (1792) ended the Third Anglo-Mysore War against Tipu Sultan.",
+    "rationale": "A. Incorrect. Ryoti contracts concern indigo grown on the cultivator's own holding; they do not explain the seasonal resource shortage on land directly controlled by a nij planter.\n\nB. Correct. Nij cultivation required considerable labour and equipment. At the relevant season local peasants and their ploughs and bullocks were occupied with rice cultivation, restricting access even when land was available.\n\nC. Incorrect. The land-revenue arrangements described for this period do not impose such a prohibition. Nij cultivation used hired labour.\n\nD. Incorrect. European textile dyers valued indigo; the growth in demand helped encourage planters to expand production, rather than preventing expansion through rejection of the dye.",
     "optionRationales": [
-      "The Treaty of Salbai was signed in 1782 to end the First Anglo-Maratha War, not in 1765.",
-      "Following the Battle of Buxar, the Treaty of Allahabad in 1765 secured the Diwani (revenue-collection rights) of Bengal, Bihar and Orissa for the East India Company.",
-      "The Treaty of Bassein (1802) was a subsidiary alliance agreement signed with Peshwa Baji Rao II.",
-      "The Treaty of Seringapatam (1792) ended the Third Anglo-Mysore War against Tipu Sultan."
+      "Ryoti contracts concern indigo grown on the cultivator's own holding; they do not explain the seasonal resource shortage on land directly controlled by a nij planter.",
+      "Nij cultivation required considerable labour and equipment. At the relevant season local peasants and their ploughs and bullocks were occupied with rice cultivation, restricting access even when land was available.",
+      "The land-revenue arrangements described for this period do not impose such a prohibition. Nij cultivation used hired labour.",
+      "European textile dyers valued indigo; the growth in demand helped encourage planters to expand production, rather than preventing expansion through rejection of the dye."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MA-GA-05 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class VIII History From Trade to Territory. Direct answer corroboration: IGNCA-hosted reproduction catalogue of original Treaty of Allahabad, Plate 19, PDF p15, Diwani of Bengal, Bihar and Orissa: https://ignca.gov.in/Asi_data/13961.pdf#page=15 ."
+      "reference": "Original cause-and-effect question about colonial indigo cultivation, not PYQ. SSC CGL 2026 notice §13.10.2. NCERT Class VIII Our Pasts III, Ruling the Countryside, printed pp31–33, PDF viewer pp6–8, nij labour scarcity and plough/bullock demand at rice season, rising European demand. https://www.ncert.nic.in/textbook/pdf/hess203.pdf#page=7 . Direct source text reviewed, especially lines117–135."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -578,28 +578,28 @@
   {
     "id": "ssc:cgl-t1-m15-g19",
     "chapterId": "ga-polity",
-    "topicId": "finance-commission",
-    "objective": "Identify the Finance Commission as the Article 280 fiscal federalism body",
+    "topicId": "public-service-commissions",
+    "objective": "Apply the State Public Service Commission annual-report accountability requirement when government does not accept its advice under Article 323(2)",
     "difficulty": "medium",
-    "text": "Which constitutional body recommends the distribution of net tax proceeds between the Union and the States under Article 280?",
+    "text": "A State Public Service Commission submits its annual report to the Governor. In certain cases, the State government did not accept the Commission's advice. Under Article 323(2), what should the Governor cause to be placed before the State Legislature?",
     "options": [
-      "National Development Council",
-      "Election Commission",
-      "Union Public Service Commission",
-      "Finance Commission"
+      "Only a list of the Commission's members.",
+      "Only the report, with the rejected advice omitted from further explanation.",
+      "The report along with a binding order to implement every recommendation.",
+      "The report together with a memorandum giving reasons for the cases in which the advice was not accepted."
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. The National Development Council was an extra-constitutional executive forum, not a body under Article 280.\n\nB. Incorrect. The Election Commission operates under Article 324 to conduct free and fair elections.\n\nC. Incorrect. The Union Public Service Commission operates under Article 315 for civil-service recruitment.\n\nD. Correct. Under Article 280 of the Constitution, the Finance Commission recommends how net proceeds of Union taxes are shared between the Union and the States.",
+    "rationale": "A. Incorrect. The constitutional reporting duty is more than communicating the membership list; it concerns the Commission's work and the treatment of its advice.\n\nB. Incorrect. Article 323(2) calls for an explanation of why the advice was not accepted in relevant cases, in addition to the report.\n\nC. Incorrect. The provision requires reporting and reasons for non-acceptance; it does not require a binding direction to adopt every recommendation.\n\nD. Correct. Article 323(2) requires the Governor to place the State Commission's report and a memorandum explaining the reasons for non-acceptance of its advice, where relevant, before the State Legislature.",
     "optionRationales": [
-      "The National Development Council was an extra-constitutional executive forum, not a body under Article 280.",
-      "The Election Commission operates under Article 324 to conduct free and fair elections.",
-      "The Union Public Service Commission operates under Article 315 for civil-service recruitment.",
-      "Under Article 280 of the Constitution, the Finance Commission recommends how net proceeds of Union taxes are shared between the Union and the States."
+      "The constitutional reporting duty is more than communicating the membership list; it concerns the Commission's work and the treatment of its advice.",
+      "Article 323(2) calls for an explanation of why the advice was not accepted in relevant cases, in addition to the report.",
+      "The provision requires reporting and reasons for non-acceptance; it does not require a binding direction to adopt every recommendation.",
+      "Article 323(2) requires the Governor to place the State Commission's report and a memorandum explaining the reasons for non-acceptance of its advice, where relevant, before the State Legislature."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID CGL26-FULL-19 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice §13.10.2. Legislative Department official Constitution Article 280(3)(a): https://www.legislative.gov.in/static/uploads/2025/07/ca7ce5c746fa7480804bbdeb6cb704f0.pdf#page=193 ."
+      "reference": "Original constitutional application, not PYQ. SSC CGL 2026 notice §13.10.2. Legislative Department official Constitution Article 323(2), PDF viewer p388 printed p168: https://www.legislative.gov.in/static/uploads/2025/08/7af1daa22d65f9d04c00ae9b9aa5a799.pdf#page=388 . Direct provision checked."
     },
     "examProfiles": [
       "cgl-2026-tier1"

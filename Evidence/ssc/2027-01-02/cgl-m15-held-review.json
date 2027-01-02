@@ -911,5 +911,144 @@
       "postPolish": "No stem changed; R14 rationale-only; G05 revised Hindi option-key independently compared to fresh 108261 comparator rows with zero matches. Source and answers unchanged.",
       "scope": "Exact predecessor remote SHA snapshot, targeted final option wording. Zero unresolved exact/masked stems, NOT full semantic clearance."
     }
+  },
+  "fourthReplacementBatch": {
+    "sourceHead": "44465d8aae16d71ae2cb58651e44230d78178ca9",
+    "ids": [
+      "r17",
+      "g07",
+      "g13",
+      "g14",
+      "g19"
+    ],
+    "preservedPriorSources": [
+      {
+        "id": "r17",
+        "previousObjective": "Find intercardinal bearing between two landmarks positioned relative to a common origin",
+        "previousSource": {
+          "kind": "original",
+          "reference": "Migrated and enriched from GovPrep staging ID CGL26-MA-REASON-05 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Coordinate direction check complete."
+        },
+        "previousText": "On a map, the station is due south of the market, and the park is due east of the market. Where is the station relative to the park?",
+        "previousOptions": [
+          "Northwest",
+          "Northeast",
+          "Southwest",
+          "Southeast"
+        ]
+      },
+      {
+        "id": "g07",
+        "previousObjective": "Classify passenger transport services inside the tertiary sector of an economy",
+        "previousSource": {
+          "kind": "original",
+          "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-ga-05 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class X Economics Ch 2. Direct answer corroboration: NITI Aayog India's Services Sector, PDF p30 footnote 3 (MoSPI industry groups): https://www.niti.gov.in/sites/default/files/2025-10/Indias_Services_Sector_Insights_from_GVA_Trends_State_level_Dynamics.pdf#page=30 ."
+        },
+        "previousText": "Which of these occupations belongs to the tertiary sector?",
+        "previousOptions": [
+          "Growing wheat",
+          "Mining iron ore",
+          "Manufacturing steel",
+          "Providing bus transport"
+        ]
+      },
+      {
+        "id": "g13",
+        "previousObjective": "Cite Article 123 as the constitutional authority for Presidential ordinance promulgation",
+        "previousSource": {
+          "kind": "original",
+          "reference": "Migrated and enriched from GovPrep staging ID CGL26-MA-GA-04 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice §13.10.2. Legislative Department official Constitution Article 123(1), p44: https://www.legislative.gov.in/static/uploads/2025/08/c78ce4e13be9942f8011d79b6044b875.pdf#page=139 . Text confirms exception only when both Houses are in session; immediate-action satisfaction required."
+        },
+        "previousText": "Under which article may the President promulgate an ordinance when Lok Sabha is in session but Rajya Sabha is in recess and immediate action is necessary?",
+        "previousOptions": [
+          "Article 72",
+          "Article 280",
+          "Article 356",
+          "Article 123"
+        ]
+      },
+      {
+        "id": "g14",
+        "previousObjective": "Link the 1765 Treaty of Allahabad to the grant of Diwani rights in Bengal, Bihar and Orissa",
+        "previousSource": {
+          "kind": "original",
+          "reference": "Migrated and enriched from GovPrep staging ID CGL26-MA-GA-05 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.2 pp30–31. NCERT Class VIII History From Trade to Territory. Direct answer corroboration: IGNCA-hosted reproduction catalogue of original Treaty of Allahabad, Plate 19, PDF p15, Diwani of Bengal, Bihar and Orissa: https://ignca.gov.in/Asi_data/13961.pdf#page=15 ."
+        },
+        "previousText": "Which treaty, signed in 1765, is associated with the East India Company obtaining the Diwani of Bengal, Bihar and Orissa?",
+        "previousOptions": [
+          "Treaty of Salbai",
+          "Treaty of Allahabad",
+          "Treaty of Bassein",
+          "Treaty of Seringapatam"
+        ]
+      },
+      {
+        "id": "g19",
+        "previousObjective": "Identify the Finance Commission as the Article 280 fiscal federalism body",
+        "previousSource": {
+          "kind": "original",
+          "reference": "Migrated and enriched from GovPrep staging ID CGL26-FULL-19 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice §13.10.2. Legislative Department official Constitution Article 280(3)(a): https://www.legislative.gov.in/static/uploads/2025/07/ca7ce5c746fa7480804bbdeb6cb704f0.pdf#page=193 ."
+        },
+        "previousText": "Which constitutional body recommends the distribution of net tax proceeds between the Union and the States under Article 280?",
+        "previousOptions": [
+          "National Development Council",
+          "Election Commission",
+          "Union Public Service Commission",
+          "Finance Commission"
+        ]
+      }
+    ],
+    "sameManifest": true,
+    "sameAnswerIndices": true,
+    "status": "HELD: five substantive original replacements; independent AI peer review, full current all-ref parser restoration, semantic adjudication, human Hindi review and broad editorial gate pending.",
+    "priorCollisionDisposition": {
+      "R17": "retired prior compass option-set neighbors; rejected exactly-two Venn proposal because CHSL M08 R23 uses identical formula; final three-symbol row-col exclusion distinct from GD shape/fill cycle and CHSL parity grid",
+      "G07": "retired historical tertiary-sector objective",
+      "G13": "retired Article123 ordinance objective",
+      "G14": "retired Diwani treaty; rejected Mahalwari mechanism because CHSL M01 G11 same objective; final nij indigo labor/equipment bottleneck instead",
+      "G19": "retired Article280 Finance Commission; rejected charged state budget question due analogous existing Article113; final Article323(2) rejected-advice report accountability instead"
+    },
+    "sourceVerification": [
+      {
+        "id": "r17",
+        "ref": "Original constructed nonverbal-reasoning text grid, not PYQ. SSC CGL 2026 notice §13.10.1, Figural Pattern/Classification and visual reasoning https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Solution is uniquely verified by row and column exclusions."
+      },
+      {
+        "id": "g07",
+        "ref": "Original hypothetical application, not PYQ. SSC CGL 2026 notice §13.10.2. MoSPI production-approach report §3.1 printed p14, PDF viewer p17, formula directly verified: https://www.mospi.gov.in/uploads/publications_reports/publications_reports1771937193643_89330e05-7e38-45f1-88f7-04ac65bd26ae_report.pdf#page=17 . Also MoSPI GDP/GVA FAQ https://mospi.gov.in/faq (indexed FAQ); quantities hypothetical, not economic forecast."
+      },
+      {
+        "id": "g13",
+        "ref": "Original application, not PYQ. SSC CGL 2026 notice §13.10.2. Legislative Department official Constitution Article 90(c) proviso, PDF viewer page71: https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=71 . Direct text reviewed."
+      },
+      {
+        "id": "g14",
+        "ref": "Original cause-and-effect question about colonial indigo cultivation, not PYQ. SSC CGL 2026 notice §13.10.2. NCERT Class VIII Our Pasts III, Ruling the Countryside, printed pp31–33, PDF viewer pp6–8, nij labour scarcity and plough/bullock demand at rice season, rising European demand. https://www.ncert.nic.in/textbook/pdf/hess203.pdf#page=7 . Direct source text reviewed, especially lines117–135."
+      },
+      {
+        "id": "g19",
+        "ref": "Original constitutional application, not PYQ. SSC CGL 2026 notice §13.10.2. Legislative Department official Constitution Article 323(2), PDF viewer p388 printed p168: https://www.legislative.gov.in/static/uploads/2025/08/7af1daa22d65f9d04c00ae9b9aa5a799.pdf#page=388 . Direct provision checked."
+      }
+    ],
+    "newCandidateScreen": {
+      "remoteMainAtSnapshot": "21874041df2695af800173bd0d7c80048e7a2443",
+      "refs": 2581,
+      "uniqueHeads": 1445,
+      "blobs": 8363,
+      "unreadable": 0,
+      "parsedRows": 66045,
+      "distinctComparatorRows": 41875,
+      "localeRows": 10,
+      "exactMaskedOptionMatches": 0,
+      "highestLexicalNeighbor": 0.351,
+      "artifactSHA256": "5852d605e40ffeaf375de57c73994670fd5d5f7b7c68941eb6bb03b8841dd98b",
+      "corpusSHA256": "9676a1e22b85b50b3d7c71ed3c97a8b5dd2c4e9f6a3f0a6857318706e4d2d763",
+      "targetedSHA256": "46be3a3fd86580e7db7673e5f44e70d40e0d4d27bc22e4271f394d960c4206ea",
+      "nearestSHA256": "4df9cd38f0deacd0574d95389f0bd511041d43903cce583c713ff665a4cb763e",
+      "limitations": "Cloud workspace reset, rebuilt public snapshot and narrower recursive JSON/line-based Markdown parser. Not equivalent to previous 157,165 rows or current full-corpus clearance. This is five-item targeted preflight only. Full current all-ref parsing, prior R01 raw compass option overlaps and other semantic candidates remain review gate."
+    },
+    "nativeHumanReview": false,
+    "noPublication": true,
+    "noProviderCalls": true
   }
 }
