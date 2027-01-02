@@ -1,0 +1,63 @@
+{
+  "status": "held",
+  "authorReviewOnly": true,
+  "officialPattern": "https://rrbajmer.gov.in/Upload_PDF/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030012026-639054049190206941.pdf#page=28",
+  "sectionCounts": [
+    {
+      "id": "science",
+      "count": 25
+    },
+    {
+      "id": "quant",
+      "count": 25
+    },
+    {
+      "id": "reasoning",
+      "count": 30
+    },
+    {
+      "id": "general-awareness",
+      "count": 20
+    }
+  ],
+  "items": 100,
+  "answerKeys": [
+    25,
+    25,
+    25,
+    25
+  ],
+  "maxConsecutiveKeys": 4,
+  "itemMix": {
+    "easy": 46,
+    "medium": 47,
+    "difficult": 7
+  },
+  "exactNormalizedRailwayScreen": {
+    "comparisonRecords": 520,
+    "scope": "17 main Railway section shards and four revised #1140 candidate shards (where recognizable stem)",
+    "mainTree": "6514a0b453d2ab4b64a24eafe56b8432bfbe5063",
+    "peerHead": "3d5ead22c8aa4e13cf6e908aad86f06c3a8c9bfb",
+    "exactOrNumberMaskedMatches": [],
+    "internalNormalizedDuplicates": 0,
+    "internalNumberMaskedDuplicates": 0,
+    "limitations": "Not full-repository screening, not proof of semantic originality. Existing all-ref gate required. Hindi intake excluded from uniqueness pass as not reviewed."
+  },
+  "structuralErrors": [],
+  "hindi": {
+    "eligible": 100,
+    "firstDraftStemsAndOptions": 25,
+    "completeReviewed": 0
+  },
+  "difficulty": {
+    "level": "L3 provisional",
+    "itemMix": {
+      "easy": 46,
+      "medium": 47,
+      "difficult": 7
+    },
+    "reason": "Science and reasoning contain direct conceptual and routine applications, quant includes multi-stage work, mixtures and algebra, 7 longer multi-step tasks. This is editorial, not official."
+  },
+  "release": "No active index or public count changes.",
+  "structuralNote": "Option distinctness preserves case (genotypes) and arithmetic signs (signed values)."
+}

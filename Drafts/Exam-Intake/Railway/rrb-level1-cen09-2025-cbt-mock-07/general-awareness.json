@@ -1,0 +1,662 @@
+[
+  {
+    "id": "rrb:level1-cbt-m07-g01",
+    "section": "general-awareness",
+    "chapterId": "current-affairs-sports",
+    "topicId": "current-affairs-sports",
+    "objective": "Identify host state of first Khelo India Tribal Games",
+    "difficulty": "medium",
+    "text": "The inaugural Khelo India Tribal Games began in March 2026 across Raipur, Jagdalpur and Sarguja. Which state hosted them?",
+    "options": [
+      "Madhya Pradesh",
+      "Odisha",
+      "Chhattisgarh",
+      "Jharkhand"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Madhya Pradesh was not the host.\n\nB. Incorrect. Odisha was not the host.\n\nC. Correct. The 2026 PIB youth and sports review identifies Chhattisgarh as the host state.\n\nD. Incorrect. Jharkhand was not the host of this inaugural event.",
+    "optionRationales": [
+      "Madhya Pradesh was not the host.",
+      "Odisha was not the host.",
+      "The 2026 PIB youth and sports review identifies Chhattisgarh as the host state.",
+      "Jharkhand was not the host of this inaugural event."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "PIB youth/sports year-end review 2026, Khelo India Games: https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=161183&id=161183&lang=1&reg=1"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g02",
+    "section": "general-awareness",
+    "chapterId": "current-affairs-sports",
+    "topicId": "current-affairs-sports",
+    "objective": "Identify host city of 2026 Youth Olympic Games",
+    "difficulty": "medium",
+    "text": "At the 2026 Youth Olympic Games, India's contingent competed in which African city?",
+    "options": [
+      "Cairo",
+      "Dakar",
+      "Kigali",
+      "Nairobi"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Cairo is in Egypt.\n\nB. Correct. The Youth Olympic Games took place in Dakar, Senegal.\n\nC. Incorrect. Kigali is in Rwanda.\n\nD. Incorrect. Nairobi is in Kenya.",
+    "optionRationales": [
+      "Cairo is in Egypt.",
+      "The Youth Olympic Games took place in Dakar, Senegal.",
+      "Kigali is in Rwanda.",
+      "Nairobi is in Kenya."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "PIB youth/sports year-end review 2026, Performance at International Events: https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=161183&id=161183&lang=1&reg=1"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g03",
+    "section": "general-awareness",
+    "chapterId": "current-affairs-rail",
+    "topicId": "current-affairs-rail",
+    "objective": "Identify university named in railway Technical Entry Scheme",
+    "difficulty": "medium",
+    "text": "Under the Railway Technical Entry Scheme announced in November 2026, selected students were to undertake a four-year course at which university?",
+    "options": [
+      "Indian Maritime University",
+      "IGNOU",
+      "Nalanda University",
+      "Gati Shakti Vishwavidyalaya"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Indian Maritime University is maritime-focused and not named for this scheme.\n\nB. Incorrect. IGNOU is not the designated university for this scheme.\n\nC. Incorrect. Nalanda University is not the named institution.\n\nD. Correct. The Ministry of Railways' 2026 review identifies Gati Shakti Vishwavidyalaya in Vadodara.",
+    "optionRationales": [
+      "Indian Maritime University is maritime-focused and not named for this scheme.",
+      "IGNOU is not the designated university for this scheme.",
+      "Nalanda University is not the named institution.",
+      "The Ministry of Railways' 2026 review identifies Gati Shakti Vishwavidyalaya in Vadodara."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Ministry of Railways year-end review, Technical Entry Scheme: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355519&lang=1&reg=1"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g04",
+    "section": "general-awareness",
+    "chapterId": "current-affairs-rail",
+    "topicId": "current-affairs-rail",
+    "objective": "Identify purpose of Rail Jan Samvaad initiative",
+    "difficulty": "medium",
+    "text": "What was the main purpose of Rail Jan Samvaad organised at railway stations in October 2026?",
+    "options": [
+      "Conducting railway recruitment examinations",
+      "Selling railway manufacturing shares",
+      "Allocating university seats",
+      "Direct passenger feedback on railway services"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. It was a public feedback initiative, not a recruitment CBT.\n\nB. Incorrect. It was not an equity sale.\n\nC. Incorrect. It did not allocate educational seats.\n\nD. Correct. The initiative invited direct feedback on cleanliness, passenger facilities and service quality.",
+    "optionRationales": [
+      "It was a public feedback initiative, not a recruitment CBT.",
+      "It was not an equity sale.",
+      "It did not allocate educational seats.",
+      "The initiative invited direct feedback on cleanliness, passenger facilities and service quality."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Ministry of Railways year-end review, Railway Healthcare and Passenger Engagement: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355519&lang=1&reg=1"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g05",
+    "section": "general-awareness",
+    "chapterId": "current-affairs-space",
+    "topicId": "current-affairs-space",
+    "objective": "Differentiate 2026 private orbital launch vehicle from public launchers",
+    "difficulty": "medium",
+    "text": "Which launch vehicle developed by Skyroot Aerospace marked a private orbital launch from Indian soil in July 2026, according to the Department of Space review?",
+    "options": [
+      "PSLV-C1",
+      "Vikram-I",
+      "LVM3-M1",
+      "GSLV-F18"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. PSLV-C1 is an ISRO launch designation.\n\nB. Correct. The Department of Space identifies Vikram-I as the Skyroot launch vehicle for that event.\n\nC. Incorrect. LVM3 is an ISRO rocket family.\n\nD. Incorrect. GSLV-F18 was an ISRO launch mentioned in the review for a navigation satellite.",
+    "optionRationales": [
+      "PSLV-C1 is an ISRO launch designation.",
+      "The Department of Space identifies Vikram-I as the Skyroot launch vehicle for that event.",
+      "LVM3 is an ISRO rocket family.",
+      "GSLV-F18 was an ISRO launch mentioned in the review for a navigation satellite."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Department of Space year-end review 2026, Private Missions: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350944&lang=1&reg=3"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g06",
+    "section": "general-awareness",
+    "chapterId": "current-affairs-space",
+    "topicId": "current-affairs-space",
+    "objective": "Recognise 2026 geosynchronous imaging satellite from Department of Space review",
+    "difficulty": "medium",
+    "text": "Which satellite was described by India's Department of Space in its 2026 year-end review as India's first imaging satellite designed for geosynchronous orbit?",
+    "options": [
+      "NVS-03",
+      "Aditya-L1",
+      "Chandrayaan-3",
+      "EOS-05"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. NVS-03 was associated with navigation.\n\nB. Incorrect. Aditya-L1 is a solar-observation mission.\n\nC. Incorrect. Chandrayaan-3 was a lunar mission.\n\nD. Correct. EOS-05 was described as that imaging satellite.",
+    "optionRationales": [
+      "NVS-03 was associated with navigation.",
+      "Aditya-L1 is a solar-observation mission.",
+      "Chandrayaan-3 was a lunar mission.",
+      "EOS-05 was described as that imaging satellite."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Department of Space year-end review 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350944&lang=1&reg=3"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g07",
+    "section": "general-awareness",
+    "chapterId": "current-affairs-environment",
+    "topicId": "current-affairs-environment",
+    "objective": "Identify conservation sanctuary mentioned in 2026 expansion",
+    "difficulty": "medium",
+    "text": "The 2026 environment ministry review reported the expansion of Project Cheetah to which sanctuary?",
+    "options": [
+      "Bhadra Wildlife Sanctuary",
+      "Wayanad Wildlife Sanctuary",
+      "Bhimashankar Wildlife Sanctuary",
+      "Nauradehi Wildlife Sanctuary"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Bhadra in Karnataka was not the site named.\n\nB. Incorrect. Wayanad in Kerala was not the site named.\n\nC. Incorrect. Bhimashankar in Maharashtra was not the site named.\n\nD. Correct. The review specifically identifies Nauradehi in Madhya Pradesh.",
+    "optionRationales": [
+      "Bhadra in Karnataka was not the site named.",
+      "Wayanad in Kerala was not the site named.",
+      "Bhimashankar in Maharashtra was not the site named.",
+      "The review specifically identifies Nauradehi in Madhya Pradesh."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "MoEFCC year-end review 2026, Project Cheetah: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2354870&lang=1&reg=3"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g08",
+    "section": "general-awareness",
+    "chapterId": "current-affairs-environment",
+    "topicId": "current-affairs-environment",
+    "objective": "Identify portal receiving land bank for compensatory afforestation",
+    "difficulty": "medium",
+    "text": "Which environment portal received a Land Bank module to facilitate access to land for compensatory afforestation, as reported in December 2026?",
+    "options": [
+      "DigiLocker",
+      "UMANG",
+      "SWAYAM",
+      "PARIVESH"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. DigiLocker provides digital document services.\n\nB. Incorrect. UMANG aggregates digital government services.\n\nC. Incorrect. SWAYAM is a learning platform.\n\nD. Correct. The ministry review identifies the Land Bank module on PARIVESH.",
+    "optionRationales": [
+      "DigiLocker provides digital document services.",
+      "UMANG aggregates digital government services.",
+      "SWAYAM is a learning platform.",
+      "The ministry review identifies the Land Bank module on PARIVESH."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "MoEFCC year-end review 2026: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2354870&lang=1&reg=3"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g09",
+    "section": "general-awareness",
+    "chapterId": "current-affairs-agriculture",
+    "topicId": "current-affairs-agriculture",
+    "objective": "Identify purpose of Bharat-VISTAAR from agriculture review",
+    "difficulty": "medium",
+    "text": "In the agriculture ministry's 2026 year-end review, Bharat-VISTAAR was associated with which activity?",
+    "options": [
+      "Conducting chess tournaments",
+      "Resolving farmer queries",
+      "Providing passport renewals",
+      "Operating passenger trains"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. It is not a sports tournament platform.\n\nB. Correct. The review reports farmer questions handled through Bharat-VISTAAR.\n\nC. Incorrect. It is not a passport service.\n\nD. Incorrect. It does not operate trains.",
+    "optionRationales": [
+      "It is not a sports tournament platform.",
+      "The review reports farmer questions handled through Bharat-VISTAAR.",
+      "It is not a passport service.",
+      "It does not operate trains."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Department of Agriculture year-end review 2026: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357872&lang=1&reg=1"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g10",
+    "section": "general-awareness",
+    "chapterId": "polity",
+    "topicId": "polity",
+    "objective": "Identify constitutional property right provision",
+    "difficulty": "medium",
+    "text": "Which constitutional article protects a person from being deprived of property except under authority of law?",
+    "options": [
+      "Article 300A",
+      "Article 21A",
+      "Article 51A",
+      "Article 280"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Article 300A addresses deprivation of property.\n\nB. Incorrect. Article 21A addresses children's education.\n\nC. Incorrect. Article 51A lists fundamental duties.\n\nD. Incorrect. Article 280 concerns the Finance Commission.",
+    "optionRationales": [
+      "Article 300A addresses deprivation of property.",
+      "Article 21A addresses children's education.",
+      "Article 51A lists fundamental duties.",
+      "Article 280 concerns the Finance Commission."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Constitution of India, Article 300A, p.170: https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=200"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g11",
+    "section": "general-awareness",
+    "chapterId": "polity",
+    "topicId": "polity",
+    "objective": "Apply RTI provision on reasons for requesting information",
+    "difficulty": "medium",
+    "text": "Under Section 6(2) of the Right to Information Act, 2005, what must an applicant provide about their reason for seeking information?",
+    "options": [
+      "A letter explaining personal motives",
+      "No reason is required",
+      "A police verification report",
+      "A certificate from a court"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. A personal justification is not generally required.\n\nB. Correct. Section 6(2) does not require a reason; contact information may be needed.\n\nC. Incorrect. Police verification is not a requirement of this subsection.\n\nD. Incorrect. Court certification is not a requirement of this subsection.",
+    "optionRationales": [
+      "A personal justification is not generally required.",
+      "Section 6(2) does not require a reason; contact information may be needed.",
+      "Police verification is not a requirement of this subsection.",
+      "Court certification is not a requirement of this subsection."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "RTI Act Section 6(2): https://www.indiacode.nic.in/bitstream/123456789/18971/1/rti_act%2C_2005_%28amended%29-english_version_22_pages.pdf#page=7"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g12",
+    "section": "general-awareness",
+    "chapterId": "history",
+    "topicId": "history",
+    "objective": "Recognise ancient city by water management and location",
+    "difficulty": "medium",
+    "text": "Which Harappan city on Khadir island is particularly noted for its sophisticated ancient water management system?",
+    "options": [
+      "Dholavira",
+      "Lothal",
+      "Rakhigarhi",
+      "Kalibangan"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Dholavira, in Gujarat's Khadir island, is noted for water management.\n\nB. Incorrect. Lothal is another Harappan site but not on Khadir island.\n\nC. Incorrect. Rakhigarhi is in Haryana.\n\nD. Incorrect. Kalibangan is in Rajasthan.",
+    "optionRationales": [
+      "Dholavira, in Gujarat's Khadir island, is noted for water management.",
+      "Lothal is another Harappan site but not on Khadir island.",
+      "Rakhigarhi is in Haryana.",
+      "Kalibangan is in Rajasthan."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "UNESCO Dholavira: https://whc.unesco.org/en/list/1645"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g13",
+    "section": "general-awareness",
+    "chapterId": "history",
+    "topicId": "history",
+    "objective": "Associate Gangaikondacholapuram temple with its builder",
+    "difficulty": "medium",
+    "text": "Which Chola ruler built the Gangaikondacholisvaram temple completed in the eleventh century?",
+    "options": [
+      "Krishnadevaraya",
+      "Rajendra I",
+      "Rajaraja II",
+      "Pulakeshin II"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Krishnadevaraya was a Vijayanagara ruler.\n\nB. Correct. UNESCO attributes this temple to Rajendra I.\n\nC. Incorrect. Rajaraja II is associated with the Airavatesvara temple.\n\nD. Incorrect. Pulakeshin II was a Chalukya ruler.",
+    "optionRationales": [
+      "Krishnadevaraya was a Vijayanagara ruler.",
+      "UNESCO attributes this temple to Rajendra I.",
+      "Rajaraja II is associated with the Airavatesvara temple.",
+      "Pulakeshin II was a Chalukya ruler."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "UNESCO Great Living Chola Temples: https://whc.unesco.org/en/list/250/"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g14",
+    "section": "general-awareness",
+    "chapterId": "culture",
+    "topicId": "culture",
+    "objective": "Identify stepwell associated with Patan",
+    "difficulty": "easy",
+    "text": "Which monument in Patan, Gujarat, is designed as an elaborate stepwell with the form of a temple extending downward?",
+    "options": [
+      "Rani-ki-Vav",
+      "Charminar",
+      "Sanchi Stupa",
+      "Gol Gumbaz"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Rani-ki-Vav is the elaborately sculpted stepwell at Patan.\n\nB. Incorrect. Charminar is a monument in Hyderabad.\n\nC. Incorrect. Sanchi Stupa is a Buddhist monument in Madhya Pradesh.\n\nD. Incorrect. Gol Gumbaz is a mausoleum in Karnataka.",
+    "optionRationales": [
+      "Rani-ki-Vav is the elaborately sculpted stepwell at Patan.",
+      "Charminar is a monument in Hyderabad.",
+      "Sanchi Stupa is a Buddhist monument in Madhya Pradesh.",
+      "Gol Gumbaz is a mausoleum in Karnataka."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "UNESCO Rani-ki-Vav: https://whc.unesco.org/en/list/922"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g15",
+    "section": "general-awareness",
+    "chapterId": "culture",
+    "topicId": "culture",
+    "objective": "Identify temple represented as Surya's chariot",
+    "difficulty": "easy",
+    "text": "Which Indian temple is famous for its architectural representation of the sun god Surya's chariot with carved wheels?",
+    "options": [
+      "Golden Temple",
+      "Sun Temple, Konark",
+      "Kedarnath Temple",
+      "Meenakshi Temple"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Golden Temple is a Sikh gurdwara.\n\nB. Correct. Konark's Sun Temple represents Surya's chariot.\n\nC. Incorrect. Kedarnath is a Shiva temple.\n\nD. Incorrect. Meenakshi Temple is dedicated to Meenakshi and Sundareshwarar.",
+    "optionRationales": [
+      "Golden Temple is a Sikh gurdwara.",
+      "Konark's Sun Temple represents Surya's chariot.",
+      "Kedarnath is a Shiva temple.",
+      "Meenakshi Temple is dedicated to Meenakshi and Sundareshwarar."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "UNESCO Sun Temple Konarak: https://whc.unesco.org/en/list/246/"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g16",
+    "section": "general-awareness",
+    "chapterId": "geography",
+    "topicId": "geography",
+    "objective": "Identify river affecting alluvial landscape of Kaziranga",
+    "difficulty": "easy",
+    "text": "Which river's fluctuations help shape the alluvial landscape of Kaziranga National Park?",
+    "options": [
+      "Brahmaputra",
+      "Sabarmati",
+      "Narmada",
+      "Kaveri"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Kaziranga lies in the Brahmaputra floodplain in Assam.\n\nB. Incorrect. Sabarmati flows through western India.\n\nC. Incorrect. Narmada flows through central-western India.\n\nD. Incorrect. Kaveri is in southern India.",
+    "optionRationales": [
+      "Kaziranga lies in the Brahmaputra floodplain in Assam.",
+      "Sabarmati flows through western India.",
+      "Narmada flows through central-western India.",
+      "Kaveri is in southern India."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "UNESCO Kaziranga: https://whc.unesco.org/en/list/337/"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g17",
+    "section": "general-awareness",
+    "chapterId": "geography",
+    "topicId": "geography",
+    "objective": "Explain Western Ghats influence on monsoon",
+    "difficulty": "medium",
+    "text": "Why do the western slopes of the Western Ghats generally receive abundant southwest monsoon rainfall?",
+    "options": [
+      "The slopes are entirely below sea level",
+      "The region has no seasonal winds",
+      "Moist winds rise against the mountains and cool",
+      "The mountains repel moist air completely"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Mountain slopes lie above sea level.\n\nB. Incorrect. Seasonal southwest monsoon winds are significant.\n\nC. Correct. The Ghats intercept moist monsoon winds and force air upward, favouring rainfall.\n\nD. Incorrect. The winds rise rather than being completely repelled.",
+    "optionRationales": [
+      "Mountain slopes lie above sea level.",
+      "Seasonal southwest monsoon winds are significant.",
+      "The Ghats intercept moist monsoon winds and force air upward, favouring rainfall.",
+      "The winds rise rather than being completely repelled."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "UNESCO Western Ghats: https://whc.unesco.org/en/list/1342/"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g18",
+    "section": "general-awareness",
+    "chapterId": "economy",
+    "topicId": "economy",
+    "objective": "Identify index used in Indian inflation targeting framework",
+    "difficulty": "easy",
+    "text": "India's flexible inflation targeting framework defines the inflation target in terms of which measure?",
+    "options": [
+      "Industrial Production Index",
+      "Consumer Price Index",
+      "Stock market index",
+      "Wholesale export tonnage"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Industrial production measures output rather than consumer prices.\n\nB. Correct. The RBI Act framework uses CPI inflation.\n\nC. Incorrect. Stock market indices track securities prices.\n\nD. Incorrect. Export tonnage measures trade quantities, not general inflation.",
+    "optionRationales": [
+      "Industrial production measures output rather than consumer prices.",
+      "The RBI Act framework uses CPI inflation.",
+      "Stock market indices track securities prices.",
+      "Export tonnage measures trade quantities, not general inflation."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "RBI Monetary Policy Overview: https://rbi.org.in/functions/monetary-policy/overview"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g19",
+    "section": "general-awareness",
+    "chapterId": "economy",
+    "topicId": "economy",
+    "objective": "Differentiate final and intermediate output in GDP",
+    "difficulty": "medium",
+    "text": "When calculating GDP by the final-output approach, which transaction illustrates a final good rather than an intermediate input?",
+    "options": [
+      "Steel bought to make new railway coaches",
+      "Flour bought by a bakery for bread production",
+      "A new table sold to a household for its own use",
+      "Timber bought by a furniture maker"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Steel is an input into coach manufacture.\n\nB. Incorrect. Flour is an input to bread.\n\nC. Correct. A household consumes the finished table, so it is a final good in this example.\n\nD. Incorrect. Timber is used as an input to furniture.",
+    "optionRationales": [
+      "Steel is an input into coach manufacture.",
+      "Flour is an input to bread.",
+      "A household consumes the finished table, so it is a final good in this example.",
+      "Timber is used as an input to furniture."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "MoSPI GDP primer: https://mospi.gov.in/sites/default/files/Let-know-GDP.pdf#page=1"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-g20",
+    "section": "general-awareness",
+    "chapterId": "railway-static",
+    "topicId": "railway-static",
+    "objective": "Identify UNESCO mountain railway connecting Kalka with Shimla",
+    "difficulty": "easy",
+    "text": "Which railway in the UNESCO Mountain Railways of India property serves the highland town of Shimla?",
+    "options": [
+      "Nilgiri Mountain Railway",
+      "Darjeeling Himalayan Railway",
+      "Mumbai suburban railway",
+      "Kalka-Shimla Railway"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Nilgiri Mountain Railway serves the Nilgiri hills.\n\nB. Incorrect. Darjeeling Himalayan Railway serves the Darjeeling area.\n\nC. Incorrect. Mumbai suburban railway serves the metropolitan region.\n\nD. Correct. Kalka-Shimla links the plains with Shimla.",
+    "optionRationales": [
+      "Nilgiri Mountain Railway serves the Nilgiri hills.",
+      "Darjeeling Himalayan Railway serves the Darjeeling area.",
+      "Mumbai suburban railway serves the metropolitan region.",
+      "Kalka-Shimla links the plains with Shimla."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "UNESCO Mountain Railways of India: https://whc.unesco.org/en/list/944"
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  }
+]

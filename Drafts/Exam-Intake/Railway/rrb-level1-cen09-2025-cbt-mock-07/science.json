@@ -1,0 +1,827 @@
+[
+  {
+    "id": "rrb:level1-cbt-m07-s01",
+    "section": "science",
+    "chapterId": "physics",
+    "topicId": "physics-motion",
+    "objective": "Distinguish acceleration of uniformly moving objects",
+    "difficulty": "easy",
+    "text": "A trolley moves east along a straight level line at a steady 4 m/s. What is its acceleration?",
+    "options": [
+      "4 m/s²",
+      "0 m/s²",
+      "8 m/s²",
+      "−4 m/s²"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 4 is its speed, not acceleration.\n\nB. Correct. Its velocity has no change in magnitude or direction, so acceleration is zero.\n\nC. Incorrect. 8 would require a change in velocity.\n\nD. Incorrect. Negative acceleration would require slowing eastward.",
+    "optionRationales": [
+      "4 is its speed, not acceleration.",
+      "Its velocity has no change in magnitude or direction, so acceleration is zero.",
+      "8 would require a change in velocity.",
+      "Negative acceleration would require slowing eastward."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application. NCERT school science, physics motion; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s02",
+    "section": "science",
+    "chapterId": "physics",
+    "topicId": "physics-motion",
+    "objective": "Interpret displacement from out and back motion",
+    "difficulty": "medium",
+    "text": "A cyclist rides 240 m north and then 90 m south in 30 s. What is the magnitude of average velocity?",
+    "options": [
+      "3 m/s",
+      "11 m/s",
+      "5 m/s",
+      "8 m/s"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 3 uses only second leg.\n\nB. Incorrect. 11 is average speed using total distance 330 m.\n\nC. Correct. Displacement=150 m north; divide by 30 s to get 5 m/s.\n\nD. Incorrect. 8 uses only first leg.",
+    "optionRationales": [
+      "3 uses only second leg.",
+      "11 is average speed using total distance 330 m.",
+      "Displacement=150 m north; divide by 30 s to get 5 m/s.",
+      "8 uses only first leg."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application. NCERT school science, physics motion; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s03",
+    "section": "science",
+    "chapterId": "physics",
+    "topicId": "physics-force",
+    "objective": "Relate mass and weight on different gravitational fields",
+    "difficulty": "easy",
+    "text": "A sealed 6 kg box is carried from Earth to the Moon. What happens to its mass?",
+    "options": [
+      "It becomes 1 kg",
+      "It remains 6 kg",
+      "It increases sixfold",
+      "It becomes zero"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. One-sixth approximately describes the weight change, not mass.\n\nB. Correct. Mass measures amount of matter and stays the same.\n\nC. Incorrect. Lower gravity does not increase mass.\n\nD. Incorrect. The contents still have mass.",
+    "optionRationales": [
+      "One-sixth approximately describes the weight change, not mass.",
+      "Mass measures amount of matter and stays the same.",
+      "Lower gravity does not increase mass.",
+      "The contents still have mass."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application. NCERT school science, physics force; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s04",
+    "section": "science",
+    "chapterId": "physics",
+    "topicId": "physics-energy",
+    "objective": "Compare energy after two losses of mechanical potential energy",
+    "difficulty": "difficult",
+    "text": "A 2 kg object starts from rest at a height of 10 m. At a height of 4 m, 20 J of energy has been lost to friction. Take g=10 m/s². What is its kinetic energy there?",
+    "options": [
+      "100 J",
+      "80 J",
+      "180 J",
+      "120 J"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Initial potential=200 J, remaining potential=80 J and friction loss=20 J. Kinetic=200−80−20=100 J.\n\nB. Incorrect. 80 J is remaining potential energy.\n\nC. Incorrect. 180 J ignores remaining potential energy.\n\nD. Incorrect. 120 J ignores friction.",
+    "optionRationales": [
+      "Initial potential=200 J, remaining potential=80 J and friction loss=20 J. Kinetic=200−80−20=100 J.",
+      "80 J is remaining potential energy.",
+      "180 J ignores remaining potential energy.",
+      "120 J ignores friction."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application. NCERT school science, physics energy; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s05",
+    "section": "science",
+    "chapterId": "physics",
+    "topicId": "physics-sound",
+    "objective": "Identify property unchanged when sound enters another medium",
+    "difficulty": "easy",
+    "text": "As a sound wave passes from air into water through a flat boundary, which quantity is fixed by the source and remains unchanged?",
+    "options": [
+      "Speed",
+      "Wavelength",
+      "Frequency",
+      "Density of medium"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Speed depends on medium.\n\nB. Incorrect. Wavelength changes with speed for fixed frequency.\n\nC. Correct. The source sets the frequency, which stays the same across the boundary.\n\nD. Incorrect. Water and air have different densities.",
+    "optionRationales": [
+      "Speed depends on medium.",
+      "Wavelength changes with speed for fixed frequency.",
+      "The source sets the frequency, which stays the same across the boundary.",
+      "Water and air have different densities."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application. NCERT school science, physics sound; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s06",
+    "section": "science",
+    "chapterId": "physics",
+    "topicId": "physics-light",
+    "objective": "Predict colour pattern from white light through glass prism",
+    "difficulty": "easy",
+    "text": "Which visible colour bends least when white light passes through an ordinary glass prism?",
+    "options": [
+      "Red",
+      "Blue",
+      "Green",
+      "Violet"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Red generally has the smallest refractive index in glass among these visible colours.\n\nB. Incorrect. Blue bends more than red.\n\nC. Incorrect. Green also bends more than red.\n\nD. Incorrect. Violet is deviated more strongly.",
+    "optionRationales": [
+      "Red generally has the smallest refractive index in glass among these visible colours.",
+      "Blue bends more than red.",
+      "Green also bends more than red.",
+      "Violet is deviated more strongly."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application. NCERT school science, physics light; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s07",
+    "section": "science",
+    "chapterId": "physics",
+    "topicId": "physics-electricity",
+    "objective": "Calculate heat in a selected series resistor using total circuit resistance and duration",
+    "difficulty": "difficult",
+    "text": "A 4 Ω resistor and a 6 Ω resistor are connected in series across an ideal 20 V supply for 15 s. How much heat is produced in the 6 Ω resistor?",
+    "options": [
+      "600 J",
+      "360 J",
+      "240 J",
+      "900 J"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 600 J is heat in both resistors combined.\n\nB. Correct. Series resistance=10 Ω and current=2 A. Heat in 6 Ω is I²Rt=4×6×15=360 J.\n\nC. Incorrect. 240 J is heat in 4 Ω.\n\nD. Incorrect. 900 J would require a different resistance or current.",
+    "optionRationales": [
+      "600 J is heat in both resistors combined.",
+      "Series resistance=10 Ω and current=2 A. Heat in 6 Ω is I²Rt=4×6×15=360 J.",
+      "240 J is heat in 4 Ω.",
+      "900 J would require a different resistance or current."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application. NCERT school science, physics electricity; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s08",
+    "section": "science",
+    "chapterId": "physics",
+    "topicId": "physics-electricity",
+    "objective": "Describe voltmeter connection and measuring variable",
+    "difficulty": "easy",
+    "text": "A student wants to measure the potential difference across just one resistor in a circuit. How should the voltmeter be connected?",
+    "options": [
+      "In place of the battery",
+      "Across an unrelated switch",
+      "Across the two ends of that resistor",
+      "In series with the resistor"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Replacing the source removes the normal supply.\n\nB. Incorrect. An unrelated switch does not measure the resistor voltage.\n\nC. Correct. Potential difference between two points is measured in parallel across them.\n\nD. Incorrect. A series connection is used for current with an ammeter.",
+    "optionRationales": [
+      "Replacing the source removes the normal supply.",
+      "An unrelated switch does not measure the resistor voltage.",
+      "Potential difference between two points is measured in parallel across them.",
+      "A series connection is used for current with an ammeter."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application. NCERT school science, physics electricity; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s09",
+    "section": "science",
+    "chapterId": "physics",
+    "topicId": "physics-magnetism",
+    "objective": "Recognise electromagnet core behaviour",
+    "difficulty": "easy",
+    "text": "Why is soft iron suitable as the core of a temporary electromagnet?",
+    "options": [
+      "It retains permanent magnetism strongly",
+      "It generates electric charge by itself",
+      "It gains and loses magnetism readily",
+      "It cannot be magnetised"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. High permanent retention is undesirable for switching.\n\nB. Incorrect. The magnetic field is produced by current, not spontaneous charge generation.\n\nC. Correct. Soft iron is easily magnetised and demagnetised, useful when the current switches.\n\nD. Incorrect. Soft iron can be magnetised.",
+    "optionRationales": [
+      "High permanent retention is undesirable for switching.",
+      "The magnetic field is produced by current, not spontaneous charge generation.",
+      "Soft iron is easily magnetised and demagnetised, useful when the current switches.",
+      "Soft iron can be magnetised."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application. NCERT school science, physics magnetism; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s10",
+    "section": "science",
+    "chapterId": "chemistry",
+    "topicId": "chemistry-reactions",
+    "objective": "Distinguish conservation of mass in sealed reaction",
+    "difficulty": "medium",
+    "text": "A sealed flask contains 12 g of reacting substances. A gas forms but none escapes. What is the total mass of the flask contents after complete reaction?",
+    "options": [
+      "12 g",
+      "Zero",
+      "Less than 12 g",
+      "More than 12 g"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Atoms rearrange in a chemical reaction; no matter leaves the closed flask, so mass stays 12 g.\n\nB. Incorrect. Gas has mass, so forming gas does not remove matter.\n\nC. Incorrect. A lower reading would require material to leave.\n\nD. Incorrect. A higher reading would require additional matter.",
+    "optionRationales": [
+      "Atoms rearrange in a chemical reaction; no matter leaves the closed flask, so mass stays 12 g.",
+      "Gas has mass, so forming gas does not remove matter.",
+      "A lower reading would require material to leave.",
+      "A higher reading would require additional matter."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application. NCERT school science, chemistry reactions; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s11",
+    "section": "science",
+    "chapterId": "chemistry",
+    "topicId": "chemistry-acids-bases",
+    "objective": "Identify pH of neutral pure water with condition",
+    "difficulty": "easy",
+    "text": "At 25°C pure water has equal hydrogen-ion and hydroxide-ion concentrations. What is its pH?",
+    "options": [
+      "7",
+      "0",
+      "1",
+      "14"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. At 25°C neutral pure water has pH 7.\n\nB. Incorrect. 0 is extremely acidic.\n\nC. Incorrect. 1 is acidic.\n\nD. Incorrect. 14 is strongly alkaline.",
+    "optionRationales": [
+      "At 25°C neutral pure water has pH 7.",
+      "0 is extremely acidic.",
+      "1 is acidic.",
+      "14 is strongly alkaline."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application. NCERT school science, chemistry acids bases; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s12",
+    "section": "science",
+    "chapterId": "chemistry",
+    "topicId": "chemistry-metals",
+    "objective": "Relate metal activity to displacement with copper",
+    "difficulty": "easy",
+    "text": "Why cannot a clean copper strip displace zinc from an aqueous zinc sulphate solution under normal conditions?",
+    "options": [
+      "Sulphate is always insoluble",
+      "Zinc is a non-metal",
+      "Copper is more reactive than zinc",
+      "Copper is less reactive than zinc"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Many sulphates, including zinc sulphate, are soluble.\n\nB. Incorrect. Zinc is a metal.\n\nC. Incorrect. The reactivity order is reversed in this statement.\n\nD. Correct. A less reactive metal cannot displace a more reactive metal from its salt.",
+    "optionRationales": [
+      "Many sulphates, including zinc sulphate, are soluble.",
+      "Zinc is a metal.",
+      "The reactivity order is reversed in this statement.",
+      "A less reactive metal cannot displace a more reactive metal from its salt."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application. NCERT school science, chemistry metals; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s13",
+    "section": "science",
+    "chapterId": "chemistry",
+    "topicId": "chemistry-carbon",
+    "objective": "Identify unsaturation in ethene molecular bonds",
+    "difficulty": "easy",
+    "text": "Which bond makes ethene an unsaturated hydrocarbon?",
+    "options": [
+      "Carbon-carbon double bond",
+      "Carbon-carbon single bond only",
+      "Carbon-hydrogen single bond",
+      "Ionic bond between carbon atoms"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Ethene contains C=C, the characteristic double bond of an alkene.\n\nB. Incorrect. A C-C single bond alone does not create unsaturation.\n\nC. Incorrect. C-H single bonds are also found in saturated hydrocarbons.\n\nD. Incorrect. Ethene contains covalent bonds.",
+    "optionRationales": [
+      "Ethene contains C=C, the characteristic double bond of an alkene.",
+      "A C-C single bond alone does not create unsaturation.",
+      "C-H single bonds are also found in saturated hydrocarbons.",
+      "Ethene contains covalent bonds."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application. NCERT school science, chemistry carbon; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s14",
+    "section": "science",
+    "chapterId": "chemistry",
+    "topicId": "chemistry-atomic-structure",
+    "objective": "Infer charge from relative electron and proton counts",
+    "difficulty": "medium",
+    "text": "A particle has 13 protons and 10 electrons. What is its net charge in units of elementary charge?",
+    "options": [
+      "0",
+      "−3",
+      "+13",
+      "+3"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Equal electron and proton counts would give zero.\n\nB. Incorrect. −3 would require three excess electrons.\n\nC. Incorrect. +13 ignores electrons.\n\nD. Correct. Protons contribute +13 and electrons −10, giving +3.",
+    "optionRationales": [
+      "Equal electron and proton counts would give zero.",
+      "−3 would require three excess electrons.",
+      "+13 ignores electrons.",
+      "Protons contribute +13 and electrons −10, giving +3."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application. NCERT school science, chemistry atomic structure; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s15",
+    "section": "science",
+    "chapterId": "chemistry",
+    "topicId": "chemistry-separation",
+    "objective": "Select method for insoluble suspension recovery",
+    "difficulty": "easy",
+    "text": "A beaker contains sand suspended in water. Which technique can separate the insoluble sand while collecting the water below?",
+    "options": [
+      "Magnetic separation",
+      "Filtration",
+      "Crystallisation",
+      "Sublimation"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Ordinary sand is not reliably separated by a magnet.\n\nB. Correct. Filter paper holds solid sand while water passes through.\n\nC. Incorrect. Crystallisation recovers dissolved substances.\n\nD. Incorrect. Sand does not sublime in normal conditions.",
+    "optionRationales": [
+      "Ordinary sand is not reliably separated by a magnet.",
+      "Filter paper holds solid sand while water passes through.",
+      "Crystallisation recovers dissolved substances.",
+      "Sand does not sublime in normal conditions."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application. NCERT school science, chemistry separation; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s16",
+    "section": "science",
+    "chapterId": "chemistry",
+    "topicId": "chemistry-materials",
+    "objective": "Distinguish physical change in melting",
+    "difficulty": "easy",
+    "text": "When a piece of pure wax melts without burning, which statement is correct?",
+    "options": [
+      "Wax loses all its mass",
+      "The atoms become new elements",
+      "No new chemical substance is necessarily formed",
+      "Wax changes into carbon dioxide only"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The melted wax still has mass.\n\nB. Incorrect. Melting does not alter atomic nuclei.\n\nC. Correct. Melting is a change of physical state, not a chemical reaction.\n\nD. Incorrect. Carbon dioxide would be a combustion product.",
+    "optionRationales": [
+      "The melted wax still has mass.",
+      "Melting does not alter atomic nuclei.",
+      "Melting is a change of physical state, not a chemical reaction.",
+      "Carbon dioxide would be a combustion product."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application. NCERT school science, chemistry materials; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s17",
+    "section": "science",
+    "chapterId": "biology",
+    "topicId": "biology-plants",
+    "objective": "Identify gas source for carbohydrate synthesis",
+    "difficulty": "easy",
+    "text": "What gas supplies carbon atoms used by a green plant to make sugars in photosynthesis?",
+    "options": [
+      "Carbon dioxide",
+      "Nitrogen",
+      "Oxygen",
+      "Hydrogen gas"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Plants fix carbon from atmospheric carbon dioxide into organic molecules.\n\nB. Incorrect. Nitrogen does not supply the sugar's carbon.\n\nC. Incorrect. Oxygen is released during oxygenic photosynthesis.\n\nD. Incorrect. Hydrogen gas contains no carbon.",
+    "optionRationales": [
+      "Plants fix carbon from atmospheric carbon dioxide into organic molecules.",
+      "Nitrogen does not supply the sugar's carbon.",
+      "Oxygen is released during oxygenic photosynthesis.",
+      "Hydrogen gas contains no carbon."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application. NCERT school science, biology plants; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s18",
+    "section": "science",
+    "chapterId": "biology",
+    "topicId": "biology-plants",
+    "objective": "Explain phloem function through organ transport",
+    "difficulty": "easy",
+    "text": "A leaf produces sugars and the growing root uses them. Which plant tissue mainly carries those sugars to the root?",
+    "options": [
+      "Cork",
+      "Epidermis",
+      "Phloem",
+      "Xylem"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Cork is protective, not a sugar transport pathway.\n\nB. Incorrect. Epidermis is protective outer tissue.\n\nC. Correct. Phloem transports organic food from sources to sinks such as roots.\n\nD. Incorrect. Xylem mainly conducts water and minerals.",
+    "optionRationales": [
+      "Cork is protective, not a sugar transport pathway.",
+      "Epidermis is protective outer tissue.",
+      "Phloem transports organic food from sources to sinks such as roots.",
+      "Xylem mainly conducts water and minerals."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application. NCERT school science, biology plants; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s19",
+    "section": "science",
+    "chapterId": "biology",
+    "topicId": "biology-digestion",
+    "objective": "Identify enzyme substrate from digestive action",
+    "difficulty": "easy",
+    "text": "A sample of saliva is mixed with cooked starch. Which enzyme begins its digestion?",
+    "options": [
+      "Salivary amylase",
+      "Pepsin",
+      "Lipase",
+      "Trypsin"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Amylase breaks starch into smaller carbohydrates.\n\nB. Incorrect. Pepsin digests proteins in the stomach.\n\nC. Incorrect. Lipase acts on fats.\n\nD. Incorrect. Trypsin acts on proteins in the small intestine.",
+    "optionRationales": [
+      "Amylase breaks starch into smaller carbohydrates.",
+      "Pepsin digests proteins in the stomach.",
+      "Lipase acts on fats.",
+      "Trypsin acts on proteins in the small intestine."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application. NCERT school science, biology digestion; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s20",
+    "section": "science",
+    "chapterId": "biology",
+    "topicId": "biology-respiration",
+    "objective": "Identify structure providing large gas exchange area in lungs",
+    "difficulty": "easy",
+    "text": "Which lung structures are arranged in clusters to provide a large surface for oxygen and carbon dioxide exchange?",
+    "options": [
+      "Vocal cords",
+      "Tracheal rings",
+      "Diaphragm",
+      "Alveoli"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Vocal cords produce sound.\n\nB. Incorrect. Tracheal rings keep the airway open.\n\nC. Incorrect. The diaphragm drives breathing movements.\n\nD. Correct. Alveoli are tiny air sacs closely associated with capillaries for gas exchange.",
+    "optionRationales": [
+      "Vocal cords produce sound.",
+      "Tracheal rings keep the airway open.",
+      "The diaphragm drives breathing movements.",
+      "Alveoli are tiny air sacs closely associated with capillaries for gas exchange."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application. NCERT school science, biology respiration; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s21",
+    "section": "science",
+    "chapterId": "biology",
+    "topicId": "biology-heredity",
+    "objective": "Infer all offspring phenotype for homozygous dominant and recessive cross",
+    "difficulty": "medium",
+    "text": "In peas, round seed shape R is completely dominant over wrinkled r. Plants RR and rr are crossed. What is the expected genotype of every first-generation offspring?",
+    "options": [
+      "RR",
+      "Rr",
+      "rr",
+      "Half RR and half rr"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. RR would require R from the rr parent.\n\nB. Correct. Each offspring receives R from one parent and r from the other.\n\nC. Incorrect. rr would require r from the RR parent.\n\nD. Incorrect. Neither parental homozygote can occur in this first cross.",
+    "optionRationales": [
+      "RR would require R from the rr parent.",
+      "Each offspring receives R from one parent and r from the other.",
+      "rr would require r from the RR parent.",
+      "Neither parental homozygote can occur in this first cross."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application. NCERT school science, biology heredity; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s22",
+    "section": "science",
+    "chapterId": "biology",
+    "topicId": "biology-reproduction",
+    "objective": "Identify movement mechanism in pollen transfer",
+    "difficulty": "easy",
+    "text": "What is the transfer of pollen from the anther to the stigma called?",
+    "options": [
+      "Budding",
+      "Pollination",
+      "Germination",
+      "Fertilisation"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Budding is a form of asexual reproduction.\n\nB. Correct. Pollination moves pollen onto a stigma.\n\nC. Incorrect. Germination is growth from a seed or other propagule.\n\nD. Incorrect. Fertilisation is the fusion of gametes.",
+    "optionRationales": [
+      "Budding is a form of asexual reproduction.",
+      "Pollination moves pollen onto a stigma.",
+      "Germination is growth from a seed or other propagule.",
+      "Fertilisation is the fusion of gametes."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application. NCERT school science, biology reproduction; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s23",
+    "section": "science",
+    "chapterId": "biology",
+    "topicId": "biology-control",
+    "objective": "Identify plant hormone that promotes shoot bending towards light",
+    "difficulty": "easy",
+    "text": "Which plant hormone is redistributed during a shoot's bending towards light?",
+    "options": [
+      "Auxin",
+      "Adrenaline",
+      "Insulin",
+      "Thyroxine"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Unequal auxin distribution helps produce unequal growth on opposite sides of a shoot.\n\nB. Incorrect. Adrenaline is an animal hormone involved in stress responses.\n\nC. Incorrect. Insulin regulates glucose in animals.\n\nD. Incorrect. Thyroxine is a thyroid hormone in animals.",
+    "optionRationales": [
+      "Unequal auxin distribution helps produce unequal growth on opposite sides of a shoot.",
+      "Adrenaline is an animal hormone involved in stress responses.",
+      "Insulin regulates glucose in animals.",
+      "Thyroxine is a thyroid hormone in animals."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application. NCERT school science, biology control; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s24",
+    "section": "science",
+    "chapterId": "biology",
+    "topicId": "biology-environment",
+    "objective": "Identify trophic role of organisms breaking down dead materials",
+    "difficulty": "easy",
+    "text": "Which organisms convert dead organic matter into simpler substances and recycle nutrients?",
+    "options": [
+      "Decomposers",
+      "Herbivores only",
+      "Primary producers only",
+      "Top carnivores only"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Many fungi and bacteria decompose remains and release nutrients.\n\nB. Incorrect. Herbivores consume living or recently removed plant matter.\n\nC. Incorrect. Producers typically make organic matter from inorganic resources.\n\nD. Incorrect. Top carnivores feed on other animals.",
+    "optionRationales": [
+      "Many fungi and bacteria decompose remains and release nutrients.",
+      "Herbivores consume living or recently removed plant matter.",
+      "Producers typically make organic matter from inorganic resources.",
+      "Top carnivores feed on other animals."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application. NCERT school science, biology environment; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  },
+  {
+    "id": "rrb:level1-cbt-m07-s25",
+    "section": "science",
+    "chapterId": "biology",
+    "topicId": "biology-environment",
+    "objective": "Determine ecological increase from biomagnification of a persistent pollutant",
+    "difficulty": "medium",
+    "text": "A persistent fat-soluble pesticide accumulates as small fish are eaten by larger fish, which are eaten by birds. Which group is most likely to have the greatest concentration?",
+    "options": [
+      "Fish-eating birds",
+      "Water plants only",
+      "Small fish",
+      "All groups necessarily equal"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Biomagnification can increase concentration at successive trophic levels, making top consumers most exposed.\n\nB. Incorrect. Plants are near the base of the chain.\n\nC. Incorrect. Small fish are lower in this chain.\n\nD. Incorrect. Concentrations need not be equal.",
+    "optionRationales": [
+      "Biomagnification can increase concentration at successive trophic levels, making top consumers most exposed.",
+      "Plants are near the base of the chain.",
+      "Small fish are lower in this chain.",
+      "Concentrations need not be equal."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original concept application. NCERT school science, biology environment; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-07"
+  }
+]
