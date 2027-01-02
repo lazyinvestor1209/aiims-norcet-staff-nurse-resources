@@ -3,7 +3,7 @@ import base64,datetime as dt,hashlib,hmac,json,os,re,subprocess,sys
 from pathlib import Path
 from social_project_audit import project_binding as prior
 ROOT=Path(__file__).resolve().parent
-COMMAND="verify-full-key-binding-20270102"
+COMMAND="verify-full-key-binding-20270102-retry1"
 WORKFLOW="full-gemini-key-binding.yml"
 N_HINT="bfad98f7c3b820e7c553eb39ad07be84bcd676dec9f26f14f329f39001b780da"
 E_HINT="2d3740d8ff7f9b3e48502b6cea1af4cf303693b2844590ca04e776f809fff01c"
@@ -16,16 +16,20 @@ def authorize():
     # but explicit distinct one-time command/date/workflow, never old route.
     prior.COMMAND=COMMAND;prior.DAY=dt.date(2027,1,2);prior.WORKFLOW=WORKFLOW
     prior.authorize()
+def usable(value):
+    # Existing successful one-off gates accept opaque trimmed key shape, not
+    # only the legacy AIza prefix. No shape length/suffix is ever printed.
+    return isinstance(value,str) and 20<=len(value)<=256 and re.fullmatch("[A-Za-z0-9_-]+",value) is not None
 def classify(n,e):
-    if not prior.valid_key(n) or not prior.valid_key(e):return "UNKNOWN","UNKNOWN","UNKNOWN"
-    same=hmac.compare_digest(n,e)
-    a="N_OWNER_SCREENSHOT_MATCH" if hmac.compare_digest(hashlib.sha256(n[-4:].encode()).hexdigest(),N_HINT) else "N_MAPPING_UNKNOWN"
-    b="E_REVIEWED_SCREENSHOT_CANDIDATE_MATCH" if hmac.compare_digest(hashlib.sha256(e[-4:].encode()).hexdigest(),E_HINT) else "E_MAPPING_UNKNOWN"
-    return a,b,"SAME" if same else "DISTINCT"
+    nvalid=usable(n);evalid=usable(e)
+    relation=("SAME" if hmac.compare_digest(n,e) else "DISTINCT") if nvalid and evalid else "UNKNOWN"
+    a=("N_OWNER_SCREENSHOT_MATCH" if hmac.compare_digest(hashlib.sha256(n[-4:].encode()).hexdigest(),N_HINT) else "N_MAPPING_UNKNOWN") if nvalid else "N_KEY_MISSING" if not n else "N_KEY_SHAPE_HELD"
+    b=("E_REVIEWED_SCREENSHOT_CANDIDATE_MATCH" if hmac.compare_digest(hashlib.sha256(e[-4:].encode()).hexdigest(),E_HINT) else "E_MAPPING_UNKNOWN") if evalid else "E_KEY_MISSING" if not e else "E_KEY_SHAPE_HELD"
+    return a,b,relation
 def encrypted_receipt(key,account,mapping,event,env):
     # Full raw-key SHA only inside randomized RSA OAEP encrypted receipt.
     verify_public_key()
-    if not prior.valid_key(key):raise ValueError("KEY_UNAVAILABLE")
+    if not usable(key):raise ValueError("KEY_UNAVAILABLE")
     payload={"schema":1,"account":account,"mapping":mapping,
        "key_sha256":hashlib.sha256(key.encode("ascii")).hexdigest(),"run_id":env["GITHUB_RUN_ID"],
        "comment_id":event["comment"]["id"],"head":env["GITHUB_SHA"]}

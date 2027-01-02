@@ -3,8 +3,8 @@ from unittest.mock import patch
 from social_project_audit import full_key_binding as f
 class Tests(unittest.TestCase):
  def test_no_provider_and_unknown_mapping(self):
-    self.assertEqual(f.classify("bad",""),("UNKNOWN","UNKNOWN","UNKNOWN"))
-    n="AIza"+"a"*31+"ABCD";e="AIza"+"b"*31+"EFGH"
+    self.assertEqual(f.classify("bad",""),("N_KEY_SHAPE_HELD","E_KEY_MISSING","UNKNOWN"))
+    n="OpaqueNewKey"+"a"*24+"ABCD";e="AIza"+"b"*31+"EFGH"
     with patch.object(f,"N_HINT",hashlib.sha256(b"ABCD").hexdigest()),patch.object(f,"E_HINT",hashlib.sha256(b"EFGH").hexdigest()):
         self.assertEqual(f.classify(n,e),("N_OWNER_SCREENSHOT_MATCH","E_REVIEWED_SCREENSHOT_CANDIDATE_MATCH","DISTINCT"))
         self.assertEqual(f.classify(n,n)[2],"SAME")
