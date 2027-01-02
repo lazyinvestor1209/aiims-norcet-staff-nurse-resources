@@ -92,19 +92,43 @@ def preflight_model(model_dir,expected_model_lock_sha256):
             req(file_hash(f,"sha1",hdr)==m["git_blob"],"MODEL_GIT_BLOB_MISMATCH")
     return {"model":MODEL_REPO,"revision":MODEL_REV,"model_lock_sha256":expected_model_lock_sha256,"files":lock["files"],"faster_whisper":FW_VERSION}
 
+# Preserve signs, percentages, decimal/time/ratio separators and numeric currency.
+# Only conventional Western/Indian thousands grouping may collapse.
+_NUMERIC=re.compile(r"[+\-−±₹$]?\d+(?:[.,:/]\d+)*(?:[%％])?")
+_WESTERN_GROUP=re.compile(r"[0-9]{1,3}(?:,[0-9]{3})+")
+_INDIAN_GROUP=re.compile(r"[0-9]{1,2}(?:,[0-9]{2})*,[0-9]{3}")
+def numeric_normal(text):
+    s=unicodedata.normalize("NFKC",text).replace("−","-")
+    s="".join(str(unicodedata.decimal(c)) if c.isdecimal() else c for c in s)
+    # Apply only to contiguous integer group components, preserve decimals,
+    # slash/ratio/time and malformed number grouping as distinct tokens.
+    def group(m):
+        v=m.group()
+        return v.replace(",","") if _WESTERN_GROUP.fullmatch(v) or _INDIAN_GROUP.fullmatch(v) else v
+    return re.sub(r"[0-9]+(?:,[0-9]+)+",group,s)
+
 def spans(text):
-    """Unicode letters/marks and decimal digits; no fuzzy phonetic matching."""
+    """Unicode words plus semantically significant numeric syntax; no fuzzy match."""
     req(type(text) is str,"SCRIPT_TEXT_INVALID")
-    out=[];start=None
-    for i,ch in enumerate(text):
-        # Commas between digits are thousands separators, not separate words.
-        sep=ch=="," and i>0 and i+1<len(text) and text[i-1].isdecimal() and text[i+1].isdecimal()
-        valid=unicodedata.category(ch)[0] in "LMN" or sep
-        if valid and start is None:start=i
-        if not valid and start is not None:
-            out.append((normal(text[start:i]),start,i));start=None
-    if start is not None:out.append((normal(text[start:]),start,len(text)))
-    return [(t,a,b) for t,a,b in out if t]
+    out=[];i=0
+    while i<len(text):
+        ch=text[i];n=_NUMERIC.match(text,i)
+        if n:
+            out.append((numeric_normal(n.group()),i,n.end()));i=n.end();continue
+        # Preserve standalone semantic symbols when they are part of a
+        # numerical expression (even when spacing differs), not prose hyphens.
+        left=text[:i].rstrip();right=text[i+1:].lstrip()
+        near=(bool(left) and left[-1].isdecimal()) or (bool(right) and right[0].isdecimal())
+        if ch in "%％₹$±" or (ch in "+-−./:" and near):
+            out.append((numeric_normal(ch),i,i+1));i+=1;continue
+        if unicodedata.category(ch)[0] in "LMN":
+            j=i+1
+            while j<len(text) and unicodedata.category(text[j])[0] in "LMN" and not text[j].isdecimal():j+=1
+            tok=normal(text[i:j])
+            if tok:out.append((tok,i,j))
+            i=j;continue
+        i+=1
+    return out
 def normal(text):
     s=unicodedata.normalize("NFKC",text).casefold()
     return "".join(str(unicodedata.decimal(c)) if c.isdecimal() else c for c in s if unicodedata.category(c)[0] in "LMN")
