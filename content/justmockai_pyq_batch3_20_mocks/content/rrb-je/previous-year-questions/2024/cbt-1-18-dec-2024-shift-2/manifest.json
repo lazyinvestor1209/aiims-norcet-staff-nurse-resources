@@ -1,0 +1,37 @@
+{
+  "paperId": "rrb-je-2024-18-dec-shift-2",
+  "exam": "RRB JE",
+  "examProfile": "rrb-je",
+  "category": "RRB",
+  "authority": "Railway Recruitment Board (RRB)",
+  "year": 2024,
+  "date": "2024-12-18",
+  "shift": "Shift 2",
+  "stage": "CBT-1",
+  "durationMinutes": 90,
+  "markingScheme": {
+    "correct": 1.0,
+    "incorrect": -0.3333,
+    "unattempted": 0.0
+  },
+  "difficultyLevel": "L3 Moderate",
+  "provenanceCategory": "Reported or Memory-Based PYQ",
+  "verificationStatus": "reported_secondary_source",
+  "sourceUrl": "https://cetking.com/railways/je/pyq/2024-18-dec-shift-2-question-paper",
+  "permissionStatus": "REQUIRES_REUSE_REVIEW",
+  "counts": {
+    "candidate": 100,
+    "acceptedUnique": 63,
+    "rejectedDuplicates": 15,
+    "held": 22
+  },
+  "chapters": {
+    "reasoning": 18,
+    "quantitative-aptitude": 19,
+    "general-science-chemistry": 7,
+    "general-awareness": 10,
+    "general-science-biology": 7,
+    "general-science-physics": 2
+  },
+  "hindiEligibleCount": 63
+}

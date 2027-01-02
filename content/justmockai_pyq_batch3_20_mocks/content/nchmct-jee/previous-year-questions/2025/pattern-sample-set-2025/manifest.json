@@ -1,0 +1,36 @@
+{
+  "paperId": "nchmct-jee-2025-pattern-sample",
+  "exam": "NCHMCT JEE",
+  "examProfile": "nchmct-jee",
+  "category": "NCHMCT",
+  "authority": "National Testing Agency (NTA) for NCHMCT",
+  "year": 2025,
+  "date": "2025-04-27",
+  "shift": "Single Shift",
+  "stage": "CBT (Pattern-Based Sample)",
+  "durationMinutes": 180,
+  "markingScheme": {
+    "correct": 4.0,
+    "incorrect": -1.0,
+    "unattempted": 0.0
+  },
+  "difficultyLevel": "L2 Easy",
+  "provenanceCategory": "Adapted Examination-Pattern Question",
+  "verificationStatus": "pattern_sample_secondary_source",
+  "sourceUrl": "https://www.toprankers.com/nchmct-jee-2025-question-paper",
+  "permissionStatus": "REQUIRES_REUSE_REVIEW",
+  "counts": {
+    "candidate": 6,
+    "acceptedUnique": 6,
+    "rejectedDuplicates": 0,
+    "held": 0
+  },
+  "chapters": {
+    "english": 1,
+    "service-sector-aptitude": 1,
+    "quantitative-aptitude": 2,
+    "reasoning": 1,
+    "general-awareness": 1
+  },
+  "hindiEligibleCount": 5
+}

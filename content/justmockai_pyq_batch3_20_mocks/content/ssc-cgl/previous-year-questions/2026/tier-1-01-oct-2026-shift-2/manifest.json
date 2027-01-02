@@ -1,0 +1,35 @@
+{
+  "paperId": "ssc-cgl-2026-01-oct-shift-2",
+  "exam": "SSC CGL",
+  "examProfile": "ssc-cgl",
+  "category": "SSC",
+  "authority": "Staff Selection Commission (SSC)",
+  "year": 2026,
+  "date": "2026-10-01",
+  "shift": "Shift 2",
+  "stage": "Tier-I",
+  "durationMinutes": 60,
+  "markingScheme": {
+    "correct": 2.0,
+    "incorrect": -0.5,
+    "unattempted": 0.0
+  },
+  "difficultyLevel": "L3 Moderate",
+  "provenanceCategory": "Reported or Memory-Based PYQ",
+  "verificationStatus": "reported_secondary_source",
+  "sourceUrl": "https://cetking.com/ssc/cgl/pyq/2026-1-oct-shift-2-question-paper",
+  "permissionStatus": "REQUIRES_REUSE_REVIEW",
+  "counts": {
+    "candidate": 99,
+    "acceptedUnique": 82,
+    "rejectedDuplicates": 1,
+    "held": 16
+  },
+  "chapters": {
+    "reasoning": 22,
+    "general-awareness": 18,
+    "quantitative-aptitude": 23,
+    "english": 19
+  },
+  "hindiEligibleCount": 63
+}

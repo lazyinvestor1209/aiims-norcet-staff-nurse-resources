@@ -1,0 +1,34 @@
+{
+  "paperId": "rrb-ntpc-2026-17-mar-shift-2",
+  "exam": "RRB NTPC",
+  "examProfile": "rrb-ntpc",
+  "category": "RRB",
+  "authority": "Railway Recruitment Board (RRB)",
+  "year": 2026,
+  "date": "2026-03-17",
+  "shift": "Shift 2",
+  "stage": "CBT-1",
+  "durationMinutes": 90,
+  "markingScheme": {
+    "correct": 1.0,
+    "incorrect": -0.3333,
+    "unattempted": 0.0
+  },
+  "difficultyLevel": "L3 Moderate",
+  "provenanceCategory": "Reported or Memory-Based PYQ",
+  "verificationStatus": "reported_secondary_source",
+  "sourceUrl": "https://cetking.com/railways/ntpc/pyq/2026-17-mar-shift-2-question-paper",
+  "permissionStatus": "REQUIRES_REUSE_REVIEW",
+  "counts": {
+    "candidate": 92,
+    "acceptedUnique": 63,
+    "rejectedDuplicates": 9,
+    "held": 20
+  },
+  "chapters": {
+    "quantitative-aptitude": 16,
+    "general-awareness": 22,
+    "reasoning": 25
+  },
+  "hindiEligibleCount": 63
+}

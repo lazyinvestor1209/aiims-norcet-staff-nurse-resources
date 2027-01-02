@@ -1,0 +1,3341 @@
+[
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q003",
+    "chapterId": "reasoning",
+    "topicId": "series",
+    "objective": "Assess series",
+    "difficulty": "medium",
+    "text": "Select the combination of letters that when sequentially placed in the blanks of the given series, will logically complete the series.\n_JDIF_EJGL_KHMG_ INH_",
+    "options": [
+      "CKELO",
+      "CIEKO",
+      "EKFLM",
+      "EIFKM"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (EKFLM).\n\nPlain-English Breakdown: Put the step-by-step differences between side-by-side items on rough paper first. Most exam series follow either steady jumps (+d), growing jumps (+2, +4, +6...), or alternating patterns.\n\nA. Incorrect. 'CKELO' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'CIEKO' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'EKFLM' matches the verified answer key for this question.\n\nD. Incorrect. 'EIFKM' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'CKELO' does not satisfy the condition/fact asked in the question.",
+      "'CIEKO' does not satisfy the condition/fact asked in the question.",
+      "'EKFLM' matches the verified answer key for this question.",
+      "'EIFKM' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 3,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q005",
+    "chapterId": "reasoning",
+    "topicId": "coding-decoding",
+    "objective": "Assess coding decoding",
+    "difficulty": "easy",
+    "text": "In a certain code language, 'RUST' is coded as '8264' and 'TURN' is coded as '2843'. How is 'S' coded in the given language?",
+    "options": [
+      "8",
+      "4",
+      "2",
+      "6"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (6).\n\nPlain-English Breakdown: Line up the sentences side by side and circle words that appear in TWO sentences — the code word that also appears in both MUST belong to that shared word!\n\nA. Incorrect. '8' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '4' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '2' does not satisfy the condition/fact asked in the question.\n\nD. Correct. '6' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'8' does not satisfy the condition/fact asked in the question.",
+      "'4' does not satisfy the condition/fact asked in the question.",
+      "'2' does not satisfy the condition/fact asked in the question.",
+      "'6' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 5,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q006",
+    "chapterId": "reasoning",
+    "topicId": "analogies-and-patterns",
+    "objective": "Assess analogies and patterns",
+    "difficulty": "medium",
+    "text": "MRCS is related to PUFV in a certain way based on the English alphabetical order. In the same way, VOLG is related to YROJ. To which of the given options is SHIM related, following the same logic?",
+    "options": [
+      "VLEJ",
+      "VELJ",
+      "VKLP",
+      "VLKP"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (VKLP).\n\nPlain-English Breakdown: Write the alphabet positions (A=1 to Z=26) or apply the given symbol swap carefully on paper, checking left-to-right order so you don't drop a step.\n\nA. Incorrect. 'VLEJ' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'VELJ' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'VKLP' matches the verified answer key for this question.\n\nD. Incorrect. 'VLKP' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'VLEJ' does not satisfy the condition/fact asked in the question.",
+      "'VELJ' does not satisfy the condition/fact asked in the question.",
+      "'VKLP' matches the verified answer key for this question.",
+      "'VLKP' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 6,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q007",
+    "chapterId": "reasoning",
+    "topicId": "analogies-and-patterns",
+    "objective": "Assess analogies and patterns",
+    "difficulty": "easy",
+    "text": "The position(s) of how many letters will remain unchanged if each letter in the word DELIGHT is arranged in the English alphabetical order?",
+    "options": [
+      "Three",
+      "Two",
+      "Four",
+      "One"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (Three).\n\nPlain-English Breakdown: Write the alphabet positions (A=1 to Z=26) or apply the given symbol swap carefully on paper, checking left-to-right order so you don't drop a step.\n\nA. Correct. 'Three' matches the verified answer key for this question.\n\nB. Incorrect. 'Two' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Four' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'One' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Three' matches the verified answer key for this question.",
+      "'Two' does not satisfy the condition/fact asked in the question.",
+      "'Four' does not satisfy the condition/fact asked in the question.",
+      "'One' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 7,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": "semantic_overlap_review:ssc-cgl:2024:24sep-s1:q012:0.917"
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q009",
+    "chapterId": "reasoning",
+    "topicId": "analogies-and-patterns",
+    "objective": "Assess analogies and patterns",
+    "difficulty": "medium",
+    "text": "RFTQ is related to VKXV in a certain way based on the English alphabetical order. In the same way, DNPJ is related to HSTO. To which of the given options is HLXB related, following the same logic?",
+    "options": [
+      "EOLA",
+      "NOQX",
+      "LEPV",
+      "LQBG"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (LQBG).\n\nPlain-English Breakdown: Write the alphabet positions (A=1 to Z=26) or apply the given symbol swap carefully on paper, checking left-to-right order so you don't drop a step.\n\nA. Incorrect. 'EOLA' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'NOQX' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'LEPV' does not satisfy the condition/fact asked in the question.\n\nD. Correct. 'LQBG' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'EOLA' does not satisfy the condition/fact asked in the question.",
+      "'NOQX' does not satisfy the condition/fact asked in the question.",
+      "'LEPV' does not satisfy the condition/fact asked in the question.",
+      "'LQBG' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 9,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q010",
+    "chapterId": "reasoning",
+    "topicId": "syllogism",
+    "objective": "Assess syllogism",
+    "difficulty": "difficult",
+    "text": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.\nStatements:\nAll bins are tins.\nSome pins are fins.\nAll fins are tins.\nConclusions:\n(I): All pins are tins.\n(II): Some bins are fins.",
+    "options": [
+      "Both conclusions (I) and (II) follow.",
+      "Only conclusion (I) follows.",
+      "Only conclusion (II) follows.",
+      "Neither conclusion (I) nor (II) follows."
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (Neither conclusion (I) nor (II) follows.).\n\nPlain-English Breakdown: Draw quick overlapping circles (Venn diagram). A conclusion is ONLY true if it holds in EVERY valid way you can draw those circles — if you can imagine even one counter-example, it does not follow.\n\nA. Incorrect. 'Both conclusions (I) and (II) follow.' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'Only conclusion (I) follows.' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Only conclusion (II) follows.' does not satisfy the condition/fact asked in the question.\n\nD. Correct. 'Neither conclusion (I) nor (II) follows.' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'Both conclusions (I) and (II) follow.' does not satisfy the condition/fact asked in the question.",
+      "'Only conclusion (I) follows.' does not satisfy the condition/fact asked in the question.",
+      "'Only conclusion (II) follows.' does not satisfy the condition/fact asked in the question.",
+      "'Neither conclusion (I) nor (II) follows.' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 10,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q014",
+    "chapterId": "reasoning",
+    "topicId": "series",
+    "objective": "Assess series",
+    "difficulty": "easy",
+    "text": "What should come in place of the question mark (?) in the given series based on the English alphabetical order?\nICD MGH QKL UOP ?",
+    "options": [
+      "VRQ",
+      "YST",
+      "NOP",
+      "NPO"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (YST).\n\nPlain-English Breakdown: Put the step-by-step differences between side-by-side items on rough paper first. Most exam series follow either steady jumps (+d), growing jumps (+2, +4, +6...), or alternating patterns.\n\nA. Incorrect. 'VRQ' does not satisfy the condition/fact asked in the question.\n\nB. Correct. 'YST' matches the verified answer key for this question.\n\nC. Incorrect. 'NOP' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'NPO' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'VRQ' does not satisfy the condition/fact asked in the question.",
+      "'YST' matches the verified answer key for this question.",
+      "'NOP' does not satisfy the condition/fact asked in the question.",
+      "'NPO' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 14,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q016",
+    "chapterId": "reasoning",
+    "topicId": "classification",
+    "objective": "Assess classification",
+    "difficulty": "difficult",
+    "text": "Based on the English alphabetical order, three of the following four letter-clusters are alike in a certain way and thus form a group. Which letter-cluster DOES NOT belong to that group?\n(Note: The odd man out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+    "options": [
+      "NVD",
+      "IOY",
+      "JRZ",
+      "PXF"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (IOY).\n\nPlain-English Breakdown: Write the alphabet positions (A=1 to Z=26) or apply the given symbol swap carefully on paper, checking left-to-right order so you don't drop a step.\n\nA. Incorrect. 'NVD' does not satisfy the condition/fact asked in the question.\n\nB. Correct. 'IOY' matches the verified answer key for this question.\n\nC. Incorrect. 'JRZ' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'PXF' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'NVD' does not satisfy the condition/fact asked in the question.",
+      "'IOY' matches the verified answer key for this question.",
+      "'JRZ' does not satisfy the condition/fact asked in the question.",
+      "'PXF' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 16,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": "semantic_overlap_review:rrb:je:2024:cbt-1:2024-12-18:shift-01:q059:0.955"
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q017",
+    "chapterId": "reasoning",
+    "topicId": "coding-decoding",
+    "objective": "Assess coding decoding",
+    "difficulty": "easy",
+    "text": "In a certain code language, 'KIXCUP' is coded as '10' and 'DZYM' is coded as '8'. What is the code for 'RSAWYQI' in the given code language?",
+    "options": [
+      "9",
+      "11",
+      "13",
+      "6"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (11).\n\nPlain-English Breakdown: Line up the sentences side by side and circle words that appear in TWO sentences — the code word that also appears in both MUST belong to that shared word!\n\nA. Incorrect. '9' does not satisfy the condition/fact asked in the question.\n\nB. Correct. '11' matches the verified answer key for this question.\n\nC. Incorrect. '13' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '6' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'9' does not satisfy the condition/fact asked in the question.",
+      "'11' matches the verified answer key for this question.",
+      "'13' does not satisfy the condition/fact asked in the question.",
+      "'6' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 17,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q019",
+    "chapterId": "reasoning",
+    "topicId": "seating-arrangement",
+    "objective": "Assess seating arrangement",
+    "difficulty": "difficult",
+    "text": "Seven people, G, H, I, J, K, L and M, are sitting in a row, facing north (but not necessarily in the same order). Only two people sit between M and I. Only K sits to the right of J. Only one person sits between I and J. G sits at some place to the right of L but at some place to the left of H.\nHow many people sit between H and L?",
+    "options": [
+      "Two",
+      "Four",
+      "Three",
+      "One"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (Two).\n\nPlain-English Breakdown: Always draw a quick visual sketch (a circle, line, or numbered floor ladder) on rough paper and place the 'fixed' clues first (like 'only one above' or 'no one to the left') before filling in the flexible clues.\n\nA. Correct. 'Two' matches the verified answer key for this question.\n\nB. Incorrect. 'Four' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Three' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'One' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Two' matches the verified answer key for this question.",
+      "'Four' does not satisfy the condition/fact asked in the question.",
+      "'Three' does not satisfy the condition/fact asked in the question.",
+      "'One' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 19,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q021",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "Who is the Principal Secretary to PM Modi as of September 2024?",
+    "options": [
+      "Manoj Gupta",
+      "Shivshankar Menon",
+      "PK Mishra",
+      "Kataragama Menon"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (PK Mishra).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Incorrect. 'Manoj Gupta' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'Shivshankar Menon' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'PK Mishra' matches the verified answer key for this question.\n\nD. Incorrect. 'Kataragama Menon' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Manoj Gupta' does not satisfy the condition/fact asked in the question.",
+      "'Shivshankar Menon' does not satisfy the condition/fact asked in the question.",
+      "'PK Mishra' matches the verified answer key for this question.",
+      "'Kataragama Menon' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 21,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q022",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "Name the Indian music composer of songs for the film 'Slumdog Millionaire'.",
+    "options": [
+      "Santosh Narayanan",
+      "Pritam Chakraborty",
+      "Amit Trivedi",
+      "AR Rahman"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (AR Rahman).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Incorrect. 'Santosh Narayanan' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'Pritam Chakraborty' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Amit Trivedi' does not satisfy the condition/fact asked in the question.\n\nD. Correct. 'AR Rahman' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'Santosh Narayanan' does not satisfy the condition/fact asked in the question.",
+      "'Pritam Chakraborty' does not satisfy the condition/fact asked in the question.",
+      "'Amit Trivedi' does not satisfy the condition/fact asked in the question.",
+      "'AR Rahman' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 22,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q023",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "As per Census 2011, what was the child sex ratio of India?",
+    "options": [
+      "945",
+      "940",
+      "927",
+      "919"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (919).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Incorrect. '945' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '940' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '927' does not satisfy the condition/fact asked in the question.\n\nD. Correct. '919' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'945' does not satisfy the condition/fact asked in the question.",
+      "'940' does not satisfy the condition/fact asked in the question.",
+      "'927' does not satisfy the condition/fact asked in the question.",
+      "'919' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 23,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q024",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "Which Five-Year Plan, which ran from 1961 to 1966, aimed at making India self-reliant, but had to shift its focus towards defence because of external aggression?",
+    "options": [
+      "Third Plan",
+      "Fourth Plan",
+      "Sixth Plan",
+      "Seventh Plan"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (Third Plan).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Correct. 'Third Plan' matches the verified answer key for this question.\n\nB. Incorrect. 'Fourth Plan' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Sixth Plan' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Seventh Plan' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Third Plan' matches the verified answer key for this question.",
+      "'Fourth Plan' does not satisfy the condition/fact asked in the question.",
+      "'Sixth Plan' does not satisfy the condition/fact asked in the question.",
+      "'Seventh Plan' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 24,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q025",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "The Indian Financial System Code (IFSC) is a/ an _______ character code for identifying the bank and branch in which an account is held.",
+    "options": [
+      "Eight",
+      "Fifteen",
+      "Eleven",
+      "Thirteen"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (Eleven).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Incorrect. 'Eight' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'Fifteen' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'Eleven' matches the verified answer key for this question.\n\nD. Incorrect. 'Thirteen' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Eight' does not satisfy the condition/fact asked in the question.",
+      "'Fifteen' does not satisfy the condition/fact asked in the question.",
+      "'Eleven' matches the verified answer key for this question.",
+      "'Thirteen' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 25,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q026",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "Under which Articles of the Indian Constitution are the Fundamental Rights enshrined?",
+    "options": [
+      "Articles 10-32",
+      "Articles 12-35",
+      "Articles 14-24",
+      "Articles 18-45"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (Articles 12-35).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Incorrect. 'Articles 10-32' does not satisfy the condition/fact asked in the question.\n\nB. Correct. 'Articles 12-35' matches the verified answer key for this question.\n\nC. Incorrect. 'Articles 14-24' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Articles 18-45' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Articles 10-32' does not satisfy the condition/fact asked in the question.",
+      "'Articles 12-35' matches the verified answer key for this question.",
+      "'Articles 14-24' does not satisfy the condition/fact asked in the question.",
+      "'Articles 18-45' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 26,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q028",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "Who was honoured with the Dadasaheb Phalke Award in October 2024?",
+    "options": [
+      "Shah Rukh",
+      "Khan Amitabh",
+      "Bachchan Rajinikanth",
+      "Mithun Chakraborty"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (Mithun Chakraborty).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Incorrect. 'Shah Rukh' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'Khan Amitabh' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Bachchan Rajinikanth' does not satisfy the condition/fact asked in the question.\n\nD. Correct. 'Mithun Chakraborty' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'Shah Rukh' does not satisfy the condition/fact asked in the question.",
+      "'Khan Amitabh' does not satisfy the condition/fact asked in the question.",
+      "'Bachchan Rajinikanth' does not satisfy the condition/fact asked in the question.",
+      "'Mithun Chakraborty' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 28,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q029",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "As per the law made by Parliament, what is the maximum tenure of an Election Commissioner of India?",
+    "options": [
+      "Eight years",
+      "Three years",
+      "Five years",
+      "Six years"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (Six years).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Incorrect. 'Eight years' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'Three years' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Five years' does not satisfy the condition/fact asked in the question.\n\nD. Correct. 'Six years' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'Eight years' does not satisfy the condition/fact asked in the question.",
+      "'Three years' does not satisfy the condition/fact asked in the question.",
+      "'Five years' does not satisfy the condition/fact asked in the question.",
+      "'Six years' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 29,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q033",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "In which year was Aatmanirbhar Bharat Rojgar Yojana launched by the government of India?",
+    "options": [
+      "2020",
+      "2019",
+      "2018",
+      "2017"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (2020).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Correct. '2020' matches the verified answer key for this question.\n\nB. Incorrect. '2019' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '2018' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '2017' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'2020' matches the verified answer key for this question.",
+      "'2019' does not satisfy the condition/fact asked in the question.",
+      "'2018' does not satisfy the condition/fact asked in the question.",
+      "'2017' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 33,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q037",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "What is the concept of ecological niche?",
+    "options": [
+      "Ecological niche refers to a species' specific role in an ecosystem.",
+      "Ecological niche is solely determined by an organism's habitat.",
+      "Ecological niche refers to the genetic diversity within a species.",
+      "Ecological niche refers to the physical space a species occupies."
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (Ecological niche refers to a species' specific role in an ecosystem.).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Correct. 'Ecological niche refers to a species' specific role in an ecosystem.' matches the verified answer key for this question.\n\nB. Incorrect. 'Ecological niche is solely determined by an organism's habitat.' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Ecological niche refers to the genetic diversity within a species.' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Ecological niche refers to the physical space a species occupies.' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Ecological niche refers to a species' specific role in an ecosystem.' matches the verified answer key for this question.",
+      "'Ecological niche is solely determined by an organism's habitat.' does not satisfy the condition/fact asked in the question.",
+      "'Ecological niche refers to the genetic diversity within a species.' does not satisfy the condition/fact asked in the question.",
+      "'Ecological niche refers to the physical space a species occupies.' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 37,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q039",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "Which Iranian-origin group was known in Indian sources as the Pahlavas?",
+    "options": [
+      "Kushanas",
+      "Parthians",
+      "Indo-Greeks",
+      "Shakas"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (Parthians).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Incorrect. 'Kushanas' does not satisfy the condition/fact asked in the question.\n\nB. Correct. 'Parthians' matches the verified answer key for this question.\n\nC. Incorrect. 'Indo-Greeks' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Shakas' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Kushanas' does not satisfy the condition/fact asked in the question.",
+      "'Parthians' matches the verified answer key for this question.",
+      "'Indo-Greeks' does not satisfy the condition/fact asked in the question.",
+      "'Shakas' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 39,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q041",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "average",
+    "objective": "Assess average",
+    "difficulty": "medium",
+    "text": "The average weight of Mukund, Sachin and Chetan is 46 kg. If the average weight of Mukund and Sachin be 39 kg and that of Sachin and Chetan be 45 kg, then the weight of Sachin (in kg) is:",
+    "options": [
+      "50",
+      "45",
+      "40",
+      "30"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (30).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. '50' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '45' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '40' does not satisfy the condition/fact asked in the question.\n\nD. Correct. '30' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'50' does not satisfy the condition/fact asked in the question.",
+      "'45' does not satisfy the condition/fact asked in the question.",
+      "'40' does not satisfy the condition/fact asked in the question.",
+      "'30' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 41,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q042",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "hcf-lcm",
+    "objective": "Assess hcf lcm",
+    "difficulty": "easy",
+    "text": "The LCM of 42, 36, 312 and 126 is:",
+    "options": [
+      "6587",
+      "6616",
+      "6520",
+      "6552"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (6552).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. '6587' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '6616' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '6520' does not satisfy the condition/fact asked in the question.\n\nD. Correct. '6552' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'6587' does not satisfy the condition/fact asked in the question.",
+      "'6616' does not satisfy the condition/fact asked in the question.",
+      "'6520' does not satisfy the condition/fact asked in the question.",
+      "'6552' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 42,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q043",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "average",
+    "objective": "Assess average",
+    "difficulty": "medium",
+    "text": "A bus covers a distance of 30 km in 45 minutes and further it covers double the distance covered earlier in 60 minutes. The average speed of the bus is _______ km/hr (rounded off to two decimal places).",
+    "options": [
+      "51.43",
+      "55.41",
+      "54.31",
+      "53.14"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (51.43).\n\nPlain-English Breakdown: Everyday rule: Average speed is ALWAYS (Total Distance ÷ Total Time) — never just the average of the two speeds! And when converting between m/s and km/hr, remember: multiply by 18/5 to go UP to km/hr, or by 5/18 to go DOWN to m/s.\n\nA. Correct. '51.43' matches the verified answer key for this question.\n\nB. Incorrect. '55.41' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '54.31' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '53.14' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'51.43' matches the verified answer key for this question.",
+      "'55.41' does not satisfy the condition/fact asked in the question.",
+      "'54.31' does not satisfy the condition/fact asked in the question.",
+      "'53.14' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 43,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q044",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "simplification-and-algebra",
+    "objective": "Assess simplification and algebra",
+    "difficulty": "easy",
+    "text": "What is the highest number between 5000 and 5500, which when divided by 12,16 and 24, would leave a remainder 9?",
+    "options": [
+      "5184",
+      "5148",
+      "5814",
+      "5481"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (5481).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. '5184' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '5148' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '5814' does not satisfy the condition/fact asked in the question.\n\nD. Correct. '5481' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'5184' does not satisfy the condition/fact asked in the question.",
+      "'5148' does not satisfy the condition/fact asked in the question.",
+      "'5814' does not satisfy the condition/fact asked in the question.",
+      "'5481' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 44,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q045",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "profit-and-loss",
+    "objective": "Assess profit and loss",
+    "difficulty": "easy",
+    "text": "The marked price of an article is 30% above the cost price, and the article is sold at 10% less than the marked price. The profit percentage is:",
+    "options": [
+      "15%",
+      "19%",
+      "13%",
+      "17%"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (17%).\n\nPlain-English Breakdown: In real life, always start profit/loss percentage from Cost Price (what you paid) and discount percentage from Marked Price (the price tag). Comparing against the right starting base keeps you away from the most common exam trap.\n\nA. Incorrect. '15%' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '19%' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '13%' does not satisfy the condition/fact asked in the question.\n\nD. Correct. '17%' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'15%' does not satisfy the condition/fact asked in the question.",
+      "'19%' does not satisfy the condition/fact asked in the question.",
+      "'13%' does not satisfy the condition/fact asked in the question.",
+      "'17%' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 45,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q047",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "profit-and-loss",
+    "objective": "Assess profit and loss",
+    "difficulty": "medium",
+    "text": "Kanchan bought a ring and sold it to Mohan at a profit of 5%. Mohan sold it to Pramod at a loss of 25%. If Pramod paid ₹3150, then the cost price (in ₹) of the ring Kanchan bought is",
+    "options": [
+      "4000",
+      "3750",
+      "3800",
+      "4150"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (4000).\n\nPlain-English Breakdown: In real life, always start profit/loss percentage from Cost Price (what you paid) and discount percentage from Marked Price (the price tag). Comparing against the right starting base keeps you away from the most common exam trap.\n\nA. Correct. '4000' matches the verified answer key for this question.\n\nB. Incorrect. '3750' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '3800' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '4150' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'4000' matches the verified answer key for this question.",
+      "'3750' does not satisfy the condition/fact asked in the question.",
+      "'3800' does not satisfy the condition/fact asked in the question.",
+      "'4150' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 47,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q048",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "simple-interest",
+    "objective": "Assess simple interest",
+    "difficulty": "easy",
+    "text": "The simple interest on a principal amount (in ₹) is ₹177 for a period of 5 years at the rate of 2% per annum. The principal amount (in ₹) is:",
+    "options": [
+      "1764",
+      "1773",
+      "1771",
+      "1770"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (1770).\n\nPlain-English Breakdown: Think of Simple Interest like paying steady rent on borrowed money every single year: SI = (Principal × Rate × Time) ÷ 100. Plug in the given numbers (and for exact date spans, count the days carefully and divide by 365 — or 366 in a leap year like 2024!).\n\nA. Incorrect. '1764' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '1773' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '1771' does not satisfy the condition/fact asked in the question.\n\nD. Correct. '1770' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'1764' does not satisfy the condition/fact asked in the question.",
+      "'1773' does not satisfy the condition/fact asked in the question.",
+      "'1771' does not satisfy the condition/fact asked in the question.",
+      "'1770' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 48,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q049",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "percentage",
+    "objective": "Assess percentage",
+    "difficulty": "easy",
+    "text": "The first and second numbers are, respectively, 35% and 45% less than the third number. The second number is what percentage of the first number?",
+    "options": [
+      "64 7/12%",
+      "79 2/19%",
+      "68 9/16%",
+      "84 8/13%"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (84 8/13%).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. '64 7/12%' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '79 2/19%' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '68 9/16%' does not satisfy the condition/fact asked in the question.\n\nD. Correct. '84 8/13%' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'64 7/12%' does not satisfy the condition/fact asked in the question.",
+      "'79 2/19%' does not satisfy the condition/fact asked in the question.",
+      "'68 9/16%' does not satisfy the condition/fact asked in the question.",
+      "'84 8/13%' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 49,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q051",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "pipes-and-cisterns",
+    "objective": "Assess pipes and cisterns",
+    "difficulty": "difficult",
+    "text": "A pipe can fill a water tank in 36 minutes, and another can fill it in 48 minutes, but a third pipe can empty it in 18 minutes. The first two pipes are kept open for 16 minutes at the beginning, and then the third pipe is also opened. How long after the third pipe is opened will the tank be empty?",
+    "options": [
+      "85 minutes",
+      "112 minutes",
+      "120 minutes",
+      "98 minutes"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (112 minutes).\n\nPlain-English Breakdown: Skip messy fractions with the LCM bucket trick: pick a convenient total work size (the LCM of the given times), find how many units each person/pipe does per hour or day, add (or subtract for leaks), and divide total units by that combined rate.\n\nA. Incorrect. '85 minutes' does not satisfy the condition/fact asked in the question.\n\nB. Correct. '112 minutes' matches the verified answer key for this question.\n\nC. Incorrect. '120 minutes' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '98 minutes' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'85 minutes' does not satisfy the condition/fact asked in the question.",
+      "'112 minutes' matches the verified answer key for this question.",
+      "'120 minutes' does not satisfy the condition/fact asked in the question.",
+      "'98 minutes' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 51,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q052",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "percentage",
+    "objective": "Assess percentage",
+    "difficulty": "medium",
+    "text": "Veer has ₹1617 with him. He divided it amongst his sons Nitin and Pravin and asked them to invest it at 10% rate of interest compounded annually. It was seen that Nitin and Pravin got same amount after 16 and 17 years respectively. How much (in ₹) did Veer give to Nitin?",
+    "options": [
+      "847",
+      "697",
+      "870",
+      "770"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (847).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Correct. '847' matches the verified answer key for this question.\n\nB. Incorrect. '697' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '870' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '770' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'847' matches the verified answer key for this question.",
+      "'697' does not satisfy the condition/fact asked in the question.",
+      "'870' does not satisfy the condition/fact asked in the question.",
+      "'770' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 52,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q053",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "time-speed-distance",
+    "objective": "Assess time speed distance",
+    "difficulty": "medium",
+    "text": "Ravi travels from City A to City B. If Ravi drives his car at 2/3 of his normal speed, then he reaches City B 47 minutes late.\nFind the time (in minutes) that Ravi would have taken to travel from City A to City B if he drove at his normal speed.",
+    "options": [
+      "100",
+      "94",
+      "84",
+      "102"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (94).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. '100' does not satisfy the condition/fact asked in the question.\n\nB. Correct. '94' matches the verified answer key for this question.\n\nC. Incorrect. '84' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '102' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'100' does not satisfy the condition/fact asked in the question.",
+      "'94' matches the verified answer key for this question.",
+      "'84' does not satisfy the condition/fact asked in the question.",
+      "'102' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 53,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q054",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "mensuration",
+    "objective": "Assess mensuration",
+    "difficulty": "easy",
+    "text": "Find the volume of a cylinder with radius of base 7 cm and height 10.2 cm. (Use π = 22/7.)",
+    "options": [
+      "1570.8 cm³",
+      "1573.8 cm³",
+      "1572.8 cm³",
+      "1571.8 cm³"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (1570.8 cm³).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Correct. '1570.8 cm³' matches the verified answer key for this question.\n\nB. Incorrect. '1573.8 cm³' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '1572.8 cm³' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '1571.8 cm³' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'1570.8 cm³' matches the verified answer key for this question.",
+      "'1573.8 cm³' does not satisfy the condition/fact asked in the question.",
+      "'1572.8 cm³' does not satisfy the condition/fact asked in the question.",
+      "'1571.8 cm³' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 54,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q055",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "percentage",
+    "objective": "Assess percentage",
+    "difficulty": "medium",
+    "text": "The price (per litre) of petrol increases by 80%. By what percent should its consumption be reduced such that the expenditure on it increases by 17% only?",
+    "options": [
+      "66%",
+      "65%",
+      "35%",
+      "48%"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (35%).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. '66%' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '65%' does not satisfy the condition/fact asked in the question.\n\nC. Correct. '35%' matches the verified answer key for this question.\n\nD. Incorrect. '48%' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'66%' does not satisfy the condition/fact asked in the question.",
+      "'65%' does not satisfy the condition/fact asked in the question.",
+      "'35%' matches the verified answer key for this question.",
+      "'48%' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 55,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q056",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "statistics",
+    "objective": "Assess statistics",
+    "difficulty": "easy",
+    "text": "Find the mean proportional of 5.76 and 0.88. (rounded off to two decimal places)",
+    "options": [
+      "2.25",
+      "2.85",
+      "2.54",
+      "2.34"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (2.25).\n\nPlain-English Breakdown: Treat ratios like equal shares or pizza slices. Add up the ratio parts to find what 1 slice equals, then multiply by the slice count you're asked for.\n\nA. Correct. '2.25' matches the verified answer key for this question.\n\nB. Incorrect. '2.85' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '2.54' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '2.34' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'2.25' matches the verified answer key for this question.",
+      "'2.85' does not satisfy the condition/fact asked in the question.",
+      "'2.54' does not satisfy the condition/fact asked in the question.",
+      "'2.34' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 56,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q057",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "profit-and-loss",
+    "objective": "Assess profit and loss",
+    "difficulty": "medium",
+    "text": "A retailer offers a discount scheme where customers receive a 10% discount on purchases between ₹1,000 and ₹5,000, and a 20% discount on purchases above ₹5,000. If a customer buys goods worth ₹6,000, how much will they save (in ₹) compared to the original price?",
+    "options": [
+      "1,000",
+      "1,100",
+      "1,200",
+      "1,300"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (1,200).\n\nPlain-English Breakdown: In real life, always start profit/loss percentage from Cost Price (what you paid) and discount percentage from Marked Price (the price tag). Comparing against the right starting base keeps you away from the most common exam trap.\n\nA. Incorrect. '1,000' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '1,100' does not satisfy the condition/fact asked in the question.\n\nC. Correct. '1,200' matches the verified answer key for this question.\n\nD. Incorrect. '1,300' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'1,000' does not satisfy the condition/fact asked in the question.",
+      "'1,100' does not satisfy the condition/fact asked in the question.",
+      "'1,200' matches the verified answer key for this question.",
+      "'1,300' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 57,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q058",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "ratio-and-proportion",
+    "objective": "Assess ratio and proportion",
+    "difficulty": "medium",
+    "text": "The rate of advertisement on a TV channel is directly proportional to the duration of the advertisement. If the rate of an advertisement of 20 seconds is ₹1,25,000, then the rate of an advertisement of 25 seconds will be ₹_______.",
+    "options": [
+      "1,55,620",
+      "1,65,250",
+      "1,56,250",
+      "1,62,550"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (1,56,250).\n\nPlain-English Breakdown: Treat ratios like equal shares or pizza slices. Add up the ratio parts to find what 1 slice equals, then multiply by the slice count you're asked for.\n\nA. Incorrect. '1,55,620' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '1,65,250' does not satisfy the condition/fact asked in the question.\n\nC. Correct. '1,56,250' matches the verified answer key for this question.\n\nD. Incorrect. '1,62,550' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'1,55,620' does not satisfy the condition/fact asked in the question.",
+      "'1,65,250' does not satisfy the condition/fact asked in the question.",
+      "'1,56,250' matches the verified answer key for this question.",
+      "'1,62,550' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 58,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q059",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "average",
+    "objective": "Assess average",
+    "difficulty": "medium",
+    "text": "Five persons in a group have salaries of ₹15,000, ₹25,000, ₹30,000, ₹12,000 and ₹18,000, respectively. What is the average salary (in ₹) per person of the group?",
+    "options": [
+      "18,000",
+      "20,000",
+      "21,000",
+      "19,000"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (20,000).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. '18,000' does not satisfy the condition/fact asked in the question.\n\nB. Correct. '20,000' matches the verified answer key for this question.\n\nC. Incorrect. '21,000' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '19,000' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'18,000' does not satisfy the condition/fact asked in the question.",
+      "'20,000' matches the verified answer key for this question.",
+      "'21,000' does not satisfy the condition/fact asked in the question.",
+      "'19,000' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 59,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q060",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "percentage",
+    "objective": "Assess percentage",
+    "difficulty": "difficult",
+    "text": "Rodney has two grandsons Amit and Gopal. 11 year old Amit gets some money from Rodney's wealth and 12 year old Gopal gets rest of the money. But Amit and Gopal will get money only when they turn 23 years old. Till then the money is in a bank getting interest at rate 10% compounded annually. When both turn 23, they receive the same amount. How much had Rodney given Gopal (in ₹) initially, if total money with Rodney was ₹23100?",
+    "options": [
+      "12450",
+      "11000",
+      "12100",
+      "10750"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (12100).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. '12450' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '11000' does not satisfy the condition/fact asked in the question.\n\nC. Correct. '12100' matches the verified answer key for this question.\n\nD. Incorrect. '10750' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'12450' does not satisfy the condition/fact asked in the question.",
+      "'11000' does not satisfy the condition/fact asked in the question.",
+      "'12100' matches the verified answer key for this question.",
+      "'10750' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 60,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q061",
+    "chapterId": "english",
+    "topicId": "grammar-and-vocabulary",
+    "objective": "Assess grammar and vocabulary",
+    "difficulty": "easy",
+    "text": "Select the most appropriate option to fill in the blank.\nThroughout our day-to-day interactions, there are _______ when we might choose to keep certain information to ourselves.",
+    "options": [
+      "timings",
+      "sometimes",
+      "times",
+      "anytime"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (times).\n\nPlain-English Breakdown: Read the sentence out loud in your head first — natural rhythm catches most tense, preposition, and subject-verb slips immediately, then double-check exact grammar/meaning.\n\nA. Incorrect. 'timings' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'sometimes' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'times' matches the verified answer key for this question.\n\nD. Incorrect. 'anytime' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'timings' does not satisfy the condition/fact asked in the question.",
+      "'sometimes' does not satisfy the condition/fact asked in the question.",
+      "'times' matches the verified answer key for this question.",
+      "'anytime' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 61,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q063",
+    "chapterId": "english",
+    "topicId": "grammar-and-vocabulary",
+    "objective": "Assess grammar and vocabulary",
+    "difficulty": "easy",
+    "text": "Select the most appropriate synonym of the word in the brackets to fill in the blank.\nJintu is such a _______(funny) person.",
+    "options": [
+      "tall",
+      "bad",
+      "humorous",
+      "cold"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (humorous).\n\nPlain-English Breakdown: Read the sentence out loud in your head first — natural rhythm catches most tense, preposition, and subject-verb slips immediately, then double-check exact grammar/meaning.\n\nA. Incorrect. 'tall' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'bad' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'humorous' matches the verified answer key for this question.\n\nD. Incorrect. 'cold' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'tall' does not satisfy the condition/fact asked in the question.",
+      "'bad' does not satisfy the condition/fact asked in the question.",
+      "'humorous' matches the verified answer key for this question.",
+      "'cold' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 63,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q064",
+    "chapterId": "english",
+    "topicId": "grammar-and-vocabulary",
+    "objective": "Assess grammar and vocabulary",
+    "difficulty": "easy",
+    "text": "Select the most appropriate synonym of the given word.\nRudimentary",
+    "options": [
+      "Intricate",
+      "Elementary",
+      "Advanced",
+      "Complex"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (Elementary).\n\nPlain-English Breakdown: Read the sentence out loud in your head first — natural rhythm catches most tense, preposition, and subject-verb slips immediately, then double-check exact grammar/meaning.\n\nA. Incorrect. 'Intricate' does not satisfy the condition/fact asked in the question.\n\nB. Correct. 'Elementary' matches the verified answer key for this question.\n\nC. Incorrect. 'Advanced' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Complex' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Intricate' does not satisfy the condition/fact asked in the question.",
+      "'Elementary' matches the verified answer key for this question.",
+      "'Advanced' does not satisfy the condition/fact asked in the question.",
+      "'Complex' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 64,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q065",
+    "chapterId": "english",
+    "topicId": "grammar-and-vocabulary",
+    "objective": "Assess grammar and vocabulary",
+    "difficulty": "easy",
+    "text": "Select the most appropriate synonym of the given word.\nLuxuriant",
+    "options": [
+      "Leafless",
+      "Bleak",
+      "Lush",
+      "Barren"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (Lush).\n\nPlain-English Breakdown: Read the sentence out loud in your head first — natural rhythm catches most tense, preposition, and subject-verb slips immediately, then double-check exact grammar/meaning.\n\nA. Incorrect. 'Leafless' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'Bleak' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'Lush' matches the verified answer key for this question.\n\nD. Incorrect. 'Barren' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Leafless' does not satisfy the condition/fact asked in the question.",
+      "'Bleak' does not satisfy the condition/fact asked in the question.",
+      "'Lush' matches the verified answer key for this question.",
+      "'Barren' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 65,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q067",
+    "chapterId": "english",
+    "topicId": "grammar-and-vocabulary",
+    "objective": "Assess grammar and vocabulary",
+    "difficulty": "easy",
+    "text": "Select the INCORRECTLY spelt word from the given options.",
+    "options": [
+      "Battery",
+      "Begining",
+      "Bough",
+      "Barrister"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (Begining).\n\nPlain-English Breakdown: Read the sentence out loud in your head first — natural rhythm catches most tense, preposition, and subject-verb slips immediately, then double-check exact grammar/meaning.\n\nA. Incorrect. 'Battery' does not satisfy the condition/fact asked in the question.\n\nB. Correct. 'Begining' matches the verified answer key for this question.\n\nC. Incorrect. 'Bough' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Barrister' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Battery' does not satisfy the condition/fact asked in the question.",
+      "'Begining' matches the verified answer key for this question.",
+      "'Bough' does not satisfy the condition/fact asked in the question.",
+      "'Barrister' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 67,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q069",
+    "chapterId": "english",
+    "topicId": "grammar-and-vocabulary",
+    "objective": "Assess grammar and vocabulary",
+    "difficulty": "easy",
+    "text": "Select the most appropriate ANTONYM of the given word.\nCapable",
+    "options": [
+      "Considerate",
+      "Incompetent",
+      "Troublesome",
+      "Garrulous"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (Incompetent).\n\nPlain-English Breakdown: Read the sentence out loud in your head first — natural rhythm catches most tense, preposition, and subject-verb slips immediately, then double-check exact grammar/meaning.\n\nA. Incorrect. 'Considerate' does not satisfy the condition/fact asked in the question.\n\nB. Correct. 'Incompetent' matches the verified answer key for this question.\n\nC. Incorrect. 'Troublesome' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Garrulous' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Considerate' does not satisfy the condition/fact asked in the question.",
+      "'Incompetent' matches the verified answer key for this question.",
+      "'Troublesome' does not satisfy the condition/fact asked in the question.",
+      "'Garrulous' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 69,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q072",
+    "chapterId": "english",
+    "topicId": "grammar-and-vocabulary",
+    "objective": "Assess grammar and vocabulary",
+    "difficulty": "difficult",
+    "text": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nI will never forget the feeling of receiving a prestigious award, with my parents sitting among the audience and jostling with their emotion.\nUnderlined: jostling with their emotion",
+    "options": [
+      "hide their nervousness",
+      "supporting my fear",
+      "pray for me",
+      "applauding my success"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (applauding my success).\n\nPlain-English Breakdown: Read the sentence out loud in your head first — natural rhythm catches most tense, preposition, and subject-verb slips immediately, then double-check exact grammar/meaning.\n\nA. Incorrect. 'hide their nervousness' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'supporting my fear' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'pray for me' does not satisfy the condition/fact asked in the question.\n\nD. Correct. 'applauding my success' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'hide their nervousness' does not satisfy the condition/fact asked in the question.",
+      "'supporting my fear' does not satisfy the condition/fact asked in the question.",
+      "'pray for me' does not satisfy the condition/fact asked in the question.",
+      "'applauding my success' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 72,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q073",
+    "chapterId": "english",
+    "topicId": "grammar-and-vocabulary",
+    "objective": "Assess grammar and vocabulary",
+    "difficulty": "easy",
+    "text": "Select the most appropriate ANTONYM of the given word, used here in the sense 'of great importance to a plan'.\nStrategic",
+    "options": [
+      "Hazy",
+      "Cruel",
+      "Trivial",
+      "Wise"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (Trivial).\n\nPlain-English Breakdown: Read the sentence out loud in your head first — natural rhythm catches most tense, preposition, and subject-verb slips immediately, then double-check exact grammar/meaning.\n\nA. Incorrect. 'Hazy' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'Cruel' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'Trivial' matches the verified answer key for this question.\n\nD. Incorrect. 'Wise' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Hazy' does not satisfy the condition/fact asked in the question.",
+      "'Cruel' does not satisfy the condition/fact asked in the question.",
+      "'Trivial' matches the verified answer key for this question.",
+      "'Wise' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 73,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q074",
+    "chapterId": "english",
+    "topicId": "grammar-and-vocabulary",
+    "objective": "Assess grammar and vocabulary",
+    "difficulty": "easy",
+    "text": "Select the most appropriate option to fill in the blank.\nDespite initial problems, the plan has been a _______ success.",
+    "options": [
+      "loud",
+      "roaring",
+      "sounding",
+      "cracking"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (roaring).\n\nPlain-English Breakdown: Read the sentence out loud in your head first — natural rhythm catches most tense, preposition, and subject-verb slips immediately, then double-check exact grammar/meaning.\n\nA. Incorrect. 'loud' does not satisfy the condition/fact asked in the question.\n\nB. Correct. 'roaring' matches the verified answer key for this question.\n\nC. Incorrect. 'sounding' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'cracking' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'loud' does not satisfy the condition/fact asked in the question.",
+      "'roaring' matches the verified answer key for this question.",
+      "'sounding' does not satisfy the condition/fact asked in the question.",
+      "'cracking' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 74,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q075",
+    "chapterId": "english",
+    "topicId": "grammar-and-vocabulary",
+    "objective": "Assess grammar and vocabulary",
+    "difficulty": "easy",
+    "text": "Select the INCORRECTLY spelt word.\nAllegience Subservience Adherence Reverence\nIn the following passage, some words have been deleted. Read the passage carefully and answer the questions that follow to select the most appropriate option to fill in each blank.",
+    "options": [
+      "The impact of climate change on global agriculture is (1) _______ concern among scientists and policymakers. Rising temperatures and unpredictable weather patterns (2) _______ crop yields and food security. Droughts and floods",
+      "which are becoming increasingly frequent due to climate variability",
+      "(3) _______ the agricultural output in many regions. Consequently",
+      "farmers (4) _______ innovative strategies and technologies to (5) _______ their resilience to these changes."
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (The impact of climate change on global agriculture is (1) _______ concern among scientists and policymakers. Rising temperatures and unpredictable weather patterns (2) _______ crop yields and food security. Droughts and floods).\n\nPlain-English Breakdown: Read the sentence out loud in your head first — natural rhythm catches most tense, preposition, and subject-verb slips immediately, then double-check exact grammar/meaning.\n\nA. Correct. 'The impact of climate change on global agriculture is (1) _______ concern among scientists and policymakers. Rising temperatures and unpredictable weather patterns (2) _______ crop yields and food security. Droughts and floods' matches the verified answer key for this question.\n\nB. Incorrect. 'which are becoming increasingly frequent due to climate variability' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '(3) _______ the agricultural output in many regions. Consequently' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'farmers (4) _______ innovative strategies and technologies to (5) _______ their resilience to these changes.' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'The impact of climate change on global agriculture is (1) _______ concern among scientists and policymakers. Rising temperatures and unpredictable weather patterns (2) _______ crop yields and food security. Droughts and floods' matches the verified answer key for this question.",
+      "'which are becoming increasingly frequent due to climate variability' does not satisfy the condition/fact asked in the question.",
+      "'(3) _______ the agricultural output in many regions. Consequently' does not satisfy the condition/fact asked in the question.",
+      "'farmers (4) _______ innovative strategies and technologies to (5) _______ their resilience to these changes.' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 75,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q076",
+    "chapterId": "english",
+    "topicId": "grammar-and-vocabulary",
+    "objective": "Assess grammar and vocabulary",
+    "difficulty": "easy",
+    "text": "Select the most appropriate option to fill in blank number 1.",
+    "options": [
+      "a decreasing",
+      "a stable",
+      "an increasing",
+      "an irrelevant"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (an increasing).\n\nPlain-English Breakdown: Read the sentence out loud in your head first — natural rhythm catches most tense, preposition, and subject-verb slips immediately, then double-check exact grammar/meaning.\n\nA. Incorrect. 'a decreasing' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'a stable' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'an increasing' matches the verified answer key for this question.\n\nD. Incorrect. 'an irrelevant' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'a decreasing' does not satisfy the condition/fact asked in the question.",
+      "'a stable' does not satisfy the condition/fact asked in the question.",
+      "'an increasing' matches the verified answer key for this question.",
+      "'an irrelevant' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 76,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q081",
+    "chapterId": "hindi",
+    "topicId": "hindi-language-comprehension",
+    "objective": "Assess hindi language comprehension",
+    "difficulty": "easy",
+    "text": "'नीरद' पर्याय है-",
+    "options": [
+      "सरस्वती का",
+      "विष्णु का",
+      "बादल का",
+      "कमल का"
+    ],
+    "answer": 2,
+    "rationale": "सही उत्तर C ('बादल का') है।\n\nआसान भाषा में समझें: वाक्य को एक बार शांत मन से पूरा पढ़ें और संदर्भ (context) के अनुसार सही व्याकरण, वर्तनी या समानार्थी/विलोम अर्थ की जाँच करें। इस प्रश्न के लिए स्रोत उत्तर-कुंजी के अनुसार सही विकल्प चयनित है।\n\nA. गलत विकल्प: 'सरस्वती का' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nB. गलत विकल्प: 'विष्णु का' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nC. सही विकल्प: 'बादल का' (प्रस्तुत प्रश्न-पत्र की उत्तर-कुंजी के अनुसार)।\n\nD. गलत विकल्प: 'कमल का' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+    "optionRationales": [
+      "गलत विकल्प: 'सरस्वती का' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "गलत विकल्प: 'विष्णु का' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "सही विकल्प: 'बादल का' (प्रस्तुत प्रश्न-पत्र की उत्तर-कुंजी के अनुसार)।",
+      "गलत विकल्प: 'कमल का' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 81,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q083",
+    "chapterId": "hindi",
+    "topicId": "hindi-language-comprehension",
+    "objective": "Assess hindi language comprehension",
+    "difficulty": "easy",
+    "text": "निम्नलिखित वाक्य को विदेशज शब्द के माध्यम से पूर्ण करें।\n_______ साहब ने सभी हवलदारों की अच्छी परेड करवाई।",
+    "options": [
+      "पट्टिका",
+      "आश्विन",
+      "कमिश्नर",
+      "अक्षवाट"
+    ],
+    "answer": 2,
+    "rationale": "सही उत्तर C ('कमिश्नर') है।\n\nआसान भाषा में समझें: वाक्य को एक बार शांत मन से पूरा पढ़ें और संदर्भ (context) के अनुसार सही व्याकरण, वर्तनी या समानार्थी/विलोम अर्थ की जाँच करें। इस प्रश्न के लिए स्रोत उत्तर-कुंजी के अनुसार सही विकल्प चयनित है।\n\nA. गलत विकल्प: 'पट्टिका' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nB. गलत विकल्प: 'आश्विन' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nC. सही विकल्प: 'कमिश्नर' (प्रस्तुत प्रश्न-पत्र की उत्तर-कुंजी के अनुसार)।\n\nD. गलत विकल्प: 'अक्षवाट' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+    "optionRationales": [
+      "गलत विकल्प: 'पट्टिका' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "गलत विकल्प: 'आश्विन' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "सही विकल्प: 'कमिश्नर' (प्रस्तुत प्रश्न-पत्र की उत्तर-कुंजी के अनुसार)।",
+      "गलत विकल्प: 'अक्षवाट' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 83,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q086",
+    "chapterId": "hindi",
+    "topicId": "hindi-language-comprehension",
+    "objective": "Assess hindi language comprehension",
+    "difficulty": "easy",
+    "text": "'पितृश्वसा' का उचित तद्भव रूप चुनकर वाक्य पूर्ण करें-\nयह उसकी _______ है।",
+    "options": [
+      "बुआ",
+      "पतोहू",
+      "मौसी",
+      "परछाईं"
+    ],
+    "answer": 0,
+    "rationale": "सही उत्तर A ('बुआ') है।\n\nआसान भाषा में समझें: वाक्य को एक बार शांत मन से पूरा पढ़ें और संदर्भ (context) के अनुसार सही व्याकरण, वर्तनी या समानार्थी/विलोम अर्थ की जाँच करें। इस प्रश्न के लिए स्रोत उत्तर-कुंजी के अनुसार सही विकल्प चयनित है।\n\nA. सही विकल्प: 'बुआ' (प्रस्तुत प्रश्न-पत्र की उत्तर-कुंजी के अनुसार)।\n\nB. गलत विकल्प: 'पतोहू' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nC. गलत विकल्प: 'मौसी' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nD. गलत विकल्प: 'परछाईं' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+    "optionRationales": [
+      "सही विकल्प: 'बुआ' (प्रस्तुत प्रश्न-पत्र की उत्तर-कुंजी के अनुसार)।",
+      "गलत विकल्प: 'पतोहू' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "गलत विकल्प: 'मौसी' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "गलत विकल्प: 'परछाईं' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 86,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q087",
+    "chapterId": "hindi",
+    "topicId": "hindi-language-comprehension",
+    "objective": "Assess hindi language comprehension",
+    "difficulty": "easy",
+    "text": "लिंग-निर्णय की दृष्टि से, निम्नलिखित में से किस द्रव का नाम स्त्रीलिंग में होता है?",
+    "options": [
+      "मट्ठा",
+      "लस्सी",
+      "शरबत",
+      "पानी"
+    ],
+    "answer": 1,
+    "rationale": "सही उत्तर B ('लस्सी') है।\n\nआसान भाषा में समझें: वाक्य को एक बार शांत मन से पूरा पढ़ें और संदर्भ (context) के अनुसार सही व्याकरण, वर्तनी या समानार्थी/विलोम अर्थ की जाँच करें। इस प्रश्न के लिए स्रोत उत्तर-कुंजी के अनुसार सही विकल्प चयनित है।\n\nA. गलत विकल्प: 'मट्ठा' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nB. सही विकल्प: 'लस्सी' (प्रस्तुत प्रश्न-पत्र की उत्तर-कुंजी के अनुसार)।\n\nC. गलत विकल्प: 'शरबत' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nD. गलत विकल्प: 'पानी' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+    "optionRationales": [
+      "गलत विकल्प: 'मट्ठा' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "सही विकल्प: 'लस्सी' (प्रस्तुत प्रश्न-पत्र की उत्तर-कुंजी के अनुसार)।",
+      "गलत विकल्प: 'शरबत' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "गलत विकल्प: 'पानी' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 87,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q088",
+    "chapterId": "hindi",
+    "topicId": "hindi-language-comprehension",
+    "objective": "Assess hindi language comprehension",
+    "difficulty": "easy",
+    "text": "रेखांकित शब्द के विलोम से दिया गया वाक्य पूर्ण करें-\nनिर्मल हृदय में ही ईश्वर का वास होता है _______ हृदय में तो शैतान ही बसता है।\nरेखांकित: निर्मल",
+    "options": [
+      "निष्ठुर",
+      "कुटिल",
+      "मलिन",
+      "अस्वच्छ"
+    ],
+    "answer": 2,
+    "rationale": "सही उत्तर C ('मलिन') है।\n\nआसान भाषा में समझें: वाक्य को एक बार शांत मन से पूरा पढ़ें और संदर्भ (context) के अनुसार सही व्याकरण, वर्तनी या समानार्थी/विलोम अर्थ की जाँच करें। इस प्रश्न के लिए स्रोत उत्तर-कुंजी के अनुसार सही विकल्प चयनित है।\n\nA. गलत विकल्प: 'निष्ठुर' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nB. गलत विकल्प: 'कुटिल' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nC. सही विकल्प: 'मलिन' (प्रस्तुत प्रश्न-पत्र की उत्तर-कुंजी के अनुसार)।\n\nD. गलत विकल्प: 'अस्वच्छ' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+    "optionRationales": [
+      "गलत विकल्प: 'निष्ठुर' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "गलत विकल्प: 'कुटिल' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "सही विकल्प: 'मलिन' (प्रस्तुत प्रश्न-पत्र की उत्तर-कुंजी के अनुसार)।",
+      "गलत विकल्प: 'अस्वच्छ' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 88,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q089",
+    "chapterId": "hindi",
+    "topicId": "hindi-language-comprehension",
+    "objective": "Assess hindi language comprehension",
+    "difficulty": "easy",
+    "text": "निम्नलिखित वाक्य के किस खंड में अशुद्धि है?\nसांस्कृतिक जागृति के बाद राष्ट्रिय जागृति आती है।",
+    "options": [
+      "जागृति",
+      "आती",
+      "राष्ट्रिय",
+      "सांस्कृतिक"
+    ],
+    "answer": 2,
+    "rationale": "सही उत्तर C ('राष्ट्रिय') है।\n\nआसान भाषा में समझें: वाक्य को एक बार शांत मन से पूरा पढ़ें और संदर्भ (context) के अनुसार सही व्याकरण, वर्तनी या समानार्थी/विलोम अर्थ की जाँच करें। इस प्रश्न के लिए स्रोत उत्तर-कुंजी के अनुसार सही विकल्प चयनित है।\n\nA. गलत विकल्प: 'जागृति' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nB. गलत विकल्प: 'आती' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nC. सही विकल्प: 'राष्ट्रिय' (प्रस्तुत प्रश्न-पत्र की उत्तर-कुंजी के अनुसार)।\n\nD. गलत विकल्प: 'सांस्कृतिक' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+    "optionRationales": [
+      "गलत विकल्प: 'जागृति' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "गलत विकल्प: 'आती' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "सही विकल्प: 'राष्ट्रिय' (प्रस्तुत प्रश्न-पत्र की उत्तर-कुंजी के अनुसार)।",
+      "गलत विकल्प: 'सांस्कृतिक' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 89,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q091",
+    "chapterId": "hindi",
+    "topicId": "hindi-language-comprehension",
+    "objective": "Assess hindi language comprehension",
+    "difficulty": "easy",
+    "text": "यह झील प्राकृतिक है।\nरेखांकित शब्द के उचित तत्सम विलोम शब्द का चयन कीजिए।\nरेखांकित: प्राकृतिक",
+    "options": [
+      "बनावटी",
+      "विलुप्त",
+      "कृत्रिम",
+      "गैरप्राकृतिक"
+    ],
+    "answer": 2,
+    "rationale": "सही उत्तर C ('कृत्रिम') है।\n\nआसान भाषा में समझें: वाक्य को एक बार शांत मन से पूरा पढ़ें और संदर्भ (context) के अनुसार सही व्याकरण, वर्तनी या समानार्थी/विलोम अर्थ की जाँच करें। इस प्रश्न के लिए स्रोत उत्तर-कुंजी के अनुसार सही विकल्प चयनित है।\n\nA. गलत विकल्प: 'बनावटी' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nB. गलत विकल्प: 'विलुप्त' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nC. सही विकल्प: 'कृत्रिम' (प्रस्तुत प्रश्न-पत्र की उत्तर-कुंजी के अनुसार)।\n\nD. गलत विकल्प: 'गैरप्राकृतिक' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+    "optionRationales": [
+      "गलत विकल्प: 'बनावटी' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "गलत विकल्प: 'विलुप्त' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "सही विकल्प: 'कृत्रिम' (प्रस्तुत प्रश्न-पत्र की उत्तर-कुंजी के अनुसार)।",
+      "गलत विकल्प: 'गैरप्राकृतिक' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 91,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q092",
+    "chapterId": "hindi",
+    "topicId": "hindi-language-comprehension",
+    "objective": "Assess hindi language comprehension",
+    "difficulty": "easy",
+    "text": "निम्नलिखित वाक्य में रेखांकित पद के बदले कौन सा विकल्प उपयुक्त होगा?\nबूढ़ी काकी जूठी पत्तलों को खाने लगी।\nरेखांकित: खाने",
+    "options": [
+      "चाटने",
+      "चबाने",
+      "निगलने",
+      "देखने"
+    ],
+    "answer": 0,
+    "rationale": "सही उत्तर A ('चाटने') है।\n\nआसान भाषा में समझें: वाक्य को एक बार शांत मन से पूरा पढ़ें और संदर्भ (context) के अनुसार सही व्याकरण, वर्तनी या समानार्थी/विलोम अर्थ की जाँच करें। इस प्रश्न के लिए स्रोत उत्तर-कुंजी के अनुसार सही विकल्प चयनित है।\n\nA. सही विकल्प: 'चाटने' (प्रस्तुत प्रश्न-पत्र की उत्तर-कुंजी के अनुसार)।\n\nB. गलत विकल्प: 'चबाने' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nC. गलत विकल्प: 'निगलने' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nD. गलत विकल्प: 'देखने' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+    "optionRationales": [
+      "सही विकल्प: 'चाटने' (प्रस्तुत प्रश्न-पत्र की उत्तर-कुंजी के अनुसार)।",
+      "गलत विकल्प: 'चबाने' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "गलत विकल्प: 'निगलने' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "गलत विकल्प: 'देखने' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 92,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q093",
+    "chapterId": "hindi",
+    "topicId": "hindi-language-comprehension",
+    "objective": "Assess hindi language comprehension",
+    "difficulty": "easy",
+    "text": "इनमें से 'संकीर्ण' का विलोम शब्द कौन-सा है?",
+    "options": [
+      "विस्तीर्ण",
+      "विकिरण",
+      "प्रकीर्ण",
+      "अवतीर्ण"
+    ],
+    "answer": 0,
+    "rationale": "सही उत्तर A ('विस्तीर्ण') है।\n\nआसान भाषा में समझें: वाक्य को एक बार शांत मन से पूरा पढ़ें और संदर्भ (context) के अनुसार सही व्याकरण, वर्तनी या समानार्थी/विलोम अर्थ की जाँच करें। इस प्रश्न के लिए स्रोत उत्तर-कुंजी के अनुसार सही विकल्प चयनित है।\n\nA. सही विकल्प: 'विस्तीर्ण' (प्रस्तुत प्रश्न-पत्र की उत्तर-कुंजी के अनुसार)।\n\nB. गलत विकल्प: 'विकिरण' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nC. गलत विकल्प: 'प्रकीर्ण' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nD. गलत विकल्प: 'अवतीर्ण' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+    "optionRationales": [
+      "सही विकल्प: 'विस्तीर्ण' (प्रस्तुत प्रश्न-पत्र की उत्तर-कुंजी के अनुसार)।",
+      "गलत विकल्प: 'विकिरण' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "गलत विकल्प: 'प्रकीर्ण' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "गलत विकल्प: 'अवतीर्ण' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 93,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q096",
+    "chapterId": "hindi",
+    "topicId": "hindi-language-comprehension",
+    "objective": "Assess hindi language comprehension",
+    "difficulty": "easy",
+    "text": "महाराज शांतनु का सत्यवती से _______ हुआ।\nगद्यांश की पंक्ति में रिक्त स्थान की पूर्ति हेतु उपयुक्त शब्द होगा-",
+    "options": [
+      "युद्ध",
+      "संघर्ष",
+      "समझौता",
+      "विवाह"
+    ],
+    "answer": 3,
+    "rationale": "सही उत्तर D ('विवाह') है।\n\nआसान भाषा में समझें: वाक्य को एक बार शांत मन से पूरा पढ़ें और संदर्भ (context) के अनुसार सही व्याकरण, वर्तनी या समानार्थी/विलोम अर्थ की जाँच करें। इस प्रश्न के लिए स्रोत उत्तर-कुंजी के अनुसार सही विकल्प चयनित है।\n\nA. गलत विकल्प: 'युद्ध' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nB. गलत विकल्प: 'संघर्ष' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nC. गलत विकल्प: 'समझौता' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nD. सही विकल्प: 'विवाह' (प्रस्तुत प्रश्न-पत्र की उत्तर-कुंजी के अनुसार)।",
+    "optionRationales": [
+      "गलत विकल्प: 'युद्ध' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "गलत विकल्प: 'संघर्ष' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "गलत विकल्प: 'समझौता' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "सही विकल्प: 'विवाह' (प्रस्तुत प्रश्न-पत्र की उत्तर-कुंजी के अनुसार)।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 96,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q097",
+    "chapterId": "hindi",
+    "topicId": "hindi-language-comprehension",
+    "objective": "Assess hindi language comprehension",
+    "difficulty": "easy",
+    "text": "धृतराष्ट्र के सौ पुत्र हुए जिनमें _______ सबसे बड़ा था।\nगद्यांश की पंक्ति में रिक्त स्थान की पूर्ति हेतु उपयुक्त शब्द होगा-",
+    "options": [
+      "कर्ण",
+      "दुर्योधन",
+      "दुशासन",
+      "युधिष्ठिर"
+    ],
+    "answer": 1,
+    "rationale": "सही उत्तर B ('दुर्योधन') है।\n\nआसान भाषा में समझें: वाक्य को एक बार शांत मन से पूरा पढ़ें और संदर्भ (context) के अनुसार सही व्याकरण, वर्तनी या समानार्थी/विलोम अर्थ की जाँच करें। इस प्रश्न के लिए स्रोत उत्तर-कुंजी के अनुसार सही विकल्प चयनित है।\n\nA. गलत विकल्प: 'कर्ण' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nB. सही विकल्प: 'दुर्योधन' (प्रस्तुत प्रश्न-पत्र की उत्तर-कुंजी के अनुसार)।\n\nC. गलत विकल्प: 'दुशासन' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nD. गलत विकल्प: 'युधिष्ठिर' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+    "optionRationales": [
+      "गलत विकल्प: 'कर्ण' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "सही विकल्प: 'दुर्योधन' (प्रस्तुत प्रश्न-पत्र की उत्तर-कुंजी के अनुसार)।",
+      "गलत विकल्प: 'दुशासन' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "गलत विकल्प: 'युधिष्ठिर' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 97,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q098",
+    "chapterId": "hindi",
+    "topicId": "hindi-language-comprehension",
+    "objective": "Assess hindi language comprehension",
+    "difficulty": "easy",
+    "text": "धृतराष्ट्र के पुत्र _______ तथा पांडु के पुत्र पांडव कहे जाते थे।\nगद्यांश की पंक्ति में रिक्त स्थान की पूर्ति हेतु उपयुक्त शब्द होगा-",
+    "options": [
+      "गौरव",
+      "यदु",
+      "वसु",
+      "कौरव"
+    ],
+    "answer": 3,
+    "rationale": "सही उत्तर D ('कौरव') है।\n\nआसान भाषा में समझें: वाक्य को एक बार शांत मन से पूरा पढ़ें और संदर्भ (context) के अनुसार सही व्याकरण, वर्तनी या समानार्थी/विलोम अर्थ की जाँच करें। इस प्रश्न के लिए स्रोत उत्तर-कुंजी के अनुसार सही विकल्प चयनित है।\n\nA. गलत विकल्प: 'गौरव' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nB. गलत विकल्प: 'यदु' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nC. गलत विकल्प: 'वसु' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nD. सही विकल्प: 'कौरव' (प्रस्तुत प्रश्न-पत्र की उत्तर-कुंजी के अनुसार)।",
+    "optionRationales": [
+      "गलत विकल्प: 'गौरव' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "गलत विकल्प: 'यदु' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "गलत विकल्प: 'वसु' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "सही विकल्प: 'कौरव' (प्रस्तुत प्रश्न-पत्र की उत्तर-कुंजी के अनुसार)।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 98,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:gd:2025:cbe:2025-02-20:shift-01:q100",
+    "chapterId": "hindi",
+    "topicId": "hindi-language-comprehension",
+    "objective": "Assess hindi language comprehension",
+    "difficulty": "easy",
+    "text": "_______ उनके पितामह लगते थे।\nगद्यांश की पंक्ति में रिक्त स्थान की पूर्ति हेतु उपयुक्त शब्द होगा-",
+    "options": [
+      "शांतनु",
+      "धृतराष्ट्र",
+      "पांडु",
+      "भीष्म"
+    ],
+    "answer": 3,
+    "rationale": "सही उत्तर D ('भीष्म') है।\n\nआसान भाषा में समझें: वाक्य को एक बार शांत मन से पूरा पढ़ें और संदर्भ (context) के अनुसार सही व्याकरण, वर्तनी या समानार्थी/विलोम अर्थ की जाँच करें। इस प्रश्न के लिए स्रोत उत्तर-कुंजी के अनुसार सही विकल्प चयनित है।\n\nA. गलत विकल्प: 'शांतनु' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nB. गलत विकल्प: 'धृतराष्ट्र' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nC. गलत विकल्प: 'पांडु' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।\n\nD. सही विकल्प: 'भीष्म' (प्रस्तुत प्रश्न-पत्र की उत्तर-कुंजी के अनुसार)।",
+    "optionRationales": [
+      "गलत विकल्प: 'शांतनु' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "गलत विकल्प: 'धृतराष्ट्र' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "गलत विकल्प: 'पांडु' इस प्रश्न के सही संदर्भ/व्याकरण से मेल नहीं खाता।",
+      "सही विकल्प: 'भीष्म' (प्रस्तुत प्रश्न-पत्र की उत्तर-कुंजी के अनुसार)।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-20",
+      "shift": "Shift 1",
+      "stage": "CBE",
+      "paperCode": null,
+      "questionNumber": 100,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  }
+]

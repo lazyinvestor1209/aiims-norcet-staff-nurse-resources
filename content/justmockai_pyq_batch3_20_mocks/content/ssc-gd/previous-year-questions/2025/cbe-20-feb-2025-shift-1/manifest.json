@@ -1,0 +1,36 @@
+{
+  "paperId": "ssc-gd-2025-20-feb-shift-1",
+  "exam": "SSC GD Constable",
+  "examProfile": "ssc-gd",
+  "category": "SSC",
+  "authority": "Staff Selection Commission (SSC)",
+  "year": 2025,
+  "date": "2025-02-20",
+  "shift": "Shift 1",
+  "stage": "CBE",
+  "durationMinutes": 60,
+  "markingScheme": {
+    "correct": 2.0,
+    "incorrect": -0.25,
+    "unattempted": 0.0
+  },
+  "difficultyLevel": "L3 Moderate",
+  "provenanceCategory": "Reported or Memory-Based PYQ",
+  "verificationStatus": "reported_secondary_source",
+  "sourceUrl": "https://cetking.com/ssc/gd/pyq/2025-20-feb-shift-1-question-paper",
+  "permissionStatus": "REQUIRES_REUSE_REVIEW",
+  "counts": {
+    "candidate": 100,
+    "acceptedUnique": 63,
+    "rejectedDuplicates": 9,
+    "held": 28
+  },
+  "chapters": {
+    "reasoning": 10,
+    "general-awareness": 11,
+    "quantitative-aptitude": 18,
+    "english": 11,
+    "hindi": 13
+  },
+  "hindiEligibleCount": 52
+}

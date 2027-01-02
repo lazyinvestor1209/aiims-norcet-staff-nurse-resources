@@ -1,0 +1,3659 @@
+[
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q002",
+    "chapterId": "general-science-chemistry",
+    "topicId": "chemistry-fundamentals",
+    "objective": "Assess chemistry fundamentals",
+    "difficulty": "easy",
+    "text": "When an atom of sodium reacts with an atom of chlorine to form sodium chloride, each sodium atom:",
+    "options": [
+      "gains one electron",
+      "gains one proton",
+      "loses one electron",
+      "loses one proton"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (loses one electron).\n\nPlain-English Breakdown: Anchor the concept in daily life: acids turn blue litmus red (low pH), bases feel soapy (high pH), oxidation means losing electrons or gaining oxygen, and balancing equations means keeping the same atom count on both sides.\n\nA. Incorrect. 'gains one electron' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'gains one proton' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'loses one electron' matches the verified answer key for this question.\n\nD. Incorrect. 'loses one proton' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'gains one electron' does not satisfy the condition/fact asked in the question.",
+      "'gains one proton' does not satisfy the condition/fact asked in the question.",
+      "'loses one electron' matches the verified answer key for this question.",
+      "'loses one proton' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 2,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q003",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "simple-interest",
+    "objective": "Assess simple interest",
+    "difficulty": "easy",
+    "text": "If at same rate of interest, in 2 years, the simple interest is ₹56 and compound interest is ₹72, then what is the principal (in ₹)?",
+    "options": [
+      "53",
+      "42",
+      "49",
+      "44"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (49).\n\nPlain-English Breakdown: Think of Simple Interest like paying steady rent on borrowed money every single year: SI = (Principal × Rate × Time) ÷ 100. Plug in the given numbers (and for exact date spans, count the days carefully and divide by 365 — or 366 in a leap year like 2024!).\n\nA. Incorrect. '53' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '42' does not satisfy the condition/fact asked in the question.\n\nC. Correct. '49' matches the verified answer key for this question.\n\nD. Incorrect. '44' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'53' does not satisfy the condition/fact asked in the question.",
+      "'42' does not satisfy the condition/fact asked in the question.",
+      "'49' matches the verified answer key for this question.",
+      "'44' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 3,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q004",
+    "chapterId": "reasoning",
+    "topicId": "analogies-and-patterns",
+    "objective": "Assess analogies and patterns",
+    "difficulty": "medium",
+    "text": "If 1 is added to each odd digit and 2 is subtracted from each even digit in the number 4835176, what will be the sum of the digits which are second from the left and second from the right?",
+    "options": [
+      "10",
+      "12",
+      "11",
+      "14"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (14).\n\nPlain-English Breakdown: Write the alphabet positions (A=1 to Z=26) or apply the given symbol swap carefully on paper, checking left-to-right order so you don't drop a step.\n\nA. Incorrect. '10' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '12' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '11' does not satisfy the condition/fact asked in the question.\n\nD. Correct. '14' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'10' does not satisfy the condition/fact asked in the question.",
+      "'12' does not satisfy the condition/fact asked in the question.",
+      "'11' does not satisfy the condition/fact asked in the question.",
+      "'14' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 4,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q006",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "simplification-and-algebra",
+    "objective": "Assess simplification and algebra",
+    "difficulty": "easy",
+    "text": "If x varies inversely as y³ - 1 and is equal to 7 when y = 2, find x when y = 6.",
+    "options": [
+      "49/215",
+      "49/216",
+      "50/216",
+      "51/215"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (49/215).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Correct. '49/215' matches the verified answer key for this question.\n\nB. Incorrect. '49/216' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '50/216' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '51/215' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'49/215' matches the verified answer key for this question.",
+      "'49/216' does not satisfy the condition/fact asked in the question.",
+      "'50/216' does not satisfy the condition/fact asked in the question.",
+      "'51/215' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 6,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q007",
+    "chapterId": "reasoning",
+    "topicId": "syllogism",
+    "objective": "Assess syllogism",
+    "difficulty": "difficult",
+    "text": "A question is followed by two statements numbered (I) and (II). You have to decide whether the data provided in the statements are sufficient to answer the question. Read both the statements and select the most appropriate answer.\nQuestion:\nFive friends, P, Q, R, S and T, are sitting around a circular table facing the centre. Who is sitting second to the left of T?\nStatements:\n(I) S sits second to the right of P. T sits to the immediate left of P.\n(II) Only one person sits between Q and R. P sits to the immediate left of R.",
+    "options": [
+      "Data in statement I alone is sufficient to answer the question while data in statement II is not.",
+      "Data in statements I and II together are not sufficient to answer the question.",
+      "Data in statement II alone is sufficient to answer the question while data in statement I is not.",
+      "Data in statements I and II together are sufficient to answer the question."
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (Data in statement I alone is sufficient to answer the question while data in statement II is not.).\n\nPlain-English Breakdown: Always draw a quick visual sketch (a circle, line, or numbered floor ladder) on rough paper and place the 'fixed' clues first (like 'only one above' or 'no one to the left') before filling in the flexible clues.\n\nA. Correct. 'Data in statement I alone is sufficient to answer the question while data in statement II is not.' matches the verified answer key for this question.\n\nB. Incorrect. 'Data in statements I and II together are not sufficient to answer the question.' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Data in statement II alone is sufficient to answer the question while data in statement I is not.' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Data in statements I and II together are sufficient to answer the question.' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Data in statement I alone is sufficient to answer the question while data in statement II is not.' matches the verified answer key for this question.",
+      "'Data in statements I and II together are not sufficient to answer the question.' does not satisfy the condition/fact asked in the question.",
+      "'Data in statement II alone is sufficient to answer the question while data in statement I is not.' does not satisfy the condition/fact asked in the question.",
+      "'Data in statements I and II together are sufficient to answer the question.' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 7,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q008",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "average",
+    "objective": "Assess average",
+    "difficulty": "medium",
+    "text": "The average age of Mohan and his four friends is 36 years. Mohan is 5 years older than the average age of his four friends. Determine Mohan's age in years.",
+    "options": [
+      "42",
+      "40",
+      "44",
+      "38"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (40).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. '42' does not satisfy the condition/fact asked in the question.\n\nB. Correct. '40' matches the verified answer key for this question.\n\nC. Incorrect. '44' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '38' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'42' does not satisfy the condition/fact asked in the question.",
+      "'40' matches the verified answer key for this question.",
+      "'44' does not satisfy the condition/fact asked in the question.",
+      "'38' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 8,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q009",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "pipes-and-cisterns",
+    "objective": "Assess pipes and cisterns",
+    "difficulty": "medium",
+    "text": "Two taps can fill a cistern in 2 hours and 47 hours respectively. A third tap can empty it in 47 hours. How long (in hours) will it take to fill the empty cistern, if all of them are opened together?",
+    "options": [
+      "5",
+      "4",
+      "3",
+      "2"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (2).\n\nPlain-English Breakdown: Skip messy fractions with the LCM bucket trick: pick a convenient total work size (the LCM of the given times), find how many units each person/pipe does per hour or day, add (or subtract for leaks), and divide total units by that combined rate.\n\nA. Incorrect. '5' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '4' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '3' does not satisfy the condition/fact asked in the question.\n\nD. Correct. '2' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'5' does not satisfy the condition/fact asked in the question.",
+      "'4' does not satisfy the condition/fact asked in the question.",
+      "'3' does not satisfy the condition/fact asked in the question.",
+      "'2' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 9,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": "semantic_overlap_review:rrb-ntpc:2026:16mar-s1:q019:0.929"
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q010",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "simplification-and-algebra",
+    "objective": "Assess simplification and algebra",
+    "difficulty": "medium",
+    "text": "If 'M' is the smallest perfect square number, which is exactly divisible by 12, 15 and 18, then find the sum of the digits of the quotient obtained, when M is divided by 25.",
+    "options": [
+      "8",
+      "9",
+      "7",
+      "6"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (9).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. '8' does not satisfy the condition/fact asked in the question.\n\nB. Correct. '9' matches the verified answer key for this question.\n\nC. Incorrect. '7' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '6' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'8' does not satisfy the condition/fact asked in the question.",
+      "'9' matches the verified answer key for this question.",
+      "'7' does not satisfy the condition/fact asked in the question.",
+      "'6' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 10,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q011",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "geometry",
+    "objective": "Assess geometry",
+    "difficulty": "medium",
+    "text": "What is the perimeter of a sector of a circle (in cm) if the radius of the circle is 10.5 cm and the angle subtended at the centre of the circle is 60°? (Use π = 22/7)",
+    "options": [
+      "32",
+      "43",
+      "41",
+      "37"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (32).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Correct. '32' matches the verified answer key for this question.\n\nB. Incorrect. '43' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '41' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '37' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'32' matches the verified answer key for this question.",
+      "'43' does not satisfy the condition/fact asked in the question.",
+      "'41' does not satisfy the condition/fact asked in the question.",
+      "'37' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 11,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q012",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "average",
+    "objective": "Assess average",
+    "difficulty": "easy",
+    "text": "The average price of three items of furniture is Rs 16875. If their prices are in the ratio 3:5:7, the price of the cheapest item (in Rs) is",
+    "options": [
+      "5625",
+      "3375",
+      "10125",
+      "7875"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (10125).\n\nPlain-English Breakdown: Treat ratios like equal shares or pizza slices. Add up the ratio parts to find what 1 slice equals, then multiply by the slice count you're asked for.\n\nA. Incorrect. '5625' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '3375' does not satisfy the condition/fact asked in the question.\n\nC. Correct. '10125' matches the verified answer key for this question.\n\nD. Incorrect. '7875' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'5625' does not satisfy the condition/fact asked in the question.",
+      "'3375' does not satisfy the condition/fact asked in the question.",
+      "'10125' matches the verified answer key for this question.",
+      "'7875' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 12,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q013",
+    "chapterId": "general-science-physics",
+    "topicId": "physics-fundamentals",
+    "objective": "Assess physics fundamentals",
+    "difficulty": "easy",
+    "text": "When light exits a prism, what is the result of its interaction with the prism surfaces?",
+    "options": [
+      "Light is refracted.",
+      "Light passes through without any change.",
+      "Light is only reflected.",
+      "Light is only absorbed."
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (Light is refracted.).\n\nPlain-English Breakdown: Picture the everyday science behind the rule: check which quantity is held constant and what formula links them (e.g., V = IR, P = VI, H = I²Rt, or mirror/lens sign rules).\n\nA. Correct. 'Light is refracted.' matches the verified answer key for this question.\n\nB. Incorrect. 'Light passes through without any change.' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Light is only reflected.' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Light is only absorbed.' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Light is refracted.' matches the verified answer key for this question.",
+      "'Light passes through without any change.' does not satisfy the condition/fact asked in the question.",
+      "'Light is only reflected.' does not satisfy the condition/fact asked in the question.",
+      "'Light is only absorbed.' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 13,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q014",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "percentage",
+    "objective": "Assess percentage",
+    "difficulty": "easy",
+    "text": "If A's salary is 37 % more than that of B, then how much percent is B's salary less than that of A (correct to 2 decimal places)?",
+    "options": [
+      "29.04%",
+      "30.86%",
+      "29.85%",
+      "27.01%"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (27.01%).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. '29.04%' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '30.86%' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '29.85%' does not satisfy the condition/fact asked in the question.\n\nD. Correct. '27.01%' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'29.04%' does not satisfy the condition/fact asked in the question.",
+      "'30.86%' does not satisfy the condition/fact asked in the question.",
+      "'29.85%' does not satisfy the condition/fact asked in the question.",
+      "'27.01%' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 14,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q015",
+    "chapterId": "general-science-chemistry",
+    "topicId": "chemistry-fundamentals",
+    "objective": "Assess chemistry fundamentals",
+    "difficulty": "easy",
+    "text": "In the reaction MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂, what is being reduced?",
+    "options": [
+      "Hydrogen (H)",
+      "Chlorine (Cl)",
+      "Oxygen (O)",
+      "Manganese (Mn)"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (Manganese (Mn)).\n\nPlain-English Breakdown: Anchor the concept in daily life: acids turn blue litmus red (low pH), bases feel soapy (high pH), oxidation means losing electrons or gaining oxygen, and balancing equations means keeping the same atom count on both sides.\n\nA. Incorrect. 'Hydrogen (H)' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'Chlorine (Cl)' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Oxygen (O)' does not satisfy the condition/fact asked in the question.\n\nD. Correct. 'Manganese (Mn)' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'Hydrogen (H)' does not satisfy the condition/fact asked in the question.",
+      "'Chlorine (Cl)' does not satisfy the condition/fact asked in the question.",
+      "'Oxygen (O)' does not satisfy the condition/fact asked in the question.",
+      "'Manganese (Mn)' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 15,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q018",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "ratio-and-proportion",
+    "objective": "Assess ratio and proportion",
+    "difficulty": "easy",
+    "text": "If the ratio of four angles of a quadrilateral is ∠A : ∠B : ∠C : ∠D :: 2 : 3 : 5 : 8, what is the value of ∠B?",
+    "options": [
+      "60°",
+      "90°",
+      "50°",
+      "40°"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (60°).\n\nPlain-English Breakdown: Treat ratios like equal shares or pizza slices. Add up the ratio parts to find what 1 slice equals, then multiply by the slice count you're asked for.\n\nA. Correct. '60°' matches the verified answer key for this question.\n\nB. Incorrect. '90°' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '50°' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '40°' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'60°' matches the verified answer key for this question.",
+      "'90°' does not satisfy the condition/fact asked in the question.",
+      "'50°' does not satisfy the condition/fact asked in the question.",
+      "'40°' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 18,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q019",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "simple-interest",
+    "objective": "Assess simple interest",
+    "difficulty": "easy",
+    "text": "Find the simple interest (in closest integral ₹) on ₹3000 at 8% per annum rate of interest for the period from 25 February 2024 to 26 April 2024",
+    "options": [
+      "41",
+      "39",
+      "38",
+      "40"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (40).\n\nPlain-English Breakdown: Think of Simple Interest like paying steady rent on borrowed money every single year: SI = (Principal × Rate × Time) ÷ 100. Plug in the given numbers (and for exact date spans, count the days carefully and divide by 365 — or 366 in a leap year like 2024!).\n\nA. Incorrect. '41' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '39' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '38' does not satisfy the condition/fact asked in the question.\n\nD. Correct. '40' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'41' does not satisfy the condition/fact asked in the question.",
+      "'39' does not satisfy the condition/fact asked in the question.",
+      "'38' does not satisfy the condition/fact asked in the question.",
+      "'40' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 19,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q020",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "statistics",
+    "objective": "Assess statistics",
+    "difficulty": "easy",
+    "text": "What is the median of the following data?\n50, 48, 40, 73, 29, 14, 89, 14, 51, 76, 78",
+    "options": [
+      "50.5",
+      "51",
+      "49.5",
+      "50"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (50).\n\nPlain-English Breakdown: First line up all the numbers from smallest to largest — don't skip sorting! The median is simply the middle number (or the average of the two middle numbers when the count is even).\n\nA. Incorrect. '50.5' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '51' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '49.5' does not satisfy the condition/fact asked in the question.\n\nD. Correct. '50' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'50.5' does not satisfy the condition/fact asked in the question.",
+      "'51' does not satisfy the condition/fact asked in the question.",
+      "'49.5' does not satisfy the condition/fact asked in the question.",
+      "'50' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 20,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q022",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "According to the Citizenship Amendment Act of 2019, individuals who entered India on or before _______ and belong to the Hindu, Sikh, Buddhist, Jain, Parsi or Christian community from Pakistan, Afghanistan or Bangladesh are eligible for citizenship.",
+    "options": [
+      "31 December 2014",
+      "31 December 2017",
+      "31 December 2016",
+      "31 December 2015"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (31 December 2014).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Correct. '31 December 2014' matches the verified answer key for this question.\n\nB. Incorrect. '31 December 2017' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '31 December 2016' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '31 December 2015' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'31 December 2014' matches the verified answer key for this question.",
+      "'31 December 2017' does not satisfy the condition/fact asked in the question.",
+      "'31 December 2016' does not satisfy the condition/fact asked in the question.",
+      "'31 December 2015' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 22,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q023",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "percentage",
+    "objective": "Assess percentage",
+    "difficulty": "easy",
+    "text": "A number when increased by 50 %', gives 2910. The number is:",
+    "options": [
+      "5820",
+      "1940",
+      "3880",
+      "970"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (1940).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. '5820' does not satisfy the condition/fact asked in the question.\n\nB. Correct. '1940' matches the verified answer key for this question.\n\nC. Incorrect. '3880' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '970' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'5820' does not satisfy the condition/fact asked in the question.",
+      "'1940' matches the verified answer key for this question.",
+      "'3880' does not satisfy the condition/fact asked in the question.",
+      "'970' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 23,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q025",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "mensuration",
+    "objective": "Assess mensuration",
+    "difficulty": "medium",
+    "text": "A cylindrical rod has an outer curved surface area of 4500 cm². If the length of the rod is 39 cm, then the outer radius (in cm) of the rod, correct to two places of decimal, is:\nTake π = 22/7",
+    "options": [
+      "18.36",
+      "20.93",
+      "20.48",
+      "18.25"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (18.36).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Correct. '18.36' matches the verified answer key for this question.\n\nB. Incorrect. '20.93' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '20.48' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '18.25' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'18.36' matches the verified answer key for this question.",
+      "'20.93' does not satisfy the condition/fact asked in the question.",
+      "'20.48' does not satisfy the condition/fact asked in the question.",
+      "'18.25' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 25,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q026",
+    "chapterId": "general-science-chemistry",
+    "topicId": "chemistry-fundamentals",
+    "objective": "Assess chemistry fundamentals",
+    "difficulty": "easy",
+    "text": "Why does a compass needle get deflected when brought near a bar magnet?",
+    "options": [
+      "The compass needle is non-magnetic.",
+      "The compass needle has electric charge.",
+      "The compass needle is a small bar magnet.",
+      "The compass needle is made of iron."
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (The compass needle is a small bar magnet.).\n\nPlain-English Breakdown: Anchor the concept in daily life: acids turn blue litmus red (low pH), bases feel soapy (high pH), oxidation means losing electrons or gaining oxygen, and balancing equations means keeping the same atom count on both sides.\n\nA. Incorrect. 'The compass needle is non-magnetic.' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'The compass needle has electric charge.' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'The compass needle is a small bar magnet.' matches the verified answer key for this question.\n\nD. Incorrect. 'The compass needle is made of iron.' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'The compass needle is non-magnetic.' does not satisfy the condition/fact asked in the question.",
+      "'The compass needle has electric charge.' does not satisfy the condition/fact asked in the question.",
+      "'The compass needle is a small bar magnet.' matches the verified answer key for this question.",
+      "'The compass needle is made of iron.' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 26,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q028",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "Where was the Swachh Vayu Diwas celebrated in India to combat air pollution in 2024?",
+    "options": [
+      "Indore",
+      "Jaipur",
+      "Bhopal",
+      "Chandigarh"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (Jaipur).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Incorrect. 'Indore' does not satisfy the condition/fact asked in the question.\n\nB. Correct. 'Jaipur' matches the verified answer key for this question.\n\nC. Incorrect. 'Bhopal' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Chandigarh' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Indore' does not satisfy the condition/fact asked in the question.",
+      "'Jaipur' matches the verified answer key for this question.",
+      "'Bhopal' does not satisfy the condition/fact asked in the question.",
+      "'Chandigarh' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 28,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q030",
+    "chapterId": "reasoning",
+    "topicId": "analogies-and-patterns",
+    "objective": "Assess analogies and patterns",
+    "difficulty": "medium",
+    "text": "B, C, D, F and H have different marks. Only one person has scored between B and D. Only three people have scored between H and B. No one has scored between F and B and F's score is more than B's score. How many people have scored less than C?",
+    "options": [
+      "One",
+      "Four",
+      "Three",
+      "Two"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (Three).\n\nPlain-English Breakdown: Write the alphabet positions (A=1 to Z=26) or apply the given symbol swap carefully on paper, checking left-to-right order so you don't drop a step.\n\nA. Incorrect. 'One' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'Four' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'Three' matches the verified answer key for this question.\n\nD. Incorrect. 'Two' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'One' does not satisfy the condition/fact asked in the question.",
+      "'Four' does not satisfy the condition/fact asked in the question.",
+      "'Three' matches the verified answer key for this question.",
+      "'Two' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 30,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q031",
+    "chapterId": "reasoning",
+    "topicId": "classification",
+    "objective": "Assess classification",
+    "difficulty": "difficult",
+    "text": "Three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which is the letter-cluster pair that does NOT belong to that group? (Note: The odd one out is not based on the number of consonants/vowels or their positions in the letter-cluster.)",
+    "options": [
+      "TQ - MJ",
+      "ZW - SP",
+      "NK - GD",
+      "RV - KJ"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (RV - KJ).\n\nPlain-English Breakdown: Write the alphabet positions (A=1 to Z=26) or apply the given symbol swap carefully on paper, checking left-to-right order so you don't drop a step.\n\nA. Incorrect. 'TQ - MJ' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'ZW - SP' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'NK - GD' does not satisfy the condition/fact asked in the question.\n\nD. Correct. 'RV - KJ' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'TQ - MJ' does not satisfy the condition/fact asked in the question.",
+      "'ZW - SP' does not satisfy the condition/fact asked in the question.",
+      "'NK - GD' does not satisfy the condition/fact asked in the question.",
+      "'RV - KJ' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 31,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q034",
+    "chapterId": "reasoning",
+    "topicId": "analogies-and-patterns",
+    "objective": "Assess analogies and patterns",
+    "difficulty": "difficult",
+    "text": "Two sets of numbers are given below. In each set of numbers, certain mathematical operation(s) on the first number result(s) in the second number. Similarly, certain mathematical operation(s) on the second number result(s) in the third number and so on. Which of the given options follows the same set of operations as in the given sets? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding / subtracting /multiplying to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)\n6-36-46-92; 7-49-59-118",
+    "options": [
+      "5-25-35-70",
+      "4-16-26-62",
+      "3-9-29-58",
+      "8-64-74-138"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (5-25-35-70).\n\nPlain-English Breakdown: Write the alphabet positions (A=1 to Z=26) or apply the given symbol swap carefully on paper, checking left-to-right order so you don't drop a step.\n\nA. Correct. '5-25-35-70' matches the verified answer key for this question.\n\nB. Incorrect. '4-16-26-62' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '3-9-29-58' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '8-64-74-138' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'5-25-35-70' matches the verified answer key for this question.",
+      "'4-16-26-62' does not satisfy the condition/fact asked in the question.",
+      "'3-9-29-58' does not satisfy the condition/fact asked in the question.",
+      "'8-64-74-138' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 34,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q035",
+    "chapterId": "reasoning",
+    "topicId": "analogies-and-patterns",
+    "objective": "Assess analogies and patterns",
+    "difficulty": "difficult",
+    "text": "7 is related to 9.8 following a certain logic. Following the same logic, 11 is related to\n15.4. To which of the given options is 9 related, following the same logic? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding/subtracting/multiplying to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+    "options": [
+      "13.8",
+      "12.4",
+      "12.6",
+      "11.6"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (12.6).\n\nPlain-English Breakdown: Write the alphabet positions (A=1 to Z=26) or apply the given symbol swap carefully on paper, checking left-to-right order so you don't drop a step.\n\nA. Incorrect. '13.8' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '12.4' does not satisfy the condition/fact asked in the question.\n\nC. Correct. '12.6' matches the verified answer key for this question.\n\nD. Incorrect. '11.6' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'13.8' does not satisfy the condition/fact asked in the question.",
+      "'12.4' does not satisfy the condition/fact asked in the question.",
+      "'12.6' matches the verified answer key for this question.",
+      "'11.6' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 35,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q037",
+    "chapterId": "general-science-chemistry",
+    "topicId": "chemistry-fundamentals",
+    "objective": "Assess chemistry fundamentals",
+    "difficulty": "easy",
+    "text": "What is the thread-like structure in Rhizopus?",
+    "options": [
+      "Spores",
+      "Hyphae",
+      "Sporangia",
+      "Blobs"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (Hyphae).\n\nPlain-English Breakdown: Anchor the concept in daily life: acids turn blue litmus red (low pH), bases feel soapy (high pH), oxidation means losing electrons or gaining oxygen, and balancing equations means keeping the same atom count on both sides.\n\nA. Incorrect. 'Spores' does not satisfy the condition/fact asked in the question.\n\nB. Correct. 'Hyphae' matches the verified answer key for this question.\n\nC. Incorrect. 'Sporangia' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Blobs' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Spores' does not satisfy the condition/fact asked in the question.",
+      "'Hyphae' matches the verified answer key for this question.",
+      "'Sporangia' does not satisfy the condition/fact asked in the question.",
+      "'Blobs' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 37,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q038",
+    "chapterId": "general-science-biology",
+    "topicId": "biology-fundamentals",
+    "objective": "Assess biology fundamentals",
+    "difficulty": "easy",
+    "text": "Which of the following helps a developing embryo to expel waste products in case of humans?",
+    "options": [
+      "Placenta",
+      "Cervix",
+      "Oviduct",
+      "Ovary"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (Placenta).\n\nPlain-English Breakdown: Think of how living things grow, adapt, and pass traits along: connect the term directly to its plant/body part or real-world example (like Bryophyllum leaves, Mendel's peas, or binary fission).\n\nA. Correct. 'Placenta' matches the verified answer key for this question.\n\nB. Incorrect. 'Cervix' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Oviduct' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Ovary' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Placenta' matches the verified answer key for this question.",
+      "'Cervix' does not satisfy the condition/fact asked in the question.",
+      "'Oviduct' does not satisfy the condition/fact asked in the question.",
+      "'Ovary' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 38,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q040",
+    "chapterId": "reasoning",
+    "topicId": "series",
+    "objective": "Assess series",
+    "difficulty": "medium",
+    "text": "Which of the following letter-number clusters will replace the question mark (?) in the given series to make it logically complete?\nQTW 13, MPS 19, ILO 25, EHK 31, ADG 37, ?",
+    "options": [
+      "WZC 47",
+      "ZZC 43",
+      "WGC 43",
+      "WZC 43"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (WZC 43).\n\nPlain-English Breakdown: Put the step-by-step differences between side-by-side items on rough paper first. Most exam series follow either steady jumps (+d), growing jumps (+2, +4, +6...), or alternating patterns.\n\nA. Incorrect. 'WZC 47' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'ZZC 43' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'WGC 43' does not satisfy the condition/fact asked in the question.\n\nD. Correct. 'WZC 43' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'WZC 47' does not satisfy the condition/fact asked in the question.",
+      "'ZZC 43' does not satisfy the condition/fact asked in the question.",
+      "'WGC 43' does not satisfy the condition/fact asked in the question.",
+      "'WZC 43' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 40,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q041",
+    "chapterId": "reasoning",
+    "topicId": "classification",
+    "objective": "Assess classification",
+    "difficulty": "difficult",
+    "text": "Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which letter-cluster pair DOES NOT belong to that group? (Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+    "options": [
+      "FI-NS",
+      "VY-CI",
+      "HK-OU",
+      "SV-ZF"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (FI-NS).\n\nPlain-English Breakdown: Write the alphabet positions (A=1 to Z=26) or apply the given symbol swap carefully on paper, checking left-to-right order so you don't drop a step.\n\nA. Correct. 'FI-NS' matches the verified answer key for this question.\n\nB. Incorrect. 'VY-CI' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'HK-OU' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'SV-ZF' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'FI-NS' matches the verified answer key for this question.",
+      "'VY-CI' does not satisfy the condition/fact asked in the question.",
+      "'HK-OU' does not satisfy the condition/fact asked in the question.",
+      "'SV-ZF' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 41,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": "semantic_overlap_review:rrb:je:2024:cbt-1:2024-12-16:shift-03:q031:0.783"
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q042",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "Space Kidz India has launched the ShakthiSAT mission to train _________ girls aged 14- 18 from 108 countries in space technology, aiming for a satellite launch under ISRO's Chandrayaan-4 mission in 2026.",
+    "options": [
+      "12,000",
+      "5000",
+      "10,000",
+      "7500"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (12,000).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Correct. '12,000' matches the verified answer key for this question.\n\nB. Incorrect. '5000' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '10,000' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '7500' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'12,000' matches the verified answer key for this question.",
+      "'5000' does not satisfy the condition/fact asked in the question.",
+      "'10,000' does not satisfy the condition/fact asked in the question.",
+      "'7500' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 42,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q043",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "statistics",
+    "objective": "Assess statistics",
+    "difficulty": "easy",
+    "text": "The mean marks of the following distribution is:\nMarks Obtained No. of Students 83 9 73 5 20 18 82 16",
+    "options": [
+      "57",
+      "78",
+      "50",
+      "58"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (58).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. '57' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '78' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '50' does not satisfy the condition/fact asked in the question.\n\nD. Correct. '58' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'57' does not satisfy the condition/fact asked in the question.",
+      "'78' does not satisfy the condition/fact asked in the question.",
+      "'50' does not satisfy the condition/fact asked in the question.",
+      "'58' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 43,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q044",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "What is the correct sequence of following mountain ranges of India from north to south?\n1. Vindhya Range 2. Aravalli Range 3. Ajanta Range 4. Satpura Range",
+    "options": [
+      "2, 1, 3, 4",
+      "1, 2, 4, 3",
+      "2, 1, 4, 3",
+      "1, 2, 3, 4"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (2, 1, 4, 3).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Incorrect. '2, 1, 3, 4' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '1, 2, 4, 3' does not satisfy the condition/fact asked in the question.\n\nC. Correct. '2, 1, 4, 3' matches the verified answer key for this question.\n\nD. Incorrect. '1, 2, 3, 4' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'2, 1, 3, 4' does not satisfy the condition/fact asked in the question.",
+      "'1, 2, 4, 3' does not satisfy the condition/fact asked in the question.",
+      "'2, 1, 4, 3' matches the verified answer key for this question.",
+      "'1, 2, 3, 4' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 44,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q045",
+    "chapterId": "reasoning",
+    "topicId": "series",
+    "objective": "Assess series",
+    "difficulty": "difficult",
+    "text": "Refer to the following number and symbol series and answer the question that follows. Counting to be done from left to right only.\n(Left) 7 % > 9 2 & 4 < 3 # 8 $ 5 * 6 ^ # 1 (Right)\nIf all the symbols are dropped from the series, which of the following will be third from the left?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "8"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (2).\n\nPlain-English Breakdown: Put the step-by-step differences between side-by-side items on rough paper first. Most exam series follow either steady jumps (+d), growing jumps (+2, +4, +6...), or alternating patterns.\n\nA. Correct. '2' matches the verified answer key for this question.\n\nB. Incorrect. '4' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '3' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '8' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'2' matches the verified answer key for this question.",
+      "'4' does not satisfy the condition/fact asked in the question.",
+      "'3' does not satisfy the condition/fact asked in the question.",
+      "'8' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 45,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q047",
+    "chapterId": "reasoning",
+    "topicId": "mathematical-operations",
+    "objective": "Assess mathematical operations",
+    "difficulty": "medium",
+    "text": "What will come in the place of the question mark (?) in the following equation if '+' and '−' are interchanged and '÷' and '×' are interchanged?\n51 − 8 ÷ 2 + 6 × 2 = ?",
+    "options": [
+      "71",
+      "66",
+      "64",
+      "70"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (64).\n\nPlain-English Breakdown: Write the alphabet positions (A=1 to Z=26) or apply the given symbol swap carefully on paper, checking left-to-right order so you don't drop a step.\n\nA. Incorrect. '71' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '66' does not satisfy the condition/fact asked in the question.\n\nC. Correct. '64' matches the verified answer key for this question.\n\nD. Incorrect. '70' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'71' does not satisfy the condition/fact asked in the question.",
+      "'66' does not satisfy the condition/fact asked in the question.",
+      "'64' matches the verified answer key for this question.",
+      "'70' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 47,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q048",
+    "chapterId": "general-science-chemistry",
+    "topicId": "chemistry-fundamentals",
+    "objective": "Assess chemistry fundamentals",
+    "difficulty": "easy",
+    "text": "Which of the following metals is least likely to corrode in moist air?",
+    "options": [
+      "Zinc",
+      "Iron",
+      "Magnesium",
+      "Copper"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (Copper).\n\nPlain-English Breakdown: Anchor the concept in daily life: acids turn blue litmus red (low pH), bases feel soapy (high pH), oxidation means losing electrons or gaining oxygen, and balancing equations means keeping the same atom count on both sides.\n\nA. Incorrect. 'Zinc' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'Iron' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Magnesium' does not satisfy the condition/fact asked in the question.\n\nD. Correct. 'Copper' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'Zinc' does not satisfy the condition/fact asked in the question.",
+      "'Iron' does not satisfy the condition/fact asked in the question.",
+      "'Magnesium' does not satisfy the condition/fact asked in the question.",
+      "'Copper' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 48,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q049",
+    "chapterId": "reasoning",
+    "topicId": "series",
+    "objective": "Assess series",
+    "difficulty": "easy",
+    "text": "What should come in place of the question mark (?) in the given series based on the English alphabetical order?\nGNK IPM KRO MTQ ?",
+    "options": [
+      "OVR",
+      "OUS",
+      "OVS",
+      "OUR"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (OVS).\n\nPlain-English Breakdown: Put the step-by-step differences between side-by-side items on rough paper first. Most exam series follow either steady jumps (+d), growing jumps (+2, +4, +6...), or alternating patterns.\n\nA. Incorrect. 'OVR' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'OUS' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'OVS' matches the verified answer key for this question.\n\nD. Incorrect. 'OUR' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'OVR' does not satisfy the condition/fact asked in the question.",
+      "'OUS' does not satisfy the condition/fact asked in the question.",
+      "'OVS' matches the verified answer key for this question.",
+      "'OUR' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 49,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q050",
+    "chapterId": "general-science-physics",
+    "topicId": "physics-fundamentals",
+    "objective": "Assess physics fundamentals",
+    "difficulty": "easy",
+    "text": "In the case of a thin lens, how are the centres of curvature typically positioned relative to the optical centre?",
+    "options": [
+      "They are equidistant from the optical centre.",
+      "They are located on the lens surface itself.",
+      "They are closer to the edge than to the optical centre.",
+      "They coincide with the optical centre."
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (They are equidistant from the optical centre.).\n\nPlain-English Breakdown: Picture the everyday science behind the rule: check which quantity is held constant and what formula links them (e.g., V = IR, P = VI, H = I²Rt, or mirror/lens sign rules).\n\nA. Correct. 'They are equidistant from the optical centre.' matches the verified answer key for this question.\n\nB. Incorrect. 'They are located on the lens surface itself.' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'They are closer to the edge than to the optical centre.' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'They coincide with the optical centre.' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'They are equidistant from the optical centre.' matches the verified answer key for this question.",
+      "'They are located on the lens surface itself.' does not satisfy the condition/fact asked in the question.",
+      "'They are closer to the edge than to the optical centre.' does not satisfy the condition/fact asked in the question.",
+      "'They coincide with the optical centre.' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 50,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q052",
+    "chapterId": "general-science-physics",
+    "topicId": "physics-fundamentals",
+    "objective": "Assess physics fundamentals",
+    "difficulty": "easy",
+    "text": "Which of the following factors directly affects the resistance of a conductor?",
+    "options": [
+      "Length of the conductor",
+      "Power of the conductor",
+      "Voltage across the conductor",
+      "Current through the conductor"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (Length of the conductor).\n\nPlain-English Breakdown: Picture the everyday science behind the rule: check which quantity is held constant and what formula links them (e.g., V = IR, P = VI, H = I²Rt, or mirror/lens sign rules).\n\nA. Correct. 'Length of the conductor' matches the verified answer key for this question.\n\nB. Incorrect. 'Power of the conductor' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Voltage across the conductor' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Current through the conductor' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Length of the conductor' matches the verified answer key for this question.",
+      "'Power of the conductor' does not satisfy the condition/fact asked in the question.",
+      "'Voltage across the conductor' does not satisfy the condition/fact asked in the question.",
+      "'Current through the conductor' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 52,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q053",
+    "chapterId": "general-science-physics",
+    "topicId": "physics-fundamentals",
+    "objective": "Assess physics fundamentals",
+    "difficulty": "easy",
+    "text": "Why might surgical family planning methods be risky if not done correctly?",
+    "options": [
+      "They can lead to infections or complications.",
+      "They might prevent ovulation.",
+      "They may cause hormonal side effects.",
+      "They can increase fertility."
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (They can lead to infections or complications.).\n\nPlain-English Breakdown: Picture the everyday science behind the rule: check which quantity is held constant and what formula links them (e.g., V = IR, P = VI, H = I²Rt, or mirror/lens sign rules).\n\nA. Correct. 'They can lead to infections or complications.' matches the verified answer key for this question.\n\nB. Incorrect. 'They might prevent ovulation.' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'They may cause hormonal side effects.' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'They can increase fertility.' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'They can lead to infections or complications.' matches the verified answer key for this question.",
+      "'They might prevent ovulation.' does not satisfy the condition/fact asked in the question.",
+      "'They may cause hormonal side effects.' does not satisfy the condition/fact asked in the question.",
+      "'They can increase fertility.' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 53,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q054",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "pipes-and-cisterns",
+    "objective": "Assess pipes and cisterns",
+    "difficulty": "medium",
+    "text": "Two pipes can fill a tank in 20 hours and 90 hours, respectively. The time (in hours) required to fill the tank when both pipes are opened simultaneously is:",
+    "options": [
+      "179/9",
+      "183/8",
+      "177/13",
+      "180/11"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (180/11).\n\nPlain-English Breakdown: Skip messy fractions with the LCM bucket trick: pick a convenient total work size (the LCM of the given times), find how many units each person/pipe does per hour or day, add (or subtract for leaks), and divide total units by that combined rate.\n\nA. Incorrect. '179/9' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '183/8' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '177/13' does not satisfy the condition/fact asked in the question.\n\nD. Correct. '180/11' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'179/9' does not satisfy the condition/fact asked in the question.",
+      "'183/8' does not satisfy the condition/fact asked in the question.",
+      "'177/13' does not satisfy the condition/fact asked in the question.",
+      "'180/11' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 54,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q057",
+    "chapterId": "reasoning",
+    "topicId": "puzzles",
+    "objective": "Assess puzzles",
+    "difficulty": "difficult",
+    "text": "Q, R, S, T, U and V live on six different floors of the same building. The lowermost floor in the building is numbered 1, the floor above it, number 2 and so on till the topmost floor is numbered 6. S lives on the third floor. Only two people live between S and U. R lives on one of the floors below U but immediately above Q. Q does not live on the fourth floor. V lives on an odd numbered floor. How many people live between T and Q?",
+    "options": [
+      "Four",
+      "Three",
+      "Two",
+      "One"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (Two).\n\nPlain-English Breakdown: Always draw a quick visual sketch (a circle, line, or numbered floor ladder) on rough paper and place the 'fixed' clues first (like 'only one above' or 'no one to the left') before filling in the flexible clues.\n\nA. Incorrect. 'Four' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'Three' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'Two' matches the verified answer key for this question.\n\nD. Incorrect. 'One' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Four' does not satisfy the condition/fact asked in the question.",
+      "'Three' does not satisfy the condition/fact asked in the question.",
+      "'Two' matches the verified answer key for this question.",
+      "'One' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 57,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q059",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "Which of the following is related to Article 84 of the Constitution?",
+    "options": [
+      "Disqualification for membership Annual",
+      "Financial Statement Qualification for",
+      "membership of Parliament Ordinance",
+      "making Power of President"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (membership of Parliament Ordinance).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Incorrect. 'Disqualification for membership Annual' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'Financial Statement Qualification for' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'membership of Parliament Ordinance' matches the verified answer key for this question.\n\nD. Incorrect. 'making Power of President' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Disqualification for membership Annual' does not satisfy the condition/fact asked in the question.",
+      "'Financial Statement Qualification for' does not satisfy the condition/fact asked in the question.",
+      "'membership of Parliament Ordinance' matches the verified answer key for this question.",
+      "'making Power of President' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 59,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q060",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "The Moplah Rebellion of 1921 took place in which of the following regions?",
+    "options": [
+      "Punjab",
+      "Bengal",
+      "Kerala",
+      "Assam"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (Kerala).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Incorrect. 'Punjab' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'Bengal' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'Kerala' matches the verified answer key for this question.\n\nD. Incorrect. 'Assam' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Punjab' does not satisfy the condition/fact asked in the question.",
+      "'Bengal' does not satisfy the condition/fact asked in the question.",
+      "'Kerala' matches the verified answer key for this question.",
+      "'Assam' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 60,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q061",
+    "chapterId": "general-science-biology",
+    "topicId": "biology-fundamentals",
+    "objective": "Assess biology fundamentals",
+    "difficulty": "easy",
+    "text": "What is the final product of sexual reproduction in plants?",
+    "options": [
+      "Leaves",
+      "Seeds",
+      "Flowers",
+      "Fruits"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (Seeds).\n\nPlain-English Breakdown: Think of how living things grow, adapt, and pass traits along: connect the term directly to its plant/body part or real-world example (like Bryophyllum leaves, Mendel's peas, or binary fission).\n\nA. Incorrect. 'Leaves' does not satisfy the condition/fact asked in the question.\n\nB. Correct. 'Seeds' matches the verified answer key for this question.\n\nC. Incorrect. 'Flowers' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Fruits' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Leaves' does not satisfy the condition/fact asked in the question.",
+      "'Seeds' matches the verified answer key for this question.",
+      "'Flowers' does not satisfy the condition/fact asked in the question.",
+      "'Fruits' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 61,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q062",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "ratio-and-proportion",
+    "objective": "Assess ratio and proportion",
+    "difficulty": "easy",
+    "text": "Which of the following ratio is smallest?",
+    "options": [
+      "17 : 39",
+      "23 : 48",
+      "10 : 36",
+      "15 : 33"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (10 : 36).\n\nPlain-English Breakdown: Treat ratios like equal shares or pizza slices. Add up the ratio parts to find what 1 slice equals, then multiply by the slice count you're asked for.\n\nA. Incorrect. '17 : 39' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '23 : 48' does not satisfy the condition/fact asked in the question.\n\nC. Correct. '10 : 36' matches the verified answer key for this question.\n\nD. Incorrect. '15 : 33' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'17 : 39' does not satisfy the condition/fact asked in the question.",
+      "'23 : 48' does not satisfy the condition/fact asked in the question.",
+      "'10 : 36' matches the verified answer key for this question.",
+      "'15 : 33' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 62,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q064",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "ratio-and-proportion",
+    "objective": "Assess ratio and proportion",
+    "difficulty": "easy",
+    "text": "If x is inversely proportional to y, and y = 7 when x = 5, find the value of x, when y = 90.",
+    "options": [
+      "7/18",
+      "7/19",
+      "9/21",
+      "8/19"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (7/18).\n\nPlain-English Breakdown: Treat ratios like equal shares or pizza slices. Add up the ratio parts to find what 1 slice equals, then multiply by the slice count you're asked for.\n\nA. Correct. '7/18' matches the verified answer key for this question.\n\nB. Incorrect. '7/19' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '9/21' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '8/19' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'7/18' matches the verified answer key for this question.",
+      "'7/19' does not satisfy the condition/fact asked in the question.",
+      "'9/21' does not satisfy the condition/fact asked in the question.",
+      "'8/19' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 64,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q065",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "time-speed-distance",
+    "objective": "Assess time speed distance",
+    "difficulty": "medium",
+    "text": "Find the total time taken by boat to travel upstream and downstream, if the distance travel in each direction (upstream and downstream) is 270km. If speed of boat is 24 km/h and speed of current is 21 km/h.",
+    "options": [
+      "104 hours",
+      "87 hours",
+      "96 hours",
+      "106 hours"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (96 hours).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. '104 hours' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '87 hours' does not satisfy the condition/fact asked in the question.\n\nC. Correct. '96 hours' matches the verified answer key for this question.\n\nD. Incorrect. '106 hours' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'104 hours' does not satisfy the condition/fact asked in the question.",
+      "'87 hours' does not satisfy the condition/fact asked in the question.",
+      "'96 hours' matches the verified answer key for this question.",
+      "'106 hours' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 65,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q067",
+    "chapterId": "general-science-chemistry",
+    "topicId": "chemistry-fundamentals",
+    "objective": "Assess chemistry fundamentals",
+    "difficulty": "easy",
+    "text": "The knowledge of which two subjects played key role in formulating laws of Inheritance?",
+    "options": [
+      "Maths and Science",
+      "Geography and Philosophy",
+      "Philosophy and Science",
+      "Maths and History"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (Maths and Science).\n\nPlain-English Breakdown: Anchor the concept in daily life: acids turn blue litmus red (low pH), bases feel soapy (high pH), oxidation means losing electrons or gaining oxygen, and balancing equations means keeping the same atom count on both sides.\n\nA. Correct. 'Maths and Science' matches the verified answer key for this question.\n\nB. Incorrect. 'Geography and Philosophy' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Philosophy and Science' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Maths and History' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Maths and Science' matches the verified answer key for this question.",
+      "'Geography and Philosophy' does not satisfy the condition/fact asked in the question.",
+      "'Philosophy and Science' does not satisfy the condition/fact asked in the question.",
+      "'Maths and History' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 67,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q069",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "time-speed-distance",
+    "objective": "Assess time speed distance",
+    "difficulty": "easy",
+    "text": "Akshat completes his journey in 10 hours. He covers half the distance at 72 km/h and the rest at 36 km/h. What is the length of the journey (in Km)?",
+    "options": [
+      "481",
+      "480",
+      "473",
+      "471"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (480).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. '481' does not satisfy the condition/fact asked in the question.\n\nB. Correct. '480' matches the verified answer key for this question.\n\nC. Incorrect. '473' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '471' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'481' does not satisfy the condition/fact asked in the question.",
+      "'480' matches the verified answer key for this question.",
+      "'473' does not satisfy the condition/fact asked in the question.",
+      "'471' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 69,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q071",
+    "chapterId": "reasoning",
+    "topicId": "coding-decoding",
+    "objective": "Assess coding decoding",
+    "difficulty": "medium",
+    "text": "In a certain code language,'fast and furious' is coded as 'bo li ke','quick is furious' is coded as 'ke ra ng' and'fast but quick' is coded as 'ng li ty'.What is the code for 'furious' in that language?",
+    "options": [
+      "bo",
+      "ra",
+      "li",
+      "ke"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (ke).\n\nPlain-English Breakdown: Line up the sentences side by side and circle words that appear in TWO sentences — the code word that also appears in both MUST belong to that shared word!\n\nA. Incorrect. 'bo' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'ra' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'li' does not satisfy the condition/fact asked in the question.\n\nD. Correct. 'ke' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'bo' does not satisfy the condition/fact asked in the question.",
+      "'ra' does not satisfy the condition/fact asked in the question.",
+      "'li' does not satisfy the condition/fact asked in the question.",
+      "'ke' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 71,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q072",
+    "chapterId": "reasoning",
+    "topicId": "series",
+    "objective": "Assess series",
+    "difficulty": "difficult",
+    "text": "Refer to the given number, symbol series and answer the question that follows. Counting to be done from left to right only.\n(Left) 2 3 $ 7 5 & 6 % 3 $ # 9 @ ) 7 + 6 ? > ? 4 7 5 $ (Right)\nHow many such numbers are there each of which is immediately preceded by a symbol and also immediately followed by another symbol?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (5).\n\nPlain-English Breakdown: Put the step-by-step differences between side-by-side items on rough paper first. Most exam series follow either steady jumps (+d), growing jumps (+2, +4, +6...), or alternating patterns.\n\nA. Incorrect. '4' does not satisfy the condition/fact asked in the question.\n\nB. Correct. '5' matches the verified answer key for this question.\n\nC. Incorrect. '6' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '7' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'4' does not satisfy the condition/fact asked in the question.",
+      "'5' matches the verified answer key for this question.",
+      "'6' does not satisfy the condition/fact asked in the question.",
+      "'7' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 72,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q074",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "profit-and-loss",
+    "objective": "Assess profit and loss",
+    "difficulty": "medium",
+    "text": "A shopkeeper sells an item for ₹287.7 after giving two successive discounts of 86% and 85% on its marked price. Had he not given any discount, he would have earned a profit of 37%. What is the cost price (in ₹) of the item?",
+    "options": [
+      "10000",
+      "10038",
+      "9958",
+      "10046"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (10000).\n\nPlain-English Breakdown: In real life, always start profit/loss percentage from Cost Price (what you paid) and discount percentage from Marked Price (the price tag). Comparing against the right starting base keeps you away from the most common exam trap.\n\nA. Correct. '10000' matches the verified answer key for this question.\n\nB. Incorrect. '10038' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '9958' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '10046' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'10000' matches the verified answer key for this question.",
+      "'10038' does not satisfy the condition/fact asked in the question.",
+      "'9958' does not satisfy the condition/fact asked in the question.",
+      "'10046' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 74,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q075",
+    "chapterId": "general-science-biology",
+    "topicId": "biology-fundamentals",
+    "objective": "Assess biology fundamentals",
+    "difficulty": "easy",
+    "text": "In plants, spore formation is a mode of reproduction that involves the production of spores. Which of the following statements about spore formation is true?",
+    "options": [
+      "Spores are a form of vegetative propagation in angiosperms only.",
+      "Spores are formed through sexual reproduction in plants.",
+      "Spores are produced by flowers, and they grow into seeds.",
+      "Spores are produced by non-flowering plants like ferns and mosses, and they grow into new plants."
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (Spores are produced by non-flowering plants like ferns and mosses, and they grow into new plants.).\n\nPlain-English Breakdown: Think of how living things grow, adapt, and pass traits along: connect the term directly to its plant/body part or real-world example (like Bryophyllum leaves, Mendel's peas, or binary fission).\n\nA. Incorrect. 'Spores are a form of vegetative propagation in angiosperms only.' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'Spores are formed through sexual reproduction in plants.' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Spores are produced by flowers, and they grow into seeds.' does not satisfy the condition/fact asked in the question.\n\nD. Correct. 'Spores are produced by non-flowering plants like ferns and mosses, and they grow into new plants.' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'Spores are a form of vegetative propagation in angiosperms only.' does not satisfy the condition/fact asked in the question.",
+      "'Spores are formed through sexual reproduction in plants.' does not satisfy the condition/fact asked in the question.",
+      "'Spores are produced by flowers, and they grow into seeds.' does not satisfy the condition/fact asked in the question.",
+      "'Spores are produced by non-flowering plants like ferns and mosses, and they grow into new plants.' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 75,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q077",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "simplification-and-algebra",
+    "objective": "Assess simplification and algebra",
+    "difficulty": "easy",
+    "text": "Find the value of 2.5 × 4 + 3.68 ÷ 4 − 8.46 × 2 + 7.365 × 4 + 2.8 × 3 − 1.675 × 2.",
+    "options": [
+      "27.98",
+      "28.96",
+      "28.51",
+      "27.21"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (28.51).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. '27.98' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '28.96' does not satisfy the condition/fact asked in the question.\n\nC. Correct. '28.51' matches the verified answer key for this question.\n\nD. Incorrect. '27.21' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'27.98' does not satisfy the condition/fact asked in the question.",
+      "'28.96' does not satisfy the condition/fact asked in the question.",
+      "'28.51' matches the verified answer key for this question.",
+      "'27.21' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 77,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q078",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "At which of the following places is the tomb of Sher Shah located?",
+    "options": [
+      "Patna",
+      "Lahore",
+      "Sasaram",
+      "Agra"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (Sasaram).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Incorrect. 'Patna' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'Lahore' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'Sasaram' matches the verified answer key for this question.\n\nD. Incorrect. 'Agra' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Patna' does not satisfy the condition/fact asked in the question.",
+      "'Lahore' does not satisfy the condition/fact asked in the question.",
+      "'Sasaram' matches the verified answer key for this question.",
+      "'Agra' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 78,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q080",
+    "chapterId": "reasoning",
+    "topicId": "analogies-and-patterns",
+    "objective": "Assess analogies and patterns",
+    "difficulty": "medium",
+    "text": "In a row of people all facing north, Shakshi is 11th from the left end. Ravi is 12th from the left end. Ravi is exactly between Shakshi and Ron. If Ron is 14th from the right end of the row, how many people are there in the row?",
+    "options": [
+      "25",
+      "26",
+      "27",
+      "28"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (26).\n\nPlain-English Breakdown: Write the alphabet positions (A=1 to Z=26) or apply the given symbol swap carefully on paper, checking left-to-right order so you don't drop a step.\n\nA. Incorrect. '25' does not satisfy the condition/fact asked in the question.\n\nB. Correct. '26' matches the verified answer key for this question.\n\nC. Incorrect. '27' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '28' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'25' does not satisfy the condition/fact asked in the question.",
+      "'26' matches the verified answer key for this question.",
+      "'27' does not satisfy the condition/fact asked in the question.",
+      "'28' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 80,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q081",
+    "chapterId": "general-science-chemistry",
+    "topicId": "chemistry-fundamentals",
+    "objective": "Assess chemistry fundamentals",
+    "difficulty": "easy",
+    "text": "Which of the following statements is true about the pH of a neutral solution at 25°C?",
+    "options": [
+      "The pH is greater than 7.",
+      "The pH is not equal to 7.",
+      "The pH is less than 7.",
+      "The pH is equal to 7."
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (The pH is equal to 7.).\n\nPlain-English Breakdown: Anchor the concept in daily life: acids turn blue litmus red (low pH), bases feel soapy (high pH), oxidation means losing electrons or gaining oxygen, and balancing equations means keeping the same atom count on both sides.\n\nA. Incorrect. 'The pH is greater than 7.' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'The pH is not equal to 7.' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'The pH is less than 7.' does not satisfy the condition/fact asked in the question.\n\nD. Correct. 'The pH is equal to 7.' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'The pH is greater than 7.' does not satisfy the condition/fact asked in the question.",
+      "'The pH is not equal to 7.' does not satisfy the condition/fact asked in the question.",
+      "'The pH is less than 7.' does not satisfy the condition/fact asked in the question.",
+      "'The pH is equal to 7.' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 81,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q082",
+    "chapterId": "reasoning",
+    "topicId": "seating-arrangement",
+    "objective": "Assess seating arrangement",
+    "difficulty": "difficult",
+    "text": "S, T, U, V, W, X and Y are sitting around a circular table facing the centre. S sits fourth to the left of W. T sits second to the right of S. V is neither the immediate neighbour of T nor S. X sits third to the right of V. Y is not the immediate neighbour of W. How many people are sitting between S and T, when counted from the left of S?",
+    "options": [
+      "Four",
+      "Three",
+      "Two",
+      "One"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (Four).\n\nPlain-English Breakdown: Always draw a quick visual sketch (a circle, line, or numbered floor ladder) on rough paper and place the 'fixed' clues first (like 'only one above' or 'no one to the left') before filling in the flexible clues.\n\nA. Correct. 'Four' matches the verified answer key for this question.\n\nB. Incorrect. 'Three' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Two' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'One' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Four' matches the verified answer key for this question.",
+      "'Three' does not satisfy the condition/fact asked in the question.",
+      "'Two' does not satisfy the condition/fact asked in the question.",
+      "'One' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 82,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q084",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "The Great Stupa at Sanchi is an important site in which religion?",
+    "options": [
+      "Islam",
+      "Buddhism",
+      "Jainism",
+      "Hinduism"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (Buddhism).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Incorrect. 'Islam' does not satisfy the condition/fact asked in the question.\n\nB. Correct. 'Buddhism' matches the verified answer key for this question.\n\nC. Incorrect. 'Jainism' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Hinduism' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Islam' does not satisfy the condition/fact asked in the question.",
+      "'Buddhism' matches the verified answer key for this question.",
+      "'Jainism' does not satisfy the condition/fact asked in the question.",
+      "'Hinduism' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 84,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q085",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "percentage",
+    "objective": "Assess percentage",
+    "difficulty": "easy",
+    "text": "A vendor bought lemons at 40 for a rupee. How many must he sell for a rupee to gain 25%?",
+    "options": [
+      "34",
+      "36",
+      "33",
+      "32"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (32).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. '34' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '36' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '33' does not satisfy the condition/fact asked in the question.\n\nD. Correct. '32' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'34' does not satisfy the condition/fact asked in the question.",
+      "'36' does not satisfy the condition/fact asked in the question.",
+      "'33' does not satisfy the condition/fact asked in the question.",
+      "'32' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 85,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q086",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "What was the venue of the 57th ASEAN Foreign Ministers' Meeting?",
+    "options": [
+      "Kuala Lumpur, Malaysia",
+      "Naypyidaw, Myanmar Vientiane,",
+      "Lao People's Democratic",
+      "Republic Jakarta, Indonesia"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (Lao People's Democratic).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Incorrect. 'Kuala Lumpur, Malaysia' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'Naypyidaw, Myanmar Vientiane,' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'Lao People's Democratic' matches the verified answer key for this question.\n\nD. Incorrect. 'Republic Jakarta, Indonesia' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Kuala Lumpur, Malaysia' does not satisfy the condition/fact asked in the question.",
+      "'Naypyidaw, Myanmar Vientiane,' does not satisfy the condition/fact asked in the question.",
+      "'Lao People's Democratic' matches the verified answer key for this question.",
+      "'Republic Jakarta, Indonesia' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 86,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q088",
+    "chapterId": "reasoning",
+    "topicId": "coding-decoding",
+    "objective": "Assess coding decoding",
+    "difficulty": "medium",
+    "text": "In a certain code,\n'floor door room' is coded as 'bn la mt',\n'door chair table' is coded as 'wd bn ka' and\n'chair room window' is coded as 'ka bz la'.\nAll the codes are two-letter code only.\nWhat is room coded as?",
+    "options": [
+      "ka",
+      "bn",
+      "la",
+      "bz"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (la).\n\nPlain-English Breakdown: Line up the sentences side by side and circle words that appear in TWO sentences — the code word that also appears in both MUST belong to that shared word!\n\nA. Incorrect. 'ka' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'bn' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'la' matches the verified answer key for this question.\n\nD. Incorrect. 'bz' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'ka' does not satisfy the condition/fact asked in the question.",
+      "'bn' does not satisfy the condition/fact asked in the question.",
+      "'la' matches the verified answer key for this question.",
+      "'bz' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 88,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q089",
+    "chapterId": "general-science-physics",
+    "topicId": "physics-fundamentals",
+    "objective": "Assess physics fundamentals",
+    "difficulty": "easy",
+    "text": "If two resistors in series are equal, say R each, what is the total resistance?",
+    "options": [
+      "R²",
+      "2R",
+      "R",
+      "R/2"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (2R).\n\nPlain-English Breakdown: Picture the everyday science behind the rule: check which quantity is held constant and what formula links them (e.g., V = IR, P = VI, H = I²Rt, or mirror/lens sign rules).\n\nA. Incorrect. 'R²' does not satisfy the condition/fact asked in the question.\n\nB. Correct. '2R' matches the verified answer key for this question.\n\nC. Incorrect. 'R' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'R/2' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'R²' does not satisfy the condition/fact asked in the question.",
+      "'2R' matches the verified answer key for this question.",
+      "'R' does not satisfy the condition/fact asked in the question.",
+      "'R/2' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 89,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q091",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "trigonometry",
+    "objective": "Assess trigonometry",
+    "difficulty": "easy",
+    "text": "If sin θ = 12/13, then what is the value of 26 sin θ − 10 sec θ?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "−2"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (−2).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. '0' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '1' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '2' does not satisfy the condition/fact asked in the question.\n\nD. Correct. '−2' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'0' does not satisfy the condition/fact asked in the question.",
+      "'1' does not satisfy the condition/fact asked in the question.",
+      "'2' does not satisfy the condition/fact asked in the question.",
+      "'−2' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 91,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q092",
+    "chapterId": "general-science-physics",
+    "topicId": "physics-fundamentals",
+    "objective": "Assess physics fundamentals",
+    "difficulty": "easy",
+    "text": "After fertilisation, the zygote divides multiple times to form which structure within the ovule?",
+    "options": [
+      "Seed",
+      "Fruit",
+      "Style",
+      "Embryo"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (Embryo).\n\nPlain-English Breakdown: Picture the everyday science behind the rule: check which quantity is held constant and what formula links them (e.g., V = IR, P = VI, H = I²Rt, or mirror/lens sign rules).\n\nA. Incorrect. 'Seed' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'Fruit' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Style' does not satisfy the condition/fact asked in the question.\n\nD. Correct. 'Embryo' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'Seed' does not satisfy the condition/fact asked in the question.",
+      "'Fruit' does not satisfy the condition/fact asked in the question.",
+      "'Style' does not satisfy the condition/fact asked in the question.",
+      "'Embryo' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 92,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q093",
+    "chapterId": "reasoning",
+    "topicId": "series",
+    "objective": "Assess series",
+    "difficulty": "easy",
+    "text": "What should come in place of the question mark (?) in the given series? 29 11 29 15 29 19 29 23 29 ?",
+    "options": [
+      "31",
+      "25",
+      "29",
+      "27"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (27).\n\nPlain-English Breakdown: Put the step-by-step differences between side-by-side items on rough paper first. Most exam series follow either steady jumps (+d), growing jumps (+2, +4, +6...), or alternating patterns.\n\nA. Incorrect. '31' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '25' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '29' does not satisfy the condition/fact asked in the question.\n\nD. Correct. '27' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'31' does not satisfy the condition/fact asked in the question.",
+      "'25' does not satisfy the condition/fact asked in the question.",
+      "'29' does not satisfy the condition/fact asked in the question.",
+      "'27' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 93,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q094",
+    "chapterId": "reasoning",
+    "topicId": "analogies-and-patterns",
+    "objective": "Assess analogies and patterns",
+    "difficulty": "medium",
+    "text": "Which of the following letter-clusters should replace # and % so that the pattern and relationship followed between the letter-cluster pair on the left side of :: is the same as that on the right side of ::?\n# : IBX :: HAW : %",
+    "options": [
+      "# = FYU, % = NDZ",
+      "# = FYU, % = KDZ",
+      "# = FYU, % = KDO",
+      "# = FUU, % = KDZ"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (# = FYU, % = KDZ).\n\nPlain-English Breakdown: Write the alphabet positions (A=1 to Z=26) or apply the given symbol swap carefully on paper, checking left-to-right order so you don't drop a step.\n\nA. Incorrect. '# = FYU, % = NDZ' does not satisfy the condition/fact asked in the question.\n\nB. Correct. '# = FYU, % = KDZ' matches the verified answer key for this question.\n\nC. Incorrect. '# = FYU, % = KDO' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '# = FUU, % = KDZ' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'# = FYU, % = NDZ' does not satisfy the condition/fact asked in the question.",
+      "'# = FYU, % = KDZ' matches the verified answer key for this question.",
+      "'# = FYU, % = KDO' does not satisfy the condition/fact asked in the question.",
+      "'# = FUU, % = KDZ' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 94,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q095",
+    "chapterId": "general-science-physics",
+    "topicId": "physics-fundamentals",
+    "objective": "Assess physics fundamentals",
+    "difficulty": "easy",
+    "text": "Which of the following is the correct formula for the first member of the alkene series?",
+    "options": [
+      "C₄H₈",
+      "C₂H₄",
+      "C₃H₆",
+      "C₅H₁₀"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (C₂H₄).\n\nPlain-English Breakdown: Picture the everyday science behind the rule: check which quantity is held constant and what formula links them (e.g., V = IR, P = VI, H = I²Rt, or mirror/lens sign rules).\n\nA. Incorrect. 'C₄H₈' does not satisfy the condition/fact asked in the question.\n\nB. Correct. 'C₂H₄' matches the verified answer key for this question.\n\nC. Incorrect. 'C₃H₆' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'C₅H₁₀' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'C₄H₈' does not satisfy the condition/fact asked in the question.",
+      "'C₂H₄' matches the verified answer key for this question.",
+      "'C₃H₆' does not satisfy the condition/fact asked in the question.",
+      "'C₅H₁₀' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 95,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q097",
+    "chapterId": "reasoning",
+    "topicId": "analogies-and-patterns",
+    "objective": "Assess analogies and patterns",
+    "difficulty": "medium",
+    "text": "Select the letter-cluster pair that best represents a similar relationship to the one expressed in the pairs of letter-clusters given below.\nDMO : HPM\nLIF : PLD",
+    "options": [
+      "NEL : RGJ",
+      "VFP : ZIN",
+      "RKY : VNV",
+      "ENZ : IQY"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (VFP : ZIN).\n\nPlain-English Breakdown: Write the alphabet positions (A=1 to Z=26) or apply the given symbol swap carefully on paper, checking left-to-right order so you don't drop a step.\n\nA. Incorrect. 'NEL : RGJ' does not satisfy the condition/fact asked in the question.\n\nB. Correct. 'VFP : ZIN' matches the verified answer key for this question.\n\nC. Incorrect. 'RKY : VNV' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'ENZ : IQY' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'NEL : RGJ' does not satisfy the condition/fact asked in the question.",
+      "'VFP : ZIN' matches the verified answer key for this question.",
+      "'RKY : VNV' does not satisfy the condition/fact asked in the question.",
+      "'ENZ : IQY' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper"
+    },
+    "examProfiles": [
+      "rrb-je"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB JE",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2024,
+      "date": "2024-12-16",
+      "shift": "Shift 3",
+      "stage": "CBT-1",
+      "paperCode": null,
+      "questionNumber": 97,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/je/pyq/2024-16-dec-shift-3-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  }
+]
