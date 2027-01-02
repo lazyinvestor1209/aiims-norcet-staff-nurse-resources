@@ -243,7 +243,7 @@ def apply_blender(scene,p,*,disposable_preview=False,fog_bounds=None,particle_bo
     scene.render.engine="CYCLES";scene.cycles.samples=p.cycles_samples;scene.cycles.use_denoising=p.denoise
     scene.cycles.use_adaptive_sampling=True;scene.cycles.max_bounces=6;scene.cycles.seed=seed
     for ob in scene.objects:
-        if ob.type=="LIGHT" and ob.get("cinematic_light") is True:
+        if ob.type=="LIGHT" and ob.get("cinematic_light") is True and not ob.get("educational_critical"):
             # Make a private copy so other scenes sharing light data aren't altered.
             ob.data=ob.data.copy()
             if ob.data.type=="AREA":ob.data.size=p.light_radius_m

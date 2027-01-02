@@ -7,7 +7,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 import math
 import json
-from cinematic_effects import validate, MARKER, Profile
+from cinematic_effects import validate, fingerprint, MARKER, Profile
 
 @dataclass(frozen=True)
 class Recipe:
@@ -41,6 +41,23 @@ class CameraSample:
     target: tuple[float,float,float]
     lens_mm: float
     focus_m: float
+
+@dataclass(frozen=True)
+class ValidatedShot:
+    profile_sha256:str
+    recipe:str
+    anchor:tuple[float,float,float]
+    heading_deg:float
+    scale:float
+    fps:int
+    duration_s:float
+    min_z:float
+    obstacles:tuple
+    focus_pair:tuple[float,float] | None
+    samples:tuple[CameraSample,...]
+    def __len__(self):return len(self.samples)
+    def __getitem__(self,index):return self.samples[index]
+    def __iter__(self):return iter(self.samples)
 
 def _vec(v):
     if type(v) not in (list,tuple) or len(v)!=3 or any(type(x) not in (int,float) or not math.isfinite(x) or abs(x)>1000 for x in v):
@@ -111,7 +128,7 @@ def plan_shot(profile:Profile,name,anchor,*,heading_deg=0.,scale=1.,fps=24,
             if math.dist(s.pos,prev.pos)/dt>p.camera_max_m_s+1e-7 or _camera_angle(prev,s)/dt>p.camera_max_deg_s+1e-5:
                 raise ValueError("camera motion exceeds slow profile; extend hold or reduce scene scale")
         keys.append(s)
-    return tuple(keys)
+    return ValidatedShot(fingerprint(p),name,anchor,float(heading_deg),float(scale),fps,dur,float(min_z),tuple(boxes),tuple(map(float,focus_pair)) if focus_pair is not None else None,tuple(keys))
 
 def sequence_continuity(p,shots):
     """Check editorial continuity labels before rendering independent shot files.
@@ -144,7 +161,10 @@ def create_blender_camera(scene,p,keys,*,name="FX shot camera",fps=24,disposable
     """
     p=validate(p)
     if disposable_preview is not True or scene.get(MARKER) is not True:raise ValueError("explicit disposable camera scene required")
-    if not isinstance(keys,(tuple,list)) or len(keys)<2 or len(keys)>361 or any(type(k) is not CameraSample for k in keys):raise ValueError("reviewed sampled camera path required")
+    if type(keys) is not ValidatedShot or keys.profile_sha256!=fingerprint(p) or type(keys.samples) is not tuple or len(keys)<2 or len(keys)>361 or any(type(k) is not CameraSample for k in keys):raise ValueError("validated shot plan, exact profile and reviewed bounds required; raw samples rejected")
+    if keys.fps!=fps:raise ValueError("validated shot FPS changed")
+    check=plan_shot(p,keys.recipe,keys.anchor,heading_deg=keys.heading_deg,scale=keys.scale,fps=keys.fps,duration_s=keys.duration_s,min_z=keys.min_z,obstacles=keys.obstacles,focus_pair=keys.focus_pair)
+    if check!=keys:raise ValueError("camera samples/bounds differ from independently recomputed validated path")
     if type(fps) is not int or fps not in (24,25,30) or scene.render.fps!=fps or scene.render.fps_base!=1:raise ValueError("native camera/scene FPS must match")
     if any(not math.isclose(k.t,i/fps,abs_tol=1e-8) or not 18<=k.lens_mm<=90 or not .3<=k.focus_m<=100 for i,k in enumerate(keys)):raise ValueError("invalid sampled keys")
     if keys[-1].t<p.min_shot_seconds:raise ValueError("shot hold")

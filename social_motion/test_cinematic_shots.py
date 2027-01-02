@@ -1,5 +1,6 @@
 import math
 import unittest
+from dataclasses import replace
 from cinematic_effects import VILLAGE, CLINICAL
 from cinematic_shots import RECIPES,plan_shot,sequence_continuity,create_blender_camera
 
@@ -34,5 +35,16 @@ class TestShotGrammar(unittest.TestCase):
         self.assertTrue(sequence_continuity(CLINICAL,[row("reaction_close",1,warm=False)]))
     def test_no_unapproved_scene(self):
         with self.assertRaises(ValueError):create_blender_camera({},VILLAGE,[],disposable_preview=False)
+    def test_compiler_rejects_raw_or_forged_samples_before_blender(self):
+        class Disposable(dict):pass
+        scene=Disposable(justmockai_effects_disposable_preview=True)
+        path=plan_shot(VILLAGE,"slow_reveal",(0,0,1.4))
+        with self.assertRaises(ValueError):create_blender_camera(scene,VILLAGE,path.samples,disposable_preview=True)
+        forged=replace(path,samples=(replace(path[0],pos=(99.,99.,99.)),*path.samples[1:]))
+        with self.assertRaises(ValueError):create_blender_camera(scene,VILLAGE,forged,disposable_preview=True)
+        forged_floor=replace(path,min_z=10.)
+        with self.assertRaises(ValueError):create_blender_camera(scene,VILLAGE,forged_floor,disposable_preview=True)
+        forged_box=replace(path,obstacles=(((.1,-2.5,1.0),(1.,-1.5,2.5)),))
+        with self.assertRaises(ValueError):create_blender_camera(scene,VILLAGE,forged_box,disposable_preview=True)
 
 if __name__=="__main__":unittest.main()

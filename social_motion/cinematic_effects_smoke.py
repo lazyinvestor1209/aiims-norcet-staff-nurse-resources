@@ -24,8 +24,10 @@ def light(name,loc,energy,col,size):
  l=bpy.data.lights.new(name,"AREA");l.energy=energy;l.color=col;l.size=size
  ob=bpy.data.objects.new(name,l);scene.collection.objects.link(ob);ob.location=loc
  ob.rotation_euler=(Vector((0,0,.6))-ob.location).to_track_quat('-Z','Y').to_euler();ob["cinematic_light"]=True
+ return ob
 light("Key",(-3,-4,5),650,(1,.85,.7),3)
 light("Fill",(2,2,4),460,(.48,.66,1),2)
+critical=light("Critical original reference light",(0,3,4),0,(1,1,1),2.75);critical["educational_critical"]=True;critical_data=critical.data;critical_size=critical_data.size
 world=bpy.data.worlds.new("Preview sky");world.use_nodes=True;world.node_tree.nodes["Background"].inputs[0].default_value=(.18,.2,.26,1);world.node_tree.nodes["Background"].inputs[1].default_value=.28;scene.world=world
 c=bpy.data.cameras.new("Camera");cam=bpy.data.objects.new("Camera",c);scene.collection.objects.link(cam);cam.location=(4,-7,3.4);cam.rotation_euler=(Vector((0,0,.8))-cam.location).to_track_quat('-Z','Y').to_euler();c.lens=42;scene.camera=cam
 scene.render.resolution_x=640;scene.render.resolution_y=360;scene.render.resolution_percentage=100;scene.render.image_settings.file_format="PNG";scene.render.filepath=str(out)
@@ -38,8 +40,10 @@ if particles:
  update_particles(particles,p,bounds,2027,1/24);assert original!=[tuple(v.co) for v in particles.data.vertices]
 assert effects["detailed_geometry"] and effects["textures"] and effects["shadows"]
 assert effects["camera_effects"] and effects["colour_grading"]
+assert critical.data==critical_data and critical.data.size==critical_size, "critical light was modified"
 if profile=="village_horror":assert all(effects[k] for k in ("glow","fog","particles","motion_blur"))
 else:assert not any(effects[k] for k in ("glow","fog","particles","motion_blur"))
 # Motion blur is a true renderer setting; render a static still, not blur validation.
-scene.cycles.device="CPU";bpy.ops.render.render(write_still=True)
-print("FX_SMOKE_RESULT",json.dumps({"blender":bpy.app.version_string,"profile":profile,"profile_sha256":effects["profile_sha256"],"effects":effects,"seconds":round(time.monotonic()-t,3),"resolution":[640,360],"render_kind":"one static still; blur setting verified, not motion blur perception proof"}),flush=True)
+scene.cycles.device="CPU"
+if os.environ.get("FX_SETUP_ONLY")!="1":bpy.ops.render.render(write_still=True)
+print("FX_SMOKE_RESULT",json.dumps({"blender":bpy.app.version_string,"profile":profile,"profile_sha256":effects["profile_sha256"],"effects":effects,"seconds":round(time.monotonic()-t,3),"resolution":[640,360],"critical_light_unchanged":True,"render_kind":"setup-only fixture" if os.environ.get("FX_SETUP_ONLY")=="1" else "one static still; blur setting verified, not motion blur perception proof"}),flush=True)
