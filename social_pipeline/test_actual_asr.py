@@ -25,7 +25,17 @@ class AlignmentTests(unittest.TestCase):
   with self.assertRaises(Held):align_measured_words(script,None,words("118","posts"),2,aliases=a)
   with self.assertRaises(Held):align_measured_words(script,None,words("119","posts"),2,aliases=a,expected_aliases_sha256=h)
  def test_numeric_punctuation_and_mixed_unicode(self):
-  self.assertEqual(tokens("₹1,12,400, हिंदी ३५०"),("112400","हिंदी","350"))
+  self.assertEqual(tokens("₹1,12,400, हिंदी ३५०"),("₹112400","हिंदी","350"))
+ def test_numeric_semantics_fail_closed(self):
+  for expected,actual in (("92%","92"),("−5","5"),("+5","5"),("1.2","1 2"),("1.2","12"),("1/2","1 2"),("3:2","3 2"),("₹350","350"),("1,2","12"),("1–5","1 5")):
+   self.assertNotEqual(tokens(expected),tokens(actual))
+   with self.assertRaisesRegex(Held,"ASR_TRANSCRIPT"):align_measured_words(expected,None,words(actual),2)
+  self.assertEqual(tokens("−5"),tokens("-5"))
+  self.assertEqual(tokens("1,12,400"),tokens("112400"))
+  self.assertEqual(tokens("1,234,500"),tokens("1234500"))
+  self.assertEqual(tokens("118."),tokens("118"))
+  a=(("92%","92 प्रतिशत"),);r=align_measured_words("92%",None,words("92","प्रतिशत"),2,aliases=a,expected_aliases_sha256=digest(canonical(list(a))))
+  self.assertEqual(r["phrases"][0]["text"],"92%")
  def test_no_fake_interval_or_ambiguous_section(self):
   for bad in ({"start":-1},{"end":100},{"probability":float("nan")},{"probability":.01},{"start":.7,"end":.6}):
    w=words("hello");w[0].update(bad)
