@@ -1,0 +1,116 @@
+name: Recurring Reel source-only (held)
+run-name: Recurring Reel source-only review
+on:
+  workflow_dispatch:
+    inputs:
+      intent:
+        description: Exact reviewed nominal intent JSON
+        type: string
+        required: true
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: recurring-source-only-${{ github.repository_id }}
+  queue: max
+jobs:
+  release:
+    if: github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && github.actor_id == '360935507' && github.ref == 'refs/heads/main' && github.run_attempt == '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    outputs:
+      authorized: ${{ steps.gate.outputs.authorized }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          ref: ${{ github.sha }}
+      - id: gate
+        run: /usr/bin/python3 -m social_pipeline.recurring_source_release gate
+  source:
+    needs: release
+    if: needs.release.outputs.authorized == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: read
+    outputs:
+      bundle_sha: ${{ steps.native.outputs.bundle_sha }}
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      archive_digest: ${{ steps.upload.outputs.artifact-digest }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          ref: ${{ github.sha }}
+      - run: /usr/bin/python3 -m social_pipeline.recurring_source_release gate
+      - run: |
+          sudo apt-get -o Acquire::Retries=3 update -qq
+          sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends python3-pil python3-numpy fonts-dejavu-core fonts-noto-core libraqm0 libegl1 libgles2 libgl1-mesa-dri ffmpeg
+      - id: native
+        env:
+          SOURCE_READ_TOKEN: ${{ github.token }}
+          PYOPENGL_PLATFORM: egl
+          EGL_PLATFORM: surfaceless
+          LIBGL_ALWAYS_SOFTWARE: '1'
+        run: /usr/bin/python3 -m social_pipeline.recurring_source_runner "$RUNNER_TEMP/nominal-source"
+      - id: upload
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: nominal-source-${{ github.run_id }}
+          path: ${{ runner.temp }}/nominal-source/bundle/
+          if-no-files-found: error
+          retention-days: 3
+  verify:
+    if: needs.release.outputs.authorized == 'true'
+    needs: [release, source]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      bundle_b64: ${{ steps.verify.outputs.bundle_b64 }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          ref: ${{ github.sha }}
+      - run: /usr/bin/python3 -m social_pipeline.recurring_source_release gate
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          artifact-ids: ${{ needs.source.outputs.artifact_id }}
+          merge-multiple: true
+          run-id: ${{ github.run_id }}
+          repository: lazyinvestor1209/aiims-norcet-staff-nurse-resources
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/verified-source
+      - id: verify
+        env:
+          ARTIFACT_READ_TOKEN: ${{ github.token }}
+          ARTIFACT_ID: ${{ needs.source.outputs.artifact_id }}
+          ARTIFACT_DIGEST: ${{ needs.source.outputs.archive_digest }}
+          BUNDLE_SHA: ${{ needs.source.outputs.bundle_sha }}
+        run: /usr/bin/python3 -m social_pipeline.recurring_source_release verify "$RUNNER_TEMP/verified-source"
+  source-journal:
+    if: needs.release.outputs.authorized == 'true'
+    needs: [release,source,verify]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          ref: ${{ github.sha }}
+      - run: /usr/bin/python3 -m social_pipeline.recurring_source_release gate
+      - name: Commit only exact source journal prefix (no provider or Meta)
+        env:
+          JOURNAL_WRITE_TOKEN: ${{ github.token }}
+          ARTIFACT_ID: ${{ needs.source.outputs.artifact_id }}
+          ARTIFACT_DIGEST: ${{ needs.source.outputs.archive_digest }}
+          BUNDLE_SHA: ${{ needs.source.outputs.bundle_sha }}
+          VERIFIED_BUNDLE_B64: ${{ needs.verify.outputs.bundle_b64 }}
+        run: /usr/bin/python3 -m social_pipeline.recurring_source_release commit
