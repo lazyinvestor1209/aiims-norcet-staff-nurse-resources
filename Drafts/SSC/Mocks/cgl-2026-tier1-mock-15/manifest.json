@@ -1,7 +1,7 @@
 {
   "id": "cgl-2026-tier1-mock-15",
   "version": 1,
-  "title": "SSC CGL Tier I · Original Full Mock 15",
+  "title": "SSC CGL Tier I Mock 15",
   "profileId": "cgl-2026-tier1",
   "seriesId": "cgl-2026-tier1",
   "seriesTitle": "SSC CGL Tier I",
@@ -10,6 +10,7 @@
   "minutes": 60,
   "correctMarks": 2,
   "penalty": 0.5,
+  "seriesHref": "./exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1",
   "questionIds": [
     "ssc:cgl-t1-m15-r01",
     "ssc:cgl-t1-m15-r02",
@@ -111,11 +112,5 @@
     "ssc:cgl-t1-m15-e23",
     "ssc:cgl-t1-m15-e24",
     "ssc:cgl-t1-m15-e25"
-  ],
-  "seriesHref": "./exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1",
-  "languages": [
-    "en",
-    "hi",
-    "bilingual_en_hi"
   ]
 }

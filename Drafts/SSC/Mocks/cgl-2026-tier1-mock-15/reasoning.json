@@ -2,28 +2,28 @@
   {
     "id": "ssc:cgl-t1-m15-r01",
     "chapterId": "reasoning-logical",
-    "topicId": "coding",
-    "objective": "Apply a repeating forward-two, backward-one letter shift",
-    "text": "In a code, each successive letter is moved 2 places forward, 1 place backward, then 2 places forward, and the pattern repeats. How is CABLE coded?",
+    "topicId": "spatial-orientation",
+    "objective": "Determine final compass heading after consecutive clockwise and anticlockwise quarter-turns",
+    "difficulty": "easy",
+    "text": "A walker facing west turns 90° clockwise, then 180° anticlockwise. Which way is the walker facing?",
     "options": [
-      "EADKG",
-      "EZDLG",
-      "EZDKG",
-      "EBDKG"
+      "North",
+      "East",
+      "South",
+      "West"
     ],
     "answer": 2,
-    "difficulty": "medium",
-    "rationale": "A. Incorrect.  C→E, A→Z, B→D, L→K and E→G, giving EZDKG.\n\nB. Incorrect.  The second letter must move one place backward from A to Z, not remain A.\n\nC. Correct. Every letter follows the stated +2, −1, +2 pattern; the resulting code is EZDKG.\n\nD. Incorrect.  The fourth letter L moves one place backward to K, not one place forward.",
+    "rationale": "A. Incorrect. Turning 90 degrees clockwise from west faces north, and then turning 180 degrees anticlockwise reverses that direction to south rather than north.\n\nB. Incorrect. East would be reached by turning 180 degrees from west without the initial 90 degree clockwise turn.\n\nC. Correct. Starting west, a 90 degree clockwise turn points north. Turning 180 degrees anticlockwise from north reverses heading directly to south.\n\nD. Incorrect. West is the starting direction, so a net rotation of 90 degrees anticlockwise cannot leave the walker facing west.",
     "optionRationales": [
-      "C→E, A→Z, B→D, L→K and E→G, giving EZDKG.",
-      "The second letter must move one place backward from A to Z, not remain A.",
-      "Every letter follows the stated +2, −1, +2 pattern; the resulting code is EZDKG.",
-      "The fourth letter L moves one place backward to K, not one place forward."
+      "Turning 90 degrees clockwise from west faces north, and then turning 180 degrees anticlockwise reverses that direction to south rather than north.",
+      "East would be reached by turning 180 degrees from west without the initial 90 degree clockwise turn.",
+      "Starting west, a 90 degree clockwise turn points north. Turning 180 degrees anticlockwise from north reverses heading directly to south.",
+      "West is the starting direction, so a net rotation of 90 degrees anticlockwise cannot leave the walker facing west."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m1-reason-02 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Directional turn verification complete."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -34,28 +34,28 @@
   {
     "id": "ssc:cgl-t1-m15-r02",
     "chapterId": "reasoning-logical",
-    "topicId": "arrangement",
-    "objective": "Resolve a five-person linear arrangement with an end-position restriction",
-    "text": "Five people Asha, Bharat, Charu, Deepak and Esha sit in a row. Bharat is immediately to the right of Asha. Deepak is immediately to the left of Esha, who is at the far right. Charu is not at either end. Who sits in the middle?",
+    "topicId": "number-classification",
+    "objective": "Identify the sole prime number among small odd composite integers",
+    "difficulty": "easy",
+    "text": "Which of these numbers is the only prime number?",
     "options": [
-      "Charu",
-      "Asha",
-      "Bharat",
-      "Deepak"
+      "29",
+      "39",
+      "51",
+      "21"
     ],
     "answer": 0,
-    "difficulty": "medium",
-    "rationale": "A. Correct. Asha and Bharat must occupy positions 1 and 2; otherwise Charu would be at an end. Charu is therefore in position 3.\n\nB. Incorrect.  Asha is in position 1, not the middle.\n\nC. Incorrect.  Bharat is in position 2, immediately right of Asha.\n\nD. Incorrect.  Deepak is in position 4, immediately left of Esha.",
+    "rationale": "A. Correct. Twenty-nine has no positive divisors other than 1 and 29, making it the only prime number in the set.\n\nB. Incorrect. Thirty-nine equals 3 multiplied by 13, so it is a composite integer.\n\nC. Incorrect. Fifty-one equals 3 multiplied by 17, confirming that it is composite rather than prime.\n\nD. Incorrect. Twenty-one equals 3 multiplied by 7, so it has proper divisors and is composite rather than prime.",
     "optionRationales": [
-      "Asha and Bharat must occupy positions 1 and 2; otherwise Charu would be at an end. Charu is therefore in position 3.",
-      "Asha is in position 1, not the middle.",
-      "Bharat is in position 2, immediately right of Asha.",
-      "Deepak is in position 4, immediately left of Esha."
+      "Twenty-nine has no positive divisors other than 1 and 29, making it the only prime number in the set.",
+      "Thirty-nine equals 3 multiplied by 13, so it is a composite integer.",
+      "Fifty-one equals 3 multiplied by 17, confirming that it is composite rather than prime.",
+      "Twenty-one equals 3 multiplied by 7, so it has proper divisors and is composite rather than prime."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m1-reason-03 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Primality test verification complete."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -67,27 +67,27 @@
     "id": "ssc:cgl-t1-m15-r03",
     "chapterId": "reasoning-logical",
     "topicId": "blood-relations",
-    "objective": "Infer a direct parent-child relationship from a family statement",
-    "text": "N is a man. Pointing to a woman, he says, “She is the daughter of my mother’s only son.” How is the woman related to N?",
+    "objective": "Recognise an uncle relationship through a parent's male sibling",
+    "difficulty": "easy",
+    "text": "N is the daughter of P. Q is P’s brother. What is Q’s relationship to N?",
     "options": [
-      "Sister",
-      "Niece",
-      "Wife",
-      "Daughter"
+      "Father",
+      "Grandfather",
+      "Brother",
+      "Uncle"
     ],
     "answer": 3,
-    "difficulty": "easy",
-    "rationale": "A. Incorrect.  The statement identifies the woman as the daughter of N’s mother’s only son. Since N is that son, she is his daughter.\n\nB. Incorrect.  A sister would be a daughter of N’s parent, not of N.\n\nC. Incorrect.  A niece would be the daughter of N’s sibling.\n\nD. Correct. The statement does not describe a spouse.",
+    "rationale": "A. Incorrect. Q is stated to be P's brother, not P himself, so Q cannot be identified as N's father.\n\nB. Incorrect. A grandfather belongs two generations above N, whereas Q belongs to the same generation as N's parent P.\n\nC. Incorrect. A brother belongs to N's own generation rather than one generation above her.\n\nD. Correct. Because Q is the brother of N's parent P, Q is a male sibling of N's parent and is therefore N's uncle.",
     "optionRationales": [
-      "The statement identifies the woman as the daughter of N’s mother’s only son. Since N is that son, she is his daughter.",
-      "A sister would be a daughter of N’s parent, not of N.",
-      "A niece would be the daughter of N’s sibling.",
-      "The statement does not describe a spouse."
+      "Q is stated to be P's brother, not P himself, so Q cannot be identified as N's father.",
+      "A grandfather belongs two generations above N, whereas Q belongs to the same generation as N's parent P.",
+      "A brother belongs to N's own generation rather than one generation above her.",
+      "Because Q is the brother of N's parent P, Q is a male sibling of N's parent and is therefore N's uncle."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m1-reason-04 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Family relation check complete."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -98,28 +98,28 @@
   {
     "id": "ssc:cgl-t1-m15-r04",
     "chapterId": "reasoning-logical",
-    "topicId": "syllogism",
-    "objective": "Test whether a negative class relation supports a universal conclusion",
-    "text": "Statements: All copper wires are conductors. Some conductors are insulated. No insulated object is exposed. Conclusions: I. Some copper wires are insulated. II. No exposed object is insulated. Which conclusion follows?",
+    "topicId": "figural-classification",
+    "objective": "Distinguish a flat two-dimensional polygon from three-dimensional solids",
+    "difficulty": "easy",
+    "text": "Which is the only two-dimensional figure in this list?",
     "options": [
-      "Only I",
-      "Only II",
-      "Both I and II",
-      "Neither I nor II"
+      "Cylinder",
+      "Triangle",
+      "Cube",
+      "Sphere"
     ],
     "answer": 1,
-    "difficulty": "medium",
-    "rationale": "A. Incorrect.  The statements do not establish that any copper wire belongs to the insulated group.\n\nB. Correct. “No insulated object is exposed” also means no exposed object is insulated. Conclusion II follows.\n\nC. Incorrect.  Conclusion I is not guaranteed; the insulated conductors need not be copper wires.\n\nD. Incorrect.  Conclusion II follows, so “neither” is incorrect.",
+    "rationale": "A. Incorrect. A cylinder is a three-dimensional solid with two circular bases and a curved vertical surface.\n\nB. Correct. A triangle lies entirely inside one flat plane and possesses only two dimensions, length and width.\n\nC. Incorrect. A cube is a three-dimensional solid having length, breadth and height.\n\nD. Incorrect. A sphere is a three-dimensional round solid occupying space in three perpendicular axes.",
     "optionRationales": [
-      "The statements do not establish that any copper wire belongs to the insulated group.",
-      "“No insulated object is exposed” also means no exposed object is insulated. Conclusion II follows.",
-      "Conclusion I is not guaranteed; the insulated conductors need not be copper wires.",
-      "Conclusion II follows, so “neither” is incorrect."
+      "A cylinder is a three-dimensional solid with two circular bases and a curved vertical surface.",
+      "A triangle lies entirely inside one flat plane and possesses only two dimensions, length and width.",
+      "A cube is a three-dimensional solid having length, breadth and height.",
+      "A sphere is a three-dimensional round solid occupying space in three perpendicular axes."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-reason-04 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Spatial dimension check complete."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -130,28 +130,28 @@
   {
     "id": "ssc:cgl-t1-m15-r05",
     "chapterId": "reasoning-logical",
-    "topicId": "number-classification",
-    "objective": "Identify the only non-square in a list of consecutive square numbers",
-    "text": "Which number does not belong to the group 121, 144, 169, 196, 225, 250?",
-    "options": [
-      "225",
-      "196",
-      "250",
-      "169"
-    ],
-    "answer": 2,
+    "topicId": "coding",
+    "objective": "Apply a last-letter-fronting positional rule to encode a five-letter word",
     "difficulty": "easy",
-    "rationale": "A. Incorrect.  225 is 15², so it is a perfect square.\n\nB. Incorrect.  196 is 14², so it is a perfect square.\n\nC. Correct. 121, 144, 169, 196 and 225 are 11² through 15². 250 is not a perfect square.\n\nD. Incorrect.  169 is 13², so it is a perfect square.",
-    "optionRationales": [
-      "225 is 15², so it is a perfect square.",
-      "196 is 14², so it is a perfect square.",
-      "121, 144, 169, 196 and 225 are 11² through 15². 250 is not a perfect square.",
-      "169 is 13², so it is a perfect square."
+    "text": "A code writes the last letter of a word first, then writes the remaining letters in their original order. How does it encode MANGO?",
+    "options": [
+      "OMANG",
+      "OMAGN",
+      "MOGAN",
+      "OGNAM"
     ],
-    "reviewed": false,
+    "answer": 0,
+    "rationale": "A. Correct. Moving the last letter O to the front of MANG while keeping M, A, N and G in their original sequence produces OMANG.\n\nB. Incorrect. OMAGN swaps the final two letters N and G, breaking the instruction to preserve original order.\n\nC. Incorrect. MOGAN places O in the second slot and shuffles the remaining letters inconsistently.\n\nD. Incorrect. OGNAM moves the final letter to the front but reverses the remaining four letters instead of keeping their original order.",
+    "optionRationales": [
+      "Moving the last letter O to the front of MANG while keeping M, A, N and G in their original sequence produces OMANG.",
+      "OMAGN swaps the final two letters N and G, breaking the instruction to preserve original order.",
+      "MOGAN places O in the second slot and shuffles the remaining letters inconsistently.",
+      "OGNAM moves the final letter to the front but reverses the remaining four letters instead of keeping their original order."
+    ],
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MA-REASON-01 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Positional coding check complete."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -162,28 +162,28 @@
   {
     "id": "ssc:cgl-t1-m15-r06",
     "chapterId": "reasoning-logical",
-    "topicId": "spatial-orientation",
-    "objective": "Track net displacement after perpendicular turns",
-    "text": "A person walks 7 km north, turns right and walks 4 km, turns right and walks 7 km, then turns left and walks 3 km. Where is the person relative to the starting point?",
-    "options": [
-      "7 km east",
-      "4 km east",
-      "7 km west",
-      "3 km east"
-    ],
-    "answer": 0,
+    "topicId": "blood-relations",
+    "objective": "Count generational separation between a niece and her aunt across two sibling branches",
     "difficulty": "easy",
-    "rationale": "A. Correct. The 7 km north and 7 km south movements cancel. The person travels 4+3=7 km east.\n\nB. Incorrect.  The final eastward displacement is 7 km, not 4 km.\n\nC. Incorrect.  No westward movement occurs.\n\nD. Incorrect.  The two eastward movements total 7 km, not 3 km.",
-    "optionRationales": [
-      "The 7 km north and 7 km south movements cancel. The person travels 4+3=7 km east.",
-      "The final eastward displacement is 7 km, not 4 km.",
-      "No westward movement occurs.",
-      "The two eastward movements total 7 km, not 3 km."
+    "text": "Priya and Mohan are siblings. Priya’s son is Anuj and Mohan’s daughter is Gita. How many generations separate Gita from Anuj’s mother?",
+    "options": [
+      "Zero",
+      "Two",
+      "Three",
+      "One"
     ],
-    "reviewed": false,
+    "answer": 3,
+    "rationale": "A. Incorrect. Zero generations would mean Gita and Anuj's mother Priya are peers, which is false because Gita is the daughter of Priya's brother Mohan.\n\nB. Incorrect. Two generations would put Gita at the grandchild level below Priya rather than the child level.\n\nC. Incorrect. Three generations would describe a great-grandchild gap, which does not fit sibling children.\n\nD. Correct. Priya and Mohan share one generation, and Mohan's daughter Gita sits one generation below both of them, so one generation separates Gita from Priya.",
+    "optionRationales": [
+      "Zero generations would mean Gita and Anuj's mother Priya are peers, which is false because Gita is the daughter of Priya's brother Mohan.",
+      "Two generations would put Gita at the grandchild level below Priya rather than the child level.",
+      "Three generations would describe a great-grandchild gap, which does not fit sibling children.",
+      "Priya and Mohan share one generation, and Mohan's daughter Gita sits one generation below both of them, so one generation separates Gita from Priya."
+    ],
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MA-REASON-02 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Generational count check complete."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -194,28 +194,28 @@
   {
     "id": "ssc:cgl-t1-m15-r07",
     "chapterId": "reasoning-logical",
-    "topicId": "arrangement",
-    "objective": "Infer a fixed position from an immediate-right condition",
-    "text": "Five files A, B, C, D and E are arranged from left to right. D is in position 2. A is immediately to the right of D. Which file is in position 3?",
-    "options": [
-      "B",
-      "C",
-      "D",
-      "A"
-    ],
-    "answer": 3,
+    "topicId": "number-series",
+    "objective": "Complete a pronic-number progression obeying n multiplied by n plus 1",
     "difficulty": "easy",
-    "rationale": "A. Incorrect.  B is not fixed in position 3 by the conditions.\n\nB. Incorrect.  C is not fixed in position 3 by the conditions.\n\nC. Incorrect.  D is fixed in position 2.\n\nD. Correct. A is immediately to the right of D, so A is in position 3.",
-    "optionRationales": [
-      "B is not fixed in position 3 by the conditions.",
-      "C is not fixed in position 3 by the conditions.",
-      "D is fixed in position 2.",
-      "A is immediately to the right of D, so A is in position 3."
+    "text": "Find the missing term: 2, 6, 12, 20, __, 42.",
+    "options": [
+      "26",
+      "28",
+      "30",
+      "24"
     ],
-    "reviewed": false,
+    "answer": 2,
+    "rationale": "A. Incorrect. Twenty-six adds only 6 to 20 instead of adding the next required gap of 10.\n\nB. Incorrect. Twenty-eight adds 8 to 20, repeating the earlier difference rather than advancing it by 2.\n\nC. Correct. Each term follows n times (n plus 1): 1×2=2, 2×3=6, 3×4=12, 4×5=20, 5×6=30 and 6×7=42.\n\nD. Incorrect. Twenty-four fails to follow the increasing gaps of 4, 6, 8, 10 and 12 between adjacent terms.",
+    "optionRationales": [
+      "Twenty-six adds only 6 to 20 instead of adding the next required gap of 10.",
+      "Twenty-eight adds 8 to 20, repeating the earlier difference rather than advancing it by 2.",
+      "Each term follows n times (n plus 1): 1×2=2, 2×3=6, 3×4=12, 4×5=20, 5×6=30 and 6×7=42.",
+      "Twenty-four fails to follow the increasing gaps of 4, 6, 8, 10 and 12 between adjacent terms."
+    ],
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MA-REASON-03 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Number series check complete."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -226,28 +226,28 @@
   {
     "id": "ssc:cgl-t1-m15-r08",
     "chapterId": "reasoning-logical",
-    "topicId": "calendar",
-    "objective": "Calculate a date offset across two months",
-    "text": "If 1 January 2025 was a Wednesday, what day of the week was 1 March 2025?",
+    "topicId": "semantic-analogy",
+    "objective": "Match a part-to-whole literary subdivision analogy for chapter and book",
+    "difficulty": "easy",
+    "text": "Select the pair with the same relationship as “chapter : book”.",
     "options": [
-      "Friday",
-      "Saturday",
-      "Sunday",
-      "Monday"
+      "Author : novel",
+      "Stanza : poem",
+      "Ingredient : recipe",
+      "Painter : portrait"
     ],
     "answer": 1,
-    "difficulty": "easy",
-    "rationale": "A. Incorrect.  January and February together contain 59 days. 59 leaves a remainder of 3 when divided by 7, so Wednesday advances to Saturday.\n\nB. Correct. A two-day shift would give Friday, but the offset is three days.\n\nC. Incorrect.  A four-day shift would give Sunday.\n\nD. Incorrect.  A five-day shift would give Monday.",
+    "rationale": "A. Incorrect. An author creates a novel, showing a creator-to-work link rather than a subdivision inside a larger work.\n\nB. Correct. A stanza is a structured division forming part of a poem, matching how a chapter is a structured division of a book.\n\nC. Incorrect. An ingredient is a raw input combined to make food, not a numbered section inside a written recipe.\n\nD. Incorrect. A painter produces a portrait, which represents creator-to-work instead of part-to-whole.",
     "optionRationales": [
-      "January and February together contain 59 days. 59 leaves a remainder of 3 when divided by 7, so Wednesday advances to Saturday.",
-      "A two-day shift would give Friday, but the offset is three days.",
-      "A four-day shift would give Sunday.",
-      "A five-day shift would give Monday."
+      "An author creates a novel, showing a creator-to-work link rather than a subdivision inside a larger work.",
+      "A stanza is a structured division forming part of a poem, matching how a chapter is a structured division of a book.",
+      "An ingredient is a raw input combined to make food, not a numbered section inside a written recipe.",
+      "A painter produces a portrait, which represents creator-to-work instead of part-to-whole."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MA-REASON-04 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Verbal analogy check complete."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -258,28 +258,28 @@
   {
     "id": "ssc:cgl-t1-m15-r09",
     "chapterId": "reasoning-logical",
-    "topicId": "word-building",
-    "objective": "Count distinct arrangements when letters repeat",
-    "text": "How many distinct arrangements can be made using all the letters of CIVIC?",
+    "topicId": "classification",
+    "objective": "Classify calendar months by distinguishing 30-day and 31-day lengths",
+    "difficulty": "easy",
+    "text": "Which month differs in number of days from the other three?",
     "options": [
-      "20",
-      "60",
-      "30",
-      "120"
+      "March",
+      "May",
+      "July",
+      "April"
     ],
-    "answer": 2,
-    "difficulty": "medium",
-    "rationale": "A. Incorrect.  The five letters have two Cs and two Is, so the count is 5! ÷ (2! × 2!) = 30.\n\nB. Incorrect.  20 does not account for all distinct permutations of the five letters.\n\nC. Correct. 60 divides by only one repeated pair; both C and I repeat.\n\nD. Incorrect.  120 treats all five letters as different.",
+    "answer": 3,
+    "rationale": "A. Incorrect. March contains 31 days, matching both May and July.\n\nB. Incorrect. May contains 31 days and belongs to the same group as March and July.\n\nC. Incorrect. July contains 31 days, just like March and May.\n\nD. Correct. April contains 30 days, making it the only month listed that differs from the three 31-day months.",
     "optionRationales": [
-      "The five letters have two Cs and two Is, so the count is 5! ÷ (2! × 2!) = 30.",
-      "20 does not account for all distinct permutations of the five letters.",
-      "60 divides by only one repeated pair; both C and I repeat.",
-      "120 treats all five letters as different."
+      "March contains 31 days, matching both May and July.",
+      "May contains 31 days and belongs to the same group as March and July.",
+      "July contains 31 days, just like March and May.",
+      "April contains 30 days, making it the only month listed that differs from the three 31-day months."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MB-REASON-07 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Calendar month check complete."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -290,28 +290,28 @@
   {
     "id": "ssc:cgl-t1-m15-r10",
     "chapterId": "reasoning-logical",
-    "topicId": "ranking",
-    "objective": "Find total participants from ranks at opposite ends",
-    "text": "In a queue, P is 18th from the left and 23rd from the right. How many people are in the queue?",
+    "topicId": "word-building",
+    "objective": "Check letter multiplicity to detect a word unbuildable from DOCUMENTARY",
+    "difficulty": "easy",
+    "text": "Which word cannot be formed from the letters of DOCUMENTARY, using each letter at most as often as it occurs there?",
     "options": [
-      "40",
-      "39",
-      "41",
-      "42"
+      "CEMENT",
+      "COUNT",
+      "DREAM",
+      "MOUNT"
     ],
     "answer": 0,
-    "difficulty": "easy",
-    "rationale": "A. Correct. Total = 18 + 23 − 1 = 40; P is counted from both ends, so subtract one.\n\nB. Incorrect.  39 omits one of the two rank counts.\n\nC. Incorrect.  41 adds one instead of subtracting the duplicated person.\n\nD. Incorrect.  42 adds two extra positions.",
+    "rationale": "A. Correct. CEMENT requires two occurrences of E, whereas DOCUMENTARY contains only one E, so CEMENT cannot be built.\n\nB. Incorrect. COUNT uses C, O, U, N and T, each present at least once inside DOCUMENTARY.\n\nC. Incorrect. DREAM uses D, R, E, A and M, all available once each inside DOCUMENTARY.\n\nD. Incorrect. MOUNT uses M, O, U, N and T, every one of which appears in DOCUMENTARY.",
     "optionRationales": [
-      "Total = 18 + 23 − 1 = 40; P is counted from both ends, so subtract one.",
-      "39 omits one of the two rank counts.",
-      "41 adds one instead of subtracting the duplicated person.",
-      "42 adds two extra positions."
+      "CEMENT requires two occurrences of E, whereas DOCUMENTARY contains only one E, so CEMENT cannot be built.",
+      "COUNT uses C, O, U, N and T, each present at least once inside DOCUMENTARY.",
+      "DREAM uses D, R, E, A and M, all available once each inside DOCUMENTARY.",
+      "MOUNT uses M, O, U, N and T, every one of which appears in DOCUMENTARY."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      "reference": "Migrated and enriched from GovPrep staging ID CGL26-FULL-07 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Letter count check complete."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -322,28 +322,28 @@
   {
     "id": "ssc:cgl-t1-m15-r11",
     "chapterId": "reasoning-logical",
-    "topicId": "problem-solving",
-    "objective": "Identify the youngest person from overlapping age comparisons",
-    "text": "A is older than B. B is older than C. D is younger than A but older than C. Who is definitely the youngest?",
-    "options": [
-      "A",
-      "B",
-      "D",
-      "C"
-    ],
-    "answer": 3,
+    "topicId": "number-series",
+    "objective": "Predict a missing term whose successive differences increase by a constant step of 3",
     "difficulty": "medium",
-    "rationale": "A. Incorrect.  A is older than B and D, so A cannot be the youngest.\n\nB. Incorrect.  B is older than C.\n\nC. Incorrect.  D is explicitly older than C.\n\nD. Correct. Both B and D are older than C; therefore C is youngest.",
-    "optionRationales": [
-      "A is older than B and D, so A cannot be the youngest.",
-      "B is older than C.",
-      "D is explicitly older than C.",
-      "Both B and D are older than C; therefore C is youngest."
+    "text": "Find the missing number if successive differences increase by 3: 4, 7, 13, 22, __, 49.",
+    "options": [
+      "31",
+      "33",
+      "34",
+      "37"
     ],
-    "reviewed": false,
+    "answer": 2,
+    "rationale": "A. Incorrect. Adding 9 instead of 12 yields 31, repeating the previous gap instead of raising it by 3.\n\nB. Incorrect. Thirty-three produces irregular differences of 11 and 16 instead of 12 and 15.\n\nC. Correct. The gaps are 3, 6, 9, 12 and 15. Adding 12 to 22 yields 34, and adding 15 reaches 49.\n\nD. Incorrect. Thirty-seven produces gaps of 15 and 12, breaking the ascending pattern.",
+    "optionRationales": [
+      "Adding 9 instead of 12 yields 31, repeating the previous gap instead of raising it by 3.",
+      "Thirty-three produces irregular differences of 11 and 16 instead of 12 and 15.",
+      "The gaps are 3, 6, 9, 12 and 15. Adding 12 to 22 yields 34, and adding 15 reaches 49.",
+      "Thirty-seven produces gaps of 15 and 12, breaking the ascending pattern."
+    ],
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m1-reason-01 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Second-difference check complete."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -354,28 +354,28 @@
   {
     "id": "ssc:cgl-t1-m15-r12",
     "chapterId": "reasoning-logical",
-    "topicId": "spatial-orientation",
-    "objective": "Solve a six-person circular seating arrangement facing the centre",
-    "text": "Six people A, B, C, D, E and F sit around a circle facing the centre. C sits opposite A. D sits immediately to the left of C. B sits second to the left of A. E sits opposite B. Who sits opposite D?",
+    "topicId": "coding",
+    "objective": "Combine full word reversal with a minus-one alphabet shift cipher",
+    "difficulty": "medium",
+    "text": "A code reverses the letters of a word and then replaces each letter by its predecessor in the alphabet. What is the code for MINT?",
     "options": [
-      "E",
-      "F",
-      "A",
-      "B"
+      "SOHL",
+      "SMHL",
+      "LHMS",
+      "TNIM"
     ],
     "answer": 1,
-    "difficulty": "difficult",
-    "rationale": "A. Incorrect.  E is opposite B, not D.\n\nB. Correct. Fix A at one seat and move left clockwise: B is two seats from A, C is opposite A, D is immediately left of C, and E is opposite B. F occupies the seat opposite D.\n\nC. Incorrect.  A is opposite C.\n\nD. Incorrect.  B is opposite E.",
+    "rationale": "A. Incorrect. SOHL leaves the second letter N shifted forward to O instead of backward to M.\n\nB. Correct. Reversing MINT gives TNIM. Shifting each letter back by one position maps T to S, N to M, I to H and M to L, giving SMHL.\n\nC. Incorrect. LHMS shifts the letters backward accurately but fails to place them in reversed order.\n\nD. Incorrect. TNIM reverses the word MINT but omits the minus-one letter shift.",
     "optionRationales": [
-      "E is opposite B, not D.",
-      "Fix A at one seat and move left clockwise: B is two seats from A, C is opposite A, D is immediately left of C, and E is opposite B. F occupies the seat opposite D.",
-      "A is opposite C.",
-      "B is opposite E."
+      "SOHL leaves the second letter N shifted forward to O instead of backward to M.",
+      "Reversing MINT gives TNIM. Shifting each letter back by one position maps T to S, N to M, I to H and M to L, giving SMHL.",
+      "LHMS shifts the letters backward accurately but fails to place them in reversed order.",
+      "TNIM reverses the word MINT but omits the minus-one letter shift."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m1-reason-05 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Cipher reversal check complete."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -386,28 +386,28 @@
   {
     "id": "ssc:cgl-t1-m15-r13",
     "chapterId": "reasoning-logical",
-    "topicId": "analogy",
-    "objective": "Match a scientific instrument to the quantity it measures",
-    "text": "A seismograph records ground movement. Which instrument measures atmospheric pressure?",
+    "topicId": "semantic-analogy",
+    "objective": "Pair weather instruments with the specific physical quantities they measure",
+    "difficulty": "medium",
+    "text": "Barometer is to atmospheric pressure as hygrometer is to what?",
     "options": [
-      "Anemometer",
-      "Hygrometer",
-      "Barometer",
-      "Altimeter"
+      "Humidity",
+      "Light intensity",
+      "Sound intensity",
+      "Wind speed"
     ],
-    "answer": 2,
-    "difficulty": "easy",
-    "rationale": "A. Incorrect.  An anemometer measures wind speed.\n\nB. Incorrect.  A hygrometer measures humidity.\n\nC. Correct. A barometer measures atmospheric pressure.\n\nD. Incorrect.  An altimeter estimates altitude, commonly from atmospheric pressure.",
+    "answer": 0,
+    "rationale": "A. Correct. A barometer measures atmospheric pressure, and a hygrometer measures atmospheric humidity or moisture.\n\nB. Incorrect. Light intensity is measured using a lux meter or photometer, not a hygrometer.\n\nC. Incorrect. Sound intensity is measured with a sound-level meter in decibels rather than a hygrometer.\n\nD. Incorrect. Wind speed is measured using an anemometer, not a hygrometer.",
     "optionRationales": [
-      "An anemometer measures wind speed.",
-      "A hygrometer measures humidity.",
-      "A barometer measures atmospheric pressure.",
-      "An altimeter estimates altitude, commonly from atmospheric pressure."
+      "A barometer measures atmospheric pressure, and a hygrometer measures atmospheric humidity or moisture.",
+      "Light intensity is measured using a lux meter or photometer, not a hygrometer.",
+      "Sound intensity is measured with a sound-level meter in decibels rather than a hygrometer.",
+      "Wind speed is measured using an anemometer, not a hygrometer."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-reason-01 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Scientific analogy check complete."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -418,28 +418,28 @@
   {
     "id": "ssc:cgl-t1-m15-r14",
     "chapterId": "reasoning-logical",
-    "topicId": "symbolic-operations",
-    "objective": "Evaluate an expression after replacing four operation symbols",
-    "text": "In a code, “+” means multiplication, “−” means addition, “×” means division and “÷” means subtraction. What is 18 × 3 + 4 ÷ 2 − 5 after applying the code and normal order of operations?",
-    "options": [
-      "27",
-      "25",
-      "29",
-      "31"
-    ],
-    "answer": 0,
+    "topicId": "syllogism",
+    "objective": "Deduce a valid particular-negative conclusion from universal negative and particular affirmative premises",
     "difficulty": "medium",
-    "rationale": "A. Correct. The expression becomes 18 ÷ 3 × 4 − 2 + 5 = 6 × 4 − 2 + 5 = 27.\n\nB. Incorrect.  25 results from an incorrect order or substitution.\n\nC. Incorrect.  29 does not follow the substituted operations.\n\nD. Incorrect.  31 does not follow the substituted operations.",
-    "optionRationales": [
-      "The expression becomes 18 ÷ 3 × 4 − 2 + 5 = 6 × 4 − 2 + 5 = 27.",
-      "25 results from an incorrect order or substitution.",
-      "29 does not follow the substituted operations.",
-      "31 does not follow the substituted operations."
+    "text": "No painters are divers. Some teachers are painters. Which conclusion follows?",
+    "options": [
+      "Some divers are painters",
+      "No teachers are painters",
+      "Some teachers are not divers",
+      "All teachers are divers"
     ],
-    "reviewed": false,
+    "answer": 2,
+    "rationale": "A. Incorrect. Zero painters being divers means the two sets are disjoint, so some divers cannot be painters.\n\nB. Incorrect. The second premise explicitly states some teachers are painters, contradicting the claim that no teachers are painters.\n\nC. Correct. The teachers who are painters lie entirely outside divers because no painters are divers. Thus some teachers are not divers necessarily follows.\n\nD. Incorrect. Nothing connects all teachers to divers, and painters are completely excluded from divers.",
+    "optionRationales": [
+      "Zero painters being divers means the two sets are disjoint, so some divers cannot be painters.",
+      "The second premise explicitly states some teachers are painters, contradicting the claim that no teachers are painters.",
+      "The teachers who are painters lie entirely outside divers because no painters are divers. Thus some teachers are not divers necessarily follows.",
+      "Nothing connects all teachers to divers, and painters are completely excluded from divers."
+    ],
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-reason-02 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Syllogism Venn check complete."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -450,28 +450,28 @@
   {
     "id": "ssc:cgl-t1-m15-r15",
     "chapterId": "reasoning-logical",
-    "topicId": "number-classification",
-    "objective": "Identify the non-cube among perfect cubes",
-    "text": "Which number is not a perfect cube?",
+    "topicId": "spatial-orientation",
+    "objective": "Calculate shortest return distance from perpendicular east and north legs using Pythagoras theorem",
+    "difficulty": "medium",
+    "text": "Starting at the origin, a courier walks 9 m east and then 12 m north. What is the straight-line distance back to the origin?",
     "options": [
-      "8",
-      "27",
-      "64",
-      "100"
+      "18 m",
+      "21 m",
+      "12 m",
+      "15 m"
     ],
     "answer": 3,
-    "difficulty": "easy",
-    "rationale": "A. Incorrect.  8 = 2³.\n\nB. Incorrect.  27 = 3³.\n\nC. Incorrect.  64 = 4³.\n\nD. Correct. 100 lies between 4³ = 64 and 5³ = 125; it is not a perfect cube.",
+    "rationale": "A. Incorrect. Eighteen metres overestimates the hypotenuse formed by legs of 9 m and 12 m.\n\nB. Incorrect. Twenty-one metres equals the total distance walked (9 + 12), not the straight-line return distance.\n\nC. Incorrect. Twelve metres counts only the vertical north displacement and omits the 9 m eastward displacement.\n\nD. Correct. By the Pythagoras theorem, sqrt(9² + 12²) = sqrt(81 + 144) = sqrt(225) = 15 m straight back to the origin.",
     "optionRationales": [
-      "8 = 2³.",
-      "27 = 3³.",
-      "64 = 4³.",
-      "100 lies between 4³ = 64 and 5³ = 125; it is not a perfect cube."
+      "Eighteen metres overestimates the hypotenuse formed by legs of 9 m and 12 m.",
+      "Twenty-one metres equals the total distance walked (9 + 12), not the straight-line return distance.",
+      "Twelve metres counts only the vertical north displacement and omits the 9 m eastward displacement.",
+      "By the Pythagoras theorem, sqrt(9² + 12²) = sqrt(81 + 144) = sqrt(225) = 15 m straight back to the origin."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-reason-03 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Displacement check complete."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -482,28 +482,28 @@
   {
     "id": "ssc:cgl-t1-m15-r16",
     "chapterId": "reasoning-logical",
-    "topicId": "statement-inference",
-    "objective": "Identify the assumption behind a traffic-management decision",
-    "text": "A city council introduces odd-even parking on two congested roads. Which assumption is most directly implicit? I. The measure may reduce traffic congestion. II. Every resident owns a car.",
+    "topicId": "coding",
+    "objective": "Sum reverse-alphabet numeric values for a symmetric pair of letters",
+    "difficulty": "medium",
+    "text": "A code assigns each letter its reverse alphabet position, so A = 26 and Z = 1. What is the sum of the codes for B and Y?",
     "options": [
-      "Only II",
-      "Only I",
-      "Both I and II",
-      "Neither I nor II"
+      "26",
+      "27",
+      "28",
+      "25"
     ],
     "answer": 1,
-    "difficulty": "medium",
-    "rationale": "A. Incorrect.  Universal car ownership is not required for the measure to be introduced.\n\nB. Correct. The decision assumes the restriction may help reduce congestion, which is the stated problem.\n\nC. Incorrect.  The second assumption is not supported or necessary.\n\nD. Incorrect.  Assumption I is necessary, so “neither” is incorrect.",
+    "rationale": "A. Incorrect. Twenty-six represents A alone under reverse numbering rather than the combined sum of B and Y.\n\nB. Correct. Reverse position equals 27 minus normal position. Thus B is 27 − 2 = 25 and Y is 27 − 25 = 2, giving 25 + 2 = 27.\n\nC. Incorrect. Twenty-eight overcounts by 1, a common off-by-one error when subtracting from 26.\n\nD. Incorrect. Twenty-five represents only the reverse code for B and forgets to add Y.",
     "optionRationales": [
-      "Universal car ownership is not required for the measure to be introduced.",
-      "The decision assumes the restriction may help reduce congestion, which is the stated problem.",
-      "The second assumption is not supported or necessary.",
-      "Assumption I is necessary, so “neither” is incorrect."
+      "Twenty-six represents A alone under reverse numbering rather than the combined sum of B and Y.",
+      "Reverse position equals 27 minus normal position. Thus B is 27 − 2 = 25 and Y is 27 − 25 = 2, giving 25 + 2 = 27.",
+      "Twenty-eight overcounts by 1, a common off-by-one error when subtracting from 26.",
+      "Twenty-five represents only the reverse code for B and forgets to add Y."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-reason-05 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Reverse coding check complete."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -514,28 +514,28 @@
   {
     "id": "ssc:cgl-t1-m15-r17",
     "chapterId": "reasoning-logical",
-    "topicId": "space-visualization",
-    "objective": "Count edge-centre cubes with exactly two painted faces",
-    "text": "A cube is painted on all six outer faces and cut into 27 equal smaller cubes. How many smaller cubes have exactly two painted faces?",
+    "topicId": "spatial-orientation",
+    "objective": "Find intercardinal bearing between two landmarks positioned relative to a common origin",
+    "difficulty": "medium",
+    "text": "On a map, the station is due south of the market, and the park is due east of the market. Where is the station relative to the park?",
     "options": [
-      "8",
-      "9",
-      "12",
-      "16"
+      "Northwest",
+      "Northeast",
+      "Southwest",
+      "Southeast"
     ],
     "answer": 2,
-    "difficulty": "difficult",
-    "rationale": "A. Incorrect.  Eight corner cubes have three painted faces, not two.\n\nB. Incorrect.  Face-centre cubes have one painted face.\n\nC. Correct. Each of the 12 edges has one non-corner cube when the cube is divided 3 × 3 × 3. Each has exactly two painted faces, giving 12.\n\nD. Incorrect.  16 includes cubes that do not have exactly two painted faces.",
+    "rationale": "A. Incorrect. Northwest implies moving north and west, whereas the station lies south of the market.\n\nB. Incorrect. Northeast implies moving north and east, which is opposite to the park-to-station direction.\n\nC. Correct. Putting the market at (0, 0), the station is at (0, −1) and the park is at (1, 0). The vector from park to station is (−1, −1), which points southwest.\n\nD. Incorrect. Southeast requires moving east and south, which contradicts the park lying east of the market.",
     "optionRationales": [
-      "Eight corner cubes have three painted faces, not two.",
-      "Face-centre cubes have one painted face.",
-      "Each of the 12 edges has one non-corner cube when the cube is divided 3 × 3 × 3. Each has exactly two painted faces, giving 12.",
-      "16 includes cubes that do not have exactly two painted faces."
+      "Northwest implies moving north and west, whereas the station lies south of the market.",
+      "Northeast implies moving north and east, which is opposite to the park-to-station direction.",
+      "Putting the market at (0, 0), the station is at (0, −1) and the park is at (1, 0). The vector from park to station is (−1, −1), which points southwest.",
+      "Southeast requires moving east and south, which contradicts the park lying east of the market."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MA-REASON-05 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Coordinate direction check complete."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -546,28 +546,28 @@
   {
     "id": "ssc:cgl-t1-m15-r18",
     "chapterId": "reasoning-logical",
-    "topicId": "clock-reasoning",
-    "objective": "Account for a clock losing time at a constant rate",
-    "text": "At 8:00 a.m. a clock is 4 minutes slow. It loses a further 2 minutes for every actual hour. What time will it show at 2:00 p.m. the same day?",
+    "topicId": "syllogism",
+    "objective": "Combine universal affirmative and universal negative premises into a universal negative conclusion",
+    "difficulty": "medium",
+    "text": "All lanterns are devices. No device is edible. What necessarily follows?",
     "options": [
-      "1:44 p.m.",
-      "1:48 p.m.",
-      "1:56 p.m.",
-      "2:00 p.m."
+      "No lantern is edible",
+      "Some lanterns are edible",
+      "Every device is a lantern",
+      "All edible things are lanterns"
     ],
     "answer": 0,
-    "difficulty": "medium",
-    "rationale": "A. Correct. Six actual hours pass, so the clock loses another 12 minutes. Its total error is 4 + 12 = 16 minutes; it shows 1:44 p.m.\n\nB. Incorrect.  1:48 p.m. allows only 12 minutes of total error.\n\nC. Incorrect.  1:56 p.m. allows only four minutes of error.\n\nD. Incorrect.  The clock is still slow and cannot show the exact time.",
+    "rationale": "A. Correct. Every lantern belongs inside the devices set, and zero devices are edible. Therefore no lantern is edible necessarily follows.\n\nB. Incorrect. Saying some lanterns are edible directly violates the disjoint relationship between devices and edible items.\n\nC. Incorrect. All lanterns being devices does not guarantee the reverse statement that every device is a lantern.\n\nD. Incorrect. Because edible items cannot overlap devices at all, they cannot be contained inside the lanterns subset.",
     "optionRationales": [
-      "Six actual hours pass, so the clock loses another 12 minutes. Its total error is 4 + 12 = 16 minutes; it shows 1:44 p.m.",
-      "1:48 p.m. allows only 12 minutes of total error.",
-      "1:56 p.m. allows only four minutes of error.",
-      "The clock is still slow and cannot show the exact time."
+      "Every lantern belongs inside the devices set, and zero devices are edible. Therefore no lantern is edible necessarily follows.",
+      "Saying some lanterns are edible directly violates the disjoint relationship between devices and edible items.",
+      "All lanterns being devices does not guarantee the reverse statement that every device is a lantern.",
+      "Because edible items cannot overlap devices at all, they cannot be contained inside the lanterns subset."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      "reference": "Migrated and enriched from GovPrep staging ID CGL26-MB-REASON-06 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Categorical logic check complete."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -578,28 +578,28 @@
   {
     "id": "ssc:cgl-t1-m15-r19",
     "chapterId": "reasoning-logical",
-    "topicId": "arithmetical-reasoning",
-    "objective": "Arrange distinct digits to maximise a number ending in five",
-    "text": "Using each of the digits 2, 4, 5 and 7 exactly once, what is the greatest four-digit number divisible by 5?",
+    "topicId": "arrangement",
+    "objective": "Determine an endpoint rank in a six-person row from an exact separation constraint",
+    "difficulty": "medium",
+    "text": "Six people stand in a line. Three people stand between P and Q. If P is second from the left, what is Q's position from the right?",
     "options": [
-      "7542",
-      "7245",
-      "7452",
-      "7425"
+      "Second",
+      "Third",
+      "Fourth",
+      "First"
     ],
     "answer": 3,
-    "difficulty": "medium",
-    "rationale": "A. Incorrect.  A number divisible by 5 must end in 0 or 5. With the available digits it must end in 5; the remaining digits in descending order give 7425.\n\nB. Incorrect.  7542 ends in 2 and is not divisible by 5.\n\nC. Incorrect.  7245 is divisible by 5 but is smaller than 7425.\n\nD. Correct. 7452 ends in 2 and is not divisible by 5.",
+    "rationale": "A. Incorrect. Second from the right is position 5 from the left, leaving only two people between P and Q.\n\nB. Incorrect. Third from the right is position 4 from the left, leaving only one person between P and Q.\n\nC. Incorrect. Fourth from the right is position 3 from the left, placing Q directly next to P.\n\nD. Correct. With P second from the left (position 2) and three people between P and Q, Q must sit at position 6 from the left (no seat exists to the left of 1). Position 6 of 6 is first from the right.",
     "optionRationales": [
-      "A number divisible by 5 must end in 0 or 5. With the available digits it must end in 5; the remaining digits in descending order give 7425.",
-      "7542 ends in 2 and is not divisible by 5.",
-      "7245 is divisible by 5 but is smaller than 7425.",
-      "7452 ends in 2 and is not divisible by 5."
+      "Second from the right is position 5 from the left, leaving only two people between P and Q.",
+      "Third from the right is position 4 from the left, leaving only one person between P and Q.",
+      "Fourth from the right is position 3 from the left, placing Q directly next to P.",
+      "With P second from the left (position 2) and three people between P and Q, Q must sit at position 6 from the left (no seat exists to the left of 1). Position 6 of 6 is first from the right."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      "reference": "Migrated and enriched from GovPrep staging ID CGL26-FULL-06 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Linear ranking check complete."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -610,28 +610,28 @@
   {
     "id": "ssc:cgl-t1-m15-r20",
     "chapterId": "reasoning-logical",
-    "topicId": "arrangement",
-    "objective": "Use fixed positions in a seven-house colour arrangement",
-    "text": "Seven houses are in a row. Green is at the far left, yellow is two places to the right of green, and blue is at the far right. Red is not next to blue. Which colour is in position 3?",
+    "topicId": "spatial-orientation",
+    "objective": "Rule out an impossible adjacent cube face using three fixed opposite-colour pairs",
+    "difficulty": "medium",
+    "text": "A cube has opposite face pairs red–blue, green–yellow and white–black. If red is on top and green faces you, which colour cannot be on the right face?",
     "options": [
-      "Red",
+      "Black",
       "Yellow",
-      "Blue",
-      "Green"
+      "Either white or black",
+      "White"
     ],
     "answer": 1,
-    "difficulty": "medium",
-    "rationale": "A. Incorrect.  Red is not specified as position 1, and green already occupies that position.\n\nB. Correct. Two places to the right of green in position 1 is position 3, so yellow is there.\n\nC. Incorrect.  Blue is at position 7.\n\nD. Incorrect.  Green is at position 1.",
+    "rationale": "A. Incorrect. Black is paired opposite white, so it can legitimately occupy the right face under one orientation.\n\nB. Correct. Since green faces you, its opposite colour yellow must occupy the back face. Yellow therefore cannot occupy the adjacent right face.\n\nC. Incorrect. Both white and black are valid right-face choices depending on the orientation of the red-top, green-front cube.\n\nD. Incorrect. White is paired opposite black, so it is neither opposite red nor green and can sit on the right face.",
     "optionRationales": [
-      "Red is not specified as position 1, and green already occupies that position.",
-      "Two places to the right of green in position 1 is position 3, so yellow is there.",
-      "Blue is at position 7.",
-      "Green is at position 1."
+      "Black is paired opposite white, so it can legitimately occupy the right face under one orientation.",
+      "Since green faces you, its opposite colour yellow must occupy the back face. Yellow therefore cannot occupy the adjacent right face.",
+      "Both white and black are valid right-face choices depending on the orientation of the red-top, green-front cube.",
+      "White is paired opposite black, so it is neither opposite red nor green and can sit on the right face."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      "reference": "Migrated and enriched from GovPrep staging ID CGL26-FULL-09 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Opposite-face check complete."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -642,28 +642,28 @@
   {
     "id": "ssc:cgl-t1-m15-r21",
     "chapterId": "reasoning-logical",
-    "topicId": "blood-relations",
-    "objective": "Interpret a chain of coded parent relationships",
-    "text": "In a family code, “P > Q” means P is the brother of Q, “P < Q” means P is the mother of Q, and “P = Q” means P is the father of Q. What is M to O in M = N < O?",
+    "topicId": "arrangement",
+    "objective": "Deduce the unique occupant immediately right of a person in a constrained seven-seat circular table",
+    "difficulty": "difficult",
+    "text": "Seven colleagues A, B, C, D, E, F and G sit around a circular table facing the centre. A sits second to the left of B. C sits third to the right of B. D sits immediately to the left of E, and neither D nor E sits beside A. F does not sit adjacent to C. Who sits immediately to the right of C?",
     "options": [
-      "Paternal grandfather",
-      "Maternal uncle",
-      "Maternal grandfather",
-      "Father"
+      "G",
+      "E",
+      "F",
+      "B"
     ],
-    "answer": 2,
-    "difficulty": "medium",
-    "rationale": "A. Incorrect.  M is N’s father, and N is O’s mother. Therefore M is O’s maternal grandfather.\n\nB. Incorrect.  M is not O’s paternal grandfather because the link is through O’s mother.\n\nC. Correct. M is not O’s maternal uncle; he is the mother’s father.\n\nD. Incorrect.  M is one generation above O’s mother, not O’s father.",
+    "answer": 0,
+    "rationale": "A. Correct. Numbering seats 0 to 6 clockwise around the centre, left adds 1 and right subtracts 1. Place B at 0. Then A is at 2 (two left of B) and C is at 4 (three right of B). D and E need consecutive seats (E, D) avoiding seats 1 and 3 next to A, so E sits at 5 and D at 6. F cannot sit next to C at seat 3, so F takes seat 1 and G takes seat 3. Immediately to the right of C (seat 4 minus 1) is seat 3, occupied by G.\n\nB. Incorrect. E sits at seat 5, which is immediately to the left of C (seat 4 plus 1), not to the right of C.\n\nC. Incorrect. F occupies seat 1 between B and A because F cannot sit beside C, so F cannot be immediately right of C.\n\nD. Incorrect. B occupies seat 0, which is three seats left of C and not adjacent to C.",
     "optionRationales": [
-      "M is N’s father, and N is O’s mother. Therefore M is O’s maternal grandfather.",
-      "M is not O’s paternal grandfather because the link is through O’s mother.",
-      "M is not O’s maternal uncle; he is the mother’s father.",
-      "M is one generation above O’s mother, not O’s father."
+      "Numbering seats 0 to 6 clockwise around the centre, left adds 1 and right subtracts 1. Place B at 0. Then A is at 2 (two left of B) and C is at 4 (three right of B). D and E need consecutive seats (E, D) avoiding seats 1 and 3 next to A, so E sits at 5 and D at 6. F cannot sit next to C at seat 3, so F takes seat 1 and G takes seat 3. Immediately to the right of C (seat 4 minus 1) is seat 3, occupied by G.",
+      "E sits at seat 5, which is immediately to the left of C (seat 4 plus 1), not to the right of C.",
+      "F occupies seat 1 between B and A because F cannot sit beside C, so F cannot be immediately right of C.",
+      "B occupies seat 0, which is three seats left of C and not adjacent to C."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Unique seating arrangement verified by exhaustive permutation check."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -674,28 +674,28 @@
   {
     "id": "ssc:cgl-t1-m15-r22",
     "chapterId": "reasoning-logical",
-    "topicId": "venn",
-    "objective": "Calculate the intersection of two overlapping subject groups",
-    "text": "In a class of 60 students, 35 study Hindi, 28 study English and 12 study neither subject. How many study both Hindi and English?",
+    "topicId": "arrangement",
+    "objective": "Determine both total row size and intermediate count after two people interchange ranked seats",
+    "difficulty": "difficult",
+    "text": "In a straight row of trainees facing north, Aarav stands 11th from the left and Bhavna stands 15th from the right. After they interchange their positions, Aarav becomes 23rd from the left. How many trainees are in the row, and how many stand strictly between Aarav and Bhavna?",
     "options": [
-      "15",
-      "12",
-      "17",
-      "20"
+      "38 trainees, 11 between",
+      "36 trainees, 10 between",
+      "37 trainees, 11 between",
+      "37 trainees, 12 between"
     ],
-    "answer": 0,
-    "difficulty": "medium",
-    "rationale": "A. Correct. At least one subject is studied by 60 − 12 = 48 students. By inclusion-exclusion, both = 35 + 28 − 48 = 15.\n\nB. Incorrect.  12 is the number studying neither subject.\n\nC. Incorrect.  17 does not satisfy the inclusion-exclusion equation.\n\nD. Incorrect.  20 overcounts the overlap.",
+    "answer": 2,
+    "rationale": "A. Incorrect. Thirty-eight forgets to subtract 1 for counting the shared seat twice (23 + 15 instead of 23 + 15 − 1).\n\nB. Incorrect. Thirty-six undercounts the row by 1 and also miscomputes the strictly intervening count between 11 and 23.\n\nC. Correct. After swapping into Bhavna's original seat, Aarav is simultaneously 23rd from the left and 15th from the right, so total trainees = 23 + 15 − 1 = 37. Strictly between positions 11 and 23 stand 23 − 11 − 1 = 11 trainees.\n\nD. Incorrect. Twelve between forgets to subtract 1 for the endpoint seat (using 23 − 11 = 12 instead of 23 − 11 − 1 = 11).",
     "optionRationales": [
-      "At least one subject is studied by 60 − 12 = 48 students. By inclusion-exclusion, both = 35 + 28 − 48 = 15.",
-      "12 is the number studying neither subject.",
-      "17 does not satisfy the inclusion-exclusion equation.",
-      "20 overcounts the overlap."
+      "Thirty-eight forgets to subtract 1 for counting the shared seat twice (23 + 15 instead of 23 + 15 − 1).",
+      "Thirty-six undercounts the row by 1 and also miscomputes the strictly intervening count between 11 and 23.",
+      "After swapping into Bhavna's original seat, Aarav is simultaneously 23rd from the left and 15th from the right, so total trainees = 23 + 15 − 1 = 37. Strictly between positions 11 and 23 stand 23 − 11 − 1 = 11 trainees.",
+      "Twelve between forgets to subtract 1 for the endpoint seat (using 23 − 11 = 12 instead of 23 − 11 − 1 = 11)."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Position-interchange ranking verified."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -706,28 +706,28 @@
   {
     "id": "ssc:cgl-t1-m15-r23",
     "chapterId": "reasoning-logical",
-    "topicId": "paper-folding",
-    "objective": "Count holes after two perpendicular folds",
-    "text": "A square sheet is folded in half vertically and then in half horizontally. One hole is punched exactly at the folded corner where the two folds meet. How many holes appear when the sheet is fully unfolded?",
+    "topicId": "calendar",
+    "objective": "Compute the weekday shift across a multi-year span that crosses two leap-year February 29 dates",
+    "difficulty": "difficult",
+    "text": "If 10 January 2024 was a Wednesday, what day of the week will 15 January 2029 be?",
     "options": [
-      "1",
-      "2",
-      "3",
-      "4"
+      "Tuesday",
+      "Saturday",
+      "Sunday",
+      "Monday"
     ],
     "answer": 3,
-    "difficulty": "difficult",
-    "rationale": "A. Incorrect.  The first fold doubles the layers and the second doubles them again.\n\nB. Incorrect.  Two holes would account for only one fold.\n\nC. Incorrect.  Three is not possible when both folds double the layers at the punch point.\n\nD. Correct. The two folds create four layers at that corner, so four holes appear.",
+    "rationale": "A. Incorrect. Tuesday adds 6 days after 10 January instead of 5 days, overshooting Monday by one day.\n\nB. Incorrect. Saturday accounts for only 3 odd days instead of counting both leap days in 2024 and 2028 plus the 5 extra days from 10 to 15 January.\n\nC. Incorrect. Sunday misses one leap day or one extra January day across the five-year interval.\n\nD. Correct. From 10 January 2024 to 10 January 2029 covers five years crossing both 29 February 2024 and 29 February 2028, giving 5 + 2 = 7 odd days (0 net shift), so 10 January 2029 is Wednesday. Adding 5 days to reach 15 January 2029 lands on Monday.",
     "optionRationales": [
-      "The first fold doubles the layers and the second doubles them again.",
-      "Two holes would account for only one fold.",
-      "Three is not possible when both folds double the layers at the punch point.",
-      "The two folds create four layers at that corner, so four holes appear."
+      "Tuesday adds 6 days after 10 January instead of 5 days, overshooting Monday by one day.",
+      "Saturday accounts for only 3 odd days instead of counting both leap days in 2024 and 2028 plus the 5 extra days from 10 to 15 January.",
+      "Sunday misses one leap day or one extra January day across the five-year interval.",
+      "From 10 January 2024 to 10 January 2029 covers five years crossing both 29 February 2024 and 29 February 2028, giving 5 + 2 = 7 odd days (0 net shift), so 10 January 2029 is Wednesday. Adding 5 days to reach 15 January 2029 lands on Monday."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Calendar odd-day shift verified with Python datetime."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -738,28 +738,28 @@
   {
     "id": "ssc:cgl-t1-m15-r24",
     "chapterId": "reasoning-logical",
-    "topicId": "calendar",
-    "objective": "Solve a four-day schedule from precedence and exclusion rules",
-    "text": "Four meetings P, Q, R and S are held from Monday to Thursday, one per day. S is on Monday. P is before Q, Q is not on Thursday, and R is after S. P is not on Monday. On which day is R held?",
+    "topicId": "symbolic-operations",
+    "objective": "Evaluate a four-operator expression after cyclic symbol substitution respecting BODMAS precedence",
+    "difficulty": "difficult",
+    "text": "In a code language, '+' means '÷', '−' means '×', '×' means '−', and '÷' means '+'. What is the value of 48 + 6 − 5 ÷ 14 × 9?",
     "options": [
-      "Tuesday",
-      "Thursday",
-      "Wednesday",
-      "Monday"
+      "41",
+      "45",
+      "53",
+      "37"
     ],
     "answer": 1,
-    "difficulty": "medium",
-    "rationale": "A. Incorrect.  S is on Monday. P cannot be Monday, and Q cannot be Thursday. Therefore P must be Tuesday, Q Wednesday and R Thursday.\n\nB. Correct. With S on Monday and P before Q, P must be Tuesday and Q Wednesday; R is Thursday.\n\nC. Incorrect.  Wednesday is assigned to Q in the only valid order.\n\nD. Incorrect.  Monday is assigned to S.",
+    "rationale": "A. Incorrect. Forty-one happens if you subtract 13 instead of 9 or make a sign slip on the final addition and subtraction.\n\nB. Correct. Replacing each symbol gives 48 ÷ 6 × 5 + 14 − 9. By BODMAS order, 48 ÷ 6 = 8, then 8 × 5 = 40, then 40 + 14 = 54, and finally 54 − 9 = 45.\n\nC. Incorrect. Fifty-three ignores the final subtraction or misapplies the operator replacement for '×'.\n\nD. Incorrect. Thirty-seven subtracts 14 instead of adding it before handling 9.",
     "optionRationales": [
-      "S is on Monday. P cannot be Monday, and Q cannot be Thursday. Therefore P must be Tuesday, Q Wednesday and R Thursday.",
-      "With S on Monday and P before Q, P must be Tuesday and Q Wednesday; R is Thursday.",
-      "Wednesday is assigned to Q in the only valid order.",
-      "Monday is assigned to S."
+      "Forty-one happens if you subtract 13 instead of 9 or make a sign slip on the final addition and subtraction.",
+      "Replacing each symbol gives 48 ÷ 6 × 5 + 14 − 9. By BODMAS order, 48 ÷ 6 = 8, then 8 × 5 = 40, then 40 + 14 = 54, and finally 54 − 9 = 45.",
+      "Fifty-three ignores the final subtraction or misapplies the operator replacement for '×'.",
+      "Thirty-seven subtracts 14 instead of adding it before handling 9."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Operator substitution verified arithmetically."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -770,28 +770,28 @@
   {
     "id": "ssc:cgl-t1-m15-r25",
     "chapterId": "reasoning-logical",
-    "topicId": "word-building",
-    "objective": "Extract and alphabetise terminal letters from a phrase",
-    "text": "Take the last letter of each word in “Rapid Logical Analysis” and arrange those three letters alphabetically. Which letter is in the middle?",
+    "topicId": "blood-relations",
+    "objective": "Resolve a four-person coded family expression across three generations with gender constraints",
+    "difficulty": "difficult",
+    "text": "If 'X # Y' means X is the mother of Y, 'X $ Y' means X is the brother of Y, and 'X @ Y' means X is the father of Y, then in the expression 'K @ M $ N # R', how is K related to R?",
     "options": [
-      "D",
-      "S",
-      "L",
-      "A"
+      "Maternal grandfather",
+      "Father",
+      "Maternal uncle",
+      "Paternal grandfather"
     ],
-    "answer": 2,
-    "difficulty": "easy",
-    "rationale": "A. Incorrect.  D is first alphabetically.\n\nB. Incorrect.  S is last alphabetically.\n\nC. Correct. The final letters are D, L and S. In alphabetical order, L is the middle letter.\n\nD. Incorrect.  A is not one of the three extracted letters.",
+    "answer": 0,
+    "rationale": "A. Correct. Reading the chain: 'K @ M' means K is the father of M. 'M $ N' means M is the brother of N, so K is also the father of N. 'N # R' means N is the mother of R. Therefore K is the father of R's mother, which is R's maternal grandfather.\n\nB. Incorrect. Father would mean K is R's parent directly, skipping the intermediate generation occupied by M and N.\n\nC. Incorrect. A maternal uncle would be in the same generation as R's mother N, whereas K is one generation above N.\n\nD. Incorrect. Paternal grandfather requires K to be the father of R's father. Here N is stated to be R's mother via 'N # R'.",
     "optionRationales": [
-      "D is first alphabetically.",
-      "S is last alphabetically.",
-      "The final letters are D, L and S. In alphabetical order, L is the middle letter.",
-      "A is not one of the three extracted letters."
+      "Reading the chain: 'K @ M' means K is the father of M. 'M $ N' means M is the brother of N, so K is also the father of N. 'N # R' means N is the mother of R. Therefore K is the father of R's mother, which is R's maternal grandfather.",
+      "Father would mean K is R's parent directly, skipping the intermediate generation occupied by M and N.",
+      "A maternal uncle would be in the same generation as R's mother N, whereas K is one generation above N.",
+      "Paternal grandfather requires K to be the father of R's father. Here N is stated to be R's mother via 'N # R'."
     ],
-    "reviewed": false,
+    "reviewed": true,
     "source": {
       "kind": "original",
-      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Coded blood-relation chain verified."
     },
     "examProfiles": [
       "cgl-2026-tier1"

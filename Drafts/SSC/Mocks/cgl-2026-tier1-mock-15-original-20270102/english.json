@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m15-e01",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Choose the word closest in meaning to “mitigate”.",
+    "difficulty": "easy",
+    "text": "Choose the word closest in meaning to “mitigate”.",
+    "options": [
+      "Aggravate",
+      "Postpone",
+      "Ignore",
+      "Alleviate"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect.  Aggravate means to make worse, the opposite of mitigate.\n\nB. Incorrect.  Postpone means to delay.\n\nC. Incorrect.  Ignore means to pay no attention to.\n\nD. Correct. Alleviate means to make something less severe, which is closest to mitigate.",
+    "optionRationales": [
+      "Aggravate means to make worse, the opposite of mitigate.",
+      "Postpone means to delay.",
+      "Ignore means to pay no attention to.",
+      "Alleviate means to make something less severe, which is closest to mitigate."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-e02",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Choose the word opposite in meaning to “scarce”.",
+    "difficulty": "easy",
+    "text": "Choose the word opposite in meaning to “scarce”.",
+    "options": [
+      "Rare",
+      "Limited",
+      "Abundant",
+      "Meagre"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect.  Rare is close in meaning to scarce.\n\nB. Incorrect.  Limited also suggests a small supply.\n\nC. Correct. Abundant means plentiful, the opposite of scarce.\n\nD. Incorrect.  Meagre means small or inadequate.",
+    "optionRationales": [
+      "Rare is close in meaning to scarce.",
+      "Limited also suggests a small supply.",
+      "Abundant means plentiful, the opposite of scarce.",
+      "Meagre means small or inadequate."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-e03",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "What does the idiom “throw in the towel” mean?",
+    "difficulty": "easy",
+    "text": "What does the idiom “throw in the towel” mean?",
+    "options": [
+      "Start afresh",
+      "Admit defeat",
+      "Delay a decision",
+      "Celebrate success"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect.  Starting afresh is not the meaning of this idiom.\n\nB. Correct. To throw in the towel means to give up or admit defeat.\n\nC. Incorrect.  Delaying a decision is not the idiom’s meaning.\n\nD. Incorrect.  The idiom does not mean celebrating success.",
+    "optionRationales": [
+      "Starting afresh is not the meaning of this idiom.",
+      "To throw in the towel means to give up or admit defeat.",
+      "Delaying a decision is not the idiom’s meaning.",
+      "The idiom does not mean celebrating success."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-e04",
+    "chapterId": "english-vocabulary",
+    "topicId": "phrasal-verbs",
+    "objective": "In the sentence “The committee will look into the complaint,” what does “look into” mean?",
+    "difficulty": "easy",
+    "text": "In the sentence “The committee will look into the complaint,” what does “look into” mean?",
+    "options": [
+      "Investigate",
+      "Postpone",
+      "Reject",
+      "Repeat"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Look into means to investigate or examine something.\n\nB. Incorrect.  Postpone means to put off until later.\n\nC. Incorrect.  Reject means to refuse.\n\nD. Incorrect.  Repeat means to do again.",
+    "optionRationales": [
+      "Look into means to investigate or examine something.",
+      "Postpone means to put off until later.",
+      "Reject means to refuse.",
+      "Repeat means to do again."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-e05",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "A person who compiles or edits dictionaries is called a:",
+    "difficulty": "medium",
+    "text": "A person who compiles or edits dictionaries is called a:",
+    "options": [
+      "Cartographer",
+      "Biographer",
+      "Calligrapher",
+      "Lexicographer"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect.  A cartographer makes maps.\n\nB. Incorrect.  A biographer writes a person’s life story.\n\nC. Incorrect.  A calligrapher practises decorative handwriting.\n\nD. Correct. A lexicographer compiles or edits dictionaries.",
+    "optionRationales": [
+      "A cartographer makes maps.",
+      "A biographer writes a person’s life story.",
+      "A calligrapher practises decorative handwriting.",
+      "A lexicographer compiles or edits dictionaries."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-e06",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Choose the correctly spelt word.",
+    "difficulty": "medium",
+    "text": "Choose the correctly spelt word.",
+    "options": [
+      "Acquiesence",
+      "Acquiscence",
+      "Acquiescence",
+      "Acquiescense"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect.  The spelling is missing the second c before the ending.\n\nB. Incorrect.  The letters are in the wrong order.\n\nC. Correct. Acquiescence is the correct spelling.\n\nD. Incorrect.  The ending is incorrectly written as -sence.",
+    "optionRationales": [
+      "The spelling is missing the second c before the ending.",
+      "The letters are in the wrong order.",
+      "Acquiescence is the correct spelling.",
+      "The ending is incorrectly written as -sence."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-e07",
+    "chapterId": "english-vocabulary",
+    "topicId": "confusable-words",
+    "objective": "Choose the word that correctly completes the sentence: “Please buy some writing paper and envelopes from the ___ shop.”",
+    "difficulty": "medium",
+    "text": "Choose the word that correctly completes the sentence: “Please buy some writing paper and envelopes from the ___ shop.”",
+    "options": [
+      "stationary",
+      "stationery",
+      "stationariness",
+      "stationed"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect.  Stationary means not moving.\n\nB. Correct. Stationery means writing materials, so it fits the sentence.\n\nC. Incorrect.  Stationariness is a noun referring to the state of being stationary.\n\nD. Incorrect.  Stationed means assigned to a place.",
+    "optionRationales": [
+      "Stationary means not moving.",
+      "Stationery means writing materials, so it fits the sentence.",
+      "Stationariness is a noun referring to the state of being stationary.",
+      "Stationed means assigned to a place."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-e08",
+    "chapterId": "english-grammar",
+    "topicId": "subject-verb-agreement",
+    "objective": "Choose the correct verb: “Neither the manager nor the assistants ___ available for the meeting.”",
+    "difficulty": "medium",
+    "text": "Choose the correct verb: “Neither the manager nor the assistants ___ available for the meeting.”",
+    "options": [
+      "were",
+      "was",
+      "is",
+      "has been"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. With neither…nor, the verb agrees with the nearer subject “assistants,” which is plural; “were” is correct.\n\nB. Incorrect.  “Was” is singular and does not agree with “assistants.”\n\nC. Incorrect.  “Is” is singular and is also in the wrong tense for this sentence.\n\nD. Incorrect.  “Has been” is singular and does not agree with the nearer plural subject.",
+    "optionRationales": [
+      "With neither…nor, the verb agrees with the nearer subject “assistants,” which is plural; “were” is correct.",
+      "“Was” is singular and does not agree with “assistants.”",
+      "“Is” is singular and is also in the wrong tense for this sentence.",
+      "“Has been” is singular and does not agree with the nearer plural subject."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-e09",
+    "chapterId": "english-grammar",
+    "topicId": "quantifiers",
+    "objective": "Choose the correct word: “There were ___ chairs in the hall this year than last year.”",
+    "difficulty": "easy",
+    "text": "Choose the correct word: “There were ___ chairs in the hall this year than last year.”",
+    "options": [
+      "less",
+      "few",
+      "fewest",
+      "fewer"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect.  Less is normally used with uncountable nouns, not countable chairs.\n\nB. Incorrect.  Few does not form the required comparative construction.\n\nC. Incorrect.  Fewest is a superlative, not a comparison between two years.\n\nD. Correct. Fewer is the comparative form used with countable plural nouns such as chairs.",
+    "optionRationales": [
+      "Less is normally used with uncountable nouns, not countable chairs.",
+      "Few does not form the required comparative construction.",
+      "Fewest is a superlative, not a comparison between two years.",
+      "Fewer is the comparative form used with countable plural nouns such as chairs."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-e10",
+    "chapterId": "english-grammar",
+    "topicId": "relative-pronouns",
+    "objective": "Choose the correct relative pronoun: “The researcher, ___ report was published yesterday, will speak at the seminar.”",
+    "difficulty": "medium",
+    "text": "Choose the correct relative pronoun: “The researcher, ___ report was published yesterday, will speak at the seminar.”",
+    "options": [
+      "who",
+      "whom",
+      "whose",
+      "which"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect.  Who is used as a subject pronoun, not to show possession here.\n\nB. Incorrect.  Whom is an object pronoun.\n\nC. Correct. Whose shows that the report belongs to the researcher.\n\nD. Incorrect.  Which normally refers to things, not the person who owns the report.",
+    "optionRationales": [
+      "Who is used as a subject pronoun, not to show possession here.",
+      "Whom is an object pronoun.",
+      "Whose shows that the report belongs to the researcher.",
+      "Which normally refers to things, not the person who owns the report."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-e11",
+    "chapterId": "english-grammar",
+    "topicId": "prepositions",
+    "objective": "Choose the correct preposition: “All visitors must refrain ___ touching the exhibits.”",
+    "difficulty": "medium",
+    "text": "Choose the correct preposition: “All visitors must refrain ___ touching the exhibits.”",
+    "options": [
+      "at",
+      "from",
+      "of",
+      "with"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect.  Refrain is not followed by “at” in this construction.\n\nB. Correct. The standard construction is “refrain from” doing something.\n\nC. Incorrect.  “Refrain of” is not the correct construction.\n\nD. Incorrect.  “Refrain with” is not the correct construction.",
+    "optionRationales": [
+      "Refrain is not followed by “at” in this construction.",
+      "The standard construction is “refrain from” doing something.",
+      "“Refrain of” is not the correct construction.",
+      "“Refrain with” is not the correct construction."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-e12",
+    "chapterId": "english-grammar",
+    "topicId": "modal-verbs",
+    "objective": "The lights are off and the door is locked. Choose the best completion: “They ___ already.”",
+    "difficulty": "medium",
+    "text": "The lights are off and the door is locked. Choose the best completion: “They ___ already.”",
+    "options": [
+      "must have left",
+      "should leave",
+      "would leave",
+      "can leave"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. “Must have left” expresses a strong deduction about a completed past action.\n\nB. Incorrect.  “Should leave” expresses advice or expectation, not a deduction about the past.\n\nC. Incorrect.  “Would leave” does not express the required conclusion.\n\nD. Incorrect.  “Can leave” expresses ability or permission, not a deduction about a completed action.",
+    "optionRationales": [
+      "“Must have left” expresses a strong deduction about a completed past action.",
+      "“Should leave” expresses advice or expectation, not a deduction about the past.",
+      "“Would leave” does not express the required conclusion.",
+      "“Can leave” expresses ability or permission, not a deduction about a completed action."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-e13",
+    "chapterId": "english-grammar",
+    "topicId": "conditionals",
+    "objective": "Choose the grammatically correct completion: “Had I known about the road closure, I ___ a different route.”",
+    "difficulty": "difficult",
+    "text": "Choose the grammatically correct completion: “Had I known about the road closure, I ___ a different route.”",
+    "options": [
+      "will take",
+      "would take",
+      "would took",
+      "would have taken"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect.  “Will take” is a future form and does not match the past counterfactual condition.\n\nB. Incorrect.  “Would take” is not the correct result form for this past counterfactual.\n\nC. Incorrect.  “Would took” is grammatically incorrect; would must be followed by the base form.\n\nD. Correct. “Would have taken” correctly completes the third conditional.",
+    "optionRationales": [
+      "“Will take” is a future form and does not match the past counterfactual condition.",
+      "“Would take” is not the correct result form for this past counterfactual.",
+      "“Would took” is grammatically incorrect; would must be followed by the base form.",
+      "“Would have taken” correctly completes the third conditional."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-e14",
+    "chapterId": "english-grammar",
+    "topicId": "voice",
+    "objective": "Choose the correct passive form of: “The workers are repairing the bridge.”",
+    "difficulty": "medium",
+    "text": "Choose the correct passive form of: “The workers are repairing the bridge.”",
+    "options": [
+      "The bridge has repaired.",
+      "The bridge is repairing.",
+      "The bridge is being repaired.",
+      "The bridge was repaired."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect.  “Has repaired” is active in form and lacks the required passive participle construction.\n\nB. Incorrect.  “Is repairing” makes the bridge the agent, which changes the meaning.\n\nC. Correct. The present continuous passive is “is being repaired.”\n\nD. Incorrect.  “Was repaired” is simple past passive, not present continuous passive.",
+    "optionRationales": [
+      "“Has repaired” is active in form and lacks the required passive participle construction.",
+      "“Is repairing” makes the bridge the agent, which changes the meaning.",
+      "The present continuous passive is “is being repaired.”",
+      "“Was repaired” is simple past passive, not present continuous passive."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-e15",
+    "chapterId": "english-grammar",
+    "topicId": "reported-speech",
+    "objective": "Choose the correct reported form of: He said, “I have completed the report.”",
+    "difficulty": "medium",
+    "text": "Choose the correct reported form of: He said, “I have completed the report.”",
+    "options": [
+      "He said that I have completed the report.",
+      "He said that he had completed the report.",
+      "He said that he completes the report.",
+      "He said that he will complete the report."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect.  The pronoun should change from I to he, and the present perfect backshifts in reported speech.\n\nB. Correct. “He said that he had completed the report” correctly changes the pronoun and backshifts the tense.\n\nC. Incorrect.  “Completes” changes the meaning to a present habit.\n\nD. Incorrect.  “Will complete” changes a completed action into a future one.",
+    "optionRationales": [
+      "The pronoun should change from I to he, and the present perfect backshifts in reported speech.",
+      "“He said that he had completed the report” correctly changes the pronoun and backshifts the tense.",
+      "“Completes” changes the meaning to a present habit.",
+      "“Will complete” changes a completed action into a future one."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-e16",
+    "chapterId": "english-grammar",
+    "topicId": "sentence-improvement",
+    "objective": "Choose the grammatically correct sentence.",
+    "difficulty": "medium",
+    "text": "Choose the grammatically correct sentence.",
+    "options": [
+      "No sooner had the train left than the rain started.",
+      "No sooner the train had left when the rain started.",
+      "No sooner had the train left when the rain started.",
+      "No sooner the train left than the rain started."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. “No sooner” takes inversion and is conventionally followed by “than.” This sentence uses both correctly.\n\nB. Incorrect.  The sentence lacks the required inversion and uses “when” instead of “than.”\n\nC. Incorrect.  The inversion is correct, but “when” is not the correct partner for “no sooner.”\n\nD. Incorrect.  The sentence lacks inversion after “no sooner.”",
+    "optionRationales": [
+      "“No sooner” takes inversion and is conventionally followed by “than.” This sentence uses both correctly.",
+      "The sentence lacks the required inversion and uses “when” instead of “than.”",
+      "The inversion is correct, but “when” is not the correct partner for “no sooner.”",
+      "The sentence lacks inversion after “no sooner.”"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-e17",
+    "chapterId": "english-grammar",
+    "topicId": "adjective-order",
+    "objective": "Choose the most natural adjective order.",
+    "difficulty": "difficult",
+    "text": "Choose the most natural adjective order.",
+    "options": [
+      "a wooden old beautiful small box",
+      "an old wooden small beautiful box",
+      "a small wooden beautiful old box",
+      "a beautiful small old wooden box"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect.  The usual order is opinion, size, age, then material; this option does not follow it.\n\nB. Incorrect.  The adjectives are not in the natural opinion-size-age-material order.\n\nC. Incorrect.  The material adjective is placed before opinion and age in an unnatural order.\n\nD. Correct. “Beautiful” (opinion), “small” (size), “old” (age), and “wooden” (material) follow the usual order.",
+    "optionRationales": [
+      "The usual order is opinion, size, age, then material; this option does not follow it.",
+      "The adjectives are not in the natural opinion-size-age-material order.",
+      "The material adjective is placed before opinion and age in an unnatural order.",
+      "“Beautiful” (opinion), “small” (size), “old” (age), and “wooden” (material) follow the usual order."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-e18",
+    "chapterId": "english-grammar",
+    "topicId": "punctuation",
+    "objective": "Which punctuation mark best joins two closely related independent clauses without using a conjunction?",
+    "difficulty": "medium",
+    "text": "Which punctuation mark best joins two closely related independent clauses without using a conjunction?",
+    "options": [
+      "Comma",
+      "Colon",
+      "Semicolon",
+      "Apostrophe"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect.  A comma alone would create a comma splice between two independent clauses.\n\nB. Incorrect.  A colon normally introduces an explanation, list or example.\n\nC. Correct. A semicolon can join two closely related independent clauses.\n\nD. Incorrect.  An apostrophe marks possession or omitted letters; it does not join clauses.",
+    "optionRationales": [
+      "A comma alone would create a comma splice between two independent clauses.",
+      "A colon normally introduces an explanation, list or example.",
+      "A semicolon can join two closely related independent clauses.",
+      "An apostrophe marks possession or omitted letters; it does not join clauses."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-e19",
+    "chapterId": "english-comprehension",
+    "topicId": "sentence-order",
+    "objective": "Arrange the sentences in a logical order. A. The referee finally allowed play to resume. B. Overnight rain left water across the field. C. Grounds staff cleared the water and checked the surface. D. The scheduled start was postponed until the inspection was complete.",
+    "difficulty": "difficult",
+    "text": "Arrange the sentences in a logical order. A. The referee finally allowed play to resume. B. Overnight rain left water across the field. C. Grounds staff cleared the water and checked the surface. D. The scheduled start was postponed until the inspection was complete.",
+    "options": [
+      "B-C-D-A",
+      "B-D-C-A",
+      "B-D-A-C",
+      "C-B-D-A"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect.  The inspection must follow the delay; the staff cannot clear the water before the rain has caused the problem.\n\nB. Correct. The rain first flooded the field, the start was postponed, the staff cleared and checked the surface, and then play resumed: B-D-C-A.\n\nC. Incorrect.  Play cannot resume before the ground staff have completed their inspection.\n\nD. Incorrect.  The grounds staff cannot begin clearing the water before the overnight rain leaves it on the field.",
+    "optionRationales": [
+      "The inspection must follow the delay; the staff cannot clear the water before the rain has caused the problem.",
+      "The rain first flooded the field, the start was postponed, the staff cleared and checked the surface, and then play resumed: B-D-C-A.",
+      "Play cannot resume before the ground staff have completed their inspection.",
+      "The grounds staff cannot begin clearing the water before the overnight rain leaves it on the field."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-e20",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Choose the word that best completes the sentence: “The committee postponed the meeting because the chairperson was ___.”",
+    "difficulty": "easy",
+    "text": "Choose the word that best completes the sentence: “The committee postponed the meeting because the chairperson was ___.”",
+    "options": [
+      "absently",
+      "absence",
+      "absent",
+      "absentee"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect.  Absently is an adverb and cannot describe the chairperson here.\n\nB. Incorrect.  Absence is a noun and does not fit after “was” in this sentence.\n\nC. Correct. Absent is an adjective and correctly describes the chairperson.\n\nD. Incorrect.  Absentee is a noun for a person who is absent, but the adjective is required.",
+    "optionRationales": [
+      "Absently is an adverb and cannot describe the chairperson here.",
+      "Absence is a noun and does not fit after “was” in this sentence.",
+      "Absent is an adjective and correctly describes the chairperson.",
+      "Absentee is a noun for a person who is absent, but the adjective is required."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-e21",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Read the passage: “A town library extended its evening hours during the examination period. Attendance rose most sharply among students who travelled by bus. The library also recorded fewer late returns after introducing a simple reminder service.” Which inference is best supported by the passage?",
+    "difficulty": "difficult",
+    "text": "Read the passage: “A town library extended its evening hours during the examination period. Attendance rose most sharply among students who travelled by bus. The library also recorded fewer late returns after introducing a simple reminder service.” Which inference is best supported by the passage?",
+    "options": [
+      "The library’s books became cheaper.",
+      "Every student prefers studying at night.",
+      "The reminder service caused the rise in evening attendance.",
+      "Later opening hours may have made the library more accessible to students travelling by bus."
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect.  The passage says nothing about book prices.\n\nB. Incorrect.  The passage does not make a claim about every student’s preference.\n\nC. Incorrect.  The reminder service is linked to fewer late returns, not to the increase in attendance.\n\nD. Correct. The rise among bus-using students after evening hours were extended supports this inference.",
+    "optionRationales": [
+      "The passage says nothing about book prices.",
+      "The passage does not make a claim about every student’s preference.",
+      "The reminder service is linked to fewer late returns, not to the increase in attendance.",
+      "The rise among bus-using students after evening hours were extended supports this inference."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-e22",
+    "chapterId": "english-grammar",
+    "topicId": "subject-verb-agreement",
+    "objective": "Choose the correct verb: “Each of the players ___ the registration form.”",
+    "difficulty": "medium",
+    "text": "Choose the correct verb: “Each of the players ___ the registration form.”",
+    "options": [
+      "have submitted",
+      "were submitting",
+      "has submitted",
+      "are submitting"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect.  “Each” is singular and takes “has,” not “have.”\n\nB. Incorrect.  “Were submitting” is plural and changes the tense and meaning.\n\nC. Correct. “Each” is singular, so “has submitted” is the correct verb phrase.\n\nD. Incorrect.  “Are submitting” is plural and does not agree with “each.”",
+    "optionRationales": [
+      "“Each” is singular and takes “has,” not “have.”",
+      "“Were submitting” is plural and changes the tense and meaning.",
+      "“Each” is singular, so “has submitted” is the correct verb phrase.",
+      "“Are submitting” is plural and does not agree with “each.”"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-e23",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Choose the word closest in meaning to “obdurate”.",
+    "difficulty": "medium",
+    "text": "Choose the word closest in meaning to “obdurate”.",
+    "options": [
+      "Flexible",
+      "Stubborn",
+      "Generous",
+      "Careless"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect.  Flexible is nearly the opposite of obdurate.\n\nB. Correct. Obdurate means stubborn or unwilling to change one’s opinion.\n\nC. Incorrect.  Generous describes willingness to give.\n\nD. Incorrect.  Careless means lacking attention.",
+    "optionRationales": [
+      "Flexible is nearly the opposite of obdurate.",
+      "Obdurate means stubborn or unwilling to change one’s opinion.",
+      "Generous describes willingness to give.",
+      "Careless means lacking attention."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-e24",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "What does the idiom “once in a blue moon” mean?",
+    "difficulty": "easy",
+    "text": "What does the idiom “once in a blue moon” mean?",
+    "options": [
+      "Very rarely",
+      "At sunrise",
+      "Unexpectedly",
+      "For a short time"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. “Once in a blue moon” means very rarely or at long intervals.\n\nB. Incorrect.  It does not refer to a time of day.\n\nC. Incorrect.  Unexpectedly is not the idiom’s meaning.\n\nD. Incorrect.  The idiom describes frequency, not duration.",
+    "optionRationales": [
+      "“Once in a blue moon” means very rarely or at long intervals.",
+      "It does not refer to a time of day.",
+      "Unexpectedly is not the idiom’s meaning.",
+      "The idiom describes frequency, not duration."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  },
+  {
+    "id": "ssc:cgl-t1-m15-e25",
+    "chapterId": "english-comprehension",
+    "topicId": "word-reference",
+    "objective": "Read the sentences: “Mira placed the samples in a sealed box. This prevented moisture from reaching them.” What does “This” refer to?",
+    "difficulty": "medium",
+    "text": "Read the sentences: “Mira placed the samples in a sealed box. This prevented moisture from reaching them.” What does “This” refer to?",
+    "options": [
+      "The samples",
+      "Moisture",
+      "The colour of the box",
+      "Placing the samples in a sealed box"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect.  The samples are the objects being protected, not the action referred to by “This.”\n\nB. Incorrect.  Moisture is what is kept away; it is not the antecedent.\n\nC. Incorrect.  The colour of the box is not mentioned as a cause.\n\nD. Correct. “This” refers to the preceding action of placing the samples in a sealed box.",
+    "optionRationales": [
+      "The samples are the objects being protected, not the action referred to by “This.”",
+      "Moisture is what is kept away; it is not the antecedent.",
+      "The colour of the box is not mentioned as a cause.",
+      "“This” refers to the preceding action of placing the samples in a sealed box."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I Mock 15 candidate; not a PYQ. Official pattern and syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-15"
+  }
+]
