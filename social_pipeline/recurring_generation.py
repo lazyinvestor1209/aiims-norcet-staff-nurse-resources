@@ -301,17 +301,20 @@ def run_nominal_fixture(intent,release,now,candidate,ports,window,out):
             claim=state.claim(key,"fixture-runtime",now,expected_contract_sha256=release.contract_sha256,
               side_effect_authorized=stage in ("voice_reserve","voice_generate","publish_reserve","publish_send"))
             if claim is None:return finish()
-            effect=None;review=False
+            effect=None;review=False;send_invoked=False
             try:
                 m=candidate.manifest
                 if stage=="voice_reserve":
                     check_project(window,intent.account,now)
                     v=ports.reserve_voice(intent,m,window)
                     req(v.get("account")==intent.account and v.get("slot")==key and v.get("contract_sha256")==release.contract_sha256 and v.get("transcript_sha256")==m["transcript_sha256"]
+                        and v.get("project_sha256")==window.project_sha256 and v.get("provider_day")==window.provider_day.isoformat()
                         and v.get("calls")==1 and v.get("status")=="reserved-do-not-replay","VOICE_RESERVATION_SCOPE")
                     art=exact_record(out,"voice-reservation.json",v)
                 elif stage=="voice_generate":
                     v=read_stage(out,state,key,"voice_reserve","voice-reservation.json")
+                    check_project(window,intent.account,now)
+                    req(v.get("project_sha256")==window.project_sha256 and v.get("provider_day")==window.provider_day.isoformat(),"VOICE_RESERVED_PROJECT_DAY_DRIFT")
                     vr=ports.voice(intent,m,v)
                     req(vr.get("account")==intent.account and vr.get("actual_one_kore_call") is True and vr.get("voice")=="Kore"
                       and vr.get("transcript_sha256")==m["transcript_sha256"] and sha(vr.get("audio_sha256")),"VOICE_EFFECT_RECEIPT_REQUIRED")
@@ -346,6 +349,7 @@ def run_nominal_fixture(intent,release,now,candidate,ports,window,out):
                     fresh=ports.ledger();choose_reviewed(intent.account,now,(candidate,),fresh)
                     req(plan["ledger_key"] not in fresh["slots"] and ports.check_publish(plan) is True,"PUBLISH_ACCOUNT_QUOTA_OR_DUPLICATE_HELD")
                     exact_record(out,"send-claim.json",asdict(claim))
+                    send_invoked=True
                     pr=ports.publish(plan,p)
                     exact_publish_receipt(plan,pr)
                     req(pr.get("status")=="accepted" and re.fullmatch("[1-9][0-9]*",pr.get("media_id","")),"PUBLISH_ACCEPTANCE_MISSING")
@@ -355,29 +359,35 @@ def run_nominal_fixture(intent,release,now,candidate,ports,window,out):
                     req(p["plan_sha256"]==g.sha_file(out/"publish-plan.json"),"PUBLISH_PLAN_DRIFT")
                     pr=read_stage(out,state,key,"publish_send","published-effect.json")
                     receipt=ports.verify(plan,pr);exact_publish_receipt(plan,receipt,verified=True)
+                    req(receipt["media_id"]==pr["media_id"],"VERIFIED_MEDIA_ID_MISMATCH")
                     art=exact_record(out,"verified-post.json",receipt);ports.record_posted(plan,receipt);review=True
                 else:raise Held("RECURRING_STAGE_NOT_IMPLEMENTED")
                 state.complete(claim,now,art,actual_review=review,effect_receipt=effect)
             except TransientRead:
                 # Only pre-effect read/local execution retry; stage store
                 # independently rejects replay on reserve/send stages.
-                state.fail(claim,now,"TRANSIENT_READ",transient=True,quota_available=True)
+                state.fail(claim,now,"UNKNOWN_META_POST" if send_invoked else "TRANSIENT_READ",transient=not send_invoked,quota_available=True)
                 return finish()
             except EffectUnknown:
                 state.fail(claim,now,"UNKNOWN_META_POST" if stage=="publish_send" else "UNKNOWN_PROVIDER_OUTCOME")
                 return finish()
             except (Held,g.Held,StageHeld) as exc:
-                why=str(exc);state.fail(claim,now,why if re.fullmatch("[A-Z0-9_]{1,80}",why) else "STAGE_HELD")
+                why=str(exc);state.fail(claim,now,"UNKNOWN_META_POST" if send_invoked else why if re.fullmatch("[A-Z0-9_]{1,80}",why) else "STAGE_HELD")
+                return finish()
+            except Exception:
+                if not send_invoked:raise
+                state.fail(claim,now,"UNKNOWN_META_POST")
                 return finish()
     finally:state.close()
 def reconcile_publish_fixture(intent,release,now,ports,out):
     req(getattr(ports,"mode",None)=="offline-fixture" and LIVE_RECURRING is False,"LIVE_TRANSPORT_NOT_ADMITTED")
     key,_=checked_intent(intent,release,now);state=Store(out/"recurring-state.sqlite")
     try:
-        s=state.summary(key);req(s["stage"]=="publish_send" and s["status"]=="held" and s["reason"]=="UNKNOWN_META_POST","NO_UNCERTAIN_SEND_TO_RECONCILE")
+        s=state.summary(key);req(s["stage"]=="publish_send" and s["status"]=="held" and s["reason"] in ("UNKNOWN_META_POST","UNKNOWN_PREVIOUS_EFFECT"),"NO_UNCERTAIN_SEND_TO_RECONCILE")
         plan=read_record(out,"publish-plan.json");p0=read_stage(out,state,key,"publish_reserve","publish-reservation.json")
         req(p0["plan_sha256"]==g.sha_file(out/"publish-plan.json"),"PUBLISH_PLAN_DRIFT")
         claim=read_record(out,"send-claim.json")
+        req(claim["key"]==key and claim["stage"]=="publish_send" and claim["contract_sha256"]==release.contract_sha256 and claim["content_id"]==plan["content_id"] and claim["attempt"]==s["attempt"],"RECONCILE_CLAIM_MISMATCH")
         p=ports.reconcile_publish(plan);exact_publish_receipt(plan,p,verified=True)
         art=exact_record(out,"published-effect.json",p)
         e=EffectReconciliation(key,release.contract_sha256,"publish_send",s["revision"],claim["inputs_sha256"],art,art,True,"confirmed_success")

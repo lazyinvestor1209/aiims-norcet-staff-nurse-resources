@@ -80,13 +80,52 @@ class Tests(unittest.TestCase):
         r.reconcile_publish_fixture(self.intent,self.rel,self.now,ports,p)
         done=r.run_nominal_fixture(self.intent,self.rel,self.now,self.c,ports,window,p)
         self.assertEqual(done["state"]["status"],"complete");self.assertEqual(ports.send_calls,1);self.assertEqual(ports.voice_calls,1)
+ def test_verified_id_mismatch(self):
+    window=r.ProjectWindow("nursing","a"*64,True,self.now.astimezone(r.PT).date(),(),True,3,True)
+    ports=FakePorts();old=ports.verify
+    ports.verify=lambda plan,pr: old(plan,pr)|{"media_id":"5678"}
+    with tempfile.TemporaryDirectory() as d:
+        s=r.run_nominal_fixture(self.intent,self.rel,self.now,self.c,ports,window,Path(d))
+        self.assertEqual(s["state"]["reason"],"VERIFIED_MEDIA_ID_MISMATCH");self.assertEqual(ports.send_calls,1);self.assertEqual(ports.ledger()["slots"],{})
+ def test_after_send_malformed_or_transient_reconciles(self):
+    window=r.ProjectWindow("nursing","a"*64,True,self.now.astimezone(r.PT).date(),(),True,3,True)
+    for mode in ("malformed","transient"):
+        ports=FakePorts();old=ports.publish
+        def send(plan,p):
+            accepted=old(plan,p)
+            if mode=="transient":raise r.TransientRead()
+            return {**accepted,"media_id":""}
+        ports.publish=send
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d);s=r.run_nominal_fixture(self.intent,self.rel,self.now,self.c,ports,window,p)
+            self.assertEqual(s["state"]["reason"],"UNKNOWN_META_POST")
+            r.reconcile_publish_fixture(self.intent,self.rel,self.now,ports,p)
+            self.assertEqual(r.run_nominal_fixture(self.intent,self.rel,self.now,self.c,ports,window,p)["state"]["status"],"complete")
+            self.assertEqual(ports.send_calls,1)
+ def test_reserved_project_day_rollover_no_voice(self):
+    # Simulate crash immediately after a completed durable reservation by
+    # interrupting claim for the next stage, then resume next Pacific day.
+    from unittest.mock import patch
+    window=r.ProjectWindow("nursing","a"*64,True,self.now.astimezone(r.PT).date(),(),True,3,True)
+    ports=FakePorts();claim0=r.Store.claim
+    def stop(store,key,owner,now,**kw):
+        if store.summary(key)["stage"]=="voice_generate":raise RuntimeError("fixture runner stopped")
+        return claim0(store,key,owner,now,**kw)
+    with tempfile.TemporaryDirectory() as d:
+        p=Path(d)
+        with patch.object(r.Store,"claim",stop):
+            with self.assertRaisesRegex(RuntimeError,"fixture runner stopped"):
+                r.run_nominal_fixture(self.intent,self.rel,self.now,self.c,ports,window,p)
+        tomorrow=self.now+dt.timedelta(days=1);fresh=replace(window,provider_day=tomorrow.astimezone(r.PT).date())
+        s=r.run_nominal_fixture(self.intent,self.rel,tomorrow,self.c,ports,fresh,p)
+        self.assertEqual(s["state"]["reason"],"VOICE_RESERVED_PROJECT_DAY_DRIFT");self.assertEqual(ports.voice_calls,0)
 class FakePorts:
     mode="offline-fixture"
     def __init__(self,transient_align=False,ambiguous=False):
         self.voice_calls=0;self.align_calls=0;self.send_calls=0;self.transient_align=transient_align;self.ambiguous=ambiguous;self.accepted=None;self._ledger={"used_ids":[],"slots":{}}
     def ledger(self):return self._ledger
     def reserve_voice(self,intent,m,window):
-        return {"account":intent.account,"slot":r.slot(intent.account,intent.day,intent.hour),"contract_sha256":intent.contract_sha256,"transcript_sha256":m["transcript_sha256"],"calls":1,"status":"reserved-do-not-replay"}
+        return {"account":intent.account,"slot":r.slot(intent.account,intent.day,intent.hour),"contract_sha256":intent.contract_sha256,"transcript_sha256":m["transcript_sha256"],"project_sha256":window.project_sha256,"provider_day":window.provider_day.isoformat(),"calls":1,"status":"reserved-do-not-replay"}
     def voice(self,intent,m,v):
         self.voice_calls+=1
         return {"account":intent.account,"voice":"Kore","actual_one_kore_call":True,"provider_response_validated_by_voice_client":True,"audio_sha256":"a"*64,"transcript_sha256":m["transcript_sha256"]}
