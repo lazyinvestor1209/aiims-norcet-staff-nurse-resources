@@ -1,0 +1,18 @@
+{
+  "paper": "rrb-level1-cen09-2025-cbt-mock-07",
+  "sourceHead": "25cf6cacf933d68f2627b2299c5ba01aa3db5860",
+  "sourcePR": 1175,
+  "status": "held-unreviewed",
+  "questionsTranslated": 25,
+  "section": "quant",
+  "remaining": 75,
+  "originalEnglishStemsOptionsAndAnswers": "preserved",
+  "optionRationales": "expanded English and Hindi, draft",
+  "publish": false,
+  "reviewPending": [
+    "exact and substantive repository uniqueness across all held and public papers",
+    "translation and fact review",
+    "native JSON manifest and admission",
+    "difficulty and source review"
+  ]
+}
