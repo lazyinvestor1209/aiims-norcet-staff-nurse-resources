@@ -16,9 +16,10 @@ ROOT=Path(__file__).resolve().parent
 IST=ZoneInfo("Asia/Kolkata")
 SOURCE_ID="crpf.paramedical.si-staff-nurse.20270101.application-open.v1"
 IDENTITY="crpf-paramedical-2027-application-open-si-staff-nurse"
-TRANSCRIPT_SHA="85383aef33bf5ec5575c46cd0b552f335f5835b0142808f381f52497650fe0d1"
+TRANSCRIPT_SHA="2d554a37b7f2bfa02e0793f45834b5ac1e83e11d66effba2ca093a1f77ab38cf"
 FACTS_SHA="862b2e81cac2425e3c9293b9ef60cae116e939550fdfd50f8bdc07113bdcc337"
-SCENE_PLAN_SHA="e493c3835e5310e4ae068589aa6ad807b96c7efc6b1de8b87df777ff69277836"
+CAPTION_SHA="4c46b3633f3b6ba6f902c5da517e5c0aa7bef4e042fba7e5a74a579edf91ffbd"
+SCENE_PLAN_SHA="6a2bb9901316ad98dd76293fb8a3f381a21b4660b38f7483cd95ff3dd00784c0"
 PDF={
  "application_notice":("https://rect.crpf.gov.in/Upload/Recruitment/Notice_PARAMEDICAL_STAFF_2027-599.pdf","718fabb73852db9ab971a8e7fda6a70d6aadf19a1da2067633f5c51d40e60dca"),
  "original_advertisement":("https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf","d62eb822fb12e8f62bcffccfc422578c00b47e0f65beb7db99546e0e9b59395f")}
@@ -40,7 +41,8 @@ def manifest():
      or m["normalized_content_sha256"]!=FACTS_SHA or canonical_sha(m["facts"])!=FACTS_SHA
      or m["scene_plan_sha256"]!=SCENE_PLAN_SHA or canonical_sha(m["sections"])!=SCENE_PLAN_SHA
      or len(m["sections"])!=5 or " ".join(s["script"] for s in m["sections"])!=m["transcript"]
-     or [len(s["script"].split()) for s in m["sections"]]!=[27,29,25,26,13]
+     or [len(s["script"].split()) for s in m["sections"]]!=[27,31,25,26,11]
+     or m["caption_sha256"]!=CAPTION_SHA or sha256(m["caption"].encode()).hexdigest()!=CAPTION_SHA
      or m["voice"]["name"]!="Kore"):
   raise CandidateError("CRPF_MANIFEST_PIN_MISMATCH")
  return m
