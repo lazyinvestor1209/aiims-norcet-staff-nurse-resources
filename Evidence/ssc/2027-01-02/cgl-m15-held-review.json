@@ -203,9 +203,9 @@
       {
         "section": "reasoning",
         "rows": 25,
-        "sourceBlob": "2dfe30601656624b7938cc70e367e4f7d4c16603",
-        "translationBlob": "efe37c29b68e2ed3dc818a478b7a9b995eabd948",
-        "independentAIReview": "Original 75 reviewed on 220bed2e; eight replacement rows independently re-reviewed on 4684ff97; two final wording corrections require corrected-row peer readback. All locale reviewed:false.",
+        "sourceBlob": "f9b35e05e27d103119ad6fc59584ee49c44315f0",
+        "translationBlob": "51ee8a5d75a034a698391eb6c9b96e8a89593f4c",
+        "independentAIReview": "Six newly replaced R/Q rows require current independent review; earlier unchanged rows had AI review. No human review.",
         "nativeHumanReview": false
       },
       {
@@ -213,23 +213,23 @@
         "rows": 25,
         "sourceBlob": "cd4145be668f9be8e3efc601a87826fe6563b426",
         "translationBlob": "5ee2f584f1d4206684b9360c10784891a2b74e14",
-        "independentAIReview": "Original 75 reviewed on 220bed2e; eight replacement rows independently re-reviewed on 4684ff97; two final wording corrections require corrected-row peer readback. All locale reviewed:false.",
+        "independentAIReview": "Prior corrected G18 readback PASS at b5852441; GA bytes unchanged. No human review.",
         "nativeHumanReview": false
       },
       {
         "section": "quant",
         "rows": 25,
-        "sourceBlob": "91ae314b92d5b7e4e6fbf5c9b6dc18a6e52a61c2",
-        "translationBlob": "d8abdcfd0557c25578abcc356bdcd66d543766c0",
-        "independentAIReview": "Original 75 reviewed on 220bed2e; eight replacement rows independently re-reviewed on 4684ff97; two final wording corrections require corrected-row peer readback. All locale reviewed:false.",
+        "sourceBlob": "b06fc0717fb7e86669247b11b41432b718a01f98",
+        "translationBlob": "e22221a8f56eceaa2fcbb6d8bff8b0d5601fb537",
+        "independentAIReview": "Six newly replaced R/Q rows require current independent review; earlier unchanged rows had AI review. No human review.",
         "nativeHumanReview": false
       }
     ],
     "correctionsValidatedAt": "eae09d05ba8113b9742a239fcbde7ac6d1e323de",
     "note": "Both peer agents manually reviewed English-Hindi meaning and option rationales at earlier head 68f00a7e; corrected specific issues and read back current 75 exact IDs, answer indices, option/rationale structures. All locale reviewed:false; corrected rows await independent readback and native human QA. English fixed language, manifest unchanged.",
-    "currentUnchangedRowsReviewedByAI": 73,
-    "newReplacementRowsAwaitingAIReview": 0,
-    "correctedRowsAwaitingExactReadback": 2
+    "currentUnchangedRowsReviewedByAI": 69,
+    "newReplacementRowsAwaitingAIReview": 6,
+    "correctedRowsAwaitingExactReadback": 0
   },
   "sixLevelCalibration": "pending",
   "crossRepositoryNursingAndUnindexedHeldDrafts": "incomplete; no universal uniqueness claim",
@@ -292,7 +292,7 @@
     "R09 calendar month-length classification vs arithmetic-expression/turn-direction classifications; distinct topic."
   ],
   "unresolved": [
-    "Fresh complete independent review of eight new English/Hindi variants, native-human Hindi review of all 75; all replacement and locale reviewed:false",
+    "Current seven replacement EN/HI rows independent AI review, native-human Hindi review all 75, source/difficulty/full-paper admission still held.",
     "Complete all-ref semantic adjudication or rewrite of remaining flagged IDs, including legacy GovPrep intake and corpus not covered by JSON/Markdown/TXT parser; refresh current remote ref SHA snapshot after any change",
     "Full independent factual/distractor and CGL exam-relative six-level difficulty/section timing review; source additions are direct key evidence, not a claim all distractors independently validated",
     "Never activate/source-index/schedule/release until all admission gates pass"
@@ -580,7 +580,113 @@
       ],
       "G18FAOsource": "PASS actual PDF viewer page38 section4.2; USDA supplemental link not independently opened",
       "gaSourceSpotChecks": "NASA G02/G10, NOAA G04, NWS G15, BIPM G16, NASA G17, Economic Survey G20 corroborated. MSU G03 text confirms distillation. NITI transport classification indexed, exact PDF viewer page unavailable independently. NIH G05 lacteal study animal research, human textbook corrob separately cited. USGS graphite, Coast Guard buoyancy, IGNCA Diwani, FEMA URL inaccessible to independent web opener; initial indexed primary evidence supports keys but not universal fresh page readback.",
-      "remainingReview": "Two final Hindi wording edits, no key/content changes, targeted comparator recheck exact zero; independent readback still pending."
+      "remainingReview": "Two final Hindi wording edits, no key/content changes, targeted comparator recheck exact zero; independent readback still pending.",
+      "finalClarificationReadbacks": {
+        "head": "b5852441d764fb6199b5456fdfde42592506933d",
+        "R18": "PASS",
+        "G18": "PASS",
+        "nativeHuman": false
+      }
     }
+  },
+  "nextReplacementBatch": {
+    "priorHead": "b5852441d764fb6199b5456fdfde42592506933d",
+    "rows": 7,
+    "localeRows": 6,
+    "englishOnly": 1,
+    "previousSourceHistory": [
+      {
+        "id": "ssc:cgl-t1-m15-r02",
+        "priorHead": "b5852441d764fb6199b5456fdfde42592506933d",
+        "priorSource": {
+          "kind": "original",
+          "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m1-reason-03 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Primality test verification complete."
+        },
+        "previousObjective": "Identify the sole prime number among small odd composite integers",
+        "reason": "R02 simple prime recognition same objective active CHSL M02 and Nursing number-system chapter."
+      },
+      {
+        "id": "ssc:cgl-t1-m15-r15",
+        "priorHead": "b5852441d764fb6199b5456fdfde42592506933d",
+        "priorSource": {
+          "kind": "original",
+          "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-reason-03 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Displacement check complete."
+        },
+        "previousObjective": "Calculate shortest return distance from perpendicular east and north legs using Pythagoras theorem",
+        "reason": "R15 Pythagorean perpendicular-path distance duplicates held CHSL M09/CGL M16 and related nursing question bank; new target equivalence of displacements."
+      },
+      {
+        "id": "ssc:cgl-t1-m15-r24",
+        "priorHead": "b5852441d764fb6199b5456fdfde42592506933d",
+        "priorSource": {
+          "kind": "original",
+          "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Operator substitution verified arithmetically."
+        },
+        "previousObjective": "Evaluate a four-operator expression after cyclic symbol substitution respecting BODMAS precedence",
+        "reason": "R24 standard operator substitutions followed by BODMAS already in active SSC reasoning practice and held GD."
+      },
+      {
+        "id": "ssc:cgl-t1-m15-q09",
+        "priorHead": "b5852441d764fb6199b5456fdfde42592506933d",
+        "priorSource": {
+          "kind": "original",
+          "reference": "Original mock-exclusive replacement after 2027-01-02 held-content duplicate audit, not PYQ. Pending independent peer review and eligible Hindi localization. SSC CGL 2026 Tier I syllabus (notice §13.10): https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original constrained remainder problem replaces simple direct LCM template overlapping MTS M01 Q02."
+        },
+        "previousObjective": "Find the smallest integer beyond a lower bound satisfying two equal remainder constraints",
+        "reason": "Q09 constrained equal-remainder LCM still close to Nursing HCF/LCM chapter; new objective modular polynomial evaluation."
+      },
+      {
+        "id": "ssc:cgl-t1-m15-q15",
+        "priorHead": "b5852441d764fb6199b5456fdfde42592506933d",
+        "priorSource": {
+          "kind": "original",
+          "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-quant-01 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. SI time verified: 24/8=3."
+        },
+        "previousObjective": "Solve for time period when simple interest equals a specified percentage of principal",
+        "reason": "Q15 same percentage/time at 8% annual and total24% as overlapping source question."
+      },
+      {
+        "id": "ssc:cgl-t1-m15-q23",
+        "priorHead": "b5852441d764fb6199b5456fdfde42592506933d",
+        "priorSource": {
+          "kind": "original",
+          "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Repeated replacement verified: 60*(4/5)^3=30.72."
+        },
+        "previousObjective": "Apply repeated draw-and-replace decay formula across three sequential equal-volume replacements",
+        "reason": "Q23 repeated draw-and-replace milk dilution same method as held RRB M04; new conserved-solute evaporation problem."
+      },
+      {
+        "id": "ssc:cgl-t1-m15-e04",
+        "priorHead": "b5852441d764fb6199b5456fdfde42592506933d",
+        "priorSource": {
+          "kind": "original",
+          "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-eng-02 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 §13.10.4 p31. Synonym check complete."
+        },
+        "previousObjective": "Identify the contextual synonym for 'meticulous' as extreme attention to detail",
+        "reason": "E04 same target meticulous in held Mock13. Tenuous alternative rejected after explicit lexical target match in active CHSL M01. Dispassionate sense: Cambridge English Dictionary https://dictionary.cambridge.org/dictionary/english/dispassionate . Original sentence/distractors; target absent in 108,256-row corpus word scan."
+      }
+    ],
+    "sameManifest": true,
+    "sameAnswerIndices": true,
+    "preflight": {
+      "comparatorRows": 108256,
+      "rejectedAlternatives": [
+        "Tenuous word target matched active CHSL M01; use dispassionate absent in corpus text/options",
+        "Q09 polynomial remainder same near-template; use inverse congruence remainder pair",
+        "Q15 initial allocation and partial-repayment proposals duplicated methods; use equal-total-balance crossover",
+        "Q23 water evaporation had close inverse method in corpus; use equal-solute-mass blending"
+      ],
+      "finalExactMaskedOptionHits": 0,
+      "highestFinalLexicalNeighbor": 0.625,
+      "nearestAdjudication": "R02 dual constraint vs single prime/square predicate; R15 endpoint equivalence vs displacement length/direction; R24 composition order vs basic operator substitution; Q09 inverse modular equation with two solutions vs direct remainder arithmetic; Q15 equal final balance crossover vs equal interest or allocation; Q23 equal solute mass vs evaporation/adding liquid; E04 new dictionary target.",
+      "artifacts": {
+        "firstScreen": "2b8a137f6aeca52073b260d4fe57cf1b73979f0f1eac9a37284f0b96a9aebbfb",
+        "fourRevised": "472260e1b2498df105e80a2bae62559fa546444c707ddbd17eefee82f2a0288a",
+        "lastQ15": "1bec24d5e60da7972ef3c830eb5a4acae9d46d01d8fa291fa3594b526f709886"
+      },
+      "status": "Targeted preflight against previously verified corpus only. Fresh new ref snapshot and exact current candidate audit pending."
+    },
+    "independentAIReview": "Pending",
+    "nativeHumanReview": false
   }
 }

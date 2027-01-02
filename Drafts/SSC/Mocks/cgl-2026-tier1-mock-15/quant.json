@@ -259,27 +259,27 @@
     "id": "ssc:cgl-t1-m15-q09",
     "chapterId": "quant-number-system",
     "topicId": "remainders",
-    "objective": "Find the smallest integer beyond a lower bound satisfying two equal remainder constraints",
-    "difficulty": "easy",
-    "text": "Find the smallest integer greater than 50 that leaves remainder 2 when divided by both 6 and 9.",
+    "objective": "Solve for both possible remainders from a doubled integer's remainder under an even divisor",
+    "difficulty": "medium",
+    "text": "Twice a non-negative integer leaves remainder 8 when divided by 14. Which pair gives all possible remainders of the original integer on division by 14?",
     "options": [
-      "54",
-      "52",
-      "56",
-      "62"
+      "2 or 9",
+      "4 or 8",
+      "4 or 11",
+      "8 or 12"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. 54 is divisible by both 6 and 9 and therefore leaves remainder 0, not 2.\n\nB. Incorrect. 52 leaves remainder 4 on division by 6 and remainder 7 on division by 9.\n\nC. Correct. Subtract 2 from the desired number. It must be a multiple of LCM(6,9) = 18. The next such multiple above 48 is 54, so the number is 56.\n\nD. Incorrect. 62 leaves remainder 2 on division by 6 but remainder 8 on division by 9, so it fails one condition.",
+    "rationale": "A. Incorrect. Doubling either 2 or 9 gives remainder 4, not 8, on division by 14.\n\nB. Incorrect. 4 works, but doubling 8 gives remainder 2; this pair misses another valid remainder.\n\nC. Correct. If the original remainder is r, 0 ≤ r < 14. The possible doubles in this range leaving remainder 8 are 8 and 22, so r = 4 or 11.\n\nD. Incorrect. Doubling 8 gives remainder 2, while doubling 12 gives remainder 10. Neither is valid.",
     "optionRationales": [
-      "54 is divisible by both 6 and 9 and therefore leaves remainder 0, not 2.",
-      "52 leaves remainder 4 on division by 6 and remainder 7 on division by 9.",
-      "Subtract 2 from the desired number. It must be a multiple of LCM(6,9) = 18. The next such multiple above 48 is 54, so the number is 56.",
-      "62 leaves remainder 2 on division by 6 but remainder 8 on division by 9, so it fails one condition."
+      "Doubling either 2 or 9 gives remainder 4, not 8, on division by 14.",
+      "4 works, but doubling 8 gives remainder 2; this pair misses another valid remainder.",
+      "If the original remainder is r, 0 ≤ r < 14. The possible doubles in this range leaving remainder 8 are 8 and 22, so r = 4 or 11.",
+      "Doubling 8 gives remainder 2, while doubling 12 gives remainder 10. Neither is valid."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original mock-exclusive replacement after 2027-01-02 held-content duplicate audit, not PYQ. Pending independent peer review and eligible Hindi localization. SSC CGL 2026 Tier I syllabus (notice §13.10): https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original constrained remainder problem replaces simple direct LCM template overlapping MTS M01 Q02."
+      "reference": "Original full-mock-exclusive replacement following 2027-01-02 all-ref semantic screening. Not PYQ; held for independent review. Official SSC CGL 2026 Tier I syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 . Q09 constrained equal-remainder LCM still close to Nursing HCF/LCM chapter; new objective modular polynomial evaluation."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -451,27 +451,27 @@
     "id": "ssc:cgl-t1-m15-q15",
     "chapterId": "quant-arithmetic",
     "topicId": "simple-interest",
-    "objective": "Solve for time period when simple interest equals a specified percentage of principal",
+    "objective": "Infer a simple-interest rate from the crossover of total balances of initially unequal deposits",
     "difficulty": "medium",
-    "text": "At simple interest of 8% per annum, how long does an investment take to earn interest equal to 24% of its principal?",
+    "text": "Account A begins with ₹9,000 and Account B with ₹12,000. Both grow at fixed annual simple-interest rates, with no withdrawals. B's rate is 2.5% per year. Their total balances become equal exactly five years after opening. What is A's annual rate?",
     "options": [
-      "3 years",
-      "4 years",
-      "2 years",
-      "2.5 years"
+      "10%",
+      "8%",
+      "5%",
+      "12.5%"
     ],
     "answer": 0,
-    "rationale": "A. Correct. Simple interest = R × T percent of principal. Solving 8 × T = 24 yields T = 3 years.\n\nB. Incorrect. In 4 years at 8% per annum, simple interest grows to 32% of principal.\n\nC. Incorrect. In 2 years at 8% per annum, simple interest reaches only 16% of principal.\n\nD. Incorrect. In 2.5 years at 8% per annum, simple interest reaches 20% of principal.",
+    "rationale": "A. Correct. After five years B has 12000 × (1 + .025 × 5) = ₹13,500. A must gain ₹4,500 on ₹9,000 in five years; rate = 4500/(9000 × 5) × 100 = 10%.\n\nB. Incorrect. At 8%, A gains ₹3,600 in five years and reaches ₹12,600, below B's ₹13,500.\n\nC. Incorrect. At 5%, A gains ₹2,250 and reaches ₹11,250, not ₹13,500.\n\nD. Incorrect. At 12.5%, A gains ₹5,625 and reaches ₹14,625, above B's balance.",
     "optionRationales": [
-      "Simple interest = R × T percent of principal. Solving 8 × T = 24 yields T = 3 years.",
-      "In 4 years at 8% per annum, simple interest grows to 32% of principal.",
-      "In 2 years at 8% per annum, simple interest reaches only 16% of principal.",
-      "In 2.5 years at 8% per annum, simple interest reaches 20% of principal."
+      "After five years B has 12000 × (1 + .025 × 5) = ₹13,500. A must gain ₹4,500 on ₹9,000 in five years; rate = 4500/(9000 × 5) × 100 = 10%.",
+      "At 8%, A gains ₹3,600 in five years and reaches ₹12,600, below B's ₹13,500.",
+      "At 5%, A gains ₹2,250 and reaches ₹11,250, not ₹13,500.",
+      "At 12.5%, A gains ₹5,625 and reaches ₹14,625, above B's balance."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-quant-01 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. SI time verified: 24/8=3."
+      "reference": "Original full-mock-exclusive replacement following 2027-01-02 all-ref semantic screening. Not PYQ; held for independent review. Official SSC CGL 2026 Tier I syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 . Q15 same percentage/time at 8% annual and total24% as overlapping source question."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -707,27 +707,27 @@
     "id": "ssc:cgl-t1-m15-q23",
     "chapterId": "quant-arithmetic",
     "topicId": "mixture-alligation",
-    "objective": "Apply repeated draw-and-replace decay formula across three sequential equal-volume replacements",
-    "difficulty": "difficult",
-    "text": "A cask contains 60 litres of pure milk. In each operation, 12 litres of the well-mixed contents are drawn out and replaced with 12 litres of water, then stirred thoroughly before the next draw. After three operations, how much milk remains in the cask?",
+    "objective": "Determine mass concentration when two solutions contribute equal solute masses but different total masses",
+    "difficulty": "medium",
+    "text": "Two salt solutions contain exactly 12 kg of dissolved salt each. Salt makes up 16% of the first solution's mass and 24% of the second's. If both solutions are combined without loss, what percentage of the combined mass is salt?",
     "options": [
-      "38.40 L",
-      "48.00 L",
-      "24.00 L",
-      "30.72 L"
+      "20%",
+      "24%",
+      "18.4%",
+      "19.2%"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. 38.40 L equals 60 × (4/5)², which is the amount remaining after only two operations instead of three.\n\nB. Incorrect. 48.00 L is the amount remaining after just the very first replacement.\n\nC. Incorrect. 24.00 L mistakenly subtracts 12 L linearly three times (60 − 36), ignoring that later draws remove water as well as milk.\n\nD. Correct. Each operation multiplies the remaining milk by (60 − 12)/60 = 4/5. After 3 operations, remaining milk = 60 × (4/5)³ = 60 × 64/125 = 30.72 L.",
+    "rationale": "A. Incorrect. 20% is the simple average of the two concentrations, which would apply if equal masses of the solutions were mixed. Their salt masses are equal, not their total masses.\n\nB. Incorrect. 24% is the stronger solution's concentration alone; mixing it with a weaker one lowers the concentration.\n\nC. Incorrect. 18.4% does not follow from the combined salt mass of 24 kg and combined solution mass of 125 kg.\n\nD. Correct. First solution mass = 12/.16 = 75 kg; second = 12/.24 = 50 kg. Combined salt mass = 24 kg and total mass = 125 kg. Percentage = 24/125 × 100 = 19.2%.",
     "optionRationales": [
-      "38.40 L equals 60 × (4/5)², which is the amount remaining after only two operations instead of three.",
-      "48.00 L is the amount remaining after just the very first replacement.",
-      "24.00 L mistakenly subtracts 12 L linearly three times (60 − 36), ignoring that later draws remove water as well as milk.",
-      "Each operation multiplies the remaining milk by (60 − 12)/60 = 4/5. After 3 operations, remaining milk = 60 × (4/5)³ = 60 × 64/125 = 30.72 L."
+      "20% is the simple average of the two concentrations, which would apply if equal masses of the solutions were mixed. Their salt masses are equal, not their total masses.",
+      "24% is the stronger solution's concentration alone; mixing it with a weaker one lowers the concentration.",
+      "18.4% does not follow from the combined salt mass of 24 kg and combined solution mass of 125 kg.",
+      "First solution mass = 12/.16 = 75 kg; second = 12/.24 = 50 kg. Combined salt mass = 24 kg and total mass = 125 kg. Percentage = 24/125 × 100 = 19.2%."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.3 p31. Repeated replacement verified: 60*(4/5)^3=30.72."
+      "reference": "Original full-mock-exclusive replacement following 2027-01-02 all-ref semantic screening. Not PYQ; held for independent review. Official SSC CGL 2026 Tier I syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 . Q23 repeated draw-and-replace milk dilution same method as held RRB M04; new conserved-solute evaporation problem."
     },
     "examProfiles": [
       "cgl-2026-tier1"

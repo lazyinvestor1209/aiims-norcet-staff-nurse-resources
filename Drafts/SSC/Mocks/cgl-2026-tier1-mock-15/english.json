@@ -99,27 +99,27 @@
     "id": "ssc:cgl-t1-m15-e04",
     "chapterId": "english-vocabulary",
     "topicId": "synonyms",
-    "objective": "Identify the contextual synonym for 'meticulous' as extreme attention to detail",
-    "difficulty": "easy",
-    "text": "Choose the closest meaning of meticulous.",
+    "objective": "Infer contextual meaning of dispassionate as not influenced by personal emotion",
+    "difficulty": "medium",
+    "text": "Although disappointed by the decision, the assessor gave a dispassionate account of the meeting. Choose the phrase closest in meaning to 'dispassionate' in this sentence.",
     "options": [
-      "Easily persuaded",
-      "Careless",
-      "Hasty",
-      "Very attentive to detail"
+      "Intended to flatter",
+      "Unwilling to state facts",
+      "Expressing intense anger",
+      "Objective and unemotional"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. 'Easily persuaded' describes someone gullible or malleable rather than thorough.\n\nB. Incorrect. 'Careless' is an antonym of meticulous because it denotes inattention to accuracy.\n\nC. Incorrect. 'Hasty' implies acting with excessive speed and skipping careful checks.\n\nD. Correct. 'Meticulous' means showing great care, precision and very close attention to small details.",
+    "rationale": "A. Incorrect. Flattering someone is a form of praise; it does not define a dispassionate account.\n\nB. Incorrect. A dispassionate speaker can state facts clearly; withholding them is not implied.\n\nC. Incorrect. Expressing strong anger is the opposite of a dispassionate tone.\n\nD. Correct. The assessor gives a factual account without allowing personal emotions to dominate; this is the meaning of dispassionate.",
     "optionRationales": [
-      "'Easily persuaded' describes someone gullible or malleable rather than thorough.",
-      "'Careless' is an antonym of meticulous because it denotes inattention to accuracy.",
-      "'Hasty' implies acting with excessive speed and skipping careful checks.",
-      "'Meticulous' means showing great care, precision and very close attention to small details."
+      "Flattering someone is a form of praise; it does not define a dispassionate account.",
+      "A dispassionate speaker can state facts clearly; withholding them is not implied.",
+      "Expressing strong anger is the opposite of a dispassionate tone.",
+      "The assessor gives a factual account without allowing personal emotions to dominate; this is the meaning of dispassionate."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-eng-02 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 §13.10.4 p31. Synonym check complete."
+      "reference": "Original full-mock-exclusive replacement following 2027-01-02 all-ref semantic screening. Not PYQ; held for independent review. Official SSC CGL 2026 Tier I syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 . E04 same target meticulous in held Mock13. Tenuous alternative rejected after explicit lexical target match in active CHSL M01. Dispassionate sense: Cambridge English Dictionary https://dictionary.cambridge.org/dictionary/english/dispassionate . Original sentence/distractors; target absent in 108,256-row corpus word scan."
     },
     "examProfiles": [
       "cgl-2026-tier1"

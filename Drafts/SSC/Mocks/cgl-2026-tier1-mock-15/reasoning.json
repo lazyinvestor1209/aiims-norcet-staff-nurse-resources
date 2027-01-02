@@ -35,27 +35,27 @@
     "id": "ssc:cgl-t1-m15-r02",
     "chapterId": "reasoning-logical",
     "topicId": "number-classification",
-    "objective": "Identify the sole prime number among small odd composite integers",
-    "difficulty": "easy",
-    "text": "Which of these numbers is the only prime number?",
+    "objective": "Identify the number satisfying both distinct-prime product and square-minus-one conditions",
+    "difficulty": "medium",
+    "text": "Which number is both the product of two distinct primes and exactly one less than a perfect square?",
     "options": [
-      "29",
-      "39",
-      "51",
-      "21"
+      "35",
+      "24",
+      "21",
+      "63"
     ],
     "answer": 0,
-    "rationale": "A. Correct. Twenty-nine has no positive divisors other than 1 and 29, making it the only prime number in the set.\n\nB. Incorrect. Thirty-nine equals 3 multiplied by 13, so it is a composite integer.\n\nC. Incorrect. Fifty-one equals 3 multiplied by 17, confirming that it is composite rather than prime.\n\nD. Incorrect. Twenty-one equals 3 multiplied by 7, so it has proper divisors and is composite rather than prime.",
+    "rationale": "A. Correct. 35 = 5 × 7, with two distinct primes; it also equals 6² − 1.\n\nB. Incorrect. 24 = 5² − 1, but its prime factorization is 2³ × 3, not exactly a product of two primes.\n\nC. Incorrect. 21 = 3 × 7, but 22 is not a perfect square.\n\nD. Incorrect. 63 = 8² − 1, but its prime factorization is 3² × 7, not a product of exactly two primes.",
     "optionRationales": [
-      "Twenty-nine has no positive divisors other than 1 and 29, making it the only prime number in the set.",
-      "Thirty-nine equals 3 multiplied by 13, so it is a composite integer.",
-      "Fifty-one equals 3 multiplied by 17, confirming that it is composite rather than prime.",
-      "Twenty-one equals 3 multiplied by 7, so it has proper divisors and is composite rather than prime."
+      "35 = 5 × 7, with two distinct primes; it also equals 6² − 1.",
+      "24 = 5² − 1, but its prime factorization is 2³ × 3, not exactly a product of two primes.",
+      "21 = 3 × 7, but 22 is not a perfect square.",
+      "63 = 8² − 1, but its prime factorization is 3² × 7, not a product of exactly two primes."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m1-reason-03 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Primality test verification complete."
+      "reference": "Original full-mock-exclusive replacement following 2027-01-02 all-ref semantic screening. Not PYQ; held for independent review. Official SSC CGL 2026 Tier I syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 . R02 simple prime recognition same objective active CHSL M02 and Nursing number-system chapter."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -451,27 +451,27 @@
     "id": "ssc:cgl-t1-m15-r15",
     "chapterId": "reasoning-logical",
     "topicId": "spatial-orientation",
-    "objective": "Calculate shortest return distance from perpendicular east and north legs using Pythagoras theorem",
+    "objective": "Compare routes using signed horizontal and vertical displacement rather than distance formula",
     "difficulty": "medium",
-    "text": "Starting at the origin, a courier walks 9 m east and then 12 m north. What is the straight-line distance back to the origin?",
+    "text": "From a kiosk, a person walks 6 m east, 4 m south and 3 m west. Which alternative route from the same kiosk ends at exactly the same point?",
     "options": [
-      "18 m",
-      "21 m",
-      "12 m",
-      "15 m"
+      "3 m east, 4 m north",
+      "9 m east, 4 m south",
+      "4 m east, 3 m south",
+      "5 m south, 3 m east, 1 m north"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. Eighteen metres overestimates the hypotenuse formed by legs of 9 m and 12 m.\n\nB. Incorrect. Twenty-one metres equals the total distance walked (9 + 12), not the straight-line return distance.\n\nC. Incorrect. Twelve metres counts only the vertical north displacement and omits the 9 m eastward displacement.\n\nD. Correct. By the Pythagoras theorem, sqrt(9² + 12²) = sqrt(81 + 144) = sqrt(225) = 15 m straight back to the origin.",
+    "rationale": "A. Incorrect. The original route ends 4 m south, not north, and 3 m east.\n\nB. Incorrect. East and west movements cancel partly, so the original eastward displacement is 6 − 3 = 3 m, not 9 m.\n\nC. Incorrect. This has east/south displacements 4 and 3 m, reversed from the required 3 and 4 m.\n\nD. Correct. The original displacement is 3 m east and 4 m south. The last route gives 3 m east and 5 − 1 = 4 m south as well.",
     "optionRationales": [
-      "Eighteen metres overestimates the hypotenuse formed by legs of 9 m and 12 m.",
-      "Twenty-one metres equals the total distance walked (9 + 12), not the straight-line return distance.",
-      "Twelve metres counts only the vertical north displacement and omits the 9 m eastward displacement.",
-      "By the Pythagoras theorem, sqrt(9² + 12²) = sqrt(81 + 144) = sqrt(225) = 15 m straight back to the origin."
+      "The original route ends 4 m south, not north, and 3 m east.",
+      "East and west movements cancel partly, so the original eastward displacement is 6 − 3 = 3 m, not 9 m.",
+      "This has east/south displacements 4 and 3 m, reversed from the required 3 and 4 m.",
+      "The original displacement is 3 m east and 4 m south. The last route gives 3 m east and 5 − 1 = 4 m south as well."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Migrated and enriched from GovPrep staging ID cgl-2026-01-m2-reason-03 (lazyinvestor1209/govprep). Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Displacement check complete."
+      "reference": "Original full-mock-exclusive replacement following 2027-01-02 all-ref semantic screening. Not PYQ; held for independent review. Official SSC CGL 2026 Tier I syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 . R15 Pythagorean perpendicular-path distance duplicates held CHSL M09/CGL M16 and related nursing question bank; new target equivalence of displacements."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -739,27 +739,27 @@
     "id": "ssc:cgl-t1-m15-r24",
     "chapterId": "reasoning-logical",
     "topicId": "symbolic-operations",
-    "objective": "Evaluate a four-operator expression after cyclic symbol substitution respecting BODMAS precedence",
-    "difficulty": "difficult",
-    "text": "In a code language, '+' means '÷', '−' means '×', '×' means '−', and '÷' means '+'. What is the value of 48 + 6 − 5 ÷ 14 × 9?",
+    "objective": "Compare two noncommuting sequence transformations applied to the same input",
+    "difficulty": "medium",
+    "text": "A calculator key P replaces any displayed number n by 3n + 2. Key Q replaces it by n − 4. Starting with 5 each time, what is the absolute difference between the results of pressing P then Q and pressing Q then P?",
     "options": [
-      "41",
-      "45",
-      "53",
-      "37"
+      "4",
+      "8",
+      "12",
+      "16"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. Forty-one happens if you subtract 13 instead of 9 or make a sign slip on the final addition and subtraction.\n\nB. Correct. Replacing each symbol gives 48 ÷ 6 × 5 + 14 − 9. By BODMAS order, 48 ÷ 6 = 8, then 8 × 5 = 40, then 40 + 14 = 54, and finally 54 − 9 = 45.\n\nC. Incorrect. Fifty-three ignores the final subtraction or misapplies the operator replacement for '×'.\n\nD. Incorrect. Thirty-seven subtracts 14 instead of adding it before handling 9.",
+    "rationale": "A. Incorrect. Four is only the amount subtracted by Q; both orders must be evaluated.\n\nB. Correct. P then Q gives 3(5)+2−4=13. Q then P gives 3(5−4)+2=5. Absolute difference = 8.\n\nC. Incorrect. Twelve is 3 times the amount subtracted by Q, but we need the difference between the two final answers.\n\nD. Incorrect. Sixteen incorrectly adds 12 and 4 instead of comparing their effects on the two sequences.",
     "optionRationales": [
-      "Forty-one happens if you subtract 13 instead of 9 or make a sign slip on the final addition and subtraction.",
-      "Replacing each symbol gives 48 ÷ 6 × 5 + 14 − 9. By BODMAS order, 48 ÷ 6 = 8, then 8 × 5 = 40, then 40 + 14 = 54, and finally 54 − 9 = 45.",
-      "Fifty-three ignores the final subtraction or misapplies the operator replacement for '×'.",
-      "Thirty-seven subtracts 14 instead of adding it before handling 9."
+      "Four is only the amount subtracted by Q; both orders must be evaluated.",
+      "P then Q gives 3(5)+2−4=13. Q then P gives 3(5−4)+2=5. Absolute difference = 8.",
+      "Twelve is 3 times the amount subtracted by Q, but we need the difference between the two final answers.",
+      "Sixteen incorrectly adds 12 and 4 instead of comparing their effects on the two sequences."
     ],
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Newly authored mock-exclusive question. Draft candidate pending independent peer review. Original practice, not PYQ. Syllabus: SSC CGL 2026 notice https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 §13.10.1 p30. Operator substitution verified arithmetically."
+      "reference": "Original full-mock-exclusive replacement following 2027-01-02 all-ref semantic screening. Not PYQ; held for independent review. Official SSC CGL 2026 Tier I syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 . R24 standard operator substitutions followed by BODMAS already in active SSC reasoning practice and held GD."
     },
     "examProfiles": [
       "cgl-2026-tier1"
