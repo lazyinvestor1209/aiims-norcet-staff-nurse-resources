@@ -26,14 +26,13 @@
     }
   ],
   "pending": [
-    "General-awareness Hindi translations, authoritative sources and four-choice rationale completion (20 questions)",
-    "Science exact source locators; GA authoritative sources",
-    "Independent repository-wide exact and semantic overlap review",
-    "Six-level difficulty review, answer balance and independent final check",
-    "Current-head CI and active catalog registration"
+    "Science and remaining GA exact source pins, bilingual editorial parity review",
+    "Repository-wide exact and substantive uniqueness screen, replace duplicate objectives",
+    "Difficulty calibration, key balance and current-head CI",
+    "Active catalog admission and production verification"
   ],
   "editorialIntake": {
-    "bilingualDraftQuestions": 80,
+    "bilingualDraftQuestions": 100,
     "science": 25,
     "quant": 25,
     "reviewedForRelease": 0,
@@ -43,6 +42,14 @@
       "R25 had two impossible words; replace MAXIM with MAXI while retaining correct key and ID.",
       "R27 restrict punch to interior away from folds to ensure distinct four holes.",
       "R16 true-hour and R29 grid-line qualification."
-    ]
+    ],
+    "generalAwareness": 20,
+    "answerKeys": [
+      20,
+      28,
+      27,
+      25
+    ],
+    "uniqueIds": 100
   }
 }
