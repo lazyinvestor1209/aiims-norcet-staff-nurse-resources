@@ -9,6 +9,7 @@ from dataclasses import dataclass
 import datetime as dt
 import re
 from zoneinfo import ZoneInfo
+from social_voice.creator_style import script_authoring_prompt
 
 PT=ZoneInfo("America/Los_Angeles")
 IST=ZoneInfo("Asia/Kolkata")
@@ -143,6 +144,15 @@ def _source(a,account,hour):
     if a.mode=="mcq" and a.one_call_alignment_method_reviewed is not True:
         raise Held("RECURRING_ONE_CALL_MCQ_ALIGNMENT_REQUIRED")
     return a
+
+def prepare_script_review(*,account,mode,source_id,source_facts,english_question="",english_options=(),clinical_qualifiers=()):
+    """Pre-admission authoring stage for both accounts: only a pure prompt.
+    No automatic author call: existing plans use reviewed static source scripts.
+    A draft requires independent source/meaning review before SourceAdmission.
+    """
+    return script_authoring_prompt(account=account,mode=mode,source_id=source_id,
+        source_facts=source_facts,english_question=english_question,
+        english_options=english_options,clinical_qualifiers=clinical_qualifiers)
 
 def plan(*,account,slot,now,proofs,key_hint_sha,snapshot,admission):
     now=_aware_utc(now);day,hour=slot_key(slot);key=canonical(slot);pd=provider_day(now)
