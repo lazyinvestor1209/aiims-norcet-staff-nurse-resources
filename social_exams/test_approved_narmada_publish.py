@@ -43,6 +43,10 @@ class TestNarmada(unittest.TestCase):
                 with patch.object(p,k,v):
                     with self.assertRaises(ValueError):p.verify_approved()
         # The URL validator pins bytes and no redirect, not just a filename.
+    def test_exact_nominal_key_and_aliases(self):
+        self.assertEqual(KEY,"2027-01-02-0600")
+        self.assertTrue(slot_empty({"slots":{}}))
+        for k in ALIASES:self.assertFalse(slot_empty({"slots":{k:{"status":"published"}}}))
     def test_asset_digest_size_redirect(self):
         import hashlib,io
         from unittest.mock import patch
@@ -60,6 +64,26 @@ class TestNarmada(unittest.TestCase):
                 with self.assertRaises(RuntimeError):p.verify_asset(Opener())
             with patch.object(p,"ASSET_SIZE",3):
                 with self.assertRaises(RuntimeError):p.verify_asset(Opener())
+    def test_exact_evidence_and_no_unsafe_substitution(self):
+        import approved_narmada_publish as p
+        from unittest.mock import patch
+        qa={"account":"exams","provider_run":p.PREVIEW_RUN,"model":"gemini-3.8-flash-lite-tts","voice_pin":"Kore","calls":1,
+           "source_id":p.CONTENT_ID,"transcript_sha256":p.TRANSCRIPT_SHA,"raw_narration_sha256":p.RAW_AUDIO_SHA,
+           "original":{"sha256":p.SOURCE_VIDEO_SHA},"actual_visual_reviewed":True,"actual_audio_listened":False,
+           "music":False,"asr":{"segments":[{"example":"synthetic fixture only"}]},
+           "final":{"sha256":p.ASSET_SHA,"bytes":p.ASSET_SIZE,"decode":"PASS","black_segments":[],"frames":1223,
+                    "video":[1080,1920,"h264","30/1","yuv420p"],"audio":["aac","48000",2],"seconds":40.766667}}
+        res={"schema":1,"status":"reserved-do-not-replay","preview_only":True,"nominal":p.NOMINAL,"account":"exams",
+            "provider_day":"2027-01-01","model":"gemini-3.8-flash-lite-tts","voice":"Kore","calls":1,
+            "run_id":p.PREVIEW_RUN,"source_head":p.PREVIEW_HEAD,"source_id":p.CONTENT_ID,"transcript_sha256":p.TRANSCRIPT_SHA,
+            "manifest_sha256":p.MANIFEST_SHA,"remaining_verified":False}
+        with patch.object(p,"pinned_json",side_effect=[qa,res]):p.verify_review_evidence(None)
+        with patch.object(p,"pinned_json",side_effect=[dict(qa,actual_audio_listened=True),res]):
+            with self.assertRaises(RuntimeError):p.verify_review_evidence(None)
+        with patch.object(p,"pinned_json",side_effect=[qa,dict(res,calls=2)]):
+            with self.assertRaises(RuntimeError):p.verify_review_evidence(None)
+        with patch.object(p,"pinned_json",side_effect=[qa,dict(res,run_id="0")]):
+            with self.assertRaises(RuntimeError):p.verify_review_evidence(None)
     def test_actual_publisher_runtime_import(self):
         # Run under /usr/bin/python3 with exactly the live apt dependencies;
         # import executes approved_template.LOGO=make_logo(), catching missing
