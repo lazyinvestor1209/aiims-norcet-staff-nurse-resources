@@ -65,7 +65,7 @@ jobs:
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
-          persist-credentials: true
+          persist-credentials: false
       - run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg python3-pil fonts-inter inkscape
       - name: Download only the exact pinned completed generation artifact
         uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
@@ -79,6 +79,7 @@ jobs:
         if: github.event.issue.number == 800
         env:
           GENERATED_PUBLISH_READ_TOKEN: ${{ github.token }}
+          GENERATED_PUBLISH_WRITE_TOKEN: ${{ github.token }}
           IG_PUBLISH_ENABLED: ${{ vars.IG_PUBLISH_ENABLED }}
           IG_REEL_PUBLISH_ENABLED: ${{ vars.IG_REEL_PUBLISH_ENABLED }}
           IG_USER_ID: ${{ vars.IG_USER_ID }}
@@ -88,6 +89,7 @@ jobs:
         if: github.event.issue.number == 886
         env:
           GENERATED_PUBLISH_READ_TOKEN: ${{ github.token }}
+          GENERATED_PUBLISH_WRITE_TOKEN: ${{ github.token }}
           EXAMS_IG_PUBLISH_ENABLED: ${{ vars.EXAMS_IG_PUBLISH_ENABLED }}
           EXAMS_IG_TOKEN_SOURCE: ${{ vars.EXAMS_IG_TOKEN_SOURCE }}
           EXAMS_IG_USER_ID: ${{ vars.EXAMS_IG_USER_ID }}
