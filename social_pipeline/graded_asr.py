@@ -95,7 +95,17 @@ def _critical_mismatch(expected,observed,opcodes):
     return sorted(set(reasons))
 
 def _partial_phrases(sections,loc,expected,obs,opcodes):
-    heard=[x[0] for x in obs];out=[]
+    heard=[x[0] for x in obs];out=[];unsafe_sections=set()
+    # Do not isolate a seemingly affirmative phrase from a section whose
+    # missing/unverified number, negation or direction could reverse it.
+    material=lambda words:any(t in NEGATION or num_value(t) is not None or any(t in p for p in OPPOSITES) for t in words)
+    for tag,a,b,c,d in opcodes:
+        if tag!="equal" and (material(expected[a:b]) or material(heard[c:d])):
+            touched={loc[i][0] for i in range(a,b)}
+            if not touched:
+                if a<len(loc):touched.add(loc[a][0])
+                if a>0:touched.add(loc[a-1][0])
+            unsafe_sections.update(touched)
     for tag,a,b,c,d in opcodes:
         if tag!="equal":continue
         n=b-a;i=0
@@ -110,7 +120,7 @@ def _partial_phrases(sections,loc,expected,obs,opcodes):
             shared_left=c+i>0 and obs[c+i-1][1:] == obs[c+i][1:]
             shared_right=c+j<len(obs) and obs[c+j-1][1:] == obs[c+j][1:]
             p=expected[a+i:a+j]
-            if j-i>=3 and not shared_left and not shared_right and _occurrences(expected,p)==1 and _occurrences(heard,p)==1:
+            if j-i>=3 and loc[a+i][0] not in unsafe_sections and not shared_left and not shared_right and _occurrences(expected,p)==1 and _occurrences(heard,p)==1:
                 sec=loc[a+i][0];first=loc[a+i][1];last=loc[a+j-1][2];start,end=obs[c+i][1],obs[c+j-1][2]
                 if start<end and (not out or start>=out[-1]["end"]):
                     out.append({"text":sections[sec][first:last],"start":start,"end":end})
