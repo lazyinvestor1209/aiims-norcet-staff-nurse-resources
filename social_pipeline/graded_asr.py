@@ -84,7 +84,8 @@ def _critical_mismatch(expected,observed,opcodes):
         l=bool(left and left[0]=="equal" and left[4]-left[3]>=1 and _high(observed,max(left[3],left[4]-2),left[4],CRITICAL_CONFIDENCE))
         rr=bool(right and right[0]=="equal" and right[4]-right[3]>=1 and _high(observed,right[3],min(right[4],right[3]+2),CRITICAL_CONFIDENCE))
         confident_new=(c==d or _high(observed,c,d,CRITICAL_CONFIDENCE))
-        anchored=l and rr and confident_new
+        edge_context=(not right and l and left[4]-left[3]>=3 and _high(observed,left[4]-3,left[4],CRITICAL_CONFIDENCE) and left[1]==0 and left[3]==0) or (not left and rr and right[4]-right[3]>=3 and _high(observed,right[3],right[3]+3,CRITICAL_CONFIDENCE) and right[2]==len(expected) and right[4]==len(observed))
+        anchored=(l and rr or edge_context) and confident_new
         terminal_negation=(tag=="delete" and d==len(observed) and b==len(expected) and l and left[4]-left[3]>=3
             and _high(observed,left[4]-3,left[4],CRITICAL_CONFIDENCE) and all(t in NEGATION for t in old))
         if (anchored and bool(set(old)&NEGATION)!=bool(set(new)&NEGATION)) or terminal_negation:
@@ -153,6 +154,7 @@ def grade_measured(reviewed_script,section_texts,measured,*,aliases=(),expected_
     try:full=align_measured_words(reviewed_script,section_texts,words,duration,aliases=aliases,expected_aliases_sha256=expected_aliases_sha256)
     except Held as e:strict_reason=str(e)
     if full is not None:
+        critical=[] # Whole exact reviewed semantic path supersedes partial diff heuristics.
         verified=[]
         for p in full["phrases"]:
             overlaps=[w for w in words if valid(w,duration) and w["start"]<p["end"] and w["end"]>p["start"]]
