@@ -2102,7 +2102,7 @@ def verify_exam_switcher(browser):
             expect(page.get_by_role("button",name="I studied today")).to_be_visible()
             page.get_by_role("button",name="I studied today").click()
             expect(page.get_by_role("button",name="Today counted ✓")).to_be_visible()
-            assert page.evaluate("d=>localStorage.getItem('sarkaripe-exam:ssc:study-day-v1:'+d)",today)=="1"
+            assert page.evaluate("d=>localStorage.getItem('sarkaripe-exam:ssc:study-day-v1:manual:'+d)",today)=="1"
             assert page.evaluate("d=>localStorage.getItem('nursing-study-streak-day-v1:'+d)",today)==nursing_streak
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Metrics",exact=True).click()
             expect(page.locator("#metrics .study-streak-annual")).to_be_visible()
@@ -2113,7 +2113,7 @@ def verify_exam_switcher(browser):
             union=page.evaluate("""()=>{const today=localDay(),nursing=offsetDay(today,-2),ssc=offsetDay(today,-1);
              localStorage.setItem('nursing-study-streak-day-v1:'+nursing,'1');
              localStorage.setItem('sarkaripe-exam:ssc:study-day-v1:'+ssc,'1');
-             const keys=['nursing-study-streak-day-v1:'+nursing,'nursing-study-streak-day-v1:'+today,'sarkaripe-exam:ssc:study-day-v1:'+ssc,'sarkaripe-exam:ssc:study-day-v1:'+today];
+             const keys=['nursing-study-streak-day-v1:'+nursing,'nursing-study-streak-day-v1:'+today,'sarkaripe-exam:ssc:study-day-v1:'+ssc,'sarkaripe-exam:ssc:study-day-v1:manual:'+today];
              return {today,nursing,ssc,keys,values:keys.map(k=>localStorage.getItem(k))}}""")
             page.reload(wait_until="domcontentloaded")
             expect(page.locator("#metrics .study-streak-annual .streak-stat strong").first).to_have_text("2 days")
@@ -5872,7 +5872,7 @@ try:
         motion_page=motion_ctx.new_page()
         motion_page.goto(base+"?"+urlencode({"doc":sample}))
         ready(motion_page)
-        assert motion_page.evaluate("""()=>{const card=NursingStreak.renderStudyStreak();document.body.append(card);const action=card.querySelector('.streak-check-in');action.click();const first=card.querySelectorAll('.study-confetti').length;action.click();const repeat=card.querySelectorAll('.study-confetti').length;const saved=NursingStreak.readRecordedDays().length;card.remove();return first===1&&repeat===1&&saved===1}""")
+        assert motion_page.evaluate("""()=>{const card=NursingStreak.renderStudyStreak();document.body.append(card);const action=card.querySelector('.streak-check-in');action.click();const first=card.querySelectorAll('.study-confetti').length;action.click();const repeat=card.querySelectorAll('.study-confetti').length;const saved=NursingStreak.readRecordedDays().length;card.remove();return first===1&&repeat===0&&saved===0&&action.getAttribute('aria-pressed')==='false'}""")
         assert motion_page.evaluate("""async p=>{
           const bank=parseBank(await read(p)).items,day=localDay();localStorage.setItem('nursing-daily-challenge-v1',JSON.stringify({day,path:p}));
           const a=Object.fromEntries(bank.slice(0,4).map(q=>[q.id,q.key]));const before=recordRoutine(p,bank,a);

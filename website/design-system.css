@@ -1414,3 +1414,80 @@ html.studio-react .exam-chooser-grid .exam-family-action{padding-inline:var(--ds
              linear-gradient(var(--line) 0 0) 0 100%/55% 8px;
   background-repeat:no-repeat;
 }
+
+/* One page header across the native and enhanced study views. */
+:root {
+  --study-highlight:linear-gradient(110deg,#f4eaff,#fff1da);
+  --study-highlight-text:#60328c;
+  --study-highlight-edge:#d3b9f3;
+}
+[data-theme=dark] {
+  --study-highlight:linear-gradient(110deg,#3c245c,#4b3821);
+  --study-highlight-text:#f5d4ff;
+  --study-highlight-edge:#805bb7;
+}
+html.studio-react body main :is(#progress-page,#metrics,#saved-page,#resume-page,#library) > :is(.section-heading.personal-heading,.progress-heading,.metrics-heading,.library-toolbar),
+html.studio-react body main :is(.ts-catalog>.ts-heading,.mock-series-premium .series-premium-hero) {
+  box-sizing:border-box;
+  min-width:0;
+  padding:clamp(12px,3vw,16px) !important;
+  border:1px solid var(--line);
+  border-radius:var(--ds-radius-panel);
+  box-shadow:var(--ds-elevation-1);
+  background:linear-gradient(115deg,color-mix(in srgb,var(--ds-action) 8%,var(--paper)),var(--paper) 68%) !important;
+}
+html.studio-react body main :is(#progress-page,#metrics,#saved-page,#resume-page,#library) > :is(.personal-heading,.progress-heading,.metrics-heading,.library-toolbar) :is(h1,h2) {
+  margin:0;
+  line-height:1.22;
+  letter-spacing:-.025em;
+  font-size:var(--ds-type-heading);
+}
+html.studio-react body main :is(.exam-free,.ts-card[data-status=available] .ts-state,.streak-day[data-status=today]) {
+  background:var(--study-highlight);
+  color:var(--study-highlight-text);
+  border:1px solid var(--study-highlight-edge);
+}
+.exam-free {display:inline-flex;align-items:center;font-size:12px;font-weight:700;line-height:1.25;padding:3px 8px;border-radius:999px}
+html.studio-react .study-streak .streak-check-in {min-height:44px;border-radius:10px}
+html.studio-react .study-streak .streak-check-in[aria-pressed=true] {background:var(--study-highlight);color:var(--study-highlight-text);border-color:var(--study-highlight-edge)}
+html.studio-react body #home .ssc-track-details {margin:0 12px 12px;padding:0 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+html.studio-react body #home .ssc-track-details summary {cursor:pointer;padding-block:12px;font-size:14px;font-weight:650}
+html.studio-react body #home .ssc-track-details .ssc-hero-description {color:var(--muted);margin:0 0 10px}
+.ssc-track-details .ssc-exam-tracks {padding-bottom:12px}
+html.studio-react body #home .rail-home {grid-template-columns:minmax(0,1fr);gap:12px}
+html.studio-react body #home .rail-home .studio-hero-side {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+html.studio-react body #home .rail-home .hero-mock-series {grid-column:1/-1;display:grid;grid-template-columns:20px minmax(0,1fr) 16px;gap:8px;min-height:52px;align-items:center}
+.rail-home .hero-mock-series :is(strong,small) {display:block}
+html.studio-react body #home .rail-home :is(.hero-library,.studio-resume) {display:flex;align-items:center;justify-content:center;min-height:44px}
+.study-confetti.petals {position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:10000;animation:none}
+.study-confetti.petals > span {position:absolute;top:0;width:10px;height:17px;border-radius:85% 12% 80% 18%;transform:translateY(-24px)}
+.study-confetti.petals > span:nth-child(3n) {width:8px;height:11px}
+@media(prefers-reduced-motion:reduce){.study-confetti.petals{display:none}}
+@media(prefers-reduced-motion:no-preference){
+  html.studio-react body main :is(.progress-chapter-card,.exam-progress-grid .exam-family-card,.performance-period,.exam-series-card,.ts-card,.hero a,.studio-action,.streak-check-in,.master-chapter-action,.ssc-mock-back){
+    transition:transform 160ms ease-out,background-color 160ms ease-out,box-shadow 160ms ease-out,border-color 160ms ease-out;
+  }
+  html.studio-react body main :is(.progress-chapter-card,.exam-clickable-card,.hero a,.studio-action,.streak-check-in,.master-chapter-action,.ssc-mock-back):active {transform:scale(.985)}
+}
+@media(hover:hover) and (pointer:fine){
+  html.studio-react body main :is(.progress-chapter-card,.exam-progress-grid .exam-family-card,.performance-period,.exam-series-card,.ts-card):hover {
+    border-color:var(--ds-action-border,var(--ds-action));
+    box-shadow:var(--ds-elevation-2);
+    background-color:var(--ds-action-subtle);
+  }
+  @media(prefers-reduced-motion:no-preference){
+    html.studio-react body main :is(.progress-chapter-card,.exam-progress-grid .exam-family-card,.performance-period,.exam-series-card,.ts-card):hover {transform:translateY(-2px)}
+  }
+}
+html.studio-react body main :is(.progress-chapter-card,.exam-progress-grid .exam-family-card,.ts-card,.exam-series-card):is(:active,:focus-within) {
+  border-color:var(--ds-action);
+  box-shadow:var(--ds-elevation-2);
+}
+html.studio-react body #home .ssc-hero .hero-actions {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+html.studio-react body #home .ssc-hero .hero-actions > a {width:100%!important;max-width:none!important;justify-content:center;min-height:44px!important;align-self:stretch}
+html[data-exam=railway] #home .exam-personal-activity .daily-progress {display:grid;align-content:center;gap:12px}
+html[data-exam=railway] #home .exam-personal-activity .daily-progress h2 {font-size:var(--ds-type-title);margin:0}
+html.studio-react body #home .rail-home .hero-library {font-size:13px;font-weight:650}
+@media(max-width:600px) {
+  .mock-series-premium .exam-series-card-info {margin-inline-start:0}
+}

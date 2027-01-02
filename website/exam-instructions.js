@@ -71,7 +71,8 @@
   card.setAttribute('aria-label',title);
   const head=node('div',undefined,'card-heading exam-series-card-heading');
   head.append(node(headingTag,title,'exam-series-card-title'));
-  if(mockDifficulty!==undefined){const aside=node('div',undefined,'exam-series-card-info');card.dataset.mockDifficulty=mockDifficultyLevel(mockDifficulty);if(state)aside.append(node('span',state,'card-state exam-series-card-state'+(running?' running':'')));aside.append(mockDifficultyBadge(mockDifficulty));head.append(aside)}
+  if(mockDifficulty!==undefined){const aside=node('div',undefined,'exam-series-card-info');card.dataset.mockDifficulty=mockDifficultyLevel(mockDifficulty);if(state!=='Archived')aside.append(node('span','Free','exam-free'));
+   if(state&&!['Available','Not started','Locked'].includes(state))aside.append(node('span',state,'card-state exam-series-card-state'+(running?' running':'')));aside.append(mockDifficultyBadge(mockDifficulty));head.append(aside)}
   else if(state)head.append(node('span',state,'card-state exam-series-card-state'+(running?' running':'')));
   card.append(head);if(meta)card.append(node('p',meta,'card-meta exam-series-card-meta'));
   const actions=node('div',undefined,(actionsClass+' exam-series-card-actions').trim());

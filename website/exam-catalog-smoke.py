@@ -22,6 +22,10 @@ routes = [
     ("ssc", "/ssc/", ".ssc-hero"),
     ("railway", "/railway/", ".exam-family-hero"),
     ("library", "/nursing/", "#library"),
+    ("ssc-library", "/exams.html?exam=ssc&library=1", ".exam-library-heading"),
+    ("ssc-progress", "/ssc-progress/", ".progress-chapter-card"),
+    ("railway-progress", "/exams.html?exam=railway&progress=1", ".exam-progress-grid"),
+    ("nursing-progress", "/nursing-progress/", ".progress-chapter-card"),
     ("directory", "/ssc/mock-tests/", ".ts-card"),
     ("norcet-series", "/norcet/mock-tests/", ".exam-series-card"),
     ("ssc-series", "/ssc/mock-tests/cgl-2026-tier1/", ".exam-series-card"),
@@ -42,10 +46,15 @@ def verify(page, name, path, selector):
         page.set_viewport_size({"width": width, "height": 844 if width < 600 else 940})
         page.evaluate("()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>resolve())))")
         assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1"), (name, width)
+        if name.endswith("-progress") or name.endswith("library"):
+            heading = page.locator(".progress-heading,.personal-heading,.library-toolbar").filter(visible=True).first
+            assert heading.evaluate("e=>parseFloat(getComputedStyle(e).paddingLeft)>=10"), (name, width)
         if name.endswith("-series"):
             assert page.locator(".exam-series-card:visible").evaluate_all("""cards=>cards.length>0 && cards.every(card=>{
                 const box=card.getBoundingClientRect();
-                return box.left>=0 && box.right<=innerWidth+1 && card.scrollWidth<=card.clientWidth+1 &&
+                const style=getComputedStyle(card);
+                return card.querySelector('.exam-free')?.textContent==='Free' &&
+                  style.borderLeftWidth===style.borderRightWidth && box.left>=0 && box.right<=innerWidth+1 && card.scrollWidth<=card.clientWidth+1 &&
                   card.querySelector('h3.exam-series-card-title') && card.querySelectorAll('.mock-difficulty-badge rect').length===6
             })"""), (name, width)
         if width in (390, 1366):
@@ -69,6 +78,24 @@ def verify(page, name, path, selector):
         page.locator(selector).first.wait_for(state="visible")
         expect(page.locator("html")).to_have_attribute("data-theme", "dark")
         page.screenshot(path=screens/f"{name}-dark.png", animations="disabled")
+    if name in ("chooser", "nursing", "ssc", "railway"):
+        button = page.locator(".streak-check-in")
+        expect(button).to_be_visible()
+        button.click()
+        expect(button).to_have_attribute("aria-pressed", "true")
+        expect(page.locator(".petals > span")).to_have_count(18)
+        page.reload()
+        expect(button).to_have_attribute("aria-pressed", "true")
+        expect(page.locator(".petals")).to_have_count(0)
+        button.click()
+        expect(button).to_have_attribute("aria-pressed", "false")
+        page.emulate_media(reduced_motion="reduce")
+        button.click()
+        expect(button).to_have_attribute("aria-pressed", "true")
+        expect(page.locator(".petals")).to_have_count(0)
+        button.click()
+    if name == "directory":
+        expect(page.locator("[data-upcoming-family] .exam-free").first).to_have_text("Free")
     assert not errors, (name, errors)
     print("PASS", name, widths, flush=True)
 

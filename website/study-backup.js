@@ -21,7 +21,7 @@ const StudyBackup=(()=>{
  function category(k){
   if(typeof k!=='string'||k.length>8192)return null;
   if(FIXED.has(k))return 'fixed';
-  if(k.startsWith(NDAY)&&date(k.slice(NDAY.length))||k.startsWith(SDAY)&&date(k.slice(SDAY.length))||k.startsWith(RDAY)&&date(k.slice(RDAY.length)))return 'day';
+  if([NDAY,SDAY,RDAY,'justmockai-exam:all:study-day-v1:'].some(prefix=>k.startsWith(prefix)&&date(k.slice(prefix.length).replace(/^manual:/,''))))return 'day';
   if(k.startsWith(ANSWER))return 'answer';
   if(k.startsWith(ATTEMPT)&&safePath(k.slice(ATTEMPT.length))&&k.endsWith('.md'))return 'attempt';
   if(k.startsWith(HISTORY))return 'history';

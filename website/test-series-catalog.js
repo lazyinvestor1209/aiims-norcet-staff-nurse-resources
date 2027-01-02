@@ -126,7 +126,10 @@
    if(railwayPending)plans.push(['railway','Railway · RRB Group D (Level 1)','RRB Group D 2027 preparation. Free mocks are in preparation; no tests have been published yet. Prior CEN 09/2025 preparation pattern: 100 questions, 90 minutes, +1 correct and −⅓ wrong; indicative split 25 science, 25 mathematics, 30 reasoning, 20 general awareness and current affairs. Check the latest official notice for changes.']);
    const visible=plans.filter(([id,title,description])=>(selected==='all'||selected===id)&&[title,description,'coming soon 2027 mock tests'].join(' ').toLowerCase().includes(term));upcoming.hidden=!visible.length;if(!visible.length)return;
    upcoming.append(n('h2','Upcoming mock tests'));const cards=n('div','','ts-secondary-grid');
-   for(const [id,title,description] of visible){const box=n('article','','ts-secondary-card');box.dataset.upcomingFamily=id;const inventoryUnavailable=rows.some(x=>x.f.id===id&&!x.loaded);box.append(n('span',inventoryUnavailable?'Inventory unavailable':'Coming soon','ts-state'),n('h3',title),n('p',description,'muted'));cards.append(box)}upcoming.append(cards);
+   for(const [id,title,description] of visible){const box=n('article','','ts-secondary-card');box.dataset.upcomingFamily=id;const inventoryUnavailable=rows.some(x=>x.f.id===id&&!x.loaded);const tags=n('div','','ts-card-top');
+    tags.append(n('span',inventoryUnavailable?'Inventory unavailable':'Coming soon','ts-state'));
+    if(!inventoryUnavailable)tags.append(n('span','Free','exam-free'));
+    box.append(tags,n('h3',title),n('p',description,'muted'));cards.append(box)}upcoming.append(cards);
   }
   const chapterMocks=n('section','','ts-secondary-section');chapterMocks.dataset.chapterMocks='';section.append(chapterMocks);
   function drawChapterMocks(term){
@@ -142,9 +145,9 @@
   }
   function card(item){
    const a=n('article','','ts-card');a.dataset.seriesId=item.id;a.dataset.status=item.status;
-   const top=n('div','','ts-card-top'),identity=n('div','','ts-family-identity'),illustration=familyIcon(doc,item.family),badge=n('span',item.familyName,'ts-family'),state=n('span',item.status==='available'?'Free · Available':item.status==='upcoming'?'Coming soon':'Counts unavailable','ts-state');if(illustration)identity.append(illustration);identity.append(badge);top.append(identity,state);
+   const top=n('div','','ts-card-top'),identity=n('div','','ts-family-identity'),illustration=familyIcon(doc,item.family),badge=n('span',item.familyName,'ts-family'),state=n('span',item.status==='available'?'Free':item.status==='upcoming'?'Coming soon':'Counts unavailable','ts-state');if(illustration)identity.append(illustration);identity.append(badge);top.append(identity);if(item.status==='upcoming')top.append(n('span','Free','exam-free'));top.append(state);
    const title=n('h2',item.title),stage=n('span',item.stage,'ts-stage');title.id='ts-series-title-'+item.id;a.append(top,title);if(item.stage&&!item.title.toLowerCase().includes(item.stage.toLowerCase()))a.append(stage);
-   if(item.status==='available')a.append(n('p',(root.SarkariPeExams?.preparationLabel?.(item.family,item.id)||'Independent preparation')+' · Free practice','ts-description muted'));
+   if(item.status==='available')a.append(n('p',(root.SarkariPeExams?.preparationLabel?.(item.family,item.id)||'Independent preparation'),'ts-description muted'));
     if(item.description&&item.description!==item.title)a.append(n('p',item.description,'ts-description muted'));
    const facts=n('div','','ts-facts'),metric=(value,label)=>{const box=n('div','','ts-fact');box.append(n('strong',value),n('span',label));return box};
    facts.append(metric(item.count===null?'—':String(item.count),item.count===1?'Published Test':'Published Tests'));
