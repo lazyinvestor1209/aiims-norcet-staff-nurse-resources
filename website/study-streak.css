@@ -14,6 +14,14 @@
 .study-streak .streak-day[data-status="today"] .streak-symbol{color:var(--accent,#4f46e5)}
 .study-streak .streak-detail,.study-streak .streak-status{margin:6px 0 0;font-size:12px;line-height:1.45;color:var(--muted,#64748b)}
 .study-streak .streak-check-in{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:7px 12px;margin-top:8px;border-radius:8px;border:1px solid transparent;background:var(--ambient-primary,var(--accent,#4f46e5));color:var(--ambient-primary-ink,#fff);font:inherit;font-size:13px;font-weight:650;cursor:pointer;transition:filter .15s ease}
+/* Keep the action visible before the calendar, including on short phones.
+   Annual and read-only summaries retain their existing flow. */
+.study-streak:has(> .streak-check-in){
+ display:grid;grid-template-columns:minmax(0,1fr) auto;align-content:start;align-items:center;column-gap:8px
+}
+.study-streak:has(> .streak-check-in) > :is(.streak-counts,.streak-week,.streak-detail,.streak-status){grid-column:1/-1}
+.study-streak:has(> .streak-check-in) > .streak-title{grid-column:1;grid-row:1;margin:0 0 8px}
+.study-streak > .streak-check-in{grid-column:2;grid-row:1;margin:0 0 8px;min-height:44px}
 .study-streak .streak-check-in:hover:not([aria-disabled="true"]){filter:brightness(.9)}
 .study-streak .streak-check-in[aria-disabled="true"]{background:#008000;border-color:#008000;color:#fff;cursor:default}
 .study-streak .streak-check-in-success{animation:streak-check-in-confirm .42s cubic-bezier(.2,.8,.2,1) both}

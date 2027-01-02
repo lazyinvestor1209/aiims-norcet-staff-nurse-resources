@@ -145,16 +145,16 @@ body:is(.master-series-page,.exam-workspace-page) :is(#catalog.mock-series-premi
 .mock-series-premium .compact-series-context>.exam-rank-notice{margin:0;padding:0;background:none;display:flex;align-items:center}
 .mock-series-premium .compact-series-context .exam-rank-label{font-size:12px;border-radius:10px;padding:7px 10px;white-space:normal}
 .mock-series-premium .ssc-mock-series-heading{margin:0!important}
-.mock-series-premium .series-filter-toolbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;min-width:0}
+.mock-series-premium .series-filter-toolbar{min-width:0}
 .mock-series-premium .series-jump-nav{display:flex;flex-wrap:nowrap;gap:0;align-items:center;min-width:0;max-width:100%;padding:2px;background:var(--series-paper);border:1px solid var(--series-edge);border-radius:12px}
-.mock-series-premium .series-jump-button{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:44px;min-width:0;border:0;border-radius:9px;background:transparent;color:var(--series-ink);padding:5px 11px;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
+.mock-series-premium .series-jump-button{flex:1 1 0;display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:44px;min-width:0;border:0;border-radius:9px;background:transparent;color:var(--series-ink);padding:5px 11px;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
 .mock-series-premium .series-jump-button:first-child{background:color-mix(in srgb,var(--series-brand) 9%,var(--series-paper));color:var(--ds-action-ink,var(--link))}
 .mock-series-premium .series-jump-button[hidden]{display:none}
 .mock-series-premium .series-jump-count{font-size:12px;font-weight:700;font-variant-numeric:tabular-nums;padding:2px 5px;min-width:18px;text-align:center;border-radius:6px;background:color-mix(in srgb,var(--series-ink) 6%,var(--series-paper))}
-.mock-series-premium .mock-difficulty-controls{display:flex;flex:1 1 auto;min-width:0;justify-content:flex-end;align-items:center;gap:8px;margin:0}
+.mock-series-premium .mock-difficulty-controls{display:grid;grid-template-columns:minmax(0,1fr) min(56%,11.5rem);min-width:0;align-items:center;gap:8px;margin:0}
 .mock-series-premium .mock-difficulty-count{order:-1;font-size:13px;color:var(--muted);white-space:normal}
 .mock-series-premium .mock-difficulty-filter{display:flex;margin:0;gap:0;font-size:0;min-width:0;max-width:100%}
-.mock-series-premium .mock-difficulty-filter select{font-size:13px;line-height:1.3;min-height:44px;width:10.8rem;max-width:100%;border-radius:10px;padding:5px 8px}
+.mock-series-premium .mock-difficulty-filter select{font-size:13px;line-height:1.3;min-height:44px;width:100%;min-width:0;box-sizing:border-box;border-radius:10px;padding:5px 8px}
 .mock-series-premium .practice-schedule-section{min-width:0;margin:0;gap:9px;scroll-margin-top:88px}
 .mock-series-premium .practice-section-heading{margin:0;padding:0 1px;gap:8px}
 .mock-series-premium .practice-section-heading h2{font-size:20px;line-height:1.2;font-weight:750;letter-spacing:-.025em}
@@ -231,11 +231,9 @@ html.studio-react :is(#catalog.mock-series-premium,#exam-main .mock-series-premi
  .mock-series-premium .compact-series-context .series-calendar-link{flex:1 1 auto;padding-inline:7px;font-size:13px;white-space:normal;line-height:1.2}
  .mock-series-premium .compact-series-context>.exam-rank-notice{flex:1 1 128px;min-width:0}
  .mock-series-premium .compact-series-context .exam-rank-label{width:100%}
- .mock-series-premium .series-filter-toolbar{display:grid;gap:5px}
- .mock-series-premium .series-jump-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:1px}
+ .mock-series-premium .series-jump-nav{padding:1px}
  .mock-series-premium .series-jump-button{padding:3px 5px;gap:3px;font-size:12px}
- .mock-series-premium .mock-difficulty-controls{justify-content:space-between}
- .mock-series-premium .mock-difficulty-filter{max-width:56%}
+ .mock-series-premium .mock-difficulty-count{min-width:0;overflow-wrap:anywhere;line-height:1.3}
  .mock-series-premium .practice-section-heading h2{font-size:18px}
  .mock-series-premium .practice-schedule-section{gap:7px;margin:0!important}
  html.studio-react body:is(.master-series-page,.exam-workspace-page) .mock-series-premium .exam-series-grid>.exam-series-card{padding:11px;gap:7px}
@@ -279,7 +277,6 @@ html.studio-react :is(#catalog.mock-series-premium,#exam-main .mock-series-premi
 .mock-series-premium .series-tools-links>.master-chapter-action small{align-self:end}
 @media(min-width:701px){.mock-series-premium .series-tools-links .series-tool-art{align-self:center}}
 
-@media(max-width:700px){.mock-series-premium .mock-difficulty-controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,min(56%,10.8rem));width:100%;gap:8px;align-items:center}.mock-series-premium .mock-difficulty-count{min-width:0;overflow-wrap:anywhere;line-height:1.3}.mock-series-premium .mock-difficulty-filter{width:100%;max-width:100%;min-width:0}.mock-series-premium .mock-difficulty-filter select{width:100%;min-width:0;max-width:100%;box-sizing:border-box;min-height:44px}}
 
 /* Exact special badge: visible label only; no fake availability or extra layout. */
 .practice-special-label{display:inline-flex;align-items:center;gap:.25rem;padding:.2rem .48rem;border-radius:.6rem;background:#f5e5aa;color:#513a00;font-weight:700;font-size:.78rem;white-space:normal}

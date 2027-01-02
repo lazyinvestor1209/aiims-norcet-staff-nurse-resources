@@ -306,6 +306,7 @@
    const daily=n('div','','daily-progress'),label=n('div','','daily-progress-label'),meter=n('progress');
    label.append(n('strong',number(today)+' / '+goal+' MCQs'),n('span',today>=goal?'Goal reached':number(goal-today)+' remaining'));
    meter.max=goal;meter.value=Math.min(today,goal);meter.setAttribute('aria-label','Railway daily study goal');
+   daily.dataset.goalHome='Railway';daily.dataset.goalCount=String(today);
    daily.append(n('h2','Daily question goal'),label,meter,link('View study metrics',E.href('railway','metrics'),'panel-text-link'));
    box.append(daily);
    const streak=renderAllStreak(rows);if(streak)box.append(streak)

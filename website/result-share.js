@@ -84,22 +84,120 @@
   if(typeof view.MutationObserver==='function'){observer=new view.MutationObserver(()=>{if(!card.isConnected)cleanup()});observer.observe(doc.body,{childList:true,subtree:true})}
   return card;
  }
+ // Editorial overrides use stable item IDs, never shuffled question positions.
+ const targets=new Map([
+  ['norcet-mains-new-year-2027-special-q001',{seconds:45,type:'Concept'}],
+  ['norcet-mains-new-year-2027-special-q004',{seconds:120,type:'Numerical'}]
+ ]);
+ function paceRows(rows){
+  const groups=new Map();
+  const items=rows.map(({question:q,...row})=>{
+   const text=String(q.stem||q.text||''),author=targets.get(row.scope?row.scope+'#'+q.id:q.id);
+   const level=String(q.difficulty||'').toLowerCase();
+   const difficulty=level==='easy'?'Easy':level==='medium'?'Medium':['hard','difficult'].includes(level)?'Difficult':'';
+   const numerical=/\b(calculate|compute|simplify|evaluate|how many|how much|find the value)\b/i.test(text)||
+    (/\d/.test(text)&&(/math|quant|arithmetic|numerical/i.test([q.subject,q.chapterId,q.section].join(" "))||[...Object.values(q.options||{})].filter(v=>/^\s*[₹$+−-]?\s*\d/.test(v)).length>=3));
+   const words=text.trim().split(/\s+/).length;
+   const type=author?.type||(numerical?'Numerical':words>=60?'Case study':'Concept');
+   const weight=(difficulty==='Easy' ? 0.7:difficulty==='Difficult'?1.3:1)*(type==='Numerical'?1.4:type==='Case study'?1.2:1);
+   const item={...row,type,difficulty,words,weight,authored:Boolean(author)};
+   const group=row.group??0;
+   if(!groups.has(group))groups.set(group,[]);
+   groups.get(group).push(item);
+   if(author)item.budgetMs=author.seconds*1000;
+   return item;
+  });
+  // Allocate remaining time within each independently timed window.
+  for(const group of groups.values()){
+   const inferred=group.filter(r=>!r.authored);
+   if(!inferred.length)continue;
+   const available=group.reduce((n,r)=>n+(r.authored?r.baseMs-r.budgetMs:r.baseMs),0);
+   const weight=inferred.reduce((n,r)=>n+r.weight,0);
+   for(const r of inferred){
+    if(!finite(r.baseMs)||r.baseMs<=0)continue;
+    const estimate=r.untimed||available<=0?r.baseMs*r.weight:available*r.weight/weight;
+    r.budgetMs=Math.max(1000,Math.round(estimate/1000)*1000);
+   }
+  }
+  return items;
+ }
+ function paceLabel(r){return [r.difficulty,r.type].filter(Boolean).join(' · ')}
+ // Nearest neighbours in this attempt only. Exclude the item itself and missing/skipped visits.
+ function similarPace(row,rows){
+  const distance=r=>Math.abs(r.weight-row.weight)+Math.abs(r.words-row.words)/100;
+  const peers=rows.filter(r=>r!==row&&r.type===row.type&&r.difficulty===row.difficulty&&r.outcome==='correct'&&finite(r.durationMs)&&r.durationMs>0)
+   .sort((a,b)=>distance(a)-distance(b)).slice(0,5);
+  if(peers.length<3)return null;
+  const times=peers.map(r=>r.durationMs).sort((a,b)=>a-b);
+  return {count:times.length,median:(times[Math.floor((times.length-1)/2)]+times[Math.floor(times.length/2)])/2};
+ }
+ function mountPace(parent,row,rows=[]){
+  if(!row||!finite(row.budgetMs))return;
+  const box=parent.ownerDocument.createElement('div');
+  box.className='pace-note';
+  function line(tag,text){const n=parent.ownerDocument.createElement(tag);n.textContent=text;box.append(n)}
+  line('strong',paceLabel(row)+' · '+(row.authored?'Practice target':'Estimated target')+' '+durationText(row.budgetMs));
+  if(finite(row.durationMs)){
+   const delta=Math.floor(row.durationMs/1000)*1000-row.budgetMs,slow=delta>=1000;
+   box.dataset.pace=slow?'over':'within';
+   line('span','Your time '+durationText(row.durationMs)+' · '+(Math.abs(delta)<1000?'On target':durationText(Math.abs(delta))+(slow?' over':' under')));
+   const peer=similarPace(row,rows);
+   if(peer)line('span','Your median for '+peer.count+' similar correct answers was '+durationText(peer.median)+'.');
+   if(row.outcome==='unanswered')line('span','Try this one untimed before your next mock.');
+   else if(slow)line('span',row.type==='Numerical'?'Write the formula and units first. Check the calculation on your second pass.':row.difficulty==='Easy'?'Practise recalling the key fact first. Flag it if you need a second read.':'Read the final question first, then look for the details you need.');
+   else if(row.outcome==='incorrect')line('span','You have time to check the wording before committing to an answer.');
+  }else line('span','No recorded visit');
+  parent.append(box);
+ }
  // Shared completed-test pace analysis. Excess time is an estimate, not a judgement of effort.
  function timeWasteSummary(rows,partial=false){
   const all=Array.isArray(rows)?rows:[],known=all.filter(r=>r&&count(r.number)&&r.number>0&&['correct','incorrect','unanswered'].includes(r.outcome)&&finite(r.budgetMs)&&r.budgetMs>0&&finite(r.durationMs)&&r.durationMs>=0);
   const flagged=known.filter(r=>r.durationMs-r.budgetMs>=1000).map(r=>({...r,excessMs:r.durationMs-r.budgetMs})).sort((a,b)=>b.excessMs-a.excessMs||a.number-b.number);
   return {flagged,known:known.length,unknown:all.length-known.length,partial:Boolean(partial),excessMs:flagged.reduce((n,r)=>n+r.excessMs,0)};
  }
- function mountTimeWaste(parent,rows,partial=false){
+ function mountTimeWaste(parent,rows,partial=false,openQuestion){
   if(!parent)return null;
   const d=timeWasteSummary(rows,partial),doc=parent.ownerDocument,make=(tag,text,cls)=>{const n=doc.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n};
-  const card=make('section',undefined,'time-waste-card');card.setAttribute('aria-label','Time-wasted questions');card.append(make('h3','Time-wasted questions'));
+  const card=make('section',undefined,'time-waste-card');card.setAttribute('aria-label','Question pace');card.append(make('h3','Question pace'));
   if(!d.known){card.append(make('p','Question timing was not recorded for this attempt.','muted'));parent.append(card);return card}
-  card.append(make('p',d.flagged.length+' over-budget question'+(d.flagged.length===1?'':'s')+' · '+durationText(d.excessMs)+' above target pace','time-waste-total'));
-  card.append(make('p','Estimated extra time above the average question budget for this test or timed section. A correct answer can still take longer than target. Only recorded visits are included.','muted'));
+  const groups=make('div',undefined,'pace-breakdown');
+  for(const type of ['Concept','Numerical','Case study']){
+   const sample=rows.filter(r=>r.type===type&&finite(r.durationMs)&&r.durationMs>=0&&finite(r.budgetMs)&&r.outcome!=='unanswered');
+   if(!sample.length)continue;
+   const avg=key=>durationText(sample.reduce((n,r)=>n+r[key],0)/sample.length);
+   const stat=make('div');
+   stat.append(make('strong',type+' · '+sample.filter(r=>r.outcome==='correct').length+'/'+sample.length+' correct'),
+    make('span',avg('durationMs')+' average · '+avg('budgetMs')+' target'));
+   groups.append(stat);
+  }
+  if(groups.childElementCount)card.append(groups);
+  card.append(make('p',d.flagged.length?d.flagged.length+' over target · '+durationText(d.excessMs)+' extra':'All recorded visits were within a second of target or faster.','time-waste-total'));
+  card.append(make('p','Targets use the question type, available difficulty and test time, or a practice target set by an editor. Open an answer for individual feedback.','muted'));
   if(d.partial)card.append(make('p','Timing is partial. Earlier visits may not have been recorded.','muted'));
-  if(!d.flagged.length)card.append(make('p','No recorded question exceeded its target by at least one second.'));
-  else{const list=make('ol',undefined,'time-waste-list');for(const r of d.flagged){const item=make('li',undefined,'time-waste-row');item.append(make('strong','Question '+r.number+' · '+({correct:'Correct',incorrect:'Incorrect',unanswered:'Unanswered'}[r.outcome])),make('span','Time: '+durationText(r.durationMs)+' · Target: '+durationText(r.budgetMs)),make('strong','+'+durationText(r.excessMs)+' extra','time-waste-extra'));list.append(item)}card.append(list)}
+  if(d.flagged.length){
+   const list=make('ol',undefined,'time-waste-list');
+   for(const r of d.flagged){
+    const item=make('li',undefined,'time-waste-row');
+    const label='Question '+r.number+' · '+({correct:'Correct',incorrect:'Incorrect',unanswered:'Unanswered'}[r.outcome]);
+    const title=make(openQuestion?'button':'strong',label);
+    if(openQuestion){
+     title.type='button';
+     title.setAttribute('aria-label','Review '+label);
+     title.onclick=()=>{
+      const card=openQuestion(r.number-1);
+      if(!card)return;
+      if(card.tagName==='DETAILS')card.open=true;
+      const target=card.querySelector(':scope > summary')||card;
+      if(target===card)card.tabIndex=-1;
+      target.focus({preventScroll:true});
+      card.scrollIntoView({block:'start'});
+     };
+    }
+    item.append(title,make('span',paceLabel(r)+' · Time: '+durationText(r.durationMs)+' · Target: '+durationText(r.budgetMs)),make('strong','+'+durationText(r.excessMs)+' extra','time-waste-extra'));
+    list.append(item);
+   }
+   card.append(list);
+  }
   parent.append(card);return card;
  }
  // The current visit stays in memory; only accumulated time persists. Cap at its section deadline.
@@ -120,6 +218,6 @@
   function leave(timing,elapsed){checkpoint(timing,elapsed);visit=null}
   return {checkpoint,enter,leave,current:()=>visit?.id??null};
  }
- const api=Object.freeze({normalize,summary,render,mount,durationText,timeWasteSummary,mountTimeWaste,createQuestionVisitTracker});
+ const api=Object.freeze({normalize,summary,render,mount,durationText,timeWasteSummary,paceRows,mountPace,mountTimeWaste,createQuestionVisitTracker});
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.JustMockAIResultShare=api;
 })(typeof window==='undefined'?globalThis:window);

@@ -89,7 +89,7 @@
   function n(tag,text='',cls=''){const el=doc.createElement(tag);if(text)el.textContent=text;if(cls)el.className=cls;return el;}
   function link(text,href,cls=''){const a=n('a',text,cls);a.href=href;return a;}
   const section=n('section','','ts-catalog'),hero=n('header','','ts-heading');
-  hero.append(n('p','FREE MOCK TESTS · 2027 PREPARATION','kicker'),n('h1',rows.length===1&&rows[0].f.id==='ssc'?'SSC test series':rows.length===1&&rows[0].f.id==='railway'?'Railway test series':'Test series'),n('p','Prepare for your 2027 exams with free, published full mock tests based on the cited exam patterns. New releases are added after review.','muted'));
+  hero.append(n('p','FREE MOCK TESTS · 2027 PREPARATION','kicker'),n('h1',rows.length===1&&rows[0].f.id==='ssc'?'SSC test series':rows.length===1&&rows[0].f.id==='railway'?'Railway test series':'Test series'),n('p','Choose a series to see test dates and difficulty levels.','muted'));
   section.append(hero);
   if(rows.length===1&&rows[0].f.id==='ssc'){
    const row=rows[0],nav=n('nav','','master-chapter-actions');nav.setAttribute('aria-label','Chapter-wise study');
@@ -137,7 +137,7 @@
    chapterMocks.append(n('h2','Chapter-wise mock tests'));const cards=n('div','','ts-secondary-grid');
    for(const row of shown){const box=n('article','','ts-secondary-card'),count=chapterMockCount(row);box.dataset.chapterMockFamily=row.f.id;box.append(n('h3',row.f.name));
     if(count!==null&&count>0){box.append(n('p',count+' published chapter-wise mock '+(count===1?'test':'tests')+'. Focus on one chapter rather than a full exam.','muted'),link('Explore Nursing chapters ›','./nursing/','ts-open'));}
-    else if(row.f.id==='ssc'&&row.loaded){box.append(n('p','Separate chapter-wise mock tests are not published yet. The chapter library has practice MCQs, not timed chapter mocks.','muted'));if(row.questions>0)box.append(link('Practise SSC chapters ›','./exams?exam=ssc&library=1','ts-open'));}
+    else if(row.f.id==='ssc'&&row.loaded){box.append(n('p','Separate chapter-wise mock tests are not published yet. The chapter library has practice MCQs, not timed chapter mocks.','muted'));if(row.questions>0)box.append(link('Practise SSC chapters ›',root.SarkariPeExams.href('ssc','library'),'ts-open'));}
     else if(count===0||row.upcoming)box.append(n('p','No separate chapter-wise mock tests are published yet.','muted'));
     else box.append(n('p','Verified chapter-wise mock inventory is not available.','muted'));
     cards.append(box);

@@ -44,3 +44,31 @@ const parent={ownerDocument:fakeDoc,children:[],append(...children){this.childre
 const panel=mountTimeWaste(parent,paceRows,true),list=panel.children.find(n=>n.tag==='ol');
 assert.equal(list.children.length,3);assert.equal(list.children[0].children[0].textContent,'Question 2 · Incorrect');
 assert.match(mountTimeWaste(parent,[]).children[1].textContent,/not recorded/);
+
+{
+ const {paceRows,mountPace}=require('./result-share.js');
+ const row=(question,group=0,durationMs=80000)=>({question,group,durationMs,baseMs:60000,outcome:'correct'});
+ const easy={difficulty:'easy',text:'What is the term?'};
+ const calc={difficulty:'difficult',text:'Calculate the required dose.'};
+ const data=paceRows([row(easy),row(calc),row(easy,1),row(easy,1,20000),row(easy,1,50000),row(easy,1,40000)]);
+ assert(data[0].budgetMs<data[1].budgetMs);
+ assert.equal(data[0].budgetMs+data[1].budgetMs,120000);
+ assert.equal(data[1].type,'Numerical');
+ assert.equal(data[2].budgetMs,60000);
+ const mock=()=>({dataset:{},children:[],append(child){this.children.push(child)},ownerDocument:{createElement:mock}});
+ const host=mock();
+ mountPace(host,data[2],data.slice(2));
+ assert.equal(host.children[0].dataset.pace,'over');
+ const text=host.children[0].children.map(n=>n.textContent).join(' ');
+ assert.match(text,/median for 3 similar correct answers was 0m 40s/);
+ assert.match(text,/0m 20s over/);
+ assert.match(text,/key fact/);
+ const [manual]=paceRows([row({id:'norcet-mains-new-year-2027-special-q004'})]);
+ assert.equal(manual.budgetMs,120000);
+ assert.equal(manual.authored,true);
+ const missing=mock();
+ mountPace(missing,{...manual,durationMs:undefined},data);
+ assert.equal(missing.children[0].children.at(-1).textContent,'No recorded visit');
+ assert.equal(paceRows([{...row(calc),untimed:true}])[0].budgetMs,109000);
+ console.log('Pace targets, isolated windows, numerical items, personal medians and missing visits passed.');
+}
