@@ -1,6 +1,6 @@
 """Held Git-ref journal, transport injected. No credentials/network by default."""
 from dataclasses import dataclass
-import hashlib,json,re
+import hashlib,json,re,secrets
 from datetime import date
 LIVE_REMOTE=False
 STAGES=("research","source_review","script_reserve","script","scene_plan","visual_preflight","voice_reserve","voice_generate","actual_asr","render_final","sound_mix","actual_media_qa","publish_reserve","publish_send","verify_permalink")
@@ -65,12 +65,20 @@ class Journal:
         got=self.load(s)
         need(got is not None and got==(new,row),"JOURNAL_CAS_READBACK")
         return got
-    def claim(self,s,run,stage,expected_tip,attempt=1):
+    def claim(self,s,run,stage,expected_tip,attempt=1,script_admission=None):
         need(sha(run,32) and type(attempt) is int and 1<=attempt<=3,"CLAIM_ID")
         tip,row=self.load(s);need(tip==expected_tip and row["status"]=="ready" and row["next"]<len(STAGES) and STAGES[row["next"]]==stage,"STAGE_NOT_READY")
         # No retry after effect reservation, even if no outcome has arrived.
         need(attempt==row.get("retry_attempt",1) and (stage not in EFFECTS or attempt==1),"EFFECT_NO_REPLAY")
-        claim={"run":run,"stage":stage,"attempt":attempt,"input_sha256":digest(row["history"])}
+        if stage in ("script_reserve","script"):
+            a=script_admission
+            need(type(a) is dict and set(a)=={"mode","source_review_sha256","template_sha256","transcript_sha256"} and a["mode"]=="local_template" and all(sha(a[k]) for k in ("source_review_sha256","template_sha256","transcript_sha256")) and a["source_review_sha256"]==row["history"][1]["result"]["sha256"],"LOCAL_SCRIPT_ADMISSION_REQUIRED")
+            need(row.get("script_admission") in (None,a) and (stage=="script_reserve" or row.get("script_admission")==a),"LOCAL_SCRIPT_ADMISSION_DRIFT")
+            row={**row,"script_admission":a}
+        else:need(script_admission is None,"UNEXPECTED_SCRIPT_ADMISSION")
+        # Git non-force accepts update to the same existing commit. A unique
+        # claim per invocation prevents identical bytes/commit IDs in a race.
+        claim={"run":run,"stage":stage,"attempt":attempt,"nonce":secrets.token_hex(16),"input_sha256":digest(row["history"])}
         row={**{k:v for k,v in row.items() if k!="retry_attempt"},"status":"effect_reserved" if stage in EFFECTS else "working","claim":claim}
         new,_=self.write(s,tip,row)
         return new,claim
