@@ -614,47 +614,47 @@
   {
     "id": "rrb:level1-cbt-m02-g13",
     "chapterId": "ga-polity",
-    "topicId": "constitutional-offices",
+    "topicId": "panchayat-constitutional-provisions",
     "section": "general-awareness",
-    "objective": "Distinguish Article324 Election Commission of India remit from local body elections",
+    "objective": "Apply Article 243D(1) local population basis for SC and ST Panchayat seat reservation",
     "difficulty": "medium",
-    "text": "Four elections are planned: a Lok Sabha election, a State Legislative Assembly election, an election to the office of the President of India, and a Gram Panchayat election. Which group comes under the Election Commission of India's Article 324 responsibility?",
+    "text": "In an ordinary Panchayat covered by Article 243D(1), what is the basis for the approximate share of directly elected seats reserved for Scheduled Tribes?",
     "options": [
-      "Lok Sabha and Gram Panchayat elections only",
-      "All four elections",
-      "Lok Sabha, State Legislative Assembly and President's elections",
-      "President's and Gram Panchayat elections only"
+      "Scheduled Tribe population as a share of India's population",
+      "Scheduled Tribe population as a share of the entire state's population",
+      "Scheduled Tribe population as a share of that Panchayat area's population",
+      "The number of Scheduled Tribe candidates filing nominations"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. The Lok Sabha election is under the Election Commission of India, but ordinary Gram Panchayat elections fall under State Election Commissions. This option omits two ECI responsibilities and includes a local election.\n\nB. Incorrect. Election Commission of India oversight covers the first three named elections. Local body elections such as Gram Panchayat elections are separately administered by State Election Commissions.\n\nC. Correct. Article 324 covers elections to Parliament, the State Legislatures and the offices of President and Vice-President. Of the four listed, the Lok Sabha, State Assembly and President's elections are therefore under the ECI.\n\nD. Incorrect. The President's election is under the ECI, but the Gram Panchayat election is not. This option also omits the parliamentary and Assembly elections.",
+    "rationale": "A. Incorrect. Article 243D(1) uses the Panchayat area, not the country's population.\n\nB. Incorrect. For directly elected Panchayat seats, the reference population is the local Panchayat area, not the entire state.\n\nC. Correct. Clause (1) sets the reserved-seat proportion as nearly as may be according to the relevant community's proportion of the Panchayat area population.\n\nD. Incorrect. Reservation is based on the population proportion, not the number of candidates nominated.",
     "optionRationales": [
-      "The Lok Sabha election is under the Election Commission of India, but ordinary Gram Panchayat elections fall under State Election Commissions. This option omits two ECI responsibilities and includes a local election.",
-      "Election Commission of India oversight covers the first three named elections. Local body elections such as Gram Panchayat elections are separately administered by State Election Commissions.",
-      "Article 324 covers elections to Parliament, the State Legislatures and the offices of President and Vice-President. Of the four listed, the Lok Sabha, State Assembly and President's elections are therefore under the ECI.",
-      "The President's election is under the ECI, but the Gram Panchayat election is not. This option also omits the parliamentary and Assembly elections."
+      "Article 243D(1) uses the Panchayat area, not the country's population.",
+      "For directly elected Panchayat seats, the reference population is the local Panchayat area, not the entire state.",
+      "Clause (1) sets the reserved-seat proportion as nearly as may be according to the relevant community's proportion of the Panchayat area population.",
+      "Reservation is based on the population proportion, not the number of candidates nominated."
     ],
     "translations": {
       "hi": {
-        "text": "चार चुनाव होने हैं: लोकसभा, राज्य विधानसभा, भारत के राष्ट्रपति पद और ग्राम पंचायत के चुनाव। अनुच्छेद 324 के अनुसार इनमें से कौन-सा समूह भारत निर्वाचन आयोग के जिम्मे आता है?",
+        "text": "अनुच्छेद 243D(1) के अंतर्गत आने वाली सामान्य पंचायत में सीधे चुनाव से भरी जाने वाली अनुसूचित जनजातियों के लिए आरक्षित सीटों के लगभग अनुपात का आधार क्या है?",
         "options": [
-          "केवल लोकसभा और ग्राम पंचायत के चुनाव",
-          "चारों चुनाव",
-          "लोकसभा, राज्य विधानसभा और राष्ट्रपति पद के चुनाव",
-          "केवल राष्ट्रपति पद और ग्राम पंचायत के चुनाव"
+          "भारत की कुल जनसंख्या में अनुसूचित जनजातियों का अनुपात",
+          "पूरे राज्य की जनसंख्या में अनुसूचित जनजातियों का अनुपात",
+          "उसी पंचायत क्षेत्र की जनसंख्या में अनुसूचित जनजातियों का अनुपात",
+          "नामांकन दाखिल करने वाले अनुसूचित जनजाति के उम्मीदवारों की संख्या"
         ],
         "optionRationales": [
-          "लोकसभा चुनाव भारत निर्वाचन आयोग के अधीन है, लेकिन सामान्य ग्राम पंचायत चुनाव राज्य निर्वाचन आयोग के अधीन होते हैं। यह विकल्प भारत निर्वाचन आयोग के दो चुनाव छोड़ देता है और स्थानीय चुनाव जोड़ देता है।",
-          "भारत निर्वाचन आयोग पहले बताए गए तीन चुनावों का संचालन करता है। ग्राम पंचायत जैसे स्थानीय निकायों के चुनाव अलग राज्य निर्वाचन आयोग कराते हैं।",
-          "अनुच्छेद 324 संसद, राज्य विधानमंडलों तथा राष्ट्रपति और उपराष्ट्रपति पदों के चुनाव से संबंधित है। इसलिए दिए गए चार में लोकसभा, विधानसभा और राष्ट्रपति पद के चुनाव भारत निर्वाचन आयोग के अधीन हैं।",
-          "राष्ट्रपति का चुनाव भारत निर्वाचन आयोग के अधीन है लेकिन ग्राम पंचायत का नहीं। विकल्प में संसद और विधानसभा के चुनाव भी छूट गए हैं।"
+          "अनुच्छेद 243D(1) पंचायत क्षेत्र को आधार बनाता है, पूरे देश को नहीं।",
+          "पंचायत में सीधे निर्वाचित सीटों के लिए स्थानीय पंचायत क्षेत्र की जनसंख्या आधार है, पूरे राज्य की नहीं।",
+          "खंड (1) आरक्षित सीटों का अनुपात यथासंभव पंचायत क्षेत्र की कुल जनसंख्या में संबंधित समुदाय के अनुपात के अनुसार निर्धारित करता है।",
+          "आरक्षण का आधार जनसंख्या का अनुपात है, नामांकित उम्मीदवारों की संख्या नहीं।"
         ],
-        "rationale": "A. गलत। लोकसभा चुनाव भारत निर्वाचन आयोग के अधीन है, लेकिन सामान्य ग्राम पंचायत चुनाव राज्य निर्वाचन आयोग के अधीन होते हैं। यह विकल्प भारत निर्वाचन आयोग के दो चुनाव छोड़ देता है और स्थानीय चुनाव जोड़ देता है।\n\nB. गलत। भारत निर्वाचन आयोग पहले बताए गए तीन चुनावों का संचालन करता है। ग्राम पंचायत जैसे स्थानीय निकायों के चुनाव अलग राज्य निर्वाचन आयोग कराते हैं।\n\nC. सही। अनुच्छेद 324 संसद, राज्य विधानमंडलों तथा राष्ट्रपति और उपराष्ट्रपति पदों के चुनाव से संबंधित है। इसलिए दिए गए चार में लोकसभा, विधानसभा और राष्ट्रपति पद के चुनाव भारत निर्वाचन आयोग के अधीन हैं।\n\nD. गलत। राष्ट्रपति का चुनाव भारत निर्वाचन आयोग के अधीन है लेकिन ग्राम पंचायत का नहीं। विकल्प में संसद और विधानसभा के चुनाव भी छूट गए हैं।"
+        "rationale": "A. गलत। अनुच्छेद 243D(1) पंचायत क्षेत्र को आधार बनाता है, पूरे देश को नहीं।\n\nB. गलत। पंचायत में सीधे निर्वाचित सीटों के लिए स्थानीय पंचायत क्षेत्र की जनसंख्या आधार है, पूरे राज्य की नहीं।\n\nC. सही। खंड (1) आरक्षित सीटों का अनुपात यथासंभव पंचायत क्षेत्र की कुल जनसंख्या में संबंधित समुदाय के अनुपात के अनुसार निर्धारित करता है।\n\nD. गलत। आरक्षण का आधार जनसंख्या का अनुपात है, नामांकित उम्मीदवारों की संख्या नहीं।"
       }
     },
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original bilingual RRB Level 1 CBT practice, not an actual PYQ. Official CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. Election Commission of India, official duties https://www.eci.gov.in/about-eci and FAQ on ECI vs SEC under Art324 https://www.eci.gov.in/faq/1/4 . Author source/solution and Hindi meaning check; independent bilingual content review passed; aggregate evidence only, publication pending."
+      "reference": "Original RRB Level 1 practice, not PYQ. Legislative Department, Constitution of India, Article 243D(1), PDF p297: https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf#page=297. Author source, key and Hindi parity checked; second editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"

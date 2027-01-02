@@ -53,28 +53,28 @@
   {
     "id": "rrb:level1-cbt-m02-s02",
     "chapterId": "ga-science",
-    "topicId": "chemistry-metal-properties",
-    "objective": "Recognise ductility as drawing metal into fine wire",
+    "topicId": "chemistry-corrosion",
+    "objective": "Explain the native protective oxide layer on aluminium exposed to air",
     "difficulty": "easy",
-    "text": "A workshop selects a metal specifically because it can be drawn into long thin wires without breaking. Which property is required?",
+    "text": "A freshly polished aluminium plate develops a thin adherent surface film in air. Why can the plate then resist further corrosion under normal conditions?",
     "options": [
-      "Sonority.",
-      "Brittleness.",
-      "Malleability.",
-      "Ductility."
+      "The film converts the entire plate into pure silver.",
+      "The air around the plate no longer contains oxygen.",
+      "The film continuously dissolves the underlying metal.",
+      "The surface aluminium oxide film acts as a protective barrier."
     ],
     "optionRationales": [
-      "Sonority is producing a ringing sound when struck; it does not describe wire formation.",
-      "A brittle material tends to fracture instead of deforming into a long wire.",
-      "This refers to forming sheets by hammering or rolling, not drawing wires.",
-      "Ductility is the ability to undergo elongation and form wire."
+      "Aluminium remains aluminium; exposure to air does not form silver.",
+      "Air still contains oxygen; a surface film limits further contact.",
+      "Continuous dissolution would promote corrosion rather than inhibit it.",
+      "Aluminium forms a thin oxide film in air; it reduces further attack by separating the underlying metal from the environment."
     ],
-    "rationale": "A. Incorrect. Sonority is producing a ringing sound when struck; it does not describe wire formation.\n\nB. Incorrect. A brittle material tends to fracture instead of deforming into a long wire.\n\nC. Incorrect. This refers to forming sheets by hammering or rolling, not drawing wires.\n\nD. Correct. Ductility is the ability to undergo elongation and form wire.",
+    "rationale": "A. Incorrect. Aluminium remains aluminium; exposure to air does not form silver.\n\nB. Incorrect. Air still contains oxygen; a surface film limits further contact.\n\nC. Incorrect. Continuous dissolution would promote corrosion rather than inhibit it.\n\nD. Correct. Aluminium forms a thin oxide film in air; it reduces further attack by separating the underlying metal from the environment.",
     "answer": 3,
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/jesc103.pdf, Class X Metals and Non-metals, physical properties; https://www.ncert.nic.in/textbook/pdf/gecu104.pdf#page=4, NCERT Grade 7 §4.1.2 ductility. Independently authored question and explanation, independent bilingual content review passed; aggregate evidence only, publication pending."
+      "reference": "Original RRB Level 1 practice, not PYQ. NCERT Class X Hindi Science, Metals and Non-metals, p46-47: https://ncert.nic.in/textbook/pdf/jhsc103.pdf#page=6 and https://ncert.nic.in/textbook/pdf/jhsc103.pdf#page=7. Author source, key and Hindi parity checked; second editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -84,20 +84,20 @@
     "section": "science",
     "translations": {
       "hi": {
-        "text": "एक कार्यशाला ऐसी धातु चुनती है जिसे बिना टूटे लंबा और पतला तार बनाया जा सके। कौन-सा गुण चाहिए?",
+        "text": "नई पॉलिश की गई एल्युमिनियम की प्लेट पर वायु में एक पतली, चिपकी हुई परत बनती है। सामान्य परिस्थितियों में प्लेट आगे के संक्षारण का प्रतिरोध क्यों कर सकती है?",
         "options": [
-          "ध्वानिकता।",
-          "भंगुरता।",
-          "आघातवर्धनीयता।",
-          "तन्यता।"
+          "परत पूरी प्लेट को शुद्ध चाँदी में बदल देती है।",
+          "प्लेट के आसपास की हवा में ऑक्सीजन नहीं रहती।",
+          "परत नीचे की धातु को लगातार घोलती रहती है।",
+          "एल्युमिनियम ऑक्साइड की सतही परत सुरक्षात्मक अवरोध बनाती है।"
         ],
         "optionRationales": [
-          "ध्वानिकता चोट करने पर घंटी जैसी आवाज उत्पन्न करने का गुण है, तार बनने का नहीं।",
-          "भंगुर पदार्थ खिंचकर लंबा तार बनने की बजाय टूटने की प्रवृत्ति रखता है।",
-          "इसका संबंध पीटकर या बेलकर चादर बनाने से है, तार खींचने से नहीं।",
-          "तन्यता धातु को खींचकर तार बनाने का गुण है।"
+          "एल्युमिनियम, एल्युमिनियम ही रहता है; वायु के संपर्क से चाँदी नहीं बनती।",
+          "हवा में ऑक्सीजन रहती है; सतही परत आगे के संपर्क को सीमित करती है।",
+          "लगातार घुलने से संक्षारण घटने के बजाय बढ़ेगा।",
+          "वायु में एल्युमिनियम पर पतली ऑक्साइड परत बनती है, जो नीचे की धातु को वातावरण से अलग कर आगे का संक्षारण कम करती है।"
         ],
-        "rationale": "A. गलत. ध्वानिकता चोट करने पर घंटी जैसी आवाज उत्पन्न करने का गुण है, तार बनने का नहीं।\n\nB. गलत. भंगुर पदार्थ खिंचकर लंबा तार बनने की बजाय टूटने की प्रवृत्ति रखता है।\n\nC. गलत. इसका संबंध पीटकर या बेलकर चादर बनाने से है, तार खींचने से नहीं।\n\nD. सही. तन्यता धातु को खींचकर तार बनाने का गुण है।"
+        "rationale": "A. गलत। एल्युमिनियम, एल्युमिनियम ही रहता है; वायु के संपर्क से चाँदी नहीं बनती।\n\nB. गलत। हवा में ऑक्सीजन रहती है; सतही परत आगे के संपर्क को सीमित करती है।\n\nC. गलत। लगातार घुलने से संक्षारण घटने के बजाय बढ़ेगा।\n\nD. सही। वायु में एल्युमिनियम पर पतली ऑक्साइड परत बनती है, जो नीचे की धातु को वातावरण से अलग कर आगे का संक्षारण कम करती है।"
       }
     }
   },
@@ -615,27 +615,27 @@
     "id": "rrb:level1-cbt-m02-s13",
     "chapterId": "ga-science",
     "topicId": "chemical-reactions",
-    "objective": "Classify silver chloride photochemical decomposition",
+    "objective": "Explain oxygen transfer from zinc oxide to carbon in a redox reaction",
     "difficulty": "medium",
-    "text": "A museum label for early photographic materials describes the light-sensitive reaction 2AgCl → 2Ag + Cl₂. Which classification fits the reaction and energy source?",
+    "text": "Consider the balanced reaction ZnO + C → Zn + CO. Which statement correctly explains the role of carbon?",
     "options": [
-      "Combination driven by heat",
-      "Displacement driven by mixing two metals",
-      "Decomposition driven by light",
-      "Neutralisation driven by acid and base"
+      "Carbon is reduced because it loses oxygen.",
+      "Carbon is unchanged and acts only as a catalyst.",
+      "Carbon is oxidised as it removes oxygen from zinc oxide.",
+      "Carbon is a base because it neutralises zinc oxide to form a salt and water."
     ],
     "optionRationales": [
-      "Combination joins reactants; here one compound breaks down.",
-      "No second metal displaces silver.",
-      "Light supplies energy for silver chloride to break down into silver and chlorine.",
-      "No acid or base is shown."
+      "Carbon has no oxygen in the reactant and gains oxygen to form CO.",
+      "Carbon is consumed and forms carbon monoxide, rather than remaining unchanged.",
+      "Carbon gains oxygen from ZnO; it is oxidised while ZnO loses oxygen and is reduced.",
+      "This is an oxygen-transfer redox reaction, not acid-base neutralisation."
     ],
-    "rationale": "A. Incorrect. Combination joins reactants; here one compound breaks down.\n\nB. Incorrect. No second metal displaces silver.\n\nC. Correct. Light supplies energy for silver chloride to break down into silver and chlorine.\n\nD. Incorrect. No acid or base is shown.",
+    "rationale": "A. Incorrect. Carbon has no oxygen in the reactant and gains oxygen to form CO.\n\nB. Incorrect. Carbon is consumed and forms carbon monoxide, rather than remaining unchanged.\n\nC. Correct. Carbon gains oxygen from ZnO; it is oxidised while ZnO loses oxygen and is reduced.\n\nD. Incorrect. This is an oxygen-transfer redox reaction, not acid-base neutralisation.",
     "answer": 2,
-    "reviewed": true,
+    "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original RRB Level 1 practice, not PYQ. CBSE Class X official marking scheme supports reaction, not copied question https://cbseacademic.nic.in/web_material/SQP/ClassX_2020_21/Science-MS.pdf#page=5. CEN 09/2025 §14.1 p28; publication pending. Official syllabus: https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=28."
+      "reference": "Original RRB Level 1 practice, not PYQ. NCERT Class X Science Chemical Reactions and Equations, section 1.2.5 Eq. 1.31 (2026–27 NCERT scanned chapter mirror): https://books.edusaint.in/ncert/class-10/science/chapter-1.pdf#page=12. Author source, key and Hindi parity checked; second editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -645,20 +645,20 @@
     "section": "science",
     "translations": {
       "hi": {
-        "text": "पुरानी फोटोग्राफी सामग्री के विवरण में प्रकाश-संवेदी अभिक्रिया 2AgCl → 2Ag + Cl₂ है। अभिक्रिया और ऊर्जा स्रोत का सही वर्गीकरण कौन-सा है?",
+        "text": "संतुलित अभिक्रिया ZnO + C → Zn + CO पर विचार करें। कार्बन की भूमिका को कौन-सा कथन सही समझाता है?",
         "options": [
-          "ऊष्मा से संचालित संयोजन",
-          "दो धातुओं को मिलाने से विस्थापन",
-          "प्रकाश से संचालित अपघटन",
-          "अम्ल-क्षार से उदासीनीकरण"
+          "कार्बन ऑक्सीजन खोने के कारण अपचयित होता है।",
+          "कार्बन अपरिवर्तित रहता है और केवल उत्प्रेरक है।",
+          "कार्बन जिंक ऑक्साइड से ऑक्सीजन हटाते हुए ऑक्सीकृत होता है।",
+          "कार्बन क्षारक है क्योंकि वह जिंक ऑक्साइड का उदासीनीकरण करके लवण और जल बनाता है।"
         ],
         "optionRationales": [
-          "संयोजन में अभिकारक जुड़ते हैं, यहाँ एक यौगिक टूटता है।",
-          "कोई दूसरी धातु चाँदी को विस्थापित नहीं करती।",
-          "प्रकाश की ऊर्जा से सिल्वर क्लोराइड चाँदी और क्लोरीन में टूटता है।",
-          "अम्ल और क्षार नहीं दिखते।"
+          "कार्बन अभिकारक में ऑक्सीजन नहीं है और CO बनने पर उसे ऑक्सीजन मिलती है।",
+          "कार्बन खर्च होकर कार्बन मोनोऑक्साइड बनाता है; वह अपरिवर्तित नहीं रहता।",
+          "कार्बन ZnO से ऑक्सीजन ग्रहण करता है, इसलिए ऑक्सीकृत होता है; ZnO ऑक्सीजन खोकर अपचयित होता है।",
+          "यह ऑक्सीजन स्थानांतरण वाली रेडॉक्स अभिक्रिया है, अम्ल-क्षार उदासीनीकरण नहीं।"
         ],
-        "rationale": "A. गलत। संयोजन में अभिकारक जुड़ते हैं, यहाँ एक यौगिक टूटता है।\n\nB. गलत। कोई दूसरी धातु चाँदी को विस्थापित नहीं करती।\n\nC. सही। प्रकाश की ऊर्जा से सिल्वर क्लोराइड चाँदी और क्लोरीन में टूटता है।\n\nD. गलत। अम्ल और क्षार नहीं दिखते।"
+        "rationale": "A. गलत। कार्बन अभिकारक में ऑक्सीजन नहीं है और CO बनने पर उसे ऑक्सीजन मिलती है।\n\nB. गलत। कार्बन खर्च होकर कार्बन मोनोऑक्साइड बनाता है; वह अपरिवर्तित नहीं रहता।\n\nC. सही। कार्बन ZnO से ऑक्सीजन ग्रहण करता है, इसलिए ऑक्सीकृत होता है; ZnO ऑक्सीजन खोकर अपचयित होता है।\n\nD. गलत। यह ऑक्सीजन स्थानांतरण वाली रेडॉक्स अभिक्रिया है, अम्ल-क्षार उदासीनीकरण नहीं।"
       }
     }
   },

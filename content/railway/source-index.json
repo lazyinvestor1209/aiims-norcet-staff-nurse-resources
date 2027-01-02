@@ -27,7 +27,7 @@
     {
       "path": "mocks/rrb-level1-cen09-2025-cbt-mock-02/science.json",
       "count": 25,
-      "sha256": "7752bf64e2bbb42a5aa58846504308774c97e1991f7738d8307e2ac6d1b6bcd6"
+      "sha256": "635b93a2ea57ef96d430fbb93f546211aab97e28b3f502ea223ccdef11a1da90"
     },
     {
       "path": "mocks/rrb-level1-cen09-2025-cbt-mock-02/quant.json",
@@ -42,7 +42,7 @@
     {
       "path": "mocks/rrb-level1-cen09-2025-cbt-mock-02/general-awareness.json",
       "count": 20,
-      "sha256": "4d9f6322f3797d20072246344aa27df16cff1362b01302c6c609634b189e4188"
+      "sha256": "5d418c046200887cb7a940e5f539a1805509e7575566da7b16424168049081c1"
     }
   ],
   "mockManifests": [

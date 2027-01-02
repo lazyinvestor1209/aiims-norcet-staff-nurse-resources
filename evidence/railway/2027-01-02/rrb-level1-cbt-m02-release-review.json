@@ -5,7 +5,7 @@
   "sourceCommit": "3d5ead22c8aa4e13cf6e908aad86f06c3a8c9bfb",
   "sourcePR": 1140,
   "sourceOriginal": true,
-  "reviewedQuestionCount": 100,
+  "reviewedQuestionCount": 97,
   "reviewedLocales": [
     "en",
     "hi"
@@ -26,5 +26,34 @@
   "limitations": [
     "Exact duplicate audit does not prove substantive uniqueness; expanded ranked overlap review is pending.",
     "Publication requires current-head full CI, editorial adjudication of flagged overlaps and production verification. This evidence is not publication clearance."
-  ]
+  ],
+  "expandedReview": {
+    "firstRun": 53250678305,
+    "exactRepeatRun": 53250678248,
+    "priorHead": "bb2f1e4db3322dd10a5a629635f7c76e5dbbe6e0",
+    "refs": 2659,
+    "uniqueCorpusRecords": 94821,
+    "candidateLocaleRecords": 200,
+    "exactRepeatFinding": "515 current-PR checkout merge-ref hits; not clearance. Corrected narrowly scoped workflow exclusion; rerun required.",
+    "editorialFindings": [
+      {
+        "id": "rrb:level1-cbt-m02-s02",
+        "path": "Drafts/SSC/GovPrep-Import-2026-12-30/fixed-mock/016.json",
+        "decision": "Replace identical ductility objective with aluminium surface oxidation barrier."
+      },
+      {
+        "id": "rrb:level1-cbt-m02-s13",
+        "existingId": "rrb:level1-cbt-m03-s14",
+        "path": "evidence/railway/2026-12-30/rrb-level1-cbt-mock03-science.json",
+        "decision": "Replace identical silver chloride photochemical decomposition objective with carbon oxidation in zinc oxide oxygen transfer."
+      },
+      {
+        "id": "rrb:level1-cbt-m02-g13",
+        "path": "Drafts/Nursing/DSSSB/2026-70-26/mock-001/general-awareness.json",
+        "decision": "Replace close ECI/SEC jurisdiction comparison with Article 243D(1) reservation population basis."
+      }
+    ],
+    "status": "three newly authored replacements pending separate review, all-ref rerun and complete shortlist adjudication"
+  },
+  "newReplacementCount": 3
 }
