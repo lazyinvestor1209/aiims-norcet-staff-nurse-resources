@@ -703,8 +703,13 @@ def main():
                         assert page.locator("link[rel=canonical]").get_attribute("href")==ORIGIN+guide_route
                         assert page.locator("meta[name=robots][content*=noindex]").count()==0
                         if guide_route=="/railway/mock-tests/":
-                            assert page.locator(".railway-mock-series .exam-series-card").count()==1
-                            assert page.locator(".railway-mock-series .exam-series-card").get_by_role("link",name="Open Mock Test",exact=True).get_attribute("href")=="./railway/mock-tests/rrb-level1-cen09-2025-cbt-mock-01/"
+                            manifest=json.loads((ROOT/"railway-manifest.json").read_text())
+                            expected=["./railway/mock-tests/"+m["id"]+"/" for m in manifest["mocks"]]
+                            cards=page.locator(".railway-mock-series .exam-series-card")
+                            assert expected and cards.count()==len(expected)
+                            links=[card.get_by_role("link",name="Open Mock Test",exact=True).get_attribute("href")
+                                   for card in cards.all()]
+                            assert sorted(links)==sorted(expected), (links,expected)
                             assert page.locator(".railway-mock-series .practice-window-countdown").count()==0
                         disclosure.locator("summary").click()
                         assert page.locator("#railway-native-guide").is_visible()

@@ -189,9 +189,9 @@ html[data-exam=railway] .railway-mock-reader :is(.ssc-mock-stem,.ssc-option-text
  margin:0;font-size:clamp(21px,2.5vw,29px);letter-spacing:-.025em;line-height:1.25;overflow-wrap:anywhere;
 }
 #exam-main .ssc-mock-landing-heading .ssc-mock-back{font-size:13px;min-height:44px}
-#exam-main .ssc-mock-landing-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+#exam-main .ssc-mock-landing-facts{display:flex;flex-wrap:wrap;gap:8px}
 #exam-main .ssc-mock-landing-facts span{
- display:grid;align-items:center;padding:10px 6px;font-size:13px;font-weight:650;
+ flex:1 1 calc(25% - 6px);min-width:0;display:grid;align-items:center;padding:10px 6px;font-size:13px;font-weight:650;
  border-radius:12px;text-align:center;line-height:1.4;overflow-wrap:anywhere;
 }
 #exam-main .ssc-mock-reader:has(>.ssc-mock-landing-heading)>.ssc-practice-actions{margin:0;gap:10px;align-items:center}
@@ -201,7 +201,7 @@ html[data-exam=railway] .railway-mock-reader :is(.ssc-mock-stem,.ssc-option-text
 #exam-main .ssc-mock-reader:has(>.ssc-mock-landing-heading)>p{margin:0}
 #exam-main .ssc-mock-reader>.practice-window-lock:empty{display:none}
 @media(max-width:700px){
- #exam-main .ssc-mock-landing-facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #exam-main .ssc-mock-landing-facts span{flex-basis:calc(50% - 4px)}
  #exam-main .ssc-mock-reader:has(>.ssc-mock-landing-heading)>.ssc-practice-actions>:is(button,a,label){width:100%;justify-content:center}
 }
 #exam-main>section:has(>.railway-mock-reader :is(.ssc-mock-landing-heading,.ssc-mock-result))>.personal-heading{display:none}
