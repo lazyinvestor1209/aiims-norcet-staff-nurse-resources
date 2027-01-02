@@ -1,0 +1,36 @@
+{
+  "paperId": "ssc-cpo-2026-23-nov-shift-3",
+  "exam": "SSC CPO",
+  "examProfile": "ssc-cpo",
+  "category": "SSC",
+  "authority": "Staff Selection Commission (SSC)",
+  "year": 2026,
+  "date": "2026-11-23",
+  "shift": "Shift 3",
+  "stage": "Paper-I",
+  "durationMinutes": 120,
+  "markingScheme": {
+    "correct": 1.0,
+    "incorrect": -0.25,
+    "unattempted": 0.0
+  },
+  "difficultyLevel": "L3 Moderate",
+  "provenanceCategory": "Reported or Memory-Based PYQ",
+  "verificationStatus": "reported_secondary_source",
+  "sourceUrl": "https://cetking.com/ssc/cpo/pyq/2026-23-nov-shift-3-question-paper",
+  "permissionStatus": "REQUIRES_REUSE_REVIEW",
+  "counts": {
+    "candidate": 100,
+    "acceptedUnique": 68,
+    "rejectedDuplicates": 2,
+    "held": 30
+  },
+  "chapters": {
+    "reasoning": 11,
+    "hindi": 13,
+    "general-awareness": 2,
+    "quantitative-aptitude": 21,
+    "english": 21
+  },
+  "hindiEligibleCount": 47
+}

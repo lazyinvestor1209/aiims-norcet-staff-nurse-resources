@@ -1,0 +1,3341 @@
+[
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q001",
+    "chapterId": "reasoning",
+    "topicId": "analogies-and-patterns",
+    "objective": "Assess analogies and patterns",
+    "difficulty": "easy",
+    "text": "If 213 → 040109, 738 → 490964, then 912 →?",
+    "options": [
+      "729145",
+      "225491",
+      "810104",
+      "496401"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (810104).\n\nPlain-English Breakdown: Write the alphabet positions (A=1 to Z=26) or apply the given symbol swap carefully on paper, checking left-to-right order so you don't drop a step.\n\nA. Incorrect. '729145' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '225491' does not satisfy the condition/fact asked in the question.\n\nC. Correct. '810104' matches the verified answer key for this question.\n\nD. Incorrect. '496401' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'729145' does not satisfy the condition/fact asked in the question.",
+      "'225491' does not satisfy the condition/fact asked in the question.",
+      "'810104' matches the verified answer key for this question.",
+      "'496401' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 1,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q002",
+    "chapterId": "reasoning",
+    "topicId": "analogies-and-patterns",
+    "objective": "Assess analogies and patterns",
+    "difficulty": "easy",
+    "text": "If x + y = 10 and xy = 21, find x² + y².",
+    "options": [
+      "100",
+      "58",
+      "64",
+      "79"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (58).\n\nPlain-English Breakdown: Write the alphabet positions (A=1 to Z=26) or apply the given symbol swap carefully on paper, checking left-to-right order so you don't drop a step.\n\nA. Incorrect. '100' does not satisfy the condition/fact asked in the question.\n\nB. Correct. '58' matches the verified answer key for this question.\n\nC. Incorrect. '64' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '79' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'100' does not satisfy the condition/fact asked in the question.",
+      "'58' matches the verified answer key for this question.",
+      "'64' does not satisfy the condition/fact asked in the question.",
+      "'79' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 2,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q003",
+    "chapterId": "reasoning",
+    "topicId": "analogies-and-patterns",
+    "objective": "Assess analogies and patterns",
+    "difficulty": "easy",
+    "text": "Which centre code does not follow the pattern: \"Letter, Digit, Letter, Digit\" in alternating order?",
+    "options": [
+      "A1B2",
+      "X5Y9",
+      "M2N4",
+      "3K4L"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (3K4L).\n\nPlain-English Breakdown: Write the alphabet positions (A=1 to Z=26) or apply the given symbol swap carefully on paper, checking left-to-right order so you don't drop a step.\n\nA. Incorrect. 'A1B2' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'X5Y9' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'M2N4' does not satisfy the condition/fact asked in the question.\n\nD. Correct. '3K4L' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'A1B2' does not satisfy the condition/fact asked in the question.",
+      "'X5Y9' does not satisfy the condition/fact asked in the question.",
+      "'M2N4' does not satisfy the condition/fact asked in the question.",
+      "'3K4L' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 3,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q004",
+    "chapterId": "reasoning",
+    "topicId": "series",
+    "objective": "Assess series",
+    "difficulty": "easy",
+    "text": "Study the pattern in the given series and find the next set of letters in the series.\nANK, CMM, ELO, ?",
+    "options": [
+      "GIQ",
+      "GKQ",
+      "GKP",
+      "GKR"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (GKQ).\n\nPlain-English Breakdown: Put the step-by-step differences between side-by-side items on rough paper first. Most exam series follow either steady jumps (+d), growing jumps (+2, +4, +6...), or alternating patterns.\n\nA. Incorrect. 'GIQ' does not satisfy the condition/fact asked in the question.\n\nB. Correct. 'GKQ' matches the verified answer key for this question.\n\nC. Incorrect. 'GKP' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'GKR' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'GIQ' does not satisfy the condition/fact asked in the question.",
+      "'GKQ' matches the verified answer key for this question.",
+      "'GKP' does not satisfy the condition/fact asked in the question.",
+      "'GKR' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 4,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q005",
+    "chapterId": "reasoning",
+    "topicId": "analogies-and-patterns",
+    "objective": "Assess analogies and patterns",
+    "difficulty": "easy",
+    "text": "From the word 'TRANSPIRATIONAL', identify which of the given options can be formed.",
+    "options": [
+      "Aspirant",
+      "Transparent",
+      "Respiration",
+      "Spiritual"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (Aspirant).\n\nPlain-English Breakdown: Write the alphabet positions (A=1 to Z=26) or apply the given symbol swap carefully on paper, checking left-to-right order so you don't drop a step.\n\nA. Correct. 'Aspirant' matches the verified answer key for this question.\n\nB. Incorrect. 'Transparent' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Respiration' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Spiritual' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Aspirant' matches the verified answer key for this question.",
+      "'Transparent' does not satisfy the condition/fact asked in the question.",
+      "'Respiration' does not satisfy the condition/fact asked in the question.",
+      "'Spiritual' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 5,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q008",
+    "chapterId": "reasoning",
+    "topicId": "syllogism",
+    "objective": "Assess syllogism",
+    "difficulty": "difficult",
+    "text": "Read the statement carefully and assume it to be true. Then examine the two conclusions given below it and decide which conclusion(s), if any, logically follow from the statement.\nStatement:\nThe computer is considered one of the most significant inventions made by humankind because of the progress and benefits it has brought.\nConclusions:\nI. No other invention can be considered superior to the computer.\nII. Computers have contributed to the progress and benefit of humanity.",
+    "options": [
+      "Only Conclusion I follows",
+      "Both Conclusions I and II follow",
+      "Only Conclusion II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (Only Conclusion II follows).\n\nPlain-English Breakdown: Draw quick overlapping circles (Venn diagram). A conclusion is ONLY true if it holds in EVERY valid way you can draw those circles — if you can imagine even one counter-example, it does not follow.\n\nA. Incorrect. 'Only Conclusion I follows' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'Both Conclusions I and II follow' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'Only Conclusion II follows' matches the verified answer key for this question.\n\nD. Incorrect. 'Neither conclusion I nor II follows' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Only Conclusion I follows' does not satisfy the condition/fact asked in the question.",
+      "'Both Conclusions I and II follow' does not satisfy the condition/fact asked in the question.",
+      "'Only Conclusion II follows' matches the verified answer key for this question.",
+      "'Neither conclusion I nor II follows' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 8,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q009",
+    "chapterId": "reasoning",
+    "topicId": "analogies-and-patterns",
+    "objective": "Assess analogies and patterns",
+    "difficulty": "difficult",
+    "text": "In the following question, one statement is given, followed by certain inferences. Consider the statement to be true even if it seems to contradict commonly known facts. Read the inferences carefully and decide which of them logically follow from the given statement.\nStatement:\nAuthorities have increased penalties for traffic violations and installed additional speed-monitoring cameras on highways.\nInferences:\nI. Traffic violations will completely stop in the future.\nII. The authorities believe stricter enforcement can improve road safety.\nIII. Road safety is a concern for the authorities.",
+    "options": [
+      "Only inferences I and II follow.",
+      "All inferences follow.",
+      "Only inferences I and III follow.",
+      "Only inferences II and III follow."
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (Only inferences II and III follow.).\n\nPlain-English Breakdown: Write the alphabet positions (A=1 to Z=26) or apply the given symbol swap carefully on paper, checking left-to-right order so you don't drop a step.\n\nA. Incorrect. 'Only inferences I and II follow.' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'All inferences follow.' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Only inferences I and III follow.' does not satisfy the condition/fact asked in the question.\n\nD. Correct. 'Only inferences II and III follow.' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'Only inferences I and II follow.' does not satisfy the condition/fact asked in the question.",
+      "'All inferences follow.' does not satisfy the condition/fact asked in the question.",
+      "'Only inferences I and III follow.' does not satisfy the condition/fact asked in the question.",
+      "'Only inferences II and III follow.' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 9,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q010",
+    "chapterId": "reasoning",
+    "topicId": "syllogism",
+    "objective": "Assess syllogism",
+    "difficulty": "difficult",
+    "text": "Read the statement carefully and assume it to be true. Then examine the two conclusions given below it and decide which conclusion(s), if any, logically follow from the statement.\nStatement:\nA survey found that households using LED bulbs consumed less electricity on average than households using conventional bulbs.\nConclusions:\nI. The use of LED bulbs ensures identical electricity consumption in all households.\nII. The use of LED bulbs may help households reduce electricity consumption.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Neither conclusion I nor conclusion II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (Only conclusion II follows).\n\nPlain-English Breakdown: Draw quick overlapping circles (Venn diagram). A conclusion is ONLY true if it holds in EVERY valid way you can draw those circles — if you can imagine even one counter-example, it does not follow.\n\nA. Incorrect. 'Only conclusion I follows' does not satisfy the condition/fact asked in the question.\n\nB. Correct. 'Only conclusion II follows' matches the verified answer key for this question.\n\nC. Incorrect. 'Neither conclusion I nor conclusion II follows' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Both conclusions I and II follow' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Only conclusion I follows' does not satisfy the condition/fact asked in the question.",
+      "'Only conclusion II follows' matches the verified answer key for this question.",
+      "'Neither conclusion I nor conclusion II follows' does not satisfy the condition/fact asked in the question.",
+      "'Both conclusions I and II follow' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 10,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q011",
+    "chapterId": "reasoning",
+    "topicId": "analogies-and-patterns",
+    "objective": "Assess analogies and patterns",
+    "difficulty": "difficult",
+    "text": "In a specific casing code, every alternate letter starting from E is written in lowercase. Letters A, B, C, and D are written in uppercase, while from E onwards, the alphabet alternates between lowercase and uppercase (i.e., A, B, C, D, e, F, g, H...). Under this rule, how will the word 'NOVEMBER' be written?",
+    "options": [
+      "NoVemBeR",
+      "NOvEmBeR",
+      "NoveMBer",
+      "NOvEmBer"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (NoVemBeR).\n\nPlain-English Breakdown: Write the alphabet positions (A=1 to Z=26) or apply the given symbol swap carefully on paper, checking left-to-right order so you don't drop a step.\n\nA. Correct. 'NoVemBeR' matches the verified answer key for this question.\n\nB. Incorrect. 'NOvEmBeR' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'NoveMBer' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'NOvEmBer' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'NoVemBeR' matches the verified answer key for this question.",
+      "'NOvEmBeR' does not satisfy the condition/fact asked in the question.",
+      "'NoveMBer' does not satisfy the condition/fact asked in the question.",
+      "'NOvEmBer' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 11,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q013",
+    "chapterId": "reasoning",
+    "topicId": "analogies-and-patterns",
+    "objective": "Assess analogies and patterns",
+    "difficulty": "easy",
+    "text": "In a class, 20 students like Reading, 15 like Drawing, and 10 like both. How many like only Reading?",
+    "options": [
+      "10",
+      "8",
+      "12",
+      "5"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (10).\n\nPlain-English Breakdown: Write the alphabet positions (A=1 to Z=26) or apply the given symbol swap carefully on paper, checking left-to-right order so you don't drop a step.\n\nA. Correct. '10' matches the verified answer key for this question.\n\nB. Incorrect. '8' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '12' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '5' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'10' matches the verified answer key for this question.",
+      "'8' does not satisfy the condition/fact asked in the question.",
+      "'12' does not satisfy the condition/fact asked in the question.",
+      "'5' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 13,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q014",
+    "chapterId": "reasoning",
+    "topicId": "analogies-and-patterns",
+    "objective": "Assess analogies and patterns",
+    "difficulty": "difficult",
+    "text": "Dildar is preparing a policy report that will be submitted to a review committee the following morning. The report's conclusions may influence important administrative decisions, making accuracy, credibility, and verifiability of information essential. With limited time available, Dildar must select the most reliable source of data.\nWhich source should Dildar rely upon?",
+    "options": [
+      "Viral claims circulating on social media platforms without supporting evidence.",
+      "Personal blogs containing information that has not undergone fact-checking or independent verification.",
+      "Official statistical data released by authorized government agencies through established reporting mechanisms.",
+      "Anonymous opinions and comments posted on online discussion forums."
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (Official statistical data released by authorized government agencies through established reporting mechanisms.).\n\nPlain-English Breakdown: Draw quick overlapping circles (Venn diagram). A conclusion is ONLY true if it holds in EVERY valid way you can draw those circles — if you can imagine even one counter-example, it does not follow.\n\nA. Incorrect. 'Viral claims circulating on social media platforms without supporting evidence.' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'Personal blogs containing information that has not undergone fact-checking or independent verification.' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'Official statistical data released by authorized government agencies through established reporting mechanisms.' matches the verified answer key for this question.\n\nD. Incorrect. 'Anonymous opinions and comments posted on online discussion forums.' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Viral claims circulating on social media platforms without supporting evidence.' does not satisfy the condition/fact asked in the question.",
+      "'Personal blogs containing information that has not undergone fact-checking or independent verification.' does not satisfy the condition/fact asked in the question.",
+      "'Official statistical data released by authorized government agencies through established reporting mechanisms.' matches the verified answer key for this question.",
+      "'Anonymous opinions and comments posted on online discussion forums.' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 14,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q015",
+    "chapterId": "reasoning",
+    "topicId": "syllogism",
+    "objective": "Assess syllogism",
+    "difficulty": "difficult",
+    "text": "In the following question, three statements are given, followed by two conclusions. Consider the statements to be true even if they differ from commonly known facts. Read the conclusions carefully and decide which of the conclusions logically follow from the given statements.\nStatements:\nOnly a few Cut are Knife.\nSome Cut are Sharp.\nNo Sharp are Bread.\nConclusion:\nI. All Cut are Knife is a possibility.\nII. All Knife are Cut is a possibility.",
+    "options": [
+      "Either conclusion I or conclusion II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (Only conclusion II follows).\n\nPlain-English Breakdown: Draw quick overlapping circles (Venn diagram). A conclusion is ONLY true if it holds in EVERY valid way you can draw those circles — if you can imagine even one counter-example, it does not follow.\n\nA. Incorrect. 'Either conclusion I or conclusion II follows' does not satisfy the condition/fact asked in the question.\n\nB. Correct. 'Only conclusion II follows' matches the verified answer key for this question.\n\nC. Incorrect. 'Only conclusion I follows' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Both conclusions I and II follow' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Either conclusion I or conclusion II follows' does not satisfy the condition/fact asked in the question.",
+      "'Only conclusion II follows' matches the verified answer key for this question.",
+      "'Only conclusion I follows' does not satisfy the condition/fact asked in the question.",
+      "'Both conclusions I and II follow' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 15,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q017",
+    "chapterId": "reasoning",
+    "topicId": "analogies-and-patterns",
+    "objective": "Assess analogies and patterns",
+    "difficulty": "easy",
+    "text": "A manufacturing company has implemented predictive maintenance software for its machinery. Which assumption underlies this decision?",
+    "options": [
+      "Employees working on the production floor do not require any training or guidance to operate or understand the predictive maintenance software system.",
+      "Identifying equipment problems before failure can reduce production disruptions and improve overall manufacturing efficiency in the long run.",
+      "Machinery breakdowns will completely stop and never occur again once predictive maintenance software is introduced in the manufacturing process.",
+      "Software-based predictive maintenance systems are always more effective than experienced maintenance technicians in every possible industrial situation."
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (Identifying equipment problems before failure can reduce production disruptions and improve overall manufacturing efficiency in the long run.).\n\nPlain-English Breakdown: Write the alphabet positions (A=1 to Z=26) or apply the given symbol swap carefully on paper, checking left-to-right order so you don't drop a step.\n\nA. Incorrect. 'Employees working on the production floor do not require any training or guidance to operate or understand the predictive maintenance software system.' does not satisfy the condition/fact asked in the question.\n\nB. Correct. 'Identifying equipment problems before failure can reduce production disruptions and improve overall manufacturing efficiency in the long run.' matches the verified answer key for this question.\n\nC. Incorrect. 'Machinery breakdowns will completely stop and never occur again once predictive maintenance software is introduced in the manufacturing process.' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Software-based predictive maintenance systems are always more effective than experienced maintenance technicians in every possible industrial situation.' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Employees working on the production floor do not require any training or guidance to operate or understand the predictive maintenance software system.' does not satisfy the condition/fact asked in the question.",
+      "'Identifying equipment problems before failure can reduce production disruptions and improve overall manufacturing efficiency in the long run.' matches the verified answer key for this question.",
+      "'Machinery breakdowns will completely stop and never occur again once predictive maintenance software is introduced in the manufacturing process.' does not satisfy the condition/fact asked in the question.",
+      "'Software-based predictive maintenance systems are always more effective than experienced maintenance technicians in every possible industrial situation.' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 17,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q019",
+    "chapterId": "reasoning",
+    "topicId": "series",
+    "objective": "Assess series",
+    "difficulty": "easy",
+    "text": "What is the next number in the series?\n2, 12, 30, 56, 90, ?",
+    "options": [
+      "128",
+      "132",
+      "140",
+      "150"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (132).\n\nPlain-English Breakdown: Put the step-by-step differences between side-by-side items on rough paper first. Most exam series follow either steady jumps (+d), growing jumps (+2, +4, +6...), or alternating patterns.\n\nA. Incorrect. '128' does not satisfy the condition/fact asked in the question.\n\nB. Correct. '132' matches the verified answer key for this question.\n\nC. Incorrect. '140' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '150' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'128' does not satisfy the condition/fact asked in the question.",
+      "'132' matches the verified answer key for this question.",
+      "'140' does not satisfy the condition/fact asked in the question.",
+      "'150' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 19,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q020",
+    "chapterId": "reasoning",
+    "topicId": "coding-decoding",
+    "objective": "Assess coding decoding",
+    "difficulty": "easy",
+    "text": "In a certain code language, \"ORGANIC\" is written as \"PULBQND.\" How will \"MACHINE\" be written?",
+    "options": [
+      "NDIHLSF",
+      "NDHLISF",
+      "NDIIHLSE",
+      "NDHILSF"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (NDHILSF).\n\nPlain-English Breakdown: Write the alphabet positions (A=1 to Z=26) or apply the given symbol swap carefully on paper, checking left-to-right order so you don't drop a step.\n\nA. Incorrect. 'NDIHLSF' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'NDHLISF' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'NDIIHLSE' does not satisfy the condition/fact asked in the question.\n\nD. Correct. 'NDHILSF' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'NDIHLSF' does not satisfy the condition/fact asked in the question.",
+      "'NDHLISF' does not satisfy the condition/fact asked in the question.",
+      "'NDIIHLSE' does not satisfy the condition/fact asked in the question.",
+      "'NDHILSF' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 20,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q029",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "Which statement correctly describes an event occurring at a specific type of plate boundary?",
+    "options": [
+      "New crust forms at divergent boundaries.",
+      "Trenches form at transform boundaries.",
+      "Subduction occurs at divergent boundaries.",
+      "Plates collide at transform boundaries."
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (New crust forms at divergent boundaries.).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Correct. 'New crust forms at divergent boundaries.' matches the verified answer key for this question.\n\nB. Incorrect. 'Trenches form at transform boundaries.' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Subduction occurs at divergent boundaries.' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Plates collide at transform boundaries.' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'New crust forms at divergent boundaries.' matches the verified answer key for this question.",
+      "'Trenches form at transform boundaries.' does not satisfy the condition/fact asked in the question.",
+      "'Subduction occurs at divergent boundaries.' does not satisfy the condition/fact asked in the question.",
+      "'Plates collide at transform boundaries.' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 29,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q030",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "Which of the following districts in Maharashtra are known for iron mining?",
+    "options": [
+      "Mumbai and Pune",
+      "Nagpur and Nashik",
+      "Bhandara and Ratnagiri",
+      "Aurangabad and Jalgaon"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (Bhandara and Ratnagiri).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Incorrect. 'Mumbai and Pune' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'Nagpur and Nashik' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'Bhandara and Ratnagiri' matches the verified answer key for this question.\n\nD. Incorrect. 'Aurangabad and Jalgaon' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Mumbai and Pune' does not satisfy the condition/fact asked in the question.",
+      "'Nagpur and Nashik' does not satisfy the condition/fact asked in the question.",
+      "'Bhandara and Ratnagiri' matches the verified answer key for this question.",
+      "'Aurangabad and Jalgaon' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 30,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q031",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "The festival of Maghe Sankranti is primarily celebrated in which of the following states?",
+    "options": [
+      "Assam",
+      "Sikkim",
+      "Mizoram",
+      "Gujarat"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (Sikkim).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Incorrect. 'Assam' does not satisfy the condition/fact asked in the question.\n\nB. Correct. 'Sikkim' matches the verified answer key for this question.\n\nC. Incorrect. 'Mizoram' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Gujarat' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Assam' does not satisfy the condition/fact asked in the question.",
+      "'Sikkim' matches the verified answer key for this question.",
+      "'Mizoram' does not satisfy the condition/fact asked in the question.",
+      "'Gujarat' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 31,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q033",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "Which Harappan site is especially noted for extensive stone construction?",
+    "options": [
+      "Harappa",
+      "Mohenjo-daro",
+      "Kalibangan",
+      "Dholavira"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (Dholavira).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Incorrect. 'Harappa' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'Mohenjo-daro' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Kalibangan' does not satisfy the condition/fact asked in the question.\n\nD. Correct. 'Dholavira' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'Harappa' does not satisfy the condition/fact asked in the question.",
+      "'Mohenjo-daro' does not satisfy the condition/fact asked in the question.",
+      "'Kalibangan' does not satisfy the condition/fact asked in the question.",
+      "'Dholavira' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 33,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q035",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "Under the Agnipath Scheme in India, what is the initial tenure of service for an Agniveer?",
+    "options": [
+      "2 years",
+      "4 years",
+      "5 years",
+      "10 years"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (4 years).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Incorrect. '2 years' does not satisfy the condition/fact asked in the question.\n\nB. Correct. '4 years' matches the verified answer key for this question.\n\nC. Incorrect. '5 years' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '10 years' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'2 years' does not satisfy the condition/fact asked in the question.",
+      "'4 years' matches the verified answer key for this question.",
+      "'5 years' does not satisfy the condition/fact asked in the question.",
+      "'10 years' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 35,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q038",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "Under section 20 of the Bharatiya Nyaya Sanhita, 2023, which of the following is not an offence?",
+    "options": [
+      "An act committed by a person under seven years of age",
+      "An act punishable under BNS (Bharatiya Nyaya Sanhita) with imprisonment",
+      "An act punishable under a local law with six months' imprisonment",
+      "An act causing harm due to negligence"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (An act committed by a person under seven years of age).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Correct. 'An act committed by a person under seven years of age' matches the verified answer key for this question.\n\nB. Incorrect. 'An act punishable under BNS (Bharatiya Nyaya Sanhita) with imprisonment' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'An act punishable under a local law with six months' imprisonment' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'An act causing harm due to negligence' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'An act committed by a person under seven years of age' matches the verified answer key for this question.",
+      "'An act punishable under BNS (Bharatiya Nyaya Sanhita) with imprisonment' does not satisfy the condition/fact asked in the question.",
+      "'An act punishable under a local law with six months' imprisonment' does not satisfy the condition/fact asked in the question.",
+      "'An act causing harm due to negligence' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 38,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q041",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "Which type of stone was predominantly utilized by craftsmen of the early Gandhara school of sculptural art?",
+    "options": [
+      "Blue-grey schist stone",
+      "Spotted red sandstone",
+      "White crystalline marble",
+      "Buff Chunar sandstone"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (Blue-grey schist stone).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Correct. 'Blue-grey schist stone' matches the verified answer key for this question.\n\nB. Incorrect. 'Spotted red sandstone' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'White crystalline marble' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Buff Chunar sandstone' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Blue-grey schist stone' matches the verified answer key for this question.",
+      "'Spotted red sandstone' does not satisfy the condition/fact asked in the question.",
+      "'White crystalline marble' does not satisfy the condition/fact asked in the question.",
+      "'Buff Chunar sandstone' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 41,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q046",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "India's Ease of Doing Business reform agenda primarily emphasizes which of the following?",
+    "options": [
+      "The use of manual procedures for granting business approvals.",
+      "The use of centralized physical offices for issuing business licences.",
+      "The digitization and online delivery of business related regulatory services.",
+      "The use of physical documentation for completing business compliance procedures."
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (The digitization and online delivery of business related regulatory services.).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Incorrect. 'The use of manual procedures for granting business approvals.' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'The use of centralized physical offices for issuing business licences.' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'The digitization and online delivery of business related regulatory services.' matches the verified answer key for this question.\n\nD. Incorrect. 'The use of physical documentation for completing business compliance procedures.' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'The use of manual procedures for granting business approvals.' does not satisfy the condition/fact asked in the question.",
+      "'The use of centralized physical offices for issuing business licences.' does not satisfy the condition/fact asked in the question.",
+      "'The digitization and online delivery of business related regulatory services.' matches the verified answer key for this question.",
+      "'The use of physical documentation for completing business compliance procedures.' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 46,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q047",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "A fixed amount of an ideal gas expands at constant pressure. If its volume becomes three times its initial volume, what will be its final absolute temperature in comparison with its initial absolute temperature?",
+    "options": [
+      "It remains the same",
+      "It becomes twice the initial temperature",
+      "It becomes three times the initial temperature",
+      "It becomes nine times the initial temperature"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (It becomes three times the initial temperature).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Incorrect. 'It remains the same' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'It becomes twice the initial temperature' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'It becomes three times the initial temperature' matches the verified answer key for this question.\n\nD. Incorrect. 'It becomes nine times the initial temperature' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'It remains the same' does not satisfy the condition/fact asked in the question.",
+      "'It becomes twice the initial temperature' does not satisfy the condition/fact asked in the question.",
+      "'It becomes three times the initial temperature' matches the verified answer key for this question.",
+      "'It becomes nine times the initial temperature' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 47,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q048",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "Which statement best explains how biodiversity contributes to food security?",
+    "options": [
+      "Food security depends only on increasing fertilizer use.",
+      "Conserving wild relatives of crops is essential for future agricultural resilience.",
+      "Genetic diversity decreases agricultural adaptability.",
+      "Protected areas have no role in food security."
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (Conserving wild relatives of crops is essential for future agricultural resilience.).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Incorrect. 'Food security depends only on increasing fertilizer use.' does not satisfy the condition/fact asked in the question.\n\nB. Correct. 'Conserving wild relatives of crops is essential for future agricultural resilience.' matches the verified answer key for this question.\n\nC. Incorrect. 'Genetic diversity decreases agricultural adaptability.' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Protected areas have no role in food security.' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Food security depends only on increasing fertilizer use.' does not satisfy the condition/fact asked in the question.",
+      "'Conserving wild relatives of crops is essential for future agricultural resilience.' matches the verified answer key for this question.",
+      "'Genetic diversity decreases agricultural adaptability.' does not satisfy the condition/fact asked in the question.",
+      "'Protected areas have no role in food security.' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 48,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q049",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "In a tropical evergreen forest, vegetation on the forest floor is generally sparse mainly because:",
+    "options": [
+      "The soil lacks nutrients due to heavy rainfall.",
+      "Herbivores consume most ground vegetation.",
+      "Dense canopy blocks sunlight.",
+      "High humidity inhibits seed germination."
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (Dense canopy blocks sunlight.).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Incorrect. 'The soil lacks nutrients due to heavy rainfall.' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'Herbivores consume most ground vegetation.' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'Dense canopy blocks sunlight.' matches the verified answer key for this question.\n\nD. Incorrect. 'High humidity inhibits seed germination.' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'The soil lacks nutrients due to heavy rainfall.' does not satisfy the condition/fact asked in the question.",
+      "'Herbivores consume most ground vegetation.' does not satisfy the condition/fact asked in the question.",
+      "'Dense canopy blocks sunlight.' matches the verified answer key for this question.",
+      "'High humidity inhibits seed germination.' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 49,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q050",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-and-current-affairs",
+    "objective": "Assess static gk and current affairs",
+    "difficulty": "easy",
+    "text": "Which of the following would cause a movement along a supply curve rather than a shift in the supply curve?",
+    "options": [
+      "An improvement in production technology",
+      "An increase in the number of producers",
+      "An increase in the commodity's own price",
+      "An increase in input prices"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (An increase in the commodity's own price).\n\nPlain-English Breakdown: This is a direct recall question from General Awareness / Current Affairs. Double-check the key date, name, Article, or place so you can lock it into your quick-revision notes.\n\nA. Incorrect. 'An improvement in production technology' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'An increase in the number of producers' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'An increase in the commodity's own price' matches the verified answer key for this question.\n\nD. Incorrect. 'An increase in input prices' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'An improvement in production technology' does not satisfy the condition/fact asked in the question.",
+      "'An increase in the number of producers' does not satisfy the condition/fact asked in the question.",
+      "'An increase in the commodity's own price' matches the verified answer key for this question.",
+      "'An increase in input prices' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 50,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q052",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "percentage",
+    "objective": "Assess percentage",
+    "difficulty": "medium",
+    "text": "A man travels to his destination at 60% of his normal walking speed and arrives 1 hour 40 minutes later than usual. Find his normal time (in hours) taken to reach the destination.",
+    "options": [
+      "2.5 hours",
+      "3.5 hours",
+      "4.5 hours",
+      "5.5 hours"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (2.5 hours).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Correct. '2.5 hours' matches the verified answer key for this question.\n\nB. Incorrect. '3.5 hours' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '4.5 hours' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '5.5 hours' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'2.5 hours' matches the verified answer key for this question.",
+      "'3.5 hours' does not satisfy the condition/fact asked in the question.",
+      "'4.5 hours' does not satisfy the condition/fact asked in the question.",
+      "'5.5 hours' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 52,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q053",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "simplification-and-algebra",
+    "objective": "Assess simplification and algebra",
+    "difficulty": "easy",
+    "text": "If 0.13 ÷ p = 13, what is the value of p?",
+    "options": [
+      "0.25",
+      "0.01",
+      "1.78",
+      "0.05"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (0.01).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. '0.25' does not satisfy the condition/fact asked in the question.\n\nB. Correct. '0.01' matches the verified answer key for this question.\n\nC. Incorrect. '1.78' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '0.05' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'0.25' does not satisfy the condition/fact asked in the question.",
+      "'0.01' matches the verified answer key for this question.",
+      "'1.78' does not satisfy the condition/fact asked in the question.",
+      "'0.05' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 53,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q054",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "simplification-and-algebra",
+    "objective": "Assess simplification and algebra",
+    "difficulty": "easy",
+    "text": "Evaluate: (0.001 − 0.008)/(0.01 + 0.02 + 0.04).",
+    "options": [
+      "0.2",
+      "−0.1",
+      "−0.3",
+      "0.4"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (−0.1).\n\nPlain-English Breakdown: Always follow BODMAS strictly from left to right: Brackets first, then Orders (powers/roots), then Division/Multiplication, and finally Addition/Subtraction.\n\nA. Incorrect. '0.2' does not satisfy the condition/fact asked in the question.\n\nB. Correct. '−0.1' matches the verified answer key for this question.\n\nC. Incorrect. '−0.3' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '0.4' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'0.2' does not satisfy the condition/fact asked in the question.",
+      "'−0.1' matches the verified answer key for this question.",
+      "'−0.3' does not satisfy the condition/fact asked in the question.",
+      "'0.4' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 54,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q055",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "simplification-and-algebra",
+    "objective": "Assess simplification and algebra",
+    "difficulty": "easy",
+    "text": "Determine the number of integers between 1 and 500 that are divisible by 3, 4, and 5.",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (8).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. '7' does not satisfy the condition/fact asked in the question.\n\nB. Correct. '8' matches the verified answer key for this question.\n\nC. Incorrect. '9' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '10' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'7' does not satisfy the condition/fact asked in the question.",
+      "'8' matches the verified answer key for this question.",
+      "'9' does not satisfy the condition/fact asked in the question.",
+      "'10' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 55,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q057",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "average",
+    "objective": "Assess average",
+    "difficulty": "easy",
+    "text": "Given that the average of four consecutive even numbers is 15, determine the second largest number in the sequence.",
+    "options": [
+      "12",
+      "16",
+      "14",
+      "18"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (16).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. '12' does not satisfy the condition/fact asked in the question.\n\nB. Correct. '16' matches the verified answer key for this question.\n\nC. Incorrect. '14' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '18' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'12' does not satisfy the condition/fact asked in the question.",
+      "'16' matches the verified answer key for this question.",
+      "'14' does not satisfy the condition/fact asked in the question.",
+      "'18' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 57,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q058",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "trigonometry",
+    "objective": "Assess trigonometry",
+    "difficulty": "easy",
+    "text": "If the lines represented by x + y = 1, x − y = 5, and 3x + 4y = k are concurrent (passing through the same point), find the value of (k + 5).",
+    "options": [
+      "6",
+      "1",
+      "0",
+      "7"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (6).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Correct. '6' matches the verified answer key for this question.\n\nB. Incorrect. '1' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '0' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '7' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'6' matches the verified answer key for this question.",
+      "'1' does not satisfy the condition/fact asked in the question.",
+      "'0' does not satisfy the condition/fact asked in the question.",
+      "'7' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 58,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q059",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "mensuration",
+    "objective": "Assess mensuration",
+    "difficulty": "medium",
+    "text": "A closed hollow cuboid has an outer length of 25 cm, an outer breadth of 20 cm and an outer height of 15 cm, with a wall thickness of 2 cm. Find the volume of the solid material.",
+    "options": [
+      "4312 cm³",
+      "3170 cm³",
+      "3804 cm³",
+      "4978 cm³"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (3804 cm³).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. '4312 cm³' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '3170 cm³' does not satisfy the condition/fact asked in the question.\n\nC. Correct. '3804 cm³' matches the verified answer key for this question.\n\nD. Incorrect. '4978 cm³' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'4312 cm³' does not satisfy the condition/fact asked in the question.",
+      "'3170 cm³' does not satisfy the condition/fact asked in the question.",
+      "'3804 cm³' matches the verified answer key for this question.",
+      "'4978 cm³' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 59,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q060",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "simplification-and-algebra",
+    "objective": "Assess simplification and algebra",
+    "difficulty": "easy",
+    "text": "A wheel rotates at 50π radians per second. How many revolutions does it make in one minute?",
+    "options": [
+      "1200",
+      "1900",
+      "1500",
+      "1800"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (1500).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. '1200' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '1900' does not satisfy the condition/fact asked in the question.\n\nC. Correct. '1500' matches the verified answer key for this question.\n\nD. Incorrect. '1800' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'1200' does not satisfy the condition/fact asked in the question.",
+      "'1900' does not satisfy the condition/fact asked in the question.",
+      "'1500' matches the verified answer key for this question.",
+      "'1800' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 60,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q061",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "geometry",
+    "objective": "Assess geometry",
+    "difficulty": "easy",
+    "text": "If sec θ = 17/15 and θ is an acute angle, find 2(cosec θ − cot θ).",
+    "options": [
+      "1/4",
+      "1/2",
+      "2/3",
+      "3/4"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (1/2).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. '1/4' does not satisfy the condition/fact asked in the question.\n\nB. Correct. '1/2' matches the verified answer key for this question.\n\nC. Incorrect. '2/3' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '3/4' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'1/4' does not satisfy the condition/fact asked in the question.",
+      "'1/2' matches the verified answer key for this question.",
+      "'2/3' does not satisfy the condition/fact asked in the question.",
+      "'3/4' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 61,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q062",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "simplification-and-algebra",
+    "objective": "Assess simplification and algebra",
+    "difficulty": "easy",
+    "text": "Find the value of √(7 − 4√3) − 1/√(7 − 4√3).",
+    "options": [
+      "−2√3",
+      "2√3",
+      "−4",
+      "4"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (−2√3).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Correct. '−2√3' matches the verified answer key for this question.\n\nB. Incorrect. '2√3' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '−4' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '4' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'−2√3' matches the verified answer key for this question.",
+      "'2√3' does not satisfy the condition/fact asked in the question.",
+      "'−4' does not satisfy the condition/fact asked in the question.",
+      "'4' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 62,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q064",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "geometry",
+    "objective": "Assess geometry",
+    "difficulty": "easy",
+    "text": "If 2 sin θ − 1 = 0, what is the value of the acute angle θ?",
+    "options": [
+      "30°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (30°).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Correct. '30°' matches the verified answer key for this question.\n\nB. Incorrect. '45°' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '60°' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '90°' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'30°' matches the verified answer key for this question.",
+      "'45°' does not satisfy the condition/fact asked in the question.",
+      "'60°' does not satisfy the condition/fact asked in the question.",
+      "'90°' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 64,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q065",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "time-speed-distance",
+    "objective": "Assess time speed distance",
+    "difficulty": "difficult",
+    "text": "Machine A and Machine B working together can print a batch of books in 12 hours. If Machine A works at half of its normal speed and Machine B operates at three times its normal speed, both together complete the same work in 8 hours. How long would it take Machine A, working at its normal speed alone, to print the entire batch?",
+    "options": [
+      "20 hrs",
+      "18 hrs",
+      "21 hrs",
+      "24 hrs"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (20 hrs).\n\nPlain-English Breakdown: Skip messy fractions with the LCM bucket trick: pick a convenient total work size (the LCM of the given times), find how many units each person/pipe does per hour or day, add (or subtract for leaks), and divide total units by that combined rate.\n\nA. Correct. '20 hrs' matches the verified answer key for this question.\n\nB. Incorrect. '18 hrs' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '21 hrs' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '24 hrs' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'20 hrs' matches the verified answer key for this question.",
+      "'18 hrs' does not satisfy the condition/fact asked in the question.",
+      "'21 hrs' does not satisfy the condition/fact asked in the question.",
+      "'24 hrs' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 65,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q066",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "trigonometry",
+    "objective": "Assess trigonometry",
+    "difficulty": "easy",
+    "text": "Evaluate: tan 30° tan 60° − sec 30° cosec 60° + sin² 30° + sin² 60°",
+    "options": [
+      "4/3",
+      "2/3",
+      "1",
+      "5/3"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (2/3).\n\nPlain-English Breakdown: Always follow BODMAS strictly from left to right: Brackets first, then Orders (powers/roots), then Division/Multiplication, and finally Addition/Subtraction.\n\nA. Incorrect. '4/3' does not satisfy the condition/fact asked in the question.\n\nB. Correct. '2/3' matches the verified answer key for this question.\n\nC. Incorrect. '1' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '5/3' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'4/3' does not satisfy the condition/fact asked in the question.",
+      "'2/3' matches the verified answer key for this question.",
+      "'1' does not satisfy the condition/fact asked in the question.",
+      "'5/3' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 66,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q067",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "simplification-and-algebra",
+    "objective": "Assess simplification and algebra",
+    "difficulty": "easy",
+    "text": "What is the exact value of the expression (8.35)² − (1.45)²?",
+    "options": [
+      "47.61",
+      "63.92",
+      "67.62",
+      "71.83"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (67.62).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. '47.61' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '63.92' does not satisfy the condition/fact asked in the question.\n\nC. Correct. '67.62' matches the verified answer key for this question.\n\nD. Incorrect. '71.83' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'47.61' does not satisfy the condition/fact asked in the question.",
+      "'63.92' does not satisfy the condition/fact asked in the question.",
+      "'67.62' matches the verified answer key for this question.",
+      "'71.83' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 67,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q068",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "geometry",
+    "objective": "Assess geometry",
+    "difficulty": "medium",
+    "text": "In △ABC, the interior angle bisectors of ∠B and ∠C intersect at point I. A line passing through I is parallel to BC and intersects the segments AB and AC at points P and Q respectively. If AB = 12 units and AC = 15 units, what is the perimeter of triangle APQ?",
+    "options": [
+      "20 units",
+      "22 units",
+      "24 units",
+      "27 units"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (27 units).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. '20 units' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '22 units' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '24 units' does not satisfy the condition/fact asked in the question.\n\nD. Correct. '27 units' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'20 units' does not satisfy the condition/fact asked in the question.",
+      "'22 units' does not satisfy the condition/fact asked in the question.",
+      "'24 units' does not satisfy the condition/fact asked in the question.",
+      "'27 units' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 68,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q069",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "simplification-and-algebra",
+    "objective": "Assess simplification and algebra",
+    "difficulty": "easy",
+    "text": "Consider the equation √a + √b = √c + √d, where a, b, c and d are four distinct prime numbers. Which of the following statements is true?",
+    "options": [
+      "It holds whenever a, b, c and d are in arithmetic progression.",
+      "It holds whenever a + b = c + d.",
+      "No four distinct prime numbers can satisfy this equation.",
+      "Infinitely many sets of four distinct primes satisfy it."
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (No four distinct prime numbers can satisfy this equation.).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. 'It holds whenever a, b, c and d are in arithmetic progression.' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'It holds whenever a + b = c + d.' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'No four distinct prime numbers can satisfy this equation.' matches the verified answer key for this question.\n\nD. Incorrect. 'Infinitely many sets of four distinct primes satisfy it.' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'It holds whenever a, b, c and d are in arithmetic progression.' does not satisfy the condition/fact asked in the question.",
+      "'It holds whenever a + b = c + d.' does not satisfy the condition/fact asked in the question.",
+      "'No four distinct prime numbers can satisfy this equation.' matches the verified answer key for this question.",
+      "'Infinitely many sets of four distinct primes satisfy it.' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 69,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q070",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "percentage",
+    "objective": "Assess percentage",
+    "difficulty": "medium",
+    "text": "An alloy of zinc, copper, and tin contains 70% zinc and 20% copper by weight. A second alloy containing only zinc and tin is melted and mixed with the first alloy. The resulting mixture contains 56% zinc and 14% copper by weight. Find the percentage of zinc in the second alloy.",
+    "options": [
+      "21.33%",
+      "22.33%",
+      "23.33%",
+      "24.33%"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (23.33%).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Incorrect. '21.33%' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '22.33%' does not satisfy the condition/fact asked in the question.\n\nC. Correct. '23.33%' matches the verified answer key for this question.\n\nD. Incorrect. '24.33%' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'21.33%' does not satisfy the condition/fact asked in the question.",
+      "'22.33%' does not satisfy the condition/fact asked in the question.",
+      "'23.33%' matches the verified answer key for this question.",
+      "'24.33%' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 70,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q071",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "geometry",
+    "objective": "Assess geometry",
+    "difficulty": "easy",
+    "text": "Two distinct coplanar circles touch each other internally. How many common tangents can be drawn to these two circles?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (1).\n\nPlain-English Breakdown: Break the word problem down into plain numbers step by step, check what unit the question wants (₹, %, m, km/h, or days), and match your result with the keyed option.\n\nA. Correct. '1' matches the verified answer key for this question.\n\nB. Incorrect. '2' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '3' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '4' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'1' matches the verified answer key for this question.",
+      "'2' does not satisfy the condition/fact asked in the question.",
+      "'3' does not satisfy the condition/fact asked in the question.",
+      "'4' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 71,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q073",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "simple-interest",
+    "objective": "Assess simple interest",
+    "difficulty": "medium",
+    "text": "A total of ₹12,000 is divided between Scheme A and Scheme B. ₹P is invested in A at 12 1/2% simple interest per annum for 3 years and ₹(12,000 − P) in B at 20% compound interest per annum for 2 years. If Scheme B earns ₹64 more interest than Scheme A, find P.",
+    "options": [
+      "₹6,000",
+      "₹6,400",
+      "₹6,800",
+      "₹7,200"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (₹6,400).\n\nPlain-English Breakdown: Think of Simple Interest like paying steady rent on borrowed money every single year: SI = (Principal × Rate × Time) ÷ 100. Plug in the given numbers (and for exact date spans, count the days carefully and divide by 365 — or 366 in a leap year like 2024!).\n\nA. Incorrect. '₹6,000' does not satisfy the condition/fact asked in the question.\n\nB. Correct. '₹6,400' matches the verified answer key for this question.\n\nC. Incorrect. '₹6,800' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '₹7,200' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'₹6,000' does not satisfy the condition/fact asked in the question.",
+      "'₹6,400' matches the verified answer key for this question.",
+      "'₹6,800' does not satisfy the condition/fact asked in the question.",
+      "'₹7,200' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 73,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q074",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "ratio-and-proportion",
+    "objective": "Assess ratio and proportion",
+    "difficulty": "medium",
+    "text": "The total wages paid to all technicians and all assistants are in the ratio 7 : 9, while the wage per technician and per assistant is in the ratio 5 : 6. If there are 203 employees altogether, how many are technicians?",
+    "options": [
+      "98",
+      "91",
+      "105",
+      "112"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (98).\n\nPlain-English Breakdown: Treat ratios like equal shares or pizza slices. Add up the ratio parts to find what 1 slice equals, then multiply by the slice count you're asked for.\n\nA. Correct. '98' matches the verified answer key for this question.\n\nB. Incorrect. '91' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '105' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. '112' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'98' matches the verified answer key for this question.",
+      "'91' does not satisfy the condition/fact asked in the question.",
+      "'105' does not satisfy the condition/fact asked in the question.",
+      "'112' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 74,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q075",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "simple-interest",
+    "objective": "Assess simple interest",
+    "difficulty": "difficult",
+    "text": "A person divides ₹47,200 into three parts and invests all three at 6 1/4% per annum simple interest for 4 years, 8 years and 16 years respectively. If the amounts received at the end of the respective periods are equal, what is the difference between the part invested for 4 years and the part invested for 16 years?",
+    "options": [
+      "₹6,400",
+      "₹6,800",
+      "₹7,000",
+      "₹7,200"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (₹7,200).\n\nPlain-English Breakdown: Think of Simple Interest like paying steady rent on borrowed money every single year: SI = (Principal × Rate × Time) ÷ 100. Plug in the given numbers (and for exact date spans, count the days carefully and divide by 365 — or 366 in a leap year like 2024!).\n\nA. Incorrect. '₹6,400' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '₹6,800' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '₹7,000' does not satisfy the condition/fact asked in the question.\n\nD. Correct. '₹7,200' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'₹6,400' does not satisfy the condition/fact asked in the question.",
+      "'₹6,800' does not satisfy the condition/fact asked in the question.",
+      "'₹7,000' does not satisfy the condition/fact asked in the question.",
+      "'₹7,200' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 75,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q076",
+    "chapterId": "english",
+    "topicId": "grammar-and-vocabulary",
+    "objective": "Assess grammar and vocabulary",
+    "difficulty": "easy",
+    "text": "Four parts of a sentence are given below in a jumbled order. Choose the order that forms a complete and meaningful sentence.\nA) at district headquarters\nB) to streamline service delivery\nC) citizen facilitation centres\nD) have been established",
+    "options": [
+      "D-C-B-A",
+      "C-D-A-B",
+      "D-A-B-C",
+      "B-D-C-A"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (C-D-A-B).\n\nPlain-English Breakdown: Read the sentence out loud in your head first — natural rhythm catches most tense, preposition, and subject-verb slips immediately, then double-check exact grammar/meaning.\n\nA. Incorrect. 'D-C-B-A' does not satisfy the condition/fact asked in the question.\n\nB. Correct. 'C-D-A-B' matches the verified answer key for this question.\n\nC. Incorrect. 'D-A-B-C' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'B-D-C-A' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'D-C-B-A' does not satisfy the condition/fact asked in the question.",
+      "'C-D-A-B' matches the verified answer key for this question.",
+      "'D-A-B-C' does not satisfy the condition/fact asked in the question.",
+      "'B-D-C-A' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 76,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q078",
+    "chapterId": "english",
+    "topicId": "grammar-and-vocabulary",
+    "objective": "Assess grammar and vocabulary",
+    "difficulty": "easy",
+    "text": "What is the one-word substitute for:\n\"The pathological fear of open spaces or being in situations where escape might be difficult.\"",
+    "options": [
+      "Nyctophobia",
+      "Claustrophobia",
+      "Agoraphobia",
+      "Xenophobia"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (Agoraphobia).\n\nPlain-English Breakdown: Read the sentence out loud in your head first — natural rhythm catches most tense, preposition, and subject-verb slips immediately, then double-check exact grammar/meaning.\n\nA. Incorrect. 'Nyctophobia' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'Claustrophobia' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'Agoraphobia' matches the verified answer key for this question.\n\nD. Incorrect. 'Xenophobia' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Nyctophobia' does not satisfy the condition/fact asked in the question.",
+      "'Claustrophobia' does not satisfy the condition/fact asked in the question.",
+      "'Agoraphobia' matches the verified answer key for this question.",
+      "'Xenophobia' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 78,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q079",
+    "chapterId": "english",
+    "topicId": "grammar-and-vocabulary",
+    "objective": "Assess grammar and vocabulary",
+    "difficulty": "difficult",
+    "text": "There are four jumbled sentences given below.\nYour task is to rearrange them into a logically coherent and meaningful paragraph and choose the correct sequence from the given options.\n1. It blends entertainment, sports, and business.\n2. The Indian Premier League (IPL) has transformed cricket into a festival.\n3. The league generates massive viewership and revenues.\n4. Players from around the world participate each season.",
+    "options": [
+      "4-1-3-2",
+      "1-3-2-4",
+      "1-2-4-3",
+      "2-1-4-3"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (2-1-4-3).\n\nPlain-English Breakdown: Read the sentence out loud in your head first — natural rhythm catches most tense, preposition, and subject-verb slips immediately, then double-check exact grammar/meaning.\n\nA. Incorrect. '4-1-3-2' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. '1-3-2-4' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. '1-2-4-3' does not satisfy the condition/fact asked in the question.\n\nD. Correct. '2-1-4-3' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'4-1-3-2' does not satisfy the condition/fact asked in the question.",
+      "'1-3-2-4' does not satisfy the condition/fact asked in the question.",
+      "'1-2-4-3' does not satisfy the condition/fact asked in the question.",
+      "'2-1-4-3' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 79,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q080",
+    "chapterId": "english",
+    "topicId": "grammar-and-vocabulary",
+    "objective": "Assess grammar and vocabulary",
+    "difficulty": "easy",
+    "text": "What is the antonym of the word \"meticulous\"?",
+    "options": [
+      "Careless",
+      "Detailed",
+      "Flexible",
+      "Precise"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (Careless).\n\nPlain-English Breakdown: Read the sentence out loud in your head first — natural rhythm catches most tense, preposition, and subject-verb slips immediately, then double-check exact grammar/meaning.\n\nA. Correct. 'Careless' matches the verified answer key for this question.\n\nB. Incorrect. 'Detailed' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Flexible' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Precise' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Careless' matches the verified answer key for this question.",
+      "'Detailed' does not satisfy the condition/fact asked in the question.",
+      "'Flexible' does not satisfy the condition/fact asked in the question.",
+      "'Precise' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 80,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q081",
+    "chapterId": "english",
+    "topicId": "grammar-and-vocabulary",
+    "objective": "Assess grammar and vocabulary",
+    "difficulty": "easy",
+    "text": "Choose the correct meaning of the idiom given below:\n“Fly in the face of”",
+    "options": [
+      "Challenge or contradict",
+      "Fly over someone's",
+      "head Travel by",
+      "flight Act suspiciously"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (Challenge or contradict).\n\nPlain-English Breakdown: Read the sentence out loud in your head first — natural rhythm catches most tense, preposition, and subject-verb slips immediately, then double-check exact grammar/meaning.\n\nA. Correct. 'Challenge or contradict' matches the verified answer key for this question.\n\nB. Incorrect. 'Fly over someone's' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'head Travel by' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'flight Act suspiciously' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Challenge or contradict' matches the verified answer key for this question.",
+      "'Fly over someone's' does not satisfy the condition/fact asked in the question.",
+      "'head Travel by' does not satisfy the condition/fact asked in the question.",
+      "'flight Act suspiciously' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 81,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q083",
+    "chapterId": "english",
+    "topicId": "grammar-and-vocabulary",
+    "objective": "Assess grammar and vocabulary",
+    "difficulty": "easy",
+    "text": "What is the synonym of the word \"serene\"?",
+    "options": [
+      "Calm",
+      "Bright",
+      "Angry",
+      "Disturbed"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (Calm).\n\nPlain-English Breakdown: Read the sentence out loud in your head first — natural rhythm catches most tense, preposition, and subject-verb slips immediately, then double-check exact grammar/meaning.\n\nA. Correct. 'Calm' matches the verified answer key for this question.\n\nB. Incorrect. 'Bright' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Angry' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Disturbed' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Calm' matches the verified answer key for this question.",
+      "'Bright' does not satisfy the condition/fact asked in the question.",
+      "'Angry' does not satisfy the condition/fact asked in the question.",
+      "'Disturbed' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 83,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q084",
+    "chapterId": "english",
+    "topicId": "grammar-and-vocabulary",
+    "objective": "Assess grammar and vocabulary",
+    "difficulty": "easy",
+    "text": "Fill in the blank with the most appropriate option:\nUnable to handle the sustained pressure, the junior associate eventually ___ during the audit.",
+    "options": [
+      "broke out",
+      "broke away",
+      "broke down",
+      "broke off"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (broke down).\n\nPlain-English Breakdown: Read the sentence out loud in your head first — natural rhythm catches most tense, preposition, and subject-verb slips immediately, then double-check exact grammar/meaning.\n\nA. Incorrect. 'broke out' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'broke away' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'broke down' matches the verified answer key for this question.\n\nD. Incorrect. 'broke off' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'broke out' does not satisfy the condition/fact asked in the question.",
+      "'broke away' does not satisfy the condition/fact asked in the question.",
+      "'broke down' matches the verified answer key for this question.",
+      "'broke off' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 84,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q085",
+    "chapterId": "english",
+    "topicId": "grammar-and-vocabulary",
+    "objective": "Assess grammar and vocabulary",
+    "difficulty": "easy",
+    "text": "Fill in the blank with the most appropriate option:\nThe ambassador's statement kept its diplomatic decorum while subtly ___ criticism of the policy into every paragraph.",
+    "options": [
+      "deflecting",
+      "inflicting",
+      "reflecting",
+      "injecting"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (injecting).\n\nPlain-English Breakdown: Read the sentence out loud in your head first — natural rhythm catches most tense, preposition, and subject-verb slips immediately, then double-check exact grammar/meaning.\n\nA. Incorrect. 'deflecting' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'inflicting' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'reflecting' does not satisfy the condition/fact asked in the question.\n\nD. Correct. 'injecting' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'deflecting' does not satisfy the condition/fact asked in the question.",
+      "'inflicting' does not satisfy the condition/fact asked in the question.",
+      "'reflecting' does not satisfy the condition/fact asked in the question.",
+      "'injecting' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 85,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q093",
+    "chapterId": "english",
+    "topicId": "grammar-and-vocabulary",
+    "objective": "Assess grammar and vocabulary",
+    "difficulty": "easy",
+    "text": "Convert the sentence provided below from its passive voice structure to an active voice structure:\nThe new constitutional provision is likely to be challenged by legal activists.",
+    "options": [
+      "Legal activists have been likely to challenge the new constitutional provision.",
+      "Legal activists are likely to challenge the new constitutional provision.",
+      "Legal activists will be likely to challenge the new constitutional provision.",
+      "Legal activists were likely to challenge the new constitutional provision."
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (Legal activists are likely to challenge the new constitutional provision.).\n\nPlain-English Breakdown: Read the sentence out loud in your head first — natural rhythm catches most tense, preposition, and subject-verb slips immediately, then double-check exact grammar/meaning.\n\nA. Incorrect. 'Legal activists have been likely to challenge the new constitutional provision.' does not satisfy the condition/fact asked in the question.\n\nB. Correct. 'Legal activists are likely to challenge the new constitutional provision.' matches the verified answer key for this question.\n\nC. Incorrect. 'Legal activists will be likely to challenge the new constitutional provision.' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Legal activists were likely to challenge the new constitutional provision.' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Legal activists have been likely to challenge the new constitutional provision.' does not satisfy the condition/fact asked in the question.",
+      "'Legal activists are likely to challenge the new constitutional provision.' matches the verified answer key for this question.",
+      "'Legal activists will be likely to challenge the new constitutional provision.' does not satisfy the condition/fact asked in the question.",
+      "'Legal activists were likely to challenge the new constitutional provision.' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 93,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q094",
+    "chapterId": "english",
+    "topicId": "grammar-and-vocabulary",
+    "objective": "Assess grammar and vocabulary",
+    "difficulty": "easy",
+    "text": "Select the most appropriate synonym of the given word: NEFARIOUS",
+    "options": [
+      "Just",
+      "Virtuous",
+      "Good",
+      "Wicked"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (Wicked).\n\nPlain-English Breakdown: Read the sentence out loud in your head first — natural rhythm catches most tense, preposition, and subject-verb slips immediately, then double-check exact grammar/meaning.\n\nA. Incorrect. 'Just' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'Virtuous' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Good' does not satisfy the condition/fact asked in the question.\n\nD. Correct. 'Wicked' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'Just' does not satisfy the condition/fact asked in the question.",
+      "'Virtuous' does not satisfy the condition/fact asked in the question.",
+      "'Good' does not satisfy the condition/fact asked in the question.",
+      "'Wicked' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 94,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q095",
+    "chapterId": "english",
+    "topicId": "grammar-and-vocabulary",
+    "objective": "Assess grammar and vocabulary",
+    "difficulty": "easy",
+    "text": "Select the most appropriate antonym of the given word: DETRIMENTAL",
+    "options": [
+      "Helpful",
+      "Harmful",
+      "Damaging",
+      "Toxic"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (Helpful).\n\nPlain-English Breakdown: Read the sentence out loud in your head first — natural rhythm catches most tense, preposition, and subject-verb slips immediately, then double-check exact grammar/meaning.\n\nA. Correct. 'Helpful' matches the verified answer key for this question.\n\nB. Incorrect. 'Harmful' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Damaging' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Toxic' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Helpful' matches the verified answer key for this question.",
+      "'Harmful' does not satisfy the condition/fact asked in the question.",
+      "'Damaging' does not satisfy the condition/fact asked in the question.",
+      "'Toxic' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 95,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q096",
+    "chapterId": "english",
+    "topicId": "grammar-and-vocabulary",
+    "objective": "Assess grammar and vocabulary",
+    "difficulty": "easy",
+    "text": "Select the correct spelling of the word for the branch of philosophy that studies what lies beyond the physical world.",
+    "options": [
+      "Metaphysics",
+      "Metaphisics",
+      "Metaphesics",
+      "Metaphyzics"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (Metaphysics).\n\nPlain-English Breakdown: Read the sentence out loud in your head first — natural rhythm catches most tense, preposition, and subject-verb slips immediately, then double-check exact grammar/meaning.\n\nA. Correct. 'Metaphysics' matches the verified answer key for this question.\n\nB. Incorrect. 'Metaphisics' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Metaphesics' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'Metaphyzics' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Metaphysics' matches the verified answer key for this question.",
+      "'Metaphisics' does not satisfy the condition/fact asked in the question.",
+      "'Metaphesics' does not satisfy the condition/fact asked in the question.",
+      "'Metaphyzics' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 96,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q097",
+    "chapterId": "english",
+    "topicId": "grammar-and-vocabulary",
+    "objective": "Assess grammar and vocabulary",
+    "difficulty": "easy",
+    "text": "Select the correct spelling of the name of the Jurassic “first bird”.",
+    "options": [
+      "Archeopteryx",
+      "Archaeopterix",
+      "Archaeopteryx",
+      "Archaopteryx"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (Archaeopteryx).\n\nPlain-English Breakdown: Read the sentence out loud in your head first — natural rhythm catches most tense, preposition, and subject-verb slips immediately, then double-check exact grammar/meaning.\n\nA. Incorrect. 'Archeopteryx' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'Archaeopterix' does not satisfy the condition/fact asked in the question.\n\nC. Correct. 'Archaeopteryx' matches the verified answer key for this question.\n\nD. Incorrect. 'Archaopteryx' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'Archeopteryx' does not satisfy the condition/fact asked in the question.",
+      "'Archaeopterix' does not satisfy the condition/fact asked in the question.",
+      "'Archaeopteryx' matches the verified answer key for this question.",
+      "'Archaopteryx' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 97,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q098",
+    "chapterId": "english",
+    "topicId": "grammar-and-vocabulary",
+    "objective": "Assess grammar and vocabulary",
+    "difficulty": "easy",
+    "text": "Choose the correct one-word substitute for: 'A person who is skilled in beautiful handwriting'",
+    "options": [
+      "Numismatist",
+      "Archivist",
+      "Philatelist",
+      "Calligrapher"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (Calligrapher).\n\nPlain-English Breakdown: Read the sentence out loud in your head first — natural rhythm catches most tense, preposition, and subject-verb slips immediately, then double-check exact grammar/meaning.\n\nA. Incorrect. 'Numismatist' does not satisfy the condition/fact asked in the question.\n\nB. Incorrect. 'Archivist' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'Philatelist' does not satisfy the condition/fact asked in the question.\n\nD. Correct. 'Calligrapher' matches the verified answer key for this question.",
+    "optionRationales": [
+      "'Numismatist' does not satisfy the condition/fact asked in the question.",
+      "'Archivist' does not satisfy the condition/fact asked in the question.",
+      "'Philatelist' does not satisfy the condition/fact asked in the question.",
+      "'Calligrapher' matches the verified answer key for this question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 98,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q100",
+    "chapterId": "english",
+    "topicId": "grammar-and-vocabulary",
+    "objective": "Assess grammar and vocabulary",
+    "difficulty": "easy",
+    "text": "Select the sentence that contains a homophone (same sound, different meaning) of the word 'gaffe' as used below:\nThe gaffe cost the candidate valuable public support.",
+    "options": [
+      "The sailors hoisted the gaff to adjust the sail.",
+      "The ambassador apologized for the diplomatic gaffe.",
+      "His verbal gaffe went viral within hours.",
+      "The comedian's gaffe was interpreted as offensive."
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (The sailors hoisted the gaff to adjust the sail.).\n\nPlain-English Breakdown: Read the sentence out loud in your head first — natural rhythm catches most tense, preposition, and subject-verb slips immediately, then double-check exact grammar/meaning.\n\nA. Correct. 'The sailors hoisted the gaff to adjust the sail.' matches the verified answer key for this question.\n\nB. Incorrect. 'The ambassador apologized for the diplomatic gaffe.' does not satisfy the condition/fact asked in the question.\n\nC. Incorrect. 'His verbal gaffe went viral within hours.' does not satisfy the condition/fact asked in the question.\n\nD. Incorrect. 'The comedian's gaffe was interpreted as offensive.' does not satisfy the condition/fact asked in the question.",
+    "optionRationales": [
+      "'The sailors hoisted the gaff to adjust the sail.' matches the verified answer key for this question.",
+      "'The ambassador apologized for the diplomatic gaffe.' does not satisfy the condition/fact asked in the question.",
+      "'His verbal gaffe went viral within hours.' does not satisfy the condition/fact asked in the question.",
+      "'The comedian's gaffe was interpreted as offensive.' does not satisfy the condition/fact asked in the question."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-cgl"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC CGL",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2026,
+      "date": "2026-10-28",
+      "shift": "Shift 1",
+      "stage": "Tier-I",
+      "paperCode": null,
+      "questionNumber": 100,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/cgl/pyq/2026-28-oct-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  }
+]

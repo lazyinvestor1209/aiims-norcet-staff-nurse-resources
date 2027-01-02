@@ -1,0 +1,638 @@
+[
+  {
+    "id": "nchmct:jee:2024-2023:pattern-sample:q001",
+    "chapterId": "english",
+    "topicId": "synonyms",
+    "objective": "Test synonym knowledge for 'cordial'",
+    "difficulty": "easy",
+    "text": "Choose the word closest in meaning to 'cordial'.",
+    "options": [
+      "Warm",
+      "Strict",
+      "Silent",
+      "Careless"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (Warm).\n\nPlain-English Breakdown: You've probably heard the phrase 'a cordial welcome' or 'cordial relations'. It simply means friendly, polite, and warm!\n\nA. Correct. Correct: 'Cordial' means friendly and warm.\n\nB. Incorrect. Incorrect: 'Strict' means firm and demanding obedience—nearly the opposite tone.\n\nC. Incorrect. Incorrect: 'Silent' means quiet, unrelated to friendliness.\n\nD. Incorrect. Incorrect: 'Careless' means lacking attention or caution.",
+    "optionRationales": [
+      "Correct: 'Cordial' means friendly and warm.",
+      "Incorrect: 'Strict' means firm and demanding obedience—nearly the opposite tone.",
+      "Incorrect: 'Silent' means quiet, unrelated to friendliness.",
+      "Incorrect: 'Careless' means lacking attention or caution."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "adapted-pattern-question",
+      "reference": "https://www.toprankers.com/nchmct-jee-2024-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "practice",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2024,
+      "date": "2024-05-11",
+      "shift": "Single Shift",
+      "stage": "CBT (Pattern-Based Sample)",
+      "paperCode": null,
+      "questionNumber": 1,
+      "provenanceCategory": "Adapted Examination-Pattern Question",
+      "verificationStatus": "pattern_sample_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2024-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2024-2023:pattern-sample:q002",
+    "chapterId": "service-sector-aptitude",
+    "topicId": "front-office-handling",
+    "objective": "Handle missing reservation professionally",
+    "difficulty": "easy",
+    "text": "A guest arrives at the front desk, but their booking is missing from the system. What should you do first?",
+    "options": [
+      "Ask the guest to come back later",
+      "Tell the guest the mistake must be theirs",
+      "Apologise, check their confirmation details and arrange a room",
+      "Call the manager and leave the desk"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (Apologise, check their confirmation details and arrange a room).\n\nPlain-English Breakdown: Imagine travelling all day and being told 'your booking isn't here'. The right front-desk reaction is: stay calm, apologise for the trouble, verify their email/SMS confirmation, and immediately work to arrange a room.\n\nA. Incorrect. Incorrect: Sending a tired guest away creates a terrible first impression.\n\nB. Incorrect. Incorrect: Blaming the guest never solves the issue and breaks hospitality etiquette.\n\nC. Correct. Correct: Apologise, verify proof of booking, and solve the room issue right away.\n\nD. Incorrect. Incorrect: Leaving the front desk unattended makes the guest feel abandoned.",
+    "optionRationales": [
+      "Incorrect: Sending a tired guest away creates a terrible first impression.",
+      "Incorrect: Blaming the guest never solves the issue and breaks hospitality etiquette.",
+      "Correct: Apologise, verify proof of booking, and solve the room issue right away.",
+      "Incorrect: Leaving the front desk unattended makes the guest feel abandoned."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "adapted-pattern-question",
+      "reference": "https://www.toprankers.com/nchmct-jee-2024-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "practice",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2024,
+      "date": "2024-05-11",
+      "shift": "Single Shift",
+      "stage": "CBT (Pattern-Based Sample)",
+      "paperCode": null,
+      "questionNumber": 2,
+      "provenanceCategory": "Adapted Examination-Pattern Question",
+      "verificationStatus": "pattern_sample_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2024-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2024-2023:pattern-sample:q003",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "hcf-lcm",
+    "objective": "Calculate LCM using prime factorization",
+    "difficulty": "easy",
+    "text": "Find the LCM of 12, 18 and 30.",
+    "options": [
+      "90",
+      "120",
+      "180",
+      "360"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (180).\n\nPlain-English Breakdown: Break each number into prime building blocks: 12 = 2² × 3, 18 = 2 × 3², and 30 = 2 × 3 × 5. For LCM, pick the HIGHEST power of every prime: 2² × 3² × 5 = 4 × 9 × 5 = 180. Quick sanity check: 180 divides evenly by 12 (15), 18 (10), and 30 (6)!\n\nA. Incorrect. Incorrect: 90 is not divisible by 12.\n\nB. Incorrect. Incorrect: 120 is not divisible by 18.\n\nC. Correct. Correct: 180 is the smallest number divisible by 12, 18, and 30.\n\nD. Incorrect. Incorrect: 360 is a common multiple, just not the LEAST common multiple.",
+    "optionRationales": [
+      "Incorrect: 90 is not divisible by 12.",
+      "Incorrect: 120 is not divisible by 18.",
+      "Correct: 180 is the smallest number divisible by 12, 18, and 30.",
+      "Incorrect: 360 is a common multiple, just not the LEAST common multiple."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "adapted-pattern-question",
+      "reference": "https://www.toprankers.com/nchmct-jee-2024-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "practice",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2024,
+      "date": "2024-05-11",
+      "shift": "Single Shift",
+      "stage": "CBT (Pattern-Based Sample)",
+      "paperCode": null,
+      "questionNumber": 3,
+      "provenanceCategory": "Adapted Examination-Pattern Question",
+      "verificationStatus": "pattern_sample_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2024-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2024-2023:pattern-sample:q004",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "pipes-and-cisterns",
+    "objective": "Compute combined filling time for two pipes",
+    "difficulty": "easy",
+    "text": "Two pipes fill a tank in 10 hours and 15 hours. How long will they take together?",
+    "options": [
+      "5 hours",
+      "6 hours",
+      "8 hours",
+      "12.5 hours"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (6 hours).\n\nPlain-English Breakdown: Easy LCM trick (no messy fractions!): Assume the tank holds 30 litres (the LCM of 10 and 15). Pipe A pours 3 L/hr and Pipe B pours 2 L/hr. Together they pour 5 L/hr, so they fill 30 litres in 30 ÷ 5 = 6 hours!\n\nA. Incorrect. Incorrect: 5 hours would require filling 6 L/hr together.\n\nB. Correct. Correct: (10 × 15) / (10 + 15) = 150 / 25 = 6 hours.\n\nC. Incorrect. Incorrect: 8 hours is too slow for their combined rate.\n\nD. Incorrect. Incorrect: 12.5 hours is the simple average—never average times when pipes work together!",
+    "optionRationales": [
+      "Incorrect: 5 hours would require filling 6 L/hr together.",
+      "Correct: (10 × 15) / (10 + 15) = 150 / 25 = 6 hours.",
+      "Incorrect: 8 hours is too slow for their combined rate.",
+      "Incorrect: 12.5 hours is the simple average—never average times when pipes work together!"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "adapted-pattern-question",
+      "reference": "https://www.toprankers.com/nchmct-jee-2024-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "practice",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2024,
+      "date": "2024-05-11",
+      "shift": "Single Shift",
+      "stage": "CBT (Pattern-Based Sample)",
+      "paperCode": null,
+      "questionNumber": 4,
+      "provenanceCategory": "Adapted Examination-Pattern Question",
+      "verificationStatus": "pattern_sample_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2024-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2024-2023:pattern-sample:q005",
+    "chapterId": "reasoning",
+    "topicId": "blood-relations",
+    "objective": "Decode direct family relationship",
+    "difficulty": "easy",
+    "text": "Pointing to a man, Riya says, 'He is the only son of my grandfather.' How is the man related to Riya?",
+    "options": [
+      "Uncle",
+      "Brother",
+      "Father",
+      "Cousin"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (Father).\n\nPlain-English Breakdown: Walk backwards from 'my grandfather': the ONLY son of Riya's grandfather can't be her uncle (otherwise there'd be two sons). So he must be Riya's father!\n\nA. Incorrect. Incorrect: An uncle would mean the grandfather had more than one son.\n\nB. Incorrect. Incorrect: A brother belongs to Riya's own generation, not her grandfather's son.\n\nC. Correct. Correct: Grandfather's only son = Riya's father.\n\nD. Incorrect. Incorrect: A cousin is the child of an uncle/aunt.",
+    "optionRationales": [
+      "Incorrect: An uncle would mean the grandfather had more than one son.",
+      "Incorrect: A brother belongs to Riya's own generation, not her grandfather's son.",
+      "Correct: Grandfather's only son = Riya's father.",
+      "Incorrect: A cousin is the child of an uncle/aunt."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "adapted-pattern-question",
+      "reference": "https://www.toprankers.com/nchmct-jee-2024-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "practice",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2024,
+      "date": "2024-05-11",
+      "shift": "Single Shift",
+      "stage": "CBT (Pattern-Based Sample)",
+      "paperCode": null,
+      "questionNumber": 5,
+      "provenanceCategory": "Adapted Examination-Pattern Question",
+      "verificationStatus": "pattern_sample_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2024-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2024-2023:pattern-sample:q006",
+    "chapterId": "general-awareness",
+    "topicId": "hospitality-gk",
+    "objective": "Identify parent ministry of NCHMCT",
+    "difficulty": "easy",
+    "text": "Which central ministry is the National Council for Hotel Management and Catering Technology part of?",
+    "options": [
+      "Ministry of Culture",
+      "Ministry of Tourism",
+      "Ministry of Education",
+      "Ministry of External Affairs"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (Ministry of Tourism).\n\nPlain-English Breakdown: Hotel management and hospitality directly drive India's travel economy—so NCHMCT operates as an autonomous body under the Ministry of Tourism, Government of India.\n\nA. Incorrect. Incorrect: Ministry of Culture handles arts, heritage, and museums.\n\nB. Correct. Correct: NCHMCT functions under the Ministry of Tourism.\n\nC. Incorrect. Incorrect: Ministry of Education oversees general schooling and universities (NTA conducts the exam on NCHMCT's behalf).\n\nD. Incorrect. Incorrect: Ministry of External Affairs manages foreign diplomacy.",
+    "optionRationales": [
+      "Incorrect: Ministry of Culture handles arts, heritage, and museums.",
+      "Correct: NCHMCT functions under the Ministry of Tourism.",
+      "Incorrect: Ministry of Education oversees general schooling and universities (NTA conducts the exam on NCHMCT's behalf).",
+      "Incorrect: Ministry of External Affairs manages foreign diplomacy."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "adapted-pattern-question",
+      "reference": "https://www.toprankers.com/nchmct-jee-2024-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "practice",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2024,
+      "date": "2024-05-11",
+      "shift": "Single Shift",
+      "stage": "CBT (Pattern-Based Sample)",
+      "paperCode": null,
+      "questionNumber": 6,
+      "provenanceCategory": "Adapted Examination-Pattern Question",
+      "verificationStatus": "pattern_sample_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2024-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2024-2023:pattern-sample:q007",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "discount-profit-loss",
+    "objective": "Compute selling price after flat discount",
+    "difficulty": "easy",
+    "text": "A shopkeeper offers a 20% discount on a product marked at ₹2,500. What is the selling price?",
+    "options": [
+      "₹2,100",
+      "₹2,000",
+      "₹2,250",
+      "₹1,900"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (₹2,000).\n\nPlain-English Breakdown: Easy mental math: 10% of ₹2,500 is ₹250. So 20% discount is double that = ₹500 off! Subtract ₹500 from ₹2,500 and you get ₹2,000.\n\nA. Incorrect. Incorrect: ₹2,100 is only a ₹400 (16%) discount.\n\nB. Correct. Correct: ₹2,500 − 20% of ₹2,500 = ₹2,500 − ₹500 = ₹2,000.\n\nC. Incorrect. Incorrect: ₹2,250 is only a 10% discount.\n\nD. Incorrect. Incorrect: ₹1,900 subtracts ₹600 (24%), too much.",
+    "optionRationales": [
+      "Incorrect: ₹2,100 is only a ₹400 (16%) discount.",
+      "Correct: ₹2,500 − 20% of ₹2,500 = ₹2,500 − ₹500 = ₹2,000.",
+      "Incorrect: ₹2,250 is only a 10% discount.",
+      "Incorrect: ₹1,900 subtracts ₹600 (24%), too much."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "adapted-pattern-question",
+      "reference": "https://www.toprankers.com/nchmct-jee-2024-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "practice",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2024,
+      "date": "2024-05-11",
+      "shift": "Single Shift",
+      "stage": "CBT (Pattern-Based Sample)",
+      "paperCode": null,
+      "questionNumber": 7,
+      "provenanceCategory": "Adapted Examination-Pattern Question",
+      "verificationStatus": "pattern_sample_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2024-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2024-2023:pattern-sample:q008",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "time-and-work",
+    "objective": "Compute combined work completion days",
+    "difficulty": "easy",
+    "text": "A can finish a piece of work in 12 days and B in 18 days. How many days will they take working together?",
+    "options": [
+      "6.5 days",
+      "7.2 days",
+      "8 days",
+      "15 days"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (7.2 days).\n\nPlain-English Breakdown: LCM trick again! Let total work = 36 units (LCM of 12 and 18). A does 3 units/day, B does 2 units/day. Together they do 5 units/day. So time = 36 ÷ 5 = 7.2 days!\n\nA. Incorrect. Incorrect: 6.5 days is faster than 5 units/day allows.\n\nB. Correct. Correct: 36 / (3 + 2) = 36 / 5 = 7.2 days.\n\nC. Incorrect. Incorrect: 8 days would only complete 40 units (too long).\n\nD. Incorrect. Incorrect: 15 days is the average, not combined teamwork time.",
+    "optionRationales": [
+      "Incorrect: 6.5 days is faster than 5 units/day allows.",
+      "Correct: 36 / (3 + 2) = 36 / 5 = 7.2 days.",
+      "Incorrect: 8 days would only complete 40 units (too long).",
+      "Incorrect: 15 days is the average, not combined teamwork time."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "adapted-pattern-question",
+      "reference": "https://www.toprankers.com/nchmct-jee-2024-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "practice",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2024,
+      "date": "2024-05-11",
+      "shift": "Single Shift",
+      "stage": "CBT (Pattern-Based Sample)",
+      "paperCode": null,
+      "questionNumber": 8,
+      "provenanceCategory": "Adapted Examination-Pattern Question",
+      "verificationStatus": "pattern_sample_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2024-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2024-2023:pattern-sample:q009",
+    "chapterId": "reasoning",
+    "topicId": "coding-decoding",
+    "objective": "Decode +1 letter-shift cipher",
+    "difficulty": "easy",
+    "text": "If SOUTH is coded as TPVUI, how is NORTH coded?",
+    "options": [
+      "OPSUI",
+      "OPSVI",
+      "MNQSG",
+      "OQSUI"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (OPSUI).\n\nPlain-English Breakdown: Look at each letter shifting just 1 step forward in the alphabet: S→T, O→P, U→V, T→U, H→I. Do the exact same +1 step to NORTH: N→O, O→P, R→S, T→U, H→I = OPSUI!\n\nA. Correct. Correct: Every letter shifts +1 forward: N→O, O→P, R→S, T→U, H→I.\n\nB. Incorrect. Incorrect: Uses 'V' instead of 'U' for T+1.\n\nC. Incorrect. Incorrect: Shifts letters backward (−1) instead of forward (+1).\n\nD. Incorrect. Incorrect: Uses 'Q' instead of 'P' for O+1.",
+    "optionRationales": [
+      "Correct: Every letter shifts +1 forward: N→O, O→P, R→S, T→U, H→I.",
+      "Incorrect: Uses 'V' instead of 'U' for T+1.",
+      "Incorrect: Shifts letters backward (−1) instead of forward (+1).",
+      "Incorrect: Uses 'Q' instead of 'P' for O+1."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "adapted-pattern-question",
+      "reference": "https://www.toprankers.com/nchmct-jee-2024-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "practice",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2024,
+      "date": "2024-05-11",
+      "shift": "Single Shift",
+      "stage": "CBT (Pattern-Based Sample)",
+      "paperCode": null,
+      "questionNumber": 9,
+      "provenanceCategory": "Adapted Examination-Pattern Question",
+      "verificationStatus": "pattern_sample_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2024-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2024-2023:pattern-sample:q010",
+    "chapterId": "english",
+    "topicId": "spelling",
+    "objective": "Identify correct spelling of 'Accommodation'",
+    "difficulty": "easy",
+    "text": "Choose the correctly spelt word.",
+    "options": [
+      "Accomodation",
+      "Accommodation",
+      "Acommodation",
+      "Accommadation"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (Accommodation).\n\nPlain-English Breakdown: Classic exam favorite! Memory trick for hotels: Accommodation is big enough for TWO 'c's (cc) and TWO 'm's (mm) — A-c-c-o-m-m-o-d-a-t-i-o-n!\n\nA. Incorrect. Incorrect: Missing the second 'm'.\n\nB. Correct. Correct: 'Accommodation' always has double 'c' and double 'm'.\n\nC. Incorrect. Incorrect: Missing the second 'c'.\n\nD. Incorrect. Incorrect: Uses 'a' instead of 'o' before '-dation'.",
+    "optionRationales": [
+      "Incorrect: Missing the second 'm'.",
+      "Correct: 'Accommodation' always has double 'c' and double 'm'.",
+      "Incorrect: Missing the second 'c'.",
+      "Incorrect: Uses 'a' instead of 'o' before '-dation'."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "adapted-pattern-question",
+      "reference": "https://www.toprankers.com/nchmct-jee-2024-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "practice",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2024,
+      "date": "2024-05-11",
+      "shift": "Single Shift",
+      "stage": "CBT (Pattern-Based Sample)",
+      "paperCode": null,
+      "questionNumber": 10,
+      "provenanceCategory": "Adapted Examination-Pattern Question",
+      "verificationStatus": "pattern_sample_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2024-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2024-2023:pattern-sample:q011",
+    "chapterId": "service-sector-aptitude",
+    "topicId": "complaint-handling",
+    "objective": "Respond to delayed room service",
+    "difficulty": "easy",
+    "text": "A hotel guest complains that room service is delayed. What should your first response be?",
+    "options": [
+      "Ignore the complaint until the order arrives",
+      "Explain that the kitchen is very busy",
+      "Apologise politely and resolve the issue promptly",
+      "Ask the guest to call back later"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (Apologise politely and resolve the issue promptly).\n\nPlain-English Breakdown: Service rule #1: guests don't want excuses—they want acknowledgement and quick action. Apologise politely, check the order status immediately, and get it delivered as fast as possible.\n\nA. Incorrect. Incorrect: Ignoring a frustrated guest guarantees a bad review.\n\nB. Incorrect. Incorrect: Blaming a busy kitchen sounds like an excuse rather than taking ownership.\n\nC. Correct. Correct: Polite apology plus immediate action restores trust.\n\nD. Incorrect. Incorrect: Asking the guest to call back shifts your responsibility onto them.",
+    "optionRationales": [
+      "Incorrect: Ignoring a frustrated guest guarantees a bad review.",
+      "Incorrect: Blaming a busy kitchen sounds like an excuse rather than taking ownership.",
+      "Correct: Polite apology plus immediate action restores trust.",
+      "Incorrect: Asking the guest to call back shifts your responsibility onto them."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "adapted-pattern-question",
+      "reference": "https://www.toprankers.com/nchmct-jee-2024-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "practice",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2024,
+      "date": "2024-05-11",
+      "shift": "Single Shift",
+      "stage": "CBT (Pattern-Based Sample)",
+      "paperCode": null,
+      "questionNumber": 11,
+      "provenanceCategory": "Adapted Examination-Pattern Question",
+      "verificationStatus": "pattern_sample_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2024-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2024-2023:pattern-sample:q012",
+    "chapterId": "general-awareness",
+    "topicId": "hospitality-gk",
+    "objective": "Recall NCHMCT regulatory ministry (2023)",
+    "difficulty": "easy",
+    "text": "Under which ministry does the National Council for Hotel Management and Catering Technology (NCHMCT) operate?",
+    "options": [
+      "Ministry of Education",
+      "Ministry of Tourism",
+      "Ministry of Culture",
+      "Ministry of Commerce and Industry"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (Ministry of Tourism).\n\nPlain-English Breakdown: NCHMCT oversees hotel management and catering education across India's IHMs as an autonomous body under the Ministry of Tourism.\n\nA. Incorrect. Incorrect: Ministry of Education manages general higher education boards.\n\nB. Correct. Correct: NCHMCT operates under the Ministry of Tourism.\n\nC. Incorrect. Incorrect: Ministry of Culture focuses on arts and heritage.\n\nD. Incorrect. Incorrect: Ministry of Commerce and Industry handles trade and manufacturing.",
+    "optionRationales": [
+      "Incorrect: Ministry of Education manages general higher education boards.",
+      "Correct: NCHMCT operates under the Ministry of Tourism.",
+      "Incorrect: Ministry of Culture focuses on arts and heritage.",
+      "Incorrect: Ministry of Commerce and Industry handles trade and manufacturing."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "adapted-pattern-question",
+      "reference": "https://www.toprankers.com/nchmct-jee-2024-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "practice",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2024,
+      "date": "2024-05-11",
+      "shift": "Single Shift",
+      "stage": "CBT (Pattern-Based Sample)",
+      "paperCode": null,
+      "questionNumber": 12,
+      "provenanceCategory": "Adapted Examination-Pattern Question",
+      "verificationStatus": "pattern_sample_secondary_source",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2024-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  }
+]

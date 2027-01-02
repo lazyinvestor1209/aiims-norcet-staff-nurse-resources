@@ -1,0 +1,1553 @@
+{
+  "batch": "JustMockAI PYQ Batch 3 (20 Mocks)",
+  "baselineIndexedLocal": {
+    "batch1": 180,
+    "batch2": 886,
+    "total": 1066
+  },
+  "remoteRepositoriesAuditStatus": {
+    "https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources": "INACCESSIBLE_IN_ENVIRONMENT_RUN_LOCAL_SCRIPT",
+    "https://github.com/lazyinvestor1209/test-ai-platform": "INACCESSIBLE_IN_ENVIRONMENT_RUN_LOCAL_SCRIPT",
+    "https://www.justmockai.com/": "INACCESSIBLE_IN_ENVIRONMENT_RUN_LOCAL_SCRIPT",
+    "openPullRequestsAndDrafts": "INACCESSIBLE_IN_ENVIRONMENT_RUN_LOCAL_SCRIPT"
+  },
+  "summary": {
+    "totalMocks": 20,
+    "byCategory": {
+      "RRB": 10,
+      "SSC": 7,
+      "NCHMCT": 3
+    },
+    "totalCandidates": 1718,
+    "totalAcceptedUnique": 1143,
+    "totalRejectedDuplicates": 130,
+    "totalHeld": 445,
+    "totalSemanticOverlapFlags": 102
+  },
+  "rejectedDuplicates": [
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q051",
+      "paperId": "rrb-je-2024-16-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q012",
+      "reason": "normalized_text_match",
+      "textPreview": "The average price of three items of furniture is Rs 16800. If their prices are in the ratio 3:5:7, the price of the cheapest item (in Rs) is"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q066",
+      "paperId": "rrb-je-2024-16-dec-shift-3",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q002",
+      "reason": "normalized_text_match",
+      "textPreview": "What should come in place of the question mark (?) in the given series? 305 251 206 170 143 ?"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q087",
+      "paperId": "rrb-je-2024-16-dec-shift-3",
+      "matchedExistingId": "rrb-ntpc:2026:24mar-s3:q004",
+      "reason": "normalized_text_match",
+      "textPreview": "Evaluate: 16 + 18 ÷ 3 - 3 × 3"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q002",
+      "paperId": "rrb-je-2024-18-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q047",
+      "reason": "normalized_text_match",
+      "textPreview": "What will come in the place of the question mark (?) in the following equation, if '+' and '−' are interchanged and '×' and '÷' are interchanged?\n34 ÷ 33 × 22 +"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q003",
+      "paperId": "rrb-je-2024-18-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q034",
+      "reason": "normalized_text_match",
+      "textPreview": "Two sets of numbers are given below. In each set of numbers, certain mathematical operation(s) on the first number result(s) in the second number. Similarly, ce"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q008",
+      "paperId": "rrb-je-2024-18-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q020",
+      "reason": "normalized_text_match",
+      "textPreview": "What is the median of the following data?\n78, 33, 59, 56, 61, 36, 48, 42, 97, 57, 62"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q024",
+      "paperId": "rrb-je-2024-18-dec-shift-1",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q049",
+      "reason": "normalized_text_match",
+      "textPreview": "By selling an article at 5/14 of its actual selling price, Hitesh incurs a loss of 20%. If he sells it at 80% of its actual selling price, then the profit perce"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q025",
+      "paperId": "rrb-je-2024-18-dec-shift-1",
+      "matchedExistingId": "rrb-ntpc:2026:24mar-s3:q004",
+      "reason": "normalized_text_match",
+      "textPreview": "Evaluate: 33 ÷ 9 × 3 - 2 × 4"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q035",
+      "paperId": "rrb-je-2024-18-dec-shift-1",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q002",
+      "reason": "normalized_text_match",
+      "textPreview": "What should come in place of the question mark (?) in the given series? 18 24 34 40 50 ?"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q039",
+      "paperId": "rrb-je-2024-18-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q012",
+      "reason": "normalized_text_match",
+      "textPreview": "The average price of three items of furniture is Rs 16455. If their prices are in the ratio 3:5:7, the price of the cheapest item (in Rs) is"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q047",
+      "paperId": "rrb-je-2024-18-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q093",
+      "reason": "normalized_text_match",
+      "textPreview": "What should come in place of the question mark (?) in the given series? 64 61.7 59.4 57.1 ? 52.5"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q060",
+      "paperId": "rrb-je-2024-18-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q023",
+      "reason": "normalized_text_match",
+      "textPreview": "A number when increased by 50 %, gives 2850. The number is:"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q066",
+      "paperId": "rrb-je-2024-18-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q074",
+      "reason": "normalized_text_match",
+      "textPreview": "A shopkeeper sells an item for ₹770.7 after giving two successive discounts of 58% and 80% on its marked price. Had he not given any discount, he would have ear"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q079",
+      "paperId": "rrb-je-2024-18-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q054",
+      "reason": "normalized_text_match",
+      "textPreview": "Two pipes can fill a tank in 34 hours and 94 hours, respectively. The time (in hours) required to fill the tank when both pipes are opened simultaneously is:"
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q002",
+      "paperId": "rrb-ntpc-2026-17-mar-shift-2",
+      "matchedExistingId": "rrb-ntpc:2026:24mar-s3:q024",
+      "reason": "normalized_text_match",
+      "textPreview": "What should come in place of '?' in the given series?\n55 53 50 45 38 ?"
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q015",
+      "paperId": "rrb-ntpc-2026-17-mar-shift-2",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q033",
+      "reason": "normalized_text_match",
+      "textPreview": "What is the maximum value that must be assigned to A so that the 8-digit number 718A5104 is divisible by 4?"
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q037",
+      "paperId": "rrb-ntpc-2026-17-mar-shift-2",
+      "matchedExistingId": "rrb-ntpc:2026:24mar-s3:q031",
+      "reason": "normalized_text_match",
+      "textPreview": "A shopkeeper purchased 42 dozens of articles at the rate of ₹630 per dozen. He sold each one of them at the rate of ₹63. What percentage profit did he make?"
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q052",
+      "paperId": "rrb-ntpc-2026-17-mar-shift-2",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q044",
+      "reason": "normalized_text_match",
+      "textPreview": "Three friends X, Y and Z started a business by investing a sum of money in the ratio of 5 : 3 : 7. After 6 months, X withdraws half of his capital. If the sum i"
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q063",
+      "paperId": "rrb-ntpc-2026-17-mar-shift-2",
+      "matchedExistingId": "rrb-ntpc:2026:24mar-s3:q004",
+      "reason": "normalized_text_match",
+      "textPreview": "Evaluate: (-9) - (-56) ÷ (-14) + (-2) × 8"
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q071",
+      "paperId": "rrb-ntpc-2026-17-mar-shift-2",
+      "matchedExistingId": "rrb-ntpc:2026:24mar-s3:q024",
+      "reason": "normalized_text_match",
+      "textPreview": "What should come in place of '?' in the given series?\n98 100 103 108 115 ?"
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q080",
+      "paperId": "rrb-ntpc-2026-17-mar-shift-2",
+      "matchedExistingId": "rrb-ntpc:2026:18mar-s2:q018",
+      "reason": "normalized_text_match",
+      "textPreview": "A shopkeeper fixes the marked price of an item 150% above its cost price. What percentage of discount on marked price should be allowed to gain 130%?"
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q084",
+      "paperId": "rrb-ntpc-2026-17-mar-shift-2",
+      "matchedExistingId": "rrb-ntpc:2026:24mar-s3:q075",
+      "reason": "normalized_text_match",
+      "textPreview": "There are 30 members in group A, 72 members in group B and 75 members in group C. All the members of these groups went to a restaurant. The average amounts spen"
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q096",
+      "paperId": "rrb-ntpc-2026-17-mar-shift-2",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q019",
+      "reason": "normalized_text_match",
+      "textPreview": "Two taps can fill a cistern in 4 hours and 37 hours respectively. A third tap can empty it in 37 hours. How long (in hours) will it take to fill one-fourth of t"
+    },
+    {
+      "candidateId": "ssc:cgl:2026:tier-1:2026-10-01:shift-02:q010",
+      "paperId": "ssc-cgl-2026-01-oct-shift-2",
+      "matchedExistingId": "ssc:cgl:2026:tier-1:2026-10-01:shift-02:q007",
+      "reason": "normalized_text_match",
+      "textPreview": "In the following question, a matrix of numbers is given. These numbers follow a certain pattern either row-wise or column-wise. Identify this pattern and choose"
+    },
+    {
+      "candidateId": "ssc:gd:2025:cbe:2025-02-20:shift-01:q011",
+      "paperId": "ssc-gd-2025-20-feb-shift-1",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q002",
+      "reason": "normalized_text_match",
+      "textPreview": "What should come in place of the question mark (?) in the given series?\n21 75 120 156 183 ?"
+    },
+    {
+      "candidateId": "ssc:gd:2025:cbe:2025-02-20:shift-01:q012",
+      "paperId": "ssc-gd-2025-20-feb-shift-1",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q002",
+      "reason": "normalized_text_match",
+      "textPreview": "What should come in place of the question mark (?) in the given series?\n120, 361, 1084, 3253, 9760, ?"
+    },
+    {
+      "candidateId": "ssc:gd:2025:cbe:2025-02-20:shift-01:q013",
+      "paperId": "ssc-gd-2025-20-feb-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q047",
+      "reason": "normalized_text_match",
+      "textPreview": "What will come in the place of the question mark '(?)' in the following equation, if '−' and '÷' are interchanged and '×' and '+' are interchanged?\n9 + 56 − 8 ×"
+    },
+    {
+      "candidateId": "ssc:gd:2025:cbe:2025-02-20:shift-01:q046",
+      "paperId": "ssc-gd-2025-20-feb-shift-1",
+      "matchedExistingId": "rrb-ntpc:2026:24mar-s3:q004",
+      "reason": "normalized_text_match",
+      "textPreview": "Evaluate: 32 ÷ 8 × 3 - 3 × 4"
+    },
+    {
+      "candidateId": "ssc:gd:2025:cbe:2025-02-20:shift-01:q050",
+      "paperId": "ssc-gd-2025-20-feb-shift-1",
+      "matchedExistingId": "ssc:gd:2025:cbe:2025-02-20:shift-01:q042",
+      "reason": "normalized_text_match",
+      "textPreview": "The LCM of 40, 20, 195 and 160 is:"
+    },
+    {
+      "candidateId": "ssc:gd:2025:cbe:2025-02-20:shift-01:q077",
+      "paperId": "ssc-gd-2025-20-feb-shift-1",
+      "matchedExistingId": "ssc:gd:2025:cbe:2025-02-20:shift-01:q076",
+      "reason": "normalized_text_match",
+      "textPreview": "Select the most appropriate option to fill in blank number 2."
+    },
+    {
+      "candidateId": "ssc:gd:2025:cbe:2025-02-20:shift-01:q078",
+      "paperId": "ssc-gd-2025-20-feb-shift-1",
+      "matchedExistingId": "ssc:gd:2025:cbe:2025-02-20:shift-01:q076",
+      "reason": "normalized_text_match",
+      "textPreview": "Select the most appropriate option to fill in blank number 3."
+    },
+    {
+      "candidateId": "ssc:gd:2025:cbe:2025-02-20:shift-01:q079",
+      "paperId": "ssc-gd-2025-20-feb-shift-1",
+      "matchedExistingId": "ssc:gd:2025:cbe:2025-02-20:shift-01:q076",
+      "reason": "normalized_text_match",
+      "textPreview": "Select the most appropriate option to fill in blank number 4."
+    },
+    {
+      "candidateId": "ssc:gd:2025:cbe:2025-02-20:shift-01:q080",
+      "paperId": "ssc-gd-2025-20-feb-shift-1",
+      "matchedExistingId": "ssc:gd:2025:cbe:2025-02-20:shift-01:q076",
+      "reason": "normalized_text_match",
+      "textPreview": "Select the most appropriate option to fill in blank number 5."
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q001",
+      "paperId": "rrb-je-2024-18-dec-shift-3",
+      "matchedExistingId": "rrb-ntpc:2026:24mar-s3:q004",
+      "reason": "normalized_text_match",
+      "textPreview": "Evaluate: 33 ÷ 9 × 3 - 2 × 3"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q006",
+      "paperId": "rrb-je-2024-18-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q059",
+      "reason": "exact_text_match",
+      "textPreview": "Based on the English alphabetical order, three of the following four letter-clusters are alike in a certain way and thus form a group. Which letter-cluster DOES"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q012",
+      "paperId": "rrb-je-2024-18-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q048",
+      "reason": "normalized_text_match",
+      "textPreview": "A man walks to a viewpoint and returns to the starting point by his car maintaining constant speed and thus takes a total time of 9 hours 15 minutes. He would h"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q036",
+      "paperId": "rrb-je-2024-18-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q017",
+      "reason": "normalized_text_match",
+      "textPreview": "A trader lost 10% by selling a shirt for ₹850. He will gain x%' by selling it for ₹1530, the value of x is:"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q045",
+      "paperId": "rrb-je-2024-18-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q059",
+      "reason": "exact_text_match",
+      "textPreview": "Based on the English alphabetical order, three of the following four letter-clusters are alike in a certain way and thus form a group. Which letter-cluster DOES"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q054",
+      "paperId": "rrb-je-2024-18-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q014",
+      "reason": "normalized_text_match",
+      "textPreview": "If A's salary is 31 % more than that of B, then how much percent is B's salary less than that of A (correct to 2 decimal places)?"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q061",
+      "paperId": "rrb-je-2024-18-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q019",
+      "reason": "normalized_text_match",
+      "textPreview": "Find the simple interest (in closest integral ₹) on ₹3000 at 8% per annum rate of interest for the period from 23 February 2024 to 24 April 2024"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q070",
+      "paperId": "rrb-je-2024-18-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q043",
+      "reason": "normalized_text_match",
+      "textPreview": "The mean marks of the following distribution is:\nMarks Obtained | No. of Students\n28 | 8\n12 | 12\n57 | 18\n85 | 13"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q071",
+      "paperId": "rrb-je-2024-18-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q012",
+      "reason": "normalized_text_match",
+      "textPreview": "The average price of three items of furniture is Rs 16860. If their prices are in the ratio 3:5:7, the price of the cheapest item (in Rs) is"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q084",
+      "paperId": "rrb-je-2024-18-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q023",
+      "reason": "normalized_text_match",
+      "textPreview": "A number when increased by 50 %', gives 2970. The number is:"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q087",
+      "paperId": "rrb-je-2024-18-dec-shift-3",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q002",
+      "reason": "normalized_text_match",
+      "textPreview": "What should come in place of the question mark (?) in the given series? 85 94 108 127 151 ?"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q092",
+      "paperId": "rrb-je-2024-18-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q065",
+      "reason": "normalized_text_match",
+      "textPreview": "Find the total time taken by boat to travel upstream and downstream, if the distance travel in each direction (upstream and downstream) is 495km. If speed of bo"
+    },
+    {
+      "candidateId": "ssc:cpo:2026:paper-1:2026-11-26:shift-03:q055",
+      "paperId": "ssc-cpo-2026-26-nov-shift-3",
+      "matchedExistingId": "ssc-cgl:2024:17sep-s2:q055",
+      "reason": "normalized_text_match",
+      "textPreview": "Simplify: 1/0.04 + 1/0.005."
+    },
+    {
+      "candidateId": "ssc:cpo:2026:paper-1:2026-11-23:shift-03:q007",
+      "paperId": "ssc-cpo-2026-23-nov-shift-3",
+      "matchedExistingId": "ssc:cgl:2026:tier-1:2026-10-01:shift-02:q007",
+      "reason": "normalized_text_match",
+      "textPreview": "In the following question, a matrix of numbers is given. These numbers follow a certain pattern either row- wise or column-wise. Identify this pattern and choos"
+    },
+    {
+      "candidateId": "ssc:cpo:2026:paper-1:2026-11-23:shift-03:q014",
+      "paperId": "ssc-cpo-2026-23-nov-shift-3",
+      "matchedExistingId": "ssc:cpo:2026:paper-1:2026-11-25:shift-02:q014",
+      "reason": "exact_text_match",
+      "textPreview": "Find the odd one out from the given number pairs."
+    },
+    {
+      "candidateId": "ssc:cgl:2026:tier-1:2026-10-23:shift-01:q010",
+      "paperId": "ssc-cgl-2026-23-oct-shift-1",
+      "matchedExistingId": "ssc:cpo:2026:paper-1:2026-11-26:shift-03:q008",
+      "reason": "normalized_text_match",
+      "textPreview": "Complete the following series.\n5, 1, 35, 4, 315, 9, 3465, 16, ?"
+    },
+    {
+      "candidateId": "ssc:cgl:2026:tier-1:2026-10-23:shift-01:q090",
+      "paperId": "ssc-cgl-2026-23-oct-shift-1",
+      "matchedExistingId": "ssc:cgl:2026:tier-1:2026-10-23:shift-01:q089",
+      "reason": "exact_text_match",
+      "textPreview": "Identify the misspelt word."
+    },
+    {
+      "candidateId": "ssc:cgl:2026:tier-1:2026-10-23:shift-01:q098",
+      "paperId": "ssc-cgl-2026-23-oct-shift-1",
+      "matchedExistingId": "ssc:cgl:2026:tier-1:2026-10-23:shift-01:q097",
+      "reason": "normalized_text_match",
+      "textPreview": "Select the most appropriate option to fill in blank (3)."
+    },
+    {
+      "candidateId": "ssc:cgl:2026:tier-1:2026-10-23:shift-01:q099",
+      "paperId": "ssc-cgl-2026-23-oct-shift-1",
+      "matchedExistingId": "ssc:cgl:2026:tier-1:2026-10-23:shift-01:q097",
+      "reason": "normalized_text_match",
+      "textPreview": "Select the most appropriate option to fill in blank (4)."
+    },
+    {
+      "candidateId": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q023",
+      "paperId": "ssc-cgl-2026-28-oct-shift-1",
+      "matchedExistingId": "ssc:cpo:2026:paper-1:2026-11-23:shift-03:q005",
+      "reason": "normalized_text_match",
+      "textPreview": "In the following question, a matrix of numbers is given. These numbers follow a certain pattern either row-wise or column-wise. Identify this pattern and choose"
+    },
+    {
+      "candidateId": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q025",
+      "paperId": "ssc-cgl-2026-28-oct-shift-1",
+      "matchedExistingId": "ssc:cgl:2026:tier-1:2026-10-01:shift-02:q013",
+      "reason": "exact_text_match",
+      "textPreview": "Select the odd number pair from the given alternatives."
+    },
+    {
+      "candidateId": "ssc:cgl:2026:tier-1:2026-10-28:shift-01:q099",
+      "paperId": "ssc-cgl-2026-28-oct-shift-1",
+      "matchedExistingId": "ssc:cgl:2026:tier-1:2026-10-23:shift-01:q089",
+      "reason": "exact_text_match",
+      "textPreview": "Identify the misspelt word."
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q006",
+      "paperId": "rrb-je-2024-17-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q017",
+      "reason": "normalized_text_match",
+      "textPreview": "A trader lost 10% by selling a shirt for ₹840. He will gain x%' by selling it for ₹1540, the value of x is:"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q016",
+      "paperId": "rrb-je-2024-17-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q023",
+      "reason": "normalized_text_match",
+      "textPreview": "₹3300 were divided among P, Q and R, such that 4 times of P = 7 times of Q = 2 times of R. Find the share of R."
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q022",
+      "paperId": "rrb-je-2024-17-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q047",
+      "reason": "normalized_text_match",
+      "textPreview": "What will come in the place of the question mark (?) in the following equation, if '+' and '−' are interchanged and '×' and '÷' are interchanged?\n11 + 37 − 5 × "
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q023",
+      "paperId": "rrb-je-2024-17-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q034",
+      "reason": "normalized_text_match",
+      "textPreview": "Two sets of numbers are given below. In each set of numbers, certain mathematical operation(s) on the first number result(s) in the second number. Similarly, ce"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q026",
+      "paperId": "rrb-je-2024-17-dec-shift-3",
+      "matchedExistingId": "rrb-ntpc:2026:24mar-s3:q004",
+      "reason": "normalized_text_match",
+      "textPreview": "Evaluate: 32 ÷ 12 × 3 - 2 × 4"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q031",
+      "paperId": "rrb-je-2024-17-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q020",
+      "reason": "normalized_text_match",
+      "textPreview": "What is the median of the following data?\n17, 54, 51, 64, 13, 39, 23, 40, 78, 66, 96"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q034",
+      "paperId": "rrb-je-2024-17-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q064",
+      "reason": "normalized_text_match",
+      "textPreview": "If x is inversely proportional to y, and y = 5 when x = 2, find the value of x, when y = 41."
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q036",
+      "paperId": "rrb-je-2024-17-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q041",
+      "reason": "exact_text_match",
+      "textPreview": "Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which letter-cluster"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q039",
+      "paperId": "rrb-je-2024-17-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q089",
+      "reason": "normalized_text_match",
+      "textPreview": "Find the simple interest (in closest integral ₹) on ₹4000 at 5.25% per annum rate of interest for the period from 3 February 2024 to 4 April 2024"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q045",
+      "paperId": "rrb-je-2024-17-dec-shift-3",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q002",
+      "reason": "normalized_text_match",
+      "textPreview": "What should come in place of the question mark (?) in the given series? 68 76 86 98 112 ?"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q046",
+      "paperId": "rrb-je-2024-17-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q091",
+      "reason": "normalized_text_match",
+      "textPreview": "A man sold an article for ₹687 by first giving a d% discount on its marked price, and then another discount having the same nominal value (in ₹). If the marked "
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q051",
+      "paperId": "rrb-je-2024-17-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q047",
+      "reason": "normalized_text_match",
+      "textPreview": "What will come in the place of the question mark (?) in the following equation if '÷' and '−' are interchanged and '+' and '×' are interchanged?\n17 + 9 − 3 × 3 "
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q056",
+      "paperId": "rrb-je-2024-17-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q023",
+      "reason": "normalized_text_match",
+      "textPreview": "A number when increased by 50 %', gives 3120. The number is:"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q071",
+      "paperId": "rrb-je-2024-17-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q092",
+      "reason": "normalized_text_match",
+      "textPreview": "Select the option in which the numbers share the same relationship as that shared by the given pairs of numbers.\n(NOTE: Operations should be performed on the wh"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q081",
+      "paperId": "rrb-je-2024-17-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q026",
+      "reason": "normalized_text_match",
+      "textPreview": "What is the average of all the natural numbers from 1 to 97?"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q091",
+      "paperId": "rrb-je-2024-17-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q009",
+      "reason": "normalized_text_match",
+      "textPreview": "Two taps can fill a cistern in 2 hours and 46 hours respectively. A third tap can empty it in 46 hours. How long (in hours) will it take to fill the empty ciste"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q006",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q023",
+      "reason": "normalized_text_match",
+      "textPreview": "A number when increased by 50 %', gives 2760. The number is:"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q008",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q009",
+      "reason": "normalized_text_match",
+      "textPreview": "Two taps can fill a cistern in 2 hours and 45 hours respectively. A third tap can empty it in 45 hours. How long (in hours) will it take to fill the empty ciste"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q022",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q031",
+      "reason": "exact_text_match",
+      "textPreview": "Three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which is the letter-cluster pair that does NOT belong to that"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q030",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb-ntpc:2026:24mar-s3:q004",
+      "reason": "normalized_text_match",
+      "textPreview": "Evaluate: 32 ÷ 12 × 3 - 3 × 4"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q040",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q003",
+      "reason": "normalized_text_match",
+      "textPreview": "If at same rate of interest, in 2 years, the simple interest is ₹56 and compound interest is ₹64, then what is the principal (in ₹)?"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q041",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q062",
+      "reason": "exact_text_match",
+      "textPreview": "Which of the following ratio is smallest?"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q046",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q031",
+      "reason": "exact_text_match",
+      "textPreview": "Three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which is the letter-cluster pair that does NOT belong to that"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q048",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q089",
+      "reason": "normalized_text_match",
+      "textPreview": "Find the simple interest (in closest integral ₹) on ₹4000 at 5.25% per annum rate of interest for the period from 11 February 2024 to 12 April 2024"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q051",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q026",
+      "reason": "normalized_text_match",
+      "textPreview": "What is the average of all the natural numbers from 1 to 98?"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q056",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q010",
+      "reason": "normalized_text_match",
+      "textPreview": "Two numbers are in the ratio 2 : 4. If the first number is increased by 4 and the second number is decreased by 14, then the ratio becomes 8 : 5. What is the su"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q057",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q026",
+      "reason": "normalized_text_match",
+      "textPreview": "What is the average of all the natural numbers from 1 to 59?"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q059",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q091",
+      "reason": "normalized_text_match",
+      "textPreview": "A man sold an article for ₹330 by first giving a d% discount on its marked price, and then another discount having the same nominal value (in ₹). If the marked "
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q069",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb-ntpc:2026:24mar-s3:q004",
+      "reason": "normalized_text_match",
+      "textPreview": "Evaluate: 16 + 16 ÷ 4 - 3 × 4"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q070",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q012",
+      "reason": "normalized_text_match",
+      "textPreview": "A and B can do a piece of work in 8 days and 37 days, respectively. The number of days [Correct to one decimal place] required to complete the work if both A an"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q080",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q002",
+      "reason": "normalized_text_match",
+      "textPreview": "What should come in place of the question mark (?) in the given series? 19 30 52 96 184 ?"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q081",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q003",
+      "reason": "normalized_text_match",
+      "textPreview": "What should come in place of the question mark (?) in the given series? 136 117 122 103 108 89 ?"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q084",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q023",
+      "reason": "normalized_text_match",
+      "textPreview": "₹4800 were divided among P, Q and R, such that 6 times of P = 3 times of Q = 8 times of R. Find the share of R."
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q089",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q048",
+      "reason": "normalized_text_match",
+      "textPreview": "A man walks to a viewpoint and returns to the starting point by his car maintaining constant speed and thus takes a total time of 3 hours 15 minutes. He would h"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q091",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q034",
+      "reason": "normalized_text_match",
+      "textPreview": "Two sets of numbers are given below. In each set of numbers, certain mathematical operation(s) on the first number result(s) in the second number. Similarly, ce"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q096",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q047",
+      "reason": "normalized_text_match",
+      "textPreview": "What will come in the place of the question mark (?) in the following equation, if '+' and '−' are interchanged and '×' and '÷' are interchanged?\n26 + 43 − 32 ×"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q001",
+      "paperId": "rrb-je-2024-18-dec-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q091",
+      "reason": "normalized_text_match",
+      "textPreview": "A man sold an article for ₹360 by first giving a d% discount on its marked price, and then another discount having the same nominal value (in ₹). If the marked "
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q006",
+      "paperId": "rrb-je-2024-18-dec-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q012",
+      "reason": "normalized_text_match",
+      "textPreview": "A and B can do a piece of work in 2 days and 42 days, respectively. The number of days [Correct to one decimal place] required to complete the work if both A an"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q016",
+      "paperId": "rrb-je-2024-18-dec-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q012",
+      "reason": "normalized_text_match",
+      "textPreview": "The average price of three items of furniture is Rs 16890. If their prices are in the ratio 3:5:7, the price of the cheapest item (in Rs) is"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q020",
+      "paperId": "rrb-je-2024-18-dec-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q082",
+      "reason": "normalized_text_match",
+      "textPreview": "If the mean proportional of P and 125 is 100, then find the value of P."
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q024",
+      "paperId": "rrb-je-2024-18-dec-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q014",
+      "reason": "normalized_text_match",
+      "textPreview": "If A's salary is 72 % more than that of B, then how much percent is B's salary less than that of A (correct to 2 decimal places)?"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q038",
+      "paperId": "rrb-je-2024-18-dec-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q009",
+      "reason": "normalized_text_match",
+      "textPreview": "Two taps can fill a cistern in 2 hours and 51 hours respectively. A third tap can empty it in 51 hours. How long (in hours) will it take to fill the empty ciste"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q050",
+      "paperId": "rrb-je-2024-18-dec-shift-2",
+      "matchedExistingId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q045",
+      "reason": "normalized_text_match",
+      "textPreview": "5 is related to 26 following a certain logic. Following the same logic, 12 is related to 145. To which of the following is 13 related, following the same logic?"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q052",
+      "paperId": "rrb-je-2024-18-dec-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q089",
+      "reason": "normalized_text_match",
+      "textPreview": "Find the simple interest (in closest integral ₹) on ₹4000 at 5.25% per annum rate of interest for the period from 4 February 2024 to 5 April 2024"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q065",
+      "paperId": "rrb-je-2024-18-dec-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q041",
+      "reason": "exact_text_match",
+      "textPreview": "Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which letter-cluster"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q073",
+      "paperId": "rrb-je-2024-18-dec-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q023",
+      "reason": "normalized_text_match",
+      "textPreview": "A number when increased by 50 %', gives 2880. The number is:"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q077",
+      "paperId": "rrb-je-2024-18-dec-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q003",
+      "reason": "normalized_text_match",
+      "textPreview": "If at same rate of interest, in 2 years, the simple interest is ₹56 and compound interest is ₹58, then what is the principal (in ₹)?"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q079",
+      "paperId": "rrb-je-2024-18-dec-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q041",
+      "reason": "exact_text_match",
+      "textPreview": "Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which letter-cluster"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q093",
+      "paperId": "rrb-je-2024-18-dec-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q012",
+      "reason": "normalized_text_match",
+      "textPreview": "The average price of three items of furniture is Rs 16830. If their prices are in the ratio 3:5:7, the price of the cheapest item (in Rs) is"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q095",
+      "paperId": "rrb-je-2024-18-dec-shift-2",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q002",
+      "reason": "normalized_text_match",
+      "textPreview": "What should come in place of the question mark (?) in the given series? 29 38 51 68 89 ?"
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q100",
+      "paperId": "rrb-je-2024-18-dec-shift-2",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q002",
+      "reason": "normalized_text_match",
+      "textPreview": "What should come in place of the question mark (?) in the given series? 4 24 120 480 ? 2880"
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-27:shift-01:q019",
+      "paperId": "rrb-ntpc-2026-27-mar-shift-1",
+      "matchedExistingId": "rrb-ntpc:2026:24mar-s3:q024",
+      "reason": "normalized_text_match",
+      "textPreview": "What should come in place of '?' in the given series?\n80 55 39 30 26 ?"
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-27:shift-01:q045",
+      "paperId": "rrb-ntpc-2026-27-mar-shift-1",
+      "matchedExistingId": "rrb:ntpc:2026:cbt-1:2026-03-27:shift-01:q040",
+      "reason": "exact_text_match",
+      "textPreview": "Based on the English alphabetical order, three of the following four letter cluster pairs are alike in a certain way and thus form a group. Which is the one tha"
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-27:shift-01:q049",
+      "paperId": "rrb-ntpc-2026-27-mar-shift-1",
+      "matchedExistingId": "rrb-ntpc:2026:24mar-s3:q006",
+      "reason": "normalized_text_match",
+      "textPreview": "100 men have provisions for 27 days. If 25 men have left, for how many days the same provisions would last for the remaining men?"
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-27:shift-01:q059",
+      "paperId": "rrb-ntpc-2026-27-mar-shift-1",
+      "matchedExistingId": "ssc-cgl:2024:23sep-s2:q063",
+      "reason": "normalized_text_match",
+      "textPreview": "Simplify: (∛5832 / ∜256) × 2/54 × 54"
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-27:shift-01:q066",
+      "paperId": "rrb-ntpc-2026-27-mar-shift-1",
+      "matchedExistingId": "rrb-ntpc:2026:24mar-s3:q024",
+      "reason": "normalized_text_match",
+      "textPreview": "What should come in place of '?' in the given series?\n44 50 62 80 104 ?"
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-27:shift-01:q074",
+      "paperId": "rrb-ntpc-2026-27-mar-shift-1",
+      "matchedExistingId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q045",
+      "reason": "normalized_text_match",
+      "textPreview": "12 is related to 63 following a certain logic. Following the same logic, 21 is related to 108. To which of the following is 26 related, following the same logic"
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-27:shift-01:q083",
+      "paperId": "rrb-ntpc-2026-27-mar-shift-1",
+      "matchedExistingId": "rrb-ntpc:2026:24mar-s3:q075",
+      "reason": "normalized_text_match",
+      "textPreview": "There are 85 members in group A, 23 members in group B and 42 members in group C. All the members of these groups went to a restaurant. The average amounts spen"
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-27:shift-01:q089",
+      "paperId": "rrb-ntpc-2026-27-mar-shift-1",
+      "matchedExistingId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q010",
+      "reason": "normalized_text_match",
+      "textPreview": "In the following number-pairs, the second number is obtained by applying certain mathematical operations to the first number. Select the set in which the number"
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q014",
+      "paperId": "rrb-group-d-2025-27-nov-shift-1",
+      "matchedExistingId": "ssc-cgl:2024:24sep-s1:q043",
+      "reason": "exact_text_match",
+      "textPreview": "Which of the following statements is correct?"
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q044",
+      "paperId": "rrb-group-d-2025-27-nov-shift-1",
+      "matchedExistingId": "rrb-group-d:2025:14dec-s2:q050",
+      "reason": "normalized_text_match",
+      "textPreview": "1/20 is what percentage of 10/40?"
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q052",
+      "paperId": "rrb-group-d-2025-27-nov-shift-1",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q002",
+      "reason": "normalized_text_match",
+      "textPreview": "What should come in place of the question mark (?) in the given series?\n991 989 985 979 971 ?"
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q056",
+      "paperId": "rrb-group-d-2025-27-nov-shift-1",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q002",
+      "reason": "normalized_text_match",
+      "textPreview": "What should come in place of the question mark (?) in the given series?\n616 610 612 606 608 ?"
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q063",
+      "paperId": "rrb-group-d-2025-27-nov-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q059",
+      "reason": "exact_text_match",
+      "textPreview": "Based on the English alphabetical order, three of the following four letter-clusters are alike in a certain way and thus form a group. Which letter-cluster DOES"
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q064",
+      "paperId": "rrb-group-d-2025-27-nov-shift-1",
+      "matchedExistingId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q060",
+      "reason": "normalized_text_match",
+      "textPreview": "If + means −, − means ×, × means ÷ and ÷ means +, then what will come in place of the question mark (?) in the following equation?\n173 − 3 ÷ 282 + 164 × 4 = ?"
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q073",
+      "paperId": "rrb-group-d-2025-27-nov-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q059",
+      "reason": "exact_text_match",
+      "textPreview": "Based on the English alphabetical order, three of the following four letter-clusters are alike in a certain way and thus form a group. Which letter-cluster DOES"
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q077",
+      "paperId": "rrb-group-d-2025-27-nov-shift-1",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q002",
+      "reason": "normalized_text_match",
+      "textPreview": "What should come in place of the question mark (?) in the given series?\n61 85 109 133 157 ?"
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-28:shift-01:q030",
+      "paperId": "rrb-group-d-2025-28-nov-shift-1",
+      "matchedExistingId": "ssc:cgl:2026:tier-1:2026-10-01:shift-02:q056",
+      "reason": "normalized_text_match",
+      "textPreview": "Which of the following numbers is divisible by 7?"
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-28:shift-01:q042",
+      "paperId": "rrb-group-d-2025-28-nov-shift-1",
+      "matchedExistingId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q040",
+      "reason": "normalized_text_match",
+      "textPreview": "P is any point inside the rectangle ABCD. If PA = 85 cm, PB = 65 cm and PC = 5 cm, then the length of PD (in cm) is equal to:"
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-28:shift-01:q045",
+      "paperId": "rrb-group-d-2025-28-nov-shift-1",
+      "matchedExistingId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q028",
+      "reason": "normalized_text_match",
+      "textPreview": "A and B working together can do a piece of work in 6 days. B alone can do the same work in 9 days. How long (in days) will A alone take to do double the work?"
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-28:shift-01:q063",
+      "paperId": "rrb-group-d-2025-28-nov-shift-1",
+      "matchedExistingId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q060",
+      "reason": "normalized_text_match",
+      "textPreview": "If + means ÷, − means ×, × means −, and ÷ means +, then what will come in place of the question mark (?) in the following equation?\n639 + 9 × 6 − 44 ÷ 279 = ?"
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-28:shift-01:q065",
+      "paperId": "rrb-group-d-2025-28-nov-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q041",
+      "reason": "exact_text_match",
+      "textPreview": "Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which letter-cluster"
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-28:shift-01:q066",
+      "paperId": "rrb-group-d-2025-28-nov-shift-1",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q002",
+      "reason": "normalized_text_match",
+      "textPreview": "What should come in place of the question mark (?) in the given series?\n747 740 732 723 713 ?"
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-28:shift-01:q069",
+      "paperId": "rrb-group-d-2025-28-nov-shift-1",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q002",
+      "reason": "normalized_text_match",
+      "textPreview": "What should come in place of the question mark (?) in the given series?\n5 15 26 38 51 ?"
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-28:shift-01:q073",
+      "paperId": "rrb-group-d-2025-28-nov-shift-1",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q002",
+      "reason": "normalized_text_match",
+      "textPreview": "What should come in place of the question mark (?) in the given series?\n29 49 69 89 109 ?"
+    }
+  ],
+  "semanticOverlapFlags": [
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q009",
+      "paperId": "rrb-je-2024-16-dec-shift-3",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q019",
+      "jaccardSimilarity": 0.929
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q041",
+      "paperId": "rrb-je-2024-16-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q031",
+      "jaccardSimilarity": 0.783
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q033",
+      "paperId": "rrb-je-2024-18-dec-shift-1",
+      "matchedExistingId": "rrb-ntpc:2026:24mar-s3:q019",
+      "jaccardSimilarity": 0.786
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q045",
+      "paperId": "rrb-je-2024-18-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q094",
+      "jaccardSimilarity": 0.733
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q050",
+      "paperId": "rrb-je-2024-18-dec-shift-1",
+      "matchedExistingId": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q019",
+      "jaccardSimilarity": 0.867
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q059",
+      "paperId": "rrb-je-2024-18-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q041",
+      "jaccardSimilarity": 0.87
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q062",
+      "paperId": "rrb-je-2024-18-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q072",
+      "jaccardSimilarity": 0.882
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q075",
+      "paperId": "rrb-je-2024-18-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q082",
+      "jaccardSimilarity": 0.905
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q085",
+      "paperId": "rrb-je-2024-18-dec-shift-1",
+      "matchedExistingId": "ssc-cgl:2024:17sep-s2:q054",
+      "jaccardSimilarity": 0.75
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q089",
+      "paperId": "rrb-je-2024-18-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q019",
+      "jaccardSimilarity": 1.0
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q008",
+      "paperId": "rrb-ntpc-2026-17-mar-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q033",
+      "jaccardSimilarity": 0.929
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q014",
+      "paperId": "rrb-ntpc-2026-17-mar-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q033",
+      "jaccardSimilarity": 0.929
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q022",
+      "paperId": "rrb-ntpc-2026-17-mar-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q062",
+      "jaccardSimilarity": 0.824
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q026",
+      "paperId": "rrb-ntpc-2026-17-mar-shift-2",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q041",
+      "jaccardSimilarity": 0.773
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q028",
+      "paperId": "rrb-ntpc-2026-17-mar-shift-2",
+      "matchedExistingId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q022",
+      "jaccardSimilarity": 0.882
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q034",
+      "paperId": "rrb-ntpc-2026-17-mar-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q033",
+      "jaccardSimilarity": 0.933
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q035",
+      "paperId": "rrb-ntpc-2026-17-mar-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q059",
+      "jaccardSimilarity": 1.0
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q038",
+      "paperId": "rrb-ntpc-2026-17-mar-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q041",
+      "jaccardSimilarity": 0.955
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q045",
+      "paperId": "rrb-ntpc-2026-17-mar-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q035",
+      "jaccardSimilarity": 0.952
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q053",
+      "paperId": "rrb-ntpc-2026-17-mar-shift-2",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q007",
+      "jaccardSimilarity": 0.829
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q054",
+      "paperId": "rrb-ntpc-2026-17-mar-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q094",
+      "jaccardSimilarity": 0.733
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q064",
+      "paperId": "rrb-ntpc-2026-17-mar-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q094",
+      "jaccardSimilarity": 0.733
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q070",
+      "paperId": "rrb-ntpc-2026-17-mar-shift-2",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q070",
+      "jaccardSimilarity": 0.786
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q089",
+      "paperId": "rrb-ntpc-2026-17-mar-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q062",
+      "jaccardSimilarity": 0.882
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q099",
+      "paperId": "rrb-ntpc-2026-17-mar-shift-2",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q041",
+      "jaccardSimilarity": 0.947
+    },
+    {
+      "candidateId": "ssc:gd:2025:cbe:2025-02-20:shift-01:q007",
+      "paperId": "ssc-gd-2025-20-feb-shift-1",
+      "matchedExistingId": "ssc-cgl:2024:24sep-s1:q012",
+      "jaccardSimilarity": 0.917
+    },
+    {
+      "candidateId": "ssc:gd:2025:cbe:2025-02-20:shift-01:q016",
+      "paperId": "ssc-gd-2025-20-feb-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q059",
+      "jaccardSimilarity": 0.955
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q002",
+      "paperId": "rrb-je-2024-18-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q072",
+      "jaccardSimilarity": 0.889
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q017",
+      "paperId": "rrb-je-2024-18-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q094",
+      "jaccardSimilarity": 0.733
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q023",
+      "paperId": "rrb-je-2024-18-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q004",
+      "jaccardSimilarity": 0.818
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q030",
+      "paperId": "rrb-je-2024-18-dec-shift-3",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q049",
+      "jaccardSimilarity": 0.818
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q032",
+      "paperId": "rrb-je-2024-18-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q062",
+      "jaccardSimilarity": 1.0
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q066",
+      "paperId": "rrb-je-2024-18-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q065",
+      "jaccardSimilarity": 0.889
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q080",
+      "paperId": "rrb-je-2024-18-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q093",
+      "jaccardSimilarity": 0.864
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q091",
+      "paperId": "rrb-je-2024-18-dec-shift-3",
+      "matchedExistingId": "rrb-ntpc:2026:24mar-s3:q016",
+      "jaccardSimilarity": 1.0
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q097",
+      "paperId": "rrb-je-2024-18-dec-shift-3",
+      "matchedExistingId": "rrb-alp:2026:13feb-s1:q004",
+      "jaccardSimilarity": 0.727
+    },
+    {
+      "candidateId": "ssc:cpo:2026:paper-1:2026-11-23:shift-03:q005",
+      "paperId": "ssc-cpo-2026-23-nov-shift-3",
+      "matchedExistingId": "ssc:cgl:2026:tier-1:2026-10-01:shift-02:q007",
+      "jaccardSimilarity": 1.0
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q011",
+      "paperId": "rrb-je-2024-17-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q030",
+      "jaccardSimilarity": 0.75
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q025",
+      "paperId": "rrb-je-2024-17-dec-shift-3",
+      "matchedExistingId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q014",
+      "jaccardSimilarity": 1.0
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q042",
+      "paperId": "rrb-je-2024-17-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q059",
+      "jaccardSimilarity": 0.952
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q043",
+      "paperId": "rrb-je-2024-17-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q094",
+      "jaccardSimilarity": 0.733
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q044",
+      "paperId": "rrb-je-2024-17-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q012",
+      "jaccardSimilarity": 0.8
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q079",
+      "paperId": "rrb-je-2024-17-dec-shift-3",
+      "matchedExistingId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q045",
+      "jaccardSimilarity": 0.833
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q082",
+      "paperId": "rrb-je-2024-17-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q002",
+      "jaccardSimilarity": 0.75
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q086",
+      "paperId": "rrb-je-2024-17-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q002",
+      "jaccardSimilarity": 0.941
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q090",
+      "paperId": "rrb-je-2024-17-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q031",
+      "jaccardSimilarity": 0.867
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q093",
+      "paperId": "rrb-je-2024-17-dec-shift-3",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q057",
+      "jaccardSimilarity": 0.783
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q003",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q094",
+      "jaccardSimilarity": 0.733
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q016",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb-ntpc:2026:24mar-s3:q091",
+      "jaccardSimilarity": 0.846
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q028",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q094",
+      "jaccardSimilarity": 0.733
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q043",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q030",
+      "jaccardSimilarity": 0.75
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q065",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q035",
+      "jaccardSimilarity": 1.0
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q068",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q022",
+      "jaccardSimilarity": 0.938
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q071",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q008",
+      "jaccardSimilarity": 0.824
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q082",
+      "paperId": "rrb-je-2024-17-dec-shift-1",
+      "matchedExistingId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q008",
+      "jaccardSimilarity": 0.923
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q002",
+      "paperId": "rrb-je-2024-18-dec-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q094",
+      "jaccardSimilarity": 0.733
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q005",
+      "paperId": "rrb-je-2024-18-dec-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q035",
+      "jaccardSimilarity": 1.0
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q008",
+      "paperId": "rrb-je-2024-18-dec-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q075",
+      "jaccardSimilarity": 0.818
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q039",
+      "paperId": "rrb-je-2024-18-dec-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q031",
+      "jaccardSimilarity": 0.909
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q041",
+      "paperId": "rrb-je-2024-18-dec-shift-2",
+      "matchedExistingId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q034",
+      "jaccardSimilarity": 0.824
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q042",
+      "paperId": "rrb-je-2024-18-dec-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q071",
+      "jaccardSimilarity": 0.812
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q048",
+      "paperId": "rrb-je-2024-18-dec-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q082",
+      "jaccardSimilarity": 0.944
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q060",
+      "paperId": "rrb-je-2024-18-dec-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q072",
+      "jaccardSimilarity": 0.941
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q066",
+      "paperId": "rrb-je-2024-18-dec-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q052",
+      "jaccardSimilarity": 0.9
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q070",
+      "paperId": "rrb-je-2024-18-dec-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-17:shift-01:q016",
+      "jaccardSimilarity": 1.0
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q083",
+      "paperId": "rrb-je-2024-18-dec-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q093",
+      "jaccardSimilarity": 0.773
+    },
+    {
+      "candidateId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q097",
+      "paperId": "rrb-je-2024-18-dec-shift-2",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q094",
+      "jaccardSimilarity": 0.733
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-27:shift-01:q001",
+      "paperId": "rrb-ntpc-2026-27-mar-shift-1",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q049",
+      "jaccardSimilarity": 0.818
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-27:shift-01:q008",
+      "paperId": "rrb-ntpc-2026-27-mar-shift-1",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q007",
+      "jaccardSimilarity": 0.829
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-27:shift-01:q022",
+      "paperId": "rrb-ntpc-2026-27-mar-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q014",
+      "jaccardSimilarity": 1.0
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-27:shift-01:q032",
+      "paperId": "rrb-ntpc-2026-27-mar-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q093",
+      "jaccardSimilarity": 0.85
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-27:shift-01:q040",
+      "paperId": "rrb-ntpc-2026-27-mar-shift-1",
+      "matchedExistingId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q038",
+      "jaccardSimilarity": 0.955
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-27:shift-01:q048",
+      "paperId": "rrb-ntpc-2026-27-mar-shift-1",
+      "matchedExistingId": "rrb-ntpc:2026:16mar-s1:q005",
+      "jaccardSimilarity": 0.812
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-27:shift-01:q051",
+      "paperId": "rrb-ntpc-2026-27-mar-shift-1",
+      "matchedExistingId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q043",
+      "jaccardSimilarity": 0.917
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-27:shift-01:q067",
+      "paperId": "rrb-ntpc-2026-27-mar-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q094",
+      "jaccardSimilarity": 0.733
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-27:shift-01:q070",
+      "paperId": "rrb-ntpc-2026-27-mar-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q094",
+      "jaccardSimilarity": 0.733
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-27:shift-01:q071",
+      "paperId": "rrb-ntpc-2026-27-mar-shift-1",
+      "matchedExistingId": "rrb:ntpc:2026:cbt-1:2026-03-27:shift-01:q003",
+      "jaccardSimilarity": 1.0
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-27:shift-01:q085",
+      "paperId": "rrb-ntpc-2026-27-mar-shift-1",
+      "matchedExistingId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q046",
+      "jaccardSimilarity": 0.909
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-27:shift-01:q092",
+      "paperId": "rrb-ntpc-2026-27-mar-shift-1",
+      "matchedExistingId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q045",
+      "jaccardSimilarity": 0.952
+    },
+    {
+      "candidateId": "rrb:ntpc:2026:cbt-1:2026-03-27:shift-01:q093",
+      "paperId": "rrb-ntpc-2026-27-mar-shift-1",
+      "matchedExistingId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q014",
+      "jaccardSimilarity": 0.812
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q037",
+      "paperId": "rrb-group-d-2025-27-nov-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q090",
+      "jaccardSimilarity": 0.909
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q050",
+      "paperId": "rrb-group-d-2025-27-nov-shift-1",
+      "matchedExistingId": "rrb-group-d:2025:14dec-s2:q031",
+      "jaccardSimilarity": 0.9
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q051",
+      "paperId": "rrb-group-d-2025-27-nov-shift-1",
+      "matchedExistingId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q089",
+      "jaccardSimilarity": 0.842
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q057",
+      "paperId": "rrb-group-d-2025-27-nov-shift-1",
+      "matchedExistingId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q051",
+      "jaccardSimilarity": 0.81
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q062",
+      "paperId": "rrb-group-d-2025-27-nov-shift-1",
+      "matchedExistingId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q051",
+      "jaccardSimilarity": 0.947
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q067",
+      "paperId": "rrb-group-d-2025-27-nov-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q007",
+      "jaccardSimilarity": 0.778
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q068",
+      "paperId": "rrb-group-d-2025-27-nov-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-16:shift-03:q072",
+      "jaccardSimilarity": 0.85
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q069",
+      "paperId": "rrb-group-d-2025-27-nov-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q042",
+      "jaccardSimilarity": 0.75
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q071",
+      "paperId": "rrb-group-d-2025-27-nov-shift-1",
+      "matchedExistingId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q069",
+      "jaccardSimilarity": 0.765
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q079",
+      "paperId": "rrb-group-d-2025-27-nov-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-02:q042",
+      "jaccardSimilarity": 0.765
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-28:shift-01:q035",
+      "paperId": "rrb-group-d-2025-28-nov-shift-1",
+      "matchedExistingId": "rrb-group-d:2025:14dec-s2:q031",
+      "jaccardSimilarity": 1.0
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-28:shift-01:q048",
+      "paperId": "rrb-group-d-2025-28-nov-shift-1",
+      "matchedExistingId": "ssc:cgl:2026:tier-1:2026-10-23:shift-01:q064",
+      "jaccardSimilarity": 0.8
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-28:shift-01:q049",
+      "paperId": "rrb-group-d-2025-28-nov-shift-1",
+      "matchedExistingId": "ssc:gd:2025:cbe:2025-02-20:shift-01:q053",
+      "jaccardSimilarity": 0.882
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-28:shift-01:q054",
+      "paperId": "rrb-group-d-2025-28-nov-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-01:q059",
+      "jaccardSimilarity": 0.909
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-28:shift-01:q060",
+      "paperId": "rrb-group-d-2025-28-nov-shift-1",
+      "matchedExistingId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q051",
+      "jaccardSimilarity": 0.947
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-28:shift-01:q062",
+      "paperId": "rrb-group-d-2025-28-nov-shift-1",
+      "matchedExistingId": "rrb:ntpc:2026:cbt-1:2026-03-17:shift-02:q045",
+      "jaccardSimilarity": 0.818
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-28:shift-01:q064",
+      "paperId": "rrb-group-d-2025-28-nov-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-18:shift-03:q008",
+      "jaccardSimilarity": 0.778
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-28:shift-01:q068",
+      "paperId": "rrb-group-d-2025-28-nov-shift-1",
+      "matchedExistingId": "rrb:je:2024:cbt-1:2024-12-17:shift-03:q100",
+      "jaccardSimilarity": 0.833
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-28:shift-01:q070",
+      "paperId": "rrb-group-d-2025-28-nov-shift-1",
+      "matchedExistingId": "rrb:group-d:2025:cbt:2025-11-28:shift-01:q060",
+      "jaccardSimilarity": 0.895
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-28:shift-01:q071",
+      "paperId": "rrb-group-d-2025-28-nov-shift-1",
+      "matchedExistingId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q068",
+      "jaccardSimilarity": 0.95
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-28:shift-01:q078",
+      "paperId": "rrb-group-d-2025-28-nov-shift-1",
+      "matchedExistingId": "rrb:group-d:2025:cbt:2025-11-27:shift-01:q062",
+      "jaccardSimilarity": 0.9
+    },
+    {
+      "candidateId": "rrb:group-d:2025:cbt:2025-11-28:shift-01:q080",
+      "paperId": "rrb-group-d-2025-28-nov-shift-1",
+      "matchedExistingId": "rrb:group-d:2025:cbt:2025-11-28:shift-01:q068",
+      "jaccardSimilarity": 1.0
+    }
+  ]
+}

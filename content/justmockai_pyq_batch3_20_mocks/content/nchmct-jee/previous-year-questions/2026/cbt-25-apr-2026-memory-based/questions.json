@@ -1,0 +1,1168 @@
+[
+  {
+    "id": "nchmct:jee:2026:cbt:2026-04-25:q001",
+    "chapterId": "english",
+    "topicId": "antonyms",
+    "objective": "Test vocabulary antonym recognition",
+    "difficulty": "easy",
+    "text": "Choose the antonym of 'Ephemeral'.",
+    "options": [
+      "Eternal",
+      "Short-lived",
+      "Transparent",
+      "Energetic"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (Eternal).\n\nPlain-English Breakdown: In simple words, 'ephemeral' means something that lasts only a very short time—like a morning mist or a trending meme that disappears tomorrow. The exact opposite is 'eternal', which means lasting forever without an end. (Tip: 'Short-lived' is actually a synonym, not an antonym!)\n\nA. Correct. Correct: 'Eternal' means permanent or lasting forever—the exact opposite of short-lived.\n\nB. Incorrect. Incorrect: 'Short-lived' means the same thing as ephemeral (a synonym, not an antonym).\n\nC. Incorrect. Incorrect: 'Transparent' means see-through or clear; it has nothing to do with how long something lasts.\n\nD. Incorrect. Incorrect: 'Energetic' means full of energy and active; it does not contrast with duration.",
+    "optionRationales": [
+      "Correct: 'Eternal' means permanent or lasting forever—the exact opposite of short-lived.",
+      "Incorrect: 'Short-lived' means the same thing as ephemeral (a synonym, not an antonym).",
+      "Incorrect: 'Transparent' means see-through or clear; it has nothing to do with how long something lasts.",
+      "Incorrect: 'Energetic' means full of energy and active; it does not contrast with duration."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://www.toprankers.com/nchmct-jee-2026-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2026,
+      "date": "2026-04-25",
+      "shift": "Single Shift",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 1,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_memory_based",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2026-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2026:cbt:2026-04-25:q002",
+    "chapterId": "english",
+    "topicId": "fill-in-the-blanks",
+    "objective": "Test contextual adverb usage",
+    "difficulty": "easy",
+    "text": "Fill in the blank: The hotel manager spoke ______ to calm the angry guest.",
+    "options": [
+      "rudely",
+      "softly",
+      "harshly",
+      "vaguely"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (softly).\n\nPlain-English Breakdown: Think about what happens in real life when someone is upset at a hotel desk. If you shout back or speak harshly, the situation gets worse. Speaking 'softly' (calmly and gently) cools tempers down and shows hospitality.\n\nA. Incorrect. Incorrect: Speaking rudely escalates an argument instead of calming the guest.\n\nB. Correct. Correct: Speaking softly and calmly is the right way to defuse anger in hospitality.\n\nC. Incorrect. Incorrect: Harsh language sounds aggressive and makes an upset guest angrier.\n\nD. Incorrect. Incorrect: 'Vaguely' means unclearly, which confuses the guest instead of reassuring them.",
+    "optionRationales": [
+      "Incorrect: Speaking rudely escalates an argument instead of calming the guest.",
+      "Correct: Speaking softly and calmly is the right way to defuse anger in hospitality.",
+      "Incorrect: Harsh language sounds aggressive and makes an upset guest angrier.",
+      "Incorrect: 'Vaguely' means unclearly, which confuses the guest instead of reassuring them."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://www.toprankers.com/nchmct-jee-2026-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2026,
+      "date": "2026-04-25",
+      "shift": "Single Shift",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 2,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_memory_based",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2026-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2026:cbt:2026-04-25:q003",
+    "chapterId": "english",
+    "topicId": "error-detection",
+    "objective": "Test subject-verb agreement with 'each'",
+    "difficulty": "easy",
+    "text": "Identify the part with an error: \"Each of the students / have submitted / their assignments / on time.\"",
+    "options": [
+      "Each of the students",
+      "have submitted",
+      "their assignments",
+      "No error"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (have submitted).\n\nPlain-English Breakdown: Here's the simple grammar rule: 'Each' ALWAYS talks about one person at a time, so it takes a singular verb. Even though 'students' is plural right next to it, the true subject is 'Each'. So 'have submitted' should be 'has submitted'.\n\nA. Incorrect. Incorrect: 'Each of the students' is grammatically fine as the subject phrase.\n\nB. Correct. Correct: Since 'Each' is singular, it needs the singular verb 'has submitted', not 'have submitted'.\n\nC. Incorrect. Incorrect: In standard competitive exams, the primary error tested here is the verb 'have submitted'.\n\nD. Incorrect. Incorrect: There is a clear subject-verb agreement mistake in part (B).",
+    "optionRationales": [
+      "Incorrect: 'Each of the students' is grammatically fine as the subject phrase.",
+      "Correct: Since 'Each' is singular, it needs the singular verb 'has submitted', not 'have submitted'.",
+      "Incorrect: In standard competitive exams, the primary error tested here is the verb 'have submitted'.",
+      "Incorrect: There is a clear subject-verb agreement mistake in part (B)."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://www.toprankers.com/nchmct-jee-2026-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2026,
+      "date": "2026-04-25",
+      "shift": "Single Shift",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 3,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_memory_based",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2026-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2026:cbt:2026-04-25:q004",
+    "chapterId": "english",
+    "topicId": "one-word-substitution",
+    "objective": "Test vocabulary one-word substitution",
+    "difficulty": "easy",
+    "text": "One-word substitution: A person who loves and collects books.",
+    "options": [
+      "Philatelist",
+      "Bibliophile",
+      "Orator",
+      "Somnambulist"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (Bibliophile).\n\nPlain-English Breakdown: Break the word 'bibliophile' into two everyday root parts: 'biblio-' means book (like Bible or bibliography) and '-phile' means lover. Put them together and you literally get 'book lover'!\n\nA. Incorrect. Incorrect: A philatelist is someone who collects postage stamps, not books.\n\nB. Correct. Correct: 'Biblio' (books) + 'phile' (lover) = a person who loves and collects books.\n\nC. Incorrect. Incorrect: An orator is a skilled public speaker.\n\nD. Incorrect. Incorrect: A somnambulist is someone who walks in their sleep.",
+    "optionRationales": [
+      "Incorrect: A philatelist is someone who collects postage stamps, not books.",
+      "Correct: 'Biblio' (books) + 'phile' (lover) = a person who loves and collects books.",
+      "Incorrect: An orator is a skilled public speaker.",
+      "Incorrect: A somnambulist is someone who walks in their sleep."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://www.toprankers.com/nchmct-jee-2026-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2026,
+      "date": "2026-04-25",
+      "shift": "Single Shift",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 4,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_memory_based",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2026-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2026:cbt:2026-04-25:q005",
+    "chapterId": "english",
+    "topicId": "para-jumbles",
+    "objective": "Test logical sentence rearrangement",
+    "difficulty": "easy",
+    "text": "Rearrange: P: in the hospitality industry / Q: good communication skills / R: are extremely important / S: for career growth.",
+    "options": [
+      "QPSR",
+      "QRPS",
+      "PQRS",
+      "RQPS"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (QRPS).\n\nPlain-English Breakdown: Read it like you would naturally speak a sentence: start with the subject ('Q: good communication skills'), follow with the verb ('R: are extremely important'), then say where ('P: in the hospitality industry'), and finish with why ('S: for career growth'). Together: 'Good communication skills are extremely important in the hospitality industry for career growth.'\n\nA. Incorrect. Incorrect: 'QPSR' puts the prepositional phrase between the subject and the verb awkwardly.\n\nB. Correct. Correct: 'QRPS' forms a clean, natural English sentence: subject + verb + context + purpose.\n\nC. Incorrect. Incorrect: Starting with 'in the hospitality industry' leaves 'good communication skills' awkwardly positioned.\n\nD. Incorrect. Incorrect: Starting a sentence with 'are extremely important' makes no grammatical sense.",
+    "optionRationales": [
+      "Incorrect: 'QPSR' puts the prepositional phrase between the subject and the verb awkwardly.",
+      "Correct: 'QRPS' forms a clean, natural English sentence: subject + verb + context + purpose.",
+      "Incorrect: Starting with 'in the hospitality industry' leaves 'good communication skills' awkwardly positioned.",
+      "Incorrect: Starting a sentence with 'are extremely important' makes no grammatical sense."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://www.toprankers.com/nchmct-jee-2026-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2026,
+      "date": "2026-04-25",
+      "shift": "Single Shift",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 5,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_memory_based",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2026-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2026:cbt:2026-04-25:q006",
+    "chapterId": "service-sector-aptitude",
+    "topicId": "front-office-handling",
+    "objective": "Test guest-first problem solving at check-in",
+    "difficulty": "easy",
+    "text": "A guest at check-in realises they forgot their ID proof. What should the front desk do FIRST?",
+    "options": [
+      "Deny check-in immediately",
+      "Politely explain policy & suggest alternatives like DigiLocker",
+      "Call the police",
+      "Ask for a cash deposit instead"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (Politely explain policy & suggest alternatives like DigiLocker).\n\nPlain-English Breakdown: Golden rule of hospitality: follow the rules, yes, but always be polite and helpful first! Government rules require valid ID, so you can't just skip it for cash. Instead, calmly explain the policy and help the guest find an approved alternative like DigiLocker or an email copy of a valid ID.\n\nA. Incorrect. Incorrect: Flatly denying check-in immediately sounds cold and turns away a guest without helping.\n\nB. Correct. Correct: Polite explanation plus a practical, legal alternative (like DigiLocker) balances rule compliance with great service.\n\nC. Incorrect. Incorrect: Forgetting an ID is an honest mistake, not a crime—calling the police is completely over-the-top.\n\nD. Incorrect. Incorrect: Taking cash instead of ID violates government check-in and security regulations.",
+    "optionRationales": [
+      "Incorrect: Flatly denying check-in immediately sounds cold and turns away a guest without helping.",
+      "Correct: Polite explanation plus a practical, legal alternative (like DigiLocker) balances rule compliance with great service.",
+      "Incorrect: Forgetting an ID is an honest mistake, not a crime—calling the police is completely over-the-top.",
+      "Incorrect: Taking cash instead of ID violates government check-in and security regulations."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://www.toprankers.com/nchmct-jee-2026-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2026,
+      "date": "2026-04-25",
+      "shift": "Single Shift",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 6,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_memory_based",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2026-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2026:cbt:2026-04-25:q007",
+    "chapterId": "service-sector-aptitude",
+    "topicId": "housekeeping",
+    "objective": "Test core hospitality competency awareness",
+    "difficulty": "easy",
+    "text": "Which quality is MOST important for a housekeeping staff member?",
+    "options": [
+      "Aggressiveness",
+      "Attention to detail",
+      "Public speaking",
+      "Accounting skills"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (Attention to detail).\n\nPlain-English Breakdown: Imagine walking into a 5-star hotel room. You notice instantly if there's a stray hair on the pillow, dust on a switch, or a missing towel. That's why 'attention to detail'—spotting tiny things before the guest does—is the number one superpower of great housekeeping.\n\nA. Incorrect. Incorrect: Aggressiveness has no place in a warm, welcoming hotel environment.\n\nB. Correct. Correct: Spotless rooms depend on catching even small flaws—attention to detail is essential.\n\nC. Incorrect. Incorrect: Public speaking matters more for events or guest relations, not behind-the-scenes room upkeep.\n\nD. Incorrect. Incorrect: Accounting belongs to the finance department, not housekeeping.",
+    "optionRationales": [
+      "Incorrect: Aggressiveness has no place in a warm, welcoming hotel environment.",
+      "Correct: Spotless rooms depend on catching even small flaws—attention to detail is essential.",
+      "Incorrect: Public speaking matters more for events or guest relations, not behind-the-scenes room upkeep.",
+      "Incorrect: Accounting belongs to the finance department, not housekeeping."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://www.toprankers.com/nchmct-jee-2026-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2026,
+      "date": "2026-04-25",
+      "shift": "Single Shift",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 7,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_memory_based",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2026-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2026:cbt:2026-04-25:q008",
+    "chapterId": "service-sector-aptitude",
+    "topicId": "restaurant-service",
+    "objective": "Test walk-in guest management",
+    "difficulty": "easy",
+    "text": "If a restaurant is completely full, how should you handle a walk-in guest?",
+    "options": [
+      "Say 'No tables' and ignore",
+      "Apologise, offer wait time + lounge seating",
+      "Ask them to leave",
+      "Complain to the manager"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (Apologise, offer wait time + lounge seating).\n\nPlain-English Breakdown: A full restaurant is a good problem to have—as long as you don't make waiting guests feel unwelcome. Acknowledge them warmly, apologise for the wait, give an honest time estimate, and offer a comfortable place to sit (or a menu/water) while they wait.\n\nA. Incorrect. Incorrect: Ignoring a guest after saying 'No tables' is rude and loses future business.\n\nB. Correct. Correct: Warm apology, transparent wait time, and comfortable seating keeps the guest happy and loyal.\n\nC. Incorrect. Incorrect: Asking a paying customer to leave damages the restaurant's reputation immediately.\n\nD. Incorrect. Incorrect: Complaining doesn't solve the guest's problem at the door.",
+    "optionRationales": [
+      "Incorrect: Ignoring a guest after saying 'No tables' is rude and loses future business.",
+      "Correct: Warm apology, transparent wait time, and comfortable seating keeps the guest happy and loyal.",
+      "Incorrect: Asking a paying customer to leave damages the restaurant's reputation immediately.",
+      "Incorrect: Complaining doesn't solve the guest's problem at the door."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://www.toprankers.com/nchmct-jee-2026-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2026,
+      "date": "2026-04-25",
+      "shift": "Single Shift",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 8,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_memory_based",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2026-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2026:cbt:2026-04-25:q009",
+    "chapterId": "service-sector-aptitude",
+    "topicId": "guest-relations",
+    "objective": "Test online reputation management",
+    "difficulty": "easy",
+    "text": "A guest posts a negative review online about food quality. Best immediate action?",
+    "options": [
+      "Delete the review",
+      "Respond publicly, apologise, and ask to connect offline",
+      "Argue in comments",
+      "Ignore it"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (Respond publicly, apologise, and ask to connect offline).\n\nPlain-English Breakdown: Everyone reading future reviews watches how the hotel handles criticism. Responding politely in public shows you care and take feedback seriously, while moving the detailed conversation offline protects privacy and lets you genuinely fix the issue.\n\nA. Incorrect. Incorrect: Deleting honest criticism looks shady and destroys customer trust.\n\nB. Correct. Correct: A calm public apology followed by offline resolution wins back both the guest and future readers.\n\nC. Incorrect. Incorrect: Arguing publicly in comments turns one bad review into a viral PR disaster.\n\nD. Incorrect. Incorrect: Ignoring negative reviews makes it look like management doesn't care about food quality.",
+    "optionRationales": [
+      "Incorrect: Deleting honest criticism looks shady and destroys customer trust.",
+      "Correct: A calm public apology followed by offline resolution wins back both the guest and future readers.",
+      "Incorrect: Arguing publicly in comments turns one bad review into a viral PR disaster.",
+      "Incorrect: Ignoring negative reviews makes it look like management doesn't care about food quality."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://www.toprankers.com/nchmct-jee-2026-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2026,
+      "date": "2026-04-25",
+      "shift": "Single Shift",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 9,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_memory_based",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2026-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2026:cbt:2026-04-25:q010",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "simple-interest",
+    "objective": "Compute simple interest directly",
+    "difficulty": "easy",
+    "text": "Simple Interest on Rs 8,000 at 5% p.a. for 3 years is:",
+    "options": [
+      "Rs 1000",
+      "Rs 1200",
+      "Rs 1500",
+      "Rs 1800"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (Rs 1200).\n\nPlain-English Breakdown: Think of simple interest as paying the exact same 'rent' on your money every single year. 5% of Rs 8,000 is Rs 400 per year (since 10% is 800, half of that is 400). Over 3 years, Rs 400 × 3 = Rs 1,200. Formula check: (P × R × T) / 100 = (8000 × 5 × 3) / 100 = 1,200.\n\nA. Incorrect. Incorrect: Rs 1,000 would correspond to 2.5 years, not 3 years.\n\nB. Correct. Correct: 5% of 8,000 is 400 per year; for 3 years, 400 × 3 = Rs 1,200.\n\nC. Incorrect. Incorrect: Rs 1,500 overestimates the interest (would need Rs 10,000 principal).\n\nD. Incorrect. Incorrect: Rs 1,800 would be 7.5% p.a. for 3 years, not 5%.",
+    "optionRationales": [
+      "Incorrect: Rs 1,000 would correspond to 2.5 years, not 3 years.",
+      "Correct: 5% of 8,000 is 400 per year; for 3 years, 400 × 3 = Rs 1,200.",
+      "Incorrect: Rs 1,500 overestimates the interest (would need Rs 10,000 principal).",
+      "Incorrect: Rs 1,800 would be 7.5% p.a. for 3 years, not 5%."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://www.toprankers.com/nchmct-jee-2026-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2026,
+      "date": "2026-04-25",
+      "shift": "Single Shift",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 10,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_memory_based",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2026-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2026:cbt:2026-04-25:q011",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "percentage",
+    "objective": "Compute compensating consumption drop",
+    "difficulty": "easy",
+    "text": "If the price of sugar increases by 25%, by what % should consumption reduce to keep the expense the same?",
+    "options": [
+      "20%",
+      "25%",
+      "15%",
+      "30%"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (20%).\n\nPlain-English Breakdown: Easy real-life example: Suppose you buy sugar for Rs 100. After a 25% price hike, the same bag now costs Rs 125. To keep spending only Rs 100, you must skip Rs 25 worth out of Rs 125—that's 25/125 = 1/5 = 20% less sugar! Shortcut formula: [R / (100 + R)] × 100 = (25/125) × 100 = 20%.\n\nA. Correct. Correct: 25/125 = 1/5 = 20% reduction keeps your total bill unchanged.\n\nB. Incorrect. Incorrect: Cutting 25% overshoots the goal because you apply the % to the new higher price (125), not 100.\n\nC. Incorrect. Incorrect: 15% reduction still leaves your spending higher than before.\n\nD. Incorrect. Incorrect: 30% reduction lowers your total spending unnecessarily.",
+    "optionRationales": [
+      "Correct: 25/125 = 1/5 = 20% reduction keeps your total bill unchanged.",
+      "Incorrect: Cutting 25% overshoots the goal because you apply the % to the new higher price (125), not 100.",
+      "Incorrect: 15% reduction still leaves your spending higher than before.",
+      "Incorrect: 30% reduction lowers your total spending unnecessarily."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://www.toprankers.com/nchmct-jee-2026-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2026,
+      "date": "2026-04-25",
+      "shift": "Single Shift",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 11,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_memory_based",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2026-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2026:cbt:2026-04-25:q012",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "time-speed-distance",
+    "objective": "Convert m/s train speed to km/hr",
+    "difficulty": "easy",
+    "text": "A train 150m long crosses a pole in 15 sec. Speed of train in km/hr?",
+    "options": [
+      "36",
+      "45",
+      "54",
+      "60"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (36).\n\nPlain-English Breakdown: When a train passes a thin pole, it basically travels its own length (150 m). So speed = 150 ÷ 15 = 10 metres per second. Now, how do we jump from m/s to km/hr? Multiply by 18/5 (memory trick: 18/5 is bigger than 1, and km/hr numbers are bigger than m/s numbers!). So 10 × 18/5 = 36 km/hr.\n\nA. Correct. Correct: 150 m / 15 s = 10 m/s; 10 × 18/5 = 36 km/hr.\n\nB. Incorrect. Incorrect: 45 km/hr equals 12.5 m/s.\n\nC. Incorrect. Incorrect: 54 km/hr equals 15 m/s.\n\nD. Incorrect. Incorrect: 60 km/hr equals 16.67 m/s.",
+    "optionRationales": [
+      "Correct: 150 m / 15 s = 10 m/s; 10 × 18/5 = 36 km/hr.",
+      "Incorrect: 45 km/hr equals 12.5 m/s.",
+      "Incorrect: 54 km/hr equals 15 m/s.",
+      "Incorrect: 60 km/hr equals 16.67 m/s."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://www.toprankers.com/nchmct-jee-2026-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2026,
+      "date": "2026-04-25",
+      "shift": "Single Shift",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 12,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_memory_based",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2026-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2026:cbt:2026-04-25:q013",
+    "chapterId": "quantitative-aptitude",
+    "topicId": "number-series",
+    "objective": "Identify quadratic consecutive-product series",
+    "difficulty": "easy",
+    "text": "Find the missing number: 2, 6, 12, 20, 30, ?",
+    "options": [
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (42).\n\nPlain-English Breakdown: Spot the jumps between neighbours: +4, +6, +8, +10... Notice each jump grows by 2! So the next jump must be +12, giving 30 + 12 = 42. You can also see it as consecutive products: 1×2=2, 2×3=6, 3×4=12, 4×5=20, 5×6=30, so next is 6×7 = 42.\n\nA. Incorrect. Incorrect: 40 would only add 10 again instead of increasing the step to 12.\n\nB. Correct. Correct: Adding +12 (or computing 6 × 7) gives 42.\n\nC. Incorrect. Incorrect: 44 adds +14, skipping a step in the pattern.\n\nD. Incorrect. Incorrect: 46 adds +16, which breaks the +2 step growth.",
+    "optionRationales": [
+      "Incorrect: 40 would only add 10 again instead of increasing the step to 12.",
+      "Correct: Adding +12 (or computing 6 × 7) gives 42.",
+      "Incorrect: 44 adds +14, skipping a step in the pattern.",
+      "Incorrect: 46 adds +16, which breaks the +2 step growth."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://www.toprankers.com/nchmct-jee-2026-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2026,
+      "date": "2026-04-25",
+      "shift": "Single Shift",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 13,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_memory_based",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2026-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2026:cbt:2026-04-25:q014",
+    "chapterId": "reasoning",
+    "topicId": "analogy",
+    "objective": "Identify workplace-role analogy",
+    "difficulty": "easy",
+    "text": "'Chef' is related to 'Kitchen' as 'Pilot' is related to?",
+    "options": [
+      "Airport",
+      "Cockpit",
+      "Plane",
+      "Runway"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (Cockpit).\n\nPlain-English Breakdown: A chef's exact hands-on workstation inside a restaurant is the kitchen. In the same way, a pilot's exact hands-on workstation inside an aircraft is the cockpit—where all the controls are!\n\nA. Incorrect. Incorrect: 'Airport' is the broader building/complex, not the specific workstation.\n\nB. Correct. Correct: Just as a chef works in the kitchen, a pilot operates from the cockpit.\n\nC. Incorrect. Incorrect: 'Plane' is the whole vehicle (like 'restaurant' for a chef), less precise than 'cockpit'.\n\nD. Incorrect. Incorrect: A runway is only the takeoff/landing strip, not where the pilot sits and works.",
+    "optionRationales": [
+      "Incorrect: 'Airport' is the broader building/complex, not the specific workstation.",
+      "Correct: Just as a chef works in the kitchen, a pilot operates from the cockpit.",
+      "Incorrect: 'Plane' is the whole vehicle (like 'restaurant' for a chef), less precise than 'cockpit'.",
+      "Incorrect: A runway is only the takeoff/landing strip, not where the pilot sits and works."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://www.toprankers.com/nchmct-jee-2026-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2026,
+      "date": "2026-04-25",
+      "shift": "Single Shift",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 14,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_memory_based",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2026-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2026:cbt:2026-04-25:q015",
+    "chapterId": "reasoning",
+    "topicId": "calendar",
+    "objective": "Count odd days across a 31-day month",
+    "difficulty": "easy",
+    "text": "If 16th March 2026 is Monday, what day will 16th April 2026 be?",
+    "options": [
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (Thursday).\n\nPlain-English Breakdown: Easy calendar trick: March has 31 days. So from 16th March to 16th April is exactly 31 days. Divide 31 by 7 (days in a week): 4 full weeks (28 days) + 3 leftover ('odd') days. Just count 3 days forward from Monday: Tuesday (1), Wednesday (2), Thursday (3)!\n\nA. Incorrect. Incorrect: Wednesday is only +2 days, which would fit a 30-day month.\n\nB. Correct. Correct: 31 days = 4 weeks + 3 odd days; Monday + 3 days = Thursday.\n\nC. Incorrect. Incorrect: Friday is +4 days ahead.\n\nD. Incorrect. Incorrect: Saturday is +5 days ahead.",
+    "optionRationales": [
+      "Incorrect: Wednesday is only +2 days, which would fit a 30-day month.",
+      "Correct: 31 days = 4 weeks + 3 odd days; Monday + 3 days = Thursday.",
+      "Incorrect: Friday is +4 days ahead.",
+      "Incorrect: Saturday is +5 days ahead."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://www.toprankers.com/nchmct-jee-2026-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2026,
+      "date": "2026-04-25",
+      "shift": "Single Shift",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 15,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_memory_based",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2026-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2026:cbt:2026-04-25:q016",
+    "chapterId": "reasoning",
+    "topicId": "syllogism",
+    "objective": "Evaluate categorical syllogism validity",
+    "difficulty": "easy",
+    "text": "Statement: All hotels are buildings. Some buildings are expensive. Conclusion I: Some hotels are expensive. Conclusion II: Some expensive are hotels.",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both follow",
+      "Neither follows"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (Neither follows).\n\nPlain-English Breakdown: Picture two circles: the 'Hotels' circle sits completely inside the bigger 'Buildings' circle. Now a third circle ('Expensive') touches part of 'Buildings'—it might touch only the non-hotel buildings (like malls or offices)! Since we aren't forced to overlap 'Hotels' and 'Expensive', neither conclusion is guaranteed to be true.\n\nA. Incorrect. Incorrect: 'Expensive' could overlap only the non-hotel part of buildings.\n\nB. Incorrect. Incorrect: This is just the reverse of Conclusion I—still not guaranteed.\n\nC. Incorrect. Incorrect: Neither link between hotels and expensive is logically forced.\n\nD. Correct. Correct: No definite overlap exists between 'hotels' and 'expensive', so neither follows.",
+    "optionRationales": [
+      "Incorrect: 'Expensive' could overlap only the non-hotel part of buildings.",
+      "Incorrect: This is just the reverse of Conclusion I—still not guaranteed.",
+      "Incorrect: Neither link between hotels and expensive is logically forced.",
+      "Correct: No definite overlap exists between 'hotels' and 'expensive', so neither follows."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://www.toprankers.com/nchmct-jee-2026-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2026,
+      "date": "2026-04-25",
+      "shift": "Single Shift",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 16,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_memory_based",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2026-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2026:cbt:2026-04-25:q017",
+    "chapterId": "reasoning",
+    "topicId": "classification",
+    "objective": "Identify odd one out in hospitality brands",
+    "difficulty": "easy",
+    "text": "Find the odd one: Taj Hotel, Oberoi Hotel, ITC Hotel, Air India.",
+    "options": [
+      "Taj Hotel",
+      "Oberoi Hotel",
+      "ITC Hotel",
+      "Air India"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (Air India).\n\nPlain-English Breakdown: Spot the shared category: Taj, Oberoi, and ITC are all famous hotel chains where guests stay. Air India is an airline that flies passengers from city to city—making it the clear odd one out.\n\nA. Incorrect. Incorrect: Taj Hotel is a luxury hotel chain, matching Oberoi and ITC.\n\nB. Incorrect. Incorrect: Oberoi Hotel is also a luxury hotel chain.\n\nC. Incorrect. Incorrect: ITC Hotel is also a hospitality/hotel chain.\n\nD. Correct. Correct: Air India is an airline, whereas the other three are hotel chains.",
+    "optionRationales": [
+      "Incorrect: Taj Hotel is a luxury hotel chain, matching Oberoi and ITC.",
+      "Incorrect: Oberoi Hotel is also a luxury hotel chain.",
+      "Incorrect: ITC Hotel is also a hospitality/hotel chain.",
+      "Correct: Air India is an airline, whereas the other three are hotel chains."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://www.toprankers.com/nchmct-jee-2026-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2026,
+      "date": "2026-04-25",
+      "shift": "Single Shift",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 17,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_memory_based",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2026-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2026:cbt:2026-04-25:q018",
+    "chapterId": "general-awareness",
+    "topicId": "sports-current-affairs",
+    "objective": "Verify IOC 2036 host decision status",
+    "difficulty": "medium",
+    "text": "Which city will host the 2036 Summer Olympics, as per the IOC's 2025 announcement?",
+    "options": [
+      "New Delhi",
+      "Istanbul",
+      "Doha",
+      "Not decided yet"
+    ],
+    "answer": 3,
+    "rationale": "Answer: D (Not decided yet).\n\nPlain-English Breakdown: Multiple countries (including India, Qatar, and Turkey) have expressed interest in hosting the 2036 Summer Olympics, but as per the 2025 IOC status cited in the reported paper, no final host city had been locked in yet.\n\nA. Incorrect. Incorrect: India has expressed strong interest, but New Delhi has not been officially selected.\n\nB. Incorrect. Incorrect: Istanbul is a bidder/interested city, not a confirmed host.\n\nC. Incorrect. Incorrect: Doha is also in discussions, not officially awarded the 2036 Games.\n\nD. Correct. Correct: As of the 2025 announcement referenced here, the 2036 Olympic host city was not decided yet.",
+    "optionRationales": [
+      "Incorrect: India has expressed strong interest, but New Delhi has not been officially selected.",
+      "Incorrect: Istanbul is a bidder/interested city, not a confirmed host.",
+      "Incorrect: Doha is also in discussions, not officially awarded the 2036 Games.",
+      "Correct: As of the 2025 announcement referenced here, the 2036 Olympic host city was not decided yet."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://www.toprankers.com/nchmct-jee-2026-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2026,
+      "date": "2026-04-25",
+      "shift": "Single Shift",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 18,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_memory_based",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2026-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2026:cbt:2026-04-25:q019",
+    "chapterId": "general-awareness",
+    "topicId": "static-gk-venues",
+    "objective": "Locate Bharat Mandapam G20 venue",
+    "difficulty": "easy",
+    "text": "Bharat Mandapam, the venue for G20 2023, is located in:",
+    "options": [
+      "Mumbai",
+      "New Delhi",
+      "Bengaluru",
+      "Hyderabad"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (New Delhi).\n\nPlain-English Breakdown: Bharat Mandapam is the flagship international convention centre built at Pragati Maidan in New Delhi, where India hosted the 2023 G20 Summit.\n\nA. Incorrect. Incorrect: Mumbai is India's financial capital, not the venue of the 2023 G20 Summit.\n\nB. Correct. Correct: Bharat Mandapam is situated at Pragati Maidan in New Delhi.\n\nC. Incorrect. Incorrect: Bengaluru hosted some G20 ministerial meetings, not the main Summit at Bharat Mandapam.\n\nD. Incorrect. Incorrect: Hyderabad did not host the main Bharat Mandapam G20 Summit.",
+    "optionRationales": [
+      "Incorrect: Mumbai is India's financial capital, not the venue of the 2023 G20 Summit.",
+      "Correct: Bharat Mandapam is situated at Pragati Maidan in New Delhi.",
+      "Incorrect: Bengaluru hosted some G20 ministerial meetings, not the main Summit at Bharat Mandapam.",
+      "Incorrect: Hyderabad did not host the main Bharat Mandapam G20 Summit."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://www.toprankers.com/nchmct-jee-2026-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2026,
+      "date": "2026-04-25",
+      "shift": "Single Shift",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 19,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_memory_based",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2026-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2026:cbt:2026-04-25:q020",
+    "chapterId": "general-awareness",
+    "topicId": "current-affairs-railways",
+    "objective": "Recall Vande Bharat Sleeper launch year",
+    "difficulty": "easy",
+    "text": "'Vande Bharat Sleeper' trains were launched by Indian Railways in which year?",
+    "options": [
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+    ],
+    "answer": 2,
+    "rationale": "Answer: C (2025).\n\nPlain-English Breakdown: According to the Toprankers 2026 memory-based paper key, Vande Bharat Sleeper's launch year is keyed as 2025 (reflecting the shift in NCHMCT JEE 2026 GK toward 2025–26 current affairs).\n\nA. Incorrect. Incorrect: 2023 saw expansion of Vande Bharat chair-car trains, not the sleeper rollout.\n\nB. Incorrect. Incorrect: Prototype unveiling happened in 2024; the reported answer key marks 2025.\n\nC. Correct. Correct: Keyed as 2025 per the NCHMCT JEE 2026 memory-based source.\n\nD. Incorrect. Incorrect: 2026 is after the keyed year in the source.",
+    "optionRationales": [
+      "Incorrect: 2023 saw expansion of Vande Bharat chair-car trains, not the sleeper rollout.",
+      "Incorrect: Prototype unveiling happened in 2024; the reported answer key marks 2025.",
+      "Correct: Keyed as 2025 per the NCHMCT JEE 2026 memory-based source.",
+      "Incorrect: 2026 is after the keyed year in the source."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://www.toprankers.com/nchmct-jee-2026-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2026,
+      "date": "2026-04-25",
+      "shift": "Single Shift",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 20,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_memory_based",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2026-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2026:cbt:2026-04-25:q021",
+    "chapterId": "general-awareness",
+    "topicId": "important-days",
+    "objective": "Recall National Tourism Day date",
+    "difficulty": "easy",
+    "text": "National Tourism Day in India is celebrated on:",
+    "options": [
+      "January 25",
+      "January 26",
+      "February 25",
+      "March 25"
+    ],
+    "answer": 0,
+    "rationale": "Answer: A (January 25).\n\nPlain-English Breakdown: Super easy memory anchor for hotel management students: India celebrates National Tourism Day every year on January 25—one day right before Republic Day (January 26)!\n\nA. Correct. Correct: National Tourism Day is observed annually on January 25 across India.\n\nB. Incorrect. Incorrect: January 26 is India's Republic Day.\n\nC. Incorrect. Incorrect: February 25 is not National Tourism Day.\n\nD. Incorrect. Incorrect: March 25 is not National Tourism Day.",
+    "optionRationales": [
+      "Correct: National Tourism Day is observed annually on January 25 across India.",
+      "Incorrect: January 26 is India's Republic Day.",
+      "Incorrect: February 25 is not National Tourism Day.",
+      "Incorrect: March 25 is not National Tourism Day."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://www.toprankers.com/nchmct-jee-2026-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2026,
+      "date": "2026-04-25",
+      "shift": "Single Shift",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 21,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_memory_based",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2026-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "nchmct:jee:2026:cbt:2026-04-25:q022",
+    "chapterId": "general-awareness",
+    "topicId": "tourism-current-affairs",
+    "objective": "Recall 2025 Heli-Tourism policy state",
+    "difficulty": "medium",
+    "text": "Which state launched the 'Heli-Tourism' policy in 2025 to boost hospitality?",
+    "options": [
+      "Goa",
+      "Uttarakhand",
+      "Kerala",
+      "Rajasthan"
+    ],
+    "answer": 1,
+    "rationale": "Answer: B (Uttarakhand).\n\nPlain-English Breakdown: Think of steep Himalayan terrain and pilgrimage sites like Kedarnath and Badrinath—helicopters cut travel time from hours to minutes! That's why Uttarakhand launched its Heli-Tourism policy in 2025 to boost hospitality and tourism connectivity.\n\nA. Incorrect. Incorrect: Goa is known for coastal tourism, not the 2025 Heli-Tourism policy cited here.\n\nB. Correct. Correct: Uttarakhand launched the Heli-Tourism policy in 2025 as keyed in the source.\n\nC. Incorrect. Incorrect: Kerala focuses heavily on backwaters and eco-tourism.\n\nD. Incorrect. Incorrect: Rajasthan is famous for heritage and desert tourism.",
+    "optionRationales": [
+      "Incorrect: Goa is known for coastal tourism, not the 2025 Heli-Tourism policy cited here.",
+      "Correct: Uttarakhand launched the Heli-Tourism policy in 2025 as keyed in the source.",
+      "Incorrect: Kerala focuses heavily on backwaters and eco-tourism.",
+      "Incorrect: Rajasthan is famous for heritage and desert tourism."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "reported-pyq",
+      "reference": "https://www.toprankers.com/nchmct-jee-2026-question-paper"
+    },
+    "examProfiles": [
+      "nchmct-jee"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "NCHMCT JEE",
+      "authority": "National Testing Agency (NTA) for NCHMCT",
+      "year": 2026,
+      "date": "2026-04-25",
+      "shift": "Single Shift",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 22,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "reported_memory_based",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://www.toprankers.com/nchmct-jee-2026-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  }
+]

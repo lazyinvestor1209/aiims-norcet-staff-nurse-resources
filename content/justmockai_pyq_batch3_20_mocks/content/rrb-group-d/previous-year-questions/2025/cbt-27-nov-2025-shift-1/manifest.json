@@ -1,0 +1,37 @@
+{
+  "paperId": "rrb-group-d-2025-27-nov-shift-1",
+  "exam": "RRB Group D",
+  "examProfile": "rrb-group-d",
+  "category": "RRB",
+  "authority": "Railway Recruitment Board (RRB)",
+  "year": 2025,
+  "date": "2025-11-27",
+  "shift": "Shift 1",
+  "stage": "CBT",
+  "durationMinutes": 90,
+  "markingScheme": {
+    "correct": 1.0,
+    "incorrect": -0.3333,
+    "unattempted": 0.0
+  },
+  "difficultyLevel": "L3 Moderate",
+  "provenanceCategory": "Reported or Memory-Based PYQ",
+  "verificationStatus": "reported_secondary_source",
+  "sourceUrl": "https://cetking.com/railways/group-d/pyq/2025-27-nov-shift-1-question-paper",
+  "permissionStatus": "REQUIRES_REUSE_REVIEW",
+  "counts": {
+    "candidate": 94,
+    "acceptedUnique": 64,
+    "rejectedDuplicates": 8,
+    "held": 22
+  },
+  "chapters": {
+    "general-science-physics": 6,
+    "general-science-chemistry": 4,
+    "general-science-biology": 3,
+    "quantitative-aptitude": 20,
+    "reasoning": 20,
+    "general-awareness": 11
+  },
+  "hindiEligibleCount": 64
+}
