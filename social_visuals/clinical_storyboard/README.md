@@ -30,3 +30,17 @@ python -m social_visuals.clinical_storyboard.render_local /tmp/clinical-room-wor
 ```
 
 The renderer is a visual prototype. No live integration, no generation call, no scheduler or Instagram change. It emits native scene stills and a SHA256 receipt, not a finished narrated Reel. Blender headless EEVEE was not supported on the current cloud driver (EGL_BAD_MATCH); Cycles CPU works but is slower. Benchmark exact high-quality native scene proof before committing to 24 FPS full-duration rendering. For unattended free GitHub runners, prefer reusable CC0 mesh/weights/rig assets with faster native rasterization (e.g. skinning/export into an independently verified Three.js or existing EGL renderer) or a GPU-enabled approved render environment. Do not present interpolated or upscaled stills as native animation. No fake metrics or timing. The revised scene is a base for future source-reviewed lessons, not a duplicate hand-hygiene post.
+
+
+## Native continuous motion benchmark (Jan 2 held prototype)
+
+The evaluated GLB export is actual skinned character and eased camera animation, not panning/interpolating a still. Two independently posed 53-bone rigs, embedded CC0 textures, and original room geometry. Current software EGL/llvmpipe renderer is lower shading fidelity than Cycles (no Blender procedural fabric bump, not photoreal) but is substantially faster. ModernGL 5.12.0 and glcontext 3.0.0 (MIT), NumPy and Pillow are local optional dependencies, never an automated paid provider. Create a new isolated local environment, pin dependencies, and use the exact held source:
+
+```sh
+python -m social_visuals.clinical_storyboard.render_local /tmp/clinical-room-workspace /tmp/clinical-glb --width 720 --mode gltf-bench
+python -m social_visuals.clinical_storyboard.gltf_egl /tmp/clinical-glb/clinical-shot.glb /tmp/clinical-native-frames 720 100 .02988215488
+```
+
+The actual 72-frame baked export took 19.45s after scene setup. At native 720×1280, the real 100-frame render (99 unique because of an initial held frame) averaged .346s/frame (34.6s total, plus 1.92s loader); earlier five CPU Cycles frames averaged 44.15s/frame. Hardware and render quality differ; this is a benchmark, not a promised production duration. A separately composed and fully decoded 4.1667s proof uses already approved existing Kore opening audio (source normalized WAV SHA256 e6fa3732fdee9108b3eb60b53f4b2cef9866d5eb24eb9eab857e048dd2aa46b3), two original scene-coded Foley cues mixed by existing `social_motion.scene_cue_mix`, measured PCM peak −1.94 dBFS, H264 720×1280 24fps AAC48k mono. Exact MP4 SHA256 7b82aea01bca5d37c3e7194f51c79cf5b66fab6a0790c0c03153b71397f1d757; not published; old voice used only for matching hand-hygiene hook, no new synthesis or new caption claims.
+
+Production style direction: meaningful eased gestures and camera stops, deliberate stagger of patient gaze/nurse action, clear focal subject and mixed establishing/medium/detail views. Study movement craft rather than copying any creator's designs, audio or footage. Keep editorial question words sparse, avoid giant banners, precise semantic cue alignment, never place offset captions as if audio-verified. No scheduler/Meta integration. Clinical review and new topic dedup are required for later actual 50–60s source-specific implementation; this benchmark does not claim new lesson completion.
