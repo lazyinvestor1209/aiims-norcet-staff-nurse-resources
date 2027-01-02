@@ -1046,7 +1046,8 @@
       "nominal_ist": "06:00",
       "nominal_slot": true,
       "owner_comment_id": 8296158666,
-      "permalink_verified": false,
+      "permalink": "https://www.instagram.com/reel/DhrPgySgHhN/",
+      "permalink_verified": true,
       "preview_receipt_sha256": "b3670cf136df9de84363ef4713999202f5d5e087e1c19615c3d35293c28aa508",
       "preview_reservation_commit": "979eab51ab9ad23ec176eba88f9a286579f13d43",
       "preview_reservation_ref": "refs/heads/preview-voice-reservations/2027-01-02-06/nursing",
@@ -1059,6 +1060,7 @@
       "status": "published",
       "transcript_sha256": "bc3073a93f4f3f13785eacfb76bfdb49770d2e989baec6e1a7ba503d1f74c5cd",
       "trigger": "owner_approved_prerendered_nominal",
+      "verified_at": "2027-01-02T01:54:16.853914+00:00",
       "voice": "Kore"
     },
     "reel-test-2026-12-28": {
