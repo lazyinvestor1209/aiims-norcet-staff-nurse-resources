@@ -32,6 +32,50 @@ class Test(unittest.TestCase):
         # Lost provider outcome remains held and never permits another claim.
         tip,row=j.load(self.slot);self.assertEqual(row["status"],"effect_reserved")
         with self.assertRaises(Held):j.claim(self.slot,"b"*32,"voice_generate",tip)
+    def test_atomic_invocation_same_run_race_and_lost_ack(self):
+        import threading
+        from concurrent.futures import ThreadPoolExecutor
+        from social_pipeline import recurring_voice_spend as spend
+        class AtomicGit(FakeGit):
+            def __init__(self):
+                super().__init__();self.lock=threading.Lock();self.lost=False
+            def create(self,ref,row):
+                with self.lock:
+                    commit=super().create(ref,row)
+                    if self.lost:raise TimeoutError("lost create response")
+                    return commit
+        permit={"tip":"a"*40,"claim":{"nonce":"b"*32}}
+        desc=c.descriptor("100","201","reservation.json",b"fixture")
+        git=AtomicGit();barrier=threading.Barrier(2)
+        def contender():
+            barrier.wait(timeout=5)
+            try:return spend.consume(git,self.slot,self.a,"100",permit,desc)
+            except Held:return None
+        with ThreadPoolExecutor(max_workers=2) as pool:results=list(pool.map(lambda _:contender(),range(2)))
+        self.assertEqual(sum(x is not None for x in results),1)
+        winner=next(x for x in results if x is not None)
+        receipt=spend.validate_handoff(winner,self.slot,self.a,"100",permit,desc)
+        self.assertNotIn("capability",receipt)
+        spend.verify_consumed_receipt(git,self.slot,self.a,"100",permit,desc,receipt)
+        with self.assertRaises(Held):spend.consume(git,self.slot,self.a,"100",permit,desc)
+        lost=AtomicGit();lost.lost=True
+        with self.assertRaisesRegex(Held,"CREATE_UNCONFIRMED"):spend.consume(lost,self.slot,self.a,"100",permit,desc)
+        with self.assertRaisesRegex(Held,"ALREADY_CONSUMED"):spend.consume(lost,self.slot,self.a,"100",permit,desc)
+    def test_pipe_one_use_and_no_direct_replay(self):
+        import os
+        from unittest.mock import patch
+        from social_pipeline import recurring_voice_spend as spend
+        permit={"tip":"a"*40,"claim":{"nonce":"b"*32}}
+        desc=c.descriptor("100","201","reservation.json",b"fixture")
+        handoff=spend.consume(FakeGit(),self.slot,self.a,"100",permit,desc)
+        r,w=os.pipe();os.write(w,encode(handoff));os.close(w)
+        duplicate=os.dup(r)
+        with patch.dict(os.environ,{"VOICE_CONSUMPTION_FD":str(r)}):
+            self.assertEqual(spend.read_handoff(self.slot,self.a,"100",permit,desc)["commit"],handoff["commit"])
+        with patch.dict(os.environ,{"VOICE_CONSUMPTION_FD":str(duplicate)}):
+            with self.assertRaisesRegex(Held,"HANDOFF_REQUIRED"):spend.read_handoff(self.slot,self.a,"100",permit,desc)
+        with patch.dict(os.environ,{},clear=True):
+            with self.assertRaisesRegex(Held,"HANDOFF_REQUIRED"):spend.read_handoff(self.slot,self.a,"100",permit,desc)
     def test_proven_and_expressive_one_call_no_retry(self):
         manifest={"transcript":self.text,"category":"nursing_concept"}
         for style in ("proven","expressive"):

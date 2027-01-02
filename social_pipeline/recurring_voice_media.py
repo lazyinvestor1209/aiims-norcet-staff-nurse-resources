@@ -58,29 +58,29 @@ def voice_bundle(folder,slot,run,source_desc,permit):
     need(b["slot"]==slot.value and b["run_id"]==run and b["source_descriptor"]==source_desc and b["permit"]==permit and b["actual_one_call"] is True and b["publication_authorized"] is False
       and receipt.get("actual_one_kore_call") is True and receipt.get("provider_response_validated_by_voice_client") is True and receipt.get("account")==slot.account and receipt.get("voice")==c.VOICE and receipt.get("model")==c.MODEL and receipt.get("run_id")==run and receipt.get("reservation_sha256")==b["reservation_descriptor"]["sha256"] and receipt.get("audio_sha256")==b["files"]["actual-kore.wav"]["sha256"],"ACTUAL_VOICE_BUNDLE_DRIFT")
     return b,receipt
-def voice_call(source_dir,res_dir,out,i,sa,slot,a,run,transport):
-    b,source_desc=verified_source(source_dir,i,slot,a,run,transport)
+def voice_call(source_dir,res_dir,out,i,sa,slot,a,run):
+    from social_pipeline.recurring_voice_spend import read_handoff
+    b=s.verify_bundle(source_dir,os.environ["SOURCE_BUNDLE_SHA"],slot,i,run);c.source_scope(b,a,slot,run)
+    source_desc=c.descriptor(run,os.environ["SOURCE_ARTIFACT_ID"],"bundle.json",(source_dir/"bundle.json").read_bytes())
     res=c.read_exact(res_dir/"reservation.json",os.environ["RESERVATION_SHA"])
-    c.artifact_meta(transport,os.environ["RESERVATION_ID"],os.environ["RESERVATION_DIGEST"],run,slot.head,"nominal-voice-reservation")
     rd=c.descriptor(run,os.environ["RESERVATION_ID"],"reservation.json",(res_dir/"reservation.json").read_bytes())
-    _,permit=c.env_data("PERMIT_B64");git=GitRefTransport(transport);j=Journal(git)
+    _,permit=c.env_data("PERMIT_B64")
+    consumption=read_handoff(slot,a,run,permit,rd)
     key,commitment=c.bind_key(os.environ.pop("ACCOUNT_GEMINI_KEY",""),a,slot,run)
     need(hmac_compare(commitment,res["key_commitment"]) and res["source_descriptor"]==source_desc,"KEY_OR_SOURCE_BINDING_DRIFT")
-    c.verify_effect(j,git,slot,a,res,permit,rd,run);s.check_ledger(transport,b,slot)
     m=json.loads((source_dir/"manifest.json").read_text())
     need(m["source_id"]==a["source_id"] and g.sha_bytes(m["transcript"].encode())==a["transcript_sha256"],"VOICE_TRANSCRIPT_DRIFT")
     out.mkdir(exist_ok=False) # process-local second invocation guard
     def callback(n):
         _,_,fresh,current=c.load()
         need(fresh==slot and current==a and n==1,"VOICE_ADMISSION_DRIFT")
-        c.verify_effect(j,git,slot,a,res,permit,rd,run);s.check_ledger(transport,b,slot)
         return True
     raw=one_call(key,a,m,callback)
     wav=out/"actual-kore.wav"
     with wav.open("xb") as stream:stream.write(raw)
     (out/"provider-response-receipt.json").write_bytes(encode({"actual_one_kore_call":True,"provider_response_validated_by_voice_client":True,"account":slot.account,"run_id":run,"model":c.MODEL,"voice":c.VOICE,"style":a["style"],
       "audio_sha256":s.hash_file(wav),"transcript_sha256":a["transcript_sha256"],"reservation_sha256":rd["sha256"],"publication_authorized":False}))
-    v={"slot":slot.value,"run_id":run,"source_descriptor":source_desc,"permit":permit,"reservation_descriptor":rd,"actual_one_call":True,"publication_authorized":False,"files":make_files(out,VOICE_MEMBERS)}
+    v={"slot":slot.value,"run_id":run,"source_descriptor":source_desc,"permit":permit,"reservation_descriptor":rd,"consumption":consumption,"actual_one_call":True,"publication_authorized":False,"files":make_files(out,VOICE_MEMBERS)}
     (out/"voice-bundle.json").write_bytes(encode(v));s.output("bundle_sha",s.hash_file(out/"voice-bundle.json"))
 def hmac_compare(a,b):
     import hmac
@@ -148,8 +148,8 @@ def verify_media(folder,slot,run,source_desc):
     return v
 def main():
     i,sa,slot,a=c.load();run=os.environ["GITHUB_RUN_ID"];mode=sys.argv[1]
+    if mode=="call":voice_call(Path(sys.argv[2]),Path(sys.argv[3]),Path(sys.argv[4]),i,sa,slot,a,run);return
     transport=s.api_transport(os.environ.pop("CONTINUATION_READ_TOKEN",""))
-    if mode=="call":voice_call(Path(sys.argv[2]),Path(sys.argv[3]),Path(sys.argv[4]),i,sa,slot,a,run,transport);return
     if mode=="render":render(Path(sys.argv[2]),Path(sys.argv[3]),Path(sys.argv[4]),Path(sys.argv[5]),i,sa,slot,a,run,transport);return
     b,source_desc=verified_source(Path(sys.argv[2]),i,slot,a,run,transport)
     if mode=="verify-voice":
@@ -158,6 +158,8 @@ def main():
         need(receipt["transcript_sha256"]==a["transcript_sha256"],"VOICE_TRANSCRIPT_DRIFT")
         tip,row=Journal(GitRefTransport(transport)).load(slot)
         need(tip==permit["tip"] and row["claim"]==permit["claim"] and row["status"]=="effect_reserved" and row["history"][-1]["result"]==v["reservation_descriptor"],"VOICE_RECEIPT_RESERVATION_DRIFT")
+        from social_pipeline.recurring_voice_spend import verify_consumed_receipt
+        verify_consumed_receipt(GitRefTransport(transport),slot,a,run,permit,v["reservation_descriptor"],v["consumption"])
         c.emit_obj("bundle_b64",v);return
     if mode=="verify-media":
         c.artifact_meta(transport,os.environ["MEDIA_ARTIFACT_ID"],os.environ["MEDIA_ARTIFACT_DIGEST"],run,slot.head,"nominal-actual-review")

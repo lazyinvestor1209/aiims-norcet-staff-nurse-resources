@@ -8,7 +8,7 @@ from social_pipeline.git_slot_transport import GitRefTransport
 ROOT=s.ROOT;PT=ZoneInfo("America/Los_Angeles");UTC=s.UTC
 MODEL="gemini-3.8-flash-lite-tts";VOICE="Kore"
 CONFIG=ROOT/"social_pipeline/recurring_voice_admission.json"
-VOICE_FILES={"social_pipeline/recurring_voice_continuation.py","social_pipeline/recurring_voice_media.py","social_voice/narration.py","social_voice/expressive_kore.py","social_motion/scene_cue_mix.py","social_pipeline/actual_asr.py",".github/workflows/recurring-reel.yml"}
+VOICE_FILES={"social_pipeline/recurring_voice_continuation.py","social_pipeline/recurring_voice_media.py","social_pipeline/recurring_voice_spend.py","social_voice/narration.py","social_voice/expressive_kore.py","social_motion/scene_cue_mix.py","social_pipeline/actual_asr.py",".github/workflows/recurring-reel.yml"}
 def now():return dt.datetime.now(UTC)
 def admission(config,source_admission,slot,clock):
     need(type(config) is dict and config.get("schema")==1 and type(config.get("admission")) is dict,"VOICE_PREVIEW_DISABLED")
@@ -87,7 +87,12 @@ def main():
         if cfg.get("admission") is None:s.output("enabled","false");return
         load();s.output("enabled","true");return
     i,sa,slot,a=load();run=os.environ["GITHUB_RUN_ID"]
+    if mode=="model-preflight":
+        from social_pipeline.actual_asr import prepare_model,preflight_model
+        model=Path(sys.argv[2]);receipt=prepare_model(model);need(receipt["model_lock_sha256"]==a["model_lock_sha256"],"ASR_MODEL_LOCK_DRIFT")
+        preflight_model(model,a["model_lock_sha256"]);s.output("model_lock_sha256",a["model_lock_sha256"]);return
     if mode=="bind":
+        need(os.environ.get("MODEL_PREFLIGHT_SHA")==a["model_lock_sha256"],"MODEL_PREFLIGHT_REQUIRED")
         _,commitment=bind_key(os.environ.pop("ACCOUNT_GEMINI_KEY",""),a,slot,run);s.output("commitment",commitment);return
     transport=s.api_transport(os.environ["JOURNAL_TOKEN"]);git=GitRefTransport(transport);j=Journal(git)
     b,source_desc=source_input(slot,a,i,run,transport);s.check_ledger(transport,b,slot)
@@ -103,6 +108,8 @@ def main():
         _,permit=env_data("PERMIT_B64")
         need(v["slot"]==slot.value and v["run_id"]==run and v["source_descriptor"]==source_desc and v["permit"]==permit and v["actual_one_call"] is True and v["publication_authorized"] is False,"VOICE_ARTIFACT_SCOPE")
         tip,row=j.load(slot);need(tip==permit["tip"] and row["claim"]==permit["claim"] and row["history"][-1]["result"]==v["reservation_descriptor"],"VOICE_RESERVATION_ARTIFACT_DRIFT")
+        from social_pipeline.recurring_voice_spend import verify_consumed_receipt
+        verify_consumed_receipt(git,slot,a,run,permit,v["reservation_descriptor"],v["consumption"])
         j.finish(slot,permit["tip"],permit["claim"],descriptor(run,os.environ["VOICE_ARTIFACT_ID"],"voice-bundle.json",raw));return
     if mode=="adopt-media":
         raw,v=env_data("MEDIA_BUNDLE_B64");need(hashlib.sha256(raw).hexdigest()==os.environ["MEDIA_BUNDLE_SHA"],"MEDIA_OUTPUT_DRIFT")
