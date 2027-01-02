@@ -26,7 +26,7 @@ jobs:
           /usr/bin/python3 -c 'import sys; sys.path.insert(0,"social_carousel"); import publisher,daily_reel_publisher,reel_test_publisher,nursing_brand; assert nursing_brand.ACCOUNT_ID=="17841425951616122"'
           /usr/bin/python3 -c 'import sys; sys.path.insert(0,"social_exams"); import publish; assert publish.EXACT_EXAMS_ID=="17841476010893269"'
   owner-gate:
-    if: github.event_name == 'issue_comment' && github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && github.ref == 'refs/heads/main' && (github.event.issue.number == 800 || github.event.issue.number == 886) && github.event.issue.locked && !github.event.issue.pull_request && github.event.issue.state == 'open' && github.event.sender.id == 360935507 && github.event.comment.user.id == 360935507 && github.event.comment.author_association == 'OWNER' && github.event.comment.body == 'publish-generated-reel-2027-01-02-0920'
+    if: github.event_name == 'issue_comment' && github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && github.ref == 'refs/heads/main' && (github.event.issue.number == 800 || github.event.issue.number == 886) && github.event.issue.locked && !github.event.issue.pull_request && github.event.issue.state == 'open' && github.event.sender.id == 360935507 && github.event.comment.user.id == 360935507 && github.event.comment.author_association == 'OWNER' && ((github.event.issue.number == 800 && github.event.comment.body == 'publish-generated-reel-2027-01-02-0920-retry1') || (github.event.issue.number == 886 && github.event.comment.body == 'publish-generated-reel-2027-01-02-0920'))
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     permissions:
@@ -71,6 +71,8 @@ jobs:
         uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
         with:
           artifact-ids: ${{ needs.owner-gate.outputs.artifact_id }}
+          # Single pinned artifact ID; without this the v4 action nests by name.
+          merge-multiple: true
           run-id: ${{ needs.owner-gate.outputs.run_id }}
           github-token: ${{ github.token }}
           repository: lazyinvestor1209/aiims-norcet-staff-nurse-resources

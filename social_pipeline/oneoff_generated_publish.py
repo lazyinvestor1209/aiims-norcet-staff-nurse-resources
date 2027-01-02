@@ -14,7 +14,12 @@ REPO="lazyinvestor1209/aiims-norcet-staff-nurse-resources";REPO_ID=1471139370
 OWNER_ID=360935507;OWNER="lazyinvestor1209";API_VERSION="v27.0"
 UTC=dt.timezone.utc;IST=ZoneInfo("Asia/Kolkata");DAY=dt.date(2027,1,2)
 WORKFLOW="oneoff-generated-0920-publish.yml";GEN_PATH=".github/workflows/actual-generation-preview.yml"
-COMMAND="publish-generated-reel-2027-01-02-0920";GEN_COMMAND="generate-real-preview-2027-01-02-0920"
+OLD_COMMAND="publish-generated-reel-2027-01-02-0920"
+COMMANDS={"nursing":"publish-generated-reel-2027-01-02-0920-retry1","exams":OLD_COMMAND}
+# Nursing only: exact prior attempt failed before any media/account call or
+# state write. First command is retired; no provider or artifact regeneration.
+PRIOR_NURSING_RUN="53249748775";PRIOR_NURSING_JOB="164904123455";PRIOR_NURSING_HEAD="f113562e872a831d0019f00ad1137ee2557c2214";PRIOR_NURSING_COMMENT=8299082205
+GEN_COMMAND="generate-real-preview-2027-01-02-0920"
 PINS=ROOT/"social_pipeline/oneoff_generated_publish_pins.json"
 ACCOUNTS={"nursing":(800,"17841425951616122","justmockai.nursing","reel-2027-01-02-extra-generated-0920","sarkaripe-social-publisher-state","sarkaripe-social-media"),
  "exams":(886,"17841476010893269","justmockai.exams","2027-01-02-extra-generated-0920","sarkaripe-exams-publisher-state","sarkaripe-exams-social-media")}
@@ -68,7 +73,7 @@ def auth_event(account,event,env,now,*,initial=True):
  req(event.get("action")=="created" and repo.get("id")==REPO_ID and repo.get("full_name")==REPO and repo.get("default_branch")=="main"
    and obj(repo.get("owner")).get("id")==OWNER_ID and issue.get("number")==issue_num and issue.get("locked") is True and issue.get("state")=="open" and "pull_request" not in issue
    and sender.get("id")==OWNER_ID and user.get("id")==OWNER_ID and sender.get("login")==OWNER and user.get("login")==OWNER
-   and comment.get("author_association")=="OWNER" and comment.get("body")==COMMAND and type(comment.get("id")) is int and comment["id"]>0,
+   and comment.get("author_association")=="OWNER" and comment.get("body")==COMMANDS[account] and type(comment.get("id")) is int and comment["id"]>0,
    "OWNER_COMMAND_SCOPE")
  stamp=comment.get("created_at");req(isinstance(stamp,str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z",stamp) and stamp==comment.get("updated_at"),"OWNER_COMMAND_CHANGED")
  created=dt.datetime.fromisoformat(stamp.replace("Z","+00:00"));due=dt.datetime(2027,1,2,9,20,tzinfo=IST)
@@ -88,7 +93,7 @@ def gh(path,token):
 def verify_live_owner(account,event,token):
  cid,_,stamp=event;issue=ACCOUNTS[account][0]
  c=gh(f"/repos/{REPO}/issues/comments/{cid}",token);i=gh(f"/repos/{REPO}/issues/{issue}",token)
- req(c.get("id")==cid and c.get("body")==COMMAND and c.get("author_association")=="OWNER" and c.get("created_at")==c.get("updated_at")==stamp
+ req(c.get("id")==cid and c.get("body")==COMMANDS[account] and c.get("author_association")=="OWNER" and c.get("created_at")==c.get("updated_at")==stamp
    and obj(c.get("user")).get("id")==OWNER_ID and obj(c.get("user")).get("login")==OWNER and c.get("issue_url")==f"https://api.github.com/repos/{REPO}/issues/{issue}"
    and i.get("number")==issue and i.get("locked") is True and i.get("state")=="open" and "pull_request" not in i,"OWNER_COMMAND_CHANGED")
 def provenance(account,x,token):
@@ -108,13 +113,25 @@ def provenance(account,x,token):
  ref=f"refs/heads/preview-voice-reservations/2027-01-02-0920/{account}"
  current=gh(f"/repos/{REPO}/git/ref/"+ref.removeprefix("refs/"),token)
  req(current.get("ref")==ref and obj(current.get("object")).get("sha")==x["reservation_commit"],"GENERATION_RESERVATION_CHANGED")
+def prior_pre_effect_proof(account,token):
+ if account!="nursing":return
+ run=gh(f"/repos/{REPO}/actions/runs/{PRIOR_NURSING_RUN}",token)
+ req(str(run.get("id"))==PRIOR_NURSING_RUN and run.get("head_sha")==PRIOR_NURSING_HEAD and run.get("status")=="completed" and run.get("conclusion")=="failure" and run.get("run_attempt")==1 and run.get("event")=="issue_comment" and run.get("path")==".github/workflows/"+WORKFLOW,"PRIOR_UPLOAD_ATTEMPT_NOT_EXACT")
+ comment=gh(f"/repos/{REPO}/issues/comments/{PRIOR_NURSING_COMMENT}",token)
+ req(comment.get("id")==PRIOR_NURSING_COMMENT and comment.get("body")==OLD_COMMAND and comment.get("created_at")==comment.get("updated_at") and obj(comment.get("user")).get("id")==OWNER_ID and comment.get("issue_url")==f"https://api.github.com/repos/{REPO}/issues/800","PRIOR_UPLOAD_COMMENT_NOT_EXACT")
+ job=gh(f"/repos/{REPO}/actions/jobs/{PRIOR_NURSING_JOB}",token)
+ steps={s.get("name"):s.get("conclusion") for s in job.get("steps",[]) if isinstance(s,dict)}
+ req(str(job.get("id"))==PRIOR_NURSING_JOB and str(job.get("run_id"))==PRIOR_NURSING_RUN and job.get("status")=="completed" and job.get("conclusion")=="failure" and steps.get("Download only the exact pinned completed generation artifact")=="success" and steps.get("Nursing exact generated audio/video and one non-replay send")=="failure","PRIOR_UPLOAD_JOB_NOT_EXACT")
+ # Independently reviewed prior job log ended GENERATION_ARTIFACT_FILE_MISMATCH
+ # before account/Meta access; fresh ledger+create-only public ref checks below
+ # remain mandatory. Never retry a container or publish intent.
 def authorize(account,*,initial=True):
  x=spec(account);env=os.environ
  if account=="nursing":
   req(all(env.get(k,"") in ("","true") for k in ("IG_PUBLISH_ENABLED","IG_REEL_PUBLISH_ENABLED")),"NURSING_PUBLISH_PAUSED")
  else:req(env.get("EXAMS_IG_PUBLISH_ENABLED")=="true" and env.get("EXAMS_IG_TOKEN_SOURCE")=="dedicated","EXAMS_PUBLISH_PAUSED")
  event=auth_event(account,strict_json(Path(env["GITHUB_EVENT_PATH"]).read_bytes()),env,dt.datetime.now(UTC),initial=initial)
- token=env.get("GENERATED_PUBLISH_READ_TOKEN","");verify_live_owner(account,event,token);provenance(account,x,token)
+ token=env.get("GENERATED_PUBLISH_READ_TOKEN","");verify_live_owner(account,event,token);provenance(account,x,token);prior_pre_effect_proof(account,token)
  return event,x
 
 def verify_bundle(account,x,folder):
