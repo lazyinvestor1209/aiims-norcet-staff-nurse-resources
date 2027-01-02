@@ -1,0 +1,76 @@
+name: Held approved Nursing Hindi pulse-ox Reel one-time
+run-name: Owner approved Nursing Hindi pulse-ox comment ${{ github.event.comment.id }}
+on:
+  issue_comment:
+    types: [created]
+  pull_request:
+    paths:
+      - 'social_carousel/approved_nursing_pulseox_publish.py'
+      - 'social_carousel/test_approved_nursing_pulseox_publish.py'
+      - '.github/workflows/approved-nursing-pulseox-20270102.yml'
+permissions:
+  contents: read
+jobs:
+  offline-test:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install identical free publisher runtime dependencies
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape ffmpeg
+      - name: Smoke import real Nursing publisher at runtime
+        run: /usr/bin/python3 -c 'import sys; sys.path.insert(0,"social_carousel"); import publisher, daily_reel_publisher, reel_test_publisher, nursing_brand; assert nursing_brand.ACCOUNT_ID == "17841425951616122"'
+      - run: /usr/bin/python3 -m unittest discover -s social_carousel -p 'test_approved_nursing_pulseox_publish.py' -v
+      - name: Verify exact immutable public media and receipt with runtime gate only
+        run: /usr/bin/python3 -c 'import sys; sys.path.insert(0,"social_carousel"); import publisher as p; import approved_nursing_pulseox_publish as a; a.verify_asset(a.request.build_opener(p.NoRedirect()),a.REVIEWED) if a.REVIEWED.enabled else None'
+
+  owner-gate:
+    if: github.event_name == 'issue_comment' && github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && github.ref == 'refs/heads/main' && github.event.issue.number == 800 && github.event.issue.locked && !github.event.issue.pull_request && github.event.issue.state == 'open' && github.event.sender.id == 360935507 && github.event.comment.user.id == 360935507 && github.event.comment.author_association == 'OWNER' && github.event.comment.body == 'approved-pulseox-hindi-reel-2027-01-02' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true') && (vars.IG_REEL_PUBLISH_ENABLED == '' || vars.IG_REEL_PUBLISH_ENABLED == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      contents: read
+      issues: read
+    outputs:
+      authorized: ${{ steps.gate.outputs.authorized }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: gate
+        env:
+          PULSEOX_UPLOAD_READ_TOKEN: ${{ github.token }}
+          IG_PUBLISH_ENABLED: ${{ vars.IG_PUBLISH_ENABLED }}
+          IG_REEL_PUBLISH_ENABLED: ${{ vars.IG_REEL_PUBLISH_ENABLED }}
+        run: /usr/bin/python3 social_carousel/approved_nursing_pulseox_publish.py --gate
+  publish:
+    needs: owner-gate
+    if: needs.owner-gate.result == 'success' && needs.owner-gate.outputs.authorized == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: sarkaripe-instagram-publisher
+      cancel-in-progress: false
+      queue: max
+    permissions:
+      contents: write
+      issues: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Install identical free publisher runtime dependencies
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape ffmpeg
+      - name: Smoke import real Nursing publisher before provider access
+        run: /usr/bin/python3 -c 'import sys; sys.path.insert(0,"social_carousel"); import publisher, daily_reel_publisher, reel_test_publisher, nursing_brand; assert nursing_brand.ACCOUNT_ID == "17841425951616122"'
+      - name: Publish exact approved Nursing asset with current Meta disclosure
+        env:
+          PULSEOX_UPLOAD_READ_TOKEN: ${{ github.token }}
+          IG_PUBLISH_ENABLED: ${{ vars.IG_PUBLISH_ENABLED }}
+          IG_REEL_PUBLISH_ENABLED: ${{ vars.IG_REEL_PUBLISH_ENABLED }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: /usr/bin/python3 social_carousel/approved_nursing_pulseox_publish.py --publish
