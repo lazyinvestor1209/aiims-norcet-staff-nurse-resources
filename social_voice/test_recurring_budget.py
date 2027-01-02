@@ -28,7 +28,7 @@ class BudgetReviewTests(unittest.TestCase):
         self.assertEqual(provider_day(before),dt.date(2027,7,4))
         self.assertEqual(provider_day(after),dt.date(2027,7,5))
     def test_free_proof_and_current_key(self):
-        for proofs,key in (((),"4"*64),((self.p[0],replace(self.p[1],project_sha256=self.p[0].project_sha256)),"4"*64"),(self.p,"2"*64),((self.p[0],replace(self.p[1],verified_free=False)),"4"*64)):
+        for proofs,key in (((),"4"*64),((self.p[0],replace(self.p[1],project_sha256=self.p[0].project_sha256)),"4"*64),(self.p,"2"*64),((self.p[0],replace(self.p[1],verified_free=False)),"4"*64)):
             with self.assertRaises(Held):self.check(proofs=proofs,key_hint_sha=key)
         with self.assertRaises(Held):self.check(proofs=(self.p[0],replace(self.p[1],expires_at=self.now)))
     def test_complete_fresh_lock_required(self):
