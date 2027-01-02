@@ -1,0 +1,55 @@
+name: Held SSC MCQ approved-layout modular native render
+on:
+  pull_request:
+    paths:
+      - 'social_previews/exams_mcq_20270102/**'
+      - '.github/workflows/held-exams-mcq-modular-render.yml'
+permissions:
+  contents: read
+concurrency:
+  group: held-exams-mcq-modular-render-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  actual-modular-render:
+    # No production or fork secret path. This is a PR-only internal visual check.
+    if: github.event_name == 'pull_request' && github.repository_id == 1471139370 && github.event.pull_request.head.repo.id == 1471139370
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      LP_NUM_THREADS: '2'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - name: Exact source and free software EGL dependencies
+        env:
+          PR_HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$PR_HEAD"
+          sudo apt-get -o Acquire::Retries=3 update -qq
+          sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends ffmpeg python3-pil python3-numpy python3-venv libraqm0 libegl1 libgles2 libgl1-mesa-dri fonts-inter=4.0+ds-1 fonts-space-grotesk-ttf=2.0.0-0ubuntu2 fonts-noto-core inkscape
+          /usr/bin/python3 -m venv --system-site-packages "$RUNNER_TEMP/mcq-venv"
+          "$RUNNER_TEMP/mcq-venv/bin/python" -m pip install --disable-pip-version-check --no-deps --only-binary=:all: "moderngl==5.12.0" "glcontext==3.0.0"
+          "$RUNNER_TEMP/mcq-venv/bin/python" -m pip check
+      - name: Actual original template, independent countdowns and native 3D option
+        env:
+          PR_HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          export GITHUB_SHA="$PR_HEAD"
+          "$RUNNER_TEMP/mcq-venv/bin/python" social_previews/exams_mcq_20270102/modular_check.py "$RUNNER_TEMP/internal-mcq"
+          test -f "$RUNNER_TEMP/internal-mcq/receipt.json"
+          cd "$RUNNER_TEMP/internal-mcq"
+          sha256sum --check sha256.txt
+      - name: Retain internal visual components and exact decoded review only (not a final voiced Reel)
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: INTERNAL-NOT-FINAL-SSC-MCQ-modular-${{ github.run_id }}
+          path: ${{ runner.temp }}/internal-mcq/
+          if-no-files-found: error
+          retention-days: 2
+          compression-level: 0

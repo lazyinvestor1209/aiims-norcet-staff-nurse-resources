@@ -1,57 +1,93 @@
-# Held complete voiced SSC MCQ prototype — January 2, 2027
+# Held voiced SSC MCQ: preserve the approved question UI
 
-The requested end-to-end MCQ includes an English quantitative prompt, four choices,
-an uninterrupted 15-second solving countdown, a full friendly Hindi solution,
-then a distinct time-and-work challenge with its own countdown and no revealed
-answer, and one brief friendly call to follow. Exact spoken script in
-`render_mcq.py`. First answer B (4% decrease) independently calculates
-100 × 1.20 × .80 = 96. Second challenge is intentionally not solved on screen,
-in captions, or in any public copy. This is original practice based on standard SSC
-topics, not a claim of actual PYQ provenance.
+The user wants the actual quiz format that worked previously, not a new
+template. The default local composition and the PR runner both call unchanged
+`social_exams.reels.question_frame`, `answer_frame`, `promo_frame` and
+`social_exams.voice_reels.listening/labeled`. The same compact previous
+branding, ivory/navy/amber option cards, 15-second timer and challenge flow
+are retained. It reads the English question and all four choices, explains
+the first answer in friendly Hindi, preserves the distinct unanswered
+second question, and closes briefly. The exact new source questions are
+original SSC-style practice, not claimed PYQs. The first answer follows
+100 × 1.20 × .80 = 96 (net decrease 4%). The second answer is never revealed
+in the Reel.
 
-**Current result:** the previous local executor rendered and visually inspected the
-native 1080×1920 title/options/solution/closing stills and actual 672×420
-software EGL geometry preview for coin stacks, extruded price tags and gears.
-Mixed Hindi/Roman glyph handling was corrected; the original coin z-fighting
-was removed using separate nonintersecting surfaces and 4× MSAA. The cloud executor
-then disconnected and returned with an empty, read-only workspace. Its stills
-and intermediate renders are not available. The source in this held branch
-was reconstructed from the work and requires exact local rerun, complete
-voiced render, audio listening and final full decode. **No claim of a completed
-video.** Exams approved key mismatch stopped the separate voice-only job before
-any provider call; no actual matching Kore audio exists yet. No silent downgrade,
-new provider spend, scheduled or one-off publication, or change to main.
+A previous alternative dark layout was an isolated experiment, **not adopted**.
+The source of the native geometry is still available. The optional arithmetic
+motion now uses the original approved header, footer, palette, typography and
+white content panel. It is a separately held teaching enhancement and does
+not replace the approved answer card by default. No production workflow or
+existing renderer files changed.
 
-## Render and review (after workspace + authorized actual voice recovered)
+## Current status
+Prior local prototype inspection verified original native coin/price-tag
+meshes (software EGL and 4× MSAA); the local executor subsequently
+disconnected and its workspace was lost. Source preserved here. The original
+Exams TTS key failed masked-project verification before any request, so no
+matching actual Kore voice is available. No silent finished video or
+publication. No new provider call, Meta, scheduler arm, main change, or
+unverified voice fallback.
 
-1. Python 3.12 with Pillow (RAQM), NumPy, ModernGL 5.12, glcontext 3, and
-software EGL (llvmpipe), FFmpeg, locally available OFL Inter and Space Grotesk
-and Devanagari fonts. Original prior environment had these exact paths; if
-environment changed, resolve compatible local fonts/dependencies before running.
-No new install or remote fetch is authorized by this document.
-2. `python social_previews/exams_mcq_20270102/gl_hero.py` renders native loops
-for two actual 3D object scenes. Currency is represented by generic coins, not
-counterfeit or brand assets.
-3. Verify four actual approved Kore Hindi/English speech parts against the exact
-script. Or one combined actual speech with four measured split ranges. Keep
-voice completely separated from timer and cue original non-musical SFX. In the
-combined case, use measured start/end timestamps, never guess from a script
-or play unintended words. Captions contain only measured, verified spoken
-phrases with English/Hindi font shaping; no fabricated ASR.
-4. `python social_previews/exams_mcq_20270102/render_mcq.py --audio Q1.wav solution.wav Q2.wav CTA.wav --captions measured-captions.json --solution-marks measured-solution-cue-times.json --out review.mp4`
-   The four solution-relative marks are 100, 120, 96 and answer B reveal;
-   align with actual spoken arithmetic. The source may also accept
-   `--audio combined.wav --boundaries voice-splits.json`. Keep source receipt
-   and original authorized actual speech with the private media review.
-5. The renderer uses one calm 4s native EGL camera/geometry loop in each question
-and independent editorial motion for arithmetic bars and closing; no flash,
-answer leak on countdown, crowded top/bottom, or technical UI labels. The
-existing original scene cue mixer handles timer ticks, transition swish, list
-clicks, answer clap and actual speech ducking/headroom. It requires real audio.
-6. Fully decode H264/AAC; inspect contact sheet including both 15s intervals,
-both options, every arithmetic step, exact final answer, Q2 no reveal, Hindi
-font glyphs, audio loudness and actual audible voice/cues. Fix any quality or
-factual issue and render again from the same verified actual voice, no new
-provider call needed. Preview only until owner has reviewed the format. This
-isolated source branch contains no workflow changes, media, keys, provider
-requests, channel activation or new publishing mechanism.
+## GitHub runner — source-only internal proof
+The PR-only standard Ubuntu runner workflow builds exact PR head with locally
+installed software EGL, original native GL scene, distro Inter/Space Grotesk
+and existing Devanagari. Two old approved question-reading PNGs, exact
+answer/promotion PNGs and two **actual 15-second 1080×1920 / 30 fps** countdowns
+are produced. Reading and answer duration must be measured from speech, so
+the static frames have no invented timing. Separately, four 2-second optional
+arithmetic-motion modules and 96 actual native geometry frames are generated;
+they are independent visual components, not a final narration timeline. The
+runner checks exact arithmetic, four distinct choices, exact normalized stems
+against existing legacy/reviewed SSC social question banks, existing pair
+rules, then decodes each component, checks resolution/codec/framerate/frame
+count and actual timer/motion changes, and retains internal contact sheets,
+artifact hashes and technical receipts. This is not a full semantic/repository-
+wide originality certificate, a real voice test, or a publishing permit.
+
+## Actual final: only after verified approved Kore speech
+Use the exact four blocks from `legacy_look.SCRIPT`, spoken English including
+options and natural Hindi explanation. The latest script reflects the
+previously approved narrated interaction (each option spoken). The actual
+provider must be verified as eligible, free, and approved Kore; do not use
+alternate or synthetic stand-in speech. When the real authorized voice exists,
+verify exact source transcript and keep its source receipt and audio privately.
+The final local renderer requires an actual speech binding JSON:
+
+```json
+{
+  "voice": "Kore",
+  "model": "gemini-3.8-flash-lite-tts",
+  "script_blocks_sha256": "<SHA256 of canonical JSON array: exact four script blocks, ensure_ascii=false, separators=(',', ':')>",
+  "audio_sha256": ["<SHA256 of exact file per command audio argument>"],
+  "actual_provider_speech_verified": true
+}
+```
+
+This binding is written only after verifying the provider's actual output;
+it is not itself proof of authorization, speech accuracy or free-tier quota.
+Four actual approved WAVs can be used, or one combined exact verified WAV
+with four measured split ranges. Caption records contain only observed/verified
+spoken phrases and measured block-relative timings; no guessed position or
+fabricated caption. Optional omission of uncertain captions is not an audio
+fallback.
+
+```sh
+python social_previews/exams_mcq_20270102/render_mcq.py \
+  --audio Q1.wav solution.wav Q2.wav CTA.wav \
+  --actual-voice-receipt verified-actual-voice.json \
+  --captions measured-captions.json --out review.mp4
+```
+
+Alternatively use `--audio combined.wav --boundaries voice-splits.json`.
+The source reuses actual approved frames, preserves the two full 15-second
+countdowns after the question reading, uses the repo's original non-musical
+tick/clap/swish cue mixer, measured actual voice duration, and H264/AAC
+full decode. It never uses the isolated optional 3D modules as a substitute
+without review. Check spoken content, exact visual frame parity, audio
+loudness/intelligibility and actual cue timing. Record any issues and recover
+from the same verified voice without another TTS call if only local compose
+fails. Offline identity is the repository's existing offline preview identity;
+a future live renderer must bind and recheck actual Meta username.
+
+Source-only branch. No provider call, credentials, workflow dispatch,
+publication, external media or production admission.

@@ -8,7 +8,8 @@ from PIL import Image,ImageDraw,ImageFont
 import moderngl
 W,H=672,420
 OUT=Path(__file__).with_name('gl-heros')
-FONT='/usr/share/fonts/truetype/artifacts/space-grotesk/SpaceGrotesk_700Bold.ttf'
+FONT=next((str(p) for p in (Path('/usr/share/fonts/truetype/artifacts/space-grotesk/SpaceGrotesk_700Bold.ttf'),Path('/usr/share/fonts/truetype/space-grotesk/SpaceGrotesk-Bold.ttf')) if p.is_file()),None)
+if FONT is None:raise RuntimeError('Approved Space Grotesk Bold font not installed')
 def unit(x):return x/np.linalg.norm(x)
 def view(eye,target):
     z=unit(np.array(eye,dtype='f4')-target);x=unit(np.cross([0,0,1],z));y=np.cross(z,x)
