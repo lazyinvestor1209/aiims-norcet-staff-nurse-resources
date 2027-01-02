@@ -703,8 +703,16 @@ def main():
                         assert page.locator("link[rel=canonical]").get_attribute("href")==ORIGIN+guide_route
                         assert page.locator("meta[name=robots][content*=noindex]").count()==0
                         if guide_route=="/railway/mock-tests/":
-                            assert page.locator(".railway-mock-series .exam-series-card").count()==1
-                            assert page.locator(".railway-mock-series .exam-series-card").get_by_role("link",name="Open Mock Test",exact=True).get_attribute("href")=="./railway/mock-tests/rrb-level1-cen09-2025-cbt-mock-01/"
+                            manifest=json.loads((ROOT/"railway-manifest.json").read_text(encoding="utf-8"))
+                            expected=["/railway/mock-tests/"+mock["id"]+"/" for mock in manifest["mocks"]]
+                            assert expected and len(set(expected))==len(expected)
+                            cards=page.locator(".railway-mock-series .exam-series-card")
+                            assert cards.count()==len(expected), (cards.count(), expected)
+                            links=cards.get_by_role("link",name="Open Mock Test",exact=True)
+                            assert links.count()==len(expected)
+                            observed=links.evaluate_all("els=>els.map(e=>new URL(e.href).pathname)")
+                            assert sorted(observed)==sorted(expected), (observed, expected)
+                            assert all(link.is_visible() for link in links.all())
                             assert page.locator(".railway-mock-series .practice-window-countdown").count()==0
                         disclosure.locator("summary").click()
                         assert page.locator("#railway-native-guide").is_visible()
