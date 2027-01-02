@@ -6,7 +6,7 @@ from urllib import request,error
 from social_pipeline.remote_slot_journal import Journal,Slot,need,sha,digest,encode,STAGES,Held
 from social_pipeline.git_slot_transport import GitRefTransport
 ROOT=Path(__file__).resolve().parents[1]
-REPO="lazyinvestor1209/aiims-norcet-staff-nurse-resources";REPO_ID=1471139370;OWNER_ID=360935507
+REPO="lazyinvestor1209/test-ai-platform";REPO_ID=1471139370;OWNER_ID=360935507
 UTC=dt.timezone.utc;IST=ZoneInfo("Asia/Kolkata")
 REQUIRED_FILES={"social_pipeline/recurring_source_release.py","social_pipeline/recurring_source_runner.py","social_pipeline/recurring_runtime_bridge.py","social_pipeline/recurring_generation.py","social_pipeline/remote_slot_journal.py","social_pipeline/git_slot_transport.py","social_pipeline/generation_preview.py","social_pipeline/stage_machine.py",".github/workflows/recurring-reel.yml"}
 INTENT_FIELDS={"account","day","hour","repo_id","owner_id","route_id","issue_number","issue_id","head","contract_sha256","schedule_sha256","route_map_sha256","request_id","idempotency_key"}
@@ -39,7 +39,7 @@ def gate(env,event,config,now,root=ROOT,checkout=None):
     need(digest(a["files"])==a["contract_sha256"],"EXECUTABLE_CONTRACT_DRIFT")
     need(env.get("GITHUB_EVENT_NAME")=="workflow_dispatch" and env.get("GITHUB_REPOSITORY")==REPO and env.get("GITHUB_REF")=="refs/heads/main"
       and env.get("GITHUB_WORKFLOW_REF")==REPO+"/.github/workflows/recurring-reel.yml@refs/heads/main" and env.get("GITHUB_RUN_ATTEMPT")=="1" and numeric(env.get("GITHUB_RUN_ID"))
-      and event.get("repository",{}).get("id")==REPO_ID and event.get("repository",{}).get("full_name")==REPO and event.get("sender",{}).get("id")==OWNER_ID and event.get("ref") in ("main","refs/heads/main"),"DISPATCH_SCOPE")
+      and env.get("GITHUB_REPOSITORY_ID")==str(REPO_ID) and env.get("GITHUB_REPOSITORY_OWNER_ID")==str(OWNER_ID) and event.get("repository",{}).get("owner",{}).get("id")==OWNER_ID and event.get("repository",{}).get("id")==REPO_ID and event.get("repository",{}).get("full_name")==REPO and event.get("sender",{}).get("id")==OWNER_ID and event.get("ref") in ("main","refs/heads/main"),"DISPATCH_SCOPE")
     raw=event.get("inputs",{});need(type(raw) is dict and set(raw)=={"intent"} and isinstance(raw["intent"],str) and len(raw["intent"])<4096,"DISPATCH_INPUT")
     i=strict_json(raw["intent"]);need(type(i) is dict and set(i)==INTENT_FIELDS and i["account"]==a["account"] and i["repo_id"]==REPO_ID and i["owner_id"]==OWNER_ID
       and i["route_id"]=="nursing-reel" and i["issue_number"]==820 and i["issue_id"]==a["issue_id"] and type(i["hour"]) is int and i["hour"] in (6,16,19) and sha(i["request_id"],32),"NOMINAL_SCOPE")

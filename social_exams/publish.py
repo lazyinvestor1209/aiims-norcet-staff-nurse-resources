@@ -29,7 +29,7 @@ from manual_publish_event import manual_event,verify_live_manual
 import manual_content
 
 ACCOUNT="sarkaripe.exams"
-REPOSITORY="lazyinvestor1209/aiims-norcet-staff-nurse-resources"
+REPOSITORY="lazyinvestor1209/test-ai-platform"
 REPOSITORY_ID="1471139370"
 STATE_BRANCH="sarkaripe-exams-publisher-state"
 MEDIA_PREFIX="refs/heads/sarkaripe-exams-social-media/"

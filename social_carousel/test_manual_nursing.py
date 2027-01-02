@@ -11,7 +11,7 @@ from daily_reel_event import validate
 
 TZ=ZoneInfo("Asia/Kolkata")
 NOW=dt.datetime(2031,5,2,3,17,tzinfo=TZ)
-REPO="lazyinvestor1209/aiims-norcet-staff-nurse-resources"
+REPO="lazyinvestor1209/test-ai-platform"
 OWNER={"id":360935507,"login":"lazyinvestor1209"}
 
 def context(workflow):

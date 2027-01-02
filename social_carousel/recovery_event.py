@@ -7,7 +7,8 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 from schedule_profile import carousel_hours,delivery_minutes
 
-REPOSITORY = "lazyinvestor1209/aiims-norcet-staff-nurse-resources"
+REPOSITORY = "lazyinvestor1209/test-ai-platform"
+REPOSITORY_ID = 1471139370
 OWNER_ID = 360935507
 ISSUE = 800
 HOURS = (6, 7, 10, 13, 18)
@@ -17,6 +18,7 @@ TZ = ZoneInfo("Asia/Kolkata")
 def validate(payload, now, environ):
     if (environ.get("GITHUB_EVENT_NAME") != "issue_comment"
             or environ.get("GITHUB_REF") != "refs/heads/main"
+            or environ.get("GITHUB_REPOSITORY_ID") != str(REPOSITORY_ID)
             or environ.get("GITHUB_REPOSITORY") != REPOSITORY
             or environ.get("GITHUB_RUN_ATTEMPT") != "1"):
         raise ValueError("Recovery event context rejected.")
@@ -26,6 +28,7 @@ def validate(payload, now, environ):
     sender = payload.get("sender", {})
     user = comment.get("user", {})
     if (payload.get("action") != "created" or repo.get("full_name") != REPOSITORY
+            or repo.get("id") != REPOSITORY_ID
             or repo.get("default_branch") != "main"
             or repo.get("owner", {}).get("id") != OWNER_ID
             or issue.get("number") != ISSUE or not issue.get("locked") is True

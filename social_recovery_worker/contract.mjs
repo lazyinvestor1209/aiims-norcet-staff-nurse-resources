@@ -10,7 +10,7 @@ export const CONTRACTS=Object.freeze({
     markers:['occupied=existing_slot(state.data,slot)','state.data["slots"][slot]=entry',
       'state.save("Reserve "+slot+" before sending media")','entry.update(status="publishing",creation_id=container,media_ref=hosted.ref)',
       'state.save("Record " + slot + " publish intent")','media_id=meta.publish(user,container)'],
-    digest:"852599c1f24904e1b6018edc472f93d7b3e60bd05921d8b1b31d666766c0e125"
+    digest:"6b9997a0b981228476f2541a3776005230a0a12fa864ceee096d73088e943a9d"
   },
   "social_carousel/daily_reel_publisher.py": {
     blocks:["reel_bootstrap_confirmed","paired_parent","require_trigger","paused"],
@@ -21,13 +21,13 @@ export const CONTRACTS=Object.freeze({
     digest:"f36e687197de7a50c7233d322b0a677b4d8935437882b43289c0b5c717e359fc"
   },
   "social_exams/publish.py": {
-    blocks:["slot_for","authorize","authorize_owner","authorize_manual","fresh","known_manual_failure","validate_state","State",
+    blocks:["slot_for","main_context","authorize","authorize_owner","authorize_manual","fresh","known_manual_failure","validate_state","State",
       "required_exams_user_id","configured_exams_user_id","meta","verify_account","ExamsMeta.verify","build_reel","build","_build","build_manual","_build_manual","live"],
-    constants:['STATE_BRANCH="sarkaripe-exams-publisher-state"','ACCOUNT="sarkaripe.exams"'],
+    constants:['REPOSITORY="lazyinvestor1209/test-ai-platform"','REPOSITORY_ID="1471139370"','STATE_BRANCH="sarkaripe-exams-publisher-state"','ACCOUNT="sarkaripe.exams"'],
     markers:['if slot in state.data["slots"] or (not manual and slot.endswith("00") and slot[:-2]+"30" in state.data["slots"]):',
       'narrated=planned_kind!="carousel" and voice_enabled(state.data,api,now=dt.datetime.now(TZ))','reserve_voice_attempt(state.data,slot,os.environ.get("GITHUB_RUN_ID",""),dt.datetime.now(dt.timezone.utc),calls)','state.save("Reserve Exams voice quota "+slot)','hashes,narration=render_voice(phases,folder,reserve_calls,os.environ["EXAMS_GEMINI_API_KEY"])','state.data["slots"][slot]=entry','state.save("Reserve Exams slot "+slot)','entry.update(status="publishing",creation_id=container)',
       'state.save("Record Exams publish intent "+slot)','mid=api.publish(user,container)'],
-    digest:"244e0976547f65b92f52767e7733d85e89c058dd598caf1c98fdee71914e91db"
+    digest:"c358201352ca4b6bddc42a77565e7d938c3a1eaec1a5ecc2d79526c41f7c7764"
   },
   "social_carousel/nursing_voice.py": {
     blocks:["voice_required","require_voice_evidence","reserve_voice_calls","narration_client"],constants:['CAP=7','VOICE_RELEASE_DATE=dt.date.max'],markers:[],digest:"1569c761dba7fcdf90439d2da47bf0908d18edefeaf044b5577e762cd56173da"

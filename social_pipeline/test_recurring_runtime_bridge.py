@@ -10,13 +10,13 @@ class Bridge(unittest.TestCase):
     def setUp(self):
         fixture=ExistingFixture();fixture.setUp()
         self.intent,self.rel,self.now,self.c=fixture.intent,fixture.rel,fixture.now,fixture.c
-        self.event={"repository":{"id":r.REPO_ID,"full_name":b.REPOSITORY},"sender":{"id":r.OWNER_ID},"ref":"main","inputs":{"intent":json.dumps(asdict(self.intent),default=str)}}
-        self.env={"GITHUB_EVENT_NAME":"workflow_dispatch","GITHUB_REPOSITORY":b.REPOSITORY,"GITHUB_REF":"refs/heads/main","GITHUB_RUN_ATTEMPT":"1","GITHUB_RUN_ID":"12345","GITHUB_WORKFLOW_REF":b.REPOSITORY+"/"+b.WORKFLOW+"@refs/heads/main","GITHUB_SHA":self.intent.head}
+        self.event={"repository":{"id":r.REPO_ID,"owner":{"id":r.OWNER_ID},"full_name":b.REPOSITORY},"sender":{"id":r.OWNER_ID},"ref":"main","inputs":{"intent":json.dumps(asdict(self.intent),default=str)}}
+        self.env={"GITHUB_EVENT_NAME":"workflow_dispatch","GITHUB_REPOSITORY_ID":str(r.REPO_ID),"GITHUB_REPOSITORY_OWNER_ID":str(r.OWNER_ID),"GITHUB_REPOSITORY":b.REPOSITORY,"GITHUB_REF":"refs/heads/main","GITHUB_RUN_ATTEMPT":"1","GITHUB_RUN_ID":"12345","GITHUB_WORKFLOW_REF":b.REPOSITORY+"/"+b.WORKFLOW+"@refs/heads/main","GITHUB_SHA":self.intent.head}
         _,self.slot,self.run_id,_=b.authorize_event(self.env,self.event,self.rel,self.now)
         self.window=r.ProjectWindow("nursing","a"*64,True,self.now.astimezone(r.PT).date(),(),True,3,True)
         self.journal=Journal(FakeGit());self.vault=b.MemoryArtifacts()
     def test_dispatch_exact(self):
-        for bad in ({**self.env,"GITHUB_RUN_ATTEMPT":"2"},{**self.env,"GITHUB_SHA":"f"*40},{**self.env,"GITHUB_EVENT_NAME":"issue_comment"}):
+        for bad in ({**self.env,"GITHUB_REPOSITORY_ID":"1"},{**self.env,"GITHUB_REPOSITORY_OWNER_ID":"1"},{**self.env,"GITHUB_REPOSITORY":"lazyinvestor1209/aiims-norcet-staff-nurse-resources"},{**self.env,"GITHUB_RUN_ATTEMPT":"2"},{**self.env,"GITHUB_SHA":"f"*40},{**self.env,"GITHUB_EVENT_NAME":"issue_comment"}):
             with self.assertRaises(Held):b.authorize_event(bad,self.event,self.rel,self.now)
         with self.assertRaises(Held):b.authorize_event(self.env,{**self.event,"sender":{"id":123}},self.rel,self.now)
         with self.assertRaises(Held):b.authorize_event(self.env,{**self.event,"inputs":{"intent":self.event["inputs"]["intent"],"other":True}},self.rel,self.now)
