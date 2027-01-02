@@ -1049,6 +1049,30 @@
     },
     "nativeHumanReview": false,
     "noPublication": true,
-    "noProviderCalls": true
+    "noProviderCalls": true,
+    "peerReview": {
+      "head": "812ffe3354959312640cf049b7c15e2ae2ab6075",
+      "reasoning": "Independent AI peer R17 PASS unique Latin grid T,S,C / S,C,T / C,T,S, C/key2, all 8 EN/HI rationale cells",
+      "ga": "Independent AI peer G07 D, G13 D, G14 B, G19 D all correct, 32 rationale cells and EN/HI option meanings verified; primary MoSPI formula, Constitution and NCERT passages independently corroborated, no factual/key blocker",
+      "nativeHuman": false,
+      "corrections": [
+        "G14 HI 'उसकी अपनी जमीन' corrected to land directly controlled by planter, since nij can include rented land; clarify D and natural opening",
+        "G19 D Hindi option clearer cases and reasons"
+      ],
+      "exactReadback": {
+        "manifestBlob": "a971d772881007c8e62e7a2858bc82957cb164f0",
+        "en": 100,
+        "hi": 75,
+        "keys": [
+          25,
+          25,
+          25,
+          25
+        ],
+        "idOrderUnchanged": true,
+        "localeKeyParity": true
+      },
+      "status": "Post-clarification independent readback and new exact-head regression still pending."
+    }
   }
 }
