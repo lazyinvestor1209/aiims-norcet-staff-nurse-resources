@@ -98,6 +98,18 @@ class Tests(unittest.TestCase):
         self.assertEqual(api.calls,["GET","PATCH"])
     def test_exact_audited_helper(self):
         self.assertEqual(w.load_audited().SOURCE,w.SOURCE)
+    def test_accept_legacy_and_long_stateless_tokens_without_format_length_guess(self):
+        legacy="fixtureToken"+"X"*29
+        stateless="ghs_12345_"+("A"*200)+"."+("B"*1000)+"."+("C"*400)
+        for token in (legacy,stateless):
+            transport=mock.Mock()
+            w.GitHub(token,opener=transport)
+            transport.open.assert_not_called()
+        for token in ("",None,"a b","a\nb","a\rb","a\x00b","न","a:b"):
+            with self.assertRaises(w.Hold):w.GitHub(token,opener=mock.Mock())
+        self.assertEqual(w.COMMAND,"deploy-reviewed-watchdog-diagnostic-2d35d1fe-authfix1-once")
+        p=copy.deepcopy(self.payload);p["comment"]["body"]="deploy-reviewed-watchdog-diagnostic-2d35d1fe-once"
+        with self.assertRaises(w.Hold):w.gate(self.env,p,self.now)
     def test_no_non_allowlisted_api(self):
         api=w.GitHub("fixture-token-for-no-network",opener=mock.Mock())
         for m,p,b in (("POST","/issues",{}),("DELETE",w.claim_path(),{}),("PATCH","/git/refs",{}),("GET","/repos/other",None)):
