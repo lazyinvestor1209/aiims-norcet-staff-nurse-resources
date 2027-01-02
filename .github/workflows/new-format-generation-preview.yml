@@ -51,7 +51,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     concurrency:
-      group: ${{ (github.event.issue.number == 800 || inputs.account == 'nursing') && 'sarkaripe-instagram-publisher' || 'sarkaripe-exams-instagram-publisher' }}
+      group: ${{ (github.event.issue.number == 800 || inputs.account == 'nursing') && 'justmockai-nursing-source-preview-only' || 'justmockai-exams-source-preview-only' }}
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
@@ -81,7 +81,7 @@ jobs:
           if [[ "$review" == true ]]; then args+=(--correction-review); fi
           /usr/bin/python3 -m social_pipeline.generation_preview --account "$account" --mode "$mode" --out "$RUNNER_TEMP/new-format-review" "${args[@]}"
       - name: Retain review-only results, no publication
-        if: always()
+        if: success()
         uses: actions/upload-artifact@v4
         with:
           name: new-format-generation-REVIEW-${{ github.run_id }}

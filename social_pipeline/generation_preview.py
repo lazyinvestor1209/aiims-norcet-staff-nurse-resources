@@ -70,9 +70,18 @@ def read_ledger(account,token):
             if isinstance(value,str):used.add(value)
     req(all(isinstance(x,str) for x in used),"ACCOUNT_LEDGER_IDS_INVALID")
     return commit,used,data
+def require_test_due(now):
+    due=dt.datetime(2027,1,2,9,20,tzinfo=IST)
+    req(now.tzinfo is not None and due<=now.astimezone(IST) and now.astimezone(IST).date()==due.date(),"SOURCE_PREVIEW_NOT_DUE_OR_EXPIRED")
+
+def require_unchanged_ledger(account,token,commit,used):
+    fresh_commit,fresh_used,_=read_ledger(account,token)
+    req(fresh_commit==commit and fresh_used==used,"ACCOUNT_LEDGER_DRIFT_AFTER_RENDER")
+
 def source_preview(account,now,out,token,*,correction_review_passed=False):
     req(account in ADAPTERS and out.is_dir(),"ACCOUNT_SCOPE")
     req(correction_review_passed is True,"CORRECTION_REVIEW_REQUIRED")
+    require_test_due(now)
     try:mod=importlib.import_module(ADAPTERS[account])
     except ImportError:raise Held("SOURCE_ADAPTER_NOT_MERGED") from None
     commit,used,ledger=read_ledger(account,token)
@@ -88,7 +97,7 @@ def source_preview(account,now,out,token,*,correction_review_passed=False):
     selected=choose_source(account,now.astimezone(UTC),(s,),used_ids=tuple(used))
     # Current candidate registry is bounded; broad discovery adapter and
     # competition/corrigendum review must be completed for production.
-    rec={"scope":"current-source generation preview, not final video","account":account,"source":source,
+    rec={"scope":"repeatable current-source review, not final video or publication admission","account":account,"source":source,
          "stage_source":selected.__dict__,"manifest_sha256":sha_bytes(json_bytes(m)),"ledger_commit":commit,
          "transcript_sha256":sha_bytes(m["transcript"].encode()),"source_identity":m["identity"],"publish_authorized":False}
     source_sha=write_json(out/"source-receipt.json",rec)
@@ -116,7 +125,10 @@ def source_preview(account,now,out,token,*,correction_review_passed=False):
     vs=write_json(out/"visual-preflight.json",{"native_px":[720,1280],"frame_hashes":[sha_file(out/f"scene-{i+1}.png") for i in range(len(m["sections"]))],
         "visual_review_required":True,"voice":False,"asr":False,"provider_called":False,"publish_authorized":False})
     state.complete(render_claim,dt.datetime.now(UTC),vs)
-    write_json(out/"stage-summary.json",state.summary(key));state.close()
+    # Successful artifact is not eligible if state advanced while frames rendered.
+    require_unchanged_ledger(account,token,commit,used)
+    summary=state.summary(key);state.close()
+    write_json(out/"stage-summary.json",summary)
     return m,frame,rec
 from dataclasses import dataclass
 @dataclass(frozen=True)
@@ -279,8 +291,10 @@ def main():
     p=argparse.ArgumentParser();p.add_argument("--mode",choices=("dry-run","source-preview"),required=True)
     p.add_argument("--account",choices=tuple(ADAPTERS),required=True);p.add_argument("--out",type=Path,required=True)
     p.add_argument("--correction-review",action="store_true")
-    a=p.parse_args();a.out.mkdir(exist_ok=False)
+    a=p.parse_args()
     try:
+        if a.mode=="source-preview":require_test_due(dt.datetime.now(UTC))
+        a.out.mkdir(exist_ok=False)
         if a.mode=="dry-run":dry_run(a.out)
         else:source_preview(a.account,dt.datetime.now(UTC),a.out,os.environ.get("PIPELINE_READ_TOKEN",""),correction_review_passed=a.correction_review)
         print("Held generation preview complete; no publication.")

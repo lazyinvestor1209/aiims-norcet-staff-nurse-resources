@@ -28,4 +28,21 @@ class RuntimeTests(unittest.TestCase):
         with self.assertRaisesRegex(Held,"CORRECTION_REVIEW_REQUIRED"):
             source_preview("exams",dt.datetime.now(UTC),Path(d),"synthetic")
         ledger.assert_not_called()
+ def test_pre_due_holds_before_import_or_fetch(self):
+    now=dt.datetime(2027,1,2,3,49,59,tzinfo=UTC)
+    with tempfile.TemporaryDirectory() as d,patch("social_pipeline.generation_preview.importlib.import_module") as imp,patch("social_pipeline.generation_preview.read_ledger") as ledger:
+        with self.assertRaisesRegex(Held,"SOURCE_PREVIEW_NOT_DUE_OR_EXPIRED"):
+            source_preview("exams",now,Path(d),"synthetic",correction_review_passed=True)
+        imp.assert_not_called();ledger.assert_not_called()
+        self.assertFalse(list(Path(d).iterdir()))
+    require_test_due(now+dt.timedelta(seconds=1))
+    with self.assertRaisesRegex(Held,"SOURCE_PREVIEW_NOT_DUE_OR_EXPIRED"):
+        require_test_due(now+dt.timedelta(days=1))
+ def test_post_render_ledger_drift_holds(self):
+    with patch("social_pipeline.generation_preview.read_ledger",return_value=("a"*40,{"x"},{})):
+        require_unchanged_ledger("exams","t","a"*40,{"x"})
+        with self.assertRaisesRegex(Held,"ACCOUNT_LEDGER_DRIFT_AFTER_RENDER"):
+            require_unchanged_ledger("exams","t","b"*40,{"x"})
+        with self.assertRaisesRegex(Held,"ACCOUNT_LEDGER_DRIFT_AFTER_RENDER"):
+            require_unchanged_ledger("exams","t","a"*40,{"other"})
 if __name__=="__main__":unittest.main()
