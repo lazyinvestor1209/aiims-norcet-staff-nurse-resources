@@ -9,7 +9,7 @@ def fixture(account="nursing"):
  env={"GITHUB_EVENT_NAME":"issue_comment","GITHUB_REF":"refs/heads/main","GITHUB_REPOSITORY":p.REPO,"GITHUB_REPOSITORY_ID":str(p.REPO_ID),
  "GITHUB_RUN_ATTEMPT":"1","GITHUB_ACTOR_ID":str(p.OWNER_ID),"GITHUB_WORKFLOW_REF":f"{p.REPO}/.github/workflows/{p.WORKFLOW}@refs/heads/main","GITHUB_RUN_ID":"42","GITHUB_SHA":"a"*40}
  who={"id":p.OWNER_ID,"login":p.OWNER};event={"action":"created","repository":{"id":p.REPO_ID,"owner":who,"full_name":p.REPO,"default_branch":"main"},
- "issue":{"number":issue,"locked":True,"state":"open"},"sender":who,"comment":{"body":p.COMMAND,"created_at":stamp,"updated_at":stamp,"author_association":"OWNER","user":who,"id":7}}
+ "issue":{"number":issue,"locked":True,"state":"open"},"sender":who,"comment":{"body":p.COMMANDS[account],"created_at":stamp,"updated_at":stamp,"author_association":"OWNER","user":who,"id":7}}
  return env,event
 def pins():
  return {"enabled":True,"run_id":"123","artifact_id":"321","generation_head":"a"*40,"generation_comment_id":8,"video_size":3,
@@ -29,6 +29,21 @@ class Tests(unittest.TestCase):
    bad={**event,"comment":{**event["comment"],"body":"publish"}}
    with self.assertRaises(p.Held):p.auth_event(account,bad,env,NOW)
    with self.assertRaises(p.Held):p.auth_event(account,event,env,NOW+dt.timedelta(days=1))
+ def test_nursing_prior_command_retired_and_exact_download_merge(self):
+  env,event=fixture("nursing")
+  old={**event,"comment":{**event["comment"],"body":p.OLD_COMMAND}}
+  with self.assertRaises(p.Held):p.auth_event("nursing",old,env,NOW)
+  self.assertEqual(p.auth_event("nursing",event,env,NOW)[0],7)
+  workflow=(p.ROOT/".github/workflows"/p.WORKFLOW).read_text()
+  self.assertIn("artifact-ids: ${{ needs.owner-gate.outputs.artifact_id }}",workflow)
+  self.assertIn("merge-multiple: true",workflow)
+ def test_exact_prior_pre_effect_job(self):
+  run={"id":int(p.PRIOR_NURSING_RUN),"head_sha":p.PRIOR_NURSING_HEAD,"status":"completed","conclusion":"failure","run_attempt":1,"event":"issue_comment","path":".github/workflows/"+p.WORKFLOW}
+  comment={"id":p.PRIOR_NURSING_COMMENT,"body":p.OLD_COMMAND,"created_at":"stamp","updated_at":"stamp","user":{"id":p.OWNER_ID},"issue_url":f"https://api.github.com/repos/{p.REPO}/issues/800"}
+  job={"id":int(p.PRIOR_NURSING_JOB),"run_id":int(p.PRIOR_NURSING_RUN),"status":"completed","conclusion":"failure","steps":[{"name":"Download only the exact pinned completed generation artifact","conclusion":"success"},{"name":"Nursing exact generated audio/video and one non-replay send","conclusion":"failure"}]}
+  with patch.object(p,"gh",side_effect=[run,comment,job]):p.prior_pre_effect_proof("nursing","fixture")
+  with patch.object(p,"gh",return_value={**run,"conclusion":"success"}):
+   with self.assertRaisesRegex(p.Held,"PRIOR_UPLOAD_ATTEMPT"):p.prior_pre_effect_proof("nursing","fixture")
  def test_spec_and_duplicate(self):
   x=pins();m={"canonical_topic":"clinical concept","topic_aliases":["prior alias"]}
   self.assertEqual(p.spec("nursing",{"nursing":x,"exams":None}),x)
