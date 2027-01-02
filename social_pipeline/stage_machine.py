@@ -12,8 +12,8 @@ from zoneinfo import ZoneInfo
 UTC=dt.timezone.utc
 IST=ZoneInfo("Asia/Kolkata")
 PACIFIC=ZoneInfo("America/Los_Angeles")
-STAGES=("research","source_review","script_reserve","script","scene_plan","render","voice_reserve","voice_generate",
-        "actual_asr","sound_mix","actual_media_qa","publish_reserve","publish_send","verify_permalink")
+STAGES=("research","source_review","script_reserve","script","scene_plan","visual_preflight","voice_reserve","voice_generate",
+        "actual_asr","render_final","sound_mix","actual_media_qa","publish_reserve","publish_send","verify_permalink")
 SIDE_EFFECTS={"script","voice_generate","publish_send"}
 # A text model request can also be chargeable/ambiguous. Until a real provider
 # idempotency contract exists, script generation is never auto-retried.
@@ -160,11 +160,12 @@ class Store:
     def _txn(self): self.db.execute("BEGIN IMMEDIATE")
     def _commit(self):self.db.execute("COMMIT")
     def _rollback(self):self.db.execute("ROLLBACK")
-    def claim(self,key,owner,now,*,lease_seconds=120,side_effect_authorized=False,test_publish_admission=None):
+    def claim(self,key,owner,now,*,expected_contract_sha256,lease_seconds=120,side_effect_authorized=False,test_publish_admission=None):
+        req(sha(expected_contract_sha256),"CONTRACT_SHA_REQUIRED")
         req(isinstance(owner,str) and 1<=len(owner)<=100 and type(lease_seconds) is int and 1<=lease_seconds<=1800,"LEASE_INVALID")
         t=stamp(now);self._txn()
         try:
-            r=self._row(key);idx=r["stage"]
+            r=self._row(key);req(r["contract"]==expected_contract_sha256,"CONTRACT_DRIFT");idx=r["stage"]
             req(idx<len(STAGES) and r["status"] not in ("held","complete"),"SLOT_HELD_OR_COMPLETE")
             stage=STAGES[idx]
             if r["status"]=="running":
@@ -220,7 +221,7 @@ class Store:
                 except sqlite3.IntegrityError:
                     self.db.execute("UPDATE stages SET status='held',reason='SOURCE_DUPLICATE',owner=NULL,lease=NULL,rev=rev+1 WHERE key=? AND rev=?",(c.key,r["rev"]))
                     self._commit();return None
-            if c.stage in ("actual_asr","actual_media_qa","verify_permalink"):req(actual_review is True,"ACTUAL_REVIEW_REQUIRED")
+            if c.stage in ("actual_asr","render_final","actual_media_qa","verify_permalink"):req(actual_review is True,"ACTUAL_REVIEW_REQUIRED")
             if c.stage in SIDE_EFFECTS:req(isinstance(effect_receipt,str) and sha(effect_receipt),"EXACT_EFFECT_RECEIPT_REQUIRED")
             outputs[c.stage]={"artifact_sha256":artifact_sha256,"input_sha256":c.inputs_sha256,
                               "attempt":c.attempt,"effect_receipt_sha256":effect_receipt}

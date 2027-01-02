@@ -12,7 +12,7 @@ class Tests(unittest.TestCase):
     facts=("official reviewed source fact",);self.source=Source("exams","banking","IBPS-original","https://www.ibps.in/index.php/rural-bank-xiv/",
         self.now,self.now-dt.timedelta(hours=22),facts,digest(list(facts)),True,True,80)
  def tearDown(self):self.db.close();self.tmp.cleanup()
- def claim(self,key=None,t=None,**kw):return self.db.claim(key or self.key,"runner",t or self.now,**kw)
+ def claim(self,key=None,t=None,**kw):return self.db.claim(key or self.key,"runner",t or self.now,expected_contract_sha256="c"*64,**kw)
  def fill(self,until=None,key=None):
     key=key or self.key
     while True:
@@ -44,9 +44,12 @@ class Tests(unittest.TestCase):
     for forged in (replace(c,attempt=2),replace(c,content_id="forged"),replace(c,contract_sha256="d"*64)):
         with self.assertRaises(Held):self.db.complete(forged,self.now,"a"*64)
     try:
-        with self.assertRaises(Held):other.claim(self.key,"second",self.now)
+        with self.assertRaises(Held):other.claim(self.key,"second",self.now,expected_contract_sha256="c"*64)
+        before=other.summary(self.key)
+        with self.assertRaisesRegex(Held,"CONTRACT_DRIFT"):other.claim(self.key,"second",self.now+dt.timedelta(seconds=11),expected_contract_sha256="d"*64)
+        self.assertEqual(other.summary(self.key),before)
         now=self.now+dt.timedelta(seconds=11)
-        c2=other.claim(self.key,"second",now)
+        c2=other.claim(self.key,"second",now,expected_contract_sha256="c"*64)
         with self.assertRaises(Held):self.db.complete(c,now,"a"*64)
         self.assertEqual(other.complete(c2,now,"a"*64)["stage"],"source_review")
     finally:other.close()
@@ -65,14 +68,14 @@ class Tests(unittest.TestCase):
         try:
             db.start(self.key,self.now,contract_sha256="c"*64)
             while db.summary(self.key)["stage"]!=stage:
-                c=db.claim(self.key,"runner",self.now,side_effect_authorized=True)
+                c=db.claim(self.key,"runner",self.now,expected_contract_sha256="c"*64,side_effect_authorized=True)
                 db.complete(c,self.now,"a"*64,source=self.source if c.stage=="source_review" else None,
                             actual_review=True,effect_receipt="e"*64 if c.stage in SIDE_EFFECTS else None)
-            c=db.claim(self.key,"runner",self.now,lease_seconds=1,side_effect_authorized=True)
+            c=db.claim(self.key,"runner",self.now,expected_contract_sha256="c"*64,lease_seconds=1,side_effect_authorized=True)
             now=self.now+dt.timedelta(seconds=2)
-            self.assertIsNone(db.claim(self.key,"restarted",now,side_effect_authorized=True))
+            self.assertIsNone(db.claim(self.key,"restarted",now,expected_contract_sha256="c"*64,side_effect_authorized=True))
             r=db.summary(self.key);self.assertEqual(r["reason"],"UNKNOWN_PREVIOUS_EFFECT")
-            with self.assertRaises(Held):db.claim(self.key,"again",now,side_effect_authorized=True)
+            with self.assertRaises(Held):db.claim(self.key,"again",now,expected_contract_sha256="c"*64,side_effect_authorized=True)
             if stage in SIDE_EFFECTS:
                 e=EffectReconciliation(self.key,"c"*64,stage,r["revision"],c.inputs_sha256,"a"*64,"e"*64,True,"confirmed_success")
                 with self.assertRaises(Held):db.reconcile_effect(replace(e,outcome="unverified"),now)
@@ -89,7 +92,16 @@ class Tests(unittest.TestCase):
     with self.assertRaises(Held):self.db.complete(c,self.now,"a"*64,effect_receipt="b"*64)
     c=self.claim()
     with self.assertRaises(Held):self.db.complete(c,self.now,"a"*64,actual_review=False)
-    self.db.complete(c,self.now,"a"*64,actual_review=True)
+    self.db.complete(c,self.now,"d"*64,actual_review=True)
+    final=self.claim()
+    self.assertEqual(final.stage,"render_final")
+    row=self.db.summary(self.key)
+    self.assertEqual(row["outputs"]["actual_asr"]["artifact_sha256"],"d"*64)
+    self.assertEqual(row["outputs"]["voice_generate"]["effect_receipt_sha256"],"b"*64)
+    self.assertEqual(final.inputs_sha256,digest({"key":self.key,"stage":"render_final","outputs":row["outputs"],"content_id":row["content_id"],"contract":"c"*64,"test_admission":None}))
+    with self.assertRaises(Held):self.db.complete(final,self.now,"a"*64,actual_review=False)
+    self.db.complete(final,self.now,"e"*64,actual_review=True)
+    mix=self.claim();self.assertEqual(mix.stage,"sound_mix");self.db.complete(mix,self.now,"a"*64)
     self.fill()
     self.assertEqual(self.db.summary(self.key)["status"],"complete")
     self.assertFalse(self.db.summary(self.key)["publish_authorized"])
@@ -133,12 +145,12 @@ class Tests(unittest.TestCase):
         try:
             db.start(self.key,self.now,contract_sha256="c"*64)
             while db.summary(self.key)["stage"]!=stage:
-                c=db.claim(self.key,"runner",self.now,side_effect_authorized=True)
+                c=db.claim(self.key,"runner",self.now,expected_contract_sha256="c"*64,side_effect_authorized=True)
                 db.complete(c,self.now,"a"*64,source=self.source if c.stage=="source_review" else None,
                             actual_review=True,effect_receipt="e"*64 if c.stage in SIDE_EFFECTS else None)
-            first=db.claim(self.key,"runner",self.now,lease_seconds=1)
+            first=db.claim(self.key,"runner",self.now,expected_contract_sha256="c"*64,lease_seconds=1)
             now=self.now+dt.timedelta(seconds=2)
-            second=db.claim(self.key,"restart",now)
+            second=db.claim(self.key,"restart",now,expected_contract_sha256="c"*64)
             self.assertEqual((first.stage,second.stage,second.attempt),(stage,stage,2))
             with self.assertRaises(Held):db.complete(first,now,"a"*64,actual_review=True)
         finally:db.close()
