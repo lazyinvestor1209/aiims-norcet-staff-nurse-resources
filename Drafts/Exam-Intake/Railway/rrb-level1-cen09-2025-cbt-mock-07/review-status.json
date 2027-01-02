@@ -29,8 +29,8 @@
   ],
   "maxConsecutiveKeys": 4,
   "itemMix": {
-    "easy": 46,
-    "medium": 47,
+    "easy": 45,
+    "medium": 48,
     "difficult": 7
   },
   "exactNormalizedRailwayScreen": {
@@ -41,7 +41,8 @@
     "exactOrNumberMaskedMatches": [],
     "internalNormalizedDuplicates": 0,
     "internalNumberMaskedDuplicates": 0,
-    "limitations": "Not full-repository screening, not proof of semantic originality. Existing all-ref gate required. Hindi intake excluded from uniqueness pass as not reviewed."
+    "limitations": "Not full-repository screening, not proof of semantic originality. Existing all-ref gate required. Hindi intake excluded from uniqueness pass as not reviewed.",
+    "status": "stale after replacements; rerun expanded all-ref audit"
   },
   "structuralErrors": [],
   "hindi": {
@@ -56,13 +57,32 @@
   "difficulty": {
     "level": "L3 provisional",
     "itemMix": {
-      "easy": 46,
-      "medium": 47,
+      "easy": 45,
+      "medium": 48,
       "difficult": 7
     },
     "reason": "Science and reasoning contain direct conceptual and routine applications, quant includes multi-stage work, mixtures and algebra, 7 longer multi-step tasks. This is editorial, not official."
   },
   "release": "No active index or public count changes.",
   "structuralNote": "Option distinctness preserves case (genotypes) and arithmetic signs (signed values).",
-  "translationCommitNote": "All Hindi drafts integrated into four section shards; remove superseded math intake to prevent a duplicate copy in the candidate tree. All reviewed flags remain false; no active registration."
+  "translationCommitNote": "All Hindi drafts integrated into four section shards; remove superseded math intake to prevent a duplicate copy in the candidate tree. All reviewed flags remain false; no active registration.",
+  "replacementAudit": {
+    "status": "draft replacements not independently reviewed",
+    "items": [
+      {
+        "id": "rrb:level1-cbt-m07-s13",
+        "reason": "Different objective from Mock 02 unsaturated bonding"
+      },
+      {
+        "id": "rrb:level1-cbt-m07-g02",
+        "reason": "Different fact from Mock 02 Dakar host country"
+      },
+      {
+        "id": "rrb:level1-cbt-m07-q09",
+        "reason": "Different calculation from Mock 02 same-term interest difference"
+      }
+    ],
+    "scienceSourceLocatorsUpdated": 23,
+    "remaining": "S06 dispersion source and concept overlap review; edition locators, bilingual factual and substantive audit pending."
+  }
 }

@@ -55,27 +55,27 @@
     "section": "general-awareness",
     "chapterId": "current-affairs-sports",
     "topicId": "current-affairs-sports",
-    "objective": "Identify host city of 2026 Youth Olympic Games",
+    "objective": "Identify the production focus of the October 2026 Khelo India sports manufacturing scheme",
     "difficulty": "medium",
-    "text": "At the 2026 Youth Olympic Games, India's contingent competed in which African city?",
+    "text": "In October 2026 the Union Cabinet approved a new manufacturing-focused programme under Khelo India. Which sector is it intended to strengthen?",
     "options": [
-      "Cairo",
-      "Dakar",
-      "Kigali",
-      "Nairobi"
+      "Sports broadcasting services",
+      "Sports equipment and goods manufacturing",
+      "Athlete health insurance",
+      "Construction of metro rail coaches"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. Cairo is in Egypt.\n\nB. Correct. The Youth Olympic Games took place in Dakar, Senegal.\n\nC. Incorrect. Kigali is in Rwanda.\n\nD. Incorrect. Nairobi is in Kenya.",
+    "rationale": "A. Incorrect. The programme is not aimed primarily at broadcasting rights or services.\n\nB. Correct. The Khelo India Sports Goods Manufacturing Scheme was approved on 28 October 2026 to expand domestic sports goods production and investment.\n\nC. Incorrect. Insurance coverage is not the stated manufacturing focus.\n\nD. Incorrect. Metro coach manufacturing is unrelated to this sports-sector programme.",
     "optionRationales": [
-      "Cairo is in Egypt.",
-      "The Youth Olympic Games took place in Dakar, Senegal.",
-      "Kigali is in Rwanda.",
-      "Nairobi is in Kenya."
+      "The programme is not aimed primarily at broadcasting rights or services.",
+      "The Khelo India Sports Goods Manufacturing Scheme was approved on 28 October 2026 to expand domestic sports goods production and investment.",
+      "Insurance coverage is not the stated manufacturing focus.",
+      "Metro coach manufacturing is unrelated to this sports-sector programme."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "PIB youth/sports year-end review 2026, Performance at International Events: https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=161183&id=161183&lang=1&reg=1"
+      "reference": "Original current-affairs application. PIB ministry year-end review 2026, Khelo India Sports Goods Manufacturing Scheme: https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=161183&id=161183&lang=1&reg=1. Independent editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -84,20 +84,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-07",
     "translations": {
       "hi": {
-        "text": "2026 युवा ओलंपिक खेलों में भारतीय दल ने किस अफ्रीकी शहर में भाग लिया?",
+        "text": "अक्टूबर 2026 में केंद्रीय मंत्रिमंडल ने खेलो इंडिया के अंतर्गत विनिर्माण पर केंद्रित एक नया कार्यक्रम मंजूर किया। इसका उद्देश्य किस क्षेत्र को मजबूत करना है?",
         "options": [
-          "काहिरा",
-          "डकार",
-          "किगाली",
-          "नैरोबी"
+          "खेल प्रसारण सेवाएँ",
+          "खेल उपकरण और सामग्री का विनिर्माण",
+          "खिलाड़ियों का स्वास्थ्य बीमा",
+          "मेट्रो रेल कोचों का निर्माण"
         ],
         "optionRationales": [
-          "काहिरा मिस्र में है।",
-          "युवा ओलंपिक खेल डकार, सेनेगल में हुए।",
-          "किगाली रवांडा में है।",
-          "नैरोबी केन्या में है।"
+          "यह कार्यक्रम मुख्य रूप से प्रसारण अधिकार या सेवाओं के लिए नहीं है।",
+          "28 अक्टूबर 2026 को खेलो इंडिया खेल सामग्री विनिर्माण योजना को घरेलू उत्पादन और निवेश बढ़ाने के लिए मंजूरी दी गई।",
+          "बीमा कवरेज इस विनिर्माण कार्यक्रम का घोषित उद्देश्य नहीं है।",
+          "मेट्रो कोच निर्माण इस खेल क्षेत्र के कार्यक्रम से संबंधित नहीं है।"
         ],
-        "rationale": "A. गलत। काहिरा मिस्र में है।\n\nB. सही। युवा ओलंपिक खेल डकार, सेनेगल में हुए।\n\nC. गलत। किगाली रवांडा में है।\n\nD. गलत। नैरोबी केन्या में है।"
+        "rationale": "A. गलत। यह कार्यक्रम मुख्य रूप से प्रसारण अधिकार या सेवाओं के लिए नहीं है।\n\nB. सही। 28 अक्टूबर 2026 को खेलो इंडिया खेल सामग्री विनिर्माण योजना को घरेलू उत्पादन और निवेश बढ़ाने के लिए मंजूरी दी गई।\n\nC. गलत। बीमा कवरेज इस विनिर्माण कार्यक्रम का घोषित उद्देश्य नहीं है।\n\nD. गलत। मेट्रो कोच निर्माण इस खेल क्षेत्र के कार्यक्रम से संबंधित नहीं है।"
       }
     }
   },

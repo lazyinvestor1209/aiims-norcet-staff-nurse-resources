@@ -24,7 +24,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application. NCERT school science, physics motion; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+      "reference": "Original concept application; NCERT Grade 9 motion, acceleration https://ncert.nic.in/textbook/pdf/iesc104.pdf#page=7. Independent editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -75,7 +75,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application. NCERT school science, physics motion; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+      "reference": "Original concept application; NCERT Grade 9 motion, average velocity and displacement https://ncert.nic.in/textbook/pdf/iesc104.pdf#page=6. Independent editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -126,7 +126,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application. NCERT school science, physics force; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+      "reference": "Original concept application; NCERT Class IX gravitation, mass and weight https://www.ncert.nic.in/textbook/pdf/iesc109.pdf#page=6 (legacy edition locator; verify edition at release). Independent editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -159,7 +159,7 @@
     "topicId": "physics-energy",
     "objective": "Compare energy after two losses of mechanical potential energy",
     "difficulty": "difficult",
-    "text": "A 2 kg object starts from rest at a height of 10 m. At a height of 4 m, 20 J of energy has been lost to friction. Take g=10 m/s². What is its kinetic energy there?",
+    "text": "A 2 kg object starts from rest at a height of 10 m. At a height of 4 m, 20 J of mechanical energy has been dissipated by friction. Take g=10 m/s². What is its kinetic energy there?",
     "options": [
       "100 J",
       "80 J",
@@ -177,7 +177,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application. NCERT school science, physics energy; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+      "reference": "Original concept application; NCERT Class IX Exemplar answers Chapter 11 (mechanical energy) https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/science/ieep1an.pdf#page=45; NCERT Class XI work/energy p77, p87 corroboration https://ncert.nic.in/textbook/pdf/keph105.pdf#page=7 and https://ncert.nic.in/textbook/pdf/keph105.pdf#page=17 (formula, energy accounting). Independent editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -186,7 +186,7 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-07",
     "translations": {
       "hi": {
-        "text": "2 किग्रा की वस्तु 10 मी ऊँचाई पर विराम से चलना शुरू करती है। 4 मी ऊँचाई तक पहुँचते-पहुँचते घर्षण से 20 J ऊर्जा नष्ट हो चुकी है। g=10 मी/से² लें। वहाँ गतिज ऊर्जा कितनी है?",
+        "text": "2 किग्रा की वस्तु 10 मी ऊँचाई पर विराम से चलना शुरू करती है। 4 मी ऊँचाई तक पहुँचते-पहुँचते घर्षण से 20 J यांत्रिक ऊर्जा ऊष्मा में बदल गई है। g=10 मी/से² लें। वहाँ गतिज ऊर्जा कितनी है?",
         "options": [
           "100 J",
           "80 J",
@@ -228,7 +228,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application. NCERT school science, physics sound; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+      "reference": "Original concept application; NCERT Grade 9 sound, sections 10.6.1 and wave speed https://www.ncert.nic.in/textbook/pdf/iesc110.pdf#page=11 and https://www.ncert.nic.in/textbook/pdf/iesc110.pdf#page=13. Independent editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -330,7 +330,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application. NCERT school science, physics electricity; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+      "reference": "Original concept application; NCERT Class X Electricity, series resistance and Joule heating https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=15 and https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=19. Independent editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -381,7 +381,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application. NCERT school science, physics electricity; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+      "reference": "Original concept application; NCERT Class X Electricity, voltmeter connection https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=15. Independent editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -432,7 +432,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application. NCERT school science, physics magnetism; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+      "reference": "Original concept application; NCERT senior-secondary physics magnetism, soft iron electromagnet core corroboration https://www.ncert.nic.in/textbook/pdf/leph105.pdf#page=14 (check Class X reference at release). Independent editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -483,7 +483,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application. NCERT school science, chemistry reactions; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+      "reference": "Original concept application; NCERT Grade 9 conservation of mass in chemical changes https://ncert.nic.in/textbook/pdf/iesc109.pdf#page=5. Independent editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -534,7 +534,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application. NCERT school science, chemistry acids bases; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+      "reference": "Original concept application; NCERT Class XI Equilibrium, neutral water pH at 298 K corroboration https://ncert.nic.in/textbook/pdf/kech106.pdf#page=27 (check Class X reference at release). Independent editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -585,7 +585,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application. NCERT school science, chemistry metals; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+      "reference": "Original concept application; NCERT PARAKH Class X sample science questions, activity series concept https://ncert.nic.in/parakh/samplequestions/pdf/jscience103.pdf#page=1. Independent editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -616,27 +616,27 @@
     "section": "science",
     "chapterId": "chemistry",
     "topicId": "chemistry-carbon",
-    "objective": "Identify unsaturation in ethene molecular bonds",
+    "objective": "Identify sodium ethoxide as the non-gaseous product of ethanol reacting with sodium",
     "difficulty": "easy",
-    "text": "Which bond makes ethene an unsaturated hydrocarbon?",
+    "text": "In the equation 2C₂H₅OH + 2Na → 2X + H₂, which formula correctly represents X?",
     "options": [
-      "Carbon-carbon double bond",
-      "Carbon-carbon single bond only",
-      "Carbon-hydrogen single bond",
-      "Ionic bond between carbon atoms"
+      "C₂H₅ONa",
+      "CH₃COONa",
+      "Na₂CO₃",
+      "NaOH"
     ],
     "answer": 0,
-    "rationale": "A. Correct. Ethene contains C=C, the characteristic double bond of an alkene.\n\nB. Incorrect. A C-C single bond alone does not create unsaturation.\n\nC. Incorrect. C-H single bonds are also found in saturated hydrocarbons.\n\nD. Incorrect. Ethene contains covalent bonds.",
+    "rationale": "A. Correct. Sodium replaces the hydrogen of the hydroxyl group. X is sodium ethoxide, C₂H₅ONa; the equation balances.\n\nB. Incorrect. Sodium acetate has the carboxylate group; it is not the product of this reaction of ethanol.\n\nC. Incorrect. Sodium carbonate is not produced by sodium replacing the hydroxyl hydrogen of ethanol.\n\nD. Incorrect. Sodium hydroxide would be the product of sodium reacting with water, not ethanol.",
     "optionRationales": [
-      "Ethene contains C=C, the characteristic double bond of an alkene.",
-      "A C-C single bond alone does not create unsaturation.",
-      "C-H single bonds are also found in saturated hydrocarbons.",
-      "Ethene contains covalent bonds."
+      "Sodium replaces the hydrogen of the hydroxyl group. X is sodium ethoxide, C₂H₅ONa; the equation balances.",
+      "Sodium acetate has the carboxylate group; it is not the product of this reaction of ethanol.",
+      "Sodium carbonate is not produced by sodium replacing the hydroxyl hydrogen of ethanol.",
+      "Sodium hydroxide would be the product of sodium reacting with water, not ethanol."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application. NCERT school science, chemistry carbon; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+      "reference": "Original equation-completion concept. Directorate of Education Delhi, Class X Science 2026–27, p64 (PDF p86), chemical reactions of ethanol: https://edustud.nic.in/edu/SupportMaterial202627/10/Class10_2026_2027_Science_English_Medium_Batch%20Compress.pdf#page=86. NCERT Class X exemplar Ch 4 p35 corroborates reaction https://ncert.nic.in/pdf/publication/exemplarproblem/classX/science/jeep104.pdf#page=8. Independent editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -645,20 +645,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-07",
     "translations": {
       "hi": {
-        "text": "कौन-सा बंध एथीन को असंतृप्त हाइड्रोकार्बन बनाता है?",
+        "text": "समीकरण 2C₂H₅OH + 2Na → 2X + H₂ में X का सही सूत्र कौन-सा है?",
         "options": [
-          "कार्बन-कार्बन द्विबंध",
-          "केवल कार्बन-कार्बन एकल बंध",
-          "कार्बन-हाइड्रोजन एकल बंध",
-          "कार्बन परमाणुओं के बीच आयनिक बंध"
+          "C₂H₅ONa",
+          "CH₃COONa",
+          "Na₂CO₃",
+          "NaOH"
         ],
         "optionRationales": [
-          "एथीन में C=C है, जो एल्कीन का विशिष्ट द्विबंध है।",
-          "केवल C-C एकल बंध असंतृप्तता नहीं देता।",
-          "C-H एकल बंध संतृप्त हाइड्रोकार्बनों में भी होते हैं।",
-          "एथीन में सहसंयोजक बंध हैं।"
+          "सोडियम हाइड्रॉक्सिल समूह के हाइड्रोजन का स्थान लेता है। X सोडियम एथॉक्साइड, C₂H₅ONa है; समीकरण संतुलित है।",
+          "सोडियम एसीटेट में कार्बोक्सिलेट समूह है; यह एथेनॉल की इस अभिक्रिया का उत्पाद नहीं है।",
+          "एथेनॉल के हाइड्रॉक्सिल हाइड्रोजन को सोडियम से बदलने पर सोडियम कार्बोनेट नहीं बनता।",
+          "सोडियम की जल के साथ अभिक्रिया में सोडियम हाइड्रॉक्साइड बनता है, एथेनॉल के साथ नहीं।"
         ],
-        "rationale": "A. सही। एथीन में C=C है, जो एल्कीन का विशिष्ट द्विबंध है।\n\nB. गलत। केवल C-C एकल बंध असंतृप्तता नहीं देता।\n\nC. गलत। C-H एकल बंध संतृप्त हाइड्रोकार्बनों में भी होते हैं।\n\nD. गलत। एथीन में सहसंयोजक बंध हैं।"
+        "rationale": "A. सही। सोडियम हाइड्रॉक्सिल समूह के हाइड्रोजन का स्थान लेता है। X सोडियम एथॉक्साइड, C₂H₅ONa है; समीकरण संतुलित है।\n\nB. गलत। सोडियम एसीटेट में कार्बोक्सिलेट समूह है; यह एथेनॉल की इस अभिक्रिया का उत्पाद नहीं है।\n\nC. गलत। एथेनॉल के हाइड्रॉक्सिल हाइड्रोजन को सोडियम से बदलने पर सोडियम कार्बोनेट नहीं बनता।\n\nD. गलत। सोडियम की जल के साथ अभिक्रिया में सोडियम हाइड्रॉक्साइड बनता है, एथेनॉल के साथ नहीं।"
       }
     }
   },
@@ -687,7 +687,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application. NCERT school science, chemistry atomic structure; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+      "reference": "Original concept application; NCERT vocational textbook, energy foundation: electron/proton charges https://ncert.nic.in/vocational/pdf/ieft101.pdf#page=3 (check Class IX exact chapter at release). Independent editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -738,7 +738,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application. NCERT school science, chemistry separation; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+      "reference": "Original concept application; NCERT school science lab manual, separation via filtration https://www.ncert.nic.in/pdf/school-kit/LMUPS_Science.pdf#page=45. Independent editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -789,7 +789,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application. NCERT school science, chemistry materials; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+      "reference": "Original concept application; NCERT Class VII science physical and chemical changes https://ncert.nic.in/textbook/pdf/gesc105.pdf#page=8. Independent editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -840,7 +840,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application. NCERT school science, biology plants; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+      "reference": "Original concept application; NCERT Class X Life Processes, photosynthesis reaction https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=3 and https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=4. Independent editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -891,7 +891,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application. NCERT school science, biology plants; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+      "reference": "Original concept application; NCERT Class X Life Processes, phloem translocation https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=17. Independent editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -942,7 +942,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application. NCERT school science, biology digestion; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+      "reference": "Original concept application; NCERT Class X Life Processes, digestion https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=7. Independent editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -993,7 +993,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application. NCERT school science, biology respiration; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+      "reference": "Original concept application; NCERT Grade 7 science, alveoli gas exchange https://www.ncert.nic.in/textbook/pdf/gecu109.pdf#page=12. Independent editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -1044,7 +1044,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application. NCERT school science, biology heredity; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+      "reference": "Original concept application; NCERT Class X Heredity, Mendel cross https://ncert.nic.in/textbook/pdf/jesc108.pdf#page=3. Independent editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -1095,7 +1095,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application. NCERT school science, biology reproduction; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+      "reference": "Original concept application; NCERT Class X reproduction, pollination https://ncert.nic.in/textbook/pdf/jesc107.pdf#page=14. Independent editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -1146,7 +1146,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application. NCERT school science, biology control; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+      "reference": "Original concept application; NCERT Class X control and coordination, auxin and phototropism https://ncert.nic.in/textbook/pdf/jesc106.pdf#page=9. Independent editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -1197,7 +1197,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application. NCERT school science, biology environment; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+      "reference": "Original concept application; NCERT Class X Our Environment, decomposers https://ncert.nic.in/textbook/pdf/jesc113.pdf#page=2. Independent editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -1248,7 +1248,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application. NCERT school science, biology environment; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+      "reference": "Original concept application; NCERT Class X Our Environment, biomagnification https://ncert.nic.in/textbook/pdf/jesc113.pdf#page=5. Independent editorial review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"

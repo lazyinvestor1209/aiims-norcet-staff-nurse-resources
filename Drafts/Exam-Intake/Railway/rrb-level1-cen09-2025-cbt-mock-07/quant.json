@@ -412,22 +412,22 @@
     "section": "quant",
     "chapterId": "quant-simple-interest",
     "topicId": "simple-interest",
-    "objective": "Calculate difference in interest from rate difference for same principal and time",
-    "difficulty": "easy",
-    "text": "Two accounts earn simple interest at 7% and 9% annually on ₹8,000 each. What is the difference after 3 years?",
+    "objective": "Derive the annual simple-interest rate from balances at two different times",
+    "difficulty": "medium",
+    "text": "An investment at simple interest amounts to ₹5,700 after two years and ₹6,400 after four years, with no additions or withdrawals. What is its annual interest rate?",
     "options": [
-      "₹480",
-      "₹1,680",
-      "₹160",
-      "₹720"
+      "7%",
+      "14%",
+      "6.14%",
+      "5.47%"
     ],
     "answer": 0,
-    "rationale": "A. Correct. Interest difference=8000×2×3/100=480.\n\nB. Incorrect. 1680 is all interest at 7%.\n\nC. Incorrect. 160 is one year's difference.\n\nD. Incorrect. 720 corresponds to a 3% gap.",
+    "rationale": "A. Correct. The two-year interest difference is ₹700, so annual interest is ₹350. Principal = 5700 − 700 = ₹5,000; rate = 350/5000 × 100 = 7%.\n\nB. Incorrect. 14% uses the two-year interest rather than one year's interest as the numerator.\n\nC. Incorrect. 6.14% divides the annual interest by the two-year amount, not the principal.\n\nD. Incorrect. 5.47% divides the annual interest by the four-year amount, not the principal.",
     "optionRationales": [
-      "Interest difference=8000×2×3/100=480.",
-      "1680 is all interest at 7%.",
-      "160 is one year's difference.",
-      "720 corresponds to a 3% gap."
+      "The two-year interest difference is ₹700, so annual interest is ₹350. Principal = 5700 − 700 = ₹5,000; rate = 350/5000 × 100 = 7%.",
+      "14% uses the two-year interest rather than one year's interest as the numerator.",
+      "6.14% divides the annual interest by the two-year amount, not the principal.",
+      "5.47% divides the annual interest by the four-year amount, not the principal."
     ],
     "reviewed": false,
     "source": {
@@ -441,20 +441,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-07",
     "translations": {
       "hi": {
-        "text": "दो खातों में ₹8,000 पर क्रमशः 7% और 9% वार्षिक साधारण ब्याज मिलता है। 3 वर्षों के ब्याज में क्या अंतर होगा?",
+        "text": "साधारण ब्याज पर एक निवेश की राशि दो वर्ष बाद ₹5,700 और चार वर्ष बाद ₹6,400 है। कोई अतिरिक्त जमा या निकासी नहीं हुई। वार्षिक ब्याज दर कितनी है?",
         "options": [
-          "₹480",
-          "₹1,680",
-          "₹160",
-          "₹720"
+          "7%",
+          "14%",
+          "6.14%",
+          "5.47%"
         ],
         "optionRationales": [
-          "ब्याज का अंतर=8000×2×3/100=480।",
-          "1680, 7% की दर से पूरा ब्याज है।",
-          "160 एक वर्ष का अंतर है।",
-          "720, 3 प्रतिशत अंक के अंतर से मिलता है।"
+          "दो वर्षों के ब्याज का अंतर ₹700 है, अतः वार्षिक ब्याज ₹350 है। मूलधन = 5700 − 700 = ₹5,000; दर = 350/5000 × 100 = 7%।",
+          "14% में एक वर्ष के बजाय दो वर्षों के ब्याज को अंश में लिया गया है।",
+          "6.14% में वार्षिक ब्याज को मूलधन के बजाय दो वर्ष बाद की राशि से भाग दिया गया है।",
+          "5.47% में वार्षिक ब्याज को मूलधन के बजाय चार वर्ष बाद की राशि से भाग दिया गया है।"
         ],
-        "rationale": "A. सही। ब्याज का अंतर=8000×2×3/100=480।\n\nB. गलत। 1680, 7% की दर से पूरा ब्याज है।\n\nC. गलत। 160 एक वर्ष का अंतर है।\n\nD. गलत। 720, 3 प्रतिशत अंक के अंतर से मिलता है।"
+        "rationale": "A. सही। दो वर्षों के ब्याज का अंतर ₹700 है, अतः वार्षिक ब्याज ₹350 है। मूलधन = 5700 − 700 = ₹5,000; दर = 350/5000 × 100 = 7%।\n\nB. गलत। 14% में एक वर्ष के बजाय दो वर्षों के ब्याज को अंश में लिया गया है।\n\nC. गलत। 6.14% में वार्षिक ब्याज को मूलधन के बजाय दो वर्ष बाद की राशि से भाग दिया गया है।\n\nD. गलत। 5.47% में वार्षिक ब्याज को मूलधन के बजाय चार वर्ष बाद की राशि से भाग दिया गया है।"
       }
     }
   },
