@@ -33,7 +33,7 @@ def render(work,out,width=540,samples=24,mode="sheet",shots=None,topic="hand-hyg
  env.update({"HOME":str(p),"XDG_CONFIG_HOME":str(p/"config"),"XDG_CACHE_HOME":str(p/"cache"),"TMPDIR":str(p/"tmp"),
    "CLINICAL_ASSETS":str(p/"assets"),"CLINICAL_OUT":str(out),"CLINICAL_WIDTH":str(width),"CLINICAL_ENGINE":"CYCLES",
    "CLINICAL_SAMPLES":str(samples),"CLINICAL_MODE":mode})
- if mode=="gltf-bench" and shots is not None:raise ValueError("GLB benchmark supports its pinned hook shot only")
+ if mode=="gltf-bench" and shots is not None and topic!="pressure-injury-proof":raise ValueError("Hand hygiene GLB benchmark supports its pinned hook shot only")
  if shots is not None:env["CLINICAL_SHOTS"]=",".join(map(str,shots))
  source=Path(__file__).with_name("room.py" if topic=="hand-hygiene-proof" else "pressure_injury_proof.py").resolve()
  expr="import addon_utils; addon_utils.enable('bl_ext.user_default.mpfb',default_set=True,persistent=True); p="+repr(str(source))+"; exec(compile(open(p).read(),p,'exec'),{'__name__':'__main__'})"
@@ -42,7 +42,7 @@ def render(work,out,width=540,samples=24,mode="sheet",shots=None,topic="hand-hyg
  receipt=json.loads((out/"render-receipt.json").read_text())
  if mode=="gltf-bench":
   asset=out/"clinical-shot.glb"
-  if not asset.is_file() or receipt.get("mode")!="rigged_gltf_benchmark" or receipt.get("duration_frames")!=(72 if topic=="hand-hygiene-proof" else 360) or receipt.get("fps")!=24 or receipt.get("preview_only") is not True or receipt.get("actual_tts") is not False or receipt.get("publication_allowed") is not False:raise RuntimeError("CLINICAL_GLB_RECEIPT_INVALID")
+  if not asset.is_file() or receipt.get("mode")!="rigged_gltf_benchmark" or receipt.get("duration_frames")!=(72 if topic=="hand-hygiene-proof" else 48*len(shots) if shots is not None else 360) or receipt.get("fps")!=24 or receipt.get("preview_only") is not True or receipt.get("actual_tts") is not False or receipt.get("publication_allowed") is not False:raise RuntimeError("CLINICAL_GLB_RECEIPT_INVALID")
   receipt["asset_sha256"]=sha_file(asset);(out/"render-receipt.json").write_text(json.dumps(receipt,sort_keys=True,indent=2)+"\n");return receipt
  names=sorted(out.glob("shot-*.png"));expected=(len(shots) if shots is not None else 5)*(2 if mode=="motion-sheet" else 1)
  if len(names)!=expected or receipt.get("native")!=[width,width*16//9] or receipt.get("preview_only") is not True or receipt.get("actual_tts") is not False or receipt.get("publication_allowed") is not False:raise RuntimeError("CLINICAL_RENDER_RECEIPT_INVALID")
@@ -53,3 +53,4 @@ def main():
  a=argparse.ArgumentParser();a.add_argument("workspace",type=Path);a.add_argument("out",type=Path);a.add_argument("--width",type=int,default=540);a.add_argument("--samples",type=int,default=24);a.add_argument("--mode",choices=("sheet","motion-sheet","gltf-bench"),default="sheet");a.add_argument("--shots",type=int,nargs="+");a.add_argument("--topic",choices=("hand-hygiene-proof","pressure-injury-proof"),default="hand-hygiene-proof");v=a.parse_args()
  print(json.dumps(render(v.workspace,v.out,v.width,v.samples,v.mode,v.shots,v.topic),indent=2))
 if __name__=="__main__":main()
+

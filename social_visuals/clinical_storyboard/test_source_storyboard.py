@@ -48,4 +48,17 @@ class Tests(unittest.TestCase):
   self.assertIn("pose_reclining",pressure);self.assertIn("Qualitative continuous vessel",pressure)
   self.assertIn("sc.frame_end=360",pressure);self.assertIn("No exposed wounds",pressure)
   self.assertIn("Unsupported held proof topic",(ROOT/"render_local.py").read_text())
+ def test_pressure_art_direction_removes_unrelated_props_and_preserves_hold(self):
+  pressure=(ROOT/"pressure_injury_proof.py").read_text()
+  for unwanted in ('box("Room ceiling"', 'box("Used closed tray"', 'box("Sealed clean dressing"', 'box("Generic nurse badge"'):
+   self.assertNotIn(unwanted,pressure)
+  self.assertIn('Risk assessment clipboard',pressure)
+  self.assertIn('current*.83+hand*.17',pressure)
+  self.assertIn('u=t*t*(3-2*t)',pressure)
+  self.assertIn('CLINICAL_SHOTS',pressure)
+  self.assertIn('"publication_allowed":False',pressure)
+  launcher=(ROOT/"render_local.py").read_text()
+  self.assertIn('48*len(shots)',launcher)
+  self.assertIn('Hand hygiene GLB benchmark supports its pinned hook shot only',launcher)
 if __name__=="__main__":unittest.main()
+

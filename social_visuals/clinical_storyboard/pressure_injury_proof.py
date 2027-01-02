@@ -126,18 +126,31 @@ def cam_view(pos,target,lens):
 def pose_reclining(r):
  reset(r)
  # Limbs relaxed beside torso, fully clothed fictional patient; no handling demonstration.
- for n,d in [("thigh_l",(.04,0,-1)),("calf_l",(.015,0,-1)),("thigh_r",(-.04,0,-1)),("calf_r",(-.015,0,-1)),("upperarm_l",(.14,-.1,-.94)),("lowerarm_l",(-.13,-.42,-.75)),("upperarm_r",(-.14,-.1,-.94)),("lowerarm_r",(.13,-.42,-.75))]:aim(r,n,d)
+ for n,d in [("thigh_l",(.04,0,-1)),("calf_l",(.015,0,-1)),("thigh_r",(-.04,0,-1)),("calf_r",(-.015,0,-1)),("upperarm_l",(.15,.025,-.98)),("lowerarm_l",(-.025,.01,-.99)),("upperarm_r",(-.15,.025,-.98)),("lowerarm_r",(.025,.01,-.99))]:aim(r,n,d)
+ # Reduce finger splay toward the current hand axis, avoiding arbitrary extreme joint bends.
+ for side in ("l","r"):
+  hb=r.pose.bones["hand_"+side];hand=(hb.tail-hb.head).normalized()
+  for digit in ("index","middle","ring","pinky"):
+   b=r.pose.bones[f"{digit}_01_{side}"];current=(b.tail-b.head).normalized()
+   aim(r,b.name,(current*.83+hand*.17))
+ bpy.context.view_layer.update()
 def scene_pose(i,t):
  u=t*t*(3-2*t)
  nurse_rig.location=(-.47,.43,0);nurse_rig.rotation_euler=(0,0,math.pi*.35)
+ if i==4:nurse_rig.location=(-.65,.35,0);nurse_rig.rotation_euler=(0,0,math.pi*.25)
  reset(nurse_rig)
  # Conversational open palm / attentive gaze / generic chart review.
  da=(.22,-.18,-.84);db=(-.23,-.44,-.55+.10*u)
  fa=(.025,-.38,-.65);fb=(.05,-.73,.10+.10*u)
  if i==4:
-  da=(.30,-.28,-.7);fa=(-.28,-.72,.05);db=(-.30,-.30,-.7);fb=(.28,-.72,.05)
+  da=(.22,-.18,-.84);fa=(.05,-.38,-.72);db=(-.24,-.40,-.55);fb=(.10,-.65,-.32)
  for n,d in [("upperarm_l",da),("lowerarm_l",fa),("upperarm_r",db),("lowerarm_r",fb)]:aim(nurse_rig,n,d)
- nurse_rig.pose.bones["head"].rotation_quaternion=Quaternion((1,0,0),.10+.03*u)
+ for side in ("l","r"):
+  hb=nurse_rig.pose.bones["hand_"+side];hand=(hb.tail-hb.head).normalized()
+  for digit in ("index","middle","ring","pinky"):
+   bone=nurse_rig.pose.bones[f"{digit}_01_{side}"];current=(bone.tail-bone.head).normalized()
+   aim(nurse_rig,bone.name,(current*.78+hand*.22))
+ nurse_rig.pose.bones["head"].rotation_quaternion=Quaternion((1,0,0),(.22 if i==4 else .10)+.035*u)
  apply_gloves(False)
  patient_rig.rotation_euler=(0,0,0);pose_reclining(patient_rig)
  patient_rig.rotation_euler=(-math.pi/2,0,0);patient_rig.location=(.40,-.83,.99)
@@ -147,8 +160,8 @@ def scene_pose(i,t):
  ((1.68,-1.49,2.24),(-.05,.43,1.10),40),
  ((1.82,-1.92,1.14),(.36,-.72,.94),48),
  ((7.4,-3.2,2.25),(5.2,0,1.05),45),
- ((1.92,-1.59,3.06),(.40,.00,.94),35),
- ((-.98,-1.60,1.67),(-.20,.37,1.15),44)]
+ ((1.48,-1.52,2.78),(.40,.02,.94),36),
+ ((-.98,-1.60,1.78),(-.37,.30,1.12),40)]
  pos,target,lens=cameras[i];pos=(pos[0]-.12*u,pos[1]+.10*u,pos[2]+.018*u)
  cam_view(pos,target,lens)
  bpy.context.view_layer.update()
@@ -157,7 +170,7 @@ def build_room():
  box("Warm vinyl floor",(0,0,-.08),(3.0,3.0,.08),floor,0)
  box("Back wall",(0,2.45,1.55),(3.0,.10,1.6),wall,0)
  box("Side wall",(-2.85,.0,1.55),(.1,2.5,1.6),wall,0)
- box("Room ceiling",(0,0,3.10),(3,3,.07),wall,0)
+ # Open-top miniature stage removes accidental ceiling obstruction in overhead shot.
  box("Wall rail",(0,2.30,1.05),(2.8,.035,.055),teal)
  box("Wall equipment panel",(-.55,2.29,1.55),(.46,.035,.095),white)
  for j in range(3):box("Unmarked service socket",(-.83+.26*j,2.25,1.55),(.065,.008,.042),neutral,.008)
@@ -180,16 +193,16 @@ def build_room():
  # Covered patient below shoulders; no wound exposed.
  # Clothed reclining adult remains uncovered in the illustration; no floating blanket.
  # No exposed wounds or clinical handling.
- # Trolley and separate closed used container / clean wrapped pack.
+ # Assessment trolley only, context-specific. No old dressing or glove props.
  box("Trolley base",(-.52,-.65,.86),(.30,.28,.025),steel,.04)
  for x in (-.75,-.29):
   for y in (-.88,-.42):cyl("Trolley leg",(x,y,.43),.025,.80,steel)
- box("Used closed tray",(-.67,-.69,.914),(.12,.12,.03),amber,.025)
- box("Used tray lid",(-.67,-.69,.947),(.12,.12,.012),amber,.015)
- box("Sealed clean dressing",(-.39,-.61,.912),(.11,.13,.016),white,.019)
- box("Clean package mark",(-.39,-.61,.932),(.072,.026,.002),teal,.002)
- text3d("Used tray label","USED",(-.67,-.69,.961),.036,dark,(0,0,0))
- text3d("Clean pack label","CLEAN",(-.39,-.61,.938),.026,white,(0,0,0))
+ # Original clipboard with a generic heading and empty rule lines; no private data.
+ board=box("Risk assessment clipboard",(-.52,-.62,.922),(.185,.225,.018),teal,.015)
+ box("Blank assessment sheet",(-.52,-.62,.945),(.164,.202,.008),linen,.006)
+ box("Clipboard clip",(-.52,-.435,.962),(.072,.025,.012),steel,.010)
+ text3d("Generic assessment label","RISK ASSESSMENT",(-.52,-.504,.955),.027,dark,(0,0,0))
+ for j in range(4):box("Empty chart rule",(-.52,-.56-.058*j,.956),(.124,.002,.001),neutral,.001)
  # Sink against left wall, dispenser near basin. No fake clinical instructions.
  box("Sink cabinet",(-2.05,.95,.43),(.36,.45,.43),teal,.045)
  box("Sink top",(-2.05,.95,.89),(.40,.50,.055),white,.045)
@@ -222,9 +235,10 @@ def build_room():
  box("Model backdrop",(5.2,1.4,1.45),(1.3,.10,1.45),wall,0)
  add_light("Model key",(5,-2,3.1),340,2.2,(1,.88,.78),(5.2,0,1.05));add_light("Model fill",(7.2,0,2.6),130,1.8,(.82,.93,1),(5.2,0,1.05))
  # Scene light balanced, no exaggerated vignette.
- add_light("Large soft window",(1.8,1.8,2.65),310,2.0,(.86,.95,1))
- add_light("Warm clinical key",(-2.2,-1.8,2.75),470,2.8,(1,.91,.80))
- add_light("Fill",(1.7,-2.5,2.65),240,2.5,(.90,.96,1))
+ # Upstream 3d-lighting: dominant warm directional key, restrained cool window and low fill; receiving planes checked in actual render.
+ add_light("Large soft window",(1.55,1.70,2.60),235,1.65,(.77,.90,1),(.0,.35,1.05))
+ add_light("Warm clinical key",(-1.85,-1.25,2.75),345,1.80,(1,.88,.72),(.0,.30,1.05))
+ add_light("Restrained fill",(.35,-2.50,2.20),82,2.4,(.94,.96,1),(.0,.25,1.05))
 def run():
  global floor,wall,teal,window,white,neutral,linen,blanket,blanket2,steel,dark,amber,screen,curtain,shoe_mat,nurse_body,nurse_rig,patient_rig,glove_indices,glove_index,cam
  # Do not reset factory settings after extension initialization.
@@ -240,11 +254,7 @@ def run():
  glove=mat("Illustrative blue gloves",(.035,.28,.57),.35)
  nurse_body,nurse_rig,nurse_children=human("Nurse",0,.45,"young_asian_female","female_casualsuit01","ponytail01",scrub)
  patient_body,patient_rig,patient_children=human("Patient",1,.64,"middleage_asian_male","male_casualsuit04","short04",gown)
- # A generic role badge, no actual hospital or personal identity.
- badge=box("Generic nurse badge",(.09,-.14,1.25),(.05,.012,.035),white,.008)
- t=text3d("Role badge text","NURSE",(.09,-.154,1.25),.013,dark,(math.pi/2,0,0))
- for ob in (badge,t):
-  world=ob.matrix_world.copy();ob.parent=nurse_rig;ob.parent_type="BONE";ob.parent_bone="spine_03";ob.matrix_world=world
+ # No floating role badge: teal scrubs and bedside context identify the nurse.
  nurse_body.data.materials.append(glove);glove_index=len(nurse_body.data.materials)-1;glove_indices=glove_faces(nurse_body)
  if not glove_indices:raise RuntimeError("glove hand material selection failed")
  build_room()
@@ -256,22 +266,25 @@ def run():
  else:
   if hasattr(sc.eevee,"taa_render_samples"):sc.eevee.taa_render_samples=int(os.environ.get("CLINICAL_SAMPLES","16"))
  sc.render.resolution_x=WIDTH;sc.render.resolution_y=HEIGHT;sc.render.resolution_percentage=100;sc.render.image_settings.file_format="PNG"
- sc.world.color=(.10,.11,.12);sc.view_settings.view_transform="AgX";sc.view_settings.exposure=-.65;sc.render.threads_mode="FIXED";sc.render.threads=6
+ sc.world.color=(.07,.08,.09);sc.view_settings.view_transform="AgX";sc.view_settings.exposure=-.48;sc.render.threads_mode="FIXED";sc.render.threads=6
  mode=os.environ.get("CLINICAL_MODE","sheet");start=time.monotonic();frames=[]
  if mode=="gltf-bench":
   # Actual continuous bone-pose and camera keyframes, baked by the Blender glTF
   # exporter (not frame-panning or image interpolation). One original shot.
   sc.render.fps=24;sc.frame_start=1;sc.frame_end=360
-  for shot in range(5):
-   for offset in (0,23,47,71):
-    f=1+shot*72+offset;sc.frame_set(f);scene_pose(shot,offset/71);cam.data.lens=40
+  chosen=tuple(int(x) for x in os.environ["CLINICAL_SHOTS"].split(",")) if "CLINICAL_SHOTS" in os.environ else tuple(range(5))
+  span=48 if "CLINICAL_SHOTS" in os.environ else 72
+  sc.frame_end=span*len(chosen)
+  for index,shot in enumerate(chosen):
+   for offset in (0,span//3-1,2*span//3-1,span-1):
+    f=1+index*span+offset;sc.frame_set(f);scene_pose(shot,offset/(span-1));cam.data.lens=40
     for rig in (nurse_rig,patient_rig):
      rig.keyframe_insert(data_path="location",frame=f);rig.keyframe_insert(data_path="rotation_euler",frame=f)
      for b in rig.pose.bones:b.keyframe_insert(data_path="rotation_quaternion",frame=f)
     cam.keyframe_insert(data_path="location",frame=f);cam.keyframe_insert(data_path="rotation_euler",frame=f)
   sc.frame_set(1)
   bpy.ops.export_scene.gltf(filepath=str(OUT/"clinical-shot.glb"),export_format="GLB",export_cameras=True,export_lights=False,export_animations=True,export_animation_mode="SCENE",export_force_sampling=True,export_apply=True)
-  receipt={"schema":1,"mode":"rigged_gltf_benchmark","seconds":time.monotonic()-start,"duration_frames":360,"fps":24,"nurse_rig_bones":len(nurse_rig.pose.bones),"patient_rig_bones":len(patient_rig.pose.bones),"actual_tts":False,"publication_allowed":False,"preview_only":True}
+  receipt={"schema":1,"mode":"rigged_gltf_benchmark","seconds":time.monotonic()-start,"duration_frames":sc.frame_end,"fps":24,"nurse_rig_bones":len(nurse_rig.pose.bones),"patient_rig_bones":len(patient_rig.pose.bones),"actual_tts":False,"publication_allowed":False,"preview_only":True}
   (OUT/"render-receipt.json").write_text(json.dumps(receipt,indent=2)+"\n")
   print("CLINICAL_GLTF_PROOF",json.dumps(receipt),flush=True);return
  for i in (tuple(int(x) for x in os.environ["CLINICAL_SHOTS"].split(",")) if "CLINICAL_SHOTS" in os.environ else range(5)):
@@ -283,3 +296,4 @@ def run():
  (OUT/"render-receipt.json").write_text(json.dumps(receipt,indent=2)+"\n")
  print("CLINICAL_RENDER_PROOF",json.dumps(receipt),flush=True)
 if __name__=="__main__":run()
+

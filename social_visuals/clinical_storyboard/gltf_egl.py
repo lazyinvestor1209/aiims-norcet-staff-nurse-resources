@@ -92,7 +92,9 @@ void main(){vec4 tx=texture(uTex,vUV);float alpha=tx.a*uBase.a;if(uAlpha==1&&alp
    shadow+=texture(uShadow,vec3(sh.xy+vec2(i,j)/1024.,sh.z-.0025))/9.;
  }
  vec3 H=normalize(L+normalize(uEye-vW));float spec=pow(max(dot(N,H),0),mix(60.,9.,uRough))*.11*shadow;
- vec3 lin=albedo*(.18+.83*dif*(.17+.83*shadow)+.22*fill)+vec3(spec);
+ vec3 V=normalize(uEye-vW);float rim=.06*pow(1.-max(dot(N,V),0.),3.)*fill;
+ vec3 lighting=vec3(.20,.20,.205)+vec3(1.,.88,.75)*.86*dif*(.2+.8*shadow)+vec3(.62,.81,1.)*.30*fill;
+ vec3 lin=albedo*lighting+vec3(spec)+vec3(.56,.77,1.)*rim;
  frag=vec4(pow(clamp(lin,0.,1.),vec3(1./2.2)),uAlpha==1?clamp(alpha,0.,1.):1.);
 }'''
 DEPTH_VS='''#version 330
@@ -158,3 +160,4 @@ def main():
  receipt={'native':[r.w,r.h],'frames':n,'unique_frames':len(set(hashes)),'step_seconds':step,'load_seconds':load,'mean_frame_seconds':sum(times)/n,'renderer':r.renderer,'skinned_meshes':sum(a['j'] is not None for a in r.items),'primitive_count':len(r.items),'asset_sha256':hashlib.sha256(asset.read_bytes()).hexdigest(),'preview_only':True,'actual_tts':False,'publication_allowed':False}
  (out/'receipt.json').write_text(json.dumps(receipt,indent=2)+'\n');print(json.dumps(receipt),flush=True)
 if __name__=='__main__':main()
+
