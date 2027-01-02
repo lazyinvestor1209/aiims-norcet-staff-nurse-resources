@@ -64,7 +64,8 @@ jobs:
           PIPELINE_READ_TOKEN: ${{ github.token }}
           HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
           HF_HUB_DISABLE_TELEMETRY: '1'
-        run: '"$RUNNER_TEMP/asr-venv/bin/python" -m social_pipeline.actual_generation_preview ${{ github.event.issue.number == 800 && 'nursing' || 'exams' }} "$RUNNER_TEMP/source-model-review" "$RUNNER_TEMP/asr-model" prepare'
+        run: |
+          "$RUNNER_TEMP/asr-venv/bin/python" -m social_pipeline.actual_generation_preview ${{ github.event.issue.number == 800 && 'nursing' || 'exams' }} "$RUNNER_TEMP/source-model-review" "$RUNNER_TEMP/asr-model" prepare
       - name: Retain only small exact prep receipt; no model weights or paid artifact storage
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
@@ -94,7 +95,8 @@ jobs:
       - name: Exact readback and create-only remote reservation, no dependencies or Gemini key
         env:
           PIPELINE_WRITE_TOKEN: ${{ github.token }}
-        run: '/usr/bin/python3 -m social_pipeline.actual_generation_gate ${{ github.event.issue.number == 800 && 'nursing' || 'exams' }} reserve "$RUNNER_TEMP/prep/prepare-receipt.json"'
+        run: |
+          /usr/bin/python3 -m social_pipeline.actual_generation_gate ${{ github.event.issue.number == 800 && 'nursing' || 'exams' }} reserve "$RUNNER_TEMP/prep/prepare-receipt.json"
   actual-review:
     needs: reserve-once
     runs-on: ubuntu-24.04

@@ -28,7 +28,7 @@ def verify_review(admission,source,source_dir):
        and source["transcript_sha256"]==admission["transcript_sha256"]
        and source["manifest_sha256"]==admission["manifest_sha256"],"EXACT_SOURCE_VISUAL_REVIEW_REQUIRED")
 def validate_key(proof,api_key,admission,m,now):
-    # Strong complete key fingerprint in addition to old held Preview proof.
+    # Strong complete key fingerprint before any provider path.
     g.req(isinstance(api_key,str) and hmac.compare_digest(g.sha_bytes(api_key.encode()),admission["key_sha256"]),"ACCOUNT_FULL_KEY_HASH_MISMATCH")
     g.validate_voice_proof(proof,proof.account,api_key,m,now)
 

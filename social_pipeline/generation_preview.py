@@ -5,7 +5,7 @@ fresh native representative frames from reviewed source candidates. Full Kore
 preview requires separately admitted exact free-project/receipt/ASR adapters.
 Synthetic fixtures are isolated, never production review evidence.
 """
-import argparse,datetime as dt,hashlib,importlib,json,os,re,subprocess,sys,tempfile,wave
+import argparse,datetime as dt,hashlib,hmac,importlib,json,os,re,subprocess,sys,tempfile,wave
 from pathlib import Path
 from urllib import request
 from zoneinfo import ZoneInfo
@@ -135,7 +135,7 @@ from dataclasses import dataclass
 class VoiceProof:
     account:str
     project_sha256:str
-    key_hint_sha256:str
+    key_sha256:str
     free_tier:bool
     remaining:int
     provider_day:str
@@ -154,10 +154,10 @@ def validate_voice_proof(proof,account,key,m,now):
         and dt.timedelta(0)<=now-proof.checked_at<=dt.timedelta(hours=6)
         and proof.provider_day==now.astimezone(pt).date().isoformat()
         and all(isinstance(x,str) and re.fullmatch("[a-f0-9]{64}",x) for x in
-          (proof.project_sha256,proof.key_hint_sha256,proof.owner_review_sha256,proof.contract_sha256,
+          (proof.project_sha256,proof.key_sha256,proof.owner_review_sha256,proof.contract_sha256,
            proof.transcript_sha256,proof.model_lock_sha256))
         and proof.transcript_sha256==sha_bytes(m["transcript"].encode()) and proof.durable_slot.startswith(account+":")
-        and isinstance(key,str) and len(key)>=20 and key.strip()==key and sha_bytes(key[-4:].encode())==proof.key_hint_sha256,
+        and isinstance(key,str) and len(key)>=20 and key.strip()==key and hmac.compare_digest(sha_bytes(key.encode()),proof.key_sha256),
         "VOICE_PROJECT_OR_QUOTA_PROOF_REQUIRED")
     reset=dt.datetime.combine(now.astimezone(pt).date()+dt.timedelta(days=1),dt.time(),pt).astimezone(UTC)
     req(reset-now>dt.timedelta(minutes=3),"VOICE_PROVIDER_RESET_BOUNDARY")

@@ -28,4 +28,10 @@ class Tests(unittest.TestCase):
         with self.assertRaisesRegex(r.g.Held,"ACCOUNT_FULL_KEY_HASH_MISMATCH"):
             r.validate_key(None,"other-with-same-tail",{"key_sha256":r.g.sha_bytes(b"original-with-same-tail")},{},self.now)
         fallback.assert_not_called()
+    m={"transcript":"synthetic"};now=self.now
+    key="synthetic-long-original-tail";other="synthetic-long-different-tail"
+    proof=r.g.VoiceProof("exams","a"*64,r.g.sha_bytes(key.encode()),True,1,now.astimezone(r.g.ZoneInfo("America/Los_Angeles")).date().isoformat(),now,"b"*64,"c"*64,r.g.sha_bytes(b"synthetic"),"exams:2027-01-02:0920:test","d"*64)
+    self.assertTrue(r.g.validate_voice_proof(proof,"exams",key,m,now))
+    with self.assertRaisesRegex(r.g.Held,"VOICE_PROJECT_OR_QUOTA_PROOF_REQUIRED"):
+        r.g.validate_voice_proof(proof,"exams",other,m,now)
 if __name__=="__main__":unittest.main()
