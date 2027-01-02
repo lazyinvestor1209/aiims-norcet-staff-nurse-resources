@@ -11,7 +11,7 @@ SCRIPT=" ".join(SECTIONS)
 # Explicit same-meaning variants, not tolerance for wrong number or missing negation.
 ALIASES=(("SSC","S S C"),("SSC","एस एस सी"),("SSC","एसएससी"),
          ("two","2"),("three","3"),("पाँच","5"),("पाँच","पांच"),
-         ("छह","6"),("छह","छः"),("छह","छ:"))
+         ("छह","6"),("छह","छः"))
 ALIAS_SHA=digest(canonical(list(ALIASES)))
 
 def synthetic_fixture(directory):
