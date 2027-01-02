@@ -25,3 +25,13 @@ jobs:
           }
       - run: /usr/bin/python3 -m unittest discover -s social_motion -p test_editorial_motion.py -v
       - run: /usr/bin/python3 social_motion/editorial_motion_smoke.py --out "$RUNNER_TEMP/editorial-probe"
+      - name: Retain original SFX-only review media
+        uses: actions/upload-artifact@v4
+        with:
+          name: original-editorial-SFX-only-REVIEW
+          path: |
+            ${{ runner.temp }}/editorial-probe/editorial-SFX-only-REVIEW.mp4
+            ${{ runner.temp }}/editorial-probe/decoded-contact.png
+            ${{ runner.temp }}/editorial-probe/receipt.json
+          if-no-files-found: error
+          retention-days: 1

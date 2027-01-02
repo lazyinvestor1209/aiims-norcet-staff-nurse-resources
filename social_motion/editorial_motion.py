@@ -67,11 +67,14 @@ def check_map(m):
         and m.exact_registration_reviewed is True and m.non_boundary is True,"EDITORIAL_MAP_SOURCE_REQUIRED")
     return m
 
+def _item_limit(fmt):
+    return 1 if fmt=="map" else 2 if fmt=="number" else 3
+
 def validate_story(topic,beats,*,map_graphic=None):
     req(topic in TOPICS and type(beats) is tuple and len(beats)==6 and all(type(b) is Beat for b in beats)
         and tuple(b.role for b in beats)==ROLES,"EDITORIAL_NARRATIVE_ORDER")
     for b in beats:
-        req(b.format in FORMATS and _text(b.headline,48) and type(b.items) is tuple and 1<=len(b.items)<=3
+        req(b.format in FORMATS and _text(b.headline,48) and type(b.items) is tuple and 1<=len(b.items)<=_item_limit(b.format)
             and all(_text(x,42) for x in b.items) and _finite(b.seconds,1.5,10) and b.camera in MOVES
             and _text(b.source_ref,250) and b.source_checked is True and b.cue==SEMANTIC_EFFECTS[b.role],
             "EDITORIAL_BEAT_INVALID")
@@ -119,7 +122,7 @@ def render_frame(beat,t,size=(360,640),*,map_graphic=None):
     req(type(beat) is Beat and _finite(t,0,beat.seconds) and size in ((360,640),(720,1280),(1080,1920)),
         "EDITORIAL_FRAME_INVALID")
     req(beat.camera in ("hold","push","pull","tracking"),"EDITORIAL_NATIVE_3D_CAMERA_NOT_RENDERED")
-    req(beat.format in FORMATS and _text(beat.headline,48) and 1<=len(beat.items)<=3 and all(_text(x,42) for x in beat.items),
+    req(beat.format in FORMATS and _text(beat.headline,48) and type(beat.items) is tuple and 1<=len(beat.items)<=_item_limit(beat.format) and all(_text(x,42) for x in beat.items),
         "EDITORIAL_FRAME_CONTENT")
     if beat.format=="map":check_map(map_graphic)
     w,h=size; sc=w/360
@@ -193,6 +196,12 @@ class Caption:
     text:str
     emphasis:str
 
+def _phrase_ranges(text,phrase):
+    """Exact whitespace-token phrase ranges; no substring matches."""
+    words=text.split();target=phrase.split()
+    if not target:return ()
+    return tuple((i,i+len(target)) for i in range(len(words)-len(target)+1) if words[i:i+len(target)]==target)
+
 def verified_caption_overlay(frame,t,*,caption,actual_audio_sha256,timing_receipt_sha256,
                              actual_alignment_reviewed,actual_voice_present):
     """Overlay one short actual timed subtitle, never infer speech timing.
@@ -204,7 +213,7 @@ def verified_caption_overlay(frame,t,*,caption,actual_audio_sha256,timing_receip
         and validsha(actual_audio_sha256) and validsha(timing_receipt_sha256)
         and type(caption) is Caption and _finite(caption.start,0,120) and _finite(caption.end,caption.start+.25,120)
         and caption.end-caption.start<=5 and _text(caption.text,76) and 1<=len(caption.text.split())<=12
-        and isinstance(caption.emphasis,str) and (not caption.emphasis or caption.emphasis in caption.text)
+        and isinstance(caption.emphasis,str) and (not caption.emphasis or _phrase_ranges(caption.text,caption.emphasis))
         and _finite(t,0,120) and frame.size in ((360,640),(720,1280),(1080,1920)),
         "EDITORIAL_ACTUAL_CAPTION_PROOF_REQUIRED")
     out=frame.copy()
@@ -212,14 +221,17 @@ def verified_caption_overlay(frame,t,*,caption,actual_audio_sha256,timing_receip
     w,h=out.size;scale=w/360;d=ImageDraw.Draw(out);font=_font(round(21*scale),True)
     lines=_wrap(d,caption.text,font,round(294*scale));x0=round(22*scale);y0=round(483*scale)
     d.rounded_rectangle((x0,y0,round(338*scale),round((483+len(lines)*28+18)*scale)),radius=round(10*scale),fill=(15,12,31))
-    # Mark whole exact words or contiguous phrase, never substring highlights.
+    # Mark exact contiguous whitespace tokens, including across a wrapped line.
+    # Draw one continuous line first only when no emphasis to preserve kerning.
+    spans=_phrase_ranges(caption.text,caption.emphasis); index=0
     for n,line in enumerate(lines):
         x=x0+round(12*scale); y=y0+round((10+28*n)*scale)
-        phrase=caption.emphasis
-        if phrase and phrase in line.split():
-            words=line.split()
-            for i,token in enumerate(words):
-                d.text((x,y),token,font=font,fill=PALETTE["accent"] if token==phrase else PALETTE["paper"],anchor="lt")
-                x+=round(d.textlength(token+" ",font=font))
-        else:d.text((x,y),line,font=font,fill=PALETTE["paper"],anchor="lt")
+        if not spans:
+            d.text((x,y),line,font=font,fill=PALETTE["paper"],anchor="lt")
+            continue
+        offset=0.
+        for token in line.split():
+            highlighted=any(a<=index<b for a,b in spans)
+            d.text((x+round(offset),y),token,font=font,fill=PALETTE["accent"] if highlighted else PALETTE["paper"],anchor="lt")
+            offset+=d.textlength(token+" ",font=font);index+=1
     return out

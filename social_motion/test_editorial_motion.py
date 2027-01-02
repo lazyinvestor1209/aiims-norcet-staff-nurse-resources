@@ -30,13 +30,17 @@ class Tests(unittest.TestCase):
         with self.assertRaises(ValueError):camera_recipe("clinical","crash_zoom")
         with self.assertRaises(ValueError):render_frame(replace(b[0],camera="orbit"),.5)
     def test_geography_and_critical_data(self):
-        b=sample();geo=(replace(b[0],format="map"),replace(b[1],format="map"),*b[2:])
+        b=sample();geo=(replace(b[0],format="map"),replace(b[1],format="map",items=("Source linework",)),*b[2:])
         m=MapGraphic(((.2,.4),(.7,.6)),(.2,.3,.5,.7),"a"*64,"original-owned",True,True)
         # Synthetic non-geographic shape tests the gate only; no actual India claim.
         self.assertTrue(validate_story("india_geography",geo,map_graphic=m))
         with self.assertRaises(ValueError):validate_story("india_geography",geo,map_graphic=replace(m,exact_registration_reviewed=False))
         with self.assertRaises(ValueError):validate_story("india_geography",b,map_graphic=m)
         with self.assertRaises(ValueError):render_frame(geo[0],.5,map_graphic=replace(m,non_boundary=False))
+        with self.assertRaises(ValueError):validate_story("india_geography",(replace(geo[0],items=("one","two")),*geo[1:]),map_graphic=m)
+        with self.assertRaises(ValueError):render_frame(replace(geo[0],items=("one","two")),.5,map_graphic=m)
+        with self.assertRaises(ValueError):validate_story("science",(*b[:-1],replace(b[-1],items=("1","two","three"))))
+        with self.assertRaises(ValueError):render_frame(replace(b[-1],items=("1","two","three")),.5)
     def test_original_audio_cue_timing(self):
         b=sample();c=cue_plan(b)
         self.assertEqual(tuple(x.start for x in c),(.1,2.1,4.1,6.1,8.1,10.1))
@@ -51,4 +55,11 @@ class Tests(unittest.TestCase):
         self.assertNotEqual(base.tobytes(),verified_caption_overlay(base,.5,**args).tobytes())
         self.assertEqual(base.tobytes(),verified_caption_overlay(base,1.5,**args).tobytes())
         with self.assertRaises(ValueError):verified_caption_overlay(base,.5,**dict(args,actual_alignment_reviewed=False))
+        phrase=replace(args["caption"],emphasis="simple light")
+        multi=verified_caption_overlay(base,.5,**dict(args,caption=phrase))
+        single=verified_caption_overlay(base,.5,**args)
+        accent=PALETTE["accent"]
+        self.assertGreater(sum(p==accent for p in multi.getdata()),sum(p==accent for p in single.getdata()))
+        with self.assertRaises(ValueError):verified_caption_overlay(base,.5,**dict(args,caption=replace(phrase,emphasis="ight")))
+        with self.assertRaises(ValueError):verified_caption_overlay(base,.5,**dict(args,caption=replace(phrase,emphasis="simple test")))
 if __name__=="__main__":unittest.main()
