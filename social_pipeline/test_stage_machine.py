@@ -12,7 +12,17 @@ class Tests(unittest.TestCase):
     facts=("official reviewed source fact",);self.source=Source("exams","banking","IBPS-original","https://www.ibps.in/index.php/rural-bank-xiv/",
         self.now,self.now-dt.timedelta(hours=22),facts,digest(list(facts)),True,True,80)
  def tearDown(self):self.db.close();self.tmp.cleanup()
- def claim(self,key=None,t=None,**kw):return self.db.claim(key or self.key,"runner",t or self.now,expected_contract_sha256="c"*64,**kw)
+ def route(self,db,key,mode="provider"):
+    row=db.summary(key)
+    if row["stage"] not in ("script_reserve","script"):return {}
+    return {"script_admission":ScriptAdmission(key,"c"*64,self.source.identity,self.source.normalized_content_sha256,
+        row["outputs"]["source_review"]["artifact_sha256"],mode,
+        "f"*64 if mode=="local_template" else None,"e"*64 if mode=="local_template" else None,
+        "1"*64 if mode=="provider" else None,"2"*64 if mode=="provider" else None,"a"*64 if mode=="provider" else None)}
+ def claim(self,key=None,t=None,**kw):
+    key=key or self.key
+    if "script_admission" not in kw:kw.update(self.route(self.db,key))
+    return self.db.claim(key,"runner",t or self.now,expected_contract_sha256="c"*64,**kw)
  def fill(self,until=None,key=None):
     key=key or self.key
     while True:
@@ -68,14 +78,14 @@ class Tests(unittest.TestCase):
         try:
             db.start(self.key,self.now,contract_sha256="c"*64)
             while db.summary(self.key)["stage"]!=stage:
-                c=db.claim(self.key,"runner",self.now,expected_contract_sha256="c"*64,side_effect_authorized=True)
+                c=db.claim(self.key,"runner",self.now,expected_contract_sha256="c"*64,side_effect_authorized=True,**self.route(db,self.key))
                 db.complete(c,self.now,"a"*64,source=self.source if c.stage=="source_review" else None,
                             actual_review=True,effect_receipt="e"*64 if c.stage in SIDE_EFFECTS else None)
-            c=db.claim(self.key,"runner",self.now,expected_contract_sha256="c"*64,lease_seconds=1,side_effect_authorized=True)
+            c=db.claim(self.key,"runner",self.now,expected_contract_sha256="c"*64,lease_seconds=1,side_effect_authorized=True,**self.route(db,self.key))
             now=self.now+dt.timedelta(seconds=2)
-            self.assertIsNone(db.claim(self.key,"restarted",now,expected_contract_sha256="c"*64,side_effect_authorized=True))
+            self.assertIsNone(db.claim(self.key,"restarted",now,expected_contract_sha256="c"*64,side_effect_authorized=True,**self.route(db,self.key)))
             r=db.summary(self.key);self.assertEqual(r["reason"],"UNKNOWN_PREVIOUS_EFFECT")
-            with self.assertRaises(Held):db.claim(self.key,"again",now,expected_contract_sha256="c"*64,side_effect_authorized=True)
+            with self.assertRaises(Held):db.claim(self.key,"again",now,expected_contract_sha256="c"*64,side_effect_authorized=True,**self.route(db,self.key))
             if stage in SIDE_EFFECTS:
                 e=EffectReconciliation(self.key,"c"*64,stage,r["revision"],c.inputs_sha256,"a"*64,"e"*64,True,"confirmed_success")
                 with self.assertRaises(Held):db.reconcile_effect(replace(e,outcome="unverified"),now)
@@ -98,7 +108,7 @@ class Tests(unittest.TestCase):
     row=self.db.summary(self.key)
     self.assertEqual(row["outputs"]["actual_asr"]["artifact_sha256"],"d"*64)
     self.assertEqual(row["outputs"]["voice_generate"]["effect_receipt_sha256"],"b"*64)
-    self.assertEqual(final.inputs_sha256,digest({"key":self.key,"stage":"render_final","outputs":row["outputs"],"content_id":row["content_id"],"contract":"c"*64,"test_admission":None}))
+    self.assertEqual(final.inputs_sha256,digest({"key":self.key,"stage":"render_final","outputs":row["outputs"],"content_id":row["content_id"],"contract":"c"*64,"test_admission":None,"script_admission":row["script_admission_sha256"],"script_mode":row["script_mode"]}))
     with self.assertRaises(Held):self.db.complete(final,self.now,"a"*64,actual_review=False)
     self.db.complete(final,self.now,"e"*64,actual_review=True)
     mix=self.claim();self.assertEqual(mix.stage,"sound_mix");self.db.complete(mix,self.now,"a"*64)
@@ -139,13 +149,26 @@ class Tests(unittest.TestCase):
     c=self.claim(key,side_effect_authorized=True,test_publish_admission=a)
     self.db.complete(c,self.now,"a"*64,effect_receipt="b"*64)
     self.assertEqual(self.db.summary(key)["stage"],"verify_permalink")
+ def test_local_script_route_no_fake_provider_receipt(self):
+    self.fill("script_reserve")
+    r=self.db.summary(self.key);a=self.route(self.db,self.key,"local_template")["script_admission"]
+    with self.assertRaises(Held):self.db.claim(self.key,"runner",self.now,expected_contract_sha256="c"*64)
+    c=self.claim(script_admission=a)
+    pinned=self.db.summary(self.key)["script_admission_sha256"]
+    with self.assertRaises(Held):self.db.complete(c,self.now,"a"*64)
+    self.db.complete(c,self.now,pinned)
+    with self.assertRaises(Held):self.claim(script_admission=replace(a,source_id="different"))
+    c=self.claim(script_admission=a)
+    with self.assertRaises(Held):self.db.complete(c,self.now,"e"*64,effect_receipt="a"*64)
+    self.db.complete(c,self.now,"e"*64)
+    self.assertEqual(self.db.summary(self.key)["stage"],"scene_plan")
  def test_timeout_fault_at_every_pure_stage(self):
     for stage in set(STAGES)-NO_REPLAY:
         db=Store(Path(self.tmp.name)/(stage+"-pure.db"))
         try:
             db.start(self.key,self.now,contract_sha256="c"*64)
             while db.summary(self.key)["stage"]!=stage:
-                c=db.claim(self.key,"runner",self.now,expected_contract_sha256="c"*64,side_effect_authorized=True)
+                c=db.claim(self.key,"runner",self.now,expected_contract_sha256="c"*64,side_effect_authorized=True,**self.route(db,self.key))
                 db.complete(c,self.now,"a"*64,source=self.source if c.stage=="source_review" else None,
                             actual_review=True,effect_receipt="e"*64 if c.stage in SIDE_EFFECTS else None)
             first=db.claim(self.key,"runner",self.now,expected_contract_sha256="c"*64,lease_seconds=1)
