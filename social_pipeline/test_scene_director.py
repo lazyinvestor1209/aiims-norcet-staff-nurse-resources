@@ -31,6 +31,32 @@ class Scenes(unittest.TestCase):
         self.assertIn("cutaway",plans[1]["composition"]["setting"])
         self.assertEqual(plans[-1]["shots"][1]["cue"]["kind"],"tick")
         self.assertTrue(any(x["usage"]=="planning-reference-only" for x in plans[2]["skill_evidence"]))
+    def test_channel_specific_auto_routing(self):
+        cases = [
+            ("nursing","Identify this ECG image","quiz"),
+            ("nursing","Heart anatomy MCQ","quiz"),
+            ("nursing","इस उपकरण को पहचानो","quiz"),
+            ("nursing","नर्सिंग प्रश्न","quiz"),
+            ("nursing","Recruitment question: new vacancy","recruitment"),
+            ("nursing","हृदय का रक्त संचार","anatomy"),
+            ("software","Probability maths","quant"),
+            ("software","गणित और औसत","quant"),
+            ("software","Software architecture","software"),
+            ("software","Everyday science: friction","science"),
+            ("space","Everyday science: why a zipper works","science"),
+            ("space","वाष्पीकरण कैसे होता है","science"),
+            ("space","Solar system mechanism","space"),
+            ("space","चंद्रमा की कक्षा","space"),
+            ("space","Unknown specialized astronomy topic","space"),
+        ]
+        for channel, topic, expected in cases:
+            with self.subTest(channel=channel,topic=topic):
+                self.assertEqual(make_plan(fixture(channel,topic))["intent"],expected)
+        plan=make_plan(fixture("nursing","Identify this ECG image"))
+        self.assertEqual(plan["shots"][1]["cue"]["kind"],"tick")
+        self.assertIn("identification view",plan["composition"]["setting"])
+        self.assertIn("landmark",plan["shots"][2]["action"])
+        self.assertEqual(make_plan(fixture("nursing","Heart quiz","anatomy"))["intent"],"anatomy")
     def test_exact_timing_unicode_deterministic(self):
         b=fixture("nursing","heart");p=make_plan(b)
         self.assertEqual(p,make_plan(b))

@@ -144,14 +144,22 @@ def choose_intent(channel, topic, requested=None):
     if channel == "story": return "story"
     if contains(r"vacanc|recruit|admit card|answer key|result|notification|भर्ती|परीक्षा परिणाम") and "recruitment" in CHANNELS[channel]:
         return "recruitment"
+    quiz = contains(r"\b(?:mcq|mcqs|quiz|question|questions|guess|identify|identification)\b|एमसीक्यू|क्विज|प्रश्न|सवाल|पहचान")
+    quant = contains(r"\b(?:quant|quantitative|math|maths|mathematics|profit|loss|percentage|average|ratio|probability|algebra|arithmetic)\b|गणित|प्रतिशत|औसत|अनुपात|प्रायिकता")
+    general_science = contains(r"\b(?:everyday science|general science|mechanism|magnetism|friction|evaporation|boiling|refraction|capillary action|zipper)\b|दैनिक विज्ञान|सामान्य विज्ञान|घर्षण|वाष्पीकरण|अपवर्तन|चुंबक")
+    celestial = contains(r"\b(?:space|astronomy|cosmos|moon|planet|planets|star|stars|solar|sun|orbit|orbital|galaxy|black hole|satellite|rocket)\b|अंतरिक्ष|चंद्रमा|चाँद|ग्रह|तारा|सूर्य|कक्षा|उपग्रह")
     if channel == "nursing":
-        return "anatomy" if contains(r"heart|anatom|ventric|nephron|kidney|circulation|lung|organ|हृदय|गुर्द") else "clinical"
-    if channel == "space": return "space"
-    if channel == "software": return "software"
+        if quiz: return "quiz"
+        return "anatomy" if contains(r"heart|anatom|ventric|nephron|kidney|circulation|lung|organ|हृदय|गुर्द|रक्त संचार") else "clinical"
+    if channel == "space": return "science" if general_science and not celestial else "space"
+    if channel == "software":
+        if quant: return "quant"
+        if general_science and not contains(r"\b(?:software|code|coding|programming|api|algorithm|database|network|computer)\b|सॉफ्टवेयर|कोड"): return "science"
+        return "software"
     if contains(r"river|map|geograph|ghats|plateau|terrain|narmada|नर्मदा|भूगोल"): return "map"
     if contains(r"history|empire|dynasty|histor|इतिहास|मुगल"): return "history"
-    if contains(r"quant|profit|loss|percentage|average|ratio|गणित|प्रतिशत"): return "quant"
-    if contains(r"mcq|quiz|question|प्रश्न"): return "quiz"
+    if quant: return "quant"
+    if quiz: return "quiz"
     return "science"
 
 def make_plan(brief, *, root=ROOT):
@@ -197,6 +205,10 @@ def make_plan(brief, *, root=ROOT):
     transcript_sha=hashlib.sha256(transcript.encode()).hexdigest()
     require(transcript_sha==brief.get("approved_transcript_sha256"),"transcript pin mismatch")
     setting,actions,materials,light,keywords=STYLE[intent]
+    if channel=="nursing" and intent=="quiz":
+        setting="source-aligned clinical or anatomical illustration; nurse/patient context when relevant; uncluttered identification view"
+        actions=("establish the clinical question or identification image", "hold the visible clue for thinking",
+                 "reveal the reviewed answer at the referenced landmark", "show the concise source-reviewed exam explanation")
     # Estimate only. Final cuts and cues must be aligned to measured speech.
     frames=duration*30
     weights=[max(1,len(x[0].split())) for x in spoken]
