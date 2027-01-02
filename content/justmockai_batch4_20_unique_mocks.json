@@ -5288,13 +5288,13 @@
               "options": {
                 "A": "248 m",
                 "B": "218 m",
-                "C": "188 m",
+                "C": "187.5 m",
                 "D": "158 m"
               },
               "correct_answer": "C",
               "difficulty": "Easy",
               "topic": "Time, Speed & Distance",
-              "explanation": "Option C (188 m) is correct. First convert speed from km/h to m/s by multiplying by 5/18: 45 × 5/18 = 12.5 m/s. Since a pole has negligible width, the train travels its own length: Length = Speed × Time = 12.5 × 15 = 188 m. Option A (248 m) is incorrect as it does not match the result of the calculation. Option B (218 m) is incorrect as it does not match the result of the calculation. Option D (158 m) is incorrect as it does not match the result of the calculation. Memory tip: 5/18 is smaller than 1, so use it to go DOWN from km/h to m/s; use 18/5 to go UP."
+              "explanation": "Option C (187.5 m) is correct. First convert speed from km/h to m/s by multiplying by 5/18: 45 × 5/18 = 12.5 m/s. Since a pole has negligible width, the train travels its own length: Length = Speed × Time = 12.5 × 15 = 187.5 m. Option A (248 m) is incorrect as it does not match the result of the calculation. Option B (218 m) is incorrect as it does not match the result of the calculation. Option D (158 m) is incorrect as it does not match the result of the calculation. Memory tip: 5/18 is smaller than 1, so use it to go DOWN from km/h to m/s; use 18/5 to go UP."
             },
             {
               "q_no": 5,
